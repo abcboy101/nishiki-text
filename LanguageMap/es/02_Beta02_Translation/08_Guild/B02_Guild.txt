@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	Elegir etiquetas
+Guild_AddLabel_CurrentSelected	Selección: {0}/3
+Guild_Apply_AllRefuse	Rechazar todas
+Guild_Apply_AllRefuse_Tips	Has rechazado todas las solicitudes de ingreso.
+Guild_Apply_All_Check	Selecciona las solicitudes pertinentes.
+Guild_Apply_Btn	Solicitudes de ingreso
+Guild_Apply_Null	No hay ninguna solicitud para incorporarse a este Círculo Unite.
+Guild_Create_Btn	Crear
+Guild_Create_Check	¿Quieres crear el Círculo Unite <color=#fb7831>{0}</color>?
+Guild_Create_Success_Tips	Se ha creado el Círculo Unite.
+Guild_Declaration	Descripción
+Guild_Establish_Btn	Crear
+Guild_Establish_Desc	¡Crea un Círculo Unite y aúna fuerzas con tus amigos!
+Guild_HomePage	Inicio
+Guild_JoinApply_Tips	Solicitud de ingreso enviada.
+Guild_JoinNow_Btn	Unirse
+Guild_Join_Btn	Unirse
+Guild_Join_Desc	¡Únete a un Círculo Unite y combate junto a tus amigos!
+Guild_Join_Limited	Requisitos de ingreso
+Guild_Join_Limited_Free	Ninguno
+Guild_Join_Limited_Need_Approva	Aprobación
+Guild_Label	Etiquetas
+Guild_LeavingMessage	Chat del Círculo
+Guild_LeavingMessage_Tips	Deja pasar un tiempo entre acciones e inténtalo de nuevo.
+Guild_Member	Miembro
+Guild_Member_Plural_001	Miembros
+Guild_Member_Operation_2	Ver perfil
+Guild_Member_Operation_3	Cambiar de líder
+Guild_Member_Operation_4	Expulsar
+Guild_Member_PlayerName	Nombre
+Guild_Member_Position	Puesto
+Guild_Member_State	Estado
+Guild_Name	Nombre
+Guild_President	Líder del Círculo
+Guild_President_Short_001	Líder
+Guild_President_Info	Perfil de líder
+Guild_QuitMsg	{0} ha abandonado el Círculo Unite.
+Guild_Quit_Btn	Abandonar
+Guild_Quit_Check	¿Quieres abandonar el Círculo Unite?
+Guild_Quit_Ntf	Has abandonado el Círculo Unite.
+Guild_Quit_President_Check	El Círculo Unite se disolverá automáticamente si lo abandonas. ¿Quieres continuar?
+Guild_Quit_President_Tips	En tu calidad de líder, no puedes abandonar el Círculo Unite si aún queda algún miembro.
+Guild_RemoveMember_Check	¿Quieres expulsar a {0} del Círculo Unite?
+Guild_RemoveMember_Tips	Deja pasar un tiempo entre acciones e inténtalo de nuevo.
+Guild_Save_Check	¿Quieres guardar los cambios?
+Guild_Search	Buscar un Círculo Unite
+Guild_Search_Desc	Introduce el nombre, ID o etiqueta del Círculo Unite
+Guild_Search_Label	Buscar por etiqueta
+Guild_Setting_Ntf	Cambio realizado.
+Guild_Setting_Tips	Deja pasar un tiempo entre acciones e inténtalo de nuevo.
+Guild_TransferMsg	{1} ha sustituido a {0} como líder.
+Guild_Transfer_Check	¿Quieres nombrar líder a {0}?
+Guild_Transfer_Tips	Se ha cambiado de líder.
+Guild_AddLabel_NS	Añadir
+Common_QuitNow_Text_001	Abandonar
+Guild_JoinApply_Btn	Solicitar ingreso
+Guild_JoinNow_Tips	Te has unido al Círculo Unite.
+Guild_RemoveMember_Ntf	Se ha llevado a cabo la expulsión.
+Guild_Remove_Msg	Ya no formas parte de un Círculo Unite.
+Guild_Search_Empty_Desc	No se ha encontrado ningún Círculo Unite.
+Operation_System_Guild_001	Círculo Unite
+FriendSys_GuildFiend	Amigos del Círculo
+Guild_ID	ID:
+Guild_ID_WithVariable_001	ID: {0}
+Guild_Member_Account	Miembros: {0}/{1}
+Guild_President_Name	Líder:\n{0}
+Guild_President_Name_Short_001	Líder: {0}
+Guild_LeavingMessage_Edit	Toca para escribir
+Guild_Name_New	Toca para introducir el nombre del Círculo Unite (máximo 15 caracteres).
+Guild_Name_New_NXOnly_001	Introduce el nombre del Círculo Unite (máximo 15 caracteres).
+Guild_Declaration_New	Toca para describir este Círculo Unite (máximo 100 caracteres)
+Guild_Declaration_New_NXOnly_001	Describe este Círculo Unite (máximo 100 caracteres).
+Community_ReportMessage_Btn_001	Denunciar comentario
+GuildInfo_ReportPage_SuccessTips_001	Denuncia recibida. Se aplicará una penalización en caso de detectar un problema en el Círculo Unite correspondiente.
+GuildInfo_ReportPage_Type1_001	Contenido desagradable para otros jugadores
+GuildInfo_ReportPage_Type2_001	Contenido violento o sexual
+GuildInfo_ReportPage_Type3_001	Posible publicidad
+GuildInfo_ReportPage_Type4_001	Posible estafa
+GuildInfo_ReportPage_Type5_001	Contenido perjudicial u ofensivo para otros jugadores
+Guild_ErrorTips_5080	Ya existe un Círculo Unite con ese nombre.
+Guild_ErrorTips_5081	Ya has enviado la solicitud de ingreso.
+Guild_ErrorTips_5082	Se ha superado el límite máximo de solicitudes de ingreso pendientes.
+Guild_ErrorTips_5083	Ya te has unido a ese Círculo Unite.
+Guild_ErrorTips_5084	No se ha encontrado ningún Círculo Unite.
+Guild_ErrorTips_5085	Todavía queda algún miembro en el Círculo Unite.
+Guild_ErrorTips_5086	Esta acción solo la puede realizar quien sea líder.
+Guild_ErrorTips_5087	Esta persona no está en el Círculo Unite.
+Guild_ErrorTips_5088	Esta persona ya se ha unido a otro Círculo Unite.
+Guild_ErrorTips_5089	Este Círculo Unite ha alcanzado el límite máximo de miembros.
+Guild_ErrorTips_5090	Este nombre de Círculo Unite no se puede utilizar.
+Guild_ErrorTips_5091	Esta descripción de Círculo Unite no se puede utilizar.
+Guild_ErrorTips_5092	Ya has enviado una solicitud de ingreso. Si quieres enviar otra, deja pasar un tiempo e inténtalo de nuevo.
+Guild_ErrorTips_5093	El número de etiquetas del Círculo Unite no cumple los requisitos.
+Guild_Label_5261_001	Jugadores principiantes
+Guild_Label_5262_001	Jugadores aspirantes
+Guild_Label_5263_001	Jugadores expertos
+Guild_Label_5264_001	Fans del combate clasificatorio
+Guild_Label_5265_001	Fans del combate normal
+Guild_Label_5266_001	Fans del combate rápido
+Guild_Label_5269_Common_001	Fans del Pokémon [Name:PokemonName Idx="1" ]
+Guild_Label_5274_001	Jugadores en Asia
+Guild_Label_5275_001	Jugadores en Oceanía
+Guild_Label_5276_001	Jugadores en Norteamérica
+Guild_Label_5277_001	Jugadores en Sudamérica
+Guild_Label_5278_001	Jugadores en Europa
+Guild_Label_5279_001	Jugadores en África
+Guild_Label_5280_001	Jugadores siempre disponibles
+Guild_Label_5281_001	Jugadores diurnos
+Guild_Label_5282_001	Jugadores nocturnos
+Guild_Label_5283_001	Rango Avanzado
+Guild_Label_5284_001	Rango Alto
+Guild_Label_5285_001	Rango Élite
+Guild_Label_5286_001	Rango Experto
+Guild_Label_5287_001	Rango Maestro
+Guild_Apply_Agree_Prompt_001	¿Quieres aceptar todas las solicitudes de ingreso?
+Guild_Apply_Refuse_Prompt_001	¿Quieres rechazar todas las solicitudes de ingreso?
+Guild_Apply_Agree_Tips_4	Has aceptado todas las solicitudes de ingreso.
+Help_Guid_Intro_001	Los Círculos Unite están formados por un máximo de 30 Entrenadores. Puedes crear tu propio Círculo Unite o buscar uno creado por otros jugadores y unirte a él enviando una solicitud de ingreso. La aprobación de dicha solicitud es un requisito indispensable para los Círculos Unite que así lo establezcan.\n\nAl formar parte de un Círculo Unite podrás comunicarte con sus integrantes, que se dividen en miembros y líder. Solo quien desempeñe el puesto de líder podrá aprobar las solicitudes de nuevos miembros o editar la información del Círculo Unite.
+Guild_ReportResult_Notice_5322_001	Tu Círculo Unite se ha disuelto debido a una conducta problemática en él.
+Guild_ReportResult_Notice_5323_001	Había un problema con el nombre de tu Círculo Unite, por lo que se ha cambiado.
+Guild_ReportResult_Notice_5324_001	Había un problema con la descripción de tu Círculo Unite, por lo que se ha cambiado.
+Guild_Quick_Message_5379_001	¡Hola!
+Guild_Quick_Message_5380_001	¡Te doy la bienvenida!
+Guild_Quick_Message_5381_001	¿A alguien le apetece un combate?
+Guild_Quick_Message_5382_001	¡Méteme en tu equipo!
+Guild_Quick_Message_5383_001	¡Lo siento, el equipo está completo!
+Guild_Quick_Message_5384_001	Estoy buscando amigos.
+Guild_Quick_Message_5385_001	¡Hasta la próxima!
+Guild_Quick_Message_5386_001	¡Felicidades!
+Guild_Quick_Message_5387_001	¡Seamos compis!
+Guild_Quick_Message_5388_001	¡Genial!
+Guild_Apply_Tips_6162_001	La lista de solicitudes está llena.
+Guild_Apply_Tips_6163_001	Se ha aceptado la solicitud de ingreso de {0}.
+Guild_Apply_Tips_6164_001	Se ha alcanzado el número máximo de miembros.
+Guild_Apply_Tips_6165_001	La solicitud de ingreso ha expirado.
+Guild_Apply_Tips_6166_001	Has aceptado la solicitud de ingreso de {0} persona[Grm:Qty P="s" ].
+Guild_Apply_Tips_6167_001	No se ha podido completar esta acción al haber alcanzado el número máximo de miembros.
+Guild_Apply_Tips_6168_001	Has aceptado la solicitud de ingreso de {0} persona[Grm:Qty P="s" ], pero no se ha podido completar totalmente la acción.
+Guild_Apply_Tips_6169_001	Has rechazado la solicitud de ingreso.
+Guild_Apply_Tips_6170_001	Se ha producido un error con los datos. Inténtalo de nuevo más tarde.
+Guild_Apply_Tips_6171_001	Al cambiar los requisitos de ingreso se restablecerá la lista de solicitudes. ¿Quieres continuar?
+Guild_Notice_Email_Subject_6172_001	Notificación sobre Círculo Unite
+Guild_Transfer_Notice_001	¡Te has convertido en [Grm:Gen M="el" F="la" ] líder del Círculo Unite "{0}"!
+Guild_Leave_Notice_001	Ya no formas parte del Círculo Unite "{0}".
+Help_Guild_Title_001	Círculos Unite

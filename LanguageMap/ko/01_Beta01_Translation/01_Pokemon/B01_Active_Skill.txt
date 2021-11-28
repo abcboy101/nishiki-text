@@ -1,0 +1,463 @@
+Pkm_SkillDes_4_Bulbasaur_001	업그레이드 후에는 기술의 범위가 넓어진다.
+Pkm_SkillDes_1_Absol_001	3번째 일반 공격은 강화 공격이 되며 명중하면 상대편 포켓몬에게 데미지를 주고 방어를 떨어뜨린다. 명중한 상대편 포켓몬이 1마리뿐인 경우에는 주는 데미지가 증가한다.
+Pkm_SkillDes_10_Bulbasaur_001	주변에 꽃잎을 흩뿌리며 이동 속도가 잠시 동안 오른다. 범위 안에 있는 상대편 포켓몬에게 계속해서 데미지를 준다.
+Pkm_SkillDes_5_Froakie_001	파도에 올라타 상대편 포켓몬을 공격하여 데미지를 주고 자신의 HP를 회복한다. 이때 상대편 포켓몬을 KO 시키면 기술 대기 시간이 0초가 된다. 또한 HP가 적은 상대편 포켓몬에게는 주는 데미지가 증가한다.
+Pkm_SkillDes_3_Pikachu_001	전기 그물로 상대편 포켓몬을 붙잡아 공격하고 이동할 수 없게 만든다.
+Pkm_SkillName_PowerUpPlus_001	그로우펀치+
+Pkm_SkillDes_5_Lucario_001	힘을 모은 뒤 강력한 공격을 한다. 힘을 모으는 동안 이동 속도가 떨어지지만 공격이 서서히 오르며 자신이 받는 데미지는 감소한다. 그 뒤 지정한 방향으로 돌진하여 기술을 발동한다. 기술의 데미지는 상대편 포켓몬의 남은 HP가 적을수록 증가하고 제대로 명중하면 다음 일반 공격은 강화 공격이 된다. 이 기술의 대기 시간은 루카리오의 기술이 명중할 때마다 짧아진다.
+Pkm_SkillName_FireSpin_001	회오리불꽃
+Pkm_SkillName_ShadowBallPlus_001	섀도볼+
+Pkm_SkillName_BulkUp_001	벌크업
+Pkm_SkillName_BoneRush_001	본러쉬
+Pkm_SkillDes_1_Machop_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때의 데미지가 증가한다. 또한 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_OtherDes_Unable_001	미습득
+Pkm_SkillName_SeedBomb_001	씨폭탄
+Pkm_SkillName_DragonRushPlus_001	드래곤다이브+
+Pkm_SkillDes_8_Gossifleur_001	자신과 주변에 있는 같은 편 포켓몬을 솜털로 지킨다. 솜털은 데미지를 흡수하며 기술이 끝나면 일부 HP를 회복한다.
+Pkm_SkillName_HydroPumpPlus_001	하이드로펌프+
+Pkm_SkillDes_14_Squirtle_001	고속스핀을 그만둔다.
+Pkm_SkillName_SmokescreenPlus_001	연막+
+Pkm_SkillName_FlamethrowerPlus_001	화염방사+
+Pkm_SkillName_FirePunchPlus_001	불꽃펀치+
+Pkm_SkillDes_7_Squirtle_001	회전하면서 물을 격렬하게 뿜어내 공격한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 밀쳐낸다.
+Pkm_SkillName_CloseCombat_001	인파이트
+Pkm_SkillName_WaterShuriken_001	물수리검
+Pkm_SkillDes_7_Absol_001	호를 그리듯 대시하며 닿은 상대편 포켓몬을 공격한다. 이 기술은 상대편 포켓몬의 방어나 실드를 무시하고 데미지를 줄 수 있다.
+Pkm_SkillDes_4_Squirtle_001	회전하면서 바닷물을 뿜어내 공격한다. 기술을 사용하는 동안 이동 속도가 오른다.
+Pkm_SkillName_PsychoCut_001	사이코커터
+Pkm_SkillName_LeafTornado_001	그래스믹서
+Pkm_SkillName_CottonGuard_001	코튼가드
+Pkm_SkillName_Substitute_001	대타출동
+Pkm_SkillName_RapidSpinPlus_001	고속스핀+
+Pkm_SkillName_SandAttack_001	모래뿌리기
+Pkm_SkillDes_11_Ralts_001	업그레이드 후에는 폭발이 상대 팀의 포켓몬에게 명중하면 기술 대기 시간이 0초가 된다.
+Pkm_SkillName_LeafTornadoPlus_001	그래스믹서+
+Pkm_SkillName_ElectroBallPlus_001	일렉트릭볼+
+Pkm_SkillName4_Zeraora_001	베어가르기
+Pkm_SkillDes_8_Absol_001	호를 그리듯 대시하여 상대편 포켓몬에게 데미지를 준다. 이 공격이 명중하면 추가 공격을 할 수 있다. 추가 공격은 직선으로 대시하여 상대편 포켓몬에게 데미지를 준다. 이때 상대편 포켓몬의 HP가 적을수록 자신의 급소율이 오른다.
+Pkm_SkillName_QuickAttack_001	전광석화
+Pkm_SkillDes_3_Bulbasaur_001	지정한 장소로 더러운 오물을 던져 공격한다. 기술의 범위 안에 있는 상대편 포켓몬은 데미지를 받고 독 상태가 되며 이동 속도와 특수방어가 잠시 동안 떨어진다.
+Pkm_SkillDes_12_Bulbasaur_001	지정한 장소로 거대한 씨앗을 던진다. 씨앗은 분열하여 범위 안에 있는 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨리고 데미지를 준다.
+Pkm_SkillDes_3_Froakie_001	점액으로 만들어진 수리검을 연속으로 던진다. 기술이 명중했을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨리고 자신의 HP를 회복한다. 또한 기술을 사용하는 동안 자신의 이동 속도가 오른다.
+Pkm_SkillName_HydroPump_001	하이드로펌프
+Pkm_SkillDes_3_Squirtle_001	바닷물을 뿜어내어 지정한 장소로 범위 공격을 한다. 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillName_FlameBurst_001	불꽃튀기기
+Pkm_SkillName_PollenPuff_001	꽃가루경단
+Pkm_SkillDes_2_Ralts_001	지정한 방향을 직선으로 공격한다.
+Pkm_SkillName_MeteorMash_001	코멧펀치
+Pkm_SkillName_VoltTackle_001	볼트태클
+Pkm_SkillDes_8_Froakie_001	그 장소를 재빠르게 벗어나 분신을 만들고 자신의 전투를 돕게 한다.
+Pkm_SkillDes_5_Absol_001	지정한 장소로 이동하고 다음 일반 공격으로 즉시 상대편 포켓몬에게 덤벼들어 공격한다. 등 뒤에서 공격에 성공하면 주는 데미지가 증가하며 기술 대기 시간이 짧아진다.
+Pkm_SkillDes_2_Charmander_001	불꽃을 토해 내어 공격한다. 기술이 명중했을 때 상대편 포켓몬이 화상 상태가 되며 자신의 이동 속도가 잠시 동안 오른다.
+Pkm_SkillName_Lick_001	핥기
+Pkm_SkillName_Tackle_001	몸통박치기
+Pkm_SkillName_Submission_001	지옥의바퀴
+Pkm_SkillDes_6_Pikachu_001	전기를 모아 돌진하면서 공격하여 상대편 포켓몬을 날려버린다.
+Pkm_SkillName_Smokescreen_001	연막
+Pkm_SkillName_DragonClaw_001	드래곤크루
+Pkm_SkillName_Thunder_001	번개
+Pkm_SkillName_CottonSporePlus_001	목화포자+
+Pkm_SkillName_DoubleTeamPlus_001	그림자분신+
+Pkm_SkillName_WaterSpout_001	해수스파우팅
+Pkm_SkillName_WaterShurikenPlus_001	물수리검+
+Pkm_SkillName_VoltTacklePlus_001	볼트태클+
+Pkm_SkillDes_10_Lucario_001	연속 공격을 한다. 계속해서 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_2_Machop_001	날카로운 당수로 상대편 포켓몬을 공격한다.
+Pkm_SkillName_Rest_001	잠자기
+Pkm_SkillDes_7_Gossifleur_001	자신과 주변에 있는 같은 편 포켓몬의 HP를 회복한다.
+Pkm_SkillName_DreamEaterPlus_001	꿈먹기+
+Pkm_SkillName_Earthquake_001	지진
+Pkm_SkillName_HeavySlam_001	헤비봄버
+Pokemon_USkillName_Common_4	유나이트 기술
+Pkm_SkillName_BlockPlus_001	블록+
+Pkm_SkillDes_3_Lucario_001	경이로운 속도로 돌진해서 공격한다. 지근거리에서 기술이 명중하면 기술 대기 시간이 0초가 되고 자신의 HP를 회복한다. 단, 같은 상대에게 계속해서 기술을 맞춰 기술 대기 시간을 계속 0초로 만들 수는 없다. 기술을 사용한 직후에 일반 공격을 사용하면 데미지가 증가한다.
+Pkm_SkillName_DynamicPunch_001	폭발펀치
+Pkm_SkillName_ExtremeSpeedPlus_001	신속+
+Pkm_SkillDes_4_Charmander_001	업그레이드 후에는 기술과 화상 양쪽의 데미지가 증가한다.
+Pkm_SkillDes_4_Ralts_001	업그레이드 후에는 기술 대기 시간이 짧아진다.
+Pkm_SkillDes_12_Lucario_001	범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 유나이트 기술을 사용한 뒤 다음 "그로우펀치"로 주는 데미지가 증가한다.
+Pkm_SkillName_CrossChop_001	크로스촙
+Pkm_SkillName_Synthesis_001	광합성
+Pkm_SkillName_ThunderPlus_001	번개+
+Pkm_SkillName_PsychoCutPlus_001	사이코커터+
+Pkm_SkillName_Dig_001	구멍파기
+Pkm_SkillName_ThunderboltPlus_001	10만볼트+
+Pkm_SkillDes_10_Ralts_001	시간차로 폭발하는 공격을 설치한다. 폭발이 상대 팀의 포켓몬에게 명중하면 기술 대기 시간이 짧아진다.
+Pkm_SkillDes_2_Gossifleur_001	잎사귀를 던져 공격한다. 기술이 명중했을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillName_SludgeBombPlus_001	오물폭탄+
+Pkm_SkillDes_2_Pikachu_001	전기를 흘려 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 또한 상대편 포켓몬을 잠시 동안 마비 상태로 만든다.
+Pkm_SkillName_Bubble_001	거품
+Pkm_SkillDes_5_Gastly_001	지정한 장소로 더러운 오물을 던져 공격한다. 기술이 명중했을 때 상대편 포켓몬을 독 상태로 만든다.
+Pkm_SkillDes_2_Absol_001	전방을 날카로운 발톱으로 베어 공격한다. 기술을 사용할 때 급소율이 오른다.
+Pkm_SkillDes_9_Absol_001	업그레이드 후에는 다시 기술을 사용하면 자신의 HP를 회복한다.
+Pkm_SkillName_DragonClawPlus_001	드래곤크루+
+Pkm_SkillName_Electroweb_001	일렉트릭네트
+Pkm_SkillName_DoubleTeam_001	그림자분신
+Pkm_SkillDes_7_Pikachu_001	전기로 격렬하게 공격하여 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 또한 상대편 포켓몬을 행동할 수 없게 만든다.
+Pkm_SkillName_RapidSpin_001	고속스핀
+Pkm_SkillDes_2_Squirtle_001	물을 뿜어내어 공격한다. 상대편 포켓몬을 밀쳐내고 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillName_DreamEater_001	꿈먹기
+Pkm_SkillName_RazorLeaf_001	잎날가르기
+Pkm_SkillName_BoneRushPlus_001	본러쉬+
+Pkm_SkillDes_12_Ralts_001	지정한 장소의 공간을 뒤틀어 상대편 포켓몬을 끌어들인다. 뒤틀린 공간이 사라지는 순간 데미지를 주고 밀쳐낸다.
+Pkm_SkillName_FutureSight_001	미래예지
+Pkm_SkillName_SolarBeam_001	솔라빔
+Pkm_SkillDes_1_Gossifleur_001	3번째 일반 공격은 강화 공격이 되며 솜털을 상대편 포켓몬에게 붙인다. 솜털이 붙어 있는 상대편 포켓몬에게 일반 공격을 하면 주는 데미지가 증가하며 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillName_Leafage_001	나뭇잎
+Pkm_SkillName_FlareBlitzPlus_001	플레어드라이브+
+Pkm_SkillName_SludgeBomb_001	오물폭탄
+Pkm_SkillDes_9_Ralts_001	업그레이드 후에는 공격이 명중할 때마다 주는 데미지가 증가한다.
+Pkm_SkillName_ShadowBall_001	섀도볼
+Pkm_SkillName_Bulldoze_001	땅고르기
+Pkm_SkillDes_5_Charmander_001	불꽃을 담은 펀치로 공격한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 또한 밀쳐낸 상대편 포켓몬을 화상 상태로 만든다.
+Pkm_SkillDes_1_Fletchling_001	3번째 일반 공격은 강화 공격이 되며 불꽃의 칼바람을 일으켜 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 일반 공격을 2번 반복한 뒤에 전투에서 긴 시간 이탈하더라도 강화 공격의 준비 상태는 취소되지 않는다.
+Pkm_SkillDes_2_Fletchling_001	상대편 포켓몬에게 날아가 3번 공격한다.
+Pkm_SkillDes_4_Fletchling_001	불꽃을 두르고 지정한 방향으로 날아가 진행 방향에 있는 상대편 포켓몬을 공격한다. 그와 동시에 자신의 이동 속도가 잠시 동안 오른다.
+Pkm_SkillDes_8_Fletchling_001	업그레이드 후에는 기술이 명중한 뒤에 잠시 동안 기술이나 일반 공격이 상대편 포켓몬의 방어를 일부 돌파하고 데미지를 준다.
+Pkm_SkillDes_5_Fletchling_001	지정한 상대편 포켓몬을 향해 날아 데미지를 준다. 또한 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_3_Fletchling_001	지정한 장소로 날아가 수차례 공격한다. 공격 후에는 지정한 방향에서 멀어질 수 있다.
+Pkm_SkillDes_6_Fletchling_001	기술을 사용해 하늘로 날아오른다. 다시 기술을 사용하면 지정한 장소로 다이브해서 공격하고 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 또한 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_10_Fletchling_001	업그레이드 후에는 기술이 명중했을 때 상대편 포켓몬을 날려버린다.
+Pkm_SkillDes_7_Fletchling_001	불꽃을 두르고 지정한 장소로 뛰어들어 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 기술이 명중했을 때 반동으로 자신도 데미지를 받지만 일정 시간 안에 강화 공격을 사용하면 "니트로차지"나 "제비반환"의 대기 시간이 0초가 된다.
+Pkm_SkillDes_11_Fletchling_001	업그레이드 후에는 기술이 명중했을 때 받는 데미지가 감소한다.
+Pkm_SkillDes_12_Fletchling_001	공중제비를 돈 뒤 전방으로 돌격한다. 진행 방향에 있는 상대편 포켓몬에게 데미지를 주고 밀쳐낸다.
+Pkm_SkillDes_12_Pikachu_001	주변에 있는 상대 팀의 포켓몬을 무시무시한 낙뢰로 공격한다.
+Pkm_SkillDes_9_Squirtle_001	상대편 포켓몬에게 격렬하게 부딪쳐 행동할 수 없게 만든다.
+Pkm_SkillDes_15_Squirtle_001	회전하면서 물을 뿜어내어 공격하고 넓은 범위에 걸쳐 상대편 포켓몬을 날려버린다. 이때 자신은 실드 효과를 얻는다.
+Pkm_SkillDes_1_Vulpix_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때 주변에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_2_Vulpix_001	차가운 숨결을 내뿜어 공격한다. 기술이 명중했을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_3_Vulpix_001	지정한 장소로 차가운 얼음을 뿜어내 공격한다. 얼음은 벽을 만들며 지상에서는 지나갈 수 없게 된다. 시간이 지나면 녹아 부서지며 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_5_Vulpix_001	강력한 빛을 부채꼴로 쏘아 공격한다. 기술이 명중했을 때 상대편 포켓몬을 행동할 수 없게 만든다.
+Pkm_SkillDes_6_Vulpix_001	업그레이드 후에는 주는 데미지가 증가하며 상대편 포켓몬이 행동할 수 없는 시간이 길어진다.
+Pkm_SkillDes_7_Vulpix_001	얼어붙는 냉기를 내뿜어 공격한다. 기술이 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_8_Vulpix_001	격렬한 눈보라를 전방에 2번 내뿜어 공격한다. 1번째 눈보라로는 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도도 잠시 동안 떨어뜨린다. 2번째 눈보라에서도 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 또한 2번째 눈보라가 장애물에 닿으면 그 장소 주변에 있는 상대편 포켓몬에게도 데미지를 준다.
+Pkm_SkillDes_10_Vulpix_001	주변에 오로라를 만들어 자신과 범위 안에 있는 같은 편 포켓몬이 받는 데미지가 감소한다. 또한 기술의 범위 안에 있는 동안 자신의 이동 속도가 오르며 일반 공격이 모두 강화 공격이 된다.
+Pkm_SkillDes_12_Vulpix_001	차가운 눈과 얼음으로 공격한다. 기술이 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 상대편 포켓몬이 얼음 상태가 되어 있다면 주는 데미지가 증가한다.
+Pkm_SkillDes_3_Machop_001	지정한 방향으로 연속 펀치를 날린다. 마지막 일격은 주는 데미지가 증가한다. 기술을 사용하는 동안에도 이동할 수 있으며 방해받지 않게 된다.
+Pkm_SkillDes_5_Machop_001	전방으로 대시하며 양손으로 촙을 날린다. 이때 급소율이 오른다.
+Pkm_SkillDes_7_Machop_001	기술을 사용한 뒤 잠시 동안 방해받지 않게 되며 자신의 이동 속도와 공격이 오르고 일반 공격이 빨라진다. 또한 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_8_Machop_001	지정한 장소로 점프하며 공격하여 기술이 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 행동할 수 없게 만든다. 기술을 사용한 뒤 잠시 동안 방해받지 않게 되며 이동 속도와 공격이 오른다. 또한 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_1_Ralts_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 잠시 동안 특수방어도 떨어뜨린다.
+Pkm_SkillDes_2_Slowpoke_001	물을 기세 좋게 뿜어내 공격한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 이동 속도를 잠시 동안 떨어뜨린다. 기술 버튼을 길게 눌러 공격하면 기술 범위가 넓어지고 주는 데미지가 증가한다.
+Pkm_SkillDes_5_Slowpoke_001	파도에 올라타 돌진하여 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다. 이어서 2번 파도를 발생시켜 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_7_Slowpoke_001	게으름 피우며 쉰다. 잠시 동안 HP를 지속해서 회복한다. 쉬는 동안 방해받으면 HP의 회복 효과가 저하된다.
+Pkm_SkillDes_8_Slowpoke_001	아직 받지 않은 데미지의 일부를 없앤다. 기술을 사용한 뒤 잠시 동안 방해받지 않게 되며 방어가 오른다. 또한 "열탕", "파도타기"로 주는 데미지가 1번만 증가한다.
+Pkm_SkillDes_9_Slowpoke_001	업그레이드 후에는 특수공격이 오른다.
+Pkm_SkillDes_10_Slowpoke_001	초능력으로 상대편 포켓몬을 띄운다. 다시 기술을 사용하면 상대편 포켓몬을 자신의 방향으로 끌어온다.
+Pkm_SkillDes_11_Slowpoke_001	업그레이드 후에는 기술을 발사하기까지 걸리는 속도가 빨라지며 거리도 길어진다.
+Pkm_SkillDes_12_Slowpoke_001	상대 팀의 포켓몬을 바라보며 계속 공격하고 데미지와 바인드 효과를 준다. 자신은 실드 효과를 얻고 기술을 사용하는 동안 방해받지 않게 된다.
+Pkm_SkillDes_2_Gastly_001	여러 발의 괴상한 불꽃을 쏘아 공격한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 화상 상태로 만든다. 
+Pkm_SkillDes_1_MrMime_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때의 데미지가 증가하고 상대편 포켓몬을 날려버린다.
+Pkm_SkillDes_2_MrMime_001	지정한 장소에 빛의장막을 만들어 상대편 포켓몬이 못 지나가게 한다.
+Pkm_SkillDes_3_MrMime_001	지정한 장소에 반투명한 벽을 만들어 상대편 포켓몬을 못 지나가게 한다. 기술은 최대 2번까지 충전할 수 있다.
+Pkm_SkillDes_5_MrMime_001	"빛의장막"이나 "배리어", 마임맨 자신, 가드스웹 상태인 상대편 포켓몬을 중심으로 기술이 발동되어 공격한다. 기술이 상대편 포켓몬에게 명중하면 데미지를 주고 특수방어도 잠시 동안 떨어뜨린다. 기술을 이중으로 맞은 상대편 포켓몬은 잠시 동안 행동할 수 없게 된다.
+Pkm_SkillDes_6_MrMime_001	업그레이드 후에는 주는 데미지가 증가하며 상대편 포켓몬이 행동할 수 없는 시간이 길어진다.
+Pkm_SkillDes_7_MrMime_001	양손을 부딪쳐서 눈앞에 있는 상대편 포켓몬을 밀쳐낸다.
+Pkm_SkillDes_8_MrMime_001	직선으로 공격한다. 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 밀쳐낸 상대편 포켓몬이 장애물에 부딪히면 데미지가 증가하고 잠시 동안 행동할 수 없게 된다. 상대편 포켓몬이 가드스웹 상태가 되어 있다면 밀쳐내지는 않지만 주는 데미지가 증가하고 잠시 동안 행동할 수 없게 된다.
+Pkm_SkillDes_10_MrMime_001	기술이 명중했을 때 자신과 다른 포켓몬의 방어와 특수방어를 잠시 동안 교체한다. 상대편 포켓몬에게 명중한 경우에는 지속 데미지를 주며 잠시 동안 이동 속도를 떨어뜨리고 자신의 이동 속도를 잠시 동안 올린다. 같은 편 포켓몬에게 명중한 경우에는 잠시 동안 같은 편 포켓몬의 이동 속도를 올린다.
+Pkm_SkillDes_11_MrMime_001	업그레이드 후에는 기술을 사용하는 동안 자신과 같은 편 포켓몬의 HP를 계속 회복한다.
+Pkm_SkillDes_3_Ralts_001	기술이 상대편 포켓몬에게 명중한 시점 또는 최대 거리에 도달한 시점에서 범위 안에 있는 상대편 포켓몬에게 지속 데미지를 준다. 기술이 명중해서 지속 데미지가 발생한 경우에는 명중한 상대편 포켓몬의 특수방어와 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_2_Gible_001	땅을 힘껏 밟아 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_8_Gible_001	지면을 파고들어 지정한 방향으로 고속으로 이동하여 상대편 포켓몬에게 닿은 시점 또는 최대 거리에 도달한 시점에서 뚫고 나온다. 이때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다.
+Pkm_SkillDes_10_Gible_001	전방을 손톱으로 2번 공격하고 상대편 포켓몬에게 데미지를 준다. 1번째 공격은 데미지를 준 뒤 날려버린다. 2번째 공격은 주는 데미지가 증가한다. 기술이 끝난 뒤 일반 공격이 잠시 동안 빨라진다.
+Pkm_SkillDes_10_Froakie_002	연막을 치고 구르면서 그 장소를 벗어난다. 그 직후에 은신 상태가 되어 자신의 이동 속도가 잠시 동안 오른다. 또한 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_5_Gossifleur_001	날카로운 잎사귀로 공격한다. 잎사귀가 지나간 곳을 같은 편 포켓몬이 지나가면 이동 속도가 잠시 동안 오른다.
+Pkm_SkillName_Peck_001	쪼기
+Pkm_SkillName_FlameCharge_001	니트로차지
+Pkm_SkillName_FlameChargePlus_001	니트로차지+
+Pkm_SkillName_AerialAce_001	제비반환
+Pkm_SkillName_AerialAcePlus_001	제비반환+
+Pkm_SkillName_Acrobatics_001	애크러뱃
+Pkm_SkillName_Fly_001	공중날기
+Pkm_SkillName_FlyPlus_001	공중날기+
+Pkm_SkillName_BraveBird_001	브레이브버드
+Pkm_SkillName_BraveBirdPlus_001	브레이브버드+
+Pkm_SkillName_PowderSnow_001	눈싸라기
+Pkm_SkillName_Avalanche_001	눈사태
+Pkm_SkillName_AvalanchePlus_001	눈사태+
+Pkm_SkillName_DazzlingGleam_001	매지컬샤인
+Pkm_SkillName_DazzlingGleamPlus_001	매지컬샤인+
+Pkm_SkillName_IcyWind_001	얼다바람
+Pkm_SkillName_Blizzard_001	눈보라
+Pkm_SkillName_BlizzardPlus_001	눈보라+
+Pkm_SkillName_AuroraVeil_001	오로라베일
+Pkm_SkillName_AuroraVeilPlus_001	오로라베일+
+Pkm_SkillName_WaterGun_001	물대포
+Pkm_SkillName_Scald_001	열탕
+Pkm_SkillName_ScaldPlus_001	열탕+
+Pkm_SkillName_Surf_001	파도타기
+Pkm_SkillName_SlackOff_001	태만함
+Pkm_SkillName_Amnesia_001	망각술
+Pkm_SkillName_AmnesiaPlus_001	망각술+
+Pkm_SkillName_Telekinesis_001	텔레키네시스
+Pkm_SkillName_TelekinesisPlus_001	텔레키네시스+
+Pkm_SkillName_LightScreen_001	빛의장막
+Pkm_SkillName_Barrier_001	배리어
+Pkm_SkillName_BarrierPlus_001	배리어+
+Pkm_SkillName_Psychic_001	사이코키네시스
+Pkm_SkillName_FakeOut_001	속이다
+Pkm_SkillName_Confusion_001	염동력
+Pkm_SkillName_ConfusionPlus_001	염동력+
+Pkm_SkillName_GuardSwap_001	가드스웹
+Pkm_SkillName_GuardSwapPlus_001	가드스웹+
+Pkm_SkillDes_2_Bulbasaur_001	지정한 장소로 큰 씨앗을 던져 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_7_Bulbasaur_001	날카로운 잎사귀를 다수 날려 연속 공격하고 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_8_Bulbasaur_001	강력한 빛의 다발을 발사해서 공격하고 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_3_Charmander_001	불꽃을 격렬하게 뿜어내 공격한다. 기술이 명중했을 때 상대편 포켓몬이 화상 상태가 되며 자신의 이동 속도가 잠시 동안 오른다.
+Pkm_SkillDes_7_Charmander_001	범위 안에 있는 상대편 포켓몬을 회오리불꽃으로 가둔다. 기술이 명중한 뒤에 지속 데미지를 주고 상대편 포켓몬의 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_4_Pikachu_002	전기로 된 공을 던져서 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 잠시 동안 마비 상태로 만든다. 이때 주는 데미지는 상대편 포켓몬의 남은 HP가 적을수록 증가한다.
+Pkm_SkillDes_5_Pikachu_001	격렬한 번개를 떨어뜨려 공격하고 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_7_Lucario_001	혜성과 같은 펀치를 계속 날려서 공격한다. 상대편 포켓몬에게 데미지를 주고 밀쳐낸다.
+Pkm_SkillDes_6_Squirtle_001	물을 격렬하게 뿜어내 공격한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 밀쳐낸다.
+Pkm_SkillDes_10_Squirtle_001	파도에 올라타 돌격하여 맞은 상대편 포켓몬을 밀쳐내고 행동할 수 없게 만든다. 기술을 사용하는 동안 자신은 방해받지 않게 된다. 또한 기술 종료 시에 지정한 방향으로 점프할 수 있다.
+Pkm_SkillDes_12_Machop_001	잠시 동안 자신의 이동 속도, 공격, 방어, 특수방어가 오른다. 다시 기술을 사용하면 연속으로 공격하며 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 마지막 일격은 더욱 큰 데미지를 준다.
+Pkm_SkillDes_7_Gastly_001	혀를 내밀어 공격하고 상대편 포켓몬을 자신의 방향으로 끌어온다.
+Pkm_SkillDes_7_Ralts_001	기술을 배우면 일반 공격의 데미지가 배틀 종료 시까지 증가한다. 기술을 사용하면 지정한 장소까지 워프할 수 있으며 그 다음 일반 공격으로 주는 데미지가 1번만 더욱 증가한다.
+Pkm_SkillDes_8_Ralts_002	지정한 장소를 3번 공격한다. 상대편 포켓몬에게 명중할 때마다 기술의 대기 시간이 짧아진다.
+Pkm_SkillDes_12_Absol_001	전방을 반복해서 베어 공격한다. 마지막에 무시무시한 기세로 칼날을 쏘아 더욱 큰 데미지를 상대편 포켓몬에게 주고 밀쳐낸다.
+Pkm_SkillDes_5_Gible_001	뒤쪽으로 거리를 벌린 뒤 지정한 방향으로 다이브해서 공격하고 상대편 포켓몬을 밀쳐낸다. 처음에 거리를 벌리는 동안 "드래곤크루"를 연계할 수 있다.
+Pkm_SkillDes_2_Froakie_001	거품을 내뿜어 공격한다. 기술이 명중했을 때 잠시 동안 상대편 포켓몬의 이동 속도를 떨어뜨린다.
+Pkm_SkillDes_7_Froakie_001	이동하면서 대타출동 인형을 남기고 간다.
+Pkm_SkillDes_12_Froakie_001	지정한 장소로 거대한 물수리검을 던져 공격한다. 유나이트 기술이 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 잠시 동안 이동 속도도 떨어뜨린다. 그 직후에 물수리검을 폭발시켜 다시 한번 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다. 또한 유나이트 기술 종료 시에 지정한 방향으로 점프할 수 있다.
+Pkm_SkillDes_10_Gossifleur_002	포자를 주변에 모은다. 시간이 지나면 포자는 튀어 나가 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다. 동시에 이동 속도를 잠시 동안 떨어뜨리지만 기술을 사용하는 동안 자신의 이동 속도는 오른다.
+Pkm_SkillDes_12_Gossifleur_001	공중에 떠올라 보호 상태가 된다. 다시 사용하면 공중에서 몸통박치기로 공격한다. 범위 안에 있는 상대편 포켓몬을 밀쳐내고 같은 편 포켓몬의 HP를 회복한다.
+Pkm_SkillName_GigaDrainPlus_001	기가드레인+
+Pkm_SkillName_GigaDrain_001	기가드레인
+Pkm_SkillName_SolarBeamPlus_001	솔라빔+
+Pkm_SkillName_PetalDancePlus_001	꽃잎댄스+
+Pkm_SkillName_PetalDance_001	꽃잎댄스
+Pkm_SkillName_Flamethrower_001	화염방사
+Pkm_SkillName_FirePunch_001	불꽃펀치
+Pkm_SkillName_FireBlastPlus_001	불대문자+
+Pkm_SkillName_FireBlast_001	불대문자
+Pkm_SkillName_FlareBlitz_001	플레어드라이브
+Pkm_SkillName_ThunderShock_001	전기쇼크
+Pkm_SkillName_ElectroBall_001	일렉트릭볼
+Pkm_SkillName_Thunderbolt_001	10만볼트
+Pkm_SkillName_HeavySlamPlus_001	헤비봄버+
+Pkm_SkillName_Yawn_001	하품
+Pkm_SkillName_Block_001	블록
+Pkm_SkillName_ExtremeSpeed_001	신속
+Pkm_SkillName_PowerUp_001	그로우펀치
+Pkm_SkillName_CloseCombatPlus_001	인파이트+
+Pkm_SkillName_WaterSpoutPlus_001	해수스파우팅+
+Pkm_SkillName_SkullBash_001	로케트박치기
+Pkm_SkillName_KarateChop_001	태권당수
+Pkm_SkillName_CrossChopPlus_001	크로스촙+
+Pkm_SkillName_DynamicPunchPlus_001	폭발펀치+
+Pkm_SkillName_SubmissionPlus_001	지옥의바퀴+
+Pkm_SkillName_Spiritborne_001	도깨비불
+Pkm_SkillName_HexPlus_001	병상첨병+
+Pkm_SkillName_Hex_001	병상첨병
+Pkm_SkillName_MoonblastPlus_001	문포스+
+Pkm_SkillName_Moonblast_001	문포스
+Pkm_SkillName_Teleport_001	순간이동
+Pkm_SkillName_PsyshockPlus_001	사이코쇼크+
+Pkm_SkillName_Psyshock_001	사이코쇼크
+Pkm_SkillName_FutureSightPlus_001	미래예지+
+Pkm_SkillName_PursuitPlus_001	따라가때리기+
+Pkm_SkillName_Pursuit_001	따라가때리기
+Pkm_SkillName_Feint_001	페인트
+Pkm_SkillName_NightSlash_001	깜짝베기
+Pkm_SkillName_NightSlashPlus_001	깜짝베기+
+Pkm_SkillName_SuckerPunch_001	기습
+Pkm_SkillName_SuckerPunchPlus_001	기습+
+Pkm_SkillName_EarthquakePlus_001	지진+
+Pkm_SkillName_DragonRush_001	드래곤다이브
+Pkm_SkillName_DigPlus_001	구멍파기+
+Pkm_SkillName_PollenPuffPlus_001	꽃가루경단+
+Pkm_SkillName_CottonGuardPlus_001	코튼가드+
+Pkm_SkillName_CottonSpore_001	목화포자
+Pkm_SkillDes_6_Bulbasaur_001	업그레이드 후에는 기술에 따른 HP 회복량이 증가한다.
+Pkm_SkillDesc_1000112_001	범위 안에 있는 상대편 포켓몬의 HP를 흡수한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 자신의 HP를 회복한다. 또한 잠시 동안 자신이 받는 데미지를 감소시킨다.
+Pkm_SkillDes_8_Charmander_001	큰대자의 불꽃으로 공격한다. 불꽃은 지면에서 불타는 동안 상대편 포켓몬에게 지속 데미지를 준다. 또한 상대편 포켓몬의 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_10_Charmander_001	불꽃을 두르고 돌진하여 상대편 포켓몬을 날려버린다. 이때 자신은 실드 효과를 얻는다.
+Pkm_SkillDes_2_Lucario_001	눈에 보이지 않는 속도로 돌진한다. 상대편 포켓몬에게 닿으면 데미지를 준다.
+Pkm_SkillDes_12_Squirtle_001	몸을 고속으로 회전시켜 일반 공격, "하이드로펌프", "해수스파우팅"의 공격 패턴을 변화시킨다. 기술을 사용할 때 "하이드로펌프", "해수스파우팅"의 대기 시간이 0초가 된다. 기술을 사용하는 동안 자신은 방해받지 않게 된다. 또한 기술이 끝난 뒤 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_1_Gastly_001	3번째 일반 공격은 강화 공격이 되며 상대편 포켓몬에게 덤벼들어 데미지를 준다.
+Pkm_SkillDes_8_Gastly_001	까만 그림자의 덩어리를 내던져서 공격한다. 기술이 명중했을 때 상대편 포켓몬의 이동 속도와 특수방어를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_10_Gastly_001	지정한 장소까지 몸을 숨겨서 이동하고 모습을 드러냈을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 상대편 포켓몬이 상태 이상일 때 공격에 성공하면 주는 데미지가 증가하고 기술 대기 시간이 짧아진다. 기술을 사용하면 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_12_Gastly_001	지정한 장소로 날아들어 이동 속도가 오르는 은신 상태가 된다. 유나이트 기술을 다시 사용하면 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_5_Ralts_001	뒤쪽으로 거리를 벌리며 공격한다. 기술이 명중했을 때 부채꼴 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 자신에게서 가장 가까운 상대편 포켓몬을 잠시 동안 행동할 수 없게 만든다.
+Pkm_SkillDes_11_Absol_001	업그레이드 후에는 기술이 명중한 뒤에 일반 공격이 잠시 동안 빨라진다.
+Pkm_SkillDes_1_Gible_001	5번째 일반 공격은 강화 공격이 되며 주는 데미지가 증가하고 자신의 HP를 회복한다. 강화 공격이 명중한 뒤 잠시 동안 일반 공격이나 기술이 상대편 포켓몬에게 명중할 때마다 일반 공격이 빨라진다.
+Pkm_SkillDes_4_Gible_001	업그레이드 후에는 범위 안에 있는 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_3_Gible_001	높이 뛰어오른 뒤 지면에 기세 좋게 착지하여 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_7_Gible_001	모래를 뿌려서 공격한다. 기술이 명중했을 때 잠시 동안 상대편 포켓몬의 시야가 좁아지고 이동 속도도 떨어진다. 한편 자신의 이동 속도가 오르고 일반 공격도 빨라진다.
+Pkm_SkillDes_9_Gible_001	업그레이드 후에는 지면 아래에서 뚫고 나온 뒤 잠시 동안 받는 데미지가 감소한다.
+Pkm_SkillDes_12_Gible_001	전방으로 대시하면서 강력한 연속 공격을 한다. 마지막 일격으로 상대편 포켓몬을 날려버리지만 그게 끝나면 잠시 동안 행동할 수 없게 된다.
+Pkm_SkillDes_4_Gossifleur_001	업그레이드 후에는 꽃가루경단을 상대편 포켓몬에게 붙이면 지속 데미지를 주며 같은 편 포켓몬에게 붙이면 HP 회복과 더불어 받는 데미지도 감소한다.
+Pkm_SkillDes_3_Gossifleur_001	꽃가루경단을 던진다. 꽃가루경단은 상대편 포켓몬에게 붙으면 데미지를 주고 같은 편 포켓몬에게 붙으면 HP를 회복한다.
+Pkm_SkillName_Attack_001	일반 공격
+Pkm_SkillName_SurfPlus_001	파도타기+
+Pkm_SkillName_PsychicPlus_001	사이코키네시스+
+Pkm_SkillDes_1_Charmander_001	일반 공격으로 연속 데미지를 준다. 진화하면 일반 공격의 거리가 길어진다. 상대편 포켓몬이 화상 상태일 때는 일반 공격으로 주는 데미지가 증가한다.
+Pkm_SkillDes_12_Charmander_001	공중으로 날아 장애물을 무시하고 이동할 수 있다. 유나이트 기술을 사용하는 동안은 일반 공격으로 주는 데미지가 증가하고 상대편 포켓몬을 화상 상태로 만든다. 또한 상대편 포켓몬에게 데미지를 주면 자신의 HP를 회복한다. 다시 유나이트 기술을 사용하면 상대 팀의 포켓몬을 붙잡아 공중에서 지면으로 내던진다.
+Pkm_SkillDes_1_Pikachu_001	3번째 일반 공격은 강화 공격이 되며 주는 데미지가 증가한다. 또한 명중했을 때 상대편 포켓몬을 잠시 동안 마비 상태로 만든다.
+Pkm_SkillDes_11_Snorlax_001	업그레이드 후에는 기술을 사용하는 동안 받는 데미지가 감소한다.
+Pkm_SkillDes_1_Dwebble_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_2_Dwebble_001	지정한 장소로 큰 바위를 떨어뜨려 공격한다. 기술이 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 잠시 동안 행동할 수 없게 만든다.
+Pkm_SkillDes_3_Dwebble_001	지정한 장소를 향해 지면을 가르고 범위 안에 있는 상대편 포켓몬에게 데미지를 주면서 바위 장애물을 만든다. 다시 기술을 사용하면 장애물이 사라진다.
+Pkm_SkillDes_6_Dwebble_001	업그레이드 후에는 전환 비율이 높아진다.
+Pkm_SkillDes_5_Dwebble_001	껍질을 깨고 방어와 특수방어를 일정 비율로 공격과 특수공격으로 전환한다. 이때 이동 속도가 잠시 동안 오른다.
+Pkm_SkillDes_7_Dwebble_001	발톱으로 상대편 포켓몬을 베고 데미지를 준다. 같은 상대편 포켓몬에게 연속으로 명중하면 주는 데미지가 증가한다.
+Pkm_SkillDes_9_Dwebble_001	업그레이드 후에는 기술의 효과 시간이 길어진다. 기술이 명중했을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_8_Dwebble_001	수많은 작은 돌을 쏜다. 작은 돌이 상대편 포켓몬에게 맞을 때 또는 최대 거리까지 날아갔을 때 수많은 작은 돌이 떠 있는 공간이 만들어진다. 그 범위 안에 있는 상대편 포켓몬은 지속 데미지를 받는다. 또한 그 데미지는 점차 증가한다.
+Pkm_SkillDes_10_Dwebble_001	발톱을 교차하며 전방으로 대시한다. 상대편 포켓몬에게 계속해서 데미지를 주고 밀쳐낸다. 밀쳐내진 상대편 포켓몬은 장애물에 부딪히면 행동할 수 없게 된다.
+Pkm_SkillDes_12_Dwebble_001	잠시 동안 실드 효과를 얻는다. 주변에 있는 상대편 포켓몬을 행동할 수 없게 만들고 지속 데미지를 준다. 또한 기술을 사용하는 동안 자신이 데미지를 받으면 주변에 있는 상대편 포켓몬에게 더욱 데미지를 준다.
+Pkm_SkillDes_1_Scorbunny_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때 주는 데미지가 증가한다.
+Pkm_SkillDes_2_Scorbunny_001	작은 불꽃을 발사해서 공격한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 잠시 동안 화상 상태로 만들고 공격을 떨어뜨린다.
+Pkm_SkillDes_4_Scorbunny_001	업그레이드 후에는 기술이 명중했을 때 "니트로차지"나 "페인트"의 대기 시간이 짧아진다.
+Pkm_SkillDes_3_Scorbunny_001	지정한 방향으로 불꽃의 공을 차서 명중시킨 상대편 포켓몬에게 데미지를 주고 잠시 동안 화상 상태로 만든다.
+Pkm_SkillDes_6_Scorbunny_001	업그레이드 후에는 기술이 명중한 뒤에 일반 공격이 잠시 동안 빨라진다.
+Pkm_SkillDes_5_Scorbunny_001	불꽃을 담은 날아차기로 공격한다. 이 기술은 반드시 급소에 명중하며 상대편 포켓몬을 밀쳐내고 잠시 동안 화상 상태로 만든다. 또한 기술을 사용하는 동안 방해받지 않게 된다.
+Pkm_SkillDes_7_Scorbunny_001	지정한 방향으로 재빠르게 움직이며 맞은 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_9_Scorbunny_001	업그레이드 후에는 기술이 끝난 뒤에 다음 강화 공격을 명중시키면 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_8_Scorbunny_001	불꽃을 두르고 돌격하여 맞은 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_11_Scorbunny_001	업그레이드 후에는 기술에 이어서 일반 공격을 상대편 포켓몬에게 명중시키면 3번까지 HP를 회복한다.
+Pkm_SkillDes_10_Scorbunny_001	기술을 사용하면 자신의 이동 속도가 잠시 동안 오르고 보호 상태가 된다.
+Pkm_SkillDes_12_Scorbunny_001	불꽃으로 거대한 공을 만들어 지정한 장소로 슛해서 공격한다. 공은 무시무시한 충격파를 발산하여 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 또한 유나이트 기술이 명중하면 자신의 이동 속도가 잠시 동안 오른다.
+PkmTool_SkillDes_1_XAttack_001	자신의 포켓몬의 공격과 특수공격이 잠시 동안 오른다.
+PkmTool_SkillDes_1_Potion_001	자신의 포켓몬의 HP를 조금 회복한다.
+PkmTool_SkillDes_1_FullHeal_001	자신의 포켓몬의 상태 이상을 회복한 뒤 잠시 동안 방해받지 않도록 만든다.
+PkmTool_SkillDes_1_EjectButton_001	자신의 포켓몬을 지정한 방향으로 즉시 이동시킨다.
+Pkm_SkillDes_12_MrMime_001	지정한 장소로 점프하여 팬터마임을 선보인다. 범위 안에 있는 상대편 포켓몬에게 계속해서 데미지를 주고 잠시 동안 행동할 수 없게 만든다.
+Pkm_USkillName_CommonOff_001	유나이트 기술 취소
+Pkm_SkillName_RockSlide_001	스톤샤워
+Pkm_SkillName_RockTombPlus_001	암석봉인+
+Pkm_SkillName_RockTomb_001	암석봉인
+Pkm_SkillName_ShellSmashPlus_001	껍질깨기+
+Pkm_SkillName_ShellSmash_001	껍질깨기
+Pkm_SkillName_FuryCutter_001	연속자르기
+Pkm_SkillName_StealthRockPlus_001	스텔스록+
+Pkm_SkillName_StealthRock_001	스텔스록
+Pkm_SkillName_XScissorPlus_001	시저크로스+
+Pkm_SkillName_XScissor_001	시저크로스
+Pkm_SkillName_Ember_001	불꽃세례
+Pkm_SkillName_PyroBallPlus_001	화염볼+
+Pkm_SkillName_PyroBall_001	화염볼
+Pkm_SkillName_BlazeKickPlus_001	브레이즈킥+
+Pkm_SkillName_BlazeKick_001	브레이즈킥
+Pkm_SkillName_LowSweep_001	로킥
+Pkm_SkillName_FeintPlus_001	페인트+
+PkmTool_SkillName_XAttack_001	플러스파워
+PkmTool_SkillName_Potion_001	상처약
+PkmTool_SkillName_FullHeal_001	만병통치제
+PkmTool_SkillName_EjectButton_001	탈출버튼
+PkmTool_SkillName_XSpeed_001	스피드업
+Pkm_SkillName_Flail_001	바둥바둥
+Pkm_SkillDes_1_Bulbasaur_001	3번째 일반 공격은 강화 공격이 되며 주는 데미지가 증가한다. 또한 상대편 포켓몬을 덩굴 중심으로 강제적으로 이동시킨다.
+Pkm_SkillDes_1_Lucario_001	3번째 일반 공격은 강화 공격이 되며 뼈를 사용해 연속 공격을 한다. 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다.
+Pkm_SkillDes_8_Lucario_001	뼈를 사용해 연속 공격을 한다. 계속해서 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 마지막 뼈는 멀리까지 날아가고 다시 기술을 사용하면 뼈가 있는 장소까지 돌격하여 주변에 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_SkillDes_3_Snorlax_001	배로 돌진해서 공격한다. 기술이 명중했을 때 데미지를 주고 가장 처음 맞은 상대편 포켓몬을 밀쳐낸다. 기술을 사용한 뒤 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_5_Snorlax_001	무거운 몸을 부딪혀 공격한다. 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다.
+Pkm_SkillDes_6_Snorlax_001	바둥바둥 상태가 되어 자신의 이동 속도가 잠시 동안 오른다. 자신의 HP가 낮을수록 일반 공격으로 주는 데미지가 증가한다. 일반 공격이 명중하면 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_4_Snorlax_001	제자리에서 잠들어 HP를 회복한다. 기술을 사용하는 동안 같은 편 이외의 포켓몬의 이동을 방해한다.
+Pkm_SkillDes_7_Snorlax_001	양손을 펼쳐 벽을 만들어 실드 효과를 얻는다. 벽은 통과할 수 없으며 부딪힌 상대편 포켓몬을 밀쳐낸다.
+Pkm_SkillDes_8_Snorlax_001	큰 하품으로 상대편 포켓몬의 졸음을 유도한다. 기술을 받은 상대편 포켓몬은 잠듦 상태가 된다.
+Pkm_SkillDes_10_Machop_001	이동 속도가 올라가며 방해받지 않게 된다. 다음 일반 공격이 명중했을 때 주는 데미지가 증가하고 상대편 포켓몬을 지면에 내던져 행동할 수 없게 만든다. 기술이 끝나면 잠시 동안 급소율이 오르고 일반 공격도 빨라진다.
+Pkm_SkillDes_3_Gastly_001	기술이 명중했을 때 상대편 포켓몬을 잠듦 상태로 만든다. 상대편 포켓몬이 자신의 주변에서 잠듦 상태가 되어 있을 때 다시 기술을 사용하면 그 포켓몬의 등 뒤에서 나타나 공격한다. 이때 자신의 HP를 회복하며 "섀도볼"이나 "오물폭탄"의 대기 시간이 짧아진다. 기술을 사용하면 다음 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_3_Absol_001	실체화시킨 마음의 칼날로 공격한다. 기술이 명중했을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다. 또한 그 상대편 포켓몬에게 일반 공격으로 주는 데미지가 그 뒤 3번까지 증가한다.
+Pkm_SkillDes_1_Froakie_001	일반 공격을 멀리서 명중시킬 때 "거품", "물수리검", "파도타기"의 대기 시간이 짧아진다. 가까이에서 명중시킬 때 주는 데미지는 상대편 포켓몬의 남은 HP가 적을수록 증가한다. 3번째 일반 공격은 강화 공격이 된다. 강화 공격을 멀리서 명중시키면 상대편 포켓몬에게 주는 데미지가 증가하고 이동 속도를 잠시 동안 떨어뜨린다. 가까이에서 명중시키면 데미지가 증가한다.
+Pkm_SkillDes_1_Cramorant_001	4번째 일반 공격은 강화 공격이 되며 찌로꼬치 등을 상대편 포켓몬에게 토해 내어 공격한다. 명중했을 때 그 포켓몬의 주변에 있는 상대편 포켓몬에게도 데미지를 준다.
+Pkm_SkillDes_2_Cramorant_001	회오리를 일으켜 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 기술의 범위는 점차 좁아지지만 주는 데미지는 증가한다. 기술의 범위가 가장 좁아졌을 때 그 범위 안에 있는 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다. 또한 자신이 회오리 범위 안에 들어가 있으면 찌로꼬치 등을 잡을 수 있다.
+Pkm_SkillDes_4_Cramorant_001	업그레이드 후에는 1번째 파도가 상대편 포켓몬에게 맞았을 때 잠시 동안 그 포켓몬의 이동 속도를 떨어뜨린다.
+Pkm_SkillDes_3_Cramorant_001	파도로 공격해서 상대편 포켓몬에게 데미지를 준다. 파도는 최대 거리까지 진행하면 돌아오며 다시 상대편 포켓몬에게 데미지를 주고 끌어온다. 또한 자신이 파도 범위 안에 들어가 있으면 찌로꼬치 등을 잡을 수 있다.
+Pkm_SkillDes_5_Cramorant_001	지정한 장소가 물웅덩이처럼 변하고 거기에 뛰어들어 공격한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 물웅덩이에서 올라올 때 추가로 찌로꼬치 등을 잡는다. 기술은 최대 3번까지 충전할 수 있다.
+Pkm_SkillDes_7_Cramorant_001	상대편 포켓몬의 공격과 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_9_Cramorant_001	업그레이드 후에는 이동 속도가 잠시 동안 오른다.
+Pkm_SkillDes_8_Cramorant_001	폭풍을 일으켜 공격한다. 휩쓸린 상대편 포켓몬은 데미지를 받고 날려진다.
+Pkm_SkillDes_11_Cramorant_001	업그레이드 후에는 공기의 칼날이 상대편 포켓몬에게 명중할 때마다 HP를 회복한다.
+Pkm_SkillDes_10_Cramorant_001	뒤쪽으로 거리를 벌리며 수많은 공기의 칼날을 쏘아 공격한다. 기술이 명중하면 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 기술 대기 시간이 짧아진다.
+Pkm_SkillDes_12_Cramorant_001	찌로꼬치 등을 계속해서 붙잡아 가장 가까이에 있는 상대편 포켓몬에게 토해 내어 공격한다. 기술을 사용하는 동안에는 이동할 수 없으며 다른 기술도 사용할 수 없게 된다.
+Pkm_SkillName_FlailPlus_001	바둥바둥+
+Pkm_SkillName_YawnPlus_001	하품+
+Pkm_SkillName_Whirlpool_001	바다회오리
+Pkm_SkillName_Dive_001	다이빙
+Pkm_SkillName_DivePlus_001	다이빙+
+Pkm_SkillName_FeatherDance_001	깃털댄스
+Pkm_SkillName_HurricanePlus_001	폭풍+
+Pkm_SkillName_Hurricane_001	폭풍
+Pkm_SkillName_AirSlashPlus_001	에어슬래시+
+Pkm_SkillName_AirSlash_001	에어슬래시
+PkmTool_SkillDes_1_ganrao_001	잠시 동안 골 속도가 2배로 증가합니다.
+PkmTool_SkillName_ganrao_001	골가속장치
+Pkm_SkillDes_1_Squirtle_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때 연속 데미지를 주고 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다. 강화 공격을 사용한 뒤 다른 기술의 대기 시간이 짧아진다.
+Pkm_SkillDes_10_Absol_001	상대편 포켓몬을 공격할 찬스를 엿본다. 그동안 자신과 상대편 포켓몬의 이동 속도를 떨어뜨린다. 시간이 지나면 상대편 포켓몬에게 돌진하여 공격한다. 단, 먼저 데미지를 받거나 상대편 포켓몬에게 공격받은 경우에는 바로 돌진하며 상대편 포켓몬을 밀쳐낸다.
+Pkm_SkillName_Pound_001	막치기
+Pkm_SkillName_DoubleSlapPlus_001	연속뺨치기+
+Pkm_SkillName_DoubleSlap_001	연속뺨치기
+Pkm_SkillName_DefenseCurl_001	웅크리기
+Pkm_SkillName_RolloutPlus_001	구르기+
+Pkm_SkillName_Rollout_001	구르기
+Pkm_SkillName_SingPlus_001	노래하기+
+Pkm_SkillName_Sing_001	노래하기
+Pkm_SkillDes_8_Jigglypuff_002	빠르게 굴러서 실드 효과를 얻는다. 구르고 있는 도중에 맞은 상대편 포켓몬에게 데미지를 주고 날려버린다. 장애물에 부딪히면 진행 방향이 바뀌고 "막치기", "연속뺨치기", "매지컬샤인"의 대기 시간이 0초가 된다. 
+Pkm_SkillDes_10_Snorlax_001	업그레이드 후에는 기술로 주는 데미지가 증가한다. 기술을 사용하는 동안 자신의 HP가 적을 때 일반 공격을 상대편 포켓몬에게 명중시키면 자신의 HP를 회복한다.
+PkmTool_SkillName_Gear_001	둔화스모크
+PkmTool_SkillName_Tail_001	에나비꼬리
+Pkm_SkillDes_1_Jigglypuff_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때 상대편 포켓몬에게 데미지를 주고 회전시킨다.
+Pkm_SkillDes_2_Jigglypuff_001	전방을 향해서 연속 공격을 한다. 기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 잠시 동안 이동 속도도 떨어뜨린다.
+Pkm_SkillDes_4_Jigglypuff_001	업그레이드 후에는 기술의 공격 횟수가 늘어난다.
+Pkm_SkillDes_6_Jigglypuff_001	업그레이드 후에는 기술로 1번째 데미지를 주었을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_5_Jigglypuff_001	지정한 방향으로 강력한 빛을 내어 범위 안에 있는 상대편 포켓몬에게 2번 데미지를 준다.
+Pkm_SkillDes_7_Jigglypuff_002	빠르게 굴러서 실드 효과를 얻는다. 구르고 있는 도중에 맞은 상대편 포켓몬을 날려버린다. 장애물에 부딪히면 진행 방향이 바뀌고 "막치기", "연속뺨치기", "매지컬샤인"의 대기 시간이 0초가 된다. 
+Pkm_SkillDes_9_Jigglypuff_001	업그레이드 후에는 상대편 포켓몬을 날려버려 두는 시간이 길어진다.
+Pkm_SkillDes_11_Jigglypuff_001	업그레이드 후에는 상대편 포켓몬이 더 긴 시간 동안 잠듦 상태가 된다.
+Pkm_SkillDes_10_Jigglypuff_001	노랫소리를 이용해 주변에 있는 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다. 상대편 포켓몬이 기술의 범위 안에 잠깐 있으면 잠시 동안 잠듦 상태가 되며 방어와 특수방어도 떨어진다.
+Pkm_SkillDesc_1003940_001	리사이틀을 시작한다. 자신과 주변에 있는 같은 편 포켓몬에 실드 효과를 부여하고 상태 이상을 회복하며 잠시 동안 방해받지 않게 된다.
+Pkm_SkillDes_6_Lucario_001	업그레이드 후에는 힘을 모으는 동안 방해받지 않게 된다.
+PkmTool_SkillDes_1_Gear_001	연막을 뿌려서 상대편 포켓몬의 이동 속도를 잠시 동안 크게 떨어뜨린다.
+Pkm_SkillDes_1_Chansey_001	일정 시간이 지날 때마다 일반 공격은 강화 공격이 되며 주는 데미지가 증가한다.
+Pkm_SkillDes_2_Chansey_001	지정한 방향으로 때려서 공격한다. 기술이 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_4_Chansey_001	업그레이드 후에는 날려버린 상대편 포켓몬의 이동 속도도 잠시 동안 떨어뜨린다.
+Pkm_SkillDes_3_Chansey_001	지정한 장소로 알을 세게 던진다. 던진 알은 폭발하여 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다.
+Pkm_SkillDes_6_Chansey_001	업그레이드 후에는 기술의 효과가 계속되는 동안 일반 공격의 데미지가 증가한다.
+Pkm_SkillDes_5_Chansey_001	자신과 주변에 있는 같은 편 포켓몬의 이동 속도가 잠시 동안 큰 폭으로 오르고 일반 공격도 빨라진다. 기술의 효과가 계속되는 동안 자신의 일반 공격이 강화 공격이 된다.
+Pkm_SkillDes_7_Chansey_001	자신과 지정한 같은 편 포켓몬의 HP를 잠시 동안 지속해서 회복한다.
+Pkm_SkillDes_9_Chansey_001	업그레이드 후에는 기술을 충전할 수 있는 최대 횟수가 늘어난다.
+Pkm_SkillDes_8_Chansey_001	알을 같은 편 포켓몬에게 던져 자신과 그 포켓몬의 HP를 회복한다. 기술은 최대 3번까지 충전할 수 있다.
+Pkm_SkillDes_11_Chansey_001	업그레이드 후에는 실드 효과를 통해 무효로 할 수 있는 데미지가 증가한다.
+Pkm_SkillDes_10_Chansey_001	지정한 같은 편 포켓몬과 해피너스 자신을 대상으로 상태 이상을 회복하고 실드 효과를 부여한다. 실드 효과가 계속되는 동안 지정한 같은 편 포켓몬과 해피너스 자신은 방해받지 않게 된다.
+Pkm_SkillDes_12_Chansey_001	지정한 같은 편 포켓몬에게 대시하여 알을 건넨다. 대시하는 중에 주변에 있거나 맞은 상대편 포켓몬을 날려버린다. 알을 건넨 뒤 잠시 동안 실드 효과를 주고 공격과 특수공격이 오르며 그 포켓몬이 받은 데미지의 일부를 가져온다.
+Pkm_SkillDes_9_Lucario_001	업그레이드 후에는 기술을 다시 사용하면 "신속"이나 "그로우펀치"의 대기 시간이 0초가 된다.
+Pkm_SkillDes_13_Snorlax_001	잠들어 코를 곤다. 범위 안에 있는 상대편 포켓몬에게 반복해서 데미지를 주고 날려버린다. 동시에 자신의 HP를 지속해서 회복한다. 또한 잠들어 있는 동안은 방해받지 않게 된다.
+Pkm_SkillDes_6_Ralts_001	업그레이드 후에는 기술을 사용하면 실드 효과를 얻는다.
+Pkm_SkillName_EggBombPlus_001	알폭탄+
+Pkm_SkillName_EggBomb_001	알폭탄
+Pkm_SkillName_HelpingHand_001	도우미
+Pkm_SkillName_HelpingHandPlus_001	도우미+
+Pkm_SkillName_HealPulse_001	치유파동
+Pkm_SkillName_SoftBoiledPlus_001	알낳기+
+Pkm_SkillName_SoftBoiled_001	알낳기
+Pkm_SkillName_SafeguardPlus_001	신비의부적+
+Pkm_SkillName_Safeguard_001	신비의부적
+Pkm_SkillName1_Zeraora_001	고속이동
+Pkm_SkillName2_Zeraora_001	볼트체인지
+Pkm_SkillName2_Plus_Zeraora_001	볼트체인지+
+Pkm_SkillName3_Zeraora_001	스파크
+Pkm_SkillName3_Plus_Zeraora_001	스파크+
+Pkm_SkillName5_Zeraora_001	방전
+Pkm_SkillName5_Plus_Zeraora_001	방전+
+Pkm_SkillName6_Zeraora_001	와일드볼트
+Pkm_SkillName6_PLus_Zeraora_001	와일드볼트+
+Pkm_SkillDesc1_Zeraora_001	빠르게 장소를 이동한다. 그 뒤 일반 공격이 잠시 동안 빨라진다.
+Pkm_SkillDesc2_Zeraora_001	고속으로 장소를 이동하며 닿은 상대편 포켓몬에게 데미지를 준다. 이때 자신의 일반 공격이 잠시 동안 빨라진다. 일정 시간 안에 이 기술을 다시 사용하면 바로 이전 장소로 돌아간다.
+Pkm_SkillDesc2_Plus_Zeraora_001	업그레이드 후에는 기술로 주는 데미지가 증가하고 일반 공격이 더욱 빨라진다.
+Pkm_SkillDesc3_Zeraora_001	전류를 두르고 상대편 포켓몬에게 달려들어 데미지를 준다. 타깃으로 지정한 상대편 포켓몬에게 도착하기 전에 일반 공격을 사용하면 가장 가까이에 있는 상대편 포켓몬에게 돌진하고 데미지를 준다. 이 기술은 3번까지 연속 사용할 수 있다.
+Pkm_SkillDesc3_Plus_Zeraora_001	업그레이드 후에는 상대편 포켓몬에게 도착하기 전에 일반 공격을 사용하면 자신의 HP를 회복한다.
+Pkm_SkillDesc4_Zeraora_001	상대편 포켓몬에게 달려들어 날카로운 손톱으로 공격한다. 마지막 일격으로 상대편 포켓몬을 날려버린다.
+Pkm_SkillDesc5_Zeraora_001	전기를 흘려 공격하여 주변에 있는 상대편 포켓몬에게 데미지를 준다. 기술이 명중했을 때 실드 효과를 얻는다. 상대편 포켓몬이 마비 상태인 경우에는 기술이 끝났을 때 상대편 포켓몬을 자신의 방향으로 끌어오며 다시 데미지를 주고 행동할 수 없게 만든다.
+Pkm_SkillDesc6_Zeraora_001	지정한 방향으로 돌격한다. 기술이 명중했을 때 상대편 포켓몬에게 연속 공격을 하지만 동시에 자신도 일정 데미지를 받는다. 이 기술을 사용하기 전에 "볼트체인지"나 "스파크" 혹은 강화 공격을 상대편 포켓몬에게 명중시킨 경우 이 기술의 연속 공격 횟수가 늘어난다.
+Pkm_SkillDesc6_PLus_Zeraora_001	업그레이드 후에는 기술이 명중했을 때 주변에 있는 상대편 포켓몬에게도 데미지를 준다.
+Pkm_SkillDesc7_Unite_Zeraora_001	번개를 쏘아 공격하여 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다. 동시에 플라스마 존을 만들고 그 안에 있는 상대편 포켓몬을 마비 상태로 만든다. 제라오라 자신이 플라스마 존 안에 있는 동안에는 일반 공격의 거리가 길어지고 주는 데미지도 증가한다.
+Pkm_SkillDesc8_Zeraora_001	받은 데미지를 모아 일부를 자신의 공격으로 바꾼다.
+Pkm_SkillDesc7_Unite_Cinderace_001	유나이트 기술: 블레이즈스트라이크
+Pkm_SkillDesc7_Unite_Crustle_001	유나이트 기술: 쇄석선풍루
+Pkm_SkillDesc7_Unite_Eldegoss_001	유나이트 기술: 솜털의춤
+Pkm_SkillDesc7_Unite_Cramorant_001	유나이트 기술: 거센파도미사일
+Pkm_SkillName7_Unite_Zeraora_001	유나이트 기술: 질풍신뢰격
+Pkm_SkillName7_Unite_Jigglypuff_001	유나이트 기술: 스타☆리사이틀
+Pkm_SkillDesc9_Zeraora_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때 주는 데미지가 증가한다. 동시에 상대편 포켓몬을 마비 상태로 만들고 자신의 HP를 회복한다.
+Pkm_SkillDesc7_Unite_Snorlax_001	유나이트 기술: 폭풍수면임팩트
+Pkm_SkillName_Unite_Blissey_001	유나이트 기술: 해피해피어시스트

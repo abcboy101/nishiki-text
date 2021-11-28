@@ -1,0 +1,57 @@
+Item_EosTicket_Name_001	에오스 티켓
+OutSideItem_Base_ItemDetail1_001	랭크매치의 시즌 보상이나 이벤트 등에서 획득해 봅시다.
+PkmTicket_Common_Desc_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 배틀에 참가할 수 있다.
+PkmTicket_TypeName_Common_001	유나이트 라이선스: [Name:PokemonName Idx="1" ]
+OutSideItem_Detail_1000000003_##	에오스 젬 구입 메뉴에서 얻을 수 있습니다.
+Item_EosCoin_Name_001	에오스 코인
+Pay_Gem_Name_9	에오스 젬
+PkmAvatar_ExchangeItem_Desc_002	지르코 트레이더스에서 특정 포켓몬 홀로웨어와 교환 가능.
+TrainerAvatar_ExchangeItem_Desc_002	에오스 마트에서 특정 패션 아이템과 교환 가능.
+OutSideItem_Detail_1002000045_##	제공 확률:\n에오스 티켓 [Name:Number Idx="2" ]장: [Name:Number Idx="1" ]%\n패션 티켓 [Name:Number Idx="4" ]장: [Name:Number Idx="3" ]%\n홀로웨어 티켓 [Name:Number Idx="6" ]장: [Name:Number Idx="5" ]%
+Item_DoubleCoin_Desc_001	{0}일 동안 배틀 종료 후에 받을 수 있는\n에오스 코인이 {1}배로 증가한다.\n\n이미 에오스 코인이 주간 상한에\n도달한 경우에는 이 아이템의 효과를\n받을 수 없으니 주의해 주십시오.
+Name_Change_CoolTime_001	트레이너 이름을 변경한다.\n한번 변경한 트레이너 이름은 3일 동안 변경할 수 없다.
+Energy_Accelerated_Desc_001	에너지가 {0} 들어있는 부스트 효과가 있는 탱크. 세팅하면 배틀 종료 후에 평소보다 에오스 에너지를 {1}배 추가로 얻는다.
+Energe_Item_Supply_001	에너지 탱크에 보너스 에너지를 {0} 충전한다.
+OutSideItemDetail-1002001001_001	지닌물건을 업그레이드할 때 사용하는 아이템.
+OutSideItem_Details_1002001002_001	일반 공격의 데미지가 증가한다.
+HeldItem_Desc_ExpShare_Simple_001	경험치가 팀에서 가장 낮은 동안\n시간이 지나면 획득하는 경험치가 증가한다.\n또한 가까이에 있는 팀원이\n야생 포켓몬을 KO 시킬 때\nKO 시킨 팀원이 획득하는\n경험치가 조금 많아진다.
+OutSideItemDetail_1002001016_002	전투에서 벗어나 있는 동안 특수공격에 의한 데미지를 무효로 하는 실드를 얻는다.
+OutsideItem_Detail_1002001017_##	데미지를 받았을 때 주변에 있는 상대편 포켓몬에게도 데미지를 준다.
+Battlepass_TreasureBox_Title_001	배틀 패스 기프트
+EosCoin_Accelerated_Name_001	에오스 코인 부스트카드({0}일)
+EosCoin_Accelerated_Name_LineBreak_001	에오스 코인 부스트카드\n({0}일)
+Energe_Accelerate_Item_001	에너지 부스트 탱크({0}배 가속)
+Energe_Accelerate_Item_LineBreak_001	에너지 부스트 탱크\n({0}배 가속)
+Energe_Item_Added_001	보너스 에너지 탱크
+OutSideItemName_1002001001_001	지닌물건 강화 키트
+HeldItem_ItemName_MuscleBand_001	힘의머리띠
+HeldItem_ItemName_ScopeLens_001	초점렌즈
+HeldItem_ItemName_ShellBell_001	조개껍질방울
+HeldItem_ItemName_WiseGlasses_001	박식안경
+HeldItem_ItemName_FocusBand_001	기합의머리띠
+HeldItem_ItemName_Eos1_001	에너지증폭기
+HeldItem_ItemName_FloatStone_001	가벼운돌
+HeldItem_ItemName_Eos2_001	도움배리어
+HeldItem_ItemName_Eos3_001	골서포터
+HeldItem_ItemName_Eos5_001	맹공덤벨
+HeldItem_ItemName_Eos6_001	진격안경
+HeldItem_ItemName_Leftovers_001	먹다남은음식
+HeldItem_ItemName_ExpShare_001	학습장치
+HeldItem_ItemName_AssaultVest_001	돌격조끼
+HeldItem_ItemName_RockyHelmet_001	울퉁불퉁멧
+PkmTool_SkillDes_1_XSpeed_001	자신의 포켓몬의 이동 속도를 잠시 동안 올린다.\n또한 잠시 동안 이동 속도가 떨어지지 않는다.
+PkmAvatar_1006028202_001	꽃단장스타일:\n[Name:PokemonName Idx="1" ]
+PkmAvatar_1006014302_Common_001	비치스타일:\n[Name:PokemonName Idx="1" ]
+PkmAvatar_1002004001_Common_001	신성스타일:\n[Name:PokemonName Idx="1" ]
+Trainer_Avatar_TicketName_001	패션 티켓
+Pkm_Avatar_TicketName_001	홀로웨어 티켓
+OutSideItemDetail_1002001007_001	유나이트 기술을 사용한 뒤 잠시 동안 상대편 포켓몬에게 주는 데미지가 증가한다.
+PkmTool_SkillDes_1_Tail_001	야생 포켓몬을 잠시 동안 행동할 수 없게 만들고 그 포켓몬에게 주는 데미지도 증가한다.
+OutSideItem_Detail_1002000132_001	{0}일간 배틀 종료 후에 받을 수 있는\n배틀포인트가 2배가 된다.
+OutSideItem_Source_1002001002_##	에오스 마트에서 획득 가능
+Common_Level_Grade_1	레벨
+Energy_Open_One_001	전송
+Energy_Open_Five_001	{0}번 전송하기
+Energy_Lottery_NewEuipItem_001	에너지 탱크
+Item_EosCoin_UsageDesc_001	에오스 코인은 유나이트배틀 사무국에서 유나이트 라이선스를 구입하거나 에오스 마트에서 다양한 아이템을 구입할 때 사용할 수 있습니다.
+Energy_Item_Used_Tips_001	몇 개 사용하겠습니까?

@@ -1,0 +1,101 @@
+Tutorial_NPCDialog_RoleName1_001	尔宾
+Tutorial_NPCDialog_RoleName2_001	琳恩博士
+Tutorial_NPCDialog_10000_1_001	欢迎来到<color=#ff7c00>亿奥斯岛</color>！\n我是亿奥斯综合研究所的所长，<color=#ff7c00>琳恩</color>。
+Tutorial_NPCDialog_10000_2_001	我平时研究的是这个<color=#ff7c00>亿奥斯岛</color>上所充满的神奇能量——<color=#ff7c00>亿奥斯能量</color>。
+Tutorial_NPCDialog_10000_3_001	你才刚到岛上来吧？而且看来你还是位<color=#ff7c00>宝可梦训练家</color>，想必是听说了<color=#ff7c00>集结对战</color>的事然后到这里来的吧？
+Tutorial_NPCDialog_10000_4_001	所谓<color=#ff7c00>集结对战</color>，就是利用亿奥斯能量进行的宝可梦对战。\n如果你想参加集结对战的话，就先了解一下规则吧。
+Tutorial_NPCDialog_10000_5_001	这样吧，详细说明就交给我的研究员同事<color=#ff7c00>尔宾</color>了。
+Tutorial_NPCDialog_10000_6_001	没问题，琳恩博士！\n你好，那就由我来介绍一下集结对战吧。
+Tutorial_NPCDialog_11000_1_001	我们到练习场了！\n在这里了解一下集结对战的基础吧。
+Tutorial_NPCDialog_11000_2_001	<color=#ff7c00>集结对战</color>是指由宝可梦组成的团队间的宝可梦对战！集结对战的胜负由比赛时间结束时全队的得分所决定。
+Tutorial_NPCDialog_11000_3_001	首先，试着在练习场中移动一下吧。
+Tutorial_NPCDialog_11001_2_001	将<color=#ff7c00>亿奥斯能量</color>保存到集结球中，并注入对手队伍的<color=#ff7c00>得分区</color>内，\n就能增加自己队伍的<color=#ff7c00>得分</color>哦。
+Tutorial_NPCDialog_11001_5_001	你已经把亿奥斯能量保存到集结球里了。去尝试一下<color=#ff7c00>得分</color>吧！
+NPCDialog_Text_11003_1_001	<color=#ff7c00>成功得分！</color>收集更多<color=#ff7c00>亿奥斯能量</color>，提高<color=#ff7c00>得分</color>吧！
+Tutorial_NPCDialog_11004_1_001	哎呀！对方队伍的[Name:PokemonName Idx="1" ]来<color=#ff7c00>守护得分区</color>了。先打倒[Name:PokemonName Idx="1" ]吧！
+Tutorial_NPCDialog_11005_1_001	漂亮的得分！那么接下来，我们到<color=#ff7c00>竞技场</color>去练习一下团队对战吧。
+Tutorial_NPCDialog_12000_1_001	这里是<color=#ff7c00>玛尔竞技场</color>，也是集结对战所使用的赛场。紫色部分是<color=#ff7c00>友方区域</color>，橙色部分是<color=#ff7c00>对方区域</color>。
+Tutorial_NPCDialog_12001_1_001	这里是<color=#ff7c00>对方队伍的得分区</color>。收集到亿奥斯能量后就到这里来<color=#ff7c00>得分</color>吧！
+Tutorial_NPCDialog_12002_1_001	这里是<color=#ff7c00>友方队伍的得分区</color>。可以在这里<color=#ff7c00>回复体力</color>，遇到危险时可以多加利用哦。
+Tutorial_NPCDialog_12003_1_001	好了，去尝试一下团队对战吧。我会在适当的时机提示你的，你放心地去对战就是了。
+NPCDialog_Text_12003_2_001	在<color=#ff7c00>规定时间内</color>得到比对方队伍<color=#ff7c00>更多的得分就能获胜</color>！加油吧！
+Tutorial_NPCDialog_12003_3_001	[Name:PokemonName Idx="1" ]会从<color=#ff7c00>1级的[Name:PokemonName Idx="2" ]</color>开始对战。而且在对战中<color=#ff7c00>等级提升</color>上去，它就会逐渐<color=#ff7c00>进化</color>哦！
+Tutorial_NPCDialog_12003_4_001	比赛开始后，先去打倒<color=#ff7c00>野生宝可梦</color>，收集亿奥斯能量吧。
+Tutorial_NPCDialog_12004_1_001	你的宝可梦的<color=#ff7c00>体力</color>快没了！到<color=#ff7c00>友方队伍的得分区</color>就能回复体力哦！
+Tutorial_NPCDialog_12005_1_001	哎呀，你跑到<color=#ff7c00>对方队伍的变速区</color>里去了。\n进入对方队伍的变速区会降低自己的移动速度。而在友方队伍的变速区内则会提升自己的移动速度，好好利用这一点吧！
+NPCDialog_Text_12006_1_001	怎么样？集结对战很有意思吧？\n你的宝可梦<color=#ff7c00>进化</color>成[Name:PokemonName Idx="1" ]了呢！
+Tutorial_NPCDialog_12006_2_001	打倒野生宝可梦或对方队伍的宝可梦就能获得经验值。宝可梦在等级提升后，在比赛过程中有时就会像这样完成<color=#ff7c00>进化</color>哦。
+Tutorial_NPCDialog_12006_3_001	<color=#ff7c00>获得更多经验值</color>，争取完成下一次进化吧！
+Tutorial_NPCDialog_12007_1_001	好像能学习新招式了。
+Tutorial_NPCDialog_12007_2_001	选择1个<color=#ff7c00>招式</color>吧！
+Tutorial_NPCDialog_12008_1_001	[Name:PokemonName Idx="1" ]出现在中央区域了！
+NPCDialog_Text_12008_2_001	<color=#ff7c00>打倒[Name:PokemonName Idx="1" ]</color>的话会让友方队伍更容易得分。但要独自一人挑战[Name:PokemonName Idx="2" ]可是相当困难的，<color=#ff7c00>和队友一起战斗</color>吧！
+Tutorial_NPCDialog_12009_1_001	得分时如果<color=#ff7c00>受到攻击</color>，得分就会被<color=#ff7c00>打断</color>哦。
+Tutorial_NPCDialog_20025_2_001	怎么样？集结对战的规则你都掌握了吗？
+Tutorial_NPCDialog_20025_3_001	你可以随时进行像刚才那样的练习。当你想练习时，就从主页面选择<color=#ff7c00>练习</color>吧。
+Tutorial_NPCDialog_12013_1_001	得分时如果<color=#ff7c00>移动</color>，<color=#ff7c00>得分就会被中断</color>哦。
+NPCDialog_Text_20002-1_##	欢迎你来购物！\n在这里，你可以到<color=#ff7c00>集结对战事务局</color>、<color=#ff7c00>亿奥斯商店</color>，以及<color=#ff7c00>阿锆交易处</color>买东西。
+Tutorial_NPCDialog_20002_2_001	在亿奥斯商店你可以买到<color=#ff7c00>时装</color>，以及其他<color=#ff7c00>各种道具</color>。\n至于阿锆交易处嘛……都说了就没意思了，我只告诉你那里有<color=#ff7c00>怪怪的东西</color>吧。剩下的你就亲自去看好了！
+NPCDialog_Text_20003-1_##	你来了啊。想要与宝可梦参加集结对战，就需要先拿到那只宝可梦的<color=#ff7c00>集结参赛证</color>，否则就无法一起参战。在这里会为各位发行、销售集结通行证。
+NPCDialog_Text_20003-2_##	使用你现在持有的宝石和亿奥斯币，就能购买<color=#ff7c00>集结参赛证</color>。要是有你喜欢的宝可梦，就买下它的集结参赛证吧！
+Tutorial_NPCDialog_20004_1_001	你获得<color=#ff7c00>新的集结参赛证</color>了啊。\n只要你拥有集结参赛证，就能让对应的宝可梦参加<color=#ff7c00>集结对战</color>了。
+Tutorial_NPCDialog_20006_1_001	看来你很努力啊！\n对了，有个研究所的新发明我很想让你看一下。在集结对战中获得的能量可以通过一个系统进行转换，这个系统叫做<color=#ff7c00>能量奖励</color>！
+Tutorial_NPCDialog_20006_2_001	现在积累的能量……换算成<color=#ff7c00>能量奖励</color>的话，正好是<color=#ff7c00>1次</color>。\n快试着传送一下吧。
+Tutorial_NPCDialog_20007_1_001	传送成功了！\n能量会被随机转换为各种道具。参加集结对战收集更多能量后，记得再来哦！
+Tutorial_NPCDialog_20009_1_001	欢迎来到<color=#ff7c00>新手挑战</color>！\n在这里完成任务后，你可以获得各种各样的报酬。
+Tutorial_NPCDialog_20009_2_001	在1周之内会不断新增任务和报酬，所以每天都关注一下吧。\n另外，挑战的期限是30天之内哦！
+Tutorial_NPCDialog_20010_1_001	欢迎来到<color=#ff7c00>排位赛</color>！\n排位赛的对战结果会决定<color=#ff7c00>训练家的段位</color>。我等你来挑战！
+Tutorial_NPCDialog_20011_1_001	你来了啊！在这里你可以进行<color=#ff7c00>快速对战</color>哦！\n快速对战的比赛场地、规定时间、规则会与标准对战有所不同，在这里你可以体验到各种乐趣。另外，<color=#ff7c00>比赛场地每天都会更换</color>。要先确认一下各个场地的规则后再去对战哦。
+Tutorial_NPCDialog_20012_1_001	在这里可以确认训练家等级和每次升级时可以获得的报酬。
+Tutorial_NPCDialog_20018_1_001	你得到<color=#ff7c00>伤药</color>了啊。在对战中使用伤药，可以让自己的宝可梦立即回复少量体力。你也在对战时用用看吧。
+Tutorial_NPCDialog_20014_1_001	为刚到亿奥斯岛的新手训练家准备的<color=#ff7c00>新手挑战</color>开始了！快去挑战吧！
+Tutorial_NPCDialog_12006_4_001	哎呀，你的宝可梦好像能学习新的招式了。\n选1个你喜欢的<color=#ff7c00>招式</color>吧！
+Tutorial_NPCDialog_11008_2_001	而自己被打倒时，自己所持有的亿奥斯能量可能会被拾走。和对方队伍的宝可梦对战时可要小心啊！
+Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ]<color=#ff7c00>升级</color>了！来学习<color=#ff7c00>新的招式</color>吧。
+NPCDialog_Text_11007_1_001	当<color=#ff7c00>集结招式计量槽</color>积蓄到<color=#ff7c00>100%</color>时，就能使用强大的<color=#ff7c00>集结招式</color>了。
+NPCDialog_Text_11008_1_001	打倒对方队伍的宝可梦时，有时对方会<color=#ff7c00>掉落</color>所持的<color=#ff7c00>亿奥斯能量</color>。\n要是发现了就去拾取吧。
+NPCDialog_Text_12014_1_001	宝可梦<color=#ff7c00>被打倒</color>后，<color=#ff7c00>会掉落一些之前所获得的能量</color>。\n不过，这时候可没空失望！宝可梦很快就会<color=#ff7c00>恢复活力</color>并以体力全满的状态回到开始点。重新投入对战就是了！
+Tutorial_NPCDialog_20008_1_001	你用过对战道具了吗？\n在这里你可以确认<color=#ff7c00>对战道具</color>哦。
+NPCDialog_Text_20008_2_001	如果能灵活使用<color=#ff7c00>对战道具</color>，就能让对战<color=#ff7c00>变得更加有利</color>哦。
+Tutorial_NPCDialog_20008_3_001	对战道具种类丰富，效果多样。得到后要在对战中多试试哦！
+Tutorial_NPCDialog_30001_1_001	你好！我是来和你说明对战通行证的。
+Tutorial_NPCDialog_30001_2_001	通过完成任务提升<color=#ff7c00>对战通行证</color>的<color=#ff7c00>等级</color>后，就能获得各种各样的<color=#ff7c00>报酬</color>。
+Tutorial_NPCDialog_30002_1_001	任务每周都会更新。内容可以在这里确认哦。
+Tutorial_NPCDialog_30002_2_001	完成任务后，别忘了回到这里提升对战通行证的等级！
+Tutorial_NPCDialog_30012_1_001	不同的持有物强化的能力也会有所不同。
+Tutorial_NPCDialog_30012_2_001	给宝可梦携带持有物，可以让对战变得更加有利。
+Tutorial_NPCDialog_30021_1_001	哦！现在可以为<color=#ff7c00>持有物升级</color>了啊。\n也就是说，你所拥有的<color=#ff7c00>持有物</color>可以通过升级来提高效果哦。
+Tutorial_NPCDialog_30021_2_001	特别是持有物在提升到<color=#ff7c00>等级10</color>与<color=#ff7c00>等级20</color>时，效果会大幅提升！
+Tutorial_NPCDialog_30021_3_001	不过，在为持有物升级时，需要使用<color=#ff7c00>持有物强化组件</color>。\n持有物强化组件可以从报酬中获得，也可以在亿奥斯商店购买。
+Tutorial_NPCDialog_30011_1_001	你已经让宝可梦携带过持有物了吗？\n让宝可梦携带<color=#ff7c00>持有物</color>后，就会在对战中提升宝可梦的<color=#ff7c00>能力</color>哦。
+NPCDialog_Text_12001_3_001	在得分区有<color=#ff7c00>多位队友</color>集结时，可以<color=#ff7c00>加快得分速度</color>哦！
+Tutorial_NPCDialog_20015_1_001	在这里你可以复习最初的教程或学习更高级别的教程。等你熟悉了对战之后，就来看一看吧。
+Tutorial_NPCDialog_12000_3_001	赛场分为<color=#ff7c00>上下两条路</color>，沿途分布着双方队伍的<color=#ff7c00>得分区</color>。
+Tutorial_NPCDialog_12000_4_001	把亿奥斯能量成功注入<color=#ff7c00>对方得分区</color>，就能为<color=#ff7c00>自己的队伍得分</color>！
+Tutorial_NPCDialog_13001_1_001	欢迎你！\n你已经对集结对战熟悉些了吧？
+Tutorial_NPCDialog_13001_2_001	在这里掌握一下如何<color=#ff7c00>选择招式方向</color>以及如何<color=#ff7c00>取消招式</color>吧。
+NPCDialog_Text_13001-3_001	[Name:PokemonName Idx="1" ]会和你一起练习这个教程！
+Tutorial_NPCDialog_13002_1_001	只要<color=#ff7c00>点击</color>使用招式，就会向<color=#ff7c00>预先瞄准好的目标宝可梦</color>使出招式。
+NPCDialog_Text_13003-1_##	<color=#ff7c00>在招式的图标上滑动</color>就可以调整招式的<color=#ff7c00>方向</color>哦！
+NPCDialog_Text_13003-2_001	调整[Name:SkillName Idx="1" ]的方向来打倒<color=#ff7c00>[Name:PokemonName Idx="2" ]</color>吧！
+Tutorial_NPCDialog_13004_1_001	将招式图标滑动到右上角的<color=#ff7c00>取消图标</color>的位置，就可以取消招式。
+Tutorial_NPCDialog_13004_2_001	来练习一下<color=#ff7c00>取消使用</color>[Name:SkillName Idx="1" ]吧！
+NPCDialog_Text_13005_1_001	只要<color=#ff7c00>按</color><emoji=6>使用招式，就会向<color=#ff7c00>预先瞄准好的目标宝可梦</color>使出招式。
+NPCDialog_Text_13006-1_##	<color=#ff7c00>按住</color><emoji=6>时，<color=#ff7c00>推</color><emoji=13>可以调整招式的方向哦！
+NPCDialog_Text_13007-1_##	介绍一下取消招式的操作吧。只要在<color=#ff7c00>松开</color><emoji=6><color=#ff7c00>之前</color>，<color=#ff7c00>按</color><emoji=2>就能取消使用招式哦。
+Tutorial_NPCDialog_20021_3_001	先去<color=#ff7c00>集结对战事务局</color>看看吧！
+NPCDialog_Text_20022-2_##	使用你身上的宝石或亿奥斯币，就可以购买<color=#ff7c00>集结参赛证</color>。要是有你喜欢的宝可梦，就去购买它的集结参赛证吧！
+NPCDialog_Text_20024-1_##	你可以使用<color=#ff7c00>亿奥斯币</color>或<color=#ff7c00>宝石</color>在这里购买<color=#ff7c00>集结参赛证</color>。
+Tutorial_NPCDialog_20025_1_001	为了纪念你初次参加集结对战，我就送你1张<color=#ff7c00>宝可梦的集结参赛证</color>好了！\n选<color=#ff7c00>1张</color>你喜欢的集结参赛证吧！
+Tutorial_NPCDialog_20026_1_001	刚才那场对战后，你的<color=#ff7c00>训练家等级</color>好像提升了啊。训练家等级提升后，可以获得集结对战事务局赠送的纪念品哦。
+NPCDialog_Text_20028-1_001	打倒[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]或[Name:PokemonName Idx="3" ]后，会得到有利于对战的效果。想知道这些效果都有哪些不同，就快去试试吧！
+NPCDialog_Text_20029-1_001	打倒[Name:PokemonName Idx="1" ]后，会有<color=#ff7c00>紫色光环</color>包围宝可梦的全身！\n趁着<color=#ff7c00>有紫色光环包围时</color>攻击剩余体力较低的野生宝可梦吧。可以造成比平时更高的伤害哦。
+NPCDialog_Text_20030-1_001	打倒[Name:PokemonName Idx="1" ]后，会有<color=#ff7c00>橙色光环</color>包围宝可梦的全身！\n<color=#ff7c00>只要包围着橙色光环</color>，在此期间内攻击命中对方宝可梦时，都会在短时间内降低它们的移动速度！
+NPCDialog_Text_20031-1_001	打倒[Name:PokemonName Idx="1" ]可以获得<color=#ff7c00>护盾</color>效果。护盾可以让宝可梦受到的部分伤害无效！
+NPCDialog_Text_20032-1_001	打倒[Name:PokemonName Idx="1" ]并让其抵达得分区后，<color=#ff7c00>队伍的得分会增加20分</color>！而且对方得分区还会<color=#ff7c00>在短时间内发生故障</color>！发生故障期间，友方的<color=#ff7c00>得分速度将大幅提升</color>！
+Tutorial_NPCDialog_20033_1_001	当得分区被破坏时，与那个得分区相连的<color=#ff7c00>变速区也会失效</color>哦！
+NPCDialog_Text_20020-1_002	你现在拥有的<color=#ff7c00>宝石</color>已经可以购买一张<color=#ff7c00>集结参赛证</color>了！去<color=#ff7c00>集结对战事务局</color>看看吧！
+NPCDialog_Text_20001-1_002	你现在拥有的<color=#ff7c00>亿奥斯币</color>已经可以购买一张<color=#ff7c00>集结参赛证</color>了！去<color=#ff7c00>集结对战事务局</color>看看吧！
+Tutorial_NPCDialog_11001_3_001	规定时间内在对方队伍的得分区得到更多分数的队伍会获得胜利哦。
+Tutorial_Dialog_Text_503_001	使用<color=#d24b1c>火焰球</color>命中[Name:PokemonName Idx="1" ]吧
+Tutorial_Dialog_Text_501_001	使用<color=#d24b1c>火焰球</color>打倒[Name:PokemonName Idx="1" ]吧

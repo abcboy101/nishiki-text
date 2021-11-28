@@ -1,0 +1,43 @@
+Login_ConnectDir_NetworkError	資料讀取失敗。請稍待片刻後再次嘗試。
+Login_ConnectDir_NetworkError_ReConnect	正在重新連線……
+Login_ConnectGameSever_NetworkError	無法連線到伺服器。請稍待片刻後再次嘗試。
+Login_ConnectGameSever_NetworkError_ReConnect	正在重新連線到伺服器……
+Login_Global_CombineDataBeginGame	已存在訓練家資料。是否要用這個帳號繼續遊戲？
+Login_Global_CreateDataBeginGame	要建立儲存資料開始遊戲嗎？
+Login_Global_LoginRoleInfo	訓練家名字：{0} 訓練家等級：{1}
+Login_Global_NoCombinePtcsData	沒有可繼承的儲存資料。
+Login_Global_RelevanceDesc	若您已經用指定平台的帳號連動且遊玩過《Pokémon[Grm:nbsp ]UNITE》，您可使用該平台的帳號登入遊戲。
+Login_Global_RelevanceTitle	選擇登入平台
+Login_Global_SelectLoginType	請選擇登入方式。
+Login_Global_Facebook_001	Facebook
+Login_Global_NoRelate_Text_001	暫不連動
+Login_Global_btnNsMobile	繼承智慧型手機版的儲存資料
+Login_Global_btnNsMobileDesc	這個Nintendo Account上沒有《Pokémon[Grm:nbsp ]UNITE》的儲存資料。\n若您已經在智慧型手機版遊玩，必須先連動Nintendo Account或寶可夢訓練家俱樂部的帳號，才能繼承智慧型手機版的儲存資料。
+Login_Global_btnNsNewGame	開始新遊戲
+Login_Global_btnNsPTCS	透過寶可夢訓練家俱樂部繼承資料
+Login_NetworkError_ConnectColdDownTime	網路發生異常。請在{0}秒後重試。
+Login_Network_NoAvailable	網路發生異常。請稍待片刻後再次嘗試。
+Global_LanguageSelectPage_PromptText	確定要選擇以下的語言嗎？
+Global_LanguageSelectPage_PromptTips	遊戲開始後也可以更改。
+Global_LanguageSelectPage_Title	請選擇語言
+Global_NationSelectPage_PromptText	確定要選擇以下的國家或地區嗎？\n<color=#FA6400>{0}</color>\n\n<color=#FA3232>確定後將無法更改。</color>
+Global_NationSelectPage_TitleText	請選擇您所在的國家或地區
+Global_RelateAccountPage_AlreadyRelated_TipsText	這個帳號已完成連動。請使用尚未連動的帳號登入。
+Global_RelateAccountPage_BindFailed_TipsText	連動未完成。請重新嘗試。
+Global_RelateAccountPage_CantBind_TipsText	這個帳號無法連動。請使用其他帳號。
+Global_RelateAccountPage_DontRelate_PromptText	確定要不連動帳號，直接開始遊戲嗎？
+Global_RelateAccountWidget_UsePTCS_Tips	請在監護人的陪同下，使用寶可夢訓練家俱樂部帳號。
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	帳號資訊有誤，請用您的帳號登入。若要建立寶可夢訓練家俱樂部的帳號，或有登入上的困難，請向監護人尋求協助。
+Global_RelatePTCSWidget_DataExist_ConfirmText	重新連動
+Global_RelatePTCSWidget_DataExist_MenuDecText	這個帳號已完成連動。請使用尚未連動的寶可夢訓練家俱樂部帳號。
+Global_RelateAccountPage_DecText	請選擇登入方式
+Global_RelateAccountWidget_CancelIDFA_Tips	請從手機設定中關閉IDFA權限。
+Global_RelatePTCSWidget_DecText	要連動寶可夢訓練家俱樂部帳號嗎？
+Global_RelatePTCSWidget_TitileText	連動寶可夢訓練家俱樂部的帳號
+Login_PTCS_AgeCheckFail_001	寶可夢訓練家俱樂部的帳號授權已過期。請重新登入。
+Login_PTCS_WrongAccount_001	這個寶可夢訓練家俱樂部的帳號尚未連動。請用已連動的帳號登入。
+Login_PTCS_SuccessTips_001	登入成功。已重新獲得寶可夢訓練家俱樂部的帳號授權。
+Global_AgeRequirPage_NS_DecText_002	株式會社寶可夢會取得玩家登錄於Nintendo Account的年齡資訊。\n取得的年齡資訊僅用於《Pokémon[Grm:nbsp ]UNITE》之遊戲營運。
+Global_BirthdayInputPage_Description_002	《Pokémon[Grm:nbsp ]UNITE》會取得玩家的年齡資訊。\n取得的年齡資訊僅用於《Pokémon[Grm:nbsp ]UNITE》之遊戲營運。
+Global_PTCSBinding_NS_ConfirmBtnText_001	連動帳號
+Login_NationSelect_37_002	其他

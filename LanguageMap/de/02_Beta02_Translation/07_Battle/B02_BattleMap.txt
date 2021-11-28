@@ -1,0 +1,78 @@
+Battle_Map_Help_AuromaPark_Desc1_001	Nachdem ein Treffer in einer Punktezone erzielt wurde, verdoppelt sich für kurze Zeit die Menge an Punkten, die verbündete Pokémon in dieser Punktezone erzielen können.
+Battle_Map_Help_AuromaPark_Desc2_001	Dieser Effekt endet zwar nach Ablauf einer bestimmten Zeit, doch mit jedem Treffer, den verbündete Pokémon innerhalb dieser Zeit erzielen, wird der Countdown wieder zurückgesetzt. Erzielt ein gegnerisches Pokémon einen Treffer, endet der Effekt sofort.
+Battle_Map_Help_AuromaPark_Desc3_001	Betritt ein Pokémon einen Fahrsteig, bewegt es sich automatisch in Pfeilrichtung fort.
+Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ] ruft bis zu {0} [Name:PokemonName Idx="2" ] herbei. Die Anzahl der herbeigerufenen Pokémon hängt davon ab, wie viele Pokémon sich im Umkreis befinden (mit Ausnahme wilder Pokémon).
+Battle_Map_Help_AuromaPark_Desc5_001	[Name:PokemonName Idx="1" ] erscheint an willkürlichen Orten auf der Karte. Um es besiegen zu können, musst du dich mit seinem lästigen Teleport auseinandersetzen.
+Battle_Map_Help_AuromaPark_Desc6_001	Besiegst du [Name:PokemonName Idx="1" ], können verbündete Pokémon für kurze Zeit schneller und ungehindert Treffer erzielen.
+Battle_Map_Help_AuromaPark_Overview_001	Wann ist der beste Zeitpunkt, um wilde Pokémon zu besiegen? Wie wird am besten zusammengearbeitet, um einen Treffer nach dem anderen zu erzielen? Überlege dir eine hieb- und stichfeste Strategie, denn das ist der Schlüssel zum Sieg!
+Battle_Map_Help_Main_SubDes1_001	Ein Kampf dauert {0} [Grm:Qty S="Minute" P="Minuten" ] und es gewinnt das Team, das am Ende des Kampfes die höchste Punktzahl erreicht hat.
+Battle_Map_Help_Main_SubDes2_1_001	Die Menge an Aeos-Energie, die zugleich aufgenommen werden kann, ist begrenzt.
+Battle_Map_Help_Main_SubDes2_2_001	Liegt der Level des Pokémon zwischen {0} und {1}, beträgt das Maximum {2}.
+Battle_Map_Help_Main_SubDes3_1_001	Wenn sich mehrere Team-Mitglieder in derselben Punktezone versammeln, können sie allesamt schneller Treffer erzielen.\nDie Beschleunigung ist abhängig von der Anzahl an Team-Mitgliedern, die sich zusätzlich zum eigenen Pokémon in der Punktezone versammelt haben.
+Battle_Map_Help_Main_SubDes3_2_001	{0} [Grm:Qty S="Team-Mitglied" P="Team-Mitglieder" ]: Treffer werden um {1} % schneller erzielt.
+Battle_Map_Help_Main_SubDes4_001	{0} [Grm:Qty S="Minute" P="Minuten" ] vor Kampfende setzt der Endspurt ein, wodurch sich wilde Pokémon entwickeln. Wenn du diese besiegst, wird dein Unite-Ball mit mehr Aeos-Energie gefüllt als sonst. Außerdem erzielen Treffer während des Endspurts doppelt so viele Punkte.
+Battle_Map_Help_Main_SubDesc3_1_001	Das Pokémon wird zur Basis zurückbefördert. Dies dauert einen kurzen Moment.
+Battle_Map_Help_Main_SubDesc3_2_SP_002	Im schnellen Chat kannst du Signale wie „Immer weiter so!“, „Rückzug!“ oder „Sammeln wir uns!“ versenden. Wenn du das Icon für den schnellen Chat gedrückt hältst und es zu einem Attacken-Icon hinüberziehst, kannst du so den Status dieser Attacke im schnellem Chat teilen.
+Battle_Map_Help_Main_SubDesc3_2_NS_002	Mit <emoji=117> öffnest du den schnellen Chat und mit <emoji=114> wählst du ein Signal aus. Drückst du eine Attacken-Taste, während der schnelle Chat offen ist, kannst du den Status dieser Attacke im schnellen Chat teilen.
+Battle_Map_Help_Main_SubDesc4_1_001	Das Pokémon kann sich nicht bewegen.
+Battle_Map_Help_Main_SubDesc4_2_001	Dem Pokémon wird schwindlig und es kann nicht handeln.
+Battle_Map_Help_Main_SubDesc4_3_001	Das Pokémon schläft ein und kann nicht handeln. Erleidet es nach einer bestimmten Zeit Schaden, wacht es wieder auf. Wenn es keinen Schaden erleidet, wacht es nach einer bestimmten Zeit von selbst wieder auf.
+Battle_Map_Help_Main_SubDesc4_4_001	Das Pokémon wird eingefroren und kann nicht handeln.
+Battle_Map_Help_Main_SubDesc4_5_001	Das Pokémon wird festgehalten und kann nicht handeln. Wirkt auch bei Pokémon mit aktivem Störungsschutz.
+Battle_Map_Help_Main_SubDesc4_6_001	Das Pokémon wird immun gegenüber Störungen. Dadurch kann sein Bewegungstempo nicht verringert werden und es kann nicht paralysiert, weggestoßen oder hochgeschleudert werden. Außerdem kann es auch nicht in Schlaf versetzt, eingefroren, bewegungsunfähig oder handlungsunfähig werden.
+Battle_Map_Help_Main_SubDesc4_7_001	Das Pokémon wird immun gegenüber Störungen und erleidet keinen Schaden.
+Battle_Map_Help_Main_SubTitle1_001	Siegesbedingung
+Battle_Map_Help_Main_SubTitle2_001	Kapazität des Unite-Balls
+Battle_Map_Help_Main_SubTitle3_001	Trefferhilfe
+Battle_Map_Help_Main_SubTitle3_2_001	Schneller Chat
+Battle_Map_Help_Main_Title1_001	Kampfgrundlagen
+Battle_Map_Help_Main_Title3_001	Sonstiges
+Battle_Map_Help_Main_Title4_001	Statuseffekte
+Battle_Map_Help_Popup_Tips_001	Über die obigen Icons kannst du dir ausführliche Informationen anzeigen lassen.
+Battle_Map_Help_ShivreCity_Desc1_001	Erleidet [Name:PokemonName Idx="1" ] eine bestimmte Menge an Schaden, beginnt ein Countdown, bis es Finale einsetzt. Durch die Explosion erleiden Pokémon im Umkreis großen Schaden und werden für kurze Zeit handlungsunfähig.
+Battle_Map_Help_ShivreCity_Desc2_001	Besiegst du [Name:PokemonName Idx="1" ], wird gegnerischen Pokémon im Umkreis Schaden zugefügt. Außerdem wird für kurze Zeit ein Teil des Schadens absorbiert, den verbündete Pokémon erleiden, und das Bewegungstempo gegnerischer Pokémon wird verringert.
+Battle_Map_Help_ShivreCity_Desc3_001	Des Weiteren erscheinen in der verbündeten Punktezone Hindernisse aus Eis, die von gegnerischen Pokémon zerstört werden müssen, ehe sie Treffer erzielen können.
+Battle_Map_Help_ShivreCity_Overview_001	Gegnerische Pokémon zu besiegen reicht hier nicht aus. Es ist genauso wichtig, sich strategisch fortzubewegen!
+Battle_Map_Help_ShivreCity_SubDesc1_001	In Glacia City erhältst du nicht nur Aeos-Energie, wenn du selbst gegnerische Pokémon besiegst, sondern auch, wenn du dich an einem K.O. beteiligst. Ist dein Unite-Ball vollständig gefüllt, kannst du einmal schneller punkten.
+Battle_Map_Help_ShivreCity_SubDesc2_001	Außerdem füllt sich dein Unite-Ball mit der Zeit automatisch mit Aeos-Energie.
+Battle_Map_Help_ShivreCity_SubDesc3_001	Wie auch bei anderen Karten verlierst du hier etwas Aeos-Energie, wenn du besiegt wirst.
+Battle_Map_Help_ShivreCity_SubTitle_001	Aeos-Energie sammeln
+Battle_Map_Help_Statium_Desc1_001	Besiege [Name:PokemonName Idx="1" ], während du die gegnerischen Pokémon im Zaum hältst. Das ist der Schlüssel zum Erfolg!
+Battle_Map_Help_Statium_Desc2_001	Im Mare-Stadion erscheint [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="Sekunde" P="Sekunden" ] nach Kampfbeginn. Wird es besiegt, erscheint es {1} [Grm:Qty S="Sekunde" P="Sekunden" ] später erneut.
+Battle_Map_Help_Statium_Desc3_1_001	Wenn du [Name:PokemonName Idx="1" ] besiegst, wird dein Pokémon von einer orangen Aura umgeben. Solange es von dieser Aura umgeben ist, verringern seine Angriffe für kurze Zeit das Bewegungstempo getroffener gegnerischer Pokémon.
+Battle_Map_Help_Statium_Desc3_2_001	Wenn du [Name:PokemonName Idx="1" ] besiegst, wird dein Pokémon von einer lila Aura umgeben. Solange es von dieser Aura umgeben ist, fügt es wilden Pokémon mit niedrigen verbleibenden KP mehr Schaden zu.
+Battle_Map_Help_Statium_Desc3_3_001	[Name:PokemonName Idx="1" ] erscheint auf der oberen Route. Besiegst du es, begibt es sich zu einer gegnerischen Punktezone und schwächt deren Abwehr.
+Battle_Map_Help_Statium_Desc3_4_001	Besiegst du [Name:PokemonName Idx="1" ], erhalten alle verbündeten Pokémon eine große Menge an Erfahrungspunkten und ihnen wird ein Schild gewährt. Solange dieser Schild wirkt, wird ein Teil des erlittenen Schadens absorbiert.
+Battle_Map_Help_Statium_Desc3_5_001	Im Remota-Stadion erscheint [Name:PokemonName Idx="1" ] während des Endspurts.
+Battle_Map_Help_Statium_Desc3_6_001	Besiegst du [Name:PokemonName Idx="1" ], erhalten alle verbündeten Pokémon Aeos-Energie. Gleichzeitig wird die Abwehr sämtlicher gegnerischer Punktezonen geschwächt.
+Battle_Map_Help_Statium_Desc3_7_001	Des Weiteren werden alle gegnerischen Pokémon durch dessen Einsatz von Donner für kurze Zeit handlungsunfähig.
+Battle_Map_Help_Statium_Settings_Desc1_001	Hält sich dein Pokémon in einer verbündeten Punktezone auf, werden seine KP wiederhergestellt und ihm wird ein Schild gewährt.
+Battle_Map_Help_Statium_Settings_Desc10_001	Drücke <emoji=116> und lege mit <emoji=114> fest, wohin du springen möchtest. Drückst du anschließend <emoji=112>, springst du dorthin.
+Battle_Map_Help_Statium_Settings_Desc11_001	Salkabeeren erhöhen für kurze Zeit das Bewegungstempo, wenn sie aufgehoben werden.
+Battle_Map_Help_Statium_Settings_Desc12_001	Tsitrubeeren stellen KP wieder her, wenn sie aufgehoben werden. Sie tauchen immer wieder auf, solange die vorderen Punktezonen nicht zerstört wurden.
+Battle_Map_Help_Statium_Settings_Desc2_001	In einer Punktezone, deren Abwehr geschwächt ist, werden keine KP wiederhergestellt oder Schilde gewährt.
+Battle_Map_Help_Statium_Settings_Desc3_001	Betritt [Name:PokemonName Idx="1" ] eine der gegnerischen Punktezonen, wird die dortige Abwehr geschwächt. Besiegst du [Name:PokemonName Idx="1" ] hingegen, wird die Abwehr aller gegnerischen Punktezonen geschwächt.
+Battle_Map_Help_Statium_Settings_Desc4_001	Wenn du mithilfe von Aeos-Energie in einer gegnerischen Punktezone Treffer erzielst, erhält dein Team dafür Punkte.
+Battle_Map_Help_Statium_Settings_Desc5_001	In Punktezonen kann (mit Ausnahme der hinteren Punktezonen) nur eine bestimmte Menge an Punkten erzielt werden. Überschreitest du dieses Limit, wird sie zerstört. Begib dich in diesem Fall zur nächsten Punktezone, um weiter Punkte zu erzielen.
+Battle_Map_Help_Statium_Settings_Desc6_001	Solange die Abwehr einer gegnerischen Punktezone geschwächt ist, kann dein Team dort deutlich schneller Treffer erzielen.
+Battle_Map_Help_Statium_Settings_Desc7_001	{0} [Grm:Qty S="Minute" P="Minuten" ] nach Kampfbeginn erscheint in der Nähe der Basis beider Teams ein Supersprungfeld.
+Battle_Map_Help_Statium_Settings_Desc8_001	Sobald du landest, werden gegnerische Pokémon im Umkreis hochgeschleudert.
+Battle_Map_Help_Statium_Settings_Desc9_001	Tippe auf den Supersprung und wähle aus, wohin du springen möchtest.
+Battle_Map_Help_Statium_SubDesc1_001	Die Karte besteht aus einer oberen und einer unteren Route, auf denen sich jeweils die Punktezonen der beiden Teams befinden. In der Nähe der Routen sowie im Zentrum der Karte erscheinen wilde Pokémon, die du besiegen kannst, um Aeos-Energie zu sammeln.
+Battle_Map_Help_Statium_SubTitle1_001	Karte
+Battle_Map_Help_Statium_SubTitle2_001	Besonderheiten
+Battle_Map_Help_Title_001	Kampfübersicht
+Battle_Map_Help_Title_NS_001	Karten-Hilfe
+Map_Close_Countdown_DH_001	Karte noch verfügbar für: {0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.
+Map_Close_Countdown_DH_002	Karte noch verfügbar für: <color=#e6b643>{0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.</color>
+Map_Close_Countdown_HM_001	Karte noch verfügbar für: {0} Std. und {1} Min.
+Map_Close_Countdown_HM_002	Karte noch verfügbar für: <color=#e6b643>{0} Std. und {1} Min.</color>
+Map_Close_Countdown_MS_001	Karte noch verfügbar für: {0} Min. und {1} Sek.
+Map_Close_Countdown_MS_002	Karte noch verfügbar für: <color=#e6b643>{0} Min. und {1} Sek.</color>
+Map_Open_Countdown_DH_001	Karte verfügbar in: {0} [Grm:Qty S="Tag" P="Tagen" ] und {1} Std.
+Map_Open_Countdown_DH_002	Karte verfügbar in: <color=#e6b643>{0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.</color>
+Map_Open_Countdown_HM_001	Karte verfügbar in: {0} Std. und {1} Min.
+Map_Open_Countdown_HM_002	Karte verfügbar in: <color=#e6b643>{0} Std. und {1} Min.</color>
+Map_Open_Countdown_MS_001	Karte verfügbar in: {0} Min. und {1} Sek.
+Map_Open_Countdown_MS_002	Karte verfügbar in: <color=#e6b643>{0} Min. und {1} Sek.</color>
+Battle_Map_Help_Statium_5228_001	Alle Pokémon beginnen den Kampf von der Basis ihres Teams aus. Dort können sie außerdem schnell KP regenerieren. Wird ein Pokémon besiegt, kehrt es ebenfalls wieder zur Basis zurück.

@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	Labels hinzufügen
+Guild_AddLabel_CurrentSelected	Ausgewählt: {0}/3
+Guild_Apply_AllRefuse	Alle ablehnen
+Guild_Apply_AllRefuse_Tips	Alle Beitrittsanfragen wurden abgelehnt.
+Guild_Apply_All_Check	Was möchtest du tun?
+Guild_Apply_Btn	Beitrittsanfragen
+Guild_Apply_Null	Es sind keine Beitrittsanfragen vorhanden.
+Guild_Create_Btn	Unite-Crew erstellen
+Guild_Create_Check	Möchtest du die Unite-Crew <color=#fb7831>{0}</color> erstellen?
+Guild_Create_Success_Tips	Deine Unite-Crew wurde erstellt.
+Guild_Declaration	Crew-Beschreibung
+Guild_Establish_Btn	Unite-Crew erstellen
+Guild_Establish_Desc	Erstelle eine Unite-Crew und werde gemeinsam mit deinen Team-Mitgliedern stärker!
+Guild_HomePage	Hauptseite
+Guild_JoinApply_Tips	Deine Beitrittsanfrage wurde versendet.
+Guild_JoinNow_Btn	Sofort beitreten
+Guild_Join_Btn	Unite-Crew beitreten
+Guild_Join_Desc	Tritt einer Unite-Crew bei und bestreitet gemeinsam Kämpfe!
+Guild_Join_Limited	Voraussetzung
+Guild_Join_Limited_Free	Keine
+Guild_Join_Limited_Need_Approva	Zustimmung nötig
+Guild_Label	Crew-Label
+Guild_LeavingMessage	Crew-Chat
+Guild_LeavingMessage_Tips	Bitte warte etwas, bevor du es erneut versuchst.
+Guild_Member	Mitglied
+Guild_Member_Plural_001	Mitglieder
+Guild_Member_Operation_2	Profil aufrufen
+Guild_Member_Operation_3	Crew-Leitung wechseln
+Guild_Member_Operation_4	Aus Unite-Crew entfernen
+Guild_Member_PlayerName	Trainer-Name
+Guild_Member_Position	Rolle
+Guild_Member_State	Status
+Guild_Name	Crew-Name
+Guild_President	Crew-Leitung
+Guild_President_Short_001	Leitung
+Guild_President_Info	Profil der Crew-Leitung
+Guild_QuitMsg	{0} hat die Unite-Crew verlassen.
+Guild_Quit_Btn	Unite-Crew verlassen
+Guild_Quit_Check	Möchtest du die Unite-Crew verlassen?
+Guild_Quit_Ntf	Du hast die Unite-Crew verlassen.
+Guild_Quit_President_Check	Wenn du die Unite-Crew verlässt, wird sie automatisch aufgelöst. Möchtest du sie trotzdem verlassen?
+Guild_Quit_President_Tips	Als Crew-Leitung kannst du die Unite-Crew nicht verlassen, solange sich noch andere Mitglieder in ihr befinden.
+Guild_RemoveMember_Check	Möchtest du {0} wirklich aus der Unite-Crew entfernen?
+Guild_RemoveMember_Tips	Bitte warte etwas, bevor du es erneut versuchst.
+Guild_Save_Check	Möchtest du deine Änderungen speichern?
+Guild_Search	Unite-Crew-Suche
+Guild_Search_Desc	Suche über Namen, IDs oder Labels nach Unite-Crews.
+Guild_Search_Label	Suche über Labels
+Guild_Setting_Ntf	Deine Änderungen wurden erfolgreich gespeichert.
+Guild_Setting_Tips	Bitte warte etwas, bevor du es erneut versuchst.
+Guild_TransferMsg	{1} hat {0} als Crew-Leitung abgelöst.
+Guild_Transfer_Check	Möchtest du {0} zur Crew-Leitung ernennen?
+Guild_Transfer_Tips	Die Crew-Leitung hat gewechselt.
+Guild_AddLabel_NS	Hinzufügen
+Common_QuitNow_Text_001	Sofort verlassen
+Guild_JoinApply_Btn	Anfrage senden
+Guild_JoinNow_Tips	Du bist der Unite-Crew beigetreten.
+Guild_RemoveMember_Ntf	Das Crew-Mitglied wurde entfernt.
+Guild_Remove_Msg	Du wurdest aus der Unite-Crew entfernt.
+Guild_Search_Empty_Desc	Es wurde keine Unite-Crew gefunden.
+Operation_System_Guild_001	Unite-Crew
+FriendSys_GuildFiend	Crew-Freunde
+Guild_ID	Crew-ID:
+Guild_ID_WithVariable_001	Crew-ID: {0}
+Guild_Member_Account	Crew-Mitglieder: {0}/{1}
+Guild_President_Name	Crew-Leitung:\n{0}
+Guild_President_Name_Short_001	Leitung: {0}
+Guild_LeavingMessage_Edit	Zur Eingabe tippen
+Guild_Name_New	Tippe hier, um den Namen der Unite-Crew einzugeben (maximal 15 Zeichen).
+Guild_Name_New_NXOnly_001	Bitte gib den Namen der Unite-Crew ein (maximal 15 Zeichen).
+Guild_Declaration_New	Tippe hier, um die Crew-Beschreibung einzugeben (maximal 100 Zeichen).
+Guild_Declaration_New_NXOnly_001	Bitte gib die Crew-Beschreibung ein (maximal 100 Zeichen).
+Community_ReportMessage_Btn_001	Nachricht melden
+GuildInfo_ReportPage_SuccessTips_001	Deine Meldung ist eingegangen. Sollte der betroffenen Unite-Crew etwas Problematisches nachgewiesen werden, wird eine entsprechende Strafe folgen.
+GuildInfo_ReportPage_Type1_001	Von anderen als unangenehm empfundene Inhalte
+GuildInfo_ReportPage_Type2_001	Sexueller oder gewalttätiger Inhalt
+GuildInfo_ReportPage_Type3_001	Verdacht auf Werbung
+GuildInfo_ReportPage_Type4_001	Verdacht auf Betrug
+GuildInfo_ReportPage_Type5_001	Beleidigender oder schädlicher Inhalt
+Guild_ErrorTips_5080	Dieser Crew-Name ist bereits vergeben.
+Guild_ErrorTips_5081	Deine Beitrittsanfrage wurde bereits versendet.
+Guild_ErrorTips_5082	Die maximale Anzahl an Beitrittsanfragen wurde überschritten.
+Guild_ErrorTips_5083	Du bist dieser Unite-Crew bereits beigetreten.
+Guild_ErrorTips_5084	Diese Unite-Crew konnte nicht gefunden werden.
+Guild_ErrorTips_5085	In dieser Unite-Crew befinden sich noch Mitglieder.
+Guild_ErrorTips_5086	Diese Funktion steht nur der Crew-Leitung zur Verfügung.
+Guild_ErrorTips_5087	Dieser Spieler ist kein Mitglied der Unite-Crew.
+Guild_ErrorTips_5088	Dieser Spieler ist bereits Mitglied einer anderen Unite-Crew.
+Guild_ErrorTips_5089	Diese Unite-Crew hat bereits die maximale Anzahl an Mitgliedern erreicht.
+Guild_ErrorTips_5090	Dieser Crew-Name kann nicht verwendet werden.
+Guild_ErrorTips_5091	Diese Crew-Beschreibung kann nicht verwendet werden.
+Guild_ErrorTips_5092	Du hast bereits eine Beitrittsanfrage versendet und musst deshalb warten, bis du erneut eine versenden kannst.
+Guild_ErrorTips_5093	Die Anzahl an Labels der Unite-Crew erfüllt nicht die Voraussetzungen.
+Guild_Label_5261_001	Neue Spieler
+Guild_Label_5262_001	Enthusiasten
+Guild_Label_5263_001	Experten
+Guild_Label_5264_001	Rangkämpfe
+Guild_Label_5265_001	Normale Kämpfe
+Guild_Label_5266_001	Schnelle Kämpfe
+Guild_Label_5269_Common_001	[Name:PokemonName Idx="1" ]
+Guild_Label_5274_001	Spieler aus Asien
+Guild_Label_5275_001	Spieler aus Ozeanien
+Guild_Label_5276_001	Spieler aus Nordamerika
+Guild_Label_5277_001	Spieler aus Südamerika
+Guild_Label_5278_001	Spieler aus Europa
+Guild_Label_5279_001	Spieler aus Afrika
+Guild_Label_5280_001	Jederzeit aktive Spieler
+Guild_Label_5281_001	Tagsüber aktive Spieler
+Guild_Label_5282_001	Nachts aktive Spieler
+Guild_Label_5283_001	Hyper-Rang
+Guild_Label_5284_001	Super-Rang
+Guild_Label_5285_001	Elite-Rang
+Guild_Label_5286_001	Ultra-Rang
+Guild_Label_5287_001	Meister-Rang
+Guild_Apply_Agree_Prompt_001	Möchtest du alle Beitrittsanfragen annehmen?
+Guild_Apply_Refuse_Prompt_001	Möchtest du alle Beitrittsanfragen ablehnen?
+Guild_Apply_Agree_Tips_4	Alle Beitrittsanfragen wurden angenommen.
+Help_Guid_Intro_001	Bei Unite-Crews handelt es sich um Gruppen von bis zu 30 Trainern. Du kannst entweder deine eigene Unite-Crew erstellen oder nach der Unite-Crew eines anderen Trainers suchen und dich dieser über eine Beitrittsanfrage anschließen.\n\nHinweis: Im Falle von Unite-Crews, die mit „Zustimmung erforderlich“ markiert sind, muss die Crew-Leitung deiner Anfrage zustimmen, ehe du beitreten kannst.\n\nSobald du Teil einer Unite-Crew bist, kannst du mit den anderen Mitgliedern kommunizieren.\n\nEine Unite-Crew besteht aus gewöhnlichen Mitgliedern und der Crew-Leitung. Nur Letztere ist befugt, Beitrittsanfragen anzunehmen und die Crew-Informationen zu bearbeiten.
+Guild_ReportResult_Notice_5322_001	Die Unite-Crew, der du angehört hast, wurde aufgrund von internem Fehlverhalten aufgelöst.
+Guild_ReportResult_Notice_5323_001	Es liegt ein Problem mit dem Namen dieser Unite-Crew vor. Aufgrund dessen wurde der Name geändert.
+Guild_ReportResult_Notice_5324_001	Es liegt ein Problem mit der Beschreibung dieser Unite-Crew vor. Aufgrund dessen wurde die Beschreibung geändert.
+Guild_Quick_Message_5379_001	Hallo!
+Guild_Quick_Message_5380_001	Willkommen!
+Guild_Quick_Message_5381_001	Hat jemand Lust auf einen Kampf?
+Guild_Quick_Message_5382_001	Ich möchte dem Team beitreten!
+Guild_Quick_Message_5383_001	Tut mir leid, aber es ist kein Platz mehr im Team!
+Guild_Quick_Message_5384_001	Ich suche nach Freunden.
+Guild_Quick_Message_5385_001	Das sollten wir bald wiederholen!
+Guild_Quick_Message_5386_001	Glückwunsch!
+Guild_Quick_Message_5387_001	Lass uns Freunde werden!
+Guild_Quick_Message_5388_001	Wow!
+Guild_Apply_Tips_6162_001	Die Anfrageliste ist voll.
+Guild_Apply_Tips_6163_001	Die Beitrittsanfrage von {0} wurde angenommen.
+Guild_Apply_Tips_6164_001	Die maximale Anzahl an Mitgliedern wurde erreicht.
+Guild_Apply_Tips_6165_001	Die Beitrittsanfrage ist nicht länger gültig.
+Guild_Apply_Tips_6166_001	Die [Grm:Qty S="Beitrittsanfrage" P="Beitrittsanfragen" ] von {0} [Grm:Qty S="Spieler" P="Spielern" ] [Grm:Qty S="wurde" P="wurden" ] angenommen.
+Guild_Apply_Tips_6167_001	Die maximale Anzahl an Mitgliedern wurde erreicht. Diese Handlung kann nicht abgeschlossen werden.
+Guild_Apply_Tips_6168_001	Die [Grm:Qty S="Beitrittsanfrage" P="Beitrittsanfragen" ] von {0} [Grm:Qty S="Spieler" P="Spielern" ] [Grm:Qty S="wurde" P="wurden" ] angenommen, doch ein Teil der Handlung konnte nicht abgeschlossen werden.
+Guild_Apply_Tips_6169_001	Die Beitrittsanfrage wurde abgelehnt.
+Guild_Apply_Tips_6170_001	Es liegt ein Datenproblem vor. Bitte versuche es später erneut.
+Guild_Apply_Tips_6171_001	Wenn du die Beitrittsvoraussetzungen änderst, wird die Anfrageliste zurückgesetzt. Möchtest du trotzdem fortfahren?
+Guild_Notice_Email_Subject_6172_001	Unite-Crew-Benachrichtigung
+Guild_Transfer_Notice_001	Du hast die Leitung der Unite-Crew „{0}“ übernommen.
+Guild_Leave_Notice_001	Du bist nicht länger Mitglied der Unite-Crew „{0}“.
+Help_Guild_Title_001	Unite-Crews

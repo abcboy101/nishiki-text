@@ -1,0 +1,23 @@
+Mail_TextTitle_5_001	¡Te damos la bienvenida a Æos!
+Mail_TextContent_5_001	¡Enhorabuena! Ahora que has completado el registro de Entrenadores, elige la opción Combate Unite en el menú principal y participa en uno.
+Mail_TextTitle_3_001	Solicitud de amistad aceptada
+Mail_TextContent_3_001	¡Gracias por enviarme una solicitud de amistad! Cuando te apetezca combatir, no dudes en invitarme. ¡Lo pasaremos genial!
+Mail_TextTitle_9_001	Recompensas entregadas
+Mail_TextContent_9_001	Te adjuntamos las recompensas que no caben en tu baúl.
+Mail_TextTitle_8_001	Entrega de recompensas de temporada por pases de combate
+Mail_TextContent_8_001	Aún no has canjeado algunas recompensas de pase de combate pertenecientes a la temporada anterior. Puesto que ya ha comenzado la temporada actual, te adjuntamos las que habías desbloqueado.\n\n¡Disfruta de la nueva temporada!
+Mail_TextTitle_10_001	Reenvío de recompensas de evento
+Mail_TextContent_10_001	En este mensaje incluimos de nuevo las gemas Æos. Disculpa las molestias ocasionadas.
+Mail_TextContent_11_001	Se ha verificado una infracción ({1}) en un combate disputado en esta fecha y hora: {0}. Como penalización, se ha[Grm:Qty P="n" Idx="2" ] restado {2} punto[Grm:Qty P="s" Idx="2" ] de deportividad a esta cuenta.\n\nPD restantes: {3}.\n\nCon menos de 80 puntos no se puede participar en combates clasificatorios, y una cantidad menor a 60 supone la inhabilitación para combates normales con emparejamientos aleatorios. Por favor, respeta a tus rivales en los Combates Unite y juega limpio.
+Mail_TextContent_12_001	Se ha detectado una infracción ({1}) en un combate disputado en esta fecha y hora: {0}. Como penalización, se ha[Grm:Qty P="n" Idx="2" ] restado {2} punto[Grm:Qty P="s" Idx="2" ] de deportividad a esta cuenta.\n\nPD restantes: {3}.\n\nCon menos de 80 puntos no se puede participar en combates clasificatorios, y una cantidad menor a 60 supone la inhabilitación para combates normales con emparejamientos aleatorios. Por favor, respeta a tus rivales en los Combates Unite y juega limpio.
+Mail_TextContent_7_001	¡Gracias por completar la encuesta! Aquí tienes una recompensa.
+Mail_TextTitle_11_001	Notificación de penalización
+Mail_TextTitle_12_001	Notificación de penalización
+Mail_TextTitle_13_001	Reenvío de gemas Æos por un error durante la compra
+Mail_TextTitle_7_001	Gracias por completar la encuesta
+Mail_Reimbursement_Content_001	Pedimos disculpas por las molestias ocasionadas recientemente a raíz de cierto error. Esperamos que la compensación adjuntada sea de vuestro agrado y que sigáis disfrutando de Pokémon[Grm:nbsp ]UNITE.
+Mail_Reimbursement_Subject_001	Compensación
+Email_OBT_Welcome_Subject_001	ネットワークテストにようこそ
+Email_OBT_Welcome_Content_001	Pokémon UNITEネットワークテストにご参加いただき、ありがとうございます。\n\nゲーム内で使用可能な通貨をプレゼントいたします。\nぜひご利用ください。\n\n※本テストのプレイデータは、正式サービスには引き継がれません。\n\n\n引き続き、Pokémon UNITEネットワークテストをお楽しみください。
+Email_Notice_ChangeName_Subject_001	Asunto: Tu nombre de Entrenador[Grm:Gen F="a" ] en Pokémon[Grm:nbsp ]UNITE
+Email_Notice_ChangeName_Des_001	Atención al cliente de Pokémon ha cambiado tu nombre de Entrenador[Grm:Gen F="a" ], ya que infringía nuestros términos de uso y el código de conducta. Encontrarás ambos documentos en Ajustes > Ajustes de juego.\n\nTen en cuenta que infringir nuestros términos de uso y el código de conducta puede acarrear restricciones en algunas de las funciones del juego, e incluso suspender o prohibir tu acceso al mismo.

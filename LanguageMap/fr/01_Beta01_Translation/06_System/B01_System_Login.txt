@@ -1,0 +1,43 @@
+Login_ConnectDir_NetworkError	Échec du chargement. Veuillez réessayer plus tard.
+Login_ConnectDir_NetworkError_ReConnect	Reconnexion...
+Login_ConnectGameSever_NetworkError	Échec de la connexion au serveur. Veuillez réessayer plus tard.
+Login_ConnectGameSever_NetworkError_ReConnect	Reconnexion au serveur...
+Login_Global_CombineDataBeginGame	Ce compte contient déjà des informations de Dresseur sauvegardées. Voulez-vous continuer à jouer avec ce compte[Grm:nbsp ]?
+Login_Global_CreateDataBeginGame	Voulez-vous commencer du début en créant une nouvelle sauvegarde[Grm:nbsp ]?
+Login_Global_LoginRoleInfo	Nom de [Grm:Gen M="Dresseur" F="Dresseuse" ][Grm:nbsp ]: {0} Niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ][Grm:nbsp ]: {1}
+Login_Global_NoCombinePtcsData	Aucune donnée de sauvegarde à laquelle transférer l'accès
+Login_Global_RelevanceDesc	Si vous avez déjà joué à Pokémon[Grm:nbsp ]UNITE depuis la plateforme d'association de votre choix et que votre compte est déjà associé, vous pouvez vous connecter au jeu avec votre compte sur cette plateforme.
+Login_Global_RelevanceTitle	Choisissez une plateforme pour vous connecter.
+Login_Global_SelectLoginType	Choisissez une méthode de connexion.
+Login_Global_Facebook_001	Facebook
+Login_Global_NoRelate_Text_001	Ne pas associer le compte maintenant
+Login_Global_btnNsMobile	Transférer l'accès aux données de sauvegarde de l'appareil mobile
+Login_Global_btnNsMobileDesc	Il n'y a pas de donnée de sauvegarde de Pokémon[Grm:nbsp ]UNITE sur ce compte Nintendo.\nSi vous avez déjà joué à la version mobile et que vous souhaitez transférer l'accès à ces données de sauvegarde, vous devez d'abord associer un compte Nintendo ou un compte au Club des Dresseurs Pokémon à la version mobile.
+Login_Global_btnNsNewGame	Nouvelle partie
+Login_Global_btnNsPTCS	Transférer l'accès aux données de sauvegarde\nvia le Club des Dresseurs Pokémon
+Login_NetworkError_ConnectColdDownTime	Erreur réseau. Veuillez réessayer dans {0} seconde[Grm:Qty P="s" ].
+Login_Network_NoAvailable	Erreur réseau. Veuillez réessayer plus tard.
+Global_LanguageSelectPage_PromptText	Voulez-vous utiliser cette langue[Grm:nbsp ]?
+Global_LanguageSelectPage_PromptTips	Vous pourrez la modifier plus tard.
+Global_LanguageSelectPage_Title	Quelle langue voulez-vous utiliser[Grm:nbsp ]?
+Global_NationSelectPage_PromptText	Voulez-vous choisir le pays / la région suivante[Grm:nbsp ]?\n<color=#FA6400>{0}</color>\n\n<color=#FA3232>Vous ne pourrez plus en changer ensuite.</color>
+Global_NationSelectPage_TitleText	Choisissez un pays / une région de résidence.
+Global_RelateAccountPage_AlreadyRelated_TipsText	Ce compte est déjà associé. Veuillez vous connecter avec un autre compte.
+Global_RelateAccountPage_BindFailed_TipsText	Échec d'association. Veuillez réessayer.
+Global_RelateAccountPage_CantBind_TipsText	Ce compte ne peut pas être associé. Veuillez en utiliser un autre.
+Global_RelateAccountPage_DontRelate_PromptText	Voulez-vous démarrer le jeu sans associer de compte[Grm:nbsp ]?
+Global_RelateAccountWidget_UsePTCS_Tips	Les enfants doivent être supervisés par un parent ou un tuteur lorsqu'ils utilisent leur compte au Club des Dresseurs Pokémon.
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	Il ne s'agit pas du bon compte. Utilisez votre propre compte. Les mineurs doivent être supervisés par un parent ou un tuteur lorsqu'ils créent ou se connectent à un compte au Club des Dresseurs Pokémon.
+Global_RelatePTCSWidget_DataExist_ConfirmText	Associer à nouveau
+Global_RelatePTCSWidget_DataExist_MenuDecText	Ce compte au Club des Dresseurs Pokémon est déjà associé à un autre compte. Veuillez utiliser un compte au Club des Dresseurs Pokémon qui ne soit pas déjà associé.
+Global_RelateAccountPage_DecText	Choisissez un moyen de connexion.
+Global_RelateAccountWidget_CancelIDFA_Tips	Veuillez retirer la permission des identifiants de publicité depuis les réglages de votre appareil mobile.
+Global_RelatePTCSWidget_DecText	Voulez-vous associer le jeu à un compte au Club des Dresseurs Pokémon[Grm:nbsp ]?
+Global_RelatePTCSWidget_TitileText	Associer le jeu à un compte au Club des Dresseurs Pokémon
+Login_PTCS_AgeCheckFail_001	L'authentification du compte au Club des Dresseurs Pokémon associé a expiré. Veuillez vous reconnecter.
+Login_PTCS_WrongAccount_001	Ce compte au Club des Dresseurs Pokémon n'est pas associé. Veuillez vous connecter en utilisant un compte associé.
+Login_PTCS_SuccessTips_001	Connexion réussie. L'authentification du compte au Club des Dresseurs Pokémon a été renouvelée.
+Global_AgeRequirPage_NS_DecText_002	The Pokémon Company récupère les informations liées à l'âge à partir des comptes Nintendo des utilisateurs.\n\nCes informations sont uniquement utilisées pour des opérations de jeu dans Pokémon[Grm:nbsp ]UNITE.
+Global_BirthdayInputPage_Description_002	Pokémon[Grm:nbsp ]UNITE récupère les informations liées à l'âge de ses utilisateurs. Ces informations sont uniquement utilisées pour des opérations de jeu dans Pokémon[Grm:nbsp ]UNITE.
+Global_PTCSBinding_NS_ConfirmBtnText_001	Association de compte
+Login_NationSelect_37_002	Autres

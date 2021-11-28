@@ -1,0 +1,57 @@
+Item_EosTicket_Name_001	Aeos-Tickets
+OutSideItem_Base_ItemDetail1_001	Können unter anderem als Belohnung für Rangkampf-Saisons und durch Events erhalten werden.
+PkmTicket_Common_Desc_001	Erlaubt das Antreten mit [Name:PokemonName Idx="1" ] in Kämpfen.
+PkmTicket_TypeName_Common_001	Unite-Lizenz für [Name:PokemonName Idx="1" ]
+OutSideItem_Detail_1000000003_##	Können im Menü zum Kauf von Aeos-Juwelen erhalten werden.
+Item_EosCoin_Name_001	Aeos-Münzen
+Pay_Gem_Name_9	Aeos-Juwelen
+PkmAvatar_ExchangeItem_Desc_002	Können bei Zircos Holowaren gegen bestimmte Pokémon-Holowear eingetauscht werden.
+TrainerAvatar_ExchangeItem_Desc_002	Können im Aeos-Supermarkt gegen bestimmte Modeartikel eingetauscht werden.
+OutSideItem_Detail_1002000045_##	Erscheinungsrate:\nAeos-Ticket ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ] %\nModeticket ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ] %\nHolowear-Ticket ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ] %
+Item_DoubleCoin_Desc_001	Erhöht {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" ] lang die nach Kämpfen erhaltene Menge an Aeos-Münzen um das {1}-fache.\n\nHinweis:\nWenn das wöchentliche Aeos-Münzen-Limit bereits erreicht wurde, zeigt das Item keine Wirkung.
+Name_Change_CoolTime_001	Dient zur Änderung deines Trainer-Namens. Sobald du deinen Namen änderst, musst du drei Tage warten, bevor du ihn erneut ändern kannst.
+Energy_Accelerated_Desc_001	Enthält {0} [Grm:Qty S="Einheit" P="Einheiten" ] Aeos-Energie. Hiermit erhältst du nach Kämpfen zusätzliche Aeos-Energie, die der {1}-fachen normalen Menge entspricht.
+Energe_Item_Supply_001	Füllt den Energietank mit {0} zusätzlichen [Grm:Qty S="Einheit" P="Einheiten" ] Energie auf.
+OutSideItemDetail-1002001001_001	Dienen zum Verstärken getragener Items.
+OutSideItem_Details_1002001002_001	Erhöht den Schaden der Standardangriffe des Pokémon.
+HeldItem_Desc_ExpShare_Simple_001	Erhöht die passiv erhaltenen Erfahrungspunkte des Pokémon, solange es in seinem Team über den niedrigsten Erfahrungswert verfügt. Außerdem erhalten Verbündete, die in dessen Nähe ein wildes Pokémon besiegen, etwas mehr EP.
+OutSideItemDetail_1002001016_002	Gewährt einen Schild, der das Pokémon vor Spezial-Angriffs-Schaden schützt, wenn es gerade nicht kämpft.
+OutsideItem_Detail_1002001017_##	Erleidet das Pokémon Schaden, wird allen gegnerischen Pokémon im Umkreis Schaden zugefügt.
+Battlepass_TreasureBox_Title_001	Kampfpass-Geschenk
+EosCoin_Accelerated_Name_001	Aeos-Münzen-Booster ({0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" ])
+EosCoin_Accelerated_Name_LineBreak_001	Aeos-Münzen-Booster ({0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" ])
+Energe_Accelerate_Item_001	Energie-Booster ({0}-fach)
+Energe_Accelerate_Item_LineBreak_001	Energie-Booster ({0}-fach)
+Energe_Item_Added_001	Energiekapsel
+OutSideItemName_1002001001_001	Item-Verstärker
+HeldItem_ItemName_MuscleBand_001	Muskelband
+HeldItem_ItemName_ScopeLens_001	Scope-Linse
+HeldItem_ItemName_ShellBell_001	Muschelglocke
+HeldItem_ItemName_WiseGlasses_001	Schlaubrille
+HeldItem_ItemName_FocusBand_001	Fokusband
+HeldItem_ItemName_Eos1_001	Machtmegafon
+HeldItem_ItemName_FloatStone_001	Leichtstein
+HeldItem_ItemName_Eos2_001	Hilfsbarriere
+HeldItem_ItemName_Eos3_001	Punkthelfer
+HeldItem_ItemName_Eos5_001	Wuchthantel
+HeldItem_ItemName_Eos6_001	Kampfbrille
+HeldItem_ItemName_Leftovers_001	Überreste
+HeldItem_ItemName_ExpShare_001	EP-Teiler
+HeldItem_ItemName_AssaultVest_001	Offensivweste
+HeldItem_ItemName_RockyHelmet_001	Beulenhelm
+PkmTool_SkillDes_1_XSpeed_001	Erhöht für kurze Zeit das Bewegungstempo des Pokémon. Bewirkt außerdem, dass sein Bewegungstempo für kurze Zeit nicht verringert werden kann.
+PkmAvatar_1006028202_001	Eleganz ([Name:PokemonName Idx="1" ])
+PkmAvatar_1006014302_Common_001	Strand ([Name:PokemonName Idx="1" ])
+PkmAvatar_1002004001_Common_001	Erhabenheit ([Name:PokemonName Idx="1" ])
+Trainer_Avatar_TicketName_001	Modetickets
+Pkm_Avatar_TicketName_001	Holowear-Tickets
+OutSideItemDetail_1002001007_001	Setzt das Pokémon seine Unite-Attacke ein, wird der Schaden, den es gegnerischen Pokémon zufügt, für kurze Zeit erhöht.
+PkmTool_SkillDes_1_Tail_001	Bewirkt, dass wilde Pokémon für kurze Zeit handlungsunfähig werden und zusätzlichen Schaden erleiden.
+OutSideItem_Detail_1002000132_001	Verdoppelt nach abgeschlossenen Kämpfen {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" ] lang die erhaltene Menge an Kampfpunkten.
+OutSideItem_Source_1002001002_##	Im Aeos-Supermarkt erhältlich
+Common_Level_Grade_1	Stufe
+Energy_Open_One_001	Eintauschen
+Energy_Open_Five_001	{0}-mal eintauschen
+Energy_Lottery_NewEuipItem_001	Energietanks
+Item_EosCoin_UsageDesc_001	Du kannst Aeos-Münzen im Unite-Kampfbüro gegen Unite-Lizenzen oder im Aeos-Supermarkt gegen allerlei Items eintauschen.
+Energy_Item_Used_Tips_001	Wie viele Exemplare möchtest du einsetzen?

@@ -1,0 +1,78 @@
+Battle_Map_Help_AuromaPark_Desc1_001	스코어를 넣은 골 에리어에서는 잠시 동안 같은 편 포켓몬의 득점이 2배가 됩니다.
+Battle_Map_Help_AuromaPark_Desc2_001	2배가 된 효과는 일정 시간 후에 종료되지만 제한 시간 안에 같은 편 포켓몬이 골을 넣을 때마다 종료 카운트다운이 처음으로 돌아갑니다. 단, 상대편 포켓몬이 골을 넣으면 그 순간에 효과가 종료됩니다.
+Battle_Map_Help_AuromaPark_Desc3_001	포켓몬이 움직이는 도로 위에 올라가면 자동으로 화살표 방향을 따라 이동합니다.
+Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 최대 {0}마리의 [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 불러냅니다. 불러내는 수는 야생 포켓몬 이외의 포켓몬이 가까이에 몇 마리 있는지에 따라 달라집니다.
+Battle_Map_Help_AuromaPark_Desc5_001	맵에는 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 랜덤하게 출현하지만 [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] KO 시키기 위해서는 제멋대로 순간이동 하는 것에 잘 대처할 필요가 있습니다.
+Battle_Map_Help_AuromaPark_Desc6_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 잠시 동안 같은 편 포켓몬의 골 속도가 증가하고 골을 막히지 않게 됩니다.
+Battle_Map_Help_AuromaPark_Overview_001	야생 포켓몬을 어떤 타이밍에 KO 시킬지?\n연속으로 골을 넣기 위해 팀원과 어떻게 연계할지?\n철저한 전략이 승리의 열쇠입니다.
+Battle_Map_Help_Main_SubDes1_001	배틀 시간은 {0}분입니다. 배틀 종료 시에 합계 스코어가 높은 팀이 승리합니다.
+Battle_Map_Help_Main_SubDes2_1_001	모아둘 수 있는 에오스 에너지는 상한이 있습니다.
+Battle_Map_Help_Main_SubDes2_2_001	포켓몬 레벨 {0}~{1}: 상한 {2}
+Battle_Map_Help_Main_SubDes3_1_001	여러 명의 팀원이 같은 골 에리어에 모이면 그곳에 있는 팀원 모두의 골 속도가 증가합니다. 얼마나 빨라질지는 자신 이외의 포켓몬이 몇 마리 모여있는지에 따라 결정됩니다.
+Battle_Map_Help_Main_SubDes3_2_001	{0}마리: 골 속도 {1}% 증가
+Battle_Map_Help_Main_SubDes4_001	배틀 종료 전 {0}분간은 라스트 스퍼트 타임입니다. 야생 포켓몬이 진화하고 KO 시켰을 때 얻는 스코어가 늘어납니다. 또한 이 시간대에 골을 넣으면 2배로 득점할 수 있습니다.
+Battle_Map_Help_Main_SubDesc3_1_001	스타트 지점으로 돌아갑니다. 잠깐의 시간이 필요합니다.
+Battle_Map_Help_Main_SubDesc3_2_SP_002	퀵 채팅에서는 "계속 가자!", "후퇴하자!", "다들 모여!" 등의 신호를 보낼 수 있습니다.\n퀵 채팅 버튼을 누른 채로 기술 버튼 위치까지 슬라이드하면 기술 준비 상태를 퀵 채팅으로 알릴 수 있습니다.
+Battle_Map_Help_Main_SubDesc3_2_NS_002	<emoji=117>로 퀵 채팅 패널을 열고 <emoji=114>으로 보낼 내용을 선택합니다.\n퀵 채팅 패널을 열면서 기술 버튼을 누르면 기술 준비 상태를 퀵 채팅으로 알릴 수 있습니다.
+Battle_Map_Help_Main_SubDesc4_1_001	대상을 이동할 수 없게 만든다.
+Battle_Map_Help_Main_SubDesc4_2_001	대상은 눈이 핑핑 돌아 행동할 수 없게 된다.
+Battle_Map_Help_Main_SubDesc4_3_001	잠들어서 행동할 수 없게 된다. 일정 시간 후에 데미지를 받으면 잠에서 깨어난다.\n또한 정해진 시간이 지나면 스스로 잠에서 깨어난다.
+Battle_Map_Help_Main_SubDesc4_4_001	대상을 얼어붙게 만들어 행동할 수 없게 만든다.
+Battle_Map_Help_Main_SubDesc4_5_001	대상을 바인드하고 행동할 수 없게 만든다. 방해 무효가 된 포켓몬에게도 유효하다.
+Battle_Map_Help_Main_SubDesc4_6_001	다음 상태를 막을 수 있다: 이동 속도 다운, 마비, 이동 불가, 행동 불가, 잠듦, 얼음, 밀쳐내기, 날려버리기.
+Battle_Map_Help_Main_SubDesc4_7_001	방해 무효와 같은 효과가 있으며 데미지도 받지 않는다.
+Battle_Map_Help_Main_SubTitle1_001	승리 조건
+Battle_Map_Help_Main_SubTitle2_001	유나이트볼의 용량
+Battle_Map_Help_Main_SubTitle3_001	골 어시스트
+Battle_Map_Help_Main_SubTitle3_2_001	퀵 채팅
+Battle_Map_Help_Main_Title1_001	배틀 개요
+Battle_Map_Help_Main_Title3_001	그 외 조작
+Battle_Map_Help_Main_Title4_001	상태에 대하여
+Battle_Map_Help_Popup_Tips_001	위에 있는 각 아이콘에서 자세한 설명을 확인할 수 있습니다.
+Battle_Map_Help_ShivreCity_Desc1_001	[Name:PokemonName Idx="1" ]에게 일정 데미지를 주면 자폭까지 카운트다운이 시작됩니다. 자폭할 때 가까이에 있던 포켓몬은 큰 데미지를 받고 잠시 동안 행동할 수 없게 됩니다.
+Battle_Map_Help_ShivreCity_Desc2_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 주변에 있는 상대편 포켓몬에게 데미지를 줄 수 있습니다.\n그리고 잠시 동안 같은 편 포켓몬이 받은 데미지가 일부 무효가 되며\n상대편 포켓몬의 이동 속도가 떨어집니다.
+Battle_Map_Help_ShivreCity_Desc3_001	또한 같은 편 골 에리어에 얼음 장애물이 나타납니다.\n상대편 포켓몬은 얼음 장애물을 부수지 않으면 골을 넣을 수 없게 됩니다.
+Battle_Map_Help_ShivreCity_Overview_001	상대를 KO 시키는 건 물론이고 맵을 잘 이용하는 것도 승리의 열쇠입니다!
+Battle_Map_Help_ShivreCity_SubDesc1_001	지브흐시티에서는 상대 팀의 포켓몬을 자신이 KO 시킬 때뿐만 아니라\n팀원의 KO를 어시스트한 때에도 에오스 에너지를 획득할 수 있습니다.\n유나이트볼이 가득 차면 1번만 골 속도가 빨라집니다.
+Battle_Map_Help_ShivreCity_SubDesc2_001	또한 시간이 지나면 자동으로 유나이트볼에 에오스 에너지가 모입니다.
+Battle_Map_Help_ShivreCity_SubDesc3_001	KO 당하면 에오스 에너지를 조금 떨어뜨리는 점은 다른 맵과 동일합니다.
+Battle_Map_Help_ShivreCity_SubTitle_001	에오스 에너지를 모으는 방법
+Battle_Map_Help_Statium_Desc1_001	상대편 포켓몬을 견제하면서 [Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시킵시다. 이게 바로 승리의 열쇠입니다!
+Battle_Map_Help_Statium_Desc2_001	마레스타디움의 [Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 배틀이 시작하면 {0}초 뒤에 나타납니다.\nKO 시켜도 {1}초 뒤에 다시 나타납니다.
+Battle_Map_Help_Statium_Desc3_1_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 오렌지색 오라가 몸을 감쌉니다. 이 오라를 두르고 있을 때 공격이 상대편 포켓몬에게 명중하면 이동 속도를 잠시 동안 떨어뜨립니다.
+Battle_Map_Help_Statium_Desc3_2_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 보라색 오라가 몸을 감쌉니다. 이 오라를 두르고 있을 때 남은 HP가 낮은 야생 포켓몬에게 공격이 명중하면 데미지가 증가합니다.
+Battle_Map_Help_Statium_Desc3_3_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 위 루트에 출현합니다. KO 시키면 상대편 골 에리어를 향해 나아가며 그 골 에리어를 손상시킵니다.
+Battle_Map_Help_Statium_Desc3_4_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 같은 편 포켓몬이 대량의 경험치와 실드를 획득합니다. 실드 효과가 계속되는 동안에는 데미지가 일부 무효가 됩니다.
+Battle_Map_Help_Statium_Desc3_5_001	레모타스타디움의 [Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 라스트 스퍼트 타임에 나타납니다.
+Battle_Map_Help_Statium_Desc3_6_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 같은 편 포켓몬이 각각 에오스 에너지를 획득하고\n동시에 모든 상대편 골 에리어가 손상됩니다.
+Battle_Map_Help_Statium_Desc3_7_001	추가로 [Name:PokemonName Idx="1" ]의 번개에 의해 모든 상대편 포켓몬이 잠시 동안 행동할 수 없게 됩니다.
+Battle_Map_Help_Statium_Settings_Desc1_001	같은 팀의 골 에리어에 있으면 HP가 회복되며 실드 효과도 얻을 수 있습니다.
+Battle_Map_Help_Statium_Settings_Desc10_001	<emoji=116>를 누르고 <emoji=114>으로 착지할 곳을 선택합니다. <emoji=112>을 누르면 지정한 장소로 점프합니다.
+Battle_Map_Help_Statium_Settings_Desc11_001	캄라열매를 주우면 잠시 동안 이동 속도가 오릅니다.
+Battle_Map_Help_Statium_Settings_Desc12_001	자뭉열매를 주우면 HP를 회복합니다. 프런트 골 에리어가 부서질 때까지 반복해서 출현합니다.
+Battle_Map_Help_Statium_Settings_Desc2_001	손상된 골 에리어에서는 HP 회복이나 실드 효과를 얻을 수 없습니다.
+Battle_Map_Help_Statium_Settings_Desc3_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 상대편 골 에리어 중 하나에 들어가면 그 골 에리어가 손상됩니다.\n[Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] KO 시키면 모든 상대편 골 에리어가 손상됩니다.
+Battle_Map_Help_Statium_Settings_Desc4_001	상대편 골 에리어에 에오스 에너지를 넣으면 자신의 팀의 스코어가 됩니다.
+Battle_Map_Help_Statium_Settings_Desc5_001	파이널 골 에리어 이외에 골 에리어는 넣을 수 있는 스코어 상한이 있으며 그 상한을 넘으면 부서집니다. 골 에리어가 부서지면 좀 더 멀리 있는 골 에리어에서 스코어를 획득합시다.
+Battle_Map_Help_Statium_Settings_Desc6_001	상대편 골 에리어가 손상되어 있는 동안에는 그곳의 골 속도가 크게 증가합니다.
+Battle_Map_Help_Statium_Settings_Desc7_001	배틀이 시작하고 {0}분이 지나면 스타트 지점 가까이에 슈퍼 점프 패널이 나타납니다.
+Battle_Map_Help_Statium_Settings_Desc8_001	착지했을 때 범위 안에 있는 상대편 포켓몬을 날려버립니다.
+Battle_Map_Help_Statium_Settings_Desc9_001	슈퍼 점프 버튼을 누르고 착지하고 싶은 지점을 선택하면 그 지점으로 점프합니다.
+Battle_Map_Help_Statium_SubDesc1_001	맵의 루트는 위와 아래의 2개로 나눠지며 어느 쪽이든 양 팀의 골 에리어가 있습니다. 루트 주변이나 맵 중앙 부분에는 다양한 야생 포켓몬이 출현하며 KO 시키면 에오스 에너지를 획득할 수 있습니다.
+Battle_Map_Help_Statium_SubTitle1_001	맵 전체
+Battle_Map_Help_Statium_SubTitle2_001	맵 포인트
+Battle_Map_Help_Title_001	배틀 가이드
+Battle_Map_Help_Title_NS_001	맵 헬프
+Map_Close_Countdown_DH_001	종료까지: {0}일 {1}시간
+Map_Close_Countdown_DH_002	종료까지: <color=#e6b643>{0}일 {1}시간</color>
+Map_Close_Countdown_HM_001	종료까지: {0}시간 {1}분
+Map_Close_Countdown_HM_002	종료까지: <color=#e6b643>{0}시간 {1}분</color>
+Map_Close_Countdown_MS_001	종료까지: {0}분 {1}초
+Map_Close_Countdown_MS_002	종료까지: <color=#e6b643>{0}분 {1}초</color>
+Map_Open_Countdown_DH_001	개시까지: {0}일 {1}시간
+Map_Open_Countdown_DH_002	개시까지: <color=#e6b643>{0}일 {1}시간</color>
+Map_Open_Countdown_HM_001	개시까지: {0}시간 {1}분
+Map_Open_Countdown_HM_002	개시까지: <color=#e6b643>{0}시간 {1}분</color>
+Map_Open_Countdown_MS_001	개시까지: {0}분 {1}초
+Map_Open_Countdown_MS_002	개시까지: <color=#e6b643>{0}분 {1}초</color>
+Battle_Map_Help_Statium_5228_001	포켓몬은 스타트 지점에서 배틀을 시작합니다. 스타트 지점에서는 HP를 빠르게 회복할 수 있습니다. 또한 KO 당한 뒤에도 이곳에서 다시 시작합니다.

@@ -1,0 +1,78 @@
+Battle_Map_Help_AuromaPark_Desc1_001	スコアを入れたゴールエリアでは、少しのあいだ味方のポケモンの得点が2倍になります。
+Battle_Map_Help_AuromaPark_Desc2_001	2倍になる効果は一定時間後に終了してしまいますが、時間内に味方のポケモンが\nゴールを決めるたび、終了までのカウントダウンを最初からやり直せます。\nただし、相手のポケモンにゴールを決められると、その瞬間に効果は終了します。
+Battle_Map_Help_AuromaPark_Desc3_001	ポケモンがうごくほどうに乗ると、矢印の方向へ自動的に移動します。
+Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ]は、最大{0}匹の[Name:PokemonName Idx="2" ]を呼び寄せます。\n呼び寄せる数は、野生ポケモン以外のポケモンが近くに何匹いるかで変わります。
+Battle_Map_Help_AuromaPark_Desc5_001	マップには[Name:PokemonName Idx="1" ]がランダムに出現しますが、[Name:PokemonName Idx="2" ]をKOするには、気まぐれなテレポートにうまく対処する必要があります。
+Battle_Map_Help_AuromaPark_Desc6_001	[Name:PokemonName Idx="1" ]をKOすると、少しのあいだ味方のポケモンのゴール速度がアップし、\nまた、ゴールを阻止されなくなります。
+Battle_Map_Help_AuromaPark_Overview_001	野生ポケモンをどんなタイミングでKOするか？連続ゴールのためにチームメイトと\nどう連携するか？しっかりした戦略が勝利のカギです。
+Battle_Map_Help_Main_SubDes1_001	バトル時間は{0}分。バトル終了時に合計スコアの高いほうが勝ちです｡
+Battle_Map_Help_Main_SubDes2_1_001	貯めておけるエオスエナジーには上限があります。
+Battle_Map_Help_Main_SubDes2_2_001	ポケモンのレベル{0}～{1}：上限{2}
+Battle_Map_Help_Main_SubDes3_1_001	複数のチームメイトが同じゴールエリアに集まると、そこにいるチームメイトみんなの\nゴール速度がアップします。\nどのくらい速くなるかは、自分以外のポケモンが何匹集まっているかで決まります。
+Battle_Map_Help_Main_SubDes3_2_001	{0}匹：ゴール速度{1}%アップ
+Battle_Map_Help_Main_SubDes4_001	バトル終了前の{0}分間はラストスパートタイムです。野生ポケモンが進化し、KOしたときのスコアが増えます。さらに、この時間帯にゴールすると得点が2倍になります。
+Battle_Map_Help_Main_SubDesc3_1_001	スタート地点に戻ります。しばらく時間がかかります。
+Battle_Map_Help_Main_SubDesc3_2_SP_002	クイックチャットでは「どんどん行こう！」、「撤退！」、「集合！」などの合図を\n送信できます。クイックチャットボタンを押したまま、わざボタンの位置まで\nスライドすると、わざの準備状態をクイックチャットで発信できます。\n
+Battle_Map_Help_Main_SubDesc3_2_NS_002	<emoji=117>でクイックチャットパネルを開き、<emoji=114>で送信内容を選択します。\nクイックチャットのパネルを開きながらわざボタンを押すと、わざの準備状態を\nクイックチャットで発信できます。
+Battle_Map_Help_Main_SubDesc4_1_001	その場から移動できなくなる。
+Battle_Map_Help_Main_SubDesc4_2_001	目が回り、行動できなくなる。
+Battle_Map_Help_Main_SubDesc4_3_001	眠ってしまい、行動できなくなる。一定時間後にダメージを受けると目を覚ます。\nまたは、少し時間が経つと自然に目が覚める。
+Battle_Map_Help_Main_SubDesc4_4_001	凍りつき、行動できなくなる。
+Battle_Map_Help_Main_SubDesc4_5_001	しばりつけられ、行動できなくなる。妨害無効の状態でも防げない。
+Battle_Map_Help_Main_SubDesc4_6_001	次の状態を防ぐことができる：\n移動速度のダウン、まひ、移動不能、行動不能、ねむり、こおり、つきとばし、\nふきとばし。
+Battle_Map_Help_Main_SubDesc4_7_001	妨害無効と同じ状態になるのに加え、ダメージも受けなくなる。
+Battle_Map_Help_Main_SubTitle1_001	勝利条件
+Battle_Map_Help_Main_SubTitle2_001	ユナイトボールの容量
+Battle_Map_Help_Main_SubTitle3_001	ゴールアシスト
+Battle_Map_Help_Main_SubTitle3_2_001	クイックチャット
+Battle_Map_Help_Main_Title1_001	バトル概要
+Battle_Map_Help_Main_Title3_001	その他の操作
+Battle_Map_Help_Main_Title4_001	状態について
+Battle_Map_Help_Popup_Tips_001	上の各アイコンから詳しい説明を確認できます。
+Battle_Map_Help_ShivreCity_Desc1_001	[Name:PokemonName Idx="1" ]に一定のダメージを与えると、じばくへのカウントダウンが始まります。\nじばくしたとき近くにいたポケモンは大ダメージを受け、少しのあいだ行動できなくなります。
+Battle_Map_Help_ShivreCity_Desc2_001	[Name:PokemonName Idx="1" ]をKOすると、周りにいる相手のポケモンにダメージを与えられます。\nまた少しのあいだ、味方のポケモンの受けるダメージが一部無効になり、\n相手のポケモンの移動速度が下がります。
+Battle_Map_Help_ShivreCity_Desc3_001	また、味方のゴールエリアに氷の障害物が現れます。\n相手のポケモンは氷の障害物を破壊しないとゴールできなくなります。
+Battle_Map_Help_ShivreCity_Overview_001	相手をKOするのはもちろん、うまい立ち回りも勝負のカギです！
+Battle_Map_Help_ShivreCity_SubDesc1_001	ジーヴルシティでは、相手チームのポケモンを自分でKOした時だけでなく、\nチームメイトのKOをアシストした時にもエオスエナジーを獲得できます。\nエオスエナジーが満タンまで集まると、1回だけゴール速度が高速になります。
+Battle_Map_Help_ShivreCity_SubDesc2_001	また、時間経過で自動的にユナイトボールへエオスエナジーが集まってきます。
+Battle_Map_Help_ShivreCity_SubDesc3_001	KOされるとエオスエナジーを少し落としてしまう点は、ほかのマップと同じです。
+Battle_Map_Help_ShivreCity_SubTitle_001	エオスエナジーの\n集め方
+Battle_Map_Help_Statium_Desc1_001	相手のポケモンをけん制しつつ[Name:PokemonName Idx="1" ]をKO。これが勝利のカギです！
+Battle_Map_Help_Statium_Desc2_001	マールスタジアムの[Name:PokemonName Idx="1" ]は、バトルが開始してから{0}秒後に現れます。\nKOしても{1}秒後に再び現れます。
+Battle_Map_Help_Statium_Desc3_1_001	[Name:PokemonName Idx="1" ]をKOすると、オレンジ色のオーラを得られます。このオーラをまとっている時に\n攻撃が相手のポケモンに命中すると、移動速度を少しのあいだ下げることができます。
+Battle_Map_Help_Statium_Desc3_2_001	[Name:PokemonName Idx="1" ]をKOすると、紫色のオーラを得られます。このオーラをまとっている時に\n残りHPの低い野生ポケモンに攻撃が命中すると、ダメージが増加します。
+Battle_Map_Help_Statium_Desc3_3_001	[Name:PokemonName Idx="1" ]は上ルート側に出現します。\nKOすると相手のゴールエリアに向かっていき、そのゴールエリアを故障させます。
+Battle_Map_Help_Statium_Desc3_4_001	[Name:PokemonName Idx="1" ]をKOすると、味方のポケモンが大量の経験値とシールドを獲得します。\nシールド効果が続いているあいだは、ダメージが一部無効になります。
+Battle_Map_Help_Statium_Desc3_5_001	レモータスタジアムの[Name:PokemonName Idx="1" ]は、ラストスパートタイムに現れます。
+Battle_Map_Help_Statium_Desc3_6_001	[Name:PokemonName Idx="1" ]をKOすると、味方のポケモンがそれぞれエオスエナジーを獲得し、\n同時に相手のゴールエリアすべてに故障が発生します。
+Battle_Map_Help_Statium_Desc3_7_001	さらに[Name:PokemonName Idx="1" ]のかみなりによって、相手の全ポケモンが少しのあいだ行動できなくなります。
+Battle_Map_Help_Statium_Settings_Desc1_001	味方チームのゴールエリアにいるとHPが回復し、シールド効果も得られます。
+Battle_Map_Help_Statium_Settings_Desc10_001	<emoji=116>を押し、<emoji=114>で着地点を選びます。<emoji=112>を押すと指定した場所へジャンプです。
+Battle_Map_Help_Statium_Settings_Desc11_001	カムラのみを拾うと、少しのあいだ移動速度が上がります。
+Battle_Map_Help_Statium_Settings_Desc12_001	オボンのみを拾うとHPが回復します。\nオボンのみは、フロントゴールエリアが壊されるまで繰り返し出現します。
+Battle_Map_Help_Statium_Settings_Desc2_001	故障したゴールエリアからは、HP回復やシールド付与の効果が得られません。
+Battle_Map_Help_Statium_Settings_Desc3_001	[Name:PokemonName Idx="1" ]が相手のゴールエリアのうちひとつに入ると、そのゴールエリアが故障します。\n[Name:PokemonName Idx="2" ]をKOすると、相手の全ゴールエリアが故障します。
+Battle_Map_Help_Statium_Settings_Desc4_001	相手のゴールエリアにエオスエナジーを入れると、自分のチームのスコアになります。
+Battle_Map_Help_Statium_Settings_Desc5_001	ファイナルゴールエリア以外のゴールエリアは、入れられるスコアに上限があり、\nその上限を超えると壊れます。\nゴールエリアが壊れたら、もっと先にあるゴールエリアでスコアを獲得しましょう。
+Battle_Map_Help_Statium_Settings_Desc6_001	相手のゴールエリアが故障しているあいだは、そこでのゴール速度が大幅にアップします。
+Battle_Map_Help_Statium_Settings_Desc7_001	バトル開始から{0}分経つと、スタート地点の近くにスーパージャンプパネルが現れます。
+Battle_Map_Help_Statium_Settings_Desc8_001	着地した時、範囲内にいる相手のポケモンをふきとばします。
+Battle_Map_Help_Statium_Settings_Desc9_001	スーパージャンプボタンを押し、着地したい地点を選択すると、その地点へジャンプします。
+Battle_Map_Help_Statium_SubDesc1_001	マップのルートは上と下の2つに分岐しており、どちらにもお互いのチームの\nゴールエリアが並んでいます。ルートの周りやマップの真ん中あたりには\nさまざまな野生ポケモンが出現し、KOするとエオスエナジーを獲得できます。
+Battle_Map_Help_Statium_SubTitle1_001	マップ全体
+Battle_Map_Help_Statium_SubTitle2_001	マップのポイント
+Battle_Map_Help_Title_001	バトルガイド
+Battle_Map_Help_Title_NS_001	マップのヘルプ
+Map_Close_Countdown_DH_001	終了まで：{0}日と{1}時間
+Map_Close_Countdown_DH_002	終了まで：<color=#e6b643>{0}日と{1}時間</color>
+Map_Close_Countdown_HM_001	終了まで：{0}時間{1}分
+Map_Close_Countdown_HM_002	終了まで：<color=#e6b643>{0}時間{1}分</color>
+Map_Close_Countdown_MS_001	終了まで：{0}分{1}秒
+Map_Close_Countdown_MS_002	終了まで：<color=#e6b643>{0}分{1}秒</color>
+Map_Open_Countdown_DH_001	開始まで：{0}日と{1}時間
+Map_Open_Countdown_DH_002	開始まで：<color=#e6b643>{0}日と{1}時間</color>
+Map_Open_Countdown_HM_001	開始まで：{0}時間{1}分
+Map_Open_Countdown_HM_002	開始まで：<color=#e6b643>{0}時間{1}分</color>
+Map_Open_Countdown_MS_001	開始まで：{0}分{1}秒
+Map_Open_Countdown_MS_002	開始まで：<color=#e6b643>{0}分{1}秒</color>
+Battle_Map_Help_Statium_5228_001	ポケモンはスタート地点からバトルを始めます。スタート地点では、HPを素早く回復することができます。また、KOされた後もここから再スタートです。

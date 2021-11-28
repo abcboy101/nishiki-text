@@ -1,0 +1,43 @@
+Login_ConnectDir_NetworkError	Se ha producido un error al cargar. Inténtalo de nuevo más tarde.
+Login_ConnectDir_NetworkError_ReConnect	Reconectando...
+Login_ConnectGameSever_NetworkError	Se ha producido un error al conectar con el servidor. Inténtalo de nuevo más tarde.
+Login_ConnectGameSever_NetworkError_ReConnect	Reconectando con el servidor...
+Login_Global_CombineDataBeginGame	Esta cuenta tiene datos guardados. ¿Quieres seguir jugando con ella?
+Login_Global_CreateDataBeginGame	¿Quieres crear nuevos datos de guardado para comenzar una partida?
+Login_Global_LoginRoleInfo	Nombre: {0} (Nv.[Grm:nbsp ]{1})
+Login_Global_NoCombinePtcsData	No tienes datos de guardado para los que se pueda transferir el acceso.
+Login_Global_RelevanceDesc	Si ya has jugado a Pokémon[Grm:nbsp ]UNITE en una de las plataformas disponibles y has vinculado tu cuenta, puedes iniciar sesión con esa misma cuenta.
+Login_Global_RelevanceTitle	¿Con qué plataforma vinculada quieres iniciar sesión?
+Login_Global_SelectLoginType	¿Cómo quieres iniciar sesión?
+Login_Global_Facebook_001	Facebook
+Login_Global_NoRelate_Text_001	En otro momento
+Login_Global_btnNsMobile	Transferir el acceso a los datos de guardado de la versión móvil
+Login_Global_btnNsMobileDesc	No existen datos de guardado de Pokémon[Grm:nbsp ]UNITE en esta cuenta Nintendo. Si quieres transferir el acceso a los datos de guardado de una partida ya empezada en la versión móvil, debes vincular tu dispositivo a una cuenta Nintendo o a una cuenta del Club de Entrenadores Pokémon.
+Login_Global_btnNsNewGame	Partida nueva
+Login_Global_btnNsPTCS	Transferir el acceso a los datos con\nel Club de Entrenadores Pokémon
+Login_NetworkError_ConnectColdDownTime	Se ha producido un error de red. Espera {0} segundo[Grm:Qty P="s" ] y vuelve a intentarlo.
+Login_Network_NoAvailable	Se ha producido un error de red. Vuelve a intentarlo más tarde.
+Global_LanguageSelectPage_PromptText	¿Quieres jugar en este idioma?
+Global_LanguageSelectPage_PromptTips	Podrás cambiarlo más adelante.
+Global_LanguageSelectPage_Title	¿En qué idioma quieres jugar?
+Global_NationSelectPage_PromptText	¿Vives en <color=#FA6400>{0}</color>?\n\n<color=#FA3232>No podrás cambiarlo más adelante</color>.
+Global_NationSelectPage_TitleText	Escoge tu región y país de residencia
+Global_RelateAccountPage_AlreadyRelated_TipsText	Esta cuenta ya está vinculada. Inicia sesión con otra cuenta.
+Global_RelateAccountPage_BindFailed_TipsText	Se ha producido un error al vincular la cuenta. Inténtalo de nuevo.
+Global_RelateAccountPage_CantBind_TipsText	No es posible vincular esta cuenta. Utiliza otra.
+Global_RelateAccountPage_DontRelate_PromptText	¿Quieres empezar a jugar sin vincular una cuenta?
+Global_RelateAccountWidget_UsePTCS_Tips	Tu cuenta del Club de Entrenadores Pokémon debe ser utilizada bajo la supervisión de un adulto.
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	La cuenta introducida no es correcta o no te pertenece. Si no sabes cómo iniciar sesión con tu cuenta del Club de Entrenadores Pokémon o cómo crear una, pídele ayuda a un adulto.
+Global_RelatePTCSWidget_DataExist_ConfirmText	Vincular de nuevo
+Global_RelatePTCSWidget_DataExist_MenuDecText	Debes utilizar una cuenta del Club de Entrenadores Pokémon que no haya sido vinculada.
+Global_RelateAccountPage_DecText	¿Cómo quieres iniciar sesión?
+Global_RelateAccountWidget_CancelIDFA_Tips	Desactiva los permisos del IDFA desde el menú de ajustes de tu dispositivo móvil.
+Global_RelatePTCSWidget_DecText	¿Quieres vincular tu cuenta del Club de Entrenadores Pokémon?
+Global_RelatePTCSWidget_TitileText	Vincula tu cuenta
+Login_PTCS_AgeCheckFail_001	La autorización de la cuenta del Club de Entrenadores Pokémon vinculada ha expirado. Inicia sesión de nuevo.
+Login_PTCS_WrongAccount_001	Esta cuenta del Club de Entrenadores Pokémon no está vinculada. Inicia sesión con una cuenta vinculada.
+Login_PTCS_SuccessTips_001	Sesión iniciada. Se ha actualizado la autorización de la cuenta del Club de Entrenadores Pokémon.
+Global_AgeRequirPage_NS_DecText_002	The Pokémon Company recaba la información de edad de las cuentas Nintendo, que destina exclusivamente al funcionamiento del juego Pokémon[Grm:nbsp ]UNITE.
+Global_BirthdayInputPage_Description_002	Pokémon[Grm:nbsp ]UNITE recaba la información de edad de los usuarios. Esta información solo se emplea para el funcionamiento del juego Pokémon[Grm:nbsp ]UNITE.
+Global_PTCSBinding_NS_ConfirmBtnText_001	Vincular cuenta
+Login_NationSelect_37_002	Otras

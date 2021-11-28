@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	태그 추가
+Guild_AddLabel_CurrentSelected	선택 중 {0}/3
+Guild_Apply_AllRefuse	전부 거절
+Guild_Apply_AllRefuse_Tips	가입 신청을 모두 거절했습니다.
+Guild_Apply_All_Check	조작 내용을 선택해 주십시오.
+Guild_Apply_Btn	가입 신청
+Guild_Apply_Null	가입 신청이 없습니다.
+Guild_Create_Btn	유나이트 서클 만들기
+Guild_Create_Check	유나이트 서클 <color=#fb7831>{0}</color>[Kor:Particle char="eul_reul" ] 만들겠습니까?
+Guild_Create_Success_Tips	유나이트 서클을 만들었습니다.
+Guild_Declaration	유나이트 서클 설명
+Guild_Establish_Btn	유나이트 서클 만들기
+Guild_Establish_Desc	유나이트 서클을 만들고 동료와 함께 강해지자!
+Guild_HomePage	HOME
+Guild_JoinApply_Tips	가입 신청을 보냈습니다.
+Guild_JoinNow_Btn	지금 바로 가입
+Guild_Join_Btn	유나이트 서클 참가
+Guild_Join_Desc	유나이트 서클에 참가하고\n모두와 함께 배틀하자!
+Guild_Join_Limited	멤버 조건
+Guild_Join_Limited_Free	누구나 OK
+Guild_Join_Limited_Need_Approva	승인 후 가입
+Guild_Label	서클 태그
+Guild_LeavingMessage	서클 채팅
+Guild_LeavingMessage_Tips	조작을 위해서는 시간을 두고 다시 시도해 주십시오.
+Guild_Member	멤버
+Guild_Member_Plural_001	멤버
+Guild_Member_Operation_2	프로필 보기
+Guild_Member_Operation_3	서클 리더 교체
+Guild_Member_Operation_4	유나이트 서클에서 탈퇴시키기
+Guild_Member_PlayerName	트레이너 이름
+Guild_Member_Position	포지션
+Guild_Member_State	상태
+Guild_Name	유나이트 서클 이름
+Guild_President	서클 리더
+Guild_President_Short_001	리더
+Guild_President_Info	서클 리더 프로필
+Guild_QuitMsg	{0}[Kor:Particle char="i_ga" ] 유나이트 서클을 떠났습니다.
+Guild_Quit_Btn	탈퇴
+Guild_Quit_Check	유나이트 서클을 떠나겠습니까?
+Guild_Quit_Ntf	유나이트 서클을 떠났습니다.
+Guild_Quit_President_Check	당신이 떠나면 유나이트 서클은 자동으로 해산됩니다.\n정말 탈퇴하겠습니까?
+Guild_Quit_President_Tips	서클 리더는 다른 멤버가 남아 있는 유나이트 서클을 떠날 수 없습니다.
+Guild_RemoveMember_Check	{0}[Kor:Particle char="eul_reul" ] 유나이트 서클에서 탈퇴시키겠습니까?
+Guild_RemoveMember_Tips	조작을 위해서는 시간을 두고 다시 시도해 주십시오.
+Guild_Save_Check	변경 사항을 저장하겠습니까?
+Guild_Search	유나이트 서클 찾기
+Guild_Search_Desc	서클의 이름, ID, 태그 중 하나를 입력해서 검색해 주십시오.
+Guild_Search_Label	태그 검색
+Guild_Setting_Ntf	내용을 변경했습니다.
+Guild_Setting_Tips	조작을 위해서는 시간을 두고 다시 시도해 주십시오.
+Guild_TransferMsg	서클 리더가 {0}에서 {1}[Kor:Particle char="eu_" ]로 변경되었습니다.
+Guild_Transfer_Check	{0}[Kor:Particle char="eul_reul" ] 서클 리더로 만들겠습니까?
+Guild_Transfer_Tips	서클 리더를 교체했습니다.
+Guild_AddLabel_NS	추가
+Common_QuitNow_Text_001	바로 나가기
+Guild_JoinApply_Btn	가입 신청
+Guild_JoinNow_Tips	유나이트 서클에 가입했습니다.
+Guild_RemoveMember_Ntf	멤버를 탈퇴시켰습니다.
+Guild_Remove_Msg	유나이트 서클을 떠났습니다.
+Guild_Search_Empty_Desc	유나이트 서클을 찾지 못했습니다.
+Operation_System_Guild_001	유나이트 서클
+FriendSys_GuildFiend	서클 친구
+Guild_ID	ID: 
+Guild_ID_WithVariable_001	ID: {0}
+Guild_Member_Account	멤버 수: {0}/{1}
+Guild_President_Name	서클 리더: {0}
+Guild_President_Name_Short_001	리더: {0}
+Guild_LeavingMessage_Edit	터치해서 입력
+Guild_Name_New	터치해서 유나이트 서클 이름을 입력(전각 7자/반각 15자 이내)
+Guild_Name_New_NXOnly_001	유나이트 서클 이름을 입력(전각 7자/반각 15자 이내)
+Guild_Declaration_New	터치해서 유나이트 서클 설명을 입력(전각 50자/반각 100자 이내)
+Guild_Declaration_New_NXOnly_001	유나이트 서클 설명을 입력(전각 50자/반각 100자 이내)
+Community_ReportMessage_Btn_001	코멘트 신고
+GuildInfo_ReportPage_SuccessTips_001	신고가 접수되었습니다. 해당 유나이트 서클에 문제 되는 코멘트가 확인되면 페널티가 적용됩니다.
+GuildInfo_ReportPage_Type1_001	타인을 불쾌하게 하는 내용
+GuildInfo_ReportPage_Type2_001	성적 혹은 폭력적인 내용
+GuildInfo_ReportPage_Type3_001	광고 의심
+GuildInfo_ReportPage_Type4_001	사기 의심
+GuildInfo_ReportPage_Type5_001	타인을 모욕하거나 불이익을 주는 내용
+Guild_ErrorTips_5080	이미 존재하는 서클 이름입니다.
+Guild_ErrorTips_5081	이미 가입 신청을 보냈습니다.
+Guild_ErrorTips_5082	가입 신청 중인 사람 수가 상한을 넘었습니다.
+Guild_ErrorTips_5083	유나이트 서클에 이미 가입되어 있습니다.
+Guild_ErrorTips_5084	유나이트 서클이 없습니다.
+Guild_ErrorTips_5085	유나이트 서클에 남아 있는 멤버가 있습니다.
+Guild_ErrorTips_5086	서클 리더만 조작할 수 있습니다.
+Guild_ErrorTips_5087	이 플레이어는 유나이트 서클에 없습니다.
+Guild_ErrorTips_5088	이미 다른 유나이트 서클에 가입한 플레이어입니다.
+Guild_ErrorTips_5089	이 유나이트 서클은 정원이 가득 찼습니다.
+Guild_ErrorTips_5090	이 유나이트 서클 이름은 사용할 수 없습니다.
+Guild_ErrorTips_5091	이 설명문은 사용할 수 없습니다.
+Guild_ErrorTips_5092	이미 가입 신청을 보냈습니다. 다시 보내고 싶다면 시간을 두고 다시 시도해 주십시오.
+Guild_ErrorTips_5093	유나이트 서클의 태그 수가 조건을 충족하지 못했습니다.
+Guild_Label_5261_001	초보 환영
+Guild_Label_5262_001	의욕 가득한 사람 환영
+Guild_Label_5263_001	실력자 환영
+Guild_Label_5264_001	랭크매치 유저 환영
+Guild_Label_5265_001	스탠더드 배틀 유저 환영
+Guild_Label_5266_001	퀵 배틀 유저 환영
+Guild_Label_5269_Common_001	[Name:PokemonName Idx="1" ] 환영
+Guild_Label_5274_001	아시아 유저 환영
+Guild_Label_5275_001	오세아니아 유저 환영
+Guild_Label_5276_001	북아메리카 유저 환영
+Guild_Label_5277_001	남아메리카 유저 환영
+Guild_Label_5278_001	유럽 유저 환영
+Guild_Label_5279_001	아프리카 유저 환영
+Guild_Label_5280_001	항상 플레이할 수 있는 사람 환영
+Guild_Label_5281_001	낮에 플레이할 수 있는 사람 환영
+Guild_Label_5282_001	밤에 플레이할 수 있는 사람 환영
+Guild_Label_5283_001	하이퍼컵 랭크 환영
+Guild_Label_5284_001	슈퍼컵 랭크 환영
+Guild_Label_5285_001	엘리트컵 랭크 환영
+Guild_Label_5286_001	엑스퍼트컵 랭크 환영
+Guild_Label_5287_001	마스터컵 랭크 환영
+Guild_Apply_Agree_Prompt_001	가입 신청을 모두 승인하겠습니까?
+Guild_Apply_Refuse_Prompt_001	가입 신청을 모두 거절하겠습니까?
+Guild_Apply_Agree_Tips_4	가입 신청을 모두 승인했습니다.
+Help_Guid_Intro_001	유나이트 서클에서는 최대 30명의 트레이너로 구성할 수 있는\n유나이트 서클에 가입할 수 있습니다.\n유나이트 서클은 자신이 만들거나 다른 사람이 만든\n유나이트 서클을 검색하여\n가입 신청을 하면 가입할 수 있습니다.\n※"승인 후 가입"으로 설정된\n유나이트 서클에 가입하기 위해서는\n가입 신청이 승인되어야 가입이 완료됩니다.\n\n유나이트 서클에 가입하면\n멤버와 커뮤니케이션을 할 수 있습니다.\n\n유나이트 서클의 멤버는 리더와 멤버로 구별됩니다.\n리더인 트레이너만이 유나이트 서클의\n신규 멤버를 승인하거나 유나이트 서클 정보를 편집할 수 있습니다.
+Guild_ReportResult_Notice_5322_001	당신이 소속되어 있던 유나이트 서클은 서클 내의 문제 되는 행동에 의해 해산되었습니다.
+Guild_ReportResult_Notice_5323_001	유나이트 서클 명칭에서 문제가 확인되어 서클 명칭이 변경되었습니다.
+Guild_ReportResult_Notice_5324_001	유나이트 서클의 설명에서 문제가 확인되어 내용이 변경되었습니다.
+Guild_Quick_Message_5379_001	안녕하세요.
+Guild_Quick_Message_5380_001	반가워요!
+Guild_Quick_Message_5381_001	지금 배틀할 수 있는 사람 있나요?
+Guild_Quick_Message_5382_001	팀에 참가시켜 주세요!
+Guild_Quick_Message_5383_001	미안해요!\n팀 정원이 가득 찼어요.
+Guild_Quick_Message_5384_001	친구 모집 중입니다.
+Guild_Quick_Message_5385_001	다음에도 잘 부탁해요!
+Guild_Quick_Message_5386_001	축하해요!
+Guild_Quick_Message_5387_001	친구 할까요?
+Guild_Quick_Message_5388_001	굉장해요!
+Guild_Apply_Tips_6162_001	신청 리스트가 가득 찼습니다.
+Guild_Apply_Tips_6163_001	{0}의 가입 신청을 승인했습니다.
+Guild_Apply_Tips_6164_001	멤버 수의 정원이 가득 찼습니다.
+Guild_Apply_Tips_6165_001	가입 신청 유효 기간이 종료되었습니다.
+Guild_Apply_Tips_6166_001	플레이어 {0}명의 가입 신청을 승인했습니다.
+Guild_Apply_Tips_6167_001	멤버 수의 정원이 가득 차, 이 조작을 완료할 수 없었습니다.
+Guild_Apply_Tips_6168_001	플레이어 {0}명의 가입 신청을 승인했습니다만 일부 조작을 완료할 수 없었습니다.
+Guild_Apply_Tips_6169_001	가입 신청을 거절했습니다.
+Guild_Apply_Tips_6170_001	데이터에 오류가 있습니다. 잠시 후 다시 시도해 주십시오.
+Guild_Apply_Tips_6171_001	멤버 조건을 변경하면 신청 리스트가 초기화됩니다. 변경하겠습니까?
+Guild_Notice_Email_Subject_6172_001	유나이트 서클에 관한 공지
+Guild_Transfer_Notice_001	당신이 유나이트 서클 "{0}"의 리더가 되었습니다!
+Guild_Leave_Notice_001	유나이트 서클 "{0}"[Kor:Particle char="eul_reul" ] 탈퇴했습니다.
+Help_Guild_Title_001	유나이트 서클에 대하여

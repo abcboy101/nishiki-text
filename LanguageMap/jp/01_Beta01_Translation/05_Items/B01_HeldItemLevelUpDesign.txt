@@ -1,0 +1,17 @@
+HeldItem_ItemName_Eos4_001	エオスビスケット
+HeldItem_EffectDesc_WiseGlasses_001	特攻が{@SkillEffect1Para2%}上がる。
+HeldItem_EffectDesc_MuscleBand_001	通常攻撃が命中したとき、ダメージが\n相手のポケモンの残りHPの{@SkillEffect1Para2%}ぶんだけ\n増加する。
+HeldItem_EffectDesc_FocusBand_001	HPが低下しているとき、3秒のあいだ、\nそれまでに減ったHPの{@SkillEffect1Para2%}を毎秒回復する。
+HeldItem_EffectDesc_Eos1_002	ユナイトわざを使うと、与えるダメージが\n少しのあいだ{@SkillEffect1Para2%}増加する。
+HeldItem_EffectDesc_FloatStone_001	戦闘から離れているあいだ、\n移動速度が{@SkillEffect1Para2%}上がる。
+HeldItem_EffectDesc_Eos2_001	ユナイトわざを使うと、自分と周りの中で\nHPが最も低い味方のポケモンへ、\nそれぞれの最大HPの{@SkillEffect1Para5%}にあたる\nシールド効果を付与する。
+HeldItem_EffectDesc_Eos3_001	ゴールを決めようとしているとき、\n最大HPの{@SkillEffect1Para5%}にあたるシールド効果を\n得る。シールド効果が有効なあいだは、\nゴールを邪魔されなくなる。
+HeldItem_EffectDesc_Eos4_001	ゴールを決めると、\n最大HPが{@SkillEffect1Para2}増加する。
+HeldItem_EffectDesc_Eos5_001	ゴールを決めると、攻撃が{@SkillEffect1Para2}上がる。
+HeldItem_EffectDesc_ScopeLens_001	通常攻撃が急所に命中したとき、\nダメージが増加する。攻撃が高いほど、\nダメージの増加量が増える。
+HeldItem_EffectDesc_Eos5_SP_001	ゴールを決めると、特攻が{@SkillEffect1Para2}上がる。
+HeldItem_EffectDesc_Leftovers_001	戦闘から離れているあいだ、\n最大HPの{@SkillEffect1Para2%}が毎秒回復する。
+HeldItem_Desc_ExpShare_001	自分の経験値が味方チームの中で最も低い\nあいだ1秒経過するごとに得られる経験値が\n{@SkillEffect1Para2}増加する。\nまた、近くにいるチームメイトが\n野生ポケモンをKOすると、\nKOしたチームメイトの\n獲得する経験値が少し多くなる。
+HeldItem_EffectDesc_AssaultVest_001	戦闘から離れているあいだ、特攻による\nダメージが無効になるシールドを\n最大HPの{@SkillEffect1Para5%}ぶん得られる。
+HeldItem_EffectDesc_RockyHelmet_001	ある程度のダメージを受けると、\n周りにいる相手のポケモンにその最大HPの\n{@SkillEffect1Para5%}にあたるダメージを与える。
+HeldItem_EffectDesc_ShellBell_001	わざ命中時に自分のHPを{@SkillEffect1Para2}以上回復する。\n特攻が高いほど、HPの回復量が多くなる。

@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	登录游戏
+Activity_Task_OwnTicket_001	获得{0}张集结参赛证
+ActivityBase_Rank_Battle_001	参加{0}场排位赛
+Activity_Task_WinRank_001	赢下{0}场排位赛
+ActivityBase_LiMoTe_Battle_001	参加{0}场标准对战-黎莫特竞技场对战
+Activity_Task_WinLiMoTe_001	赢下{0}场标准对战-黎莫特竞技场对战
+Operation_Activity_LiMoTeMVP_001	累计获得{0}次标准对战-黎莫特竞技场对战全场最佳
+Activity_Task_Questionnaire_Title_001	问卷调查
+Activity_Base_BGTitle4_001	14天新手大礼
+Activity_Base_BGTitle4_Banner_001	14天新手大礼
+Operation_Activity_DailyAnyBattle_001	每日参加{0}次任意模式的对战
+ActivityBase_TaskName2_001	赢下{0}场任意模式的对战
+Activity_Office_TaskName_001	研究所任务
+Activity_BG_Title_001	一起集结对战吧！
+ActivityBase_TaskName11_001	赢下{0}次对战
+ActivityBase_TaskName10_001	参加{0}次对战
+ActivityBase_TaskName9_001	累计完成{0}次得分
+ActivityBase_TaskName8_001	累计站在传送带上{0}秒
+ActivityBase_TaskName6_001	累计拾取掉落在地图上的分数达到{0}分
+ActivityBase_TaskName5_001	累计拾取{0}个文柚果
+ActivityBase_TaskName4_001	累计打倒{0}只处于加速状态的对方宝可梦
+OpsEvent_TaskDesc_314_001	累计打倒{0}次[Name:PokemonName Idx="1" ]
+Operation_Activity_BreakScore_001	累计打断{0}次得分
+Operation_Activity_DefeatPkm_001	累计打倒{0}只对方宝可梦
+Activity_Avatar_Acquired_001	获取{0}件训练家时装
+Operation_Activity_ScoreAcquired_001	累计得到{0}分
+ActivityBase_Any_Battle_001	参加{0}场任意模式的对战
+Activity_Base_BGTitle3_001	对战挑战！\n玛尔竞技场篇
+Activity_Base_BGTitle2_001	对战挑战！\n奥拉公园篇
+Activity_Base_BGTitle1_001	对战挑战！\n吉弗市篇
+Setting_System_OSS_001	版权声明
+Activity_Base_BGTitle5_001	快速对战挑战-吉弗市
+Activity_Base_BGTitle6_001	快速对战挑战-奥拉公园
+Activity_Base_BGTitle7_001	快速对战挑战-玛尔竞技场
+OpsEvent_Activity_Title_64_##	对战特训
+OpsEvent_Activity_Title_64_Common_002	活动任务\n第[Name:Number Idx="1" ]弹
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	排位赛任务
+OpsEvent_TaskDesc_281_##	使用{0}张亿奥斯币加速卡
+OpsEvent_TaskDesc_282_##	使用{0}张对战点数加速卡
+OpsEvent_TaskDesc_285_##	赢下{0}次标准对战
+OpsEvent_TaskDesc_288_##	赢下{0}次排位赛
+OpsEvent_TaskDesc_301_##	携带对战道具参加{0}次对战
+OpsEvent_TaskDesc_302_##	使用持有物参加{0}次对战
+OpsEvent_TaskDesc_303_##	累计协助攻击{0}次
+OpsEvent_TaskDesc_318_001	用[Name:PokemonName Idx="1" ]宝可梦参加{0}次对战
+OpsEvent_TaskDesc_307_##	获得{0}次全场最佳
+OpsEvent_TaskDesc_309_##	在1次对战中得到{0}分以上
+OpsEvent_TaskDesc_320_001	用[Name:PokemonName Idx="1" ]参加{0}次对战
+ActivityBase_Fast_Battle_001	参加{0}次快速对战
+Banner_Title_Large_2_001	获得对战通行证吧
+Banner_Title_Large_4_002	新商品上架
+Banner_Title_Large_6_002	能量奖励更新
+Banner_Title_2_001	获得嘻哈风格[Name:PokemonName Idx="1" ]
+AvatarSuit_1002000138_001	树果风格[Name:PokemonName Idx="1" ]
+Total_Score_Acquired_001	累计得到{0}分
+NewbieChallenge_FifthDay_Tips_002	第5天解锁，报酬为[Name:PokemonName Idx="1" ]套装：饰品！
+NewbieChallenge_FourthDay_Tips_002	第4天解锁，报酬为[Name:PokemonName Idx="1" ]套装：背饰！
+NewbieChallenge_SecondDay_Tips_002	第2天解锁，报酬为[Name:PokemonName Idx="1" ]套装：上衣！
+NewbieChallenge_SeventhDay_Tips_002	第7天解锁，报酬为集结参赛证-[Name:PokemonName Idx="1" ]！
+NewbieChallenge_SixthDay_Tips_002	第6天解锁，报酬为[Name:PokemonName Idx="1" ]套装：鞋子！
+NewbieChallenge_ThirdDay_Tips_002	第3天解锁，报酬为[Name:PokemonName Idx="1" ]套装：下装！
+Operation_Activity_Daily_Plural_001	每日任务
+Banner_PkmStyle_5114_001	嘻哈风格
+Banner_PkmStyle_5115_001	船长风格
+Banner_PkmStyle_5116_001	战队风格
+Banner_PkmStyle_5117_001	飞行员风格
+Banner_PkmStyle_5118_001	树果风格
+Banner_Title_5199_001	获得对战通行证吧
+OpsEvent_Task_5149_Common_001	在吉弗市累计打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5150_001	在吉弗市累计打倒{0}只处于变速区内的对方宝可梦
+OpsEvent_Task_5151_001	在吉弗市累计拾取{0}个文柚果
+OpsEvent_Task_5152_001	在吉弗市累计拾取掉落在地图上的分数达到{0}分
+OpsEvent_Task_5153_Common_001	在奥拉公园累计打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5154_001	在奥拉公园累计站在传送带上{0}秒
+OpsEvent_Task_5155_001	在奥拉公园累计得到{0}分
+OpsEvent_Task_5156_001	在奥拉公园累计完成{0}次得分
+OpsEvent_Task_5157_001	在玛尔竞技场参加{0}次快速对战
+OpsEvent_Task_5158_001	在玛尔竞技场赢下{0}次快速对战
+OpsEvent_Task_5159_001	在玛尔竞技场累计得到{0}分
+OpsEvent_Task_5160_001	在玛尔竞技场累计打倒{0}只对方宝可梦
+OpsEvent_Task_5161_001	累计协助攻击{0}次
+OpsEvent_Task_5162_001	累计完成{0}次得分
+OpsEvent_Task_5163_001	累计获得{0}次全场最佳
+OpsEvent_Task_5164_001	累计打倒{0}只对方宝可梦
+OpsEvent_Task_5165_001	在标准对战中累计打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5166_001	在排位赛中累计打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5167_001	在玛尔竞技场累计打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5171_001	使用{0}次快捷发言“集合！”
+Banner_Title_5203_001	新赛季开始
+OpsEvent_Task_5204_001	使用对战道具参加{0}次对战
+OpsEvent_Task_5205_001	使用持有物参加{0}次对战
+OpsEvent_Task_5206_Common_001	用[Name:PokemonName Idx="1" ]宝可梦参加{0}次对战
+OpsEvent_Task_5207_001	获得{0}次全场最佳
+OpsEvent_Task_5208_001	累计拾取掉落在地图上的分数达到{0}分
+OpsEvent_Task_5209_001	累计得到{0}分
+OpsEvent_Task_5213_001	用[Name:PokemonName Idx="1" ]参加{0}次对战
+Banner_Label_Featured_001	推荐
+OpsEvents_RemainTime_001	距离下次重置还剩：{0}
+OpsEvent_Title_5475_001	正式上线纪念礼物
+OpsEvent_TaskName_5476_001	正式开始上线！
+OpsEvent_TaskName_5477_001	正式上线第7天！
+OpsEvent_TaskName_5478_001	正式上线第14天！
+OpsEvent_TaskName_5479_001	正式上线第30天！

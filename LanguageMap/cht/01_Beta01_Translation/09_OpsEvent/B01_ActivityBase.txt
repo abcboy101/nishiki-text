@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	登入遊戲
+Activity_Task_OwnTicket_001	獲得{0}張集結參賽證
+ActivityBase_Rank_Battle_001	參加{0}場排位賽
+Activity_Task_WinRank_001	贏得{0}場排位賽
+ActivityBase_LiMoTe_Battle_001	參加{0}場標準對戰（黎莫特競技場）
+Activity_Task_WinLiMoTe_001	贏得{0}場標準對戰（黎莫特競技場）
+Operation_Activity_LiMoTeMVP_001	在標準對戰（黎莫特競技場）獲得{0}次全場最佳
+Activity_Task_Questionnaire_Title_001	問卷調查
+Activity_Base_BGTitle4_001	14天新手大禮
+Activity_Base_BGTitle4_Banner_001	14天新手大禮
+Operation_Activity_DailyAnyBattle_001	每日參加{0}次任意模式的對戰
+ActivityBase_TaskName2_001	贏得{0}場任意模式的對戰
+Activity_Office_TaskName_001	研究所任務
+Activity_BG_Title_001	一起集結對戰吧！
+ActivityBase_TaskName11_001	贏得{0}場對戰
+ActivityBase_TaskName10_001	參加{0}場對戰
+ActivityBase_TaskName9_001	累計完成{0}次得分
+ActivityBase_TaskName8_001	累計站在傳送帶上{0}秒
+ActivityBase_TaskName6_001	累計拾取掉落在地圖上的得分達到{0}分
+ActivityBase_TaskName5_001	累計拾取{0}個文柚果
+ActivityBase_TaskName4_001	累計打倒{0}隻加速狀態的對方寶可夢
+OpsEvent_TaskDesc_314_001	累計打倒{0}次[Name:PokemonName Idx="1" ]
+Operation_Activity_BreakScore_001	累計打斷{0}次得分
+Operation_Activity_DefeatPkm_001	累計打倒{0}隻對方寶可夢
+Activity_Avatar_Acquired_001	獲得{0}件訓練家時裝
+Operation_Activity_ScoreAcquired_001	累計獲得{0}分
+ActivityBase_Any_Battle_001	參加{0}場任意模式的對戰
+Activity_Base_BGTitle3_001	對戰挑戰！\n瑪爾競技場篇
+Activity_Base_BGTitle2_001	對戰挑戰！\n奧拉公園篇
+Activity_Base_BGTitle1_001	對戰挑戰！\n吉弗市篇
+Setting_System_OSS_001	版權標記
+Activity_Base_BGTitle5_001	快速對戰挑戰：吉弗市
+Activity_Base_BGTitle6_001	快速對戰挑戰：奧拉公園
+Activity_Base_BGTitle7_001	快速對戰挑戰：瑪爾競技場
+OpsEvent_Activity_Title_64_##	對戰特訓
+OpsEvent_Activity_Title_64_Common_002	活動任務\n第[Name:Number Idx="1" ]彈
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	排位賽任務
+OpsEvent_TaskDesc_281_##	使用{0}張億奧斯幣加速卡
+OpsEvent_TaskDesc_282_##	使用{0}張對戰點數加速卡
+OpsEvent_TaskDesc_285_##	贏得{0}場標準對戰
+OpsEvent_TaskDesc_288_##	贏得{0}場排位賽
+OpsEvent_TaskDesc_301_##	攜帶對戰道具參加{0}場對戰
+OpsEvent_TaskDesc_302_##	使用持有物參加{0}場對戰
+OpsEvent_TaskDesc_303_##	累計協助攻擊{0}次
+OpsEvent_TaskDesc_318_001	用[Name:PokemonName Idx="1" ]寶可夢參加{0}場對戰
+OpsEvent_TaskDesc_307_##	獲得{0}次全場最佳
+OpsEvent_TaskDesc_309_##	在單場對戰中獲得{0}分
+OpsEvent_TaskDesc_320_001	用[Name:PokemonName Idx="1" ]參加{0}場對戰
+ActivityBase_Fast_Battle_001	參加{0}場快速對戰
+Banner_Title_Large_2_001	獲得對戰通行證吧
+Banner_Title_Large_4_002	新商品上架
+Banner_Title_Large_6_002	能量獎勵更新
+Banner_Title_2_001	獲得嘻哈風格[Name:PokemonName Idx="1" ]
+AvatarSuit_1002000138_001	樹果風格[Name:PokemonName Idx="1" ]
+Total_Score_Acquired_001	累計獲得{0}分
+NewbieChallenge_FifthDay_Tips_002	將在第5天開放。報酬是[Name:PokemonName Idx="1" ]套裝：飾品！
+NewbieChallenge_FourthDay_Tips_002	將在第4天開放。報酬是[Name:PokemonName Idx="1" ]套裝：背飾！
+NewbieChallenge_SecondDay_Tips_002	將在第2天開放。報酬是[Name:PokemonName Idx="1" ]套裝：上衣！
+NewbieChallenge_SeventhDay_Tips_002	將在第7天開放。報酬是[Name:PokemonName Idx="1" ]的集結參賽證！
+NewbieChallenge_SixthDay_Tips_002	將在第6天開放。報酬是[Name:PokemonName Idx="1" ]套裝：鞋子！
+NewbieChallenge_ThirdDay_Tips_002	將在第3天開放。報酬是[Name:PokemonName Idx="1" ]套裝：下身！
+Operation_Activity_Daily_Plural_001	每日任務
+Banner_PkmStyle_5114_001	嘻哈風格
+Banner_PkmStyle_5115_001	船長風格
+Banner_PkmStyle_5116_001	戰隊風格
+Banner_PkmStyle_5117_001	飛行員風格
+Banner_PkmStyle_5118_001	樹果風格
+Banner_Title_5199_001	獲得對戰通行證吧
+OpsEvent_Task_5149_Common_001	在吉弗市累計打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5150_001	在吉弗市累計打倒{0}隻位於變速區的對方寶可夢
+OpsEvent_Task_5151_001	在吉弗市累計拾取{0}個文柚果
+OpsEvent_Task_5152_001	在吉弗市累計拾取掉落在地圖上的得分達到{0}分
+OpsEvent_Task_5153_Common_001	在奧拉公園累計打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5154_001	在奧拉公園累計站在傳送帶上{0}秒
+OpsEvent_Task_5155_001	在奧拉公園累計獲得{0}分
+OpsEvent_Task_5156_001	在奧拉公園累計完成{0}次得分
+OpsEvent_Task_5157_001	在瑪爾競技場參加{0}次快速對戰
+OpsEvent_Task_5158_001	在瑪爾競技場贏得{0}場快速對戰
+OpsEvent_Task_5159_001	在瑪爾競技場累計獲得{0}分
+OpsEvent_Task_5160_001	在瑪爾競技場累計打倒{0}隻對方寶可夢
+OpsEvent_Task_5161_001	累計協助攻擊{0}次
+OpsEvent_Task_5162_001	累計完成{0}次得分
+OpsEvent_Task_5163_001	累計獲得{0}次全場最佳
+OpsEvent_Task_5164_001	累計打倒{0}隻對方寶可夢
+OpsEvent_Task_5165_001	在標準對戰中累計打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5166_001	在排位賽中累計打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5167_001	在瑪爾競技場累計打倒{0}次[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5171_001	使用{0}次快捷發言「集合！」
+Banner_Title_5203_001	新賽季開始
+OpsEvent_Task_5204_001	使用對戰道具參加{0}場對戰
+OpsEvent_Task_5205_001	使用持有物參加{0}場對戰
+OpsEvent_Task_5206_Common_001	用[Name:PokemonName Idx="1" ]寶可夢參加{0}場對戰
+OpsEvent_Task_5207_001	獲得{0}次全場最佳
+OpsEvent_Task_5208_001	累計拾取掉落在地圖上的得分達到{0}分
+OpsEvent_Task_5209_001	累計獲得{0}分
+OpsEvent_Task_5213_001	用[Name:PokemonName Idx="1" ]參加{0}場對戰
+Banner_Label_Featured_001	推薦
+OpsEvents_RemainTime_001	距離重置還剩：{0}
+OpsEvent_Title_5475_001	正式上線紀念禮物
+OpsEvent_TaskName_5476_001	正式上線！
+OpsEvent_TaskName_5477_001	正式上線第7天！
+OpsEvent_TaskName_5478_001	正式上線第14天！
+OpsEvent_TaskName_5479_001	正式上線第30天！

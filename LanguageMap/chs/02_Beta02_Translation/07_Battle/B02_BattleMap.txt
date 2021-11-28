@@ -1,0 +1,78 @@
+Battle_Map_Help_AuromaPark_Desc1_001	在得分区完成得分后，在短时间内友方宝可梦于该得分区内的得分会翻倍。
+Battle_Map_Help_AuromaPark_Desc2_001	得分翻倍的效果会在一定时间后结束，但友方宝可梦每次得分后均可让得分翻倍的时间重置。如果让对方宝可梦得分时，则会立刻结束友方宝可梦得分翻倍的状态。
+Battle_Map_Help_AuromaPark_Desc3_001	宝可梦踏上传送带时，会沿传送带方向自动前进。
+Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ]会根据附近训练家的宝可梦数量呼唤出对应数量的[Name:PokemonName Idx="2" ]。最多出现{0}只。
+Battle_Map_Help_AuromaPark_Desc5_001	[Name:PokemonName Idx="1" ]会随机出现在地图上的某个位置。想要打倒[Name:PokemonName Idx="2" ]时，需要注意它变幻莫测的瞬间移动才行。
+Battle_Map_Help_AuromaPark_Desc6_001	打倒[Name:PokemonName Idx="1" ]后，友方宝可梦会在短时间内提高得分速度，且得分不会被打断。
+Battle_Map_Help_AuromaPark_Overview_001	何时打倒野生宝可梦，以及如何与队友通过默契的配合连续得分，将是取胜的关键。
+Battle_Map_Help_Main_SubDes1_001	比赛时间为{0}分钟。比赛结束时，总得分更高的一方获胜。
+Battle_Map_Help_Main_SubDes2_1_001	宝可梦可携带的亿奥斯能量存在上限。
+Battle_Map_Help_Main_SubDes2_2_001	宝可梦的等级在{0}～{1}时，上限为{2}。
+Battle_Map_Help_Main_SubDes3_1_001	当多名队友在同一得分区内时，会加快各自的得分速度。\n根据聚集宝可梦的数量来决定加快得分速度的多少。
+Battle_Map_Help_Main_SubDes3_2_001	聚集{0}只时：得分速度加快{1}%
+Battle_Map_Help_Main_SubDes4_001	比赛最后{0}分钟将进入最后冲刺。此时野生宝可梦会进化，将其打倒后的分数会增加，并且得分还会翻倍。
+Battle_Map_Help_Main_SubDesc3_1_001	使用后等待一段时间将回到开始点。
+Battle_Map_Help_Main_SubDesc3_2_SP_002	通过快捷发言可以发送“进攻！”、“撤退！”、“集合！”等信号。按住快捷发言按键，并滑动到招式按键的位置后，可以通过快捷发言通知队友招式的准备状态。\n\n
+Battle_Map_Help_Main_SubDesc3_2_NS_002	按住<emoji=117>可以打开快捷发言面板，通过<emoji=114>可以选择要发送的快捷发言。打开快捷发言的面板并按下招式按键，可以通过快捷发言通知队友招式的准备状态。
+Battle_Map_Help_Main_SubDesc4_1_001	让目标处于无法移动的状态。
+Battle_Map_Help_Main_SubDesc4_2_001	让目标头晕目眩，并使其处于无法动弹的状态。
+Battle_Map_Help_Main_SubDesc4_3_001	让目标睡眠，并使其处于无法动弹的状态。目标在睡眠一段时间后受到伤害时，或睡眠满一定时间后会醒过来。
+Battle_Map_Help_Main_SubDesc4_4_001	让目标被冻结，并使其处于无法动弹的状态。
+Battle_Map_Help_Main_SubDesc4_5_001	让目标被束缚，并使其处于无法动弹的状态。对处于妨碍无效状态下的宝可梦也可生效。
+Battle_Map_Help_Main_SubDesc4_6_001	可防止以下状态：移动速度下降、麻痹、无法移动、无法动弹、睡眠、冰冻、击退、击飞。
+Battle_Map_Help_Main_SubDesc4_7_001	与妨碍无效有相同效果，且不会受到伤害。\n
+Battle_Map_Help_Main_SubTitle1_001	胜利条件
+Battle_Map_Help_Main_SubTitle2_001	集结球的容量
+Battle_Map_Help_Main_SubTitle3_001	协助得分
+Battle_Map_Help_Main_SubTitle3_2_001	快捷发言
+Battle_Map_Help_Main_Title1_001	对战概要
+Battle_Map_Help_Main_Title3_001	其他操作
+Battle_Map_Help_Main_Title4_001	状态说明
+Battle_Map_Help_Popup_Tips_001	从上方的各图标可以确认详细说明。
+Battle_Map_Help_ShivreCity_Desc1_001	对[Name:PokemonName Idx="1" ]造成一定伤害后，它会开始爆炸的倒计时。爆炸后会对附近的宝可梦造成大量伤害并让其在短时间内无法动弹。
+Battle_Map_Help_ShivreCity_Desc2_001	打倒[Name:PokemonName Idx="1" ]后，可对周围的对方宝可梦造成伤害。另外，在短时间内可让友方宝可梦受到的部分伤害无效，并降低对方宝可梦的移动速度。
+Battle_Map_Help_ShivreCity_Desc3_001	友方得分区会获得冰的障碍物。对方宝可梦需要破坏冰的障碍物后才能进行得分。
+Battle_Map_Help_ShivreCity_Overview_001	在保护好自己的同时打倒对方，是胜负的关键。
+Battle_Map_Help_ShivreCity_SubDesc1_001	在吉弗市，打倒或协助打倒对方队伍的宝可梦时将获得亿奥斯能量。当亿奥斯能量集满时，可获得1次快速得分的机会。
+Battle_Map_Help_ShivreCity_SubDesc2_001	集结球的亿奥斯能量会随时间自然增长。
+Battle_Map_Help_ShivreCity_SubDesc3_001	被打倒时会丢失部分亿奥斯能量这一点，和其他地图是一样的。
+Battle_Map_Help_ShivreCity_SubTitle_001	亿奥斯能量的获得方法
+Battle_Map_Help_Statium_Desc1_001	在牵制对方的同时打倒[Name:PokemonName Idx="1" ]，是胜负的关键。
+Battle_Map_Help_Statium_Desc2_001	玛尔竞技场的[Name:PokemonName Idx="1" ]会在对战开始{0}秒后出现。即使被打倒也会在{1}秒后再次出现。
+Battle_Map_Help_Statium_Desc3_1_001	打倒[Name:PokemonName Idx="1" ]后，会有橙色光环包围宝可梦的全身。在橙色光环包围的期间内命中对方宝可梦时，会在短时间内降低其移动速度。
+Battle_Map_Help_Statium_Desc3_2_001	打倒[Name:PokemonName Idx="1" ]后，会有紫色光环包围宝可梦的全身。在紫色光环包围的期间内命中剩余体力较低的野生宝可梦时，可以增加伤害。
+Battle_Map_Help_Statium_Desc3_3_001	[Name:PokemonName Idx="1" ]会出现在上路。当它被打倒后，会前往对方得分区，并令其发生故障。
+Battle_Map_Help_Statium_Desc3_4_001	打倒[Name:PokemonName Idx="1" ]后，友方宝可梦将获得大量经验值以及护盾效果。护盾可以让部分受到的伤害无效。
+Battle_Map_Help_Statium_Desc3_5_001	黎莫特竞技场的[Name:PokemonName Idx="1" ]会在最后冲刺时出现。
+Battle_Map_Help_Statium_Desc3_6_001	打倒[Name:PokemonName Idx="1" ]后，所有友方宝可梦均会获得亿奥斯能量，并且所有对方得分区均会发生故障。
+Battle_Map_Help_Statium_Desc3_7_001	另外，[Name:PokemonName Idx="1" ]还会用雷电攻击对方宝可梦并让其在短时间内无法动弹。
+Battle_Map_Help_Statium_Settings_Desc1_001	当友方宝可梦处于友方得分区内时，会回复自身体力并获得护盾效果。
+Battle_Map_Help_Statium_Settings_Desc10_001	按<emoji=116>并推<emoji=114>可以选择落点。按<emoji=112>即可朝指定位置进行跳跃。
+Battle_Map_Help_Statium_Settings_Desc11_001	拾取沙鳞果后短时间内提高移动速度。
+Battle_Map_Help_Statium_Settings_Desc12_001	拾取文柚果后可回复体力。文柚果在前得分区被破坏前会反复出现。
+Battle_Map_Help_Statium_Settings_Desc2_001	发生故障的得分区无法回复体力，并且无法提供护盾效果。
+Battle_Map_Help_Statium_Settings_Desc3_001	[Name:PokemonName Idx="1" ]进入对方得分区后会使其发生故障。打倒[Name:PokemonName Idx="2" ]后会使所有对方得分区都发生故障。
+Battle_Map_Help_Statium_Settings_Desc4_001	在对方得分区注入亿奥斯能量，可以增加友方的分数。
+Battle_Map_Help_Statium_Settings_Desc5_001	除后得分区外，其余得分区可以得到的分数存在上限。当得分达到上限时，得分区会被破坏，此时可前往下一个得分区进行得分。
+Battle_Map_Help_Statium_Settings_Desc6_001	对方得分区已发生故障，现在可以快速完成得分。
+Battle_Map_Help_Statium_Settings_Desc7_001	比赛进行到{0}分钟时，开始点附近会出现超级弹跳装置。
+Battle_Map_Help_Statium_Settings_Desc8_001	落地后会击飞范围内的对方宝可梦。
+Battle_Map_Help_Statium_Settings_Desc9_001	按下超级弹跳按键后选择落点，就会向该位置跳跃。
+Battle_Map_Help_Statium_SubDesc1_001	地图分为上路和下路，两条路线都分布着双方的得分区。路线的沿途和地图中央附近会出现多种野生宝可梦，打倒它们即可获得亿奥斯能量。
+Battle_Map_Help_Statium_SubTitle1_001	地图全貌
+Battle_Map_Help_Statium_SubTitle2_001	地图要点
+Battle_Map_Help_Title_001	对战指南
+Battle_Map_Help_Title_NS_001	地图帮助
+Map_Close_Countdown_DH_001	距离结束还剩：{0}天{1}小时
+Map_Close_Countdown_DH_002	距离结束还剩：<color=#e6b643>{0}天{1}小时</color>
+Map_Close_Countdown_HM_001	距离结束还剩：{0}小时{1}分钟
+Map_Close_Countdown_HM_002	距离结束还剩：<color=#e6b643>{0}小时{1}分钟</color>
+Map_Close_Countdown_MS_001	距离结束还剩：{0}分钟{1}秒
+Map_Close_Countdown_MS_002	距离结束还剩：<color=#e6b643>{0}分钟{1}秒</color>
+Map_Open_Countdown_DH_001	距离开始还剩：{0}天{1}小时
+Map_Open_Countdown_DH_002	距离开始还剩：<color=#e6b643>{0}天{1}小时</color>
+Map_Open_Countdown_HM_001	距离开始还剩：{0}小时{1}分钟
+Map_Open_Countdown_HM_002	距离开始还剩：<color=#e6b643>{0}小时{1}分钟</color>
+Map_Open_Countdown_MS_001	距离开始还剩：{0}分钟{1}秒
+Map_Open_Countdown_MS_002	距离开始还剩：<color=#e6b643>{0}分钟{1}秒</color>
+Battle_Map_Help_Statium_5228_001	宝可梦会在开始点开始比赛。在开始点不但能够快速回复体力，被打倒后还会从这里再次投入比赛。

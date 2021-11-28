@@ -1,0 +1,54 @@
+ConnGame_Content	<color=#141e26>Der Kampf ist vorbei.</color>
+Payfailed_Title_001	Fehler
+LobbyReconnecting	Verbindung zum Server wird hergestellt...
+ServerupdateErrorTips_content	Das Spiel konnte nicht aktualisiert werden. Bitte starte es neu und versuche es erneut.
+ConnectRelayFailed_Context	Ein Netzwerkfehler ist aufgetreten. Die Verbindung zum Server wurde unterbrochen.
+ConnectRelayFailed_Retry	Erneut verbinden
+ConnectRelayFailed_Title	Netzwerkfehler
+VERSION_UPDATE_CHECK_RES_MAP	Daten werden überprüft...
+VERSION_UPDATE_CHECK_RES_VER	Spielversion wird überprüft...
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Installationspaket wird heruntergeladen... Größe: {0} MB von {1} MB, Geschwindigkeit: {2}/Sekunde
+VERSION_UPDATE_DOWNLOAD_MERGE	Installationspaket wird überprüft...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Update-Daten werden heruntergeladen... Größe: {0} MB, Geschwindigkeit: {1}/Sekunde
+VERSION_UPDATE_DO_EXTRACTION	Spielstart wird vorbereitet...
+VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Ein Netzwerkfehler ist aufgetreten. Bitte überprüfe deine Internetverbindung und versuche es erneut.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	Bitte aktualisiere das Spiel auf die neueste Version. Durch das Update kannst du <color=#ff7a32>Aeos-Tickets</color> erhalten.
+Login_Skip_Text_001	Überspringen
+VERSION_UPDATE_NOTICE_SURE_UPDATE	Ein Update ist verfügbar.
+Version_Update_Button_001	Update
+VERSION_UPDATE_NOTICE_TITLE	Update-Benachrichtigung
+VERSION_UPDATE_NOTICE_WIFI_TIPS	Es wird empfohlen, für das Update des Spiels eine WLAN-Verbindung zu nutzen.
+VERSION_UPDATE_START_CHECK_RES_UPDATE	Update-Daten werden überprüft...
+VERSION_UPDATE_START_ENTER_GAME	Du wirst angemeldet...
+Message_Title	Benachrichtigung
+Ui_Common_KBFormat	{0} KB
+Ui_Common_MBFormat	{0} MB
+Ui_Common_PercentFormat	{0} %
+Operation_Activity_Notice_001	Bestätigung
+BattleSettings_Quitgame_001	Verlassen
+Operation_System_Retry_001	Erneut versuchen
+Common_Quit_Text_001	Schließen
+Exception_MessageOk	OK
+Exception_MessageCancel	Nicht mehr anzeigen
+Exception_MessageTitle	重大错误
+Operation_System_Confirm_001	Auswählen
+Login_BtnReplay_001	Intro wiederholen
+Login_Global_Nologin_Text_001	Jetzt nicht anmelden
+CG_Skip_Tip_NS_001	Drücke zum Überspringen eine beliebige Taste.
+CG_Skip_Tip_001	Tippe zum Überspringen auf den Bildschirm.
+Text_Num_Dot	,
+System_Loading_Error_4962_001	Das Installationspaket ist unvollständig. Bitte deinstalliere das Spiel und lade es erneut im Google Play Store herunter.
+System_Tips_MicroAccess_001	Um den Sprach-Chat nutzen zu können, benötigt das Spiel Zugriff auf das Mikrofon deines Geräts.
+System_Tips_PhotoAccess_001	Das Spiel benötigt Zugriff auf die Galerie deines Geräts.
+System_Tips_PrivacySettings_001	Bitte schalte auf deinem Gerät die Option „Ortungsdienste“ ein, die in den Einstellungen unter „Datenschutz“ zu finden ist.
+Version_Update_Tips1_Desc_001	Der Speicherplatz ist zur Durchführung des Updates unzureichend. Bitte schaffe zusätzlichen Platz auf deinem Gerät und versuche es erneut.
+Version_Update_Tips1_Title_001	Unzureichender Speicherplatz
+Login_GameError_Tips_001	Beim Anmelden ist ein Fehler aufgetreten. Bitte starte das Spiel neu.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Ein Netzwerkfehler ist aufgetreten. Bitte überprüfe deine Internetverbindung und versuche es erneut oder fahre stattdessen im Offline-Modus fort.
+Offline_Tips_SinglePlayerMode_001	Offline-Modus
+System_Confirm_Common_001	OK
+fontGroup_0	Nishiki_Font_en
+Global_AgeRequirPage_NS_MenuQuitText	Spiel beenden
+System_Download_Tips_5187_001	Es müssen Update-Daten im Umfang von {0} MB heruntergeladen werden. Möchtest du den Download jetzt starten?\n\nHinweis: Du bist nicht mit dem WLAN verbunden. Es wird empfohlen, eine WLAN-Verbindung für den Download zu nutzen.
+Operation_System_Cancel_001	Abbrechen
+Login_ServerNoOpen_Tips_001	Der Server ist noch nicht verfügbar. Bitte warte auf eine entsprechende Benachrichtigung.

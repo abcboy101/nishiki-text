@@ -1,0 +1,59 @@
+Pkm_Skill_Charizard_UniteSkill_001	Chi la usa afferra un Pokémon della squadra avversaria, per poi alzarsi in volo e abbatterlo al suolo. Dopodiché, il Pokémon può muoversi liberamente sopra ogni ostacolo per un po' di tempo. Mentre questa mossa Unite è in uso, gli attacchi base del Pokémon infliggono più danni e scottano gli avversari. Inoltre, ogni volta che il Pokémon infligge danni a un avversario, recupera PS.
+Pkm_Skill_Ninetales_Skill1_001	Scatena due tormente che si abbattono sui Pokémon avversari in linea retta. La prima infligge danni agli avversari nell'area d'effetto e diminuisce per un po' la loro velocità di movimento. La seconda infligge ulteriori danni agli avversari nell'area d'effetto e li respinge. Inoltre, se questa seconda tormenta incontra un ostacolo, infligge danni a tutti i Pokémon avversari nei dintorni del punto di impatto.
+Pkm_SkillBuff_Eevee_Unite_001	Effetto Armonia Fatata: recupera PS pari a una determinata percentuale dei danni inflitti.
+Pkm_SkillBuff_Eevee5_001	Effetto Magifiamma: l'Attacco Speciale diminuisce.
+Pkm_SkillBuff_Eevee6_001	Effetto Granvoce: la Difesa Speciale diminuisce.
+Pkm_SkillBuff_Eevee8_001	Effetto Calmamente: l'Attacco Speciale, la Difesa Speciale e la velocità di movimento aumentano.
+Pkm_SkillBuff_Mamoswine1_001	Effetto Grassospesso: la Difesa e la Difesa Speciale aumentano.
+Pkm_SkillBuff_Passive_Eevee1_001	Effetto Adattabilità: l'Attacco Speciale aumenta.
+Pkm_SkillBuff_Passive_Eevee2_001	Effetto Pellefolletto: l'Attacco Speciale e la Difesa Speciale aumentano.
+Pkm_SkillDesc_Earthquake_001	Il Pokémon salta nella direzione indicata per poi atterrare violentemente, infliggendo danni agli avversari nell'area d'effetto e attirandoli a sé.
+Pkm_SkillDesc_EarthquakePlus_001	Potenziata: se va a segno, riduce per un po' la velocità di movimento dei Pokémon avversari e aumenta la forza con cui li attira a sé.
+Pkm_SkillDesc_Eevee_Unite_001	Il Pokémon balza in aria, diventando invincibile per un istante, e quando atterra infligge danni agli avversari nell'area d'effetto, recuperando inoltre PS. Dopo aver usato questa mossa, per un po' di tempo recupera PS pari a una percentuale dei danni inflitti.
+Pkm_SkillDesc_Eevee3_001	Il Pokémon attacca l'avversario con dei raggi di luce a forma di stella, infliggendogli danni.
+Pkm_SkillDesc_Eevee4_001	Il Pokémon fissa un avversario con i suoi occhioni teneri, infliggendogli danni e riducendone l'Attacco e la velocità di movimento per un po' se la mossa va a segno.
+Pkm_SkillDesc_Eevee5_001	Il Pokémon avanza nella direzione indicata, creando quattro fiammelle che volano una ad una verso l'avversario. Se le fiammelle vanno a segno infliggono danni al Pokémon avversario e ne riducono l'Attacco Speciale per un po'. Ogni volta che una fiammella colpisce, il tempo di ricarica della mossa si accorcia.
+Pkm_SkillDesc_Eevee5_Plus_001	Potenziata: crea una fiammella in più.
+Pkm_SkillDesc_Eevee6_001	Il Pokémon attacca più volte con potenti onde sonore che infliggono danni. Più lontano si trova il bersaglio, maggiori sono i danni inflitti. Ogni volta che una delle onde sonore va a segno, la successiva onda infligge danni maggiori.
+Pkm_SkillDesc_Eevee6_Plus_001	Potenziata: emette un'ulteriore onda sonora.
+Pkm_SkillDesc_Eevee7_001	Il Pokémon lancia un bacio che fa la spola più volte tra lui e l'avversario preso di mira. Quando il bacio colpisce chi l'ha lanciato gli fa recuperare PS, mentre quando colpisce l'avversario gli infligge danni e ne riduce la velocità di movimento per un po'. Se il Pokémon e l'avversario si allontanano uno dall'altro, il bacio lanciato svanisce più in fretta.
+Pkm_SkillDesc_Eevee7_Plus_001	Potenziata: la quantità di PS che permette di recuperare aumenta.
+Pkm_SkillDesc_Eevee8_001	Chi la usa medita e placa il proprio spirito in modo da aumentare l'Attacco Speciale, la Difesa Speciale e la velocità di movimento per un po'.
+Pkm_SkillDesc_Eevee8_Plus_001	Potenziata: se il Pokémon subisce attacchi mentre questa mossa è in uso, viene protetto da uno scudo e i danni subiti da un singolo attacco vengono annullati.
+Pkm_SkillDesc_Mamoswine_Unite_001	Il Pokémon diventa immune agli ostacoli e salta nella direzione indicata, per poi abbattersi al suolo più volte, infliggendo danni agli avversari nell'area d'effetto e riducendone per un po' la velocità di movimento. L'ultimo colpo, inoltre, lancia in aria gli avversari nell'area d'effetto.
+Pkm_SkillDesc_Mamoswine2_001	Il Pokémon lancia tre blocchi di ghiaccio nella direzione indicata, infliggendo danni agli avversari nell'area d'effetto e riducendone per un po' la velocità di movimento. Se un avversario è colpito da tutti e tre i blocchi di ghiaccio, viene congelato per un po'.
+Pkm_SkillDesc_Mamoswine3_001	Il Pokémon fa cadere delle stalattiti sulla posizione indicata, infliggendo danni agli avversari nell'area d'effetto e riducendone per un po' la velocità di movimento. L'ultima stalattite si distrugge dopo un certo tempo o quando è colpita dalle altre mosse o dagli attacchi potenziati del Pokémon, infliggendo ulteriori danni agli avversari nell'area d'effetto e congelandoli. Se la stalattite viene distrutta da Azione o Forza Equina, il suolo si ricopre di ghiaccio, aumentando la velocità di movimento degli alleati che vi passano sopra.
+Pkm_SkillDesc_Mamoswine3_Plus_001	Potenziata: i Pokémon avversari colpiti dall'ultima stalattite vengono resi incapaci di agire per un po'.
+Pkm_SkillDesc_Mamoswine4_001	Il Pokémon usa le sue zanne di ghiaccio per lanciare in aria l'avversario più vicino, infliggendogli danni e congelandolo per un po'. Dopodiché lo abbatte al suolo di fronte a sé o dietro di sé, a seconda della direzione indicata, infliggendo danni agli altri avversari nell'area d'effetto e congelandoli per un po'.
+Pkm_SkillDesc_Mamoswine4_Plus_001	Potenziata: quando un avversario viene abbattuto al suolo, l'area d'effetto che congela gli avversari è più grande.
+Pkm_SkillDesc_Mamoswine5_001	Il Pokémon carica nella direzione indicata, infliggendo danni agli avversari che colpisce lungo il tragitto e respingendoli. Finita la carica, il Pokémon dà un pestone al suolo, infliggendo danni agli avversari nell'area d'effetto e rendendoli incapaci di agire per un po'. Se questo pestone colpisce un Pokémon congelato, infligge ancora più danni.
+Pkm_SkillDesc_Mamoswine5_Plus_001	Potenziata: aumenta la velocità della carica e rende gli avversari incapaci di agire per più tempo.
+Pkm_SkillDesc_NormalAttack_Eevee1_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni.
+Pkm_SkillDesc_NormalAttack_Eevee2_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni e aumenta per un po' la velocità di movimento del Pokémon se va a segno.
+Pkm_SkillDesc_Passive_Eevee1_001	Ogni volta che il Pokémon infligge o subisce danni, il suo Attacco Speciale aumenta per un po'.
+Pkm_SkillDesc_Passive_Eevee2_001	Ogni volta che il Pokémon infligge o subisce danni, il suo Attacco Speciale e la sua Difesa Speciale aumentano per un po'.
+Pkm_SkillDesc_Passive_Mamoswine1_001	Ogni volta che il Pokémon infligge danni, la sua Difesa e la sua Difesa Speciale aumentano per un po' (fino a un massimo di tre volte). Se il Pokémon usa Geloscheggia, Scagliagelo o Gelodenti, il prossimo attacco base diventa un attacco potenziato. Inoltre, se una di queste mosse crea una zona congelante dentro un'area goal alleata, riduce la velocità dei goal degli avversari al suo interno.
+Pkm_SkillDesc_Passive_Mamoswine6_001	Ogni terzo attacco base diventa un attacco potenziato che infligge danni all'avversario e lo congela per un po'. Inoltre, gli attacchi base infliggono più danni per un po' quando colpiscono un avversario congelato da una delle mosse del Pokémon.
+Pkm_SkillDesc_Tackle_001	Il Pokémon carica nella direzione indicata, infliggendo danni agli avversari che colpisce lungo il tragitto e lanciandoli in aria.
+Pkm_SkillName_Eevee3_001	Comete
+Pkm_SkillName_Eevee4_001	Occhioni Teneri
+Pkm_SkillName_Eevee5_001	Magifiamma
+Pkm_SkillName_Eevee5_Plus_001	Magifiamma[Grm:nbsp ]+
+Pkm_SkillName_Eevee6_001	Granvoce
+Pkm_SkillName_Eevee6_Plus_001	Granvoce[Grm:nbsp ]+
+Pkm_SkillName_Eevee7_001	Assorbibacio
+Pkm_SkillName_Eevee7_Plus_001	Assorbibacio[Grm:nbsp ]+
+Pkm_SkillName_Eevee8_001	Calmamente
+Pkm_SkillName_Eevee8_Plus_001	Calmamente[Grm:nbsp ]+
+Pkm_SkillName_Mamoswine2_001	Geloscheggia
+Pkm_SkillName_Mamoswine3_001	Scagliagelo
+Pkm_SkillName_Mamoswine3_Plus_001	Scagliagelo[Grm:nbsp ]+
+Pkm_SkillName_Mamoswine4_001	Gelodenti
+Pkm_SkillName_Mamoswine4_Plus_001	Gelodenti[Grm:nbsp ]+
+Pkm_SkillName_Mamoswine5_001	Forza Equina
+Pkm_SkillName_Mamoswine5_Plus_001	Forza Equina[Grm:nbsp ]+
+Pkm_SkillName_Passive_Eevee1_001	Adattabilità
+Pkm_SkillName_Passive_Eevee2_001	Pellefolletto
+Pkm_SkillName_Passive_Mamoswine1_001	Grassospesso
+Pkm_SkillName_Unite_Mamoswine_001	Mossa Unite: Pressa Rovinosa
+Pkm_SkillName_Unite_Sylveon_001	Mossa Unite: Armonia Fatata

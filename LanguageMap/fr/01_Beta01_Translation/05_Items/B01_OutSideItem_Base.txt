@@ -1,0 +1,57 @@
+Item_EosTicket_Name_001	Tickets Æos
+OutSideItem_Base_ItemDetail1_001	Obtenus notamment en tant que récompenses saisonnières de parties classées ou durant des événements.
+PkmTicket_Common_Desc_001	Permet d'utiliser [Name:PokemonName Idx="1" ] en combat.
+PkmTicket_TypeName_Common_001	Permis Unité[Grm:nbsp ]: [Name:PokemonName Idx="1" ]
+OutSideItem_Detail_1000000003_##	Obtenues dans le menu d'achat de Gemmes Æos.
+Item_EosCoin_Name_001	Pièces Æos
+Pay_Gem_Name_9	Gemmes Æos
+PkmAvatar_ExchangeItem_Desc_002	Échangeables contre des Holo-costumes particuliers chez Zirco & Co.
+TrainerAvatar_ExchangeItem_Desc_002	Échangeables contre des articles de mode particuliers au Bazar Æos.
+OutSideItem_Detail_1002000045_##	Chances d'obtention[Grm:nbsp ]:\nTickets Æos ([Name:Number Idx="2" ])[Grm:nbsp ]: [Name:Number Idx="1" ][Grm:nbsp ]%\nTickets mode ([Name:Number Idx="4" ])[Grm:nbsp ]: [Name:Number Idx="3" ][Grm:nbsp ]%\nTickets Holo-costume ([Name:Number Idx="6" ])[Grm:nbsp ]: [Name:Number Idx="5" ][Grm:nbsp ]%
+Item_DoubleCoin_Desc_001	Multiplie par {1} le nombre de Pièces Æos reçues à la fin des parties pendant {0} [Grm:Qty S="jour" P="jours" ].\n\nAttention[Grm:nbsp ]: l'effet de cet objet ne s'activera pas si vous avez déjà atteint la limite hebdomadaire de Pièces Æos sur votre compte.
+Name_Change_CoolTime_001	Vous permet de changer votre nom de [Grm:Gen M="Dresseur" F="Dresseuse" ]. \nUne fois changé, vous ne pourrez plus le modifier pendant 3 jours.
+Energy_Accelerated_Desc_001	Ce réservoir contient {0} unités d'énergie bonus.\nUne fois installé, vous recevrez {1} fois plus d'énergie Æos qu'en temps normal à la fin des combats.
+Energe_Item_Supply_001	Octroie {0} unités d'énergie bonus au réservoir.
+OutSideItemDetail-1002001001_001	Permet d'améliorer les objets tenus.
+OutSideItem_Details_1002001002_001	Augmente les dégâts des attaques de base.
+HeldItem_Desc_ExpShare_Simple_001	Augmente les points d'expérience reçus par le Pokémon tant qu'il est celui qui en a reçu le moins dans l'équipe. De plus, quand un coéquipier proche met K.O. un Pokémon sauvage, ce coéquipier gagne un peu plus d'expérience.
+OutSideItemDetail_1002001016_002	Octroie au porteur un bouclier annulant les dégâts liés à l'Attaque Spéciale, tant qu'il ne combat pas.
+OutsideItem_Detail_1002001017_##	Inflige des dégâts aux Pokémon adverses proches lorsque le porteur subit des dégâts.
+Battlepass_TreasureBox_Title_001	Cadeau de Pass de combat
+EosCoin_Accelerated_Name_001	Boost de Pièces Æos ({0}[Grm:nbsp ]jour[Grm:Qty P="s" ])
+EosCoin_Accelerated_Name_LineBreak_001	Boost de Pièces Æos ({0}[Grm:nbsp ]jour[Grm:Qty P="s" ])
+Energe_Accelerate_Item_001	Boost d'énergie (vitesse[Grm:nbsp ]×[Grm:nbsp ]{0})
+Energe_Accelerate_Item_LineBreak_001	Boost d'énergie (vitesse[Grm:nbsp ]x[Grm:nbsp ]{0})
+Energe_Item_Added_001	Réservoir d'énergie bonus
+OutSideItemName_1002001001_001	Amplificateur
+HeldItem_ItemName_MuscleBand_001	Bandeau Muscle
+HeldItem_ItemName_ScopeLens_001	Lentilscope
+HeldItem_ItemName_ShellBell_001	Grelot Coque
+HeldItem_ItemName_WiseGlasses_001	Lunettes Sages
+HeldItem_ItemName_FocusBand_001	Bandeau
+HeldItem_ItemName_Eos1_001	Mégaphone énergétique
+HeldItem_ItemName_FloatStone_001	Pierrallégée
+HeldItem_ItemName_Eos2_001	Bouclier de secours
+HeldItem_ItemName_Eos3_001	Protec-Score
+HeldItem_ItemName_Eos5_001	Haltère de force
+HeldItem_ItemName_Eos6_001	Lunettes d'assaut
+HeldItem_ItemName_Leftovers_001	Restes
+HeldItem_ItemName_ExpShare_001	Multi Exp
+HeldItem_ItemName_AssaultVest_001	Veste de Combat
+HeldItem_ItemName_RockyHelmet_001	Casque Brut
+PkmTool_SkillDes_1_XSpeed_001	Pendant une courte durée, la vitesse de déplacement de votre Pokémon est augmentée et ne peut pas être réduite.
+PkmAvatar_1006028202_001	[Name:PokemonName Idx="1" ] élégant
+PkmAvatar_1006014302_Common_001	[Name:PokemonName Idx="1" ] à la plage
+PkmAvatar_1002004001_Common_001	[Name:PokemonName Idx="1" ] auguste
+Trainer_Avatar_TicketName_001	Tickets mode
+Pkm_Avatar_TicketName_001	Tickets Holo-costume
+OutSideItemDetail_1002001007_001	Augmente les dégâts infligés aux Pokémon adverses pendant une courte durée après l'utilisation d'une capacité Unité.
+PkmTool_SkillDes_1_Tail_001	Empêche les Pokémon sauvages d'agir et augmente les dégâts que le porteur leur inflige pendant une courte durée.
+OutSideItem_Detail_1002000132_001	Multiplie par 2 le nombre de points de combat reçus à la fin des parties pendant {0} jour[Grm:Qty P="s" ].
+OutSideItem_Source_1002001002_##	Disponible au Bazar Æos
+Common_Level_Grade_1	Grade
+Energy_Open_One_001	Transmuter
+Energy_Open_Five_001	Transmuter {0} fois
+Energy_Lottery_NewEuipItem_001	Réservoir d'énergie
+Item_EosCoin_UsageDesc_001	À échanger contre des permis Unité au Bureau des Combats Unité ou contre divers articles au Bazar Æos.
+Energy_Item_Used_Tips_001	Combien voulez-vous en utiliser[Grm:nbsp ]?

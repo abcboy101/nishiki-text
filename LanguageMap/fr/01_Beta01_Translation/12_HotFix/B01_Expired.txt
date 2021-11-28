@@ -1,0 +1,173 @@
+Activity_Base_LoginTask_001	Bonus de connexion[Grm:nbsp ]: 
+Activity_Fourteenth_Time_001	Durée de l'évènement[Grm:nbsp ]: 
+Activity_Get	Récompenses d'évènement
+Activity_Task_Tips	C'est parti[Grm:nbsp ]! Et si on essayait d'accomplir une mission[Grm:nbsp ]?
+ActivityBase_challenge_Battle_001	Défi Combat
+ActivityBase_TaskDesc23_Common_001	Infliger des dégâts à [Name:PokemonName Idx="1" ] et le mettre K.O. vous-même ou participer à le mettre K.O. 1 fois.
+Banner_Title_7_001	Terminer les missions pour obtenir des récompenses
+Banner_Title_Large_3_001	Récompense du niveau [Name:Number Idx="1" ] du Pass de combat
+Battle_ManagedAI_SWITCH_ChooseBtn	Choisir
+BATTLE_SCORE_FEEDBACK_HOST	Panier[Grm:nbsp ]!
+BATTLE_SETTINGWIDGET_TIPS	Voulez-vous quitter le combat[Grm:nbsp ]?
+BATTLE_SWITCH_KEYMAP_16	Changer de menu
+BATTLE_SWITCH_KEYMAP_18	Répondre au chat rapide
+BATTLE_SWITCH_KEYMAP_19	Attaquer les Pokémon sauvages
+BattlePass_ArrivedCount	Terminée {0}/{1} fois
+BattlePass_DeadLine	Date de fin
+Battlepass_Exp_001	Points de Pass de combat
+BattlePass_HintConfirmBuyPass	Voulez-vous obtenir ce Pass de combat[Grm:nbsp ]?
+BattlePass_NotEnoughCoins	Vous n'avez pas assez de Gemmes Æos pour obtenir ce Pass de combat.
+BattlePass_TaskFinishDesc	Missions terminées
+Chat	Chat
+Chat_NewMsg	Nouveau[Grm:nbsp ]: <color=#000000>{0}</color>
+Chat_Page_Hint_Friend_Blocked	Vous avez bloqué cette personne.
+Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> a rejoint le salon.
+Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> a quitté le salon.
+Combination_Purchased	Possédé
+Credit_Score_H5	En savoir plus sur les points d'esprit sportif
+CustomService	Service client
+DebrisShop_FindPrompt	Voulez-vous obtenir un permis Unité au <color=#fb7831>Bureau des Combats Unité</color>[Grm:nbsp ]?
+DebrisShop_PreCondition	Permis Unité non obtenu
+Energy_EstimatedCost_001	Gemmes Æos nécessaires
+Energy_Lottery_NotEnoughTickets	Vous n'avez pas assez d'énergie. Combattez pour en obtenir plus[Grm:nbsp ]!
+Energy_SureBuyTips	Voulez-vous acheter {1}[Grm:nbsp ]x[Grm:nbsp ]{0}[Grm:nbsp ]?
+EntryCard_Main_EditCard	Modifier la photo Unité
+Entrycard_Online2_3	Le soir
+EntryCard_Positive_Quit	Voulez-vous arrêter les modifications[Grm:nbsp ]?
+Error_Code_14013_##	Veuillez choisir un haut.
+Error_Code_14014_##	Veuillez choisir un bas.
+ExitAndSave_Text_001	Sauvegarder et quitter
+First_Payment_Get	Recevoir
+First_Payment_Text	Bonne affaire
+GAME_FUNCTION_NOT_OPEN	Cette fonctionnalité n'est pas encore disponible.
+Global_RelateAccountPage_NoBirthdate_TipsText	Impossible de récupérer les informations sur la date de naissance depuis le compte Nintendo.
+HEADFRAME_ACTIVITY_GIFT	Évènement
+HeadFrame_Empty_Tip	Vous n'avez pas de cadre d'avatar.
+HeldItem_Level_NotEnough_Tips	Votre niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ] n'est pas assez élevé.
+HeldItem_Locked	Non débloqué
+HeldItem_Main_Button_Back_001	Voir
+HeldItem_Main_Tips_Repeated_001	Un Pokémon tient déjà cet objet.
+HeldItem_Main_Tips_SlotNotEnough_001	Vous n'avez pas assez d'emplacements d'objets tenus.
+HeldItem_RecommendEquip_Type4	Support
+HeldItem_Strong_Tips_CanNotBeLevelUp_001	Ne peut pas être amélioré.
+HeldItem_Strong_Tips_LevelMax_001	Ceci ne peut pas être amélioré davantage.
+HeldItem_Update_Tips_ChgTypeInvalid_001	Vous ne pouvez pas changer pour cet objet.
+HelpSystem_TextTitle_18_001	Les récompenses saisonnières
+HeroSelection_Prepared_001	[Grm:Gen M="Prêt" F="Prête" ][Grm:nbsp ]!
+HeroSelectionPage_AlternativeWidget_SelectHeldItem_Tips	Utilisez le menu de droite pour configurer les objets tenus par votre Pokémon.
+HeroSelectionPage_Tips_1	Composition d'équipe
+Hud_BufferEffectBeatBack	Repoussé
+Hud_BufferEffectSilent	Capacités entravées
+Hud_BufferEffectSneered	Provoqué
+Hud_BufferEffectStrikeFly	Dans les airs
+Hud_ImmuneNegative	Immunisé aux dégâts
+InBattle_KOReviewWidget_TotalDamage_001	Dégâts totaux
+InBattle_NSScoreboard_CloseTips	Appuyez sur <Emoji=2> pour fermer.
+Item_Box_HasItem_AutoResolve	Les objets en double seront échangés contre d'autres objets.
+ItemUse_GetAward_SelectNum	Nombre sélectionné
+Lobby_SwitchX_SystemGuide	Menu
+Login_Global_ContinueGame	Continuer
+Login_Global_CreateNewRole	Inscription de [Grm:Gen M="Dresseur" F="Dresseuse" ]
+Login_textPassword	Entrez votre mot de passe.
+MatchRoom_ErrTips_1010_001	Vous ne pouvez pas rejoindre plusieurs salons en même temps.
+MatchRoom_ErrTips_2147_001	Il y a trop de Dresseurs.
+MatchRoom_ErrTips_2148_001	Carte débloquée de {2} à {3} tous les jours du {0} au {1}.
+MatchRoom_ErrTips_2149_001	Le combat ne peut pas commencer car le nombre de personnes dans chaque équipe n'est pas le même.
+MatchRoom_ErrTips_30003_001	L'équipe contient une ou plusieurs personnes qui n'ont pas débloqué[Grm:nbsp ]: {0}.
+MatchRoom_ErrTips_MasterOperInvalid_001	Impossible de changer de chef d'équipe pour le moment.
+MatchRoom_ErrTips_MatchCancle_001	La recherche de joueurs a été annulée.
+MatchRoom_ErrTips_RepeatIntoTheRoom_001	Vous êtes déjà dans ce salon.
+MatchRoom_ErrTips_SomeonNotReady_001	Une ou plusieurs personnes ne sont pas prêtes.
+MatchRoom_ErrTips_StartChkFail_001	Le combat a déjà commencé.
+MatchRoom_ErrTips_TeamerLeave_001	Quelqu'un a quitté le salon.
+MatchRoom_ErrTips_Unconfirm_001	Veuillez confirmer votre participation à ce combat.
+MATCHROOM_MODE_RANK	Partie normale[Grm:nbsp ]: classée
+MATCHROOM_ROOM_RANK_NS_VIEW_RACEHELP	Informations sur la partie
+MATCHROOM_ROOM_RANK_NS_VIEW_RANKHELP	Choisissez l'information que vous voulez consulter.
+MATCHROOM_ROOM_RANK_RACE_SEASON_LISTINFO	Informations sur la saison
+MATCHROOM_ROOM_RANK_RACE_SEASON_TIME	Durée de la saison
+matchroommap_exp_not_enough	Vous n'avez pas assez de points de combat.
+Newbie_RewardHero_NS_ConfirmHero	Voulez-vous choisir {0}[Grm:nbsp ]?
+Npc_Agao_Introduce	Oooh[Grm:nbsp ]! Alors comme ça on s'intéresse aux Holo-costumes[Grm:nbsp ]? C'est ma passion de créer ces trucs, alors montre-moi vite comme ton Pokémon le porte bien[Grm:nbsp ]!
+NS_IsSave	Voulez-vous sauvegarder ces changements[Grm:nbsp ]?
+NS_OR	ou
+NS_PokemonInfo	Détails sur les Pokémon
+NS_SaveAndQuitTitle	Voulez-vous sauvegarder et revenir à l'écran précédent[Grm:nbsp ]?
+Open_Times_NotEnough_001	Nombre de transmutations insuffisant
+OutSideBag_AoescoinDouble_Remainingtime5	{0} combat[Grm:Qty P="s" ]
+OutSideBag_UseTab	Utiliser[Grm:nbsp ]: 
+OutSideItem_Base_ItemDetail3_001	Points de Pass de combat
+PersonSettle_Proficiency	Points de combat
+Pkm_AvatarTickets_PreCondition_001	Pour utiliser cet objet, le permis Unité du Pokémon correspondant est nécessaire.
+Pkm_BattleStatus_NotEnoughEnergy_001	Jauge Unité insuffisamment remplie
+Pkm_SkillDes_2_Snorlax_001	Plus les PV du lanceur sont bas, plus les dégâts de ses attaques de base augmentent.
+Pkm_SkillName_910011306_##	Glas de Soin
+PkmBox_SameLicence_Text_001	Vous possédez déjà le permis Unité de ce Pokémon.
+Pokemon_FashionGain_Coin	+[Grm:nbsp ]{0} Pièce[Grm:Qty P="s" ] Æos
+Pokemon_FashionGain_Energy	+[Grm:nbsp ]{0} point[Grm:Qty P="s" ] d'énergie Æos
+Pokemon_FashionGain_PlayerExp	+[Grm:nbsp ]{0} point[Grm:Qty P="s" ] de combat
+PokemonBox_Buy	Obtenir
+Prize_No_Unlock_001	Vous ne pouvez pas encore recevoir cette récompense.
+Profile_BattleCount	Combats totaux[Grm:nbsp ]: 
+Profile_KillAvenge	Nombre moyen de K.O.
+Profile_MapTime	Date/Carte
+Profile_PokemonNum	Nombre de permis Unité[Grm:nbsp ]: 
+RankInfoWgt_ScoreReason1	Score supérieur ou égal à {0}[Grm:nbsp ]: +[Grm:nbsp ]{1}
+Ranking_Change	Autres classements
+RankMatch_PointAddReason5_001	Bonus de retournement de situation[Grm:nbsp ]: +[Grm:nbsp ]{0}
+RankMatch_PointAddReason6_002	Bonus de paniers empêchés ({0} ou plus)[Grm:nbsp ]: +[Grm:nbsp ]{1}
+Recharge_title_tips	Acheter des Gemmes Æos
+REVIVE_DESC_DAMAGE	Dégâts
+RoleCreate_NameTitle2	Entrez votre <color=#FE9A2D>nom</color>.
+RoomTip_MapInvalidToMorePlayer	Il y a trop de Dresseurs.
+Setting_Help_Title_001	Type de partie
+Settings_Battle_LockTarget_001	Tant que le bouton de la capacité est maintenu appuyé, celle-ci continue de viser les cibles valides dans la zone d'effet.
+Settings_Other	Autres
+Settings_SkillDetail	Afficher les descriptions des capacités
+Settings_Switch_SaveAndUse	Sauvegarder les changements
+Settings_Switch_UseSuccess	Paramètres modifiés.
+Settlement_BattleReview_MoreData	Voir plus
+Settlement_FirstPage_NameForDead_001	K.O.
+Settlement_MVP	Meilleur coéquipier
+Settlement_Player_Exp	Points de combat
+Share_Page_Get_Item	Nouvel objet[Grm:nbsp ]!
+Share_Page_UnLock_Map	Carte débloquée
+Shop_Affairs_Description	Le Bureau des Combats Unité délivre les permis Unité.
+Shop_Coin_NoEnought_Tips	Pas assez de {0}.
+Shop_HeldItemRandomBag_DetailTitle	Détails
+Shop_InTryEquip	Essayage
+Shop_Shop8	Devise
+Shop_Underground_Description	Zirco & Co vend des Holo-costumes.
+Sure_Use_Name	Ce nouveau nom vous convient-il[Grm:nbsp ]?
+Switch_Lottery_PressA_001	Appuyer
+Switch_Parentmode_ChatTips	Les joueurs qui utilisent le contrôle parental ne peuvent pas utiliser le chat.
+Switchback2LoginText	Revenir à l'écran de connexion
+System_Friend_Rank_001	Classement des amis
+System_Help_Content_18_002	Si vous remplissez certaines conditions en partie classée, vous pourrez obtenir deux types de récompenses[Grm:nbsp ]: les récompenses de missions de saison et les récompenses générales.\n\nLes récompenses de missions de saison[Grm:nbsp ]: \nVous pouvez recevoir des récompenses en participant à un nombre défini de parties classées et en atteignant des rangs définis chaque saison.\nPour récupérer ces récompenses, rendez-vous à nouveau sur l'écran des parties classées une fois les missions terminées.\n\nLes récompenses générales[Grm:nbsp ]:\nÀ la fin d'une saison, vous recevez des récompenses en fonction du rang le plus élevé que vous avez atteint lors de cette saison.\nVous pouvez récupérer ces récompenses à la fin de chaque saison.\n
+SystemUnlock_Name_14_001	Revoir
+SystemUnlock_Name_19_001	Défi des débutants
+SystemUnlock_Name_22_001	Amélioration d'objets tenus
+SystemUnlock_System	Débloquez {1} en obtenant {0} points de combat.
+Trainer_Level_NotEnough_001	Votre niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ] n'est pas assez élevé.
+TrainerExpGift_Tips_500_001	En enchaînant les victoires en parties classées, vous augmenterez votre rang. Donnez-vous à fond pour gravir les divisions[Grm:nbsp ]!
+TrainerItem_ItemExist_Tips_001	Vous possédez déjà cet objet de combat.
+TrainerItem_ItemNoExist_Tips_001	Vous n'avez pas d'objet de combat.
+TrainerItem_ReachLimit_Tips_001	Vous possédez le nombre maximal d'objets de combat.
+TrainerLevelUp_UnlockName_Map	Vous avez débloqué une nouvelle carte.
+TRAININGCAMP_REMIND_SELECT_POKEMON	Commencez par choisir un Pokémon.
+TrainingGM_ResetLevel	Réinitialiser les niveaux
+TrainnerInfo_Battle_Default_001	---
+TrainnerInfo_Result_001	Résultat
+Tutorial_Dialog_NS_916_001	Appuyez sur <emoji=11> pour apprendre la <color=#ff7c00>capacité Unité</color>[Grm:nbsp ]!
+Tutorial_Dialog_Text_419_001	Quand l'objectif intérieur est détruit, la zone change-vitesse qui s'y rattachait disparaît aussi[Grm:nbsp ]!
+Tutorial_Dialog_Text_436_001	[Name:PokemonName Idx="1" ] est K.O.[Grm:nbsp ]! L'objectif ennemi est affaibli, c'est le moment de marquer[Grm:nbsp ]!
+Tutorial_Tips_21004_001	Vitesse de déplacement augmentée
+Tutorial_Tips_30001_001	Marquez un panier.
+Tutorial_Tips_30002_001	Rassemblez de l'énergie et marquez des points[Grm:nbsp ]!
+Tutorial_Tips_30003_001	C'est le moment de marquer[Grm:nbsp ]!
+Tutorial_Tips_40105_001	<color=#ff7c03>Détruire</color> un objectif.
+Tutorial_TutorialLevelName_001	Tutoriels
+RechargeSucceed_tips	Vous avez bien récupéré les Gemmes Æos achetées.
+Item_Get_Access_001	Obtenues notamment en combattant ou durant des événements.
+ItemUse_GetAward_ItemDetail	Détails des objets
+MATCHING_MATCHING	Recherche...

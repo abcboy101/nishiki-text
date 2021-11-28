@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	Inicia sesión en el juego
+Activity_Task_OwnTicket_001	Consigue {0} licencia[Grm:Qty P="s" ] Unite
+ActivityBase_Rank_Battle_001	Participa en {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ]
+Activity_Task_WinRank_001	Gana {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ]
+ActivityBase_LiMoTe_Battle_001	Participa en {0} combate[Grm:Qty P="s" ] normal[Grm:Qty P="es" ] (Estadio Maremagno)
+Activity_Task_WinLiMoTe_001	Gana {0} combate[Grm:Qty P="s" ] normal[Grm:Qty P="es" ] (Estadio Maremagno)
+Operation_Activity_LiMoTeMVP_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ] en combates normales (Estadio Maremagno)
+Activity_Task_Questionnaire_Title_001	Encuesta
+Activity_Base_BGTitle4_001	14 regalos de bienvenida
+Activity_Base_BGTitle4_Banner_001	14 regalos de bienvenida
+Operation_Activity_DailyAnyBattle_001	Participa en {0} combate[Grm:Qty P="s" ]
+ActivityBase_TaskName2_001	Gana {0} combate[Grm:Qty P="s" ]
+Activity_Office_TaskName_001	Misiones del Instituto Æos
+Activity_BG_Title_001	¡Combate Unite!
+ActivityBase_TaskName11_001	Gana {0} combate[Grm:Qty P="s" ]
+ActivityBase_TaskName10_001	Participa en {0} combate[Grm:Qty P="s" ]
+ActivityBase_TaskName9_001	Marca {0} tantos
+ActivityBase_TaskName8_001	Usa las cintas transportadoras {0}[Grm:nbsp ]s
+ActivityBase_TaskName6_001	Reúne energía sin dueño por valor de {0} puntos
+ActivityBase_TaskName5_001	Consume {0} Baya[Grm:Qty P="s" ] Zidra
+ActivityBase_TaskName4_001	Derrota a {0} Pokémon rivales que hayan potenciado su velocidad de desplazamiento
+OpsEvent_TaskDesc_314_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ]
+Operation_Activity_BreakScore_001	Bloquea {0} tanto[Grm:Qty P="s" ]
+Operation_Activity_DefeatPkm_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ]
+Activity_Avatar_Acquired_001	Consigue {0} artículo[Grm:Qty P="s" ] de moda
+Operation_Activity_ScoreAcquired_001	Anota {0} puntos
+ActivityBase_Any_Battle_001	Participa en {0} combate[Grm:Qty P="s" ]
+Activity_Base_BGTitle3_001	Desafío de combate:\nEstadio Mare
+Activity_Base_BGTitle2_001	Desafío de combate:\nParque Aural
+Activity_Base_BGTitle1_001	Desafío de combate:\nCiudad Álgida
+Setting_System_OSS_001	Aviso de copyright
+Activity_Base_BGTitle5_001	Desafío de combate rápido:\nCiudad Álgida
+Activity_Base_BGTitle6_001	Desafío de combate rápido:\nParque Aural
+Activity_Base_BGTitle7_001	Desafío de combate rápido:\nEstadio Mare
+OpsEvent_Activity_Title_64_##	Entrenamiento especial
+OpsEvent_Activity_Title_64_Common_002	Misiones de eventos\nParte [Name:Number Idx="1" ]
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	Misiones de combates clasificatorios
+OpsEvent_TaskDesc_281_##	Usa {0} tarjeta[Grm:Qty P="s" ] Æos
+OpsEvent_TaskDesc_282_##	Usa {0} tarjeta[Grm:Qty P="s" ] PB
+OpsEvent_TaskDesc_285_##	Gana {0} combate[Grm:Qty P="s" ] normal[Grm:Qty P="es" ]
+OpsEvent_TaskDesc_288_##	Gana {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ]
+OpsEvent_TaskDesc_301_##	Participa en {0} combate[Grm:Qty P="s" ] con un objeto de combate
+OpsEvent_TaskDesc_302_##	Participa en {0} combate[Grm:Qty P="s" ] con objetos equipados
+OpsEvent_TaskDesc_303_##	Consigue {0} asistencia[Grm:Qty P="s" ]
+OpsEvent_TaskDesc_318_001	Participa en {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonName Idx="1" ]
+OpsEvent_TaskDesc_307_##	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvent_TaskDesc_309_##	Anota {0} punto[Grm:Qty P="s" ] o más en un solo combate
+OpsEvent_TaskDesc_320_001	Participa en {0} combate[Grm:Qty P="s" ] con [Name:PokemonName Idx="1" ]
+ActivityBase_Fast_Battle_001	Participa en {0} combate[Grm:Qty P="s" ] rápido[Grm:Qty P="s" ]
+Banner_Title_Large_2_001	Consigue un pase de combate
+Banner_Title_Large_4_002	Novedad
+Banner_Title_Large_6_002	Novedad en los energipremios
+Banner_Title_2_001	¡Has obtenido a [Name:PokemonName Idx="1" ] Hiphopero!
+AvatarSuit_1002000138_001	[Name:PokemonName Idx="1" ] Baya
+Total_Score_Acquired_001	Anota {0} puntos
+NewbieChallenge_FifthDay_Tips_002	¡La recompensa del día 5 es el accesorio del conjunto [Name:PokemonName Idx="1" ]!
+NewbieChallenge_FourthDay_Tips_002	¡La recompensa del día 4 es la parte para la espalda del conjunto [Name:PokemonName Idx="1" ]!
+NewbieChallenge_SecondDay_Tips_002	¡La recompensa del día 2 es la parte superior del conjunto [Name:PokemonName Idx="1" ]!
+NewbieChallenge_SeventhDay_Tips_002	¡La recompensa del día 7 es la licencia Unite de [Name:PokemonName Idx="1" ]!
+NewbieChallenge_SixthDay_Tips_002	¡La recompensa del día 6 es el calzado del conjunto [Name:PokemonName Idx="1" ]!
+NewbieChallenge_ThirdDay_Tips_002	¡La recompensa del día 3 es la parte inferior del conjunto [Name:PokemonName Idx="1" ]!
+Operation_Activity_Daily_Plural_001	Misiones diarias
+Banner_PkmStyle_5114_001	Hiphopero
+Banner_PkmStyle_5115_001	Capitán
+Banner_PkmStyle_5116_001	Justiciero
+Banner_PkmStyle_5117_001	Aviador
+Banner_PkmStyle_5118_001	Baya
+Banner_Title_5199_001	Consigue un pase de combate
+OpsEvent_Task_5149_Common_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ] en Ciudad Álgida
+OpsEvent_Task_5150_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] en las velozonas de Ciudad Álgida
+OpsEvent_Task_5151_001	Recoge {0} Baya[Grm:Qty P="s" ] Zidra en Ciudad Álgida
+OpsEvent_Task_5152_001	Reúne energía sin dueño por valor de {0} puntos en Ciudad Álgida
+OpsEvent_Task_5153_Common_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ] en el Parque Aural
+OpsEvent_Task_5154_001	Usa las cintas transportadoras del Parque Aural {0}[Grm:nbsp ]s
+OpsEvent_Task_5155_001	Anota {0} punto[Grm:Qty P="s" ] en el Parque Aural
+OpsEvent_Task_5156_001	Marca {0} tanto[Grm:Qty P="s" ] en el Parque Aural
+OpsEvent_Task_5157_001	Participa en {0} combate[Grm:Qty P="s" ] rápido[Grm:Qty P="s" ] en el Estadio Mare
+OpsEvent_Task_5158_001	Gana {0} combate[Grm:Qty P="s" ] rápido[Grm:Qty P="s" ] en el Estadio Mare
+OpsEvent_Task_5159_001	Anota {0} punto[Grm:Qty P="s" ] en el Estadio Mare
+OpsEvent_Task_5160_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] en el Estadio Mare
+OpsEvent_Task_5161_001	Consigue {0} asistencia[Grm:Qty P="s" ]
+OpsEvent_Task_5162_001	Marca {0} tantos
+OpsEvent_Task_5163_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvent_Task_5164_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ]
+OpsEvent_Task_5165_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ] en combates normales
+OpsEvent_Task_5166_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ] en combates clasificatorios
+OpsEvent_Task_5167_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ] en el Estadio Mare
+OpsEvent_Task_5171_001	Utiliza la alerta ¡Agrupémonos! del chat rápido {0} [Grm:Qty S="vez" P="veces" ]
+Banner_Title_5203_001	Inicio de la nueva temporada
+OpsEvent_Task_5204_001	Participa en {0} combate[Grm:Qty P="s" ] con un objeto de combate
+OpsEvent_Task_5205_001	Participa en {0} combate[Grm:Qty P="s" ] con objetos equipados
+OpsEvent_Task_5206_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonName Idx="1" ]
+OpsEvent_Task_5207_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvent_Task_5208_001	Reúne energía sin dueño por valor de {0} puntos
+OpsEvent_Task_5209_001	Anota {0} puntos
+OpsEvent_Task_5213_001	Participa en {0} combate[Grm:Qty P="s" ] con [Name:PokemonName Idx="1" ]
+Banner_Label_Featured_001	Destacado
+OpsEvents_RemainTime_001	Siguiente reinicio: {0}
+OpsEvent_Title_5475_001	Regalo de lanzamiento
+OpsEvent_TaskName_5476_001	¡El juego ya está disponible!
+OpsEvent_TaskName_5477_001	¡7 días desde el lanzamiento!
+OpsEvent_TaskName_5478_001	¡14 días desde el lanzamiento!
+OpsEvent_TaskName_5479_001	¡30 días desde el lanzamiento!

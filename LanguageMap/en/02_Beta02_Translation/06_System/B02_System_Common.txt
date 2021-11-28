@@ -1,0 +1,108 @@
+Community_Button_Content_001	Unite Squad
+Common_AnyToContinue_NS_001	Press any button to continue
+Friend_Platform_ConnectFriend_NoFriend_002	No {0} friends to add.
+Friend_Platform_ConnectFriend_Tips_002	Turning on Invite Friends will allow you to become friends with players who use {0}.\nTurn on Invite Friends?\n\n<color=#fa6414><size=20>Only {1} friends will be shown.</size></color>
+New_Digital_Identity_001	×{0}
+Offline_Tips_SinglePlayerMode_Btn_001	Quit the game?
+Purchase_Disabled_Tips_001	You cannot currently use this feature.
+Share_Facebook_001	Share on Facebook
+System_Chat_Invoice_001	[System] Some players are not able to view this text.
+Questionnaire_Description	Receive Aeos tickets and Aeos coins.
+System_Download_Tips_5181_001	You are not connected to Wi-Fi. A Wi-Fi connection is recommended for downloads.
+System_Common_Download_Btn_001	Download
+Energy_ResetWeekly_CountDown_001	Weekly energy\nreset in
+SinglePlayerMode_Exit_Confirm_001	Turn off offline mode?
+System_Common_OpenID_Tips_5289_001	Copied.
+System_Advertisement_Title_001	Data Usage
+System_Login_Cancelled_Tips_001	Log-in canceled.
+System_Login_Failed_5392_001	Log-in failed. Please try again later.
+System_Login_Failed_5394_001	Log-in failed. (Error Code: {0})
+System_UserAgreement_Update_Confirm_001	The Terms of Use have been updated. Please review and agree to the new terms.
+System_Download_ResourceType_5512_001	局外场景资源
+System_Download_ResourceType_5516_001	局内场景资源
+System_Download_ResourceType_5517_001	视频资源
+System_Download_ResourceType_5518_001	电子服场景资源
+System_Download_ResourceType_5519_001	字体资源
+System_Download_ResourceType_5520_001	局外系统框架资源
+System_Download_ResourceType_5523_001	Data Download
+System_Error_Tips_5583_001	You have already claimed that reward.
+Error_Code_2113_001	Game version does not match. Unable to enter lobby.
+AppStore_Communication_Error_Tips_001	An error occurred while communicating with the App Store. You may be currently unable to claim or purchase Aeos gems.
+GooglePlay_Communication_Error_Tips_001	An error occurred while communicating with Google Play. You may be currently unable to claim or purchase Aeos gems.
+Pack_Item_Text_StopMark_001	。
+Item_Currency_Desc_6137_001	Aeos coins from battles this week: {0}/{1}
+Item_Use_Confirmation_6138_001	Use {0}?
+Item_Currency_Tips_6139_001	Aeos coin limit reset in {0}
+Item_Currency_Tips_6140_001	Multiplies the number of Aeos coins earned after battles by {1} for {0} [Grm:Qty S="day" P="days" ].
+Item_Use_Tips_6141_001	{0} cannot be used.
+Item_Use_Tips_6142_001	You have reached the weekly limit on Aeos coins earned from battles.
+NewbieChallenge_FinishBtn_Tips_PLural_002	Completed
+System_Download_Tips_6119_001	Data that has not been downloaded yet can be downloaded via the main menu.
+System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
+System_Download_Tips_6121_001	Insufficient free space in your device’s storage. Please free up some storage space on your device, and try downloading again.
+System_Download_Tips_6122_001	Sufficient free space found in your device’s storage. You may resume the download.
+System_Download_Tips_6123_001	Approximately {0} MB of data must be downloaded to play the game with high-quality graphics. Do you wish to download this data?
+System_Download_Tips_6124_001	<color=#fa6414>Download status can be checked in the bottom left corner of the main menu.</color>
+System_Download_Tips_6125_001	Don’t show again until next log-in
+System_Download_Tips_6126_001	Connected to Wi-Fi.\nData will be downloaded automatically. ({0} MB remaining)
+System_Download_Tips_6127_001	Your Wi-Fi connection has dropped. The download has paused, but another {0} MB must still be downloaded. Do you want to use your device’s mobile/cellular data to continue the download?
+System_Download_Tips_6128_001	You are not connected to Wi-Fi. Do you want to use your device’s mobile/cellular data to perform the download? Remaining data to download: {0} MB
+System_Download_ResourceType_6147_001	System Data
+System_Download_Resource_Tips_6154_001	The following will be downloaded one by one in order.
+System_Download_Resource_Tips_6155_001	Downloading data. Please try again later.
+System_Download_Resource_Tips_6156_001	Remaining: <size=36>{0} MB</size>
+System_Download_Resource_StopBtn_001	Cancel Download
+System_Download_Resource_WaitBtn_001	OK
+System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} MB</color>
+System_Download_Resource_Tips_6176_001	Download complete. It’s time to start playing!
+System_Download_Resource_Tips_6177_001	Cancel this data download?
+System_Download_Resource_Type_6178_001	High-Quality Graphics Data
+System_Download_Resource_Tips_6179_001	(Paused downloads can be resumed via the settings menu.)
+System_Download_Resource_Tips_6180_001	Notification
+System_Download_Resource_Tips_6181_001	Insufficient free space in your device’s storage. Please free up some storage space on your device before downloading {0}.
+FriendSys_SendFinish_002	Friend Request Sent
+System_Settings_Option_6186_001	Hide other players’ Trainer names once matchmaking is complete
+System_Settings_Option_6187_001	Hide Lobby ID
+System_Settings_Tips_6188_001	Lobby ID Hidden
+System_Setttings_Volume_Try_Btn_001	Check Volume
+Login_CreateGuestBtn_Text_001	Create Account
+Login_RelateAccoutBtn_Text_001	Transfer Access to Data
+Login_GameDataCheck_Text_001	Transfer access to the following save data to continue playing?\nTrainer Name: {0}\nLevel: {1}
+Login_GameDataCheck_Text_Male_001	Transfer access to the following save data to continue playing?\nTrainer Name: {0}\nLevel: {1}
+Login_GameDataCheck_Text_Female_001	Transfer access to the following save data to continue playing?\nTrainer Name: {0}\nLevel: {1}
+System_Settings_Title_6315_001	Battle Info
+System_Settings_Name_Option_6316_001	Show Trainer name above HP gauge
+EntryCard_Amount_Limit_Tips_6136_001	Stickers: 
+Login_FixBtn_Text_001	Clear the cache? After this operation, the game will restart and data will be redownloaded.\n\nNote: Save data will not be deleted.
+System_Common_Btn_Quit_001	Quit
+System_Common_Btn_Ignore_Quit_001	Quit without Saving
+System_Common_Btn_Continue_001	Continue Editing
+System_Download_Status_Finished_001	Download Complete
+System_Download_Option_6326_001	Allow Additional Data Downloads
+System_Download_Tips_6327_001	Auto-Update High-Quality Graphics Data
+System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
+System_Download_Tips_6329_001	In order to play the game with high-quality graphics, you must first complete the system data download and then choose to download high-quality graphics data from the settings menu.
+System_Download_Reconnect_Btn_001	Reconnect Now
+System_Download_Later_Btn_001	Try Later
+System_Download_Mobile_Btn_001	Download Using Device’s Mobile/Cellular Data
+System_Download_Pause_Btn_001	Pause Download
+System_Download_Reconnect_Tips_001	Download interrupted due to unstable network connection. Reconnect to the internet?
+System_Download_Success_Tips_001	High-Quality Graphics Data downloaded.
+System_Return_Tips_6337_001	Tapping again will quit the game.
+System_Chat_Empty_Tips_001	No chat history found.
+System_Chat_Tips_6340_001	You can chat with other players.
+System_Trainner_Info_Empty_Tips_001	No Views
+System_Battle_Prep_Tips_6342_001	Path not chosen.
+System_Battle_Prep_Tips_6343_001	No Pokémon found.
+System_Permission_Access_Tips_6345_001	Permission to access to your device’s pictures, videos, and files is required to use the share function within Pokémon[Grm:nbsp ]UNITE.
+System_Permission_Access_Tips_6346_001	Denying permission to access your device’s pictures, videos, and files will make you unable to use the game’s share function. If you wish to use the share function after denying access permission, you must first grant access permission via your device’s settings.
+System_Permission_Access_Tips_6347_001	Please grant access permission to Pokémon[Grm:nbsp ]UNITE via your device’s settings.
+Trainner_Profile_Male_001	Trainer Info
+Trainner_Profile_Female_001	Trainer Info
+System_Help_Title34_Male_001	Trainer Info
+System_Help_Title34_Female_001	Trainer Info
+BattleSettings_Control_Cursor_Basic_002	Fixed position
+NewbieChallenge_FinishBtn_Task_Tips_001	Completed
+System_AD_Disclaimer_Agree_001	I agree
+System_AD_Disclaimer_Disagree_001	I don’t agree
+Announcement_B02_Rel_6583_P1_001	Pokémon[Grm:nbsp ]UNITE has been updated to support both Nintendo[Grm:nbsp ]Switch and mobile devices! You can now enjoy Unite Battles together with friends no matter which platform you play on.\n\nIn addition, by linking your account, you can use the same save data for both Nintendo[Grm:nbsp ]Switch and mobile devices, making it possible to enjoy Pokémon[Grm:nbsp ]UNITE at home and on the go!\n\nPost-update Version\nVer. 1.2.1.3\n\nUpdate Details\n• Over Five Million Preregistrations Reached for the Mobile Version\nEveryone who plays the mobile version of the game will receive Aeos tickets, Unite License: Pikachu, and Festival Style: Pikachu as gifts for reaching this preregistration milestone!\nNote: These gifts can be used on the Nintendo[Grm:nbsp ]Switch version of the game as well by linking your account.\n\n• New Battle Pass: Galactic Ghost 094\nThis new battle pass features space-themed items straight out of a galaxy full of twinkling stars.\n\n• New Feature: Unite Squads\n\nOther Updates:\n• Special mission added to receive the Unite license for Zeraora.\n• New event added for held items.\n• New Battle Guide feature added to the game.\n• New Spectate feature added to the game.\n• “Good job!” accolades can now be given during battle.\n• New Offline Mode feature added to the Nintendo[Grm:nbsp ]Switch version.\n• Shop updated.\n• Bugs fixed.\n• Text issues fixed.\n• UI adjusted.\n• Changes made to some Trainer fashion item designs.

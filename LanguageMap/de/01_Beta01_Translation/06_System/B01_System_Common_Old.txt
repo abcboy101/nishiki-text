@@ -1,0 +1,947 @@
+FriendSys_GameMode	{0} VS. {1}
+Lobby_Rank_000	Ranglisten
+MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	Die Saison hat geendet.
+TalentGrowthPageTitle_001	Fortschritt
+MATCHROOM_MODE_RACE_MATCH_MACHINE	Normaler Kampf: CPU-Match
+Friend_AddFriend_AgreeAll_001	Alle annehmen
+NS_AdjustBranch_001	Routeneinstellungen
+TalentGrowthUSkillLearningPanelTitle2	Die <color=#f6f5bf>Unite-Attacke</color> kann erlernt werden.
+EnrtyCard_Empty_Battle_001	Es ist keine Kampfchronik vorhanden.
+Login_btnLogout	Abmelden
+Role_Equip_Oper_Equio_CancleAndExit	Kleiderschrank verlassen
+Profile_Tab3	Rahmen
+TrainnerInfo_PlayerInfo_1	Profil
+BattleInfo_2	Kampfchronik
+FriendSys_SendAddFriendMsgSucc	Die Freundschaftsanfrage wurde versendet.
+NS_INPUT	Eingabe
+Common_AnyToContinue_001	Tippe zum Fortfahren auf den Bildschirm.
+RewardGain_UsePromp	Jetzt öffnen
+Settings_Audio_Broadcast_001	Sprecher
+PokemonBox_Flexible	Mobilität
+RankMatch_SeasonAward_Tips_001	Saisonbelohnungen
+BattleSettings_Control_SkillLock_HeadIcon	Icon
+InBattle_Retry	Verbindung wird hergestellt...
+OUTSIDEBAG_USE_SUCCESS_TIPS	Item eingesetzt.
+Pokemon_BattleStatus_Miss_001	Verfehlt
+Ranking_ModeSelection_Button_Rankmatch2	Rangkampf
+Settings_MainTitle_001	Einstellungen
+TalentGrowthSkillToggleText	Erlernbare Attacken
+RankMatch_RankedDivisionInfo_Title_001	Rang-Info
+Trainer_Avatar_Name_1	Mode
+Setting_LanguageSet	Sprache
+Settings_System_Display_001	Bildschirm
+RoleCreate_Card	Registrierung abgeschlossen
+OutSideBag_SellTab	Verkaufen:
+SeverupdateTips_txt	Der Server wurde aktualisiert. Bitte starte das Spiel neu.
+matchroomrank_MasterScoreRankTxt	Globale Rangliste: {0}. Platz
+BattleSettings_Control_Camera_Touch	Schieben
+Operation_Pkm_LookUp_001	Pokémon-Info
+EntryCard_SubMode3	Schneller Kampf
+Friend_InviteToRoom_Invite_001	Einladen
+Mail_PleaseSelectMail	Wähle eine Nachricht aus, die du lesen möchtest.
+RoleCreate_Personal_Clothes_1	Lila Unite-Set
+RoleCreate_Personal_Clothes_0	Oranges Unite-Set
+InBatlle_FinalStretchTips_001	Endspurt
+Mail_SendTime_Today	Heute
+Setting_LanguageChangeTips	Möchtest du zur folgenden Sprache wechseln?\n\nNeue Sprache: <color=#FA6400>{0}</color>\n\nDaraufhin wird das Spiel neu gestartet.
+TrainingGM_Monster	Wilde Pokémon
+BattleSettings_Control_CancelMode_Basic	Nach oben schieben (Standard)
+OutSideBag_SellTip2	Möchtest du dieses Item verkaufen?
+Operation_System_Owned_001	Im Besitz
+Profile_IDText_001	Trainer-ID:
+HeroSelection_Lock	Bestätigen
+Lobby_Search_InputRoomNum	Lobby-ID eingeben
+FriendSys_OnGame	Am Kämpfen
+Settings_UIFrame_Low_001	Niedrig
+BattleSettings_Control_Cursor_TouchPos	Position wird durch Tippen angepasst (Schiebesteuerung)
+MATCHING_MATCH_CANCEL	Spielersuche abbrechen
+Tutorial_GuideDialogue_Tutorial2_Lane_3	Untere Route
+Lobby_BattleExitAbnormallyContent_Normal	Ein Verbindungsfehler ist aufgetreten. Bitte versuche es später erneut.
+TrainingGM_EnemyName	Trainingspartner
+TalentGrowthLevelTip	Lv. <size=38>{0}</size>
+Settlement_Return	Zum Hauptmenü
+Login_Auth_Fail	Deine Anmeldedaten sind abgelaufen. Bitte melde dich erneut an.
+Shop_PreOff	Endet bald
+MATCHROOM_TRANSFER_ROOM	Teamleitung ändern
+Ranking_Pokemon	Pokémon-Rangliste
+BattleSettings_Control_HeadLock	Zielerfassungs-Icon
+Chat_Page_Block_Cancel_002	Entblocken
+Common_Pokemon_Text_1	Pokémon
+Tutorial_GuideDialogue_Tutorial2_Lane_2	Zentrales Areal
+Ranking_Scoring	Punkte-Rangliste
+FriendSys_TargetInTeam	Dieser Spieler befindet sich bereits in der Lobby.
+TrainingGM_CDZero	Aufladezeit
+PokemonBox_FollowBtn	Zum Favoriten machen
+MATCHROOM_CHANGE_MAP	Karte wechseln
+Ranking_Winning	Siegesserien-Rangliste
+FriendSys_GameFiend	Im Spiel
+Operation_System_Buy_001	Erhalten
+Hud_BufferEffectSuppressive	Festgehalten
+GMDPS_PhyDmg	Standardangriffs-Schaden:
+Growth_Path_Evolution_001	Entwicklung
+MATCHROOM_QUITE_ROOM_CONFRIM	Möchtest du die Lobby verlassen?
+SkillBranch_NoPokemon	<color=red>Dafür wird eine Unite-Lizenz benötigt.</color>
+Common_Defend_4	Verteidigung
+Ranking_PMRanking_WinNumTitle_001	Siege
+FriendSys_InviteSucc	Die Team-Anfrage wurde versendet.
+GMDPS_TotalDmg	Gesamtschaden:
+Settings_Audio_BroadcastVolume_001	Sprecherlautstärke
+Common_Attack_3	Angriff
+TrainingGM_OpenAI	Angriffe
+RoleCreate_Step2Title	Wähle dein <color=#FE9A2D>Gesicht</color>.
+FriendSys_InviteNone	Du hast keine Freundschaftsanfragen.
+BATTLE_SETTINGWIDGET_HIGHT	Hohe Qualität
+MATCHROOM_BACKTO_ROOM_TITLE	Die Spielersuche hat noch nicht begonnen.
+TrainnerInfo_Positive_Title_001	Eigenes
+Mail_Delete	Löschen
+BattleSettings_Control_TargetSelectClosest	Kürzeste Entfernung
+TrainingGM_EnemyPokemon	Gegnerisches Pokémon
+HeldItem_Recommend_Text2	Empfohlen
+Settlement_DataView_DataSelection_TotalData_001	Daten
+BattleSettings_HandleMargin	Steuerungsfeld-Position (horizontal)
+HeadFrame_Type_All0	Alle
+Operation_System_EstimatedGet_001	Gesamtverkaufssumme
+TalentGrowthMutexLearningPanelTitle2	Die zwei unten stehenden Attacken können in beliebiger Reihenfolge erlernt werden.
+TalentGrowthMutexLearningPanelTitle1	Lv. <size=48>{0}</size>, Lv. <size=48>{1}</size>
+FriendSys_GameStartXXTimeAgo	Der Kampf hat vor {0} Min. begonnen.
+Common_Replace_Pokemon_001	Pokémon wechseln
+TrainnerInfo_FriendShip_001	Zwangloses Match
+Chat_Page_AddFriend1	Freund hinzufügen
+CommonTip_ConLost	Die Verbindung wurde unterbrochen.
+Energy_Lottery_AllPrizes	Belohnungen ansehen
+FriendSys_IDSearchPlayerResults	Spieler mit der Trainer-ID {0}
+Settle_Accounts_SumAll_001	Gesamtpreis
+BattleSettings_Control_Camera_Joystick	Stick
+BattleSettings_Control_SkillLock_Basic	Steuerungsfeld
+DebrisShop_PokemonDebrisDeficiency	Du hast nicht genügend Holowear-Tickets.
+FriendSys_TeamAdmissionCheck	Team-Einladung annehmen
+OutSideBag_EmptyTip	Wähle ein Item auf der linken Seite aus, um dessen Details zu überprüfen.
+Energy_BuyTips	Wie viele Exemplare des Items {0} möchtest du eintauschen?
+Login_Fail	Die Anmeldung ist fehlgeschlagen. Bitte überprüfe deine Internetverbindung und versuche es erneut.
+OutSideBag_UseTip	Dieses Item kann nicht eingesetzt werden.
+Trainner_Profile_001	Trainer-Info
+TrainnerInfo_FrequentlyPokemon_001	Meistgewählte Pokémon
+Operation_System_Details_001	Auswählen
+BattleSettings_Control_Camera_Fast	Hoch
+TrainnerInfo_ManMachine_001	CPU-Match
+Friend_Status_Online_001	Online
+BattleSettings_Control_Cursor	Steuerungsfeld-Position
+BattleSettings_Control_CancelMode_Distance	Nach außen schieben
+HeroSelection_Moveset2_Text_2	Attacken-Set 2
+BattleSettings_Control_TargetSelectLeasthpRatio	Niedrigste prozentuale KP
+BattleSettings_System_Brightness	Helligkeit
+Tutorial_GuideDialogue_Tutorial2_Lane_1	Obere Route
+NS_PurchaseResultTips_Gold	Dir fehlen noch <color=#ff7a32>{1} {0}</color>.
+Operation_System_Open_001	Ein
+Switch_SellItemNum_Confirm	Wie viele Exemplare des Items {name1} möchtest du verkaufen?
+TrainnerInfo_SessionCnt_001	Kämpfe
+Common_WhiteToClose_001	Tippe zum Schließen auf den Bildschirm.
+Avatar_Fashion_Hair_001	Frisur
+System_Friend_001	Freunde
+RoleCreate_Step1Title	Wähle dein <color=#FE9A2D>Aussehen</color>.
+Role_Equip_Room_Zoom	Zoom
+Operation_System_Yes_001	Ja
+Info_Common_000	Details
+InBattle_Settlement_DrawTips_001	Bei einem Gleichstand gewinnt das Team, das zuerst den Endstand erreicht hat.
+Settings_Audio_Music_Volume_001	Musiklautstärke
+FriendSys_SearchFiend	Freundessuche
+Mail_SendTime_JustNow_001	Gerade eben
+FriendSys_NewFriend	Neue Freunde
+BattlePass_Title_001	Kampfpass
+NS_SaveAndQuit	Speichern und beenden
+MATCHROOM_ROOM_KICKED_OUT	Du wurdest aus der Lobby entfernt.
+NS_SkillEnterEditMode	Attacken-Set ändern
+FriendSys_LastOnlineDayAgo	Vor {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tagen" ] online
+TalentGrowth_ReplaceLearning_BtnText1_1	Lv. <size=30>{0}</size>
+HeroSelection_BranchAdjust_Middle	Ich gehe zum zentralen Areal!
+Lobby_BattleExitAbnormallyTitle_Normal	Das Match wurde nicht ordnungsgemäß beendet.
+RankedMatch_ScoreDisplay_ActivePoints_001	Aktivitätspunkte:
+SYS_COPY_SUCCESS	Die Trainer-ID wurde kopiert.
+Hud_BufferEffectSleep	Schläft
+PokemonBox_Control	Punkterzielung
+BattleSettings_Control_Cursor_Basic	Fixiert (Standard)
+FriendSys_LastOnlineHourAgo	Vor {0} [Grm:Qty S="Stunde" P="Stunden" ] online
+Common_Level_1	Level
+FriendSys_IsMatching	Du kannst keine Freunde in dein Team einladen, solange die Spielersuche läuft.
+MatchRoom_Switch_btn_Add_Machine	CPU hinzufügen
+PokemonBox_CannotSetFollow	Du besitzt keine Unite-Lizenz für dieses Pokémon.
+TrainnerInfo_Empty_Pkm_001	Es sind keine Daten vorhanden.
+FriendSys_DelFiendFreshRoom	Du kannst nur Spieler einladen, die sich auf deiner Freundesliste befinden.
+FriendSys_AllFiend	Alle
+AvatarPreviewTitle	Vorschau
+Operation_System_NextStep_001	Weiter
+FriendSys_EnemyTeam	Gegnerisches Team
+MATCHROOM_CHANGE_POS_REQ	{0} möchte Positionen tauschen.[Grm:nbsp ]
+MATCHROOM_ROOM_STARTGAME_CONFRIM	Möchtest du den Kampf beginnen?
+NewbieChallenge_MainMission_NotFinish_Tips_001	Im Gang
+FriendSys_Offline7DayAgo	Vor 7[Grm:nbsp ]Tagen online
+NewbieRewardHero_SkillDesc	Attacken-Details
+HeroSelection_HeroEmptyTips	Mit welchem Pokémon möchtest du am Kampf teilnehmen?
+Ranking_Ranking	Platz
+Settings_Audio_Sound_Volume_001	Soundeffekt-Lautstärke
+FriendSys_FromFriendSearch	Freundessuche
+OutSideBag_Tab2	Neue Items
+NS_Settlement_Tip2	Möchtest du erneut kämpfen?
+OutSideBag_ItemSell_Price	Verkaufspreis
+MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	Die neue Saison hat noch nicht begonnen.
+NS_PlayerInfo	Team-Mitglied-Info
+System_Mail_001	Nachrichten
+signalCommunicate_Response	OK!
+OutSideBag_EmptyTip2	Es sind keine Items vorhanden.
+Chat_Covention_Refuse_001	Ablehnen
+Role_Equip_Romm_Shop	Shops
+MATCHROOM_MODE_PLAYGROUND_MATCH_MACHINE	Schneller Kampf: CPU-Match
+Ranking_GetWinRate	Siegesrate
+BattleSettings_Control_TargetSelectLeasthp	Niedrigste absolute KP
+MATCHING_SUCCESSFUL	Spielersuche erfolgreich!
+Login_Disclaimer_DialogConfirm	Zustimmen
+Pokemon_SkillTag_Range_001	Fläche
+OutSideBag_Sell	Verkaufen
+Chat_Page_Invite_Friend_001	Freunde einladen
+BattleSettings_Control_Camera	Empfindlichkeit
+DebrisShop_PokemonFragment	Tausch von Holowear-Tickets
+Role_Equip_Room_Goto_Beauty	Aussehen ändern
+Common_HP_1	KP
+MATCHROOM_MODE_RACE_ROOM	Normaler Kampf: Zwangloses Match
+Skill_CDText	Aufladezeit:
+NS_Settlement_Tip3	Möchtest du zur Lobby zurückkehren?
+MATCHROOM_MODE_PLAYGROUND_MATCH	Schneller Kampf:\nZufälliges Match
+GameMode_Arena1	Normaler Kampf
+FriendSys_IniviteJoinTeam	Ins Team einladen
+Settings_Audio_Music_001	Musik
+NS_HeroSortCatgLeft_001	Standard
+Settings_Audio_001	Audio
+HeroSelection_SkillRcmd_ReplaceLevel	Wenn du <color=red>Level {0}</color> erreichst, kannst du <color=red>eine</color> der folgenden zwei Attacken auswählen:
+Ranking_PMRanking_WinRateTitle_001	Siegesrate
+REVIVE_DESC_CAR_SCORE	Nicht erzielte Pkt.
+Common_Score_1	Treffer erzielen
+Settings_Audio_Sound_001	Soundeffekte
+BattleSettings_Control_TargetSelect	Priorität der Zielerfassung
+Ranking_Dan	Spieler-Rangliste
+HeroSelection_Moveset1_Text_1	Attacken-Set 1
+Profile_Defeat_Color	<color=#8250FA>NIEDERLAGE</color>
+NS_Settlement_Tip1	Möchtest du zum Hauptmenü zurückkehren?
+RoleCreate_Step3Title	Wähle deine <color=#FE9A2D>Frisur</color>.
+FriendSys_SearchResultIsNotExist	Keine Spieler gefunden.
+GMDPS_TickDmg	Schaden pro Sekunde:
+FriendSys_RequestJoinTeam	Team-Einladung anfragen
+OutSideBag_Tab3	Geschenkpakete
+Shop_DefaultSort	Standard
+Shop_PriceDownSort	Preis (absteigend)
+FriendSys_InviteDesc	Lass uns zusammen kämpfen!
+HeroSelection_HeroAlreadyChosenByOthers	Ein anderer Trainer hat sich bereits für dieses Pokémon entschieden.\nBitte wähle ein anderes Pokémon.
+NS_ExpandHeroList	Alle Pokémon
+BattleSettings_System_BrightnessHigh	Hell
+Ranking_ThumbUp	„Sehr gut!“-Rangliste
+Common_KO_001	K.O.
+Settings_Recommend_001	Empfohlen
+Shop_PreOffTime	Verfügbarkeit:
+BattleSettings_Control_CancelMode	Attackenabbruch
+Common_Save_Text_001	Speichern
+RoleCreate_NameTitle1	Willkommen auf der Aeos-Insel!
+Ranking_BeFabulousCnt	„Sehr gut!“ erhalten
+LobbySearchRoom_Content	<color=#f6bf27ff>Lobby-IDs haben {0} Ziffern. Bitte versuche es erneut</color>.
+FriendSys_ForbiddenAddSelf	Du kannst dich selbst nicht zu deiner Freundesliste hinzufügen.
+Common_No_001	Nein
+Role_Equip_BackTips	Möchtest du diese Kleidung tragen?
+Pokemon_OverView	Übersicht
+MATCHROOM_MODE_PLAYGROUND_ROOM	Schneller Kampf: Zwangloses Match
+Settings_Control_001	Steuerung
+Pokemon_Avatar_Title_2	Holowear
+Friend_AddFriend_BulkOperations_001	Mehrere auswählen
+HeroSelection_SkillRcmd_ChooseTag	Automatisch
+BattleSettings_Control_Vibrate	Vibration
+Shop_PreSale	Bald verfügbar!
+FriendSys_BulkOperationsTips	Wähle mehrere Anfragen aus.
+GMDPS_MagicDmg	Attacken-Schaden:
+OutSideBag_Tab4	Verbrauchbare Items
+HeldItem_2	Getragene Items
+TrainerItem_21	Kampf-Items
+Ranking_Global	Global
+Operation_System_Use_001	Verwenden
+Settlement_ReStart	Erneut versuchen
+Hud_BufferEffectDizzy	Handlungsunfähig
+RoleCreate_Step5Title	Wähle deine <color=#FE9A2D>Haarfarbe</color>.
+matchroomrank_MasterScoreRankNotInRank	Ohne Rang
+RoleCreate_Named_Input_001	Trainer-Namen eingeben
+Ranking_PlayerScore	Gesamtpunkte (Rangkämpfe)
+FriendSys_InTeam	In einem Team
+FriendSys_Search	Suchen
+OutSideBag_Tab7_Text_7	Sonstiges
+FriendSys_Ignore	Ablehnen
+PokemonBox_GetPokemonTips	Du musst zuerst die Unite-Lizenz für dieses Pokémon besitzen.
+HeroSelection_FreeTagText	Geliehen
+Operation_System_Filter_001	Filter
+HeroSelection_BranchAdjust_Lower	Ich gehe zur unteren Route!
+MATCHROOM_ROOM_ID	Lobby-ID:
+Mail_GetAll	Alle empfangen
+Friend_AddFriend_InviteList_001	Anfragen
+FriendSys_FriendInvite	Freundschaftsanfragen
+FriendSys_MyFiend	Freunde
+Shop_NotOwn	Nicht im Besitz
+TalentGrowthReplaceLearningMiddleText	Auswahl
+FriendSys_ExactSearchResults	Suchergebnisse (exakte Treffer)
+Ranking_NoRank	－
+OUTSIDEBAG_NS_USE_CONFRIM	Möchtest du dieses Item einsetzen?
+Shop_Shop6	Items
+BattleSettings_Control_AtkModeAdvance	Fortgeschrittene Steuerung
+BattleSettings_Control_AtkMode	Angriffssteuerung
+MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	Aktueller Rang
+Pokemon_OtherDes_Second_001	Sek.
+Energy_Lottery_MultiDraw	{0}-mal eintauschen
+Shop_TimeH	{0} Std. 
+Profile_Time_Min	Min.
+Login_GameStart_Text_001	Start
+Shop_TimeD	{0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" ] 
+OUTSIDEBAG_SELL_SUCCESS_TIPS	Deine Auswahl wurde verkauft.
+MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	Höchster Rang während dieser Saison:
+Friend_HaveNoFriend_001	Die Liste ist leer.
+Settings_Logout	Abmelden
+Settings_AudioRelated_001	Ton
+RoleCreate_InputHolder	Bitte gib einen Trainer-Namen ein.
+Settings_ToggleOff_001	Aus
+Shop_PriceUpSort	Preis (aufsteigend)
+Energy_DuplicatePropReplacement	Duplikate werden zu Folgendem umgewandelt:
+MATCHROOM_ROOM_CHANGEPOS_OK	Position gewechselt
+HeroSelection_SavedAsUserDefined	Neues Attacken-Set gespeichert.
+GMDPS_CtrlTimeLen	Störungsdauer:
+LobbySearchRoom_Title	Lobby-ID-Fehler
+Settlement_Treatment	Heilung
+NewbieChallenge_FinishBtn_Tips_001	Abgeschlossen
+Settings_VolumeHigh	Hoch
+FriendSys_ComeFrom	Von:
+TrainingGM_CloseAI	Angriffe
+FriendSys_FromRoom	Voriges Team-Mitglied
+Energy_Probability	Erscheinungsrate
+MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Belohnungen werden nach Ende einer Saison vergeben und basieren auf deinem höchsten erreichten Rang.
+PokemoBox_GainTime_001	Nach Erhalt
+Operation_System_PrizeDetail_001	Belohnungsdetails
+Quality_Highest	Maximal
+MATCHROOM_QUITE_ROOM_RETIREMENT	Speichern und zum Menü zurückkehren
+BattleSettings_System_BrightnessLow	Dunkel
+Operation_System_BuyTips	Tausch
+FriendSys_SelfTeam	Verbündetes Team
+Shop_Price	Preis
+Tutorial_Newbie_RewardHero_Congrats_001	Erhalten!
+FriendSys_InBatting	Am Kämpfen
+Training_GM_Invincible_001	Unverwundbar
+Settlement_Common_Button_Continue_001	Weiter
+PokemonBox_Follow_Text_001	Favorit
+PokemoBox_SetFollowSucess	Du hast dieses Pokémon zum Favoriten gemacht.
+Setting_LanguageChange	Ändern
+MATCHROOM_VS	<size=22>{0}</size> <size=20>VS.</size> <size=22>{1}</size>
+Friend_AddFriend_NeverAccept_001	Anfragen blockieren
+Shop_Shop4	Betreten
+TrainingGM_LevelUp	Level +1
+Friend_AddFriend_HasBeenFriend_001	Dieser Trainer befindet sich bereits auf deiner Freundesliste.
+Shop_Shop2	Modeartikel
+Shop_ItemDetail	Details:
+Common_Loading	Ladevorgang
+PkmEquipCategory_All	Alle
+BattleSettings_Control_Controller	Passe die horizontale Ausrichtung des Steuerungs- und Attackenfelds an.
+FriendSys_LastOnlineMinuteAgo	Vor {0} [Grm:Qty S="Minute" P="Minuten" ] online
+Login_btnPWAuth_001	Anmelden
+Energy_Item_UnUse_001	Entfernen
+System_Quick_Btn_001	Schnell
+Button_GetRewad_001	Erhalten
+Settings_UIFrame_Middle_001	Mittel
+Common_PokemonMove	Attacken
+Login_btnTouristAuth	Gast
+OutSideBag_SellTip	Dieses Item kann nicht verkauft werden.
+Hud_ImmuneControl	Störungsschutz
+TrainnerInfo_EvenlyScore_001	Punkte (Durchschnitt)
+RoleCreate_NameTip1	Bitte gib einen Trainer-Namen ein.
+RoleCreate_NameTip2	Möchtest du diesen Trainer-Namen verwenden?
+Profile_Victory_Color	<color=#E68B45>SIEG</color>
+Hud_BufferEffectImprisonment	Bewegungsunfähig
+BattleResync	Verbindung wird wiederhergestellt...
+TalentGrowthReplaceLearningPanelTitle2	Eine der zwei unten stehenden Attacken kann erlernt werden.
+NewbieGift_TitleDesc	Der Anmeldebonus wird täglich um 02:00 Uhr (MESZ) aktualisiert.\nMelde dich an, um ihn zu erhalten!
+BattleSettings_Control_SkillLock	Attacken-Zieleinstellungen
+Switch_UseItemNum_Confirm	Wie viele Exemplare des Items {name1} möchtest du einsetzen?
+BattleSettings_Control_TitleSkillOp	Attackensteuerung
+Ranking_ChangeSuccess	Wechsel erfolgreich.
+RoleCreate_RoleConfirm	Möchtest du diese Angaben bestätigen?
+OUTSIDEBAG_NS_SELL_CONFRIM	Möchtest du deine Auswahl verkaufen?
+PokemonBox_PutTime_Text_001	Nach Erscheinen
+FriendSys_InviteJoinMyRoom	Lade mich in dein Team ein!
+BattleSettings_Control_TitleSkillOp2	Position der Felder (horizontal)
+Back2Login	Möchtest du zum Anmeldebildschirm zurückkehren?
+Setting_LanguageSelect	Sprachauswahl
+Lobby_BattleExitAbnormallyTitle_GameEnd_001	Der Kampf ist vorbei.
+NewbieGift_RewarDate	Tag <color=#FFF94A>{0}</color>
+MATCHROOM_ROOM_WAIT_SETTLEMENT	Berechnung läuft...
+TalentGrowth_SkillDetails_001	Attacken-Details
+Settlement_ErrorTips	Die verfügbare Zeit wurde überschritten. Du kehrst zum Hauptmenü zurück.
+FriendSys_InviteFriendDesc	Das war ein guter Kampf! Lass uns Freunde werden, damit wir wieder einmal zusammen spielen können!
+RoleEquipPage_NoEquip	Es sind keine Modeartikel vorhanden.
+BattleSettings_Control_TitleBasic	Grundlegende Steuerung
+Beauty_Quit_Text	Nicht gespeicherte Änderungen gehen verloren. Trotzdem fortfahren?
+Shop_PreSaleTime	Erhältlich in:
+Mail_SendTime_FewDaysAgo_001	Vor {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tagen" ]
+MATCHROOM_MODE_RACE_MATCH	Normaler Kampf:\nZufälliges Match
+MATCHROOM_REMOVE_PLAYER	Aus Lobby entfernen
+Signal_Warning	Achtung!
+Friend_AddFriend_IgnoreAll_001	Alle ablehnen
+Lobby_Search	Lobby-Suche
+Friend_SegmentName_001	Kein Rang
+Activity_Task_Status_GetRewardSuccess	Bereits erhalten
+FloatWord_NotHaveTarget	Kein Ziel
+Settings_QualityWarning	Diese Einstellung wird nicht empfohlen. Möchtest du sie trotzdem übernehmen?
+NS_PayMethods	Wogegen möchtest du eintauschen?
+matchroomrank_invite_division_txt	Zulässige Ränge: {0}
+URL_Jump	Hier tippen
+EnergyPrizePage_OtherReward	Sonstiges
+FriendSys_FromBattleResult	Letzter Kampf
+Hud_BufferEffectFrozen	Gefroren
+Chat_Type_Room_001	Lobby
+MATCHROOM_LEAVE_001	Lobby verlassen
+FriendSys_AcceptApplication	Freundschaftsanfragen erhalten ein/aus
+Mail_Type_System	System
+Beauty_ButtomTips	Diese Auswahl wird dein Aussehen verändern.
+BattleSettings_Control_AtkModeBasic	Standardsteuerung
+RoleCreate_Step4Title	Wähle dein <color=#FE9A2D>Outfit</color>.
+Mail_EmptyMailTips	Es sind keine Nachrichten vorhanden.
+FriendSys_FriendOnline	Freunde online: {0}/{1}
+Role_Equip_Room_Beauty_5	Aussehen
+TalentGrowth_ReplaceLearning_PanelTitle1	Lv. <size=48>{0}</size>
+Mail_DeleteAll	Alle löschen
+TrainingGM_MyPokemon	Verbündetes Pokémon
+FriendSys_DeletaFriendTips	Möchtest du <color=#FF0000>{0}</color> aus deiner Freundesliste entfernen?
+Settlement_FinalPage_Button_ReturnRoom_001	Zur Lobby zurückkehren
+Mail_Type_Personal	Freunde
+Settlement_Player_Win_001	Sieg
+Settlement_Level	Level {0}
+TalentGrowthMutexLearningBtnText1	Lv. <size=30>{0}</size>\nLv. <size=30>{1}</size>
+Chat_Covention_Agree_001	Annehmen
+BattleSettings_SkillMargin	Attackenfeld-Position (horizontal)
+Mail_ConfirmDeleteMultipleMails	Möchtest du alle gelesenen Nachrichten löschen?
+HeroSelection_BranchAdjust_Upper	Ich gehe zur oberen Route!
+FriendSys_DenyInvite	{0} hat deine Einladung abgelehnt.
+Login_NS_Help_Text_001	Hilfe
+OutSideBag_ItemSell_Title	Item verkaufen
+Friend_SearchFriend_SearchTips_001	Bitte gib die Trainer-ID ein, nach der du suchen möchtest.
+InBattle_KOReviewWidget_RevivingTips_001	Kehrt zurück...
+Mail_ReadAll	Alle als gelesen markieren
+Operation_System_LockerRoom_001	Kleiderschrank
+BattleSettings_Control_AutoAtk	Automatische Standardangriffe
+MATCHING_ExitTip	Möchtest du die Spielersuche abbrechen?
+HeadFrame_Goto_Acquired_001	Erhalten
+BattleSettings_Control_Camera_Slow	Niedrig
+TrainnerInfo_RandomMatch_001	Zufälliges Match
+Lobby_BattleExitAbnormallyContent_GameEnd	Die Ergebnisse des Kampfes kannst du über die Trainer-Info unter „Kampfchronik“ einsehen.\nHinweis: Da der Kampf nicht ordnungsgemäß beendet wurde, konnte er möglicherweise nicht korrekt aufgezeichnet werden.
+Mail_ConfirmDeleteSingleMail	Möchtest du diese Nachricht löschen?
+InBattle_RetryReCon	Die Verbindung konnte nicht wiederhergestellt werden.
+BattleSettings_Control_CancelMode_CancelSkill	Abbrechen
+RoleCreate_NameLabel	Trainer:
+FriendSys_SendFinish	Anfrage versendet
+RankInfoWgt_ScoreReason3	Rangabstiegsschutz: −{0}
+RankInfoWgt_ScoreReason2	{0}er-Siegesserien-Bonus: +{1}
+BattleSettings_Control_Controller_Adjust	Anpassen
+Settlement_Time_Min	{0}:{1}
+Settings_System_001	System
+Operation_System_Notice_001	Mitteilungen
+BattlePass_SeasonHalf_Down_001	2. Hälfte der Saison
+BattlePass_TreasureBox_001	Maximallevel-Belohnung
+BeautyShop_Item_Current_001	Derzeit
+Operation_System_Change_001	Austauschen
+Common_PMChose_Title_001	Pokémon auswählen
+Observe_VS_001	VS.
+RankMatch_RankAward_Getaward_Tips_001	Voraussetzungen:
+OutSideBag_Count_Text_001	Im Besitz:
+Profile_MatchDetails_001	Details
+Settlement_ReportPage_Inputtext_Tips_001	Bitte nenne den Grund für diese Meldung (maximal 140 Zeichen).
+Settlement_ReportPage_Chose_Tips_001	Bitte wähle die Gründe für diese Meldung aus.
+Settlement_ReportPage_Result_Pending_Tips_001	Deine Meldung ist eingegangen. Sollte der Spieler gegen unsere Fairplay-Richtlinien verstoßen haben, wird er entsprechend bestraft.
+Settlement_ReportPage_ResultText_001	Ergebnis der Meldung: 
+Settlement_ReportPage_Result_Text_Pending_001	Überprüfung läuft
+Settlement_ReportPage_Result_Title_001	Ergebnis der Meldung
+BattlePass_Free	Kostenlos
+Common_AnyToClose_001	Tippe zum Schließen auf den Bildschirm.
+NewbieChallengeMain_MissionCompleted_GetBtn_001	Erhalten
+Lobby_SearchRoom_Content	Bitte gib eine Lobby-ID ein.
+Login_PressText_001	Drücke
+Login_StartText_001	zum Starten
+Activity_TimeFormat	{2}.{1}.{0}
+Activity_TimeInfoText	Event-Zeitraum: <color=#FFF21A>{0} – {1}</color>
+Common_SpAttack_5	Spezial-Angriff
+Common_SpDefence_6	Spezial-Verteidigung
+BATTLE_SWITCH_KEYMAP_10	Bewegen
+BATTLE_SWITCH_KEYMAP_11	Attacke zielen
+BattleSetting_SWITCH_KEYMAP_12	Attacke abbrechen
+BATTLE_SWITCH_KEYMAP_14	Karte ansehen
+BATTLE_SWITCH_KEYMAP_15	Menü öffnen
+BATTLE_SWITCH_KEYMAP_17	Minikarte
+BATTLE_SWITCH_KEYMAP_2	Attacke 1
+BATTLE_SWITCH_KEYMAP_3	Attacke 2
+BATTLE_SWITCH_KEYMAP_5	Attacke 1 erlernen
+BATTLE_SWITCH_KEYMAP_6	Attacke 2 erlernen
+Tutorial_TutorialTriggerTips_Text1_20021_7	Supersprung
+BATTLE_SWITCH_KEYMAP_8	Schneller Chat
+BattlePass_BPLevel	Kampfpass-Level
+BattlePass_ButtonGetReward	Alle erhalten
+BattlePass_ButtonGetSpecialCard	Kampfpass erhalten
+BattlePass_BuyLevelTip	<color=#ff9c00><size=30>{0}</size></color> Level
+BattlePass_BuyLevel_AddExp	+{0} Kampfpass-Level
+BattlePass_BuyLevel_Success	Der Tausch war erfolgreich! Dein Kampfpass befindet sich nun auf Level[Grm:nbsp ]{0}!
+BattlePass_BuyPassElitePassTitle	Premium-Kampfpass+
+BattlePass_BuyPassNormalPassTitle	Premium-Kampfpass
+BattlePass_BuyPassSuccess	Der Tausch war erfolgreich!
+BattlePass_ChallengeTaskCnt	Abgeschlossene Saison-Missionen
+Operation_Activity_Daily_001	Tages-Mission
+BattlePass_DailyTaskCnt	Abgeschlossene Tages-Missionen
+BattlePass_Expired_Tips_001	Abgelaufen
+BattlePass_GetRewarded	Bereits erhalten
+BattlePass_GoTo	Loslegen
+BattlePass_HaveNoTask	Diese Missionen wurden noch nicht freigeschaltet.
+BattlePass_HistoryTitle	Saisonchronik
+BattlePass_LevelBought	Level-Tausch
+BattlePass_LevelBuyTip	Wenn du Aeos-Juwelen eintauschst, um deinen Level <color=#ff9c00><size=20>von {0} auf {1}</size></color> zu erhöhen, erhältst du die folgenden Belohnungen:
+BattlePass_PayDescription	<color=#FFF21A><size=48>Kampfpass</size></color>-Belohnungen
+BattlePass_Reward	Belohnungen
+BattlePass_RewardDetail	Belohnungsdetails
+BattlePass_RewardDetailTip	Wenn du ein Kampfpass-Geschenk öffnest, bekommst du mit einer gewissen Wahrscheinlichkeit die folgenden Belohnungen.
+BattlePass_SeasonTask	Saison
+BattlePass_SeasonTitle_Num_001	Saison {0}
+BattlePass_Task	Missionen
+BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
+BattlePass_TotalExp	Gesamte Kampfpass-Punkte
+BattlePass_TreasureBoxCnt	Erhaltene Kampfpass-Geschenke
+BattlePass_TreasureBoxCntLabel	Noch anzunehmende Kampfpass-Geschenke: <color=#FCE23D>{0}</color>/{1}
+BattlePass_TreasureBoxDescLabel	Selbst nachdem dein Kampfpass-Level das Maximum erreicht hat, erhältst du jedes Mal <color=#FF9C00>1</color> Kampfpass-Geschenk, wenn du <color=#FF9C00>{0}</color> Kampfpass-Punkte erhältst. Du kannst gleichzeitig bis zu <color=#FF9C00>{1}</color> ausstehende Kampfpass-Geschenke besitzen.
+BattlePass_Week	Woche {0}
+BattlePass_WeeklyTaskCnt	Abgeschlossene Wochen-Missionen
+BattlePass_WhetherGoto	Möchtest du diese Mission jetzt in Angriff nehmen?
+BattleSettings_Control_Aim_Aids	Zielhilfe
+BattleSettings_Control_Aim_Aids_Close	Aus
+BattleSettings_Control_Aim_Aids_Direction_Angle	Wirksamer Winkel der Zielhilfe (zielgerichtete Attacken)
+BattleSettings_Control_Aim_Aids_Dist	Wirksame Distanz der Zielhilfe (bodengerichtete Attacken)
+BattleSettings_Control_Aim_Aids_Intelligence	Intelligent
+BattleSettings_Control_Aim_Aids_Off	Zielhilfe aus
+BattleSettings_Control_Aim_Aids_Off_Direction_Angle	Unwirksamer Winkel der Zielhilfe (zielgerichtete Attacken)
+BattleSettings_Control_Aim_Aids_Off_Dist	Unwirksame Distanz der Zielhilfe (bodengerichtete Attacken)
+BattleSettings_Control_Aim_Aids_Select	Für jene, die sich noch an die Zielhilfe gewöhnen müssen.
+BattleSettings_Control_Aim_Aids_Sensitivity	Empfindlichkeit
+BattleSettings_Control_Aim_Aids_Sensitivity_Num	Empfindlichkeit der Zielhilfe
+BattleSettings_Control_Aim_Aids_Sensitivity_Select	Für jene, die mit der Zielhilfe vertraut sind.
+BattleSettings_Control_Camera_Minimap_Zoom_In	Minikarte aus
+BattleSettings_Control_Camera_Minimap_Zoom_Out	Minikarte ein
+BattleSettings_Control_Pursuit	Distanz der automatischen Verfolgung
+BattleSettings_Control_Pursuit_Normal	Standard
+Beauty_Design_Change	Verändern
+Beauty_Design_Change_Success	Dein Aussehen wurde erfolgreich verändert!
+CDN_DOWNLOAD_ERROR	Ein Verbindungsfehler ist aufgetreten. Bitte versuche es später erneut.
+ClothesBuyTips_NotSelect	Wähle ein Item aus, das du eintauschen möchtest.
+EarnLotteryEnergy	Sammle Energie, indem du an Kämpfen teilnimmst.
+Energy_Lottery_EuipItem	Energiekapsel
+NewLottery_FreeEnergyData	Wöchentliche\nEnergie
+HeroSelectionPage_AlternativeWidge_SelectWay_Defalut	Bevorzugte Route
+HeroSelectionPage_AlternativeWidge_SelectWay_Down	Untere Route
+HeroSelectionPage_AlternativeWidge_SelectWay_Mid	Zentrales Areal
+HeroSelectionPage_AlternativeWidge_SelectWay_Up	Obere Route
+TrainnerInfo_Edit_001	Bearbeiten
+PokemonBox_Moveset_NS_Title_001	Attacken-Set
+HeroSelectionPage_AlternativeWidget_SelectWay	Karte
+HeroSelectionPage_Btn_Alternative	Vorbereitung
+HeroSelection_Lack	Es wäre gut, wenn ein {0} im Team wäre.
+HeroSelection_Select_Route_Tips	Attacken-Set ändern
+HeroSelection_SkillUpgradeStr	Diese Attacke wird auf [<color=#fb7831>{1}</color>] hochgestuft, wenn das Pokémon <color=#fb7831>Level {0}</color> erreicht.
+Languages_Change_1_001	简体中文
+Languages_Change_2_001	日本語
+Languages_Change_3_001	English
+LobbyRetryConnectToRelay	Die Verbindung wird wiederhergestellt...
+Lobby_Battle	Unite-Kampf
+LoginWakeUp_Tip	Du versuchst, dich mit einem anderen Konto als beim letzten Mal anzumelden. Möchtest du mit diesem Konto fortfahren?
+Login_InputUserName	Bitte gib deine ID und dein Passwort ein.
+Login_tips2	©2021 Pokémon. ©1995-2021 Nintendo/Creatures Inc./GAME FREAK inc.\n©2021 Tencent.
+Purchase_TwoMoneyChoice_001	 und 
+MATCHROOM_ROOM_RANK_RACE_PLAYER1	Rang-Info
+MATCHROOM_ROOM_RANK_RACE_SEASON_ENDLEVEL	Finaler Rang
+MATCHROOM_ROOM_RANK_RACE_SEASON_STARTLEVEL	Anfänglicher Rang
+MatchCountDown_Go	Los!
+MatchCountDown_Ready	Fertig...
+Matching_Room_Result_Ready	{0}/{1} bereit
+Tutorial_TRAININGCAMP_SELECT_OTHER_001	Auswählen
+Buttom_Report_001	Melden
+NewbieDialogPage_SelectHero_002	Möchtest du {0} auswählen?
+Tutorial_NPCDialog_10002_1_001	Also dann, lass uns einen <color=#ff7c00>5-gegen-5</color>-Kampf mit <color=#ff7c00>anderen Trainern</color> ausprobieren! Dein Pokémon ist <color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
+Tutorial_NPCDialog_10001_1_001	Lass mich dir gleich mal die Grundlagen erklären! Dabei wird uns das [Name:PokemonName Idx="1" ] aus dem Forschungsinstitut helfen.
+BattleGMNpcInfo_Title_Effect	Daten
+BattleGMNpcInfo_Title_Prop	Status
+BattlePass_BuyPassTip	Kampfpass-Punkte, die das Limit überschreiten, werden nicht angerechnet. Möchtest du trotzdem fortfahren?
+BattleSettings_Control_CameraSkillOffset	Attackenverfolgung der Kamera
+BattleSettings_Control_CameraSkillOffsetSlider	Kamera-Bewegungsempfindlichkeit
+BattleSettings_Control_StrengthenAttack_001	Anzeige der verstärkten Angriffe
+BattleSettings_SetDefault	Zurücksetzen
+BattleSettings_SetDefaultTips_001	Möchtest du alle Einstellungen zurücksetzen?
+BattleSettings_SetDefaultTips2_NS	Die Einstellungen wurden zurückgesetzt.
+BattleSettings_SetDefault_NS	Alles zurücksetzen
+BattleSettings_System_Name	Trainer-Namen
+BattleSettings_System_Outline	Umrisse
+BattleSettings_Voice	Sprach-Chat
+BattleSettings_Voice_Headset	Empfang
+BattleSettings_Voice_HeadsetRange	Empfangsreichweite
+BattleSettings_Voice_Micro	Senden
+BattleSettings_Voice_MicroRange	Sendereichweite
+BattleSettings_Voice_Title	Sprach-Chat
+System_Activity_Title_001	Events
+Again_Input	Erneut eingeben
+AvatarTest_Backpack	Rücken-Accessoire
+AvatarTest_BodySuit	Outfit
+AvatarTest_Bottom	Beinbekleidung
+AvatarTest_HairColor	Haarfarbe
+AvatarTest_Hand	Schmuck
+AvatarTest_Hat	Kopfbedeckung
+AvatarTest_Head	Gesicht
+AvatarTest_Headwear	Kopfbedeckung
+AvatarTest_Outerwear	Jacke
+AvatarTest_Shoes	Schuhe
+AvatarTest_Socks	Socken
+AvatarTest_Top	Oberteil
+BannedGameInfo	Du kannst vorübergehend nicht an Kämpfen teilnehmen, da du eine erfolgreiche Spielersuche verlassen hast.
+BannedGameInfoDetail	Deine Teilnahme-Sperre endet in {0:D2}:{1:D2}:{2:D2}.\nNachfolgende Sperren am selben Tag dauern zunehmend länger an.
+BattleSettings_Control_SkillSensitivity	Attackenfeld-Empfindlichkeit
+BattleSettings_Help_jtpy_text1	Fixiert die Kamera.
+BattleSettings_Help_jtpy_text2	Attackenverfolgung der Kamera
+BattleSettings_Help_jtyd_text1	Du kannst die Kamera steuern und bestimmte Orte auf der Karte überprüfen, indem du mit deinem Finger neben dem Attackenfeld <color=#ffed2a>wischst</color>.
+BattleSettings_Help_AtkModeAdvance_Tips_1	Drücke <emoji=1>, um gegnerische Pokémon in der Nähe anzugreifen.
+BattleSettings_Help_ns_sdms_text3	Drücke <emoji=2>, um wilde Pokémon in der Nähe anzugreifen.
+BattleSettings_Help_ns_sdtx_text1	Zeigt Icons für alle gegnerischen Pokémon im Umkreis an. <color=#ffed2a>Neige</color> <emoji=13> in die Richtung des Icons eines Pokémon, um es anzugreifen.
+BattleSettings_Help_sdms_text2	Tippe hier, um <color=#ffed2a>wilde Pokémon</color> anzugreifen.
+BattleSettings_Help_zssd_text1	<color=#ffed2a>Schiebe Attacken auf das Icon des Pokémon</color>, auf das du die Zielerfassung richten willst.
+Settings_UIFrame_High_001	Hoch
+BattleVoiceTips_Mic2TeamMember	Du bist zu einem Kanal gewechselt, auf dem du nur mit Spielern aus deiner Lobby sprechen kannst.
+BattleVoiceTips_Mic2TeamWhole	Du bist zu einem Kanal gewechselt, auf dem du mit deinem ganzen Team sprechen kannst.
+BattleVoiceTips_MicClose	Dein Mikrofon wurde deaktiviert.
+BattleVoiceTips_NotInRoom	Der Beitritt zum Chat ist fehlgeschlagen.
+BattleVoiceTips_OpenSpeakerBeforeMic	Der Sprach-Chat muss aktiviert sein, damit dich andere sprechen hören können.
+BattleVoiceTips_OpenTeamMemberChannelCondi	Du kannst nicht zu einem Kanal nur für Spieler aus deiner Lobby wechseln.
+BattleVoiceTips_Speaker2TeamMember	Du bist zu einem Kanal gewechselt, auf dem du nur den Sprach-Chat von Spielern aus deiner Lobby empfangen kannst.
+BattleVoiceTips_Speaker2TeamWhole	Du bist zu einem Kanal gewechselt, auf dem du den Sprach-Chat des ganzen Teams empfangen kannst.
+BattleVoiceTips_VoiceChatClose	Der Sprach-Chat wurde deaktiviert.
+BattleVoice_TeamMember	Lobby
+BattleVoice_TeamWhole	Team
+Confirm_UseName	Bist du mit diesem Trainer-Namen einverstanden?
+ENM_CREDIT_DEDUCE_REASON_ACCUSATION_HANGUP	Untätigkeit im Kampf
+Credit_Deduce_Reason_3	Absichtliches Besiegenlassen
+Credit_Deduce_Reason_4	Störung von Team-Mitgliedern
+Credit_Deduce_Reason_5	Nutzung von Cheat-Tools
+DebrisShop_EmptyShopTips	Du besitzt keine Items, die du eintauschen könntest.
+Debris_Exchange_001	Eintauschen
+ENM_CREDIT_DEDUCE_REASON_NOT_CONFIRM_MATCH	Verlassen einer erfolgreichen Spielersuche
+EnergyAccelerate_Energy_EnergyNameText	Energie-Booster
+Operation_System_Using_1	In Gebrauch
+EnergyBase_Energy_CurrentEnergyText	Energietank-Status
+Energy_Center_DailyNum	Heute eingetauscht: {0}/{1}
+Energy_Center_Title_001	Energie-Belohnungen
+Energy_Rule_Title	Energie-Belohnungen
+GM_Settings_NPCInfo	Delegator-Puppe
+HEADFRAME_TYPE_PKMAVATAR	Holowear-Set
+HeadFrame_Detail_Empty_Tip	Wähle einen Rahmen auf der linken Seite aus, um dir dessen Details anzusehen.
+HeadFrame_Detail_Tip_Avatar	Durch ein Holowear-Set erhalten
+HeadFrame_Filter_Prompt_ShowText	Rahmen nach Methode des Erhalts suchen
+HeldItem_List_UnSelect_Text	Wähle ein getragenes Item aus.
+ItemUse_GetAward_ConfrimTip	Bist du mit deiner Auswahl zufrieden?
+ItemUse_GetAward_Select_ItemNumTip	Ausgewählte Items: {0}/{1}
+LeaveFashionShop	Möchtest du den Tausch abbrechen? Dadurch erhältst du keines der ausgewählten Items.
+OutSideBag_Title_001	Itembox
+Operation_System_Shop_0	Shops
+MatchRoom_Matching_BottomTip	Spieler werden gesucht...
+MatchRoom_Matching_EstimatedMathing	Geschätzte Wartezeit: {0:D2}:{1:D2}
+MatchRoom_Matching_NoEstimatedTime	Wartezeit: unbekannt
+Modify_MainOwer_Name	Möchtest du deinen Trainer-Namen zu <color=#ff7c00>{0}</color> ändern?
+Modify_MainOwer_Name_RemainTime	Dein Trainer-Name wurde am {0} geändert. Du kannst ihn erneut ändern in: <color=#ff7c00>{1}</color>
+Modify_Success	Die Änderung war erfolgreich.
+NS_Fabulous	Sehr gut!
+NewLottery_ChargingProgress	Energie
+NewLottery_EnergyOwned	Im Besitz: {0}
+NewLottery_ResidualEnergy	Verbleibende Energie
+NewLottery_RewardPreview	Energie-\nBelohnungen
+NewbieGift_Title	Willkommensgeschenk (14 Tage)
+NewbieRewardHero_Description	Wähle <color=#ff7c00>eine Unite-Lizenz</color> aus!
+OutSideBag_AoescoinDouble_Remainingtime1	{0} [Grm:Qty S="Tag" P="Tage" ]
+OutSideBag_AoescoinDouble_Remainingtime2	{0} Std.
+System_Remainingtime_Min_3	{0} Min. 
+System_Remainingtime_Sec_4	{0} Sek.
+Outsideitem_AoescoinDouble_Use1	Die Wirkung von „{0}“ wird um {1}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" Idx="1" ] verlängert.
+PersonSettle_AddSpeed	Ein Energie-Booster ist aktiv!
+PersonSettle_Energy	Aeos-Energie
+Item_Acquired_Access_001	In Events erhältlich
+PokemonBox_Assist	Unterstützung
+PokemonBox_Survival	Zähigkeit
+PokemonBox_Technical	Offensive
+Pokemon_Get_Share_Number	{0} [Grm:Qty S="Unite-Lizenz" P="Unite-Lizenzen" ] erhalten!
+Ranking_WinningCnt	Siegesserien-Rekord
+Ranking_Winning_SelectMode	Die Siegesserien-Rangliste welches Kampfmodus möchtest du einsehen?
+Recharge_Gem_1	Kostenpflichtig
+Recharge_Gem_2	Kostenlos
+Pay_Gem_Buy_001	Aeos-Juwelen kaufen
+Refrash_Time_Tip	Damit kannst du deinen Trainer-Namen ändern. Du kannst den Namenswechsler nur einmal alle <color=#ff7c00>{0}</color>[Grm:nbsp ]Tage einsetzen.
+Operation_System_BtnKnow_001	Schließen
+Report_Feedback_Tips	Konten mit weniger als 80 Fairplay-Punkten können nicht mehr an Rangkämpfen teilnehmen. Mit weniger als 60 Fairplay-Punkten ist die Teilnahme an Normalen Kämpfen im Kampfmodus „Zufälliges Match“ nicht mehr möglich. Denk daran, dich in Unite-Kämpfen deinen Mitspielern gegenüber stets fair zu verhalten.
+Report_Title	Meldung von <color=#ff7a32>{0}</color>
+Room_Dismiss_Timeout	Die Lobby wurde geschlossen, da die erlaubte Inaktivitätszeit überschritten wurde.
+Room_Dismiss_UpdateServer	Das Erstellen der Lobby ist fehlgeschlagen. Bitte versuche es später erneut.
+Settings_Switch	Knopfbelegung
+Settings_Switch_ConfirmTips	Möchtest du alle Steuerungseinstellungen auf den <color=#FF7E00>Standard</color> zurücksetzen?
+Settings_Switch_Reset	Alle zurücksetzen
+Settings_Switch_ResetToDefalut	Die Steuerungseinstellungen wurden auf den Standard zurückgesetzt.
+Settings_Switch_SaveSuccess	Gespeichert
+Settings_Switch_Swap	Die Steuerungseinstellungen wurden geändert.
+Settings_UIFrameTarget	Bildwiederholrate (FPS)
+Settings_VolumeLow	Niedrig
+Common_Share_001	Teilen
+Settlement_Player_Pokemon	Anfängerbonus
+Share_Page_Level_Up	Levelaufstieg!
+Operation_Share_UnLock_001	Neue Funktion freigeschaltet
+Shop_Common_Description	Im Aeos-Supermarkt werden Modeartikel und andere Items verkauft.
+Shop_Filter_Content	Wähle die Filteroptionen aus.
+Shop_Filter_SortType	Wähle die Sortierungsoptionen aus.
+Shop_Purchase_Limited	Erhältliche Anzahl ist begrenzt
+Shop_Purchase_Limited_Tips	Du besitzt bereits die maximale Anzahl an Exemplaren dieses Items.
+Shop_Shop1	Unite-Kampfbüro
+Shop_Shop3	Zircos Holowaren
+Shop_Unselect_Item	Wähle ein Item aus.
+Common_ProfanityWord_Tips_1	Es sind unzulässige Wörter enthalten.
+Switch_TargetNull	Nichts
+TRAININGCAMP_DESC	Lerne die Regeln kennen und übe das Kämpfen.
+TRAININGCAMP_DES_ISLAND	Lerne die Regeln und Steuerung kennen.
+TRAININGCAMP_DES_PRATICE	Übe das Kämpfen mit Pokémon.
+Tutorial_TRAININGCAMP_TITLE_001	Tutorial
+TRAININGCAMP_START_CONFIRM	Möchtest du das Übungsgelände betreten?
+TRAININGCAMP_SUBTITLE	Es gibt insgesamt <color=#000000>{0} Tutorials</color>!
+TRAININGCAMP_SWITCH_TIP	Berühre dein Icon und das deines Trainingspartners, um das jeweilige Pokémon auszuwählen.
+Operation_System_MaxLevel_001	Maximaler Level
+TrainerJourney_Newbie_Pokemon	Wählst du ein Pokémon mit diesem Icon, erhältst du <color=#FFF94A>{0}</color> [Grm:Qty S="zusätzlichen Kampfpunkt" P="zusätzliche Kampfpunkte" ].
+TrainerJourney_Title	Trainer-Level
+TrainerLevelUp	Trainer-Levelaufstieg
+Voice_Nodevice_Forbidden	Der Sprach-Chat kann nicht genutzt werden, da kein Gerät zur Audioeingabe gefunden wurde.
+Voice_Open_Forbidden	Der Sprach-Chat kann nicht genutzt werden, da sich niemand in deinem Team befindet.
+Wrong_Platform_Tip	Falsche Plattform. Möchtest du dich erneut anmelden?
+NewbieChallenge_GetRewardTips_001	Belohnung erhalten
+PkmTicket_Name_001	Unite-Lizenz
+PkmTicket_Name_Plural_001	Unite-Lizenzen
+Avatar_Refresh_Notice	Die Vorschau wird zurückgesetzt. Möchtest du trotzdem fortfahren?
+BannedGameTip	Konto-Einschränkungen
+BattlePass_BPLevelStr	Level: {0}
+BattlePass_BoxExp	<color=#FF9C00>{0}</color>/{1}
+BattlePass_CurrentTaskFinishCount	{0}<color=#4D8E96>/{1}</color>
+BattlePass_Exp	<color=#FF9C00>{0}</color><color=#000000>/{1}</color>
+BattlePass_Level	Kampfpass-Level
+BattleSettings_Control_Aim_Aids_Direction_Angle_Max	45
+BattleSettings_Control_Aim_Aids_Direction_Angle_Min	25
+BattleSettings_Control_Aim_Aids_Dist_Max	5
+BattleSettings_Control_Aim_Aids_Dist_Min	2
+BattleSettings_Control_Aim_Aids_Off_Dist_Max	4
+BattleSettings_Control_Aim_Aids_Off_Dist_Min_001	1
+BattleSettings_Control_Aim_Aids_Sensitivity_Num_Max	10
+BattleSettings_Control_NormalAtkChaseMode_001	Automatische Verfolgung
+Chat_All_MsgStr	<color=#ffd181>{0}</color>:{1}
+Chat_Search_Friend	Freundessuche
+Connector_AuthFailed_TipText	Die Authentifizierung deines Accounts ist abgelaufen. Bitte melde dich erneut an.
+Credit_Current	Derzeitige Fairplay-Punkte
+Credit_Deduce_Reason_6	Verlassen einer erfolgreichen Spielersuche
+Credit_Level1	Ausbaufähig
+Credit_Level2	Mittelmäßig
+Credit_Level3	Gut
+Credit_Level4	Hervorragend
+Credit_LevelLabel1	Erhalt von Belohnungen für Fairplay-Punkte
+Credit_LevelLabel2	Kein Erhalt von Belohnungen für Fairplay-Punkte
+Credit_LevelLabel3	Keine Teilnahme an Rangkämpfen
+Credit_LevelLabel4	Keine Teilnahme an Normalen Kämpfen im Kampfmodus „Zufälliges Match“
+PlayerInfo_Credit_ScoringInterval_001	{0}-{1}
+Credit_Record	Strafen
+Credit_Record_Lab2	Kampfmodus
+Credit_Record_Lab3	Grund
+Credit_Record_Lab4	Punktabzug
+PlayerInfo_CreditPoint_Name_001	Fairplay-Punkte
+ENM_HANGUP_TYPE_MALICIOUS	Untätigkeit im Kampf (böswillig)
+ENM_HANGUP_TYPE_MILD	Untätigkeit im Kampf (kurzzeitig)
+ENM_HANGUP_TYPE_SEVERE	Untätigkeit im Kampf (langfristig)
+EnergyItemAutoUsed	Du hast einen Energie-Booster erhalten. Diesen kannst du im Menü „Energie-Belohnungen“ verwenden.
+EnergyUsedSuccessed	Ein Energie-Booster wurde verwendet. Ab dem Ende deines nächsten Kampfes erhältst du zusätzliche Energie.
+Energy_RuleDesc	Energie-Belohnungen
+EntrCard_TotleSessionCnt	Kämpfe:
+EntrCard_TotleWinRate	Siegesrate:
+EntryCard_AllSession	Alle Saisons
+TrainnerInfo_ComPkm_Menu_1	Wähle eine Saison aus.
+EntryCard_Battle_Menu2	Wähle einen Kampfmodus aus.
+EntryCard_CurSession	Aktuelle Saison
+EntryCard_FrequentlyPokemon_Current	Daten der aktuellen Saison
+EntryCard_HeadFrame	Rahmen
+EntryCard_HistoryRank	Höchster erreichter Rang
+EntryCard_HistoryVisitor	Zuletzt aufgerufen von:
+EntryCard_MatchNum	Kämpfe
+EntryCard_MyVisitor	Aufrufe
+EntryCard_Online_Time	Aktive Online-Zeit
+EntryCard_Route	Bevorzugte Route
+EntryCard_SeasonRank	Rang der aktuellen Saison
+EntryCard_Switch_btn_check	Ansehen
+EntryCard_Switch_btn_turn	Unite-Foto wenden
+EntryCard_Switch_btn_visit	Profilaufrufe anzeigen
+EntryCard_TodayVisitor	Heutige Aufrufe:
+EntryCard_Visitor	Kürzliche Aufrufe
+EntryCard_Visitor_Hour	Vor {0} [Grm:Qty S="Stunde" P="Stunden" ]
+EntryCard_Visitor_Minute	Vor {0} [Grm:Qty S="Minute" P="Minuten" ]
+EntryCard_Visitor_Month	Vor {0} [Grm:Qty S="Monat" P="Monaten" ]
+EntryCard_Visitor_Year	Vor {0} [Grm:Qty S="Jahr" P="Jahren" ]
+Entrycard_Online1_1	Täglich
+Entrycard_Online1_2	Wochentags
+Entrycard_Online1_3	Wochenends
+Entrycard_Online2_1	Morgens
+Entrycard_Online2_2	Nachmittags
+Entrycard_Online2_4	Jederzeit
+FriendSys_PlatformName	{0} ({1})
+HeldItem_Recommend_001	Empfohlene Sets
+Operation_System_LevelUp2	Verstärken
+HeldItem_CarryTypeSelect_NS	Was möchtest du mit diesem getragenen Item tun?
+HeldItem_EmptyTips	Keine getragenen Items
+HeldItem_Empty_Tips	Es wird kein Item getragen.
+HeldItem_LevelUp_Cost	Kosten:
+HeldItem_LevelUp_MaxTips	Du kannst keine Items verstärken, die sich bereits auf der maximalen Stufe befinden.
+HeldItem_LevelUp_NotEnough	Du besitzt nicht genug Item-Verstärker.
+HeldItem_LevelUp_Success	Das Item wurde verstärkt.
+HeldItem_Property_10	Ladegeschwindigkeit der\nUnite-Attackenleiste
+HeldItem_Property_14	Volltrefferquote
+HeldItem_Property_15	Volltrefferschaden
+HeldItem_Property_17	Aufladezeit
+Tutorial_TutorialTriggerTips_Text1_20010_2	KP-Wiederherstellung
+HeldItem_Property_7	Standardangriffstempo
+HeldItem_Property_8	Bewegungstempo
+HeldItem_Tab1	Getragene Items geben
+HeldItem_Tab2	Alle getragenen Items
+HeldItem_UnlockText1	Trainer-Level {0}
+HeldItem_UnlockTitle	Freischaltbedingungen
+HeroSelectionPage_NS_Phase1	Wähle ein Pokémon aus.
+HeroSelectionPage_NS_Phase2	Wähle eine Holowear aus.
+HeroSelection_LockTips	Die Vorbereitungen wurden abgeschlossen! Der Kampf wird in Kürze beginnen.
+Lobby_MultiplayerRanking	多人排位
+Tutorial_NewbieBattle_DescTitle_1_001	Training
+Lottery_Energy_Choose	Welchen Tank möchtest du verwenden?
+MATCHROOM_CHANGE_PLAYERPOS	Position wechseln
+Mail_Type_Report	Strafen
+Match_Sccessee_NoSure_PromptBox_Tips	Fairplay-Punkte können je nach Kampfmodus verdient werden, wenn du dich besonders fair verhältst:\n\nNormaler Kampf – Zufälliges Match: +2 Pkt.\nNormaler Kampf – CPU-Match: +1 Pkt.\nRangkampf: +2 Pkt.\n\nDu kannst jeden Tag bis zu 5 Fairplay-Punkte verdienen.
+NewbieChallengeMain_Top_Title	Anfänger-Herausforderung
+Npc_Agao	Zirco
+Npc_Ago_OtherIntroduce	Hier hast du ein Holowear-Leihticket. Probier's mal aus! Wenn dir Holowear gefällt, kannst du bei mir welche erhalten!
+OutsideBag_ItemNum_001	{0}
+Outside_Setting_AvatarPreview	Bewegbare Vorschau
+PokemonBox_Exchange	Eintauschen
+PokemonBox_ObtainWay_Other	Dieses Item kann nicht durch einen Tausch erhalten werden.
+PokemonBox_Obtain_None	Dies ist momentan nicht verfügbar.
+Ranking_PlayerInfo	Trainer-Info anzeigen
+Remain_TiYanTime	Läuft ab in
+ReportPage_SucessTxt1	Vielen Dank für deine Meldung. <color=#ff7c00>{0}</color> erhält folgende Strafe:
+ReportPage_SucessTxt2	Fairplay-Punkte: −{0}
+Pokemon_Fashion_Name_001	Holowear
+RoomTip_ErrRoomMatching	Das kann während der Spielersuche nicht gemacht werden.
+RoomTip_MatchCancle	Die Spielersuche wurde abgebrochen.
+Settlement_GuideLose	Versuch's noch mal!
+Settlement_GuideLose_PreDesc	未通过
+Tutorial_Settlement_GuideWin_001	Tutorial abgeschlossen!
+Settlement_LevelUp_Text1	Überprüfe deinen <color=#ffb321>Trainer-Level</color>.
+Share_OperationFailed	Während der Durchführung ist ein Fehler aufgetreten.
+Share_SaveToAlbumFail	Während des Speicherns ist ein Fehler aufgetreten.
+Share_SaveToAlbumSuccess	In der Galerie gespeichert.
+Share_ShareSuccess	Das Teilen war erfolgreich.
+Shop_Recharge_Doubled_Gift	Beim Erstkauf\nAeos-Juwelen ×2!
+Shop_Recharge_Extra_Gift	Zusätzliche\nAeos-Juwelen
+Sure_Use_PkmTiYanCard	Möchtest du diese Leihlizenz einsetzen?
+Switch_Purchase_MultiConfirm	Möchtest du deine Auswahl gegen {0} eintauschen?
+Switch_Purchase_SingleConfirm	Möchtest du {1} [Grm:Qty S="Exemplar" P="Exemplare" Idx="1" ] des Items gegen {0} eintauschen?
+TalentGrowthOccupationType	<color=#000000>{0}</color>
+TrainerItemSelectPage_Title	Kampf-Item auswählen
+TrainerItem_Skill_CD	Aufladezeit: {0} Sek.
+TrainerJourney_Tips_Item	Um diese Belohnungen freizuschalten, musst du mehr Kampfpunkte in Kämpfen sammeln.
+Use_Avatar_Tip	Dir fehlt die nötige Unite-Lizenz, um diese Pokémon-Holowear zu verwenden.
+Use_Time_Ntf	Dieses Item verliert in weniger als fünf Minuten seine Wirkung.
+Name_ChangeCard_001	Namenswechsler
+SystemUnlock_Tips	Das Erreichen von Trainer-Level {0} schaltet Folgendes frei: {1}.
+ui_BattleSettingsPage_CameraSkillOffset_HighText	Fern
+ui_BattleSettingsPage_CameraSkillOffset_LowText	Nah
+Settings_Camera	Kamera-Empfindlichkeit
+MATCHROOM_ROOM_TIMELIMITED_MAP	Kampf möglich
+Lobby_PreMatch	Vorbereitung
+InBattle_SettingWidget_SurrenderTimesUsedUp	Du kannst nicht erneut versuchen aufzugeben.
+InBattle_SettingWidget_SurrenderTimesRemain	Noch {0}-mal
+InBattle_SettingWidget_SurrenderButton	Aufgeben
+InBattle_Info_EnemySurrenderedTips	Das gegnerische Team hat aufgegeben. Dein Team gewinnt!
+InBattle_Info_AllySurrenderedTips	Dein Team hat aufgegeben. Das gegnerische Team gewinnt!
+InBattle_Function_SurrenderPanelTitle	Aufgeben?
+InBattle_Function_NSSurrenderPanelButtonInfo	Halte <emoji=15> gedrückt, um abzustimmen.
+DebrisShop_RoleDebrisDeficiency	Du hast nicht genügend Modetickets.
+DebrisShop_PurchasePrompt	<color=#fb7831>{0}</color> gegen <color=#fb7831>{1}</color> eintauschen?
+DebrisShop_AvatarFragment	Tausch von Modetickets
+Credit_Deduce_Reason_1	Untätigkeit im Kampf
+BattleSettings_System_CDDecimal	Dezimalwert der Aufladezeit
+BattleSettings_Control_Aim_Aids_Title	Zielhilfe-Einstellungen
+Newbie_TitleDesc1	0
+Activity_Task_Offline	Event wird geladen...
+Chat_Ask_Clear_Friend_History	Möchtest du den Chat-Verlauf löschen?
+Chat_Block_Prompt_Text_001	Möchtest du {0} blockieren?
+Chat_Cancel_Block_Prompt_Text	Möchtest du {0} entblocken?
+Chat_Clear_Friend_History	Chat-Verlauf löschen
+Chat_NS_Menu_LookUp_Friend_Info	Spielerinformationen
+Chat_NS_Menu_Private	Privater Chat
+Chat_Page_Block_001	Blockieren
+Chat_Page_Block_002	Blockieren
+Chat_Page_Btn_Send_Emoji	Sticker
+Chat_Page_Cancel_Block_001	Entblocken
+Chat_Page_Hint_Friend_Together_Not_Enough	Du kannst den privaten Chat nur mit Freunden nutzen, mit denen du mindestens 5-mal gekämpft hast. ({0}/5)
+Chat_Page_Hint_No_Friend	Es sind keine Freunde zum Chatten verfügbar.
+Chat_Page_Input_Field_Placeholder	Tippe hier, um zu chatten (maximal 49 Zeichen).
+Chat_Page_Look_Up_Card	Profil
+Chat_Page_Player_Enter_Room	[System] {0} hat den Chat betreten.
+Chat_Page_Player_Leave_Room	[System] {0} hat den Chat verlassen.
+Chat_Page_With_Friend	Chat mit <color=#ffc850>{0}</color>
+Chat_Picture_001	Bild
+Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分のチャット記録が資料としてアップロードされます。
+FunctionEntryOnNS_GMEntryButton	Übungsoptionen
+FunctionEntryOnNS_ScoreButton	Anzeigetafel
+GeneralTimeFormatDate	{2:D2}.{1:D2}.{0:D4}
+HeldItem_RecommendEquip_Tips1	Du besitzt die getragenen Items aus diesem empfohlenen Set nicht.
+HeldItem_RecommendEquip_Tips3	Aus diesem empfohlenen Set wurden nur die getragenen Items übernommen, die du besitzt.
+HeldItem_RecommendEquip_Tips4	Du hast nicht genügend Platz für diese getragenen Items.
+HeldItem_RecommendEquip_Tips5	Die getragenen Items aus diesem empfohlenen Set konnten nicht übernommen werden.
+HeldItem_RecommendEquip_Type0	{0}-Profi
+NS_PurchaseResultTips_Coupons	Dafür benötigst du <color=#ff7a32>{1}</color> weitere <color=#ff7a32>{0}</color>. Möchtest du Aeos-Juwelen kaufen?
+NS_PurchaseResultTips_Dimond	Dir fehlen <color=#ff7a32>{1}[Grm:nbsp ]{0}</color>. Möchtest du dem Tausch <color=#ff7a32>{2}[Grm:nbsp ]{3}</color> hinzufügen, um ihn abzuschließen?
+NewLottery_NoSpeedUpItem	Keine Energie-\nBooster vorhanden
+NewLottery_PayEnergyData	Bonusenergie
+NewbieChallengeMainPage_NS_Rules	Regeln
+NewbieChallengeMain_ChallengeWidget_Title	Tag {0}: Missionen und Belohnungen
+NewbieChallengeMain_Top_Subtitle	Verdiene viele Belohnungen!
+NewbieChallengeMain_Top_Time_ChallengeOver	Die Herausforderung endet in {0} [Grm:Qty S="Tag" P="Tagen" ] {1} Std. {2} Min.
+NewbieChallengeMain_Top_Time_EntranceClosed	Die Belohnung ist noch für {0} [Grm:Qty S="Tag" P="Tage" ] {1} Std. {2} Min. verfügbar.
+NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	Belohnung ansehen
+NewbieChallengeTaskDetailChallengeWidget_NS_ChooseOperation	Was möchtest du tun?
+NewbieChallenge_Entrance_name	Herausforderung
+NewbieChallenge_Entrance_tips	Versuche dich nun an den Missionen für <color=#ff9000>Tag {0}</color>!
+Login_Tourist_Text_001	Gastkonto
+SettleBoardInBattle_Score	+{0}
+Shop_NoItem_Sold	Es sind keine Items verfügbar.
+TrainerLevelUp_UnlockName_Item	Du kannst Items erhalten.
+UnopenRechargeFunction	Der Kauf von Aeos-Juwelen wurde nicht freigeschaltet.
+BattleSettings_Help_Confirm	Schließen
+BattleSettings_Help_qhpg_text1	Eine <color=#ffed2a>Leiste wird angezeigt</color>, die angibt, wann ein Standardangriff zu einem verstärkten Angriff wird.
+Global_BirthdayInputPage_BirthdayDefautText	- -
+Chat_Covention_Url	https://www.apppokemon.com/pokemon-unite/chat/chat001/de/
+Global_AgreementPage_PrivacyPolicy	Datenschutzerklärung
+Global_AgreementPage_PrivacyPolicyAgree	Ich stimme zu.
+Global_AgreementPage_ReadUserAgreementTips	Bitte lies dir zuerst die Nutzungsbedingungen durch.
+Global_AgreementPage_Title	Nutzungsbedingungen und Datenschutzerklärung überprüfen
+Global_AgreementPage_UserAgreement	Nutzungsbedingungen
+Global_AgreementPage_UserAgreementAgree	Ich stimme zu.
+Chat_Ban_Prompt	Dein Benehmen hat gegen unsere Nutzungsbedingungen verstoßen, weshalb deine Chat-Funktion für 7[Grm:nbsp ]Tage gesperrt wird. Bitte schau dir für weitere Informationen unsere Nutzungsbedingungen an:\n\nhttps://www.apppokemon.com/pokemon-unite/kiyaku/rule/
+Chat_Report_Operation	Unangemessenen Chat-Inhalt melden
+Chat_Report_Success_Tip	Deine Meldung ist eingegangen.
+RoleCreate_RealInfo	Verwende nicht deinen echten Namen oder Informationen, die deine Identität preisgeben könnten.
+Settlement_Damage	Zugefügter Schaden
+Settlement_Hurt	Erlittener Schaden
+RankMatch_SeasonAward_TitleText_001	Belohnungen für\nSaison {0}
+Text_DmgNum_Split	[Grm:nbsp ]
+Text_Num_Split	.
+Operation_System_LookUp_001	Ansehen
+Chat_Covention_Title	Chat-Nutzungsbedingungen
+Chat_Covention_Content	Durch die Nutzung dieses Spiels stimmst du unseren Nutzungsbedingungen und Verhaltensregeln zu. Diese beinhalten eine Liste an unerlaubten Handlungen, die die Sicherheit unserer Nutzer garantieren sollen. Die Regeln werden durch automatisierte Prozesse und in einigen Fällen menschliche Moderatoren durchgesetzt. Durch die Nutzung des Sprach- und Text-Chats stimmst du zu, dass deine Chat-Aktivität sowohl durch automatisierte Prozesse sowie Moderatoren überprüft werden darf. Wenn du dies nicht möchtest, kannst du weiter unten deine Zustimmung widerrufen. In diesem Fall hast du keinen Zugriff auf die Funktionen des Sprach- und Text-Chats. Du kannst die Chat-Funktionen auch in den Einstellungen des Spiels aktivieren oder deaktivieren.
+Login_btnReportIssue	お問い合わせ

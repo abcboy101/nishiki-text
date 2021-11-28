@@ -1,0 +1,101 @@
+Tutorial_NPCDialog_RoleName1_001	Erby
+Tutorial_NPCDialog_RoleName2_001	Profesora Ósfora
+Tutorial_NPCDialog_10000_1_001	¡Bienvenid[Grm:Gen M="o" F="a" ] a <color=#ff7c00>Æos</color>! Me llamo <color=#ff7c00>Ósfora</color> y soy la directora del Instituto Æos.
+Tutorial_NPCDialog_10000_2_001	Me dedico a <color=#ff7c00>investigar</color> la misteriosa energía que rezuma esta isla... La llamada <color=#ff7c00>energía Æos</color>.
+Tutorial_NPCDialog_10000_3_001	Acabas de llegar, ¿verdad? Déjame adivinar... Eres un[Grm:Gen F="a" ] <color=#ff7c00>Entrenador[Grm:Gen F="a" ] Pokémon</color> que ha venido atraíd[Grm:Gen M="o" F="a" ] por los rumores acerca de los <color=#ff7c00>Combates Unite</color>, ¿no es así?
+Tutorial_NPCDialog_10000_4_001	Los <color=#ff7c00>Combates Unite</color> son combates Pokémon en los que se utiliza la <color=#ff7c00>energía Æos</color>. Si quieres participar, deberías conocer sus <color=#ff7c00>reglas</color>.
+Tutorial_NPCDialog_10000_5_001	Si no te importa, le cedo la palabra a mi compañero <color=#ff7c00>Erby</color> para que te dé las explicaciones pertinentes.
+Tutorial_NPCDialog_10000_6_001	¡Déjelo en mis manos, Profesora Ósfora! Encantado de conocerte.\nNecesitas que te echen un cable con los Combates Unite, ¿verdad?
+Tutorial_NPCDialog_11000_1_001	¡Bienvenid[Grm:Gen M="o" F="a" ] al <color=#ff7c00>área de entrenamiento</color>! Aquí aprenderemos las nociones básicas de los Combates Unite.
+Tutorial_NPCDialog_11000_2_001	Los <color=#ff7c00>Combates Unite</color> son combates Pokémon que se disputan por equipos. El ganador se decide según la puntuación alcanzada al final de la batalla.
+Tutorial_NPCDialog_11000_3_001	Lo primero es lo primero: aprendamos a desplazarnos por el mapa.
+Tutorial_NPCDialog_11001_2_001	Si depositas en una de las <color=#ff7c00>bases</color> del equipo rival la <color=#ff7c00>energía Æos</color> que hayas reunido en tu Unite Ball, la <color=#ff7c00>puntuación</color> de tu equipo aumentará.
+Tutorial_NPCDialog_11001_5_001	¡Marca un <color=#ff7c00>tanto</color> con la energía Æos que has acumulado en la Unite Ball!
+NPCDialog_Text_11003_1_001	¡Bonito <color=#ff7c00>tanto</color>! ¡Sigue acumulando <color=#ff7c00>energía Æos</color> para aumentar tu <color=#ff7c00>puntuación</color>!
+Tutorial_NPCDialog_11004_1_001	¡Oh, no! ¡El [Name:PokemonName Idx="1" ] del equipo rival ha venido a <color=#ff7c00>defender su base</color>!\n¡Derrótalo!
+Tutorial_NPCDialog_11005_1_001	¡Qué buen tanto! ¿Te apetece ir al <color=#ff7c00>estadio</color> para practicar un rato en equipo?
+Tutorial_NPCDialog_12000_1_001	Este es el <color=#ff7c00>Estadio Mare</color>, donde también se disputan Combates Unite oficiales. La zona morada corresponde a la <color=#ff7c00>zona aliada</color>, mientras que la naranja es la <color=#ff7c00>zona rival</color>.
+Tutorial_NPCDialog_12001_1_001	Esta es una de las <color=#ff7c00>bases del equipo rival</color>. Cuando hayas acumulado energía Æos, ¡ven aquí para marcar un <color=#ff7c00>tanto</color>!
+Tutorial_NPCDialog_12002_1_001	Esta es una de las <color=#ff7c00>bases de tu equipo</color>. En ella podrás <color=#ff7c00>recuperar PS</color>, ¡así que pásate por aquí cuando estés en aprietos!
+Tutorial_NPCDialog_12003_1_001	¿Qué te parece si disputamos un combate por equipos de prueba? ¡No te preocupes y diviértete, que yo te aconsejaré cuando toque!
+NPCDialog_Text_12003_2_001	Recuerda: gana el equipo que haya <color=#ff7c00>obtenido más puntos</color> cuando se <color=#ff7c00>acabe el tiempo</color>. ¡Mucha suerte!
+Tutorial_NPCDialog_12003_3_001	Tu [Name:PokemonName Idx="1" ] de préstamo empezará como un <color=#ff7c00>[Name:PokemonName Idx="2" ] de Nv.[Grm:nbsp ]1</color>, pero irá <color=#ff7c00>subiendo de nivel</color> durante el combate y <color=#ff7c00>evolucionando</color>.
+Tutorial_NPCDialog_12003_4_001	Al inicio de un combate, tu prioridad debería ser derrotar <color=#ff7c00>Pokémon salvajes</color> para reunir energía Æos.
+Tutorial_NPCDialog_12004_1_001	¡Tu Pokémon se está quedando sin <color=#ff7c00>PS</color>! Ve a una <color=#ff7c00>base de tu equipo</color> para curarte.
+Tutorial_NPCDialog_12005_1_001	¡Ahí va! Acabas de entrar en una <color=#ff7c00>velozona enemiga</color>. Las del equipo rival reducen tu velocidad de desplazamiento, mientras que las de tu equipo la aumentan. ¡Sácales partido!
+NPCDialog_Text_12006_1_001	¿Te lo estás pasando bien? ¡Veo que tu Pokémon ha <color=#ff7c00>evolucionado</color> a [Name:PokemonName Idx="1" ]!
+Tutorial_NPCDialog_12006_2_001	Los Pokémon reciben puntos de experiencia cada vez que derrotan a un Pokémon salvaje o rival. Como ves, gracias a esto pueden subir de nivel y <color=#ff7c00>evolucionar</color> durante el combate.
+Tutorial_NPCDialog_12006_3_001	¡Venga, sigue acumulando <color=#ff7c00>puntos de experiencia</color> para evolucionar de nuevo!
+Tutorial_NPCDialog_12007_1_001	Parece que tu Pokémon puede aprender un nuevo movimiento.
+Tutorial_NPCDialog_12007_2_001	¡Elige qué <color=#ff7c00>movimiento</color> aprender!
+Tutorial_NPCDialog_12008_1_001	¡[Name:PokemonName Idx="1" ] ha aparecido en la zona central!
+NPCDialog_Text_12008_2_001	Si derrotas a <color=#ff7c00>[Name:PokemonName Idx="1" ]</color>, tu equipo podrá marcar tantos con más facilidad. Afrontar el reto en solitario es peliagudo, ¡así que mejor <color=#ff7c00>pide ayuda a tus aliados</color>!
+Tutorial_NPCDialog_12009_1_001	Tu tanto será <color=#ff7c00>bloqueado</color> si <color=#ff7c00>recibes daño mientras lo estás marcando</color>.
+Tutorial_NPCDialog_20025_2_001	¿Qué tal? ¿Ya le has cogido el tranquillo a esto de los Combates Unite?
+Tutorial_NPCDialog_20025_3_001	Si no te ha quedado del todo claro, puedes entrenar tanto como quieras mediante la opción <color=#ff7c00>Práctica</color> del menú principal.
+Tutorial_NPCDialog_12013_1_001	Tu tanto se <color=#ff7c00>interrumpirá</color> si te <color=#ff7c00>desplazas</color> mientras lo estás marcando.
+NPCDialog_Text_20002-1_##	¡Adelante! Desde aquí podrás acceder al <color=#ff7c00>Comité de Combates Unite</color>, al <color=#ff7c00>Bazar Æos</color> y a <color=#ff7c00>Zargun[Grm:nbsp ]S.[Grm:nbsp ]A.</color>
+Tutorial_NPCDialog_20002_2_001	En el Bazar Æos podrás adquirir <color=#ff7c00>artículos de moda</color> y <color=#ff7c00>toda clase de objetos</color>. En Zargun[Grm:nbsp ]S.[Grm:nbsp ]A., mejor te dejo que lo descubras... ¡Seguro que su <color=#ff7c00>pintoresco catálogo</color> no te defrauda!
+NPCDialog_Text_20003-1_##	¡Bienvenid[Grm:Gen M="o" F="a" ]! Aquí es donde se emiten las <color=#ff7c00>licencias Unite</color> de los distintos Pokémon disponibles. Si quieres participar en los Combates Unite con un Pokémon concreto siempre que quieras, necesitas su licencia Unite sí o sí.
+NPCDialog_Text_20003-2_##	Puedes adquirir <color=#ff7c00>licencias Unite</color> con monedas Æos o gemas Æos. ¿Qué tal si te haces con la licencia de algún Pokémon que te llame la atención?
+Tutorial_NPCDialog_20004_1_001	Ahora que has conseguido una <color=#ff7c00>nueva licencia Unite</color>, podrás participar en los <color=#ff7c00>Combates Unite</color> con este Pokémon.
+Tutorial_NPCDialog_20006_1_001	¡Dichosos los ojos! Me gustaría que descubrieras el último invento del Instituto Æos: los <color=#ff7c00>energipremios</color>. Se trata de un sistema de recompensas que aprovecha la energía obtenida en los Combates Unite.
+Tutorial_NPCDialog_20006_2_001	Veamos... Según mis cálculos, en estos momentos puedes canjear <color=#ff7c00>un energipremio</color>. ¿Qué te parece si haces la prueba?
+Tutorial_NPCDialog_20007_1_001	¡Excelente! Si canjeas la energía conseguida, podrás recibir objetos al azar como recompensa. ¿A que suena bien? Vuelve a pasarte por aquí cuando hayas acumulado más energía en los Combates Unite.
+Tutorial_NPCDialog_20009_1_001	¡Bienvenid[Grm:Gen M="o" F="a" ] al <color=#ff7c00>Desafío Novel</color>! Si completas las misiones indicadas, podrás obtener recompensas de todo tipo.
+Tutorial_NPCDialog_20009_2_001	A lo largo de la semana irán apareciendo nuevas misiones y recompensas, así que échale un vistazo todos los días. ¡El desafío dura 30 días en total!
+Tutorial_NPCDialog_20010_1_001	¡Bienvenid[Grm:Gen M="o" F="a" ] a los <color=#ff7c00>combates clasificatorios</color>! Las batallas que libres aquí influirán en tu <color=#ff7c00>rango de Entrenador[Grm:Gen F="a" ]</color>. ¡No te cortes y afronta el reto!
+Tutorial_NPCDialog_20011_1_001	¡Bienvenid[Grm:Gen M="o" F="a" ] a los <color=#ff7c00>combates rápidos</color>! El mapa, el tiempo límite y las reglas son totalmente diferentes a los de los combates normales, de ahí que sean tan divertidos. Es más, el <color=#ff7c00>mapa cambia a diario</color>. Cada uno cuenta con sus propias reglas, échales un vistazo antes de participar.
+Tutorial_NPCDialog_20012_1_001	Aquí podrás ver tu nivel de Entrenador[Grm:Gen F="a" ] y las recompensas que recibirás cada vez que subas de nivel.
+Tutorial_NPCDialog_20018_1_001	La <color=#ff7c00>Poción</color> que acabas de conseguir sirve para que tu Pokémon recupere algunos PS al instante. ¿Por qué no la estrenas en un combate?
+Tutorial_NPCDialog_20014_1_001	Ya está disponible el <color=#ff7c00>Desafío Novel</color>, un evento especial para los Entrenadores que acaban de llegar a la isla. ¡No te lo pierdas!
+Tutorial_NPCDialog_12006_4_001	Ah, por lo visto tu Pokémon ha progresado tanto que ahora puede aprender un nuevo <color=#ff7c00>movimiento</color>. ¡Escoge el que prefieras!
+Tutorial_NPCDialog_11008_2_001	Es más, cuando alguien derrota a tu Pokémon, este también deja caer unidades de energía Æos que los rivales pueden recoger. ¡Tenlo muy en cuenta cuando te enfrentes a tus oponentes!
+Tutorial_NPCDialog_11006_1_001	¡[Name:PokemonName Idx="1" ] ha <color=#ff7c00>subido de nivel</color>! Ahora puede aprender un <color=#ff7c00>movimiento nuevo</color>.
+NPCDialog_Text_11007_1_001	Los <color=#ff7c00>movimientos Unite</color> poseen una potencia excepcional, pero debes llenar el <color=#ff7c00>medidor Unite</color> al <color=#ff7c00>100 %</color> para poder usarlos.
+NPCDialog_Text_11008_1_001	A veces, los Pokémon rivales <color=#ff7c00>dejan caer</color> unidades de <color=#ff7c00>energía Æos</color> al ser derrotados. Si ves alguna, <color=#ff7c00>hazte con ella</color>.
+NPCDialog_Text_12014_1_001	Cuando <color=#ff7c00>derroten</color> a tu Pokémon, también <color=#ff7c00>perderá cierta cantidad de energía</color>... ¡Pero no pasa nada! Tu Pokémon <color=#ff7c00>reaparecerá</color> rápidamente en la salida, con todos los PS, para reincorporarse al combate.
+Tutorial_NPCDialog_20008_1_001	Aquí podrás echar un vistazo a tus <color=#ff7c00>objetos de combate</color>.
+NPCDialog_Text_20008_2_001	Los <color=#ff7c00>objetos de combate</color> pueden <color=#ff7c00>sacarte de muchos apuros</color> durante la batalla.
+Tutorial_NPCDialog_20008_3_001	Cada uno tiene un efecto diferente, así que te recomiendo que pruebes todos los que consigas.
+Tutorial_NPCDialog_30001_1_001	¡Hola! Permíteme que te explique cómo funciona el pase de combate.
+Tutorial_NPCDialog_30001_2_001	Al subir de <color=#ff7c00>nivel</color> tu <color=#ff7c00>pase de combate</color> completando misiones, ¡recibirás <color=#ff7c00>recompensas</color> de todo tipo!
+Tutorial_NPCDialog_30002_1_001	Aquí puedes ver los detalles de las misiones, que cambian cada semana.
+Tutorial_NPCDialog_30002_2_001	Cuando completes misiones, vuelve aquí para subir de nivel tu pase de combate,\n¿vale? ¡No te olvides!
+Tutorial_NPCDialog_30012_1_001	La mejora de características varía según los objetos que lleve equipados tu Pokémon.
+Tutorial_NPCDialog_30012_2_001	Dale objetos a tu Pokémon para tener una ayuda extra durante los combates.
+Tutorial_NPCDialog_30021_1_001	¡Oh! Veo que ya puedes <color=#ff7c00>mejorar tus objetos equipados</color>. Si lo haces, ¡se volverán aún más útiles!
+Tutorial_NPCDialog_30021_2_001	Su eficacia aumentará especialmente al alcanzar el <color=#ff7c00>Nv.[Grm:nbsp ]10</color> y el <color=#ff7c00>Nv.[Grm:nbsp ]20</color>.
+Tutorial_NPCDialog_30021_3_001	Eso sí, para mejorarlos necesitarás usar <color=#ff7c00>fichas potenciadoras</color>. Puedes conseguirlas como recompensas, aunque también están a la venta en el\nBazar Æos.
+Tutorial_NPCDialog_30011_1_001	¿Sabías que puedes equipar a tus Pokémon con ciertos objetos? Gracias a los <color=#ff7c00>objetos equipados</color>, puedes mejorar sus <color=#ff7c00>características</color> durante los combates.
+NPCDialog_Text_12001_3_001	Si se juntan <color=#ff7c00>varios miembros de un equipo</color> en la misma base, ¡el tiempo necesario para marcar tantos <color=#ff7c00>será menor</color>!
+Tutorial_NPCDialog_20015_1_001	Este es el lugar perfecto para repasar lo aprendido en el primer tutorial y, como verás, también hay tutoriales más avanzados. ¿Por qué no les echas un vistazo cuando te sientas preparad[Grm:Gen M="o" F="a" ]?
+Tutorial_NPCDialog_12000_3_001	En este mapa hay <color=#ff7c00>una ruta superior y una inferior</color>, por donde se reparten las <color=#ff7c00>bases</color> de cada equipo.
+Tutorial_NPCDialog_12000_4_001	¡Lleva tu energía Æos a las <color=#ff7c00>bases enemigas</color> para que <color=#ff7c00>tu equipo consiga puntos</color>!
+Tutorial_NPCDialog_13001_1_001	¡Bienvenid[Grm:Gen M="o" F="a" ]! ¿Ya vas dominando esto de los Combates Unite?
+Tutorial_NPCDialog_13001_2_001	Así que quieres aprender a <color=#ff7c00>apuntar</color> y a <color=#ff7c00>cancelar</color> movimientos, ¿eh?
+NPCDialog_Text_13001-3_001	¡En este tutorial, tu Pokémon será [Name:PokemonName Idx="1" ]!
+Tutorial_NPCDialog_13002_1_001	<color=#ff7c00>Toca</color> un movimiento para <color=#ff7c00>apuntar a tu objetivo</color> y usarlo automáticamente.
+NPCDialog_Text_13003-1_##	Pero si mantienes pulsado <color=#ff7c00>el icono del movimiento</color> y deslizas el dedo, puedes ajustar la <color=#ff7c00>dirección</color> en la que quieres usarlo.
+NPCDialog_Text_13003-2_001	¡Ajusta la dirección de [Name:SkillName Idx="1" ] y derrota a <color=#ff7c00>[Name:PokemonName Idx="2" ]</color>!
+Tutorial_NPCDialog_13004_1_001	Para cancelar un movimiento, desliza el dedo hasta la <color=#ff7c00>marca en forma de X</color> en la parte superior derecha.
+Tutorial_NPCDialog_13004_2_001	¡Intenta <color=#ff7c00>cancelar el movimiento</color> [Name:SkillName Idx="1" ]!
+NPCDialog_Text_13005_1_001	Al <color=#ff7c00>pulsar</color> <emoji=6> para usar un movimiento, se ejecutará <color=#ff7c00>apuntando automáticamente</color>.
+NPCDialog_Text_13006-1_##	<color=#ff7c00>Mueve</color> <emoji=13> mientras <color=#ff7c00>mantienes pulsado</color> <emoji=6> para ajustar la dirección del movimiento.
+NPCDialog_Text_13007-1_##	Si quieres cancelar un movimiento, solo tienes que <color=#ff7c00>pulsar</color> <emoji=2> <color=#ff7c00>antes de soltar</color> <emoji=6>. ¡Así de fácil!
+Tutorial_NPCDialog_20021_3_001	¡Creo que ha llegado la hora de visitar el <color=#ff7c00>Comité de Combates Unite</color>! ¿Qué me dices?
+NPCDialog_Text_20022-2_##	Puedes adquirir <color=#ff7c00>licencias Unite</color> con monedas Æos o gemas Æos. ¿Qué tal si te haces con la licencia de algún Pokémon que te llame la atención?
+NPCDialog_Text_20024-1_##	Aquí puedes adquirir <color=#ff7c00>licencias Unite</color> con tus <color=#ff7c00>monedas Æos</color> o <color=#ff7c00>gemas Æos</color>.
+Tutorial_NPCDialog_20025_1_001	Te voy a regalar la <color=#ff7c00>licencia Unite</color> de un Pokémon para celebrar que has participado en tu primer Combate Unite. ¡Elige <color=#ff7c00>la que más te guste</color>!
+Tutorial_NPCDialog_20026_1_001	Tu <color=#ff7c00>nivel de Entrenador[Grm:Gen F="a" ]</color> ha aumentado al terminar el combate, ¿verdad?\nCada vez que eso ocurra, recibirás un regalito especial de parte del Comité de Combates Unite.
+NPCDialog_Text_20028-1_001	Derrotar a [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ] o [Name:PokemonName Idx="3" ] te ayudará a inclinar la batalla a tu favor. Pasará algo diferente en cada caso, así que repasemos todos los efectos.
+NPCDialog_Text_20029-1_001	Si derrotas a [Name:PokemonName Idx="1" ], un <color=#ff7c00>aura de color morado</color> envolverá a tu Pokémon y, <color=#ff7c00>mientras dure el efecto</color>, infligirá daño adicional a los Pokémon salvajes a los que les queden pocos PS. ¡Pruébalo!
+NPCDialog_Text_20030-1_001	Si derrotas a [Name:PokemonName Idx="1" ], un <color=#ff7c00>aura de color naranja</color> envolverá a tu Pokémon y, <color=#ff7c00>mientras dure el efecto</color>, ¡sus ataques reducirán temporalmente la velocidad de desplazamiento de los rivales!
+NPCDialog_Text_20031-1_001	Si derrotas a [Name:PokemonName Idx="1" ], tu equipo obtendrá un <color=#ff7c00>escudo</color>. ¡Los escudos bloquean parte del daño que reciben los Pokémon!
+NPCDialog_Text_20032-1_001	¡Cuando el [Name:PokemonName Idx="1" ] derrotado alcanza una base enemiga, <color=#ff7c00>tu equipo suma 20 puntos</color>! Además, dicha base <color=#ff7c00>quedará vulnerable temporalmente</color>. Mientras dure este efecto, ¡tu equipo <color=#ff7c00>marcará tantos mucho más rápido</color>!
+Tutorial_NPCDialog_20033_1_001	Si destruyes una base, ¡los <color=#ff7c00>efectos de su velozona desaparecen por completo</color>!
+NPCDialog_Text_20020-1_002	Puedes usar las <color=#ff7c00>gemas Æos</color> para adquirir <color=#ff7c00>licencias Unite</color>. ¿Qué tal si nos pasamos por el <color=#ff7c00>Comité de Combates Unite</color>?
+NPCDialog_Text_20001-1_002	Puedes usar las <color=#ff7c00>monedas Æos</color> para adquirir <color=#ff7c00>licencias Unite</color>. ¿Qué tal si nos pasamos por el <color=#ff7c00>Comité de Combates Unite</color>?
+Tutorial_NPCDialog_11001_3_001	Cantará victoria aquel equipo que consiga anotar más puntos en las bases enemigas dentro del límite de tiempo.
+Tutorial_Dialog_Text_503_001	Golpea a [Name:PokemonName Idx="1" ] con <color=#d24b1c>Balón Ígneo</color>.
+Tutorial_Dialog_Text_501_001	Derrota a [Name:PokemonName Idx="1" ] con <color=#d24b1c>Balón Ígneo</color>.

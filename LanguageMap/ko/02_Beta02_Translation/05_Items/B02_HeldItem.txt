@@ -1,0 +1,41 @@
+HeldItems_UpgradeFailed_Tips_001	지닌물건 강화 키트가 부족하여 업그레이드할 수 없습니다.\n지닌물건 강화 키트를 구입하겠습니까?
+HeldItem_Display_Message_ToGet_002	{0}[Kor:Particle char="eul_reul" ] 획득하러 가겠습니까?
+Switch_UseItemNum_Confirm_002	{0}[Kor:Particle char="eul_reul" ] 몇 개 사용하겠습니까?
+Switch_SellItemNum_Confirm_002	{0}[Kor:Particle char="eul_reul" ] 몇 개 판매하겠습니까?
+Item_Name_6364_001	지닌물건 레벨 MAX 체험 카드({1}일)
+Item_Name_6364_LineBreak_001	지닌물건 레벨 MAX 체험 카드({1}일)
+HeldItem_Desc_6364_001	{1}일 동안 선택한 지닌물건 1개를 레벨 {0}[Kor:Particle char="eu_" ]로 만든다.
+Item_Name_6366_001	슈퍼 지닌물건 강화 키트
+Item_Name_6366_LineBreak_001	슈퍼 지닌물건 강화 키트
+HeldItem_Desc_6366_001	지닌물건 1개를 레벨 {0}[Kor:Particle char="eu_" ]로 만들 수 있다.\n\n대상 지닌물건을 이미 업그레이드한 경우에는 과거에 사용한 지닌물건 강화 키트가 반환됩니다.
+HeldItem_Use_Result_Tips_6368_001	이 지닌물건에는 사용할 필요가 없습니다.
+HeldItem_Use_Result_Tips_6369_001	중복으로 사용할 수 없습니다.
+HeldItem_Use_Result_Success_001	사용했습니다.
+HeldItem_Status_6371_001	업그레이드 체험 중
+HeldItem_Duration_6372_001	남은 체험 시간: {0}
+HeldItem_Upgrade_Confirm_Tips_6374_001	이 지닌물건에 <color=#ff5a00>{0}</color>[Kor:Particle char="eul_reul" ] 사용하겠습니까?
+HeldItem_TrailCard_Effect_Menu_001	지닌물건 레벨 MAX 체험 카드의 효과
+HeldItem_Upgrade_Confirm_Tips_6376_001	<color=#ff5a00>레벨 MAX 체험 중</color>입니다. 레벨 {0}[Kor:Particle char="eu_" ]로 업그레이드하겠습니까?\n반환 예정인 지닌물건 강화 키트의 개수: {1}
+HeldItem_Upgrade_Confirm_Tips_6377_001	确认将该持有物升至{0}级吗？该道具较为稀有，请谨慎选择使用。\n使用后将返还已消耗的持有物强化组件。
+HeldItem_Upgrade_Confirm_Tips_6378_001	{0}[Kor:Particle char="eu_" ]로 업그레이드했습니다.
+HeldItem_Status_Help_Title_001	지닌물건 레벨 MAX 체험에 대하여
+HeldItem_Status_Level_001	체험 중인 레벨
+OpsEvents_Title_6381_001	지닌물건 강화\n서포트 미션
+OpsEvents_Title_6382_001	슈퍼 지닌물건 강화 미션
+OpsEvents_Title_6383_001	레벨 MAX 체험\n캠페인
+HeldItem_ItemName_6384_001	예리한손톱
+HeldItem_ItemName_6385_001	구애안경
+HeldItem_ItemName_6386_001	약점보험
+HeldItem_ItemDesc_6384_001	기술을 사용한 다음 일반 공격의 데미지가 증가한다. 또한 잘하는 포지션이 근거리인 포켓몬에게 지니게 하면 일반 공격에 명중한 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+HeldItem_ItemDesc_6385_001	기술이 명중했을 때의 데미지가 증가한다.
+HeldItem_ItemDesc_6386_001	데미지를 받으면 잠시 동안 자신의 공격이 오른다. 공격의 상승폭은 데미지를 받은 횟수에 따라 커진다.
+HeldItem_ItemDesc_Upgrade_6384_001	기술을 사용한 다음 일반 공격으로 {@SkillEffect1Para2} 이상의 추가 데미지를 1번 준다. 추가 데미지는 공격이 높을수록 증가한다. 잘하는 포지션이 근거리인 포켓몬에게 지니게 하면 추가 데미지를 줬을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+HeldItem_ItemDesc_Upgrade_6385_001	기술이 명중했을 때 {@SkillEffect1Para2} 이상의 추가 데미지를 1번 준다. 추가 데미지는 특수공격이 높을수록 증가한다.
+HeldItem_ItemDesc_Upgrade_6386_001	데미지를 받으면 잠시 동안 자신의 공격이 {@SkillEffect1Para2%} 이상 오른다. 공격의 상승폭은 데미지를 받은 횟수에 따라 커진다.
+HeldItem_BuffDesc_6384_001	일반 공격으로 주는 데미지가 증가한다.
+HeldItem_BuffDesc_6386_001	공격이 오른다.
+HeldItem_Upgrade_Compare_Details_001	지금 레벨: {0}\n아이템 사용 후 레벨: {1}
+HeldItem_Upgrade_Confirm_Tips_6439_001	이 지닌물건을 레벨 {0}[Kor:Particle char="eu_" ]로 업그레이드하겠습니까?\n반환 예정인 지닌물건 강화 키트: {1}개
+HeldItem_Upgrade_Confirm_Tips_6440_001	귀중한 아이템이니 신중하게 사용합시다.
+Operation_System_MaxGrade_001	레벨 MAX
+HeldItem_Experience_Grade_001	레벨: {0}

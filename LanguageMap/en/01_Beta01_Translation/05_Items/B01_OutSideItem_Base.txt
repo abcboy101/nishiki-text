@@ -1,0 +1,57 @@
+Item_EosTicket_Name_001	Aeos tickets
+OutSideItem_Base_ItemDetail1_001	Obtained as ranked match season rewards, as well as from events and other sources.
+PkmTicket_Common_Desc_001	Grants permission to take [Name:PokemonName Idx="1" ] into battle.
+PkmTicket_TypeName_Common_001	Unite License: [Name:PokemonName Idx="1" ]
+OutSideItem_Detail_1000000003_##	Can be obtained from the Aeos gem purchase menu.
+Item_EosCoin_Name_001	Aeos coins
+Pay_Gem_Name_9	Aeos gems
+PkmAvatar_ExchangeItem_Desc_002	Can be exchanged for certain Pokémon Holowear at Zirco Trading.
+TrainerAvatar_ExchangeItem_Desc_002	Can be exchanged for certain Trainer fashion items at Aeos Emporium.
+OutSideItem_Detail_1002000045_##	Offering Rates:\nAeos Ticket ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ]%\nFashion Ticket ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ]%\nHolowear Ticket ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ]%
+Item_DoubleCoin_Desc_001	Multiplies the number of Aeos coins earned after battles by {1} for {0} [Grm:Qty S="day" P="days" ].\n\nPlease note that if you have already earned the weekly maximum number of Aeos coins, this item has no effect.
+Name_Change_CoolTime_001	Allows you to change your Trainer name. Once changed, your Trainer name cannot be changed again for three days.
+Energy_Accelerated_Desc_001	A tank with {0} Aeos energy. Provides additional energy after battle equal to {1} times the normal amount.
+Energe_Item_Supply_001	Supplies {0} extra energy to the main energy tank.
+OutSideItemDetail-1002001001_001	Used to upgrade held items.
+OutSideItem_Details_1002001002_001	Increases basic attack damage.
+HeldItem_Desc_ExpShare_Simple_001	Increases the Pokémon’s passive Exp. Point gain while it has the fewest Exp. Points on its team. In addition, when a nearby teammate defeats a wild Pokémon, that teammate gains slightly more Exp. Points.
+OutSideItemDetail_1002001016_002	When the Pokémon is not in combat, grants it a shield that nullifies Sp. Atk damage.
+OutsideItem_Detail_1002001017_##	Deals damage to nearby opposing Pokémon when the holder receives damage.
+Battlepass_TreasureBox_Title_001	Battle Pass Prize Box
+EosCoin_Accelerated_Name_001	{0}-Day Aeos Coin Boost Card
+EosCoin_Accelerated_Name_LineBreak_001	{0}-Day Aeos Coin Boost Card
+Energe_Accelerate_Item_001	Energy Boost Tank ({0}× Speed)
+Energe_Accelerate_Item_LineBreak_001	Energy Boost Tank ({0}× Speed)
+Energe_Item_Added_001	Extra-Energy Tank
+OutSideItemName_1002001001_001	Item Enhancer
+HeldItem_ItemName_MuscleBand_001	Muscle Band
+HeldItem_ItemName_ScopeLens_001	Scope Lens
+HeldItem_ItemName_ShellBell_001	Shell Bell
+HeldItem_ItemName_WiseGlasses_001	Wise Glasses
+HeldItem_ItemName_FocusBand_001	Focus Band
+HeldItem_ItemName_Eos1_001	Energy Amplifier
+HeldItem_ItemName_FloatStone_001	Float Stone
+HeldItem_ItemName_Eos2_001	Buddy Barrier
+HeldItem_ItemName_Eos3_001	Score Shield
+HeldItem_ItemName_Eos5_001	Attack Weight
+HeldItem_ItemName_Eos6_001	Sp. Atk Specs
+HeldItem_ItemName_Leftovers_001	Leftovers
+HeldItem_ItemName_ExpShare_001	Exp. Share
+HeldItem_ItemName_AssaultVest_001	Assault Vest
+HeldItem_ItemName_RockyHelmet_001	Rocky Helmet
+PkmTool_SkillDes_1_XSpeed_001	For a short time, increases your Pokémon’s movement speed and prevents its movement speed from being decreased.
+PkmAvatar_1006028202_001	Fashionable Style: [Name:PokemonName Idx="1" ]
+PkmAvatar_1006014302_Common_001	Beach Style: [Name:PokemonName Idx="1" ]
+PkmAvatar_1002004001_Common_001	Sacred Style: [Name:PokemonName Idx="1" ]
+Trainer_Avatar_TicketName_001	Fashion tickets
+Pkm_Avatar_TicketName_001	Holowear tickets
+OutSideItemDetail_1002001007_001	Has the Pokémon deal increased damage to opposing Pokémon for a short time after it uses its Unite Move.
+PkmTool_SkillDes_1_Tail_001	Leaves wild Pokémon unable to act for a short time and also increases damage dealt to those Pokémon.
+OutSideItem_Detail_1002000132_001	For {0} [Grm:Qty S="day" P="days" ], doubles the amount of Battle Points earned after completing battles.
+OutSideItem_Source_1002001002_##	Obtainable from Aeos Emporium
+Common_Level_Grade_1	Grade
+Energy_Open_One_001	Exchange
+Energy_Open_Five_001	Exchange {0} [Grm:Qty S="time" P="times" ]
+Energy_Lottery_NewEuipItem_001	Energy Tanks
+Item_EosCoin_UsageDesc_001	You can exchange Aeos coins for Unite licenses in the Unite Battle Committee and for a variety of items in Aeos Emporium.
+Energy_Item_Used_Tips_001	How many would you like to use?

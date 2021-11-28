@@ -1,0 +1,54 @@
+ConnGame_Content	<color=#141e26>배틀이 종료되었습니다.</color>
+Payfailed_Title_001	에러
+LobbyReconnecting	서버에 접속 중...
+ServerupdateErrorTips_content	게임을 갱신할 수 없습니다. 앱을 재시작하여 다시 시도해 주십시오.
+ConnectRelayFailed_Context	네트워크 에러입니다.\n서버와의 접속이 끊겼습니다.
+ConnectRelayFailed_Retry	재접속
+ConnectRelayFailed_Title	네트워크 에러
+VERSION_UPDATE_CHECK_RES_MAP	데이터를 체크하고 있습니다...
+VERSION_UPDATE_CHECK_RES_VER	게임 버전을 체크하고 있습니다...
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	인스톨 패키지를 다운로드하고 있습니다... 용량{0}MB/{1}MB, 속도{2}/s
+VERSION_UPDATE_DOWNLOAD_MERGE	인스톨 패키지를 체크하고 있습니다...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	갱신 데이터를 다운로드하고 있습니다... 용량{0}MB, 속도{1}/s
+VERSION_UPDATE_DO_EXTRACTION	게임 시작 준비를 하고 있습니다...
+VERSION_UPDATE_ERROR_MSG_NET_ISSUE	네트워크 에러입니다.\n통신 환경을 확인한 뒤 다시 시도해 주십시오.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	최신 버전으로 갱신해 주십시오. 게임을 갱신하면 <color=#ff7a32>에오스 티켓</color>을 얻을 수 있습니다.
+Login_Skip_Text_001	스킵
+VERSION_UPDATE_NOTICE_SURE_UPDATE	업데이트가 있습니다.
+Version_Update_Button_001	업데이트
+VERSION_UPDATE_NOTICE_TITLE	업데이트 공지
+VERSION_UPDATE_NOTICE_WIFI_TIPS	Wi-Fi 환경에서 갱신하길 권장합니다.
+VERSION_UPDATE_START_CHECK_RES_UPDATE	갱신 데이터를 체크하고 있습니다...
+VERSION_UPDATE_START_ENTER_GAME	로그인 중입니다...
+Message_Title	공지
+Ui_Common_KBFormat	{0}KB
+Ui_Common_MBFormat	{0}MB
+Ui_Common_PercentFormat	{0}%
+Operation_Activity_Notice_001	확인
+BattleSettings_Quitgame_001	배틀 그만두기
+Operation_System_Retry_001	재접속
+Common_Quit_Text_001	닫기
+Exception_MessageOk	OK
+Exception_MessageCancel	더 이상 표시하지 않기
+Exception_MessageTitle	重大错误
+Operation_System_Confirm_001	선택
+Login_BtnReplay_001	리플레이
+Login_Global_Nologin_Text_001	지금은 로그인하지 않기
+CG_Skip_Tip_NS_001	아무 버튼이나 눌러 스킵
+CG_Skip_Tip_001	화면을 터치해서 스킵
+Text_Num_Dot	.
+System_Loading_Error_4962_001	불완전한 인스톨 패키지입니다. 우선 삭제한 뒤 다시 Google Play 스토어에서 다운로드해 주십시오.
+System_Tips_MicroAccess_001	보이스 채팅을 이용하기 위해서는 마이크 접속을 허용할 필요가 있습니다.
+System_Tips_PhotoAccess_001	기기 내 미디어 접속을 허용할 필요가 있습니다.
+System_Tips_PrivacySettings_001	"설정"의 "개인정보"에서 트래킹을 허용해 주십시오.
+Version_Update_Tips1_Desc_001	갱신에 필요한 용량이 부족합니다.\n기기의 여유 용량을 늘린 뒤에 다시 시도해 주십시오.
+Version_Update_Tips1_Title_001	기기 용량 부족
+Login_GameError_Tips_001	로그인 에러입니다.\n게임을 재시작해 주십시오.
+Offline_Tips_Error_SinglePlayerMode_Content_001	네트워크 에러입니다. 통신 환경을 확인한 뒤 다시 시도하거나 오프라인 모드에서 플레이해 주십시오.
+Offline_Tips_SinglePlayerMode_001	오프라인 모드
+System_Confirm_Common_001	OK
+fontGroup_0	Nishiki_Font_ko
+Global_AgeRequirPage_NS_MenuQuitText	게임 그만두기
+System_Download_Tips_5187_001	{0}MB의 갱신 데이터를 다운로드해야 합니다.\n지금 바로 다운로드하겠습니까?\n※Wi-Fi에 접속되어 있지 않습니다. Wi-Fi 환경에서 다운로드하길 권장합니다.
+Operation_System_Cancel_001	취소
+Login_ServerNoOpen_Tips_001	서버 오픈 전입니다. 오픈 알림을 기다려 주십시오.

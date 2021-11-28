@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	Add Tags
+Guild_AddLabel_CurrentSelected	Selected: {0}/3
+Guild_Apply_AllRefuse	Decline All
+Guild_Apply_AllRefuse_Tips	All Unite squad join requests declined.
+Guild_Apply_All_Check	What do you want to do?
+Guild_Apply_Btn	Squad Join Requests
+Guild_Apply_Null	No Unite squad join requests found.
+Guild_Create_Btn	Create Unite Squad
+Guild_Create_Check	Create a Unite squad with the name “<color=#fb7831>{0}</color>”?
+Guild_Create_Success_Tips	Unite squad created.
+Guild_Declaration	Unite Squad Description
+Guild_Establish_Btn	Create Unite Squad
+Guild_Establish_Desc	Create a Unite squad, and grow stronger with your fellow squad members!
+Guild_HomePage	Home
+Guild_JoinApply_Tips	Unite squad join request sent.
+Guild_JoinNow_Btn	Join Now
+Guild_Join_Btn	Join Unite Squad
+Guild_Join_Desc	Join a Unite squad, and battle together as a team!
+Guild_Join_Limited	Join Restrictions
+Guild_Join_Limited_Free	Open to All Players
+Guild_Join_Limited_Need_Approva	Approval Required
+Guild_Label	Squad Tags
+Guild_LeavingMessage	Squad Chat
+Guild_LeavingMessage_Tips	Please allow some time between actions.
+Guild_Member	Member
+Guild_Member_Plural_001	Members
+Guild_Member_Operation_2	View Profile
+Guild_Member_Operation_3	Change Squad Leader
+Guild_Member_Operation_4	Remove from Unite Squad
+Guild_Member_PlayerName	Trainer Name
+Guild_Member_Position	Position
+Guild_Member_State	Status
+Guild_Name	Unite Squad Name
+Guild_President	Squad Leader
+Guild_President_Short_001	Leader
+Guild_President_Info	Squad Leader Profile
+Guild_QuitMsg	{0} left the Unite squad.
+Guild_Quit_Btn	Leave Squad
+Guild_Quit_Check	Are you sure you wish to leave the Unite squad?
+Guild_Quit_Ntf	You left the Unite squad.
+Guild_Quit_President_Check	The Unite squad will be automatically disbanded if you leave. Are you sure you wish to leave the squad?
+Guild_Quit_President_Tips	The squad leader cannot leave the Unite squad if it still has other members.
+Guild_RemoveMember_Check	Are you sure you wish to remove {0} from the Unite squad?
+Guild_RemoveMember_Tips	Please allow some time between actions.
+Guild_Save_Check	Save changes?
+Guild_Search	Unite Squad Search
+Guild_Search_Desc	Search by squad name, ID, or tag.
+Guild_Search_Label	Tag Search
+Guild_Setting_Ntf	Change successful.
+Guild_Setting_Tips	Please allow some time between actions.
+Guild_TransferMsg	Squad leader changed from {0} to {1}.
+Guild_Transfer_Check	Make {0} the squad leader?
+Guild_Transfer_Tips	Squad leader changed.
+Guild_AddLabel_NS	Add
+Common_QuitNow_Text_001	Leave Now
+Guild_JoinApply_Btn	Request to Join
+Guild_JoinNow_Tips	Unite squad joined.
+Guild_RemoveMember_Ntf	Member removed.
+Guild_Remove_Msg	You were removed from the Unite squad.
+Guild_Search_Empty_Desc	No Unite squad found.
+Operation_System_Guild_001	Unite Squad
+FriendSys_GuildFiend	Squad Friends
+Guild_ID	ID: 
+Guild_ID_WithVariable_001	ID: {0}
+Guild_Member_Account	Members: {0}/{1}
+Guild_President_Name	Squad Leader:\n{0}
+Guild_President_Name_Short_001	Leader: {0}
+Guild_LeavingMessage_Edit	Tap to type
+Guild_Name_New	Tap to input Unite squad name (15 characters or less).
+Guild_Name_New_NXOnly_001	Input Unite squad name (15 characters or less).
+Guild_Declaration_New	Tap to input Unite squad description (100 characters or less)
+Guild_Declaration_New_NXOnly_001	Input Unite squad description (100 characters or less)
+Community_ReportMessage_Btn_001	Report Comment
+GuildInfo_ReportPage_SuccessTips_001	Report received. A penalty will be applied if an issue is found with the relevant Unite squad.
+GuildInfo_ReportPage_Type1_001	Content that might be unpleasant for other players
+GuildInfo_ReportPage_Type2_001	Sexual/violent content
+GuildInfo_ReportPage_Type3_001	Possible advertisement
+GuildInfo_ReportPage_Type4_001	Possible scam
+GuildInfo_ReportPage_Type5_001	Insulting/harmful content
+Guild_ErrorTips_5080	A Unite squad with that name already exists.
+Guild_ErrorTips_5081	Squad join request already submitted.
+Guild_ErrorTips_5082	The number of pending squad join requests has exceeded the maximum limit.
+Guild_ErrorTips_5083	You have already joined the Unite squad.
+Guild_ErrorTips_5084	Unite squad not found.
+Guild_ErrorTips_5085	There are still members left in the Unite squad.
+Guild_ErrorTips_5086	That action can only be performed by the squad leader.
+Guild_ErrorTips_5087	That player is not in the Unite squad.
+Guild_ErrorTips_5088	That player has already joined another Unite squad.
+Guild_ErrorTips_5089	That Unite squad has reached its maximum number of members.
+Guild_ErrorTips_5090	That Unite squad name cannot be used.
+Guild_ErrorTips_5091	That Unite squad description cannot be used.
+Guild_ErrorTips_5092	You have already sent a Unite squad join request. You must wait before sending another.
+Guild_ErrorTips_5093	The number of Unite squad tags does not meet the requirements.
+Guild_Label_5261_001	Beginners Welcome
+Guild_Label_5262_001	Aspiring Experts Welcome
+Guild_Label_5263_001	Experts Welcome
+Guild_Label_5264_001	Ranked Match Fans
+Guild_Label_5265_001	Standard Battle Fans
+Guild_Label_5266_001	Quick Battle Fans
+Guild_Label_5269_Common_001	[Name:PokemonName Idx="1" ]s Welcome
+Guild_Label_5274_001	Asia Trainers Welcome
+Guild_Label_5275_001	Oceania Trainers Welcome
+Guild_Label_5276_001	North America Trainers Welcome
+Guild_Label_5277_001	South America Trainers Welcome
+Guild_Label_5278_001	Europe Trainers Welcome
+Guild_Label_5279_001	Africa Trainers Welcome
+Guild_Label_5280_001	Anytime Trainers Welcome
+Guild_Label_5281_001	Daytime Trainers Welcome
+Guild_Label_5282_001	Nighttime Trainers Welcome
+Guild_Label_5283_001	Expert Ranks Welcome
+Guild_Label_5284_001	Great Ranks Welcome
+Guild_Label_5285_001	Veteran Ranks Welcome
+Guild_Label_5286_001	Ultra Ranks Welcome
+Guild_Label_5287_001	Master Ranks Welcome
+Guild_Apply_Agree_Prompt_001	Accept all Unite squad join requests?
+Guild_Apply_Refuse_Prompt_001	Decline all Unite squad join requests?
+Guild_Apply_Agree_Tips_4	All Unite squad join requests accepted.
+Help_Guid_Intro_001	Unite squads are groups of Trainers that can have up to 30 members. You can join a Unite squad by creating one yourself or by searching for one created by another Trainer and sending a join request.\n\nNote: In order for you to join a Unite squad labeled “Approval Required,” your join request must be approved by the squad leader.\n\nBelonging to a Unite squad will allow you to communicate with the squad’s other members.\n\nThere are two types of Unite squad membership: squad leader and member. Only the squad leader can accept join requests and edit the Unite squad’s information.
+Guild_ReportResult_Notice_5322_001	Your Unite squad has been disbanded due to problematic conduct within the squad.
+Guild_ReportResult_Notice_5323_001	An issue was found with your Unite squad’s name. The squad’s name has been changed.
+Guild_ReportResult_Notice_5324_001	An issue was found with your Unite squad’s description. The squad’s description has been changed.
+Guild_Quick_Message_5379_001	Hello.
+Guild_Quick_Message_5380_001	Welcome!
+Guild_Quick_Message_5381_001	Is anyone free to battle right now?
+Guild_Quick_Message_5382_001	Put me on your team!
+Guild_Quick_Message_5383_001	Sorry! The team is full!
+Guild_Quick_Message_5384_001	Looking for friends.
+Guild_Quick_Message_5385_001	Let’s battle again sometime!
+Guild_Quick_Message_5386_001	Congratulations!
+Guild_Quick_Message_5387_001	Let’s be friends!
+Guild_Quick_Message_5388_001	Wow!
+Guild_Apply_Tips_6162_001	Join request list full.
+Guild_Apply_Tips_6163_001	{0}’s join request accepted.
+Guild_Apply_Tips_6164_001	Maximum member limit reached.
+Guild_Apply_Tips_6165_001	Join request no longer valid.
+Guild_Apply_Tips_6166_001	Join [Grm:Qty S="request" P="requests" ] accepted for {0} [Grm:Qty S="player" P="players" ].
+Guild_Apply_Tips_6167_001	Maximum member limit reached. Unable to complete operation.
+Guild_Apply_Tips_6168_001	Join [Grm:Qty S="request" P="requests" ] accepted for {0} [Grm:Qty S="player" P="players" ], but part of the operation could not be completed.
+Guild_Apply_Tips_6169_001	Join request declined.
+Guild_Apply_Tips_6170_001	Data anomaly found. Please try again later.
+Guild_Apply_Tips_6171_001	Changing join restrictions will reset the join request list. Proceed?
+Guild_Notice_Email_Subject_6172_001	Unite Squad Notification
+Guild_Transfer_Notice_001	You are now the squad leader of {0}!
+Guild_Leave_Notice_001	You are no longer a member of {0}.
+Help_Guild_Title_001	Unite Squads

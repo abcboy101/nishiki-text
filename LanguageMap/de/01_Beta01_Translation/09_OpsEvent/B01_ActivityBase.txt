@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	Melde dich im Spiel an.
+Activity_Task_OwnTicket_001	Erhalte {0} [Grm:Qty S="Unite-Lizenz" P="Unite-Lizenzen" ].
+ActivityBase_Rank_Battle_001	Nimm an {0} [Grm:Qty S="Rangkampf" P="Rangkämpfen" ] teil.
+Activity_Task_WinRank_001	Gewinne {0} [Grm:Qty S="Rangkampf" P="Rangkämpfe" ].
+ActivityBase_LiMoTe_Battle_001	Nimm an {0} [Grm:Qty S="Normalen Kampf" P="Normalen Kämpfen" ] im Remota-Stadion  teil.
+Activity_Task_WinLiMoTe_001	Gewinne {0} [Grm:Qty S="Normalen Kampf" P="Normale Kämpfe" ] im Remota-Stadion.
+Operation_Activity_LiMoTeMVP_001	Werde {0}-mal MVP in einem Normalen Kampf im Remota-Stadion.
+Activity_Task_Questionnaire_Title_001	Umfrage
+Activity_Base_BGTitle4_001	Willkommensgeschenke (14 Tage)
+Activity_Base_BGTitle4_Banner_001	Willkommensgeschenk (14 Tage)
+Operation_Activity_DailyAnyBattle_001	Nimm täglich an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+ActivityBase_TaskName2_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ].
+Activity_Office_TaskName_001	Forschungsmissionen
+Activity_BG_Title_001	Zeit für einen Unite-Kampf!
+ActivityBase_TaskName11_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ].
+ActivityBase_TaskName10_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+ActivityBase_TaskName9_001	Erziele insgesamt {0} Treffer.
+ActivityBase_TaskName8_001	Bewege dich insgesamt {0} [Grm:Qty S="Sekunde" P="Sekunden" ] lang mit einem Fahrsteig fort.
+ActivityBase_TaskName6_001	Sammle insgesamt {0} auf dem Spielfeld fallen [Grm:Qty S="gelassene Einheit" P="gelassene Einheiten" ] Aeos-Energie auf.
+ActivityBase_TaskName5_001	Sammle insgesamt {0} [Grm:Qty S="Tsitrubeere" P="Tsitrubeeren" ] ein.
+ActivityBase_TaskName4_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon, während [Grm:Qty S="sein" P="ihr" ] Bewegungstempo erhöht ist.
+OpsEvent_TaskDesc_314_001	Besiege [Name:PokemonName Idx="1" ] insgesamt {0}-mal.
+Operation_Activity_BreakScore_001	Verhindere insgesamt {0} Treffer des gegnerischen Teams.
+Operation_Activity_DefeatPkm_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon.
+Activity_Avatar_Acquired_001	Erhalte {0} Modeartikel.
+Operation_Activity_ScoreAcquired_001	Erziele insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ].
+ActivityBase_Any_Battle_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+Activity_Base_BGTitle3_001	Kampf-Herausforderung:\nMare-Stadion
+Activity_Base_BGTitle2_001	Kampf-Herausforderung:\nAura-Park
+Activity_Base_BGTitle1_001	Kampf-Herausforderung:\nGlacia City
+Setting_System_OSS_001	Hinweis auf das Urheberrecht
+Activity_Base_BGTitle5_001	Herausforderung für Schnelle Kämpfe: Glacia City
+Activity_Base_BGTitle6_001	Herausforderung für Schnelle Kämpfe: Aura-Park
+Activity_Base_BGTitle7_001	Herausforderung für Schnelle Kämpfe: Mare-Stadion
+OpsEvent_Activity_Title_64_##	Spezialtraining
+OpsEvent_Activity_Title_64_Common_002	Event-Missionen\nRunde [Name:Number Idx="1" ]
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	Rangkampf-Missionen
+OpsEvent_TaskDesc_281_##	Setze {0} Aeos-Münzen-Booster ein.
+OpsEvent_TaskDesc_282_##	Setze {0} Kampfpunkt-Booster ein.
+OpsEvent_TaskDesc_285_##	Gewinne {0} [Grm:Qty S="Normalen Kampf" P="Normale Kämpfe" ].
+OpsEvent_TaskDesc_288_##	Gewinne {0} [Grm:Qty S="Rangkampf" P="Rangkämpfe" ].
+OpsEvent_TaskDesc_301_##	Nimm mit einem Kampf-Item an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvent_TaskDesc_302_##	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil, während dein Pokémon ein Item trägt.
+OpsEvent_TaskDesc_303_##	Beteilige dich insgesamt {0}-mal an einem K.O.
+OpsEvent_TaskDesc_318_001	Nimm mit einem [Name:PokemonName Idx="1" ]-Pokémon an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvent_TaskDesc_307_##	Werde {0}-mal MVP.
+OpsEvent_TaskDesc_309_##	Erziele mindestens {0} [Grm:Qty S="Punkt" P="Punkte" ] in einem einzigen Kampf.
+OpsEvent_TaskDesc_320_001	Nimm mit [Name:PokemonName Idx="1" ] an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+ActivityBase_Fast_Battle_001	Nimm an {0} [Grm:Qty S="Schnellen Kampf" P="Schnellen Kämpfen" ] teil.
+Banner_Title_Large_2_001	Besorge dir einen Kampfpass!
+Banner_Title_Large_4_002	Neue Items verfügbar
+Banner_Title_Large_6_002	Neue Energie-Belohnungen verfügbar
+Banner_Title_2_001	Hip-Hop ([Name:PokemonName Idx="1" ]) erhalten
+AvatarSuit_1002000138_001	Beere ([Name:PokemonName Idx="1" ])
+Total_Score_Acquired_001	Erziele insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ].
+NewbieChallenge_FifthDay_Tips_002	Die Belohnung für Tag 5 wird der [Name:PokemonName Idx="1" ]-Schmuck sein.
+NewbieChallenge_FourthDay_Tips_002	Die Belohnung für Tag 4 wird das [Name:PokemonName Idx="1" ]-Rücken-Accessoire sein.
+NewbieChallenge_SecondDay_Tips_002	Die Belohnung für Tag 2 wird das [Name:PokemonName Idx="1" ]-Oberteil sein.
+NewbieChallenge_SeventhDay_Tips_002	Die Belohnung für Tag 7 wird die Unite-Lizenz für [Name:PokemonName Idx="1" ] sein.
+NewbieChallenge_SixthDay_Tips_002	Die Belohnung für Tag 6 werden die [Name:PokemonName Idx="1" ]-Schuhe sein.
+NewbieChallenge_ThirdDay_Tips_002	Die Belohnung für Tag 3 wird die [Name:PokemonName Idx="1" ]-Beinbekleidung sein.
+Operation_Activity_Daily_Plural_001	Tages-Missionen
+Banner_PkmStyle_5114_001	Hip-Hop
+Banner_PkmStyle_5115_001	Pirat
+Banner_PkmStyle_5116_001	Superheld
+Banner_PkmStyle_5117_001	Pilot
+Banner_PkmStyle_5118_001	Beere
+Banner_Title_5199_001	Besorge dir einen Kampfpass!
+OpsEvent_Task_5149_Common_001	Besiege [Name:PokemonName Idx="1" ] insgesamt {0}-mal in Glacia City.
+OpsEvent_Task_5150_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon in einer Tempowechselzone in Glacia City.
+OpsEvent_Task_5151_001	Sammle insgesamt {0} [Grm:Qty S="Tsitrubeere" P="Tsitrubeeren" ] in Glacia City ein.
+OpsEvent_Task_5152_001	Sammle insgesamt {0} auf dem Spielfeld fallen [Grm:Qty S="gelassene Einheit" P="gelassene Einheiten" ] Aeos-Energie in Glacia City auf.
+OpsEvent_Task_5153_Common_001	Besiege [Name:PokemonName Idx="1" ] insgesamt {0}-mal im Aura-Park.
+OpsEvent_Task_5154_001	Bewege dich insgesamt {0} [Grm:Qty S="Sekunde" P="Sekunden" ] lang mit einem Fahrsteig im Aura-Park fort.
+OpsEvent_Task_5155_001	Erziele insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ] im Aura-Park.
+OpsEvent_Task_5156_001	Erziele insgesamt {0} Treffer im Aura-Park.
+OpsEvent_Task_5157_001	Nimm an {0} [Grm:Qty S="Schnellen Kampf" P="Schnellen Kämpfen" ] im Mare-Stadion teil.
+OpsEvent_Task_5158_001	Gewinne {0} [Grm:Qty S="Schnellen Kampf" P="Schnelle Kämpfe" ] im Mare-Stadion.
+OpsEvent_Task_5159_001	Erziele insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ] im Mare-Stadion.
+OpsEvent_Task_5160_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon im Mare-Stadion.
+OpsEvent_Task_5161_001	Beteilige dich insgesamt {0}-mal an einem K.O.
+OpsEvent_Task_5162_001	Erziele insgesamt {0} Treffer.
+OpsEvent_Task_5163_001	Werde insgesamt {0}-mal MVP.
+OpsEvent_Task_5164_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon.
+OpsEvent_Task_5165_001	Besiege [Name:PokemonName Idx="1" ] insgesamt {0}-mal in einem Normalen Kampf.
+OpsEvent_Task_5166_001	Besiege [Name:PokemonName Idx="1" ] insgesamt {0}-mal in einem Rangkampf.
+OpsEvent_Task_5167_001	Besiege [Name:PokemonName Idx="1" ] insgesamt {0}-mal im Mare-Stadion.
+OpsEvent_Task_5171_001	Versende das Signal „Sammeln wir uns!“ {0}-mal im schnellen Chat.
+Banner_Title_5203_001	Eine neue Saison hat begonnen!
+OpsEvent_Task_5204_001	Nimm mit einem Kampf-Item an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvent_Task_5205_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil, während dein Pokémon ein Item trägt.
+OpsEvent_Task_5206_Common_001	Nimm mit einem [Name:PokemonName Idx="1" ]-Pokémon an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvent_Task_5207_001	Werde {0}-mal MVP.
+OpsEvent_Task_5208_001	Sammle insgesamt {0} auf dem Spielfeld fallen [Grm:Qty S="gelassene Einheit" P="gelassene Einheiten" ] Aeos-Energie auf.
+OpsEvent_Task_5209_001	Erziele insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ].
+OpsEvent_Task_5213_001	Nimm mit [Name:PokemonName Idx="1" ] an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+Banner_Label_Featured_001	Highlight
+OpsEvents_RemainTime_001	Nächste Zurücksetzung erfolgt in: {0}
+OpsEvent_Title_5475_001	Geschenk zur Spielveröffentlichung
+OpsEvent_TaskName_5476_001	Das Spiel wurde veröffentlicht!
+OpsEvent_TaskName_5477_001	Das Spiel wurde vor 7[Grm:nbsp ]Tagen veröffentlicht!
+OpsEvent_TaskName_5478_001	Das Spiel wurde vor 14[Grm:nbsp ]Tagen veröffentlicht!
+OpsEvent_TaskName_5479_001	Das Spiel wurde vor 30[Grm:nbsp ]Tagen veröffentlicht!

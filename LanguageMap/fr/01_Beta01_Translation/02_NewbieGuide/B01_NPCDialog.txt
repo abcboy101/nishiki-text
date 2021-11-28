@@ -1,0 +1,101 @@
+Tutorial_NPCDialog_RoleName1_001	Erbie
+Tutorial_NPCDialog_RoleName2_001	Professeure Phora
+Tutorial_NPCDialog_10000_1_001	Bienvenue sur <color=#ff7c00>l'Île d'Æos</color>[Grm:nbsp ]!\nJe suis la <color=#ff7c00>Professeure Phora</color>, et je dirige le Centre de Recherche sur l'Énergie d'Æos.
+Tutorial_NPCDialog_10000_2_001	On y étudie l'extraordinaire <color=#ff7c00>énergie Æos</color>, qui abonde sur cette <color=#ff7c00>île</color>.
+Tutorial_NPCDialog_10000_3_001	Tu viens d'arriver, n'est-ce pas[Grm:nbsp ]? J'ai comme l'impression que tu es [Grm:Gen M="un" F="une" ] <color=#ff7c00>[Grm:Gen M="Dresseur" F="Dresseuse" ] Pokémon</color> [Grm:Gen M="attiré" F="attirée" ] ici par les <color=#ff7c00>Combats Unité</color>. Je me trompe[Grm:nbsp ]?
+Tutorial_NPCDialog_10000_4_001	Ce sont des combats Pokémon tirant parti de l'énergie Æos.\nSi tu souhaites y participer, il faut d'abord en apprendre les règles.
+Tutorial_NPCDialog_10000_5_001	Voyons... Je vais demander à mon assistant, <color=#ff7c00>Erbie</color>, de t'expliquer tout ça.
+Tutorial_NPCDialog_10000_6_001	Laissez-moi faire, Professeure Phora[Grm:nbsp ]!\nEnchanté[Grm:nbsp ]! Écoute bien mes explications, et les Combats Unité n'auront plus de secrets pour toi[Grm:nbsp ]!
+Tutorial_NPCDialog_11000_1_001	Nous voilà dans la zone d'entraînement[Grm:nbsp ]!\nJe vais t'y apprendre les bases des <color=#ff7c00>Combats Unité</color>.
+Tutorial_NPCDialog_11000_2_001	Ce sont des combats où les Pokémon se battent en équipes[Grm:nbsp ]! C'est le score marqué par chaque équipe à la fin de la rencontre qui décide de l'issue du combat.
+Tutorial_NPCDialog_11000_3_001	Pour commencer, on va se déplacer jusqu'au centre de la zone d'entraînement.
+Tutorial_NPCDialog_11001_2_001	En faisant des paniers sur les <color=#ff7c00>objectifs</color> adverses avec l'<color=#ff7c00>énergie Æos</color> accumulée dans une Unité Ball, tu marqueras des <color=#ff7c00>points</color> pour ton équipe.
+Tutorial_NPCDialog_11001_5_001	Ah, ton Unité Ball contient de l'énergie Æos[Grm:nbsp ]! Essaie de marquer des <color=#ff7c00>points</color>[Grm:nbsp ]!
+NPCDialog_Text_11003_1_001	<color=#ff7c00>Bien joué[Grm:nbsp ]!</color> Continue comme ça[Grm:nbsp ]! Rassemble plus d'<color=#ff7c00>énergie Æos</color> et augmente ton <color=#ff7c00>score</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_11004_1_001	Oh, voilà [Name:PokemonName Idx="1" ][Grm:nbsp ]! Il <color=#ff7c00>est venu protéger l'objectif</color> de l'équipe adverse. Essaie de le mettre K.O.[Grm:nbsp ]!
+Tutorial_NPCDialog_11005_1_001	Bien joué[Grm:nbsp ]! Maintenant, direction l'<color=#ff7c00>arène</color> pour un entraînement en équipe[Grm:nbsp ]!
+Tutorial_NPCDialog_12000_1_001	Bienvenue dans l'<color=#ff7c00>Arène Outremer</color>[Grm:nbsp ]! C'est l'un des endroits où se déroulent les Combats Unité. La zone violette est la <color=#ff7c00>zone alliée</color>, tandis que la zone orange est la <color=#ff7c00>zone adverse</color>.
+Tutorial_NPCDialog_12001_1_001	Ça, là, c'est un <color=#ff7c00>objectif de l'équipe adverse</color>. C'est ici qu'il faut amener l'énergie Æos pour marquer des <color=#ff7c00>points</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_12002_1_001	Et ça, c'est un <color=#ff7c00>objectif de l'équipe alliée</color>. Tu peux y <color=#ff7c00>soigner les PV</color> de ton Pokémon, alors utilise-le quand t'es en difficulté[Grm:nbsp ]!
+Tutorial_NPCDialog_12003_1_001	Et si on essayait un p'tit combat en équipe[Grm:nbsp ]? Je te donnerai des conseils pendant la partie, alors t'inquiète pas et amuse-toi bien[Grm:nbsp ]!
+NPCDialog_Text_12003_2_001	N'oublie pas[Grm:nbsp ]: ton équipe gagnera <color=#ff7c00>si vous marquez plus de points</color> que l'équipe adverse <color=#ff7c00>dans le temps imparti</color>. Bon courage[Grm:nbsp ]!
+Tutorial_NPCDialog_12003_3_001	[Name:PokemonName Idx="1" ] commence le combat en tant que <color=#ff7c00>[Name:PokemonName Idx="2" ] de niveau 1</color>. Il <color=#ff7c00>évoluera</color> durant le combat en <color=#ff7c00>montant de niveau</color>.
+Tutorial_NPCDialog_12003_4_001	Quand la partie aura débuté, commence par mettre des <color=#ff7c00>Pokémon sauvages</color> K.O. pour obtenir de l'énergie Æos.
+Tutorial_NPCDialog_12004_1_001	Ton Pokémon est en mauvaise posture[Grm:nbsp ]! Conduis-le sur un <color=#ff7c00>objectif allié</color> pour qu'il récupère des <color=#ff7c00>PV</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_12005_1_001	Houla[Grm:nbsp ]! T'es dans une <color=#ff7c00>zone change-vitesse adverse</color>. Elle affecte ta vitesse de déplacement[Grm:nbsp ]! Tu iras moins vite sur les zones adverses, et plus vite sur les zones alliées. Ne l'oublie pas[Grm:nbsp ]!
+NPCDialog_Text_12006_1_001	Alors, que penses-tu des Combats Unité pour l'instant[Grm:nbsp ]?\nTon Pokémon vient d'évoluer en [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+Tutorial_NPCDialog_12006_2_001	En mettant K.O. des Pokémon sauvages et les Pokémon de l'équipe adverse, ton Pokémon recevra de l'expérience. Il <color=#ff7c00>évoluera</color> au fur et à mesure des niveaux qu'il gagnera.
+Tutorial_NPCDialog_12006_3_001	Tu peux essayer d'atteindre le prochain stade de son évolution en <color=#ff7c00>obtenant plus de points d'expérience</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_12007_1_001	On dirait que ton Pokémon peut apprendre une nouvelle capacité.
+Tutorial_NPCDialog_12007_2_001	Choisis-en une[Grm:nbsp ]!
+Tutorial_NPCDialog_12008_1_001	[Name:PokemonName Idx="1" ] vient d'apparaître dans la zone centrale[Grm:nbsp ]!
+NPCDialog_Text_12008_2_001	<color=#ff7c00>En le mettant K.O.</color>, vous pourrez marquer des points plus facilement. Mais attention, il est coriace[Grm:nbsp ]! Il vaut mieux <color=#ff7c00>l'affronter en équipe</color>[Grm:nbsp ]!\n
+Tutorial_NPCDialog_12009_1_001	Si on <color=#ff7c00>attaque ton Pokémon pendant qu'il essaie de marquer des points</color>, son action sera <color=#ff7c00>interrompue</color>.
+Tutorial_NPCDialog_20025_2_001	Alors, ça roule[Grm:nbsp ]? T'as bien retenu toutes les règles[Grm:nbsp ]?
+Tutorial_NPCDialog_20025_3_001	Tu peux suivre des <color=#ff7c00>tutoriels</color> de ce genre quand tu veux. Ils sont disponibles dans le menu Entraînement, via le menu principal.
+Tutorial_NPCDialog_12013_1_001	Si tu <color=#ff7c00>déplaces ton Pokémon pendant qu'il marque des points</color>, il <color=#ff7c00>interrompra</color> son action.
+NPCDialog_Text_20002-1_##	Bienvenue[Grm:nbsp ]!\nSi tu veux faire des emplettes, tu peux aller au <color=#ff7c00>Bureau des Combats Unité</color>, au <color=#ff7c00>Bazar Æos</color>, ou chez <color=#ff7c00>Zirco & Co</color>.
+Tutorial_NPCDialog_20002_2_001	Le Bazar Æos propose des <color=#ff7c00>vêtements</color> et <color=#ff7c00>divers autres objets</color>.\nQuant à <color=#ff7c00>Zirco & Co</color>... Disons qu'on y trouve des trucs <color=#ff7c00>vraiment uniques</color>. Je te laisse découvrir ça par toi-même[Grm:nbsp ]!
+NPCDialog_Text_20003-1_##	Content de te voir[Grm:nbsp ]! Il te faudra le <color=#ff7c00>permis Unité</color> de chaque Pokémon que tu voudras utiliser lors des Combats Unités. Sans le permis qui lui correspond, un Pokémon ne combattra pas avec toi. C'est ici qu'on les délivre et qu'on les vend.
+NPCDialog_Text_20003-2_##	Tu peux les obtenir en échange de Gemmes Æos ou de Pièces Æos. Si un Pokémon te tape dans l'œil, c'est ainsi que tu pourras t'offrir son <color=#ff7c00>permis Unité</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_20004_1_001	Et voilà[Grm:nbsp ]! Un <color=#ff7c00>permis Unité</color> tout neuf[Grm:nbsp ]!\nGrâce à lui, ce Pokémon peut désormais t'accompagner en <color=#ff7c00>Combat Unité</color>.
+Tutorial_NPCDialog_20006_1_001	Tu te débrouilles bien[Grm:nbsp ]!\nAu fait, je veux absolument te parler de la dernière invention du centre de recherche[Grm:nbsp ]: les <color=#ff7c00>récompenses d'énergie</color>. C'est un système dans lequel tu peux convertir l'énergie obtenue lors des Combats Unité.
+Tutorial_NPCDialog_20006_2_001	Tu possèdes actuellement assez d'énergie pour la transmuter en une <color=#ff7c00>récompense d'énergie</color>. Essayons[Grm:nbsp ]!
+Tutorial_NPCDialog_20007_1_001	C'est un franc succès[Grm:nbsp ]!\nGrâce à ce système, l'énergie est transmutée en objets aléatoires. Rassemble de l'énergie en combattant et reviens me voir[Grm:nbsp ]!
+Tutorial_NPCDialog_20009_1_001	Bienvenue au <color=#ff7c00>défi des débutants</color>[Grm:nbsp ]!\nEn accomplissant des missions, tu pourras obtenir diverses récompenses.
+Tutorial_NPCDialog_20009_2_001	Des missions et des récompenses seront ajoutées successivement durant une semaine, alors n'hésite pas à regarder tous les jours.\nLe défi dure 30 jours en tout[Grm:nbsp ]!
+Tutorial_NPCDialog_20010_1_001	Bienvenue dans les <color=#ff7c00>parties classées</color>[Grm:nbsp ]! Ici, <color=#ff7c00>le rang des Dresseurs</color> est décidé en fonction des résultats obtenus lors des combats. C'est un défi de taille qui t'attend[Grm:nbsp ]!
+Tutorial_NPCDialog_20011_1_001	Content de te revoir[Grm:nbsp ]! Ici, tu peux t'amuser en <color=#ff7c00>partie rapide</color>[Grm:nbsp ]!\nTu peux profiter de toutes sortes de combats dont les lieux, les durées, ainsi que les règles diffèrent des parties normales. Sache que <color=#ff7c00>le lieu des combats change tous les jours</color>. Vérifie bien les règles de chaque endroit, et fonce[Grm:nbsp ]!
+Tutorial_NPCDialog_20012_1_001	Ici, tu peux voir ton niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ] et les objets que tu recevras à chaque fois qu'il augmentera.
+Tutorial_NPCDialog_20018_1_001	On dirait bien que tu as obtenu une <color=#ff7c00>Potion</color>. Utilise-la en combat pour que ton Pokémon récupère immédiatement quelques PV.
+Tutorial_NPCDialog_20014_1_001	Le <color=#ff7c00>défi des débutants</color> a commencé[Grm:nbsp ]! Il s'agit d'un nouvel évènement destiné à tous les Dresseurs qui font leurs premiers pas à Æos[Grm:nbsp ]! N'hésite pas à tenter ta chance[Grm:nbsp ]!
+Tutorial_NPCDialog_12006_4_001	Oh, regarde[Grm:nbsp ]! Ton Pokémon est devenu plus puissant et peut apprendre une nouvelle <color=#ff7c00>capacité</color>.\nChoisis celle que tu veux[Grm:nbsp ]!
+Tutorial_NPCDialog_11008_2_001	Si, au contraire, c'est ton Pokémon qui est mis K.O., les adversaires pourront peut-être ramasser l'énergie Æos qu'il tenait. Choisis bien ton moment pour engager le combat contre les Pokémon de l'équipe adverse[Grm:nbsp ]!
+Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ] vient de <color=#ff7c00>monter de niveau</color> et peut apprendre une <color=#ff7c00>nouvelle capacité</color>.
+NPCDialog_Text_11007_1_001	Quand la <color=#ff7c00>jauge Unité</color> atteint <color=#ff7c00>100[Grm:nbsp ]%</color>, tu peux utiliser une très puissante <color=#ff7c00>capacité Unité</color>.
+NPCDialog_Text_11008_1_001	Les Pokémon adverses que tu mets K.O. <color=#ff7c00>font tomber l'énergie Æos</color> qu'ils ont accumulée.\nSi tu en vois, n'hésite pas à la ramasser.
+NPCDialog_Text_12014_1_001	Ton Pokémon <color=#ff7c00>lâche de l'énergie</color> quand il est mis <color=#ff7c00>K.O.</color> Mais pas d'inquiétude, il <color=#ff7c00>réapparaîtra</color> vite à la base avec tous ses PV pour reprendre le combat[Grm:nbsp ]!
+Tutorial_NPCDialog_20008_1_001	As-tu déjà utilisé des <color=#ff7c00>objets de combat</color>[Grm:nbsp ]?\nIci, tu peux les retrouver et voir leurs effets.
+NPCDialog_Text_20008_2_001	Bien les utiliser peut <color=#ff7c00>te donner l'avantage</color> durant une partie.
+Tutorial_NPCDialog_20008_3_001	Ils ont tous des effets différents, alors n'hésite pas à essayer différentes combinaisons quand tu les auras obtenus[Grm:nbsp ]!
+Tutorial_NPCDialog_30001_1_001	Salut[Grm:nbsp ]! Je suis venu t'expliquer comment marche le Pass de combat.
+Tutorial_NPCDialog_30001_2_001	Accomplir des missions te permet d'augmenter ton <color=#ff7c00>niveau de Pass de combat</color> et de gagner diverses <color=#ff7c00>récompenses</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_30002_1_001	Les missions changent chaque semaine. Tu peux voir en quoi elles consistent ici.
+Tutorial_NPCDialog_30002_2_001	Après les avoir accomplies, n'oublie pas de revenir ici pour augmenter le niveau de ton Pass de combat[Grm:nbsp ]!
+Tutorial_NPCDialog_30012_1_001	Il est possible d'améliorer certaines stats de ton Pokémon en changeant ses objets tenus.
+Tutorial_NPCDialog_30012_2_001	Chaque objet tenu donne des avantages différents en combat, donc il faut bien réfléchir avant de choisir[Grm:nbsp ]!
+Tutorial_NPCDialog_30021_1_001	Ah, tu peux enfin <color=#ff7c00>améliorer tes objets tenus</color>[Grm:nbsp ]! Ça te permettra de renforcer leurs effets[Grm:nbsp ]!\n
+Tutorial_NPCDialog_30021_2_001	L'amélioration est particulièrement marquée quand un objet atteint le <color=#ff7c00>grade 10</color>, puis le <color=#ff7c00>grade 20</color>.
+Tutorial_NPCDialog_30021_3_001	Cependant, il te faudra des <color=#ff7c00>Amplificateurs</color> pour améliorer tes objets.\nTu peux les obtenir en tant que récompenses ou au Bazar Æos.
+Tutorial_NPCDialog_30011_1_001	As-tu déjà essayé de donner un <color=#ff7c00>objet tenu</color> à ton Pokémon[Grm:nbsp ]? Ils augmentent les <color=#ff7c00>stats</color> du Pokémon auquel tu le donnes pendant les parties.
+NPCDialog_Text_12001_3_001	Si <color=#ff7c00>plusieurs alliés</color> se trouvent sur le même objectif, <color=#ff7c00>ils peuvent marquer plus rapidement</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_20015_1_001	Ici, tu peux revenir sur les premiers tutoriels, ou lancer des tutoriels de niveau intermédiaire. N'hésite pas à les consulter quand les combats te seront plus familiers.
+Tutorial_NPCDialog_12000_3_001	Ce terrain possède <color=#ff7c00>deux voies[Grm:nbsp ]: une en haut, une en bas</color>. Chaque voie passe par les <color=#ff7c00>objectifs</color> de chaque équipe.
+Tutorial_NPCDialog_12000_4_001	Dépose l'énergie Æos dans l'<color=#ff7c00>objectif adverse</color> pour <color=#ff7c00>marquer</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_13001_1_001	Bienvenue[Grm:nbsp ]! Alors, tu commences à comprendre comment marchent les Combats Unité[Grm:nbsp ]?
+Tutorial_NPCDialog_13001_2_001	Apprenons à <color=#ff7c00>diriger</color> et à <color=#ff7c00>annuler les capacités</color>[Grm:nbsp ]!
+NPCDialog_Text_13001-3_001	Nous allons étudier cette leçon avec l'aide de [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+Tutorial_NPCDialog_13002_1_001	Pour utiliser une capacité, c'est simple[Grm:nbsp ]: il suffit de <color=#ff7c00>toucher l'icône</color> de la capacité correspondante <color=#ff7c00>pour la faire viser automatiquement un Pokémon</color>.
+NPCDialog_Text_13003-1_##	<color=#ff7c00>Maintiens l'icône d'une capacité appuyée et fais glisser ton doigt</color> pour lancer la capacité dans la <color=#ff7c00>direction de ton choix</color>[Grm:nbsp ]!
+NPCDialog_Text_13003-2_001	Vise bien en utilisant [Name:SkillName Idx="1" ] et mets <color=#ff7c00>[Name:PokemonName Idx="2" ]</color> K.O.[Grm:nbsp ]!
+Tutorial_NPCDialog_13004_1_001	Si tu glisses vers le <color=#ff7c00>symbole d'annulation</color> en haut à droite d'une icône de capacité, tu peux l'annuler.
+Tutorial_NPCDialog_13004_2_001	Exerce-toi et <color=#ff7c00>annule</color> [Name:SkillName Idx="1" ][Grm:nbsp ]!
+NPCDialog_Text_13005_1_001	Pour utiliser une capacité, c'est simple[Grm:nbsp ]: il suffit <color=#ff7c00>d'appuyer sur</color> <emoji=6>. Elle <color=#ff7c00>visera automatiquement un Pokémon</color>.
+NPCDialog_Text_13006-1_##	<color=#ff7c00>Maintiens</color> <emoji=6> <color=#ff7c00>appuyé</color> et change la direction de la capacité <color=#ff7c00>avec</color> <emoji=13>[Grm:nbsp ]!
+NPCDialog_Text_13007-1_##	Pour annuler une capacité, <color=#ff7c00>appuie sur</color> <emoji=2> <color=#ff7c00>tout en maintenant</color> <emoji=6> <color=#ff7c00>appuyé</color>. Facile, non[Grm:nbsp ]?
+Tutorial_NPCDialog_20021_3_001	Tout d'abord, direction le <color=#ff7c00>Bureau des Combats Unité</color>[Grm:nbsp ]!
+NPCDialog_Text_20022-2_##	Les <color=#ff7c00>Gemmes Æos</color> et les <color=#ff7c00>Pièces Æos</color> que tu possèdes permettent d'obtenir des <color=#ff7c00>permis Unité</color>. Tu peux t'en procurer si un Pokémon te tape dans l'œil[Grm:nbsp ]!
+NPCDialog_Text_20024-1_##	Ici, tu peux obtenir des <color=#ff7c00>permis Unité</color> en échange de <color=#ff7c00>Pièces Æos</color> ou de <color=#ff7c00>Gemmes Æos</color>.
+Tutorial_NPCDialog_20025_1_001	Pour te récompenser d'avoir participé à ton premier Combat Unité, je vais t'offrir un <color=#ff7c00>permis Unité pour un Pokémon</color>[Grm:nbsp ]!\nChoisis-en <color=#ff7c00>un</color> qui te plaît[Grm:nbsp ]!
+Tutorial_NPCDialog_20026_1_001	Oh[Grm:nbsp ]! <color=#ff7c00>Ton niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ]</color> a augmenté lors de ta dernière partie. Au fur et à mesure de tes gains de niveaux, tu recevras des récompenses de la part du Bureau des Combats Unité.
+NPCDialog_Text_20028-1_001	En mettant K.O. [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ] ou [Name:PokemonName Idx="3" ], tu gagneras un avantage pour la suite du combat. Chacun offre un bonus différent, alors essaie pour voir[Grm:nbsp ]!
+NPCDialog_Text_20029-1_001	Mettre K.O. [Name:PokemonName Idx="1" ] te confère une <color=#ff7c00>aura violette</color>. <color=#ff7c00>Tant qu'elle est active</color>, tu infliges plus de dégâts aux Pokémon sauvages à qui il reste peu de PV[Grm:nbsp ]!
+NPCDialog_Text_20030-1_001	Mettre K.O. [Name:PokemonName Idx="1" ] te confère une <color=#ff7c00>aura orange</color>. <color=#ff7c00>Tant qu'elle est active</color>, tes attaques réduisent la vitesse de déplacement des Pokémon adverses pendant une courte durée[Grm:nbsp ]!
+NPCDialog_Text_20031-1_001	Mettre K.O. [Name:PokemonName Idx="1" ] te confère un <color=#ff7c00>bouclier</color>. Les boucliers annulent une partie des dégâts subis par ton Pokémon[Grm:nbsp ]!
+NPCDialog_Text_20032-1_001	Quand [Name:PokemonName Idx="1" ] est mis K.O. et qu'il atteint un objectif adverse, <color=#ff7c00>20 points sont ajoutés au score de ton équipe</color>[Grm:nbsp ]! En plus, <color=#ff7c00>il affaiblit l'objectif pendant une courte durée</color>, ce qui augmente grandement <color=#ff7c00>la vitesse de panier de ton équipe sur cet objectif</color>.
+Tutorial_NPCDialog_20033_1_001	Détruire un objectif fait disparaître la <color=#ff7c00>zone change-vitesse adjacente</color>.
+NPCDialog_Text_20020-1_002	Tu peux échanger les <color=#ff7c00>Gemmes Æos</color> que t'as en ce moment contre un <color=#ff7c00>permis Unité</color>. Allons au <color=#ff7c00>Bureau des Combats Unité</color>[Grm:nbsp ]!
+NPCDialog_Text_20001-1_002	Tu peux échanger les <color=#ff7c00>Pièces Æos</color> que t'as en ce moment contre un <color=#ff7c00>permis Unité</color>. Allons au <color=#ff7c00>Bureau des Combats Unité</color>[Grm:nbsp ]!
+Tutorial_NPCDialog_11001_3_001	L'équipe qui marque le plus de points dans les paniers des objectifs adverses dans le temps imparti gagne la partie[Grm:nbsp ]!
+Tutorial_Dialog_Text_503_001	Attaquez [Name:PokemonName Idx="1" ] avec <color=#d24b1c>Ballon Brûlant</color>[Grm:nbsp ]!
+Tutorial_Dialog_Text_501_001	Mettez K.O. [Name:PokemonName Idx="1" ] avec <color=#d24b1c>Ballon Brûlant</color>[Grm:nbsp ]!

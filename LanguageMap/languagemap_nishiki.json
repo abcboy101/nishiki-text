@@ -1,0 +1,672 @@
+{
+	"bigEndian": false,
+	"version": 4,
+	"encoding": "UTF8",
+	"colors": {
+		"values": true,
+		"labels": true,
+		"labelGroups": 29,
+		"entries": [
+			{
+				"name": "0",
+				"value": "#000000FF"
+			},
+			{
+				"name": "1",
+				"value": "#FF0000FF"
+			},
+			{
+				"name": "2",
+				"value": "#0064FFFF"
+			},
+			{
+				"name": "3",
+				"value": "#64FA00FF"
+			},
+			{
+				"name": "4",
+				"value": "#F046F0FF"
+			},
+			{
+				"name": "5",
+				"value": "#FFFF46FF"
+			},
+			{
+				"name": "6",
+				"value": "#FF5000FF"
+			},
+			{
+				"name": "7",
+				"value": "#8C00FFFF"
+			},
+			{
+				"name": "8",
+				"value": "#50C8E6FF"
+			},
+			{
+				"name": "9",
+				"value": "#FFFFFFFF"
+			}
+		]
+	},
+	"attributes": {
+		"labelGroups": 29,
+		"entries": [
+			{
+				"name": "Update_Code",
+				"type": "Enum",
+				"offset": 0,
+				"values": [
+					"B01",
+					"B01_Proto",
+					"B01_H1",
+					"B01_H2",
+					"B01_H3",
+					"B02",
+					"B02_H1",
+					"B02_H2",
+					"B02_H3",
+					"B02_H4",
+					"B03",
+					"B03_H1",
+					"B03_H2",
+					"B03_H3",
+					"B03_H4",
+					"B04",
+					"B04_H1",
+					"B04_H2",
+					"B04_H3",
+					"B04_H4",
+					"B99"
+				]
+			},
+			{
+				"name": "NotInB04",
+				"type": "Enum",
+				"offset": 1,
+				"values": [
+					"InB04",
+					"NotInB04"
+				]
+			}
+		]
+	},
+	"tagGroups": [
+		{
+			"id": 0,
+			"name": "System",
+			"tags": [
+				{
+					"name": "Ruby",
+					"parameters": [
+						{
+							"name": "rt",
+							"type": "String"
+						}
+					]
+				},
+				{
+					"name": "Font",
+					"parameters": [
+						{
+							"name": "face",
+							"type": "String"
+						}
+					]
+				},
+				{
+					"name": "Size",
+					"parameters": [
+						{
+							"name": "percent",
+							"type": "UInt16"
+						},
+						{
+							"name": "size",
+							"type": "String"
+						}
+					]
+				},
+				{
+					"name": "Color",
+					"parameters": [
+						{
+							"name": "r",
+							"type": "Byte"
+						},
+						{
+							"name": "g",
+							"type": "Byte"
+						},
+						{
+							"name": "b",
+							"type": "Byte"
+						},
+						{
+							"name": "a",
+							"type": "Byte"
+						},
+						{
+							"name": "name",
+							"type": "String"
+						}
+					]
+				},
+				{
+					"name": "PageBreak"
+				},
+				{
+					"name": "Reference",
+					"parameters": [
+						{
+							"name": "mstxt",
+							"type": "String"
+						},
+						{
+							"name": "label",
+							"type": "String"
+						},
+						{
+							"name": "lang",
+							"type": "String"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 1,
+			"name": "Grm",
+			"tags": [
+				{
+					"name": "Gen",
+					"parameters": [
+						{
+							"name": "M",
+							"type": "String"
+						},
+						{
+							"name": "F",
+							"type": "String"
+						}
+					]
+				},
+				{
+					"name": "Qty",
+					"parameters": [
+						{
+							"name": "S",
+							"type": "String"
+						},
+						{
+							"name": "P",
+							"type": "String"
+						},
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "GenQty",
+					"parameters": [
+						{
+							"name": "MS",
+							"type": "String"
+						},
+						{
+							"name": "FS",
+							"type": "String"
+						},
+						{
+							"name": "MP",
+							"type": "String"
+						},
+						{
+							"name": "FP",
+							"type": "String"
+						},
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "nbsp"
+				},
+				{
+					"name": "PkmGen",
+					"parameters": [
+						{
+							"name": "M",
+							"type": "String"
+						},
+						{
+							"name": "F",
+							"type": "String"
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 2,
+			"name": "Name",
+			"tags": [
+				{
+					"name": "PokemonName",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "SkillName",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "Url",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "Number",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "ItemName",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "HostPlayerName"
+				}
+			]
+		},
+		{
+			"id": 3,
+			"name": "Kor",
+			"tags": [
+				{
+					"name": "Particle",
+					"parameters": [
+						{
+							"name": "char",
+							"type": "Enum",
+							"values": [
+								"none",
+								"eun_neun",
+								"eul_reul",
+								"i_ga",
+								"gwa_wa",
+								"eu_",
+								"i_",
+								"a_ya"
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"id": 10,
+			"name": "TC",
+			"tags": [
+				{
+					"name": "Gen",
+					"parameters": [
+						{
+							"name": "Ref",
+							"type": "Int32"
+						},
+						{
+							"name": "M",
+							"type": "Int32"
+						},
+						{
+							"name": "F",
+							"type": "Int32"
+						}
+					]
+				}
+			]
+		}
+	],
+	"styles": {
+		"labelGroups": 29,
+		"entries": [
+			{
+				"name": "test",
+				"regionWidth": 400,
+				"lineNumber": 3,
+				"fontIndex": 3,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "Hero_Skill_Type_1",
+				"regionWidth": 906,
+				"lineNumber": 99,
+				"fontIndex": 10,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "Hero_Skill_Type_2",
+				"regionWidth": 486,
+				"lineNumber": 99,
+				"fontIndex": 10,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "Hero_Skill_Type_3",
+				"regionWidth": 874,
+				"lineNumber": 99,
+				"fontIndex": 10,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "EventCenter_Type_4",
+				"regionWidth": 260,
+				"lineNumber": 99,
+				"fontIndex": 10,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "EventCenter_Type_5",
+				"regionWidth": 680,
+				"lineNumber": 99,
+				"fontIndex": 11,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "Item_Name_Type_6",
+				"regionWidth": 264,
+				"lineNumber": 99,
+				"fontIndex": 10,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "Item_Desc_Type_7",
+				"regionWidth": 376,
+				"lineNumber": 99,
+				"fontIndex": 10,
+				"baseColorIndex": -1
+			}
+		]
+	},
+	"sourceFiles": [
+		"output.zip",
+		"tpc_ms.tar",
+		"00_NonVersion_Translation/01_Preload/Preload.mstxt",
+		"00_NonVersion_Translation/02_MSTag/MSTag_ItemName.mstxt",
+		"00_NonVersion_Translation/02_MSTag/MSTag_Number.mstxt",
+		"00_NonVersion_Translation/02_MSTag/MSTag_PokemonName.mstxt",
+		"00_NonVersion_Translation/02_MSTag/MSTag_SkillName_temp.mstxt",
+		"00_NonVersion_Translation/03_Protofix/Protofix.mstxt",
+		"00_NonVersion_Translation/05_VoiceOver/NISHIKI_ingame_broadcast_20210205_Voice_script.mstxt",
+		"00_NonVersion_Translation/09_Announcement/Announcement_FromTIMI.mstxt",
+		"00_NonVersion_Translation/09_Announcement/Announcement_FromTPC.mstxt",
+		"00_NonVersion_Translation/09_Announcement/Announcement_Not_Template.mstxt",
+		"01_Beta01_Translation/01_Pokemon/B01_Active_Skill.mstxt",
+		"01_Beta01_Translation/01_Pokemon/B01_Passive_Skill.mstxt",
+		"01_Beta01_Translation/01_Pokemon/B01_Pokemon_Avatar.mstxt",
+		"01_Beta01_Translation/01_Pokemon/B01_Pokemon_Base.mstxt",
+		"01_Beta01_Translation/01_Pokemon/B01_Pokemon_Talent.mstxt",
+		"01_Beta01_Translation/01_Pokemon/B01_SkillEffect.mstxt",
+		"01_Beta01_Translation/02_NewbieGuide/B01_GuideDialog.mstxt",
+		"01_Beta01_Translation/02_NewbieGuide/B01_Newbie_Base.mstxt",
+		"01_Beta01_Translation/02_NewbieGuide/B01_NPCDialog.mstxt",
+		"01_Beta01_Translation/02_NewbieGuide/B01_OridinaryTask.mstxt",
+		"01_Beta01_Translation/02_NewbieGuide/B01_TutorialTriggerTips.mstxt",
+		"01_Beta01_Translation/03_Trainer/B01_Avatar.mstxt",
+		"01_Beta01_Translation/03_Trainer/B01_Character.mstxt",
+		"01_Beta01_Translation/03_Trainer/B01_TrainerExpGift.mstxt",
+		"01_Beta01_Translation/04_BattlePass/B01_BattlePass.mstxt",
+		"01_Beta01_Translation/05_Items/B01_AvatarItem.mstxt",
+		"01_Beta01_Translation/05_Items/B01_AvatarSuit.mstxt",
+		"01_Beta01_Translation/05_Items/B01_HeldItemLevelUpDesign.mstxt",
+		"01_Beta01_Translation/05_Items/B01_HeldItem_Base.mstxt",
+		"01_Beta01_Translation/05_Items/B01_OutSideItem_Base.mstxt",
+		"01_Beta01_Translation/05_Items/B01_Shop.mstxt",
+		"01_Beta01_Translation/06_System/B01_Login_NationSelectInformation.mstxt",
+		"01_Beta01_Translation/06_System/B01_Scene_Map.mstxt",
+		"01_Beta01_Translation/06_System/B01_SystemUnlock.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Account.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Common.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Common_Old.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Error_Code.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Friends.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Help.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Login.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Mail_Text.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_ReportText.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_Settings.mstxt",
+		"01_Beta01_Translation/06_System/B01_System_WatchBattle.mstxt",
+		"01_Beta01_Translation/07_Battle/B01_AiInfoConf.mstxt",
+		"01_Beta01_Translation/07_Battle/B01_BattleNotify.mstxt",
+		"01_Beta01_Translation/07_Battle/B01_BattleSignalCommunicate.mstxt",
+		"01_Beta01_Translation/07_Battle/B01_Battle_Common.mstxt",
+		"01_Beta01_Translation/07_Battle/B01_FashChatText.mstxt",
+		"01_Beta01_Translation/07_Battle/B01_Hint_Info.mstxt",
+		"01_Beta01_Translation/07_Battle/B01_RankedMatch.mstxt",
+		"01_Beta01_Translation/09_OpsEvent/B01_ActivityBase.mstxt",
+		"01_Beta01_Translation/10_NS_Only/B01_NS_Only.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_Expired.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_H0.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_H1.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_H2.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_H3.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_H4.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_H5.mstxt",
+		"01_Beta01_Translation/12_HotFix/B01_ToB02.mstxt",
+		"02_Beta02_Translation/01_Pokemon/B02_PokemonAvatar.mstxt",
+		"02_Beta02_Translation/01_Pokemon/B02_PokemonSkill.mstxt",
+		"02_Beta02_Translation/01_Pokemon/B02_Pokemon_Base.mstxt",
+		"02_Beta02_Translation/02_NewbieGuide/B02_Newbie_Base.mstxt",
+		"02_Beta02_Translation/03_Trainer/B02_TrainerBase.mstxt",
+		"02_Beta02_Translation/04_BattlePass/B02_BattlePass.mstxt",
+		"02_Beta02_Translation/05_Items/B02_AvatarItem.mstxt",
+		"02_Beta02_Translation/05_Items/B02_HeldItem.mstxt",
+		"02_Beta02_Translation/06_System/B02_Account.mstxt",
+		"02_Beta02_Translation/06_System/B02_Login.mstxt",
+		"02_Beta02_Translation/06_System/B02_Settings.mstxt",
+		"02_Beta02_Translation/06_System/B02_System_Common.mstxt",
+		"02_Beta02_Translation/06_System/B02_System_Help.mstxt",
+		"02_Beta02_Translation/07_Battle/B02_BattleMap.mstxt",
+		"02_Beta02_Translation/07_Battle/B02_BattleNotify.mstxt",
+		"02_Beta02_Translation/07_Battle/B02_Battle_General.mstxt",
+		"02_Beta02_Translation/08_Guild/B02_Guild.mstxt",
+		"02_Beta02_Translation/09_OpsEvent/B02_ActivityBase.mstxt",
+		"02_Beta02_Translation/10_NS_Only/B02_NS_Only.mstxt",
+		"02_Beta02_Translation/11_China_Only/B02_ChinaOnly.mstxt",
+		"02_Beta02_Translation/12_Hotfix/B02_H1.mstxt",
+		"02_Beta02_Translation/12_Hotfix/B02_H2.mstxt",
+		"02_Beta02_Translation/12_Hotfix/B02_H3.mstxt",
+		"02_Beta02_Translation/12_Hotfix/B02_H4.mstxt",
+		"02_Beta02_Translation/13_JP_Only/B02_JP_Only.mstxt",
+		"02_Beta02_Translation/zz_TobeConfirmed/B02_ToBeConfirmed.mstxt",
+		"03_Beta03_Translation/01_Pokemon/B03_PokemonAvatar.mstxt",
+		"03_Beta03_Translation/01_Pokemon/B03_PokemonSkill.mstxt",
+		"03_Beta03_Translation/02_NewbieGuide/B03_Tutorial.mstxt",
+		"03_Beta03_Translation/04_BattlePass/B03_BattlePass.mstxt",
+		"03_Beta03_Translation/05_Items/B03_AvatarItem.mstxt",
+		"03_Beta03_Translation/05_Items/B03_Shop.mstxt",
+		"03_Beta03_Translation/06_System/B03_System_Common.mstxt",
+		"03_Beta03_Translation/07_Battle/B03_Battle_General.mstxt",
+		"03_Beta03_Translation/08_Guild/B03_Guild.mstxt",
+		"03_Beta03_Translation/09_OpsEvent/B03_ActivityBase.mstxt",
+		"03_Beta03_Translation/10_NS_Only/B03_NS_Only.mstxt",
+		"03_Beta03_Translation/11_China_Only/B03_ChinaOnly.mstxt",
+		"03_Beta03_Translation/12_Hotfix/B03_H1.mstxt",
+		"03_Beta03_Translation/12_Hotfix/B03_H2.mstxt",
+		"03_Beta03_Translation/12_Hotfix/B03_H3.mstxt",
+		"03_Beta03_Translation/12_Hotfix/B03_H4.mstxt",
+		"03_Beta03_Translation/13_SP_Only/B03_SP_Only.mstxt",
+		"03_Beta03_Translation/zz_TobeConfirmed/B03_ToBeConfirmed.mstxt",
+		"04_Beta04_Translation/01_Pokemon/B04_PokemonSkill.mstxt",
+		"04_Beta04_Translation/02_NewbieGuide/B04_Tutorial.mstxt",
+		"04_Beta04_Translation/05_Items/B04_AvatarItem.mstxt",
+		"04_Beta04_Translation/05_Items/B04_HeldItem.mstxt",
+		"04_Beta04_Translation/06_System/B04_System_General.mstxt",
+		"04_Beta04_Translation/07_Battle/B04_BattleSignalCommunicate.mstxt",
+		"04_Beta04_Translation/07_Battle/B04_Battle_General.mstxt",
+		"04_Beta04_Translation/09_OpsEvent/B04_ActivityBase.mstxt",
+		"04_Beta04_Translation/10_NS_Only/B04_NX_Only.mstxt",
+		"04_Beta04_Translation/12_Hotfix/B04_H1.mstxt",
+		"04_Beta04_Translation/12_Hotfix/B04_H2.mstxt",
+		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
+		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
+		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",
+		"A1_NotForTranslation/02_ThaiDictionary/02_ThaiDictionary.mstxt",
+		"A1_NotForTranslation/09_ProgramCodeOnly/GM_Command_NotVisibletoPlayer.mstxt",
+		"A1_NotForTranslation/09_ProgramCodeOnly/ProgramCodeOnly.mstxt",
+		"BuildMsbtResult/gen_version_file.py",
+		"BuildMsbtResult/gen_version_file.pyc",
+		"BuildMsbtResult/MsBuildProject.py",
+		"BuildMsbtResult/mstxt_check.py",
+		"TortoiseSVN/apr License.txt",
+		"TortoiseSVN/Changelog.txt",
+		"TortoiseSVN/CyrusSASL License.txt",
+		"TortoiseSVN/OpenSSL License.txt",
+		"TortoiseSVN/Subversion license.txt",
+		"TortoiseSVN/TortoiseSVN License.txt",
+		"TortoiseSVN/bin/api-ms-win-core-console-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-datetime-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-debug-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-errorhandling-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-file-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-file-l1-2-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-file-l2-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-handle-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-heap-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-interlocked-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-libraryloader-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-localization-l1-2-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-memory-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-namedpipe-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-processenvironment-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-processthreads-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-processthreads-l1-1-1.dll",
+		"TortoiseSVN/bin/api-ms-win-core-profile-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-rtlsupport-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-string-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-synch-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-synch-l1-2-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-sysinfo-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-timezone-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-core-util-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-conio-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-convert-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-environment-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-filesystem-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-heap-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-locale-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-math-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-multibyte-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-private-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-process-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-runtime-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-stdio-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-string-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-time-l1-1-0.dll",
+		"TortoiseSVN/bin/api-ms-win-crt-utility-l1-1-0.dll",
+		"TortoiseSVN/bin/autolist.txt",
+		"TortoiseSVN/bin/concrt140.dll",
+		"TortoiseSVN/bin/ConnectVPN.exe",
+		"TortoiseSVN/bin/intl3_tsvn.dll",
+		"TortoiseSVN/bin/libaprutil_tsvn.dll",
+		"TortoiseSVN/bin/libapr_tsvn.dll",
+		"TortoiseSVN/bin/libsasl.dll",
+		"TortoiseSVN/bin/libsvn_tsvn.dll",
+		"TortoiseSVN/bin/mfc140chs.dll",
+		"TortoiseSVN/bin/mfc140cht.dll",
+		"TortoiseSVN/bin/mfc140deu.dll",
+		"TortoiseSVN/bin/mfc140enu.dll",
+		"TortoiseSVN/bin/mfc140esn.dll",
+		"TortoiseSVN/bin/mfc140fra.dll",
+		"TortoiseSVN/bin/mfc140ita.dll",
+		"TortoiseSVN/bin/mfc140jpn.dll",
+		"TortoiseSVN/bin/mfc140kor.dll",
+		"TortoiseSVN/bin/mfc140rus.dll",
+		"TortoiseSVN/bin/mfc140u.dll",
+		"TortoiseSVN/bin/mfcm140u.dll",
+		"TortoiseSVN/bin/msvcp140.dll",
+		"TortoiseSVN/bin/saslANONYMOUS.dll",
+		"TortoiseSVN/bin/saslCRAMMD5.dll",
+		"TortoiseSVN/bin/saslDIGESTMD5.dll",
+		"TortoiseSVN/bin/saslGSSAPI.dll",
+		"TortoiseSVN/bin/saslLOGIN.dll",
+		"TortoiseSVN/bin/saslNTLM.dll",
+		"TortoiseSVN/bin/saslPLAIN.dll",
+		"TortoiseSVN/bin/SciLexer.dll",
+		"TortoiseSVN/bin/snippet.txt",
+		"TortoiseSVN/bin/SubWCRev.exe",
+		"TortoiseSVN/bin/SubWCRevCOM.exe",
+		"TortoiseSVN/bin/svn.exe",
+		"TortoiseSVN/bin/svnadmin.exe",
+		"TortoiseSVN/bin/svnbench.exe",
+		"TortoiseSVN/bin/svndumpfilter.exe",
+		"TortoiseSVN/bin/svnlook.exe",
+		"TortoiseSVN/bin/svnmucc.exe",
+		"TortoiseSVN/bin/svnrdump.exe",
+		"TortoiseSVN/bin/svnserve.exe",
+		"TortoiseSVN/bin/svnsync.exe",
+		"TortoiseSVN/bin/svnversion.exe",
+		"TortoiseSVN/bin/TortoiseBlame.exe",
+		"TortoiseSVN/bin/TortoiseIDiff.exe",
+		"TortoiseSVN/bin/TortoiseIDiff.VisualElementsManifest.xml",
+		"TortoiseSVN/bin/TortoiseMerge.exe",
+		"TortoiseSVN/bin/TortoiseMerge.VisualElementsManifest.xml",
+		"TortoiseSVN/bin/TortoiseMerge_en.chm",
+		"TortoiseSVN/bin/TortoisePlink.exe",
+		"TortoiseSVN/bin/TortoiseProc.exe",
+		"TortoiseSVN/bin/TortoiseProc.VisualElementsManifest.xml",
+		"TortoiseSVN/bin/TortoiseStub.dll",
+		"TortoiseSVN/bin/TortoiseStub32.dll",
+		"TortoiseSVN/bin/TortoiseSVN.dll",
+		"TortoiseSVN/bin/TortoiseSVN32.dll",
+		"TortoiseSVN/bin/TortoiseSVN_en.chm",
+		"TortoiseSVN/bin/TortoiseUDiff.exe",
+		"TortoiseSVN/bin/TSVNCache.exe",
+		"TortoiseSVN/bin/ucrtbase.dll",
+		"TortoiseSVN/bin/vcamp140.dll",
+		"TortoiseSVN/bin/vccorlib140.dll",
+		"TortoiseSVN/bin/vcomp140.dll",
+		"TortoiseSVN/bin/vcruntime140.dll",
+		"TortoiseSVN/bin/Website.url",
+		"TortoiseSVN/Diff-Scripts/diff-dll.vbs",
+		"TortoiseSVN/Diff-Scripts/diff-doc.js",
+		"TortoiseSVN/Diff-Scripts/diff-nb.vbs",
+		"TortoiseSVN/Diff-Scripts/diff-odt.vbs",
+		"TortoiseSVN/Diff-Scripts/diff-ppt.js",
+		"TortoiseSVN/Diff-Scripts/diff-sxw.vbs",
+		"TortoiseSVN/Diff-Scripts/diff-xls.js",
+		"TortoiseSVN/Diff-Scripts/merge-doc.js",
+		"TortoiseSVN/Diff-Scripts/merge-ods.vbs",
+		"TortoiseSVN/Languages/en_GB.aff",
+		"TortoiseSVN/Languages/en_GB.dic",
+		"TortoiseSVN/Languages/en_US.aff",
+		"TortoiseSVN/Languages/en_US.dic"
+	]
+}

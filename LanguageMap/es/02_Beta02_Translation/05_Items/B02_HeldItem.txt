@@ -1,0 +1,41 @@
+HeldItems_UpgradeFailed_Tips_001	No tienes suficientes fichas potenciadoras. ¿Quieres conseguir más para mejorar este objeto?
+HeldItem_Display_Message_ToGet_002	¿Quieres obtener el objeto equipado {0}?
+Switch_UseItemNum_Confirm_002	¿Cuántas unidades de {0} quieres usar?
+Switch_SellItemNum_Confirm_002	¿Cuántas unidades de {0} quieres vender?
+Item_Name_6364_001	Tarjeta maxinivel de prueba ({1} día[Grm:Qty P="s" Idx="1" ])
+Item_Name_6364_LineBreak_001	Tarjeta maxinivel\nde prueba ({1} día[Grm:Qty P="s" Idx="1" ])
+HeldItem_Desc_6364_001	Mejora al Nv.[Grm:nbsp ]{0} el objeto equipado de tu elección durante {1} día[Grm:Qty P="s" Idx="1" ].
+Item_Name_6366_001	Ficha superpotenciadora
+Item_Name_6366_LineBreak_001	Ficha superpotenciadora
+HeldItem_Desc_6366_001	Permite mejorar un objeto equipado al Nv.[Grm:nbsp ]{0}.\n\nSi ya lo habías mejorado, se te reembolsarán las fichas potenciadoras que utilizaste para ello.
+HeldItem_Use_Result_Tips_6368_001	A este objeto equipado no le hace falta.
+HeldItem_Use_Result_Tips_6369_001	No puedes usar varias en el mismo objeto equipado.
+HeldItem_Use_Result_Success_001	Has usado la tarjeta.
+HeldItem_Status_6371_001	Mejora de prueba activada
+HeldItem_Duration_6372_001	Tiempo de prueba: {0}
+HeldItem_Upgrade_Confirm_Tips_6374_001	¿Quieres usar la <color=#ff5a00>{0}</color> en este objeto equipado?
+HeldItem_TrailCard_Effect_Menu_001	Efecto de la tarjeta maxinivel de prueba
+HeldItem_Upgrade_Confirm_Tips_6376_001	Este objeto equipado se ha <color=#ff5a00>mejorado temporalmente al nivel máximo</color>.\n¿Quieres mejorarlo permanentemente al Nv.[Grm:nbsp ]{0}?\nRecibirás un reembolso de {1} ficha[Grm:Qty P="s" Idx="1" ] potenciadora[Grm:Qty P="s" Idx="1" ].
+HeldItem_Upgrade_Confirm_Tips_6377_001	确认将该持有物升至{0}级吗？该道具较为稀有，请谨慎选择使用。\n使用后将返还已消耗的持有物强化组件。
+HeldItem_Upgrade_Confirm_Tips_6378_001	Objeto mejorado al Nv.[Grm:nbsp ]{0}.
+HeldItem_Status_Help_Title_001	Maxinivel de prueba
+HeldItem_Status_Level_001	Nivel de prueba
+OpsEvents_Title_6381_001	Misiones de apoyo para\npotenciar objetos equipados
+OpsEvents_Title_6382_001	Misiones para superpotenciar\nobjetos equipados
+OpsEvents_Title_6383_001	Promoción de maxinivel\nde prueba
+HeldItem_ItemName_6384_001	Garra Afilada
+HeldItem_ItemName_6385_001	Gafas Elección
+HeldItem_ItemName_6386_001	Seguro Debilidad
+HeldItem_ItemDesc_6384_001	Tras usar un movimiento, el siguiente ataque básico inflige daño adicional. Si la lleva un Pokémon experto en combates cuerpo a cuerpo, este ataque básico también reduce temporalmente la velocidad de desplazamiento de los Pokémon rivales a los que acierta.
+HeldItem_ItemDesc_6385_001	Aumenta el daño infligido.
+HeldItem_ItemDesc_6386_001	Aumenta temporalmente el Ataque al recibir daño. Cuantas más veces se reciba daño, más aumentará el Ataque.
+HeldItem_ItemDesc_Upgrade_6384_001	Tras usar un movimiento, aumenta el daño infligido con el siguiente ataque básico en {@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque del usuario, más lo incrementará. Si la lleva un Pokémon experto en combates cuerpo a cuerpo, también reduce temporalmente la velocidad de desplazamiento de los Pokémon rivales al infligir el daño adicional.
+HeldItem_ItemDesc_Upgrade_6385_001	Aumenta el daño infligido con movimientos en {@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque Especial, más lo incrementará.
+HeldItem_ItemDesc_Upgrade_6386_001	Aumenta temporalmente el Ataque un {@SkillEffect1Para2%} o más al recibir daño. Cuantas más veces se reciba daño, más se incrementará el Ataque.
+HeldItem_BuffDesc_6384_001	Garra afilada:\nDaño del siguiente ataque básico[Grm:nbsp ]↑
+HeldItem_BuffDesc_6386_001	Seguro Debilidad:\nAtaque[Grm:nbsp ]↑
+HeldItem_Upgrade_Compare_Details_001	Nivel actual: {0}\nNivel tras usar este objeto: {1}
+HeldItem_Upgrade_Confirm_Tips_6439_001	¿Quieres mejorar este objeto equipado al Nv.[Grm:nbsp ]{0}?\nRecibirás un reembolso de {1} ficha[Grm:Qty P="s" Idx="1" ] potenciadora[Grm:Qty P="s" Idx="1" ].
+HeldItem_Upgrade_Confirm_Tips_6440_001	Este objeto es muy valioso. ¡Piensa bien cómo usarlo!
+Operation_System_MaxGrade_001	Nivel máximo
+HeldItem_Experience_Grade_001	Nv.[Grm:nbsp ]{0}

@@ -1,0 +1,59 @@
+Pkm_Skill_Charizard_UniteSkill_001	Has the user grab a Pokémon from the opposing team and slam it onto the ground from the air. For a short time afterward, the user can move freely over obstacles. While this Unite Move is being used, the user’s basic attacks deal increased damage and leave opposing Pokémon burned. In addition, when the user deals damage to an opposing Pokémon, the user recovers HP.
+Pkm_Skill_Ninetales_Skill1_001	Summons a howling blizzard in two blasts in front of the user. The first blast deals damage to opposing Pokémon in the area of effect and decreases their movement speed for a short time. The second blast deals damage to opposing Pokémon in the area of effect and shoves them. If the second blast hits an obstacle, it also deals damage multiple times to opposing Pokémon near the point of impact.
+Pkm_SkillBuff_Eevee_Unite_001	Fairy Frolic Effect: Converts a set percentage of damage dealt by the user into HP for the user.
+Pkm_SkillBuff_Eevee5_001	Mystical Fire Effect: Sp. Atk decreased.
+Pkm_SkillBuff_Eevee6_001	Hyper Voice Effect: Sp. Def decreased.
+Pkm_SkillBuff_Eevee8_001	Calm Mind Effect: Sp. Atk, Sp. Def, and movement speed increased.
+Pkm_SkillBuff_Mamoswine1_001	Thick Fat Effect: Defense and Sp. Def increased.
+Pkm_SkillBuff_Passive_Eevee1_001	Adaptability Effect: Sp. Atk increased.
+Pkm_SkillBuff_Passive_Eevee2_001	Pixilate Effect: Sp. Atk and Sp. Def increased.
+Pkm_SkillDesc_Earthquake_001	Has the user leap up in the designated direction and then land forcefully, dealing damage to opposing Pokémon in the area of effect and pulling them toward the user.
+Pkm_SkillDesc_EarthquakePlus_001	Upgrade: Decreases the movement speed of opposing Pokémon for a short time when this move hits and increases the move’s pulling power.
+Pkm_SkillDesc_Eevee_Unite_001	Has the user jump into the air and briefly become invincible. The moment the user lands, it deals damage to opposing Pokémon in the area of effect and restores its own HP. For a short time afterward, a set percentage of damage dealt by the user is converted into HP for the user.
+Pkm_SkillDesc_Eevee3_001	Shoots star-shaped rays at opposing Pokémon, dealing damage to them.
+Pkm_SkillDesc_Eevee4_001	Has the user stare at an opposing Pokémon with its baby-doll eyes, dealing damage and decreasing the opposing Pokémon’s Attack and movement speed for a short time when this move hits.
+Pkm_SkillDesc_Eevee5_001	Has the user create four small flames while advancing in the designated direction. The flames shoot toward opposing Pokémon one by one, dealing damage and decreasing the opposing Pokémon’s Sp. Atk for a short time when they hit. Each time a flame hits, it reduces the cooldown of this move.
+Pkm_SkillDesc_Eevee5_Plus_001	Upgrade: Increases the number of flames by one.
+Pkm_SkillDesc_Eevee6_001	Unleashes an attack of multiple sound waves that deal damage when they hit. The damage they deal increases the farther the target is from the user. Every time a sound wave hits, the next sound wave’s damage increases.
+Pkm_SkillDesc_Eevee6_Plus_001	Upgrade: Increases the number of sound waves by one.
+Pkm_SkillDesc_Eevee7_001	Has the user blow a kiss at an opposing Pokémon that goes back and forth between the user and the opposing Pokémon multiple times. When the kiss touches the user, it restores its HP. When it hits the opposing Pokémon, it deals damage to it and decreases its movement speed for a short time. If the user and the opposing Pokémon move too far away from each other, the kiss will disappear faster than normal.
+Pkm_SkillDesc_Eevee7_Plus_001	Upgrade: Increases the amount of HP this move restores.
+Pkm_SkillDesc_Eevee8_001	Has the user quietly focus its mind and calm its spirit to increase its Sp. Atk, Sp. Def, and movement speed for a short time.
+Pkm_SkillDesc_Eevee8_Plus_001	Upgrade: One time only while using this move, if the user is hit by an opposing Pokémon’s move, the damage is completely nullified and the user is granted a shield.
+Pkm_SkillDesc_Mamoswine_Unite_001	Has the user jump to the designated location and become immune to hindrances. The user then repeatedly stomps the ground, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time with each stomp. The final stomp throws opposing Pokémon in the area of effect.
+Pkm_SkillDesc_Mamoswine2_001	Hurls three chunks of ice at the designated location, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time. If an opposing Pokémon is hit by all three chunks, it is left frozen for a short time.
+Pkm_SkillDesc_Mamoswine3_001	Drops icicles on the designated location, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time. The final icicle shatters after a set amount of time or when hit by the user’s other moves or boosted attacks, dealing damage to opposing Pokémon in the area of effect and leaving them frozen. If the icicle is shattered by Tackle or High Horsepower, the ground is covered in ice, which increases the movement speed of ally Pokémon that run over it.
+Pkm_SkillDesc_Mamoswine3_Plus_001	Upgrade: The final icicle leaves the opposing Pokémon it hits unable to act for a short time.
+Pkm_SkillDesc_Mamoswine4_001	Uses cold-infused fangs to throw the opposing Pokémon closest to the user, dealing damage and leaving the Pokémon frozen for a short time. The user can then designate a direction to slam the thrown Pokémon forward or backward, dealing damage to opposing Pokémon in the area of effect and leaving them frozen for a short time.
+Pkm_SkillDesc_Mamoswine4_Plus_001	Upgrade: Increases the area of effect in which opposing Pokémon are left frozen after the slam attack.
+Pkm_SkillDesc_Mamoswine5_001	Has the user rush recklessly in the designated direction, dealing damage to opposing Pokémon it hits and shoving them. The user then stomps its feet, dealing damage to opposing Pokémon in the area of effect and leaving them unable to act for a short time. This stomping deals increased damage to frozen opposing Pokémon.
+Pkm_SkillDesc_Mamoswine5_Plus_001	Upgrade: Increases the reckless rush’s speed and the length of time opposing Pokémon are left unable to act.
+Pkm_SkillDesc_NormalAttack_Eevee1_001	Becomes a boosted attack with every third attack, dealing increased damage when it hits.
+Pkm_SkillDesc_NormalAttack_Eevee2_001	Becomes a boosted attack with every third attack, dealing increased damage and increasing the user’s movement speed for a short time when it hits.
+Pkm_SkillDesc_Passive_Eevee1_001	Every time the Pokémon deals or receives damage, its Sp. Atk is increased for a short time.
+Pkm_SkillDesc_Passive_Eevee2_001	Every time the Pokémon deals or receives damage, its Sp. Atk and Sp. Def are increased for a short time.
+Pkm_SkillDesc_Passive_Mamoswine1_001	Every time the Pokémon deals damage, its Defense and Sp. Def are increased for a short time (up to three times). When the Pokémon uses Ice Shard, Icicle Crash, or Ice Fang, its next basic attack becomes a boosted attack. In addition, if any of these moves creates a freezing area of effect inside an ally goal zone, it decreases the goal-scoring speed of opposing Pokémon inside that goal zone.
+Pkm_SkillDesc_Passive_Mamoswine6_001	Becomes a boosted attack with every third attack, dealing damage to opposing Pokémon and leaving them frozen for a short time when it hits. In addition, the user’s basic attacks deal increased damage for a short time to opposing Pokémon it has frozen with one of its moves.
+Pkm_SkillDesc_Tackle_001	Has the user rush recklessly in the designated direction, dealing damage to opposing Pokémon it hits and throwing them.
+Pkm_SkillName_Eevee3_001	Swift
+Pkm_SkillName_Eevee4_001	Baby-Doll Eyes
+Pkm_SkillName_Eevee5_001	Mystical Fire
+Pkm_SkillName_Eevee5_Plus_001	Mystical Fire+
+Pkm_SkillName_Eevee6_001	Hyper Voice
+Pkm_SkillName_Eevee6_Plus_001	Hyper Voice+
+Pkm_SkillName_Eevee7_001	Draining Kiss
+Pkm_SkillName_Eevee7_Plus_001	Draining Kiss+
+Pkm_SkillName_Eevee8_001	Calm Mind
+Pkm_SkillName_Eevee8_Plus_001	Calm Mind+
+Pkm_SkillName_Mamoswine2_001	Ice Shard
+Pkm_SkillName_Mamoswine3_001	Icicle Crash
+Pkm_SkillName_Mamoswine3_Plus_001	Icicle Crash+
+Pkm_SkillName_Mamoswine4_001	Ice Fang
+Pkm_SkillName_Mamoswine4_Plus_001	Ice Fang+
+Pkm_SkillName_Mamoswine5_001	High Horsepower
+Pkm_SkillName_Mamoswine5_Plus_001	High Horsepower+
+Pkm_SkillName_Passive_Eevee1_001	Adaptability
+Pkm_SkillName_Passive_Eevee2_001	Pixilate
+Pkm_SkillName_Passive_Mamoswine1_001	Thick Fat
+Pkm_SkillName_Unite_Mamoswine_001	Unite Move: Mammoth Mash
+Pkm_SkillName_Unite_Sylveon_001	Unite Move: Fairy Frolic

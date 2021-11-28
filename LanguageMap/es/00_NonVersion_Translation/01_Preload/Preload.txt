@@ -1,0 +1,54 @@
+ConnGame_Content	<color=#141e26>El combate ha finalizado.</color>
+Payfailed_Title_001	Error
+LobbyReconnecting	Conectando con el servidor...
+ServerupdateErrorTips_content	No se ha podido actualizar el juego. Reinícialo e inténtalo de nuevo.
+ConnectRelayFailed_Context	Se ha perdido la conexión con el servidor debido a un error de red.
+ConnectRelayFailed_Retry	Reconectar
+ConnectRelayFailed_Title	Error de red
+VERSION_UPDATE_CHECK_RES_MAP	Comprobando los datos...
+VERSION_UPDATE_CHECK_RES_VER	Comprobando la versión del juego...
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Descargando el paquete de instalación... {0}/{1}[Grm:nbsp ]MB\nVelocidad: {2}/s
+VERSION_UPDATE_DOWNLOAD_MERGE	Comprobando el paquete de instalación...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Descargando los datos de la actualización... {0}[Grm:nbsp ]MB\nVelocidad: {1}/s
+VERSION_UPDATE_DO_EXTRACTION	Preparando el juego...
+VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Se ha producido un error de red. Comprueba tu conexión y vuelve a intentarlo.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	Actualiza el juego a la versión más reciente para recibir <color=#ff7a32>cupones Æos</color>.
+Login_Skip_Text_001	Omitir
+VERSION_UPDATE_NOTICE_SURE_UPDATE	Hay una actualización disponible.
+Version_Update_Button_001	Actualizar
+VERSION_UPDATE_NOTICE_TITLE	Aviso de actualización
+VERSION_UPDATE_NOTICE_WIFI_TIPS	Se recomienda utilizar una conexión Wi-Fi a la hora de actualizar.
+VERSION_UPDATE_START_CHECK_RES_UPDATE	Comprobando los datos de la actualización...
+VERSION_UPDATE_START_ENTER_GAME	Iniciando sesión...
+Message_Title	Aviso
+Ui_Common_KBFormat	{0}[Grm:nbsp ]KB
+Ui_Common_MBFormat	{0}[Grm:nbsp ]MB
+Ui_Common_PercentFormat	{0} %
+Operation_Activity_Notice_001	Atención
+BattleSettings_Quitgame_001	Abandonar
+Operation_System_Retry_001	Reintentar
+Common_Quit_Text_001	Cerrar
+Exception_MessageOk	Vale
+Exception_MessageCancel	No mostrar de nuevo
+Exception_MessageTitle	重大错误
+Operation_System_Confirm_001	Seleccionar
+Login_BtnReplay_001	Repetir
+Login_Global_Nologin_Text_001	Iniciar sesión luego
+CG_Skip_Tip_NS_001	Pulsa cualquier botón para omitir
+CG_Skip_Tip_001	Toca para omitir
+Text_Num_Dot	,
+System_Loading_Error_4962_001	El paquete de instalación está incompleto. Desinstala la aplicación y descárgala de nuevo desde Google Play Store.
+System_Tips_MicroAccess_001	Si quieres usar el chat de voz, debes permitir el acceso al micrófono.
+System_Tips_PhotoAccess_001	Debes permitir el acceso al contenido multimedia de tu dispositivo.
+System_Tips_PrivacySettings_001	Permite el rastreo en el menú Ajustes > Privacidad.
+Version_Update_Tips1_Desc_001	No dispones de espacio suficiente en tu dispositivo para la actualización. Libera espacio e inténtalo de nuevo.
+Version_Update_Tips1_Title_001	Espacio en dispositivo insuficiente
+Login_GameError_Tips_001	Se ha producido un error al iniciar sesión. Reinicia el juego.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Se ha producido un error de red. Comprueba tu conexión y vuelve a intentarlo, o bien utiliza el modo sin conexión.
+Offline_Tips_SinglePlayerMode_001	Modo sin conexión
+System_Confirm_Common_001	Vale
+fontGroup_0	Nishiki_Font_en
+Global_AgeRequirPage_NS_MenuQuitText	Salir del juego
+System_Download_Tips_5187_001	Es necesario descargar los datos de la actualización, que ocupan {0}[Grm:nbsp ]MB. ¿Quieres hacerlo ahora?\n\nTen en cuenta que no se ha podido establecer la conexión Wi-Fi. Se recomienda utilizar una conexión Wi-Fi a la hora de realizar una descarga.
+Operation_System_Cancel_001	Cancelar
+Login_ServerNoOpen_Tips_001	Este servidor no se ha activado todavía. Recibirás una notificación cuando esté disponible.

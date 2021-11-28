@@ -1,0 +1,17 @@
+HeldItem_ItemName_Eos4_001	에오스비스킷
+HeldItem_EffectDesc_WiseGlasses_001	특수공격이 {@SkillEffect1Para2%} 오른다.
+HeldItem_EffectDesc_MuscleBand_001	일반 공격이 명중했을 때 데미지가 상대편 포켓몬의 남은 HP의 {@SkillEffect1Para2%}만큼 증가한다. 
+HeldItem_EffectDesc_FocusBand_001	HP가 낮아졌을 때 3초 동안 그때까지 줄어든 HP의 {@SkillEffect1Para2%}[Kor:Particle char="eul_reul" ] 매초마다 회복한다.
+HeldItem_EffectDesc_Eos1_002	유나이트 기술을 사용하면 주는 데미지가 잠시 동안 {@SkillEffect1Para2%} 증가한다.
+HeldItem_EffectDesc_FloatStone_001	전투에서 벗어나 있는 동안 이동 속도가 {@SkillEffect1Para2%} 오른다.
+HeldItem_EffectDesc_Eos2_001	유나이트 기술을 사용하면 자신과 주변에서 HP가 가장 적은 같은 편 포켓몬에게 각각의 최대 HP의 {@SkillEffect1Para5%}에 해당하는 실드 효과를 부여한다.
+HeldItem_EffectDesc_Eos3_001	골을 넣으려고 할 때 최대 HP의 {@SkillEffect1Para5%}에 해당하는 실드 효과를 얻는다. 실드 효과가 유효한 동안에는 골을 방해받지 않게 된다.
+HeldItem_EffectDesc_Eos4_001	골을 넣으면 최대 HP가 {@SkillEffect1Para2} 증가한다.
+HeldItem_EffectDesc_Eos5_001	골을 넣으면 공격이 {@SkillEffect1Para2} 오른다.
+HeldItem_EffectDesc_ScopeLens_001	일반 공격이 급소에 명중했을 때 데미지가 증가한다. 공격이 높을수록 데미지의 증가량이 늘어난다.
+HeldItem_EffectDesc_Eos5_SP_001	골을 넣으면 특수공격이 {@SkillEffect1Para2} 오른다.
+HeldItem_EffectDesc_Leftovers_001	전투에서 벗어나 있는 동안 최대 HP의 {@SkillEffect1Para2%}[Kor:Particle char="eul_reul" ] 매초 회복한다.
+HeldItem_Desc_ExpShare_001	자신의 경험치가 같은 팀에서 가장 낮은 동안\n1초가 지날 때마다 얻는 경험치가 {@SkillEffect1Para2} 증가한다.\n또한 가까이에 있는 팀원이 야생 포켓몬을\nKO 시킬 때 KO 시킨 팀원이\n얻는 경험치가 조금 많아진다.
+HeldItem_EffectDesc_AssaultVest_001	전투에서 벗어나 있는 동안 특수공격에 의한 데미지를 무효로 하는 실드를 최대 HP의 {@SkillEffect1Para5%}만큼 얻을 수 있다.
+HeldItem_EffectDesc_RockyHelmet_001	어느 정도 데미지를 받으면 주변에 있는 상대편 포켓몬에게 각 포켓몬 최대 HP의 {@SkillEffect1Para5%}에 해당하는 데미지를 준다.
+HeldItem_EffectDesc_ShellBell_001	기술이 명중했을 때 자신의 HP를 {@SkillEffect1Para2} 이상 회복한다. 특수공격이 높을수록 HP의 회복량이 많아진다.

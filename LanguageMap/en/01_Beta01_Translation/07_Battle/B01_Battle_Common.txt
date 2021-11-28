@@ -1,0 +1,58 @@
+BattleSetting_MapPosition_BottomRight	Bottom Right of Screen (Recommended for Tap Controls)
+BattleSetting_MapPosition_TopLeft	Top Left of Screen (Default)
+BattleSettings_CombinationKeyLearnSkill	Button Combination
+BattleSettings_Control_HoldScore	Scoring Controls
+BattleSettings_Control_MapPosition	Minimap Position
+BattleSettings_Control_SkillLearnMode	Move Learning Controls
+BattleSettings_HoldScoreOn	Hold Button Down
+BattleSettings_QuitObserve	Stop Spectating
+BattleSettings_SingleKeyLearnSkill	Single Button
+BattleSettings_System_OutlineInCameraBoundary	Highlight Outlines for Opposing Pokémon on Screen Edges
+Battle_ManagedAI	Confirm
+Battle_ManagedAI_Context	A teammate has left the battle. Give instructions to their CPU replacement.
+Battle_ManagedAI_No	Stay at the base.
+Battle_ManagedAI_Yes	Battle with me!
+Switch_Battle_MiniMap_PackUpMap	Hide Minimap
+Switch_Battle_MiniMap_SendSignal	Send Quick Chat
+Switch_Battle_ScreenTouch_ReviewArea	View Map
+Switch_Battle_ScreenTouch_Tips	Move <emoji=13> to view the map
+MatchRoom_MapTime_LimitedTips	{0:D4}-{1:D2}-{2:D2} {3:D2}:{4:D2}:{5:D2} – {6:D4}-{7:D2}-{8:D2} {9:D2}:{10:D2}:{11:D2}
+MatchRoom_MapTime_TimeTick	{0:D2}:{1:D2}
+MatchRoom_RankAwardPage_ColorProcess	<color=#ffffff>{0}/{1}</color>
+MatchRoom_RankAwardPage_TaskCondDesc_Color	<color=#ffffff>{0}</color> {1}
+MatchRoom_RankAwardPage_TaskCondDesc_Normal	{0} {1}
+MatchRoom_RankInfoWidget_MasterScore	X{0}
+MatchRoom_RankLevelsWidget_StageNameSPZero	0 - {0}
+MatchRoom_RankLevelsWidget_NameText	<color=#FFFFFF>{0}</color>
+MATCHROOM_ROOM_SELF_COLOR	<color=#FFFF00>{0}</color>
+NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
+Settlement_BattleReview	Review Battle
+Settlement_BattleReview_ChangData_Enemy	Opposing Team
+Settlement_BattleReview_ChangData_Friendly	Ally Team
+BackToRoom_CreditNotEnough_Member	Insufficient fair-play points. Unable to return to the lobby.
+BackToRoom_CreditNotEnough_Teamleader	Cannot return to the lobby because the player who created it has insufficient fair-play points. Return to the main menu.
+InBattle_FPSInfo	FPS: {0}
+InBattle_KOReviewWidget_DamagePercentage	({0}%)
+MATCHROOM_ROOM_RANK_RACE_Tips2	Cannot begin matchmaking with four players in the team.
+Settlement_AllExp	Total
+Settlement_BattleReview_CheckScorePoint_Close	Close
+Settlement_BattleReview_CheckScorePoint_Member	View Score Details
+Settlement_BattleReview_DoublePointTips	Final Stretch Time
+BattleSettings_Help_jtpy_text3	The camera automatically follows the move\nand widens the field of view in its direction.
+BattleSettings_Help_sdtx_text1	Displays icons for nearby opposing Pokémon.\n<color=#ffed2a>Tap</color> a Pokémon’s icon to attack that Pokémon.
+InBattle_WildPokemon_Plural	Wild Pokémon
+InBattle_WildPokemon_Singular	Wild Pokémon
+BattleSettings_SlideLeft	Left
+BattleSettings_SliderRight	Right
+Lobby_Arena_Short	Standard
+Lobby_Rank_Short	Ranked
+Lobby_PlayGround_Short	Quick
+Common_Assists_001	Assist
+BATTLE_SWITCH_KEYMAP_22	View Details
+MatchRoom_MapTime_LimitedTips1	{0:D2}:{1:D2}:{2:D2} – {3:D2}:{4:D2}:{5:D2}
+BattleSettings_Control_IndicatorFollowTarget	Move Aim Snaps to Nearby Targets
+BattleSettings_Control_IndicatorFollowJoystick	Move Aim Follows Movement Direction
+Hint_Info_Context-1_##	{0}+ Score Bonus: +{1}
+Match_Success_Confirm_Button_002	Ready
+FriendSys_JoinRomDesc	Let’s battle together!\nAdd me to your team!
+Battle_Invite_Limit_Tips_001	You must wait at least {0} [Grm:Qty S="second" P="seconds" ] before inviting the same friend again.

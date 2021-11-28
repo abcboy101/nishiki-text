@@ -1,0 +1,108 @@
+BattlePass_Expire_Prenotice_001	バトルパスの有効期限が間もなく切れます。
+EventCenter_Event_Title_5710_001	新シーズン開始\nランクマッチミッション
+EventCenter_Title_5731_001	ハロウィン\nログインボーナス
+EventCenter_Title_5732_001	ハロウィンナイト in マールスタジアム
+EventCenter_Title_5733_001	ハロウィン\nデイリーミッション
+EventCenter_Title_5734_001	カボチャ引換所
+EventCenter_Title_5735_001	ハロウィンアイテム\n販売中！
+Pkm_SkillName_RazorLeaf_PLus_001	はっぱカッター+
+Pkm_SkillName_Decidueye_5740_001	かげぬい
+Pkm_SkillName_Decidueye_5741_001	かげぬい+
+Pkm_SkillName_Decidueye_5742_001	リーフストーム
+Pkm_SkillName_Decidueye_5743_001	リーフストーム+
+Pkm_SkillName_Decidueye_5744_001	かげうち
+Pkm_SkillName_Decidueye_5745_001	かげうち+
+OpsEvents_ItemName_5746_001	カボチャ
+OpsEvents_ItemName_5747_001	カボチャボックス
+Pkm_SkillName_Greedent_5785_001	ほおぶくろ
+Pkm_SkillName_Greedent_5787_001	タネマシンガン
+Pkm_SkillName_Greedent_5788_001	タネマシンガン+
+Pkm_SkillName_Greedent_5789_001	ゲップ
+Pkm_SkillName_Greedent_5790_001	ゲップ+
+Pkm_SkillName_Greedent_5792_001	ほおばる
+Pkm_SkillName_Greedent_5793_001	ほおばる+
+Pkm_SkillName_Greedent_5794_001	ほしがる
+Pkm_SkillName_Greedent_5795_001	ほしがる+
+Pkm_SkillDesc_Greedent_5785_001	きのみを食べると、そのきのみ本来の効果が発揮されたあと、さらにHPが回復する。\n同時にこっそり、しっぽにもう1個きのみを溜めこむ。\n攻撃、または連続攻撃を受けると、しばらく経ったあとしっぽからきのみが落ちてくる。
+Pkm_SkillDesc_Greedent_5797_001	3回目の通常攻撃は強化攻撃となり、しっぽからきのみが落ちてくる。\nまた、命中した時のダメージが増加する。\n
+Pkm_SkillDesc_Greedent_5798_001	指定した場所に飛びかかって攻撃する。範囲内にいる相手のポケモンにダメージを与え、\n移動速度も少しのあいだ下げる。「ほしがる」発動中にこのわざを使った場合、\n飛びかかる場所は指定できず、進行方向の範囲内にいる相手のポケモンにダメージを与える。\nこの時しっぽにきのみが溜めこんであると、すべて消費される。\n消費したきのみが多いほど、わざの待ち時間が短くなる。
+Pkm_SkillDesc_Greedent_5787_001	きのみを使って、指定した方向を攻撃する。\n範囲内にいる相手のポケモンにダメージを与え、\n移動速度も少しのあいだ下げる。\n溜めこんでいたきのみが多いほど、\n与えるダメージが増加する。
+Pkm_SkillDesc_Greedent_5788_001	アップグレード後は、わざの与えるダメージが\n増加する。
+Pkm_SkillDesc_Greedent_5789_001	範囲内にいる相手のポケモンにダメージを与え、\n移動速度も少しのあいだ下げる。\nこの時しっぽにきのみが溜めこんであると、\nすべて消費される。消費したきのみが多いほど、\nわざの待ち時間が短くなる。
+Pkm_SkillDesc_Greedent_5803_001	少しのあいだシールド効果を得る。このとき目の前にきのみが落ちてくる。
+Pkm_SkillDesc_Greedent_5792_001	きのみをいくつか落とし、食べてHPを回復する。\n最大HPを超えて回復したぶんは、シールド効果に\n変わる。\nわざを使っているあいだ、きのみが目に入ると、\n少しのあいだ移動速度が上がる。
+Pkm_SkillDesc_Greedent_5793_001	アップグレード後は、しっぽから落ちるきのみの数が増加する。
+Pkm_SkillDesc_Greedent_5794_001	一生懸命に走り、当たった相手のポケモンに\nダメージを与えてふきとばす。\n走っているあいだ、体からきのみが落ちてくる。\nそれを食べると移動速度が少しのあいだ上がり、\n食べれば食べるほど上がっていく。\nまた、走りながら「たいあたり」、「ゲップ」、または\n「タネマシンガン」を使うこともできる。\nわざ使用時、「たいあたり」、「ゲップ」の\n待ち時間がすぐ0秒になる。
+Pkm_SkillDesc_Greedent_5795_001	アップグレード後は、わざの与えるダメージが\n増加し、きのみの落ちる頻度が高くなる。
+Pkm_SkillDesc_Greedent_5808_001	きのみを食べ、HPを回復する。その後指定した場所へ飛びかかり、範囲内にいる相手のポケモンにダメージを与えてふきとばす。\n次に、今度は特別なきのみを食べる。すると少しのあいだ、しっぽに溜めこめるきのみの数が\n無限になり、すべてのわざの待ち時間がすぐ0秒になる。
+OpsEvent_ItemDesc_5826_001	イベント期間中にカボチャを集めると、\nいろいろなアイテムと引き換えられます。
+OpsEvent_ItemDesc_5827_001	カボチャ入りボックス。\nごくまれに、大量のカボチャも…!?
+OpsEvent_TaskDesc_5838_001	「ハロウィンナイト[Grm:nbsp ]in[Grm:nbsp ]マールスタジアム」で\nバトルに{0}回参加しよう
+OpsEvent_TaskDesc_5839_001	「ハロウィンナイト[Grm:nbsp ]in[Grm:nbsp ]マールスタジアム」で\nフレンドと一緒に{0}回バトルに参加しよう
+OpsEvent_TaskDesc_5840_001	「ハロウィンナイト[Grm:nbsp ]in[Grm:nbsp ]マールスタジアム」で\nバトルに{0}回勝利しよう
+OpsEvent_TaskDesc_5841_001	「ハロウィンナイト[Grm:nbsp ]in[Grm:nbsp ]マールスタジアム」で\nフレンドと一緒にバトルに{0}回勝利しよう
+OpsEvent_Guide_Tips_5842_001	カボチャを投げてポケモンにかぶせる。カボチャをかぶせられたポケモンは\n本来のわざが使えなくなり、元の状態へ戻るのに一定の時間が必要。
+OpsEvent_Guide_Tips_5844_001	指定した方向へ素早くぶつかっていき、\n当たった相手のポケモンをつきとばす。
+Avatar_ItemName_5845_001	たつじんスタイル\n[Name:PokemonName Idx="1" ]
+Avatar_ItemName_5846_Common_001	サンシャインスタイル\n[Name:PokemonName Idx="1" ]
+Avatar_ItemName_5847_001	しんでんスタイル\n[Name:PokemonName Idx="1" ]
+Avatar_ItemName_5848_001	サンシャインセット
+Avatar_ItemName_5849_001	サンシャインセット：\nヘアアクセサリー
+Avatar_ItemName_5850_001	サンシャインセット：\n上下
+Avatar_ItemName_5851_001	サンシャインセット：\nシューズ
+Avatar_ItemName_5852_001	ふくめんセット
+Avatar_ItemName_5853_001	ふくめんセット：\nヘアアクセサリー
+Avatar_ItemName_5854_001	ふくめんセット：\nインナー
+Avatar_ItemName_5855_001	ふくめんセット：\nボトムス
+Avatar_ItemName_5856_001	ふくめんセット：\nアクセサリー
+Avatar_ItemName_5857_001	ふくめんセット：\nレッグウェア
+Avatar_ItemName_5858_001	ふくめんセット：\nシューズ
+Avatar_ItemName_5859_001	ユナイトランカーセット
+Avatar_ItemName_5860_001	ユナイトランカーセット：\nヘアアクセサリー
+Avatar_ItemName_5861_001	ユナイトランカーセット：\n上下
+Avatar_ItemName_5862_001	ユナイトランカーセット：\nアクセサリー 
+Avatar_ItemName_5863_001	ユナイトランカーセット：\nレッグウェア
+Avatar_ItemName_5864_001	ユナイトランカーセット：\nシューズ
+Battle_Map_Name_5865_001	ハロウィンナイト in マールスタジアム
+OpsEvent_SkillName_5866_001	カボチャなげ
+OpsEvent_SkillName_5867_001	カボチャタックル
+EventCenter_Exchanged_Status_001	引き換え済み
+Avatar_ItemName_6193_001	バウンシングソール\n（ベージュ）
+Avatar_ItemName_6194_001	ワークセット：\nアウター（ブルー）
+EventCenter_Event_Title_5711_001	バトルのとっくん\nサポート編
+Pkm_SkillName_Unite_6317_001	ユナイトわざ：よくばりきのみダイブ
+Banner_Title_Small_6361_001	かそうパーティースタイル
+OpsEvents_Task_Desc_6362_001	累計{0}日ログインしよう
+EventCenter_Exchange_Question_001	いくつ引き換えますか？
+EventCenter_Exchange_Tips_001	最大<color=#ff7a32>{0}</color>個まで引き換えられます。
+EventCenter_Exchange_Title_001	まとめて引き換え
+AvatarSuit_Name_6445_001	たんけんセット
+AvatarSuit_Name_6446_001	たんけんセット：\nインナー
+AvatarSuit_Name_6447_001	たんけんセット：\nボトムス
+AvatarSuit_Name_6448_001	たんけんセット：\nシューズ
+AvatarSuit_Frame_Source_6460_001	サンシャインスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
+AvatarSuit_Name_6461_001	プリント半袖シャツ\n（サンシャイン）
+AvatarSuit_Name_6462_001	プリントサーフパンツ\n（サンシャイン）
+AvatarSuit_Name_6463_001	ラバーサンダル\n（ホワイト）
+AvatarSuit_Name_6464_001	サングラス\n（ブルー）
+AvatarSuit_Name_6465_001	トレーニングトップス\n（ブラック）
+AvatarSuit_Name_6477_001	たんけんセット：\nレッグウェア
+OpsEvents_Trainner_Item_Desc_6630_001	トレーナーフォトに反映できます。
+OpsEvents_Trainner_Item_Desc_6637_001	トレーナーフォトに反映できます。
+OpsEvents_Trainner_Item_Desc_6638_001	トレーナーフォトに反映できます。
+System_Friends_Team_Invite_001	チームへの参加リクエストを送信しました。
+System_Friends_Team_Apply_001	チームへの参加リクエストを送信しました。
+BattlePass_Season_Name_6113_001	SUN・燦・サンシャイン
+OpsEvents_SkillName_6659_001	カボチャおしだし
+OpsEvents_SkillDesc_6659_001	カボチャを力強く押しのける。押しのけられたカボチャは障害物にぶつかると進行方向が変わり、当たった相手のポケモンをふきとばす。
+BattleNotify_ZapdosKOByAlly_002	味方チームに<color=#f9f22a>+15</color>点！おまけに相手の全ゴールエリアが故障した！
+BattleNotify_ZapdosKOByEnemy_002	相手チームに<color=#f9f22a>+15</color>点！さらに味方の全ゴールエリアが故障してしまった！
+Announcement_Template_Hotfix_6963_001	【アップデート日時】\n2021年10月20日07:00\n\n【アップデート後のバージョン】\nVer.1.2.1.8\n\n【アップデート内容】\n・「ハロウィンナイト in マールスタジアム」開催！\n\nマールスタジアムが期間限定でスペシャルに模様替え！\nイベント期間中のマールスタジアムでは、バトルアイテムの代わりに「カボチャ」が使用でき\nカボチャを投げて、相手のポケモンにかぶせることができるよ。\n\nトリック・オア・ユナイト！\n\n・不具合修正\n・テキスト修正\n・イベント更新\n・ショップ更新\n\nアップデートが反映されていない場合は、\nアプリを再起動するとアップデートが反映されます。\n\n\nユナイトバトルのバランスを調整するため、ポケモンの能力やわざの内容を一部変更いたしました。\n\n▼調整内容\n・ピカチュウ：かみなり\n相手のポケモンに与えるダメージ量が増加しました。\n・ピカチュウ：ボルテッカー\n相手のポケモンに与えるダメージ量が増加しました。\n\n・ヤドラン：ドわすれ\nわざの待ち時間を短くしました。\nHP回復量が増加しました。\n\n・ゲンガー\nポケモンの能力アップ\n\n・カメックス：ハイドロポンプ\n相手のポケモンに与えるダメージ量が減少しました。\n・カメックス：しおふき\nわざの待ち時間を短くしました。\n・カメックス：ユナイトわざ：ハイドロタイフーン\n相手のポケモンに与えるダメージ量が減少しました。\n\n・フシギバナ：ギガドレイン\nわざによって自分に与える効果を弱くしました。\nHP回復量が減少しました。\n・フシギバナ：ソーラービーム\n相手のポケモンに与えるダメージ量が増加しました。\n\n・ルカリオ\n攻撃を下げました。\n・ルカリオ：ふくつのこころ\n能力の下方修正\n・ルカリオ：ユナイトわざ：フルフォースブラスト\n不具合修正\n\n・ガブリアス：通常攻撃\n通常攻撃を速くしました。\n・ガブリアス：ドラゴンダイブ\n相手のポケモンに与えるダメージ量が増加しました。\n\n・ゼラオラ：ワイルドボルト+\n不具合修正\n\n・ウッウ：ダイビング\n不具合修正\n\n・ファイアロー：はやてのつばさ\n不具合修正\n\n・アブソル：ふいうち\n不具合修正\n\n・レモータスタジアム：サンダー\nKO時に獲得できるエオスエナジーが減少しました。\n\n・レモータスタジアム：カジリガメ\nKO時の効果が弱くなりました。\nKO時に獲得できる経験値が減少しました。\n\n・レモータスタジアム：ロトム\n攻撃、HPを上げました。\n移動速度を変更しました。\nゴールエリアを故障させる効果が強くなりました。
+System_Friends_Find_Tips_6995_001	トレーナー名またはIDを入力し、検索してください。
+System_Friends_Find_Result_6996_001	トレーナー名が{0}のプレイヤー
+System_Account_Connect_Tips_6997_001	アカウントと連携すれば、すぐに報酬を受け取れます。
+System_Account_Connect_Title_6998_001	アカウント連携で\n報酬を受け取ろう！
+System_Account_Connect_Btn_6999_001	すぐ連携する
+System_Account_Connect_Tips_7000_001	先に利用規約とプライバシーポリシーに同意する必要があります。
+System_Account_Connect_Tips_7041	ニンテンドーアカウントと連携済みのため、今すぐ報酬を受け取れます。
+System_Account_Connect_Tips_7042	プラットフォームとアカウント連携を行うと、すぐに報酬を受け取れます。

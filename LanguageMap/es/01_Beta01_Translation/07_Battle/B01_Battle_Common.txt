@@ -1,0 +1,58 @@
+BattleSetting_MapPosition_BottomRight	Esquina inferior derecha (recomendado para control táctil)
+BattleSetting_MapPosition_TopLeft	Esquina superior izquierda (por defecto)
+BattleSettings_CombinationKeyLearnSkill	Combinación de botones
+BattleSettings_Control_HoldScore	Cómo marcar tantos
+BattleSettings_Control_MapPosition	Posición del minimapa
+BattleSettings_Control_SkillLearnMode	Cómo aprender movimientos
+BattleSettings_HoldScoreOn	Mantener pulsado
+BattleSettings_QuitObserve	Dejar de ver
+BattleSettings_SingleKeyLearnSkill	Un solo botón
+BattleSettings_System_OutlineInCameraBoundary	Resaltar rivales al borde de la pantalla
+Battle_ManagedAI	Confirmar
+Battle_ManagedAI_Context	Alguien de tu equipo se ha desconectado. ¿Qué quieres que haga la CPU suplente?
+Battle_ManagedAI_No	Esperar en la salida
+Battle_ManagedAI_Yes	Seguir al jugador
+Switch_Battle_MiniMap_PackUpMap	Ocultar minimapa
+Switch_Battle_MiniMap_SendSignal	Usar chat rápido
+Switch_Battle_ScreenTouch_ReviewArea	Vista rápida
+Switch_Battle_ScreenTouch_Tips	Ver el mapa con <emoji=13>
+MatchRoom_MapTime_LimitedTips	{2:D2}/{1:D2}/{0:D4} {3:D2}:{4:D2}:{5:D2} - {8:D2}/{7:D2}/{6:D4} {9:D2}:{10:D2}:{11:D2}
+MatchRoom_MapTime_TimeTick	{0:D2}:{1:D2}
+MatchRoom_RankAwardPage_ColorProcess	<color=#ffffff>{0}/{1}</color>
+MatchRoom_RankAwardPage_TaskCondDesc_Color	<color=#ffffff>{0}</color> {1}
+MatchRoom_RankAwardPage_TaskCondDesc_Normal	{0} ({1})
+MatchRoom_RankInfoWidget_MasterScore	X{0}
+MatchRoom_RankLevelsWidget_StageNameSPZero	0[Grm:nbsp ]-[Grm:nbsp ]{0}
+MatchRoom_RankLevelsWidget_NameText	<color=#FFFFFF>{0}</color>
+MATCHROOM_ROOM_SELF_COLOR	<color=#FFFF00>{0}</color>
+NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
+Settlement_BattleReview	Análisis del combate
+Settlement_BattleReview_ChangData_Enemy	Equipo rival
+Settlement_BattleReview_ChangData_Friendly	Equipo aliado
+BackToRoom_CreditNotEnough_Member	No tienes los puntos de deportividad requeridos para regresar a la antesala.
+BackToRoom_CreditNotEnough_Teamleader	No puedes regresar a la antesala porque la persona que la creó no tiene los puntos de deportividad requeridos. Regresa al menú principal.
+InBattle_FPSInfo	{0} FPS
+InBattle_KOReviewWidget_DamagePercentage	({0} %)
+MATCHROOM_ROOM_RANK_RACE_Tips2	No se puede comenzar el emparejamiento con 4 jugadores por equipo.
+Settlement_AllExp	Total
+Settlement_BattleReview_CheckScorePoint_Close	Cerrar
+Settlement_BattleReview_CheckScorePoint_Member	Detalles de la puntuación
+Settlement_BattleReview_DoublePointTips	Recta final
+BattleSettings_Help_jtpy_text3	La cámara sigue automáticamente a los movimientos\ny amplía el campo de visión en esa dirección.
+BattleSettings_Help_sdtx_text1	Muestra los iconos de los rivales cercanos. <color=#ffed2a>Toca</color> un icono para atacar a ese Pokémon.
+InBattle_WildPokemon_Plural	Pokémon salvajes
+InBattle_WildPokemon_Singular	Pokémon salvaje
+BattleSettings_SlideLeft	←
+BattleSettings_SliderRight	→
+Lobby_Arena_Short	Normal
+Lobby_Rank_Short	Clasificatorio
+Lobby_PlayGround_Short	Rápido
+Common_Assists_001	Asistencia
+BATTLE_SWITCH_KEYMAP_22	Ver en detalle
+MatchRoom_MapTime_LimitedTips1	{0:D2}:{1:D2}:{2:D2} - {3:D2}:{4:D2}:{5:D2}
+BattleSettings_Control_IndicatorFollowTarget	Seguir al objetivo
+BattleSettings_Control_IndicatorFollowJoystick	Seguir el desplazamiento
+Hint_Info_Context-1_##	Más de {0} puntos: +{1}
+Match_Success_Confirm_Button_002	Listo
+FriendSys_JoinRomDesc	¡Quiero combatir contigo!\n¡Añádeme a tu equipo!
+Battle_Invite_Limit_Tips_001	Debes esperar al menos {0} segundo[Grm:Qty P="s" ] si quieres invitar a la misma persona.

@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	Accedi al gioco.
+Activity_Task_OwnTicket_001	Ottieni {0} licenz[Grm:Qty S="a" P="e" ] Unite.
+ActivityBase_Rank_Battle_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] competitiv[Grm:Qty S="a" P="e" ].
+Activity_Task_WinRank_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] competitiv[Grm:Qty S="a" P="e" ].
+ActivityBase_LiMoTe_Battle_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] standard (Stadio Pelago).
+Activity_Task_WinLiMoTe_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] standard (Stadio Pelago).
+Operation_Activity_LiMoTeMVP_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ] nelle lotte standard (Stadio Pelago).
+Activity_Task_Questionnaire_Title_001	Questionario
+Activity_Base_BGTitle4_001	Regalo di benvenuto (14 giorni)
+Activity_Base_BGTitle4_Banner_001	Regalo di benvenuto (14 giorni)
+Operation_Activity_DailyAnyBattle_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] al giorno.
+ActivityBase_TaskName2_001	Vinci {0} lott[Grm:Qty S="a" P="e" ].
+Activity_Office_TaskName_001	Missioni dell'Istituto di Ricerca
+Activity_BG_Title_001	Lotta Unite!
+ActivityBase_TaskName11_001	Vinci {0} lott[Grm:Qty S="a" P="e" ].
+ActivityBase_TaskName10_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ].
+ActivityBase_TaskName9_001	Segna {0} goal.
+ActivityBase_TaskName8_001	Usa i nastri trasportatori per un totale di {0} second[Grm:Qty S="o" P="i" ].
+ActivityBase_TaskName6_001	Raccogli energia da terra per un totale di {0} punt[Grm:Qty S="o" P="i" ].
+ActivityBase_TaskName5_001	Raccogli {0} Baccacedro.
+ActivityBase_TaskName4_001	Manda KO {0} Pokémon avversa[Grm:Qty S="rio" P="ri" ] che ha[Grm:Qty P="nno" ] la velocità di movimento aumentata.
+OpsEvent_TaskDesc_314_001	Manda KO [Name:PokemonName Idx="1" ] per un totale di {0} volt[Grm:Qty S="a" P="e" ].
+Operation_Activity_BreakScore_001	Blocca {0} goal.
+Operation_Activity_DefeatPkm_001	Manda KO {0} Pokémon avversar[Grm:Qty S="io" P="i" ].
+Activity_Avatar_Acquired_001	Ottieni {0} articol[Grm:Qty S="o" P="i" ] di moda.
+Operation_Activity_ScoreAcquired_001	Segna {0} punt[Grm:Qty S="o" P="i" ].
+ActivityBase_Any_Battle_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ].
+Activity_Base_BGTitle3_001	Sfida lotta:\nStadio Mare
+Activity_Base_BGTitle2_001	Sfida lotta:\nParco Zefiro
+Activity_Base_BGTitle1_001	Sfida lotta:\nCryopolis
+Setting_System_OSS_001	Informazioni sul copyright
+Activity_Base_BGTitle5_001	Sfide lotta rapida: Cryopolis
+Activity_Base_BGTitle6_001	Sfide lotta rapida: Parco Zefiro
+Activity_Base_BGTitle7_001	Sfide lotta rapida: Stadio Mare
+OpsEvent_Activity_Title_64_##	Allenamento intensivo
+OpsEvent_Activity_Title_64_Common_002	Missioni evento - parte [Name:Number Idx="1" ]
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	Missioni lotte competitive
+OpsEvent_TaskDesc_281_##	Usa {0} tesser[Grm:Qty S="a" P="e" ] monete Heos +.
+OpsEvent_TaskDesc_282_##	Usa {0} tesser[Grm:Qty S="a" P="e" ] Punti Lotta +.
+OpsEvent_TaskDesc_285_##	Vinci {0} lott[Grm:Qty S="a" P="e" ] standard.
+OpsEvent_TaskDesc_288_##	Vinci {0} lott[Grm:Qty S="a" P="e" ] competitiv[Grm:Qty S="a" P="e" ].
+OpsEvent_TaskDesc_301_##	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con uno strumento lotta.
+OpsEvent_TaskDesc_302_##	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con uno strumento assegnabile.
+OpsEvent_TaskDesc_303_##	Effettua {0} assist.
+OpsEvent_TaskDesc_318_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonName Idx="1" ].
+OpsEvent_TaskDesc_307_##	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ].
+OpsEvent_TaskDesc_309_##	Segna almeno {0} punt[Grm:Qty S="o" P="i" ] in una singola lotta.
+OpsEvent_TaskDesc_320_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con [Name:PokemonName Idx="1" ].
+ActivityBase_Fast_Battle_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] rapid[Grm:Qty S="a" P="e" ].
+Banner_Title_Large_2_001	Pass di lotta disponibile!
+Banner_Title_Large_4_002	Novità
+Banner_Title_Large_6_002	Nuove ricompense energia disponibili
+Banner_Title_2_001	Stile hip-hop ([Name:PokemonName Idx="1" ]) ottenuto
+AvatarSuit_1002000138_001	Stile bacca ([Name:PokemonName Idx="1" ])
+Total_Score_Acquired_001	Segna {0} punt[Grm:Qty S="o" P="i" ].
+NewbieChallenge_FifthDay_Tips_002	La ricompensa del giorno 5 è il Set [Name:PokemonName Idx="1" ]: accessorio!
+NewbieChallenge_FourthDay_Tips_002	La ricompensa del giorno 4 è il Set [Name:PokemonName Idx="1" ]: borsa!
+NewbieChallenge_SecondDay_Tips_002	La ricompensa del giorno 2 è il Set [Name:PokemonName Idx="1" ]: parte superiore!
+NewbieChallenge_SeventhDay_Tips_002	La ricompensa del giorno 7 è la licenza Unite di [Name:PokemonName Idx="1" ]!
+NewbieChallenge_SixthDay_Tips_002	La ricompensa del giorno 6 è il Set [Name:PokemonName Idx="1" ]: scarpe!
+NewbieChallenge_ThirdDay_Tips_002	La ricompensa del giorno 3 è il Set [Name:PokemonName Idx="1" ]: parte inferiore!
+Operation_Activity_Daily_Plural_001	Missioni giornaliere
+Banner_PkmStyle_5114_001	Stile hip-hop
+Banner_PkmStyle_5115_001	Stile pirata
+Banner_PkmStyle_5116_001	Stile supereroe
+Banner_PkmStyle_5117_001	Stile aviatore
+Banner_PkmStyle_5118_001	Stile bacca
+Banner_Title_5199_001	Ottieni un pass di lotta
+OpsEvent_Task_5149_Common_001	Manda KO [Name:PokemonName Idx="1" ] {0} volt[Grm:Qty S="a" P="e" ] a Cryopolis.
+OpsEvent_Task_5150_001	Manda KO {0} Pokémon avversar[Grm:Qty S="io" P="i" ] in un'area cambio marcia a Cryopolis.
+OpsEvent_Task_5151_001	Raccogli {0} Baccacedro a Cryopolis.
+OpsEvent_Task_5152_001	Raccogli energia caduta a terra a Cryopolis per un totale di {0} punt[Grm:Qty S="o" P="i" ].
+OpsEvent_Task_5153_Common_001	Manda KO [Name:PokemonName Idx="1" ] {0} volt[Grm:Qty S="a" P="e" ] al Parco Zefiro.
+OpsEvent_Task_5154_001	Usa i nastri trasportatori per un totale di {0} second[Grm:Qty S="o" P="i" ] al Parco Zefiro.
+OpsEvent_Task_5155_001	Segna {0} punt[Grm:Qty S="o" P="i" ] al Parco Zefiro.
+OpsEvent_Task_5156_001	Segna un totale di {0} goal al Parco Zefiro.
+OpsEvent_Task_5157_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] rapid[Grm:Qty S="a" P="e" ] allo Stadio Mare.
+OpsEvent_Task_5158_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] rapid[Grm:Qty S="a" P="e" ] allo Stadio Mare.
+OpsEvent_Task_5159_001	Segna {0} punt[Grm:Qty S="o" P="i" ] allo Stadio Mare.
+OpsEvent_Task_5160_001	Manda KO {0} Pokémon avversar[Grm:Qty S="io" P="i" ] allo Stadio Mare.
+OpsEvent_Task_5161_001	Effettua {0} assist.
+OpsEvent_Task_5162_001	Segna un totale di {0} goal.
+OpsEvent_Task_5163_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ].
+OpsEvent_Task_5164_001	Manda KO {0} Pokémon avversar[Grm:Qty S="io" P="i" ].
+OpsEvent_Task_5165_001	Manda KO [Name:PokemonName Idx="1" ] {0} volt[Grm:Qty S="a" P="e" ] nelle lotte standard.
+OpsEvent_Task_5166_001	Manda KO [Name:PokemonName Idx="1" ] {0} volt[Grm:Qty S="a" P="e" ] nelle lotte competitive.
+OpsEvent_Task_5167_001	Manda KO [Name:PokemonName Idx="1" ] {0} volt[Grm:Qty S="a" P="e" ] allo Stadio Mare.
+OpsEvent_Task_5171_001	Usa il messaggio "Riuniamoci qui!" della chat veloce {0} volt[Grm:Qty S="a" P="e" ].
+Banner_Title_5203_001	È iniziata la nuova stagione!
+OpsEvent_Task_5204_001	Usa uno strumento lotta durante {0} lott[Grm:Qty S="a" P="e" ].
+OpsEvent_Task_5205_001	Usa uno strumento assegnabile durante {0} lott[Grm:Qty S="a" P="e" ].
+OpsEvent_Task_5206_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonName Idx="1" ].
+OpsEvent_Task_5207_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ].
+OpsEvent_Task_5208_001	Raccogli energia caduta a terra per un totale di {0} punt[Grm:Qty S="o" P="i" ].
+OpsEvent_Task_5209_001	Segna {0} punt[Grm:Qty S="o" P="i" ].
+OpsEvent_Task_5213_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con [Name:PokemonName Idx="1" ].
+Banner_Label_Featured_001	In evidenza
+OpsEvents_RemainTime_001	Prossimo reset tra: {0}
+OpsEvent_Title_5475_001	Regalo di uscita del gioco
+OpsEvent_TaskName_5476_001	Il gioco è uscito!
+OpsEvent_TaskName_5477_001	7 giorni dall'uscita del gioco!
+OpsEvent_TaskName_5478_001	14 giorni dall'uscita del gioco!
+OpsEvent_TaskName_5479_001	30 giorni dall'uscita del gioco!

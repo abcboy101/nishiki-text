@@ -1,0 +1,54 @@
+ConnGame_Content	<color=#141e26>The battle has ended.</color>
+Payfailed_Title_001	Error
+LobbyReconnecting	Connecting to server...
+ServerupdateErrorTips_content	Game update failed. Please restart the app and try again.
+ConnectRelayFailed_Context	Network error. Connection to the server has been lost.
+ConnectRelayFailed_Retry	Reconnect
+ConnectRelayFailed_Title	Network Error
+VERSION_UPDATE_CHECK_RES_MAP	Checking data...
+VERSION_UPDATE_CHECK_RES_VER	Checking game version...
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Downloading installation package... Size: {0}/{1} MB, Speed: {2}/s
+VERSION_UPDATE_DOWNLOAD_MERGE	Checking installation package...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Downloading update data... Size: {0} MB, Speed: {1}/s
+VERSION_UPDATE_DO_EXTRACTION	Preparing to start game...
+VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Network error. Please check your internet connection and try again.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	Please update to the latest version. Updating the game will allow you to receive <color=#ff7a32>Aeos tickets</color>.
+Login_Skip_Text_001	Skip
+VERSION_UPDATE_NOTICE_SURE_UPDATE	An update is available.
+Version_Update_Button_001	Update
+VERSION_UPDATE_NOTICE_TITLE	Update Notification
+VERSION_UPDATE_NOTICE_WIFI_TIPS	Using Wi-Fi to update is recommended.
+VERSION_UPDATE_START_CHECK_RES_UPDATE	Checking update data...
+VERSION_UPDATE_START_ENTER_GAME	Logging in...
+Message_Title	Notification
+Ui_Common_KBFormat	{0} KB
+Ui_Common_MBFormat	{0} MB
+Ui_Common_PercentFormat	{0}%
+Operation_Activity_Notice_001	Confirm
+BattleSettings_Quitgame_001	Leave Battle
+Operation_System_Retry_001	Retry
+Common_Quit_Text_001	Close
+Exception_MessageOk	OK
+Exception_MessageCancel	Don’t show again.
+Exception_MessageTitle	重大错误
+Operation_System_Confirm_001	Select
+Login_BtnReplay_001	Replay
+Login_Global_Nologin_Text_001	Don’t Log In Now
+CG_Skip_Tip_NS_001	Press any button to skip.
+CG_Skip_Tip_001	Tap the screen to skip.
+Text_Num_Dot	.
+System_Loading_Error_4962_001	Incomplete installation package. Please uninstall the app and download it again from the Google Play Store.
+System_Tips_MicroAccess_001	You must grant access to your device’s microphone in order to use voice chat.
+System_Tips_PhotoAccess_001	You must grant permission to access your device’s photos.
+System_Tips_PrivacySettings_001	Please allow tracking from Settings > Privacy on your device.
+Version_Update_Tips1_Desc_001	Insufficient storage space to perform update. Please free up some storage space on your device and try again.
+Version_Update_Tips1_Title_001	Insufficient Device Storage
+Login_GameError_Tips_001	A log-in error occurred. Please restart the game.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Network error. Please check your internet connection and try again, or play in offline mode.
+Offline_Tips_SinglePlayerMode_001	Offline Mode
+System_Confirm_Common_001	OK
+fontGroup_0	Nishiki_Font_en
+Global_AgeRequirPage_NS_MenuQuitText	Quit Game
+System_Download_Tips_5187_001	A {0} MB update download is required. Download now?\nNote: You are not connected to Wi-Fi. A Wi-Fi connection is recommended for downloads.
+Operation_System_Cancel_001	Cancel
+Login_ServerNoOpen_Tips_001	The server has not yet opened. Please wait for the opening notification.
