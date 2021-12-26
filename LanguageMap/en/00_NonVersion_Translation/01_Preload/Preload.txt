@@ -12,7 +12,7 @@ VERSION_UPDATE_DOWNLOAD_MERGE	Checking installation package...
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Downloading update data... Size: {0} MB, Speed: {1}/s
 VERSION_UPDATE_DO_EXTRACTION	Preparing to start game...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Network error. Please check your internet connection and try again.
-VERSION_UPDATE_NOTICE_REWARD_TIPS	Please update to the latest version. Updating the game will allow you to receive <color=#ff7a32>Aeos tickets</color>.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	Skip
 VERSION_UPDATE_NOTICE_SURE_UPDATE	An update is available.
 Version_Update_Button_001	Update
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	Network error. Please check your
 Offline_Tips_SinglePlayerMode_001	Offline Mode
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_en_Bold
 Global_AgeRequirPage_NS_MenuQuitText	Quit Game
 System_Download_Tips_5187_001	A {0} MB update download is required. Download now?\nNote: You are not connected to Wi-Fi. A Wi-Fi connection is recommended for downloads.
 Operation_System_Cancel_001	Cancel

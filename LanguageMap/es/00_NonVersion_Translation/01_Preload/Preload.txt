@@ -12,9 +12,9 @@ VERSION_UPDATE_DOWNLOAD_MERGE	Comprobando el paquete de instalación...
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Descargando los datos de la actualización... {0}[Grm:nbsp ]MB\nVelocidad: {1}/s
 VERSION_UPDATE_DO_EXTRACTION	Preparando el juego...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Se ha producido un error de red. Comprueba tu conexión y vuelve a intentarlo.
-VERSION_UPDATE_NOTICE_REWARD_TIPS	Actualiza el juego a la versión más reciente para recibir <color=#ff7a32>cupones Æos</color>.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	Omitir
-VERSION_UPDATE_NOTICE_SURE_UPDATE	Hay una actualización disponible.
+VERSION_UPDATE_NOTICE_SURE_UPDATE	Nueva actualización.
 Version_Update_Button_001	Actualizar
 VERSION_UPDATE_NOTICE_TITLE	Aviso de actualización
 VERSION_UPDATE_NOTICE_WIFI_TIPS	Se recomienda utilizar una conexión Wi-Fi a la hora de actualizar.
@@ -23,7 +23,7 @@ VERSION_UPDATE_START_ENTER_GAME	Iniciando sesión...
 Message_Title	Aviso
 Ui_Common_KBFormat	{0}[Grm:nbsp ]KB
 Ui_Common_MBFormat	{0}[Grm:nbsp ]MB
-Ui_Common_PercentFormat	{0} %
+Ui_Common_PercentFormat	{0}[Grm:nbsp ]%
 Operation_Activity_Notice_001	Atención
 BattleSettings_Quitgame_001	Abandonar
 Operation_System_Retry_001	Reintentar
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	Se ha producido un error de red.
 Offline_Tips_SinglePlayerMode_001	Modo sin conexión
 System_Confirm_Common_001	Vale
 fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_en_Bold
 Global_AgeRequirPage_NS_MenuQuitText	Salir del juego
 System_Download_Tips_5187_001	Es necesario descargar los datos de la actualización, que ocupan {0}[Grm:nbsp ]MB. ¿Quieres hacerlo ahora?\n\nTen en cuenta que no se ha podido establecer la conexión Wi-Fi. Se recomienda utilizar una conexión Wi-Fi a la hora de realizar una descarga.
 Operation_System_Cancel_001	Cancelar

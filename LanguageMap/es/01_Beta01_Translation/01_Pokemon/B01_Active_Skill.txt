@@ -121,7 +121,7 @@ Pkm_SkillDes_10_Fletchling_001	Tras la mejora, lanza por los aires a los rivales
 Pkm_SkillDes_7_Fletchling_001	Se lanza volando a la ubicación seleccionada envuelto en llamas y se inflige daño a sí mismo y a los rivales en el área de efecto. Si usa un ataque potenciado durante un período de tiempo después de este movimiento, se elimina el tiempo de recarga de Golpe Aéreo o Nitrocarga.
 Pkm_SkillDes_11_Fletchling_001	Tras la mejora, el daño que recibe al acertar es menor.
 Pkm_SkillDes_12_Fletchling_001	Se lanza a la carga efectuando una acrobacia aérea e inflige daño a todos los rivales a su paso, además de empujarlos.
-Pkm_SkillDes_12_Pikachu_001	Descarga a su alrededor poderosos rayos que infligen daño a los Pokémon del equipo rival.
+Pkm_SkillDes_12_Pikachu_001	Descarga poderosos rayos que infligen daño a los Pokémon cercanos del equipo rival.
 Pkm_SkillDes_9_Squirtle_001	Propina un poderoso cabezazo a los rivales y los incapacita.
 Pkm_SkillDes_15_Squirtle_001	Expulsa un chorro de agua mientras gira sobre sí mismo y lanza por los aires a los rivales en un amplio radio, además de erigir un escudo mientras el movimiento está activo.
 Pkm_SkillDes_1_Vulpix_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño a los rivales cercanos y reduce temporalmente su velocidad de desplazamiento.
@@ -306,11 +306,11 @@ Pkm_SkillDes_8_Dwebble_001	Lanza varias esquirlas de piedra que, cuando golpean 
 Pkm_SkillDes_10_Dwebble_001	Se abalanza en la dirección seleccionada y ataca a los rivales con las pinzas, lo que les inflige daño varias veces y los empuja. Los rivales a los que empuje contra un obstáculo quedan incapacitados.
 Pkm_SkillDes_12_Dwebble_001	Erige temporalmente un escudo a su alrededor, además de infligir daño continuo e incapacitar a los rivales cercanos, que también reciben daño al atacarle mientras el movimiento está activo.
 Pkm_SkillDes_1_Scorbunny_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional.
-Pkm_SkillDes_2_Scorbunny_001	Lanza una pequeña llama que inflige daño y provoca quemaduras temporales a un rival, además de reducir su Ataque.
+Pkm_SkillDes_2_Scorbunny_001	Lanza una pequeña llama que inflige daño y provoca quemaduras temporales a un rival.
 Pkm_SkillDes_4_Scorbunny_001	Tras la mejora, reduce el tiempo de recarga de Nitrocarga y Amago al acertar.
 Pkm_SkillDes_3_Scorbunny_001	Chuta un balón de fuego en la dirección seleccionada que inflige daño a los rivales y provoca quemaduras temporalmente.
 Pkm_SkillDes_6_Scorbunny_001	Tras la mejora, la velocidad de ataque aumenta temporalmente al acertar.
-Pkm_SkillDes_5_Scorbunny_001	Asesta una patada voladora llameante que siempre asesta un golpe crítico y que empuja y provoca quemaduras temporales al rival. Además, se vuelve imparable mientras usa el movimiento.
+Pkm_SkillDes_5_Scorbunny_001	Da una patada voladora llameante y, luego, salta en la dirección seleccionada. Siempre asesta un golpe crítico si acierta, además de empujar y provocar quemaduras temporales al rival. Se vuelve imparable mientras usa este movimiento.
 Pkm_SkillDes_7_Scorbunny_001	Se lanza rápidamente en la dirección seleccionada e inflige daño a los rivales en su trayectoria.
 Pkm_SkillDes_9_Scorbunny_001	Tras la mejora, el siguiente ataque potenciado que se asesta a un rival tras usar este movimiento reduce temporalmente su velocidad de desplazamiento.
 Pkm_SkillDes_8_Scorbunny_001	Ataca envuelto en fuego e inflige daño a los rivales que alcanza.
@@ -447,7 +447,7 @@ Pkm_SkillDesc2_Plus_Zeraora_001	Tras la mejora, inflige más daño y su velocida
 Pkm_SkillDesc3_Zeraora_001	Se abalanza envuelto en electricidad contra un rival y le inflige daño. Si realiza un ataque básico antes de llegar al objetivo, embiste al rival más cercano y le provoca daño. Este movimiento se puede usar tres veces seguidas.
 Pkm_SkillDesc3_Plus_Zeraora_001	Tras la mejora, recupera PS si realiza un ataque básico antes de llegar al objetivo.
 Pkm_SkillDesc4_Zeraora_001	Se abalanza contra un rival y lo ataca con sus afiladas garras. El último de los zarpazos lanza por los aires al objetivo.
-Pkm_SkillDesc5_Zeraora_001	Emite una descarga eléctrica que inflige daño a los rivales a su alrededor y, al acertar, recibe un escudo. Tras terminar el movimiento inflige daño, atrae e incapacita a los rivales que estén paralizados.
+Pkm_SkillDesc5_Zeraora_001	Emite una descarga eléctrica que inflige daño a los rivales a su alrededor y, al acertar, recibe un escudo. Tras terminar el movimiento, inflige daño, atrae e incapacita a los rivales que estén paralizados.
 Pkm_SkillDesc6_Zeraora_001	Se abalanza en la dirección seleccionada y asesta varios golpes a los rivales, aunque también sufre una cantidad determinada de daño. El número de golpes asestados aumenta si justo antes ha golpeado a un rival con un ataque potenciado o con los movimientos Voltiocambio o Chispa.
 Pkm_SkillDesc6_PLus_Zeraora_001	Tras la mejora, también inflige daño a los rivales cercanos.
 Pkm_SkillDesc7_Unite_Zeraora_001	Lanza un rayo que inflige daño a los rivales en el área de efecto y los lanza por los aires. Además, genera una zona de plasma que aumenta el alcance y el daño de sus ataques básicos y que también paraliza a los rivales que haya en su interior.

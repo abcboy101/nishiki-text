@@ -23,7 +23,6 @@ BattleSettings_Control_SkillLock_HeadIcon	头像
 InBattle_Retry	网络连接中……
 OUTSIDEBAG_USE_SUCCESS_TIPS	使用道具成功。
 Pokemon_BattleStatus_Miss_001	未命中
-Ranking_ModeSelection_Button_Rankmatch2	排位赛
 Settings_MainTitle_001	设置
 TalentGrowthSkillToggleText	可学习招式
 RankMatch_RankedDivisionInfo_Title_001	段位说明
@@ -36,7 +35,6 @@ SeverupdateTips_txt	服务器已更新，请重启客户端。
 matchroomrank_MasterScoreRankTxt	全区{0}名
 BattleSettings_Control_Camera_Touch	滑动
 Operation_Pkm_LookUp_001	查看宝可梦
-EntryCard_SubMode3	快速对战
 Friend_InviteToRoom_Invite_001	邀请
 Mail_PleaseSelectMail	请选择邮件。
 RoleCreate_Personal_Clothes_1	运动集结套装
@@ -155,7 +153,7 @@ FriendSys_LastOnlineDayAgo	最近上线{0}天前
 TalentGrowth_ReplaceLearning_BtnText1_1	等级<size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	我去中央区域
 Lobby_BattleExitAbnormallyTitle_Normal	比赛异常退出。
-RankedMatch_ScoreDisplay_ActivePoints_001	活跃点数：
+RankedMatch_ScoreDisplay_ActivePoints_001	活跃点数
 SYS_COPY_SUCCESS	训练家编码已复制。
 Hud_BufferEffectSleep	睡眠
 PokemonBox_Control	得分能力
@@ -206,7 +204,6 @@ MATCHROOM_MODE_RACE_ROOM	标准对战-友谊赛
 Skill_CDText	等待时间：
 NS_Settlement_Tip3	确定要返回大厅吗？
 MATCHROOM_MODE_PLAYGROUND_MATCH	快速对战-随机匹配
-GameMode_Arena1	标准对战
 FriendSys_IniviteJoinTeam	邀请组队
 Settings_Audio_Music_001	游戏音乐
 NS_HeroSortCatgLeft_001	默认

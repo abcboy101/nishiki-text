@@ -7,7 +7,7 @@ Item_Name_6364_LineBreak_001	Tarjeta maxinivel\nde prueba ({1} día[Grm:Qty P="s
 HeldItem_Desc_6364_001	Mejora al Nv.[Grm:nbsp ]{0} el objeto equipado de tu elección durante {1} día[Grm:Qty P="s" Idx="1" ].
 Item_Name_6366_001	Ficha superpotenciadora
 Item_Name_6366_LineBreak_001	Ficha superpotenciadora
-HeldItem_Desc_6366_001	Permite mejorar un objeto equipado al Nv.[Grm:nbsp ]{0}.\n\nSi ya lo habías mejorado, se te reembolsarán las fichas potenciadoras que utilizaste para ello.
+HeldItem_Desc_6366_001	Permite mejorar un objeto equipado al Nv.[Grm:nbsp ]{0}. Si ya lo habías mejorado, se te reembolsarán las fichas potenciadoras que utilizaste para ello.
 HeldItem_Use_Result_Tips_6368_001	A este objeto equipado no le hace falta.
 HeldItem_Use_Result_Tips_6369_001	No puedes usar varias en el mismo objeto equipado.
 HeldItem_Use_Result_Success_001	Has usado la tarjeta.

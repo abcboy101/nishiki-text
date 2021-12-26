@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	已取消登录。
 System_Login_Failed_5392_001	登录失败，请稍后重试。
 System_Login_Failed_5394_001	登录失败（错误代码：{0}）。
 System_UserAgreement_Update_Confirm_001	用户协议已更新，请再次确认。
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	数据下载
 System_Error_Tips_5583_001	该报酬已领取。
 Error_Code_2113_001	由于游戏版本不一致，无法进入此大厅。
 AppStore_Communication_Error_Tips_001	与App Store的通讯发生错误，可能无法购买、领取宝石。
 GooglePlay_Communication_Error_Tips_001	与Google Play的通讯发生错误，可能无法购买、领取宝石。
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	本周通过对战获得的亿奥斯币：{0}/{1}
 Item_Use_Confirmation_6138_001	确定要使用{0}吗？
 Item_Currency_Tips_6139_001	距离亿奥斯币获得上限重置还剩：{0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	无法使用{0}。
 Item_Use_Tips_6142_001	本周可获得的亿奥斯币已达上限。
 NewbieChallenge_FinishBtn_Tips_PLural_002	已完成
 System_Download_Tips_6119_001	未下载的数据可在主页面下载。
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	设备的存储空间不足，请整理数据后再尝试下载。
 System_Download_Tips_6122_001	设备的存储空间充足，可以继续下载。
 System_Download_Tips_6123_001	若要用高清画质进行游戏需要下载大约{0}MB的数据，确定要下载吗？
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	继续编辑
 System_Download_Status_Finished_001	已下载
 System_Download_Option_6326_001	追加数据的下载许可
 System_Download_Tips_6327_001	高清画质数据的自动更新
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	若要用高清画质进行游戏，请在完成系统数据的下载后，到设置画面下载高清画质数据。
 System_Download_Reconnect_Btn_001	立即重连
 System_Download_Later_Btn_001	稍后再试

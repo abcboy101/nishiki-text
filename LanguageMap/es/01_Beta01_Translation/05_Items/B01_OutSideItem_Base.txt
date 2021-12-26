@@ -7,7 +7,7 @@ Item_EosCoin_Name_001	Monedas Æos
 Pay_Gem_Name_9	Gemas Æos
 PkmAvatar_ExchangeItem_Desc_002	Se pueden intercambiar por ciertos holoatuendos Pokémon en Zargun[Grm:nbsp ]S.[Grm:nbsp ]A.
 TrainerAvatar_ExchangeItem_Desc_002	Se pueden intercambiar por ciertos artículos de moda en el Bazar Æos.
-OutSideItem_Detail_1002000045_##	Tasa de aparición:\nCupón Æos ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ] %\nCupón moda ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ] %\nHolocupón ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ] %
+OutSideItem_Detail_1002000045_##	Tasa de aparición:\nCupón Æos ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ][Grm:nbsp ]%\nCupón moda ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ][Grm:nbsp ]%\nHolocupón ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ][Grm:nbsp ]%
 Item_DoubleCoin_Desc_001	Multiplica por {1} las monedas Æos recibidas en los combates durante {0} día[Grm:Qty P="s" ].\n\nSi ya has alcanzado el límite semanal de monedas Æos, no podrás beneficiarte de su efecto.
 Name_Change_CoolTime_001	Permite cambiar tu nombre de Entrenador[Grm:Gen F="a" ]. Solo puedes modificarlo una vez cada tres días.
 Energy_Accelerated_Desc_001	Un tanque amplificador cargado con {0} unidades de energía. Al instalarlo, tras los combates obtendrás una cantidad de energía adicional {1} ve[Grm:Qty S="z" P="ces" Idx="1" ] mayor a la habitual.

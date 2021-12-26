@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	Connexion annulée.
 System_Login_Failed_5392_001	Échec de connexion. Veuillez réessayer plus tard.
 System_Login_Failed_5394_001	Échec de connexion (code d'erreur[Grm:nbsp ]: {0}).
 System_UserAgreement_Update_Confirm_001	Les Conditions d'utilisation ont été mises à jour. Veuillez les accepter après les avoir vérifiées.
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	Téléchargement de données
 System_Error_Tips_5583_001	Vous avez déjà reçu cette récompense.
 Error_Code_2113_001	Version du jeu incompatible. Vous ne pouvez pas rejoindre le salon.
 AppStore_Communication_Error_Tips_001	Erreur de communication avec l'App[Grm:nbsp ]Store.\nIl est possible que vous ne puissiez pas recevoir ou acheter des Gemmes Æos.
 GooglePlay_Communication_Error_Tips_001	Erreur de communication avec Google[Grm:nbsp ]Play.\nIl est possible que vous ne puissiez pas recevoir ou acheter des Gemmes Æos.
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	Pièces Æos reçues en partie cette semaine[Grm:nbsp ]: {0}/{1}
 Item_Use_Confirmation_6138_001	Voulez-vous utiliser l'objet suivant[Grm:nbsp ]: {0}[Grm:nbsp ]?
 Item_Currency_Tips_6139_001	Vous pourrez à nouveau recevoir des Pièces Æos dans[Grm:nbsp ]: {0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	Vous ne pouvez pas utiliser l'objet suivant[Grm:nbsp ]:\n
 Item_Use_Tips_6142_001	Vous ne pouvez pas recevoir plus de Pièces Æos cette semaine.
 NewbieChallenge_FinishBtn_Tips_PLural_002	Terminés
 System_Download_Tips_6119_001	Vous pouvez télécharger les données en attente depuis le menu principal.
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	Espace insuffisant sur votre appareil. Veuillez libérer de l'espace et lancer le téléchargement à nouveau.
 System_Download_Tips_6122_001	Espace suffisant. Le téléchargement peut continuer.
 System_Download_Tips_6123_001	Il est nécessaire de télécharger {0} Mo de données pour jouer avec des graphismes en qualité élevée.\nVoulez-vous télécharger ces données[Grm:nbsp ]?
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	Poursuivre les modifications
 System_Download_Status_Finished_001	Téléchargement terminé
 System_Download_Option_6326_001	Autoriser le téléchargement de données supplémentaires
 System_Download_Tips_6327_001	Mise à jour automatique des données graphiques (qualité élevée)
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	Pour jouer avec les graphismes de qualité élevée, veuillez tout d'abord finir le téléchargement des données systèmes, puis téléchargez les données graphiques de qualité élevée dans les paramètres du jeu.
 System_Download_Reconnect_Btn_001	Reconnexion immédiate
 System_Download_Later_Btn_001	Essayer plus tard
@@ -105,4 +96,4 @@ BattleSettings_Control_Cursor_Basic_002	Fixe
 NewbieChallenge_FinishBtn_Task_Tips_001	Terminée
 System_AD_Disclaimer_Agree_001	Accepter
 System_AD_Disclaimer_Disagree_001	Refuser
-Announcement_B02_Rel_6583_P1_001	Pokémon[Grm:nbsp ]UNITE a reçu une mise à jour de grande envergure afin de permettre de jouer à la fois sur Nintendo[Grm:nbsp ]Switch et appareils mobiles[Grm:nbsp ]!\nPeu importe l'appareil utilisé, vous pourrez profiter de la même façon des combats Unité.\n\nDe plus, en associant votre compte, vous pourrez utiliser les mêmes données de sauvegarde sur Nintendo[Grm:nbsp ]Switch et sur appareil mobile. Vous pourrez ainsi jouer à Pokémon[Grm:nbsp ]UNITE sur Nintendo[Grm:nbsp ]Switch et appareils mobiles chez vous ou en déplacement[Grm:nbsp ]!\n\nVersion déployée suite à la mise à jour[Grm:nbsp ]:\nVersion 1.2.1.3\n\nContenu de la mise à jour[Grm:nbsp ]:\n・Plus de 5 millions de personnes préinscrites sur la version mobile\nNous offrirons les cadeaux suivants à tous les utilisateurs qui auront joué à la version mobile en guise de récompenses pour la réussite de la campagne de préinscription[Grm:nbsp ]: des tickets Æos, le permis Unité pour Pikachu ainsi que l'Holo-costume Pikachu au festival[Grm:nbsp ]!\nVous pourrez également utiliser les cadeaux obtenus lors de la campagne de préinscription de la version mobile sur la version Nintendo[Grm:nbsp ]Switch si vous associez votre compte.\n\n・Arrivée d'un nouveau Pass de combat[Grm:nbsp ]: «[Grm:nbsp ]Une ombre en apesanteur[Grm:nbsp ]»\nDes objets aux motifs spatiaux font leur apparition dans un ciel brillant et étoilé.\n\n・Ajout d'une nouvelle fonctionnalité[Grm:nbsp ]: les «[Grm:nbsp ]clubs Unité[Grm:nbsp ]»\n\nAutres changements et nouveautés\n・Ajout de missions spéciales permettant d'obtenir le permis Unité de Zeraora\n・Début d'un nouvel évènement lié aux objets tenus\n・Ajout du «[Grm:nbsp ]guide de combat[Grm:nbsp ]»\n・Ajout officiel d'une nouvelle fonctionnalité[Grm:nbsp ]: «[Grm:nbsp ]regarder une partie[Grm:nbsp ]»\n・Modification de fonctionnalité[Grm:nbsp ]: vous pourrez maintenant distribuer des «[Grm:nbsp ]Bravo ![Grm:nbsp ]» pendant les parties.\n・Ajout d'une nouvelle fonctionnalité sur la version Nintendo[Grm:nbsp ]Switch[Grm:nbsp ]: le «[Grm:nbsp ]mode hors ligne[Grm:nbsp ]»\n・Modification des boutiques\n・Correction de bugs\n・Correction de problèmes liés aux textes du jeu\n・Refonte de l'interface utilisateur\n・Modification de l'apparence de certains articles de mode pour les Dresseurs et Dresseuses
+Announcement_B02_Rel_6583_P1_001	Pokémon[Grm:nbsp ]UNITE a reçu une mise à jour de grande envergure afin de permettre de jouer à la fois sur Nintendo[Grm:nbsp ]Switch et appareils mobiles[Grm:nbsp ]!\nPeu importe l'appareil utilisé, vous pourrez profiter de la même façon des combats Unité.\n\nDe plus, en associant votre compte, vous pourrez utiliser les mêmes données de sauvegarde sur Nintendo[Grm:nbsp ]Switch et sur appareil mobile. Vous pourrez ainsi jouer à Pokémon[Grm:nbsp ]UNITE sur Nintendo[Grm:nbsp ]Switch et appareils mobiles chez vous ou en déplacement[Grm:nbsp ]!\n\nVersion déployée suite à la mise à jour[Grm:nbsp ]:\nVersion 1.2.1.3\n\nContenu de la mise à jour[Grm:nbsp ]:\n・Plus de 5 millions de personnes préinscrites sur la version mobile\nNous offrirons les cadeaux suivants à tous les utilisateurs qui auront joué à la version mobile en guise de récompenses pour la réussite de la campagne de préinscription[Grm:nbsp ]: des tickets Æos, le permis Unité pour Pikachu ainsi que l'Holo-costume Pikachu au festival[Grm:nbsp ]!\nVous pourrez également utiliser les cadeaux obtenus lors de la campagne de préinscription de la version mobile sur la version Nintendo[Grm:nbsp ]Switch si vous associez votre compte.\n\n・Arrivée d'un nouveau Pass de combat[Grm:nbsp ]: «[Grm:nbsp ]Une ombre en apesanteur[Grm:nbsp ]»\nDes objets aux motifs spatiaux font leur apparition dans un ciel brillant et étoilé.\n\n・Ajout d'une nouvelle fonctionnalité[Grm:nbsp ]: les «[Grm:nbsp ]clubs Unité[Grm:nbsp ]»\n\nAutres changements et nouveautés\n・Ajout de missions spéciales permettant d'obtenir le permis Unité pour Zeraora\n・Début d'un nouvel évènement lié aux objets tenus\n・Ajout du «[Grm:nbsp ]guide de combat[Grm:nbsp ]»\n・Ajout officiel d'une nouvelle fonctionnalité[Grm:nbsp ]: «[Grm:nbsp ]regarder une partie[Grm:nbsp ]»\n・Modification de fonctionnalité[Grm:nbsp ]: vous pourrez maintenant distribuer des «[Grm:nbsp ]Bravo ![Grm:nbsp ]» pendant les parties.\n・Ajout d'une nouvelle fonctionnalité sur la version Nintendo[Grm:nbsp ]Switch[Grm:nbsp ]: le «[Grm:nbsp ]mode hors ligne[Grm:nbsp ]»\n・Modification des boutiques\n・Correction de bugs\n・Correction de problèmes liés aux textes du jeu\n・Refonte de l'interface utilisateur\n・Modification de l'apparence de certains articles de mode pour les Dresseurs et Dresseuses

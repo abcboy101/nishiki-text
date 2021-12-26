@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	Accesso interrotto.
 System_Login_Failed_5392_001	Accesso non riuscito. Riprova più tardi.
 System_Login_Failed_5394_001	Accesso non riuscito. (Codice errore: {0})
 System_UserAgreement_Update_Confirm_001	I termini di utilizzo sono stati aggiornati. Ti preghiamo di leggerli e accettarli.
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	Download dei dati
 System_Error_Tips_5583_001	Hai già ricevuto questa ricompensa.
 Error_Code_2113_001	Versione del gioco incompatibile. Impossibile entrare nella lobby.
 AppStore_Communication_Error_Tips_001	Si è verificato un errore durante il collegamento all'App Store.\nAl momento potresti non essere in grado di ricevere o acquistare gemme Heos.
 GooglePlay_Communication_Error_Tips_001	Si è verificato un errore durante il collegamento a Google Play.\nAl momento potresti non essere in grado di ricevere o acquistare gemme Heos.
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	Monete Heos ottenute nelle lotte questa settimana: {0}/{1}
 Item_Use_Confirmation_6138_001	Vuoi usare il seguente strumento?\n{0}
 Item_Currency_Tips_6139_001	Reset limite di monete Heos tra: {0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	Impossibile usare lo strumento {0}.
 Item_Use_Tips_6142_001	Hai raggiunto il limite di monete Heos ottenibili per questa settimana.
 NewbieChallenge_FinishBtn_Tips_PLural_002	Completati
 System_Download_Tips_6119_001	Puoi effettuare il download dei dati non ancora scaricati dal menu principale.
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	Non c'è abbastanza spazio libero sul tuo dispositivo. Fai spazio sul tuo dispositivo e riprova il download.
 System_Download_Tips_6122_001	Lo spazio libero sul tuo dispositivo è sufficiente. Puoi continuare il download.
 System_Download_Tips_6123_001	Per giocare con un'alta qualità grafica è necessario scaricare circa {0}[Grm:nbsp ]MB. Vuoi scaricare i dati?
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	Continua a modificare
 System_Download_Status_Finished_001	Download completato
 System_Download_Option_6326_001	Autorizza il download dei dati aggiuntivi
 System_Download_Tips_6327_001	Aggiorna automaticamente i dati grafici di alta qualità
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	Per giocare con una grafica di alta qualità devi prima completare il download dei dati di sistema e poi scaricare i dati grafici di alta qualità dalla sezione "Impostazioni di sistema".
 System_Download_Reconnect_Btn_001	Riconnetti subito
 System_Download_Later_Btn_001	Prova più tardi

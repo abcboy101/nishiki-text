@@ -155,8 +155,8 @@ Lobby_NetworkError_ReConnect_OverForGoSplash	Network error. Please log in again.
 Observe_Error_Ended_001	This battle has ended. You can spectate other battles.
 Observe_Error_Full_001	Spectator limit exceeded.
 Error_Code_13019_##	You cannot block any more players.
-Error_Code_2164_001	Network error. Please check your internet connection and try again.
-Error_Code_2165_001	One or more of your teammates have an unstable internet connection.
+Error_Code_2164_001	The network connection is unstable. A more stable connection is recommended. Proceed with matchmaking anyway?
+Error_Code_2165_001	One or more of your teammates have an unstable network connection. Proceed with matchmaking anyway?
 Error_Code_2166_002	Map changes in {0}
 ErrorCode_13008_002	Unable to accept friend request.
 OutSideBag_FullToEmail_Tips_001	Insufficient item box space. Any items that did not fit have been sent to you in a mail message.

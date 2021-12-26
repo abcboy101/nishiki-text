@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	로그인을 취소했습니다.
 System_Login_Failed_5392_001	로그인에 실패했습니다. 잠시 후 다시 시도해 주십시오.
 System_Login_Failed_5394_001	로그인에 실패했습니다(에러 코드: {0}).
 System_UserAgreement_Update_Confirm_001	이용약관이 갱신되었습니다. 확인하고 동의해 주십시오.
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	데이터 다운로드
 System_Error_Tips_5583_001	수령 완료한 보상입니다.
 Error_Code_2113_001	게임 버전이 다릅니다. 로비에 들어가지 못했습니다.
 AppStore_Communication_Error_Tips_001	App Store와 통신 중에 에러가 발생했습니다.\n에오스 젬의 수령이나 구입이 진행되지 않았을 가능성이 있습니다.
 GooglePlay_Communication_Error_Tips_001	Google Play와 통신 중에 에러가 발생했습니다.\n에오스 젬의 수령이나 구입이 진행되지 않았을 가능성이 있습니다.
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	이번 주 배틀에서 얻은 에오스 코인: {0}/{1}
 Item_Use_Confirmation_6138_001	{0}[Kor:Particle char="eul_reul" ] 사용하겠습니까?
 Item_Currency_Tips_6139_001	에오스 코인 획득 상한 초기화까지: {0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	{0}[Kor:Particle char="eun_neun" ] 사용할 수 없습�
 Item_Use_Tips_6142_001	이번 주에 받을 수 있는 에오스 코인의 상한에 도달했습니다.
 NewbieChallenge_FinishBtn_Tips_PLural_002	클리어 완료
 System_Download_Tips_6119_001	아직 다운로드하지 않은 데이터는 메인 메뉴에서 다운로드할 수 있습니다.
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	단말기 저장공간의 남은 용량이 부족합니다. 데이터를 정리한 뒤 다시 다운로드해 주십시오.
 System_Download_Tips_6122_001	단말기 저장공간의 남은 용량이 충분하여 다운로드를 재개할 수 있습니다.
 System_Download_Tips_6123_001	고화질로 게임을 즐기기 위해서는 약 {0}MB의 데이터를 다운로드할 필요가 있습니다.\n데이터를 다운로드하겠습니까?
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	편집을 계속한다
 System_Download_Status_Finished_001	다운로드 완료
 System_Download_Option_6326_001	추가 데이터 다운로드를 허가
 System_Download_Tips_6327_001	고화질 데이터 자동 갱신
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	고화질로 게임을 플레이할 경우 우선 시스템 데이터 다운로드를 끝낸 뒤에 설정 화면에서 고화질 데이터를 다운로드해 주십시오.
 System_Download_Reconnect_Btn_001	바로 재접속
 System_Download_Later_Btn_001	나중에 확인하기

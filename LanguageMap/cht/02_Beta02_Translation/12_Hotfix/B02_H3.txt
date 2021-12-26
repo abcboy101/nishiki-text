@@ -34,7 +34,7 @@ Pkm_SkillDesc_Greedent_5792_001	丟出數個樹果並加以食用來回復自身
 Pkm_SkillDesc_Greedent_5793_001	強化內容：增加從尾巴處掉落的樹果數。
 Pkm_SkillDesc_Greedent_5794_001	開始奮力奔跑，對接觸到的對方寶可夢造成傷害，並將其擊飛。奔跑期間內食用從自身掉落的樹果後，會在短時間內提高移動速度，且食用越多樹果，移動速度提高越多。此外，在奔跑期間內可使用「撞擊」、「打嗝」或「種子機關槍」。使用這個招式時，「撞擊」、「打嗝」的等待時間立即歸零。
 Pkm_SkillDesc_Greedent_5795_001	強化內容：增加招式的傷害，且招式期間內將更頻繁地掉落樹果。
-Pkm_SkillDesc_Greedent_5808_001	食用樹果來回復自身HP，接著朝指定地點飛撲，對範圍內的對方寶可夢造成傷害，並將其擊飛。落地後將食用特殊的樹果，使自身在短時間內可無限囤積樹果，且所有招式的等待時間歸零。
+Pkm_SkillDesc_Greedent_5808_001	食用樹果來回復自身HP，接著朝指定地點飛撲，對範圍內的對方寶可夢造成傷害，並將其擊飛。落地後將食用特殊的樹果，使自身所有招式的等待時間立即歸零，而且囤積在尾巴的樹果在短時間內不會減少。
 OpsEvent_ItemDesc_5826_001	在活動期間收集南瓜，能兌換各種道具。
 OpsEvent_ItemDesc_5827_001	裝有南瓜的盒子。\n在極少數的情況下，會出現大量南瓜……！？
 OpsEvent_TaskDesc_5838_001	在萬聖夜瑪爾競技場參加{0}場對戰
@@ -104,5 +104,5 @@ System_Account_Connect_Tips_6997_001	完成帳號連動，就能立刻領取報�
 System_Account_Connect_Title_6998_001	連動帳號領取報酬！
 System_Account_Connect_Btn_6999_001	立刻連動
 System_Account_Connect_Tips_7000_001	您必須先同意使用條款和隱私權政策。
-System_Account_Connect_Tips_7041	和Nintendo Account的連動已完成。\n現在即可領取報酬。
+System_Account_Connect_Tips_7041	和Nintendo[Grm:nbsp ]Account的連動已完成。\n現在即可領取報酬。
 System_Account_Connect_Tips_7042	和任意平台的帳號完成連動，\n即可領取報酬。

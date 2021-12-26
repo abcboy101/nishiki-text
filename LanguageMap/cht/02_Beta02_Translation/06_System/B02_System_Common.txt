@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	已取消登入。
 System_Login_Failed_5392_001	登入失敗。請稍待片刻後再次嘗試。
 System_Login_Failed_5394_001	登入失敗。（錯誤代碼：{0}）
 System_UserAgreement_Update_Confirm_001	使用條款已更新。請確認內容。
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	資料下載
 System_Error_Tips_5583_001	已領取過該報酬。
 Error_Code_2113_001	遊戲版本不同，無法進入此大廳。
 AppStore_Communication_Error_Tips_001	和App Store的連線發生異常。\n寶石的領取、購買流程可能尚未完成。
 GooglePlay_Communication_Error_Tips_001	和Google Play的連線發生異常。\n寶石的領取、購買流程可能尚未完成。
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	本週透過對戰獲得的億奧斯幣：{0}/{1}
 Item_Use_Confirmation_6138_001	確定要使用{0}嗎？
 Item_Currency_Tips_6139_001	距離億奧斯幣獲得上限重置還剩：{0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	無法使用{0}。
 Item_Use_Tips_6142_001	本週可獲得的億奧斯幣已到達上限。
 NewbieChallenge_FinishBtn_Tips_PLural_002	已完成
 System_Download_Tips_6119_001	未下載的資料可在主畫面下載。
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	裝置的儲存空間不足。請清理出空間後再次嘗試。
 System_Download_Tips_6122_001	裝置的儲存空間足夠，現在將開始下載。
 System_Download_Tips_6123_001	若要使用高畫質，需下載約{0}MB的資料。確定要下載嗎？
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	繼續編輯
 System_Download_Status_Finished_001	已下載
 System_Download_Option_6326_001	允許下載追加資料
 System_Download_Tips_6327_001	自動更新高畫質資料
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	若要使用高畫質進行遊戲，請在下載完系統資料後，從設定畫面下載高畫質資料。
 System_Download_Reconnect_Btn_001	重新連線
 System_Download_Later_Btn_001	稍後再試

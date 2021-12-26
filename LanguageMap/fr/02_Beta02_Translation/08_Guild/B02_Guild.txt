@@ -60,8 +60,8 @@ Guild_Remove_Msg	Vous avez été [Grm:Gen M="exclu" F="exclue" ] du club.
 Guild_Search_Empty_Desc	Aucun résultat
 Operation_System_Guild_001	Club Unité
 FriendSys_GuildFiend	Amis du club
-Guild_ID	Identifiant[Grm:nbsp ]:
-Guild_ID_WithVariable_001	Identifiant[Grm:nbsp ]: {0}
+Guild_ID	ID[Grm:nbsp ]: 
+Guild_ID_WithVariable_001	ID[Grm:nbsp ]: {0}
 Guild_Member_Account	Membres[Grm:nbsp ]: {0}/{1}
 Guild_President_Name	Chef du club[Grm:nbsp ]:\n{0}
 Guild_President_Name_Short_001	Chef[Grm:nbsp ]: {0}

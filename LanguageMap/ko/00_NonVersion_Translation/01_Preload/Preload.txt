@@ -12,7 +12,7 @@ VERSION_UPDATE_DOWNLOAD_MERGE	인스톨 패키지를 체크하고 있습니다..
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	갱신 데이터를 다운로드하고 있습니다... 용량{0}MB, 속도{1}/s
 VERSION_UPDATE_DO_EXTRACTION	게임 시작 준비를 하고 있습니다...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	네트워크 에러입니다.\n통신 환경을 확인한 뒤 다시 시도해 주십시오.
-VERSION_UPDATE_NOTICE_REWARD_TIPS	최신 버전으로 갱신해 주십시오. 게임을 갱신하면 <color=#ff7a32>에오스 티켓</color>을 얻을 수 있습니다.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	스킵
 VERSION_UPDATE_NOTICE_SURE_UPDATE	업데이트가 있습니다.
 Version_Update_Button_001	업데이트
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	네트워크 에러입니다. �
 Offline_Tips_SinglePlayerMode_001	오프라인 모드
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_ko
+fontGroup_1	Nishiki_Font_ko_Bold
 Global_AgeRequirPage_NS_MenuQuitText	게임 그만두기
 System_Download_Tips_5187_001	{0}MB의 갱신 데이터를 다운로드해야 합니다.\n지금 바로 다운로드하겠습니까?\n※Wi-Fi에 접속되어 있지 않습니다. Wi-Fi 환경에서 다운로드하길 권장합니다.
 Operation_System_Cancel_001	취소

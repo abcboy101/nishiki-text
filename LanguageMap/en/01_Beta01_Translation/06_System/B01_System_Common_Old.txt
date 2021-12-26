@@ -23,7 +23,6 @@ BattleSettings_Control_SkillLock_HeadIcon	Icon
 InBattle_Retry	Connecting...
 OUTSIDEBAG_USE_SUCCESS_TIPS	Item(s) used.
 Pokemon_BattleStatus_Miss_001	Miss
-Ranking_ModeSelection_Button_Rankmatch2	Ranked Match
 Settings_MainTitle_001	Settings
 TalentGrowthSkillToggleText	Moves
 RankMatch_RankedDivisionInfo_Title_001	About Ranks
@@ -36,7 +35,6 @@ SeverupdateTips_txt	Server updated. Please restart the game.
 matchroomrank_MasterScoreRankTxt	World Ranking: {0}
 BattleSettings_Control_Camera_Touch	Slide
 Operation_Pkm_LookUp_001	Pokémon Info
-EntryCard_SubMode3	Quick Battle
 Friend_InviteToRoom_Invite_001	Invitation
 Mail_PleaseSelectMail	Choose a message to view from the list.
 RoleCreate_Personal_Clothes_1	Purple Unite Set
@@ -155,7 +153,7 @@ FriendSys_LastOnlineDayAgo	Online {0} [Grm:Qty S="day" P="days" ] ago
 TalentGrowth_ReplaceLearning_BtnText1_1	Lv. <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	I’ll go to the central area!
 Lobby_BattleExitAbnormallyTitle_Normal	Match did not end properly.
-RankedMatch_ScoreDisplay_ActivePoints_001	Performance Points:
+RankedMatch_ScoreDisplay_ActivePoints_001	Performance Points
 SYS_COPY_SUCCESS	Trainer ID copied.
 Hud_BufferEffectSleep	Asleep
 PokemonBox_Control	Scoring
@@ -206,7 +204,6 @@ MATCHROOM_MODE_RACE_ROOM	Standard Battle: Friendly Match
 Skill_CDText	Cooldown:
 NS_Settlement_Tip3	Return to lobby?
 MATCHROOM_MODE_PLAYGROUND_MATCH	Quick Battle: Random Match
-GameMode_Arena1	Standard Battle
 FriendSys_IniviteJoinTeam	Invite to Team
 Settings_Audio_Music_001	BGM
 NS_HeroSortCatgLeft_001	Default
@@ -429,7 +426,7 @@ MATCHING_ExitTip	Stop matchmaking?
 HeadFrame_Goto_Acquired_001	Obtain
 BattleSettings_Control_Camera_Slow	Low
 TrainnerInfo_RandomMatch_001	Random Match
-Lobby_BattleExitAbnormallyContent_GameEnd	The server is currently busy. Results will be displayed shortly.
+Lobby_BattleExitAbnormallyContent_GameEnd	Please check the battle’s results in the Battle Record on the Trainer Info screen. As the battle did not end normally, the results may not have been recorded as normal.
 Mail_ConfirmDeleteSingleMail	Delete this message?
 InBattle_RetryReCon	Failed to reconnect.
 BattleSettings_Control_CancelMode_CancelSkill	Cancel

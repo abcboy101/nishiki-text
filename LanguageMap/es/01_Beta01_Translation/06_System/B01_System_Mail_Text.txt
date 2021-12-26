@@ -4,9 +4,9 @@ Mail_TextTitle_3_001	Solicitud de amistad aceptada
 Mail_TextContent_3_001	¡Gracias por enviarme una solicitud de amistad! Cuando te apetezca combatir, no dudes en invitarme. ¡Lo pasaremos genial!
 Mail_TextTitle_9_001	Recompensas entregadas
 Mail_TextContent_9_001	Te adjuntamos las recompensas que no caben en tu baúl.
-Mail_TextTitle_8_001	Entrega de recompensas de temporada por pases de combate
+Mail_TextTitle_8_001	Entrega de recompensas de temporada\npor pases de combate
 Mail_TextContent_8_001	Aún no has canjeado algunas recompensas de pase de combate pertenecientes a la temporada anterior. Puesto que ya ha comenzado la temporada actual, te adjuntamos las que habías desbloqueado.\n\n¡Disfruta de la nueva temporada!
-Mail_TextTitle_10_001	Reenvío de recompensas de evento
+Mail_TextTitle_10_001	Reenvío de recompensas
 Mail_TextContent_10_001	En este mensaje incluimos de nuevo las gemas Æos. Disculpa las molestias ocasionadas.
 Mail_TextContent_11_001	Se ha verificado una infracción ({1}) en un combate disputado en esta fecha y hora: {0}. Como penalización, se ha[Grm:Qty P="n" Idx="2" ] restado {2} punto[Grm:Qty P="s" Idx="2" ] de deportividad a esta cuenta.\n\nPD restantes: {3}.\n\nCon menos de 80 puntos no se puede participar en combates clasificatorios, y una cantidad menor a 60 supone la inhabilitación para combates normales con emparejamientos aleatorios. Por favor, respeta a tus rivales en los Combates Unite y juega limpio.
 Mail_TextContent_12_001	Se ha detectado una infracción ({1}) en un combate disputado en esta fecha y hora: {0}. Como penalización, se ha[Grm:Qty P="n" Idx="2" ] restado {2} punto[Grm:Qty P="s" Idx="2" ] de deportividad a esta cuenta.\n\nPD restantes: {3}.\n\nCon menos de 80 puntos no se puede participar en combates clasificatorios, y una cantidad menor a 60 supone la inhabilitación para combates normales con emparejamientos aleatorios. Por favor, respeta a tus rivales en los Combates Unite y juega limpio.

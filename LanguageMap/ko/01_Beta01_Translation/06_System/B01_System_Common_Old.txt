@@ -23,7 +23,6 @@ BattleSettings_Control_SkillLock_HeadIcon	아이콘
 InBattle_Retry	통신 중...
 OUTSIDEBAG_USE_SUCCESS_TIPS	아이템을 사용했습니다.
 Pokemon_BattleStatus_Miss_001	Miss
-Ranking_ModeSelection_Button_Rankmatch2	랭크매치
 Settings_MainTitle_001	설정
 TalentGrowthSkillToggleText	배울 수 있는 기술
 RankMatch_RankedDivisionInfo_Title_001	랭크에 대하여
@@ -36,7 +35,6 @@ SeverupdateTips_txt	서버가 갱신되었습니다.\n재시작해 주십시오.
 matchroomrank_MasterScoreRankTxt	세계 랭킹 {0}위
 BattleSettings_Control_Camera_Touch	슬라이드
 Operation_Pkm_LookUp_001	포켓몬 정보
-EntryCard_SubMode3	퀵 배틀
 Friend_InviteToRoom_Invite_001	초대
 Mail_PleaseSelectMail	리스트에서 메일을\n선택해 주십시오.
 RoleCreate_Personal_Clothes_1	스포츠유나이트세트
@@ -155,7 +153,7 @@ FriendSys_LastOnlineDayAgo	{0}일 전 온라인
 TalentGrowth_ReplaceLearning_BtnText1_1	레벨 <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	중앙 에리어로 갑니다
 Lobby_BattleExitAbnormallyTitle_Normal	매치가 비정상적으로 종료되었습니다.
-RankedMatch_ScoreDisplay_ActivePoints_001	액티브 포인트:
+RankedMatch_ScoreDisplay_ActivePoints_001	액티브 포인트
 SYS_COPY_SUCCESS	트레이너 ID를 복사했습니다.
 Hud_BufferEffectSleep	잠듦
 PokemonBox_Control	득점 능력
@@ -206,7 +204,6 @@ MATCHROOM_MODE_RACE_ROOM	스탠더드 배틀: 친구매치
 Skill_CDText	대기 시간:
 NS_Settlement_Tip3	로비로 돌아가겠습니까?
 MATCHROOM_MODE_PLAYGROUND_MATCH	퀵 배틀: 랜덤매치
-GameMode_Arena1	스탠더드 배틀
 FriendSys_IniviteJoinTeam	팀으로 초대
 Settings_Audio_Music_001	BGM
 NS_HeroSortCatgLeft_001	기본
@@ -587,7 +584,7 @@ BattleSettings_Voice_Title	보이스 채팅
 System_Activity_Title_001	이벤트
 Again_Input	재입력
 AvatarTest_Backpack	백 아이템
-AvatarTest_BodySuit	상하
+AvatarTest_BodySuit	상의&보텀스
 AvatarTest_Bottom	보텀스
 AvatarTest_HairColor	헤어 컬러
 AvatarTest_Hand	액세서리

@@ -23,7 +23,6 @@ BattleSettings_Control_SkillLock_HeadIcon	Icona
 InBattle_Retry	Connessione in corso...
 OUTSIDEBAG_USE_SUCCESS_TIPS	Hai usato lo strumento.
 Pokemon_BattleStatus_Miss_001	Mancato
-Ranking_ModeSelection_Button_Rankmatch2	Lotta competitiva
 Settings_MainTitle_001	Impostazioni
 TalentGrowthSkillToggleText	Mosse
 RankMatch_RankedDivisionInfo_Title_001	Info ranghi
@@ -36,7 +35,6 @@ SeverupdateTips_txt	Il server è stato aggiornato. Riavvia il gioco.
 matchroomrank_MasterScoreRankTxt	Classifica mondiale: {0}
 BattleSettings_Control_Camera_Touch	Scorrimento
 Operation_Pkm_LookUp_001	Info Pokémon
-EntryCard_SubMode3	Lotta rapida
 Friend_InviteToRoom_Invite_001	Invito
 Mail_PleaseSelectMail	Scegli un messaggio dalla lista.
 RoleCreate_Personal_Clothes_1	Set sportivo Unite
@@ -155,7 +153,7 @@ FriendSys_LastOnlineDayAgo	Online {0} giorn[Grm:Qty S="o" P="i" ] fa
 TalentGrowth_ReplaceLearning_BtnText1_1	L. <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	Andrò all'area centrale!
 Lobby_BattleExitAbnormallyTitle_Normal	La lotta è terminata in modo anomalo.
-RankedMatch_ScoreDisplay_ActivePoints_001	Punti attività:
+RankedMatch_ScoreDisplay_ActivePoints_001	Punti attività
 SYS_COPY_SUCCESS	L'ID Allenat[Grm:Gen M="ore" F="rice" ] è stato copiato.
 Hud_BufferEffectSleep	Addormentato
 PokemonBox_Control	Capacità goal
@@ -206,7 +204,6 @@ MATCHROOM_MODE_RACE_ROOM	Lotta standard (tra amici)
 Skill_CDText	Ricarica:
 NS_Settlement_Tip3	Vuoi tornare alla lobby?
 MATCHROOM_MODE_PLAYGROUND_MATCH	Lotta rapida (casuale)
-GameMode_Arena1	Lotta standard
 FriendSys_IniviteJoinTeam	Invito in squadra
 Settings_Audio_Music_001	Musica
 NS_HeroSortCatgLeft_001	Predefinito
@@ -315,7 +312,7 @@ FriendSys_FromRoom	Compagni di squadra recenti
 Energy_Probability	Tasso di comparsa
 MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Le ricompense sono assegnate alla fine di ogni stagione in base al rango più alto raggiunto.
 PokemoBox_GainTime_001	Ottenuti
-Operation_System_PrizeDetail_001	Lista delle ricompense
+Operation_System_PrizeDetail_001	Dettagli delle ricompense
 Quality_Highest	Massimo
 MATCHROOM_QUITE_ROOM_RETIREMENT	Esci senza cambiare le impostazioni
 BattleSettings_System_BrightnessLow	Min
@@ -429,7 +426,7 @@ MATCHING_ExitTip	Vuoi annullare la ricerca di altri giocatori?
 HeadFrame_Goto_Acquired_001	Ottieni
 BattleSettings_Control_Camera_Slow	Min
 TrainnerInfo_RandomMatch_001	Lotta casuale
-Lobby_BattleExitAbnormallyContent_GameEnd	Il server sta registrando un alto volume di traffico. I risultati saranno visualizzati appena possibile.
+Lobby_BattleExitAbnormallyContent_GameEnd	Il risultato della lotta può essere visualizzato alla sezione "Dati di lotta" delle tue info [Grm:Gen M="Allenatore" F="Allenatrice" ].\nNota: poiché questa lotta è terminata in maniera irregolare, il risultato potrebbe non essere stato registrato.
 Mail_ConfirmDeleteSingleMail	Vuoi cancellare questo messaggio?
 InBattle_RetryReCon	Riconnessione non riuscita.\n
 BattleSettings_Control_CancelMode_CancelSkill	Annulla
@@ -490,7 +487,7 @@ BattlePass_BuyPassSuccess	Scambio completato!
 BattlePass_ChallengeTaskCnt	Missioni stagionali completate
 Operation_Activity_Daily_001	Missioni giornaliere
 BattlePass_DailyTaskCnt	Missioni giornaliere completate
-BattlePass_Expired_Tips_001	Scaduta
+BattlePass_Expired_Tips_001	Non più disponibile
 BattlePass_GetRewarded	Ricevuto
 BattlePass_GoTo	Vai!
 BattlePass_HaveNoTask	Queste missioni non sono ancora state sbloccate.
@@ -501,7 +498,7 @@ BattlePass_PayDescription	Ricompense <color=#FFF21A><size=48>pass di lotta</size
 BattlePass_Reward	Ricompense
 BattlePass_RewardDetail	Dettagli delle ricompense
 BattlePass_RewardDetailTip	Aprendo un regalo del pass di lotta, ci sarà una certa percentuale di possibilità di ottenere le seguenti ricompense.
-BattlePass_SeasonTask	Stagione
+BattlePass_SeasonTask	Missioni stagionali
 BattlePass_SeasonTitle_Num_001	Stagione {0}
 BattlePass_Task	Missioni
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
@@ -847,7 +844,7 @@ Share_ShareSuccess	Condivisione riuscita.
 Shop_Recharge_Doubled_Gift	Prima volta:\nGemme Heos ×2!
 Shop_Recharge_Extra_Gift	Bonus gemme Heos
 Sure_Use_PkmTiYanCard	Vuoi usare questa licenza prestito?
-Switch_Purchase_MultiConfirm	Vuoi scambiare l'articolo selezionato con {0}?
+Switch_Purchase_MultiConfirm	Vuoi scambiare la selezione corrente con {0}?
 Switch_Purchase_SingleConfirm	Vuoi scambiare {0} con {1} unità dell'articolo?
 TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Scegli uno strumento lotta

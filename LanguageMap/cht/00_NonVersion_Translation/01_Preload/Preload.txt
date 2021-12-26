@@ -12,7 +12,7 @@ VERSION_UPDATE_DOWNLOAD_MERGE	正在檢查安裝檔……
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	正在下載更新資料……共{0}MB（{1}/秒）
 VERSION_UPDATE_DO_EXTRACTION	正在準備開始遊戲……
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	網路異常。請檢查連線狀況後重試。
-VERSION_UPDATE_NOTICE_REWARD_TIPS	請更新遊戲版本。更新後將獲得<color=#ff7a32>億奧斯券</color>。
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	跳過
 VERSION_UPDATE_NOTICE_SURE_UPDATE	有更新內容。
 Version_Update_Button_001	更新
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	網路異常。請檢查連線�
 Offline_Tips_SinglePlayerMode_001	離線模式
 System_Confirm_Common_001	確定
 fontGroup_0	Nishiki_Font_tw
+fontGroup_1	Nishiki_Font_tw_Bold
 Global_AgeRequirPage_NS_MenuQuitText	退出遊戲
 System_Download_Tips_5187_001	需要下載{0}MB的更新資料。是否要立刻下載？\n※目前未處於Wi-Fi環境。建議在Wi-Fi環境下載。
 Operation_System_Cancel_001	取消

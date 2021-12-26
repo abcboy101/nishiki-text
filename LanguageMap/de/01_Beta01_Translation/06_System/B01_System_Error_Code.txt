@@ -155,7 +155,7 @@ Lobby_NetworkError_ReConnect_OverForGoSplash	Ein Netzwerkfehler ist aufgetreten.
 Observe_Error_Ended_001	Dieser Kampf ist vorbei, aber du kannst anderen Kämpfen zuschauen.
 Observe_Error_Full_001	Die maximale Zuschauerzahl wurde überschritten.
 Error_Code_13019_##	Du kannst keine weiteren Spieler blockieren.
-Error_Code_2164_001	Deine derzeitige Verbindung ist instabil. Es würde sich daher empfehlen, zunächst die Netzwerkumgebung zu ändern. Möchtest du trotzdem mit der Spielersuche fortfahren?
+Error_Code_2164_001	Deine derzeitige Verbindung ist instabil, weshalb empfohlen wird, deine Netzwerkumgebung zu ändern. Möchtest du trotzdem mit der Spielersuche fortfahren?
 Error_Code_2165_001	Die Netzwerkumgebung mindestens eines Team-Mitglieds ist instabil. Möchtest du trotzdem mit der Spielersuche fortfahren?
 Error_Code_2166_002	Kartenwechsel in: {0}
 ErrorCode_13008_002	Diese Freundschaftsanfrage konnte nicht angenommen werden.

@@ -12,7 +12,7 @@ VERSION_UPDATE_DOWNLOAD_MERGE	Installationspaket wird überprüft...
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Update-Daten werden heruntergeladen... Größe: {0} MB, Geschwindigkeit: {1}/Sekunde
 VERSION_UPDATE_DO_EXTRACTION	Spielstart wird vorbereitet...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Ein Netzwerkfehler ist aufgetreten. Bitte überprüfe deine Internetverbindung und versuche es erneut.
-VERSION_UPDATE_NOTICE_REWARD_TIPS	Bitte aktualisiere das Spiel auf die neueste Version. Durch das Update kannst du <color=#ff7a32>Aeos-Tickets</color> erhalten.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	Überspringen
 VERSION_UPDATE_NOTICE_SURE_UPDATE	Ein Update ist verfügbar.
 Version_Update_Button_001	Update
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	Ein Netzwerkfehler ist aufgetret
 Offline_Tips_SinglePlayerMode_001	Offline-Modus
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_en_Bold
 Global_AgeRequirPage_NS_MenuQuitText	Spiel beenden
 System_Download_Tips_5187_001	Es müssen Update-Daten im Umfang von {0} MB heruntergeladen werden. Möchtest du den Download jetzt starten?\n\nHinweis: Du bist nicht mit dem WLAN verbunden. Es wird empfohlen, eine WLAN-Verbindung für den Download zu nutzen.
 Operation_System_Cancel_001	Abbrechen

@@ -306,7 +306,7 @@ Pkm_SkillDes_8_Dwebble_001	Throws many small rocks. When a rock hits an opposing
 Pkm_SkillDes_10_Dwebble_001	Has the user dash forward with crossed claws, dealing damage to opposing Pokémon multiple times and shoving them. Leaves opposing Pokémon unable to act if they hit an object when shoved.
 Pkm_SkillDes_12_Dwebble_001	Grants the user a shield for a short time and leaves nearby opposing Pokémon unable to act, dealing them damage over time. If the user receives damage while this move is in effect, the move deals additional hits to nearby opposing Pokémon.
 Pkm_SkillDes_1_Scorbunny_001	Becomes a boosted attack with every third attack, dealing increased damage when it hits.
-Pkm_SkillDes_2_Scorbunny_001	Shoots out a small flame, dealing damage to opposing Pokémon, leaving them burned and decreasing their Attack for a short time.
+Pkm_SkillDes_2_Scorbunny_001	Shoots out a small flame, dealing damage to opposing Pokémon and leaving them burned for a short time when it hits.
 Pkm_SkillDes_4_Scorbunny_001	Upgrade: Reduces the cooldown of Flame Charge or Feint when this move hits.
 Pkm_SkillDes_3_Scorbunny_001	Has the user kick a ball of flame in the designated direction, dealing damage to opposing Pokémon and leaving them burned for a short time when this move hits.
 Pkm_SkillDes_6_Scorbunny_001	Upgrade: Increases basic attack speed for a short time when this move hits.
@@ -351,7 +351,7 @@ Pkm_SkillDes_1_Lucario_001	Becomes a boosted attack with every third attack, per
 Pkm_SkillDes_8_Lucario_001	Performs a combo attack with a bone, dealing multiple damaging blows to opposing Pokémon and shoving them. The final attack sends the bone flying. If this move is used again while the bone is traveling, the user rushes to the location of the bone, dealing damage to nearby opposing Pokémon.
 Pkm_SkillDes_3_Snorlax_001	Has the user charge forward belly first, dealing damage when it hits and shoving the first opposing Pokémon it comes in contact with. After this move, the user’s next basic attack becomes a boosted attack.
 Pkm_SkillDes_5_Snorlax_001	Has the user slam its heavy body down, dealing damage to opposing Pokémon in the area of effect and throwing them.
-Pkm_SkillDes_6_Snorlax_001	Has the user flail about, increasing the user’s basic attack damage the lower the user’s remaining HP is. The user’s basic attacks that hit will also decrease the movement speed of opposing Pokémon for a short time.
+Pkm_SkillDes_6_Snorlax_001	Has the user flail about and increases its movement speed for a short time. Increases the user’s basic attack damage the lower the user’s HP is and decreases the movement speed of opposing Pokémon for a short time when basic attacks hit.
 Pkm_SkillDes_4_Snorlax_001	Has the user fall asleep on the spot and restores its HP. Blocks the movement of all Pokémon not on the user’s team while this move is in effect.
 Pkm_SkillDes_7_Snorlax_001	Has the user spread its arms wide to create a wall and grants it a shield. Prevents opposing Pokémon from passing through the wall and shoves them if they run into it.
 Pkm_SkillDes_8_Snorlax_001	Has the user let loose a huge yawn that lulls opposing Pokémon into a sleepy haze, putting opposing Pokémon hit by this move to sleep.

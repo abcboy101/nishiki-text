@@ -12,9 +12,9 @@ VERSION_UPDATE_DOWNLOAD_MERGE	Controllo del pacchetto di installazione in corso.
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Download dei dati di aggiornamento in corso... Dimensioni: {0} MB, velocità: {1}/s
 VERSION_UPDATE_DO_EXTRACTION	Avvio del gioco in corso...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Si è verificato un errore di rete. Controlla la connessione e riprova.
-VERSION_UPDATE_NOTICE_REWARD_TIPS	Aggiorna alla versione più recente. Aggiornando il gioco otterrai dei <color=#ff7a32>coupon Heos</color>.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	Salta
-VERSION_UPDATE_NOTICE_SURE_UPDATE	È disponibile un aggiornamento.
+VERSION_UPDATE_NOTICE_SURE_UPDATE	Aggiornamento\ndisponibile
 Version_Update_Button_001	Aggiornamento
 VERSION_UPDATE_NOTICE_TITLE	Notifica di aggiornamento
 VERSION_UPDATE_NOTICE_WIFI_TIPS	Si consiglia di aggiornare il gioco tramite connessione Wi-Fi.
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	Si è verificato un errore di re
 Offline_Tips_SinglePlayerMode_001	Modalità offline
 System_Confirm_Common_001	Ok
 fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_en_Bold
 Global_AgeRequirPage_NS_MenuQuitText	Chiudi il gioco
 System_Download_Tips_5187_001	È necessario effettuare il download di dati ({0} MB). Vuoi farlo adesso?\nNota: non è stata rilevata nessuna connessione Wi-Fi. Ti consigliamo di effettuare il download con una connessione Wi-Fi.
 Operation_System_Cancel_001	Annulla

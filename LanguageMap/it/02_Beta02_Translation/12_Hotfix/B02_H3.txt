@@ -34,7 +34,7 @@ Pkm_SkillDesc_Greedent_5792_001	Il Pokémon lascia cadere delle bacche che mangi
 Pkm_SkillDesc_Greedent_5793_001	Potenziata: il Pokémon lascia cadere più bacche dalla coda.
 Pkm_SkillDesc_Greedent_5794_001	Il Pokémon corre con tutte le sue forze, infliggendo danni agli avversari che colpisce lungo il tragitto e lanciandoli in aria. Mentre corre, lascia cadere delle bacche che poi mangia per aumentare la sua velocità di movimento per un po'. Più bacche mangia, più la velocità di movimento aumenta. Inoltre, mentre corre può usare Azione, Rutto o Semitraglia. Usando questa mossa, il tempo di ricarica di Azione e Rutto è azzerato.
 Pkm_SkillDesc_Greedent_5795_001	Potenziata: aumenta i danni che infligge e la frequenza con cui il Pokémon lascia cadere le bacche.
-Pkm_SkillDesc_Greedent_5808_001	Il Pokémon mangia bacche per recuperare PS e si lancia nella zona indicata, infliggendo danni agli avversari nell'area d'effetto e lanciandoli in aria. Dopodiché mangia una bacca speciale che per un po' gli permette di conservare nella coda una quantità illimitata di bacche e azzerare il tempo di ricarica di tutte le mosse.
+Pkm_SkillDesc_Greedent_5808_001	Il Pokémon mangia bacche per recuperare PS e si lancia nella zona indicata, infliggendo danni agli avversari nell'area d'effetto e lanciandoli in aria. Dopodiché mangia una bacca speciale che azzera il tempo di ricarica di tutte le mosse e per un po' impedisce che le bacche conservate nella coda diminuiscano.
 OpsEvent_ItemDesc_5826_001	Raccogli le zucche durante l'evento per scambiarle con vari strumenti.
 OpsEvent_ItemDesc_5827_001	Una scatola di zucche.\nChissà... potrebbe esserne piena!
 OpsEvent_TaskDesc_5838_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] durante "Halloween allo Stadio Mare".
@@ -87,9 +87,9 @@ AvatarSuit_Name_6463_001	Sandali di gomma (bianchi)
 AvatarSuit_Name_6464_001	Occhiali da sole (blu)
 AvatarSuit_Name_6465_001	Top da ginnastica (nero)
 AvatarSuit_Name_6477_001	Set esplorazione: calzini
-OpsEvents_Trainner_Item_Desc_6630_001	Puoi usarla per aggiornare la tua foto Unite.
-OpsEvents_Trainner_Item_Desc_6637_001	Puoi usarla per aggiornare la tua foto Unite.
-OpsEvents_Trainner_Item_Desc_6638_001	Puoi usarla per aggiornare la tua foto Unite.
+OpsEvents_Trainner_Item_Desc_6630_001	Per aggiornare la tua foto Unite.
+OpsEvents_Trainner_Item_Desc_6637_001	Per aggiornare la tua foto Unite.
+OpsEvents_Trainner_Item_Desc_6638_001	Per aggiornare la tua foto Unite.
 System_Friends_Team_Invite_001	Richiesta inviata.
 System_Friends_Team_Apply_001	Richiesta inviata.
 BattlePass_Season_Name_6113_001	Sotto il sole di Heos
@@ -104,5 +104,5 @@ System_Account_Connect_Tips_6997_001	Potrai ricevere la ricompensa appena colleg
 System_Account_Connect_Title_6998_001	Puoi collegare il tuo account e ottenere una ricompensa!
 System_Account_Connect_Btn_6999_001	Collega subito
 System_Account_Connect_Tips_7000_001	Per prima cosa è necessario accettare i termini di utilizzo e l'informativa sulla privacy.
-System_Account_Connect_Tips_7041	Il gioco è stato collegato automaticamente al tuo account Nintendo. Ora puoi ricevere una ricompensa.
+System_Account_Connect_Tips_7041	Gioco collegato automaticamente al tuo account Nintendo. Puoi ricevere la ricompensa.
 System_Account_Connect_Tips_7042	Collegando il gioco a un account di una delle piattaforme disponibili, è possibile ricevere immediatamente una ricompensa.

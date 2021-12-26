@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	Inicio de sesión cancelado.
 System_Login_Failed_5392_001	Se ha producido un error al iniciar sesión. Inténtalo de nuevo más tarde.
 System_Login_Failed_5394_001	Se ha producido un error al iniciar sesión. (Error: {0})
 System_UserAgreement_Update_Confirm_001	Se han actualizado los términos de uso. Consúltalos antes de indicar que estás conforme.
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	Descarga de datos
 System_Error_Tips_5583_001	Ya has recibido esta recompensa.
 Error_Code_2113_001	Se ha denegado el acceso a la antesala porque la versión del juego no coincide.
 AppStore_Communication_Error_Tips_001	Se ha producido un error al intentar conectar con la App Store. Es posible que no puedas comprar ni recibir gemas Æos en estos momentos.
 GooglePlay_Communication_Error_Tips_001	Se ha producido un error al intentar conectar con Google Play. Es posible que no puedas comprar ni recibir gemas Æos en estos momentos.
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	Monedas Æos obtenidas en combates esta semana: {0}/{1}
 Item_Use_Confirmation_6138_001	¿Quieres usar este objeto: {0}?
 Item_Currency_Tips_6139_001	Reinicio de cupo de monedas Æos tras: {0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	No es posible usar la {0}.
 Item_Use_Tips_6142_001	Has alcanzado el cupo semanal de monedas Æos.
 NewbieChallenge_FinishBtn_Tips_PLural_002	Completados
 System_Download_Tips_6119_001	Las descargas de datos pendientes pueden realizarse desde el menú principal.
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	Tu dispositivo no tiene espacio de almacenamiento suficiente. Libera espacio e inténtalo de nuevo.
 System_Download_Tips_6122_001	Tu dispositivo tiene espacio de almacenamiento suficiente para reanudar la descarga.
 System_Download_Tips_6123_001	Jugar con gráficos de alta calidad requiere una descarga de aproximadamente {0}[Grm:nbsp ]MB. ¿Quieres llevarla a cabo?
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	Seguir editando
 System_Download_Status_Finished_001	Descarga completada
 System_Download_Option_6326_001	Permitir descargas de datos adicionales
 System_Download_Tips_6327_001	Actualizar automáticamente los datos gráficos de alta calidad
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	Para jugar con gráficos de alta calidad, es necesario descargar los datos del sistema antes de instalar dichos datos gráficos desde el menú de ajustes.
 System_Download_Reconnect_Btn_001	Reconectar ahora
 System_Download_Later_Btn_001	Más tarde

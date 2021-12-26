@@ -1,6 +1,6 @@
 ActivityBase_TaskName1_001	ゲームにログインしよう
 Activity_Task_OwnTicket_001	ユナイトライセンスを{0}枚手に入れよう
-ActivityBase_Rank_Battle_001	ランクマッチに{0}回参加しよう
+ActivityBase_Rank_Battle_001	ランクマッチに {0}回参加しよう
 Activity_Task_WinRank_001	ランクマッチで{0}回勝利しよう
 ActivityBase_LiMoTe_Battle_001	スタンダードバトル（レモータスタジアム）に{0}回参加しよう
 Activity_Task_WinLiMoTe_001	スタンダードバトル（レモータスタジアム）で{0}回勝利しよう
@@ -41,7 +41,7 @@ OpsEvent_TaskDesc_282_##	バトルポイントブーストカードを{0}枚使�
 OpsEvent_TaskDesc_285_##	スタンダードバトルに{0}回勝利しよう
 OpsEvent_TaskDesc_288_##	ランクマッチに{0}回勝利しよう
 OpsEvent_TaskDesc_301_##	バトルアイテムを持たせてバトルに{0}回参加しよう
-OpsEvent_TaskDesc_302_##	もちものを使ってバトルに{0}回参加しよう
+OpsEvent_TaskDesc_302_##	もちものを使って バトルに{0}回参加しよう
 OpsEvent_TaskDesc_303_##	累計{0}回アシストしよう
 OpsEvent_TaskDesc_318_001	[Name:PokemonName Idx="1" ]で{0}回バトルに参加しよう
 OpsEvent_TaskDesc_307_##	MVPを{0}回獲得しよう

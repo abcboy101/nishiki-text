@@ -23,7 +23,6 @@ BattleSettings_Control_SkillLock_HeadIcon	頭像
 InBattle_Retry	正在連線……
 OUTSIDEBAG_USE_SUCCESS_TIPS	已使用道具。
 Pokemon_BattleStatus_Miss_001	Miss
-Ranking_ModeSelection_Button_Rankmatch2	排位賽
 Settings_MainTitle_001	設定
 TalentGrowthSkillToggleText	可學習的招式
 RankMatch_RankedDivisionInfo_Title_001	段位說明
@@ -36,7 +35,6 @@ SeverupdateTips_txt	伺服器已更新。請重新啟動遊戲。
 matchroomrank_MasterScoreRankTxt	全區第{0}名
 BattleSettings_Control_Camera_Touch	滑動
 Operation_Pkm_LookUp_001	查看寶可夢
-EntryCard_SubMode3	快速對戰
 Friend_InviteToRoom_Invite_001	邀請
 Mail_PleaseSelectMail	請選擇郵件。
 RoleCreate_Personal_Clothes_1	運動集結套裝
@@ -155,7 +153,7 @@ FriendSys_LastOnlineDayAgo	{0}天前上線過
 TalentGrowth_ReplaceLearning_BtnText1_1	等級<size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	我去中央區域
 Lobby_BattleExitAbnormallyTitle_Normal	對戰未正常結束。
-RankedMatch_ScoreDisplay_ActivePoints_001	活躍點數：
+RankedMatch_ScoreDisplay_ActivePoints_001	活躍點數
 SYS_COPY_SUCCESS	已複製訓練家ID。
 Hud_BufferEffectSleep	睡眠
 PokemonBox_Control	得分能力
@@ -206,7 +204,6 @@ MATCHROOM_MODE_RACE_ROOM	標準對戰：友誼賽
 Skill_CDText	等待時間：
 NS_Settlement_Tip3	確定要返回大廳嗎？
 MATCHROOM_MODE_PLAYGROUND_MATCH	快速對戰：隨機配對
-GameMode_Arena1	標準對戰
 FriendSys_IniviteJoinTeam	邀請組隊
 Settings_Audio_Music_001	遊戲音樂
 NS_HeroSortCatgLeft_001	預設

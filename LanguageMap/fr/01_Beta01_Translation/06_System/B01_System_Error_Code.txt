@@ -37,7 +37,7 @@ Shop_Item_Owned_Tips_001	Vous possédez déjà cet objet.
 Login_RegionNoOpen_Tips_001	Vous ne pouvez pas vous connecter au jeu depuis votre région actuelle.
 Login_BannedForGame_Tips_001	Ce compte a été suspendu pour violation de nos Conditions d'utilisation. Fin de la suspension[Grm:nbsp ]: {0}. Pour plus d'informations, veuillez vous adresser au service client.
 Friend_AddFriend_ToSelf_001	Vous ne pouvez pas vous envoyer une demande d'ami à vous-même.
-PkmBox_NoLicence_Text_001	Vous ne possédez pas le permis Unité de ce Pokémon.
+PkmBox_NoLicence_Text_001	Vous ne possédez pas le permis Unité pour ce Pokémon.
 Shop_Max_Buy_001	Vous ne pouvez pas obtenir davantage d'exemplaires de cet objet.
 BattlePass_Purchased_Tips_001	Vous devez posséder un Pass de combat pour obtenir des niveaux de Pass de combat.
 Login_LoginOnOther_Tips_001	Ce compte est déjà connecté sur un autre appareil.
@@ -125,7 +125,7 @@ RoleCreate_Named_Notice_4_001	Veuillez entrer votre nom de [Grm:Gen M="Dresseur"
 RoleCreate_Named_Notice_5_001	Votre nom de [Grm:Gen M="Dresseur" F="Dresseuse" ] est trop long.
 RoleCreate_Named_Notice_6_001	Veuillez réessayer de changer votre nom de [Grm:Gen M="Dresseur" F="Dresseuse" ] plus tard.
 Pkm_AvatarTickets_TimeError_001	Durée du Ticket Holo-costume temporaire invalide.
-PkmBox_NoLicence_Tips_001	Vous ne possédez pas le permis Unité de ce Pokémon.
+PkmBox_NoLicence_Tips_001	Vous ne possédez pas le permis Unité pour ce Pokémon.
 Input_Text_Long_001	Votre message est trop long.
 RoleCreate_Named_RepeatName_001	Ce nom de Dresseur est déjà utilisé.
 Error_Code_35001_001	Vous ne pouvez pas participer aux parties en mode aléatoire car vous avez moins de 60 points d'esprit sportif.

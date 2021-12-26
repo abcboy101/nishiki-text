@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	ログインをキャンセルしました。
 System_Login_Failed_5392_001	ログインに失敗しました。時間を置いてもう一度お試しください。
 System_Login_Failed_5394_001	ログインに失敗しました（エラーコード：{0}）。
 System_UserAgreement_Update_Confirm_001	利用規約が更新されました。確認のうえ同意をお願いいたします。
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	データのダウンロード
 System_Error_Tips_5583_001	受け取り済みの報酬です。
 Error_Code_2113_001	ゲームのバージョンが異なります。ロビーへの入室はできません。
 AppStore_Communication_Error_Tips_001	App Storeとの通信中にエラーが発生しました。\nジェムの受け取りや購入ができていないおそれがあります。
 GooglePlay_Communication_Error_Tips_001	Google Playとの通信中にエラーが発生しました。\nジェムの受け取りや購入ができていないおそれがあります。
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	今週のバトルでもらったエオスコイン：\n{0}/{1}
 Item_Use_Confirmation_6138_001	{0}を使用しますか？
 Item_Currency_Tips_6139_001	エオスコイン獲得上限リセットまで：{0}
@@ -38,13 +31,12 @@ Item_Use_Tips_6141_001	{0}は使用できません。
 Item_Use_Tips_6142_001	今週もらえるエオスコインの上限に達しました。
 NewbieChallenge_FinishBtn_Tips_PLural_002	クリア済み
 System_Download_Tips_6119_001	未ダウンロードのデータはメインメニューからダウンロードできます。
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	端末ストレージの空き容量が足りません。データを整理してから、もう一度ダウンロードしてください。
 System_Download_Tips_6122_001	端末ストレージに空き容量が十分あるため、ダウンロードを続行できます。
 System_Download_Tips_6123_001	高画質でゲームを遊ぶには、約{0}MBのデータをダウンロードする必要があります。\nデータをダウンロードしますか？
-System_Download_Tips_6124_001	<color=#fa6414>メインメニュー左下からダウンロード状況を確認できます。</color>
+System_Download_Tips_6124_001	<color=#fa6414>メインメニュー左下からダウンロード状況を\n確認できます。</color>
 System_Download_Tips_6125_001	次のログインまで表示しない
-System_Download_Tips_6126_001	Wi-Fi接続中です。\nデータを自動的にダウンロードします（あと{0}MB）。
+System_Download_Tips_6126_001	Wi-Fi接続中です。\nデータを自動的にダウンロードします\n（あと{0}MB）。
 System_Download_Tips_6127_001	Wi-Fiに接続していません。ダウンロードを中止しました。あと{0}MBのダウンロードが必要ですが、端末のデータ通信を使用して続行しますか？
 System_Download_Tips_6128_001	Wi-Fiに接続していません。端末のデータ通信を使用してダウンロードを行いますか？あと{0}MBのダウンロードデータが残っています。
 System_Download_ResourceType_6147_001	システムデータ
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	編集を続ける
 System_Download_Status_Finished_001	ダウンロード済み
 System_Download_Option_6326_001	追加データのダウンロードを許可
 System_Download_Tips_6327_001	高画質データの自動更新
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	高画質でゲームをする場合、まずはシステムデータのダウンロードを終えてから、\n設定画面より高画質データをダウンロードしてください。
 System_Download_Reconnect_Btn_001	すぐに再接続
 System_Download_Later_Btn_001	あとで試す
@@ -95,7 +86,7 @@ System_Trainner_Info_Empty_Tips_001	あしあとが\nありません。
 System_Battle_Prep_Tips_6342_001	ルートを設定していません。
 System_Battle_Prep_Tips_6343_001	ポケモンが見つかりません。
 System_Permission_Access_Tips_6345_001	デバイス内の写真、ビデオ、ファイルへのアクセス権限は、\n『Pokémon[Grm:nbsp ]UNITE』内の各画面のシェア機能を\n使用するために必要です。
-System_Permission_Access_Tips_6346_001	写真やビデオ、ファイルへのアクセス権限を拒否すると、シェア機能が利用できなくなります。いちど拒否した後でシェア機能を使いたい場合は、端末の設定から権限を許可すると利用できるようになります。
+System_Permission_Access_Tips_6346_001	写真やビデオ、ファイルへのアクセス権限を拒否すると、\nシェア機能が利用できなくなります。いちど拒否した後で\nシェア機能を使いたい場合は、端末の設定から権限を\n許可すると利用できるようになります。
 System_Permission_Access_Tips_6347_001	端末の設定から『Pokémon UNITE』のアクセス権限を許可してください。
 Trainner_Profile_Male_001	トレーナー情報
 Trainner_Profile_Female_001	トレーナー情報

@@ -155,8 +155,8 @@ Lobby_NetworkError_ReConnect_OverForGoSplash	Si è verificato un errore di rete.
 Observe_Error_Ended_001	Questa lotta è terminata, ma ci sono altre lotte che puoi guardare.
 Observe_Error_Full_001	Il limite di spettatori è stato superato.
 Error_Code_13019_##	Non puoi bloccare altri giocatori.
-Error_Code_2164_001	Si è verificato un errore di rete. Controlla la connessione e riprova.
-Error_Code_2165_001	La connessione di qualche membro della tua squadra è instabile.
+Error_Code_2164_001	La connessione è instabile. Ti consigliamo di cambiarla. Vuoi procedere con la ricerca dei giocatori?
+Error_Code_2165_001	Una o più persone della tua squadra stanno giocando con una connessione instabile. Vuoi procedere con la ricerca dei giocatori?
 Error_Code_2166_002	Cambio mappa tra: {0}
 ErrorCode_13008_002	Non è stato possibile accettare la richiesta di amicizia.
 OutSideBag_FullToEmail_Tips_001	Spazio libero insufficiente. Ciò che non entra nel box strumenti è stato inviato in allegato a un messaggio.

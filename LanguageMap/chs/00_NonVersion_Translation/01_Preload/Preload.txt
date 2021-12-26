@@ -12,7 +12,7 @@ VERSION_UPDATE_DOWNLOAD_MERGE	正在检查安装包……
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	更新数据下载中……容量{0}MB，速度{1}/s
 VERSION_UPDATE_DO_EXTRACTION	正在准备开始游戏……
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	网络异常，请检查网络后重试。
-VERSION_UPDATE_NOTICE_REWARD_TIPS	请更新至最新版本。更新游戏后将获得<color=#ff7a32>亿奥斯券</color>。
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	跳过
 VERSION_UPDATE_NOTICE_SURE_UPDATE	有更新内容。
 Version_Update_Button_001	更新
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	网络异常，请尝试重新�
 Offline_Tips_SinglePlayerMode_001	离线模式
 System_Confirm_Common_001	确定
 fontGroup_0	Nishiki_Font
+fontGroup_1	Nishiki_Font_Bold
 Global_AgeRequirPage_NS_MenuQuitText	退出游戏
 System_Download_Tips_5187_001	有{0}MB的更新数据需要下载，要立刻下载吗？\n※当前未处于Wi-Fi环境，建议在Wi-Fi环境下下载。\n
 Operation_System_Cancel_001	取消

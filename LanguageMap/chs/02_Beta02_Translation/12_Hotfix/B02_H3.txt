@@ -34,7 +34,7 @@ Pkm_SkillDesc_Greedent_5792_001	丢出数个树果，并食用这些树果回复
 Pkm_SkillDesc_Greedent_5793_001	强化内容：增加从尾巴处掉落的树果数。
 Pkm_SkillDesc_Greedent_5794_001	开始奋力奔跑，对接触到的对方宝可梦造成伤害，并将其击飞。奔跑期间内食用从自身掉落的树果后，会在短时间内提高移动速度，且食用的树果越多，移动速度提高得越多。另外，在奔跑期间内还可以使用“撞击”、“打嗝”或“种子机关枪”。使用此招式时还会立刻解除“撞击”、“打嗝”的等待时间。
 Pkm_SkillDesc_Greedent_5795_001	强化内容：增加招式的伤害，且会更频繁地掉落树果。
-Pkm_SkillDesc_Greedent_5808_001	食用树果来回复自身的体力，接着朝指定地点飞扑，对范围内的对方宝可梦造成伤害，并将其击飞。接下来将食用特殊的树果，在短时间内可让自身无限囤积树果于尾巴处，且能够立刻解除所有招式的等待时间。
+Pkm_SkillDesc_Greedent_5808_001	食用树果来回复自身的体力，接着朝指定地点飞扑，对范围内的对方宝可梦造成伤害，并将其击飞。接下来将食用特殊的树果，能够解除所有招式的等待时间，并且囤积在尾巴的树果在短时间内不会减少。
 OpsEvent_ItemDesc_5826_001	在活动期间收集南瓜，能兑换各种道具。
 OpsEvent_ItemDesc_5827_001	装着南瓜的盒子。\n在极少数情况下，会有大量南瓜……！？
 OpsEvent_TaskDesc_5838_001	在万圣夜玛尔竞技场参加{0}次对战
@@ -104,5 +104,5 @@ System_Account_Connect_Tips_6997_001	完成账号关联，就能立刻领取报�
 System_Account_Connect_Title_6998_001	关联账号领取报酬！
 System_Account_Connect_Btn_6999_001	立刻关联
 System_Account_Connect_Tips_7000_001	您必须先同意用户协议和隐私权政策。
-System_Account_Connect_Tips_7041	已关联Nintendo Account。可立刻领取报酬。
+System_Account_Connect_Tips_7041	已关联Nintendo[Grm:nbsp ]Account。\n可立刻领取报酬。
 System_Account_Connect_Tips_7042	和任意平台的账号完成关联，即可领取报酬。

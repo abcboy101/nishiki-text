@@ -77,6 +77,16 @@
 					"B04_H2",
 					"B04_H3",
 					"B04_H4",
+					"B05",
+					"B05_H1",
+					"B05_H2",
+					"B05_H3",
+					"B05_H4",
+					"B06",
+					"B06_H1",
+					"B06_H2",
+					"B06_H3",
+					"B06_H4",
 					"B99"
 				]
 			},
@@ -246,6 +256,31 @@
 						{
 							"name": "F",
 							"type": "String"
+						},
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "Qty_RU",
+					"parameters": [
+						{
+							"name": "S",
+							"type": "String"
+						},
+						{
+							"name": "P",
+							"type": "String"
+						},
+						{
+							"name": "O",
+							"type": "String"
+						},
+						{
+							"name": "Idx",
+							"type": "Int32"
 						}
 					]
 				}
@@ -302,6 +337,33 @@
 				},
 				{
 					"name": "HostPlayerName"
+				},
+				{
+					"name": "PokemonType",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "MapName",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "ModeName",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
 				}
 			]
 		},
@@ -420,11 +482,15 @@
 		"tpc_ms.tar",
 		"00_NonVersion_Translation/01_Preload/Preload.mstxt",
 		"00_NonVersion_Translation/02_MSTag/MSTag_ItemName.mstxt",
+		"00_NonVersion_Translation/02_MSTag/MSTag_MapName.mstxt",
+		"00_NonVersion_Translation/02_MSTag/MSTag_ModeName.mstxt",
 		"00_NonVersion_Translation/02_MSTag/MSTag_Number.mstxt",
 		"00_NonVersion_Translation/02_MSTag/MSTag_PokemonName.mstxt",
+		"00_NonVersion_Translation/02_MSTag/MSTag_PokemonType.mstxt",
 		"00_NonVersion_Translation/02_MSTag/MSTag_SkillName_temp.mstxt",
 		"00_NonVersion_Translation/03_Protofix/Protofix.mstxt",
 		"00_NonVersion_Translation/05_VoiceOver/NISHIKI_ingame_broadcast_20210205_Voice_script.mstxt",
+		"00_NonVersion_Translation/06_OpsEvents/06_OpsEvents.mstxt",
 		"00_NonVersion_Translation/09_Announcement/Announcement_FromTIMI.mstxt",
 		"00_NonVersion_Translation/09_Announcement/Announcement_FromTPC.mstxt",
 		"00_NonVersion_Translation/09_Announcement/Announcement_Not_Template.mstxt",
@@ -535,6 +601,9 @@
 		"04_Beta04_Translation/10_NS_Only/B04_NX_Only.mstxt",
 		"04_Beta04_Translation/12_Hotfix/B04_H1.mstxt",
 		"04_Beta04_Translation/12_Hotfix/B04_H2.mstxt",
+		"04_Beta04_Translation/12_Hotfix/B04_H3.mstxt",
+		"04_Beta04_Translation/12_Hotfix/B04_H4.mstxt",
+		"04_Beta04_Translation/zz_TobeConfirmed/B04_Tobeconfirmed.mstxt",
 		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",

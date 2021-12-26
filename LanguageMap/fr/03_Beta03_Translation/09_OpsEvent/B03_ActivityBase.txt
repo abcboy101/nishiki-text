@@ -1,0 +1,162 @@
+OpsEvent_Calendar_5801_001	Dimanche
+OpsEvent_Calendar_5811_001	Lundi
+OpsEvent_Calendar_5812_001	Mardi
+OpsEvent_Calendar_5813_001	Mercredi
+OpsEvent_Calendar_5814_001	Jeudi
+OpsEvent_Calendar_5815_001	Vendredi
+OpsEvent_Calendar_5816_001	Samedi
+OpsEvent_Calendar_Name_001	Calendrier\nd'évènements
+OpsEvent_Collect_Tips_5882_001	Durée limitée
+OpsEvent_Countdown_End_5818_001	Disponible pendant {0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h
+OpsEvent_Countdown_Start_5817_001	Disponible dans {0} [Grm:nbsp ]j, {1}[Grm:nbsp ]h
+OpsEvent_Event_Title_5910_001	Permis Unité à volonté[Grm:nbsp ]: pour parties normales et parties rapides[Grm:nbsp ]!
+OpsEvent_Event_Title_5910_002	Permis Unité à volonté[Grm:nbsp ]: pour parties normales et parties rapides[Grm:nbsp ]!
+OpsEvent_EventName_5809_001	Évènement spécial
+OpsEvent_EventName_5823_001	Défi des lumières
+OpsEvent_EventName_5824_001	Défi photo
+OpsEvent_Expired_Tips_5880_001	L'évènement est terminé.
+OpsEvent_Item_SkillName_6096_001	Échangeur
+OpsEvent_Item_SkillName_6098_001	Aimant
+OpsEvent_Item_SkillName_6100_001	Orbe de gravité
+OpsEvent_Item_SkillName_6102_001	Boule de neige
+OpsEvent_Item_SkillName_6104_001	Orbe de retour
+OpsEvent_Item_SkillName_6106_001	Bombe de régénération
+OpsEvent_My_Info_5872_001	Lumières
+OpsEvent_Name_5870_001	Défis
+OpsEvent_Progress_Tips_5903_001	On dirait que la silhouette sur la photo a changé... ?!
+OpsEvent_Redirect_Option_5819_001	Articles des fêtes disponibles[Grm:nbsp ]!
+OpsEvent_Reward_Name_5890_001	Cadeau
+OpsEvent_Reward_Tips_5894_001	Vous pouvez choisir {0} cadeau[Grm:Qty P="x" ] parmi les suivants.
+OpsEvent_Rewards_Note_6115_001	Disponible[Grm:nbsp ]: 
+OpsEvent_Rewards_Note_6116_001	Vous pouvez choisir {0} cadeau[Grm:Qty P="x" ] parmi les suivants.
+OpsEvent_Share_Tips_5899_001	Utilisez la fonction «[Grm:nbsp ]Partager[Grm:nbsp ]» pour obtenir une récompense [Grm:nbsp ]! (Une fois.)
+OpsEvent_Stage2_Tips_5902_001	Vous pouvez échanger les flocons de neige restants contre des Tickets Æos[Grm:nbsp ]!
+OpsEvent_Status_Tips_5820_001	L'évènement n'a pas encore commencé.
+OpsEvent_SubTitle_5889_001	Cadeaux spéciaux
+OpsEvent_TaskDesc_5678_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un écart d'au moins {1} [Grm:Qty S="point" P="points" Idx="1" ]
+OpsEvent_TaskDesc_5679_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon différents
+OpsEvent_TaskDesc_5680_001	Lancer {0} [Grm:Qty S="partie normale" P="parties normales" ] avec des Pokémon de rôles différents
+OpsEvent_TaskDesc_5682_001	Utiliser une capacité Unité {0} fois
+OpsEvent_TaskDesc_5683_001	Inviter un ami dans votre équipe {0} fois
+OpsEvent_TaskDesc_5684_001	Utiliser le chat rapide dans un salon {0} fois
+OpsEvent_TaskDesc_5685_001	Utiliser le chat dans un salon {0} fois
+OpsEvent_TaskDesc_5686_001	Envoyer un message dans le chat à un ami {0} fois
+OpsEvent_TaskDesc_5687_001	Rejoindre {0} [Grm:Qty S="club" P="clubs" ] Unité
+OpsEvent_TaskDesc_5688_001	Regarder la partie d'un ami {0} fois
+OpsEvent_TaskDesc_5689_001	Actualiser la photo Unité {0} fois
+OpsEvent_TaskDesc_5691_001	Transmuter de l'énergie {0} fois
+EventCenter_Task_6051_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon de rôles différents
+OpsEvent_Item_SkillDesc_6096_001	Échange la position du lanceur avec celle du Pokémon de l'équipe adverse visé et réduit la vitesse de déplacement de ce Pokémon. Octroie également un bouclier au lanceur pendant une courte durée.
+OpsEvent_Item_SkillDesc_6098_001	Le lanceur utilise un aimant qui attire à lui un Pokémon adverse tout en réduisant sa vitesse de déplacement pendant une courte durée.
+OpsEvent_Item_SkillDesc_6100_001	Lance un orbe de fumée. Quand il touche un Pokémon adverse, un cercle de fumée se répand et la vitesse de déplacement des Pokémon adverses dans la zone d'effet est réduite pendant une courte durée. Ensuite, ils sont attirés vers le centre du cercle et ne peuvent plus agir pendant une courte durée.
+OpsEvent_Item_SkillDesc_6102_001	Le Pokémon se transforme en une grande boule de neige et se met à rouler. Les Pokémon adverses touchés pendant ses roulades subissent des dégâts et sont projetés dans les airs.
+OpsEvent_Item_SkillDesc_6104_001	Lance un orbe de fumée. Quand il touche un Pokémon adverse, la fumée se répand et les Pokémon de l'équipe adverse dans la zone d'effet sont tous renvoyés dans leur base.
+OpsEvent_Item_SkillDesc_6106_001	Crée une zone spéciale centrée sur le lanceur qui s'étend rapidement et repousse les Pokémon adverses proches. La zone d'effet soigne continuellement les PV des Pokémon alliés et accélère la fonte des bonshommes de neige alliés qui s'y trouvent.
+EventCenter_Label_6037_001	Permis temporaires à gogo[Grm:nbsp ]!
+EventCenter_Title_6036_001	Combattons jusqu'au bout[Grm:nbsp ]!
+EventCenter_Title_6037_001	Communauté Unité[Grm:nbsp ]!
+NewbieGift_TitleDesc_001	Les récompenses sont réinitialisées tous les jours à {0}. Vous pouvez vous connecter pour les récupérer[Grm:nbsp ]!
+EventCenter_Finish_Btn_001	En avant[Grm:nbsp ]!
+EventCenter_Event_Status_Closed_001	Indisponible
+EventCenter_EventDesc_6039_001	Terminez des missions, rassemblez des lumières et allumez l'arbre afin d'obtenir des récompenses spéciales[Grm:nbsp ]!\nLa chasse aux lumières n'attend que vous[Grm:nbsp ]!
+EventCenter_EventDesc_6040_001	De nombreux cadeaux vous attendent durant l'évènement[Grm:nbsp ]!\n\nEn plus de cadeaux dont le contenu change aléatoirement tous les jours, vous pouvez recevoir jusqu'à 3 cadeaux spéciaux en choisissant celui que vous préférez parmi une sélection. Ces cadeaux spéciaux ne sont disponibles que pendant certains créneaux horaires, alors ne manquez pas votre chance[Grm:nbsp ]!\n\nVoilà de bonnes raisons de se connecter durant l'évènement[Grm:nbsp ]!
+EventCenter_Task_6046_001	Participer {0} fois à une «[Grm:nbsp ]Bataille de boules de neige à Pergéliville[Grm:nbsp ]![Grm:nbsp ]»
+EventCenter_Task_6047_001	Transformer un Pokémon adverse en bonhomme de neige {0} fois
+EventCenter_Task_6048_001	Réussir à utiliser un objet de combat spécial {0} fois
+EventCenter_Task_6049_001	Réaliser une assistance en aidant les alliés à transformer un Pokémon adverse en bonhomme de neige {0} fois
+EventCenter_Task_6050_001	Recevoir {0} [Grm:Qty S="cadeau" P="cadeaux" ] en partie
+Banner_Title_5667_001	Ténèbres absolues
+OpsEvents_ItemName_6255_001	Améliorateur d'objectif
+OpsEvents_ItemDesc_6255_001	Utilisé sur ou à proximité d'un objectif allié, cet objet améliore le bouclier et la restauration des PV octroyés aux Pokémon alliés par cet objectif pendant une courte durée.
+OpsEvents_ItemName_6257_001	Chargeur d'Unité Ball
+OpsEvents_ItemDesc_6257_001	Augmente la vitesse de panier au maximum, et augmente la vitesse de déplacement du Pokémon pendant une courte durée.
+OpsEvents_ItemName_6259_001	Propulseur
+OpsEvents_ItemDesc_6259_001	Le Pokémon se sert du vent pour avancer rapidement vers l'avant.\nLes Pokémon adverses touchés pendant son déplacement sont repoussés.
+OpsEvents_Item_Skill_Effect_6261_001	Augmente la vitesse de fonte.
+OpsEvents_ItemName_6262_001	Cadeau
+OpsEvents_ItemName_6263_001	Gros cadeau
+OpsEvents_Title_6216_001	Défi de score total
+OpsEvents_Title_6218_001	Cadeaux spéciaux
+OpsEvents_Title_6219_001	Missions quotidiennes musicales
+OpsEvents_Title_6220_001	Collecte de mélodies
+OpsEvents_ItemName_6221_001	Note de musique
+OpsEvents_ItemName_6222_001	Mélodie
+OpsEvents_ItemDesc_6221_001	Rassemblez des notes de musique pour les échanger contre des objets.
+OpsEvents_ItemDesc_6222_001	Rassemblez des mélodies pour les échanger contre des objets.
+OpsEvents_Share_Slogan_6229_001	Rassemblez des flocons de neige pour compléter la photo[Grm:nbsp ]!
+OpsEvents_Giftbox_Tips_6237_001	Veuillez choisir un cadeau.
+OpsEvents_ActionName_6271_001	Appui
+OpsEvents_ActionName_6272_001	Pose
+Banner_Title_6291_Common_001	[Name:PokemonName Idx="1" ] sportif\n[Name:PokemonName Idx="2" ] sportif
+AvatarSuit_Name_6487_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»
+AvatarSuit_Name_6488_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: accessoire (tête)
+AvatarSuit_Name_6489_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: haut
+AvatarSuit_Name_6490_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: bas
+AvatarSuit_Name_6491_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: accessoire (divers)
+AvatarSuit_Name_6492_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: chaussures
+AvatarSuit_Name_6499_001	Tenue de rock
+AvatarSuit_Name_6500_001	Tenue de rock[Grm:nbsp ]: haut
+AvatarSuit_Name_6501_001	Tenue de rock[Grm:nbsp ]: bas
+AvatarSuit_Name_6502_001	Tenue de rock[Grm:nbsp ]: chaussures
+AvatarSuit_Name_6503_001	Tenue de festival de rock
+AvatarSuit_Name_6504_001	Tenue de festival de rock[Grm:nbsp ]: haut et bas
+AvatarSuit_Name_6506_001	Tenue de festival de rock[Grm:nbsp ]: chaussettes
+AvatarSuit_Name_6507_001	Tenue de festival de rock[Grm:nbsp ]: chaussures
+AvatarSuit_Name_6508_001	Tenue ténébreuse
+AvatarSuit_Name_6509_001	Tenue ténébreuse[Grm:nbsp ]: accessoire (tête)
+AvatarSuit_Name_6510_001	Tenue ténébreuse[Grm:nbsp ]: haut
+AvatarSuit_Name_6512_001	Tenue ténébreuse[Grm:nbsp ]: bas
+AvatarSuit_Name_6514_001	Tenue festive
+AvatarSuit_Name_6515_001	Tenue festive[Grm:nbsp ]: haut
+AvatarSuit_Name_6516_001	Tenue festive[Grm:nbsp ]: bas
+AvatarSuit_Name_6517_001	Tenue festive[Grm:nbsp ]: accessoire (divers)
+AvatarSuit_Name_6518_001	Tenue festive[Grm:nbsp ]: chaussettes
+AvatarSuit_Name_6519_001	Tenue festive[Grm:nbsp ]: chaussures
+AvatarSuit_Name_6520_001	Tenue de cuisine
+AvatarSuit_Name_6521_001	Tenue de cuisine[Grm:nbsp ]: accessoire (tête)
+AvatarSuit_Name_6522_001	Tenue de cuisine[Grm:nbsp ]: haut et bas
+AvatarSuit_Name_6523_001	Tenue de cuisine[Grm:nbsp ]: chaussettes
+AvatarSuit_Name_6524_001	Tenue de cuisine[Grm:nbsp ]: chaussures
+AvatarSuit_Name_6525_001	Hoodie tricoté festif
+AvatarSuit_Name_6526_001	Bottines festives
+AvatarSuit_Name_6527_001	Barrette à ruban festive
+AvatarSuit_Name_6528_001	Bonnet rouge festif
+AvatarSuit_Name_6529_001	Chaussettes festives
+AvatarSuit_Name_6530_001	Gants rouges festifs
+AvatarSuit_Name_6531_Common_001	Bonnet ([Name:PokemonName Idx="1" ])
+Banner_Title_6561_001	sportif
+Banner_Title_6563_001	Les fêtes à Æos[Grm:nbsp ]!
+Banner_Title_6565_001	en smoking
+Banner_Title_6566_001	cuisinier
+Banner_Title_6568_001	électricien
+Banner_Desc_6571_001	[Name:PokemonName Idx="1" ] festif\n[Name:PokemonName Idx="2" ] gâteau
+Banner_Desc_6572_001	[Name:PokemonName Idx="1" ] musical\n[Name:PokemonName Idx="2" ] musical
+Banner_Desc_6573_001	[Name:PokemonName Idx="1" ] en smoking\n[Name:PokemonName Idx="2" ] en smoking\n[Name:PokemonName Idx="3" ] en smoking
+Banner_Desc_6574_001	[Name:PokemonName Idx="1" ] cuisinier\n[Name:PokemonName Idx="2" ] cuisinier
+Banner_Title_6580_001	Que les fêtes commencent[Grm:nbsp ]!
+Banner_Title_6581_001	Rassemblez des lumières et allumez l'arbre[Grm:nbsp ]!
+Banner_Title_6582_001	De nouveaux défis ont fait leur apparition[Grm:nbsp ]! Vous pouvez obtenir des cadeaux spéciaux[Grm:nbsp ]!
+OpsEvents_TaskDesc_6593_001	Terminez les missions d'entraînement spécial pour obtenir des récompenses[Grm:nbsp ]!\n\nSi le permis temporaire que vous obtenez est pour un Pokémon dont vous possédez déjà le permis Unité, vous pourrez le convertir en Tickets Æos en appuyant sur «[Grm:nbsp ]Utiliser[Grm:nbsp ]» dans votre inventaire.
+Banner_ItemDesc_6594_001	[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ],[Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ] et [Name:PokemonName Idx="5" ] festifs
+Banner_ItemDesc_6595_001	[Name:PokemonName Idx="1" ] cuisinier\nTenue de cuisine
+OpsEvents_Amount_Tips_6625_001	Nombre[Grm:nbsp ]
+OpsEvent_Name_6624_001	Missions quotidiennes
+EventCenter_EventDesc_6041_001	En participant à des Combats Unité, vous pouvez rassembler des flocons de neige. Ils permettent de dévoiler les parties cachées des silhouettes présentes sur la photo[Grm:nbsp ]! Des récompenses sont également disponibles. C'est l'occasion de se donner à fond[Grm:nbsp ]! Rassemblez de nombreux flocons de neige et complétez la photo[Grm:nbsp ]!\n\nLe nombre de flocons de neige que vous pouvez obtenir dépend de la carte et du type de partie que vous lancez[Grm:nbsp ]:\n・dans «[Grm:nbsp ]Bataille de boules de neige à Pergéliville[Grm:nbsp ]![Grm:nbsp ]»[Grm:nbsp ]: {0}\n・à Pergéliville, dans l'Arène Outremer et au Jardin des Senteurs[Grm:nbsp ]: {1}\n・en partie normale[Grm:nbsp ]: {2}\n・en partie classée[Grm:nbsp ]: {3}\nVous pouvez obtenir jusqu'à {4} [Grm:Qty S="flocon" P="flocons" Idx="4" ] de neige par jour.
+Banner_Title_7043_001	festif
+System_Shop_TagName_7044_001	Populaires
+System_Shop_TagName_7045_001	Offres
+System_Shop_TagName_7046_001	Limités
+OpsEvents_Task_Desc_7047_001	Utiliser le tremplin de super saut un total de {0} fois
+OpsEvents_Task_Desc_7048_001	Utiliser le tremplin de super saut un total de {0} fois en partie classée
+OpsEvents_Task_Desc_7050_001	Marquer un total de {0} [Grm:Qty S="panier" P="paniers" ] en partie classée
+OpsEvents_Task_Desc_7051_001	Mettre K.O. [Name:PokemonName Idx="1" ] un total de {0} fois en partie classée
+OpsEvents_Task_Desc_7052_001	Remporter {0} [Grm:Qty S="partie rapide" P="parties rapides" ]
+OpsEvents_Task_Desc_7053_001	Obtenir un score total de {0} points en partie classée
+OpsEvents_Task_Desc_7054_001	Réaliser un total de {0} [Grm:Qty S="assistance" P="assistances" ] en partie classée
+OpsEvents_Task_Desc_7055_001	Mettre K.O. un total de {0} Pokémon de l'équipe adverse en partie classée
+Avatar_Frame_Source_7343_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] ténébreux.
+Avatar_Frame_Source_7344_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] festif.
+Avatar_Frame_Source_7345_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] gâteau.
+OpsEvents_Items_Desc_General_001	À rassembler pour obtenir des récompenses.
+OpsEvents_TaskName_6635_002	C'est l'heure des cadeaux[Grm:nbsp ]!
+OpsEvents_TaskDesc_6635_002	Nous vous remercions de jouer à Pokémon[Grm:nbsp ]UNITE.\nVeuillez accepter les cadeaux suivants.

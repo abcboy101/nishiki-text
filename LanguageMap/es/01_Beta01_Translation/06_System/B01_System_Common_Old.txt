@@ -23,7 +23,6 @@ BattleSettings_Control_SkillLock_HeadIcon	Icono
 InBattle_Retry	Conectando...
 OUTSIDEBAG_USE_SUCCESS_TIPS	Has usado los objetos seleccionados.
 Pokemon_BattleStatus_Miss_001	Fallo
-Ranking_ModeSelection_Button_Rankmatch2	Combate clasificatorio
 Settings_MainTitle_001	Ajustes
 TalentGrowthSkillToggleText	Movimientos
 RankMatch_RankedDivisionInfo_Title_001	Información de los rangos
@@ -36,7 +35,6 @@ SeverupdateTips_txt	Servidor actualizado. Reinicia el juego.
 matchroomrank_MasterScoreRankTxt	Clasificación mundial: puesto n.º[Grm:nbsp ]{0}
 BattleSettings_Control_Camera_Touch	Deslizar
 Operation_Pkm_LookUp_001	Ver Pokémon
-EntryCard_SubMode3	Combate rápido
 Friend_InviteToRoom_Invite_001	Invitar
 Mail_PleaseSelectMail	Elige un mensaje de la lista para leerlo.
 RoleCreate_Personal_Clothes_1	Uniforme Unite
@@ -65,7 +63,7 @@ Shop_PreOff	Últimas unidades
 MATCHROOM_TRANSFER_ROOM	Cambiar de líder
 Ranking_Pokemon	Por Pokémon
 BattleSettings_Control_HeadLock	Iconos de objetivo
-Chat_Page_Block_Cancel_002	Desbloquear
+Chat_Page_Block_Cancel_002	Dejar de silenciar
 Common_Pokemon_Text_1	Pokémon
 Tutorial_GuideDialogue_Tutorial2_Lane_2	Zona central
 Ranking_Scoring	Puntuación
@@ -155,7 +153,7 @@ FriendSys_LastOnlineDayAgo	En línea hace {0} día[Grm:Qty P="s" ]
 TalentGrowth_ReplaceLearning_BtnText1_1	Nv.[Grm:nbsp ]<size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	Elijo la zona central.
 Lobby_BattleExitAbnormallyTitle_Normal	El encuentro ha terminado de forma inesperada.
-RankedMatch_ScoreDisplay_ActivePoints_001	PA:
+RankedMatch_ScoreDisplay_ActivePoints_001	PA
 SYS_COPY_SUCCESS	ID de Entrenador copiado.
 Hud_BufferEffectSleep	Dormido
 PokemonBox_Control	Anotación
@@ -206,7 +204,6 @@ MATCHROOM_MODE_RACE_ROOM	Combate normal\n(encuentro amistoso)
 Skill_CDText	Tiempo de recarga:
 NS_Settlement_Tip3	¿Quieres volver a la antesala?
 MATCHROOM_MODE_PLAYGROUND_MATCH	Combate rápido\n(encuentro aleatorio)
-GameMode_Arena1	Combate normal
 FriendSys_IniviteJoinTeam	Invitación a equipo
 Settings_Audio_Music_001	Música
 NS_HeroSortCatgLeft_001	Por defecto
@@ -712,7 +709,7 @@ TRAININGCAMP_START_CONFIRM	¿Quieres comenzar a entrenar?
 TRAININGCAMP_SUBTITLE	¡Hay <color=#000000>{0} tutoriales</color> distintos!
 TRAININGCAMP_SWITCH_TIP	Toca aquí arriba para elegir ambos Pokémon
 Operation_System_MaxLevel_001	Nivel máximo
-TrainerJourney_Newbie_Pokemon	Recibirás <color=#FFF94A>{0}</color> PB extra\nsi seleccionas a un Pokémon con esta marca.
+TrainerJourney_Newbie_Pokemon	Recibirás <color=#FFF94A>{0}</color>[Grm:nbsp ]PB extra\nsi seleccionas a un Pokémon con esta marca.
 TrainerJourney_Title	Nivel de Entrenador[Grm:Gen F="a" ]
 TrainerLevelUp	Nivel de Entrenador[Grm:Gen F="a" ] +1
 Voice_Nodevice_Forbidden	Se requiere un dispositivo de entrada de audio para utilizar el chat de voz.
@@ -778,9 +775,9 @@ EntryCard_Route	Zonas preferidas
 EntryCard_SeasonRank	Rango actual
 EntryCard_Switch_btn_check	Ver
 EntryCard_Switch_btn_turn	Girar la foto Unite
-EntryCard_Switch_btn_visit	Ver visitas
+EntryCard_Switch_btn_visit	Visitas del perfil
 EntryCard_TodayVisitor	Visitas de hoy:
-EntryCard_Visitor	Ver visitas
+EntryCard_Visitor	Visitas recientes
 EntryCard_Visitor_Hour	Hace {0} hora[Grm:Qty P="s" ]
 EntryCard_Visitor_Minute	Hace {0} minuto[Grm:Qty P="s" ]
 EntryCard_Visitor_Month	Hace {0} mes[Grm:Qty P="es" ]
@@ -792,7 +789,7 @@ Entrycard_Online2_1	Por la mañana
 Entrycard_Online2_2	Por la tarde
 Entrycard_Online2_4	A todas horas
 FriendSys_PlatformName	{0} ({1})
-HeldItem_Recommend_001	Objetos\nrecomendados
+HeldItem_Recommend_001	Objetos recomendados
 Operation_System_LevelUp2	Mejorar
 HeldItem_CarryTypeSelect_NS	¿Qué quieres hacer con el objeto seleccionado?
 HeldItem_EmptyTips	No tienes ningún objeto para equipar.
@@ -820,7 +817,7 @@ Tutorial_NewbieBattle_DescTitle_1_001	Práctica
 Lottery_Energy_Choose	¿Qué tanque quieres usar?
 MATCHROOM_CHANGE_PLAYERPOS	Cambiar posición
 Mail_Type_Report	Penalizaciones
-Match_Sccessee_NoSure_PromptBox_Tips	Cuando se reconozca tu conducta deportiva, recibirás puntos de deportividad dependiendo de la modalidad y del tipo de combate:\n\nCombate normal, encuentro aleatorio: +2 PD\nCombate normal, contra la CPU: +1 PD\nCombate clasificatorio: +2 PD\n\nPuedes recibir un máximo de cinco puntos de deportividad al día.
+Match_Sccessee_NoSure_PromptBox_Tips	Cuando se reconozca tu conducta deportiva, recibirás puntos de deportividad dependiendo de la modalidad y del tipo de combate:\n\nCombate normal, encuentro aleatorio: +2[Grm:nbsp ]PD\nCombate normal, contra la CPU: +1[Grm:nbsp ]PD\nCombate clasificatorio: +2[Grm:nbsp ]PD\n\nPuedes recibir un máximo de cinco puntos de deportividad al día.
 NewbieChallengeMain_Top_Title	Desafío Novel
 Npc_Agao	Zargun
 Npc_Ago_OtherIntroduce	Toma, a este holocupón préstamo invita la casa. Si te gusta, ¡las puertas de mi tienda están siempre abiertas!
@@ -832,7 +829,7 @@ PokemonBox_Obtain_None	No está a la venta actualmente.
 Ranking_PlayerInfo	Ver perfil
 Remain_TiYanTime	Validez
 ReportPage_SucessTxt1	Gracias por tu denuncia. <color=#ff7c00>{0}</color> recibirá la siguiente penalización:
-ReportPage_SucessTxt2	-{0} PD
+ReportPage_SucessTxt2	-{0}[Grm:nbsp ]PD
 Pokemon_Fashion_Name_001	Holoatuendos
 RoomTip_ErrRoomMatching	No es posible hacer esto en pleno emparejamiento.
 RoomTip_MatchCancle	Emparejamiento cancelado.
@@ -878,8 +875,8 @@ BattleSettings_Control_Aim_Aids_Title	Ajustes de puntería asistida
 Newbie_TitleDesc1	0
 Activity_Task_Offline	Cargando eventos...
 Chat_Ask_Clear_Friend_History	¿Quieres borrar el historial del chat?
-Chat_Block_Prompt_Text_001	¿Quieres bloquear a {0}?
-Chat_Cancel_Block_Prompt_Text	¿Quieres desbloquear a {0}?
+Chat_Block_Prompt_Text_001	¿Quieres silenciar a {0}?
+Chat_Cancel_Block_Prompt_Text	¿Quieres dejar de silenciar a {0}?
 Chat_Clear_Friend_History	Borrar historial del chat
 Chat_NS_Menu_LookUp_Friend_Info	Ver información
 Chat_NS_Menu_Private	Chat privado

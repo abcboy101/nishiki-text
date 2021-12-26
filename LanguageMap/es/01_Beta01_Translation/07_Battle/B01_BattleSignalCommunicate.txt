@@ -19,7 +19,7 @@ BattleSignal_Female_43_Common	¡Estoy atacando a [Name:PokemonName Idx="1" ]!
 BattleSignal_Female_45_Common	¡Estoy bloqueando a [Name:PokemonName Idx="1" ]!
 BattleSignal_Female_49	¡Estoy defendiendo nuestras bases!
 BattleSignal_Female_50	¡Movimiento Unite listo!
-BattleSignal_Female_5	¡Movimiento Unite al {0} %!
+BattleSignal_Female_5	¡Movimiento Unite al {0}[Grm:nbsp ]%!
 BattleSignal_Female_7	¡Necesito energía!
 BattleSignal_Female_8	¡Puedo anotar {0} puntos! ¡Mi Unite Ball está llena!
 BattleSignal_Female_9	¡Puedo anotar {0} punto[Grm:Qty P="s" ]!
@@ -47,7 +47,7 @@ BattleSignal_Male_43_Common	¡Estoy atacando a [Name:PokemonName Idx="1" ]!
 BattleSignal_Male_45_Common	¡Estoy bloqueando a [Name:PokemonName Idx="1" ]!
 BattleSignal_Male_49	¡Estoy defendiendo nuestras bases!
 BattleSignal_Male_50	¡Movimiento Unite listo!
-BattleSignal_Male_5	¡Movimiento Unite al {0} %!
+BattleSignal_Male_5	¡Movimiento Unite al {0}[Grm:nbsp ]%!
 BattleSignal_Male_7	¡Necesito energía!
 BattleSignal_Male_8	¡Puedo anotar {0} puntos! ¡Mi Unite Ball está llena!
 BattleSignal_Male_9	¡Puedo anotar {0} punto[Grm:Qty P="s" ]!

@@ -23,7 +23,6 @@ BattleSettings_Control_SkillLock_HeadIcon	Icon
 InBattle_Retry	Verbindung wird hergestellt...
 OUTSIDEBAG_USE_SUCCESS_TIPS	Item eingesetzt.
 Pokemon_BattleStatus_Miss_001	Verfehlt
-Ranking_ModeSelection_Button_Rankmatch2	Rangkampf
 Settings_MainTitle_001	Einstellungen
 TalentGrowthSkillToggleText	Erlernbare Attacken
 RankMatch_RankedDivisionInfo_Title_001	Rang-Info
@@ -36,7 +35,6 @@ SeverupdateTips_txt	Der Server wurde aktualisiert. Bitte starte das Spiel neu.
 matchroomrank_MasterScoreRankTxt	Globale Rangliste: {0}. Platz
 BattleSettings_Control_Camera_Touch	Schieben
 Operation_Pkm_LookUp_001	Pokémon-Info
-EntryCard_SubMode3	Schneller Kampf
 Friend_InviteToRoom_Invite_001	Einladen
 Mail_PleaseSelectMail	Wähle eine Nachricht aus, die du lesen möchtest.
 RoleCreate_Personal_Clothes_1	Lila Unite-Set
@@ -155,7 +153,7 @@ FriendSys_LastOnlineDayAgo	Vor {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tagen" ] online
 TalentGrowth_ReplaceLearning_BtnText1_1	Lv. <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	Ich gehe zum zentralen Areal!
 Lobby_BattleExitAbnormallyTitle_Normal	Das Match wurde nicht ordnungsgemäß beendet.
-RankedMatch_ScoreDisplay_ActivePoints_001	Aktivitätspunkte:
+RankedMatch_ScoreDisplay_ActivePoints_001	Aktivitätspunkte
 SYS_COPY_SUCCESS	Die Trainer-ID wurde kopiert.
 Hud_BufferEffectSleep	Schläft
 PokemonBox_Control	Punkterzielung
@@ -206,7 +204,6 @@ MATCHROOM_MODE_RACE_ROOM	Normaler Kampf: Zwangloses Match
 Skill_CDText	Aufladezeit:
 NS_Settlement_Tip3	Möchtest du zur Lobby zurückkehren?
 MATCHROOM_MODE_PLAYGROUND_MATCH	Schneller Kampf:\nZufälliges Match
-GameMode_Arena1	Normaler Kampf
 FriendSys_IniviteJoinTeam	Ins Team einladen
 Settings_Audio_Music_001	Musik
 NS_HeroSortCatgLeft_001	Standard
@@ -501,7 +498,7 @@ BattlePass_PayDescription	<color=#FFF21A><size=48>Kampfpass</size></color>-Beloh
 BattlePass_Reward	Belohnungen
 BattlePass_RewardDetail	Belohnungsdetails
 BattlePass_RewardDetailTip	Wenn du ein Kampfpass-Geschenk öffnest, bekommst du mit einer gewissen Wahrscheinlichkeit die folgenden Belohnungen.
-BattlePass_SeasonTask	Saison
+BattlePass_SeasonTask	Saison-Missionen
 BattlePass_SeasonTitle_Num_001	Saison {0}
 BattlePass_Task	Missionen
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}

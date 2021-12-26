@@ -12,7 +12,7 @@ VERSION_UPDATE_DOWNLOAD_MERGE	インストールパッケージをチェック�
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	更新データをダウンロード中…サイズ{0}MB、速度{1}/s
 VERSION_UPDATE_DO_EXTRACTION	ゲームを始める準備をしています…
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	ネットワークエラーです。\n通信環境をご確認のうえ、もう一度お試しください。
-VERSION_UPDATE_NOTICE_REWARD_TIPS	最新バージョンに更新してください。ゲームを更新すると<color=#ff7a32>エオスチケット</color>が手に入ります。
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	スキップ
 VERSION_UPDATE_NOTICE_SURE_UPDATE	アップデートがあります。
 Version_Update_Button_001	アップデート
@@ -48,7 +48,8 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	ネットワークエラーで�
 Offline_Tips_SinglePlayerMode_001	オフラインモード
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_jp_Bold
 Global_AgeRequirPage_NS_MenuQuitText	ゲームをやめる
 System_Download_Tips_5187_001	{0}MBの更新データをダウンロードする必要が\nあります。今すぐダウンロードしますか？\n※Wi-Fiに接続していません。Wi-Fi環境での\nダウンロードをおすすめします。
 Operation_System_Cancel_001	キャンセル
-Login_ServerNoOpen_Tips_001	サーバーオープン前です。オープン通知をお待ちください。
+Login_ServerNoOpen_Tips_001	サーバーオープン前です。\nオープン通知をお待ちください。

@@ -1,0 +1,30 @@
+Tutorial_Dialog_Text_430_002	A battle broke out on the top path! Help your teammates defeat [Name:PokemonName Idx="1" ] <emoji=203>!
+Tutorial_Dialog_Text_431_002	[Name:PokemonName Idx="1" ] <emoji=203> appeared again! Defeating it will help your team!
+Tutorial_Dialog_Text_433_002	Your team started battling [Name:PokemonName Idx="1" ] <emoji=208>! Go join your allies!
+Tutorial_Dialog_Text_434_002	Defeating [Name:PokemonName Idx="1" ] <emoji=208> will help turn the battle in your favor!
+Tutorial_Dialog_Text_435_002	[Name:PokemonName Idx="1" ] <emoji=208> defeated! All opposing goal zones are now defenseless <emoji=207>!
+Tutorial_NPCDialog_10000_1_002	Welcome to <color=#ff7c00>Aeos Island</color>, [Name:HostPlayerName ]!\nMy name is <color=#ff7c00>Phorus</color>. I am the head of the Aeos Research Institute.
+Tutorial_NPCDialog_10000_6_002	Leave it to me, Professor Phorus!\nNice to meet you, [Name:HostPlayerName ]. If an explanation of Unite Battles is what you need, then I’m your man!
+Tutorial_NPCDialog_10001_1_002	Well then, [Name:HostPlayerName ], let’s go ahead and have a little practice with the research institute’s [Name:PokemonName Idx="1" ].
+Tutorial_NPCDialog_11001_2_002	Collecting <color=#ff7c00>Aeos energy</color> in your Unite Ball and scoring a goal with that energy in one of <color=#ff7c00>the opposing team’s goal zones</color> <emoji=206> will net you <color=#ff7c00>points</color> for your team.
+Tutorial_NPCDialog_11008_2_002	On the other hand, this means that your opponents may also pick up your hard-earned Aeos energy <emoji=202> if they knock out your Pokémon. Keep this in mind when battling against the opposing team!
+Tutorial_NPCDialog_12000_3_002	The map is split into <color=#ff7c00>two paths—one on the top and one on the bottom</color>. Both <color=#ff7c00>your team’s goal zones</color> <emoji=204> and <color=#ff7c00>the opposing team’s goal zones</color> <emoji=206> are located on these paths.
+Tutorial_NPCDialog_12000_4_002	Successfully depositing Aeos energy in an <color=#ff7c00>opposing goal zone</color> <emoji=206> will earn <color=#ff7c00>points for your team</color>!
+Tutorial_NPCDialog_12001_1_002	This <emoji=206> is one of <color=#ff7c00>the opposing team’s goal zones</color>. You can score <color=#ff7c00>goals</color> in these with the Aeos energy you collect.
+Tutorial_NPCDialog_12002_1_002	This <emoji=204> is one of <color=#ff7c00>your team’s goal zones</color>. You can <color=#ff7c00>recover HP</color> in these, making them very useful when you’re in a pinch!
+Tutorial_NPCDialog_12004_1_002	Your Pokémon’s <color=#ff7c00>HP</color> is low! You can recover HP by quickly entering <color=#ff7c00>one of your team’s goal zones</color> <emoji=204>!
+Tutorial_NPCDialog_12008_1_002	[Name:PokemonName Idx="1" ] <emoji=208> appeared in the central area!
+NPCDialog_Text_11008_1_002	When you knock out a Pokémon from the opposing team, it may <color=#ff7c00>drop</color> some of the <color=#ff7c00>Aeos energy</color> <emoji=202> it was carrying. Be sure to pick it up if you see it!
+NPCDialog_Text_12014_1_002	When your Pokémon is <color=#ff7c00>knocked out</color>, <color=#ff7c00>it drops some of the Aeos energy <emoji=202> it had collected</color>. But there’s no time to be down about it! The Pokémon will soon <color=#ff7c00>revive</color> at the base with full HP ready to dive right back into the battle!
+NPCDialog_Text_20032_002	When you defeat [Name:PokemonName Idx="1" ] <emoji=203> and it reaches an opposing goal zone, <color=#ff7c00>your team gains 20 points</color>! What’s more, <color=#ff7c00>that goal zone will become defenseless for a short amount of time</color> <emoji=207>. Your team’s <color=#ff7c00>goal-scoring speed is increased dramatically</color> while your opponents’ goal zones are defenseless!
+GuideDialog_Text1_912_002	Pick up energy <emoji=202> and score a goal!
+Tutorial_Task_Title_6210_001	Practice scoring goals!
+Tutorial_Task_Title_6211_001	Score lots of goals\nand win the battle!
+Tutorial_Task_Title_6212_001	Practice advanced controls!
+Tutorial_Task_Title_6213_001	Check the effects of defeating wild Pokémon!
+Tutorial_Task_Title_6214_Common_001	Check the effects of defeating [Name:PokemonName Idx="1" ]!
+Tutorial_NewbieBase_HeroNewbieDesc_143_002	Pokémon that have high Endurance and excel at protecting ally Pokémon.
+Tutorial_NewbieBase_HeroNewbieDesc_4_002	Pokémon that have a great balance of Offense and Endurance and excel at adapting to a wide variety of situations.
+Tutorial_NewbieBase_HeroNewbieDesc_829_002	Pokémon that excel at supporting ally Pokémon and restoring their HP.
+Tutorial_NewbieBase_HeroNewbieDesc_25_002	Pokémon that have great Offense and excel at ranged attacks.
+Tutorial_NewbieBase_HeroNewbieDesc_661_002	Pokémon that are characterized by agile movements and that excel at chasing down opposing Pokémon and creating good conditions for scoring.

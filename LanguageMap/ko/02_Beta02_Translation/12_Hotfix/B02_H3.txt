@@ -34,7 +34,7 @@ Pkm_SkillDesc_Greedent_5792_001	나무열매를 몇 개인가 떨어뜨리고 �
 Pkm_SkillDesc_Greedent_5793_001	업그레이드 후에는 꼬리에서 떨어지는 나무열매의 개수가 증가한다.
 Pkm_SkillDesc_Greedent_5794_001	최선을 다해 달려 부딪친 상대편 포켓몬에게 데미지를 주고 날려버린다. 달리는 동안 몸에서 나무열매가 떨어진다. 그 나무열매를 먹으면 이동 속도가 잠시 동안 오르고 먹으면 먹을수록 이동 속도가 오른다. 또한 달리면서 "몸통박치기", "트림"이나 "기관총"을 사용할 수 있다. 기술을 사용하면 "몸통박치기", "트림"의 대기 시간이 0초가 된다.
 Pkm_SkillDesc_Greedent_5795_001	업그레이드 후에는 기술이 주는 데미지가 증가하고 나무열매를 떨어뜨리는 빈도가 많아진다.
-Pkm_SkillDesc_Greedent_5808_001	나무열매를 먹고 HP를 회복한다. 그 뒤 지정한 방향으로 달려들어 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버리며 특별한 나무열매를 먹는다. 특별한 나무열매를 먹으면 잠시 동안 꼬리에 모아둘 수 있는 나무열매의 개수가 무한이 되며 모든 기술 대기 시간이 0초가 된다.
+Pkm_SkillDesc_Greedent_5808_001	나무열매를 먹고 HP를 회복한다. 그 뒤 지정한 방향으로 달려들어 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 날려버리며 특별한 나무열매를 먹는다. 특별한 나무열매를 먹으면 모든 기술 대기 시간이 0초가 되며 잠시 동안 꼬리에 모아둔 나무열매의 개수가 줄어들지 않는다.
 OpsEvent_ItemDesc_5826_001	이벤트 기간 중에 호박을 모으면 다양한 아이템으로 교환할 수 있습니다.
 OpsEvent_ItemDesc_5827_001	호박이 든 박스.\n매우 드물게 많은 호박이...!?
 OpsEvent_TaskDesc_5838_001	"핼러윈 나이트 in 마레스타디움"의 배틀에 {0}번 참가하자
@@ -48,7 +48,7 @@ Avatar_ItemName_5846_Common_001	선샤인스타일:\n[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	신전스타일:\n[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5848_001	선샤인세트
 Avatar_ItemName_5849_001	선샤인세트:\n헤어 액세서리
-Avatar_ItemName_5850_001	선샤인세트:\n상하
+Avatar_ItemName_5850_001	선샤인세트:\n상의&보텀스
 Avatar_ItemName_5851_001	선샤인세트:\n슈즈
 Avatar_ItemName_5852_001	복면세트
 Avatar_ItemName_5853_001	복면세트:\n헤어 액세서리
@@ -59,7 +59,7 @@ Avatar_ItemName_5857_001	복면세트:\n레그웨어
 Avatar_ItemName_5858_001	복면세트:\n슈즈
 Avatar_ItemName_5859_001	유나이트랭커세트
 Avatar_ItemName_5860_001	유나이트랭커세트:\n헤어 액세서리
-Avatar_ItemName_5861_001	유나이트랭커세트:\n상하
+Avatar_ItemName_5861_001	유나이트랭커세트:\n상의&보텀스
 Avatar_ItemName_5862_001	유나이트랭커세트:\n액세서리
 Avatar_ItemName_5863_001	유나이트랭커세트:\n레그웨어:
 Avatar_ItemName_5864_001	유나이트랭커세트:\n슈즈

@@ -32,7 +32,7 @@ Settlement_BattleReview_ChangData_Friendly	Equipo aliado
 BackToRoom_CreditNotEnough_Member	No tienes los puntos de deportividad requeridos para regresar a la antesala.
 BackToRoom_CreditNotEnough_Teamleader	No puedes regresar a la antesala porque la persona que la creó no tiene los puntos de deportividad requeridos. Regresa al menú principal.
 InBattle_FPSInfo	{0} FPS
-InBattle_KOReviewWidget_DamagePercentage	({0} %)
+InBattle_KOReviewWidget_DamagePercentage	({0}[Grm:nbsp ]%)
 MATCHROOM_ROOM_RANK_RACE_Tips2	No se puede comenzar el emparejamiento con 4 jugadores por equipo.
 Settlement_AllExp	Total
 Settlement_BattleReview_CheckScorePoint_Close	Cerrar

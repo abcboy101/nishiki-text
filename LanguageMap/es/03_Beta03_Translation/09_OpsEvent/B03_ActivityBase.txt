@@ -1,0 +1,162 @@
+OpsEvent_Calendar_5801_001	Domingo
+OpsEvent_Calendar_5811_001	Lunes
+OpsEvent_Calendar_5812_001	Martes
+OpsEvent_Calendar_5813_001	Miércoles
+OpsEvent_Calendar_5814_001	Jueves
+OpsEvent_Calendar_5815_001	Viernes
+OpsEvent_Calendar_5816_001	Sábado
+OpsEvent_Calendar_Name_001	Calendario de eventos
+OpsEvent_Collect_Tips_5882_001	Tiempo limitado
+OpsEvent_Countdown_End_5818_001	Disponible durante: {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h
+OpsEvent_Countdown_Start_5817_001	Disponible dentro de: {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h
+OpsEvent_Event_Title_5910_001	¡Usa cualquier licencia Unite en combates normales y rápidos!
+OpsEvent_Event_Title_5910_002	¡Puedes usar cualquier licencia Unite en los combates normales y los combates rápidos!
+OpsEvent_EventName_5809_001	Evento especial
+OpsEvent_EventName_5823_001	Desafío Lumínico
+OpsEvent_EventName_5824_001	Desafío Fotográfico
+OpsEvent_Expired_Tips_5880_001	El evento ha finalizado.
+OpsEvent_Item_SkillName_6096_001	Cambiaposición
+OpsEvent_Item_SkillName_6098_001	Viscoimán
+OpsEvent_Item_SkillName_6100_001	Humo Centrador
+OpsEvent_Item_SkillName_6102_001	Bola de Nieve
+OpsEvent_Item_SkillName_6104_001	Humo Salida
+OpsEvent_Item_SkillName_6106_001	Bomba Curativa
+OpsEvent_My_Info_5872_001	Luces
+OpsEvent_Name_5870_001	Desafíos
+OpsEvent_Progress_Tips_5903_001	¡¿Acaso la silueta de la foto ha cambiado?!
+OpsEvent_Redirect_Option_5819_001	¡Artículos festivos disponibles!
+OpsEvent_Reward_Name_5890_001	Regalo
+OpsEvent_Reward_Tips_5894_001	Escoge {0} de los siguientes regalos.
+OpsEvent_Rewards_Note_6115_001	Disponibilidad: 
+OpsEvent_Rewards_Note_6116_001	Escoge {0} de los siguientes regalos.
+OpsEvent_Share_Tips_5899_001	¡Puedes conseguir una recompensa con tu primera publicación!
+OpsEvent_Stage2_Tips_5902_001	¡Puedes canjear tus copos de nieve sobrantes por cupones Æos!
+OpsEvent_Status_Tips_5820_001	El evento todavía no ha comenzado.
+OpsEvent_SubTitle_5889_001	Regalos especiales
+OpsEvent_TaskDesc_5678_001	Gana {0} combate[Grm:Qty P="s" ] con un margen de {1} punto[Grm:Qty P="s" Idx="1" ] o más
+OpsEvent_TaskDesc_5679_001	Gana {0} combate[Grm:Qty P="s" ] con Pokémon distintos cada vez
+OpsEvent_TaskDesc_5680_001	Participa en {0} combate[Grm:Qty P="s" ] normal[Grm:Qty P="es" ] con Pokémon de roles distintos cada vez
+OpsEvent_TaskDesc_5682_001	Usa [Grm:Qty S="un movimiento" P="movimientos" ] Unite {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvent_TaskDesc_5683_001	Invita a amigos a tu equipo {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvent_TaskDesc_5684_001	Usa el chat rápido en la antesala {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvent_TaskDesc_5685_001	Usa el chat en la antesala {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvent_TaskDesc_5686_001	Chatea {0} ve[Grm:Qty S="z" P="ces" ] con [Grm:Qty S="algún amigo" P="tus amigos" ]
+OpsEvent_TaskDesc_5687_001	Únete a {0} Círculo[Grm:Qty P="s" ] Unite
+OpsEvent_TaskDesc_5688_001	Mira {0} combate[Grm:Qty P="s" ] de amigos
+OpsEvent_TaskDesc_5689_001	Actualiza tu foto Unite {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvent_TaskDesc_5691_001	Canjea tu energía por energipremios {0} ve[Grm:Qty S="z" P="ces" ]
+EventCenter_Task_6051_001	Participa en {0} combate[Grm:Qty P="s" ] con Pokémon de roles distintos cada vez
+OpsEvent_Item_SkillDesc_6096_001	Otorga un escudo temporalmente e intercambia posiciones con el rival al que apunta, además de reducir temporalmente su velocidad de desplazamiento.
+OpsEvent_Item_SkillDesc_6098_001	Lanza un imán para atraer hacia sí a un rival y reducir temporalmente su velocidad de desplazamiento.
+OpsEvent_Item_SkillDesc_6100_001	Lanza una bomba de humo que se expande en forma de círculo si alcanza a un rival. El humo reduce temporalmente la velocidad de desplazamiento de los rivales en el área de efecto, los atrae hacia el centro y los incapacita.
+OpsEvent_Item_SkillDesc_6102_001	Se transforma en una gran bola de nieve que, al rodar, inflige daño a los rivales en su trayectoria, además de lanzarlos por los aires.
+OpsEvent_Item_SkillDesc_6104_001	Lanza una bomba de humo que se expande en forma de círculo si alcanza a un rival y envía a todos los rivales en el área de efecto a la salida.
+OpsEvent_Item_SkillDesc_6106_001	Crea un área a su alrededor que se expande al instante y empuja a los Pokémon rivales cercanos. Los Pokémon de tu equipo en el área de efecto recuperan PS de forma gradual y ven aumentada su velocidad de descongelación en caso de estar convertidos en muñecos de nieve.
+EventCenter_Label_6037_001	¡Licencias temporales a tutiplén!
+EventCenter_Title_6036_001	¡Lucha hasta el final!
+EventCenter_Title_6037_001	Uno para todos...\n¡y todos para Unite!
+NewbieGift_TitleDesc_001	Las recompensas se actualizan cada día a la[Grm:Qty P="s" ] {0}. ¡Inicia sesión para recibirlas!
+EventCenter_Finish_Btn_001	¡Vamos!
+EventCenter_Event_Status_Closed_001	Por desbloquear
+EventCenter_EventDesc_6039_001	¡Completa misiones para reunir luces e iluminar el árbol!\n\nSi consigues iluminar el árbol obtendrás recompensas especiales, así que... ¡lúcete!
+EventCenter_EventDesc_6040_001	¡Este evento te depara toda clase de regalos!\n\nLos regalos varían cada día de forma aleatoria y, además, podrás elegir uno especial entre varias opciones. Tienes un máximo de tres oportunidades para conseguir un regalo especial, y solo durante una franja horaria concreta, así que... ¡no lo dejes escapar!\n\n¡Procura iniciar sesión mientras se celebra este evento!
+EventCenter_Task_6046_001	Participa {0} [Grm:Qty S="vez" P="veces" ] en ¡Bolazos de nieve en Ciudad Álgida!
+EventCenter_Task_6047_001	Convierte a rivales en muñecos de nieve {0} [Grm:Qty S="vez" P="veces" ]
+EventCenter_Task_6048_001	Utiliza con éxito un objeto de combate especial {0} [Grm:Qty S="vez" P="veces" ]
+EventCenter_Task_6049_001	Asiste a un aliado para que convierta en muñecos de nieve a los rivales {0} [Grm:Qty S="vez" P="veces" ]
+EventCenter_Task_6050_001	Consigue {0} regalo[Grm:Qty P="s" ] en los combates
+Banner_Title_5667_001	Oscuridad absoluta
+OpsEvents_ItemName_6255_001	Potenciabases
+OpsEvents_ItemDesc_6255_001	Si se utiliza cerca o dentro de una base aliada, potencia temporalmente el escudo y el poder curativo que esa base proporciona a tu equipo.
+OpsEvents_ItemName_6257_001	Cargador Unite
+OpsEvents_ItemDesc_6257_001	Aumenta al máximo la velocidad de anotación e incrementa temporalmente la velocidad de desplazamiento.
+OpsEvents_ItemName_6259_001	Turbohélice
+OpsEvents_ItemDesc_6259_001	Te lanza hacia delante gracias al viento que genera, haciendo que empujes a los rivales en tu trayectoria.
+OpsEvents_Item_Skill_Effect_6261_001	Velocidad de derretimiento[Grm:nbsp ]↑
+OpsEvents_ItemName_6262_001	Regalo
+OpsEvents_ItemName_6263_001	Regalazo
+OpsEvents_Title_6216_001	Desafío de puntuación total
+OpsEvents_Title_6218_001	Regalos especiales
+OpsEvents_Title_6219_001	Misiones de recolección diarias
+OpsEvents_Title_6220_001	Recolección de melodías
+OpsEvents_ItemName_6221_001	Nota musical
+OpsEvents_ItemName_6222_001	Melodía
+OpsEvents_ItemDesc_6221_001	Reúne notas musicales para canjearlas por artículos.
+OpsEvents_ItemDesc_6222_001	Reúne melodías para canjearlas por artículos.
+OpsEvents_Share_Slogan_6229_001	Reúne copos de nieve para completar la foto.
+OpsEvents_Giftbox_Tips_6237_001	Elige un regalo.
+OpsEvents_ActionName_6271_001	Animar
+OpsEvents_ActionName_6272_001	Posar
+Banner_Title_6291_Common_001	[Name:PokemonName Idx="1" ] Entrenamiento\n[Name:PokemonName Idx="2" ] Entrenamiento
+AvatarSuit_Name_6487_001	Conjunto Formal
+AvatarSuit_Name_6488_001	Conjunto Formal: cabeza
+AvatarSuit_Name_6489_001	Conjunto Formal: parte superior
+AvatarSuit_Name_6490_001	Conjunto Formal: parte inferior
+AvatarSuit_Name_6491_001	Conjunto Formal: accesorio
+AvatarSuit_Name_6492_001	Conjunto Formal: calzado
+AvatarSuit_Name_6499_001	Conjunto Rock
+AvatarSuit_Name_6500_001	Conjunto Rock: parte superior
+AvatarSuit_Name_6501_001	Conjunto Rock: parte inferior
+AvatarSuit_Name_6502_001	Conjunto Rock: calzado
+AvatarSuit_Name_6503_001	Conjunto Roquero
+AvatarSuit_Name_6504_001	Conjunto Roquero: cuerpo entero
+AvatarSuit_Name_6506_001	Conjunto Roquero: calcetines
+AvatarSuit_Name_6507_001	Conjunto Roquero: calzado
+AvatarSuit_Name_6508_001	Conjunto Magnate
+AvatarSuit_Name_6509_001	Conjunto Magnate: cabeza
+AvatarSuit_Name_6510_001	Conjunto Magnate: parte superior
+AvatarSuit_Name_6512_001	Conjunto Magnate: parte inferior
+AvatarSuit_Name_6514_001	Conjunto Festivo
+AvatarSuit_Name_6515_001	Conjunto Festivo: parte superior
+AvatarSuit_Name_6516_001	Conjunto Festivo: parte inferior
+AvatarSuit_Name_6517_001	Conjunto Festivo: accesorio
+AvatarSuit_Name_6518_001	Conjunto Festivo: calcetines
+AvatarSuit_Name_6519_001	Conjunto Festivo: calzado
+AvatarSuit_Name_6520_001	Conjunto Chef
+AvatarSuit_Name_6521_001	Conjunto Chef: cabeza
+AvatarSuit_Name_6522_001	Conjunto Chef: cuerpo entero
+AvatarSuit_Name_6523_001	Conjunto Chef: calcetines
+AvatarSuit_Name_6524_001	Conjunto Chef: calzado
+AvatarSuit_Name_6525_001	Sudadera de punto festiva
+AvatarSuit_Name_6526_001	Botines festivos
+AvatarSuit_Name_6527_001	Pasador con lazo festivo
+AvatarSuit_Name_6528_001	Gorro rojo festivo
+AvatarSuit_Name_6529_001	Calcetines festivos
+AvatarSuit_Name_6530_001	Guantes rojos festivos
+AvatarSuit_Name_6531_Common_001	Gorro [Name:PokemonName Idx="1" ]
+Banner_Title_6561_001	Entrenamiento
+Banner_Title_6563_001	¡Fiesta Unite!
+Banner_Title_6565_001	Esmoquin
+Banner_Title_6566_001	Chef
+Banner_Title_6568_001	Electricista
+Banner_Desc_6571_001	[Name:PokemonName Idx="1" ] Festivo\n[Name:PokemonName Idx="2" ] Pastel
+Banner_Desc_6572_001	[Name:PokemonName Idx="1" ] Concierto\n[Name:PokemonName Idx="2" ] Concierto
+Banner_Desc_6573_001	[Name:PokemonName Idx="1" ] Esmoquin\n[Name:PokemonName Idx="2" ] Esmoquin\n[Name:PokemonName Idx="3" ] Esmoquin
+Banner_Desc_6574_001	[Name:PokemonName Idx="1" ] Chef\n[Name:PokemonName Idx="2" ] Chef
+Banner_Title_6580_001	¡Que comience la fiesta!
+Banner_Title_6581_001	¡Reúne luces e ilumina el árbol!
+Banner_Title_6582_001	¡Nuevos desafíos disponibles! Supéralos para obtener regalos especiales.
+OpsEvents_TaskDesc_6593_001	¡Completa las misiones de entrenamiento especial para recibir recompensas!\n\nSi recibes una licencia temporal y ya tienes la licencia Unite de ese Pokémon, ve al baúl y utilízala para convertirla en cupones Æos.
+Banner_ItemDesc_6594_001	[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ] y [Name:PokemonName Idx="5" ] Festivos
+Banner_ItemDesc_6595_001	[Name:PokemonName Idx="1" ] Chef\nConjunto Chef
+OpsEvents_Amount_Tips_6625_001	Cantidad
+OpsEvent_Name_6624_001	Misiones diarias
+EventCenter_EventDesc_6041_001	Al participar en Combates Unite recibirás copos de nieve, que te permitirán revelar secciones de la foto ocultas por la silueta. ¡Dalo todo para reunir copos de nieve, completar la foto y de paso hacerte con jugosas recompensas!\n\nLa cantidad de copos de nieve recibida varía en función del mapa y la modalidad de combate:\n• ¡Bolazos de nieve en Ciudad Álgida!: {0}\n• Ciudad Álgida, Estadio Mare y Parque Aural: {1}\n• Combates normales: {2}\n• Combates clasificatorios: {3}\nPuedes obtener un máximo de {4} copo[Grm:Qty P="s" Idx="4" ] de nieve diarios.
+Banner_Title_7043_001	Festivo
+System_Shop_TagName_7044_001	Popular
+System_Shop_TagName_7045_001	Oferta
+System_Shop_TagName_7046_001	Tiempo limitado
+OpsEvents_Task_Desc_7047_001	Usa el trampolín de supersalto {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvents_Task_Desc_7048_001	Usa el trampolín de supersalto {0} [Grm:Qty S="vez" P="veces" ] en combates clasificatorios
+OpsEvents_Task_Desc_7050_001	Marca {0} tanto[Grm:Qty P="s" ] en combates clasificatorios
+OpsEvents_Task_Desc_7051_001	Derrota a [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="veces" ] en combates clasificatorios
+OpsEvents_Task_Desc_7052_001	Gana {0} combate[Grm:Qty P="s" ] rápido[Grm:Qty P="s" ]
+OpsEvents_Task_Desc_7053_001	Consigue {0} punto[Grm:Qty P="s" ] en combates clasificatorios
+OpsEvents_Task_Desc_7054_001	Consigue {0} asistencia[Grm:Qty P="s" ] en combates clasificatorios
+OpsEvents_Task_Desc_7055_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] en combates clasificatorios
+Avatar_Frame_Source_7343_001	Incluido con [Name:PokemonName Idx="1" ] Magnate.
+Avatar_Frame_Source_7344_001	Incluido con [Name:PokemonName Idx="1" ] Festivo.
+Avatar_Frame_Source_7345_001	Incluido con [Name:PokemonName Idx="1" ] Pastel.
+OpsEvents_Items_Desc_General_001	Haz acopio para obtener recompensas.
+OpsEvents_TaskName_6635_002	Regalo conmemorativo
+OpsEvents_TaskDesc_6635_002	Gracias por jugar a Pokémon[Grm:nbsp ]UNITE. Acepta este regalo como muestra de agradecimiento para celebrarlo.

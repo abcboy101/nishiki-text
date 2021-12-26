@@ -1,0 +1,162 @@
+OpsEvent_Calendar_5801_001	Sonntag
+OpsEvent_Calendar_5811_001	Montag
+OpsEvent_Calendar_5812_001	Dienstag
+OpsEvent_Calendar_5813_001	Mittwoch
+OpsEvent_Calendar_5814_001	Donnerstag
+OpsEvent_Calendar_5815_001	Freitag
+OpsEvent_Calendar_5816_001	Samstag
+OpsEvent_Calendar_Name_001	Event-Kalender
+OpsEvent_Collect_Tips_5882_001	Zeitlich begrenzt
+OpsEvent_Countdown_End_5818_001	Karte noch verfügbar für: {0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.
+OpsEvent_Countdown_Start_5817_001	Karte verfügbar in: {0} [Grm:Qty S="Tag" P="Tagen" ] und {1} Std.
+OpsEvent_Event_Title_5910_001	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
+OpsEvent_Event_Title_5910_002	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
+OpsEvent_EventName_5809_001	Spezial-Event
+OpsEvent_EventName_5823_001	Lichter-Herausforderung
+OpsEvent_EventName_5824_001	Foto-Herausforderung
+OpsEvent_Expired_Tips_5880_001	Das Event ist vorbei.
+OpsEvent_Item_SkillName_6096_001	Positionswechsler
+OpsEvent_Item_SkillName_6098_001	Klebemagnet
+OpsEvent_Item_SkillName_6100_001	Gravitationsrauch
+OpsEvent_Item_SkillName_6102_001	Schneeball
+OpsEvent_Item_SkillName_6104_001	Rückkehrrauch
+OpsEvent_Item_SkillName_6106_001	Vitalbombe
+OpsEvent_My_Info_5872_001	Lichter
+OpsEvent_Name_5870_001	Missionen der Herausforderung
+OpsEvent_Progress_Tips_5903_001	Hat sich die Silhouette auf dem Foto verändert?
+OpsEvent_Redirect_Option_5819_001	Winterzauber-Items sind verfügbar!
+OpsEvent_Reward_Name_5890_001	Geschenke
+OpsEvent_Reward_Tips_5894_001	Bitte wähle {0} der folgenden Geschenke aus.
+OpsEvent_Rewards_Note_6115_001	Verfügbarkeit: 
+OpsEvent_Rewards_Note_6116_001	Bitte wähle aus den folgenden Geschenken {0} aus und nimm [Grm:Qty S="es" P="sie" ] an.
+OpsEvent_Share_Tips_5899_001	Erhalte beim ersten Teilen eine Belohnung!
+OpsEvent_Stage2_Tips_5902_001	Du kannst überschüssige Schneeflocken gegen Aeos-Tickets eintauschen!
+OpsEvent_Status_Tips_5820_001	Das Event hat noch nicht begonnen.
+OpsEvent_SubTitle_5889_001	Spezialgeschenke
+OpsEvent_TaskDesc_5678_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] mit einem Vorsprung von mindestens {1} [Grm:Qty S="Punkt" P="Punkten" Idx="1" ].
+OpsEvent_TaskDesc_5679_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ], in denen du jeweils mit unterschiedlichen Pokémon antrittst.
+OpsEvent_TaskDesc_5680_001	Gewinne {0} [Grm:Qty S="Normalen Kampf" P="Normale Kämpfe" ], in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst.
+OpsEvent_TaskDesc_5682_001	Setze {0}-mal eine Unite-Attacke ein.
+OpsEvent_TaskDesc_5683_001	Versende {0}-mal eine Team-Einladung an einen Freund.
+OpsEvent_TaskDesc_5684_001	Versende in der Lobby {0}-mal ein Signal im schnellen Chat.
+OpsEvent_TaskDesc_5685_001	Versende in der Lobby {0}-mal eine Chat-Nachricht.
+OpsEvent_TaskDesc_5686_001	Versende {0}-mal eine Chat-Nachricht an einen Freund.
+OpsEvent_TaskDesc_5687_001	Tritt {0} [Grm:Qty S="Unite-Crew" P="Unite-Crews" ] bei.
+OpsEvent_TaskDesc_5688_001	Schaue {0}-mal dem Kampf eines Freundes zu.
+OpsEvent_TaskDesc_5689_001	Aktualisiere {0}-mal dein Unite-Foto.
+OpsEvent_TaskDesc_5691_001	Tausche {0}-mal Aeos-Energie gegen eine Energie-Belohnung ein.
+EventCenter_Task_6051_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil, in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst.
+OpsEvent_Item_SkillDesc_6096_001	Bewirkt, dass das Pokémon den Platz mit einem getroffenen Pokémon des gegnerischen Teams tauscht. Das Bewegungstempo des getroffenen Pokémon wird für kurze Zeit verringert und dem Anwender wird für kurze Zeit ein Schild gewährt.
+OpsEvent_Item_SkillDesc_6098_001	Wirft einen Magneten, der ein getroffenes gegnerisches Pokémon zum Anwender zieht. Außerdem wird das Bewegungstempo des getroffenen Pokémon für kurze Zeit verringert.
+OpsEvent_Item_SkillDesc_6100_001	Wirft eine Rauchkugel, die eine Rauchwolke erzeugt, wenn sie auf ein gegnerisches Pokémon trifft. Das Bewegungstempo gegnerischer Pokémon innerhalb der Wirkungsfläche wird für kurze Zeit verringert. Anschließend werden gegnerische Pokémon innerhalb der Wirkungsfläche in die Mitte der Rauchwolke gezogen und werden für kurze Zeit handlungsunfähig.
+OpsEvent_Item_SkillDesc_6102_001	Bewirkt, dass das Pokémon rollt und zu einer großen Schneekugel wird. Getroffenen gegnerischen Pokémon wird Schaden zugefügt und sie werden hochgeschleudert.
+OpsEvent_Item_SkillDesc_6104_001	Wirft eine Rauchkugel, die eine Rauchwolke erzeugt, wenn sie auf ein gegnerisches Pokémon trifft. Pokémon des gegnerischen Teams, die sich innerhalb der Wirkungsfläche befinden, werden zu ihrer Basis zurückbefördert.
+OpsEvent_Item_SkillDesc_6106_001	Bewirkt, dass sich um den Anwender herum eine besondere Zone ausbreitet. Gegnerische Pokémon in dessen Umkreis werden weggestoßen und die KP von verbündeten Pokémon innerhalb der Wirkungsfläche werden kontinuierlich wiederhergestellt. Außerdem tauen verbündete Pokémon, die in einen Schneemann verwandelt wurden, innerhalb der Wirkungsfläche schneller auf.
+EventCenter_Label_6037_001	Leihlizenzen für alle!
+EventCenter_Title_6036_001	Es kann nur einen Sieger geben!
+EventCenter_Title_6037_001	Los geht’s, UNITE!
+NewbieGift_TitleDesc_001	Die Belohnungen werden täglich um {0} Uhr aktualisiert. Melde dich an, um sie zu erhalten!
+EventCenter_Finish_Btn_001	Loslegen
+EventCenter_Event_Status_Closed_001	Noch nicht freigeschaltet
+EventCenter_EventDesc_6039_001	Sammle Lichter und bringe den Baum zum Leuchten! Diese Lichter kannst du durch den Abschluss von Missionen erhalten.\nWenn du den Baum so zum Leuchten bringst, warten besondere Belohnungen auf dich, also versuch so viele Lichter zu sammeln, wie du kannst!
+EventCenter_EventDesc_6040_001	Während des Events kannst du jeden Tag Geschenke erhalten!\nNeben Geschenken, deren Inhalt sich täglich ändert, warten auch bis zu drei Spezialgeschenke auf dich, deren Inhalt du dir aus einer Auswahl aussuchen kannst. Lass dir diese Chance nicht entgehen, denn diese Spezialgeschenke sind nur für begrenzte Zeit verfügbar!\n\nDenk daran, dich während des Events anzumelden!
+EventCenter_Task_6046_001	Nimm {0}-mal an „Schneeballschlacht in Glacia[Grm:nbsp ]City“ teil.
+EventCenter_Task_6047_001	Verwandle {0}-mal ein gegnerisches Pokémon in einen Schneemann.
+EventCenter_Task_6048_001	Setze {0}-mal erfolgreich ein spezielles Kampf-Item ein.
+EventCenter_Task_6049_001	Beteilige dich {0}-mal daran, ein gegnerisches Pokémon in einen Schneemann zu verwandeln.
+EventCenter_Task_6050_001	Erhalte {0} [Grm:Qty S="Geschenk" P="Geschenke" ] während Kämpfen.
+Banner_Title_5667_001	Absolute Finsternis
+OpsEvents_ItemName_6255_001	Zonen-Booster
+OpsEvents_ItemDesc_6255_001	Bewirkt, dass für kurze Zeit der Schild und die KP-Wiederherstellung verbündeter Pokémon innerhalb der verbündeten Punktezone verstärkt werden, auf der oder in deren Nähe das Item eingesetzt wurde.
+OpsEvents_ItemName_6257_001	Unite-Ball-Ladung
+OpsEvents_ItemDesc_6257_001	Bewirkt, dass Treffer so schnell wie möglich erzielt werden. Außerdem wird das Bewegungstempo des Pokémon wird für kurze Zeit erhöht.
+OpsEvents_ItemName_6259_001	Propeller
+OpsEvents_ItemDesc_6259_001	Bewirkt, dass das Pokémon mit Rückenwind vorwärts prescht, wodurch unterwegs getroffene gegnerische Pokémon weggestoßen werden.
+OpsEvents_Item_Skill_Effect_6261_001	Schmelztempo ↑
+OpsEvents_ItemName_6262_001	Geschenk
+OpsEvents_ItemName_6263_001	Großes Geschenk
+OpsEvents_Title_6216_001	Gesamtpunkte-\nHerausforderung
+OpsEvents_Title_6218_001	Spezialgeschenke
+OpsEvents_Title_6219_001	Tages-Sammelmission
+OpsEvents_Title_6220_001	Melodiensammlung
+OpsEvents_ItemName_6221_001	Note
+OpsEvents_ItemName_6222_001	Melodie
+OpsEvents_ItemDesc_6221_001	Du kannst Noten einsammeln, um sie gegen Items einzutauschen.
+OpsEvents_ItemDesc_6222_001	Du kannst Melodien einsammeln, um sie gegen Items einzutauschen.
+OpsEvents_Share_Slogan_6229_001	Sammle Schneeflocken und vervollständige das Foto!
+OpsEvents_Giftbox_Tips_6237_001	Bitte wähle ein Geschenk aus.
+OpsEvents_ActionName_6271_001	Anfeuern
+OpsEvents_ActionName_6272_001	Posieren
+Banner_Title_6291_Common_001	Sport ([Name:PokemonName Idx="1" ])\nSport ([Name:PokemonName Idx="2" ])
+AvatarSuit_Name_6487_001	Anzugs-Set
+AvatarSuit_Name_6488_001	Anzugs-Kopfbedeckung
+AvatarSuit_Name_6489_001	Anzugs-Oberteil
+AvatarSuit_Name_6490_001	Anzugs-Beinbekleidung
+AvatarSuit_Name_6491_001	Anzugs-Uhr
+AvatarSuit_Name_6492_001	Anzugs-Schuhe
+AvatarSuit_Name_6499_001	Rockmusik-Set
+AvatarSuit_Name_6500_001	Rockmusik-Oberteil
+AvatarSuit_Name_6501_001	Rockmusik-Beinbekleidung
+AvatarSuit_Name_6502_001	Rockmusik-Stiefel
+AvatarSuit_Name_6503_001	Rockfestival-Set
+AvatarSuit_Name_6504_001	Rockfestival-Outfit
+AvatarSuit_Name_6506_001	Rockfestival-Socken
+AvatarSuit_Name_6507_001	Rockfestival-Stiefel
+AvatarSuit_Name_6508_001	Gangster-Set
+AvatarSuit_Name_6509_001	Gangster-Kopfbedeckung
+AvatarSuit_Name_6510_001	Gangster-Oberteil
+AvatarSuit_Name_6512_001	Gangster-Beinbekleidung
+AvatarSuit_Name_6514_001	Winterzauber-Set
+AvatarSuit_Name_6515_001	Winterzauber-Oberteil
+AvatarSuit_Name_6516_001	Winterzauber-Beinbekleidung
+AvatarSuit_Name_6517_001	Winterzauber-Handschuhe
+AvatarSuit_Name_6518_001	Winterzauber-Socken
+AvatarSuit_Name_6519_001	Winterzauber-Stiefel
+AvatarSuit_Name_6520_001	Küchen-Set
+AvatarSuit_Name_6521_001	Küchen-Kopfbedeckung
+AvatarSuit_Name_6522_001	Küchen-Outfit
+AvatarSuit_Name_6523_001	Küchen-Socken
+AvatarSuit_Name_6524_001	Küchen-Schuhe
+AvatarSuit_Name_6525_001	Festlicher Strickpullover
+AvatarSuit_Name_6526_001	Festliche Halbstiefel
+AvatarSuit_Name_6527_001	Festlicher Schleifenhaarkamm
+AvatarSuit_Name_6528_001	Festliche Mütze (rot)
+AvatarSuit_Name_6529_001	Festliche Socken
+AvatarSuit_Name_6530_001	Festliche Handschuhe (rot)
+AvatarSuit_Name_6531_Common_001	Mütze ([Name:PokemonName Idx="1" ])
+Banner_Title_6561_001	Sport
+Banner_Title_6563_001	Unite-Winterzauber!
+Banner_Title_6565_001	Smoking
+Banner_Title_6566_001	Küche
+Banner_Title_6568_001	Elektriker
+Banner_Desc_6571_001	Winterzauber ([Name:PokemonName Idx="1" ])\nTorte ([Name:PokemonName Idx="2" ])
+Banner_Desc_6572_001	Konzert ([Name:PokemonName Idx="1" ])\nKonzert ([Name:PokemonName Idx="2" ])
+Banner_Desc_6573_001	Smoking ([Name:PokemonName Idx="1" ])\nSmoking ([Name:PokemonName Idx="2" ])\nSmoking ([Name:PokemonName Idx="3" ])
+Banner_Desc_6574_001	Küche ([Name:PokemonName Idx="1" ])\nKüche ([Name:PokemonName Idx="2" ])
+Banner_Title_6580_001	Beginn des Winterzaubers!
+Banner_Title_6581_001	Sammle Lichter und bringe den Baum zum Leuchten!
+Banner_Title_6582_001	Spezialgeschenke und neue\nHerausforderungen wurden\nhinzugefügt!
+OpsEvents_TaskDesc_6593_001	Erledige Spezialtrainings-Missionen, um Belohnungen zu erhalten!\n\nFalls du eine Leihlizenz für ein Pokémon erhältst, dessen Unite-Lizenz du bereits besitzt, kannst du in der Itembox „Verwenden“ auswählen, um sie in Aeos-Tickets umzuwandeln.
+Banner_ItemDesc_6594_001	Winterzauber ([Name:PokemonName Idx="1" ])\nWinterzauber ([Name:PokemonName Idx="2" ])\nWinterzauber ([Name:PokemonName Idx="3" ])\nWinterzauber ([Name:PokemonName Idx="4" ])\nWinterzauber ([Name:PokemonName Idx="5" ])
+Banner_ItemDesc_6595_001	Küche ([Name:PokemonName Idx="1" ])\nKüchen-Set
+OpsEvents_Amount_Tips_6625_001	eingesammelt
+OpsEvent_Name_6624_001	Tages-Missionen
+EventCenter_EventDesc_6041_001	Wenn du an Unite-Kämpfen teilnimmst und Schneeflocken einsammelst, kannst du die Teile des Fotos, die von den Silhouetten verdeckt werden, aufdecken. Gib dein Bestes und erhalte Belohnungen, indem du viele Schneeflocken einsammelst und das Foto vervollständigst!\n\nDie Anzahl der erhältlichen Schneeflocken unterscheidet sich je nach Karte und Kampfmodus:\n・Schneeballschlacht in Glacia[Grm:nbsp ]City: {0}\n・Glacia[Grm:nbsp ]City, Mare-Stadion, Aura-Park: {1}\n・Normale Kämpfe: {2}\n・Rangkämpfe: {3}\n\nPro Tag kannst du bis zu {4} [Grm:Qty S="Schneeflocke" P="Schneeflocken" Idx="4" ] erhalten.
+Banner_Title_7043_001	Winterzauber
+System_Shop_TagName_7044_001	Beliebt
+System_Shop_TagName_7045_001	Angebot
+System_Shop_TagName_7046_001	Zeitlich begrenzt
+OpsEvents_Task_Desc_7047_001	Verwende insgesamt {0}-mal das Supersprungfeld.
+OpsEvents_Task_Desc_7048_001	Verwende insgesamt {0}-mal das Supersprungfeld in Rangkämpfen.
+OpsEvents_Task_Desc_7050_001	Erziele insgesamt {0}-mal einen Treffer in Rangkämpfen.
+OpsEvents_Task_Desc_7051_001	Besiege [Name:PokemonName Idx="1" ] insgesamt {0}-mal in Rangkämpfen.
+OpsEvents_Task_Desc_7052_001	Gewinne {0} [Grm:Qty S="Schnellen Kampf" P="Schnelle Kämpfe" ].
+OpsEvents_Task_Desc_7053_001	Erziele insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ] in Rangkämpfen.
+OpsEvents_Task_Desc_7054_001	Beteilige dich in Rangkämpfen insgesamt {0}-mal an einem K.O.
+OpsEvents_Task_Desc_7055_001	Besiege in Rangkämpfen insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon.
+Avatar_Frame_Source_7343_001	In der Gangster-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Avatar_Frame_Source_7344_001	In der Winterzauber-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Avatar_Frame_Source_7345_001	In der Torten-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+OpsEvents_Items_Desc_General_001	Sammle sie, um Belohnungen zu erhalten.
+OpsEvents_TaskName_6635_002	Jubiläumsgeschenk
+OpsEvents_TaskDesc_6635_002	Vielen Dank, dass du Pokémon[Grm:nbsp ]UNITE spielst! Zur Feier des Tages erhältst du das folgende Geschenk:

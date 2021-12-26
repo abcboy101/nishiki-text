@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	Log-in canceled.
 System_Login_Failed_5392_001	Log-in failed. Please try again later.
 System_Login_Failed_5394_001	Log-in failed. (Error Code: {0})
 System_UserAgreement_Update_Confirm_001	The Terms of Use have been updated. Please review and agree to the new terms.
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	Data Download
 System_Error_Tips_5583_001	You have already claimed that reward.
 Error_Code_2113_001	Game version does not match. Unable to enter lobby.
 AppStore_Communication_Error_Tips_001	An error occurred while communicating with the App Store. You may be currently unable to claim or purchase Aeos gems.
 GooglePlay_Communication_Error_Tips_001	An error occurred while communicating with Google Play. You may be currently unable to claim or purchase Aeos gems.
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	Aeos coins from battles this week: {0}/{1}
 Item_Use_Confirmation_6138_001	Use {0}?
 Item_Currency_Tips_6139_001	Aeos coin limit reset in {0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	{0} cannot be used.
 Item_Use_Tips_6142_001	You have reached the weekly limit on Aeos coins earned from battles.
 NewbieChallenge_FinishBtn_Tips_PLural_002	Completed
 System_Download_Tips_6119_001	Data that has not been downloaded yet can be downloaded via the main menu.
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	Insufficient free space in your device’s storage. Please free up some storage space on your device, and try downloading again.
 System_Download_Tips_6122_001	Sufficient free space found in your device’s storage. You may resume the download.
 System_Download_Tips_6123_001	Approximately {0} MB of data must be downloaded to play the game with high-quality graphics. Do you wish to download this data?
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	Continue Editing
 System_Download_Status_Finished_001	Download Complete
 System_Download_Option_6326_001	Allow Additional Data Downloads
 System_Download_Tips_6327_001	Auto-Update High-Quality Graphics Data
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	In order to play the game with high-quality graphics, you must first complete the system data download and then choose to download high-quality graphics data from the settings menu.
 System_Download_Reconnect_Btn_001	Reconnect Now
 System_Download_Later_Btn_001	Try Later

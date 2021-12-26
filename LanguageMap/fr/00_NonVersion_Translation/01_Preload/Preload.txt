@@ -12,7 +12,7 @@ VERSION_UPDATE_DOWNLOAD_MERGE	Vérification du paquet d'installation...
 VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Téléchargement des données de mise à jour... Taille[Grm:nbsp ]: {0}[Grm:nbsp ]Mo[Grm:nbsp ]/[Grm:nbsp ]{1}[Grm:nbsp ]Mo. Vitesse[Grm:nbsp ]: {2}/s
 VERSION_UPDATE_DO_EXTRACTION	Lancement du jeu en cours...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Erreur réseau. Vérifiez l'état de votre connexion Internet, puis réessayez.
-VERSION_UPDATE_NOTICE_REWARD_TIPS	Veuillez mettre le jeu à jour vers la dernière version. Cela vous permettra de recevoir des <color=#ff7a32>Tickets Æos</color>.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	Passer
 VERSION_UPDATE_NOTICE_SURE_UPDATE	Une mise à jour est disponible.
 Version_Update_Button_001	Mise à jour
@@ -48,6 +48,7 @@ Offline_Tips_Error_SinglePlayerMode_Content_001	Erreur réseau. Vérifiez l'éta
 Offline_Tips_SinglePlayerMode_001	Mode hors ligne
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_en_Bold
 Global_AgeRequirPage_NS_MenuQuitText	Fermer le jeu
 System_Download_Tips_5187_001	Des données de mise à jour doivent être téléchargées pour continuer ({0} Mo). Voulez-vous les télécharger maintenant[Grm:nbsp ]?\nNote[Grm:nbsp ]: la connexion Wi-Fi est inactive. Il est conseillé de télécharger les données via une connexion Wi-Fi.
 Operation_System_Cancel_001	Annuler

@@ -18,18 +18,11 @@ System_Login_Cancelled_Tips_001	Die Anmeldung wurde abgebrochen.
 System_Login_Failed_5392_001	Die Anmeldung ist fehlgeschlagen. Bitte versuche es später erneut.
 System_Login_Failed_5394_001	Die Anmeldung ist fehlgeschlagen. (Fehlercode: {0})
 System_UserAgreement_Update_Confirm_001	Die Nutzungsbedingungen wurden aktualisiert. Bitte lies sie dir durch und stimme ihnen anschließend zu.
-System_Download_ResourceType_5512_001	局外场景资源
-System_Download_ResourceType_5516_001	局内场景资源
-System_Download_ResourceType_5517_001	视频资源
-System_Download_ResourceType_5518_001	电子服场景资源
-System_Download_ResourceType_5519_001	字体资源
-System_Download_ResourceType_5520_001	局外系统框架资源
 System_Download_ResourceType_5523_001	Daten-Download
 System_Error_Tips_5583_001	Du hast diese Belohnung bereits erhalten.
 Error_Code_2113_001	Du kannst die Lobby nicht betreten, da deine Spielversion nicht übereinstimmt.
 AppStore_Communication_Error_Tips_001	Ein Verbindungsfehler mit dem App Store ist aufgetreten. Der Kauf oder Erhalt von Aeos-Juwelen ist derzeit eventuell nicht möglich.
 GooglePlay_Communication_Error_Tips_001	Ein Verbindungsfehler mit dem Google Play Store ist aufgetreten. Der Kauf oder Erhalt von Aeos-Juwelen ist derzeit eventuell nicht möglich.
-Pack_Item_Text_StopMark_001	。
 Item_Currency_Desc_6137_001	Diese Woche im Kampf erhaltene Aeos-Münzen: {0}/{1}
 Item_Use_Confirmation_6138_001	Möchtest du das Item {0} einsetzen?
 Item_Currency_Tips_6139_001	Aeos-Münzen-Limit wird zurückgesetzt in: {0}
@@ -38,7 +31,6 @@ Item_Use_Tips_6141_001	Das Item {0} kann nicht eingesetzt werden.
 Item_Use_Tips_6142_001	Du hast die maximale Anzahl an Aeos-Münzen für diese Woche erreicht.
 NewbieChallenge_FinishBtn_Tips_PLural_002	Abgeschlossen
 System_Download_Tips_6119_001	Der Download noch nicht heruntergeladener Daten ist über das Hauptmenü möglich.
-System_Download_Tips_6120_001	只有下载完资源包才能正常进入游戏
 System_Download_Tips_6121_001	Dein Gerät verfügt nicht über ausreichend freien Speicherplatz. Bitte schaffe Platz auf deinem Gerät und versuche anschließend erneut, die Daten herunterzuladen.
 System_Download_Tips_6122_001	Dein Gerät verfügt nun über ausreichend freien Speicherplatz. Der Download kann fortgesetzt werden.
 System_Download_Tips_6123_001	Um das Spiel mit hoher Grafikqualität spielen zu können, müssen Daten im Umfang von etwa {0} MB heruntergeladen werden. Möchtest du diese Daten herunterladen?
@@ -80,7 +72,6 @@ System_Common_Btn_Continue_001	Weiterbearbeiten
 System_Download_Status_Finished_001	Download abgeschlossen
 System_Download_Option_6326_001	Download von zusätzlichen Daten erlauben
 System_Download_Tips_6327_001	Automatische Aktualisierung der Daten für hohe Grafikqualität
-System_Download_Tips_6328_001	稍后可在主页面下载器中，启动资源下载
 System_Download_Tips_6329_001	Um mit hoher Grafikqualität spielen zu können, musst du den Download der Systemdaten abschließen und danach in den Einstellungen die Daten für hohe Grafikqualität herunterladen.
 System_Download_Reconnect_Btn_001	Jetzt erneut verbinden
 System_Download_Later_Btn_001	Später versuchen
