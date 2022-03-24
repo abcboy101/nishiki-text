@@ -1,0 +1,98 @@
+Pkm_Skill_Name_7419_001	Indefenso
+Pkm_Skill_Name_7420_001	Cambio Táctico
+Pkm_Skill_Name_7422_001	Espada Santa
+Pkm_Skill_Name_7423_001	Garra Umbría
+Pkm_Skill_Name_7424_001	Defensa Férrea
+Pkm_Skill_Name_7425_001	Vastaguardia
+Pkm_Skill_Name_7426_001	Cabeza de Hierro
+Pkm_Skill_Desc_7427_001	Aumenta el daño infligido y recibido.
+Pkm_Skill_Desc_7428_001	Cambia de forma entre Forma Filo y Forma Escudo. En caso de emplear un movimiento de espada, adopta la Forma Filo y tanto el Ataque como la velocidad de desplazamiento y de ataque aumentan. Si usa un movimiento de escudo, adopta la Forma Escudo, lo que aumenta la Defensa y la Defensa Especial. Al cambiar de Forma Escudo a Forma Filo, la velocidad de ataque y de desplazamiento aumentan de nuevo temporalmente.
+Pkm_Skill_Desc_7429_001	Inflige daño a los rivales que tiene enfrente. Si tiene algún contador potenciador, los ataques básicos se convierten en ataques potenciados con efectos adicionales: en la Forma Filo, atraviesan rápidamente a los rivales e infligen daño. En la Forma Escudo, embisten a los rivales, infligen daño e incapacitan temporalmente, además de restablecer PS y reducir el tiempo de recarga de Espada Santa y Garra Umbría. Cada ataque potenciado consume un contador potenciador.
+Pkm_Skill_Desc_7430_001	Proyecta una sombra en la dirección seleccionada que inflige daño a los rivales a los que golpea. Cuando la sombra alcanza la distancia máxima o a un rival, se teletransporta hasta ese punto e inflige daño a los rivales cercanos, lo que le proporciona contadores potenciadores.
+Pkm_Skill_Desc_7431_001	Clava la hoja en el suelo y crea un área triangular de la que surge una poderosa energía que inflige daño a los rivales en el área de efecto y los lanza por los aires. Cuantos más rivales resulten heridos, más contadores potenciadores recibe: dos como máximo en el caso de Pokémon salvajes y sin límite si se trata de Pokémon rivales. Cuando la energía comienza a brotar, blande la hoja hacia delante y, si inflige daño a algún rival, ignora temporalmente parte de la Defensa de todos los rivales.
+Pkm_Skill_Desc_7432_001	Tras la mejora, el Ataque aumenta temporalmente al golpear a algún rival desde la zona triangular.
+Pkm_Skill_Desc_7433_001	Asesta dos tajos en la dirección seleccionada e inflige daño a los rivales. A continuación, asesta un último golpe con la espada de abajo arriba, que inflige daño a los rivales y los lanza por los aires. Si alguno de los tres golpes acierta, recibe un contador potenciador.
+Pkm_Skill_Desc_7434_001	Tras la mejora, si el último golpe acierta, aumenta temporalmente el índice de golpe crítico de los ataques básicos, los ataques potenciados y los movimientos (a excepción del movimiento Unite).
+Pkm_Skill_Desc_7435_001	Adopta una postura férrea temporalmente y se defiende con ahínco de un único ataque, tras lo que deja de protegerse y recibe un contador potenciador.
+Pkm_Skill_Desc_7437_001	Tras la mejora, el tiempo de recarga de este movimiento es menor.
+Pkm_Skill_Desc_7439_001	Tras la mejora, el Ataque aumenta temporalmente cuando el escudo especial anula un ataque.
+Pkm_Skill_Desc_7440_001	Asesta un tajo en la dirección seleccionada, de tal potencia que resquebraja la tierra. El daño que inflige a los rivales aumenta cuanto menor sea el porcentaje de PS que les quede. Al derrotar rivales con este movimiento Unite, recibe contadores potenciadores.
+Pkm_Skill_Desc_7457_001	Cambio táctico (Forma Filo): Ataque, velocidad de desplazamiento y velocidad de ataque[Grm:nbsp ]↑
+Pkm_Skill_Desc_7458_001	Cambio táctico (Forma Escudo): Defensa y Defensa Especial[Grm:nbsp ]↑
+Pkm_Skill_Desc_7459_001	Cabeza de Hierro: Invulnerable hasta que desaparece el escudo especial
+Pkm_Skill_Desc_7460_001	Espada Santa: Ignora parte de la Defensa del rival
+Pkm_Skill_Desc_7461_001	Garra Umbría: Índice de golpe crítico[Grm:nbsp ]↑
+Pkm_Skill_Name_7462_001	Espada Santa[Grm:nbsp ]+
+Pkm_Skill_Name_7463_001	Garra Umbría[Grm:nbsp ]+
+Pkm_Skill_Name_7464_001	Vastaguardia[Grm:nbsp ]+
+Pkm_Skill_Name_7465_001	Cabeza de Hierro[Grm:nbsp ]+
+System_Pkm_Shape_Btn_Desc_001	Cambio de forma
+Avatar_Item_Name_7384_001	Bandana dulce
+Avatar_Item_Name_7385_001	Pañuelo dulce
+Avatar_Item_Name_7386_001	Pasador con corazón dulce
+Avatar_Item_Name_7387_001	Camiseta especial del Día de Pokémon
+Avatar_Item_Name_7388_001	Gorra especial del Día de Pokémon
+OpsEvents_CDK_Title_7389_001	Canjear regalo
+OpsEvents_CDK_Title_7390_001	Cómo canjear
+OpsEvents_CDK_Tips_7391_001	Toca el botón Canjear para introducir un código de regalo. Su contenido se enviará junto a un mensaje dentro del propio juego.
+OpsEvents_CDK_Title_7392_001	Advertencias
+OpsEvents_CDK_Tips_7393_001	1. Los regalos que obtengas mediante códigos de regalo se te enviarán en un mensaje.\n2. No puedes almacenar más de {0} mensajes. En caso de exceder tal cantidad, se eliminará el mensaje más antiguo. Asegúrate de tener espacio en la bandeja de entrada antes de canjear códigos.\n3. Reclama los regalos cuanto antes. El mensaje expirará pasado[Grm:Qty P="s" Idx="1" ] {1} día[Grm:Qty P="s" Idx="1" ] tras recibirlo.\n4. Los códigos de regalo también tiene fecha de caducidad. Ten en cuenta que los códigos de regalo expirados no pueden utilizarse.
+OpsEvents_CDK_Btn_7394_001	Canjear
+OpsEvents_CDK_Tips_7395_001	Introducir código de regalo
+OpsEvents_CDK_Title_7397_001	Error en el canje
+OpsEvents_CDK_Tips_7398_001	Este código de regalo ya se ha canjeado y no puede volver a usarse.
+OpsEvents_CDK_Tips_7400_001	Ya se ha canjeado este código de regalo.
+OpsEvents_CDK_Tips_7401_001	Has superado el límite de activaciones del código de regalo.
+OpsEvents_CDK_Tips_7402_001	Este código no es válido. Comprueba la información introducida.
+OpsEvents_CDK_Title_7403_001	Canje completado
+OpsEvents_CDK_Tips_7404_001	<color=#ff7c00>Has canjeado el código de regalo correctamente.</color> Revisa tus mensajes para obtener tu regalo.
+OpsEvents_CDK_Email_Subject_7405_001	Artículos obtenidos a través de un código de regalo
+OpsEvents_CDK_Email_Content_7406_001	Este mensaje contiene los artículos obtenidos gracias a un código de regalo. ¡Que los disfrutes!
+OpsEvents_Item_Name_7370_001	Bayas
+OpsEvents_Item_Desc_7370_001	¡Envía bayas a Greedent para conseguir recompensas!
+System_Trainner_Rewards_Email_Subject_7372_001	Recompensas adicionales por nivel de Entrenador[Grm:Gen F="a" ]
+System_Trainner_Rewards_Email_Content_7373_001	Se han actualizado las recompensas por subir de nivel de Entrenador[Grm:Gen F="a" ]. En este mensaje tienes las recompensas adicionales disponibles para Entrenadores de tu nivel.
+OpsEvents_Task_Desc_7374_001	Participa en {0} [Grm:Qty S="combate" P="combates" ] en el Estadio Mare
+OpsEvents_Task_Desc_7375_001	Gana {0} [Grm:Qty S="combate" P="combates" ] en el Estadio Mare
+OpsEvents_Task_Desc_7376_001	Participa en {0} [Grm:Qty S="combate" P="combates" ] en el Parque Aural
+OpsEvents_Task_Desc_7377_001	Gana {0} [Grm:Qty S="combate" P="combates" ] en el Parque Aural
+OpsEvents_Task_Desc_7378_001	Participa en {0} [Grm:Qty S="combate" P="combates" ] en Ciudad Álgida
+OpsEvents_Task_Desc_7379_001	Gana {0} [Grm:Qty S="combate" P="combates" ] en Ciudad Álgida
+OpsEvents_Task_Desc_7380_001	Participa en {0} combate[Grm:Qty P="s" ] con Pokémon de roles distintos cada vez
+OpsEvents_Task_Desc_7381_001	Reúne bayas y consigue recompensas
+OpsEvents_Task_Desc_7382_001	Cosecha de bayas de Greedent
+Battle_Signal_Text_7473_Female_001	¡Hay que darlo todo hasta el final!
+Battle_Signal_Text_7473_Male_001	¡Hay que darlo todo hasta el final!
+Battle_Signal_Text_7474_Female_001	¡Detengamos a los rivales!
+Battle_Signal_Text_7474_Male_001	¡Detengamos a los rivales!
+Battle_Signal_Text_7475_Female_001	¡Subamos de nivel antes de luchar!
+Battle_Signal_Text_7475_Male_001	¡Subamos de nivel antes de luchar!
+Battle_Signal_Text_7476_Female_001	¡Menos combates y más tantos!
+Battle_Signal_Text_7476_Male_001	¡Menos combates y más tantos!
+OpsEvents_Banner_Title_7617_001	¡Comienza la promoción de aumento de energía!
+OpsEvents_Banner_Content_7618_001	¡Obtén más energía en los combates!
+OpsEvents_Banner_Content_7619_001	Conjunto [Name:PokemonName Idx="1" ]\nConjunto [Name:PokemonName Idx="2" ]\nConjunto Bombero
+System_Share_Rewards_Desc_8062_001	¡Puedes conseguir una recompensa una vez por semana con tu primera publicación!
+Battle_Result_Winner_Desc_8063_001	¡Has destacado como JMV {0} [Grm:Qty S="vez" P="veces" ]!
+Battle_Result_Winner_Desc_8064_001	¡Enhorabuena por ser [Grm:Gen M="el" F="la" ] JMV!
+Battle_Result_Winner_Desc_8065_001	¡Racha de {0} victoria[Grm:Qty P="s" ]!
+Battle_Result_Winner_Desc_8066_001	Racha de {0} victoria[Grm:Qty P="s" ]
+System_Guild_Invitation_Title_8067_001	Estoy buscando miembros para el Círculo Unite.
+OpsEvents_ExchangeCenter_Title_7624_001	Canje
+System_Settings_Signal_8757_001	Mostrar información de retrasos en la comunicación
+Pkm_SkillName_8861_001	Movimiento Unite: Fendiente Letal
+Battle_Help_Title_8859_001	Combates personalizados
+Battle_Help_Desc_8860_001	Los combates personalizados te permiten invitar a amigos y librar combates con ellos. Además, con la función de espectador puedes contemplar el combate en tiempo real.\n\nLas misiones de evento o pase de combate no se pueden completar con combates personalizados.
+Pkm_SkillName_8920_001	Asesta un tajo con el que inflige daño a los rivales que tiene delante. En caso de contar con algún contador potenciador, el ataque básico se convierte en un ataque potenciado que atraviesa rápidamente a los rivales y les inflige daño. Cada ataque potenciado consume un contador potenciador.
+Pkm_SkillDesc_8948_002	Se envuelve en llamas y vuela en la dirección seleccionada dañando a los rivales que encuentre en su camino. Su velocidad de desplazamiento aumenta temporalmente si logra golpear a algún rival.
+System_BattlePass_Rewards_Desc_8921_001	Completa objetivos y consigue aún más recompensas de temporada especiales.
+System_BattlePass_Rewards_Desc_8922_001	Objetos especiales del rango Maestro
+System_BattlePass_Rewards_Desc_8923_001	Podrás recibir las recompensas tras completar los siguientes objetivos.
+System_BattlePass_Rewards_Desc_8924_001	Disponible tras completar los objetivos
+System_BattlePass_Rewards_Email_Subject_8925_001	Recompensas de la {0}.ª temporada no recibidas
+System_BattlePass_Rewards_Email_Content_8926_001	Tienes algunas recompensas pendientes de la {0}.ª temporada de combates clasificatorios. Las hemos adjuntado para que puedas recibirlas.
+Battle_Match_Countdown_8953_001	El torneo termina dentro de {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min
+Battle_Match_Notice_8954_001	El torneo ha finalizado.
+Battle_Match_Notice_8955_001	Torneo
+OpsEvents_EventTitle_8939_001	Misiones dulces
+Tutorial_Dialog_NS_60036_002	Pulsa <emoji=111> para ver las misiones de pase de combate.

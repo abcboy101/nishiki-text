@@ -1,5 +1,4 @@
 Community_Button_Content_001	ユナイトサークル
-Common_AnyToContinue_NS_001	任意のボタンを押して続行
 Friend_Platform_ConnectFriend_NoFriend_002	{0}には追加できるフレンドがいません。
 Friend_Platform_ConnectFriend_Tips_002	フレンド招待をオンにすると、{0}を利用しているプレイヤーとフレンドになれます。\nフレンド招待をオンにしますか？\n\n<color=#fa6414><size=20>{1}のフレンドのみが表示されます。</size></color>
 New_Digital_Identity_001	×{0}
@@ -18,6 +17,7 @@ System_Login_Cancelled_Tips_001	ログインをキャンセルしました。
 System_Login_Failed_5392_001	ログインに失敗しました。時間を置いてもう一度お試しください。
 System_Login_Failed_5394_001	ログインに失敗しました（エラーコード：{0}）。
 System_UserAgreement_Update_Confirm_001	利用規約が更新されました。確認のうえ同意をお願いいたします。
+System_Download_ResourceType_5522_001	音声データ
 System_Download_ResourceType_5523_001	データのダウンロード
 System_Error_Tips_5583_001	受け取り済みの報酬です。
 Error_Code_2113_001	ゲームのバージョンが異なります。ロビーへの入室はできません。
@@ -37,7 +37,7 @@ System_Download_Tips_6123_001	高画質でゲームを遊ぶには、約{0}MBの
 System_Download_Tips_6124_001	<color=#fa6414>メインメニュー左下からダウンロード状況を\n確認できます。</color>
 System_Download_Tips_6125_001	次のログインまで表示しない
 System_Download_Tips_6126_001	Wi-Fi接続中です。\nデータを自動的にダウンロードします\n（あと{0}MB）。
-System_Download_Tips_6127_001	Wi-Fiに接続していません。ダウンロードを中止しました。あと{0}MBのダウンロードが必要ですが、端末のデータ通信を使用して続行しますか？
+System_Download_Tips_6127_001	Wi-Fiに接続していません。ダウンロードを\n中止しました。あと{0}MBのダウンロードが\n必要ですが、端末のデータ通信を使用して\n続行しますか？
 System_Download_Tips_6128_001	Wi-Fiに接続していません。端末のデータ通信を使用してダウンロードを行いますか？あと{0}MBのダウンロードデータが残っています。
 System_Download_ResourceType_6147_001	システムデータ
 System_Download_Resource_Tips_6154_001	以下のデータを順番にダウンロードします。
@@ -65,7 +65,7 @@ Login_GameDataCheck_Text_Female_001	以下のデータを引き継いでゲー�
 System_Settings_Title_6315_001	バトル情報設定
 System_Settings_Name_Option_6316_001	HPゲージの上にトレーナー名を\n表示する
 EntryCard_Amount_Limit_Tips_6136_001	貼れるシールの数：
-Login_FixBtn_Text_001	キャッシュのクリアを実行しますか？\n実行後はゲームが再起動され、データを再ダウンロードします。\n※セーブデータが消えることはありません。
+Login_FixBtn_Text_001	キャッシュのクリアを実行しますか？\n実行後はゲームが再起動され、\nデータを再ダウンロードします。\n※セーブデータが消えることはありません。
 System_Common_Btn_Quit_001	やめる
 System_Common_Btn_Ignore_Quit_001	保存しないでやめる
 System_Common_Btn_Continue_001	編集を続ける
@@ -76,10 +76,9 @@ System_Download_Tips_6329_001	高画質でゲームをする場合、まずは�
 System_Download_Reconnect_Btn_001	すぐに再接続
 System_Download_Later_Btn_001	あとで試す
 System_Download_Mobile_Btn_001	端末のデータ通信サービスを\n利用してダウンロード
-System_Download_Pause_Btn_001	ダウンロードの中断
+System_Download_Pause_Btn_001	ダウンロードの 中断
 System_Download_Reconnect_Tips_001	通信状態が不安定なため、ダウンロードが中断されました。\nもう一度インターネットに接続しますか？
 System_Download_Success_Tips_001	高画質データをダウンロードしました。
-System_Return_Tips_6337_001	もう一度タップするとゲームを終了します。
 System_Chat_Empty_Tips_001	チャット履歴がありません。
 System_Chat_Tips_6340_001	ほかのプレイヤーとチャットできます。
 System_Trainner_Info_Empty_Tips_001	あしあとが\nありません。
@@ -87,7 +86,7 @@ System_Battle_Prep_Tips_6342_001	ルートを設定していません。
 System_Battle_Prep_Tips_6343_001	ポケモンが見つかりません。
 System_Permission_Access_Tips_6345_001	デバイス内の写真、ビデオ、ファイルへのアクセス権限は、\n『Pokémon[Grm:nbsp ]UNITE』内の各画面のシェア機能を\n使用するために必要です。
 System_Permission_Access_Tips_6346_001	写真やビデオ、ファイルへのアクセス権限を拒否すると、\nシェア機能が利用できなくなります。いちど拒否した後で\nシェア機能を使いたい場合は、端末の設定から権限を\n許可すると利用できるようになります。
-System_Permission_Access_Tips_6347_001	端末の設定から『Pokémon UNITE』のアクセス権限を許可してください。
+System_Permission_Access_Tips_6347_001	端末の設定から『Pokémon[Grm:nbsp ]UNITE』のアクセス権限を許可してください。
 Trainner_Profile_Male_001	トレーナー情報
 Trainner_Profile_Female_001	トレーナー情報
 System_Help_Title34_Male_001	トレーナー情報について
@@ -96,4 +95,3 @@ BattleSettings_Control_Cursor_Basic_002	固定位置
 NewbieChallenge_FinishBtn_Task_Tips_001	クリア済み
 System_AD_Disclaimer_Agree_001	同意する
 System_AD_Disclaimer_Disagree_001	同意しない
-Announcement_B02_Rel_6583_P1_001	『Pokémon[Grm:nbsp ]UNITE』に大型アップデート！Nintendo[Grm:nbsp ]Switchとスマートフォン、両方で遊べるようになりました。\nどちらの端末を使っても、同じようにユナイトバトルをお楽しみいただけます。\n\nまた、アカウントを連携すると、Nintendo[Grm:nbsp ]Switchとスマートフォンで同じセーブデータを利用できます。ライフスタイルに合わせてNintendo[Grm:nbsp ]Switch版およびスマートフォン版の『Pokémon[Grm:nbsp ]UNITE』をお楽しみください。\n\n【アップデート後のバージョン】\nVer.1.2.1.3\n\n【アップデート内容】\n・スマートフォン版事前登録500万人突破\nスマートフォン版をプレイしてくれたかた全員に、事前登録キャンペーン達成報酬としてエオスチケット、ユナイトライセンス-ピカチュウ、おまつりスタイル-ピカチュウをプレゼント！\n※スマートフォン版事前登録キャンペーンでもらえるプレゼントは、アカウントを連携することで、Nintendo[Grm:nbsp ]Switch版でも利用できます。\n\n・新しいバトルパス「ゼロナインフォース」がスタート\n今回は、きらきら輝く星空を背景に、宇宙モチーフのアイテムが登場します。\n\n・新機能「ユナイトサークル」を追加\nサークルの仲間とチャットを楽しもう。\n\nその他の更新内容\n・ゼラオラのユナイトライセンスを入手できる、特別ミッションがスタート\n・もちものがテーマの新イベントスタート\n・「バトルガイド」を追加\n・「観戦」機能を正式に追加\n・バトル中に「いいね」を押せるように仕様変更\n・Nintendo[Grm:nbsp ]Switch版に新機能「オフラインモード」を追加\n・ショップ更新\n・不具合修正\n・テキスト修正\n・UI調整\n・一部のトレーナーファッションアイテムのデザインを変更

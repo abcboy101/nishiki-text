@@ -1,7 +1,5 @@
 Tutorial_Dialog_Text_60003_001	點擊能量獎勵
 Tutorial_GuideDialog_Text2_902_001	捉到野生寶可夢了！
-GuideDialog_Text1_912_##	拾取能量去得分吧！
-Tutorial_Tips_NS_50002_001	按<emoji=106>確認訓練家等級吧
 Tutorial_Dialog_NS_60003_001	傳送能量吧
 Tutorial_Dialog_NS_60004_001	按<emoji=103>/<emoji=106>切換至排位賽
 Tutorial_Dialog_Text_220_001	從現在開始得分<color=#ff7c00>加倍</color>喔！
@@ -19,7 +17,6 @@ Tutorial_Dialog_Text_916_001	點擊學習<color=#ff7c00>集結招式</color>吧�
 Tutorial_Dialog_Text_918_001	點擊使用強力的<color=#ff7c00>集結招式</color>吧！
 Tutorial_Dialog_Text_922_001	使用<color=#ff7c00>普通攻擊</color>戰鬥吧！
 Tutorial_GuideDialog_Text2_915_002	{0}/[Name:Number Idx="1" ]
-Tutorial_Tips_NS_60012_001	按<emoji=109>開啟選單吧
 Tutorial_Dialog_Text_60015_001	已開放快速對戰
 Tutorial_Dialog_Text_60016_001	點擊這裡進入快速對戰
 Tutorial_Dialog_Text_60017_001	查看集結參賽證吧
@@ -31,13 +28,9 @@ Tutorial_Dialog_NS_60007_001	開始練習吧
 Tutorial_Dialog_NS_60008_001	查看後續的教學吧
 Tutorial_Dialog_NS_60016_001	按<emoji=103>/<emoji=106>切換至快速對戰
 Pkm_Name_Common_001	[Name:PokemonName Idx="1" ]
-Tutorial_Dialog_Text_431_001	[Name:PokemonName Idx="1" ]又出現了！打倒牠能帶給我方好處喔！
-Tutorial_Dialog_Text_433_001	跟[Name:PokemonName Idx="1" ]的戰鬥已經開始。快去支援我方吧！
-Tutorial_Dialog_Text_434_001	打倒[Name:PokemonName Idx="1" ]能讓對戰對我方有利！
-Tutorial_Dialog_Text_435_001	[Name:PokemonName Idx="1" ]被打倒後，對方的所有得分區都故障了！
 GuideDialog_Text1_4361_##	<color=#160600>破壞</color><color=#e91919>中得分區</color>
 GuideDialog_Text1_439_##	<color=#160600>破壞</color><color=#e91919>前得分區</color>
-Tutorial_Dialog_Text_929_001	打倒[Name:PokemonName Idx="1" ]吧！
+Tutorial_Dialog_Text_929_Common_001	打倒[Name:PokemonName Idx="1" ]吧！
 Tutorial_Dialog_Text_60020_001	用點擊來傳送1次能量吧
 Tutorial_Dialog_Text_60029_001	點擊這裡進行對戰準備吧
 Tutorial_Dialog_Text_60039_001	點擊這裡查看持有物吧
@@ -58,17 +51,11 @@ Tutorial_Dialog_Text_917_001	很好！繼續<color=#ff7c00>前進</color>吧！
 GuideDialog_Text1_451_001	<color=#160600>協助隊友打倒</color><color=#e91919>[Name:PokemonName Idx="1" ]</color>吧！
 GuideDialog_Text1_441_##	<color=#160600>支援</color>我方寶可夢吧！
 GuideDialog_Text1_440_##	教學結束！
-Tutorial_Dialog_Text_430_001	上路發生了戰鬥！支援隊友打倒[Name:PokemonName Idx="1" ]吧！
 Tutorial_Dialog_Text_60036_001	點擊這裡查看通行證任務吧
 Tutorial_Dialog_Text_60043_001	點擊這裡查看持有物吧
-Tutorial_Dialog_NS_60036_001	按<emoji=112>查看通行證任務吧
 Tutorial_Dialog_NS_60043_001	查看持有物
 TrainerJourney_Guide_Tip	參加對戰提升訓練家等級，開放更多獎勵吧！
 Tutorial_Dialog_NS_10461_001	按<emoji=5>查看效果吧
-GuideDialog_TextInSwitch1_10505_001	<color=#ff7c00>按下</color><emoji=6>用[Name:SkillName Idx="1" ]來攻擊吧！
-GuideDialog_TextInSwitch1_10506_001	<color=#ff7c00>長按</color><emoji=6>後再推<emoji=13>決定招式方向
-GuideDialog_TextInSwitch1_10507_001	要取消招式的話，就在<color=#ff7c00>長按</color><emoji=6>的期間<color=#ff7c00>按</color><emoji=2>吧。
-Tutorial_Dialog_NS_10916_001	按<emoji=11>學習集結招式吧
 Tutorial_Dialog_NS_60046_002	去購物吧
 Tutorial_Dialog_Text_421_001	你打倒[Name:PokemonName Idx="1" ]了！接下來的一段時間內會獲得<color=#ff7c00>護盾</color>喔。
 Tutorial_Dialog_Text_422_001	利用剛才得到的能力上升效果打倒[Name:PokemonName Idx="1" ]吧。打倒[Name:PokemonName Idx="1" ]的話，會在短時間內獲得<color=#ff7c00>護盾</color>喔。
@@ -93,4 +80,3 @@ GuideDialogue_Tutorial2_Camp2	對方區域
 Tutorial_Dialog_Text_60002_001	點擊這裡進入集結對戰事務局吧
 GuideDialog_Text_5144_001	長按<emoji=15>選擇
 GuideDialog_Text2_924_001	<color=#ff7c00>點擊</color>這裡進行<color=#ff7c00>得分</color>吧！
-Tutorial_Dialog_NS2_924_001	短按<emoji=9>進行得分吧！

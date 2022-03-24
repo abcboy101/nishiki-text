@@ -4,9 +4,7 @@ Pkm_SkillName_6292_001	Distacco
 Pkm_SkillDesc_6293_001	Infligge più danni agli avversari lontani.
 Pkm_SkillDesc_6294_001	Se un attacco base va a segno, la velocità degli attacchi base successivi aumenta per un po'. L'effetto può accumularsi e dopo tre volte l'attacco base diventa un attacco potenziato. Questo stato continua per un po', aumentando il numero di piume scagliate anche se i danni inflitti da ogni piuma diminuiscono.
 Pkm_SkillDesc_6295_001	Il Pokémon attacca lanciando foglie nella direzione indicata. Se le foglie colpiscono gli avversari, gli infliggono danni. Dopo l'utilizzo della mossa, l'Attacco e la velocità degli attacchi base del Pokémon aumentano per un po'.
-Pkm_SkillDesc_6296_001	Il Pokémon attacca lanciando foglie. Dopo l'utilizzo della mossa, l'Attacco e la velocità degli attacchi base del Pokémon aumentano per un po'. In questo frangente, per un po' gli attacchi base del Pokémon possono colpire più avversari.
 Pkm_SkillDesc_6297_001	Potenziata: quanti più PS rimangono all'avversario, tanto più aumentano i danni inflitti con gli attacchi base.
-Pkm_SkillDesc_6298_001	Il Pokémon accumula forza e lancia piume nella direzione indicata. Per quanto più tempo accumula forza, tanto maggiori saranno i danni inflitti, ma la sua velocità di movimento diminuisce mentre lo fa. Se la mossa va a segno quando la forza è al massimo, l'ombra dell'avversario può essere bloccata a terra. In tal caso, l'avversario subisce danni quando si allontana di una certa distanza e la sua velocità di movimento diminuisce.
 Pkm_SkillDesc_6299_001	Potenziata: infligge più danni agli avversari con pochi PS rimanenti.
 Pkm_SkillDesc_6300_001	Infligge danni all'avversario e ne riduce per un po' la velocità di movimento.
 Pkm_SkillDesc_6301_001	Il Pokémon attacca scatenando una tempesta di foglie affilate. Quando la mossa va a segno, infligge danni agli avversari e ne riduce per un po' la velocità di movimento. Se colpisce un avversario da una distanza molto ravvicinata, lo respinge.
@@ -19,7 +17,7 @@ Pkm_SkillDesc_6311_001	Effetto attacco potenziato: può lanciare più piume.
 Banner_Title_Small_5725_001	Stile a quadri
 Banner_Title_Large_5726_001	Offerta speciale
 Banner_Title_Small_5727_001	Stile mascherato
-Pkm_Avatar_Name_6360_001	Stile mascherato ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Name_6360_Common_001	Stile mascherato ([Name:PokemonName Idx="1" ])
 Banner_Title_Small_5728_001	In offerta ai Magazzini Heos
 Banner_Title_Small_5729_001	Stile maestro
 EventCenter_Event_Title_5712_001	Allenamento intensivo\nPokémon Attaccante
@@ -51,5 +49,3 @@ Banner_Desc_7102_001	Effettuando l'accesso dopo aver completato l'aggiornamento 
 OpsEvents_Countdown_7105_001	Disponibile per:
 Pkm_SkillName_5306_001	Sgomento
 Pkm_SkillDesc3_Zeraora_002	Il Pokémon si ricopre di elettricità e balza sugli avversari, infliggendogli danni. Se sferra un attacco base prima di raggiungere il bersaglio, si lancia contro un avversario, infliggendogli danni. Questa mossa può essere usata fino a tre volte di fila.
-Announcement_Template_Hotfix_7367_001	Data dell'aggiornamento:\n10/11/2021 alle ore 07:00\n\nVersione dopo l'aggiornamento:\nVersione 1.2.1.11.\n\nContenuto:\n• Correzione bug\n• Correzioni del testo\n• Aggiornamento dei negozi\n\nSe l'app non è stata aggiornata sul tuo dispositivo, riavvia l'app per applicare l'aggiornamento.\n\n\nAbbiamo apportato delle modifiche ad alcune mosse e statistiche dei Pokémon per meglio bilanciare le Lotte Unite.\n\nContenuto:\n• Greedent: Guancegonfie\nAbbiamo diminuito il recupero di PS.\n• Greedent: Supplica\nCorrezione bug\n• Greedent: Rutto\nAbbiamo aumentato il tempo di ricarica.\nAbbiamo diminuito i danni inflitti ai Pokémon avversari.\n• Greedent: Riempiguance\nAbbiamo indebolito l'effetto scudo.\n• Greedent: Semitraglia\nAbbiamo aumentato i danni inflitti ai Pokémon avversari.\n• Greedent: Mossa Unite: Panciata Golosa\nCorrezione bug\n\n• Ninetales di Alola\nAbbiamo aumentato le seguenti statistiche:\nAttacco Speciale\n• Ninetales di Alola: Bora\nAbbiamo diminuito il tempo di ricarica.\nAbbiamo aumentato i danni inflitti ai Pokémon avversari.\n\n• Gardevoir: Psichico\nAbbiamo potenziato gli effetti sui Pokémon avversari.\nAbbiamo aumentato i danni inflitti ai Pokémon avversari.\nAbbiamo diminuito il tempo di ricarica.\n\n• Sylveon: Mossa Unite: Armonia Fatata\nCorrezione bug\n\n• Pikachu: Tuono\nCorrezione bug\n\n• Garchomp: Cartavetro\nCorrezione bug\n\n• Pozione\nAbbiamo potenziato gli effetti.\n\n• Velocità X\nAbbiamo potenziato gli effetti.\n\n• Cura totale\nCorrezione bug
-Announcement_Template_Hotfix_7466_001	Data dell'aggiornamento:\n16/11/2021 alle ore 07:00\n\nVersione dopo l'aggiornamento:\nVersione 1.2.1.12.\n\nContenuto:\n• Correzione bug\n• Cambio di funzionamento\n• Correzioni del testo\n\nSe l'app non è stata aggiornata sul tuo dispositivo, riavvia l'app per applicare l'aggiornamento.

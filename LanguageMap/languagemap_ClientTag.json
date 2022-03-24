@@ -378,13 +378,13 @@
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarItem_1004016609_001",
         "ID":151,
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarItem_1004016605_001",
+        "MsKey":"AvatarItem_1004016605_Common_001",
         "InGameKey":"AvatarItem_1004016605_001",
         "ID":152,
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
@@ -978,7 +978,7 @@
         "TagId":["pkm_name_tag_479","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarSuit_1004240000_001",
         "ID":811,
         "TagId":["pkm_name_tag_143","","","","","","","","",""]
@@ -1002,7 +1002,7 @@
         "TagId":["pkm_name_tag_448","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarSuit_1004250000_001",
         "ID":904,
         "TagId":["pkm_name_tag_845","","","","","","","","",""]
@@ -1014,7 +1014,7 @@
         "TagId":["pkm_name_tag_713","","","","","","","","",""]
     },
     {
-        "MsKey":"PkmAvatar_1006002502_001",
+        "MsKey":"Pkm_AvatarName_7058_Common_001",
         "InGameKey":"PkmAvatar_1006002502_001",
         "ID":986,
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
@@ -1086,7 +1086,7 @@
         "TagId":["pkm_name_tag_008","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarSuit_1004220000_001",
         "ID":1232,
         "TagId":["pkm_name_tag_558","","","","","","","","",""]
@@ -1290,7 +1290,7 @@
         "TagId":["pkm_name_tag_626","","","","","","","","",""]
     },
     {
-        "MsKey":"Tutorial_Dialog_Text_929_001",
+        "MsKey":"Tutorial_Dialog_Text_929_Common_001",
         "InGameKey":"Tutorial_Dialog_Text_929_001",
         "ID":1676,
         "TagId":["pkm_name_tag_190","","","","","","","","",""]
@@ -1302,7 +1302,7 @@
         "TagId":["pkm_name_tag_190","","","","","","","","",""]
     },
     {
-        "MsKey":"Tutorial_Dialog_Text_929_001",
+        "MsKey":"Tutorial_Dialog_Text_929_Common_001",
         "InGameKey":"Tutorial_Task_Desc_6_001",
         "ID":1678,
         "TagId":["pkm_name_tag_145","","","","","","","","",""]
@@ -1446,7 +1446,7 @@
         "TagId":["pkm_name_tag_445","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarSuit_1004230000_001",
         "ID":2607,
         "TagId":["pkm_name_tag_663","","","","","","","","",""]
@@ -1458,19 +1458,19 @@
         "TagId":["pkm_name_tag_145","pkm_name_tag_145","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarSuit_1004210000_001",
         "ID":2701,
         "TagId":["pkm_name_tag_830","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarSuit_1004260000_001",
         "ID":2702,
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
     },
     {
-        "MsKey":"PkmAvatar_1002004001_Common_001",
+        "MsKey":"Pkm_AvatarName_7057_Common_001",
         "InGameKey":"PkmAvatar_1002004001_001",
         "ID":2788,
         "TagId":["pkm_name_tag_038_2","","","","","","","","",""]
@@ -2016,55 +2016,55 @@
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1002000138_001",
+        "MsKey":"AvatarSuit_1002000138_Common_001",
         "InGameKey":"AvatarSuit_1002000138_001",
         "ID":3957,
         "TagId":["pkm_name_tag_143","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Top_001",
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
         "InGameKey":"AvatarSuit_1004210000_Top_001",
         "ID":3995,
         "TagId":["pkm_name_tag_830","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Top_001",
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
         "InGameKey":"AvatarSuit_1004220000_Top_001",
         "ID":3996,
         "TagId":["pkm_name_tag_558","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Top_001",
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
         "InGameKey":"AvatarSuit_1004230000_Top_001",
         "ID":3997,
         "TagId":["pkm_name_tag_663","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Top_001",
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
         "InGameKey":"AvatarSuit_1004240000_Top_001",
         "ID":3998,
         "TagId":["pkm_name_tag_143","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Bottoms_001",
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
         "InGameKey":"AvatarSuit_1004210000_Bottoms_001",
         "ID":3999,
         "TagId":["pkm_name_tag_830","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Bottoms_001",
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
         "InGameKey":"AvatarSuit_1004220000_Bottoms_001",
         "ID":4000,
         "TagId":["pkm_name_tag_558","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Bottoms_001",
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
         "InGameKey":"AvatarSuit_1004230000_Bottoms_001",
         "ID":4001,
         "TagId":["pkm_name_tag_663","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Bottoms_001",
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
         "InGameKey":"AvatarSuit_1004240000_Bottoms_001",
         "ID":4002,
         "TagId":["pkm_name_tag_143","","","","","","","","",""]
@@ -2076,55 +2076,55 @@
         "TagId":["pkm_name_tag_558","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004220000_Hands_001",
+        "MsKey":"AvatarSuit_1004220000_Hands_Common_001",
         "InGameKey":"AvatarSuit_1004220000_Hands_001",
         "ID":4004,
         "TagId":["pkm_name_tag_558","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarSuit_1004210000_Head_001",
         "ID":4005,
         "TagId":["pkm_name_tag_830","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarSuit_1004220000_Head_001",
         "ID":4006,
         "TagId":["pkm_name_tag_558","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarSuit_1004230000_Head_001",
         "ID":4007,
         "TagId":["pkm_name_tag_663","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Socks_001",
+        "MsKey":"AvatarSuit_1004210000_Socks_Common_001",
         "InGameKey":"AvatarSuit_1004210000_Socks_001",
         "ID":4008,
         "TagId":["pkm_name_tag_830","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Socks_001",
+        "MsKey":"AvatarSuit_1004210000_Socks_Common_001",
         "InGameKey":"AvatarSuit_1004240000_Socks_001",
         "ID":4009,
         "TagId":["pkm_name_tag_143","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarSuit_1004210000_Shoes_001",
         "ID":4010,
         "TagId":["pkm_name_tag_830","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarSuit_1004220000_Shoes_001",
         "ID":4011,
         "TagId":["pkm_name_tag_558","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarSuit_1004240000_Shoes_001",
         "ID":4012,
         "TagId":["pkm_name_tag_143","","","","","","","","",""]
@@ -2136,7 +2136,7 @@
         "TagId":["pkm_name_tag_845","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarSuit_1004250000_Shoes_001",
         "ID":4014,
         "TagId":["pkm_name_tag_845","","","","","","","","",""]
@@ -2148,13 +2148,13 @@
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004014407_001",
+        "MsKey":"AvatarSuit_1004014407_Common_001",
         "InGameKey":"AvatarSuit_1004014407_001",
         "ID":4019,
         "TagId":["pkm_name_tag_079","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004014407_001",
+        "MsKey":"AvatarSuit_1004014407_Common_001",
         "InGameKey":"AvatarSuit_1004014107_001",
         "ID":4041,
         "TagId":["pkm_name_tag_008","","","","","","","","",""]
@@ -2184,7 +2184,7 @@
         "TagId":["pkm_name_tag_830","","","","","","","","",""]
     },
     {
-        "MsKey":"PkmAvatar_1006008002_001",
+        "MsKey":"AvatarSuit_Name_6287_Common_001",
         "InGameKey":"PkmAvatar_1006008002_001",
         "ID":4046,
         "TagId":["pkm_name_tag_080","","","","","","","","",""]
@@ -2298,115 +2298,115 @@
         "TagId":["pkm_name_tag_003","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004014407_001",
+        "MsKey":"AvatarSuit_1004014407_Common_001",
         "InGameKey":"AvatarItem_4245_001",
         "ID":4245,
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004014407_001",
+        "MsKey":"AvatarSuit_1004014407_Common_001",
         "InGameKey":"AvatarItem_4246_001",
         "ID":4246,
         "TagId":["pkm_name_tag_448","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarItem_4247_001",
         "ID":4247,
         "TagId":["pkm_name_tag_700","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarItem_4248_001",
         "ID":4248,
         "TagId":["pkm_name_tag_700","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarItem_4250_001",
+        "MsKey":"AvatarItem_4250_Common_001",
         "InGameKey":"AvatarItem_4250_001",
         "ID":4250,
         "TagId":["pkm_name_tag_700","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Socks_001",
+        "MsKey":"AvatarSuit_1004210000_Socks_Common_001",
         "InGameKey":"AvatarItem_4252_001",
         "ID":4252,
         "TagId":["pkm_name_tag_700","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarItem_4253_001",
         "ID":4253,
         "TagId":["pkm_name_tag_700","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarItem_4254_001",
         "ID":4254,
         "TagId":["pkm_name_tag_001","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarItem_4255_001",
         "ID":4255,
         "TagId":["pkm_name_tag_001","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Bottoms_001",
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
         "InGameKey":"AvatarItem_4257_001",
         "ID":4257,
         "TagId":["pkm_name_tag_001","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarItem_4258_001",
         "ID":4258,
         "TagId":["pkm_name_tag_001","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarItem_4259_001",
         "ID":4259,
         "TagId":["pkm_name_tag_282","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarItem_4260_001",
         "ID":4260,
         "TagId":["pkm_name_tag_282","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Top_001",
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
         "InGameKey":"AvatarItem_4261_001",
         "ID":4261,
         "TagId":["pkm_name_tag_282","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Bottoms_001",
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
         "InGameKey":"AvatarItem_4262_001",
         "ID":4262,
         "TagId":["pkm_name_tag_282","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarItem_4263_001",
         "ID":4263,
         "TagId":["pkm_name_tag_282","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Socks_001",
+        "MsKey":"AvatarSuit_1004210000_Socks_Common_001",
         "InGameKey":"AvatarItem_4264_001",
         "ID":4264,
         "TagId":["pkm_name_tag_282","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarItem_4265_001",
         "ID":4265,
         "TagId":["pkm_name_tag_079","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarItem_4266_001",
         "ID":4266,
         "TagId":["pkm_name_tag_079","","","","","","","","",""]
@@ -2418,55 +2418,55 @@
         "TagId":["pkm_name_tag_079","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Socks_001",
+        "MsKey":"AvatarSuit_1004210000_Socks_Common_001",
         "InGameKey":"AvatarItem_4268_001",
         "ID":4268,
         "TagId":["pkm_name_tag_079","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarItem_4269_001",
         "ID":4269,
         "TagId":["pkm_name_tag_079","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004240000_001",
+        "MsKey":"AvatarSuit_1004240000_Common_001",
         "InGameKey":"AvatarItem_4270_001",
         "ID":4270,
         "TagId":["pkm_name_tag_242","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Head_001",
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
         "InGameKey":"AvatarItem_4271_001",
         "ID":4271,
         "TagId":["pkm_name_tag_242","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Top_001",
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
         "InGameKey":"AvatarItem_4272_001",
         "ID":4272,
         "TagId":["pkm_name_tag_242","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Bottoms_001",
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
         "InGameKey":"AvatarItem_4273_001",
         "ID":4273,
         "TagId":["pkm_name_tag_242","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarItem_4250_001",
+        "MsKey":"AvatarItem_4250_Common_001",
         "InGameKey":"AvatarItem_4274_001",
         "ID":4274,
         "TagId":["pkm_name_tag_242","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Socks_001",
+        "MsKey":"AvatarSuit_1004210000_Socks_Common_001",
         "InGameKey":"AvatarItem_4275_001",
         "ID":4275,
         "TagId":["pkm_name_tag_242","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_1004210000_Shoes_001",
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
         "InGameKey":"AvatarItem_4276_001",
         "ID":4276,
         "TagId":["pkm_name_tag_242","","","","","","","","",""]
@@ -3990,7 +3990,7 @@
         "TagId":["pkm_name_tag_448","","","","","","","","",""]
     },
     {
-        "MsKey":"PkmAvatar_4814_001",
+        "MsKey":"Pkm_AvatarName_7061_Common_001",
         "InGameKey":"PkmAvatar_4814_001",
         "ID":4814,
         "TagId":["pkm_name_tag_040","","","","","","","","",""]
@@ -4284,7 +4284,7 @@
         "TagId":["pkm_name_tag_473","","","","","","","","",""]
     },
     {
-        "MsKey":"OpsEvent_Task_5030_001",
+        "MsKey":"OpsEvent_Task_5030_Common_001",
         "InGameKey":"OpsEvent_Task_5030_001",
         "ID":5030,
         "TagId":["Type_Speedster_Tag","","","","","","","","",""]
@@ -4482,7 +4482,7 @@
         "TagId":["Type_Speedster_Tag","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarItem_4250_001",
+        "MsKey":"AvatarItem_4250_Common_001",
         "InGameKey":"AvatarItem_Name_5377_001",
         "ID":5377,
         "TagId":["pkm_name_tag_001","","","","","","","","",""]
@@ -4824,7 +4824,7 @@
         "TagId":["code_no_46002","","","","","","","","",""]
     },
     {
-        "MsKey":"Avatar_Frame_Source_5485_001",
+        "MsKey":"Avatar_Frame_Source_7340_Common_001",
         "InGameKey":"Avatar_Frame_Source_5485_001",
         "ID":5485,
         "TagId":["pkm_name_tag_038_2","","","","","","","","",""]
@@ -4902,6 +4902,84 @@
         "TagId":["pkm_name_tag_720","","","","","","","","",""]
     },
     {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5551_001",
+        "ID":5551,
+        "TagId":["pkm_name_tag_884","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5552_001",
+        "ID":5552,
+        "TagId":["pkm_name_tag_708","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5553_001",
+        "ID":5553,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5554_001",
+        "ID":5554,
+        "TagId":["pkm_name_tag_679","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5555_001",
+        "ID":5555,
+        "TagId":["pkm_name_tag_680","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5556_001",
+        "ID":5556,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5557_001",
+        "ID":5557,
+        "TagId":["pkm_name_tag_653","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5558_001",
+        "ID":5558,
+        "TagId":["pkm_name_tag_654","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5559_001",
+        "ID":5559,
+        "TagId":["pkm_name_tag_655","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5560_001",
+        "ID":5560,
+        "TagId":["pkm_name_tag_183","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5561_001",
+        "ID":5561,
+        "TagId":["pkm_name_tag_184","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5562_001",
+        "ID":5562,
+        "TagId":["pkm_name_tag_196","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Name_Common_001",
+        "InGameKey":"Pkm_Name_5563_001",
+        "ID":5563,
+        "TagId":["pkm_name_tag_794","","","","","","","","",""]
+    },
+    {
         "MsKey":"Avatar_ItemName_5588_001",
         "InGameKey":"Avatar_ItemName_5588_001",
         "ID":5588,
@@ -4960,6 +5038,12 @@
         "InGameKey":"Tutorial_Dialog_Text_435_002",
         "ID":5631,
         "TagId":["pkm_name_tag_145","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Banner_Title_5665_001",
+        "InGameKey":"Banner_Title_5665_001",
+        "ID":5665,
+        "TagId":["pkm_name_tag_006","","","","","","","","",""]
     },
     {
         "MsKey":"Tutorial_NPCDialog_10001_1_002",
@@ -5226,7 +5310,7 @@
         "TagId":["pkm_name_tag_144","","","","","","","","",""]
     },
     {
-        "MsKey":"Tutorial_Dialog_Text_929_001",
+        "MsKey":"Tutorial_Dialog_Text_929_Common_001",
         "InGameKey":"Tutorial_Task_Desc_6_002",
         "ID":6247,
         "TagId":["pkm_name_tag_144","","","","","","","","",""]
@@ -5322,7 +5406,7 @@
         "TagId":["pkm_name_tag_144","","","","","","","","",""]
     },
     {
-        "MsKey":"AvatarSuit_Name_6286_001",
+        "MsKey":"Avatar_ItemName_6203_Common_001",
         "InGameKey":"AvatarSuit_Name_6286_001",
         "ID":6286,
         "TagId":["pkm_name_tag_038_2","","","","","","","","",""]
@@ -5358,7 +5442,7 @@
         "TagId":["pkm_name_tag_807","pkm_name_tag_820","","","","","","","",""]
     },
     {
-        "MsKey":"Pkm_Avatar_Name_6360_001",
+        "MsKey":"Pkm_Avatar_Name_6360_Common_001",
         "InGameKey":"Pkm_Avatar_Name_6360_001",
         "ID":6360,
         "TagId":["pkm_name_tag_094","","","","","","","","",""]
@@ -5386,6 +5470,18 @@
         "InGameKey":"Pkm_Avatar_Name_6417_001",
         "ID":6417,
         "TagId":["pkm_name_tag_025","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_6418_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_6418_001",
+        "ID":6418,
+        "TagId":["pkm_name_tag_558","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_6418_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_6419_001",
+        "ID":6419,
+        "TagId":["pkm_name_tag_242","","","","","","","","",""]
     },
     {
         "MsKey":"Pkm_Avatar_Name_6415_Common_001",
@@ -5520,19 +5616,19 @@
         "TagId":["pkm_name_tag_094","","","","","","","","",""]
     },
     {
-        "MsKey":"OpsEvent_Task_5030_001",
+        "MsKey":"OpsEvent_Task_5030_Common_001",
         "InGameKey":"OpsEvents_TaskDesc_6477_001",
         "ID":6478,
         "TagId":["Type_Supporter_Tag","","","","","","","","",""]
     },
     {
-        "MsKey":"OpsEvent_Task_5030_001",
+        "MsKey":"OpsEvent_Task_5030_Common_001",
         "InGameKey":"OpsEvents_TaskDesc_6478_001",
         "ID":6479,
         "TagId":["Type_All-Rounder_Tag","","","","","","","","",""]
     },
     {
-        "MsKey":"OpsEvent_Task_5030_001",
+        "MsKey":"OpsEvent_Task_5030_Common_001",
         "InGameKey":"OpsEvents_TaskDesc_6479_001",
         "ID":6480,
         "TagId":["Type_Attacker_Tag","","","","","","","","",""]
@@ -5712,7 +5808,7 @@
         "TagId":["pkm_name_tag_763","","","","","","","","",""]
     },
     {
-        "MsKey":"OpsEvent_Task_5030_001",
+        "MsKey":"OpsEvent_Task_5030_Common_001",
         "InGameKey":"OpsEvents_TaskName_6629_001",
         "ID":6629,
         "TagId":["Type_Defender_Tag","","","","","","","","",""]
@@ -6006,6 +6102,42 @@
         "TagId":["pkm_name_tag_068","","","","","","","","",""]
     },
     {
+        "MsKey":"OpsEvents_Desc_7015_001",
+        "InGameKey":"OpsEvents_Desc_7015_001",
+        "ID":7016,
+        "TagId":["pkm_name_tag_845","pkm_name_tag_845","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_Tips_7015_001",
+        "InGameKey":"OpsEvents_Tips_7015_001",
+        "ID":7017,
+        "TagId":["pkm_name_tag_845","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_Desc_7023_001",
+        "InGameKey":"OpsEvents_Desc_7023_001",
+        "ID":7024,
+        "TagId":["pkm_name_tag_720","pkm_name_tag_720","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_Title_7028_001",
+        "InGameKey":"OpsEvents_Title_7028_001",
+        "ID":7028,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_Desc_7028_001",
+        "InGameKey":"OpsEvents_Desc_7028_001",
+        "ID":7029,
+        "TagId":["pkm_name_tag_720","pkm_name_tag_720","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_Desc_7031_001",
+        "InGameKey":"OpsEvents_Desc_7031_001",
+        "ID":7032,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
         "MsKey":"PkmAvatar_1006012203_001",
         "InGameKey":"Pkm_Avatar_Name_7036_001",
         "ID":7037,
@@ -6028,6 +6160,60 @@
         "InGameKey":"OpsEvents_Task_Desc_7051_001",
         "ID":7051,
         "TagId":["pkm_name_tag_479","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_AvatarName_7057_Common_001",
+        "InGameKey":"Pkm_AvatarName_7057_001",
+        "ID":7057,
+        "TagId":["pkm_name_tag_282","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_AvatarName_7058_Common_001",
+        "InGameKey":"Pkm_AvatarName_7058_001",
+        "ID":7058,
+        "TagId":["pkm_name_tag_473","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmAvatar_1006012203_001",
+        "InGameKey":"Pkm_AvatarName_7059_001",
+        "ID":7059,
+        "TagId":["pkm_name_tag_025","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmAvatar_4812_Common_001",
+        "InGameKey":"Pkm_AvatarName_7060_001",
+        "ID":7060,
+        "TagId":["pkm_name_tag_815","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_AvatarName_7061_Common_001",
+        "InGameKey":"Pkm_AvatarName_7061_001",
+        "ID":7061,
+        "TagId":["pkm_name_tag_143","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_AvatarName_7057_Common_001",
+        "InGameKey":"Pkm_AvatarName_7062_001",
+        "ID":7062,
+        "TagId":["pkm_name_tag_242","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_AvatarName_7057_Common_001",
+        "InGameKey":"Pkm_AvatarName_7063_001",
+        "ID":7063,
+        "TagId":["pkm_name_tag_763","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_Task_Tips_7077_001",
+        "InGameKey":"OpsEvents_Task_Tips_7077_001",
+        "ID":7077,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Banner_Desc_7086_001",
+        "InGameKey":"Banner_Desc_7086_001",
+        "ID":7087,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
     },
     {
         "MsKey":"Error_Code_Number_Common_001",
@@ -6072,6 +6258,456 @@
         "TagId":["pkm_name_tag_445","","","","","","","","",""]
     },
     {
+        "MsKey":"Pkm_Avatar_Name_7131_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7131_001",
+        "ID":7131,
+        "TagId":["pkm_name_tag_807","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7132_001",
+        "InGameKey":"Pkm_Avatar_Name_7132_001",
+        "ID":7132,
+        "TagId":["pkm_name_tag_068","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7131_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7133_001",
+        "ID":7133,
+        "TagId":["pkm_name_tag_845","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7134_001",
+        "InGameKey":"Pkm_Avatar_Name_7134_001",
+        "ID":7134,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7131_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7135_001",
+        "ID":7135,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7136_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7136_001",
+        "ID":7136,
+        "TagId":["pkm_name_tag_359","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7131_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7137_001",
+        "ID":7137,
+        "TagId":["pkm_name_tag_763","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7131_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7138_001",
+        "ID":7138,
+        "TagId":["pkm_name_tag_040","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7139_001",
+        "InGameKey":"Pkm_Avatar_Name_7139_001",
+        "ID":7139,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7140_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7140_001",
+        "ID":7140,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7140_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7141_001",
+        "ID":7141,
+        "TagId":["pkm_name_tag_080","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7142_001",
+        "InGameKey":"Pkm_Avatar_Name_7142_001",
+        "ID":7142,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7136_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7143_001",
+        "ID":7143,
+        "TagId":["pkm_name_tag_242","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7144_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7144_001",
+        "ID":7144,
+        "TagId":["pkm_name_tag_040","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmAvatar_1006028202_001",
+        "InGameKey":"Pkm_Avatar_Name_7145_001",
+        "ID":7145,
+        "TagId":["pkm_name_tag_700","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7146_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7146_001",
+        "ID":7146,
+        "TagId":["pkm_name_tag_658","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7146_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7147_001",
+        "ID":7147,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7148_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7148_001",
+        "ID":7148,
+        "TagId":["pkm_name_tag_445","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_AvatarName_7057_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7149_001",
+        "ID":7149,
+        "TagId":["pkm_name_tag_359","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7150_001",
+        "InGameKey":"Pkm_Avatar_Name_7150_001",
+        "ID":7150,
+        "TagId":["pkm_name_tag_448","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7151_001",
+        "InGameKey":"Pkm_Avatar_Name_7151_001",
+        "ID":7151,
+        "TagId":["pkm_name_tag_068","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7146_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7152_001",
+        "ID":7152,
+        "TagId":["pkm_name_tag_724","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7146_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7153_001",
+        "ID":7153,
+        "TagId":["pkm_name_tag_038_2","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7154_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7154_001",
+        "ID":7154,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7148_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7155_001",
+        "ID":7155,
+        "TagId":["pkm_name_tag_003","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7144_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7156_001",
+        "ID":7156,
+        "TagId":["pkm_name_tag_830","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Avatar_Name_7144_Common_001",
+        "InGameKey":"Pkm_Avatar_Name_7157_001",
+        "ID":7157,
+        "TagId":["pkm_name_tag_815","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004240000_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7187_001",
+        "ID":7187,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7188_001",
+        "ID":7188,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7189_001",
+        "ID":7189,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_1004016605_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7190_001",
+        "ID":7190,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7191_001",
+        "ID":7191,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004240000_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7192_001",
+        "ID":7192,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7193_001",
+        "ID":7193,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_1004016605_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7194_001",
+        "ID":7194,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7195_001",
+        "ID":7195,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7196_001",
+        "ID":7196,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004240000_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7201_001",
+        "ID":7201,
+        "TagId":["pkm_name_tag_763","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7202_001",
+        "ID":7202,
+        "TagId":["pkm_name_tag_763","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_1004016614_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7203_001",
+        "ID":7203,
+        "TagId":["pkm_name_tag_763","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_1004016605_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7204_001",
+        "ID":7204,
+        "TagId":["pkm_name_tag_763","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7205_001",
+        "ID":7205,
+        "TagId":["pkm_name_tag_763","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004240000_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7211_001",
+        "ID":7211,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7212_001",
+        "ID":7212,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_1004016614_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7213_001",
+        "ID":7213,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004240000_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7214_001",
+        "ID":7214,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7215_001",
+        "ID":7215,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Top_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7216_001",
+        "ID":7216,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_4250_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7217_001",
+        "ID":7217,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Bottoms_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7218_001",
+        "ID":7218,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7219_001",
+        "ID":7219,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004240000_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7220_001",
+        "ID":7220,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Head_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7221_001",
+        "ID":7221,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_1004016614_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7222_001",
+        "ID":7222,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarItem_4250_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7223_001",
+        "ID":7223,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Socks_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7224_001",
+        "ID":7224,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004210000_Shoes_Common_001",
+        "InGameKey":"Avatar_Suit_Name_7225_001",
+        "ID":7225,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_TypeName_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_7238_001",
+        "ID":7238,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_Common_Desc_001",
+        "InGameKey":"PkmUniteLicense_Desc_7238_001",
+        "ID":7239,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"FashChat_Pkm_Common_001",
+        "InGameKey":"Chat_Flash_Pkm_7238_001",
+        "ID":7240,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_TypeName_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_7241_001",
+        "ID":7241,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_Common_Desc_001",
+        "InGameKey":"PkmUniteLicense_Desc_7241_001",
+        "ID":7242,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"FashChat_Pkm_Common_001",
+        "InGameKey":"Chat_Flash_Pkm_7241_001",
+        "ID":7243,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_TypeName_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_7244_001",
+        "ID":7244,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_Common_Desc_001",
+        "InGameKey":"PkmUniteLicense_Desc_7244_001",
+        "ID":7245,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"FashChat_Pkm_Common_001",
+        "InGameKey":"Chat_Flash_Pkm_7244_001",
+        "ID":7246,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_7247_001",
+        "ID":7247,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Desc_Common_001",
+        "InGameKey":"PkmUniteLicense_Desc_7247_001",
+        "ID":7248,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_7249_001",
+        "ID":7249,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Desc_Common_001",
+        "InGameKey":"PkmUniteLicense_Desc_7249_001",
+        "ID":7250,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_7251_001",
+        "ID":7251,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Desc_Common_001",
+        "InGameKey":"PkmUniteLicense_Desc_7251_001",
+        "ID":7252,
+        "TagId":["pkm_name_tag_709","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Avatar_Frame_Source_7338_Common_001",
+        "InGameKey":"Avatar_Frame_Source_7338_001",
+        "ID":7338,
+        "TagId":["pkm_name_tag_807","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Avatar_Frame_Source_7339_001",
+        "InGameKey":"Avatar_Frame_Source_7339_001",
+        "ID":7339,
+        "TagId":["pkm_name_tag_700","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Avatar_Frame_Source_7340_Common_001",
+        "InGameKey":"Avatar_Frame_Source_7340_001",
+        "ID":7340,
+        "TagId":["pkm_name_tag_282","","","","","","","","",""]
+    },
+    {
         "MsKey":"Avatar_Frame_Source_7343_001",
         "InGameKey":"Avatar_Frame_Source_7343_001",
         "ID":7343,
@@ -6100,5 +6736,335 @@
         "InGameKey":"Tutorial_TaskDesc_6435_002",
         "ID":7368,
         "TagId":["code_no_8","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Return_Rewards_Title_7407_001",
+        "InGameKey":"System_Return_Rewards_Title_7407_001",
+        "ID":7407,
+        "TagId":["pkm_name_tag_025","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Return_Rewards_Desc_7407_001",
+        "InGameKey":"System_Return_Rewards_Desc_7407_001",
+        "ID":7408,
+        "TagId":["pkm_name_tag_025","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Skill_Desc_7441_001",
+        "InGameKey":"Pkm_Skill_Desc_7441_001",
+        "ID":7441,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Skill_Desc_7453_001",
+        "InGameKey":"Pkm_Skill_Desc_7453_001",
+        "ID":7453,
+        "TagId":["pkm_name_tag_720","pkm_name_tag_720","pkm_name_tag_720","pkm_name_tag_720","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_Banner_Content_7619_001",
+        "InGameKey":"OpsEvents_Banner_Content_7619_001",
+        "ID":7619,
+        "TagId":["pkm_name_tag_663","pkm_name_tag_242","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillDesc_7632_001",
+        "InGameKey":"Pkm_SkillDesc_7632_001",
+        "ID":7632,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillDesc_7633_001",
+        "InGameKey":"Pkm_SkillDesc_7633_001",
+        "ID":7633,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillName_7634_001",
+        "InGameKey":"Pkm_SkillName_7634_001",
+        "ID":7634,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillName_7635_001",
+        "InGameKey":"Pkm_SkillName_7635_001",
+        "ID":7635,
+        "TagId":["pkm_name_tag_720","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillName_7636_001",
+        "InGameKey":"Pkm_SkillName_7636_001",
+        "ID":7636,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillName_7637_001",
+        "InGameKey":"Pkm_SkillName_7637_001",
+        "ID":7637,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Avatar_Frame_Source_7338_Common_001",
+        "InGameKey":"Avatar_Frame_Source_8044_001",
+        "ID":8044,
+        "TagId":["pkm_name_tag_845","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillDes_3_Lucario_002",
+        "InGameKey":"Pkm_SkillDes_3_Lucario_002",
+        "ID":8052,
+        "TagId":["pkm_name_tag_448","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievements_Desc_8075_001",
+        "InGameKey":"System_Achievements_Desc_8075_001",
+        "ID":8075,
+        "TagId":["pkm_name_tag_145","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievements_Desc_8076_001",
+        "InGameKey":"System_Achievements_Desc_8076_001",
+        "ID":8076,
+        "TagId":["pkm_name_tag_479","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievements_Desc_8078_001",
+        "InGameKey":"System_Achievements_Desc_8078_001",
+        "ID":8078,
+        "TagId":["pkm_name_tag_834","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievements_Name_8098_001",
+        "InGameKey":"System_Achievements_Name_8098_001",
+        "ID":8098,
+        "TagId":["pkm_name_tag_834","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievements_Name_8118_001",
+        "InGameKey":"System_Achievements_Name_8118_001",
+        "ID":8118,
+        "TagId":["pkm_name_tag_834","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievements_Name_8138_001",
+        "InGameKey":"System_Achievements_Name_8138_001",
+        "ID":8138,
+        "TagId":["pkm_name_tag_834","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemName_8854_001",
+        "InGameKey":"OpsEvents_ItemName_8854_001",
+        "ID":8854,
+        "TagId":["pkm_name_tag_341","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8854_001",
+        "InGameKey":"OpsEvents_ItemDesc_8854_001",
+        "ID":8855,
+        "TagId":["pkm_name_tag_341","","","","","","","","",""]
+    },
+    {
+        "MsKey":"AvatarSuit_1004014407_Common_001",
+        "InGameKey":"OpsEvents_ItemName_8858_001",
+        "ID":8858,
+        "TagId":["pkm_name_tag_341","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Avatar_Frame_Desc_8864_001",
+        "InGameKey":"Avatar_Frame_Desc_8864_001",
+        "ID":8864,
+        "TagId":["pkm_name_tag_448","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Avatar_Frame_Desc_8865_001",
+        "InGameKey":"Avatar_Frame_Desc_8865_001",
+        "ID":8865,
+        "TagId":["pkm_name_tag_149","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_TypeName_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_8866_001",
+        "ID":8866,
+        "TagId":["pkm_name_tag_884","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_Common_Desc_001",
+        "InGameKey":"PkmUniteLicense_Desc_8866_001",
+        "ID":8867,
+        "TagId":["pkm_name_tag_884","","","","","","","","",""]
+    },
+    {
+        "MsKey":"FashChat_Pkm_Common_001",
+        "InGameKey":"Chat_Flash_Pkm_8866_001",
+        "ID":8868,
+        "TagId":["pkm_name_tag_884","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_TypeName_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_8869_001",
+        "ID":8869,
+        "TagId":["pkm_name_tag_184","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmTicket_Common_Desc_001",
+        "InGameKey":"PkmUniteLicense_Desc_8869_001",
+        "ID":8870,
+        "TagId":["pkm_name_tag_184","","","","","","","","",""]
+    },
+    {
+        "MsKey":"FashChat_Pkm_Common_001",
+        "InGameKey":"Chat_Flash_Pkm_8869_001",
+        "ID":8871,
+        "TagId":["pkm_name_tag_184","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_8872_001",
+        "ID":8872,
+        "TagId":["pkm_name_tag_884","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Desc_Common_001",
+        "InGameKey":"PkmUniteLicense_Desc_8872_001",
+        "ID":8873,
+        "TagId":["pkm_name_tag_884","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Common_001",
+        "InGameKey":"PkmUniteLicense_Name_8874_001",
+        "ID":8874,
+        "TagId":["pkm_name_tag_184","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Desc_Common_001",
+        "InGameKey":"PkmUniteLicense_Desc_8874_001",
+        "ID":8875,
+        "TagId":["pkm_name_tag_184","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8891_001",
+        "InGameKey":"OpsEvents_ItemDesc_8891_001",
+        "ID":8892,
+        "TagId":["pkm_name_tag_079","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8896_001",
+        "InGameKey":"OpsEvents_ItemDesc_8896_001",
+        "ID":8897,
+        "TagId":["pkm_name_tag_079","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8899_Common_001",
+        "InGameKey":"OpsEvents_ItemDesc_8899_001",
+        "ID":8899,
+        "TagId":["Type_Supporter_Tag","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8899_Common_001",
+        "InGameKey":"OpsEvents_ItemDesc_8900_001",
+        "ID":8900,
+        "TagId":["Type_All-Rounder_Tag","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8899_Common_001",
+        "InGameKey":"OpsEvents_ItemDesc_8901_001",
+        "ID":8901,
+        "TagId":["Type_Speedster_Tag","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8899_Common_001",
+        "InGameKey":"OpsEvents_ItemDesc_8902_001",
+        "ID":8902,
+        "TagId":["Type_Defender_Tag","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillDes_9174_002",
+        "InGameKey":"Pkm_SkillDes_9174_002",
+        "ID":9174,
+        "TagId":["pkm_name_tag_094","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Common_001",
+        "InGameKey":"Pkm_UniteLicense_Name_9382_001",
+        "ID":9382,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"PkmUniteLicense_5013_Desc_Common_001",
+        "InGameKey":"Pkm_UniteLicense_Desc_9382_001",
+        "ID":9383,
+        "TagId":["pkm_name_tag_820","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvents_ItemDesc_8899_Common_001",
+        "InGameKey":"OpsEvents_ItemDesc_9384_001",
+        "ID":9384,
+        "TagId":["Type_Attacker_Tag","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievement_Title_9460_Common_001",
+        "InGameKey":"System_Achievement_Title_9460_001",
+        "ID":9460,
+        "TagId":["pkm_name_tag_658","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievement_Title_9461_Common_001",
+        "InGameKey":"System_Achievement_Title_9461_001",
+        "ID":9461,
+        "TagId":["pkm_name_tag_658","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievement_Title_9462_Common_001",
+        "InGameKey":"System_Achievement_Title_9462_001",
+        "ID":9462,
+        "TagId":["pkm_name_tag_658","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievement_Title_9460_Common_001",
+        "InGameKey":"System_Achievement_Title_9504_001",
+        "ID":9504,
+        "TagId":["pkm_name_tag_845","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievement_Title_9461_Common_001",
+        "InGameKey":"System_Achievement_Title_9505_001",
+        "ID":9505,
+        "TagId":["pkm_name_tag_845","","","","","","","","",""]
+    },
+    {
+        "MsKey":"System_Achievement_Title_9462_Common_001",
+        "InGameKey":"System_Achievement_Title_9506_001",
+        "ID":9506,
+        "TagId":["pkm_name_tag_845","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_SkillDesc_9594_003",
+        "InGameKey":"Pkm_SkillDesc_9594_003",
+        "ID":9594,
+        "TagId":["pkm_name_tag_448","","","","","","","","",""]
+    },
+    {
+        "MsKey":"OpsEvent_Task_5030_Common_001",
+        "InGameKey":"OpsEvents_TaskName_9602_001",
+        "ID":9602,
+        "TagId":["Type_Speedster_Tag","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Battle_Map_Help_Statium_Desc2_002",
+        "InGameKey":"Battle_Map_Help_Statium_Desc2_002",
+        "ID":9659,
+        "TagId":["pkm_name_tag_145","","","","","","","","",""]
+    },
+    {
+        "MsKey":"Battle_Map_Help_Desc_9660_001",
+        "InGameKey":"Battle_Map_Help_Desc_9660_001",
+        "ID":9660,
+        "TagId":["pkm_name_tag_479","pkm_name_tag_145","pkm_name_tag_479","","","","","","",""]
+    },
+    {
+        "MsKey":"Pkm_Skill_Desc_7436_004",
+        "InGameKey":"Pkm_Skill_Desc_7436_004",
+        "ID":9768,
+        "TagId":["pkm_name_tag_681","","","","","","","","",""]
     }
 ]

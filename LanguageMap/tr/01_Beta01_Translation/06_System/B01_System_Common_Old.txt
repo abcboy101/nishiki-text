@@ -1,0 +1,938 @@
+FriendSys_GameMode	{0} vs {1}
+Lobby_Rank_000	Sıralamalar
+MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	Bu sezon sona erdi.
+TalentGrowthPageTitle_001	İlerleme
+MATCHROOM_MODE_RACE_MATCH_MACHINE	Standart Maç: CPU Maçı
+Friend_AddFriend_AgreeAll_001	Tümünü Kabul Et
+NS_AdjustBranch_001	Yol Ayarları
+TalentGrowthUSkillLearningPanelTitle2	Pokémon <color=#f6f5bf>Unite Hareketi'ni</color> öğrenir.
+EnrtyCard_Empty_Battle_001	Maç bulunamadı.
+Login_btnLogout	Çıkış Yap
+Role_Equip_Oper_Equio_CancleAndExit	Hayır (Dolaptan Ayrıl)
+Profile_Tab3	Portrait Frame
+TrainnerInfo_PlayerInfo_1	Profil
+BattleInfo_2	Maç Geçmişi
+FriendSys_SendAddFriendMsgSucc	Arkadaşlık isteği gönderildi.
+NS_INPUT	Giriş
+Common_AnyToContinue_001	Devam etmek için ekrana dokunun.
+RewardGain_UsePromp	Hemen Aç
+Settings_Audio_Broadcast_001	Sunucu
+PokemonBox_Flexible	Hareketlilik
+RankMatch_SeasonAward_Tips_001	Sezon Ödülleri
+BattleSettings_Control_SkillLock_HeadIcon	Simge
+InBattle_Retry	Bağlanılıyor...
+OUTSIDEBAG_USE_SUCCESS_TIPS	Kullanılan eşya(lar).
+Pokemon_BattleStatus_Miss_001	Iska
+Settings_MainTitle_001	Ayarlar
+TalentGrowthSkillToggleText	Hareketler
+RankMatch_RankedDivisionInfo_Title_001	Rütbeler Hakkında
+Trainer_Avatar_Name_1	Moda
+Setting_LanguageSet	Dil
+Settings_System_Display_001	Ekran Görünümü
+RoleCreate_Card	Registration Complete
+OutSideBag_SellTab	Sat:
+SeverupdateTips_txt	Sunucu güncellendi. Lütfen oyunu yeniden başlatın.
+matchroomrank_MasterScoreRankTxt	Dünya Sıralaması: {0}
+BattleSettings_Control_Camera_Touch	Kaydır
+Operation_Pkm_LookUp_001	Pokémon Bilgisi
+Friend_InviteToRoom_Invite_001	Davet
+Mail_PleaseSelectMail	Listeden görüntülenecek bir mesaj seçin.
+RoleCreate_Personal_Clothes_1	Mor Unite Seti
+RoleCreate_Personal_Clothes_0	Turuncu Unite Seti
+InBatlle_FinalStretchTips_001	Son Düzlük
+Mail_SendTime_Today	Bugün
+Setting_LanguageChangeTips	Seçili dile geçmek istiyor musunuz? Yeni dil: {0}. Oyun yeniden başlayacak.
+TrainingGM_Monster	Vahşi Pokémon
+BattleSettings_Control_CancelMode_Basic	Simgeye kaydır (Varsayılan)
+OutSideBag_SellTip2	Eşya satılsın mı?
+Operation_System_Owned_001	Sahipsin
+Profile_IDText_001	Eğitmen Kimliği:
+HeroSelection_Lock	Onayla
+Lobby_Search_InputRoomNum	Lobi Kimliği Girin
+FriendSys_OnGame	Maçta
+Settings_UIFrame_Low_001	Düşük
+BattleSettings_Control_Cursor_TouchPos	Dokunma konumuna taşıyın (kaydırma kontrolleri için)
+MATCHING_MATCH_CANCEL	Eşleştirmeyi iptal et
+Tutorial_GuideDialogue_Tutorial2_Lane_3	Alt Yol
+Lobby_BattleExitAbnormallyContent_Normal	Connection error. Please try again later.
+TrainingGM_EnemyName	Antrenman Partneri
+TalentGrowthLevelTip	<size=38>{0}</size>. Sv.
+Settlement_Return	Ana Menü
+Login_Auth_Fail	Giriş bilgileriniz zaman aşımına uğradı. Lütfen tekrar oturum açın.
+Shop_PreOff	Sale Ending Soon
+MATCHROOM_TRANSFER_ROOM	Takım Liderini Değiştirin
+Ranking_Pokemon	Pokémon Sıralamaları
+BattleSettings_Control_HeadLock	Kilitlenme Simgesi
+Chat_Page_Block_Cancel_002	Sesi Aç
+Common_Pokemon_Text_1	Pokémon
+Tutorial_GuideDialogue_Tutorial2_Lane_2	Merkez Bölge
+Ranking_Scoring	Skor Sıralamaları
+FriendSys_TargetInTeam	Oyuncu zaten lobide.
+TrainingGM_CDZero	Hareket Dolum Süreleri
+PokemonBox_FollowBtn	Favori Yap
+MATCHROOM_CHANGE_MAP	Haritayı Değiştir
+Ranking_Winning	Galibiyet Serisi Sıralamaları
+FriendSys_GameFiend	Oyunda
+Operation_System_Buy_001	Al
+Hud_BufferEffectSuppressive	Bağlı
+GMDPS_PhyDmg	Temel saldırı hasarı:
+Growth_Path_Evolution_001	Evrim
+MATCHROOM_QUITE_ROOM_CONFRIM	Lobiden ayrılmak istiyor musunuz?
+SkillBranch_NoPokemon	<color=red>Önce Pokémon’un Unite lisansını almalısınız.</color>
+Common_Defend_4	Savunma
+Ranking_PMRanking_WinNumTitle_001	Galibiyet Sayısı
+FriendSys_InviteSucc	Takım isteği gönderildi.
+GMDPS_TotalDmg	Toplam hasar:
+Settings_Audio_BroadcastVolume_001	Sunucu Sesi
+Common_Attack_3	Saldırı
+TrainingGM_OpenAI	Saldırılar Açık/Kapalı
+RoleCreate_Step2Title	<color=#FE9A2D>Yüzünüzü</color> seçin.
+FriendSys_InviteNone	Arkadaşlık isteğiniz yok.
+BATTLE_SETTINGWIDGET_HIGHT	High Quality
+MATCHROOM_BACKTO_ROOM_TITLE	Eşleştirme başlamadı.
+TrainnerInfo_Positive_Title_001	Özel
+Mail_Delete	Sil
+BattleSettings_Control_TargetSelectClosest	En Yakın
+TrainingGM_EnemyPokemon	Rakip Pokémon
+HeldItem_Recommend_Text2	Önerilir
+Settlement_DataView_DataSelection_TotalData_001	Skor
+BattleSettings_HandleMargin	Hareket Paneli Yerleştirme (Yatay)
+HeadFrame_Type_All0	Tümü
+Operation_System_EstimatedGet_001	Total Sale Amount
+TalentGrowthMutexLearningPanelTitle2	Pokémon aşağıdaki iki hareketi sizin seçtiğiniz sırayla öğrenebilir.
+TalentGrowthMutexLearningPanelTitle1	<size=48>{0}</size>. Sv., <size=48>{1}</size>. Sv.
+FriendSys_GameStartXXTimeAgo	Maç başladıktan sonra geçen süre: {0}
+Common_Replace_Pokemon_001	Pokémon değiştir
+TrainnerInfo_FriendShip_001	Dostluk Maçı
+Chat_Page_AddFriend1	Arkadaş Ekle
+CommonTip_ConLost	Bağlantı kesildi.
+Energy_Lottery_AllPrizes	Ödülleri Gör
+FriendSys_IDSearchPlayerResults	Eğitmen Kimliği {0} olan oyuncular
+Settle_Accounts_SumAll_001	Toplam
+BattleSettings_Control_Camera_Joystick	Çubuk
+BattleSettings_Control_SkillLock_Basic	Hareket Paneli
+DebrisShop_PokemonDebrisDeficiency	Yeterli Hologiysi bileti yok.
+FriendSys_TeamAdmissionCheck	Takıma Katılma İsteğini Kabul Et
+OutSideBag_EmptyTip	Ayrıntılarını görmek için bir eşya seçin.
+Energy_BuyTips	{0}?\nKaç tane istersiniz?
+Login_Fail	Giriş yapılamadı. Lütfen internet bağlantınızı kontrol edip tekrar deneyin.
+OutSideBag_UseTip	Bu eşya kullanılamıyor.
+Trainner_Profile_001	Eğitmen Bilgisi
+TrainnerInfo_FrequentlyPokemon_001	Favori Pokémon
+Operation_System_Details_001	Seç
+BattleSettings_Control_Camera_Fast	Yüksek
+TrainnerInfo_ManMachine_001	CPU Maçı
+Friend_Status_Online_001	Çevrimiçi
+BattleSettings_Control_Cursor	Hareket Paneli Yerleştirme
+BattleSettings_Control_CancelMode_Distance	Dışarı kaydır
+HeroSelection_Moveset2_Text_2	Hareket Seti 2
+BattleSettings_Control_TargetSelectLeasthpRatio	Kalan En Düşük SP (Yüzde)
+BattleSettings_System_Brightness	Parlaklık
+Tutorial_GuideDialogue_Tutorial2_Lane_1	Üst Yol
+NS_PurchaseResultTips_Gold	<color=#ff7a32>{0}</color> yetersiz. <color=#ff7a32>{1}</color> tane daha lazım.
+Operation_System_Open_001	Açık
+Switch_SellItemNum_Confirm	{name1}? Kaç tane satmak istiyorsun?
+TrainnerInfo_SessionCnt_001	Maç Sayısı
+Common_WhiteToClose_001	Kapatmak için ekrana dokunun.
+Avatar_Fashion_Hair_001	Saç
+System_Friend_001	Arkadaşlar
+RoleCreate_Step1Title	 <color=#FE9A2D>Görünümünüzü</color> seçin.
+Role_Equip_Room_Zoom	Yakınlaştır
+Operation_System_Yes_001	Evet
+Info_Common_000	Ayrıntılar
+InBattle_Settlement_DrawTips_001	Eşitlik durumunda eşitliğe yol açan skora ilk ulaşan takım kazanır.
+Settings_Audio_Music_Volume_001	Arka Plan Müzik Sesi
+FriendSys_SearchFiend	Arkadaş Arama
+Mail_SendTime_JustNow_001	Şimdi
+FriendSys_NewFriend	Yeni Arkadaşlar
+BattlePass_Title_001	Mücadele Bileti
+NS_SaveAndQuit	Kaydet ve Ayarlardan Çık
+MATCHROOM_ROOM_KICKED_OUT	Lobiden çıkarıldınız.
+NS_SkillEnterEditMode	Hareket Setini Değiştir
+FriendSys_LastOnlineDayAgo	{0} veya daha fazla gün önce çevrimiçiydi
+TalentGrowth_ReplaceLearning_BtnText1_1	<size=30>{0}</size>. Sv.
+HeroSelection_BranchAdjust_Middle	Merkez bölgeye gideceğim!
+Lobby_BattleExitAbnormallyTitle_Normal	Maç düzgün bir şekilde sona ermedi.
+RankedMatch_ScoreDisplay_ActivePoints_001	Performans Puanı
+SYS_COPY_SUCCESS	Eğitmen Kimliği kopyalandı.
+Hud_BufferEffectSleep	Uykuda
+PokemonBox_Control	Sayı Yapma
+BattleSettings_Control_Cursor_Basic	Sabitlenmiş (Varsayılan)
+FriendSys_LastOnlineHourAgo	{0} saat önce çevrimiçiydi
+Common_Level_1	Seviye
+FriendSys_IsMatching	Eşleştirme yapılırken bir arkadaş takımı oluşturamazsınız.
+MatchRoom_Switch_btn_Add_Machine	CPU ekle
+PokemonBox_CannotSetFollow	Bu Pokémon için Unite lisansınız yok.
+TrainnerInfo_Empty_Pkm_001	Veri yok.
+FriendSys_DelFiendFreshRoom	Arkadaş listenizde olmayan oyuncuları davet edemezsiniz.
+FriendSys_AllFiend	Tümü
+AvatarPreviewTitle	Ön İzleme
+Operation_System_NextStep_001	Sonraki
+FriendSys_EnemyTeam	Rakip Takım
+MATCHROOM_CHANGE_POS_REQ	{0} yer değiştirmek istiyor.
+MATCHROOM_ROOM_STARTGAME_CONFRIM	Maç başlatılsın mı?
+NewbieChallenge_MainMission_NotFinish_Tips_001	Sürüyor
+FriendSys_Offline7DayAgo	7 gün önce çevrimiçiydi
+NewbieRewardHero_SkillDesc	Hareket Açıklaması
+HeroSelection_HeroEmptyTips	Maça katılacak bir Pokémon seçin.
+Ranking_Ranking	Sıralama
+Settings_Audio_Sound_Volume_001	Ses Efekti Düzeyi
+FriendSys_FromFriendSearch	Arkadaş Arama
+OutSideBag_Tab2	Yeni Eşyalar
+NS_Settlement_Tip2	Tekrar maç yapacak mısınız?
+OutSideBag_ItemSell_Price	Satış Fiyatı
+MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	Yeni sezon henüz başlamadı.
+NS_PlayerInfo	Takım Arkadaşı Bilgisi
+System_Mail_001	Posta
+signalCommunicate_Response	Tamam!
+OutSideBag_EmptyTip2	Eşya bulunamadı.
+Chat_Covention_Refuse_001	Reddet
+Role_Equip_Romm_Shop	Mağazalar
+MATCHROOM_MODE_PLAYGROUND_MATCH_MACHINE	Hızlı Maç: CPU Maçı
+Ranking_GetWinRate	Galibiyet Oranı
+BattleSettings_Control_TargetSelectLeasthp	Kalan En Düşük SP (Değer)
+MATCHING_SUCCESSFUL	Eşleştirme başarılı!
+Login_Disclaimer_DialogConfirm	Kabul Et
+Pokemon_SkillTag_Range_001	Bölge
+OutSideBag_Sell	Sat
+Chat_Page_Invite_Friend_001	Arkadaş Davet Et
+BattleSettings_Control_Camera	Kamera Hassasiyeti
+DebrisShop_PokemonFragment	Hologiysi Bileti Takası
+Role_Equip_Room_Goto_Beauty	Görünüm Değiştirme
+Common_HP_1	SP
+MATCHROOM_MODE_RACE_ROOM	Standart Maç: Dostluk Maçı
+Skill_CDText	Dolum Süresi:
+NS_Settlement_Tip3	Lobiye dönülsün mü?
+MATCHROOM_MODE_PLAYGROUND_MATCH	Hızlı Maç: Rastgele Maç
+FriendSys_IniviteJoinTeam	Takıma Davet Et
+Settings_Audio_Music_001	Arka Plan Müziği
+NS_HeroSortCatgLeft_001	Varsayılan
+Settings_Audio_001	Ses
+HeroSelection_SkillRcmd_ReplaceLevel	<color=red>{0}. Sv.</color>'ye ulaştığınızda bu iki hareketten birini seçebilirsiniz.
+Ranking_PMRanking_WinRateTitle_001	Galibiyet Oranı
+REVIVE_DESC_CAR_SCORE	Skor Yapılmamış Puanlar
+Common_Score_1	Skor
+Settings_Audio_Sound_001	Ses Efektleri
+BattleSettings_Control_TargetSelect	Rakip Kilitlenme Önceliği
+Ranking_Dan	Sıralama Tablosu
+HeroSelection_Moveset1_Text_1	Hareket Seti 1
+Profile_Defeat_Color	<color=#8250FA>MAĞLUBİYET</color>
+NS_Settlement_Tip1	Ana menüye dönülsün mü?
+RoleCreate_Step3Title	<color=#FE9A2D>Saç stilinizi</color> seçin.
+FriendSys_SearchResultIsNotExist	Oyuncu bulunamadı.
+GMDPS_TickDmg	Saniye başına hasar:
+FriendSys_RequestJoinTeam	Takıma Katılma İsteği Gönder
+OutSideBag_Tab3	Ödül Paketleri
+Shop_DefaultSort	Varsayılan
+Shop_PriceDownSort	Fiyat: Pahalıdan Ucuza
+FriendSys_InviteDesc	Hadi birlikte maç yapalım!
+HeroSelection_HeroAlreadyChosenByOthers	Bu Pokémon'u başka bir Eğitmen seçti. Lütfen başka bir Pokémon seçin.
+NS_ExpandHeroList	Tüm Pokémon'lar
+BattleSettings_System_BrightnessHigh	Parlak
+Ranking_ThumbUp	Övgü Sıralamaları
+Common_KO_001	Nakavt
+Settings_Recommend_001	Önerilen
+Shop_PreOffTime	Mevcut olacağı süre:
+BattleSettings_Control_CancelMode	Hareket İptali Kontrolleri
+Common_Save_Text_001	Kaydet
+RoleCreate_NameTitle1	Aeos Adası'na hoş geldiniz!
+Ranking_BeFabulousCnt	Alınan Övgü
+LobbySearchRoom_Content	<color=#f6bf27ff>Lobi Kimlikleri {0} haneli sayılardır. Lütfen tekrar deneyin.</color>
+FriendSys_ForbiddenAddSelf	Kendinizi arkadaş listenize ekleyemezsiniz.
+Common_No_001	Hayır
+Role_Equip_BackTips	Seçili eşyalar kuşanılsın mı?
+Pokemon_OverView	Özet
+MATCHROOM_MODE_PLAYGROUND_ROOM	Hızlı Maç: Dostluk Maçı
+Settings_Control_001	Kontroller
+Pokemon_Avatar_Title_2	Hologiysi
+Friend_AddFriend_BulkOperations_001	Toplu İşlemler
+HeroSelection_SkillRcmd_ChooseTag	Otomatik Seçilen Set
+BattleSettings_Control_Vibrate	Titreşim Fonksiyonu
+Shop_PreSale	Coming Soon!
+FriendSys_BulkOperationsTips	Yapılacak işlemi seçin.
+GMDPS_MagicDmg	Hareket Hasarı:
+OutSideBag_Tab4	Tüketilebilir Eşyalar
+HeldItem_2	Eldeki Eşyalar
+TrainerItem_21	Maç Eşyaları
+Ranking_Global	Küresel
+Operation_System_Use_001	Kullan
+Settlement_ReStart	Tekrar Savaş
+Hud_BufferEffectDizzy	Etkisizleştirildi
+RoleCreate_Step5Title	<color=#FE9A2D>Saç renginizi</color> seçin.
+matchroomrank_MasterScoreRankNotInRank	Rütbesiz
+RoleCreate_Named_Input_001	Eğitmen Adı Girin
+Ranking_PlayerScore	Toplam Skor (Dereceli Maçlar)
+FriendSys_InTeam	Bir Takımda
+FriendSys_Search	Ara
+OutSideBag_Tab7_Text_7	Diğer
+FriendSys_Ignore	Reddet
+PokemonBox_GetPokemonTips	Unite lisansı gerekiyor.
+HeroSelection_FreeTagText	Öne Çıkan
+Operation_System_Filter_001	Filtrele
+HeroSelection_BranchAdjust_Lower	Alt yola gideceğim!
+MATCHROOM_ROOM_ID	Lobi Kimliği:
+Mail_GetAll	Hepsini Al
+Friend_AddFriend_InviteList_001	İstekler
+FriendSys_FriendInvite	Arkadaşlık İstekleri
+FriendSys_MyFiend	Arkadaşlarım
+Shop_NotOwn	Elimde Olmayanlar
+TalentGrowthReplaceLearningMiddleText	Yalnızca Biri
+FriendSys_ExactSearchResults	Arama Sonuçları (Tam Eşleşme)
+Ranking_NoRank	-
+OUTSIDEBAG_NS_USE_CONFRIM	Eşya kullanılsın mı?
+Shop_Shop6	Eşyalar
+BattleSettings_Control_AtkModeAdvance	İleri Düzey Kontroller
+BattleSettings_Control_AtkMode	Saldırı Kontrolleri
+MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	Güncel Rütbe
+Pokemon_OtherDes_Second_001	sn
+Energy_Lottery_MultiDraw	{0} kere takas yapın
+Shop_TimeH	 {0} sa
+Profile_Time_Min	dk
+Login_GameStart_Text_001	Başlat
+Shop_TimeD	{0} g
+OUTSIDEBAG_SELL_SUCCESS_TIPS	Seçilenler satıldı.
+MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	Bu sezonki en yüksek rütbe:
+Friend_HaveNoFriend_001	Gösterilecek arkadaş yok.
+Settings_Logout	Çıkış Yap
+Settings_AudioRelated_001	Ses
+RoleCreate_InputHolder	Eğitmen Adı
+Settings_ToggleOff_001	Kapalı
+Shop_PriceUpSort	Fiyat: Ucuzdan Pahalıya
+Energy_DuplicatePropReplacement	Kopya eşya. Şuna dönüştürüldü:
+MATCHROOM_ROOM_CHANGEPOS_OK	Değişim başarılı.
+HeroSelection_SavedAsUserDefined	Yeni hareket seti kaydedildi.
+GMDPS_CtrlTimeLen	Engelleme Uzunluğu:
+LobbySearchRoom_Title	Lobi Kimliği Hatası
+Settlement_Treatment	Yenileme
+NewbieChallenge_FinishBtn_Tips_001	Tamamlandı
+Settings_VolumeHigh	Yüksek
+FriendSys_ComeFrom	Gönderen:
+TrainingGM_CloseAI	Saldırılar Açık/Kapalı
+FriendSys_FromRoom	Yakın Zamandaki Takım Arkadaşı
+Energy_Probability	Teklif Oranları
+MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Ödüller, sezon sona erdiğinde o sezon boyunca ulaştığınız en yüksek rütbeye göre verilir.
+PokemoBox_GainTime_001	Edinme Tarihine Göre Sırala
+Operation_System_PrizeDetail_001	Ödül Ayrıntıları
+Quality_Highest	En Yüksek
+MATCHROOM_QUITE_ROOM_RETIREMENT	Kaydet ve Geri Dön
+BattleSettings_System_BrightnessLow	Karanlık
+Operation_System_BuyTips	Takas
+FriendSys_SelfTeam	Dost Takım
+Shop_Price	Maliyet
+Tutorial_Newbie_RewardHero_Congrats_001	Alındı!
+FriendSys_InBatting	Maçta
+Training_GM_Invincible_001	Yenilmez
+PokemonBox_Follow_Text_001	Favori
+PokemoBox_SetFollowSucess	Favori Pokémon güncellendi.
+Setting_LanguageChange	Değiştir
+MATCHROOM_VS	<size=22>{0}</size> <size=20>VS</size> <size=22>{1}</size>
+Friend_AddFriend_NeverAccept_001	Engel İstekleri
+Shop_Shop4	Gir
+TrainingGM_LevelUp	Seviye +1
+Friend_AddFriend_HasBeenFriend_001	Bu oyuncu zaten arkadaşınız.
+Shop_Shop2	Moda
+Shop_ItemDetail	Eşya Ayrıntıları
+Common_Loading	Yükleniyor
+PkmEquipCategory_All	Tümü
+BattleSettings_Control_Controller	Gezinme ve hareket panellerinin yatay yerleşimini ayarlayın.
+FriendSys_LastOnlineMinuteAgo	{0} dakika önce çevrimiçiydi
+Login_btnPWAuth_001	Giriş Yap
+Energy_Item_UnUse_001	Çıkar
+System_Quick_Btn_001	Hızlı
+Button_GetRewad_001	Al
+Settings_UIFrame_Middle_001	Orta
+Common_PokemonMove	Hareket Seti
+Login_btnTouristAuth	Misafir
+OutSideBag_SellTip	Bu eşya satılamıyor.
+Hud_ImmuneControl	Durdurulamaz
+TrainnerInfo_EvenlyScore_001	Ortalama Skor
+RoleCreate_NameTip1	Eğitmen adınızı girin.
+RoleCreate_NameTip2	Eğitmen adınız bu olsun mu?
+Profile_Victory_Color	<color=#E68B45>GALİBİYET</color>
+Hud_BufferEffectImprisonment	Hareketsiz Bırakılmış
+BattleResync	Yeniden bağlanılıyor...
+TalentGrowthReplaceLearningPanelTitle2	Pokémon aşağıdaki iki hareketten seçtiğiniz birini öğrenebilir.
+NewbieGift_TitleDesc	Giriş bonusları her gün TSİ[Grm:nbsp ]03:00'te güncellenir. Giriş yaparak ödüllerinizi alın!
+BattleSettings_Control_SkillLock	Hareket Nişan Alma Ayarları
+Switch_UseItemNum_Confirm	{name1}? How many would you like to use?
+BattleSettings_Control_TitleSkillOp	Pokémon Hareket Kontrolleri
+Ranking_ChangeSuccess	Değişiklik başarılı.
+RoleCreate_RoleConfirm	Bu ayrıntılarla onaylansın mı?
+OUTSIDEBAG_NS_SELL_CONFRIM	Seçilen(ler) satılsın mı?
+PokemonBox_PutTime_Text_001	Çıkış Tarihine Göre Sırala
+FriendSys_InviteJoinMyRoom	Beni takımına al!
+BattleSettings_Control_TitleSkillOp2	Panel Yerleştirme (Yatay)
+Back2Login	Return to the log-in screen?
+Setting_LanguageSelect	Dil Seç
+Lobby_BattleExitAbnormallyTitle_GameEnd_001	Maç sona erdi.
+NewbieGift_RewarDate	<color=#FFF94A>{0}</color>. Gün
+MATCHROOM_ROOM_WAIT_SETTLEMENT	Hesaplanıyor...
+TalentGrowth_SkillDetails_001	Hareket Açıklamaları
+Settlement_ErrorTips	Zaman aşımına uğradı. Ana menüye dönülüyor.
+FriendSys_InviteFriendDesc	İyi iş çıkardın! Arkadaş olmak ister misin? Bir ara birlikte maç yapalım!
+RoleEquipPage_NoEquip	Eşya bulunamadı.
+BattleSettings_Control_TitleBasic	Temel Kontrol Ayarları
+Beauty_Quit_Text	Kaydedilmeyen değişiklikler kaybolacak. Devam edilsin mi?
+Shop_PreSaleTime	Mevcut olmasına kalan süre:
+Mail_SendTime_FewDaysAgo_001	{0} Gün Önce
+MATCHROOM_MODE_RACE_MATCH	Standart Maç: Rastgele Maç
+MATCHROOM_REMOVE_PLAYER	Lobiden çıkar
+Signal_Warning	Dikkat
+Friend_AddFriend_IgnoreAll_001	Tümünü Reddet
+Lobby_Search	Lobi Arama
+Friend_SegmentName_001	Dereceli Maç Yok
+Activity_Task_Status_GetRewardSuccess	Alınmış
+FloatWord_NotHaveTarget	Hedef Yok
+Settings_QualityWarning	Bu ayar önerilmiyor. Yine de devam edilsin mi?
+NS_PayMethods	Takas etmek istediğinizi seçin.
+matchroomrank_invite_division_txt	Katılabilen rütbeler: {0}
+URL_Jump	Tap Here
+EnergyPrizePage_OtherReward	Diğer
+FriendSys_FromBattleResult	Yakın Zamanda Maç Yapıldı
+Hud_BufferEffectFrozen	Dondurulmuş
+Chat_Type_Room_001	Lobi
+MATCHROOM_LEAVE_001	Lobiden ayrıl
+FriendSys_AcceptApplication	Arkadaşlık İsteği Engelleme Açık/Kapalı
+Mail_Type_System	Sistem Mesajları
+Beauty_ButtomTips	Bir seçim yaparsanız buradaki görünümünüz değişecek.
+BattleSettings_Control_AtkModeBasic	Varsayılan Kontroller
+RoleCreate_Step4Title	<color=#FE9A2D>Modanızı</color> seçin.
+Mail_EmptyMailTips	Gösterilecek mesaj yok.
+FriendSys_FriendOnline	Çevrimiçi Arkadaşlar: {0}/{1}
+Role_Equip_Room_Beauty_5	Görünüm Değiştirme
+TalentGrowth_ReplaceLearning_PanelTitle1	<size=48>{0}</size>. Sv.
+Mail_DeleteAll	Tümünü Sil
+TrainingGM_MyPokemon	Dost Pokémon
+FriendSys_DeletaFriendTips	<color=#FF0000>{0}</color> arkadaş listenizden çıkarılsın mı?
+Settlement_FinalPage_Button_ReturnRoom_001	Lobiye Dön
+Mail_Type_Personal	Arkadaş Bildirimleri
+Settlement_Player_Win_001	GALİBİYET
+Settlement_Level	{0}. Seviye
+TalentGrowthMutexLearningBtnText1	<size=30>{0}</size>. Sv.\n<size=30>{1}</size>. Sv.
+Chat_Covention_Agree_001	Kabul Et
+BattleSettings_SkillMargin	Hareket Paneli Yerleştirme (Yatay)
+Mail_ConfirmDeleteMultipleMails	Tüm okunmuş postalar silinsin mi?
+HeroSelection_BranchAdjust_Upper	Üst yoldan gideceğim!
+FriendSys_DenyInvite	Maalesef {0} davetinizi reddetti.
+Login_NS_Help_Text_001	Yardım
+OutSideBag_ItemSell_Title	Eşya Sat
+Friend_SearchFriend_SearchTips_001	Aramak için bir Eğitmen Kimliği girin.
+InBattle_KOReviewWidget_RevivingTips_001	Canlandırılıyor...
+Mail_ReadAll	Tümünü Okundu Olarak İşaretle
+Operation_System_LockerRoom_001	Kıyafet Dolabı
+BattleSettings_Control_AutoAtk	Otomatik Temel Saldırı
+MATCHING_ExitTip	Eşleştirme durdurulsun mu?
+HeadFrame_Goto_Acquired_001	Al
+BattleSettings_Control_Camera_Slow	Düşük
+TrainnerInfo_RandomMatch_001	Rastgele Maç
+Lobby_BattleExitAbnormallyContent_GameEnd	Eğitmen Bilgisi ekranında Maç Geçmişini inceleyerek maçın sonuçlarını görebilirsiniz. Maç düzgün bir biçimde sona ermediğinden kayıt düzgün gösterilemeyebilir.
+Mail_ConfirmDeleteSingleMail	Mesaj silinsin mi?
+InBattle_RetryReCon	Yeniden bağlanılamadı.
+BattleSettings_Control_CancelMode_CancelSkill	İptal
+RoleCreate_NameLabel	Trainer: 
+FriendSys_SendFinish	Request Sent
+RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
+BattleSettings_Control_Controller_Adjust	Ayarla
+Settlement_Time_Min	{0}.{1}
+Settings_System_001	Sistem Ayarları
+Operation_System_Notice_001	Bildirimler
+BattlePass_SeasonHalf_Down_001	Sezonun İkinci Yarısı
+BattlePass_TreasureBox_001	Maksimum Seviye Ödülü
+BeautyShop_Item_Current_001	Mevcut
+Operation_System_Change_001	Değiştir
+Common_PMChose_Title_001	Pokémon Seç
+Observe_VS_001	VS
+RankMatch_RankAward_Getaward_Tips_001	Alma Gereksinimleri:
+OutSideBag_Count_Text_001	Sahip Olunan: 
+Profile_MatchDetails_001	Ayrıntılar
+Settlement_ReportPage_Inputtext_Tips_001	Lütfen raporunuzun sebebini açıklayın. (En fazla 140 karakter)
+Settlement_ReportPage_Chose_Tips_001	Rapor için sebep seçin.
+Settlement_ReportPage_Result_Pending_Tips_001	Raporunuz alındı. Teşekkürler.
+Settlement_ReportPage_ResultText_001	Rapor Sonucu: 
+Settlement_ReportPage_Result_Text_Pending_001	Onaylanıyor
+Settlement_ReportPage_Result_Title_001	Rapor Sonucu
+BattlePass_Free	Bedelsiz
+NewbieChallengeMain_MissionCompleted_GetBtn_001	Al
+Lobby_SearchRoom_Content	Lobi Kimliği Girin
+Login_PressText_001	Basarak
+Login_StartText_001	Başlat
+Activity_TimeFormat	{2}-{1}-{0}
+Activity_TimeInfoText	Etkinlik Süresi: <color=#FFF21A>{0} – {1}</color>
+Common_SpAttack_5	Öz. Sld.
+Common_SpDefence_6	Öz. Sav.
+BATTLE_SWITCH_KEYMAP_10	Hareket
+BATTLE_SWITCH_KEYMAP_11	Hareketli Nişan Alma
+BattleSetting_SWITCH_KEYMAP_12	Hareket İptali
+BATTLE_SWITCH_KEYMAP_14	Haritayı Gör
+BATTLE_SWITCH_KEYMAP_15	Menüyü Aç
+BATTLE_SWITCH_KEYMAP_17	Mini Harita
+BATTLE_SWITCH_KEYMAP_2	Hareket 1
+BATTLE_SWITCH_KEYMAP_3	Hareket 2
+BATTLE_SWITCH_KEYMAP_5	Öğren: Hareket 1
+BATTLE_SWITCH_KEYMAP_6	Öğren: Hareket 2
+Tutorial_TutorialTriggerTips_Text1_20021_7	Süper Sıçrama
+BATTLE_SWITCH_KEYMAP_8	Hızlı Sohbet
+BattlePass_BPLevel	Mücadele Bileti Seviyesi
+BattlePass_ButtonGetReward	Tümünü Al
+BattlePass_ButtonGetSpecialCard	Mücadele Bileti Al
+BattlePass_BuyLevelTip	<color=#ff9c00><size=30>{0}</size></color> seviye karşılığında alın
+BattlePass_BuyLevel_AddExp	+{0} Mücadele Bileti Seviyesi
+BattlePass_BuyLevel_Success	Başarılı! Mücadele bileti seviyeniz {0} oldu!
+BattlePass_BuyPassElitePassTitle	Premium Bilet +
+BattlePass_BuyPassNormalPassTitle	Premium Bilet
+BattlePass_BuyPassSuccess	Takas Başarılı!
+BattlePass_ChallengeTaskCnt	Sezon Görevleri Tamamlandı
+Operation_Activity_Daily_001	Günlük Görev
+BattlePass_DailyTaskCnt	Günlük Görevler Tamamlandı
+BattlePass_Expired_Tips_001	Süresi Dolmuş
+BattlePass_GetRewarded	Alınmış
+BattlePass_GoTo	Başla!
+BattlePass_HaveNoTask	Bu görevlerin kilidi açılmadı.
+BattlePass_HistoryTitle	Sezon Geçmişi
+BattlePass_LevelBought	Seviyeyle Takas Et\n
+BattlePass_LevelBuyTip	<color=#ff9c00><size=20>{0}–{1}</size></color>. Seviye ile takas yapmak hemen şu ödülleri almanızı sağlayacak.
+BattlePass_PayDescription	<color=#FFF21A><size=48>Mücadele Bileti</size></color> Ödülleri
+BattlePass_Reward	Ödüller
+BattlePass_RewardDetail	Reward Details
+BattlePass_RewardDetailTip	Mücadele bileti ödül kutusu açarak şu ödülleri almak için şansınızı deneyebilirsiniz.
+BattlePass_SeasonTask	Sezon
+BattlePass_SeasonTitle_Num_001	{0}. Sezon
+BattlePass_Task	Görevler
+BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
+BattlePass_TotalExp	Toplam Mücadele Bileti Puanı
+BattlePass_TreasureBoxCnt	Alınan Mücadele Bileti Ödül Kutuları
+BattlePass_TreasureBoxCntLabel	Alınmayan mücadele bileti ödül kutusu: <color=#FCE23D>{0}</color>/{1}
+BattlePass_TreasureBoxDescLabel	Mücadele biletiniz en üst seviyeye ulaştıktan sonra bile elde ettiğiniz her <color=#FF9C00>{0}</color> mücadele bileti puanı için <color=#FF9C00>1</color> mücadele bileti ödül kutusu alabilirsiniz. Aynı anda toplam <color=#FF9C00>{1}</color> mücadele bileti ödül kutusu alınmak üzere bekleyebilir.
+BattlePass_Week	{0}. Hafta
+BattlePass_WeeklyTaskCnt	Haftalık Görevler Tamamlandı
+BattlePass_WhetherGoto	Bu göreve başlansın mı?
+BattleSettings_Control_Aim_Aids	Nişan Alma Yardımı
+BattleSettings_Control_Aim_Aids_Close	Yardım Kapalı
+BattleSettings_Control_Aim_Aids_Direction_Angle	Nişan Alma Yardımı: Geçerli Açı \n(Yönlendirmeli Hareketler)
+BattleSettings_Control_Aim_Aids_Dist	Nişan Alma Yardımı: Geçerli Mesafe \n(Yerden Hedefli Hareketler)
+BattleSettings_Control_Aim_Aids_Intelligence	Akıllı Yardım
+BattleSettings_Control_Aim_Aids_Off	Nişan Alma Yardımı Kapalı
+BattleSettings_Control_Aim_Aids_Off_Direction_Angle	Nişan Alma Yardımı: Geçersiz Açı (Yöneltmeli Hareketler)
+BattleSettings_Control_Aim_Aids_Off_Dist	Nişan Alma Yardımı: Geçersiz Mesafe (Yerden Hedefli Hareketler)
+BattleSettings_Control_Aim_Aids_Select	Henüz nişan alma yardımına alışmamış oyuncular için.
+BattleSettings_Control_Aim_Aids_Sensitivity	Hassasiyet Yardımı
+BattleSettings_Control_Aim_Aids_Sensitivity_Num	Nişan Alma Yardımı Hassasiyeti
+BattleSettings_Control_Aim_Aids_Sensitivity_Select	Nişan alma yardımına alışık oyuncular için.
+BattleSettings_Control_Camera_Minimap_Zoom_In	Mini Harita Gizli
+BattleSettings_Control_Camera_Minimap_Zoom_Out	Mini Harita Açık
+BattleSettings_Control_Pursuit	Hareketli Takip Mesafesi
+BattleSettings_Control_Pursuit_Normal	Standart
+Beauty_Design_Change	Onayla
+Beauty_Design_Change_Success	Görünüş değiştirildi!
+CDN_DOWNLOAD_ERROR	Bağlantı kurulamadı. Lütfen daha sonra tekrar deneyin.
+ClothesBuyTips_NotSelect	Karşılığında takas yapılacak bir eşya seçin.
+EarnLotteryEnergy	Maçlara katılarak enerji kazanın.
+Energy_Lottery_EuipItem	Ekstra Enerji Tankı
+NewLottery_FreeEnergyData	Haftalık Enerji
+HeroSelectionPage_AlternativeWidge_SelectWay_Defalut	Yol Belirleyin
+HeroSelectionPage_AlternativeWidge_SelectWay_Down	Alt Yol
+HeroSelectionPage_AlternativeWidge_SelectWay_Mid	Merkez Bölge
+HeroSelectionPage_AlternativeWidge_SelectWay_Up	Üst Yol
+TrainnerInfo_Edit_001	Düzenle
+PokemonBox_Moveset_NS_Title_001	Hareket Seti
+HeroSelectionPage_AlternativeWidget_SelectWay	Harita Yolu
+HeroSelectionPage_Btn_Alternative	Maç Hazırlığı
+HeroSelection_Lack	Takım sinerjisini yükseltmek için ekleyin: \n{0}
+HeroSelection_Select_Route_Tips	Hareket Setini Değiştirin
+HeroSelection_SkillUpgradeStr	Pokémon <color=#fb7831>{0}. Sv.'ye</color> ulaştığında gelişerek <color=#fb7831>{1}</color> olur.
+Languages_Change_1_001	简体中文
+Languages_Change_2_001	日本語
+Languages_Change_3_001	English
+LobbyRetryConnectToRelay	Yeniden bağlanılıyor...
+Lobby_Battle	Unite Maçı
+LoginWakeUp_Tip	You are attempting to log in with a different account than last time. Proceed with this account?
+Login_InputUserName	Enter your ID and password.
+Login_tips2	©2021 Pokémon. ©1995–2021 Nintendo / Creatures Inc. / GAME FREAK inc. ©2021 Tencent.
+Purchase_TwoMoneyChoice_001	 ve 
+MATCHROOM_ROOM_RANK_RACE_PLAYER1	Rütbeler Hakkında
+MATCHROOM_ROOM_RANK_RACE_SEASON_ENDLEVEL	Son Rütbe
+MATCHROOM_ROOM_RANK_RACE_SEASON_STARTLEVEL	İlk Rütbe
+MatchCountDown_Go	Başla!
+MatchCountDown_Ready	Hazır...
+Matching_Room_Result_Ready	{0}/{1} Hazır
+Tutorial_TRAININGCAMP_SELECT_OTHER_001	Seç
+Buttom_Report_001	Rapor et
+NewbieDialogPage_SelectHero_002	{0} seçeneğini tercih etmek istediğinizden emin misiniz?
+Tutorial_NPCDialog_10002_1_001	Pekâlâ, hadi <color=#ff7c00>başka Eğitmenlerle</color> <color=#ff7c00>5'e 5</color> bir Unite Maçı yapalım! Pokémon'un <color=#ff7c00>[Name:PokemonName Idx="1" ]</color> olacak!
+BattleGMNpcInfo_Title_Effect	Veriler
+BattleGMNpcInfo_Title_Prop	Nitelikler
+BattlePass_BuyPassTip	Üst sınırı aşan mücadele bileti puanları yansıtılmayacak. Devam etmek istediğinizden emin misiniz?
+BattleSettings_Control_CameraSkillOffset	Kamera Hareketleri Takip Eder
+BattleSettings_Control_CameraSkillOffsetSlider	Follow Camera Sensitivity
+BattleSettings_Control_StrengthenAttack_001	Yükseltilmiş Saldırı Göstergesi
+BattleSettings_SetDefault	Tümünü Varsayılanlara Sıfırla
+BattleSettings_SetDefaultTips_001	Tüm ayarlar varsayılanlara sıfırlansın mı?
+BattleSettings_SetDefaultTips2_NS	Tüm ayarlar varsayılan değerlerine sıfırlandı.
+BattleSettings_SetDefault_NS	Tümünü Varsayılanlara Sıfırla
+BattleSettings_System_Name	Eğitmen İsimlerini Göster
+BattleSettings_System_Outline	Dış Hatlar
+BattleSettings_Voice	Sesli Sohbet Ayarları
+BattleSettings_Voice_Headset	Gelen
+BattleSettings_Voice_HeadsetRange	Gelen Menzil
+BattleSettings_Voice_Micro	Giden
+BattleSettings_Voice_MicroRange	Giden Menzil
+BattleSettings_Voice_Title	Sesli Sohbet
+System_Activity_Title_001	Etkinlikler
+Again_Input	Tekrar gir
+AvatarTest_Backpack	Back Item
+AvatarTest_BodySuit	Üst ve Alt
+AvatarTest_Bottom	Alt
+AvatarTest_HairColor	Hair Color
+AvatarTest_Hand	Aksesuar
+AvatarTest_Hat	Başlık
+AvatarTest_Head	Face
+AvatarTest_Headwear	Headwear
+AvatarTest_Outerwear	Dış Katman Giysisi
+AvatarTest_Shoes	Shoes
+AvatarTest_Socks	Çorap
+AvatarTest_Top	Innerwear
+BannedGameInfo	Eşleştirilmiş bir takımı terk ettiğiniz için maçlara katılmanız geçici olarak yasaklandı.
+BannedGameInfoDetail	Katılım yasağınız {0:D2}:{1:D2}:{2:D2} sonra kalkacak. \nAynı gün içerisinde verilen yasakların süreleri gittikçe artacak.
+BattleSettings_Control_SkillSensitivity	Hareket Paneli Hassasiyeti
+BattleSettings_Help_jtpy_text1	Kamera Yerinde Sabit
+BattleSettings_Help_jtpy_text2	Kamera Hareketleri Otomatik Olarak Takip Ediyor
+BattleSettings_Help_jtyd_text1	Parmağınızı hareket panelinin yanına <color=#ffed2a>kaydırarak</color> kamerayı hareket ettirip haritayı görebilirsiniz.
+BattleSettings_Help_AtkModeAdvance_Tips_1	<emoji=1>, yakındaki rakip Pokémon'lara saldırır
+BattleSettings_Help_ns_sdms_text3	<emoji=2>, yakındaki vahşi Pokémon'lara saldırır
+BattleSettings_Help_ns_sdtx_text1	Yakındaki rakip Pokémon'ların simgelerini gösterir. Bir simge seçmek için şunu <color=#ffed2a>hareket ettirerek</color> saldırabilirsiniz: <emoji=13>
+BattleSettings_Help_sdms_text2	<color=#ffed2a>Vahşi Pokémon'lara</color> saldırmak için dokunun.
+BattleSettings_Help_zssd_text1	Hareketleri hedef almak istediğiniz <color=#ffed2a>Pokémon'ların simgelerine sürükleyin</color>.
+Settings_UIFrame_High_001	Yüksek
+BattleVoiceTips_Mic2TeamMember	Giden sesi yalnızca davet edilen takım üyelerine veren bir kanala geçilir.
+BattleVoiceTips_Mic2TeamWhole	Giden sesi tüm takım üyelerine veren bir kanala geçilir.
+BattleVoiceTips_MicClose	Mikrofonunuz kapatıldı.
+BattleVoiceTips_NotInRoom	Sohbet odasına girilemedi.
+BattleVoiceTips_OpenSpeakerBeforeMic	Sesinizi iletmek için gelen sesli sohbeti açmalısınız.
+BattleVoiceTips_OpenTeamMemberChannelCondi	Yalnızca davet edilen üyelere özel bir kanala geçilemedi.
+BattleVoiceTips_Speaker2TeamMember	Yalnızca arkadaşların sesli sohbet kullanmasına izin veren bir kanala geçildi.
+BattleVoiceTips_Speaker2TeamWhole	Tüm takımın sesli sohbet kullanmasına izin veren bir kanala geçildi.
+BattleVoiceTips_VoiceChatClose	Sesli sohbet kapatıldı.
+BattleVoice_TeamMember	Takım: Davet Edilen
+BattleVoice_TeamWhole	Takım: Tümü
+Confirm_UseName	Eğitmen adınız bu olsun mu?
+ENM_CREDIT_DEDUCE_REASON_ACCUSATION_HANGUP	Maçta Hareketsiz Kalma
+Credit_Deduce_Reason_3	Kasten Nakavt Olma
+Credit_Deduce_Reason_4	Takım Arkadaşlarını Engelleme
+Credit_Deduce_Reason_5	Hile Araçları Kullanma
+DebrisShop_EmptyShopTips	Takas edilecek eşya bulunamadı.
+Debris_Exchange_001	Takas
+ENM_CREDIT_DEDUCE_REASON_NOT_CONFIRM_MATCH	Eşleştirilmiş Bir Takımı Terk Etme
+EnergyAccelerate_Energy_EnergyNameText	Enerji Yükseltme Tankı
+Operation_System_Using_1	Kullanımda
+EnergyBase_Energy_CurrentEnergyText	Enerji Tankı Durumu
+Energy_Center_DailyNum	Bugün Alınan: {0}/{1}
+Energy_Center_Title_001	Enerji Ödülleri
+Energy_Rule_Title	Enerji Ödülleri
+GM_Settings_NPCInfo	Sahte Kopya
+HEADFRAME_TYPE_PKMAVATAR	Hologiysi Seti
+HeadFrame_Detail_Empty_Tip	Ayrıntıları görmek için soldan bir portre çerçevesi seçin.
+HeadFrame_Detail_Tip_Avatar	Hologiysili set olarak alındı
+HeadFrame_Filter_Prompt_ShowText	Portre çerçevesi alma yöntemine göre filtrele.
+HeldItem_List_UnSelect_Text	Bir tutulan eşya seçin.
+ItemUse_GetAward_ConfrimTip	Seçim doğru mu?
+ItemUse_GetAward_Select_ItemNumTip	Eşya seçin: {0}/{1}
+LeaveFashionShop	Alışverişten çıkılsın mı? Bitirilmemiş değişiklikler iptal edilecek.
+OutSideBag_Title_001	Eşya Kutusu
+Operation_System_Shop_0	Mağazalar
+MatchRoom_Matching_BottomTip	Katılımcı aranıyor. Lütfen bekleyin.
+MatchRoom_Matching_EstimatedMathing	Tahmini Bekleme Süresi: {0:D2}:{1:D2}
+MatchRoom_Matching_NoEstimatedTime	Tahmini Bekleme Süresi: Bilinmiyor
+Modify_MainOwer_Name	Eğitmen adınızı <color=#ff7c00>{0}</color> olarak değiştirmek istiyor musunuz?
+Modify_MainOwer_Name_RemainTime	Eğitmen adı {0} olarak değiştirildi. Tekrar değişiklik yapmak için beklemelisiniz. <color=#ff7c00>{1}</color>
+Modify_Success	Ad değiştirildi!
+NS_Fabulous	Aferin!
+NewLottery_ChargingProgress	Enerji
+NewLottery_EnergyOwned	Sahip Olunan: {0}
+NewLottery_ResidualEnergy	Kalan Enerji
+NewLottery_RewardPreview	Enerji Ödülleri
+NewbieGift_Title	14 Günlük Karşılama Hediyeleri
+NewbieRewardHero_Description	<color=#ff7c00>Bir Unite lisansı</color> seçin!
+OutSideBag_AoescoinDouble_Remainingtime1	{0} gün
+OutSideBag_AoescoinDouble_Remainingtime2	{0} saat
+System_Remainingtime_Min_3	{0} dk
+System_Remainingtime_Sec_4	{0} saniye
+Outsideitem_AoescoinDouble_Use1	Şuna {1} günlük yükseltme eklendi: {0}
+PersonSettle_AddSpeed	Enerji Yükseltme Etkin!
+PersonSettle_Energy	Aeos Enerjisi
+Item_Acquired_Access_001	Etkinlikten alınmış
+PokemonBox_Assist	Destek
+PokemonBox_Survival	Dayanıklılık
+PokemonBox_Technical	Hücum
+Pokemon_Get_Share_Number	{0} Unite lisansı alındı!
+Ranking_WinningCnt	Galibiyet Serisi Geçmişi
+Ranking_Winning_SelectMode	Hangi maç modunun galibiyet serisi sıralamalarını görmek istiyorsunuz?
+Recharge_Gem_1	Paralı
+Recharge_Gem_2	Parasız
+Pay_Gem_Buy_001	Aeos Cevheri Satın Al
+Refrash_Time_Tip	Eğitmenin adını değiştirir. İsim değiştirme kartları <color=#ff7c00>{0}</color> günde bir kullanılabilir.
+Operation_System_BtnKnow_001	Kapat
+Report_Feedback_Tips	Adil oyun puanı 80'den düşük oyuncular dereceli maçlara, 60'tan düşük oyuncular da standart rastgele maçlara katılma haklarını kaybederler. Unite Maçlarında her zaman adil oynayın.
+Report_Title	<color=#ff7a32>{0}</color> rapor ediliyor
+Room_Dismiss_Timeout	Uzun süre hiçbir şey yapılmadığı için lobi kapatıldı.
+Room_Dismiss_UpdateServer	Lobi oluşturulamadı. Lütfen daha sonra tekrar deneyin.
+Settings_Switch	Düğme Ayarları
+Settings_Switch_ConfirmTips	Tüm kontrol ayarları <color=#FF7E00>varsayılan</color> değerlere sıfırlansın mı?
+Settings_Switch_Reset	Tümünü Sıfırla
+Settings_Switch_ResetToDefalut	Kontrol ayarları varsayılan değerlere sıfırlandı.
+Settings_Switch_SaveSuccess	Kaydedildi
+Settings_Switch_Swap	Kontrol ayarları değiştirildi.
+Settings_UIFrameTarget	Kare Hızı
+Settings_VolumeLow	Düşük
+Common_Share_001	Paylaş
+Settlement_Player_Pokemon	Acemi Bonusu
+Share_Page_Level_Up	Seviye atlandı!
+Operation_Share_UnLock_001	Yeni Özellik Açıldı
+Shop_Common_Description	Aeos Pazarı'nda Eğitmenler için moda eşyaları ve daha fazlası satılır.
+Shop_Filter_Content	Filtre seçeneklerini belirleyin.
+Shop_Filter_SortType	Sıralama seçeneklerini belirleyin.
+Shop_Purchase_Limited	Sınırlı Sayıda Alınabilir
+Shop_Purchase_Limited_Tips	Bu eşyadan sizde zaten maksimum sayıda var.
+Shop_Shop1	Unite Maç Komitesi
+Shop_Shop3	Zirco Ticaret
+Shop_Unselect_Item	Bir eşya seçin.
+Common_ProfanityWord_Tips_1	Geçersiz sözcükler içeriyor.
+Switch_TargetNull	Yok
+TRAININGCAMP_DESC	Oyunun kurallarını öğrenin ve maç antrenmanı yapın.
+TRAININGCAMP_DES_ISLAND	Kuralları ve temel kontrolleri öğrenin.
+TRAININGCAMP_DES_PRATICE	Seçili Pokémon'larla maç antrenmanı yapın.
+Tutorial_TRAININGCAMP_TITLE_001	Eğitim
+TRAININGCAMP_START_CONFIRM	Antrenman başlatılsın mı?
+TRAININGCAMP_SUBTITLE	Toplam <color=#000000>{0}[Grm:nbsp ]eğitim</color> var!
+TRAININGCAMP_SWITCH_TIP	Pokémon seçmek için kendi simgenize ve antrenman partnerinizin simgesine dokunun.
+Operation_System_MaxLevel_001	Maksimum Seviye
+TrainerJourney_Newbie_Pokemon	Bu işarete sahip bir Pokémon'u seçerseniz fazladan <color=#FFF94A>{0}</color> Maç Puanı kazanırsınız.
+TrainerJourney_Title	Eğitmen Seviyesi
+TrainerLevelUp	Eğitmen Seviye Atladı
+Voice_Nodevice_Forbidden	Ses giriş cihazı bulunamadığı için sesli sohbet kullanılamıyor.
+Voice_Open_Forbidden	Takım arkadaşınız olmadığı için sesli sohbet kullanılamıyor.
+Wrong_Platform_Tip	Incorrect platform. Log in again?
+NewbieChallenge_GetRewardTips_001	Ödülü Al
+PkmTicket_Name_001	Unite Lisansı
+PkmTicket_Name_Plural_001	Unite Lisansları
+Avatar_Refresh_Notice	Eşya ön izleme sıfırlanacak. Devam edilsin mi?
+BannedGameTip	Hesap Kısıtlamaları
+BattlePass_BPLevelStr	Seviye: {0}
+BattlePass_BoxExp	<color=#FF9C00>{0}</color>/{1}
+BattlePass_CurrentTaskFinishCount	{0}<color=#4D8E96>/{1}</color>
+BattlePass_Exp	<color=#FF9C00>{0}</color><color=#000000>/{1}</color>
+BattlePass_Level	Mücadele Bileti Seviyesi
+BattleSettings_Control_Aim_Aids_Direction_Angle_Max	45
+BattleSettings_Control_Aim_Aids_Direction_Angle_Min	25
+BattleSettings_Control_Aim_Aids_Dist_Max	5
+BattleSettings_Control_Aim_Aids_Dist_Min	2
+BattleSettings_Control_Aim_Aids_Off_Dist_Max	4
+BattleSettings_Control_Aim_Aids_Off_Dist_Min_001	1
+BattleSettings_Control_Aim_Aids_Sensitivity_Num_Max	10
+BattleSettings_Control_NormalAtkChaseMode_001	Hareketli Takip Modu
+Chat_All_MsgStr	<color=#ffd181>{0}</color>:{1}
+Chat_Search_Friend	Arkadaş Arama
+Connector_AuthFailed_TipText	Hesabınıza verilen yetkinin süresi doldu. Lütfen tekrar giriş yapın.
+Credit_Current	Mevcut Adil Oyun Puanı
+Credit_Deduce_Reason_6	Eşleştirilmiş Bir Takımı Terk Etme
+Credit_Level1	Gelişmesi Gerekiyor
+Credit_Level2	Ortalama
+Credit_Level3	İyi
+Credit_Level4	Mükemmel
+Credit_LevelLabel1	Alınabilen Adil Oyun Puanı Ödülleri
+Credit_LevelLabel2	Alınamayan Adil Oyun Puanı Ödülleri
+Credit_LevelLabel3	Dereceli Maç Yasağı
+Credit_LevelLabel4	Standart Maç: Rastgele Maç Yasağı
+PlayerInfo_Credit_ScoringInterval_001	{0}–{1}
+Credit_Record	Ceza Geçmişi
+Credit_Record_Lab2	Maç Modu
+Credit_Record_Lab3	Sebep
+Credit_Record_Lab4	Düşürülen Puan
+PlayerInfo_CreditPoint_Name_001	Adil Oyun Puanı
+ENM_HANGUP_TYPE_MALICIOUS	Maçta Hareketsiz Kalma (Kötü Niyetli)
+ENM_HANGUP_TYPE_MILD	Maçta Hareketsiz Kalma (Kısa Süreli)
+ENM_HANGUP_TYPE_SEVERE	Maçta Hareketsiz Kalma (Uzun Süreli)
+EnergyItemAutoUsed	Enerji yükseltme tankı alındı. Etkilerini almak için Enerji Ödülleri ekranında yükleyin.
+EnergyUsedSuccessed	Enerji tankı yüklendi. Enerjinize sıradaki maçın sonunda başlayan bir bonus uygulanacak.
+Energy_RuleDesc	Enerji Ödülleri
+EntrCard_TotleSessionCnt	Toplam Maç
+EntrCard_TotleWinRate	Toplam Galibiyet Oranı
+EntryCard_AllSession	Tüm Sezonlar
+TrainnerInfo_ComPkm_Menu_1	Bir sezon seçin.
+EntryCard_Battle_Menu2	Maç modu seçin.
+EntryCard_CurSession	Bu Sezon
+EntryCard_FrequentlyPokemon_Current	Bu Sezonun Verileri
+EntryCard_HeadFrame	Portre Çerçevesi
+EntryCard_HistoryRank	En Yüksek Rütbeniz
+EntryCard_HistoryVisitor	Geçmiş Görüntülemeler:
+EntryCard_MatchNum	Maç Sayısı
+EntryCard_MyVisitor	Görüntülemeler
+EntryCard_Online_Time	Çevrimiçi Olunan Zamanlar
+EntryCard_Route	Favori Bölgeler
+EntryCard_SeasonRank	Bu Sezonki Rütbe
+EntryCard_Switch_btn_check	Kontrol Et
+EntryCard_Switch_btn_turn	Unite Fotoğrafını Çevir
+EntryCard_Switch_btn_visit	Profil Görüntülemelerini Göster
+EntryCard_TodayVisitor	Bugünkü Görüntülemeler:
+EntryCard_Visitor	Yakındaki Görüntülemeler
+EntryCard_Visitor_Hour	{0} saat önce
+EntryCard_Visitor_Minute	{0} dakika önce
+EntryCard_Visitor_Month	{0} ay önce
+EntryCard_Visitor_Year	{0} yıl önce
+Entrycard_Online1_1	Her gün
+Entrycard_Online1_2	Hafta içi
+Entrycard_Online1_3	Hafta sonu
+Entrycard_Online2_1	Sabah
+Entrycard_Online2_2	Öğleden sonra
+Entrycard_Online2_4	Her zaman
+FriendSys_PlatformName	{0} ({1})
+HeldItem_Recommend_001	Örnek Setler
+Operation_System_LevelUp2	Geliştir
+HeldItem_CarryTypeSelect_NS	Elinizdeki bu eşyayı ne yapmak istiyorsunuz?
+HeldItem_EmptyTips	Elde Eşya Yok
+HeldItem_Empty_Tips	Elde eşya tutulmuyor.
+HeldItem_LevelUp_Cost	Maliyet:
+HeldItem_LevelUp_MaxTips	En üst kademeye ulaşmış eşyalar geliştirilemez.
+HeldItem_LevelUp_NotEnough	Yeterince eşya geliştirici yok.
+HeldItem_LevelUp_Success	Geliştirme başarılı.
+HeldItem_Property_10	Unite Hareketi Dolum Oranı
+HeldItem_Property_14	Kritik Vuruş Oranı
+HeldItem_Property_15	Kritik Vuruş Hasarı
+HeldItem_Property_17	Dolum Süresi
+Tutorial_TutorialTriggerTips_Text1_20010_2	SP Yenileme
+HeldItem_Property_7	Temel Saldırı Hızı
+HeldItem_Property_8	Hareket Hızı
+HeldItem_Tab1	Eşyaları Ver
+HeldItem_Tab2	Eldeki Tüm Eşyalar
+HeldItem_UnlockText1	Eğitmen Seviyesi {0}
+HeldItem_UnlockTitle	Kilit Açma Gereksinimleri
+HeroSelectionPage_NS_Phase1	Bir Pokémon seçin.
+HeroSelectionPage_NS_Phase2	Hologiysi seçin.
+HeroSelection_LockTips	Preparations complete! The battle will start shortly.
+Lobby_MultiplayerRanking	多人排位
+Tutorial_NewbieBattle_DescTitle_1_001	Antrenman
+Lottery_Energy_Choose	Hangi tankı kurmak istersiniz?
+MATCHROOM_CHANGE_PLAYERPOS	Pozisyon Değişikliği
+Mail_Type_Report	Ceza Bildirimleri
+Match_Sccessee_NoSure_PromptBox_Tips	Adil oyun puanları, adil oyun onaylandığında maç türüne göre verilir.\nStandart Rastgele Maç: +2 Puan\nStandart CPU Maçı: +1 Puan\nDereceli Maç: +2 Puan\nGünde yalnızca beş adil oyun puanı verilebilir.
+NewbieChallengeMain_Top_Title	Acemi Meydan Okuması
+Npc_Agao	Zirco
+Npc_Ago_OtherIntroduce	İşte sana bir Hologiysi kiralama bileti! Hologiysileri deneyip hoşuna gidecek mi gör. Seni bekliyor olacağım!
+OutsideBag_ItemNum_001	{0}
+Outside_Setting_AvatarPreview	Moda Eşyalarını Eğitmen Hareketleriyle Gör
+PokemonBox_Exchange	Takas
+PokemonBox_ObtainWay_Other	Bu eşya takas ile alınamıyor.
+PokemonBox_Obtain_None	Şu an kullanılamıyor.
+Ranking_PlayerInfo	Eğitmen Bilgisini Gör
+Remain_TiYanTime	Süresinin dolmasına kalan süre: 
+ReportPage_SucessTxt1	Raporunuz için teşekkürler. <color=#ff7c00>{0}</color> şu cezayı alacak:
+ReportPage_SucessTxt2	Adil oyun puanı: −{0}
+Pokemon_Fashion_Name_001	Hologiysi
+RoomTip_ErrRoomMatching	Bu işlem eşleştirme esnasında yapılamaz.
+RoomTip_MatchCancle	Eşleştirme iptal edildi.
+Settlement_GuideLose	Tekrar deneyin!
+Settlement_GuideLose_PreDesc	未通过
+Tutorial_Settlement_GuideWin_001	Eğitim tamamlandı! Tebrikler!
+Settlement_LevelUp_Text1	<color=#ffb321>Eğitmen seviyenizi</color> kontrol edin.
+Share_OperationFailed	İşlem gerçekleştirilirken bir hata oluştu.
+Share_SaveToAlbumFail	Kaydedilirken bir hata oluştu.
+Share_SaveToAlbumSuccess	Albüme kaydedildi.
+Share_ShareSuccess	Paylaşım başarılı.
+Shop_Recharge_Doubled_Gift	İlk Sefer:\nAeos Cevheri ×2!
+Shop_Recharge_Extra_Gift	Bonus Aeos Cevheri
+Sure_Use_PkmTiYanCard	Sınırlı lisans kullanılsın mı?
+Switch_Purchase_MultiConfirm	{0}, seçilen eşya ile takas edilsin mi?
+Switch_Purchase_SingleConfirm	Obtain {1} of this item by exchanging {0}?
+TalentGrowthOccupationType	<color=#000000>{0}</color>
+TrainerItemSelectPage_Title	Maç Eşyası Seçin
+TrainerItem_Skill_CD	Dolum Süresi: {0} sn
+TrainerJourney_Tips_Item	Bu ödülün kilidini açmak için maçlardan daha fazla Maç Puanı kazanın.
+Use_Avatar_Tip	You do not own the Unite license necessary to use that Pokémon Holowear.
+Use_Time_Ntf	Eşyanın beş dakikadan az süresi kaldı.
+Name_ChangeCard_001	İsim Değiştirme Kartı
+SystemUnlock_Tips	{1}, {0}. Eğitmen seviyesinde açılır.
+ui_BattleSettingsPage_CameraSkillOffset_HighText	Far
+ui_BattleSettingsPage_CameraSkillOffset_LowText	Close
+Settings_Camera	Kamera Hassasiyeti
+MATCHROOM_ROOM_TIMELIMITED_MAP	Open for Battles
+Lobby_PreMatch	Battle Prep
+InBattle_SettingWidget_SurrenderTimesUsedUp	Tekrar pes edemezsiniz.
+InBattle_SettingWidget_SurrenderTimesRemain	Kalan Kullanım: {0}
+InBattle_SettingWidget_SurrenderButton	Pes et
+InBattle_Info_EnemySurrenderedTips	Rakip takım pes etti. Takımınız kazandı.
+InBattle_Info_AllySurrenderedTips	Takımınız pes etti. Rakip takım kazandı.
+InBattle_Function_SurrenderPanelTitle	Pes Etme Oylaması
+InBattle_Function_NSSurrenderPanelButtonInfo	Oy vermek için <emoji=15> düğmesine basılı tutun.
+DebrisShop_RoleDebrisDeficiency	Yeterli moda bileti yok.
+DebrisShop_PurchasePrompt	<color=#fb7831>{0}</color>, <color=#fb7831>{1}</color> ile takas edilsin mi?
+DebrisShop_AvatarFragment	Moda Bileti Takası
+Credit_Deduce_Reason_1	Maçta Hareketsiz Kalma
+BattleSettings_System_CDDecimal	Dolum Sürelerinin Ondalık Değerlerini Göster
+BattleSettings_Control_Aim_Aids_Title	Nişan Alma Yardımı Ayarları
+Newbie_TitleDesc1	0
+Activity_Task_Offline	Etkinlikler yükleniyor...
+Chat_Ask_Clear_Friend_History	Sohbet geçmişi temizlensin mi?
+Chat_Block_Prompt_Text_001	{0} susturulsun mu?
+Chat_Cancel_Block_Prompt_Text	{0} adlı kullanıcının susturması kaldırılsın mı?
+Chat_Clear_Friend_History	Sohbet geçmişini temizle
+Chat_NS_Menu_LookUp_Friend_Info	Oyuncu Bilgisi
+Chat_NS_Menu_Private	Özel Sohbet
+Chat_Page_Block_001	Engelle
+Chat_Page_Block_002	Engelle
+Chat_Page_Btn_Send_Emoji	Çıkartmalar
+Chat_Page_Cancel_Block_001	Engeli Kaldır
+Chat_Page_Hint_Friend_Together_Not_Enough	Yalnızca beş veya daha fazla maç yaptığınız arkadaşlarınızla özel sohbet kullanabilirsiniz. ({0}/5)
+Chat_Page_Hint_No_Friend	Sohbet edebileceğiniz arkadaş yok.
+Chat_Page_Input_Field_Placeholder	Yazmak için dokunun (49 karakter veya daha az)
+Chat_Page_Look_Up_Card	Profil
+Chat_Page_Player_Enter_Room	[System] {0} sohbete girdi.
+Chat_Page_Player_Leave_Room	[System] {0} left the chat.
+Chat_Page_With_Friend	Sohbet: <color=#ffc850>{0}</color>
+Chat_Picture_001	Çıkartma
+Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分のチャット記録が資料としてアップロードされます。
+FunctionEntryOnNS_GMEntryButton	Antrenman Seçenekleri
+FunctionEntryOnNS_ScoreButton	Skor Tabelası
+GeneralTimeFormatDate	{0:D4}-{1:D2}-{2:D2}
+HeldItem_RecommendEquip_Tips1	Bu örnek setin tutulabilir eşyalarına sahip değilsiniz.
+HeldItem_RecommendEquip_Tips3	Yalnızca bu örnek setten sahip olduğunuz tutulabilir eşyalar Pokémon'a verildi.
+HeldItem_RecommendEquip_Tips4	Yeterli eşya boşluğu yok.
+HeldItem_RecommendEquip_Tips5	Bu örnek set Pokémon'a verilemiyor.
+HeldItem_RecommendEquip_Type0	{0} Ustası
+NS_PurchaseResultTips_Coupons	<color=#ff7a32>{0} ×{1}</color> gerekiyor. Aeos cevheri satın almak ister misiniz?
+NS_PurchaseResultTips_Dimond	<color=#ff7a32>{0} ×{1}</color> gerekiyor. Takas yapmak için <color=#ff7a32>{3} ×{2}</color> eklensin mi?
+NewLottery_NoSpeedUpItem	Enerji Yükseltme Tankı Yok
+NewLottery_PayEnergyData	Bonus Enerji
+NewbieChallengeMainPage_NS_Rules	Rules
+NewbieChallengeMain_ChallengeWidget_Title	Day {0} Missions and Rewards
+NewbieChallengeMain_Top_Subtitle	Tons of rewards to be earned!
+NewbieChallengeMain_Top_Time_ChallengeOver	Meydan okumanın bitmesine {0} g {1} sa {2} dk kaldı
+NewbieChallengeMain_Top_Time_EntranceClosed	Ödül alma süresinin bitmesine {0} g {1} sa {2} dk kaldı
+NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	Ödülü Kontrol Et
+NewbieChallengeTaskDetailChallengeWidget_NS_ChooseOperation	Ne yapmak istersiniz?
+NewbieChallenge_Entrance_name	Meydan Okuma
+NewbieChallenge_Entrance_tips	Artık <color=#ff9000>{0}. Gün</color> görevlerini yapabilirsiniz!
+Login_Tourist_Text_001	Misafir Hesap
+SettleBoardInBattle_Score	+{0}
+Shop_NoItem_Sold	Kullanılabilir eşya yok.
+TrainerLevelUp_UnlockName_Item	Alınabilir eşya var.
+UnopenRechargeFunction	Aeos cevheri satın alımının kilidi açılmadı.
+BattleSettings_Help_Confirm	Kapat
+BattleSettings_Help_qhpg_text1	Yükseltilmiş saldırının hazır olduğunu belirten <color=#ffed2a>bir gösterge görünür</color>.
+Global_BirthdayInputPage_BirthdayDefautText	- -
+Chat_Covention_Url	https://www.apppokemon.com/pokemon-unite/chat/chat001/tr/
+Global_AgreementPage_PrivacyPolicy	Gizlilik Bildirimi
+Global_AgreementPage_PrivacyPolicyAgree	Gizlilik Bildirimi'ni Kabul Et
+Global_AgreementPage_ReadUserAgreementTips	Lütfen Kullanım Koşulları'nı gözden geçirip kabul edin.
+Global_AgreementPage_Title	Kullanım Koşulları ve Gizlilik Bildirimi
+Global_AgreementPage_UserAgreement	Kullanım Koşulları
+Global_AgreementPage_UserAgreementAgree	Kullanım Koşulları'nı Kabul Et
+Chat_Ban_Prompt	Davranış Kurallarımız dâhil olmak üzere Kullanım Koşullarımızı ihlâl ettiğiniz için sohbet özelliğiniz {0} boyunca askıya alındı. Herhangi bir sorunuz varsa lütfen Kullanım Koşullarımızı ve Davranış Kurallarımızı gözden geçirin: \nhttps://www.apppokemon.com/pokemon-unite/kiyaku/rule/
+Chat_Report_Operation	Uygunsuz Sohbet İçeriğini Rapor Et
+Chat_Report_Success_Tip	Raporunuz alındı. Teşekkürler.
+RoleCreate_RealInfo	Gerçek adınızı veya kimliğinizi ifşa edebilecek bir ismi kullanmayın.
+Settlement_Damage	Verilen Hsr.
+Settlement_Hurt	Alınan Hsr.
+RankMatch_SeasonAward_TitleText_001	{0}. Sezon Ödülleri
+Operation_System_LookUp_001	Görüntüle
+Chat_Covention_Title	Sohbet Kullanım Koşulları
+Chat_Covention_Content	Bu oyunu kullanarak, kullanıcıları güvende tutmamıza yardımcı olan Yasak Eylemler listesini içeren Kullanım Koşullarımızı ve Davranış Kurallarımızı kabul etmiş olursunuz. Bu kuralların yaptırımları otomatik araçlarla ve bazı durumlarda insan moderatörlerle uygulanır. Sesli ve yazılı sohbet özelliklerini kullanarak sohbet etkinliğinin otomatik ve insan aracılığıyla incelenmesine ve yaptırımların uygulanmasına onay vermiş ve rıza göstermiş olursunuz. Kabul etmiyorsanız lütfen aşağıdan vazgeçin. Vazgeçerseniz yazılı ve sesli sohbet özelliklerine erişemeyeceksiniz. Sohbet özelliklerini Oyun Ayarlarını kullanarak da etkinleştirebilir veya devre dışı bırakabilirsiniz.
+Login_btnReportIssue	Report Issue and view ToU/PN

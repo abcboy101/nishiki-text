@@ -136,8 +136,8 @@ AvatarItem_1004013107_001	草帽（咖啡色）
 AvatarItem_1004013207_001	草帽（米白）
 AvatarItem_1004016208_001	帆布鞋（綠色）
 AvatarItem_1004016308_001	帆布鞋（黑色）
-AvatarItem_1004016605_001	[Name:PokemonName Idx="1" ]套裝：飾品
-AvatarSuit_1004210000_Shoes_001	[Name:PokemonName Idx="1" ]套裝：鞋子
+AvatarItem_1004016605_Common_001	[Name:PokemonName Idx="1" ]套裝：飾品
+AvatarSuit_1004210000_Shoes_Common_001	[Name:PokemonName Idx="1" ]套裝：鞋子
 AvatarItem_1004016614_Common_001	[Name:PokemonName Idx="1" ]套裝：上下組合
 AvatarItem_1004011801_001	短袖針織衫（咖啡色）
 AvatarItem_1004011901_001	短袖針織衫（米白）
@@ -157,20 +157,20 @@ PokemonAvatarPreview_Desc	到達等級<color=#E4FF00>{0}</color>時可穿上電�
 PokemonAvatarPreview_Title	預覽電子服
 AvatarItem_1004015609001	帥氣短靴（白色）
 AvatarSuit_1004200000_001	水手套裝
-AvatarSuit_1004240000_001	[Name:PokemonName Idx="1" ]套裝
+AvatarSuit_1004240000_Common_001	[Name:PokemonName Idx="1" ]套裝
 AvatarName_1004300000_##	田徑套裝
 AvatarItem_1004015809_001	帥氣短靴（黑色）
-AvatarSuit_1004210000_Top_001	[Name:PokemonName Idx="1" ]套裝：上衣
-AvatarSuit_1004210000_Bottoms_001	[Name:PokemonName Idx="1" ]套裝：下身
+AvatarSuit_1004210000_Top_Common_001	[Name:PokemonName Idx="1" ]套裝：上衣
+AvatarSuit_1004210000_Bottoms_Common_001	[Name:PokemonName Idx="1" ]套裝：下身
 AvatarSuit_1004220000_Back_001	[Name:PokemonName Idx="1" ]套裝：背飾
-AvatarSuit_1004220000_Hands_001	[Name:PokemonName Idx="1" ]套裝：飾品
-AvatarSuit_1004210000_Head_001	[Name:PokemonName Idx="1" ]套裝：髮飾
-AvatarSuit_1004210000_Socks_001	[Name:PokemonName Idx="1" ]套裝：襪子
+AvatarSuit_1004220000_Hands_Common_001	[Name:PokemonName Idx="1" ]套裝：飾品
+AvatarSuit_1004210000_Head_Common_001	[Name:PokemonName Idx="1" ]套裝：髮飾
+AvatarSuit_1004210000_Socks_Common_001	[Name:PokemonName Idx="1" ]套裝：襪子
 AvatarSuit_1004018607_001	大臉帽（[Name:PokemonName Idx="1" ]）
 AvatarSuit_1004000701_001	毛背心襯衫（黃色）
 AvatarSuit_1004000703_001	格子休閒褲（灰色）
 AvatarSuit_1004000708_001	休閒襪（黃邊）
-AvatarSuit_1004014407_001	髮箍（[Name:PokemonName Idx="1" ]）
+AvatarSuit_1004014407_Common_001	髮箍（[Name:PokemonName Idx="1" ]）
 AvatarSuit_1004032305_001	保暖手套（綠色）
 AvatarSuit_1004032705_001	毛皮手套（橘色）
 AvatarSuit_1004032905_001	電子手錶（淺綠）
@@ -194,7 +194,7 @@ AvatarSuit_1004004801_002	印花長袖T恤（白色）
 AvatarSuit_1004004901_002	印花長袖T恤（綠色）
 PkmAvatar_1006008002_001	訓練風格[Name:PokemonName Idx="1" ]
 AvatarSuit_1004290000_001	機能服套裝
-AvatarItem_4250_001	[Name:PokemonName Idx="1" ]套裝：背飾
+AvatarItem_4250_Common_001	[Name:PokemonName Idx="1" ]套裝：背飾
 AvatarItem_1004005001_Male_001	踏青套裝：上衣
 AvatarItem_1004005001_Female_001	踏青套裝：上衣
 AvatarItem_1004005003_Male_001	踏青套裝：下身

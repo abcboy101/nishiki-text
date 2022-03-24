@@ -1,5 +1,4 @@
 Community_Button_Content_001	Unite-Crew
-Common_AnyToContinue_NS_001	Drücke zum Fortfahren einen beliebigen Knopf.
 Friend_Platform_ConnectFriend_NoFriend_002	Es gibt keine {0}-Freunde, die du hinzufügen kannst.
 Friend_Platform_ConnectFriend_Tips_002	Über „Freunde einladen“ kannst du Spieler, die die Plattform „{0}“ nutzen, als Freunde hinzufügen.\nMöchtest du „Freunde einladen“ einschalten?\n\n<color=#fa6414><size=20>Dir werden nur {1}-Freunde angezeigt.</size></color>
 New_Digital_Identity_001	×{0}
@@ -18,6 +17,7 @@ System_Login_Cancelled_Tips_001	Die Anmeldung wurde abgebrochen.
 System_Login_Failed_5392_001	Die Anmeldung ist fehlgeschlagen. Bitte versuche es später erneut.
 System_Login_Failed_5394_001	Die Anmeldung ist fehlgeschlagen. (Fehlercode: {0})
 System_UserAgreement_Update_Confirm_001	Die Nutzungsbedingungen wurden aktualisiert. Bitte lies sie dir durch und stimme ihnen anschließend zu.
+System_Download_ResourceType_5522_001	Tondaten
 System_Download_ResourceType_5523_001	Daten-Download
 System_Error_Tips_5583_001	Du hast diese Belohnung bereits erhalten.
 Error_Code_2113_001	Du kannst die Lobby nicht betreten, da deine Spielversion nicht übereinstimmt.
@@ -26,7 +26,7 @@ GooglePlay_Communication_Error_Tips_001	Ein Verbindungsfehler mit dem Google Pla
 Item_Currency_Desc_6137_001	Diese Woche im Kampf erhaltene Aeos-Münzen: {0}/{1}
 Item_Use_Confirmation_6138_001	Möchtest du das Item {0} einsetzen?
 Item_Currency_Tips_6139_001	Aeos-Münzen-Limit wird zurückgesetzt in: {0}
-Item_Currency_Tips_6140_001	Erhöht {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" ] lang die nach Kämpfen erhaltene Menge an Aeos-Münzen um das {1}-fache.
+Item_Currency_Tips_6140_001	Erhöht {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" ] lang die nach Kämpfen erhaltene Menge an Aeos-Münzen um das {1}-Fache.
 Item_Use_Tips_6141_001	Das Item {0} kann nicht eingesetzt werden.
 Item_Use_Tips_6142_001	Du hast die maximale Anzahl an Aeos-Münzen für diese Woche erreicht.
 NewbieChallenge_FinishBtn_Tips_PLural_002	Abgeschlossen
@@ -79,7 +79,6 @@ System_Download_Mobile_Btn_001	Über mobile Daten des Geräts herunterladen
 System_Download_Pause_Btn_001	Download pausieren
 System_Download_Reconnect_Tips_001	Aufgrund einer instabilen Verbindung wurde der Download unterbrochen. Möchtest du dich erneut mit dem Internet verbinden?
 System_Download_Success_Tips_001	Daten für hohe Grafikqualität wurden heruntergeladen.
-System_Return_Tips_6337_001	Bei erneutem Tippen wird das Spiel beendet.
 System_Chat_Empty_Tips_001	Es ist kein Chat-Verlauf vorhanden.
 System_Chat_Tips_6340_001	Du kannst mit anderen Spielern chatten.
 System_Trainner_Info_Empty_Tips_001	Keine
@@ -87,7 +86,7 @@ System_Battle_Prep_Tips_6342_001	Nicht ausgewählt.
 System_Battle_Prep_Tips_6343_001	Es konnten keine Pokémon gefunden werden.
 System_Permission_Access_Tips_6345_001	Um Inhalte aus Pokémon UNITE teilen zu können, musst du zunächst den Zugriff auf die Fotos, Videos und Dateien deines Geräts erlauben.
 System_Permission_Access_Tips_6346_001	Verweigerst du den Zugriff auf die Fotos, Videos und Dateien deines Geräts, ist es nicht möglich, Spielinhalte zu teilen. Wenn du Spielinhalte teilen möchtest, nachdem du den Zugriff verweigert hast, musst du diesen zuerst in den Einstellungen deines Geräts erlauben.
-System_Permission_Access_Tips_6347_001	Bitte erlaube Pokémon UNITE über die Einstellungen deines Geräts die Zugriffsberechtigung.
+System_Permission_Access_Tips_6347_001	Bitte erteile Pokémon UNITE über die Einstellungen deines Geräts die Zugriffsberechtigung.
 Trainner_Profile_Male_001	Trainer-Info
 Trainner_Profile_Female_001	Trainer-Info
 System_Help_Title34_Male_001	Trainer-Info
@@ -96,4 +95,3 @@ BattleSettings_Control_Cursor_Basic_002	Fixiert
 NewbieChallenge_FinishBtn_Task_Tips_001	Abgeschlossen
 System_AD_Disclaimer_Agree_001	Zustimmen
 System_AD_Disclaimer_Disagree_001	Ablehnen
-Announcement_B02_Rel_6583_P1_001	Pokémon[Grm:nbsp ]UNITE wurde aktualisiert und kann nun sowohl auf Nintendo[Grm:nbsp ]Switch als auch auf Mobilgeräten gespielt werden! Du kannst dich jetzt unabhängig von deiner genutzten Plattform gemeinsam mit Freunden in Unite-Kämpfe stürzen.\n\nAußerdem kannst du durch die Verknüpfung deines Kontos über Nintendo[Grm:nbsp ]Switch und Mobilgeräte auf dieselben Speicherdaten zugreifen, um Pokémon[Grm:nbsp ]UNITE daheim sowie unterwegs genießen zu können!\n\nVersion nach Durchführung des Updates:\nVersion 1.2.1.3\n\nInhalt des Updates:\n・Mehr als 5 Millionen Vorregistrierungen für die Mobilgerät-Version wurden erreicht\nZur Feier dieses Meilensteins erhalten Spieler der Mobilgerät-Version Aeos-Tickets, die Unite-Lizenz für Pikachu sowie die Festival-Holowear für Pikachu!\nHinweis: Diese Geschenke können auch über die Nintendo[Grm:nbsp ]Switch-Version des Spiels genutzt werden, wenn du dein Konto verknüpfst.\n\n・Neuer Kampfpass: Galaktischer Schatten\nIn diesem Kampfpass kannst du Items im Weltraum-Design erhalten.\n\n・Neue Spielfunktion: Unite-Crews\n\nSonstige Änderungen und Neuheiten:\n・Spezielle Missionen, durch die man die Unite-Lizenz für Zeraora erhalten kann, wurden hinzugefügt\n・Einführung eines neuen Events rund um getragene Items\n・Hinzufügen der Funktion „Kampfübersicht“\n・Hinzufügen der Funktion „Zuschauen“\n・„Sehr gut!“ können nun während Kämpfen vergeben werden\n・Hinzufügen des Offline-Modus für die Nintendo[Grm:nbsp ]Switch-Version\n・Shop-Updates\n・Fehlerbehebungen\n・Textkorrekturen\n・Änderungen an der Benutzeroberfläche\n・Designänderungen bei einigen Modeartikeln

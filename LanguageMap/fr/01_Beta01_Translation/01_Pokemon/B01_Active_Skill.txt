@@ -1,7 +1,6 @@
 Pkm_SkillDes_4_Bulbasaur_001	Amélioration[Grm:nbsp ]: agrandit la zone d'effet.
 Pkm_SkillDes_1_Absol_001	La troisième attaque de base est renforcée. Elle inflige des dégâts aux Pokémon adverses touchés et réduit leur Défense. Si elle ne touche qu'un seul Pokémon, elle inflige plus de dégâts.
 Pkm_SkillDes_10_Bulbasaur_001	Répand des pétales autour du lanceur, ce qui augmente sa vitesse de déplacement pendant une courte durée et inflige des dégâts continus aux Pokémon adverses qui se trouvent dans la zone d'effet.
-Pkm_SkillDes_5_Froakie_001	Le lanceur attaque en surfant sur une vague, inflige des dégâts aux Pokémon adverses et récupère des PV. Si la capacité met K.O. un Pokémon adverse, son délai de récupération est réinitialisé. En outre, elle inflige plus de dégâts aux Pokémon adverses dont les PV sont bas.
 Pkm_SkillDes_3_Pikachu_001	Attaque en capturant un Pokémon adverse dans un filet électrique, ce qui l'immobilise.
 Pkm_SkillName_PowerUpPlus_001	Poing Boost[Grm:nbsp ]+
 Pkm_SkillDes_5_Lucario_001	Le lanceur accumule de la puissance et libère une attaque dévastatrice. Durant l'accumulation, sa vitesse de déplacement est réduite, mais son Attaque augmente lentement et les dégâts qu'il subit diminuent. Il charge ensuite dans la direction indiquée et utilise la capacité. Plus les PV restants du Pokémon adverse sont bas, plus elle inflige de dégâts, et si la capacité touche, la prochaine attaque de base est renforcée. Le délai de récupération de cette capacité diminue à chaque fois que Lucario touche un Pokémon adverse avec une capacité.
@@ -43,7 +42,6 @@ Pkm_SkillName_HydroPump_001	Hydrocanon
 Pkm_SkillDes_3_Squirtle_001	Attaque une zone sur le terrain avec des jets d'eau. La vitesse de déplacement des Pokémon adverses pris dans la zone d'effet est réduite pendant une courte durée.
 Pkm_SkillName_FlameBurst_001	Rebondifeu
 Pkm_SkillName_PollenPuff_001	Boule Pollen
-Pkm_SkillDes_2_Ralts_001	Attaque en ligne droite dans la direction indiquée.
 Pkm_SkillName_MeteorMash_001	Poing Météore
 Pkm_SkillName_VoltTackle_001	Électacle
 Pkm_SkillDes_8_Froakie_001	Le lanceur se déplace rapidement de sa position actuelle et crée des copies illusoires de lui-même qui l'aident au combat.
@@ -61,7 +59,6 @@ Pkm_SkillName_DoubleTeamPlus_001	Reflet[Grm:nbsp ]+
 Pkm_SkillName_WaterSpout_001	Giclédo
 Pkm_SkillName_WaterShurikenPlus_001	Sheauriken[Grm:nbsp ]+
 Pkm_SkillName_VoltTacklePlus_001	Électacle[Grm:nbsp ]+
-Pkm_SkillDes_10_Lucario_001	Effectue un combo de plusieurs coups qui inflige des dégâts continus aux Pokémon adverses.
 Pkm_SkillDes_2_Machop_001	Attaque les Pokémon adverses avec le tranchant de la main.
 Pkm_SkillName_Rest_001	Repos
 Pkm_SkillDes_7_Gossifleur_001	Régénère les PV du lanceur et des Pokémon alliés proches.
@@ -70,19 +67,16 @@ Pkm_SkillName_Earthquake_001	Séisme
 Pkm_SkillName_HeavySlam_001	Tacle Lourd
 Pokemon_USkillName_Common_4	Capacité Unité
 Pkm_SkillName_BlockPlus_001	Barrage[Grm:nbsp ]+
-Pkm_SkillDes_3_Lucario_001	Attaque en chargeant à une vitesse prodigieuse. Si la capacité touche un Pokémon adverse à faible distance, son délai de récupération est réinitialisé et le lanceur récupère des PV. Le délai de récupération ne peut pas être réinitialisé plusieurs fois en attaquant le même adversaire. Après l'utilisation de la capacité, la prochaine attaque de base du lanceur inflige davantage de dégâts.
 Pkm_SkillName_DynamicPunch_001	Dynamo-Poing
 Pkm_SkillName_ExtremeSpeedPlus_001	Vitesse Extrême[Grm:nbsp ]+
 Pkm_SkillDes_4_Charmander_001	Amélioration[Grm:nbsp ]: augmente les dégâts infligés par la capacité et la brûlure.
 Pkm_SkillDes_4_Ralts_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de la capacité.
-Pkm_SkillDes_12_Lucario_001	Inflige des dégâts aux Pokémon adverses dans la zone d'effet. Si la capacité touche un Pokémon adverse, les dégâts de Poing Boost sont augmentés lors de la prochaine utilisation.
 Pkm_SkillName_CrossChop_001	Coup Croix
 Pkm_SkillName_Synthesis_001	Synthèse
 Pkm_SkillName_ThunderPlus_001	Fatal-Foudre[Grm:nbsp ]+
 Pkm_SkillName_PsychoCutPlus_001	Coupe Psycho[Grm:nbsp ]+
 Pkm_SkillName_Dig_001	Tunnel
 Pkm_SkillName_ThunderboltPlus_001	Tonnerre[Grm:nbsp ]+
-Pkm_SkillDes_10_Ralts_001	Crée une explosion à retardement. Le délai de récupération de cette capacité est réduit si l'explosion touche un Pokémon de l'équipe adverse.
 Pkm_SkillDes_2_Gossifleur_001	Attaque en lançant des feuilles. La vitesse de déplacement des Pokémon adverses touchés est réduite pendant une courte durée.
 Pkm_SkillName_SludgeBombPlus_001	Bombe Beurk[Grm:nbsp ]+
 Pkm_SkillDes_2_Pikachu_001	Libère de l'électricité, ce qui inflige des dégâts aux Pokémon adverses dans la zone d'effet et les paralyse pendant une courte durée.
@@ -99,7 +93,6 @@ Pkm_SkillDes_2_Squirtle_001	Attaque en tirant de l'eau, ce qui repousse les Pok�
 Pkm_SkillName_DreamEater_001	Dévorêve
 Pkm_SkillName_RazorLeaf_001	Tranch'Herbe
 Pkm_SkillName_BoneRushPlus_001	Charge Os[Grm:nbsp ]+
-Pkm_SkillDes_12_Ralts_001	Compresse l'espace dans la zone ciblée pour attirer les Pokémon adverses. Quand l'espace reprend sa forme normale, ils subissent des dégâts et sont repoussés.
 Pkm_SkillName_FutureSight_001	Prescience
 Pkm_SkillName_SolarBeam_001	Lance-Soleil
 Pkm_SkillDes_1_Gossifleur_001	La troisième attaque de base est renforcée et colle du coton sur les Pokémon adverses. Quand ils ont du coton sur eux, les attaques de base du lanceur leur infligent plus de dégâts et réduisent leur vitesse de déplacement pendant une courte durée.
@@ -112,11 +105,8 @@ Pkm_SkillName_Bulldoze_001	Piétisol
 Pkm_SkillDes_5_Charmander_001	Attaque en donnant un coup de poing enflammé. Les Pokémon adverses touchés subissent des dégâts, sont repoussés et brûlés.
 Pkm_SkillDes_1_Fletchling_001	La troisième attaque de base est renforcée et crée un tourbillon de flammes qui inflige des dégâts aux Pokémon adverses dans la zone d'effet. Même si le lanceur se retire longuement du combat après avoir utilisé deux attaques de base, l'attaque renforcée reste prête.
 Pkm_SkillDes_2_Fletchling_001	Le lanceur vole vers un Pokémon adverse et l'attaque trois fois.
-Pkm_SkillDes_4_Fletchling_001	Le lanceur vole dans la direction indiquée, entouré de flammes, et attaque les Pokémon adverses sur son chemin. De plus, sa vitesse de déplacement augmente pendant une courte durée.
 Pkm_SkillDes_8_Fletchling_001	Amélioration[Grm:nbsp ]: après avoir touché un adversaire, les capacités et les attaques de base ignorent une partie de la Défense des Pokémon adverses pendant une courte durée.
-Pkm_SkillDes_5_Fletchling_001	Le lanceur vole en direction du Pokémon adverse indiqué et inflige des dégâts. De plus, sa prochaine attaque de base est renforcée.
 Pkm_SkillDes_3_Fletchling_001	Le lanceur vole vers l'endroit indiqué et attaque plusieurs fois. Il peut ensuite s'éloigner par la direction qu'il souhaite.
-Pkm_SkillDes_6_Fletchling_001	Lors de la première utilisation, le lanceur s'envole. S'il utilise cette capacité une nouvelle fois, il plonge vers l'endroit indiqué et attaque, infligeant des dégâts aux Pokémon adverses dans la zone d'effet. De plus, sa prochaine attaque de base est renforcée.
 Pkm_SkillDes_10_Fletchling_001	Amélioration[Grm:nbsp ]: les Pokémon adverses touchés sont également projetés dans les airs.
 Pkm_SkillDes_7_Fletchling_001	Entouré de flammes, le lanceur prend son envol, plonge vers l'endroit indiqué et inflige des dégâts aux Pokémon adverses dans la zone d'effet. Quand cette capacité touche une cible, le lanceur subit des dégâts de contrecoup, mais s'il utilise une attaque renforcée dans le temps imparti, le délai de récupération de Nitrocharge ou d'Aéropique est réinitialisé.
 Pkm_SkillDes_11_Fletchling_001	Amélioration[Grm:nbsp ]: réduit les dégâts de contrecoup subis par le Pokémon quand la capacité touche un adversaire.
@@ -129,7 +119,6 @@ Pkm_SkillDes_2_Vulpix_001	Attaque avec un souffle froid. La vitesse de déplacem
 Pkm_SkillDes_3_Vulpix_001	Attaque avec un souffle glacé vers l'endroit indiqué jusqu'à former un mur infranchissable. Après un court instant, le mur s'effondre en infligeant des dégâts aux Pokémon adverses dans la zone d'effet.
 Pkm_SkillDes_5_Vulpix_001	Attaque en libérant une puissante décharge lumineuse en forme de cône. Les Pokémon adverses touchés ne peuvent plus agir.
 Pkm_SkillDes_6_Vulpix_001	Amélioration[Grm:nbsp ]: augmente les dégâts infligés et la durée pendant laquelle les Pokémon adverses ne peuvent plus agir.
-Pkm_SkillDes_7_Vulpix_001	Crée une bourrasque de vent froid qui inflige des dégâts aux Pokémon adverses pris dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée.
 Pkm_SkillDes_8_Vulpix_001	Le lanceur attaque en générant deux blizzards mordants vers l'avant. Le premier inflige des dégâts aux Pokémon adverses dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée. Le second leur inflige également des dégâts et les repousse. Si le second blizzard rencontre un obstacle, il inflige des dégâts aux Pokémon adverses près de la zone d'impact.
 Pkm_SkillDes_10_Vulpix_001	Le lanceur s'entoure d'une aurore qui réduit les dégâts qu'il subit ainsi que ceux subis par ses alliés dans la zone d'effet. De plus, sa vitesse de déplacement augmente et ses attaques de base sont renforcées tant qu'il se trouve dans la zone.
 Pkm_SkillDes_12_Vulpix_001	Attaque avec de la neige et de la glace, infligeant des dégâts aux Pokémon adverses dans la zone d'effet. Les Pokémon adverses gelés subissent davantage de dégâts.
@@ -140,26 +129,18 @@ Pkm_SkillDes_8_Machop_001	Attaque en bondissant vers l'endroit indiqué. Les Pok
 Pkm_SkillDes_1_Ralts_001	La troisième attaque de base est renforcée. Si elle touche un Pokémon adverse, elle inflige des dégâts aux Pokémon adverses dans la zone d'effet et réduit leur Défense Spéciale pendant une courte durée.
 Pkm_SkillDes_2_Slowpoke_001	Attaque en crachant de l'eau avec force. Les Pokémon adverses touchés subissent des dégâts et leur vitesse de déplacement est réduite pendant une courte durée. En maintenant appuyé le bouton de la capacité, sa portée et ses dégâts augmentent.
 Pkm_SkillDes_5_Slowpoke_001	Le lanceur charge vers l'avant sur une vague, inflige des dégâts aux Pokémon adverses dans la zone d'effet et les projette dans les airs. Deux autres vagues suivent la première, infligeant des dégâts aux Pokémon adverses dans la zone d'effet et diminuant leur vitesse de déplacement pendant une courte durée.
-Pkm_SkillDes_7_Slowpoke_001	Le lanceur se tourne les pouces. Ses PV sont continuellement soignés pendant une courte durée. Si son repos est interrompu, l'effet de soin est réduit.
-Pkm_SkillDes_8_Slowpoke_001	Annule une partie des dégâts que le lanceur n'a pas encore subis. Après avoir utilisé cette capacité, il est insensible aux contrôles de foule et sa Défense augmente pendant une courte durée. De plus, la prochaine utilisation d'Ébullition ou Surf infligera plus de dégâts.
-Pkm_SkillDes_9_Slowpoke_001	Amélioration[Grm:nbsp ]: augmente l'Attaque Spéciale.
 Pkm_SkillDes_10_Slowpoke_001	Fait léviter un Pokémon adverse grâce à un pouvoir psychique. Si le lanceur utilise cette capacité une nouvelle fois, il l'attire à lui.
-Pkm_SkillDes_11_Slowpoke_001	Amélioration[Grm:nbsp ]: augmente la vitesse et la portée de la capacité.
 Pkm_SkillDes_12_Slowpoke_001	Fixe intensément un Pokémon de l'équipe adverse, lui inflige des dégâts et lui applique un effet de ligotage. Le lanceur gagne un bouclier et il est insensible aux contrôles de foule durant l'effet de la capacité.
 Pkm_SkillDes_2_Gastly_001	Attaque en lançant plusieurs flammes maléfiques. Les Pokémon adverses touchés subissent des dégâts et sont brûlés.
 Pkm_SkillDes_1_MrMime_001	La troisième attaque de base est renforcée. Elle inflige plus de dégâts et projette les Pokémon adverses touchés dans les airs.
 Pkm_SkillDes_2_MrMime_001	Crée un mur de lumière à l'endroit indiqué qui empêche les Pokémon adverses de passer.
 Pkm_SkillDes_3_MrMime_001	Érige un mur transparent à l'endroit indiqué qui empêche les Pokémon adverses de passer. La capacité a un maximum de 2 utilisations.
-Pkm_SkillDes_5_MrMime_001	Attaque avec des ondes télékinétiques émises par le lanceur, n'importe quel Mur Lumière ou Bouclier qu'il a créé, et les Pokémon adverses affectés par Permugarde. Les Pokémon adverses touchés subissent des dégâts et leur Défense Spéciale est réduite pendant une courte durée. Si un Pokémon adverse est touché par plusieurs ondes en même temps, il ne peut plus agir pendant une courte durée.
-Pkm_SkillDes_6_MrMime_001	Amélioration[Grm:nbsp ]: augmente les dégâts infligés et la durée durant laquelle les Pokémon adverses ne peuvent plus agir.
 Pkm_SkillDes_7_MrMime_001	Le lanceur tape dans ses mains et repousse les Pokémon adverses qui se trouvent devant lui.
 Pkm_SkillDes_8_MrMime_001	Lance une attaque en ligne droite. Elle inflige des dégâts aux Pokémon adverses et les repousse. S'ils heurtent un obstacle, les dégâts infligés augmentent et ils ne peuvent plus agir pendant une courte durée. Si les Pokémon adverses sont affectés par Permugarde, ils ne sont pas repoussés, mais les dégâts infligés augmentent et ils ne peuvent plus agir pendant une courte durée.
 Pkm_SkillDes_10_MrMime_001	Le lanceur échange sa Défense et sa Défense Spéciale avec le Pokémon touché pendant une courte durée. S'il touche un Pokémon adverse, il lui inflige des dégâts sur la durée et réduit sa vitesse de déplacement pendant une courte durée. S'il touche un Pokémon allié, il augmente la vitesse de déplacement de ce dernier pendant une courte durée. Dans les deux cas, le lanceur augmente sa vitesse de déplacement pendant une courte durée.
 Pkm_SkillDes_11_MrMime_001	Amélioration[Grm:nbsp ]: lors de l'utilisation, les PV du lanceur et du Pokémon allié sont continuellement soignés.
 Pkm_SkillDes_3_Ralts_001	Quand cette capacité touche un Pokémon adverse ou atteint sa portée maximale, elle crée une zone d'effet circulaire. Les Pokémon adverses dans la zone subissent des dégâts sur la durée et leur Défense Spéciale ainsi que leur vitesse de déplacement sont réduites pendant une courte durée.
 Pkm_SkillDes_2_Gible_001	Piétine le sol et inflige des dégâts aux Pokémon adverses dans la zone d'effet.
-Pkm_SkillDes_8_Gible_001	Le lanceur avance rapidement sous la terre dans la direction indiquée et en surgit lorsqu'il touche un Pokémon adverse ou lorsqu'il atteint la distance maximale. Il inflige alors des dégâts aux Pokémon adverses dans la zone d'effet et les projette dans les airs.
-Pkm_SkillDes_10_Gible_001	Attaque en donnant deux coups de griffe vers l'avant. Le premier coup inflige des dégâts aux Pokémon adverses et les projette dans les airs. Le second inflige davantage de dégâts. Après le second coup, la vitesse des attaques de base du lanceur est augmentée pendant une courte durée.
 Pkm_SkillDes_10_Froakie_002	Le lanceur crée un écran de fumée et fait une roulade pour s'éloigner de sa position actuelle. Il devient invisible et sa vitesse de déplacement augmente pendant une courte durée. De plus, sa prochaine attaque de base est renforcée.
 Pkm_SkillDes_5_Gossifleur_001	Attaque avec des feuilles acérées, créant un sillage dans lequel la vitesse de déplacement des Pokémon alliés est augmentée pendant une courte durée. 
 Pkm_SkillName_Peck_001	Picpic
@@ -212,10 +193,8 @@ Pkm_SkillDes_6_Squirtle_001	Attaque avec un puissant jet d'eau qui inflige des d
 Pkm_SkillDes_10_Squirtle_001	Le lanceur charge vers l'avant sur une vague. Les Pokémon adverses touchés sont repoussés et ne peuvent plus agir. Pendant l'utilisation, le lanceur est insensible aux contrôles de foule. Après l'utilisation, il peut sauter dans la direction indiquée.
 Pkm_SkillDes_12_Machop_001	Augmente la vitesse de déplacement, l'Attaque, la Défense et la Défense Spéciale du lanceur pendant une courte durée. S'il utilise cette capacité une nouvelle fois, il lance un combo d'attaques qui inflige des dégâts aux Pokémon adverses dans la zone d'effet et les repousse. Le dernier coup inflige énormément de dégâts.
 Pkm_SkillDes_7_Gastly_001	Le lanceur attaque avec sa langue et attire un Pokémon adverse à lui.
-Pkm_SkillDes_7_Ralts_001	Téléporte le lanceur à l'endroit indiqué. Les dégâts de sa prochaine attaque de base sont augmentés. Lorsque le Pokémon apprend cette capacité, les dégâts de ses attaques de bases sont augmentés jusqu'à la fin du combat.
 Pkm_SkillDes_8_Ralts_002	Attaque 3 fois l'endroit indiqué. À chaque fois que cette capacité touche un Pokémon adverse, son délai de récupération est réduit.
 Pkm_SkillDes_12_Absol_001	Le lanceur entaille l'air devant lui dans une série d'attaques. À la fin, il libère des lames d'une énergie prodigieuse qui infligent encore plus de dégâts aux Pokémon adverses et les repoussent.
-Pkm_SkillDes_5_Gible_001	Le lanceur recule, puis attaque en chargeant dans la direction indiquée tout en repoussant les Pokémon adverses. Au moment où il recule initialement, le lanceur peut combiner cette capacité avec Draco-Griffe.
 Pkm_SkillDes_2_Froakie_001	Attaque en soufflant des bulles. Si la capacité touche un Pokémon adverse, sa vitesse de déplacement est réduite pendant une courte durée.
 Pkm_SkillDes_7_Froakie_001	Le lanceur se déplace en laissant derrière lui une Poupée Clonage.
 Pkm_SkillDes_12_Froakie_001	Attaque en lançant un Sheauriken Géant à l'endroit indiqué. Les Pokémon adverses pris dans la zone d'effet subissent des dégâts et leur vitesse de déplacement est réduite pendant une courte durée. Ensuite, le lanceur fait exploser le Sheauriken, ce qui inflige de nouveau des dégâts aux Pokémon adverses dans la zone et les projette dans les airs. Après l'utilisation, il peut sauter dans la direction indiquée.
@@ -273,7 +252,6 @@ Pkm_SkillDesc_1000112_001	Aspire les PV des Pokémon adverses qui se trouvent da
 Pkm_SkillDes_8_Charmander_001	Attaque avec un déluge de flammes. Tant que les flammes continuent de brûler au sol, elles infligent des dégâts sur la durée aux Pokémon adverses et réduisent leur vitesse de déplacement pendant une courte durée.
 Pkm_SkillDes_10_Charmander_001	Attaque en chargeant vers l'avant, entouré de flammes. Si la capacité touche un Pokémon adverse, il est projeté dans les airs, et le lanceur gagne un bouclier.
 Pkm_SkillDes_2_Lucario_001	Le lanceur charge si rapidement qu'on parvient à peine à le discerner. Il inflige des dégâts aux Pokémon adverses touchés.
-Pkm_SkillDes_12_Squirtle_001	Le lanceur tourne sur lui-même à toute allure, ce qui modifie ses attaques de base, Hydrocanon et Giclédo. Au moment de l'utilisation, le délai de récupération d'Hydrocanon et de Giclédo est réinitialisé. Durant l'utilisation, le lanceur devient insensible aux contrôles de foule et, quand la capacité se termine, sa prochaine attaque de base est renforcée.
 Pkm_SkillDes_1_Gastly_001	La troisième attaque de base est renforcée et fait bondir le lanceur vers un Pokémon adverse pour lui infliger des dégâts.
 Pkm_SkillDes_8_Gastly_001	Attaque en projetant une grande ombre. La vitesse de déplacement et la Défense Spéciale des Pokémon adverses touchés sont réduites pendant une courte durée.
 Pkm_SkillDes_10_Gastly_001	Le lanceur se cache et se déplace vers l'endroit indiqué. Quand il réapparaît, il inflige des dégâts aux Pokémon adverses dans la zone d'effet. Si les Pokémon adverses qu'il attaque souffrent d'une altération de statut, il leur inflige plus de dégâts et le délai de récupération de cette capacité est réduit. Après l'utilisation de cette capacité, la prochaine attaque de base devient une attaque renforcée.
@@ -281,17 +259,13 @@ Pkm_SkillDes_12_Gastly_001	Le lanceur bondit vers l'endroit indiqué en devenant
 Pkm_SkillDes_5_Ralts_001	Attaque tout en reculant. Si la capacité touche un Pokémon adverse, elle inflige des dégâts aux adversaires qui se trouvent dans une zone conique. Le Pokémon adverse le plus proche du lanceur ne peut plus agir pendant une courte durée.
 Pkm_SkillDes_11_Absol_001	Amélioration[Grm:nbsp ]: augmente la vitesse des attaques de base pendant une courte durée lorsque la capacité a touché un adversaire.
 Pkm_SkillDes_1_Gible_001	La cinquième attaque de base est renforcée, inflige plus de dégâts et soigne les PV du lanceur. Ensuite, pendant une courte durée, quand cette attaque renforcée touche un Pokémon adverse, chaque fois qu'une attaque de base ou une capacité du lanceur touche un Pokémon adverse, la vitesse de ses attaques de base est augmentée.
-Pkm_SkillDes_4_Gible_001	Amélioration[Grm:nbsp ]: réduit la vitesse de déplacement des Pokémon adverses dans la zone d'effet pendant une courte durée.
-Pkm_SkillDes_3_Gible_001	Le lanceur saute haut dans les airs et atterrit brutalement sur le sol, infligeant des dégâts aux Pokémon adverses dans la zone d'effet.
 Pkm_SkillDes_7_Gible_001	Attaque en jetant du sable. Si la capacité touche un Pokémon adverse, sa vitesse de déplacement et son champ de vision sont réduits pendant une courte durée, tandis que la vitesse de déplacement et la vitesse des attaques de base du lanceur augmentent pendant une courte durée.
-Pkm_SkillDes_9_Gible_001	Amélioration[Grm:nbsp ]: réduit les dégâts subis pendant une courte durée après être sorti de terre.
 Pkm_SkillDes_12_Gible_001	Envoie de puissantes attaques successives tout en avançant. La dernière d'entre elles projette les Pokémon adverses dans les airs mais empêche le lanceur d'agir pendant une courte durée.
 Pkm_SkillDes_4_Gossifleur_001	Amélioration[Grm:nbsp ]: si la boule de pollen s'attache à un Pokémon adverse, il subit des dégâts sur la durée. Si elle s'attache à un Pokémon allié, les dégâts qu'il subit sont réduits et ses PV sont soignés.
 Pkm_SkillDes_3_Gossifleur_001	Projette une boule de pollen qui s'attache à un Pokémon. Elle inflige des dégâts aux Pokémon adverses et soigne les PV des Pokémon alliés.
 Pkm_SkillName_Attack_001	Attaque de base
 Pkm_SkillName_SurfPlus_001	Surf[Grm:nbsp ]+
 Pkm_SkillName_PsychicPlus_001	Psyko[Grm:nbsp ]+
-Pkm_SkillDes_1_Charmander_001	Les attaques de base de ce Pokémon infligent des dégâts sur la durée. Lorsqu'il évolue, leur portée augmente, et elles infligent davantage de dégâts aux Pokémon adverses brûlés.
 Pkm_SkillDes_12_Charmander_001	Le lanceur s'envole et peut se déplacer sans tenir compte des obstacles. Pendant l'utilisation, ses attaques de base infligent plus de dégâts et brûlent les Pokémon adverses. De plus, le lanceur récupère des PV lorsqu'il inflige des dégâts à un Pokémon adverse. Si la capacité est utilisée à nouveau en ciblant un Pokémon de l'équipe adverse, le lanceur l'attrape et l'écrase au sol depuis les airs.
 Pkm_SkillDes_1_Pikachu_001	La troisième attaque de base est renforcée. Elle inflige plus de dégâts et paralyse les Pokémon adverses touchés pendant une courte durée.
 Pkm_SkillDes_11_Snorlax_001	Amélioration[Grm:nbsp ]: réduit les dégâts subis par le lanceur quand il est en train d'utiliser cette capacité.
@@ -310,14 +284,12 @@ Pkm_SkillDes_2_Scorbunny_001	Attaque en lançant une faible flamme. Elle inflige
 Pkm_SkillDes_4_Scorbunny_001	Amélioration[Grm:nbsp ]: quand la capacité touche une cible, le délai de récupération de Nitrocharge ou de Ruse est réduit.
 Pkm_SkillDes_3_Scorbunny_001	Envoie un ballon de flammes dans la direction indiquée. Les Pokémon adverses touchés subissent des dégâts et sont brûlés pendant une courte durée.
 Pkm_SkillDes_6_Scorbunny_001	Amélioration[Grm:nbsp ]: quand cette capacité touche un adversaire, la vitesse des attaques de base du lanceur augmente pendant une courte durée.
-Pkm_SkillDes_5_Scorbunny_001	Le lanceur attaque avec un coup de pied sauté enflammé. Cette capacité inflige toujours un coup critique, repousse les Pokémon adverses et les brûle pendant une courte durée. Le lanceur est insensible aux contrôles de foule pendant l'utilisation.
 Pkm_SkillDes_7_Scorbunny_001	Le lanceur se déplace dans la direction indiquée d'un mouvement rapide et inflige des dégâts aux Pokémon adverses sur son chemin.
 Pkm_SkillDes_9_Scorbunny_001	Amélioration[Grm:nbsp ]: après l'utilisation de la capacité, la prochaine attaque renforcée réduit la vitesse de déplacement des Pokémon adverses touchés pendant une courte durée.
 Pkm_SkillDes_8_Scorbunny_001	Le lanceur s'entoure de flammes et attaque en chargeant vers l'avant, infligeant des dégâts aux Pokémon adverses touchés.
 Pkm_SkillDes_11_Scorbunny_001	Amélioration[Grm:nbsp ]: après l'utilisation de la capacité, les attaques de base qui touchent un Pokémon adverse régénèrent les PV du lanceur, jusqu'à un maximum de 3 fois.
 Pkm_SkillDes_10_Scorbunny_001	Quand le lanceur utilise cette capacité, sa vitesse de déplacement augmente pendant une courte durée et il est invulnérable.
 Pkm_SkillDes_12_Scorbunny_001	Le lanceur crée une balle de feu géante et attaque en la tirant à l'endroit indiqué. La balle génère une violente onde de choc et inflige des dégâts aux Pokémon adverses dans la zone d'effet. Après l'utilisation, la vitesse de déplacement du lanceur augmente pendant une courte durée.
-PkmTool_SkillDes_1_XAttack_001	Augmente l'Attaque et l'Attaque Spéciale de votre Pokémon pendant une courte durée.
 PkmTool_SkillDes_1_Potion_001	Soigne un peu les PV de votre Pokémon.
 PkmTool_SkillDes_1_FullHeal_001	Guérit toutes les altérations de statut de votre Pokémon et le rend insensible aux contrôles de foule pendant une courte durée.
 PkmTool_SkillDes_1_EjectButton_001	Déplace immédiatement votre Pokémon dans la direction indiquée.
@@ -348,7 +320,6 @@ PkmTool_SkillName_XSpeed_001	Vitesse[Grm:nbsp ]+
 Pkm_SkillName_Flail_001	Gigotage
 Pkm_SkillDes_1_Bulbasaur_001	La troisième attaque de base est renforcée et inflige plus de dégâts. De plus, elle attire les Pokémon adverses touchés au milieu des lianes.
 Pkm_SkillDes_1_Lucario_001	La troisième attaque de base est renforcée et devient un combo de plusieurs coups effectués avec un os. Les Pokémon adverses pris dans la zone d'effet subissent des dégâts et sont projetés dans les airs.
-Pkm_SkillDes_8_Lucario_001	Le lanceur attaque plusieurs fois d'affilée en utilisant un os, ce qui inflige des dégâts continus aux Pokémon adverses et les repousse. Le lanceur envoie l'os au loin lors de la dernière frappe. S'il utilise la capacité une nouvelle fois, il charge rapidement jusqu'à son emplacement et inflige des dégâts aux Pokémon adverses proches.
 Pkm_SkillDes_3_Snorlax_001	Le lanceur attaque en chargeant avec son ventre. Il inflige des dégâts aux Pokémon adverses touchés et repousse celui qui est touché en premier. Après l'utilisation, la prochaine attaque de base est renforcée.
 Pkm_SkillDes_5_Snorlax_001	Le lanceur attaque en se jetant de tout son poids. Il inflige des dégâts aux Pokémon adverses dans la zone d'effet et les projette dans les airs.
 Pkm_SkillDes_6_Snorlax_001	Le lanceur se met à gigoter, ce qui augmente sa vitesse de déplacement pendant une courte durée. Plus ses PV sont bas, plus les dégâts de ses attaques de base augmentent. Quand l'une d'entre elles touche un Pokémon adverse, sa vitesse de déplacement est réduite pendant une courte durée.
@@ -356,7 +327,6 @@ Pkm_SkillDes_4_Snorlax_001	Le lanceur s'endort sur place et régénère ses PV. 
 Pkm_SkillDes_7_Snorlax_001	Le lanceur ouvre ses bras, crée un mur et obtient un bouclier. Les Pokémon adverses ne peuvent pas traverser ce mur et s'ils s'y heurtent, ils sont repoussés.
 Pkm_SkillDes_8_Snorlax_001	Fait bâiller les Pokémon adverses. Ceux touchés par la capacité s'endorment.
 Pkm_SkillDes_10_Machop_001	Augmente la vitesse de déplacement du lanceur et le rend insensible aux contrôles de foule. Quand sa prochaine attaque de base touche une cible, elle inflige plus de dégâts et plante le Pokémon adverse dans le sol, l'empêchant d'agir. Quand la capacité se termine, le taux de critiques et la vitesse des attaques de base du lanceur sont augmentés pendant une courte durée.
-Pkm_SkillDes_3_Gastly_001	Les Pokémon adverses touchés par cette capacité s'endorment. Si le lanceur utilise cette capacité une nouvelle fois près d'un Pokémon adverse endormi, il se faufile derrière lui et l'attaque. À cet instant, ses PV sont soignés, et le délai de récupération de Ball'Ombre ou de Bombe Beurk est réduit. Après l'utilisation de cette capacité, la prochaine attaque de base devient une attaque renforcée.
 Pkm_SkillDes_3_Absol_001	Le lanceur attaque en matérialisant une lame d'énergie psychique. La vitesse de déplacement des Pokémon adverses touchés est réduite pendant une courte durée, et les prochaines attaques de base qu'ils subissent (jusqu'à un maximum de trois) leur infligent plus de dégâts.
 Pkm_SkillDes_1_Froakie_001	Les attaques de base lancées de loin réduisent le délai de récupération d'Écume, Sheauriken ou Surf. En revanche, si elles sont lancées de près, elles infligent d'autant plus de dégâts qu'il reste peu de PV aux Pokémon adverses touchés.\nLa troisième attaque de base est renforcée. Si elle est lancée de loin, elle inflige plus de dégâts aux Pokémon adverses touchés et réduit leur vitesse de déplacement pendant une courte durée. En revanche, si elle est lancée de près, elle inflige plus de dégâts.
 Pkm_SkillDes_1_Cramorant_001	La quatrième attaque de base est renforcée et le lanceur crache, par exemple, un Embrochet sur un Pokémon adverse pour l'attaquer. Cette attaque inflige aussi des dégâts aux Pokémon adverses proches du Pokémon touché.
@@ -404,10 +374,8 @@ Pkm_SkillDes_5_Jigglypuff_001	Le lanceur émet une puissante lumière vers l'ava
 Pkm_SkillDes_7_Jigglypuff_002	Le lanceur fait une roulade rapide et obtient un bouclier. Pendant qu'il roule, il projette dans les airs les Pokémon adverses touchés. S'il heurte un obstacle, il change de direction et le délai de récupération d'Écras'Face, Torgnoles ou Éclat Magique est réinitialisé.
 Pkm_SkillDes_9_Jigglypuff_001	Amélioration[Grm:nbsp ]: augmente la durée durant laquelle les Pokémon adverses sont projetés dans les airs.
 Pkm_SkillDes_11_Jigglypuff_001	Amélioration[Grm:nbsp ]: augmente la durée durant laquelle les Pokémon adverses sont endormis.
-Pkm_SkillDes_10_Jigglypuff_001	Le lanceur se met à chanter, ce qui réduit la vitesse de déplacement des Pokémon adverses proches pendant une courte durée. S'ils restent dans la zone d'effet un certain temps, ils s'endorment et leur Défense ainsi que leur Défense Spéciale sont réduites pendant une courte durée.
 Pkm_SkillDesc_1003940_001	Le lanceur entonne un récital qui lui octroie un bouclier, guérit toutes ses altérations de statut et le rend insensible aux contrôles de foule pendant une courte durée. Tous ces effets s'appliquent également aux Pokémon alliés proches.
 Pkm_SkillDes_6_Lucario_001	Amélioration[Grm:nbsp ]: pendant qu'il concentre sa puissance, le lanceur est insensible aux contrôles de foule.
-PkmTool_SkillDes_1_Gear_001	Crée un nuage de fumée qui réduit grandement la vitesse de déplacement des Pokémon adverses pendant une courte durée.
 Pkm_SkillDes_1_Chansey_001	À chaque fois qu'un certain temps s'est écoulé, l'attaque de base du lanceur devient une attaque renforcée et inflige davantage de dégâts.
 Pkm_SkillDes_2_Chansey_001	Le lanceur frappe du plat de la main dans la direction indiquée, infligeant des dégâts aux Pokémon adverses dans la zone d'effet et réduisant leur vitesse de déplacement pendant une courte durée.
 Pkm_SkillDes_4_Chansey_001	Amélioration[Grm:nbsp ]: réduit la vitesse de déplacement des Pokémon adverses projetés dans les airs pendant une courte durée.
@@ -444,7 +412,6 @@ Pkm_SkillName6_PLus_Zeraora_001	Éclair Fou[Grm:nbsp ]+
 Pkm_SkillDesc1_Zeraora_001	Le lanceur se déplace rapidement sur le terrain. Après l'utilisation, la vitesse des attaques de base est augmentée pendant une courte durée.
 Pkm_SkillDesc2_Zeraora_001	Le lanceur se déplace à grande vitesse sur le terrain et inflige des dégâts aux Pokémon adverses qu'il touche. Pendant l'utilisation, la vitesse de ses attaques de base est augmentée pendant une courte durée. Si cette capacité est utilisée à nouveau pendant le temps imparti, le lanceur revient immédiatement à sa position d'origine.
 Pkm_SkillDesc2_Plus_Zeraora_001	Amélioration[Grm:nbsp ]: augmente les dégâts infligés par cette capacité. De plus, la vitesse des attaques de base augmente encore plus.
-Pkm_SkillDesc3_Zeraora_001	Le lanceur s'entoure d'électricité, saute sur un Pokémon adverse et lui inflige des dégâts. S'il utilise une attaque de base avant d'atterrir sur le Pokémon ciblé, il charge le Pokémon adverse le plus proche et lui inflige des dégâts. Cette capacité peut être utilisée jusqu'à 3 fois d'affilée.
 Pkm_SkillDesc3_Plus_Zeraora_001	Amélioration[Grm:nbsp ]: utiliser une attaque de base avant d'atterrir sur le Pokémon adverse ciblé soigne les PV du lanceur.
 Pkm_SkillDesc4_Zeraora_001	Le lanceur bondit sur un Pokémon adverse et l'attaque avec ses griffes acérées. Le dernier coup projette le Pokémon adverse dans les airs.
 Pkm_SkillDesc5_Zeraora_001	Le lanceur libère de l'électricité et inflige des dégâts aux Pokémon adverses proches. Si la capacité touche une cible, le lanceur obtient un bouclier. À la fin de l'effet, les Pokémon adverses qui étaient déjà paralysés sont attirés à lui, subissent à nouveau des dégâts et ne peuvent plus agir.

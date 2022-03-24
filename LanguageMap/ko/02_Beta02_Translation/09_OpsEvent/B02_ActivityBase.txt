@@ -40,4 +40,4 @@ OpsEvent_TaskDesc_5579_001	포켓몬에게 {0}번 호박을 씌우자
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0}×{1}: {2}%
 OpsEvent_Task_5033_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eu_" ]로 {0}번 배틀에서 승리하자
 OpsEvents_Exchange_Amount_Desc_001	교환 가능 횟수
-OpsEvent_Task_5030_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eu_" ]로 {0}번 배틀에서 승리하자
+OpsEvent_Task_5030_Common_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eu_" ]로 {0}번 배틀에서 승리하자

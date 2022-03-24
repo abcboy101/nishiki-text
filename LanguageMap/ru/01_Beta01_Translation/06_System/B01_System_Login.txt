@@ -1,0 +1,43 @@
+Login_ConnectDir_NetworkError	Не удалось загрузить. Повторите попытку позже.
+Login_ConnectDir_NetworkError_ReConnect	Переподключение...
+Login_ConnectGameSever_NetworkError	Не удалось подключиться к серверу. Повторите попытку позже.
+Login_ConnectGameSever_NetworkError_ReConnect	Переподключение к серверу...
+Login_Global_CombineDataBeginGame	Trainer info already exists for this account. Continue playing with this account?
+Login_Global_CreateDataBeginGame	Создать новые данные сохранения и запустить игру?
+Login_Global_LoginRoleInfo	Trainer Name: {0} Trainer Level: {1}
+Login_Global_NoCombinePtcsData	Отсутствуют данные сохранения, для которых можно передать права доступа.
+Login_Global_RelevanceDesc	Если вы уже играли в Pokémon[Grm:nbsp ]UNITE на одной из следующих платформ и привязали аккаунт, вы также можете использовать для входа в игру свой аккаунт на этой платформе.
+Login_Global_RelevanceTitle	Выберите платформу для входа.
+Login_Global_SelectLoginType	Choose a log-in method.
+Login_Global_Facebook_001	Facebook
+Login_Global_NoRelate_Text_001	Не сейчас
+Login_Global_btnNsMobile	Transfer Access to Mobile Device Save Data
+Login_Global_btnNsMobileDesc	Не найдены данные сохранения Pokémon UNITE для этого аккаунта Nintendo. Если вы уже играли в версию для мобильных устройств и хотите передать права доступа к этим данным сохранения, сначала необходимо привязать версию для мобильных устройств к аккаунту Nintendo или Клуба Тренеров Покемонов.
+Login_Global_btnNsNewGame	Начать новую игру
+Login_Global_btnNsPTCS	Передать права доступа к данным с помощью\nКлуба Тренеров Покемонов
+Login_NetworkError_ConnectColdDownTime	Ошибка сети. Повторите попытку через {0} [Grm:Qty_RU S="секунду" P="секунды" O="секунд" ].
+Login_Network_NoAvailable	Ошибка сети. Повторите попытку позже.
+Global_LanguageSelectPage_PromptText	Продолжить с использованием выбранного языка?
+Global_LanguageSelectPage_PromptTips	This can be changed later.
+Global_LanguageSelectPage_Title	Какой язык вы хотите использовать?
+Global_NationSelectPage_PromptText	Правильно ли указаны страна или регион?\n<color=#FA6400>{0}</color>\n\n<color=#FA3232>После подтверждения этот выбор нельзя изменить.</color>
+Global_NationSelectPage_TitleText	Выберите страну или регион проживания.
+Global_RelateAccountPage_AlreadyRelated_TipsText	Аккаунт уже привязан. Выполните вход с другим аккаунтом.
+Global_RelateAccountPage_BindFailed_TipsText	Не удалось выполнить привязку. Повторите попытку.
+Global_RelateAccountPage_CantBind_TipsText	Не удаётся выполнить привязку этого аккаунта. Используйте другой аккаунт.
+Global_RelateAccountPage_DontRelate_PromptText	Запустить игру без привязки аккаунта?
+Global_RelateAccountWidget_UsePTCS_Tips	Используйте аккаунт Клуба Тренеров Покемонов со своим родителем или законным представителем.
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	Используйте свой собственный аккаунт. Если у вас возникают проблемы с созданием аккаунта Клуба Тренеров Покемонов или входом в него, попросите помочь своего родителя или законного представителя.
+Global_RelatePTCSWidget_DataExist_ConfirmText	Повторить привязку
+Global_RelatePTCSWidget_DataExist_MenuDecText	Этот аккаунт Клуба Тренеров Покемонов уже привязан к другому аккаунту. Используйте аккаунт Клуба Тренеров Покемонов, не имеющий привязки.
+Global_RelateAccountPage_DecText	Выберите способ входа
+Global_RelateAccountWidget_CancelIDFA_Tips	Отключите разрешения на доступ к рекламному идентификатору в меню настроек своего мобильного устройства.
+Global_RelatePTCSWidget_DecText	Привязать к вашему аккаунту Клуба Тренеров Покемонов?
+Global_RelatePTCSWidget_TitileText	Привязать к аккаунту Клуба Тренеров Покемонов
+Login_PTCS_AgeCheckFail_001	Срок действия проверки подлинности для вашего привязанного аккаунта Клуба Тренеров Покемонов истёк. Войдите заново.
+Login_PTCS_WrongAccount_001	Аккаунт Клуба Тренеров Покемонов не привязан. Войдите с использованием привязанного аккаунта.
+Login_PTCS_SuccessTips_001	Вход успешно выполнен. Проверка подлинности вашего аккаунта Клуба Тренеров Покемонов обновлена.
+Global_AgeRequirPage_NS_DecText_002	Компания Pokémon получает сведения о возрасте пользователей аккаунтов Nintendo.\n\nЭта информация используется только при выполнении операций в игре Pokémon UNITE.
+Global_BirthdayInputPage_Description_002	Pokémon UNITE получает информацию о возрасте своих пользователей.\n\nЭта информация используется только при выполнении операций в игре Pokémon UNITE.
+Global_PTCSBinding_NS_ConfirmBtnText_001	Привязать аккаунт
+Login_NationSelect_37_002	Другие

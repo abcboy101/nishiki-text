@@ -1,0 +1,58 @@
+BattleSetting_MapPosition_BottomRight	Ekranın Sağ Altı (Dokunma Kontrolleri İçin Önerilir)
+BattleSetting_MapPosition_TopLeft	Ekranın Sol Üstü (Varsayılan)
+BattleSettings_CombinationKeyLearnSkill	Düğme Kombinasyonu
+BattleSettings_Control_HoldScore	Skor Kontrolleri
+BattleSettings_Control_MapPosition	Mini Harita Pozisyonu
+BattleSettings_Control_SkillLearnMode	Hareket Öğrenme Kontrolleri
+BattleSettings_HoldScoreOn	Düğmeye Basılı Tutun
+BattleSettings_QuitObserve	İzlemeyi Bırak
+BattleSettings_SingleKeyLearnSkill	Tek Düğme
+BattleSettings_System_OutlineInCameraBoundary	Ekranın Kenarlarındaki Rakip Pokémon'ların Dış Hatlarını Belirginleştir
+Battle_ManagedAI	Onayla
+Battle_ManagedAI_Context	Bir takım arkadaşı maçı terk etti. Takım arkadaşınızın yerine geçen CPU'ya talimat verin.
+Battle_ManagedAI_No	Üste kal.
+Battle_ManagedAI_Yes	Benimle birlikte savaş!
+Switch_Battle_MiniMap_PackUpMap	Mini Haritayı Gizle
+Switch_Battle_MiniMap_SendSignal	Hızlı Sohbet Mesajı Gönder
+Switch_Battle_ScreenTouch_ReviewArea	Haritayı Gör
+Switch_Battle_ScreenTouch_Tips	Haritayı görmek için şunu hareket ettirin: <emoji=13>
+MatchRoom_MapTime_LimitedTips	{0:D4}-{1:D2}-{2:D2} {3:D2}:{4:D2}:{5:D2} – {6:D4}-{7:D2}-{8:D2} {9:D2}:{10:D2}:{11:D2}
+MatchRoom_MapTime_TimeTick	{0:D2}:{1:D2}
+MatchRoom_RankAwardPage_ColorProcess	<color=#ffffff>{0}/{1}</color>
+MatchRoom_RankAwardPage_TaskCondDesc_Color	<color=#ffffff>{0}</color> {1}
+MatchRoom_RankAwardPage_TaskCondDesc_Normal	{0} {1}
+MatchRoom_RankInfoWidget_MasterScore	X{0}
+MatchRoom_RankLevelsWidget_StageNameSPZero	0 - {0}
+MatchRoom_RankLevelsWidget_NameText	<color=#FFFFFF>{0}</color>
+MATCHROOM_ROOM_SELF_COLOR	<color=#FFFF00>{0}</color>
+NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
+Settlement_BattleReview	Maçı Gözden Geçir
+Settlement_BattleReview_ChangData_Enemy	Rakip Takım
+Settlement_BattleReview_ChangData_Friendly	Dost Takım
+BackToRoom_CreditNotEnough_Member	Yeterli adil oyun puanı yok. Lobiye dönülemiyor.
+BackToRoom_CreditNotEnough_Teamleader	Lobiyi oluşturan oyuncunun yeterli adil oyun puanı olmadığı için lobiye dönülemiyor. Ana menüye dönün.
+InBattle_FPSInfo	FPS: {0}
+InBattle_KOReviewWidget_DamagePercentage	(%{0})
+MATCHROOM_ROOM_RANK_RACE_Tips2	Takımda dört oyuncu olduğu için eşleştirme başlatılamıyor.
+Settlement_AllExp	Toplam
+Settlement_BattleReview_CheckScorePoint_Close	Kapat
+Settlement_BattleReview_CheckScorePoint_Member	Skor Ayrıntılarını Gör
+Settlement_BattleReview_DoublePointTips	Son Düzlük Süresi
+BattleSettings_Help_jtpy_text3	Kamera otomatik olarak hareketi takip eder ve görüş alanını hareketin ilerlediği yönde genişletir.
+BattleSettings_Help_sdtx_text1	Yakındaki rakip Pokémon'ların simgelerini gösterir.\nBir Pokémon'a saldırmak için simgesine <color=#ffed2a>dokunun</color>.
+InBattle_WildPokemon_Plural	Vahşi Pokémon'lar
+InBattle_WildPokemon_Singular	Vahşi Pokémon
+BattleSettings_SlideLeft	Sol
+BattleSettings_SliderRight	Sağ
+Lobby_Arena_Short	Standart
+Lobby_Rank_Short	Dereceli
+Lobby_PlayGround_Short	Hızlı
+Common_Assists_001	Asist
+BATTLE_SWITCH_KEYMAP_22	Ayrıntıları Gör
+MatchRoom_MapTime_LimitedTips1	{0:D2}:{1:D2}:{2:D2} – {3:D2}:{4:D2}:{5:D2}
+BattleSettings_Control_IndicatorFollowTarget	Hareketli Nişan Alma Yakındaki Hedeflere Yönlenir
+BattleSettings_Control_IndicatorFollowJoystick	Hareketli Nişan Alma Hareket Yönünü Takip Eder
+Hint_Info_Context-1_##	{0}+ Skor Bonusu: +{1}
+Match_Success_Confirm_Button_002	Hazır
+FriendSys_JoinRomDesc	Hadi birlikte maç yapalım!\nBeni takımına ekle!
+Battle_Invite_Limit_Tips_001	Aynı arkadaşı davet edebilmek için {0} saniye beklemeniz gerekir.

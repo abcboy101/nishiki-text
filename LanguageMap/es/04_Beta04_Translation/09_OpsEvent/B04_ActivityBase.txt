@@ -1,0 +1,119 @@
+OpsEvents_TaskDesc_6746_001	Añade al menos a {0} amigo[Grm:Qty P="s" ]
+OpsEvents_TaskDesc_6747_001	Visualiza {0} foto[Grm:Qty P="s" ] Unite
+OpsEvents_TaskDesc_6748_001	Usa un movimiento Unite {0} [Grm:Qty S="vez" P="veces" ] en el mismo combate
+OpsEvents_TaskDesc_6749_001	Anota {0} [Grm:Qty S="punto" P="puntos" ] o más en la base final enemiga
+BattlePass_Task_Title__6741_001	Misiones semanales
+Chat_Voice_Settlement_Tips_6742_001	Este ajuste solo se aplica a este combate. Puedes desactivar el chat de voz en Ajustes en el menú principal.
+OpsEvents_NewVersionForecast_6964_001	Día {0}
+Pkm_AvatarName_7057_Common_001	[Name:PokemonName Idx="1" ] Divino
+Pkm_AvatarName_7058_Common_001	[Name:PokemonName Idx="1" ] Hiphopero
+Pkm_AvatarName_7059_001	[Name:PokemonName Idx="1" ] Chef
+Pkm_AvatarName_7060_001	[Name:PokemonName Idx="1" ] Cosmos
+Pkm_AvatarName_7061_Common_001	[Name:PokemonName Idx="1" ] Nocturno
+OpsEvents_Task_Btn_7065_001	Pasear
+OpsEvents_Task_Tips_7066_001	¡Enhorabuena por completar el evento! Cramorant también parece alegrarse de haber paseado contigo.
+OpsEvents_Task_Tips_7067_001	Cramorant está descansando ahora mismo. Será mejor dejar el paseo para mañana.
+OpsEvents_Task_Result_7068_001	¡Hasta mañana!
+OpsEvents_Task_Tips_7069_001	¡Enhorabuena! Puedes elegir otra caja.
+OpsEvents_Task_Tips_7070_001	Ya has obtenido la caja de hoy. ¡Hasta mañana!
+OpsEvents_Item_Name_7071_001	Rosquilla
+OpsEvents_Task_Tips_7072_001	¡Prepara rosquillas y desbloquea recompensas!
+OpsEvents_Task_Desc_7073_001	Ingredientes
+OpsEvents_Task_Desc_7074_001	Receta
+OpsEvents_Task_Btn_7075_001	Conseguir ingredientes
+OpsEvents_Task_Btn_7076_001	Cocinar
+OpsEvents_Task_Tips_7077_001	¡Si preparas muchas rosquillas, podrás obtener la licencia Unite de [Name:PokemonName Idx="1" ]!
+OpsEvents_Task_Tips_7078_001	Toca los ingredientes para meterlos en el horno.
+OpsEvents_Task_Tips_7079_001	Pulsa <emoji=101> para meter los ingredientes en el horno.
+OpsEvents_Task_Tips_7080_001	Rosquillas factibles: {0}
+OpsEvents_Task_Tips_7081_001	¡Has preparado {0} rosquilla[Grm:Qty P="s" ]! Consigues {1} [Grm:Qty S="cupón" P="cupones" Idx="1" ] Æos.
+OpsEvents_Task_Title_7082_001	Día de Pokémon
+OpsEvents_Task_Title_7083_001	¡Holoatuendos en oferta!
+Banner_Title_7084_001	¡Comienza tu paseo diario con Cramorant!
+Banner_Desc_7084_001	Puedes pasear junto a Cramorant y conseguir un holoatuendo.
+Banner_Title_7086_001	¡Evento especial: el Día de Pokémon!
+Banner_Desc_7086_001	Podrás obtener la licencia Unite de [Name:PokemonName Idx="1" ] y muchas recompensas más.
+OpsEvents_Title_7015_001	Paseo diario con Cramorant
+OpsEvents_Desc_7015_001	Puedes pasear junto a [Name:PokemonName Idx="1" ] y encontrar diversas recompensas.\nAl completar las misiones diarias, podrás avanzar hacia el siguiente destino.
+OpsEvents_Tips_7015_001	Dando un paseo con [Name:PokemonName Idx="1" ]...
+OpsEvents_Title_7018_001	Cosecha de bayas de Greedent
+OpsEvents_Desc_7018_001	Por lo visto Greedent está cosechando bayas y parece dispuesto a devolverles el favor a aquellos Entrenadores que le quieran ayudar. Envíale muchas bayas si quieres conseguir una recompensa.
+OpsEvents_Title_7020_001	Desafío dimensional
+OpsEvents_Title_Linebreak_7020_001	Desafío dimensional
+OpsEvents_Tips_7020_001	Elige {0} caja[Grm:Qty P="s" ].
+OpsEvents_Desc_7022_001	¡Puedes elegir una caja y llevarte su contenido como regalo! Si tienes suerte, podrás abrir otra más.
+OpsEvents_Title_7023_001	Cocina
+OpsEvents_Desc_7023_001	Completa misiones y obtén los ingredientes necesarios para las rosquillas. Cada vez que prepares {0} rosquilla[Grm:Qty P="s" ], recibirás {1} [Grm:Qty S="cupón" P="cupones" Idx="1" ] Æos. Y si consigues elaborar un total de {2} rosquilla[Grm:Qty P="s" Idx="2" ], ¡obtendrás la licencia Unite de [Name:PokemonName Idx="2" ]!
+OpsEvents_Tag_7025_001	Misión especial del día
+OpsEvents_ItemName_7026_001	Harina pastelera
+OpsEvents_ItemDesc_7026_001	Ingrediente necesario para preparar rosquillas.
+OpsEvents_Title_7028_001	Evento especial de [Name:PokemonName Idx="1" ]
+OpsEvents_Desc_7028_001	Participa en el evento y prueba la licencia temporal de [Name:PokemonName Idx="1" ]. Además de obtener recompensas al completar misiones, ¡podrías conseguir incluso la licencia Unite de [Name:PokemonName Idx="2" ]!
+OpsEvents_Btn_7028_001	Participar ya
+OpsEvents_Title_7031_001	Licencia temporal obtenida
+OpsEvents_Desc_7031_001	Has conseguido la licencia temporal de [Name:PokemonName Idx="1" ]. ¡Prueba a combatir con este Pokémon!
+OpsEvents_Tips_7031_001	Validez: {0}
+OpsEvents_Title_7034_001	Promoción de aumento de energía
+OpsEvents_Tips_7036_001	¡{0} en curso!
+System_Purchase_Bundle_Title_001	Adquirir conjunto
+System_Purchase_Bundle_Tips_5600_001	Te falta lo siguiente:
+System_Purchase_Bundle_Tips_5601_001	Gema[Grm:Qty P="s" ] Æos adicionales necesarias para la compra: {0}.
+OpsEvents_Task_Title_7326_001	Misiones de combate rápido
+OpsEvents_Task_Title_7327_001	Entrenamiento especial de asistencias
+OpsEvents_Task_Title_7328_001	Misiones dulces
+OpsEvents_Task_Title_7329_001	Canje de corazones
+OpsEvents_Item_Name_7330_001	Corazón
+OpsEvents_Item_Desc_7330_001	Reúne corazones y canjéalos por artículos.
+OpsEvents_Task_Title_7332_001	Misiones de la frontera ☆
+OpsEvents_Task_Title_7333_001	Canje de placas
+OpsEvents_Item_Name_7334_001	Placa plateada
+OpsEvents_Item_Desc_7334_001	Reúne placas plateadas y canjéalas por artículos.
+OpsEvents_Item_Name_7336_001	Placa dorada
+OpsEvents_Item_Desc_7336_001	Reúne placas doradas y canjéalas por artículos.
+Avatar_Frame_Source_7338_Common_001	Incluido con [Name:PokemonName Idx="1" ] Lejano Oeste.
+Avatar_Frame_Source_7339_001	Incluido con [Name:PokemonName Idx="1" ] Elegante.
+Avatar_Frame_Source_7340_Common_001	Incluido con [Name:PokemonName Idx="1" ] Divino.
+OpsEvents_Task_Title_7341_001	Premio dulce por iniciar sesión
+OpsEvents_Task_Title_7342_001	La frontera ☆\nPremio por iniciar sesión
+ActivityBase_TaskName5_002	Consume {0} Baya[Grm:Qty P="s" ] Zidra y recupera PS.
+OpsEvents_BP05_Name_001	La frontera ☆
+OpsEvents_BP06_Name_001	Luces de neón
+Avatar_Suit_Name_7590_001	Conjunto Rango Unite (3.ª temporada)
+Avatar_Suit_Name_7591_001	Conjunto Rango Unite (3.ª temporada): cabeza
+Avatar_Suit_Name_7592_001	Conjunto Rango Unite (3.ª temporada): cuerpo entero
+Avatar_Suit_Name_7593_001	Conjunto Rango Unite (3.ª temporada): guantes
+Avatar_Suit_Name_7594_001	Conjunto Rango Unite (3.ª temporada): calcetines
+Avatar_Suit_Name_7595_001	Conjunto Rango Unite (3.ª temporada): calzado
+Avatar_Suit_Name_7598_001	Conjunto Lejano Oeste
+Avatar_Suit_Name_7599_001	Conjunto Lejano Oeste: cabeza
+Avatar_Suit_Name_7600_001	Conjunto Lejano Oeste: cuerpo entero
+Banner_Title_6564_001	Concierto
+Banner_Title_6567_001	Celeste
+Banner_Title_6560_001	Samurái
+OpsEvents_ItemName_8854_001	Diadema [Name:PokemonName Idx="1" ] (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_ItemDesc_8854_001	Permite usar la Diadema [Name:PokemonName Idx="1" ] durante {0} día[Grm:Qty P="s" ].
+OpsEvents_ItemName_8856_001	Caja de licencias temporales ({0} día[Grm:Qty P="s" ])
+OpsEvents_ItemDesc_8856_001	Puedes elegir {0} [Grm:Qty S="licencia temporal" P="licencias temporales" ] ({1} día[Grm:Qty P="s" ]).
+OpsEvents_Title_8885_001	Eventos destacados
+OpsEvents_Title_8886_001	Eventos diarios
+OpsEvents_Title_8887_001	Evento del año nuevo lunar
+OpsEvents_Title_8888_001	Regalo especial
+OpsEvents_Title_8889_001	Premio por iniciar sesión
+OpsEvents_Desc_8890_001	Has iniciado sesión {0} día[Grm:Qty P="s" ]
+OpsEvents_ItemName_8891_001	Caja de artículos de moda
+OpsEvents_ItemDesc_8891_001	Elige {0} de estos conjuntos: [Name:PokemonName Idx="1" ], Ilusionista, Bombero y Vigilante.
+OpsEvents_ItemName_8893_001	Caja de licencias Unite
+OpsEvents_ItemDesc_8893_001	Puedes elegir {0} de las licencias Unite que hay en el interior de la caja.
+OpsEvents_ItemName_8896_001	Caja de artículos de moda de préstamo
+OpsEvents_ItemDesc_8896_001	Puedes elegir {4} de estos conjuntos: [Name:PokemonName Idx="1" ] ({0} día[Grm:Qty P="s" ]), Ilusionista ({1} día[Grm:Qty P="s" Idx="1" ]), Bombero ({2} día[Grm:Qty P="s" Idx="2" ]) y Vigilante ({3} día[Grm:Qty P="s" Idx="3" ]).
+OpsEvents_ItemName_8898_001	Caja de licencias temporales
+OpsEvents_ItemDesc_8899_Common_001	Puedes elegir la licencia temporal ({0} día[Grm:Qty P="s" ]) de un Pokémon [Name:PokemonName Idx="1" ].
+OpsEvents_ItemName_8905_001	Objeto de celebración
+OpsEvents_ItemDesc_8907_001	Se puede intercambiar por otros objetos durante el evento del año nuevo lunar.
+OpsEvents_Tips_8912_001	Misiones especiales
+OpsEvents_Banner_Title_8913_001	¡Ya está aquí el evento del año nuevo lunar!
+OpsEvents_Banner_Title_8914_001	¡Ya está aquí el evento especial!
+OpsEvents_Banner_Title_8915_001	¡Ya están aquí las ofertas del año nuevo lunar!
+OpsEvents_Banner_Desc_8916_001	¡Inicia sesión para obtener recompensas!
+OpsEvents_Banner_Title_8917_001	¡Holoatuendos Celeste disponibles!
+OpsEvents_Banner_Title_8918_001	¡Holoatuendos a mitad de precio!

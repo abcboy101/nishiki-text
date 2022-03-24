@@ -1,5 +1,4 @@
 Community_Button_Content_001	Cerchia Unite
-Common_AnyToContinue_NS_001	Premi un pulsante per continuare
 Friend_Platform_ConnectFriend_NoFriend_002	Nessun amico aggiungibile da: {0}.
 Friend_Platform_ConnectFriend_Tips_002	Abilitando la funzione "Invita amici", potrai aggiungere agli amici i giocatori che hanno effettuato l'accesso tramite {0}.\nVuoi abilitare la funzione "Invita amici"?\n\n<color=#fa6414><size=20>Verranno visualizzati solo gli amici provenienti da: {1}.</size></color>
 New_Digital_Identity_001	×{0}
@@ -18,6 +17,7 @@ System_Login_Cancelled_Tips_001	Accesso interrotto.
 System_Login_Failed_5392_001	Accesso non riuscito. Riprova più tardi.
 System_Login_Failed_5394_001	Accesso non riuscito. (Codice errore: {0})
 System_UserAgreement_Update_Confirm_001	I termini di utilizzo sono stati aggiornati. Ti preghiamo di leggerli e accettarli.
+System_Download_ResourceType_5522_001	Dati del doppiaggio
 System_Download_ResourceType_5523_001	Download dei dati
 System_Error_Tips_5583_001	Hai già ricevuto questa ricompensa.
 Error_Code_2113_001	Versione del gioco incompatibile. Impossibile entrare nella lobby.
@@ -46,7 +46,7 @@ System_Download_Resource_Tips_6156_001	Dati rimanenti: <size=36>{0}[Grm:nbsp ]MB
 System_Download_Resource_StopBtn_001	Annulla il download
 System_Download_Resource_WaitBtn_001	Ok
 System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} MB</color>
-System_Download_Resource_Tips_6176_001	Download completato. Puoi avviare il gioco!
+System_Download_Resource_Tips_6176_001	Download completato. Inizia a giocare!
 System_Download_Resource_Tips_6177_001	Vuoi annullare il download dei dati?
 System_Download_Resource_Type_6178_001	Dati grafici di alta qualità
 System_Download_Resource_Tips_6179_001	(Anche se interrompi il download, puoi riavviarlo in seguito dalla sezione "Impostazioni di sistema".)
@@ -79,7 +79,6 @@ System_Download_Mobile_Btn_001	Scarica usando i dati del tuo dispositivo
 System_Download_Pause_Btn_001	Sospendi il download
 System_Download_Reconnect_Tips_001	Il download si è interrotto perché la connessione è instabile. Vuoi collegarti di nuovo a Internet?
 System_Download_Success_Tips_001	I dati grafici di alta qualità sono stati scaricati.
-System_Return_Tips_6337_001	Tocca di nuovo per uscire dal gioco.
 System_Chat_Empty_Tips_001	Non c'è nessuna cronologia della chat.
 System_Chat_Tips_6340_001	Puoi chattare con altri giocatori.
 System_Trainner_Info_Empty_Tips_001	Nessuna
@@ -96,4 +95,3 @@ BattleSettings_Control_Cursor_Basic_002	Fissa
 NewbieChallenge_FinishBtn_Task_Tips_001	Completata
 System_AD_Disclaimer_Agree_001	Accetta
 System_AD_Disclaimer_Disagree_001	Rifiuta
-Announcement_B02_Rel_6583_P1_001	Grande aggiornamento per Pokémon[Grm:nbsp ]UNITE! Il gioco adesso supporta sia la console Nintendo[Grm:nbsp ]Switch che i dispositivi mobili! Puoi divertirti con le Lotte Unite assieme ai tuoi amici su entrambe le piattaforme.\n\nInoltre, puoi usare gli stessi dati di salvataggio sia per il Nintendo[Grm:nbsp ]Switch che per i dispositivi mobili collegando il tuo account, in modo da poter giocare a Pokémon[Grm:nbsp ]UNITE sia a casa che fuori!\n\nVersione dopo l'aggiornamento:\nVersione 1.2.1.3\n\nContenuto:\n• Abbiamo superato i cinque milioni di registrazioni anticipate per la versione su dispositivi mobili\nPer celebrare questo grande risultato, chiunque gioca alla versione per dispositivi mobili riceverà coupon Heos, la licenza Unite di Pikachu e lo Stile festival (Pikachu) come ricompensa!\nNota: puoi usare questi regali anche sulla versione per Nintendo[Grm:nbsp ]Switch collegando il tuo account.\n\n• Nuovo pass di lotta: Spettro a zero G\nQuesto nuovo pass di lotta prevede strumenti ispirati allo spazio sullo sfondo di un brillantissimo cielo stellato.\n\n• Nuova funzione: Cerchie Unite\n\nAltri aggiornamenti:\n• Aggiunte delle missioni speciali per ricevere la licenza Unite di Zeraora.\n• Aggiunto un nuovo evento per gli strumenti assegnabili.\n• Aggiunta la funzione "Guida alla lotta".\n• Aggiunta la funzione spettatori.\n• I "Ben fatto" possono essere assegnati durante la lotta.\n• Aggiunta la nuova modalità offline alla versione per Nintendo[Grm:nbsp ]Switch.\n• Aggiornati i negozi.\n• Corretti alcuni bug.\n• Corretti alcuni problemi di testo.\n• Aggiustata l'interfaccia utente.\n• Apportate modifiche ad alcuni articoli di moda.

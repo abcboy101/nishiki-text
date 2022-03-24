@@ -1,0 +1,98 @@
+Pkm_Skill_Name_7419_001	Annule Garde
+Pkm_Skill_Name_7420_001	Déclic Tactique
+Pkm_Skill_Name_7422_001	Lame Sainte
+Pkm_Skill_Name_7423_001	Griffe Ombre
+Pkm_Skill_Name_7424_001	Mur de Fer
+Pkm_Skill_Name_7425_001	Garde Large
+Pkm_Skill_Name_7426_001	Tête de Fer
+Pkm_Skill_Desc_7427_001	Augmente les dégâts subis et les dégâts infligés.
+Pkm_Skill_Desc_7428_001	Permet au lanceur d'alterner entre sa Forme Assaut et sa Forme Parade.\nLorsqu'il utilise une capacité d'épée, le lanceur prend sa Forme Assaut, ce qui augmente sa vitesse de déplacement, son Attaque, et la vitesse de ses attaques de base. Lorsqu'il utilise une capacité de bouclier, le lanceur prend sa Forme Parade, ce qui augmente sa Défense et sa Défense Spéciale.\nPasser de la Forme Parade à la Forme Assaut a pour effet d'augmenter encore plus la vitesse de déplacement et la vitesse des attaques de base pendant une courte durée.
+Pkm_Skill_Desc_7429_001	Le lanceur inflige des dégâts en tailladant les Pokémon adverses se trouvant devant lui.\nS'il dispose d'au moins une charge de renforcement, son attaque de base est renforcée avec les effets suivants[Grm:nbsp ]:\n-[Grm:nbsp ]lorsqu'il est sous sa Forme Assaut, le lanceur inflige des dégâts en transperçant les Pokémon adverses à toute vitesse.\n-[Grm:nbsp ]lorsqu'il est sous sa Forme Parade, le lanceur percute les Pokémon adverses, ce qui leur inflige des dégâts et les empêche d'agir pendant une courte durée. Lorsque cette attaque touche une cible, le lanceur récupère des PV, et le délai de récupération de Lame Sainte et Griffe Ombre est réduit.\nÀ chaque fois qu'une attaque renforcée est utilisée, une charge de renforcement est consommée.
+Pkm_Skill_Desc_7430_001	Le lanceur attaque en projetant une ombre dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés. Quand l'ombre a touché un Pokémon adverse ou atteint sa portée maximale, le lanceur se téléporte à son emplacement et inflige des dégâts aux Pokémon adverses proches. Il obtient alors une charge de renforcement.
+Pkm_Skill_Desc_7431_001	Le lanceur plante son épée dans le sol, ce qui crée une zone en forme de triangle. L'énergie cachée qui en jaillit inflige des dégâts aux Pokémon adverses se trouvant dans la zone d'effet et les projette dans les airs.\nPlus le nombre de Pokémon adverses touchés dans la zone d'effet est élevé, plus le lanceur obtient de charges de renforcement. Le lanceur peut recevoir jusqu'à deux charges de renforcement maximum pour les Pokémon sauvages touchés, et une quantité illimitée de charges de renforcement pour les Pokémon de l'équipe adverse touchés.\nAu moment de l'éruption d'énergie, le lanceur porte un coup d'épée devant lui, ce qui inflige des dégâts aux Pokémon adverses touchés. Quand cette attaque touche une cible, le lanceur ignore une partie de la Défense de tous les Pokémon adverses pendant une courte durée.
+Pkm_Skill_Desc_7432_001	Amélioration[Grm:nbsp ]: augmente l'Attaque du lanceur pendant une courte durée lorsque l'éruption de la zone en forme de triangle touche un Pokémon adverse.
+Pkm_Skill_Desc_7433_001	Le lanceur frappe deux fois d'affilée dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés. Il donne ensuite un grand coup d'épée de bas en haut, ce qui inflige des dégâts aux Pokémon adverses touchés et les projette dans les airs.\nLorsqu'un de ces trois coups touche une cible, le lanceur obtient une charge de renforcement.
+Pkm_Skill_Desc_7434_001	Amélioration[Grm:nbsp ]: lorsque la dernière attaque touche un Pokémon adverse, le taux de critiques des attaques de base, des attaques renforcées et des capacités (à l'exception de la capacité Unité) est augmenté pendant une courte durée.
+Pkm_Skill_Desc_7435_001	Le lanceur s'enveloppe d'une puissante force protectrice pendant une courte durée.\nQuand elle bloque une attaque ennemie, cette enveloppe protectrice disparaît, et le lanceur obtient une charge de renforcement.
+Pkm_Skill_Desc_7437_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de la capacité.
+Pkm_Skill_Desc_7439_001	Amélioration[Grm:nbsp ]: augmente l'Attaque du lanceur pendant une courte durée quand une attaque est bloquée par le bouclier spécial.
+Pkm_Skill_Desc_7440_001	Le lanceur assène dans la direction indiquée un coup d'épée si puissant que la terre se fend, ce qui inflige des dégâts aux Pokémon adverses touchés. Plus les PV restants des Pokémon adverses sont bas, plus les dégâts infligés sont élevés.\nLe lanceur peut gagner des charges de renforcement en mettant des adversaires K.O. avec cette capacité Unité.
+Pkm_Skill_Desc_7457_001	Déclic Tactique[Grm:nbsp ]:\naugmente l'Atq., la vitesse de déplacement, et la vitesse des attaques de base lorsque le Pokémon est sous sa Forme Assaut.
+Pkm_Skill_Desc_7458_001	Déclic Tactique[Grm:nbsp ]:\naugmente la Déf. et la Déf. Spé. lorsque le Pokémon est sous sa Forme Parade.
+Pkm_Skill_Desc_7459_001	Tête de Fer[Grm:nbsp ]:\nrend insensible aux dégâts jusqu'à la disparition du bouclier spécial.
+Pkm_Skill_Desc_7460_001	Lame Sainte[Grm:nbsp ]:\ninflige des dégâts en ignorant une partie de la Déf. des Pokémon adverses.
+Pkm_Skill_Desc_7461_001	Griffe Ombre[Grm:nbsp ]:\naugmente le taux de critiques.
+Pkm_Skill_Name_7462_001	Lame Sainte[Grm:nbsp ]+
+Pkm_Skill_Name_7463_001	Griffe Ombre[Grm:nbsp ]+
+Pkm_Skill_Name_7464_001	Garde Large[Grm:nbsp ]+
+Pkm_Skill_Name_7465_001	Tête de Fer[Grm:nbsp ]+
+System_Pkm_Shape_Btn_Desc_001	Changer de forme
+Avatar_Item_Name_7384_001	Bandana (sucré)
+Avatar_Item_Name_7385_001	Bracelet (sucré)
+Avatar_Item_Name_7386_001	Peigne en forme de cœur (sucré)
+Avatar_Item_Name_7387_001	T-shirt spécial (Journée Pokémon)
+Avatar_Item_Name_7388_001	Casquette spéciale (Journée Pokémon)
+OpsEvents_CDK_Title_7389_001	Échange de cadeaux
+OpsEvents_CDK_Title_7390_001	Comment échanger
+OpsEvents_CDK_Tips_7391_001	Touchez «[Grm:nbsp ]Échanger[Grm:nbsp ]» et saisissez un code cadeau valide pour obtenir un objet que vous pourrez récupérer dans le menu «[Grm:nbsp ]Messages[Grm:nbsp ]» en jeu.
+OpsEvents_CDK_Title_7392_001	Avertissement
+OpsEvents_CDK_Tips_7393_001	1. Les objets que vous obtenez en saisissant un code cadeau vous seront envoyés via le menu «[Grm:nbsp ]Messages[Grm:nbsp ]».\n2. Vous ne pouvez pas avoir plus de {0} messages sauvegardés dans votre messagerie. Lorsque vous dépassez cette limite, le message le plus ancien sera supprimé. Vérifiez donc bien que vous avez de la place dans votre messagerie avant d'échanger un code cadeau.\n3. Veillez à récupérer les cadeaux échangés aussi vite que possible. Le délai pour les récupérer expire au bout de {1} [Grm:Qty S="jour" P="jours" Idx="1" ].\n4. Les codes cadeau ont aussi une durée de validité limitée. Veuillez noter que les codes cadeau ayant expiré ne peuvent plus être utilisés.
+OpsEvents_CDK_Btn_7394_001	Échanger
+OpsEvents_CDK_Tips_7395_001	Saisir un code cadeau
+OpsEvents_CDK_Title_7397_001	Échec de l'échange
+OpsEvents_CDK_Tips_7398_001	Ce code a été échangé contre un cadeau et ne peut plus être utilisé.
+OpsEvents_CDK_Tips_7400_001	Ce code cadeau a déjà été utilisé.
+OpsEvents_CDK_Tips_7401_001	Vous avez atteint la limite d'utilisation de codes cadeaux.
+OpsEvents_CDK_Tips_7402_001	Ce code cadeau est invalide.\nVeuillez vérifier le code que vous avez saisi.
+OpsEvents_CDK_Title_7403_001	Échange réussi
+OpsEvents_CDK_Tips_7404_001	<color=#ff7c00>Vous avez échangé ce code contre un cadeau.</color>\nRécupérez-le dans le menu «[Grm:nbsp ]Messages[Grm:nbsp ]» !
+OpsEvents_CDK_Email_Subject_7405_001	Envoi d'objets obtenus avec un code cadeau
+OpsEvents_CDK_Email_Content_7406_001	Veuillez trouver ci-joint les objets que vous avez échangés contre un code cadeau.
+OpsEvents_Item_Name_7370_001	Baies
+OpsEvents_Item_Desc_7370_001	Apportez des Baies à Rongrigou pour obtenir des récompenses !
+System_Trainner_Rewards_Email_Subject_7372_001	Ajout de récompenses pour les niveaux de Dresseur
+System_Trainner_Rewards_Email_Content_7373_001	Les récompenses obtenues lorsque vous atteignez un niveau de Dresseur ont changé.\nVeuillez trouver ci-joint les récompenses auxquelles vous avez droit selon ce nouveau système, conformément à votre niveau de [Grm:Qty S="Dresseur" P="Dresseuse" ] actuel.
+OpsEvents_Task_Desc_7374_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] dans l'Arène Outremer
+OpsEvents_Task_Desc_7375_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] dans l'Arène Outremer
+OpsEvents_Task_Desc_7376_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] dans le Jardin des Senteurs
+OpsEvents_Task_Desc_7377_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] dans le Jardin des Senteurs
+OpsEvents_Task_Desc_7378_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] à Pergéliville
+OpsEvents_Task_Desc_7379_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] à Pergéliville
+OpsEvents_Task_Desc_7380_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon de rôles différents
+OpsEvents_Task_Desc_7381_001	Récoltez des Baies pour obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_Task_Desc_7382_001	La cueillette de Baies de Rongrigou\n
+Battle_Signal_Text_7473_Female_001	Donnons-nous à fond jusqu'au bout[Grm:nbsp ]!
+Battle_Signal_Text_7473_Male_001	Donnons-nous à fond jusqu'au bout[Grm:nbsp ]!
+Battle_Signal_Text_7474_Female_001	Immobilisons les adversaires[Grm:nbsp ]!
+Battle_Signal_Text_7474_Male_001	Immobilisons les adversaires[Grm:nbsp ]!
+Battle_Signal_Text_7475_Female_001	Montons de niveau avant d'affronter l'équipe adverse[Grm:nbsp ]!
+Battle_Signal_Text_7475_Male_001	Montons de niveau avant d'affronter l'équipe adverse[Grm:nbsp ]!
+Battle_Signal_Text_7476_Female_001	Évitons l'équipe adverse et donnons la priorité aux paniers[Grm:nbsp ]!
+Battle_Signal_Text_7476_Male_001	Évitons l'équipe adverse et donnons la priorité aux paniers[Grm:nbsp ]!
+OpsEvents_Banner_Title_7617_001	Début de la campagne de hausse d'énergie[Grm:nbsp ]!
+OpsEvents_Banner_Content_7618_001	Vous pouvez récolter plus d'énergie après chaque combat[Grm:nbsp ]!
+OpsEvents_Banner_Content_7619_001	Tenue [Name:PokemonName Idx="1" ]\nTenue [Name:PokemonName Idx="2" ]\nTenue de pompier\n
+System_Share_Rewards_Desc_8062_001	Utilisez la fonction «[Grm:nbsp ]Partager[Grm:nbsp ]» pour obtenir une récompense[Grm:nbsp ]! (Une fois par semaine.)
+Battle_Result_Winner_Desc_8063_001	C'est la {0}[Grm:Qty S="re" P="e" ] fois que je suis [Grm:Gen M="meilleur coéquipier" F="meilleure coéquipière" ][Grm:nbsp ]!
+Battle_Result_Winner_Desc_8064_001	Bravo pour ton titre de meilleur coéquipier[Grm:nbsp ]!
+Battle_Result_Winner_Desc_8065_001	C'est ma {0}e victoire consécutive !
+Battle_Result_Winner_Desc_8066_001	{0} victoire[Grm:Qty P="s" ] d'affilée
+System_Guild_Invitation_Title_8067_001	Je cherche de nouveaux membres pour mon club Unité[Grm:nbsp ]!
+OpsEvents_ExchangeCenter_Title_7624_001	Zone d'échange
+System_Settings_Signal_8757_001	Voir les infos de latence réseau
+Pkm_SkillName_8861_001	Capacité Unité[Grm:nbsp ]: Tranchant Fatal
+Battle_Help_Title_8859_001	Les parties personnalisées
+Battle_Help_Desc_8860_001	Dans les parties personnalisées, vous pouvez inviter des amis à jouer une partie avec vous. Le poste de caméraman permet d'assister au combat en temps réel.\nAttention[Grm:nbsp ]: les parties personnalisées ne permettent pas de remplir de missions, que ce soit celles d'un Pass de combat, d'un évènement, ou autre.
+Pkm_SkillName_8920_001	Le lanceur inflige des dégâts en tailladant les Pokémon adverses se trouvant devant lui.\nS'il dispose d'au moins une charge de renforcement, son attaque de base est renforcée et inflige des dégâts en transperçant les Pokémon adverses à toute vitesse.\nÀ chaque fois qu'une attaque renforcée est utilisée, une charge de renforcement est consommée.
+Pkm_SkillDesc_8948_002	Le lanceur vole dans la direction indiquée, entouré de flammes, et attaque les Pokémon adverses sur son chemin. Sa vitesse de déplacement augmente pendant une courte durée lorsque cette capacité touche un Pokémon adverse.
+System_BattlePass_Rewards_Desc_8921_001	Remplissez les objectifs pour obtenir des récompenses saisonnières spéciales[Grm:nbsp ]!
+System_BattlePass_Rewards_Desc_8922_001	Objets spéciaux du rang Maître
+System_BattlePass_Rewards_Desc_8923_001	Vous pourrez recevoir des récompenses en remplissant les objectifs suivants[Grm:nbsp ]:
+System_BattlePass_Rewards_Desc_8924_001	À gagner en remplissant des objectifs
+System_BattlePass_Rewards_Email_Subject_8925_001	Récompenses non reçues de la saison {0}
+System_BattlePass_Rewards_Email_Content_8926_001	Vous n'avez pas récupéré certaines récompenses de la saison {0} de parties classées. Vous les trouverez jointes à ce message.
+Battle_Match_Countdown_8953_001	Fin du tournoi dans {0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h, {2}[Grm:nbsp ]min
+Battle_Match_Notice_8954_001	Le tournoi est terminé.
+Battle_Match_Notice_8955_001	Tournoi
+OpsEvents_EventTitle_8939_001	Missions sucrées
+Tutorial_Dialog_NS_60036_002	Appuyez sur <emoji=111> pour voir les missions du Pass de combat.

@@ -1,0 +1,185 @@
+Pkm_AvatarName_8882_001	Fashionable Style
+Avatar_Suit_Name_7612_001	Fashionable Set
+Avatar_Suit_Name_7613_001	Ivory Set
+Avatar_Frame_Desc_8864_001	Included with Ruins Style: [Name:PokemonName Idx="1" ]
+System_BattlePass_Task_Confirm_9380_001	Refresh daily missions?
+System_BattlePass_Task_Confirm_Tips_9381_001	Daily missions refreshed.
+Pkm_SkillName_8164_001	Heavy Metal
+Pkm_SkillName_8165_001	Laser Focus
+Pkm_SkillName_8166_001	Flash Cannon
+Pkm_SkillName_8167_001	Dragon Pulse
+Pkm_SkillName_8168_001	Metal Claw
+Pkm_SkillName_8169_001	Dragon Tail
+Pkm_SkillName_8171_001	Flash Cannon+
+Pkm_SkillName_8172_001	Dragon Pulse+
+Pkm_SkillName_8173_001	Dragon Tail+
+Pkm_SkillDesc_8175_001	Prevents the Pokémon from being thrown or shoved once.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_SkillDesc_8176_001	Heavy Metal Effect: This Ability’s effect does not trigger while on cooldown.
+Pkm_SkillDesc_8177_001	Shoots a fierce blast of light from the user’s mouth, dealing damage to opposing Pokémon it hits.\nBecomes a boosted attack with every third attack, shooting out a long beam that deals a large amount of damage to all opposing Pokémon it hits.
+Pkm_SkillDesc_8178_001	Reduces the damage the user receives for a short time.\nAfterward, the user’s basic attacks deal additional damage to opposing Pokémon they hit (up to 3 times in total).
+Pkm_SkillDesc_8179_001	Has the user rupture the ground in the designated direction, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time.\nFor a short time afterward, when the user performs a basic or boosted attack, it will gather all of its light energy and release it all at once as a cannon of light. These cannon attacks have increased range and deal damage to all opposing Pokémon hit by the light. Boosted cannon attacks deal more damage than basic cannon attacks and also decrease the movement speed of opposing Pokémon they hit for a short time.
+Pkm_SkillDesc_8180_001	Upgrade: Opposing Pokémon in the ruptured ground’s area of effect are also unable to act for a short time.
+Pkm_SkillDesc_8181_001	Charges power before dealing damage to opposing Pokémon in the area of effect.\nThe user’s movement speed is decreased while charging, but the longer power is charged, the wider the move’s area of effect becomes and the more damage it deals.\nAfter the user learns this move, a damage marker will be attached to any opposing Pokémon the user damages. When Dragon Pulse hits a marked opposing Pokémon, it deals additional damage to that Pokémon for each damage marker attached to it, then removes all the damage markers. In addition, if this move knocks out an opposing Pokémon, its cooldown is reduced, and the user’s next three basic attacks will each deal additional damage and further reduce this move’s cooldown when they hit.
+Pkm_SkillDesc_8182_001	Upgrade: Also restores the user’s HP if this move knocks out a Pokémon from the opposing team.
+Pkm_SkillDesc_8183_001	Has the user strike with sharp claws, dealing damage to opposing Pokémon it hits and decreasing their movement speed for a short time.\nAfter this move is used, the user’s next basic attack becomes a boosted attack.
+Pkm_SkillDesc_8184_001	Has the user shove opposing Pokémon and move itself backward a short distance. Afterward, the user’s next basic attack becomes a boosted attack. A maximum of two uses can be kept in reserve for this move.
+Pkm_SkillDesc_8185_001	Upgrade: This move deals additional damage to opposing Pokémon when it hits.
+Pkm_SkillDesc_8186_001	Has the user create a field of levitating stones by hurling a stone at the designated area. The field deals damage over time to opposing Pokémon in the area of effect and decreases their movement speed for a short time. If the hurled stone hits an opposing Pokémon before reaching the designated area, the area of effect will instead be centered on where the stone hit that Pokémon. \nIf an opposing Pokémon takes damage from this move a certain number of times, that Pokémon becomes unable to move for a short time.\nAfter this move is used, the user’s next basic attack becomes a boosted attack.\nA maximum of two uses can be kept in reserve for this move.
+Pkm_SkillDesc_8187_001	Upgrade: Increases the maximum number of uses that can be kept in reserve for this move.
+Pkm_SkillDesc_8188_001	Has the user spin, firing a beam of light at the ground in a sweeping circle around it. If this beam hits an opposing Pokémon, it deals damage to it, grants the user a shield, and increases the user’s Attack for a short time. Both the shield effect and the Attack increase are strengthened the more opposing Pokémon are hit by the beam of light.\nDamage is dealt to any opposing Pokémon in the area of effect after the beam of light is fired.\nA burning ring is left where the beam of light touched the ground, and opposing Pokémon that touch this burning ring take damage and have their movement speed decreased for a short time.
+System_Achievement_Task_Desc_9391_001	In a single battle, freeze Pokémon from the opposing team with Snow Warning {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9392_001	Snow Warning - Beginner
+System_Achievement_Title_9393_001	Snow Warning - Expert
+System_Achievement_Title_9394_001	Snow Warning - Master
+System_Achievement_Task_Desc_9395_001	In a single battle, recover {0} or more HP with Oblivious ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9396_001	Oblivious - Beginner
+System_Achievement_Title_9397_001	Oblivious - Expert
+System_Achievement_Title_9398_001	Oblivious - Master
+System_Achievement_Task_Desc_9399_001	In a single battle, knock out {0} or more Pokémon from the opposing team with a boosted attack ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9400_001	Boosted Attack - Beginner
+System_Achievement_Title_9401_001	Boosted Attack - Expert
+System_Achievement_Title_9402_001	Boosted Attack - Master
+System_Achievement_Task_Desc_9403_001	In a single battle, hit Pokémon from the opposing team with a basic attack after leaving them burned with Flamethrower {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9404_001	Burn - Beginner
+System_Achievement_Title_9405_001	Burn - Expert
+System_Achievement_Title_9406_001	Burn - Master
+System_Achievement_Task_Desc_9407_001	In a single battle, deal additional damage to Pokémon from the opposing team with Blaze {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9408_001	Blaze - Beginner
+System_Achievement_Title_9409_001	Blaze - Expert
+System_Achievement_Title_9410_001	Blaze - Master
+System_Achievement_Task_Desc_9411_001	In a single battle, attack Pokémon from the opposing team from behind with Pursuit or Pursuit+ to reduce the move’s cooldown {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9412_001	Pursuit - Beginner
+System_Achievement_Title_9413_001	Pursuit - Expert
+System_Achievement_Title_9414_001	Pursuit - Master
+System_Achievement_Task_Desc_9415_001	In a single battle, protect ally Pokémon with cotton created with Cotton Guard or Cotton Guard+ {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total) 
+System_Achievement_Title_9416_001	Cotton Guard - Beginner
+System_Achievement_Title_9417_001	Cotton Guard - Expert
+System_Achievement_Title_9418_001	Cotton Guard - Master
+System_Achievement_Task_Desc_9419_001	In a single battle, hit Pokémon from the opposing team {0} or more times with Belch or Belch+ while running under the effect of Covet or Covet+ ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9420_001	Belch - Beginner
+System_Achievement_Title_9421_001	Belch - Expert
+System_Achievement_Title_9422_001	Belch - Master
+System_Achievement_Task_Desc_9423_001	In a single battle, attack Pokémon from the opposing team afflicted by a status condition with Hex or Hex+ to reduce the move’s cooldown {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9424_001	Hex - Beginner
+System_Achievement_Title_9425_001	Hex - Expert
+System_Achievement_Title_9426_001	Hex - Master
+System_Achievement_Task_Desc_9427_001	Hit {0} Pokémon from the opposing team at once with a single usage of Spirit Shackle or Spirit Shackle+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Title_9428_001	Spirit Shackle - Beginner
+System_Achievement_Title_9429_001	Spirit Shackle - Expert
+System_Achievement_Title_9430_001	Spirit Shackle - Master
+System_Achievement_Task_Desc_9431_001	In a single battle, knock out Pokémon from the opposing team while rampaging under the effect of Outrage or Outrage+ {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9432_001	Outrage - Beginner
+System_Achievement_Title_9433_001	Outrage - Expert
+System_Achievement_Title_9434_001	Outrage - Master
+System_Achievement_Task_Desc_9435_001	In a single battle, hit Pokémon from the opposing team a total of {0} or more times with Giga Drain or Giga Drain+ ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9436_001	Giga Drain - Beginner
+System_Achievement_Title_9437_001	Giga Drain - Expert
+System_Achievement_Title_9438_001	Giga Drain - Master
+System_Achievement_Task_Desc_9439_001	In a single battle, preserve the link created with Guard Swap or Guard Swap+ for a total of {0} or more seconds ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9440_001	Guard Swap - Beginner
+System_Achievement_Title_9441_001	Guard Swap - Expert
+System_Achievement_Title_9442_001	Guard Swap - Master
+System_Achievement_Task_Desc_9443_001	Put {0} or more Pokémon from the opposing team to sleep at the same time with Sing or Sing+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Title_9444_001	Sing - Beginner
+System_Achievement_Title_9445_001	Sing - Expert
+System_Achievement_Title_9446_001	Sing - Master
+System_Achievement_Task_Desc_9447_001	In a single battle, hit Pokémon from the opposing team with Future Sight or Future Sight+ delayed explosions to reduce the move’s cooldown {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9448_001	Future Sight - Beginner
+System_Achievement_Title_9449_001	Future Sight - Expert
+System_Achievement_Title_9450_001	Future Sight - Master
+System_Achievement_Task_Desc_9451_001	Shove {0} or more Pokémon from the opposing team at the same time with Hydro Pump or Hydro Pump+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Title_9452_001	Hydro Pump - Beginner
+System_Achievement_Title_9453_001	Hydro Pump - Expert
+System_Achievement_Title_9454_001	Hydro Pump - Master
+System_Achievement_Task_Desc_9455_001	In a single battle, shove Pokémon from the opposing team into an obstacle {0} or more times with X-Scissor or X-Scissor+ ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9456_001	X-Scissor - Beginner
+System_Achievement_Title_9457_001	X-Scissor - Expert
+System_Achievement_Title_9458_001	X-Scissor - Master
+System_Achievement_Task_Desc_9459_001	In a single battle, knock out {0} or more Pokémon from the opposing team with Surf or Surf+ ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9460_Common_001	Surf - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievement_Title_9461_Common_001	Surf - Expert ([Name:PokemonName Idx="1" ])
+System_Achievement_Title_9462_Common_001	Surf - Master ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_9463_001	In a single battle, hit Pokémon from the opposing team from afar with Hyper Voice or Hyper Voice+ and deal a total of {0} or more damage ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9464_001	Hyper Voice - Beginner
+System_Achievement_Title_9465_001	Hyper Voice - Expert
+System_Achievement_Title_9466_001	Hyper Voice - Master
+System_Achievement_Task_Desc_9467_001	Hit {0} or more Pokémon from the opposing team at the same time with Dynamic Punch or Dynamic Punch+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Title_9468_001	Dynamic Punch - Beginner
+System_Achievement_Title_9469_001	Dynamic Punch - Expert
+System_Achievement_Title_9470_001	Dynamic Punch - Master
+System_Achievement_Task_Desc_9471_001	In a single battle, pull in {0} or more Pokémon from the opposing team with Discharge or Discharge+ ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9472_001	Discharge - Beginner
+System_Achievement_Title_9473_001	Discharge - Expert
+System_Achievement_Title_9474_001	Discharge - Master
+System_Achievement_Task_Desc_9475_001	Throw {0} or more Pokémon from the opposing team at the same time with Heavy Slam or Heavy Slam+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Title_9476_001	Heavy Slam - Beginner
+System_Achievement_Title_9477_001	Heavy Slam - Expert
+System_Achievement_Title_9478_001	Heavy Slam - Master
+System_Achievement_Task_Desc_9479_001	In a single battle, hit Pokémon from the opposing team with a boosted attack after landing a hit with Brave Bird or Brave Bird+ to reduce the cooldown of Aerial Ace, Aerial Ace+, Flame Charge, or Flame Charge+ {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9480_001	Brave Bird - Beginner
+System_Achievement_Title_9481_001	Brave Bird - Expert
+System_Achievement_Title_9482_001	Brave Bird - Master
+System_Achievement_Task_Desc_9483_001	In a single battle, hit marked Pokémon from the opposing team with Extreme Speed or Extreme Speed+ to reset the move’s cooldown {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] in total)
+System_Achievement_Title_9484_001	Extreme Speed - Beginner
+System_Achievement_Title_9485_001	Extreme Speed - Expert
+System_Achievement_Title_9486_001	Extreme Speed - Master
+System_Achievement_Task_Desc_9487_001	In a single battle, knock out Pokémon from the opposing team with Electro Ball or Electro Ball+ a total of {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9488_001	Electro Ball - Beginner
+System_Achievement_Title_9489_001	Electro Ball - Expert
+System_Achievement_Title_9490_001	Electro Ball - Master
+System_Achievement_Task_Desc_9491_001	Hit a total of {0} or more Pokémon from the opposing team with a single usage of Triple Axel or Triple Axel+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Title_9492_001	Triple Axel - Beginner
+System_Achievement_Title_9493_001	Triple Axel - Expert
+System_Achievement_Title_9494_001	Triple Axel - Master
+System_Achievement_Task_Desc_9495_001	Throw {0} or more Pokémon from the opposing team at the same time with Egg Bomb or Egg Bomb+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Title_9496_001	Egg Bomb - Beginner
+System_Achievement_Title_9497_001	Egg Bomb - Expert
+System_Achievement_Title_9498_001	Egg Bomb - Master
+System_Achievement_Task_Desc_9499_001	In a single battle, freeze Pokémon from the opposing team {0} or more times by shattering the icicle dropped by Icicle Crash or Icicle Crash+ ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Title_9500_001	Icicle Crash - Beginner
+System_Achievement_Title_9501_001	Icicle Crash - Expert
+System_Achievement_Title_9502_001	Icicle Crash - Master
+System_Achievement_Task_Desc_9503_001	In a single battle, hit Pokémon from the opposing team with Surf or Surf+ a total of {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+OpsEvents_Banner_Title_9507_001	The UNITE in the Spotlight event has begun!
+OpsEvents_Banner_Desc_9508_001	You can complete missions to get Holowear!
+OpsEvents_Banner_Title_9509_001	The Curtain Call event has begun!
+OpsEvents_Banner_Desc_9510_001	You can complete missions to earn rewards!
+OpsEvents_EventCenter_Title_9511_001	UNITE in the Spotlight
+OpsEvents_EventCenter_Desc_9512_001	You can collect music to earn rewards!
+OpsEvents_EventCenter_Title_9513_001	Music Log-In Bonus
+OpsEvents_EventCenter_Desc_9514_001	You can log in during the event and perform—and receive rewards if you perform well!
+OpsEvents_EventCenter_Title_9515_001	Daily Lessons
+OpsEvents_EventCenter_Desc_9516_001	You can complete daily missions to earn rewards!
+OpsEvents_EventCenter_Title_9517_001	Curtain Call Missions
+OpsEvents_EventCenter_Desc_9518_001	You can complete missions to earn rewards!
+OpsEvents_EventCenter_Tips_9519_001	Tap to Perform
+OpsEvents_EventCenter_Tips_9520_001	<emoji=101> Perform
+OpsEvents_EventCenter_Tips_Btn_9521_001	Play
+OpsEvents_EventCenter_Tips_9522_001	Log in to obtain:
+OpsEvents_Item_Name_9523_001	Music
+OpsEvents_Item_Desc_9524_001	You can collect music and exchange it for rewards.
+OpsEvents_EventCenter_Title_9525_001	Egg Event
+OpsEvents_EventCenter_Title_9526_001	Egg Log-In Bonus
+OpsEvents_EventCenter_Title_9527_001	Daily Egg Missions
+OpsEvents_EventCenter_Title_9528_001	Egg Exchange
+OpsEvents_EventCenter_Title_9529_001	Ranked Match Support Missions
+OpsEvents_Item_Name_9530_001	Egg
+OpsEvents_Item_Desc_9531_001	You can collect eggs and exchange them for rewards.
+System_DailyTask_Tips_9532_001	There are uncompleted battle missions waiting for you in Daily Missions!
+System_DailyTask_Tips_9533_001	Let’s try for a first win of the day!
+System_Item_Source_Desc_9542_001	Obtained via season reward
+Pkm_Attack_Desc_9563_001	When the Pokémon changes form, its basic attack effects change.
+System_Achievement_Trainner_Info_Desc_9564_001	Obtained via achievement reward
+System_Login_Failed_Tips_9570_001	Support ID used previously: {0}
+Pkm_Skill_Desc_7321_002	Creates a cursed forest, dealing damage to opposing Pokémon in the area of effect, throwing them, and decreasing their movement speed for a short time. For a short time afterward, the basic attacks of all allied Pokémon deal increased damage to opposing Pokémon that were hit by this Unite Move.\nThe user is also granted a shield when this Unite Move is used. If this Unite Move hits any Pokémon on the opposing team, the shield effect becomes stronger the more Pokémon on the opposing team are hit. While the user is shielded, HP recovery effects applied to the user are strengthened.
+Pkm_SkillDesc_9594_003	Has the user charge forward with breathtaking speed. If the user performs a basic attack immediately after using this move, that attack’s damage is increased.\nAfter the user learns this move, an Extreme Speed mark will be automatically applied to any nearby unmarked opposing Pokémon. This mark cannot stack, and there is a delay before the mark can be automatically applied again to the same Pokémon.\nIf Extreme Speed hits a marked opposing Pokémon, its cooldown is reset and the user recovers HP.
+Pkm_SkillDesc_9596_003	Deals damage to opposing Pokémon in the area of effect.\nOpposing Pokémon damaged by this Unite Move have an Extreme Speed mark applied to them.\nAfter using this Unite Move, the user’s next Power-Up Punch deals increased damage.\n
+Pkm_SkillDesc_9595_003	Performs a combo attack with a bone, dealing damage to opposing Pokémon, shoving them, and applying an Extreme Speed mark. The final attack of the combo sends the bone flying. If this move is used again, the user rushes to the location of the bone, dealing damage to nearby opposing Pokémon.
+Pkm_SkillDesc_9593_002	Deals continual damage. Deals additional damage to opposing Pokémon that are burned. Increases in range when the user evolves.
+Battle_Map_Help_Desc_9660_001	In Mer Stadium, [Name:PokemonName Idx="1" ] appear on the top and bottom paths {0} [Grm:Qty S="minute" P="minutes" ] after the battle begins. After one is defeated, it will reappear {1} [Grm:Qty S="second" P="seconds" Idx="1" ] later. All [Name:PokemonName Idx="3" ] will disappear after [Name:PokemonName Idx="2" ] appears.
+Pkm_Skill_Desc_7436_003	Has the user focus in place for a short time to create a great shield on itself.\nWhen the great shield appears, the user shoves opposing Pokémon that are in front of it. At the same time, the boost count increases by one and the user receives a shield effect.\nWhen the great shield disappears, the user again performs a shoving motion in front of itself. If any opposing Pokémon are shoved, their movement speed is decreased for a short time and the boost count increases by one.\nIf all of the HP that is gained from the user’s shield effect is depleted before the great shield would have disappeared on its own, the user performs a shoving motion in front of itself, but in this case, it increases the boost count by one unconditionally.
+OpsEvents_CDK_Tips_7393_002	1. Items obtained by entering gift codes will be sent to your mail. \n2. Only up to {0} mail [Grm:Qty S="message" P="messages" ] can be saved. If the limit is exceeded, the oldest messages will be deleted. Please check your mailbox availability before entering a gift code.\n3. Please claim gifted items as soon as possible, as they expire {1} [Grm:Qty S="day" P="days" Idx="1" ] after they appear in your mail.\n4. Gift codes also have expiration dates. Please note that expired gift codes cannot be used.\n5. After successfully exchanging a code, it can take up to {2} [Grm:Qty S="hour" P="hours" Idx="2" ] before the gifted items are received.
+Battle_Map_Help_Statium_Desc2_002	In Mer Stadium, [Name:PokemonName Idx="1" ] appears {0} [Grm:Qty S="minute" P="minutes" ] after the battle begins. After being defeated, it will not appear again.
+Pkm_Skill_Name_9678_001	Unite Move: Revolving Ruin
+Pkm_Skill_Desc_7428_002	Allows the Pokémon to switch between Blade Forme and Shield Forme. \nUsing a blade move changes the user to Blade Forme, which increases the user’s movement speed, Attack, and basic attack speed. Using a shield move changes the user to Shield Forme, and its Defense and Sp. Def are increased.
+Pkm_SkillDesc_9167_002	The user rams opposing Pokémon in front of itself, dealing damage to them. If the boost count is one or more, the user’s basic attack becomes a boosted attack. The boosted attack has the user slam itself into opposing Pokémon, dealing damage and leaving them unable to act for a short time. Additionally, the boosted attack restores the user’s HP and reduces the cooldown of Sacred Sword or Shadow Claw when it hits. Every boosted attack consumes one boost count.

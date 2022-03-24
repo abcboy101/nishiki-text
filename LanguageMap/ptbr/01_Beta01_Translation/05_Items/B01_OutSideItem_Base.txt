@@ -1,0 +1,57 @@
+Item_EosTicket_Name_001	Cupons Aeos
+OutSideItem_Base_ItemDetail1_001	Recompensas da temporada de partidas ranqueadas, bem como de eventos e outras formas.
+PkmTicket_Common_Desc_001	Permite levar [Name:PokemonName Idx="1" ] para a batalha.
+PkmTicket_TypeName_Common_001	Licença Unite: [Name:PokemonName Idx="1" ]
+OutSideItem_Detail_1000000003_##	Obtenha no menu de compra de gemas Aeos.
+Item_EosCoin_Name_001	Moedas Aeos
+Pay_Gem_Name_9	Gemas Aeos
+PkmAvatar_ExchangeItem_Desc_002	Troque por certos Holowear Pokémon no Bazar do Zirco.
+TrainerAvatar_ExchangeItem_Desc_002	Troque por certos itens fashion de Treinador no Empório Aeos.
+OutSideItem_Detail_1002000045_##	Probabilidade de aparecimento:\nCupom Aeos ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ]%\nCupom fashion ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ]%\nCupom fashion ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ]%
+Item_DoubleCoin_Desc_001	Multiplica por {1} o número de moedas Aeos recebidas após as batalhas durante {0} [Grm:Qty S="dia" P="dias" ].\n\nObs: se você já tiver ganhado o máximo semanal de moedas Aeos, este item não terá efeito.
+Name_Change_CoolTime_001	Use para alterar o seu nome de Treinador[Grm:Gen F="a" ]. Você só pode alterá-lo uma vez a cada três dias.
+Energy_Accelerated_Desc_001	Uma cápsula com {0} energia[Grm:Qty P="s" ] Aeos. Fornece energia adicional após a batalha equivalente a {1} vez[Grm:Qty P="es" ] a quantidade normal.
+Energe_Item_Supply_001	Fornece {0} energias extras para a cápsula de energia principal.
+OutSideItemDetail-1002001001_001	Use para melhorar itens de segurar.
+OutSideItem_Details_1002001002_001	Aumenta o dano do ataque básico.
+HeldItem_Desc_ExpShare_Simple_001	Aumenta o ganho passivo de PE do Pokémon enquanto ele tiver a menor quantidade de PE na equipe. Além disso, quando um companheiro de equipe próximo derrota um Pokémon selvagem, esse companheiro ganha um pouco mais de PE.
+OutSideItemDetail_1002001016_002	Quando o Pokémon não está em combate, concede a ele um escudo que anula o dano de Atq. Esp.
+OutsideItem_Detail_1002001017_##	Causa dano a Pokémon oponentes próximos quando o portador sofre dano.
+Battlepass_TreasureBox_Title_001	Caixa de prêmios do passe de batalha
+EosCoin_Accelerated_Name_001	Cartão de moeda Aeos + de {0} dia[Grm:Qty P="s" ]
+EosCoin_Accelerated_Name_LineBreak_001	Cartão de moeda Aeos + de {0} dia[Grm:Qty P="s" ]
+Energe_Accelerate_Item_001	Cápsula de energia + (velocidade ×{0})
+Energe_Accelerate_Item_LineBreak_001	Cápsula de energia + (velocidade ×{0})
+Energe_Item_Added_001	Cápsula de energia extra
+OutSideItemName_1002001001_001	Melhorador de Item
+HeldItem_ItemName_MuscleBand_001	Faixa Musculosa
+HeldItem_ItemName_ScopeLens_001	Lente de Alcance
+HeldItem_ItemName_ShellBell_001	Sino de Concha
+HeldItem_ItemName_WiseGlasses_001	Óculos de Sabedoria
+HeldItem_ItemName_FocusBand_001	Faixa Focalizadora
+HeldItem_ItemName_Eos1_001	Amplificador de Energia
+HeldItem_ItemName_FloatStone_001	Pedra Flutuante
+HeldItem_ItemName_Eos2_001	Barreira Auxiliar
+HeldItem_ItemName_Eos3_001	Escudogol
+HeldItem_ItemName_Eos5_001	Peso Ofensivo
+HeldItem_ItemName_Eos6_001	Óculos de Investida
+HeldItem_ItemName_Leftovers_001	Sobras
+HeldItem_ItemName_ExpShare_001	Compart. Exp.
+HeldItem_ItemName_AssaultVest_001	Colete de Ataque
+HeldItem_ItemName_RockyHelmet_001	Capacete de Pedra
+PkmTool_SkillDes_1_XSpeed_001	Por um curto período, aumenta a velocidade de movimento do seu Pokémon e evita que sua velocidade de movimento seja reduzida.
+PkmAvatar_1006028202_001	[Name:PokemonName Idx="1" ]: Estilo Elegante
+PkmAvatar_1006014302_Common_001	[Name:PokemonName Idx="1" ]: Estilo Praia 
+PkmAvatar_1002004001_Common_001	[Name:PokemonName Idx="1" ]: Estilo Sagrado
+Trainer_Avatar_TicketName_001	Cupons fashion
+Pkm_Avatar_TicketName_001	Cupons de Holowear
+OutSideItemDetail_1002001007_001	O Pokémon causa mais dano aos Pokémon oponentes por um curto período depois de usar o Movimento Unite.
+PkmTool_SkillDes_1_Tail_001	Incapacita Pokémon selvagens por um curto período e também aumenta o dano causado a eles.
+OutSideItem_Detail_1002000132_001	Durante {0} [Grm:Qty S="dia" P="dias" ], dobra a quantidade de Pontos de Batalha recebidos após concluir batalhas.
+OutSideItem_Source_1002001002_##	Obtainable from Aeos Emporium
+Common_Level_Grade_1	Grau
+Energy_Open_One_001	Trocar
+Energy_Open_Five_001	Trocar {0} [Grm:Qty S="vez" P="vezes" ]
+Energy_Lottery_NewEuipItem_001	Cápsulas de energia
+Item_EosCoin_UsageDesc_001	Você pode trocar moedas Aeos por licenças Unite no Comitê de Batalha Unite e por uma variedade de itens no Empório Aeos.
+Energy_Item_Used_Tips_001	Quantas você gostaria de usar?

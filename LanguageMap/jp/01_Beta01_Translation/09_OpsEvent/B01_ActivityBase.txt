@@ -52,7 +52,7 @@ Banner_Title_Large_2_001	バトルパスを手に入れよう
 Banner_Title_Large_4_002	新商品入荷
 Banner_Title_Large_6_002	エナジーリワードに新登場
 Banner_Title_2_001	ヒップホップスタイル-[Name:PokemonName Idx="1" ]を入手
-AvatarSuit_1002000138_001	きのみスタイル\n[Name:PokemonName Idx="1" ]
+AvatarSuit_1002000138_Common_001	きのみスタイル\n[Name:PokemonName Idx="1" ]
 Total_Score_Acquired_001	スコアを累計{0}獲得しよう
 NewbieChallenge_FifthDay_Tips_002	Day5の報酬は、[Name:PokemonName Idx="1" ]セット：アクセサリーだ！
 NewbieChallenge_FourthDay_Tips_002	Day4の報酬は、[Name:PokemonName Idx="1" ]セット：バックアイテムだ！
@@ -90,11 +90,11 @@ OpsEvent_Task_5171_001	「集合！」のクイックチャットを{0}回使お
 Banner_Title_5203_001	新シーズンスタート
 OpsEvent_Task_5204_001	バトルアイテムを使ってバトルに{0}回参加しよう
 OpsEvent_Task_5205_001	もちものを使ってバトルに{0}回参加しよう
-OpsEvent_Task_5206_Common_001	[Name:PokemonName Idx="1" ]で{0}回バトルに参加しよう
+OpsEvent_Task_5206_Common_001	[Name:PokemonName Idx="1" ]で{0}回バトルに 参加しよう
 OpsEvent_Task_5207_001	MVPを{0}回獲得しよう
 OpsEvent_Task_5208_001	マップに落ちたエナジーを累計{0}スコア分拾おう
 OpsEvent_Task_5209_001	スコアを累計{0}獲得しよう
-OpsEvent_Task_5213_001	[Name:PokemonName Idx="1" ]で{0}回バトルに参加しよう
+OpsEvent_Task_5213_001	[Name:PokemonName Idx="1" ]で{0}回バトルに 参加しよう
 Banner_Label_Featured_001	おすすめ
 OpsEvents_RemainTime_001	次のリセットまで：{0}
 OpsEvent_Title_5475_001	配信記念プレゼント

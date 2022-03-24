@@ -91,9 +91,19 @@
 				]
 			},
 			{
-				"name": "NotInB04",
+				"name": "Platforms",
 				"type": "Enum",
 				"offset": 1,
+				"values": [
+					"All_Platforms",
+					"SP_Only",
+					"NX_Only"
+				]
+			},
+			{
+				"name": "NotInB04",
+				"type": "Enum",
+				"offset": 2,
 				"values": [
 					"InB04",
 					"NotInB04"
@@ -430,49 +440,49 @@
 				"name": "Hero_Skill_Type_1",
 				"regionWidth": 906,
 				"lineNumber": 99,
-				"fontIndex": 10,
+				"fontIndex": 4,
 				"baseColorIndex": -1
 			},
 			{
 				"name": "Hero_Skill_Type_2",
 				"regionWidth": 486,
 				"lineNumber": 99,
-				"fontIndex": 10,
+				"fontIndex": 4,
 				"baseColorIndex": -1
 			},
 			{
 				"name": "Hero_Skill_Type_3",
 				"regionWidth": 874,
 				"lineNumber": 99,
-				"fontIndex": 10,
+				"fontIndex": 4,
 				"baseColorIndex": -1
 			},
 			{
 				"name": "EventCenter_Type_4",
 				"regionWidth": 260,
 				"lineNumber": 99,
-				"fontIndex": 10,
+				"fontIndex": 4,
 				"baseColorIndex": -1
 			},
 			{
 				"name": "EventCenter_Type_5",
 				"regionWidth": 680,
 				"lineNumber": 99,
-				"fontIndex": 11,
+				"fontIndex": 5,
 				"baseColorIndex": -1
 			},
 			{
 				"name": "Item_Name_Type_6",
 				"regionWidth": 264,
 				"lineNumber": 99,
-				"fontIndex": 10,
+				"fontIndex": 4,
 				"baseColorIndex": -1
 			},
 			{
 				"name": "Item_Desc_Type_7",
 				"regionWidth": 376,
 				"lineNumber": 99,
-				"fontIndex": 10,
+				"fontIndex": 4,
 				"baseColorIndex": -1
 			}
 		]
@@ -492,7 +502,6 @@
 		"00_NonVersion_Translation/05_VoiceOver/NISHIKI_ingame_broadcast_20210205_Voice_script.mstxt",
 		"00_NonVersion_Translation/06_OpsEvents/06_OpsEvents.mstxt",
 		"00_NonVersion_Translation/09_Announcement/Announcement_FromTIMI.mstxt",
-		"00_NonVersion_Translation/09_Announcement/Announcement_FromTPC.mstxt",
 		"00_NonVersion_Translation/09_Announcement/Announcement_Not_Template.mstxt",
 		"01_Beta01_Translation/01_Pokemon/B01_Active_Skill.mstxt",
 		"01_Beta01_Translation/01_Pokemon/B01_Passive_Skill.mstxt",
@@ -585,9 +594,6 @@
 		"03_Beta03_Translation/10_NS_Only/B03_NS_Only.mstxt",
 		"03_Beta03_Translation/11_China_Only/B03_ChinaOnly.mstxt",
 		"03_Beta03_Translation/12_Hotfix/B03_H1.mstxt",
-		"03_Beta03_Translation/12_Hotfix/B03_H2.mstxt",
-		"03_Beta03_Translation/12_Hotfix/B03_H3.mstxt",
-		"03_Beta03_Translation/12_Hotfix/B03_H4.mstxt",
 		"03_Beta03_Translation/13_SP_Only/B03_SP_Only.mstxt",
 		"03_Beta03_Translation/zz_TobeConfirmed/B03_ToBeConfirmed.mstxt",
 		"04_Beta04_Translation/01_Pokemon/B04_PokemonSkill.mstxt",
@@ -604,9 +610,28 @@
 		"04_Beta04_Translation/12_Hotfix/B04_H3.mstxt",
 		"04_Beta04_Translation/12_Hotfix/B04_H4.mstxt",
 		"04_Beta04_Translation/zz_TobeConfirmed/B04_Tobeconfirmed.mstxt",
+		"05_Beta05_Translation/01_Pokemon/B05_PokemonSkill.mstxt",
+		"05_Beta05_Translation/02_NewbieGuide/B05_Tutorial.mstxt",
+		"05_Beta05_Translation/05_Items/B05_Items.mstxt",
+		"05_Beta05_Translation/06_System/B05_Guild.mstxt",
+		"05_Beta05_Translation/06_System/B05_System_General.mstxt",
+		"05_Beta05_Translation/07_Battle/B05_Battle_General.mstxt",
+		"05_Beta05_Translation/09_OpsEvents/B05_ActivityBase.mstxt",
+		"05_Beta05_Translation/09_OpsEvents/B05_Subscription.mstxt",
+		"05_Beta05_Translation/12_Hotfix/B05_H1.mstxt",
+		"05_Beta05_Translation/12_Hotfix/B05_H2.mstxt",
+		"05_Beta05_Translation/12_Hotfix/B05_H3.mstxt",
+		"06_Beta06_Translation/01_Pokemon/B06_PokemonSkill.mstxt",
+		"06_Beta06_Translation/05_Items/B06_AvatarItem.mstxt",
+		"06_Beta06_Translation/06_System/B06_System_Badge.mstxt",
+		"06_Beta06_Translation/06_System/B06_System_BossRush.mstxt",
+		"06_Beta06_Translation/06_System/B06_System_General.mstxt",
+		"06_Beta06_Translation/07_Battle/B06_Battle_General.mstxt",
+		"06_Beta06_Translation/09_OpsEvent/B06_ActivityBase.mstxt",
 		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",
+		"A1_NotForTranslation/02_ChinaOnly/ChinaOnly.mstxt",
 		"A1_NotForTranslation/02_ThaiDictionary/02_ThaiDictionary.mstxt",
 		"A1_NotForTranslation/09_ProgramCodeOnly/GM_Command_NotVisibletoPlayer.mstxt",
 		"A1_NotForTranslation/09_ProgramCodeOnly/ProgramCodeOnly.mstxt",

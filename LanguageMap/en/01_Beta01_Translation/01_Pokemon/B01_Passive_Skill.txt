@@ -13,7 +13,6 @@ Pkm_TalentName_Static_001	Static
 Pkm_TalentName_Torrent_001	Torrent
 Pkm_TalentDes_1_Vulpix_001	Causes snow to fall on an opposing Pokémon, dealing damage to it and decreasing its movement speed for a short time. Boosted attacks and moves (except Aurora Veil) sling snow, and hitting the same target with snow multiple times will freeze it for a short time.
 Pkm_TalentDes_1_Gible_001	When the Pokémon is struck by a melee attack, a portion of the damage received is reflected back at the attacker.
-Pkm_TalentDes_1_Slowpoke_001	When the Pokémon receives damage, the HP loss is gradual. When hitting an opposing Pokémon with a move, the Pokémon nullifies some of this pending damage before it takes effect, and it also decreases the opposing Pokémon’s Sp. Def for a short time.
 Pkm_TalentDes_1_Absol_001	Increases the Pokémon’s critical-hit rate.
 Pkm_TalentDes_1_Machop_001	Increases the Pokémon’s Attack when the Pokémon is afflicted by a status condition.
 Pkm_TalentDes_1_Gossifleur_001	Damages an opponent and decreases its movement speed for a short time after the Pokémon with this Ability receives a certain amount of damage. When that happens, the Pokémon also recovers HP and has its movement speed increased for a short time.
@@ -37,7 +36,6 @@ Pkm_TalentDes_1_Scorbunny_001	When the Pokémon uses a move, its next basic atta
 Pkm_TalentDes_1_Cramorant_001	When the Pokémon uses certain moves, it catches some form of prey in its mouth. Afterward, when the Pokémon receives damage, it spits the prey out as a counterattack at an opposing Pokémon. The type of prey and effect differ based on the user’s remaining HP.
 Pkm_TalentName_Sturdy_001	Sturdy
 Pkm_TalentName_GulpMissile_001	Gulp Missile
-Pkm_TalentDes_1_Jigglypuff_001	When the Pokémon is hit by an opposing Pokémon’s attack at close range, it makes that opposing Pokémon infatuated for a short time. Infatuated opposing Pokémon become enthralled and approach the infatuating Pokémon against their will.
 Pkm_TalentName_CuteCharm_001	Cute Charm
 Pkm_Skill_Desc_10113900_##	Removes all status conditions from the Pokémon. This Ability goes on cooldown after it’s triggered.
 Pkm_SkillName_10113900_001	Natural Cure

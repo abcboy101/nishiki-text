@@ -1,7 +1,7 @@
 Item_EosTicket_Name_001	에오스 티켓
 OutSideItem_Base_ItemDetail1_001	랭크매치의 시즌 보상이나 이벤트 등에서 획득해 봅시다.
 PkmTicket_Common_Desc_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 배틀에 참가할 수 있다.
-PkmTicket_TypeName_Common_001	유나이트 라이선스: [Name:PokemonName Idx="1" ]
+PkmTicket_TypeName_Common_001	유나이트 라이선스:\n[Name:PokemonName Idx="1" ]
 OutSideItem_Detail_1000000003_##	에오스 젬 구입 메뉴에서 얻을 수 있습니다.
 Item_EosCoin_Name_001	에오스 코인
 Pay_Gem_Name_9	에오스 젬
@@ -10,7 +10,7 @@ TrainerAvatar_ExchangeItem_Desc_002	에오스 마트에서 특정 패션 아이�
 OutSideItem_Detail_1002000045_##	제공 확률:\n에오스 티켓 [Name:Number Idx="2" ]장: [Name:Number Idx="1" ]%\n패션 티켓 [Name:Number Idx="4" ]장: [Name:Number Idx="3" ]%\n홀로웨어 티켓 [Name:Number Idx="6" ]장: [Name:Number Idx="5" ]%
 Item_DoubleCoin_Desc_001	{0}일 동안 배틀 종료 후에 받을 수 있는\n에오스 코인이 {1}배로 증가한다.\n\n이미 에오스 코인이 주간 상한에\n도달한 경우에는 이 아이템의 효과를\n받을 수 없으니 주의해 주십시오.
 Name_Change_CoolTime_001	트레이너 이름을 변경한다.\n한번 변경한 트레이너 이름은 3일 동안 변경할 수 없다.
-Energy_Accelerated_Desc_001	에너지가 {0} 들어있는 부스트 효과가 있는 탱크. 세팅하면 배틀 종료 후에 평소보다 에오스 에너지를 {1}배 추가로 얻는다.
+Energy_Accelerated_Desc_001	에너지가 {0} 들어 있는 부스트 효과가 있는 탱크. 세팅하면 배틀 종료 후에 평소보다 에오스 에너지를 {1}배 추가로 얻는다.
 Energe_Item_Supply_001	에너지 탱크에 보너스 에너지를 {0} 충전한다.
 OutSideItemDetail-1002001001_001	지닌물건을 업그레이드할 때 사용하는 아이템.
 OutSideItem_Details_1002001002_001	일반 공격의 데미지가 증가한다.

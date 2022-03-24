@@ -1,34 +1,27 @@
 Tutorial_NPCDialog_RoleName1_001	爾賓
 Tutorial_NPCDialog_RoleName2_001	琳恩博士
-Tutorial_NPCDialog_10000_1_001	歡迎來到<color=#ff7c00>億奧斯島</color>！\n我是億奧斯綜合研究所的所長，<color=#ff7c00>琳恩</color>。
 Tutorial_NPCDialog_10000_2_001	我正在從事<color=#ff7c00>億奧斯能量</color>……\n也就是充滿在這座<color=#ff7c00>億奧斯島</color>上的神秘能量的研究。
 Tutorial_NPCDialog_10000_3_001	你剛到這座島不久吧？看起來又像個<color=#ff7c00>寶可夢訓練家</color>。是不是聽到<color=#ff7c00>集結對戰</color>的傳聞而來的啊？
 Tutorial_NPCDialog_10000_4_001	所謂的<color=#ff7c00>集結對戰</color>，是利用億奧斯能量進行的寶可夢對戰。\n你想參加集結對戰的話，最好先了解一下規則喔。
 Tutorial_NPCDialog_10000_5_001	我看看，詳細的說明就交給研究員<color=#ff7c00>爾賓</color>吧。
-Tutorial_NPCDialog_10000_6_001	沒問題，琳恩博士！\n你好。接下來就由我來介紹集結對戰。
 Tutorial_NPCDialog_11000_1_001	我們到練習場了！\n先在這裡學習集結對戰的基礎知識吧。
 Tutorial_NPCDialog_11000_2_001	<color=#ff7c00>集結對戰</color>是由寶可夢組成隊伍來進行的對戰！\n比賽勝負是由雙方隊伍在結束時的得分來決定。
 Tutorial_NPCDialog_11000_3_001	首先，在練習場中移動看看吧。
-Tutorial_NPCDialog_11001_2_001	將<color=#ff7c00>億奧斯能量</color>收集到集結球裡，然後注入對方隊伍的<color=#ff7c00>得分區</color>，就能為自己的隊伍<color=#ff7c00>得分</color>。
 Tutorial_NPCDialog_11001_5_001	你已經將億奧斯能量收集到集結球裡了。那麼現在就去<color=#ff7c00>得分</color>吧！
 NPCDialog_Text_11003_1_001	<color=#ff7c00>得分成功！</color>繼續收集<color=#ff7c00>億奧斯能量</color>來獲得更多<color=#ff7c00>得分</color>吧！
 Tutorial_NPCDialog_11004_1_001	哎呀！對方隊伍的[Name:PokemonName Idx="1" ]來<color=#ff7c00>防守得分區</color>了。先把[Name:PokemonName Idx="1" ]打倒吧！
 Tutorial_NPCDialog_11005_1_001	漂亮的得分！接下來我們就去<color=#ff7c00>競技場</color>練習團隊對戰吧。
 Tutorial_NPCDialog_12000_1_001	這裡是<color=#ff7c00>瑪爾競技場</color>，是集結對戰的場地之一。紫色部分是<color=#ff7c00>我方區域</color>，橘色部分是<color=#ff7c00>對方區域</color>。
-Tutorial_NPCDialog_12001_1_001	這裡是<color=#ff7c00>對方隊伍的得分區</color>。收集到億奧斯能量後，就可以來這裡<color=#ff7c00>得分</color>囉！
-Tutorial_NPCDialog_12002_1_001	這裡是<color=#ff7c00>我方隊伍的得分區</color>。你可以在這裡<color=#ff7c00>回復HP</color>，所以遇到危險時別忘了好好利用喔。
 Tutorial_NPCDialog_12003_1_001	那麼，現在就來試試看團隊對戰吧。我會視情況給你建議，你儘管放心地去享受。
 NPCDialog_Text_12003_2_001	在<color=#ff7c00>比賽時間內</color>獲得比對方隊伍<color=#ff7c00>更多的得分</color>就算獲勝！加油！
 Tutorial_NPCDialog_12003_3_001	[Name:PokemonName Idx="1" ]會從<color=#ff7c00>等級1的[Name:PokemonName Idx="2" ]</color>開始，然後在對戰中<color=#ff7c00>提升等級</color>，逐漸<color=#ff7c00>進化</color>！
 Tutorial_NPCDialog_12003_4_001	比賽開始後，先去打倒<color=#ff7c00>野生寶可夢</color>，收集億奧斯能量吧。
-Tutorial_NPCDialog_12004_1_001	你的寶可夢的<color=#ff7c00>HP</color>快要沒了！進入<color=#ff7c00>我方隊伍的得分區</color>就可以回復！
 Tutorial_NPCDialog_12005_1_001	咦，你進入了<color=#ff7c00>對方隊伍的變速區</color>喔。\n在對方隊伍的變速區時，移動速度會降低。在我方隊伍的變速區時，移動速度則會提升。好好利用這一點吧！
 NPCDialog_Text_12006_1_001	怎麼樣，集結對戰很有趣吧？\n你的寶可夢<color=#ff7c00>進化</color>成[Name:PokemonName Idx="1" ]了呢！
 Tutorial_NPCDialog_12006_2_001	打倒野生和對方隊伍的寶可夢會得到經驗值。寶可夢累積經驗值提升等級後，有時會像這樣<color=#ff7c00>進化</color>。
 Tutorial_NPCDialog_12006_3_001	<color=#ff7c00>獲得更多經驗值</color>，讓牠繼續進化吧！
 Tutorial_NPCDialog_12007_1_001	能學習新招式了呢。
 Tutorial_NPCDialog_12007_2_001	選擇1個<color=#ff7c00>招式</color>吧！
-Tutorial_NPCDialog_12008_1_001	[Name:PokemonName Idx="1" ]在中央區域出現了！
 NPCDialog_Text_12008_2_001	<color=#ff7c00>打倒[Name:PokemonName Idx="1" ]</color>會讓我方隊伍更容易得分。不過，一個人挑戰[Name:PokemonName Idx="2" ]的難度非常高，建議你跟隊友一起作戰喔！
 Tutorial_NPCDialog_12009_1_001	要是在得分的過程中<color=#ff7c00>受到攻擊</color>，得分就會被<color=#ff7c00>打斷</color>。
 Tutorial_NPCDialog_20025_2_001	怎麼樣，大致了解集結對戰的規則了嗎？
@@ -50,11 +43,8 @@ Tutorial_NPCDialog_20012_1_001	在這裡能查看訓練家等級，和每次升�
 Tutorial_NPCDialog_20018_1_001	你得到<color=#ff7c00>傷藥</color>了啊。在對戰中使用傷藥的話，能立刻讓自己的寶可夢回復少量HP。你也在對戰時使用看看吧。
 Tutorial_NPCDialog_20014_1_001	適合剛來到億奧斯島的訓練家的<color=#ff7c00>新手挑戰</color>開始了！快去挑戰看看吧！
 Tutorial_NPCDialog_12006_4_001	哦，你的寶可夢能學習新的招式了。\n選擇1個你喜歡的<color=#ff7c00>招式</color>吧！
-Tutorial_NPCDialog_11008_2_001	而自己被打倒的話，身上的億奧斯能量則有可能被撿走。跟對方的寶可夢對戰時一定要小心喔！
 Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ]<color=#ff7c00>升級</color>了！來學習<color=#ff7c00>新的招式</color>吧。
 NPCDialog_Text_11007_1_001	<color=#ff7c00>集結招式計量槽</color>累積到<color=#ff7c00>100％</color>的話，就能使用強力的<color=#ff7c00>集結招式</color>。
-NPCDialog_Text_11008_1_001	打倒對方隊伍的寶可夢時，寶可夢身上的<color=#ff7c00>億奧斯能量</color>可能會<color=#ff7c00>掉落</color>。\n如果你發現這些能量的話，就趕快撿起來吧。
-NPCDialog_Text_12014_1_001	寶可夢被<color=#ff7c00>打倒</color>時，會<color=#ff7c00>掉落一些收集到的能量</color>。\n但你可沒有時間失望喔！寶可夢<color=#ff7c00>恢復活力</color>後，會以HP全滿的狀態回到開始點。趕快重新加入對戰吧！
 Tutorial_NPCDialog_20008_1_001	你用過對戰道具了嗎？\n在這裡可以查看<color=#ff7c00>對戰道具</color>喔。
 NPCDialog_Text_20008_2_001	善用<color=#ff7c00>對戰道具</color>的話，能讓自己在對戰中<color=#ff7c00>更加有利</color>。
 Tutorial_NPCDialog_20008_3_001	對戰道具不但種類豐富，效果也五花八門。你得到之後不妨多試試看！
@@ -70,8 +60,6 @@ Tutorial_NPCDialog_30021_3_001	不過，你必須使用<color=#ff7c00>持有物�
 Tutorial_NPCDialog_30011_1_001	你有沒有讓寶可夢攜帶過持有物？\n讓寶可夢攜帶<color=#ff7c00>持有物</color>的話，可以提升牠在對戰中的<color=#ff7c00>能力</color>。
 NPCDialog_Text_12001_3_001	得分區裡有<color=#ff7c00>多名隊友</color>的時候，<color=#ff7c00>得分速度會變快</color>喔！
 Tutorial_NPCDialog_20015_1_001	在這裡能複習最初的教學，和學習更高級別的教學。等你熟悉對戰後記得來看看喔。
-Tutorial_NPCDialog_12000_3_001	場地分成<color=#ff7c00>上路</color>和<color=#ff7c00>下路</color>，兩條路的途中設有比賽雙方的<color=#ff7c00>得分區</color>。
-Tutorial_NPCDialog_12000_4_001	若順利地把億奧斯能量注入<color=#ff7c00>對方的得分區</color>，就能<color=#ff7c00>為自己的隊伍得分</color>！
 Tutorial_NPCDialog_13001_1_001	歡迎！\n你熟悉集結對戰了沒呀？
 Tutorial_NPCDialog_13001_2_001	我們就在這裡學習<color=#ff7c00>控制招式方向</color>和<color=#ff7c00>取消招式</color>吧。
 NPCDialog_Text_13001-3_001	這次就跟[Name:PokemonName Idx="1" ]一起練習吧！
@@ -80,9 +68,6 @@ NPCDialog_Text_13003-1_##	你還可以<color=#ff7c00>長按招式鍵滑動</colo
 NPCDialog_Text_13003-2_001	調整[Name:SkillName Idx="1" ]的方向來打倒<color=#ff7c00>[Name:PokemonName Idx="2" ]</color>吧！
 Tutorial_NPCDialog_13004_1_001	長按招式鍵滑到<color=#ff7c00>取消處</color>，就會取消招式。
 Tutorial_NPCDialog_13004_2_001	來練習看看<color=#ff7c00>取消使用</color>[Name:SkillName Idx="1" ]吧！
-NPCDialog_Text_13005_1_001	只要<color=#ff7c00>按下</color><emoji=6>就能朝<color=#ff7c00>預先瞄準好的目標寶可夢</color>使出招式。
-NPCDialog_Text_13006-1_##	<color=#ff7c00>長按</color><emoji=6>時<color=#ff7c00>推</color><emoji=13>就能調整招式的方向！
-NPCDialog_Text_13007-1_##	要取消招式的話，就在<color=#ff7c00>放開</color><emoji=6><color=#ff7c00>之前</color><color=#ff7c00>按下</color><emoji=2>。
 Tutorial_NPCDialog_20021_3_001	我們先去<color=#ff7c00>集結對戰事務局</color>看看吧！
 NPCDialog_Text_20022-2_##	你可以用身上的寶石和億奧斯幣購買<color=#ff7c00>集結參賽證</color>。如果發現了喜歡的寶可夢，就買下牠的集結參賽證吧！
 NPCDialog_Text_20024-1_##	你可以用<color=#ff7c00>億奧斯幣</color>和<color=#ff7c00>寶石</color>在這裡購買<color=#ff7c00>集結參賽證</color>。

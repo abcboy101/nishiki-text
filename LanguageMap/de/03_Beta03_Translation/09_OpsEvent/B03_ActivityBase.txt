@@ -7,8 +7,8 @@ OpsEvent_Calendar_5815_001	Freitag
 OpsEvent_Calendar_5816_001	Samstag
 OpsEvent_Calendar_Name_001	Event-Kalender
 OpsEvent_Collect_Tips_5882_001	Zeitlich begrenzt
-OpsEvent_Countdown_End_5818_001	Karte noch verfügbar für: {0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.
-OpsEvent_Countdown_Start_5817_001	Karte verfügbar in: {0} [Grm:Qty S="Tag" P="Tagen" ] und {1} Std.
+OpsEvent_Countdown_End_5818_001	Noch verfügbar für: {0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.
+OpsEvent_Countdown_Start_5817_001	Verfügbar in: {0} [Grm:Qty S="Tag" P="Tagen" ] und {1} Std.
 OpsEvent_Event_Title_5910_001	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
 OpsEvent_Event_Title_5910_002	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
 OpsEvent_EventName_5809_001	Spezial-Event
@@ -36,6 +36,7 @@ OpsEvent_SubTitle_5889_001	Spezialgeschenke
 OpsEvent_TaskDesc_5678_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] mit einem Vorsprung von mindestens {1} [Grm:Qty S="Punkt" P="Punkten" Idx="1" ].
 OpsEvent_TaskDesc_5679_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ], in denen du jeweils mit unterschiedlichen Pokémon antrittst.
 OpsEvent_TaskDesc_5680_001	Gewinne {0} [Grm:Qty S="Normalen Kampf" P="Normale Kämpfe" ], in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst.
+OpsEvent_TaskDesc_5681_001	Erziele insgesamt {0} Treffer, während sich mindestens {1} [Grm:Qty S="verbündetes" P="verbündete" Idx="1" ] Pokémon in derselben Punktezone [Grm:Qty S="befindet" P="befinden" Idx="1" ].
 OpsEvent_TaskDesc_5682_001	Setze {0}-mal eine Unite-Attacke ein.
 OpsEvent_TaskDesc_5683_001	Versende {0}-mal eine Team-Einladung an einen Freund.
 OpsEvent_TaskDesc_5684_001	Versende in der Lobby {0}-mal ein Signal im schnellen Chat.
@@ -75,6 +76,7 @@ OpsEvents_ItemDesc_6259_001	Bewirkt, dass das Pokémon mit Rückenwind vorwärts
 OpsEvents_Item_Skill_Effect_6261_001	Schmelztempo ↑
 OpsEvents_ItemName_6262_001	Geschenk
 OpsEvents_ItemName_6263_001	Großes Geschenk
+Banner_Title_5665_001	Rüstung ([Name:PokemonName Idx="1" ])
 OpsEvents_Title_6216_001	Gesamtpunkte-\nHerausforderung
 OpsEvents_Title_6218_001	Spezialgeschenke
 OpsEvents_Title_6219_001	Tages-Sammelmission
@@ -94,6 +96,12 @@ AvatarSuit_Name_6489_001	Anzugs-Oberteil
 AvatarSuit_Name_6490_001	Anzugs-Beinbekleidung
 AvatarSuit_Name_6491_001	Anzugs-Uhr
 AvatarSuit_Name_6492_001	Anzugs-Schuhe
+AvatarSuit_Name_6493_001	Punk-Set
+AvatarSuit_Name_6494_001	Punk-Kopfbedeckung
+AvatarSuit_Name_6495_001	Punk-Oberteil
+AvatarSuit_Name_6496_001	Punk-Beinbekleidung
+AvatarSuit_Name_6497_001	Punk-Socken
+AvatarSuit_Name_6498_001	Punk-Schuhe
 AvatarSuit_Name_6499_001	Rockmusik-Set
 AvatarSuit_Name_6500_001	Rockmusik-Oberteil
 AvatarSuit_Name_6501_001	Rockmusik-Beinbekleidung
@@ -136,7 +144,7 @@ Banner_Desc_6574_001	Küche ([Name:PokemonName Idx="1" ])\nKüche ([Name:Pokemon
 Banner_Title_6580_001	Beginn des Winterzaubers!
 Banner_Title_6581_001	Sammle Lichter und bringe den Baum zum Leuchten!
 Banner_Title_6582_001	Spezialgeschenke und neue\nHerausforderungen wurden\nhinzugefügt!
-OpsEvents_TaskDesc_6593_001	Erledige Spezialtrainings-Missionen, um Belohnungen zu erhalten!\n\nFalls du eine Leihlizenz für ein Pokémon erhältst, dessen Unite-Lizenz du bereits besitzt, kannst du in der Itembox „Verwenden“ auswählen, um sie in Aeos-Tickets umzuwandeln.
+OpsEvents_TaskDesc_6593_001	Schließe Spezialtrainings-Missionen ab, um Belohnungen zu erhalten!\n\nFalls du eine Leihlizenz für ein Pokémon erhältst, dessen Unite-Lizenz du bereits besitzt, kannst du in der Itembox „Verwenden“ auswählen, um sie in Aeos-Tickets umzuwandeln.
 Banner_ItemDesc_6594_001	Winterzauber ([Name:PokemonName Idx="1" ])\nWinterzauber ([Name:PokemonName Idx="2" ])\nWinterzauber ([Name:PokemonName Idx="3" ])\nWinterzauber ([Name:PokemonName Idx="4" ])\nWinterzauber ([Name:PokemonName Idx="5" ])
 Banner_ItemDesc_6595_001	Küche ([Name:PokemonName Idx="1" ])\nKüchen-Set
 OpsEvents_Amount_Tips_6625_001	eingesammelt

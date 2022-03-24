@@ -1,0 +1,58 @@
+BattleSetting_MapPosition_BottomRight	Sisi Kanan Layar (Direkomendasikan untuk Kontrol Ketuk)
+BattleSetting_MapPosition_TopLeft	Sisi Kiri Atas Layar (Default)
+BattleSettings_CombinationKeyLearnSkill	Kombinasi Tombol
+BattleSettings_Control_HoldScore	Mencetak Gol
+BattleSettings_Control_MapPosition	Posisi Peta Mini
+BattleSettings_Control_SkillLearnMode	Kontrol Mempelajari Jurus
+BattleSettings_HoldScoreOn	Tahan Tombol
+BattleSettings_QuitObserve	Berhenti Menonton
+BattleSettings_SingleKeyLearnSkill	Tombol Tunggal
+BattleSettings_System_OutlineInCameraBoundary	Beri Garis Besar untuk Pokémon Lawan di Pinggir Layar
+Battle_ManagedAI	Konfirmasi
+Battle_ManagedAI_Context	Rekan tim telah meninggalkan pertarungan. Berikan perintah kepada CPU penggantinya.
+Battle_ManagedAI_No	Bersiap di pangkalan.
+Battle_ManagedAI_Yes	Bertempur bersamaku!
+Switch_Battle_MiniMap_PackUpMap	Sembunyikan Peta Mini
+Switch_Battle_MiniMap_SendSignal	Kirimkan Obrolan Cepat
+Switch_Battle_ScreenTouch_ReviewArea	Lihat Peta
+Switch_Battle_ScreenTouch_Tips	Gerakkan <emoji=13> untuk melihat area peta
+MatchRoom_MapTime_LimitedTips	{0:D4}-{1:D2}-{2:D2} {3:D2}:{4:D2}:{5:D2} – {6:D4}-{7:D2}-{8:D2} {9:D2}:{10:D2}:{11:D2}
+MatchRoom_MapTime_TimeTick	{0:D2}:{1:D2}
+MatchRoom_RankAwardPage_ColorProcess	<color=#ffffff>{0}/{1}</color>
+MatchRoom_RankAwardPage_TaskCondDesc_Color	<color=#ffffff>{0}</color> {1}
+MatchRoom_RankAwardPage_TaskCondDesc_Normal	{0} {1}
+MatchRoom_RankInfoWidget_MasterScore	X{0}
+MatchRoom_RankLevelsWidget_StageNameSPZero	0 - {0}
+MatchRoom_RankLevelsWidget_NameText	<color=#FFFFFF>{0}</color>
+MATCHROOM_ROOM_SELF_COLOR	<color=#FFFF00>{0}</color>
+NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
+Settlement_BattleReview	Tinjau Pertarungan
+Settlement_BattleReview_ChangData_Enemy	Tim Lawan
+Settlement_BattleReview_ChangData_Friendly	Tim Teman
+BackToRoom_CreditNotEnough_Member	Poin sportivitas kurang. Tidak dapat kembali ke lobi.
+BackToRoom_CreditNotEnough_Teamleader	Tidak dapat kembali ke lobi karena poin sportivitas pembuat lobi tidak cukup. Kembali ke menu utama.
+InBattle_FPSInfo	FPS: {0}
+InBattle_KOReviewWidget_DamagePercentage	({0}%)
+MATCHROOM_ROOM_RANK_RACE_Tips2	Tidak dapat memulai pencocokan dengan jumlah empat pemain dalam tim.
+Settlement_AllExp	Total
+Settlement_BattleReview_CheckScorePoint_Close	Tutup
+Settlement_BattleReview_CheckScorePoint_Member	Tampilkan Detail Skor
+Settlement_BattleReview_DoublePointTips	Waktu Sesi Terakhir
+BattleSettings_Help_jtpy_text3	Kamera bergerak otomatis menyesuaikan jurus\ndan memperluas jarak pandang arah yang dituju.
+BattleSettings_Help_sdtx_text1	Menampilkan ikon untuk Pokémon lawan terdekat.\n<color=#ffed2a>Ketuk</color> ikon Pokémon untuk menyerang Pokémon tersebut.
+InBattle_WildPokemon_Plural	Pokémon Liar
+InBattle_WildPokemon_Singular	Pokémon Liar
+BattleSettings_SlideLeft	Kiri
+BattleSettings_SliderRight	Kanan
+Lobby_Arena_Short	Standar
+Lobby_Rank_Short	Pertandingan Peringkat
+Lobby_PlayGround_Short	Pertarungan Singkat
+Common_Assists_001	Bantuan
+BATTLE_SWITCH_KEYMAP_22	Tampilkan Detail
+MatchRoom_MapTime_LimitedTips1	{0:D2}:{1:D2}:{2:D2} – {3:D2}:{4:D2}:{5:D2}
+BattleSettings_Control_IndicatorFollowTarget	Sesuaikan Fokus Jurus ke Target Terdekat
+BattleSettings_Control_IndicatorFollowJoystick	Sesuaikan Fokus Jurus dengan Arah Pergerakan
+Hint_Info_Context-1_##	{0}+ Bonus Skor: +{1}
+Match_Success_Confirm_Button_002	Siap
+FriendSys_JoinRomDesc	Ayo bertarung bersama!\nMasukkan aku ke dalam timmu!
+Battle_Invite_Limit_Tips_001	Kamu harus menunggu setidaknya {0} detik agar bisa mengundang lagi teman yang sama.

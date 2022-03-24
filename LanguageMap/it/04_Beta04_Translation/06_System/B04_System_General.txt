@@ -1,0 +1,69 @@
+System_Referee_Pause_Btn_001	Pausa
+System_Referee_Pause_Info_6846_001	Pausa richiesta da: {0}
+System_Referee_RoleName_6847_001	Team viola
+System_Referee_RoleName_6848_001	Team arancione
+System_Referee_RoleName_6849_001	Cameraman
+System_Referee_Resume_Btn_001	Riprendi
+System_Referee_Pause_Info_6851_001	La lotta è stata messa in pausa.
+System_Referee_Pause_Info_6852_001	Ripresa della lotta richiesta da: {0}
+System_Referee_RoleName_6853_001	Cameraman
+System_Settings_QuickChat_6855_001	Opzioni chat veloce
+System_Settings_QuickChat_6856_001	Messaggi chat veloce selezionabili
+System_Settings_QuickChat_6857_001	Messaggi chat veloce selezionati
+System_Settings_QuickChat_6858_001	Difesa
+System_Settings_QuickChat_6859_001	Attacco
+System_Settings_QuickChat_6860_001	Altro
+System_Return_Event_Btn_6973_001	Vedi evento
+System_Return_Event_Title_6974_001	Ci si rivede!
+System_Return_Event_Btn_6975_001	Partecipa alla lotta
+System_Return_Event_Title_6976_001	Bonus accesso
+System_Return_Event_Title_6977_001	Riscaldamento
+System_Return_Event_Btn_6978_001	Applica timbro
+System_Return_Event_Tips_6979_001	Il timbro è stato applicato!
+System_Return_Event_Info_6981_001	Prossimo reset tra: {0}
+System_Return_Event_Title_6982_001	Scegli una licenza Unite.
+System_Return_Event_Tips_6984_001	Articolo già in possesso.\nVerrà scambiato con il successivo:
+System_Return_Event_Info_6986_001	Da quanto tempo! Ti sei divertit[Grm:Gen M="o" F="a" ] con la Lotta Unite? Ci sono delle ricompense disponibili. Non ti resta che ritirarle!
+System_Return_Tips_7098_001	Hai già ricevuto le ricompense di oggi. Ci vediamo domani!
+System_Friends_Relation_5566_001	Buoni amici
+System_Friends_Relation_5567_001	Grandi amici
+System_Friends_Relation_5568_001	Amici per la pelle
+System_Friends_Relation_5569_001	Migliori amici
+System_Friends_Delete_Confirm_001	Se rimuovi questa persona, il vostro livello di amicizia verrà riportato a zero. Vuoi davvero proseguire? L'operazione è irreversibile.
+System_Relationship_Rule_Title_6052_001	L'amicizia
+System_Relationship_Rule_Desc_6053_001	Il livello di amicizia aumenta una volta raggiunto un determinato valore.
+System_Relationship_Rule_Desc_6054_001	Come far salire l'amicizia
+System_Relationship_Rule_Desc_6055_001	Livello amicizia disponibile quando il valore dell'amicizia arriva a "{0}".
+System_Relationship_Rule_Desc_6056_001	Lottare con altri
+System_Email_VersionUpdate_Tips_7002_001	Aggiorna il gioco alla versione più recente per ricevere questo strumento.
+System_BattleInvite_VersionMismatch_Tips_7003_001	Impossibile invitare questa persona. La versione del gioco non coincide.
+System_JoinBattle_VersionMismatch_Tips_7004_001	Impossibile entrare in questa lobby. La versione del gioco non coincide con quella di alcuni dei giocatori presenti.
+Languages_Change_10_001	हिंदी
+Languages_Change_11_001	Bahasa Indonesia
+Languages_Change_12_001	Português (Brasil)
+Languages_Change_13_001	Pусский
+Languages_Change_14_001	ไทย
+Languages_Change_15_001	Türkçe
+System_Friends_Tab_Name_7100_001	Compagni di squadra recenti
+System_Friends_Tab_Desc_7100_001	Compagni di squadra recenti (amici esclusi)
+System_Friends_Relation_Combined_7099_001	{0} ({1})
+System_Settings_QuickChat_6993_001	Vuoi resettare tutte le impostazioni?
+System_Return_WelcomeMessage_6972_001	Come va? Qui all'Isola di Heos abbiamo sentito la tua mancanza! Non ci vediamo da {0} giorn[Grm:Qty S="o" P="i" ], vero?\nMa bando alle ciance... Ti va di fare una Lotta Unite? {1} ti stava aspettando con ansia! Quando finisci, festeggerò anch'io il tuo ritorno regalandoti {2} monet[Grm:Qty S="a" P="e" Idx="2" ] Heos e... Non voglio rovinarti la sorpresa!
+System_Return_Rewards_Title_7407_001	Set [Name:PokemonName Idx="1" ] (in prestito\nper {0} giorn[Grm:Qty S="o" P="i" ])
+System_Return_Rewards_Desc_7407_001	Puoi indossare il Set [Name:PokemonName Idx="1" ] per {0} giorn[Grm:Qty S="o" P="i" ]!
+System_Settings_Privacy_Option_7614_001	Rifiuta inviti a formare squadre non provenienti da amici
+System_Settings_Privacy_Status_7615_001	Diventa invisibile temporaneamente (risulterai online al prossimo accesso)
+System_Settings_Privacy_Status_7616_001	Diventa invisibile permanentemente (cambia le impostazioni manualmente per risultare online)
+System_Friends_Reject_Option_7629_001	Rifiuta e blocca
+Error_Code_7630_001	Impossibile cambiare modalità perché c'è qualcuno nel ruolo di cameraman. Riprova.
+MatchRoom_ErrTips_2149_002	La lotta non può essere avviata. È necessario almeno un giocatore non CPU.
+System_Settings_Privacy_Friendship_8162_001	Livello amicizia
+Guild_Activity_StartTime_002	Inizio evento: {0}
+Guild_Activity_TimeToEnd_002	Fine evento: {0}
+GeneralTimeFormatDateTime_002	{2:D2}/{1:D2}/{0:D4} ({3:D2}:{4:D2})
+SystemHelp_MapHelp_StandardBattles_002	Mappa: Stadio Pelago (5 vs 5)\nDurata lotta: 10 minuti\nModalità disponibili: lotta casuale, lotta contro la CPU\n\n1. Lotta casuale: lotta assieme ad altri giocatori di pari abilità scelti automaticamente. Puoi invitare anche degli amici nella tua squadra.\n\n2. Lotta contro la CPU: lotta contro una squadra composta da cinque Allenatori della CPU. Puoi lottare per conto tuo o invitare degli amici nella tua lobby per lottare insieme.
+SystemHelp_MapHelp_QuickBattles_002	Ci sono tre diverse mappe disponibili per le lotte rapide, ciascuna con regole differenti. Ogni giorno sarà disponibile una mappa diversa.\n1. Stadio Mare\n2. Parco Zefiro\n3. Cryopolis\n\nIn ognuna di queste mappe potrai giocare in due diverse modalità: lotta casuale e lotta contro la CPU.\n\n1. Lotta casuale: lotta assieme ad altri giocatori di pari abilità, scelti automaticamente. Puoi invitare gli amici a prendere parte alla tua squadra.\n\n2. Lotta contro la CPU: lotta contro una squadra composta da Allenatori controllati dalla CPU. Puoi lottare per conto tuo o invitare degli amici nella tua lobby.
+BattlePass_HistoryTitle_002	Dati pass di lotta
+System_Trainner_Avatar_Tips_7528_002	Hai utilizzato degli elementi decorativi che non possiedi. Vuoi scartare le ultime modifiche e ripristinare l'ultima versione salvata?
+System_Time_Duration_General_8959_001	{0} g {1} h {2} m
+System_Time_Duration_General_8960_001	{0} h {1} m

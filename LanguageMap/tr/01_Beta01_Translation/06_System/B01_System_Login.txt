@@ -1,0 +1,43 @@
+Login_ConnectDir_NetworkError	Yüklenemedi. Lütfen daha sonra tekrar deneyin.
+Login_ConnectDir_NetworkError_ReConnect	Yeniden bağlanılıyor...
+Login_ConnectGameSever_NetworkError	Sunucuya bağlanılamadı. Lütfen daha sonra tekrar deneyin.
+Login_ConnectGameSever_NetworkError_ReConnect	Sunucuya yeniden bağlanılıyor...
+Login_Global_CombineDataBeginGame	Trainer info already exists for this account. Continue playing with this account?
+Login_Global_CreateDataBeginGame	Yeni kayıt verisi oluşturup oyun başlatmak istiyor musunuz?
+Login_Global_LoginRoleInfo	Trainer Name: {0} Trainer Level: {1}
+Login_Global_NoCombinePtcsData	Erişimin aktarılabileceği kayıt verisi yok.
+Login_Global_RelevanceDesc	Aşağıdaki platformlardan birinde Pokémon UNITE oynayıp hesabınızı zaten bağladıysanız, o platformdaki hesabınızı kullanarak da oyuna giriş yapabilirsiniz.
+Login_Global_RelevanceTitle	Giriş yaparken kullanılacak bir platform seçin.
+Login_Global_SelectLoginType	Bir giriş yöntemi seçin
+Login_Global_Facebook_001	Facebook
+Login_Global_NoRelate_Text_001	Şu An Bağlama
+Login_Global_btnNsMobile	Transfer Access to Mobile Device Save Data
+Login_Global_btnNsMobileDesc	Nintendo Hesabınızda Pokémon[Grm:nbsp ]UNITE kayıt verisi bulunamadı. Mobil sürümü oynadıysanız ve erişimi kayıt verilerinize aktarmak istiyorsanız önce mobil cihazınızda bir Nintendo veya Pokémon Eğitmen Kulübü hesabı bağlamanız gerekir.
+Login_Global_btnNsNewGame	Yeni Oyuna Başla
+Login_Global_btnNsPTCS	Pokémon Eğitmen Kulübü kullanarak erişim verisini aktarın
+Login_NetworkError_ConnectColdDownTime	Ağ hatası. Lütfen {0} saniye sonra tekrar deneyin.
+Login_Network_NoAvailable	Ağ hatası. Lütfen daha sonra tekrar deneyin.
+Global_LanguageSelectPage_PromptText	Bu dil seçimiyle devam edilsin mi?
+Global_LanguageSelectPage_PromptTips	This can be changed later.
+Global_LanguageSelectPage_Title	Hangi dili kullanmak istiyorsunuz?
+Global_NationSelectPage_PromptText	Şu ülke/bölge doğru mu?\n<color=#FA6400>{0}</color>\n\n<color=#FA3232>Onaylandıktan sonra değiştirilemez.</color>
+Global_NationSelectPage_TitleText	Yaşadığınız ülkeyi veya bölgeyi seçin.
+Global_RelateAccountPage_AlreadyRelated_TipsText	Hesap zaten bağlı. Lütfen farklı bir hesapla giriş yapın.
+Global_RelateAccountPage_BindFailed_TipsText	Bağlantı başarısız. Lütfen tekrar deneyin.
+Global_RelateAccountPage_CantBind_TipsText	Bu hesap bağlanamıyor. Lütfen farklı bir hesap deneyin.
+Global_RelateAccountPage_DontRelate_PromptText	Hesap bağlamadan oyunu başlatmak istiyor musunuz?
+Global_RelateAccountWidget_UsePTCS_Tips	Pokémon Eğitmen Kulübü hesabınızı bir ebeveyn ya da vasiyle kullanın.
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	Lütfen kendi hesabınızı kullanın. Pokémon Eğitmen Kulübü hesabı oluşturmakta veya hesabınıza giriş yapmakta sorun yaşıyorsanız bir ebeveynden ya da vasinizden yardım alın.
+Global_RelatePTCSWidget_DataExist_ConfirmText	Tekrar Bağla
+Global_RelatePTCSWidget_DataExist_MenuDecText	Bu Pokémon Eğitmen Kulübü hesabı zaten başka bir hesaba bağlı. Lütfen bağlanmamış bir Pokémon Eğitmen Kulübü hesabı kullanın.
+Global_RelateAccountPage_DecText	Giriş Yöntemini Seç
+Global_RelateAccountWidget_CancelIDFA_Tips	Mobil cihazınızın ayarlar menüsünden IDFA izinlerini kapatın.
+Global_RelatePTCSWidget_DecText	Pokémon Eğitmen Kulübü hesabınızla bağlansın mı?
+Global_RelatePTCSWidget_TitileText	Pokémon Eğitmen Kulübü Hesabı Bağla
+Login_PTCS_AgeCheckFail_001	Bağlı Pokémon Eğitmen Kulübü hesabınızın doğrulama süresi doldu. Lütfen tekrar giriş yapın.
+Login_PTCS_WrongAccount_001	Bu Pokémon Eğitmen Kulübü hesabı bağlı değil. Lütfen bağlı bir hesapla giriş yapın.
+Login_PTCS_SuccessTips_001	Giriş yapıldı. Pokémon Eğitmen Kulübü hesabınızın doğrulaması güncellendi.
+Global_AgeRequirPage_NS_DecText_002	The Pokémon Company, kullanıcılarının Nintendo Hesaplarındaki yaş bilgisini alır.\n\nBu bilgi yalnızca Pokémon[Grm:nbsp ]UNITE'ın oyun içi işlemlerinde kullanılır.
+Global_BirthdayInputPage_Description_002	Pokémon[Grm:nbsp ]UNITE, kullanıcılarının yaş bilgilerini alır.\n\nBu bilgi yalnızca Pokémon[Grm:nbsp ]UNITE'ın oyun içi işlemlerinde kullanılır.
+Global_PTCSBinding_NS_ConfirmBtnText_001	Hesap Bağla
+Login_NationSelect_37_002	Diğer

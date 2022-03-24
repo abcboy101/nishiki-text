@@ -149,7 +149,7 @@ BattlePass_Title_001	バトルパス
 NS_SaveAndQuit	保存して終了
 MATCHROOM_ROOM_KICKED_OUT	ロビーから退出させられました。
 NS_SkillEnterEditMode	わざセットの変更
-FriendSys_LastOnlineDayAgo	{0}日前にオンライン
+FriendSys_LastOnlineDayAgo	{0}日以上前にオンライン
 TalentGrowth_ReplaceLearning_BtnText1_1	レベル<size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	中央エリアに行きます
 Lobby_BattleExitAbnormallyTitle_Normal	マッチが正常に終了しませんでした。
@@ -322,7 +322,6 @@ Shop_Price	価格
 Tutorial_Newbie_RewardHero_Congrats_001	獲得！
 FriendSys_InBatting	バトル中
 Training_GM_Invincible_001	まもり
-Settlement_Common_Button_Continue_001	次へ
 PokemonBox_Follow_Text_001	お気に入り
 PokemoBox_SetFollowSucess	お気に入りにしました
 Setting_LanguageChange	変更する
@@ -432,7 +431,6 @@ InBattle_RetryReCon	再接続に失敗しました。
 BattleSettings_Control_CancelMode_CancelSkill	キャンセル
 RoleCreate_NameLabel	トレーナー：
 FriendSys_SendFinish	送信完了
-RankInfoWgt_ScoreReason3	ランクダウン防止：-{0}
 RankInfoWgt_ScoreReason2	連勝ボーナス（{0}連勝以上）：+{1}
 BattleSettings_Control_Controller_Adjust	調節
 Settlement_Time_Min	{0}分{1}秒
@@ -454,7 +452,6 @@ Settlement_ReportPage_ResultText_001	通報結果：
 Settlement_ReportPage_Result_Text_Pending_001	確認中
 Settlement_ReportPage_Result_Title_001	通報結果
 BattlePass_Free	FREE
-Common_AnyToClose_001	画面をタップして閉じる。
 NewbieChallengeMain_MissionCompleted_GetBtn_001	受け取る
 Lobby_SearchRoom_Content	ロビーIDを入力してください。
 Login_PressText_001	PRESS
@@ -562,7 +559,6 @@ Tutorial_TRAININGCAMP_SELECT_OTHER_001	選択
 Buttom_Report_001	通報
 NewbieDialogPage_SelectHero_002	{0}でよろしいですか？
 Tutorial_NPCDialog_10002_1_001	それじゃあ、<color=#ff7c00>ほかのトレーナー</color>と一緒に<color=#ff7c00>5対5</color>のユナイトバトルをやってみよう！\nきみのポケモンは<color=#ff7c00>[Name:PokemonName Idx="1" ]</color>だ！
-Tutorial_NPCDialog_10001_1_001	さっそく、ぼくと研究所の[Name:PokemonName Idx="1" ]と一緒に練習してみよう！
 BattleGMNpcInfo_Title_Effect	データ
 BattleGMNpcInfo_Title_Prop	ステータス
 BattlePass_BuyPassTip	上限を超えたバトルパスポイントは反映されません。このまま購入を確定してよろしいですか？
@@ -936,8 +932,6 @@ RoleCreate_RealInfo	自分の名前など、個人の特定につながる情報
 Settlement_Damage	与えたダメージ
 Settlement_Hurt	受けたダメージ
 RankMatch_SeasonAward_TitleText_001	第{0}シーズン報酬
-Text_DmgNum_Split	,
-Text_Num_Split	,
 Operation_System_LookUp_001	見る
 Chat_Covention_Title	チャット機能の利用について
 Chat_Covention_Content	各ユーザーは、本ゲームの利用にあたって、当社の利用規約および行動規範\n（ユーザー保護のための禁止行為一覧を含みます）に同意しています。\n\n当該規定の遵守状況は、自動またはマニュアルで当社により確認されます。\n音声およびテキストチャット機能の使用により、チャットに対する自動または\nマニュアルでのモニタリングの両方に同意したことになります。\n\n同意しない場合は、以下でオプトアウトしてください。\nオプトアウトすると、音声およびテキストチャット機能には\nアクセスできなくなりますが、ゲームの利用自体は継続できます。\n\nなお、ゲーム設定画面から別途チャット機能を無効/有効にすることもできます。\n

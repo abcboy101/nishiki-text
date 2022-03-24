@@ -8,7 +8,7 @@ Battle_Map_Help_AuromaPark_Overview_001	Mide bien los tiempos a la hora de derro
 Battle_Map_Help_Main_SubDes1_001	La duración del combate será de {0} minuto[Grm:Qty P="s" ] y ganará el equipo con la puntuación más alta.
 Battle_Map_Help_Main_SubDes2_1_001	Hay un límite para la cantidad de energía Æos que puedes acumular:\n
 Battle_Map_Help_Main_SubDes2_2_001	Del Nv.[Grm:nbsp ]{0} al {1}, el límite será {2}.
-Battle_Map_Help_Main_SubDes3_1_001	Si varios aliados se reúnen en tu misma base, vuestra velocidad de anotación aumentará en función del número de dichos aliados:\n
+Battle_Map_Help_Main_SubDes3_1_001	Si varios aliados se reúnen en tu misma base, vuestra velocidad de anotación aumentará en función del número de dichos aliados:
 Battle_Map_Help_Main_SubDes3_2_001	Con {0} aliado[Grm:Qty P="s" ], aumentará un {1}[Grm:nbsp ]%.
 Battle_Map_Help_Main_SubDes4_001	La recta final comenzará {0} minuto[Grm:Qty P="s" ] antes de concluir el combate. Durante este período, algunos Pokémon salvajes evolucionan y, al derrotarlos, proporcionan mayor energía. Además, los tantos anotados valen el doble.
 Battle_Map_Help_Main_SubDesc3_1_001	Permite al Pokémon regresar a la salida en unos segundos.
@@ -48,8 +48,8 @@ Battle_Map_Help_Statium_Desc3_6_001	Si derrotas a [Name:PokemonName Idx="1" ], c
 Battle_Map_Help_Statium_Desc3_7_001	Además, sus rayos incapacitan temporalmente a todos los Pokémon rivales.
 Battle_Map_Help_Statium_Settings_Desc1_001	Al estar en una base aliada recuperarás PS y obtendrás un escudo.
 Battle_Map_Help_Statium_Settings_Desc10_001	Pulsa <emoji=116> y escoge dónde quieres aterrizar con <emoji=114>. Si pulsas <emoji=112>, saltarás a la ubicación elegida.
-Battle_Map_Help_Statium_Settings_Desc11_001	Las Bayas Aslac aumentan temporalmente la velocidad de desplazamiento al recogerlas.
-Battle_Map_Help_Statium_Settings_Desc12_001	Las Bayas Zidra restablecen PS al recogerlas, y seguirán apareciendo mientras las bases frontales sigan en pie.
+Battle_Map_Help_Statium_Settings_Desc11_001	Las Bayas Aslac aumentan temporalmente la velocidad de desplazamiento al consumirlas.
+Battle_Map_Help_Statium_Settings_Desc12_001	Las Bayas Zidra restablecen PS al consumirlas, y seguirán apareciendo mientras las bases frontales sigan en pie.
 Battle_Map_Help_Statium_Settings_Desc2_001	Las bases vulnerables no proporcionan ningún escudo ni restablecen PS.\n
 Battle_Map_Help_Statium_Settings_Desc3_001	[Name:PokemonName Idx="1" ] dejará vulnerable la base que penetre, mientras que derrotar a [Name:PokemonName Idx="2" ] hará que todas queden vulnerables.
 Battle_Map_Help_Statium_Settings_Desc4_001	Marca tantos en las bases enemigas para convertir la energía Æos en puntos para tu equipo.\n

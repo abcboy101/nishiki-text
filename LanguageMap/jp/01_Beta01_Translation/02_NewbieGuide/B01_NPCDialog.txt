@@ -1,34 +1,27 @@
 Tutorial_NPCDialog_RoleName1_001	エルビー
 Tutorial_NPCDialog_RoleName2_001	リン博士
-Tutorial_NPCDialog_10000_1_001	<color=#ff7c00>エオス島</color>へようこそ！\nわたしはエオス総合研究所の所長、<color=#ff7c00>リン</color>。
 Tutorial_NPCDialog_10000_2_001	この<color=#ff7c00>エオス島</color>に満ちている不思議なエネルギー……\n<color=#ff7c00>エオスエナジー</color>の研究をしているの。
 Tutorial_NPCDialog_10000_3_001	あなたは島に到着したばかりなのね。見たところ<color=#ff7c00>ポケモントレーナー</color>のようだし、\n<color=#ff7c00>ユナイトバトル</color>の噂を聞いて来たんでしょう？
 Tutorial_NPCDialog_10000_4_001	<color=#ff7c00>ユナイトバトル</color>は、エオスエナジーを利用したポケモンバトルなの。\nユナイトバトルに参加したければ、まずはルールを覚えてね。
 Tutorial_NPCDialog_10000_5_001	そうね、研究員の<color=#ff7c00>エルビー</color>に説明をお願いしようかしら。
-Tutorial_NPCDialog_10000_6_001	おまかせ下さい。リン博士！\nはじめまして。ぼくからユナイトバトルの紹介をするね。
 Tutorial_NPCDialog_11000_1_001	練習場に到着！\nここでユナイトバトルの基礎を学んでいこう。
 Tutorial_NPCDialog_11000_2_001	<color=#ff7c00>ユナイトバトル</color>は、ポケモンがチームを組んで戦うポケモンバトルなんだ！\nバトルの勝敗は、試合が終了した時のチームのスコアによって決まるよ。
 Tutorial_NPCDialog_11000_3_001	まずは、練習場の中を移動してみよう。
-Tutorial_NPCDialog_11001_2_001	<color=#ff7c00>エオスエナジー</color>をユナイトボールに集めて相手チームの<color=#ff7c00>ゴールエリア</color>に入れると、\n自分のチームの<color=#ff7c00>スコア</color>になるんだ。
 Tutorial_NPCDialog_11001_5_001	きみのユナイトボールにもエオスエナジーが集まったね。<color=#ff7c00>ゴール</color>を決めてみよう！
 NPCDialog_Text_11003_1_001	<color=#ff7c00>ゴール！</color>その調子でもっと<color=#ff7c00>エオスエナジー</color>を集めて、<color=#ff7c00>スコア</color>を増やそう！
 Tutorial_NPCDialog_11004_1_001	おっと！相手チームの[Name:PokemonName Idx="1" ]が<color=#ff7c00>ゴールエリアを守っている</color>ね。[Name:PokemonName Idx="1" ]を倒そう！
 Tutorial_NPCDialog_11005_1_001	ナイスゴール！それじゃ次は<color=#ff7c00>スタジアム</color>に移動して、チームバトルの練習をしよう。
 Tutorial_NPCDialog_12000_1_001	ここは<color=#ff7c00>マールスタジアム</color>。実際のユナイトバトルにも使われる場所だよ。\n紫色で示してあるのが<color=#ff7c00>味方エリア</color>、オレンジ色のほうは<color=#ff7c00>相手エリア</color>だ。
-Tutorial_NPCDialog_12001_1_001	これは<color=#ff7c00>相手チームのゴールエリア</color>。\nエオスエナジーを集めたら、ここで<color=#ff7c00>ゴール</color>を決めよう！
-Tutorial_NPCDialog_12002_1_001	こっちは<color=#ff7c00>味方チームのゴールエリア</color>だ。\nここで<color=#ff7c00>HPを回復</color>できるから、ピンチの時に活用しようね。
 Tutorial_NPCDialog_12003_1_001	じゃあ、チームでバトルをしてみようか。\nぼくがタイミングをみてアドバイスするから、安心して楽しんできて。
 NPCDialog_Text_12003_2_001	<color=#ff7c00>制限時間内</color>に相手チームより<color=#ff7c00>たくさんスコアを入れたら勝ち</color>だよ！がんばれ！
 Tutorial_NPCDialog_12003_3_001	[Name:PokemonName Idx="1" ]は<color=#ff7c00>レベル1の[Name:PokemonName Idx="2" ]</color>からバトルを始めるよ。\nそしてバトル中に<color=#ff7c00>レベルアップ</color>して、だんだん<color=#ff7c00>進化</color>するんだ！
 Tutorial_NPCDialog_12003_4_001	試合が開始したら、まずは<color=#ff7c00>野生のポケモン</color>をKOして、エオスエナジーを集めよう。
-Tutorial_NPCDialog_12004_1_001	ポケモンの<color=#ff7c00>HP</color>がなくなりそうだ！<color=#ff7c00>味方チームのゴールエリア</color>に入れば回復できるぞ！
 Tutorial_NPCDialog_12005_1_001	ありゃ、<color=#ff7c00>相手チームの変速エリア</color>に入ってしまったね。\n相手チームの変速エリアに入ると、移動速度が下がってしまうんだ。\nだけど味方チームの変速エリアでは移動速度が上がるから、うまく利用しよう！
 NPCDialog_Text_12006_1_001	ユナイトバトル、楽しんでる？\n[Name:PokemonName Idx="1" ]に<color=#ff7c00>進化</color>したのね！
 Tutorial_NPCDialog_12006_2_001	野生ポケモンや相手チームのポケモンを倒すと、経験値がもらえるの。\nポケモンがレベルアップすると、途中でこんなふうに<color=#ff7c00>進化</color>することもあるのよ。
 Tutorial_NPCDialog_12006_3_001	もっと<color=#ff7c00>経験値をゲット</color>して、次の進化を目指しましょう！
 Tutorial_NPCDialog_12007_1_001	新しいわざを覚えられそうだ。
 Tutorial_NPCDialog_12007_2_001	<color=#ff7c00>わざ</color>を1つ選ぼう！
-Tutorial_NPCDialog_12008_1_001	中央エリアに[Name:PokemonName Idx="1" ]が現れたぞ！
 NPCDialog_Text_12008_2_001	<color=#ff7c00>[Name:PokemonName Idx="1" ]をKO</color>すると、味方チームがゴールを決めやすくなるよ。だけど、ひとりで\n[Name:PokemonName Idx="2" ]に挑むのはかなり難しい。<color=#ff7c00>チームメイトと一緒に戦ってみよう</color>！
 Tutorial_NPCDialog_12009_1_001	<color=#ff7c00>ゴール中に攻撃を受ける</color>と、ゴールを<color=#ff7c00>阻止</color>されてしまうんだ。
 Tutorial_NPCDialog_20025_2_001	どうだい？ユナイトバトルのルールは覚えたかな？
@@ -50,11 +43,8 @@ Tutorial_NPCDialog_20012_1_001	ここではトレーナーレベルと、レベ�
 Tutorial_NPCDialog_20018_1_001	<color=#ff7c00>キズぐすり</color>を手に入れたんだね。キズぐすりをバトル中に使うと、自分のポケモンの\nHPを即効で少し回復できるんだ。きみもバトルで使ってみてね。
 Tutorial_NPCDialog_20014_1_001	エオス島に来たばかりのトレーナーのみんなに向けて、\n新イベント<color=#ff7c00>ビギナーズチャレンジ</color>が始まったわ！ぜひ挑戦してみて！
 Tutorial_NPCDialog_12006_4_001	あら、成長して新しいわざを覚えられるようになったみたいね。\n好きな<color=#ff7c00>わざ</color>を1つ選んでちょうだい！
-Tutorial_NPCDialog_11008_2_001	逆に自分が倒されたときは、持っていたエオスエナジーを拾われてしまうかも\nしれないってことだ。相手チームのポケモンと戦う時は気をつけよう！
 Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ]が<color=#ff7c00>レベルアップ</color>したね！<color=#ff7c00>新しいわざ</color>を覚えてみよう。
 NPCDialog_Text_11007_1_001	<color=#ff7c00>ユナイトわざゲージ</color>が<color=#ff7c00>100%</color>まで溜まると、とっても強力な<color=#ff7c00>ユナイトわざ</color>を使うことができるんだ。
-NPCDialog_Text_11008_1_001	相手チームのポケモンを倒すと、持っている<color=#ff7c00>エオスエナジー</color>を<color=#ff7c00>落としてくれる</color>ことがあるんだ。見つけたら拾っておこうね。
-NPCDialog_Text_12014_1_001	ポケモンは<color=#ff7c00>KO</color>されると、<color=#ff7c00>集めていたエナジーを少し落としてしまう</color>んだ。\nでもガッカリしているヒマはないよ！すぐに<color=#ff7c00>回復が始まって</color>、HP満タンの状態で\nスタート地点に戻ってくる。またバトルに飛び込もう！
 Tutorial_NPCDialog_20008_1_001	バトルアイテムは、もう使ってみた？\nここでは<color=#ff7c00>バトルアイテム</color>を確認できるわ。
 NPCDialog_Text_20008_2_001	<color=#ff7c00>バトルアイテム</color>をうまく使えば、バトルを<color=#ff7c00>有利にすすめる</color>ことができるの。
 Tutorial_NPCDialog_20008_3_001	いろいろな効果のバトルアイテムがあるから、手に入れたらバトルで試してみてね！
@@ -70,8 +60,6 @@ Tutorial_NPCDialog_30021_3_001	ただし、もちものアップグレードに�
 Tutorial_NPCDialog_30011_1_001	ポケモンにもちものを持たせたことはあるかな？\nポケモンに<color=#ff7c00>もちもの</color>を持たせると、バトル中のポケモンの<color=#ff7c00>能力</color>を上げることが\nできるんだ。
 NPCDialog_Text_12001_3_001	ゴールエリアに<color=#ff7c00>複数のチームメイト</color>が集まると、<color=#ff7c00>ゴール速度がアップ</color>するよ！
 Tutorial_NPCDialog_20015_1_001	ここでは最初のチュートリアルのおさらいや、さらに中級者向けのチュートリアルを受けることができるよ。バトルに慣れたら、確認してみてね。
-Tutorial_NPCDialog_12000_3_001	<color=#ff7c00>ステージのルートは上下2つ</color>に分かれていて、ルートの途中にお互いのチームの\n<color=#ff7c00>ゴールエリア</color>があるんだ。
-Tutorial_NPCDialog_12000_4_001	エオスエナジーをうまく<color=#ff7c00>相手のゴールエリア</color>に入れると、<color=#ff7c00>自分のチームのスコア</color>に\nなるよ！
 Tutorial_NPCDialog_13001_1_001	ようこそ！\nユナイトバトルには慣れたかな？
 Tutorial_NPCDialog_13001_2_001	ここでは<color=#ff7c00>わざの方向の決め方</color>と、<color=#ff7c00>わざキャンセル</color>の操作を覚えよう。
 NPCDialog_Text_13001-3_001	このチュートリアルでは、[Name:PokemonName Idx="1" ]と一緒に練習するよ！
@@ -80,9 +68,6 @@ NPCDialog_Text_13003-1_##	<color=#ff7c00>わざのアイコン上でスライド
 NPCDialog_Text_13003-2_001	[Name:SkillName Idx="1" ]の方向を調整して、<color=#ff7c00>[Name:PokemonName Idx="2" ]</color>をKOしよう！
 Tutorial_NPCDialog_13004_1_001	わざのアイコンを右上にある<color=#ff7c00>キャンセルマーク</color>までスライドさせると、\nわざをキャンセルできるよ。
 Tutorial_NPCDialog_13004_2_001	練習として、[Name:SkillName Idx="1" ]を<color=#ff7c00>キャンセル</color>だ！
-NPCDialog_Text_13005_1_001	<emoji=6><color=#ff7c00>を押して</color>わざを使うと、<color=#ff7c00>ターゲットのポケモンにあらかじめ狙いを定めて</color>\nわざを繰り出せるんだ。
-NPCDialog_Text_13006-1_##	<emoji=6><color=#ff7c00>を押しながら</color><emoji=13><color=#ff7c00>を倒す</color>と、わざの方向を調整できるよ！
-NPCDialog_Text_13007-1_##	わざをキャンセルしたいときは、<emoji=6><color=#ff7c00>を離す前に</color>、<emoji=2><color=#ff7c00>を押す</color>んだ。\nこれでわざをキャンセルできるよ。
 Tutorial_NPCDialog_20021_3_001	まずは<color=#ff7c00>ユナイトバトル事務局</color>に行ってみよう！
 NPCDialog_Text_20022-2_##	きみの持っているジェムやエオスコインを使えば、<color=#ff7c00>ユナイトライセンス</color>を買うことができるんだ。気に入ったポケモンがいたら、ユナイトライセンスを買ってみてね！
 NPCDialog_Text_20024-1_##	ここでは<color=#ff7c00>エオスコイン</color>や<color=#ff7c00>ジェム</color>を使って、<color=#ff7c00>ユナイトライセンス</color>を購入できるんだ。

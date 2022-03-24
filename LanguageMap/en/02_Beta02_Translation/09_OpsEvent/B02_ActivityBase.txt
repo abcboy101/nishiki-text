@@ -40,4 +40,4 @@ OpsEvent_TaskDesc_5579_001	Put a pumpkin on a Pokémon’s head {0} [Grm:Qty S="
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0} ×{1}: {2}%
 OpsEvent_Task_5033_001	Win {0} [Grm:Qty S="battle" P="battles" ] with [Name:PokemonName Idx="1" ]
 OpsEvents_Exchange_Amount_Desc_001	Possible Exchanges
-OpsEvent_Task_5030_001	Win {0} [Grm:Qty S="battle" P="battles" ] with the following role: [Name:PokemonName Idx="1" ]
+OpsEvent_Task_5030_Common_001	Win {0} [Grm:Qty S="battle" P="battles" ] with the following role: [Name:PokemonName Idx="1" ]

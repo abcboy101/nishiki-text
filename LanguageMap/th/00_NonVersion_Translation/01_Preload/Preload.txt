@@ -1,0 +1,63 @@
+ConnGame_Content	<color=#141e26>แบตเทิลจบลงแล้ว</color>
+Payfailed_Title_001	เกิดข้อผิดพลาด
+LobbyReconnecting	กำลังเชื่อมต่อกับเซิร์ฟเวอร์...
+ServerupdateErrorTips_content	การอัปเดตเกมล้มเหลว กรุณารีสตาร์ทแอปแล้วลองอีกครั้ง
+ConnectRelayFailed_Context	เกิดข้อผิดพลาดทางเครือข่าย การเชื่อมต่อกับเซิร์ฟเวอร์ถูกตัดแล้ว
+ConnectRelayFailed_Retry	เชื่อมต่อใหม่
+ConnectRelayFailed_Title	เกิดข้อผิดพลาดทางเครือข่าย
+VERSION_UPDATE_CHECK_RES_MAP	กำลังตรวจสอบข้อมูล...
+VERSION_UPDATE_CHECK_RES_VER	กำลังตรวจสอบเวอร์ชันเกม...
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	กำลังดาวน์โหลดแพ็กเกจติดตั้ง... ขนาด: {0}/{1} MB, ความเร็ว: {2}/วิ
+VERSION_UPDATE_DOWNLOAD_MERGE	กำลังตรวจสอบแพ็กเกจติดตั้ง...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	กำลังดาวน์โหลดข้อมูลอัปเดต... ขนาด: {0} MB, ความเร็ว: {1}/วิ
+VERSION_UPDATE_DO_EXTRACTION	กำลังเตรียมเริ่มเกม...
+VERSION_UPDATE_ERROR_MSG_NET_ISSUE	เกิดข้อผิดพลาดทางเครือข่าย โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณและลองอีกครั้ง
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
+Login_Skip_Text_001	ข้าม
+VERSION_UPDATE_NOTICE_SURE_UPDATE	มีอัปเดตพร้อมใช้งานแล้ว
+Version_Update_Button_001	อัปเดต
+VERSION_UPDATE_NOTICE_TITLE	แจ้งเตือนการอัปเดต
+VERSION_UPDATE_NOTICE_WIFI_TIPS	แนะนำให้ใช้ไวไฟในการอัปเดต
+VERSION_UPDATE_START_CHECK_RES_UPDATE	กำลังตรวจสอบข้อมูลอัปเดต...
+VERSION_UPDATE_START_ENTER_GAME	กำลังล็อกอิน...
+Message_Title	การแจ้งเตือน
+Ui_Common_KBFormat	{0} KB
+Ui_Common_MBFormat	{0} MB
+Ui_Common_PercentFormat	{0}%
+Operation_Activity_Notice_001	ยืนยัน
+BattleSettings_Quitgame_001	ออกจากแบตเทิล
+Operation_System_Retry_001	ลองใหม่
+Common_Quit_Text_001	ปิด
+Exception_MessageOk	ตกลง
+Exception_MessageCancel	ไม่แสดงอีก
+Exception_MessageTitle	重大错误
+Operation_System_Confirm_001	เลือก
+Login_BtnReplay_001	รีเพลย์
+Login_Global_Nologin_Text_001	อย่าล็อกอินตอนนี้
+CG_Skip_Tip_NS_001	กดปุ่มใดก็ได้เพื่อข้าม
+CG_Skip_Tip_001	แตะหน้าจอเพื่อข้าม
+Text_Num_Dot	.
+System_Loading_Error_4962_001	แพ็กเกจการติดตั้งไม่สมบูรณ์ โปรดถอนการติดตั้งแอปและดาวน์โหลดจาก Google Play Store อีกครั้ง
+System_Tips_MicroAccess_001	คุณต้องอนุญาตให้เข้าถึงไมโครโฟนของอุปกรณ์ก่อนจึงจะใช้แชทด้วยเสียงได้
+System_Tips_PhotoAccess_001	คุณต้องอนุญาตให้เข้าถึงรูปภาพในอุปกรณ์ของคุณ
+System_Tips_PrivacySettings_001	โปรดอนุญาตให้ติดตามใน [การตั้งค่า] > [ความเป็นส่วนตัว] บนอุปกรณ์ของคุณ
+Version_Update_Tips1_Desc_001	พื้นที่จัดเก็บไม่เพียงพอที่จะทำการอัปเดต โปรดเคลียร์พื้นที่จัดเก็บบนอุปกรณ์ของคุณและลองอีกครั้ง
+Version_Update_Tips1_Title_001	พื้นที่จัดเก็บของอุปกรณ์ไม่เพียงพอ
+Login_GameError_Tips_001	เกิดข้อผิดพลาดในการล็อกอิน กรุณารีสตาร์ทเกมใหม่
+Offline_Tips_Error_SinglePlayerMode_Content_001	เกิดข้อผิดพลาดทางเครือข่าย\nโปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ\nและลองอีกครั้ง หรือเล่นในโหมดออฟไลน์
+Offline_Tips_SinglePlayerMode_001	โหมดออฟไลน์
+System_Confirm_Common_001	ตกลง
+fontGroup_0	Nishiki_Font_th
+fontGroup_1	Nishiki_Font_th_Bold
+Global_AgeRequirPage_NS_MenuQuitText	ออกจากเกม
+System_Download_Tips_5187_001	จำเป็นต้องดาวน์โหลดข้อมูลอัปเดตขนาด {0} MB ก่อน ดาวน์โหลดเดี๋ยวนี้หรือไม่?\nหมายเหตุ: คุณไม่ได้เชื่อมต่อกับไวไฟอยู่ แนะนำให้ใช้การเชื่อมต่อไวไฟสำหรับการดาวน์โหลด
+Operation_System_Cancel_001	ยกเลิก
+Login_ServerNoOpen_Tips_001	เซิร์ฟเวอร์ยังไม่เปิดทำการ โปรดรอการแจ้งเตือนเมื่อเซิร์ฟเวอร์เปิด
+Login_ServerNoOpen_Tips_002	กำลังบำรุงรักษาเซิร์ฟเวอร์ โปรดรอการแจ้งเตือนเมื่อเซิร์ฟเวอร์เปิด
+Text_DmgNum_Split	,
+Text_Num_Split	,
+Common_AnyToContinue_NS_001	แตะปุ่มใดก็ได้เพื่อดำเนินการต่อ
+System_Return_Tips_SPOnly_7056_001	ไม่สามารถใช้ปุ่ม [ย้อนกลับ] บนหน้าจอนี้ได้
+System_Return_Tips_6337_001	การแตะอีกครั้งจะทำให้ออกจากเกม
+Common_AnyToClose_001	แตะหน้าจอเพื่อปิด
+Settlement_Common_Button_Continue_001	ถัดไป

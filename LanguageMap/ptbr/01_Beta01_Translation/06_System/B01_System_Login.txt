@@ -1,0 +1,43 @@
+Login_ConnectDir_NetworkError	Falha ao carregar. Tente mais tarde.
+Login_ConnectDir_NetworkError_ReConnect	Reconectando...
+Login_ConnectGameSever_NetworkError	Falha ao conectar com o servidor. Tente mais tarde.
+Login_ConnectGameSever_NetworkError_ReConnect	Reconectando ao servidor...
+Login_Global_CombineDataBeginGame	Trainer info already exists for this account. Continue playing with this account?
+Login_Global_CreateDataBeginGame	Criar novos dados salvos e iniciar o jogo?
+Login_Global_LoginRoleInfo	Trainer Name: {0} Trainer Level: {1}
+Login_Global_NoCombinePtcsData	Não há dados salvos para transferir o acesso.
+Login_Global_RelevanceDesc	Se você jogou Pokémon UNITE usando uma das seguintes plataformas e já vinculou sua conta, também pode usar sua conta daquela plataforma para iniciar uma sessão no jogo.
+Login_Global_RelevanceTitle	Escolha uma plataforma para iniciar sessão.
+Login_Global_SelectLoginType	Escolha um método para iniciar sessão.
+Login_Global_Facebook_001	Facebook
+Login_Global_NoRelate_Text_001	Não vincular agora
+Login_Global_btnNsMobile	Transfer Access to Mobile Device Save Data
+Login_Global_btnNsMobileDesc	Não há dados salvos de Pokémon[Grm:nbsp ]UNITE nesta Conta Nintendo. Se você já jogou a versão para dispositivo móvel e deseja transferir o acesso aos dados salvos, deve primeiro vincular a versão do dispositivo móvel a uma Conta Nintendo ou Clube de Treinadores de Pokémon.
+Login_Global_btnNsNewGame	Começar nova partida
+Login_Global_btnNsPTCS	Transferir o acesso aos dados usando\no Clube de Treinadores de Pokémon
+Login_NetworkError_ConnectColdDownTime	Erro de rede. Tente de novo em {0} [Grm:Qty S="segundo" P="segundos" ].
+Login_Network_NoAvailable	Erro de rede. Tente mais tarde.
+Global_LanguageSelectPage_PromptText	Continuar com o idioma selecionado?
+Global_LanguageSelectPage_PromptTips	This can be changed later.
+Global_LanguageSelectPage_Title	Qual idioma você gostaria de usar?
+Global_NationSelectPage_PromptText	O seguinte país/região está correto?\n<color=#FA6400>{0}</color>\n\n<color=#FA3232>Isto não pode ser alterado depois de confirmado.</color>
+Global_NationSelectPage_TitleText	Escolha seu país ou região de residência.
+Global_RelateAccountPage_AlreadyRelated_TipsText	Conta já vinculada. Inicie sessão com uma conta diferente.
+Global_RelateAccountPage_BindFailed_TipsText	O vínculo de conta falhou. Tente outra vez.
+Global_RelateAccountPage_CantBind_TipsText	Esta conta não pode ser vinculada. Use uma conta diferente.
+Global_RelateAccountPage_DontRelate_PromptText	Começar o jogo sem vincular uma conta?
+Global_RelateAccountWidget_UsePTCS_Tips	Use uma conta do Clube de Treinadores de Pokémon com um dos seus pais ou responsável.
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	Use sua própria conta. Se você estiver enfrentando problemas para criar ou iniciar sessão em uma conta do Clube de Treinadores de Pokémon, peça a ajuda de um dos seus pais ou responsável.
+Global_RelatePTCSWidget_DataExist_ConfirmText	Vincular de novo
+Global_RelatePTCSWidget_DataExist_MenuDecText	Essa conta do Clube de Treinadores de Pokémon já está vinculada a outra conta. Use uma conta do Clube de Treinadores de Pokémon desvinculada.
+Global_RelateAccountPage_DecText	Como deseja iniciar sessão?
+Global_RelateAccountWidget_CancelIDFA_Tips	Desative as permissões de IDFA (identificador de publicidade) no menu de configurações do seu dispositivo móvel.
+Global_RelatePTCSWidget_DecText	Vincular à sua conta do Clube de Treinadores de Pokémon?
+Global_RelatePTCSWidget_TitileText	Vincular conta do Clube de Treinadores de Pokémon
+Login_PTCS_AgeCheckFail_001	A autenticação da sua conta do Clube de Treinadores de Pokémon vinculada expirou. Inicie uma sessão novamente.
+Login_PTCS_WrongAccount_001	Esta conta do Clube de Treinadores de Pokémon não está vinculada. Inicie uma sessão com uma conta vinculada.
+Login_PTCS_SuccessTips_001	Sessão iniciada. A autenticação da conta do Clube de Treinadores de Pokémon foi atualizada.
+Global_AgeRequirPage_NS_DecText_002	A The Pokémon Company coleta informações sobre a idade das Contas Nintendo dos usuários.\n\nEssas informações são usadas apenas para operações de jogo no Pokémon[Grm:nbsp ]UNITE.
+Global_BirthdayInputPage_Description_002	Pokémon[Grm:nbsp ]UNITE coleta informações sobre a idade de seus usuários. Essas informações são usadas apenas para operações de jogo no Pokémon[Grm:nbsp ]UNITE.
+Global_PTCSBinding_NS_ConfirmBtnText_001	Vincular conta
+Login_NationSelect_37_002	Outros

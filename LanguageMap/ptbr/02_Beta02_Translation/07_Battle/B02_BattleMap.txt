@@ -1,0 +1,78 @@
+Battle_Map_Help_AuromaPark_Desc1_001	Por um curto período após um Pokémon marcar um gol, todos os gols marcados pela equipe do Pokémon na mesma área do gol darão pontos em dobro!
+Battle_Map_Help_AuromaPark_Desc2_001	O efeito de pontos em dobro termina após um determinado período, mas sempre que um dos Pokémon da sua equipe marcar um gol enquanto o efeito ainda estiver ativo, a contagem regressiva do efeito é reiniciada. No entanto, se um Pokémon oponente marcar um gol, o efeito acabará na mesma hora.
+Battle_Map_Help_AuromaPark_Desc3_001	Quando um Pokémon estiver em uma esteira rolante, ele se movimentará automaticamente na direção das setas.
+Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ] chama {0} [Name:PokemonName Idx="2" ] para o seu lado. A quantidade de vezes que ele chama muda com base no número de Pokémon próximos (exceto Pokémon selvagens).
+Battle_Map_Help_AuromaPark_Desc5_001	[Name:PokemonName Idx="1" ] aparece em pontos aleatórios no mapa. Para derrotá-lo, você terá que lidar com seu movimento Teleporte.
+Battle_Map_Help_AuromaPark_Desc6_001	Por um curto período após sua equipe derrotar [Name:PokemonName Idx="1" ], a velocidade de marcação de gols da sua equipe aumenta e seus gols tornam-se impossíveis de serem bloqueados.
+Battle_Map_Help_AuromaPark_Overview_001	Quando é o melhor momento para derrotar Pokémon selvagens? Como sua equipe deve trabalhar unida para marcar gols consecutivos? Ter uma estratégia sólida é a chave da vitória.
+Battle_Map_Help_Main_SubDes1_001	A duração da batalha é de {0} [Grm:Qty S="minuto" P="minutos" ]. A equipe com a maior pontuação total ao fim da batalha vence.
+Battle_Map_Help_Main_SubDes2_1_001	Há um limite máximo de energia Aeos que você pode armazenar em uma Bola Unite.
+Battle_Map_Help_Main_SubDes2_2_001	Pokémon de Nv. {0}-{1}: máx. {2}
+Battle_Map_Help_Main_SubDes3_1_001	Quando vários companheiros de equipe se reúnem na mesma área do gol, a velocidade de gol de todos os companheiros de equipe aumenta.\n\nO valor do aumento da velocidade de gols depende do número de companheiros de equipe adicionais na área do gol com você.
+Battle_Map_Help_Main_SubDes3_2_001	{0} [Grm:Qty S="companheiro" P="companheiros" ] de equipe: {1}% de aumento na velocidade de gol
+Battle_Map_Help_Main_SubDes4_001	A reta final se inicia quando [Grm:Qty S="falta" P="faltam" ] {0} [Grm:Qty S="minuto" P="minutos" ] no relógio. Durante esse tempo, os Pokémon selvagens evoluem e fornecem mais energia Aeos quando derrotados. Além disso, os gols marcados na reta final valem o dobro de pontos.
+Battle_Map_Help_Main_SubDesc3_1_001	Permite que o Pokémon retorne à base. Esta ação leva alguns segundos.
+Battle_Map_Help_Main_SubDesc3_2_SP_002	Com o bate-papo rápido, você pode enviar mensagens curtas como "Mantenham a pressão!", "Recuar!" e "Juntem-se aqui!"\n\nMantendo pressionado o botão de bate-papo rápido e deslizando-o para um botão de movimento, você pode enviar o status de prontidão desse movimento como uma mensagem de bate-papo rápida.
+Battle_Map_Help_Main_SubDesc3_2_NS_002	Abra o painel de bate-papo rápido com <emoji=117> e selecione uma mensagem com <emoji=114>.\n\nPressionando um botão de movimento enquanto o painel de bate-papo rápido estiver aberto, você pode enviar o status de prontidão desse movimento como uma mensagem de bate-papo rápido.
+Battle_Map_Help_Main_SubDesc4_1_001	O Pokémon fica incapaz de se mover.
+Battle_Map_Help_Main_SubDesc4_2_001	O Pokémon fica tonto e incapaz de agir.
+Battle_Map_Help_Main_SubDesc4_3_001	O Pokémon adormece e fica incapaz de agir. Ele acorda se receber dano após um determinado período. Ele também acorda sozinho após um determinado período, mesmo que não receba dano.
+Battle_Map_Help_Main_SubDesc4_4_001	O Pokémon fica congelado e incapaz de agir.
+Battle_Map_Help_Main_SubDesc4_5_001	O Pokémon fica aprisionado e incapaz de agir. Isso é eficaz contra Pokémon com a condição irrefreável.
+Battle_Map_Help_Main_SubDesc4_6_001	O Pokémon fica imune às condições de status paralisado, imobilizado, adormecido, congelado e incapacitado e não pode ser desacelerado, empurrado ou lançado.
+Battle_Map_Help_Main_SubDesc4_7_001	O Pokémon ganha os mesmos efeitos que irrefreável, mais imunidade a dano.
+Battle_Map_Help_Main_SubTitle1_001	Condições de vitória
+Battle_Map_Help_Main_SubTitle2_001	Capacidade da Bola Unite
+Battle_Map_Help_Main_SubTitle3_001	Assistência de gol
+Battle_Map_Help_Main_SubTitle3_2_001	Bate-papo rápido
+Battle_Map_Help_Main_Title1_001	Visão geral da batalha
+Battle_Map_Help_Main_Title3_001	Outras características
+Battle_Map_Help_Main_Title4_001	Condições
+Battle_Map_Help_Popup_Tips_001	Verifique cada um dos ícones acima para mais informações.
+Battle_Map_Help_ShivreCity_Desc1_001	Uma vez que uma determinada quantidade de dano tenha sido infligida a [Name:PokemonName Idx="1" ], uma contagem regressiva de Autodestruição começa. Quando [Name:PokemonName Idx="1" ] usa Autodestruição, os Pokémon próximos recebem muito dano e ficam incapazes de agir por um curto período.
+Battle_Map_Help_ShivreCity_Desc2_001	Derrotar [Name:PokemonName Idx="1" ] lhe permitirá causar dano aos Pokémon oponentes próximos. Além disso, por um curto período, parte do dano recebido pelos Pokémon em sua equipe serão anulados e a velocidade de movimento do Pokémon oponente será reduzida.
+Battle_Map_Help_ShivreCity_Desc3_001	Isso também faz com que uma barreira de gelo apareça na área do gol da sua equipe, que os Pokémon oponentes devem destruir antes de marcarem pontos.
+Battle_Map_Help_ShivreCity_Overview_001	Vencer batalhas não se resume a nocautear seus oponentes. Você também tem que mandar bem no campo de jogo!
+Battle_Map_Help_ShivreCity_SubDesc1_001	Na Cidade de Criópolis, você pode coletar energia Aeos não apenas ao nocauteando Pokémon oponentes, mas também quando dá uma assistência a alguém. Quando sua Bola Unite está na capacidade máxima, sua velocidade de marcação de gols é aumentada apenas uma vez.
+Battle_Map_Help_ShivreCity_SubDesc2_001	Além disso, sua Bola Unite será preenchida automaticamente com energia Aeos com o passar do tempo.
+Battle_Map_Help_ShivreCity_SubDesc3_001	Aqui, o Pokémon concede um pouco de energia Aeos quando nocauteado, assim como em outros mapas.
+Battle_Map_Help_ShivreCity_SubTitle_001	Coletando energia Aeos
+Battle_Map_Help_Statium_Desc1_001	Derrote [Name:PokemonName Idx="1" ] enquanto mantém a equipe oponente sob controle. Essa é a chave para a vitória!
+Battle_Map_Help_Statium_Desc2_001	No Estádio Mar, [Name:PokemonName Idx="1" ] aparece {0} [Grm:Qty S="segundo" P="segundos" ] após o início da batalha. Quando derrotado, ele aparece novamente após {1} [Grm:Qty S="segundo" P="segundos " Idx="1" ].
+Battle_Map_Help_Statium_Desc3_1_001	Derrotar [Name:PokemonName Idx="1" ] dará ao seu Pokémon uma aura laranja! Enquanto seu Pokémon estiver com essa aura, seus ataques podem diminuir a velocidade de movimento dos Pokémon oponentes por um curto período quando acertarem!
+Battle_Map_Help_Statium_Desc3_2_001	Derrotar [Name:PokemonName Idx="1" ] dará ao seu Pokémon uma aura roxa. Enquanto seu Pokémon tiver essa aura, seus ataques causarão mais dano aos Pokémon selvagens com pouco PS restantes quando atingirem.
+Battle_Map_Help_Statium_Desc3_3_001	[Name:PokemonName Idx="1" ] aparece perto da rota superior. Quando derrotado, ele se dirige para uma das áreas do gol da equipe oponente e a torna indefesa.
+Battle_Map_Help_Statium_Desc3_4_001	Derrotar [Name:PokemonName Idx="1" ] dará aos Pokémon da sua equipe uma grande quantidade de PE e escudo. Enquanto o Pokémon tiver um escudo, uma parte do dano que ele receber será anulada.
+Battle_Map_Help_Statium_Desc3_5_001	No Estádio Mar Remoto, [Name:PokemonName Idx="1" ] aparece na reta final.
+Battle_Map_Help_Statium_Desc3_6_001	Derrotar [Name:PokemonName Idx="1" ] dará energia Aeos a cada um dos Pokémon da sua equipe e também deixará todas as áreas do gol do oponente indefesas.
+Battle_Map_Help_Statium_Desc3_7_001	Além disso, o Trovão de [Name:PokemonName Idx="1" ] deixará todos os Pokémon da equipe oponente incapazes de agir por um curto período.
+Battle_Map_Help_Statium_Settings_Desc1_001	Nas áreas do gol da sua equipe, seu Pokémon receberá um escudo e seus PS serão restaurados.
+Battle_Map_Help_Statium_Settings_Desc10_001	Pressione <emoji=116> e escolha onde deseja pousar com <emoji=114>. Pressione <emoji=112> para saltar para aquele local.
+Battle_Map_Help_Statium_Settings_Desc11_001	Frutas Salac aumentam a velocidade de movimento por um curto período quando apanhadas.
+Battle_Map_Help_Statium_Settings_Desc12_001	Frutas Sitrus restauram PS quando apanhadas. Essas frutas continuarão aparecendo em cada área do gol dianteira até que ela seja destruída.
+Battle_Map_Help_Statium_Settings_Desc2_001	Uma área do gol indefesa não fornece recuperação de PS ou um escudo ao Pokémon.
+Battle_Map_Help_Statium_Settings_Desc3_001	Quando [Name:PokemonName Idx="1" ] entra em uma das áreas do gol da equipe oponente, a área do gol fica indefesa.\n\nDerrotar [Name:PokemonName Idx="2" ] deixa todas as áreas do gol da equipe oponente indefesas.
+Battle_Map_Help_Statium_Settings_Desc4_001	Depositar energia Aeos em uma das áreas do gol do oponente somará pontos para a sua equipe.
+Battle_Map_Help_Statium_Settings_Desc5_001	Há um limite de quantos pontos podem ser marcados em todas as áreas do gol, exceto para a área do gol da base. Assim que o limite da área do gol for atingido, esta área será destruída. Depois que uma área do gol for destruída, prossiga para a próxima área do gol para marcar pontos.
+Battle_Map_Help_Statium_Settings_Desc6_001	Enquanto a área do gol de uma equipe oponente estiver indefesa, a velocidade de gol da sua equipe aumenta drasticamente.
+Battle_Map_Help_Statium_Settings_Desc7_001	Um trampolim de superpulo aparece perto da base de cada equipe {0} [Grm:Qty S="minuto" P="minutos" ] após o início de uma batalha.
+Battle_Map_Help_Statium_Settings_Desc8_001	Ao pousar, o Pokémon oponente próximo a você será lançado.
+Battle_Map_Help_Statium_Settings_Desc9_001	Toque no botão superpulo, escolha onde deseja pousar e você saltará para aquele local.
+Battle_Map_Help_Statium_SubDesc1_001	O mapa é dividido em duas rotas: uma na parte superior e outra na parte inferior. As áreas do gol de ambas as equipes estão localizadas nessas rotas. Ao redor dessas rotas e também no meio do mapa, vários Pokémon selvagens aparecem. Você pode derrotá-los para coletar energia Aeos.
+Battle_Map_Help_Statium_SubTitle1_001	Mapa
+Battle_Map_Help_Statium_SubTitle2_001	Características do mapa
+Battle_Map_Help_Title_001	Guia de batalha
+Battle_Map_Help_Title_NS_001	Ajuda do mapa
+Map_Close_Countdown_DH_001	Mapa disponível por {0} d {1} h
+Map_Close_Countdown_DH_002	Mapa disponível por <color=#e6b643>{0} d {1} h</color>
+Map_Close_Countdown_HM_001	Map available for {0}h {1}m
+Map_Close_Countdown_HM_002	Mapa disponível por <color=#e6b643>{0} h {1} m</color>
+Map_Close_Countdown_MS_001	Map available for {0}m {1}s
+Map_Close_Countdown_MS_002	Mapa disponível por <color=#e6b643>{0} m {1} s</color>
+Map_Open_Countdown_DH_001	Map available in {0}d {1}h
+Map_Open_Countdown_DH_002	Mapa disponível em <color=#e6b643>{0} d {1} h</color>
+Map_Open_Countdown_HM_001	Map available in {0}h {1}m
+Map_Open_Countdown_HM_002	Mapa disponível em <color=#e6b643>{0} h {1} m</color>
+Map_Open_Countdown_MS_001	Map available in {0}m {1}s
+Map_Open_Countdown_MS_002	Mapa disponível em <color=#e6b643>{0} m {1} s</color>
+Battle_Map_Help_Statium_5228_001	O Pokémon começa cada batalha na base da sua equipe. Na base, seu Pokémon recupera PS quase instantaneamente e reaparece aqui após ser nocauteado.

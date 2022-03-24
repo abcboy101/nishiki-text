@@ -1,34 +1,27 @@
 Tutorial_NPCDialog_RoleName1_001	에르비
 Tutorial_NPCDialog_RoleName2_001	인박사
-Tutorial_NPCDialog_10000_1_001	<color=#ff7c00>에오스섬</color>에 어서 와!\n나는 에오스 종합 연구소의 소장인 <color=#ff7c00>인</color>이라고 해.
 Tutorial_NPCDialog_10000_2_001	이 <color=#ff7c00>에오스섬</color>에 가득한 불가사의한 에너지... <color=#ff7c00>에오스 에너지</color>를 연구하고 있어.
 Tutorial_NPCDialog_10000_3_001	넌 방금 섬에 도착했나 보네.\n보아하니 <color=#ff7c00>포켓몬 트레이너</color>인 것 같은데 <color=#ff7c00>유나이트배틀</color>에 대한 소문을 듣고 온 거지?
 Tutorial_NPCDialog_10000_4_001	<color=#ff7c00>유나이트배틀</color>은 에오스 에너지를 이용한 포켓몬 배틀이야.\n유나이트배틀에 참가하려면 먼저 룰을 배워야 해.
 Tutorial_NPCDialog_10000_5_001	그럼... <color=#ff7c00>에르비</color> 연구원에게 설명을 부탁해 볼까.
-Tutorial_NPCDialog_10000_6_001	맡겨 주세요, 인박사님!\n만나서 반가워. 유나이트배틀에 대해 내가 소개해 줄게.
 Tutorial_NPCDialog_11000_1_001	연습장 도착!\n여기서 유나이트배틀의 기초를 배워보자.
 Tutorial_NPCDialog_11000_2_001	<color=#ff7c00>유나이트배틀</color>은 포켓몬이 팀을 맺고 싸우는 포켓몬 배틀이야!\n배틀의 승패는 시합이 종료했을 때 팀의 스코어에 따라 결정되지.
 Tutorial_NPCDialog_11000_3_001	먼저 연습장 안을 이동해 보자.
-Tutorial_NPCDialog_11001_2_001	<color=#ff7c00>에오스 에너지</color>를 유나이트볼에 모아서 상대 팀의 <color=#ff7c00>골 에리어</color>에 넣으면\n자신의 팀의 <color=#ff7c00>스코어</color>를 얻을 수 있어.
 Tutorial_NPCDialog_11001_5_001	마침 네 유나이트볼에도 에오스 에너지가 모였구나.\n<color=#ff7c00>골</color>을 넣어 보자!
 NPCDialog_Text_11003_1_001	<color=#ff7c00>골!</color> 그 기세로 <color=#ff7c00>에오스 에너지</color>를 더 모아서 <color=#ff7c00>스코어</color>를 추가하자!
 Tutorial_NPCDialog_11004_1_001	이런! 상대 팀 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] <color=#ff7c00>골 에리어를 지키러 왔어</color>.\n[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] 쓰러뜨리자!
 Tutorial_NPCDialog_11005_1_001	나이스 골! 다음은 <color=#ff7c00>스타디움</color>으로 이동해서 팀배틀을 연습해 보자.
 Tutorial_NPCDialog_12000_1_001	여긴 <color=#ff7c00>마레스타디움</color>이야. 실제 유나이트배틀에 사용되는 장소지.\n보라색으로 표시된 쪽이 <color=#ff7c00>같은 팀 에리어</color>고 오렌지색은 <color=#ff7c00>상대 팀 에리어</color>야.
-Tutorial_NPCDialog_12001_1_001	이건 <color=#ff7c00>상대 팀의 골 에리어</color>야.\n에오스 에너지를 모으면 여기서 <color=#ff7c00>골</color>을 넣자!
-Tutorial_NPCDialog_12002_1_001	이쪽은 <color=#ff7c00>같은 팀의 골 에리어</color>야.\n여기서 <color=#ff7c00>HP를 회복</color>할 수 있으니까 위험할 때는 활용해 봐.
 Tutorial_NPCDialog_12003_1_001	이제 팀배틀을 해 볼까?\n내가 적절한 때를 봐서 어드바이스해 줄 테니까 안심하고 즐겨 봐.
 NPCDialog_Text_12003_2_001	<color=#ff7c00>제한 시간 안에</color> 상대 팀보다 <color=#ff7c00>많은 스코어를 얻으면 승리</color>야! 힘내!
 Tutorial_NPCDialog_12003_3_001	참, [Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] <color=#ff7c00>레벨 1인 [Name:PokemonName Idx="2" ]</color>[Kor:Particle char="eu_" ]로 배틀을 시작해.\n그리고 배틀 중에 <color=#ff7c00>레벨업</color>해서 점점 <color=#ff7c00>진화</color>해 나가는 거지!
 Tutorial_NPCDialog_12003_4_001	경기가 시작되면 우선 <color=#ff7c00>야생 포켓몬</color>을 쓰러뜨려서 에오스 에너지를 모으자.
-Tutorial_NPCDialog_12004_1_001	포켓몬의 <color=#ff7c00>HP</color>가 줄어들었어! <color=#ff7c00>같은 팀의 골 에리어</color>에 들어가서 회복할 수 있어!
 Tutorial_NPCDialog_12005_1_001	어라, <color=#ff7c00>상대 팀의 변속 에리어</color>에 들어가 버렸구나.\n상대 팀의 변속 에리어에 들어가면 이동 속도가 떨어지거든.\n하지만 같은 팀의 변속 에리어에서는 이동 속도가 올라가니까 잘 이용해 봐!
 NPCDialog_Text_12006_1_001	어때? 유나이트배틀은 재미있니?\n그나저나 네 포켓몬이 [Name:PokemonName Idx="1" ][Kor:Particle char="eu_" ]로 <color=#ff7c00>진화</color>했구나!
 Tutorial_NPCDialog_12006_2_001	야생 포켓몬이나 상대 팀의 포켓몬을 쓰러뜨리면 경험치를 얻을 수 있어.\n그리고 포켓몬이 레벨업하면 도중에 이런 식으로 <color=#ff7c00>진화</color>할 수도 있지.
 Tutorial_NPCDialog_12006_3_001	<color=#ff7c00>경험치를 좀 더 얻어서</color> 다음 진화를 노려 봐!
 Tutorial_NPCDialog_12007_1_001	새로운 기술을 배울 수 있는 것 같아.
 Tutorial_NPCDialog_12007_2_001	<color=#ff7c00>기술</color>을 1개 선택하자!
-Tutorial_NPCDialog_12008_1_001	중앙 에리어에 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 나타났어!
 NPCDialog_Text_12008_2_001	<color=#ff7c00>[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO</color> 시키면 같은 팀이 골을 넣기 쉬워져.\n하지만 혼자서 [Name:PokemonName Idx="2" ]에게 도전하는 건 정말 어렵지. <color=#ff7c00>팀원과 함께 싸워 보자</color>!
 Tutorial_NPCDialog_12009_1_001	<color=#ff7c00>골을 넣는 중에 공격을 받으면</color>, 골이 <color=#ff7c00>막히게</color> 돼.
 Tutorial_NPCDialog_20025_2_001	어때? 유나이트배틀의 룰에 대해 좀 알겠어?
@@ -50,11 +43,8 @@ Tutorial_NPCDialog_20012_1_001	여기서는 트레이너 레벨과 레벨업 기
 Tutorial_NPCDialog_20018_1_001	<color=#ff7c00>상처약</color>을 얻었구나. 상처약을 배틀 중에 사용하면\n즉시 자신의 포켓몬의 HP를 조금 회복할 수 있어. 너도 배틀에서 써 봐.
 Tutorial_NPCDialog_20014_1_001	에오스섬에 온 지 얼마 안 된 트레이너들을 위한 새로운 이벤트인\n<color=#ff7c00>비기너 챌린지</color>가 시작되었어! 꼭 도전해 봐!
 Tutorial_NPCDialog_12006_4_001	어머, 성장해서 새로운 기술을 배울 수 있게 되었나 보네.\n원하는 <color=#ff7c00>기술</color>을 1개 선택해 줘!
-Tutorial_NPCDialog_11008_2_001	반대로 자신이 쓰러졌을 때는 가지고 있던 에오스 에너지를\n떨어뜨릴 수도 있다는 거니까 상대 팀의 포켓몬과 싸울 때는 조심해야 해!
 Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] <color=#ff7c00>레벨업</color>했어! <color=#ff7c00>새로운 기술</color>을 배워 보자.
 NPCDialog_Text_11007_1_001	<color=#ff7c00>유나이트 기술 게이지</color>가 <color=#ff7c00>100%</color>까지 모이면\n매우 강력한 기술인 <color=#ff7c00>유나이트 기술</color>을 사용할 수 있어.
-NPCDialog_Text_11008_1_001	상대 팀의 포켓몬을 쓰러뜨리면 가지고 있는 <color=#ff7c00>에오스 에너지</color>를 <color=#ff7c00>떨어뜨리는</color> 경우가 있어.\n찾으면 모아두자.
-NPCDialog_Text_12014_1_001	포켓몬은 <color=#ff7c00>KO</color> 당하면 <color=#ff7c00>모았던 에너지를 조금 떨어뜨리게 돼</color>.\n하지만 실망하고 있을 틈이 없어! 바로 <color=#ff7c00>회복이 시작</color>되어서 HP가 가득 찬 상태로\n스타트 지점으로 돌아올 거야. 그럼 다시 배틀에 돌입하자!
 Tutorial_NPCDialog_20008_1_001	배틀 아이템은 벌써 사용해 봤어?\n여기서는 <color=#ff7c00>배틀 아이템</color>을 확인할 수 있어.
 NPCDialog_Text_20008_2_001	<color=#ff7c00>배틀 아이템</color>을 잘 사용하면 배틀을 <color=#ff7c00>유리하게 이끌어</color>갈 수 있어.
 Tutorial_NPCDialog_20008_3_001	다양한 효과를 가진 배틀 아이템이 있으니까 획득하면 배틀에서 시험해 보자!
@@ -70,8 +60,6 @@ Tutorial_NPCDialog_30021_3_001	하지만 지닌물건을 업그레이드하려�
 Tutorial_NPCDialog_30011_1_001	포켓몬에게 지닌물건을 지니게 해 봤어?\n포켓몬에게 <color=#ff7c00>지닌물건</color>을 지니게 하면 배틀 중에 포켓몬의 <color=#ff7c00>능력</color>을 올릴 수 있어.
 NPCDialog_Text_12001_3_001	참고로 골 에리어에 <color=#ff7c00>여러 팀원</color>이 모여 있으면 <color=#ff7c00>골 속도가 증가</color>하게 돼!
 Tutorial_NPCDialog_20015_1_001	여기서는 첫 튜토리얼을 복습하거나 중급자용 튜토리얼을 진행할 수 있어.\n배틀에 익숙해지면 확인해 봐.
-Tutorial_NPCDialog_12000_3_001	<color=#ff7c00>스테이지에 있는 루트는 위, 아래 2개</color>로 나뉘어 있고\n각 팀의 <color=#ff7c00>골 에리어</color>가 루트 사이사이에 있어.
-Tutorial_NPCDialog_12000_4_001	에오스 에너지를 성공적으로 <color=#ff7c00>상대편 골 에리어</color>에 넣으면\n<color=#ff7c00>자신의 팀의 스코어</color>가 될 거야!
 Tutorial_NPCDialog_13001_1_001	어서 와!\n유나이트배틀엔 좀 익숙해졌어?
 Tutorial_NPCDialog_13001_2_001	여기서는 <color=#ff7c00>기술의 방향을 정하는 방법</color>과 <color=#ff7c00>기술을 취소</color>하는 조작을 배워볼 거야.
 NPCDialog_Text_13001-3_001	이 튜토리얼에서 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 함께 연습하자!
@@ -80,9 +68,6 @@ NPCDialog_Text_13003-1_##	<color=#ff7c00>기술 아이콘 위에서 슬라이드
 NPCDialog_Text_13003-2_001	[Name:SkillName Idx="1" ]의 방향을 조정해서 <color=#ff7c00>[Name:PokemonName Idx="2" ]</color>[Kor:Particle char="eul_reul" ] KO 시키자!
 Tutorial_NPCDialog_13004_1_001	기술 아이콘을 오른쪽 위에 있는 <color=#ff7c00>취소 마크</color>까지 슬라이드하면 기술을 취소할 수 있어.
 Tutorial_NPCDialog_13004_2_001	연습으로 [Name:SkillName Idx="1" ][Kor:Particle char="eul_reul" ] <color=#ff7c00>취소</color>해 봐!
-NPCDialog_Text_13005_1_001	<emoji=6><color=#ff7c00>을 눌러서</color> 기술을 사용하면 <color=#ff7c00>타깃인 포켓몬에게 다시 조준해서</color> 기술을 쓸 수 있어.
-NPCDialog_Text_13006-1_##	<emoji=6><color=#ff7c00>을 누르면서</color> <emoji=13><color=#ff7c00>을 기울이면</color> 기술의 방향을 조정할 수 있어!
-NPCDialog_Text_13007-1_##	기술을 취소하고 싶을 때는 <emoji=6><color=#ff7c00>을 놓기 전에</color> <emoji=2><color=#ff7c00>를 누르면</color> 돼.\n그럼 기술을 취소할 수 있어.
 Tutorial_NPCDialog_20021_3_001	우선 <color=#ff7c00>유나이트배틀 사무국</color>에 가 보자!
 NPCDialog_Text_20022-2_##	네가 가지고 있는 에오스 젬이나 에오스 코인을 사용하면 <color=#ff7c00>유나이트 라이선스</color>를 살 수 있어. 마음에 드는 포켓몬이 있으면 유나이트 라이선스를 한번 사 봐!
 NPCDialog_Text_20024-1_##	여기서는 <color=#ff7c00>에오스 코인</color>이나 <color=#ff7c00>에오스 젬</color>을 사용해서 <color=#ff7c00>유나이트 라이선스</color>를 구입할 수 있어.

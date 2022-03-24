@@ -149,7 +149,7 @@ BattlePass_Title_001	Pase de combate
 NS_SaveAndQuit	Guardar y salir
 MATCHROOM_ROOM_KICKED_OUT	Te han echado de la antesala.
 NS_SkillEnterEditMode	Elegir repertorio
-FriendSys_LastOnlineDayAgo	En línea hace {0} día[Grm:Qty P="s" ]
+FriendSys_LastOnlineDayAgo	En línea hace {0} día[Grm:Qty P="s" ] o más
 TalentGrowth_ReplaceLearning_BtnText1_1	Nv.[Grm:nbsp ]<size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	Elijo la zona central.
 Lobby_BattleExitAbnormallyTitle_Normal	El encuentro ha terminado de forma inesperada.
@@ -306,7 +306,7 @@ LobbySearchRoom_Title	ID de antesala erróneo
 Settlement_Treatment	Curación
 NewbieChallenge_FinishBtn_Tips_001	Completado
 Settings_VolumeHigh	Alto
-FriendSys_ComeFrom	Origen:
+FriendSys_ComeFrom	Origen: 
 TrainingGM_CloseAI	Ataques
 FriendSys_FromRoom	Mismo equipo recientemente
 Energy_Probability	Tasa de aparición
@@ -322,7 +322,6 @@ Shop_Price	Precio:
 Tutorial_Newbie_RewardHero_Congrats_001	¡Enhorabuena!
 FriendSys_InBatting	En combate
 Training_GM_Invincible_001	Invencible
-Settlement_Common_Button_Continue_001	Siguiente
 PokemonBox_Follow_Text_001	Favorito
 PokemoBox_SetFollowSucess	Has seleccionado tu Pokémon favorito.
 Setting_LanguageChange	Cambiar
@@ -393,7 +392,7 @@ FriendSys_FromBattleResult	Combate reciente
 Hud_BufferEffectFrozen	Congelado
 Chat_Type_Room_001	Antesala
 MATCHROOM_LEAVE_001	Abandonar la antesala
-FriendSys_AcceptApplication	Aceptar solicitudes de amistad Sí/No
+FriendSys_AcceptApplication	Aceptar solicitudes de amistad
 Mail_Type_System	Mensajes del juego
 Beauty_ButtomTips	Selecciona una opción para cambiar tu apariencia.
 BattleSettings_Control_AtkModeBasic	Control por defecto
@@ -432,7 +431,6 @@ InBattle_RetryReCon	Reconexión fallida.
 BattleSettings_Control_CancelMode_CancelSkill	Cancelar
 RoleCreate_NameLabel	Entrenador[Grm:Gen F="a" ]:
 FriendSys_SendFinish	Solicitud enviada
-RankInfoWgt_ScoreReason3	Descenso de rango evitado: -{0}
 RankInfoWgt_ScoreReason2	Racha de {0} victorias: +{1}
 BattleSettings_Control_Controller_Adjust	Ajustar
 Settlement_Time_Min	{0}[Grm:nbsp ]min {1}[Grm:nbsp ]s
@@ -453,8 +451,7 @@ Settlement_ReportPage_Result_Pending_Tips_001	Gracias por hacernos llegar tu den
 Settlement_ReportPage_ResultText_001	Resultado de la denuncia: 
 Settlement_ReportPage_Result_Text_Pending_001	Pendiente
 Settlement_ReportPage_Result_Title_001	Resultado de la denuncia
-BattlePass_Free	GRATIS
-Common_AnyToClose_001	Toca para cerrar.
+BattlePass_Free	SIN COSTE
 NewbieChallengeMain_MissionCompleted_GetBtn_001	Disponible
 Lobby_SearchRoom_Content	Introduce el ID de antesala
 Login_PressText_001	Pulsa
@@ -562,7 +559,6 @@ Tutorial_TRAININGCAMP_SELECT_OTHER_001	Elegir
 Buttom_Report_001	Denunciar
 NewbieDialogPage_SelectHero_002	¿Seguro que eliges a {0}?
 Tutorial_NPCDialog_10002_1_001	¿Por qué no participas en un Combate Unite de <color=#ff7c00>5 contra 5</color> con <color=#ff7c00>otros Entrenadores</color>? ¡Tu Pokémon será <color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
-Tutorial_NPCDialog_10001_1_001	¡Pues prepárate para practicar conmigo y con este [Name:PokemonName Idx="1" ] del Instituto Æos!
 BattleGMNpcInfo_Title_Effect	Datos
 BattleGMNpcInfo_Title_Prop	Detalles
 BattlePass_BuyPassTip	Los puntos de pase de combate que rebasen el límite no se reflejarán. ¿Quieres completar la transacción?
@@ -675,7 +671,7 @@ Recharge_Gem_2	Sin coste
 Pay_Gem_Buy_001	Comprar gemas Æos
 Refrash_Time_Tip	Solo puedes cambiar de nombre una vez cada <color=#ff7c00>{0} días</color>.
 Operation_System_BtnKnow_001	Cerrar
-Report_Feedback_Tips	Los puntos de deportividad mínimos requeridos para los combates clasificatorios son 80, mientras que para los encuentros aleatorios en combates normales se necesitan al menos 60. Te recomendamos que juegues limpio cuando participes en Combates UNITE.
+Report_Feedback_Tips	Los puntos de deportividad mínimos requeridos para los combates clasificatorios son 80, mientras que para los encuentros aleatorios en combates normales se necesitan al menos 60. Te recomendamos que juegues limpio cuando participes en Combates Unite.
 Report_Title	Denunciar a <color=#ff7a32>{0}</color>
 Room_Dismiss_Timeout	Se ha cerrado la antesala porque se ha excedido el tiempo de espera.
 Room_Dismiss_UpdateServer	No se ha podido crear la antesala. Inténtalo de nuevo más tarde.
@@ -860,7 +856,7 @@ Settings_Camera	Sensibilidad de la cámara
 MATCHROOM_ROOM_TIMELIMITED_MAP	Disponible
 Lobby_PreMatch	Preparativos
 InBattle_SettingWidget_SurrenderTimesUsedUp	No puedes abandonar de nuevo.
-InBattle_SettingWidget_SurrenderTimesRemain	Peticiones de abandono restantes: {0}
+InBattle_SettingWidget_SurrenderTimesRemain	Usos restantes: {0}
 InBattle_SettingWidget_SurrenderButton	Abandonar
 InBattle_Info_EnemySurrenderedTips	El equipo rival ha abandonado. Tu equipo es el vencedor.
 InBattle_Info_AllySurrenderedTips	Tu equipo ha abandonado. El equipo rival es el vencedor.
@@ -902,7 +898,7 @@ HeldItem_RecommendEquip_Tips4	Ranuras insuficientes.
 HeldItem_RecommendEquip_Tips5	No es posible equipar la combinación recomendada.
 HeldItem_RecommendEquip_Type0	As de {0}
 NS_PurchaseResultTips_Coupons	Te falta[Grm:Qty P="n" Idx="1" ] <color=#ff7a32>{1}</color>[Grm:nbsp ]<color=#ff7a32>{0}</color>.\n¿Quieres comprar gemas Æos?
-NS_PurchaseResultTips_Dimond	<color=#ff7a32>{0}</color> adicionales necesarios: <color=#ff7a32>{1}</color>.\n¿Quieres añadir <color=#ff7a32>{2} gema[Grm:Qty P="s" Idx="2" ] Æos</color> para realizar la transacción?
+NS_PurchaseResultTips_Dimond	<color=#ff7a32>{0}</color> adicionales necesarios: <color=#ff7a32>{1}</color>. ¿Quieres añadir <color=#ff7a32>{2} gema[Grm:Qty P="s" Idx="2" ] Æos</color> para realizar la transacción?
 NewLottery_NoSpeedUpItem	No hay ningún tanque instalado.
 NewLottery_PayEnergyData	Energía extra
 NewbieChallengeMainPage_NS_Rules	Reglas
@@ -936,8 +932,6 @@ RoleCreate_RealInfo	No uses tu nombre completo ni ningún dato que pueda revelar
 Settlement_Damage	Daño infligido
 Settlement_Hurt	Daño sufrido
 RankMatch_SeasonAward_TitleText_001	Recompensas de la\n{0}.ª[Grm:nbsp ]temporada
-Text_DmgNum_Split	[Grm:nbsp ]
-Text_Num_Split	[Grm:nbsp ]
 Operation_System_LookUp_001	Ver
 Chat_Covention_Title	Términos de uso para el chat
 Chat_Covention_Content	Al usar este juego declaras tu conformidad con nuestros términos y código de conducta, que incluyen una lista de acciones prohibidas con el fin de garantizar la seguridad de los usuarios. Para asegurar el cumplimiento de estas normas se utiliza un sistema automatizado con la intervención puntual de moderadores, que realizan comprobaciones en el chat de texto y de voz. Al usar el chat de voz o de texto consientes la revisión y regulación, tanto automática como por parte de los moderadores, de su actividad. Si no estás de acuerdo, puedes rechazarlo a continuación, en cuyo caso no podrás acceder al chat de voz ni al chat de texto. También puedes activar o desactivar el chat en los ajustes del juego.

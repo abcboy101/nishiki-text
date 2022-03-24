@@ -136,8 +136,8 @@ AvatarItem_1004013107_001	Sombrero de paja café
 AvatarItem_1004013207_001	Sombrero de paja crema
 AvatarItem_1004016208_001	Zapatillas verdes
 AvatarItem_1004016308_001	Zapatillas negras
-AvatarItem_1004016605_001	Conjunto [Name:PokemonName Idx="1" ]: accesorio
-AvatarSuit_1004210000_Shoes_001	Conjunto [Name:PokemonName Idx="1" ]: calzado
+AvatarItem_1004016605_Common_001	Conjunto [Name:PokemonName Idx="1" ]: accesorio
+AvatarSuit_1004210000_Shoes_Common_001	Conjunto [Name:PokemonName Idx="1" ]: calzado
 AvatarItem_1004016614_Common_001	Conjunto [Name:PokemonName Idx="1" ]: cuerpo entero
 AvatarItem_1004011801_001	Jersey chaleco café
 AvatarItem_1004011901_001	Jersey chaleco crema
@@ -157,20 +157,20 @@ PokemonAvatarPreview_Desc	Visible cuando el Pokémon alcanza el Nv.[Grm:nbsp ]<c
 PokemonAvatarPreview_Title	Vista previa del holoatuendo
 AvatarItem_1004015609001	Botines blancos
 AvatarSuit_1004200000_001	Conjunto Marinero
-AvatarSuit_1004240000_001	Conjunto [Name:PokemonName Idx="1" ]
+AvatarSuit_1004240000_Common_001	Conjunto [Name:PokemonName Idx="1" ]
 AvatarName_1004300000_##	Conjunto Atleta
 AvatarItem_1004015809_001	Botines negros
-AvatarSuit_1004210000_Top_001	Conjunto [Name:PokemonName Idx="1" ]: parte superior
-AvatarSuit_1004210000_Bottoms_001	Conjunto [Name:PokemonName Idx="1" ]: parte inferior
+AvatarSuit_1004210000_Top_Common_001	Conjunto [Name:PokemonName Idx="1" ]: parte superior
+AvatarSuit_1004210000_Bottoms_Common_001	Conjunto [Name:PokemonName Idx="1" ]: parte inferior
 AvatarSuit_1004220000_Back_001	Conjunto [Name:PokemonName Idx="1" ]: espalda
-AvatarSuit_1004220000_Hands_001	Conjunto [Name:PokemonName Idx="1" ]: accesorio
-AvatarSuit_1004210000_Head_001	Conjunto [Name:PokemonName Idx="1" ]: cabeza
-AvatarSuit_1004210000_Socks_001	Conjunto [Name:PokemonName Idx="1" ]: calcetines
+AvatarSuit_1004220000_Hands_Common_001	Conjunto [Name:PokemonName Idx="1" ]: accesorio
+AvatarSuit_1004210000_Head_Common_001	Conjunto [Name:PokemonName Idx="1" ]: cabeza
+AvatarSuit_1004210000_Socks_Common_001	Conjunto [Name:PokemonName Idx="1" ]: calcetines
 AvatarSuit_1004018607_001	Gorro [Name:PokemonName Idx="1" ]
 AvatarSuit_1004000701_001	Suéter amarillo con camisa
 AvatarSuit_1004000703_001	Pantalón gris a cuadros
 AvatarSuit_1004000708_001	Calcetines con borde amarillo
-AvatarSuit_1004014407_001	Diadema [Name:PokemonName Idx="1" ]
+AvatarSuit_1004014407_Common_001	Diadema [Name:PokemonName Idx="1" ]
 AvatarSuit_1004032305_001	Guantes térmicos verdes
 AvatarSuit_1004032705_001	Guantes peluditos naranjas
 AvatarSuit_1004032905_001	Reloj digital lima
@@ -194,7 +194,7 @@ AvatarSuit_1004004801_002	Camiseta de manga larga\nblanca con diseño
 AvatarSuit_1004004901_002	Camiseta de manga larga\ncon diseño verde
 PkmAvatar_1006008002_001	[Name:PokemonName Idx="1" ] Entrenamiento
 AvatarSuit_1004290000_001	Conjunto Moderno
-AvatarItem_4250_001	Conjunto [Name:PokemonName Idx="1" ]: espalda
+AvatarItem_4250_Common_001	Conjunto [Name:PokemonName Idx="1" ]: espalda
 AvatarItem_1004005001_Male_001	Conjunto Pícnic: parte superior
 AvatarItem_1004005001_Female_001	Conjunto Pícnic: parte superior
 AvatarItem_1004005003_Male_001	Conjunto Pícnic: parte inferior

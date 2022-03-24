@@ -60,7 +60,7 @@ TalentGrowthLevelTip	Lv. <size=38>{0}</size>
 Settlement_Return	Zum Hauptmenü
 Login_Auth_Fail	Deine Anmeldedaten sind abgelaufen. Bitte melde dich erneut an.
 Shop_PreOff	Endet bald
-MATCHROOM_TRANSFER_ROOM	Teamleitung ändern
+MATCHROOM_TRANSFER_ROOM	Team-Leitung ändern
 Ranking_Pokemon	Pokémon-Rangliste
 BattleSettings_Control_HeadLock	Zielerfassungs-Icon
 Chat_Page_Block_Cancel_002	Entblocken
@@ -149,7 +149,7 @@ BattlePass_Title_001	Kampfpass
 NS_SaveAndQuit	Speichern und beenden
 MATCHROOM_ROOM_KICKED_OUT	Du wurdest aus der Lobby entfernt.
 NS_SkillEnterEditMode	Attacken-Set ändern
-FriendSys_LastOnlineDayAgo	Vor {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tagen" ] online
+FriendSys_LastOnlineDayAgo	Vor {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tagen" ] oder mehr online
 TalentGrowth_ReplaceLearning_BtnText1_1	Lv. <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	Ich gehe zum zentralen Areal!
 Lobby_BattleExitAbnormallyTitle_Normal	Das Match wurde nicht ordnungsgemäß beendet.
@@ -306,7 +306,7 @@ LobbySearchRoom_Title	Lobby-ID-Fehler
 Settlement_Treatment	Heilung
 NewbieChallenge_FinishBtn_Tips_001	Abgeschlossen
 Settings_VolumeHigh	Hoch
-FriendSys_ComeFrom	Von:
+FriendSys_ComeFrom	Von: 
 TrainingGM_CloseAI	Angriffe
 FriendSys_FromRoom	Voriges Team-Mitglied
 Energy_Probability	Erscheinungsrate
@@ -322,7 +322,6 @@ Shop_Price	Preis
 Tutorial_Newbie_RewardHero_Congrats_001	Erhalten!
 FriendSys_InBatting	Am Kämpfen
 Training_GM_Invincible_001	Unverwundbar
-Settlement_Common_Button_Continue_001	Weiter
 PokemonBox_Follow_Text_001	Favorit
 PokemoBox_SetFollowSucess	Du hast dieses Pokémon zum Favoriten gemacht.
 Setting_LanguageChange	Ändern
@@ -432,7 +431,6 @@ InBattle_RetryReCon	Die Verbindung konnte nicht wiederhergestellt werden.
 BattleSettings_Control_CancelMode_CancelSkill	Abbrechen
 RoleCreate_NameLabel	Trainer:
 FriendSys_SendFinish	Anfrage versendet
-RankInfoWgt_ScoreReason3	Rangabstiegsschutz: −{0}
 RankInfoWgt_ScoreReason2	{0}er-Siegesserien-Bonus: +{1}
 BattleSettings_Control_Controller_Adjust	Anpassen
 Settlement_Time_Min	{0}:{1}
@@ -454,7 +452,6 @@ Settlement_ReportPage_ResultText_001	Ergebnis der Meldung:
 Settlement_ReportPage_Result_Text_Pending_001	Überprüfung läuft
 Settlement_ReportPage_Result_Title_001	Ergebnis der Meldung
 BattlePass_Free	Kostenlos
-Common_AnyToClose_001	Tippe zum Schließen auf den Bildschirm.
 NewbieChallengeMain_MissionCompleted_GetBtn_001	Erhalten
 Lobby_SearchRoom_Content	Bitte gib eine Lobby-ID ein.
 Login_PressText_001	Drücke
@@ -562,7 +559,6 @@ Tutorial_TRAININGCAMP_SELECT_OTHER_001	Auswählen
 Buttom_Report_001	Melden
 NewbieDialogPage_SelectHero_002	Möchtest du {0} auswählen?
 Tutorial_NPCDialog_10002_1_001	Also dann, lass uns einen <color=#ff7c00>5-gegen-5</color>-Kampf mit <color=#ff7c00>anderen Trainern</color> ausprobieren! Dein Pokémon ist <color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
-Tutorial_NPCDialog_10001_1_001	Lass mich dir gleich mal die Grundlagen erklären! Dabei wird uns das [Name:PokemonName Idx="1" ] aus dem Forschungsinstitut helfen.
 BattleGMNpcInfo_Title_Effect	Daten
 BattleGMNpcInfo_Title_Prop	Status
 BattlePass_BuyPassTip	Kampfpass-Punkte, die das Limit überschreiten, werden nicht angerechnet. Möchtest du trotzdem fortfahren?
@@ -875,8 +871,8 @@ BattleSettings_Control_Aim_Aids_Title	Zielhilfe-Einstellungen
 Newbie_TitleDesc1	0
 Activity_Task_Offline	Event wird geladen...
 Chat_Ask_Clear_Friend_History	Möchtest du den Chat-Verlauf löschen?
-Chat_Block_Prompt_Text_001	Möchtest du {0} blockieren?
-Chat_Cancel_Block_Prompt_Text	Möchtest du {0} entblocken?
+Chat_Block_Prompt_Text_001	Möchtest du {0} stummschalten?
+Chat_Cancel_Block_Prompt_Text	Möchtest du {0} nicht länger stummschalten?
 Chat_Clear_Friend_History	Chat-Verlauf löschen
 Chat_NS_Menu_LookUp_Friend_Info	Spielerinformationen
 Chat_NS_Menu_Private	Privater Chat
@@ -936,8 +932,6 @@ RoleCreate_RealInfo	Verwende nicht deinen echten Namen oder Informationen, die d
 Settlement_Damage	Zugefügter Schaden
 Settlement_Hurt	Erlittener Schaden
 RankMatch_SeasonAward_TitleText_001	Belohnungen für\nSaison {0}
-Text_DmgNum_Split	[Grm:nbsp ]
-Text_Num_Split	.
 Operation_System_LookUp_001	Ansehen
 Chat_Covention_Title	Chat-Nutzungsbedingungen
 Chat_Covention_Content	Durch die Nutzung dieses Spiels stimmst du unseren Nutzungsbedingungen und Verhaltensregeln zu. Diese beinhalten eine Liste an unerlaubten Handlungen, die die Sicherheit unserer Nutzer garantieren sollen. Die Regeln werden durch automatisierte Prozesse und in einigen Fällen menschliche Moderatoren durchgesetzt. Durch die Nutzung des Sprach- und Text-Chats stimmst du zu, dass deine Chat-Aktivität sowohl durch automatisierte Prozesse sowie Moderatoren überprüft werden darf. Wenn du dies nicht möchtest, kannst du weiter unten deine Zustimmung widerrufen. In diesem Fall hast du keinen Zugriff auf die Funktionen des Sprach- und Text-Chats. Du kannst die Chat-Funktionen auch in den Einstellungen des Spiels aktivieren oder deaktivieren.

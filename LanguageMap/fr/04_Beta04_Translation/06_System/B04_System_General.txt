@@ -1,0 +1,69 @@
+System_Referee_Pause_Btn_001	Pause
+System_Referee_Pause_Info_6846_001	Pause demandée par[Grm:nbsp ]: {0}
+System_Referee_RoleName_6847_001	Équipe violette
+System_Referee_RoleName_6848_001	Équipe orange
+System_Referee_RoleName_6849_001	Caméraman
+System_Referee_Resume_Btn_001	Reprendre
+System_Referee_Pause_Info_6851_001	La partie a été mise en pause.
+System_Referee_Pause_Info_6852_001	Reprise de la partie demandée par[Grm:nbsp ]: {0}
+System_Referee_RoleName_6853_001	Caméramans
+System_Settings_QuickChat_6855_001	Paramètres du chat rapide
+System_Settings_QuickChat_6856_001	Messages du chat rapide sélectionnables
+System_Settings_QuickChat_6857_001	Messages du chat rapide sélectionnés
+System_Settings_QuickChat_6858_001	Défense
+System_Settings_QuickChat_6859_001	Attaque
+System_Settings_QuickChat_6860_001	Communication
+System_Return_Event_Btn_6973_001	Voir l'évènement
+System_Return_Event_Title_6974_001	Bon retour[Grm:nbsp ]!
+System_Return_Event_Btn_6975_001	Lancer une partie
+System_Return_Event_Title_6976_001	Bonus de connexion
+System_Return_Event_Title_6977_001	Échauffement
+System_Return_Event_Btn_6978_001	Tamponner
+System_Return_Event_Tips_6979_001	Tamponné[Grm:nbsp ]!
+System_Return_Event_Info_6981_001	Prochaine réinitialisation dans {0}
+System_Return_Event_Title_6982_001	Choisissez un permis Unité.
+System_Return_Event_Tips_6984_001	Vous avez déjà obtenu cet objet.\nIl sera échangé contre l'objet suivant[Grm:nbsp ]:
+System_Return_Event_Info_6986_001	Cela faisait longtemps[Grm:nbsp ]! Comment s'est passé ce Combat Unité[Grm:nbsp ]? Des récompenses sont disponibles. Vous pouvez aller les récupérer[Grm:nbsp ]!
+System_Return_Tips_7098_001	Vous avez obtenu toutes les récompenses disponibles aujourd'hui. Rendez-vous demain pour de nouvelles récompenses[Grm:nbsp ]!
+System_Friends_Relation_5566_001	Amis
+System_Friends_Relation_5567_001	Bons amis
+System_Friends_Relation_5568_001	Grands amis
+System_Friends_Relation_5569_001	Excellents amis
+System_Friends_Delete_Confirm_001	Si vous supprimez cette personne de votre liste d'amis, les points d'amitié entre vous retomberont à 0.\nVoulez-vous vraiment continuer[Grm:nbsp ]? Cette action est irréversible.
+System_Relationship_Rule_Title_6052_001	Les points d'amitié
+System_Relationship_Rule_Desc_6053_001	Une fois un nombre défini de points d'amitié atteint, le niveau d'amitié augmente.
+System_Relationship_Rule_Desc_6054_001	Gagner des points d'amitié
+System_Relationship_Rule_Desc_6055_001	Niveau débloqué en atteignant {0} point[Grm:Qty P="s" ] d'amitié.
+System_Relationship_Rule_Desc_6056_001	Jouer ensemble
+System_Email_VersionUpdate_Tips_7002_001	Pour obtenir cet objet, veuillez mettre à jour le jeu vers sa version la plus récente.
+System_BattleInvite_VersionMismatch_Tips_7003_001	Les versions du jeu ne concordent pas entre les joueurs. Vous ne pouvez pas créer d'équipe.
+System_JoinBattle_VersionMismatch_Tips_7004_001	Les versions du jeu ne concordent pas entre les joueurs. Certains ne peuvent pas entrer dans le salon.
+Languages_Change_10_001	हिंदी
+Languages_Change_11_001	Bahasa Indonesia
+Languages_Change_12_001	Português (Brasil)
+Languages_Change_13_001	Pусский
+Languages_Change_14_001	ไทย
+Languages_Change_15_001	Türkçe
+System_Friends_Tab_Name_7100_001	Équipiers récents
+System_Friends_Tab_Desc_7100_001	Équipiers récents (hors amis)
+System_Friends_Relation_Combined_7099_001	{0} ({1})
+System_Settings_QuickChat_6993_001	Voulez-vous rétablir les paramètres par défaut[Grm:nbsp ]?
+System_Return_WelcomeMessage_6972_001	Comment vas-tu[Grm:nbsp ]? Cela faisait un moment qu'on ne t'avait pas [Grm:Gen M="vu" F="vue" ] à Æos. {0} jours, pour être exacte.\nCela te dirait de lancer un Combat Unité avec {1}[Grm:nbsp ]? Je sais que c'est soudain, mais il a attendu ton retour avec impatience, tu sais... Après cette partie, je te donnerai des cadeaux pour te souhaiter un bon retour : {2} Pièce[Grm:Qty P="s" Idx="2" ] Æos... et d'autres surprises, mais je ne t'en dis pas plus pour le moment[Grm:nbsp ]!
+System_Return_Rewards_Title_7407_001	Tenue [Name:PokemonName Idx="1" ]\n(en location pendant {0} [Grm:Qty S="jour" P="jours" ])
+System_Return_Rewards_Desc_7407_001	Vous permet de porter la tenue [Name:PokemonName Idx="1" ] pendant {0} [Grm:Qty S="jour" P="jours" ].
+System_Settings_Privacy_Option_7614_001	Refuser les invitations à rejoindre une équipe hormis celles provenant d'amis
+System_Settings_Privacy_Status_7615_001	Passer «[Grm:nbsp ]invisible[Grm:nbsp ]» temporairement (vous apparaîtrez de nouveau en ligne lorsque vous relancerez le jeu)
+System_Settings_Privacy_Status_7616_001	Passer «[Grm:nbsp ]invisible[Grm:nbsp ]» en permanence (pour réapparaître en ligne, veuillez appliquer le changement dans les paramètres)
+System_Friends_Reject_Option_7629_001	Refuser et bloquer
+Error_Code_7630_001	Vous ne pouvez pas changer de mode de jeu car il y a un ou plusieurs caméramans. Veuillez réessayer.
+MatchRoom_ErrTips_2149_002	Le combat ne peut pas commencer car il faut au moins un Dresseur qui ne soit pas contrôlé par l'ordinateur.
+System_Settings_Privacy_Friendship_8162_001	Points d'amitié
+Guild_Activity_StartTime_002	Début[Grm:nbsp ]: {0}
+Guild_Activity_TimeToEnd_002	Fin[Grm:nbsp ]: {0}
+GeneralTimeFormatDateTime_002	{2:D2}/{1:D2}/{0:D4} à {3:D2}:{4:D2}
+SystemHelp_MapHelp_StandardBattles_002	Carte[Grm:nbsp ]: Stade Outremer (5 contre 5)\nTemps de combat[Grm:nbsp ]: 10 minutes\nModes de combat disponibles[Grm:nbsp ]: aléatoire ou contre l'ordinateur\n\n1. Mode aléatoire[Grm:nbsp ]:\nLe système associe aléatoirement des joueurs de force similaire et les joueurs peuvent inviter leurs amis à rejoindre leur équipe.\n\n2. Mode contre l'ordinateur[Grm:nbsp ]: \nLes joueurs peuvent se battre contre une équipe composée de 5 Dresseurs. Ils peuvent lancer la recherche en solo ou inviter des amis dans un salon pour lancer une partie.
+SystemHelp_MapHelp_QuickBattles_002	Vous pouvez disputer des parties rapides sur trois terrains différents. Chacun possède ses propres règles, et le terrain disponible change chaque jour.\n1. L'Arène Outremer\n2. Le Jardin des Senteurs\n3. Pergéliville\n\nIl est possible de disputer des parties aléatoires, avec des amis ou contre l'ordinateur sur ces trois terrains.\n\n1. Partie aléatoire\nConnecte aléatoirement des joueurs de force similaire. Vous pouvez inviter vos amis dans votre équipe.\n\n2. Partie contre l'ordinateur\nPermet de combattre contre une équipe de Dresseurs. Vous pouvez lancer une recherche de joueurs ou inviter des amis dans un salon pour lancer le combat.
+BattlePass_HistoryTitle_002	Statistiques du Pass de combat
+System_Trainner_Avatar_Tips_7528_002	Vous avez appliqué sur votre photo Unité certains autocollants ou cadres que vous ne possédez pas.\nVoulez-vous annuler les modifications en cours et revenir à la dernière photo Unité sauvegardée[Grm:nbsp ]?
+System_Time_Duration_General_8959_001	{0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h, {2}[Grm:nbsp ]min
+System_Time_Duration_General_8960_001	{0}[Grm:nbsp ]h, {1}[Grm:nbsp ]min

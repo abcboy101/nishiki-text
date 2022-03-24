@@ -9,7 +9,7 @@ VERSION_UPDATE_CHECK_RES_MAP	Vérification des données...
 VERSION_UPDATE_CHECK_RES_VER	Vérification de la version du jeu...
 VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Téléchargement du dossier à installer... Taille[Grm:nbsp ]: {0}[Grm:nbsp ]Mo[Grm:nbsp ]/[Grm:nbsp ]{1}[Grm:nbsp ]Mo. Vitesse[Grm:nbsp ]: {2}/s
 VERSION_UPDATE_DOWNLOAD_MERGE	Vérification du paquet d'installation...
-VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Téléchargement des données de mise à jour... Taille[Grm:nbsp ]: {0}[Grm:nbsp ]Mo[Grm:nbsp ]/[Grm:nbsp ]{1}[Grm:nbsp ]Mo. Vitesse[Grm:nbsp ]: {2}/s
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Téléchargement des données de mise à jour... Taille[Grm:nbsp ]: {0}[Grm:nbsp ]Mo. Vitesse[Grm:nbsp ]: {1}/s
 VERSION_UPDATE_DO_EXTRACTION	Lancement du jeu en cours...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Erreur réseau. Vérifiez l'état de votre connexion Internet, puis réessayez.
 VERSION_UPDATE_NOTICE_REWARD_TIPS	
@@ -25,7 +25,7 @@ Ui_Common_KBFormat	{0} Ko
 Ui_Common_MBFormat	{0} Mo
 Ui_Common_PercentFormat	{0}[Grm:nbsp ]%
 Operation_Activity_Notice_001	Confirmer
-BattleSettings_Quitgame_001	Quitter
+BattleSettings_Quitgame_001	Quitter le combat
 Operation_System_Retry_001	Réessayer
 Common_Quit_Text_001	Fermer
 Exception_MessageOk	OK
@@ -53,3 +53,11 @@ Global_AgeRequirPage_NS_MenuQuitText	Fermer le jeu
 System_Download_Tips_5187_001	Des données de mise à jour doivent être téléchargées pour continuer ({0} Mo). Voulez-vous les télécharger maintenant[Grm:nbsp ]?\nNote[Grm:nbsp ]: la connexion Wi-Fi est inactive. Il est conseillé de télécharger les données via une connexion Wi-Fi.
 Operation_System_Cancel_001	Annuler
 Login_ServerNoOpen_Tips_001	Le serveur n'est pas encore ouvert. Veuillez attendre les notifications à ce sujet.
+Login_ServerNoOpen_Tips_002	Le serveur est en cours de maintenance. Veuillez attendre les notifications à ce sujet.
+Text_DmgNum_Split	[Grm:nbsp ]
+Text_Num_Split	[Grm:nbsp ]
+Common_AnyToContinue_NS_001	Appuyez sur un bouton pour continuer.
+System_Return_Tips_SPOnly_7056_001	Vous ne pouvez pas utiliser le bouton «[Grm:nbsp ]Retour[Grm:nbsp ]» sur cet écran.
+System_Return_Tips_6337_001	Touchez encore une fois pour quitter le jeu.
+Common_AnyToClose_001	Toucher l'écran pour fermer
+Settlement_Common_Button_Continue_001	Suivant

@@ -52,7 +52,7 @@ Banner_Title_Large_2_001	Pass di lotta disponibile!
 Banner_Title_Large_4_002	Novità
 Banner_Title_Large_6_002	Nuove ricompense energia disponibili
 Banner_Title_2_001	Stile hip-hop ([Name:PokemonName Idx="1" ]) ottenuto
-AvatarSuit_1002000138_001	Stile bacca ([Name:PokemonName Idx="1" ])
+AvatarSuit_1002000138_Common_001	Stile bacca ([Name:PokemonName Idx="1" ])
 Total_Score_Acquired_001	Segna {0} punt[Grm:Qty S="o" P="i" ].
 NewbieChallenge_FifthDay_Tips_002	La ricompensa del giorno 5 è il Set [Name:PokemonName Idx="1" ]: accessorio!
 NewbieChallenge_FourthDay_Tips_002	La ricompensa del giorno 4 è il Set [Name:PokemonName Idx="1" ]: borsa!
@@ -88,7 +88,7 @@ OpsEvent_Task_5166_001	Manda KO [Name:PokemonName Idx="1" ] {0} volt[Grm:Qty S="
 OpsEvent_Task_5167_001	Manda KO [Name:PokemonName Idx="1" ] {0} volt[Grm:Qty S="a" P="e" ] allo Stadio Mare.
 OpsEvent_Task_5171_001	Usa il messaggio "Riuniamoci qui!" della chat veloce {0} volt[Grm:Qty S="a" P="e" ].
 Banner_Title_5203_001	È iniziata la nuova stagione!
-OpsEvent_Task_5204_001	Usa uno strumento lotta durante {0} lott[Grm:Qty S="a" P="e" ].
+OpsEvent_Task_5204_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con uno strumento lotta.
 OpsEvent_Task_5205_001	Usa uno strumento assegnabile durante {0} lott[Grm:Qty S="a" P="e" ].
 OpsEvent_Task_5206_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonName Idx="1" ].
 OpsEvent_Task_5207_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ].

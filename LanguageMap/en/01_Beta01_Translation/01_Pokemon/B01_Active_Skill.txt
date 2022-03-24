@@ -1,7 +1,6 @@
 Pkm_SkillDes_4_Bulbasaur_001	Upgrade: Increases this move’s area of effect.
 Pkm_SkillDes_1_Absol_001	Becomes a boosted attack with every third attack, dealing damage to opposing Pokémon and decreasing their Defense when it hits. If this boosted attack hits only a single opposing Pokémon, it deals increased damage.
 Pkm_SkillDes_10_Bulbasaur_001	Scatters petals around the user, increasing movement speed for a short time and dealing damage over time to opposing Pokémon in the area of effect.
-Pkm_SkillDes_5_Froakie_001	Has the user ride a wave, dealing damage to opposing Pokémon and restoring the user’s HP. If this move knocks out an opposing Pokémon, its cooldown is reset. In addition, this move deals increased damage to opposing Pokémon with low HP.
 Pkm_SkillDes_3_Pikachu_001	Attacks and captures opposing Pokémon using an electric net, leaving them unable to move.
 Pkm_SkillName_PowerUpPlus_001	Power-Up Punch+
 Pkm_SkillDes_5_Lucario_001	Charges power before unleashing a powerful attack. While the user is charging power, its movement speed is decreased but its Attack slowly increases and the damage it receives is reduced. The user then charges in the designated direction and releases this move, dealing more damage the lower the opposing Pokémon’s remaining HP is and making its own next basic attack a boosted attack if the move hits. This move’s cooldown is reduced every time one of the user’s moves hits.
@@ -43,7 +42,6 @@ Pkm_SkillName_HydroPump_001	Hydro Pump
 Pkm_SkillDes_3_Squirtle_001	Spouts water toward the designated location, decreasing the movement speed of opposing Pokémon in the area of effect for a short time.
 Pkm_SkillName_FlameBurst_001	Flame Burst
 Pkm_SkillName_PollenPuff_001	Pollen Puff
-Pkm_SkillDes_2_Ralts_001	Attacks straight in the designated direction.
 Pkm_SkillName_MeteorMash_001	Meteor Mash
 Pkm_SkillName_VoltTackle_001	Volt Tackle
 Pkm_SkillDes_8_Froakie_001	Quickly moves the user away from the current position, creating illusory copies of it to aid in battle.
@@ -61,7 +59,6 @@ Pkm_SkillName_DoubleTeamPlus_001	Double Team+
 Pkm_SkillName_WaterSpout_001	Water Spout
 Pkm_SkillName_WaterShurikenPlus_001	Water Shuriken+
 Pkm_SkillName_VoltTacklePlus_001	Volt Tackle+
-Pkm_SkillDes_10_Lucario_001	Unleashes a combo attack, dealing multiple blows to opposing Pokémon.
 Pkm_SkillDes_2_Machop_001	Attacks opposing Pokémon with a sharp chop.
 Pkm_SkillName_Rest_001	Rest
 Pkm_SkillDes_7_Gossifleur_001	Restores the HP of the user and nearby ally Pokémon.
@@ -70,19 +67,16 @@ Pkm_SkillName_Earthquake_001	Earthquake
 Pkm_SkillName_HeavySlam_001	Heavy Slam
 Pokemon_USkillName_Common_4	Unite Move
 Pkm_SkillName_BlockPlus_001	Block+
-Pkm_SkillDes_3_Lucario_001	Has the user charge forward with breathtaking speed. If this move hits an opposing Pokémon from point-blank range, its cooldown is reset and it restores the user’s HP. However, the cooldown cannot be continually reset by using this move on the same opponent multiple times in succession. If the user performs a basic attack immediately after using this move, that attack’s damage is increased.
 Pkm_SkillName_DynamicPunch_001	Dynamic Punch
 Pkm_SkillName_ExtremeSpeedPlus_001	Extreme Speed+
 Pkm_SkillDes_4_Charmander_001	Upgrade: Increases this move’s damage and the damage caused by burning.
 Pkm_SkillDes_4_Ralts_001	Upgrade: Reduces this move’s cooldown.
-Pkm_SkillDes_12_Lucario_001	Deals damage to opposing Pokémon in the area of effect. Increases the damage dealt by the user’s next Power-Up Punch after using this Unite Move.
 Pkm_SkillName_CrossChop_001	Cross Chop
 Pkm_SkillName_Synthesis_001	Synthesis
 Pkm_SkillName_ThunderPlus_001	Thunder+
 Pkm_SkillName_PsychoCutPlus_001	Psycho Cut+
 Pkm_SkillName_Dig_001	Dig
 Pkm_SkillName_ThunderboltPlus_001	Thunderbolt+
-Pkm_SkillDes_10_Ralts_001	Sets a delayed explosion. When the explosion hits a Pokémon from the opposing team, it reduces this move’s cooldown.
 Pkm_SkillDes_2_Gossifleur_001	Pelts the target with leaves, decreasing the movement speed of opposing Pokémon for a short time when it hits.
 Pkm_SkillName_SludgeBombPlus_001	Sludge Bomb+
 Pkm_SkillDes_2_Pikachu_001	Releases electricity, dealing damage to opposing Pokémon in the area of effect. Also paralyzes opposing Pokémon for a short time.
@@ -99,7 +93,6 @@ Pkm_SkillDes_2_Squirtle_001	Attacks with a shot of water, shoving opposing Poké
 Pkm_SkillName_DreamEater_001	Dream Eater
 Pkm_SkillName_RazorLeaf_001	Razor Leaf
 Pkm_SkillName_BoneRushPlus_001	Bone Rush+
-Pkm_SkillDes_12_Ralts_001	Warps space in the designated area, drawing in opposing Pokémon. Shoves and deals damage to opposing Pokémon the instant the warped space disappears.
 Pkm_SkillName_FutureSight_001	Future Sight
 Pkm_SkillName_SolarBeam_001	Solar Beam
 Pkm_SkillDes_1_Gossifleur_001	Becomes a boosted attack with every third attack, attaching a bit of cotton fluff to opposing Pokémon. The user’s basic attacks against an opposing Pokémon with cotton fluff on it deal increased damage and decrease the opposing Pokémon’s movement speed for a short time.
@@ -112,11 +105,8 @@ Pkm_SkillName_Bulldoze_001	Bulldoze
 Pkm_SkillDes_5_Charmander_001	Has the user punch with a fiery fist, dealing damage and shoving opposing Pokémon when it hits. Also leaves the opposing Pokémon it shoves burned.
 Pkm_SkillDes_1_Fletchling_001	Becomes a boosted attack with every third attack, creating a fiery whirlwind that deals damage to opposing Pokémon in the area of effect. This boosted attack remains readied even if the user leaves combat for a prolonged period of time after the first two basic attacks.
 Pkm_SkillDes_2_Fletchling_001	Has the user fly toward an opposing Pokémon and attack three times.
-Pkm_SkillDes_4_Fletchling_001	Has the user fly in the designated direction while cloaked in flame, attacking opposing Pokémon in its path. Also increases the user’s movement speed for a short time.
 Pkm_SkillDes_8_Fletchling_001	Upgrade: For a short time after this move hits, the user’s moves and basic attacks partially ignore opposing Pokémon’s Defense.
-Pkm_SkillDes_5_Fletchling_001	Has the user fly at the designated opposing Pokémon, dealing damage. Also makes the user’s next basic attack a boosted attack.
 Pkm_SkillDes_3_Fletchling_001	Has the user fly toward the designated area and attack multiple times. Allows the user to escape in a direction of its choice after using this move.
-Pkm_SkillDes_6_Fletchling_001	Has the user fly up into the sky. If used again, has the user dive to the designated area and attack, dealing damage to opposing Pokémon in the area of effect. Also makes the user’s next basic attack a boosted attack.
 Pkm_SkillDes_10_Fletchling_001	Upgrade: Also throws opposing Pokémon when this move hits.
 Pkm_SkillDes_7_Fletchling_001	Has the user dive to the designated location while cloaked in flame, dealing damage to opposing Pokémon in the area of effect. Also deals recoil damage to the user when it hits. Performing a boosted attack within a set amount of time after this move hits will reset the cooldown for Flame Charge or Aerial Ace.
 Pkm_SkillDes_11_Fletchling_001	Upgrade: Reduces damage received when this move hits.
@@ -129,7 +119,6 @@ Pkm_SkillDes_2_Vulpix_001	Attacks with a chilly gust of powdery snow, decreasing
 Pkm_SkillDes_3_Vulpix_001	Attacks with a gush of chilly ice toward the designated area. The ice forms a wall that cannot be passed through on land. After a short time, this wall melts and collapses, dealing damage to opposing Pokémon in the area of effect.
 Pkm_SkillDes_5_Vulpix_001	Attacks with a powerful cone of blinding light, leaving opposing Pokémon unable to act when this move hits.
 Pkm_SkillDes_6_Vulpix_001	Upgrade: Increases damage dealt and the length of time opposing Pokémon are unable to act.
-Pkm_SkillDes_7_Vulpix_001	Attacks with a gust of freezing air, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time when it hits.
 Pkm_SkillDes_8_Vulpix_001	Summons a howling blizzard in two blasts in front of the user. The first blast deals damage to opposing Pokémon in the area of effect and decreases their movement speed for a short time. The second blast deals damage to opposing Pokémon in the area of effect and shoves them. If the second blast hits an obstacle, it also deals damage to opposing Pokémon near the point of impact.
 Pkm_SkillDes_10_Vulpix_001	Creates an aurora around the user that reduces damage received by the user and ally Pokémon in the area of effect. While the user is inside the aurora, its movement speed is increased and its basic attacks become boosted attacks.
 Pkm_SkillDes_12_Vulpix_001	Attacks with chilly snow and ice, dealing damage to opposing Pokémon in the area of effect when it hits. Deals increased damage to opposing Pokémon that are frozen.
@@ -140,26 +129,18 @@ Pkm_SkillDes_8_Machop_001	Has the user jump to the designated location, dealing 
 Pkm_SkillDes_1_Ralts_001	Becomes a boosted attack with every third attack. When this boosted attack hits, it deals damage to opposing Pokémon in the area of effect and decreases their Sp. Def for a short time.
 Pkm_SkillDes_2_Slowpoke_001	Shoots water forcefully, dealing damage to opposing Pokémon and decreasing their movement speed for a short time when it hits. Holding down the button for this move increases its area of effect and damage.
 Pkm_SkillDes_5_Slowpoke_001	Has the user charge forward on a wave, dealing damage to opposing Pokémon in the area of effect and throwing them. This is followed by two more waves that deal damage to opposing Pokémon in the area of effect and decrease their movement speed for a short time.
-Pkm_SkillDes_7_Slowpoke_001	Has the user slack off, continually restoring its HP for a short time. If this slacking off is interrupted, the HP restoration effect continues at decreased power.
-Pkm_SkillDes_8_Slowpoke_001	Allows the user to nullify some damage before it takes effect. For a short time after using this move, the user becomes immune to hindrances and gains increased Defense. This move also increases the damage dealt by the next use of Scald or Surf.
-Pkm_SkillDes_9_Slowpoke_001	Upgrade: Increases Sp. Atk.
 Pkm_SkillDes_10_Slowpoke_001	Makes opposing Pokémon float with psychic power. If used again, pulls the opposing Pokémon toward the user.
-Pkm_SkillDes_11_Slowpoke_001	Upgrade: Increases this move’s firing speed and range.
 Pkm_SkillDes_12_Slowpoke_001	Has the user stare at one of the opposing team’s Pokémon and attack continually, dealing damage and binding it. Grants the user a shield and makes the user immune to hindrances while it’s using this move.
 Pkm_SkillDes_2_Gastly_001	Shoots multiple sinister flames, dealing damage to opposing Pokémon and leaving them burned when it hits.
 Pkm_SkillDes_1_MrMime_001	Becomes a boosted attack with every third attack, dealing increased damage and throwing opposing Pokémon when it hits.
 Pkm_SkillDes_2_MrMime_001	Creates a wall of light in the designated area that prevents opposing Pokémon from passing.
 Pkm_SkillDes_3_MrMime_001	Creates a translucent wall in the designated location that prevents opposing Pokémon from passing. A maximum of two uses can be kept in reserve for this move.
-Pkm_SkillDes_5_MrMime_001	Centers one telekinetic blast each on the user, any guard-swapped opposing Pokémon, and any Light Screen or Barrier walls created by the user, damaging all opposing Pokémon caught in the blasts and lowering their Sp. Def for a short time. If an opposing Pokémon is hit by multiple overlapping blasts, that Pokémon is also left unable to act for a short time.
-Pkm_SkillDes_6_MrMime_001	Upgrade: Increases damage dealt and the length of time opposing Pokémon are left unable to act.
 Pkm_SkillDes_7_MrMime_001	Has the user slap its hands together, shoving opposing Pokémon in front of it.
 Pkm_SkillDes_8_MrMime_001	Attacks straight in front of the user, dealing damage to opposing Pokémon and shoving it. If an opposing Pokémon shoved by this move hits an obstacle, it receives increased damage from this move and is left unable to act for a short time. If the opposing Pokémon is currently guard-swapped, it is not shoved but receives increased damage from this move and is left unable to act for a short time.
 Pkm_SkillDes_10_MrMime_001	Swaps the user’s Defense and Sp. Def stats with those of another Pokémon for a short time when it hits. Swapping with an opposing Pokémon deals it damage over time and decreases its movement speed while increasing the user’s movement speed for a short time. Swapping with an ally Pokémon increases the movement speed of that Pokémon and the user for a short time.
 Pkm_SkillDes_11_MrMime_001	Upgrade: Also continually restores the HP of the user and the ally Pokémon while this move is in effect.
 Pkm_SkillDes_3_Ralts_001	After hitting an opposing Pokémon or traveling its maximum distance, deals damage over time to opposing Pokémon in the area of effect. If this move deals damage over time due to hitting an opposing Pokémon, it also decreases the Sp. Def and movement speed of that Pokémon for a short time.
 Pkm_SkillDes_2_Gible_001	Has the user stomp down on the ground, dealing damage to opposing Pokémon in the area of effect.
-Pkm_SkillDes_8_Gible_001	Has the user burrow underground and move quickly in the designated direction, jumping out when it comes in contact with an opposing Pokémon or when it has traveled the maximum distance. This jump deals damage to opposing Pokémon in the area of effect and throws them.
-Pkm_SkillDes_10_Gible_001	Has the user attack twice in front of itself using its claws. The first attack deals damage to opposing Pokémon and then throws them, and the second deals increased damage. After the move ends, the user’s basic attack speed is increased for a short time.
 Pkm_SkillDes_10_Froakie_002	Creates a smokescreen and has the user roll away from its current location. Immediately afterward, the user begins sneaking and has its movement speed increased for a short time. This also makes its next basic attack a boosted attack.
 Pkm_SkillDes_5_Gossifleur_001	Attacks with a tornado of sharp leaves, leaving a path in its wake that increases ally Pokémon’s movement speed for a short time.
 Pkm_SkillName_Peck_001	Peck
@@ -212,10 +193,8 @@ Pkm_SkillDes_6_Squirtle_001	Has the user attack by blasting out a huge volume of
 Pkm_SkillDes_10_Squirtle_001	Has the user charge forward on a wave, shoving opposing Pokémon and leaving them unable to act. The user becomes immune to hindrances while using this move and can jump in a designated direction once this move ends.
 Pkm_SkillDes_12_Machop_001	Increases the user’s movement speed, Attack, Defense, and Sp. Def for a short time. If used again, unleashes a combo attack, dealing damage to opposing Pokémon in the area of effect and shoving them. The final blow deals an especially large amount of damage.
 Pkm_SkillDes_7_Gastly_001	Attacks with the user’s tongue and pulls opposing Pokémon toward the user.
-Pkm_SkillDes_7_Ralts_001	After the user learns this move, their basic attack damage is increased until the end of the battle. When using this move, the user warps to the designated area, further increasing the damage dealt by their next basic attack.
 Pkm_SkillDes_8_Ralts_002	Attacks the designated location three times. This move’s cooldown is reduced each time one of these attacks hits an opposing Pokémon.
 Pkm_SkillDes_12_Absol_001	Unleashes a flurry of slashes in front of the user. This move ends by unleashing powerful blades of energy, dealing increased damage to opposing Pokémon and shoving them.
-Pkm_SkillDes_5_Gible_001	Has the user back up to create distance before diving to attack in the designated direction, shoving opposing Pokémon. The user can use Dragon Claw while creating distance at the beginning of this move to create a combo attack.
 Pkm_SkillDes_2_Froakie_001	Attacks with a spray of bubbles, decreasing the movement speed of opposing Pokémon for a short time when it hits.
 Pkm_SkillDes_7_Froakie_001	Leaves behind a Substitute doll for the user while it’s moving forward.
 Pkm_SkillDes_12_Froakie_001	Has the user throw a giant water shuriken toward the designated area, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time when this Unite Move hits. The water shuriken then immediately explodes, dealing damage to opposing Pokémon in the area of effect once again and throwing them. Once this Unite Move ends, the user may jump in a designated direction.
@@ -273,7 +252,6 @@ Pkm_SkillDesc_1000112_001	Drains HP from opposing Pokémon in the area of effect
 Pkm_SkillDes_8_Charmander_001	Blasts intense, all-consuming fire, dealing damage over time to opposing Pokémon while the flames continue to burn on the ground and decreasing the movement speed of opposing Pokémon for a short time.
 Pkm_SkillDes_10_Charmander_001	Has the user charge forward cloaked in fire, throwing opposing Pokémon. Also grants the user a shield.
 Pkm_SkillDes_2_Lucario_001	Has the user lunge forward at a speed that makes it almost invisible, dealing damage to opposing Pokémon it comes in contact with.
-Pkm_SkillDes_12_Squirtle_001	Has the user spin rapidly, changing the mechanics of its basic attacks as well as its Hydro Pump and Water Spout moves. Using this move resets the cooldown of Hydro Pump or Water Spout. While this move is in effect, the user becomes immune to hindrances. In addition, the user’s next basic attack after this move ends becomes a boosted attack.
 Pkm_SkillDes_1_Gastly_001	Becomes a boosted attack with every third attack, lunging at an opposing Pokémon and dealing damage.
 Pkm_SkillDes_8_Gastly_001	Hurls a shadowy blob at the target, decreasing the movement speed and Sp. Def of opposing Pokémon for a short time when it hits.
 Pkm_SkillDes_10_Gastly_001	Has the user disappear and move to the designated location, dealing damage to opposing Pokémon in the area of effect when the user reappears. If this hits an opposing Pokémon that is afflicted by a status condition, it deals increased damage and its cooldown is reduced. The user’s next basic attack after this move becomes a boosted attack.
@@ -281,17 +259,13 @@ Pkm_SkillDes_12_Gastly_001	Has the user jump to the designated area and start sn
 Pkm_SkillDes_5_Ralts_001	Has the user attack while moving back to create distance. When the move’s blast hits, it deals damage to opposing Pokémon in a cone and leaves the opposing Pokémon closest to the user unable to act for a short time.
 Pkm_SkillDes_11_Absol_001	Upgrade: Increases basic attack speed for a short time when this move hits.
 Pkm_SkillDes_1_Gible_001	Becomes a boosted attack with every fifth attack, dealing increased damage and restoring the user’s HP. For a short time after a boosted attack hits, every time one of the user’s basic attacks or moves hits an opposing Pokémon, the user’s basic attack speed is increased.
-Pkm_SkillDes_4_Gible_001	Upgrade: Also decreases the movement speed of opposing Pokémon for a short time if they are in this move’s area of effect.
-Pkm_SkillDes_3_Gible_001	Has the user jump high into the air and crash forcefully to the ground, dealing damage to opposing Pokémon in the area of effect.
 Pkm_SkillDes_7_Gible_001	Hurls sand, narrowing the field of vision of opposing Pokémon and decreasing their movement speed for a short time when it hits. This also increases the user’s movement speed and basic attack speed.
-Pkm_SkillDes_9_Gible_001	Upgrade: Reduces the damage the user receives for a short time after it jumps out from underground.
 Pkm_SkillDes_12_Gible_001	Has the user unleash a powerful chain attack while dashing forward. The final attack throws opposing Pokémon but also leaves the user unable to act for a short time.
 Pkm_SkillDes_4_Gossifleur_001	Upgrade: If a Pollen Puff attaches to opposing Pokémon, it also deals them damage over time. If a Pollen Puff attaches to ally Pokémon, it also reduces the damage they receive.
 Pkm_SkillDes_3_Gossifleur_001	Throws a Pollen Puff, which attaches to a Pokémon. The Pollen Puff restores HP for ally Pokémon and deals damage to opposing Pokémon.
 Pkm_SkillName_Attack_001	Basic Attack
 Pkm_SkillName_SurfPlus_001	Surf+
 Pkm_SkillName_PsychicPlus_001	Psychic+
-Pkm_SkillDes_1_Charmander_001	Deals continual damage. Deals increased damage to opposing Pokémon that are burned and increases in range when the user evolves. 
 Pkm_SkillDes_12_Charmander_001	Has the user fly up into the air, allowing it to move freely over obstacles. While this Unite Move is being used, the user’s basic attacks deal increased damage and leave opposing Pokémon burned. In addition, when the user deals damage to an opposing Pokémon, the user recovers HP. Using this Unite Move again on a Pokémon from the opposing team has the user grab it and slam it onto the ground from the air.
 Pkm_SkillDes_1_Pikachu_001	Becomes a boosted attack with every third attack, dealing increased damage. This boosted attack also paralyzes opposing Pokémon for a short time when it hits.
 Pkm_SkillDes_11_Snorlax_001	Upgrade: Reduces the damage the user receives while this move is in effect.
@@ -310,14 +284,12 @@ Pkm_SkillDes_2_Scorbunny_001	Shoots out a small flame, dealing damage to opposin
 Pkm_SkillDes_4_Scorbunny_001	Upgrade: Reduces the cooldown of Flame Charge or Feint when this move hits.
 Pkm_SkillDes_3_Scorbunny_001	Has the user kick a ball of flame in the designated direction, dealing damage to opposing Pokémon and leaving them burned for a short time when this move hits.
 Pkm_SkillDes_6_Scorbunny_001	Upgrade: Increases basic attack speed for a short time when this move hits.
-Pkm_SkillDes_5_Scorbunny_001	Has the user perform a fiery flying kick. This move is always a critical hit, and it shoves opposing Pokémon and leaves them burned for a short time. In addition, the user becomes immune to hindrances while using this move.
 Pkm_SkillDes_7_Scorbunny_001	Has the user make a swift low sweep in the designated direction, dealing damage to any opposing Pokémon it hits.
 Pkm_SkillDes_9_Scorbunny_001	Upgrade: The user’s next boosted attack after this move ends also decreases the movement speed of opposing Pokémon for a short time when it hits.
 Pkm_SkillDes_8_Scorbunny_001	Has the user charge forward cloaked in flame, dealing damage to any opposing Pokémon it hits.
 Pkm_SkillDes_11_Scorbunny_001	Upgrade: After this move is used, basic attacks that hit opposing Pokémon restore the user’s HP (up to three times).
 Pkm_SkillDes_10_Scorbunny_001	Increases the user’s movement speed for a short time and makes the user invincible.
 Pkm_SkillDes_12_Scorbunny_001	Has the user create a giant ball of flame and kick it toward the designated location. The ball releases a fierce shock wave that deals damage to opposing Pokémon in the area of effect. This Unite Move also increases the user’s movement speed for a short time when it hits.
-PkmTool_SkillDes_1_XAttack_001	Raises your Pokémon’s Attack and Sp. Atk for a short time.
 PkmTool_SkillDes_1_Potion_001	Restores some of your Pokémon’s HP.
 PkmTool_SkillDes_1_FullHeal_001	Removes all status conditions from your Pokémon and makes it immune to hindrances for a short time.
 PkmTool_SkillDes_1_EjectButton_001	Quickly moves your Pokémon in the designated direction.
@@ -348,7 +320,6 @@ PkmTool_SkillName_XSpeed_001	X Speed
 Pkm_SkillName_Flail_001	Flail
 Pkm_SkillDes_1_Bulbasaur_001	Becomes a boosted attack with every third attack, dealing increased damage. This boosted attack also pulls opposing Pokémon inward between the user’s vines.
 Pkm_SkillDes_1_Lucario_001	Becomes a boosted attack with every third attack, performing a combo attack with a bone. Deals damage to opposing Pokémon in the area of effect and throws them.
-Pkm_SkillDes_8_Lucario_001	Performs a combo attack with a bone, dealing multiple damaging blows to opposing Pokémon and shoving them. The final attack sends the bone flying. If this move is used again while the bone is traveling, the user rushes to the location of the bone, dealing damage to nearby opposing Pokémon.
 Pkm_SkillDes_3_Snorlax_001	Has the user charge forward belly first, dealing damage when it hits and shoving the first opposing Pokémon it comes in contact with. After this move, the user’s next basic attack becomes a boosted attack.
 Pkm_SkillDes_5_Snorlax_001	Has the user slam its heavy body down, dealing damage to opposing Pokémon in the area of effect and throwing them.
 Pkm_SkillDes_6_Snorlax_001	Has the user flail about and increases its movement speed for a short time. Increases the user’s basic attack damage the lower the user’s HP is and decreases the movement speed of opposing Pokémon for a short time when basic attacks hit.
@@ -356,7 +327,6 @@ Pkm_SkillDes_4_Snorlax_001	Has the user fall asleep on the spot and restores its
 Pkm_SkillDes_7_Snorlax_001	Has the user spread its arms wide to create a wall and grants it a shield. Prevents opposing Pokémon from passing through the wall and shoves them if they run into it.
 Pkm_SkillDes_8_Snorlax_001	Has the user let loose a huge yawn that lulls opposing Pokémon into a sleepy haze, putting opposing Pokémon hit by this move to sleep.
 Pkm_SkillDes_10_Machop_001	Increases the user’s movement speed and makes it immune to hindrances. When the user’s next basic attack hits, the attack deals increased damage and slams the opposing Pokémon onto the ground, leaving it unable to act. Once this move ends, the user’s critical-hit rate and basic attack speed are increased for a short time.
-Pkm_SkillDes_3_Gastly_001	Puts opposing Pokémon to sleep when it hits. If used again while a nearby opposing Pokémon is asleep, the user appears behind the sleeping Pokémon and attacks, restoring the user’s HP and reducing the cooldown of Shadow Ball or Sludge Bomb. The user’s next basic attack after this move becomes a boosted attack.
 Pkm_SkillDes_3_Absol_001	Has the user attack with blades formed by psychic power that decrease the movement speed of opposing Pokémon for a short time when the move hits. Also increases basic attack damage dealt to the affected opposing Pokémon for up to three attacks after this move hits.
 Pkm_SkillDes_1_Froakie_001	At long range, reduces the cooldown of Bubble, Water Shuriken, or Surf when it hits. At close range, deals increased damage the lower the opposing Pokémon’s remaining HP is. Becomes a boosted attack with every third attack. As a boosted attack at long range, deals increased damage to opposing Pokémon and decreases their movement speed for a short time. As a boosted attack at close range, deals more damage.
 Pkm_SkillDes_1_Cramorant_001	Becomes a boosted attack with every fourth attack. This boosted attack spits Arrokuda or other Pokémon at opposing Pokémon and deals damage to opposing Pokémon near the target when it hits.
@@ -404,10 +374,8 @@ Pkm_SkillDes_5_Jigglypuff_001	Emits a powerful flash in the designated direction
 Pkm_SkillDes_7_Jigglypuff_002	Has the user perform a quick roll, granting it a shield and throwing any opposing Pokémon hit by the roll. Hitting an obstacle while rolling will change the direction the user is moving and reset the cooldown of Pound, Double Slap, or Dazzling Gleam.
 Pkm_SkillDes_9_Jigglypuff_001	Upgrade: Increases the length of time opposing Pokémon are thrown.
 Pkm_SkillDes_11_Jigglypuff_001	Upgrade: Increases the length of time that opposing Pokémon stay asleep.
-Pkm_SkillDes_10_Jigglypuff_001	Has the user sing, decreasing the movement speed of nearby opposing Pokémon for a short time. Opposing Pokémon that stay in the move’s area of effect for a while are put to sleep for a short time, which also decreases their Defense and Sp. Def.
 Pkm_SkillDesc_1003940_001	Has the user begin performing a recital, granting itself and nearby ally Pokémon a shield as well as removing all status conditions from the affected Pokémon and making them immune to hindrances for a short time.
 Pkm_SkillDes_6_Lucario_001	Upgrade: The user becomes immune to hindrances while charging power.
-PkmTool_SkillDes_1_Gear_001	Creates a cloud of smoke that greatly decreases the movement speed of opposing Pokémon for a short time.
 Pkm_SkillDes_1_Chansey_001	Becomes a boosted attack after a set amount of time passes, dealing increased damage.
 Pkm_SkillDes_2_Chansey_001	Has the user attack by pounding in the designated direction, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time when it hits.
 Pkm_SkillDes_4_Chansey_001	Upgrade: Also decreases the movement speed of opposing Pokémon for a short time when they are thrown by this move.
@@ -444,7 +412,6 @@ Pkm_SkillName6_PLus_Zeraora_001	Wild Charge+
 Pkm_SkillDesc1_Zeraora_001	Has the user perform a quick dash and increases the user’s basic attack speed for a short time afterward.
 Pkm_SkillDesc2_Zeraora_001	Has the user perform a high-speed dash, dealing damage to any opposing Pokémon it hits and increasing the user’s basic attack speed for a short time. Using this move again within a set period of time will allow the user to immediately dash back to where it originally used the move.
 Pkm_SkillDesc2_Plus_Zeraora_001	Upgrade: Increases this move’s damage and further increases basic attack speed.
-Pkm_SkillDesc3_Zeraora_001	Has the user leap at an opposing Pokémon while electrically charged, dealing damage to them. If the user uses its basic attack before reaching its target Pokémon, the user will instead leap at the closest opposing Pokémon, dealing damage to it. This move can be used three times before it goes on cooldown.
 Pkm_SkillDesc3_Plus_Zeraora_001	Upgrade: Also restores the user’s HP if the user performs a basic attack before reaching its target Pokémon.
 Pkm_SkillDesc4_Zeraora_001	Has the user pounce at an opposing Pokémon and attack with sharp claws. This move’s final attack throws opposing Pokémon.
 Pkm_SkillDesc5_Zeraora_001	Releases an electrical discharge, dealing damage to nearby opposing Pokémon and granting the user a shield when it hits. If this move hits opposing Pokémon that are paralyzed, it pulls them in toward the user once the move ends, dealing damage to them once again and leaving them unable to act.

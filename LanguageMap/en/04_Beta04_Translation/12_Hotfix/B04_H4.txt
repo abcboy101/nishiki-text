@@ -1,0 +1,36 @@
+Avatar_Frame_Desc_8865_001	Included with Marine Style: [Name:PokemonName Idx="1" ]
+Pkm_SkillName_9356_001	Huge Power
+Pkm_SkillName_9358_001	Play Rough
+Pkm_SkillName_9359_001	Play Rough+
+Pkm_SkillName_9360_001	Water Pulse
+Pkm_SkillName_9361_001	Water Pulse+
+Pkm_SkillName_9364_001	Whirlpool+
+Pkm_SkillName_9365_001	Aqua Tail
+Pkm_SkillName_9366_001	Aqua Tail+
+Pkm_SkillDesc_9367_001	Becomes a boosted attack with every third attack, dealing increased damage to opposing Pokémon within a cone area of effect in front of the user.
+Pkm_SkillDesc_9368_001	Has the user charge forward, dealing damage to any opposing Pokémon it hits and leaving them unable to act for a short time.
+Pkm_SkillDesc_9369_001	Increases the user’s movement speed for a short time and changes the user’s next basic attack. When the user performs its next basic attack, it lunges at one opposing Pokémon in range and delivers repeated blows, dealing damage to that Pokémon and leaving it unable to act for a short time.
+Pkm_SkillDesc_9370_001	Upgrade: Further increases the user’s movement speed when this move is used, and also reduces this move’s cooldown.
+Pkm_SkillDesc_9371_001	Has the user shoot a pulsing blast of water in front of itself. When the blast of water hits an opposing Pokémon, it decreases that Pokémon’s movement speed and deals damage to all opposing Pokémon in an area of effect around the Pokémon it hit.\nThe blast of water then automatically bounces to another target if one is available. Including the first target, the blast of water can bounce between up to three targets consecutively, and each hit behaves in the same way as the first.\nWhile the blast of water is traveling, the user can perform a short rolling dash in a designated direction.\n
+Pkm_SkillDesc_9372_001	Upgrade: Increases the maximum number of targets that the blast of water can bounce between by two.
+Pkm_SkillDesc_9373_001	Has the user spray bubbles in a cone, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time. The user can move around while using this move.
+Pkm_SkillDesc_9374_001	For a short time, four small whirlpools appear that swirl around the user as it moves. If a whirlpool hits an opposing Pokémon, the whirlpool deals damage to it and restores the user’s HP. If a whirlpool hits a Pokémon on the opposing team, an increased amount of HP is restored to the user.
+Pkm_SkillDesc_9375_001	Upgrade: Reduces this move’s cooldown and increases the amount of HP it restores to the user.
+Pkm_SkillDesc_9376_001	Increases the speed and area of effect of the user’s next three basic attacks. If these basic attacks hit from a distance, they also deal increased damage, restore the user’s HP, and can ignore the Defense stat and shield effects of opposing Pokémon they hit.
+Pkm_SkillDesc_9377_001	Upgrade: After the user activates this move, its next three basic attacks will also reduce the cooldown of all of its moves when they hit an opposing Pokémon from a distance.
+Pkm_SkillDesc_9378_001	Has the user pound its belly three times, granting it a shield. With each pound, the user loses HP in exchange for increased Attack. The user can move while pounding its belly.\nAfterward, the user targets an opposing Pokémon then charges at that Pokémon, dealing damage to and throwing all opposing Pokémon it hits while charging.
+Pkm_Skill_Desc_9543_001	When this Pokémon hits only a single opposing Pokémon with a basic attack, a move, or its Unite Move, the hit is always a critical hit.\nHowever, when this Pokémon hits two or more opposing Pokémon at once with a basic attack, a move, or its Unite Move, the hits are never critical hits.
+System_Emoji_Tips_9562_001	Visible after updating the game.
+System_Guild_Event_Tips_9590_001	To participate in this Unite squad event, please update the game to the latest version.
+OpsEvents_CDK_Tips_7404_002	<color=#ff7c00>Gift code exchanged.</color> You will be able to claim the gift from your mail. The gift will be sent within 48 hours.
+System_Rank_Rewards_Tips_9599_001	Rank Rewards
+System_Rank_Rewards_Desc_9603_001	{0} rank reward
+System_Rank_Rewards_Desc_9604_001	Obtained via rank reward
+System_Rank_Rewards_Desc_9605_001	Master rank rating {0} reward
+System_Return_Task_Desc_9547_001	You can earn rewards once your warm-up points reach a certain amount.
+System_Return_Task_Desc_9546_001	Warm-up points
+Pkm_Skill_Name_9679_001	Unite Move: Belly Bash
+Pkm_Skill_Desc_7436_004	Has the user focus in place for a short time to create a great shield on itself.\nWhen the great shield appears, the user shoves opposing Pokémon that are in front of it, decreasing their movement speed for a short time. At the same time, the boost count increases by one and the user receives a shield effect.\nWhile the great shield persists, the boost count increases by one for each opposing Pokémon that hits the user with an attack, up to a maximum of two.\nWhen the great shield disappears, the user again performs a shoving motion in front of itself. If any opposing Pokémon are shoved, the boost count increases by one.\nIf all of the HP that is gained from the user’s shield effect is depleted before the shield effect ends, the user immediately performs a shoving motion in front of itself. In this case, the boost count increases by one unconditionally.
+System_Achievement_Task_Desc_9439_002	In a single battle, create a link between an ally Pokémon or a Pokémon from the opposing team by using Guard Swap or Guard Swap+, and preserve the link for a total of {0} or more seconds ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Settings_Privacy_Option_9770_001	Privacy Settings
+System_Achievements_Desc_8077_002	Pick up Sitrus Berries or Salac Berries and receive their effects ({0} [Grm:Qty S="time" P="times" ] total)

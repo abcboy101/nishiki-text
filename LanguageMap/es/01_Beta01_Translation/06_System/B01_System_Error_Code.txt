@@ -155,8 +155,8 @@ Lobby_NetworkError_ReConnect_OverForGoSplash	Se ha producido un error en la red.
 Observe_Error_Ended_001	Este combate ha terminado. Prueba a ver otros combates.
 Observe_Error_Full_001	Se ha alcanzado el límite de espectadores.
 Error_Code_13019_##	No puedes bloquear a más jugadores.
-Error_Code_2164_001	Tu conexión es inestable, por lo que es recomendable que cambies de conexión. ¿Quieres continuar con el emparejamiento de todas formas?
-Error_Code_2165_001	La conexión de alguien de tu equipo es inestable. ¿Quieres continuar con el emparejamiento de todas formas?
+Error_Code_2164_001	Tu conexión es inestable, por lo que es recomendable que cambies de conexión.\n¿Quieres continuar con el emparejamiento de todas formas?
+Error_Code_2165_001	La conexión de alguien de tu equipo es inestable.\n¿Quieres continuar con el emparejamiento de todas formas?
 Error_Code_2166_002	Cambio de mapa: {0}
 ErrorCode_13008_002	No se ha podido aceptar la solicitud de amistad.
 OutSideBag_FullToEmail_Tips_001	No tienes espacio en el baúl. Se te enviará el contenido en un mensaje.

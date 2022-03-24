@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	ล็อกอินเข้าเกม
+Activity_Task_OwnTicket_001	รับใบอนุญาตยูไนต์ {0} ใบ
+ActivityBase_Rank_Battle_001	เข้าร่วมการแข่งจัดอันดับ {0} ครั้ง
+Activity_Task_WinRank_001	ชนะการแข่งจัดอันดับ {0} ครั้ง
+ActivityBase_LiMoTe_Battle_001	เข้าร่วมแบตเทิลมาตรฐาน (รีโมตสเตเดียม) {0} ครั้ง
+Activity_Task_WinLiMoTe_001	ชนะแบตเทิลมาตรฐาน (รีโมตสเตเดียม) {0} ครั้ง
+Operation_Activity_LiMoTeMVP_001	เป็น MVP ในแบตเทิลมาตรฐาน (รีโมตสเตเดียม) {0} ครั้ง
+Activity_Task_Questionnaire_Title_001	แบบสอบถาม
+Activity_Base_BGTitle4_001	ของขวัญต้อนรับ 14 วัน
+Activity_Base_BGTitle4_Banner_001	ของขวัญต้อนรับ 14 วัน
+Operation_Activity_DailyAnyBattle_001	เข้าร่วมแบตเทิล {0} ครั้งทุกวัน
+ActivityBase_TaskName2_001	ชนะแบตเทิล {0} ครั้ง
+Activity_Office_TaskName_001	ภารกิจสถาบันวิจัยเอออส
+Activity_BG_Title_001	ถึงเวลายูไนต์แบตเทิลแแล้ว!
+ActivityBase_TaskName11_001	ชนะแบตเทิล {0} ครั้ง
+ActivityBase_TaskName10_001	เข้าร่วมแบตเทิล {0} ครั้ง
+ActivityBase_TaskName9_001	ชู้ตโกลรวม {0} ครั้ง
+ActivityBase_TaskName8_001	ใช้เลนสายพานรวม {0} วินาที
+ActivityBase_TaskName6_001	เก็บพลังงานรวม {0} คะแนนจากบนพื้น
+ActivityBase_TaskName5_001	เก็บผลโอบงรวม {0} ผล
+ActivityBase_TaskName4_001	เอาชนะโปเกมอนฝ่ายตรงข้ามที่อยู่ในสภาวะความเร็วการเคลื่อนที่เพิ่มขึ้นรวม {0} ตัว
+OpsEvent_TaskDesc_314_001	เอาชนะ[Name:PokemonName Idx="1" ]รวม {0} ครั้ง
+Operation_Activity_BreakScore_001	ขัดขวางการชู้ตโกลรวม {0} ครั้ง
+Operation_Activity_DefeatPkm_001	เอาชนะโปเกมอนฝ่ายตรงข้ามรวม {0} ตัว
+Activity_Avatar_Acquired_001	รับไอเท็มแฟชั่น {0} ชิ้น
+Operation_Activity_ScoreAcquired_001	ทำคะแนนรวม {0} คะแนน
+ActivityBase_Any_Battle_001	เข้าร่วมแบตเทิล {0} ครั้ง
+Activity_Base_BGTitle3_001	คำท้าแบตเทิลด่วน:\nเมอร์สเตเดียม
+Activity_Base_BGTitle2_001	คำท้าแบตเทิลด่วน:\nเซฟิโอพาร์ค
+Activity_Base_BGTitle1_001	คำท้าแบตเทิลด่วน:\nชีเวอร์ซิตี้
+Setting_System_OSS_001	ข้อมูลลิขสิทธิ์
+Activity_Base_BGTitle5_001	คำท้าแบตเทิลด่วน:\nชีเวอร์ซิตี้
+Activity_Base_BGTitle6_001	คำท้าแบตเทิลด่วน:\nเซฟิโอพาร์ค
+Activity_Base_BGTitle7_001	คำท้าแบตเทิลด่วน:\nเมอร์สเตเดียม
+OpsEvent_Activity_Title_64_##	การฝึกซ้อมแบตเทิลแบบเข้มข้น
+OpsEvent_Activity_Title_64_Common_002	ภารกิจอีเวนต์\nรอบที่ [Name:Number Idx="1" ]
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	ภารกิจการแข่งจัดอันดับ
+OpsEvent_TaskDesc_281_##	ใช้บัตรเพิ่มเหรียญเอออส {0} ใบ
+OpsEvent_TaskDesc_282_##	ใช้บัตรเพิ่มแต้มแบตเทิล {0} ใบ
+OpsEvent_TaskDesc_285_##	ชนะแบตเทิลมาตรฐาน {0} ครั้ง
+OpsEvent_TaskDesc_288_##	ชนะการแข่งจัดอันดับ {0} ครั้ง
+OpsEvent_TaskDesc_301_##	เข้าร่วมแบตเทิล {0} ครั้ง\nโดยที่สวมใส่ไอเท็มต่อสู้อยู่
+OpsEvent_TaskDesc_302_##	เข้าร่วมแบตเทิล {0} ครั้ง\nโดยที่มีไอเท็มถืออยู่
+OpsEvent_TaskDesc_303_##	ทำการสนับสนุนรวม {0} ครั้ง
+OpsEvent_TaskDesc_318_001	เข้าร่วมแบตเทิล {0} ครั้งด้วย[Name:PokemonName Idx="1" ]
+OpsEvent_TaskDesc_307_##	เป็น MVP {0} ครั้ง
+OpsEvent_TaskDesc_309_##	ได้ {0} คะแนนขึ้นไปในแบตเทิลเดียว
+OpsEvent_TaskDesc_320_001	เข้าร่วมแบตเทิล {0} ครั้งด้วย[Name:PokemonName Idx="1" ]
+ActivityBase_Fast_Battle_001	เข้าร่วมแบตเทิลด่วน {0} ครั้ง
+Banner_Title_Large_2_001	ไปรับบัตรผ่านแบตเทิลกันเลย!
+Banner_Title_Large_4_002	สินค้าใหม่มาแล้ว!
+Banner_Title_Large_6_002	รางวัลพลังงานใหม่มาแล้ว!
+Banner_Title_2_001	ได้รับสไตล์ฮิปฮอป: [Name:PokemonName Idx="1" ] แล้ว
+AvatarSuit_1002000138_Common_001	สไตล์ผลไม้:\n[Name:PokemonName Idx="1" ]
+Total_Score_Acquired_001	ทำคะแนนรวม {0} คะแนน
+NewbieChallenge_FifthDay_Tips_002	รางวัลวันที่ 5 คือเซ็ต[Name:PokemonName Idx="1" ]: เครื่องประดับ!
+NewbieChallenge_FourthDay_Tips_002	รางวัลวันที่ 4 คือเซ็ต[Name:PokemonName Idx="1" ]: ไอเท็มสะพายหลัง!
+NewbieChallenge_SecondDay_Tips_002	รางวัลวันที่ 2 คือเซ็ต[Name:PokemonName Idx="1" ]: ท่อนบน!
+NewbieChallenge_SeventhDay_Tips_002	รางวัลวันที่ 7 คือใบอนุญาตยูไนต์สำหรับ[Name:PokemonName Idx="1" ]!
+NewbieChallenge_SixthDay_Tips_002	รางวัลวันที่ 6 คือเซ็ต[Name:PokemonName Idx="1" ]: รองเท้า!
+NewbieChallenge_ThirdDay_Tips_002	รางวัลวันที่ 3 คือเซ็ต[Name:PokemonName Idx="1" ]: ท่อนล่าง!
+Operation_Activity_Daily_Plural_001	ภารกิจประจำวัน
+Banner_PkmStyle_5114_001	สไตล์ฮิปฮอป
+Banner_PkmStyle_5115_001	สไตล์กัปตันเรือ
+Banner_PkmStyle_5116_001	สไตล์ขบวนการ
+Banner_PkmStyle_5117_001	สไตล์นักบิน
+Banner_PkmStyle_5118_001	สไตล์ผลไม้
+Banner_Title_5199_001	ไปรับบัตรผ่านแบตเทิลกันเลย!
+OpsEvent_Task_5149_Common_001	ในชีเวอร์ซิตี้ เอาชนะ[Name:PokemonName Idx="1" ]รวม {0} ครั้ง
+OpsEvent_Task_5150_001	ในชีเวอร์ซิตี้ เอาชนะโปเกมอนฝ่ายตรงข้ามรวม {0} ตัวในพื้นที่ปรับความเร็ว
+OpsEvent_Task_5151_001	ในชีเวอร์ซิตี้ เก็บผลโอบงรวม {0} ผล
+OpsEvent_Task_5152_001	ในชีเวอร์ซิตี้ เก็บพลังงานรวม {0} คะแนนจากบนพื้น
+OpsEvent_Task_5153_Common_001	ในเซฟิโอพาร์ค เอาชนะ[Name:PokemonName Idx="1" ]รวม {0} ครั้ง
+OpsEvent_Task_5154_001	ในเซฟิโอพาร์ค ใช้เลนสายพานรวม {0} วินาที
+OpsEvent_Task_5155_001	ในเซฟิโอพาร์ค ทำคะแนนรวม {0} คะแนน
+OpsEvent_Task_5156_001	ในเซฟิโอพาร์ค ชู้ตโกลรวม {0} ครั้ง
+OpsEvent_Task_5157_001	ในเมอร์สเตเดียม เข้าร่วมแบตเทิลด่วน {0} ครั้ง
+OpsEvent_Task_5158_001	ในเมอร์สเตเดียม ชนะแบตเทิลด่วน {0} ครั้ง
+OpsEvent_Task_5159_001	ในเมอร์สเตเดียม ทำคะแนนรวม {0} คะแนน
+OpsEvent_Task_5160_001	ในเมอร์สเตเดียม เอาชนะโปเกมอนฝ่ายตรงข้ามรวม {0} ตัว
+OpsEvent_Task_5161_001	ทำการสนับสนุนรวม {0} ครั้ง
+OpsEvent_Task_5162_001	ชู้ตโกลรวม {0} ครั้ง
+OpsEvent_Task_5163_001	เป็น MVP รวม {0} ครั้ง
+OpsEvent_Task_5164_001	เอาชนะโปเกมอนฝ่ายตรงข้ามรวม {0} ตัว
+OpsEvent_Task_5165_001	เอาชนะ[Name:PokemonName Idx="1" ]รวม {0} ครั้งในแบตเทิลมาตรฐาน
+OpsEvent_Task_5166_001	เอาชนะ[Name:PokemonName Idx="1" ]รวม {0} ครั้งในการแข่งจัดอันดับ
+OpsEvent_Task_5167_001	ในเมอร์สเตเดียม เอาชนะ[Name:PokemonName Idx="1" ]รวม {0} ครั้ง
+OpsEvent_Task_5171_001	ใช้ควิกแชท "มารวมตัวกันตรงนี้!" {0} ครั้ง
+Banner_Title_5203_001	เริ่มต้นฤดูกาลใหม่
+OpsEvent_Task_5204_001	เข้าร่วมแบตเทิล {0} ครั้ง\nโดยที่สวมใส่ไอเท็มต่อสู้อยู่
+OpsEvent_Task_5205_001	เข้าร่วมแบตเทิล {0} ครั้ง\nโดยที่มีไอเท็มถืออยู่
+OpsEvent_Task_5206_Common_001	เข้าร่วมแบตเทิล {0} ครั้งด้วย[Name:PokemonName Idx="1" ]
+OpsEvent_Task_5207_001	เป็น MVP {0} ครั้ง
+OpsEvent_Task_5208_001	เก็บพลังงานรวม {0} คะแนนจากบนพื้น
+OpsEvent_Task_5209_001	ทำคะแนนรวม {0} คะแนน
+OpsEvent_Task_5213_001	เข้าร่วมแบตเทิล {0} ครั้งด้วย[Name:PokemonName Idx="1" ]
+Banner_Label_Featured_001	แนะนำ
+OpsEvents_RemainTime_001	รีเซ็ตครั้งต่อไปใน {0}
+OpsEvent_Title_5475_001	ของขวัญที่ระลึกการเปิดตัว
+OpsEvent_TaskName_5476_001	เกมเปิดตัวแล้ว!
+OpsEvent_TaskName_5477_001	7 วันนับตั้งแต่เปิดตัว!
+OpsEvent_TaskName_5478_001	14 วันนับตั้งแต่เปิดตัว!
+OpsEvent_TaskName_5479_001	30 วันนับตั้งแต่เปิดตัว!

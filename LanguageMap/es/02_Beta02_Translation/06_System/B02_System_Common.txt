@@ -1,5 +1,4 @@
 Community_Button_Content_001	Círculo Unite
-Common_AnyToContinue_NS_001	Pulsa cualquier botón para continuar
 Friend_Platform_ConnectFriend_NoFriend_002	No tienes amigos de {0} que añadir.
 Friend_Platform_ConnectFriend_Tips_002	¿Quieres activar la opción Invitar amigos para poder entablar amistad con personas que utilicen {0}?\n\n<color=#fa6414><size=20>Solo se mostrarán tus amigos de {1}</size></color>.
 New_Digital_Identity_001	×{0}
@@ -18,6 +17,7 @@ System_Login_Cancelled_Tips_001	Inicio de sesión cancelado.
 System_Login_Failed_5392_001	Se ha producido un error al iniciar sesión. Inténtalo de nuevo más tarde.
 System_Login_Failed_5394_001	Se ha producido un error al iniciar sesión. (Error: {0})
 System_UserAgreement_Update_Confirm_001	Se han actualizado los términos de uso. Consúltalos antes de indicar que estás conforme.
+System_Download_ResourceType_5522_001	Datos de audio
 System_Download_ResourceType_5523_001	Descarga de datos
 System_Error_Tips_5583_001	Ya has recibido esta recompensa.
 Error_Code_2113_001	Se ha denegado el acceso a la antesala porque la versión del juego no coincide.
@@ -79,7 +79,6 @@ System_Download_Mobile_Btn_001	Descargar con la conexión de datos del dispositi
 System_Download_Pause_Btn_001	Pausar descarga
 System_Download_Reconnect_Tips_001	La descarga se ha interrumpido debido a una conexión inestable.\n¿Quieres conectarte de nuevo a internet?
 System_Download_Success_Tips_001	Se han descargado los datos gráficos de alta calidad.
-System_Return_Tips_6337_001	Si tocas de nuevo, el juego se cerrará.
 System_Chat_Empty_Tips_001	El historial del chat está vacío.
 System_Chat_Tips_6340_001	Puedes chatear con los demás.
 System_Trainner_Info_Empty_Tips_001	No hay visitas.
@@ -96,4 +95,3 @@ BattleSettings_Control_Cursor_Basic_002	Fija
 NewbieChallenge_FinishBtn_Task_Tips_001	Completada
 System_AD_Disclaimer_Agree_001	Aceptar
 System_AD_Disclaimer_Disagree_001	Rechazar
-Announcement_B02_Rel_6583_P1_001	Pokémon[Grm:nbsp ]UNITE se ha actualizado para poder jugar tanto en Nintendo[Grm:nbsp ]Switch como en dispositivos móviles. ¡Disfruta de los Combates Unite estés donde estés!\n\nSi vinculas tu cuenta, podrás utilizar los mismos datos de guardado tanto en Nintendo[Grm:nbsp ]Switch como en dispositivos móviles. ¡Disfruta de Pokémon[Grm:nbsp ]UNITE donde mejor te venga y siempre que te apetezca!\n\nVersión instalada tras la actualización:\nVer. 1.2.1.3.\n\nDetalles de la actualización:\n\n• Se han superado los cinco millones de registros previos en la versión móvil\nQuienes jueguen a la versión móvil recibirán los regalos desbloqueados por la promoción de registro previo: cupones Æos, la licencia Unite de Pikachu y el holoatuendo Pikachu Matsuri. Los regalos de esta promoción también pueden utilizarse en la versión para Nintendo[Grm:nbsp ]Switch si vinculas tu cuenta.\n\n• Nuevo pase de combate: Gravedad 094\nNo te pierdas sus objetos inspirados en el espacio exterior, donde las estrellas centellean con luz propia.\n\n• Nueva función: Círculo Unite\n\nOtras novedades:\n• Se han añadido misiones especiales para recibir la licencia Unite de Zeraora.\n• Se ha añadido un nuevo evento centrado en los objetos equipados.\n• Se ha añadido una nueva guía de combate.\n• Modo espectador añadido al juego.\n• Ahora puedes felicitar a otros jugadores durante los combates.\n• Se ha añadido el modo sin conexión para Nintendo[Grm:nbsp ]Switch.\n• Actualización de tiendas.\n• Corrección de errores.\n• Cambios en el texto.\n• Cambios en la interfaz.\n• Se ha modificado el diseño de algunos artículos de moda.

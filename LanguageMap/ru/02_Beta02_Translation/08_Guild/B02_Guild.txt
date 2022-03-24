@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	Добавить метки
+Guild_AddLabel_CurrentSelected	Выбрано: {0}/3
+Guild_Apply_AllRefuse	Отклонить всё
+Guild_Apply_AllRefuse_Tips	Все запросы на вступление в отряд Unite отклонены.
+Guild_Apply_All_Check	Что вы хотите сделать?
+Guild_Apply_Btn	Запросы на вступление в отряд
+Guild_Apply_Null	Запросы на вступление в отряд Unite не найдены.
+Guild_Create_Btn	Создать отряд Unite
+Guild_Create_Check	Создать отряд Unite под названием «<color=#fb7831>{0}</color>»?
+Guild_Create_Success_Tips	Отряд Unite создан.
+Guild_Declaration	Описание отряда Unite
+Guild_Establish_Btn	Создать отряд Unite
+Guild_Establish_Desc	Создайте отряд Unite и станьте сильнее вместе с другими участниками!
+Guild_HomePage	Главная
+Guild_JoinApply_Tips	Отправлен запрос на вступление в отряд Unite.
+Guild_JoinNow_Btn	Вступить сейчас
+Guild_Join_Btn	Вступить в отряд Unite
+Guild_Join_Desc	Вступите в отряд Unite и сражайтесь бок о бок с другими участниками!
+Guild_Join_Limited	Ограничения на вступление
+Guild_Join_Limited_Free	Открыто для всех игроков
+Guild_Join_Limited_Need_Approva	Требуется утверждение
+Guild_Label	Метки отряда
+Guild_LeavingMessage	Чат отряда
+Guild_LeavingMessage_Tips	Между выполнением действий должно пройти некоторое время.
+Guild_Member	Участник
+Guild_Member_Plural_001	Участники
+Guild_Member_Operation_2	Показать профиль
+Guild_Member_Operation_3	Сменить лидера отряда
+Guild_Member_Operation_4	Исключить из отряда Unite
+Guild_Member_PlayerName	Имя Тренера
+Guild_Member_Position	Положение
+Guild_Member_State	Статус
+Guild_Name	Название отряда
+Guild_President	Лидер отряда
+Guild_President_Short_001	Лидер
+Guild_President_Info	Профиль лидера отряда
+Guild_QuitMsg	{0} покидает отряд Unite.
+Guild_Quit_Btn	Покинуть отряд
+Guild_Quit_Check	Вы точно хотите покинуть отряд Unite?
+Guild_Quit_Ntf	Вы покинули отряд Unite.
+Guild_Quit_President_Check	В случае вашего ухода отряд Unite будет автоматически расформирован. Вы точно хотите покинуть отряд?
+Guild_Quit_President_Tips	Лидер не может покинуть отряд Unite, пока в нём остаются участники.
+Guild_RemoveMember_Check	Вы точно хотите исключить игрока {0} из отряда Unite?
+Guild_RemoveMember_Tips	Между выполнением действий должно пройти некоторое время.
+Guild_Save_Check	Сохранить изменения?
+Guild_Search	Поиск отряда Unite
+Guild_Search_Desc	Поиск по названию, ИД или меткам отряда.
+Guild_Search_Label	Поиск по меткам
+Guild_Setting_Ntf	Успешно изменено.
+Guild_Setting_Tips	Между выполнением действий должно пройти некоторое время.
+Guild_TransferMsg	{0} уступает место лидера отряда игроку {1}.
+Guild_Transfer_Check	Назначить игрока {0} лидером отряда?
+Guild_Transfer_Tips	Сменился лидер отряда.
+Guild_AddLabel_NS	Добавить
+Common_QuitNow_Text_001	Покинуть сейчас
+Guild_JoinApply_Btn	Запрос на вступление
+Guild_JoinNow_Tips	Вы вступили в отряд Unite.
+Guild_RemoveMember_Ntf	Участник исключён.
+Guild_Remove_Msg	Вы были исключены из отряда Unite.
+Guild_Search_Empty_Desc	Отряд Unite не найден.
+Operation_System_Guild_001	Отряд Unite
+FriendSys_GuildFiend	Друзья по отряду
+Guild_ID	ИД: 
+Guild_ID_WithVariable_001	ИД: {0}
+Guild_Member_Account	Участники: {0}/{1}
+Guild_President_Name	Лидер отряда:\n{0}
+Guild_President_Name_Short_001	Лидер: {0}
+Guild_LeavingMessage_Edit	Коснитесь для ввода
+Guild_Name_New	Коснитесь, чтобы ввести название отряда Unite (не более 15 символов).
+Guild_Name_New_NXOnly_001	Введите название отряда Unite (не более 15 символов).
+Guild_Declaration_New	Коснитесь, чтобы ввести описание отряда Unite (не более 100 символов)
+Guild_Declaration_New_NXOnly_001	Введите описание отряда Unite (не более 100 символов)
+Community_ReportMessage_Btn_001	Сообщить о комментарии
+GuildInfo_ReportPage_SuccessTips_001	Сообщение получено. В случае выявления нарушения в соответствующем отряде Unite будет применено наказание.
+GuildInfo_ReportPage_Type1_001	Содержимое, которое может быть неприемлемым для других игроков
+GuildInfo_ReportPage_Type2_001	Содержимое сексуального или насильственного характера
+GuildInfo_ReportPage_Type3_001	Возможная реклама
+GuildInfo_ReportPage_Type4_001	Возможное мошенничество
+GuildInfo_ReportPage_Type5_001	Оскорбительное или вредоносное содержимое
+Guild_ErrorTips_5080	Отряд Unite с таким названием уже существует.
+Guild_ErrorTips_5081	Запрос на вступление в отряд уже отправлен.
+Guild_ErrorTips_5082	Количество ожидающих запросов на вступление в отряд превысило максимальное ограничение.
+Guild_ErrorTips_5083	Вы уже вступили в отряд Unite.
+Guild_ErrorTips_5084	Отряд Unite не найден.
+Guild_ErrorTips_5085	В отряде Unite ещё остались участники.
+Guild_ErrorTips_5086	Это действие может выполнять только лидер отряда.
+Guild_ErrorTips_5087	Этот игрок не входит в отряд Unite.
+Guild_ErrorTips_5088	Этот игрок уже вступил в другой отряд Unite.
+Guild_ErrorTips_5089	В этом отряде Unite уже максимальное количество участников.
+Guild_ErrorTips_5090	Недопустимое название отряда Unite.
+Guild_ErrorTips_5091	Недопустимое описание отряда Unite.
+Guild_ErrorTips_5092	Вы уже отправили запрос на вступление в отряд Unite. Прежде чем отправлять новый, необходимо подождать.
+Guild_ErrorTips_5093	Количество меток отряда Unite не соответствует требованиям.
+Guild_Label_5261_001	Приветствие начинающим
+Guild_Label_5262_001	Приветствие супер-экспертам
+Guild_Label_5263_001	Приветствие экспертам
+Guild_Label_5264_001	Фанаты рейтинг.\nматчей
+Guild_Label_5265_001	Фанаты стандартных битв
+Guild_Label_5266_001	Фанаты быстрых битв
+Guild_Label_5269_Common_001	Приветствие [Name:PokemonName Idx="1" ]
+Guild_Label_5274_001	Приветствие Тренерам из Азии
+Guild_Label_5275_001	Приветствие Тренерам \nиз Океании
+Guild_Label_5276_001	Приветствие Тренерам из Северной Америки
+Guild_Label_5277_001	Приветствие Тренерам из Южной Америки
+Guild_Label_5278_001	Приветствие Тренерам из Европы
+Guild_Label_5279_001	Приветствие Тренерам из Африки
+Guild_Label_5280_001	Приветствие Тренерам в любое время
+Guild_Label_5281_001	Приветствие Тренерам днём
+Guild_Label_5282_001	Приветствие Тренерам ночью
+Guild_Label_5283_001	Приветствие экспертам
+Guild_Label_5284_001	Приветствие продвинутым
+Guild_Label_5285_001	Приветствие ветеранам
+Guild_Label_5286_001	Приветствие игрокам с рангом Ультра
+Guild_Label_5287_001	Приветствие мастерам
+Guild_Apply_Agree_Prompt_001	Принять все запросы на вступление в отряд Unite?
+Guild_Apply_Refuse_Prompt_001	Отклонить все запросы на вступление в отряд Unite?
+Guild_Apply_Agree_Tips_4	Все запросы на вступление в отряд Unite приняты.
+Help_Guid_Intro_001	Отряды Unite состоят из Тренеров и могут насчитывать до 30 участников. Вы можете создать свой отряд Unite или присоединиться к отряду другого Тренера, отправив запрос на вступление.\n\nПримечание. Ваш запрос на вступление в отряд Unite с отметкой «Требуется утверждение» должен быть утверждён лидером отряда.\n\nВступив в отряд Unite, вы сможете общаться с другими его участниками.\n\nПомимо простых участников, у каждого отряда Unite есть лидер, который может утверждать запросы на вступление и изменять информацию об отряде Unite.
+Guild_ReportResult_Notice_5322_001	Ваш отряд Unite был расформирован в связи с нарушением правил поведения в нём.
+Guild_ReportResult_Notice_5323_001	В названии отряда Unite выявлено нарушение. Название отряда изменено.
+Guild_ReportResult_Notice_5324_001	В описании отряда Unite выявлено нарушение. Описание отряда изменено.
+Guild_Quick_Message_5379_001	Привет.
+Guild_Quick_Message_5380_001	Добро пожаловать!
+Guild_Quick_Message_5381_001	Кто-нибудь готов сразиться прямо сейчас?
+Guild_Quick_Message_5382_001	Примите меня в свою команду!
+Guild_Quick_Message_5383_001	К сожалению, команда укомплектована!
+Guild_Quick_Message_5384_001	Поиск друзей.
+Guild_Quick_Message_5385_001	Предлагаю как-нибудь сразиться ещё раз!
+Guild_Quick_Message_5386_001	Поздравляем!
+Guild_Quick_Message_5387_001	Давайте дружить!
+Guild_Quick_Message_5388_001	Ого!
+Guild_Apply_Tips_6162_001	Список запросов на вступление заполнен.
+Guild_Apply_Tips_6163_001	Запрос на вступление от игрока {0} принят.
+Guild_Apply_Tips_6164_001	Достигнуто максимальное количество участников.
+Guild_Apply_Tips_6165_001	Запрос на вступление более не действителен.
+Guild_Apply_Tips_6166_001	[Grm:Qty_RU S="Принят запрос" P="Приняты запросы" O="Приняты запросы" ] на вступление от {0} [Grm:Qty_RU S="игрока" P="игроков" O="игроков" ].
+Guild_Apply_Tips_6167_001	Достигнуто максимальное количество участников. Не удалось выполнить операцию.
+Guild_Apply_Tips_6168_001	[Grm:Qty_RU S="Принят запрос" P="Приняты запросы" O="Приняты запросы" ] на вступление от {0} [Grm:Qty_RU S="игрока" P="игроков" O="игроков" ], но часть операции не удалось выполнить.
+Guild_Apply_Tips_6169_001	Запрос на вступление отклонён.
+Guild_Apply_Tips_6170_001	Обнаружена аномалия в данных. Повторите попытку позже.
+Guild_Apply_Tips_6171_001	После изменения ограничений для вступления будет сброшен список запросов на вступление. Продолжить?
+Guild_Notice_Email_Subject_6172_001	Уведомление отряда Unite
+Guild_Transfer_Notice_001	Вы стали лидером отряда {0}!
+Guild_Leave_Notice_001	Вы больше не входите в отряд {0}.
+Help_Guild_Title_001	Отряды Unite

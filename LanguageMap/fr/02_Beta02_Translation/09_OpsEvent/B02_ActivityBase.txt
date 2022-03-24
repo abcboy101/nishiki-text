@@ -1,5 +1,5 @@
 Activity_Base_Task_Desc_4840_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un ami
-OpsEvent_Task_4995_001	Missions de support de la nouvelle saison
+OpsEvent_Task_4995_001	Missions de soutien de la nouvelle saison
 OpsEvent_Task_4997_Common_001	Nouvelles missions d'évènement ([Name:Number Idx="1" ])
 OpsEvent_Task_5027_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un ami
 OpsEvent_Task_5028_001	Utiliser la fonction «[Grm:nbsp ]Partager[Grm:nbsp ]» {0} fois
@@ -40,4 +40,4 @@ OpsEvent_TaskDesc_5579_001	Transformer un Pokémon en citrouille {0} fois
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]:[Grm:nbsp ]{2}[Grm:nbsp ]%
 OpsEvent_Task_5033_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec [Name:PokemonName Idx="1" ]
 OpsEvents_Exchange_Amount_Desc_001	Échanges possibles
-OpsEvent_Task_5030_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonName Idx="1" ]
+OpsEvent_Task_5030_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonName Idx="1" ]

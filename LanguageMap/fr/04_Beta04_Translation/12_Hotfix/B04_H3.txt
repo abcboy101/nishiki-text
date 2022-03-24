@@ -1,0 +1,185 @@
+Pkm_AvatarName_8882_001	Élégant
+Avatar_Suit_Name_7612_001	Tenue élégante
+Avatar_Suit_Name_7613_001	Tenue ivoire
+Avatar_Frame_Desc_8864_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] antique.
+System_BattlePass_Task_Confirm_9380_001	Voulez-vous mettre à jour les missions quotidiennes[Grm:nbsp ]?
+System_BattlePass_Task_Confirm_Tips_9381_001	Les missions quotidiennes ont été mises à jour.
+Pkm_SkillName_8164_001	Heavy Metal
+Pkm_SkillName_8165_001	Affilage
+Pkm_SkillName_8166_001	Luminocanon
+Pkm_SkillName_8167_001	Draco-Choc
+Pkm_SkillName_8168_001	Griffe Acier
+Pkm_SkillName_8169_001	Draco-Queue
+Pkm_SkillName_8171_001	Luminocanon[Grm:nbsp ]+
+Pkm_SkillName_8172_001	Draco-Choc[Grm:nbsp ]+
+Pkm_SkillName_8173_001	Draco-Queue[Grm:nbsp ]+
+Pkm_SkillDesc_8175_001	Empêche une fois d'être projeté dans les airs ou repoussé.\nAprès son activation, ce talent passe en récupération.
+Pkm_SkillDesc_8176_001	Heavy Metal[Grm:nbsp ]:\nl'effet ne se déclenche pas pendant le délai de récupération du talent.
+Pkm_SkillDesc_8177_001	Le lanceur crache un rayon laser qui inflige des dégâts aux Pokémon adverses touchés. La troisième attaque de base est renforcée. Le lanceur crache alors un long rayon laser qui inflige de gros dégâts à tous les Pokémon adverses touchés.
+Pkm_SkillDesc_8178_001	Réduit les dégâts subis par le lanceur pendant une courte durée.\nSi les trois attaques de base suivantes touchent des Pokémon adverses, ceux-ci subissent des dégâts supplémentaires (une fois par coup).
+Pkm_SkillDesc_8179_001	Le lanceur fend la terre à l'endroit indiqué, ce qui inflige des dégâts aux Pokémon adverses dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée.\nPendant un court laps de temps après l'utilisation de cette capacité, les attaques de base et attaques renforcées lancent un rayon laser. Leur portée est allongée, et le rayon inflige des dégâts à tous les Pokémon adverses touchés. Les dégâts infligés par les attaques renforcées sont plus gros que ceux des attaques de base, et réduisent la vitesse de déplacement pendant une courte durée.
+Pkm_SkillDesc_8180_001	Amélioration[Grm:nbsp ]: les Pokémon adverses se tenant là où la terre se fend ne peuvent plus agir pendant une courte durée.
+Pkm_SkillDesc_8181_001	Après avoir chargé sa puissance, le lanceur inflige des dégâts aux Pokémon adverses dans la zone d'effet.\nSa vitesse de déplacement est réduite pendant le temps de chargement, mais plus ce temps est long, plus la zone d'effet s'élargit et plus les dégâts infligés augmentent.\nUne fois cette capacité apprise, un marqueur de dégâts est ajouté aux Pokémon adverses chaque fois que le lanceur leur inflige des dégâts. Les Pokémon adverses touchés par Draco-Choc subissent des dégâts supplémentaires en fonction du nombre de marqueurs placés sur eux, et les marqueurs sont alors supprimés.\nSi cette capacité met un Pokémon K.O., son délai de récupération est réduit, et les 3 prochaines attaques de base du lanceur infligent chacune des dégâts supplémentaires et réduisent encore plus son délai de récupération.
+Pkm_SkillDesc_8182_001	Amélioration[Grm:nbsp ]: le lanceur récupère des PV s'il met K.O. un Pokémon de l'équipe adverse avec cette capacité.
+Pkm_SkillDesc_8183_001	Le lanceur attaque avec ses griffes robustes.\nLes Pokémon adverses touchés subissent des dégâts et leur vitesse de déplacement est réduite pendant une courte durée.\nAprès l'utilisation de cette capacité, la prochaine attaque de base est renforcée.
+Pkm_SkillDesc_8184_001	Cette attaque repousse les Pokémon adverses et fait reculer le lanceur sous l'effet du contrecoup. Après l'utilisation, la prochaine attaque de base est renforcée. Cette capacité a un maximum de 2 utilisations.
+Pkm_SkillDesc_8185_001	Amélioration[Grm:nbsp ]: les Pokémon adverses touchés par cette capacité subissent une fois des dégâts supplémentaires.
+Pkm_SkillDesc_8186_001	Le lanceur fait léviter des rochers dans la zone indiquée, ce qui inflige des dégâts sur la durée aux Pokémon adverses dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée. Si les rochers ont touché un Pokémon adverse avant d'arriver à la zone indiquée, la zone où lévitent les rochers s'étendra autour de ce Pokémon.\nLorsqu'un Pokémon adverse subit des dégâts plusieurs fois, il ne peut plus agir pendant une courte durée.\nAprès l'utilisation, la prochaine attaque de base est renforcée. Cette capacité a un maximum de 2 utilisations.
+Pkm_SkillDesc_8187_001	Amélioration[Grm:nbsp ]: augmente le nombre d'utilisations de la capacité.
+Pkm_SkillDesc_8188_001	Le lanceur crache un rayon laser en direction du sol tout autour de lui, ce qui inflige des dégâts aux Pokémon adverses touchés. Le lanceur obtient un bouclier et son Attaque est augmentée pendant une courte durée. \nPlus cette capacité touche de Pokémon adverses, plus l'effet de bouclier est renforcé et plus l'Attaque est augmentée.\nLes Pokémon adverses dans la zone d'effet subissent à nouveau des dégâts après l'impact du rayon laser.\nLa terre s'embrase là où le laser a touché le sol et les Pokémon adverses qui se tiennent à cet endroit subissent des dégâts et voient leur vitesse de déplacement réduite pendant une courte durée.
+System_Achievement_Task_Desc_9391_001	Geler au moins {0} fois des Pokémon de l'équipe adverse avec Alerte Neige au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9392_001	Alerte Neige (Débutant)
+System_Achievement_Title_9393_001	Alerte Neige (Intermédiaire)
+System_Achievement_Title_9394_001	Alerte Neige (Avancé)
+System_Achievement_Task_Desc_9395_001	Récupérer au moins {0} PV avec Benêt au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9396_001	Benêt (Débutant)
+System_Achievement_Title_9397_001	Benêt (Intermédiaire)
+System_Achievement_Title_9398_001	Benêt (Avancé)
+System_Achievement_Task_Desc_9399_001	Mettre K.O. au moins {0} Pokémon de l'équipe adverse avec [Grm:Qty S="une attaque renforcée" P="des attaques renforcées" ] au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9400_001	Attaques renforcées (Débutant)
+System_Achievement_Title_9401_001	Attaques renforcées (Intermédiaire)
+System_Achievement_Title_9402_001	Attaques renforcées (Avancé)
+System_Achievement_Task_Desc_9403_001	Brûler des Pokémon de l'équipe adverse avec Lance-Flammes puis les toucher avec une attaque de base au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9404_001	Brûlures (Débutant)
+System_Achievement_Title_9405_001	Brûlures (Intermédiaire)
+System_Achievement_Title_9406_001	Brûlures (Avancé)
+System_Achievement_Task_Desc_9407_001	Infliger des dégâts supplémentaires à des Pokémon de l'équipe adverse avec Brasier au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9408_001	Brasier (Débutant)
+System_Achievement_Title_9409_001	Brasier (Intermédiaire)
+System_Achievement_Title_9410_001	Brasier (Avancé)
+System_Achievement_Task_Desc_9411_001	Réduire le délai de récupération de Poursuite ou Poursuite[Grm:nbsp ]+ au moins {0} fois au cours d'une partie en attaquant des Pokémon de l'équipe adverse par derrière avec cette capacité (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9412_001	Poursuite (Débutant)
+System_Achievement_Title_9413_001	Poursuite (Intermédiaire)
+System_Achievement_Title_9414_001	Poursuite (Avancé)
+System_Achievement_Task_Desc_9415_001	Protéger des Pokémon alliés grâce à du coton avec Cotogarde ou Cotogarde[Grm:nbsp ]+ au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9416_001	Cotogarde (Débutant)
+System_Achievement_Title_9417_001	Cotogarde (Intermédiaire)
+System_Achievement_Title_9418_001	Cotogarde (Avancé)
+System_Achievement_Task_Desc_9419_001	Toucher au moins {0} fois des Pokémon de l'équipe adverse avec Éructation ou Éructation[Grm:nbsp ]+ en courant sous l'effet d'Implore ou Implore[Grm:nbsp ]+ au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9420_001	Éructation (Débutant)
+System_Achievement_Title_9421_001	Éructation (Intermédiaire)
+System_Achievement_Title_9422_001	Éructation (Avancé)
+System_Achievement_Task_Desc_9423_001	Réduire le délai de récupération de Châtiment ou Châtiment[Grm:nbsp ]+ au moins {0} fois au cours d'une partie en attaquant avec cette capacité des Pokémon de l'équipe adverse souffrant d'une altération d'état (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9424_001	Châtiment (Débutant)
+System_Achievement_Title_9425_001	Châtiment (Intermédiaire)
+System_Achievement_Title_9426_001	Châtiment (Avancé)
+System_Achievement_Task_Desc_9427_001	Toucher {0} Pokémon de l'équipe adverse avec un seul Tisse Ombre ou Tisse Ombre[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} fois)
+System_Achievement_Title_9428_001	Tisse Ombre (Débutant)
+System_Achievement_Title_9429_001	Tisse Ombre (Intermédiaire)
+System_Achievement_Title_9430_001	Tisse Ombre (Avancé)
+System_Achievement_Task_Desc_9431_001	Mettre K.O. des Pokémon de l'équipe adverse en se déchaînant avec Colère ou Colère[Grm:nbsp ]+ au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9432_001	Colère (Débutant)
+System_Achievement_Title_9433_001	Colère (Intermédiaire)
+System_Achievement_Title_9434_001	Colère (Avancé)
+System_Achievement_Task_Desc_9435_001	Toucher au moins {0} fois des Pokémon de l'équipe adverse avec Giga-Sangsue ou Giga-Sangsue[Grm:nbsp ]+ au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9436_001	Giga-Sangsue (Débutant)
+System_Achievement_Title_9437_001	Giga-Sangsue (Intermédiaire)
+System_Achievement_Title_9438_001	Giga-Sangsue (Avancé)
+System_Achievement_Task_Desc_9439_001	Maintenir un lien créé avec Permugarde ou Permugarde[Grm:nbsp ]+ pendant un total d'au moins {0} secondes au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9440_001	Permugarde (Débutant)
+System_Achievement_Title_9441_001	Permugarde (Intermédiaire)
+System_Achievement_Title_9442_001	Permugarde (Avancé)
+System_Achievement_Task_Desc_9443_001	Endormir au moins {0} Pokémon de l'équipe adverse à la fois avec Berceuse ou Berceuse[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} fois)
+System_Achievement_Title_9444_001	Berceuse (Débutant)
+System_Achievement_Title_9445_001	Berceuse (Intermédiaire)
+System_Achievement_Title_9446_001	Berceuse (Avancé)
+System_Achievement_Task_Desc_9447_001	Réduire le délai de récupération de Prescience ou Prescience[Grm:nbsp ]+ au moins {0} fois au cours d'une partie en touchant des Pokémon de l'équipe adverse avec l'explosion déclenchée par cette capacité (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9448_001	Prescience (Débutant)
+System_Achievement_Title_9449_001	Prescience (Intermédiaire)
+System_Achievement_Title_9450_001	Prescience (Avancé)
+System_Achievement_Task_Desc_9451_001	Repousser au moins {0} Pokémon de l'équipe adverse à la fois avec Hydrocanon ou Hydrocanon[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} fois)
+System_Achievement_Title_9452_001	Hydrocanon (Débutant)
+System_Achievement_Title_9453_001	Hydrocanon (Intermédiaire)
+System_Achievement_Title_9454_001	Hydrocanon (Avancé)
+System_Achievement_Task_Desc_9455_001	Repousser des Pokémon de l'équipe adverse jusqu'à un obstacle avec Plaie Croix ou Plaie Croix[Grm:nbsp ]+ au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9456_001	Plaie Croix (Débutant)
+System_Achievement_Title_9457_001	Plaie Croix (Intermédiaire)
+System_Achievement_Title_9458_001	Plaie Croix (Avancé)
+System_Achievement_Task_Desc_9459_001	Mettre K.O. au moins {0} Pokémon de l'équipe adverse avec Surf ou Surf[Grm:nbsp ]+ au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9460_Common_001	Surf – [Name:PokemonName Idx="1" ] (Débutant)
+System_Achievement_Title_9461_Common_001	Surf – [Name:PokemonName Idx="1" ] (Intermédiaire)
+System_Achievement_Title_9462_Common_001	Surf – [Name:PokemonName Idx="1" ] (Avancé)
+System_Achievement_Task_Desc_9463_001	Infliger un total d'au moins {0} dégât[Grm:Qty P="s" ] au cours d'une partie en touchant des Pokémon de l'équipe adverse à distance avec Mégaphone ou Mégaphone[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9464_001	Mégaphone (Débutant)
+System_Achievement_Title_9465_001	Mégaphone (Intermédiaire)
+System_Achievement_Title_9466_001	Mégaphone (Avancé)
+System_Achievement_Task_Desc_9467_001	Toucher au moins {0} Pokémon de l'équipe adverse à la fois avec Dynamo-Poing ou Dynamo-Poing[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} fois)
+System_Achievement_Title_9468_001	Dynamo-Poing (Débutant)
+System_Achievement_Title_9469_001	Dynamo-Poing (Intermédiaire)
+System_Achievement_Title_9470_001	Dynamo-Poing (Avancé)
+System_Achievement_Task_Desc_9471_001	Attirer au moins {0} Pokémon de l'équipe adverse avec Coup d'Jus ou Coup d'Jus[Grm:nbsp ]+ au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9472_001	Coup d'Jus (Débutant)
+System_Achievement_Title_9473_001	Coup d'Jus (Intermédiaire)
+System_Achievement_Title_9474_001	Coup d'Jus (Avancé)
+System_Achievement_Task_Desc_9475_001	Projeter dans les airs au moins {0} Pokémon de l'équipe adverse à la fois avec Tacle Lourd ou Tacle Lourd[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} fois)
+System_Achievement_Title_9476_001	Tacle Lourd (Débutant)
+System_Achievement_Title_9477_001	Tacle Lourd (Intermédiaire)
+System_Achievement_Title_9478_001	Tacle Lourd (Avancé)
+System_Achievement_Task_Desc_9479_001	Réduire le délai de récupération d'Aéropique, Aéropique[Grm:nbsp ]+, Nitrocharge ou Nitrocharge[Grm:nbsp ]+ {0} fois au cours d'une partie en touchant des Pokémon de l'équipe adverse avec une attaque renforcée après avoir touché une cible avec Rapace ou Rapace[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9480_001	Rapace (Débutant)
+System_Achievement_Title_9481_001	Rapace (Intermédiaire)
+System_Achievement_Title_9482_001	Rapace (Avancé)
+System_Achievement_Task_Desc_9483_001	Réinitialiser le délai de récupération de Vitesse Extrême ou Vitesse Extrême[Grm:nbsp ]+ {0} fois au cours d'une partie en touchant avec cette capacité un Pokémon de l'équipe adverse marqué par Vitesse Extrême (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9484_001	Vitesse Extrême (Débutant)
+System_Achievement_Title_9485_001	Vitesse Extrême (Intermédiaire)
+System_Achievement_Title_9486_001	Vitesse Extrême (Avancé)
+System_Achievement_Task_Desc_9487_001	Mettre K.O. des Pokémon de l'équipe adverse avec Boule Élek ou Boule Élek[Grm:nbsp ]+ un total d'au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9488_001	Boule Élek (Débutant)
+System_Achievement_Title_9489_001	Boule Élek (Intermédiaire)
+System_Achievement_Title_9490_001	Boule Élek (Avancé)
+System_Achievement_Task_Desc_9491_001	Toucher au moins {0} Pokémon de l'équipe adverse avec un seul Triple Axel ou Triple Axel[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} fois)
+System_Achievement_Title_9492_001	Triple Axel (Débutant)
+System_Achievement_Title_9493_001	Triple Axel (Intermédiaire)
+System_Achievement_Title_9494_001	Triple Axel (Avancé)
+System_Achievement_Task_Desc_9495_001	Projeter dans les airs au moins {0} Pokémon de l'équipe adverse à la fois avec Bombe Œuf ou Bombe Œuf[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} fois)
+System_Achievement_Title_9496_001	Bombe Œuf (Débutant)
+System_Achievement_Title_9497_001	Bombe Œuf (Intermédiaire)
+System_Achievement_Title_9498_001	Bombe Œuf (Avancé)
+System_Achievement_Task_Desc_9499_001	Geler au moins {0} fois [Grm:Qty S="un" P="des" ] Pokémon de l'équipe adverse en faisant éclater une stalactite créée avec Chute Glace ou Chute Glace[Grm:nbsp ]+ (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Title_9500_001	Chute Glace (Débutant)
+System_Achievement_Title_9501_001	Chute Glace (Intermédiaire)
+System_Achievement_Title_9502_001	Chute Glace (Avancé)
+System_Achievement_Task_Desc_9503_001	Toucher des Pokémon de l'équipe adverse avec Surf ou Surf[Grm:nbsp ]+ un total d'au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+OpsEvents_Banner_Title_9507_001	L'évènement «[Grm:nbsp ]Tous en scène[Grm:nbsp ]![Grm:nbsp ]» a commencé[Grm:nbsp ]!
+OpsEvents_Banner_Desc_9508_001	Vous pouvez remplir des missions pour obtenir des Holo-costumes[Grm:nbsp ]!
+OpsEvents_Banner_Title_9509_001	L'évènement «[Grm:nbsp ]Retour sur scène[Grm:nbsp ]![Grm:nbsp ]» a commencé[Grm:nbsp ]!
+OpsEvents_Banner_Desc_9510_001	Vous pouvez remplir des missions pour obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_EventCenter_Title_9511_001	Tous en scène[Grm:nbsp ]!
+OpsEvents_EventCenter_Desc_9512_001	Vous pouvez collectionner les chansons pour obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_EventCenter_Title_9513_001	Bonus de connexion musical
+OpsEvents_EventCenter_Desc_9514_001	Connectez-vous pendant la durée de l'évènement et produisez-vous sur scène[Grm:nbsp ]!\nVous pouvez gagner des récompenses si vous livrez une belle performance[Grm:nbsp ]!
+OpsEvents_EventCenter_Title_9515_001	Leçons quotidiennes
+OpsEvents_EventCenter_Desc_9516_001	Vous pouvez remplir les missions quotidiennes pour obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_EventCenter_Title_9517_001	Missions «[Grm:nbsp ]Retour sur scène[Grm:nbsp ]![Grm:nbsp ]»
+OpsEvents_EventCenter_Desc_9518_001	Vous pouvez remplir des missions pour obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_EventCenter_Tips_9519_001	Touchez l'écran pour chanter.
+OpsEvents_EventCenter_Tips_9520_001	<emoji=101> Chanter
+OpsEvents_EventCenter_Tips_Btn_9521_001	Lecture
+OpsEvents_EventCenter_Tips_9522_001	Connectez-vous pour obtenir ceci[Grm:nbsp ]:
+OpsEvents_Item_Name_9523_001	Chanson
+OpsEvents_Item_Desc_9524_001	Vous pouvez collectionner les chansons pour les échanger contre des objets.
+OpsEvents_EventCenter_Title_9525_001	Évènement des œufs
+OpsEvents_EventCenter_Title_9526_001	Bonus de connexion des œufs
+OpsEvents_EventCenter_Title_9527_001	Missions quotidiennes des œufs
+OpsEvents_EventCenter_Title_9528_001	Échange d'œufs
+OpsEvents_EventCenter_Title_9529_001	Missions de soutien pour les parties classées
+OpsEvents_Item_Name_9530_001	Œuf
+OpsEvents_Item_Desc_9531_001	Vous pouvez rassembler des œufs pour les échanger contre des objets.
+System_DailyTask_Tips_9532_001	Il vous reste des missions quotidiennes à remplir[Grm:nbsp ]!
+System_DailyTask_Tips_9533_001	Commencez par remporter votre première victoire du jour[Grm:nbsp ]!
+System_Item_Source_Desc_9542_001	Obtenu en tant que récompense saisonnière
+Pkm_Attack_Desc_9563_001	L'effet de l'attaque de base change lorsque le Pokémon change de forme.
+System_Achievement_Trainner_Info_Desc_9564_001	Récompense de succès
+System_Login_Failed_Tips_9570_001	Dernier ID client utilisé[Grm:nbsp ]: {0}
+Pkm_Skill_Desc_7321_002	Le lanceur crée une forêt maudite. Les Pokémon adverses dans la zone d'effet subissent des dégâts et sont projetés dans les airs. Pendant une courte durée, leur vitesse de déplacement est réduite, et les attaques de base de tous les Pokémon de l'équipe alliée leur infligent davantage de dégâts.\nQuand le lanceur utilise cette capacité Unité, il obtient un bouclier. Plus le nombre de Pokémon de l'équipe adverse touchés par la capacité Unité à ce moment-là est élevé, plus l'effet du bouclier est puissant. Tant que l'effet de bouclier perdure, les effets de soin reçus par le lanceur sont plus efficaces.
+Pkm_SkillDesc_9594_003	Le lanceur attaque en chargeant à une vitesse prodigieuse.\nLes dégâts sont augmentés si le lanceur enchaîne avec une attaque de base immédiatement après avoir utilisé cette capacité.\nSi la capacité touche un Pokémon adverse marqué comme cible de Vitesse Extrême, son délai de récupération est réinitialisé et le lanceur récupère des PV.\nÀ partir du moment où le lanceur apprend cette capacité, les Pokémon adverses à proximité de lui peuvent automatiquement être marqués comme cibles de Vitesse Extrême. Cependant, un même Pokémon adverse ne peut pas être marqué comme cible deux fois d'affilée, car il existe un délai de récupération avant de pouvoir à nouveau marquer le même Pokémon comme cible.
+Pkm_SkillDesc_9596_003	Inflige des dégâts aux Pokémon adverses dans la zone d'effet et augmente les dégâts de Poing Boost lors de sa prochaine utilisation. Les Pokémon adverses ayant subi des dégâts sont marqués comme cibles pour Vitesse Extrême.
+Pkm_SkillDesc_9595_003	Le lanceur attaque plusieurs fois d'affilée en utilisant un os, ce qui inflige des dégâts aux Pokémon adverses, les repousse et les marque comme cibles pour Vitesse Extrême.\nLe lanceur envoie l'os au loin lors de la dernière frappe. S'il utilise la capacité une nouvelle fois, il charge rapidement jusqu'à l'emplacement de l'os et inflige des dégâts aux Pokémon adverses proches.
+Pkm_SkillDesc_9593_002	Les attaques de base de ce Pokémon infligent des dégâts sur la durée. Lorsqu'il évolue, leur portée augmente, et elles infligent des dégâts supplémentaires aux Pokémon adverses brûlés.
+Battle_Map_Help_Desc_9660_001	Des [Name:PokemonName Idx="1" ] apparaissent sur les voies du haut et du bas de l'Arène d'Outremer {0}[Grm:nbsp ]minute[Grm:Qty P="s" ] après le début du combat.\nIls réapparaissent {1} seconde[Grm:Qty P="s" Idx="1" ] après avoir été mis K.O., mais ne reviennent plus une fois qu'[Name:PokemonName Idx="2" ] a fait son apparition.
+Pkm_Skill_Desc_7436_003	Le lanceur brandit un grand bouclier devant lui pendant une courte durée, et obtient ainsi une charge de renforcement. Les Pokémon adverses se trouvant devant le bouclier sont repoussés et le lanceur bénéficie d'un effet de bouclier.\nLorsque le bouclier disparaît, il repousse à nouveau ce qui se trouve devant lui. Si un Pokémon adverse est repoussé ainsi, sa vitesse de déplacement est réduite pendant une courte durée et le lanceur obtient une autre charge de renforcement. \nPar ailleurs, si le lanceur perd tous les PV qu'il avait récupérés avec l'effet du bouclier avant que ce dernier n'ait disparu de lui-même, le bouclier repousse ce qui se trouve devant lui. Le lanceur obtient alors automatiquement une autre charge de renforcement.
+OpsEvents_CDK_Tips_7393_002	1. Les objets que vous obtenez en saisissant un code cadeau vous seront envoyés via le menu «[Grm:nbsp ]Messages[Grm:nbsp ]».\n2. Vous ne pouvez pas avoir plus de {0} messages sauvegardés dans votre messagerie. Lorsque vous dépassez cette limite, le message le plus ancien sera supprimé. Vérifiez donc bien que vous avez de la place dans votre messagerie avant d'échanger un code cadeau.\n3. Veillez à récupérer les cadeaux échangés aussi vite que possible. Le délai pour les récupérer expire au bout de {1} [Grm:Qty S="jour" P="jours" Idx="1" ].\n4. Les codes cadeau ont aussi une durée de validité limitée. Veuillez noter que les codes cadeau ayant expiré ne peuvent plus être utilisés.\n5. La livraison des objets peut prendre jusqu'à {2} heure[Grm:Qty P="s" Idx="2" ] après l'échange. Nous vous prions donc de patienter pendant ce laps de temps.
+Battle_Map_Help_Statium_Desc2_002	Dans l'Arène Outremer, [Name:PokemonName Idx="1" ] apparaît {0} minute[Grm:Qty P="s" ] après le début du combat. Il ne réapparaît plus une fois qu'il a été mis K.O.
+Pkm_Skill_Name_9678_001	Capacité Unité[Grm:nbsp ]: Rayon Incendiaire
+Pkm_Skill_Desc_7428_002	Permet au lanceur d'alterner entre sa Forme Assaut et sa Forme Parade.\nLorsqu'il utilise une capacité d'épée, le lanceur prend sa Forme Assaut, ce qui augmente sa vitesse de déplacement, son Attaque, et la vitesse de ses attaques de base. Lorsqu'il utilise une capacité de bouclier, le lanceur prend sa Forme Parade, ce qui augmente sa Défense et sa Défense Spéciale.
+Pkm_SkillDesc_9167_002	Le lanceur inflige des dégâts en attaquant les Pokémon adverses se trouvant devant lui.\nS'il dispose d'au moins une charge de renforcement, son attaque de base est renforcée. Dans ce cas-là, le lanceur percute les Pokémon adverses, ce qui leur inflige des dégâts et les empêche d'agir pendant une courte durée. Lorsque cette attaque renforcée touche une cible, le lanceur récupère des PV, et le délai de récupération de Lame Sainte ou Griffe Ombre est réduit.\nÀ chaque fois qu'une attaque renforcée est utilisée, une charge de renforcement est consommée.

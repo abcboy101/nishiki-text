@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	Войдите в игру
+Activity_Task_OwnTicket_001	Получите {0} [Grm:Qty_RU S="лицензию" P="лицензии" O="лицензий" ] Unite
+ActivityBase_Rank_Battle_001	Примите участие в рейтинговом матче {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+Activity_Task_WinRank_001	Победите в рейтинговом матче {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+ActivityBase_LiMoTe_Battle_001	Примите участие в стандартной битве на стадионе Ремоут {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+Activity_Task_WinLiMoTe_001	Победите в стандартной битве на стадионе Ремоут {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+Operation_Activity_LiMoTeMVP_001	Станьте самым ценным игроком в стандартной битве на стадионе Ремоут {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+Activity_Task_Questionnaire_Title_001	Обратная связь
+Activity_Base_BGTitle4_001	Подарки за первые 14 дней игры
+Activity_Base_BGTitle4_Banner_001	Подарки за первые 14 дней игры
+Operation_Activity_DailyAnyBattle_001	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] каждый день
+ActivityBase_TaskName2_001	Победите в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ]
+Activity_Office_TaskName_001	Миссии Исследовательского института Эйос
+Activity_BG_Title_001	Настало время битвы Unite!
+ActivityBase_TaskName11_001	Победите в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ]
+ActivityBase_TaskName10_001	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ]
+ActivityBase_TaskName9_001	Забейте в общей сложности {0} [Grm:Qty_RU S="гол" P="гола" O="голов" ]
+ActivityBase_TaskName8_001	Используйте движущиеся дорожки в общей сложности {0} [Grm:Qty_RU S="секунду" P="секунды" O="секунд" ]
+ActivityBase_TaskName6_001	Соберите с земли {0} ед. энергии
+ActivityBase_TaskName5_001	Соберите {0} Ситрус-[Grm:Qty_RU S="Ягоду" P="Ягоды" O="Ягод" ]
+ActivityBase_TaskName4_001	Нокаутируйте в общей сложности {0} [Grm:Qty_RU S="Покемона-противника" P="Покемонов-противников" O="Покемонов-противников" ], скорость передвижения которых увеличена
+OpsEvent_TaskDesc_314_001	Нокаутируйте этого Покемона в общей сложности {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]: [Name:PokemonName Idx="1" ]
+Operation_Activity_BreakScore_001	Заблокируйте в общей сложности {0} [Grm:Qty_RU S="гол" P="гола" O="голов" ]
+Operation_Activity_DefeatPkm_001	Нокаутируйте в общей сложности {0} [Grm:Qty_RU S="Покемона-противника" P="Покемонов-противников" O="Покемонов-противников" ]
+Activity_Avatar_Acquired_001	Получите {0} [Grm:Qty_RU S="модный предмет" P="модных предмета" O="модных предметов" ] Тренера
+Operation_Activity_ScoreAcquired_001	Заработайте в общей сложности {0} [Grm:Qty_RU S="очко" P="очка" O="очков" ]
+ActivityBase_Any_Battle_001	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ]
+Activity_Base_BGTitle3_001	Испытание быстрых битв:\nСтадион Мер
+Activity_Base_BGTitle2_001	Испытание быстрых битв:\nПарк Аурома
+Activity_Base_BGTitle1_001	Испытание быстрых битв:\nШивр-Сити
+Setting_System_OSS_001	Сведения об авторских правах
+Activity_Base_BGTitle5_001	Испытание быстрых битв:\nШивр-Сити
+Activity_Base_BGTitle6_001	Испытание быстрых битв:\nПарк Аурома
+Activity_Base_BGTitle7_001	Испытание быстрых битв:\nСтадион Мер
+OpsEvent_Activity_Title_64_##	Интенсивная боевая подготовка
+OpsEvent_Activity_Title_64_Common_002	Event Missions\nRound [Name:Number Idx="1" ]
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	Миссии рейтинговых матчей
+OpsEvent_TaskDesc_281_##	Используйте {0} [Grm:Qty_RU S="карту" P="карты" O="карт" ] монет Эйос
+OpsEvent_TaskDesc_282_##	Используйте {0} [Grm:Qty_RU S="карту" P="карты" O="карт" ] Боевых Очков
+OpsEvent_TaskDesc_285_##	Победите в {0} [Grm:Qty_RU S="стандартной битве" P="стандартных битвах" O="стандартных битвах" ]
+OpsEvent_TaskDesc_288_##	Победите в {0} [Grm:Qty_RU S="рейтинговом матче" P="рейтинговых матчах" O="рейтинговых матчах" ]
+OpsEvent_TaskDesc_301_##	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] с использованием боевого предмета
+OpsEvent_TaskDesc_302_##	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] с использованием держимого предмета
+OpsEvent_TaskDesc_303_##	Выполните в общей сложности {0} [Grm:Qty_RU S="голевую передачу" P="голевые передачи" O="голевых передач" ]
+OpsEvent_TaskDesc_318_001	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] в роли [Name:PokemonName Idx="1" ]
+OpsEvent_TaskDesc_307_##	Станьте самым ценным игроком {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_TaskDesc_309_##	Заработайте {0} или больше очков в одной битве
+OpsEvent_TaskDesc_320_001	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] с [Name:PokemonName Idx="1" ]
+ActivityBase_Fast_Battle_001	Примите участие в {0} [Grm:Qty_RU S="быстрой битве" P="быстрых битвах" O="быстрых битвах" ]
+Banner_Title_Large_2_001	Доступен боевой пропуск!
+Banner_Title_Large_4_002	Новый ассортимент!
+Banner_Title_Large_6_002	Новая призовая энергия!
+Banner_Title_2_001	Стиль хип-хоп: получен [Name:PokemonName Idx="1" ]
+AvatarSuit_1002000138_Common_001	Ягодный стиль: [Name:PokemonName Idx="1" ]
+Total_Score_Acquired_001	Заработайте в общей сложности {0} [Grm:Qty_RU S="очко" P="очка" O="очков" ]
+NewbieChallenge_FifthDay_Tips_002	Награда 5-го дня — набор [Name:PokemonName Idx="1" ]: аксессуары!
+NewbieChallenge_FourthDay_Tips_002	Награда 4-го дня — набор [Name:PokemonName Idx="1" ]: спина!
+NewbieChallenge_SecondDay_Tips_002	Награда 2-го дня — набор [Name:PokemonName Idx="1" ]: верх!
+NewbieChallenge_SeventhDay_Tips_002	Награда 7-го дня — лицензия Unite для [Name:PokemonName Idx="1" ]!
+NewbieChallenge_SixthDay_Tips_002	Награда 6-го дня — набор [Name:PokemonName Idx="1" ]: обувь!
+NewbieChallenge_ThirdDay_Tips_002	Награда 3-го дня — набор [Name:PokemonName Idx="1" ]: низ!
+Operation_Activity_Daily_Plural_001	Ежедневные миссии
+Banner_PkmStyle_5114_001	Стиль хип-хоп
+Banner_PkmStyle_5115_001	Стиль капитана
+Banner_PkmStyle_5116_001	Героический стиль
+Banner_PkmStyle_5117_001	Стиль пилота
+Banner_PkmStyle_5118_001	Ягодный стиль
+Banner_Title_5199_001	Доступен боевой пропуск!
+OpsEvent_Task_5149_Common_001	В Шивр-Сити победите [Name:PokemonName Idx="1" ] в общей сложности {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_Task_5150_001	В Шивр-Сити нокаутируйте в общей сложности {0} [Grm:Qty_RU S="противника" P="противников" O="противников" ] в зонах смены скорости
+OpsEvent_Task_5151_001	В Шивр-Сити соберите в общей сложности {0} Ситрус-[Grm:Qty_RU S="Ягоду" P="Ягоды" O="Ягод" ]
+OpsEvent_Task_5152_001	В Шивр-Сити соберите с земли {0} ед. энергии
+OpsEvent_Task_5153_Common_001	В парке Аурома победите [Name:PokemonName Idx="1" ] в общей сложности {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_Task_5154_001	В парке Аурома используйте движущиеся дорожки в общей сложности {0} [Grm:Qty_RU S="секунду" P="секунды" O="секунд" ]
+OpsEvent_Task_5155_001	В парке Аурома заработайте в общей сложности {0} [Grm:Qty_RU S="очко" P="очка" O="очков" ]
+OpsEvent_Task_5156_001	В парке Аурома забейте в общей сложности {0} [Grm:Qty_RU S="гол" P="гола" O="голов" ]
+OpsEvent_Task_5157_001	На стадионе Мер примите участие в {0} [Grm:Qty_RU S="быстрой битве" P="быстрых битвах" O="быстрых битвах" ]
+OpsEvent_Task_5158_001	На стадионе Мер победите в {0} [Grm:Qty_RU S="быстрой битве" P="быстрых битвах" O="быстрых битвах" ]
+OpsEvent_Task_5159_001	На стадионе Мер заработайте в общей сложности {0} [Grm:Qty_RU S="очко" P="очка" O="очков" ]
+OpsEvent_Task_5160_001	На стадионе Мер нокаутируйте в общей сложности {0} [Grm:Qty_RU S="Покемона-противника" P="Покемонов-противников" O="Покемонов-противников" ]
+OpsEvent_Task_5161_001	На стадионе Мер выполните в общей сложности {0} [Grm:Qty_RU S="голевую передачу" P="голевые передачи" O="голевых передач" ]
+OpsEvent_Task_5162_001	Забейте в общей сложности {0} [Grm:Qty_RU S="гол" P="гола" O="голов" ]
+OpsEvent_Task_5163_001	Станьте самым ценным игроком в общей сложности {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_Task_5164_001	Нокаутируйте в общей сложности {0} [Grm:Qty_RU S="Покемона-противника" P="Покемонов-противников" O="Покемонов-противников" ]
+OpsEvent_Task_5165_001	Победите [Name:PokemonName Idx="1" ] в стандартных битвах в общей сложности {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_Task_5166_001	Победите [Name:PokemonName Idx="1" ] в рейтинговых матчах в общей сложности {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_Task_5167_001	На стадионе Мер победите [Name:PokemonName Idx="1" ] в общей сложности {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_Task_5171_001	Use the “Gather here!” quick chat message {0} [Grm:Qty S="time" P="times" ]
+Banner_Title_5203_001	Начало нового сезона
+OpsEvent_Task_5204_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a battle item equipped
+OpsEvent_Task_5205_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a held item
+OpsEvent_Task_5206_Common_001	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] как [Name:PokemonName Idx="1" ]
+OpsEvent_Task_5207_001	Станьте самым ценным игроком {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+OpsEvent_Task_5208_001	Соберите с земли {0} ед. энергии
+OpsEvent_Task_5209_001	Заработайте в общей сложности {0} [Grm:Qty_RU S="очко" P="очка" O="очков" ]
+OpsEvent_Task_5213_001	Примите участие в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] как [Name:PokemonName Idx="1" ]
+Banner_Label_Featured_001	Рекомендации
+OpsEvents_RemainTime_001	Следующий сброс через {0}
+OpsEvent_Title_5475_001	Памятный подарок к выпуску
+OpsEvent_TaskName_5476_001	Игра выпущена!
+OpsEvent_TaskName_5477_001	7 дней с момента выпуска!
+OpsEvent_TaskName_5478_001	14 дней с момента выпуска!
+OpsEvent_TaskName_5479_001	30 дней с момента выпуска!

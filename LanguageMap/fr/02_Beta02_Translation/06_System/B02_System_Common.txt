@@ -1,5 +1,4 @@
 Community_Button_Content_001	Club Unité
-Common_AnyToContinue_NS_001	Appuyez sur un bouton pour continuer.
 Friend_Platform_ConnectFriend_NoFriend_002	Aucun compte à ajouter en ami sur {0}
 Friend_Platform_ConnectFriend_Tips_002	En activant l'option «[Grm:nbsp ]Inviter des amis[Grm:nbsp ]», vous pouvez devenir ami avec des joueurs qui utilisent un {0}.\nVoulez-vous l'activer[Grm:nbsp ]?\n\n<color=#fa6414><size=20>Seuls les amis sur {1} seront affichés.</size></color>
 New_Digital_Identity_001	× {0}
@@ -18,6 +17,7 @@ System_Login_Cancelled_Tips_001	Connexion annulée.
 System_Login_Failed_5392_001	Échec de connexion. Veuillez réessayer plus tard.
 System_Login_Failed_5394_001	Échec de connexion (code d'erreur[Grm:nbsp ]: {0}).
 System_UserAgreement_Update_Confirm_001	Les Conditions d'utilisation ont été mises à jour. Veuillez les accepter après les avoir vérifiées.
+System_Download_ResourceType_5522_001	Données audio
 System_Download_ResourceType_5523_001	Téléchargement de données
 System_Error_Tips_5583_001	Vous avez déjà reçu cette récompense.
 Error_Code_2113_001	Version du jeu incompatible. Vous ne pouvez pas rejoindre le salon.
@@ -79,7 +79,6 @@ System_Download_Mobile_Btn_001	Télécharger en utilisant la connexion mobile de
 System_Download_Pause_Btn_001	Interrompre le téléchargement
 System_Download_Reconnect_Tips_001	Connexion instable. Le téléchargement a été interrompu. Voulez-vous vous reconnecter à Internet[Grm:nbsp ]?
 System_Download_Success_Tips_001	Des données graphiques de qualité élevée ont été téléchargées.
-System_Return_Tips_6337_001	Touchez encore une fois pour quitter le jeu.
 System_Chat_Empty_Tips_001	Aucun historique du chat à afficher
 System_Chat_Tips_6340_001	Vous pouvez discuter \navec d'autres joueurs.
 System_Trainner_Info_Empty_Tips_001	Aucune visite à afficher
@@ -96,4 +95,3 @@ BattleSettings_Control_Cursor_Basic_002	Fixe
 NewbieChallenge_FinishBtn_Task_Tips_001	Terminée
 System_AD_Disclaimer_Agree_001	Accepter
 System_AD_Disclaimer_Disagree_001	Refuser
-Announcement_B02_Rel_6583_P1_001	Pokémon[Grm:nbsp ]UNITE a reçu une mise à jour de grande envergure afin de permettre de jouer à la fois sur Nintendo[Grm:nbsp ]Switch et appareils mobiles[Grm:nbsp ]!\nPeu importe l'appareil utilisé, vous pourrez profiter de la même façon des combats Unité.\n\nDe plus, en associant votre compte, vous pourrez utiliser les mêmes données de sauvegarde sur Nintendo[Grm:nbsp ]Switch et sur appareil mobile. Vous pourrez ainsi jouer à Pokémon[Grm:nbsp ]UNITE sur Nintendo[Grm:nbsp ]Switch et appareils mobiles chez vous ou en déplacement[Grm:nbsp ]!\n\nVersion déployée suite à la mise à jour[Grm:nbsp ]:\nVersion 1.2.1.3\n\nContenu de la mise à jour[Grm:nbsp ]:\n・Plus de 5 millions de personnes préinscrites sur la version mobile\nNous offrirons les cadeaux suivants à tous les utilisateurs qui auront joué à la version mobile en guise de récompenses pour la réussite de la campagne de préinscription[Grm:nbsp ]: des tickets Æos, le permis Unité pour Pikachu ainsi que l'Holo-costume Pikachu au festival[Grm:nbsp ]!\nVous pourrez également utiliser les cadeaux obtenus lors de la campagne de préinscription de la version mobile sur la version Nintendo[Grm:nbsp ]Switch si vous associez votre compte.\n\n・Arrivée d'un nouveau Pass de combat[Grm:nbsp ]: «[Grm:nbsp ]Une ombre en apesanteur[Grm:nbsp ]»\nDes objets aux motifs spatiaux font leur apparition dans un ciel brillant et étoilé.\n\n・Ajout d'une nouvelle fonctionnalité[Grm:nbsp ]: les «[Grm:nbsp ]clubs Unité[Grm:nbsp ]»\n\nAutres changements et nouveautés\n・Ajout de missions spéciales permettant d'obtenir le permis Unité pour Zeraora\n・Début d'un nouvel évènement lié aux objets tenus\n・Ajout du «[Grm:nbsp ]guide de combat[Grm:nbsp ]»\n・Ajout officiel d'une nouvelle fonctionnalité[Grm:nbsp ]: «[Grm:nbsp ]regarder une partie[Grm:nbsp ]»\n・Modification de fonctionnalité[Grm:nbsp ]: vous pourrez maintenant distribuer des «[Grm:nbsp ]Bravo ![Grm:nbsp ]» pendant les parties.\n・Ajout d'une nouvelle fonctionnalité sur la version Nintendo[Grm:nbsp ]Switch[Grm:nbsp ]: le «[Grm:nbsp ]mode hors ligne[Grm:nbsp ]»\n・Modification des boutiques\n・Correction de bugs\n・Correction de problèmes liés aux textes du jeu\n・Refonte de l'interface utilisateur\n・Modification de l'apparence de certains articles de mode pour les Dresseurs et Dresseuses

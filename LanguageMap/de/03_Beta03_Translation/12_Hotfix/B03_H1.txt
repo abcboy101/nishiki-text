@@ -4,14 +4,14 @@ Pkm_SkillDesc_6762_001	Jeder dritte Standardangriff wird zu einem verstärkten A
 Pkm_SkillDesc_6763_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff des Typs Wasser oder Elektro. Mit jedem Einsatz eines verstärkten Angriffs wechseln sich diese beiden Typen ab. Getroffenen gegnerischen Pokémon wird Schaden zugefügt und die Aufladezeit sämtlicher Attacken des Anwenders verkürzt sich. Verstärkte Angriffe vom Typ Wasser haben die gleichen Effekte wie bei Dratini, während gegnerische Pokémon, die von verstärkten Angriffen vom Typ Elektro getroffen werden, für kurze Zeit handlungsunfähig werden.
 Pkm_SkillDesc_6764_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff des Typs Wasser, Elektro oder Feuer. Mit jedem Einsatz eines verstärkten Angriffs wechseln sich die drei Typen in dieser Reihenfolge ab. Getroffenen gegnerischen Pokémon wird Schaden zugefügt und die Aufladezeit sämtlicher Attacken des Anwenders verkürzt sich. Verstärkte Angriffe der Typen Wasser oder Elektro haben die gleichen Effekte wie bei Dragonir, während gegnerischen Pokémon, die von verstärkten Angriffen vom Typ Feuer getroffen werden, zusätzlicher Schaden zugefügt wird.
 Pkm_SkillDesc_6765_001	Der Anwender entfacht einen Wirbelsturm in der ausgewählten Richtung. Getroffenen gegnerischen Pokémon wird Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert.
-Pkm_SkillDesc_6766_001	Der Anwender bewegt sich mit tanzenden Bewegungen zur ausgewählten Stelle. Für kurze Zeit werden der Schaden, den er zufügt, sowie sein Bewegungs- und Angriffstempo erhöht. Wenn er dabei ein gegnerisches Pokémon mit einem Standardangriff trifft, wird die Aufladezeit der Attacke verkürzt. Mit jedem Einsatz der Attacke wird der zugefügte Schaden erhöht (bis zu 3-mal).
+Pkm_SkillDesc_6766_001	Der Anwender bewegt sich mit tanzenden Bewegungen zur ausgewählten Stelle. Für kurze Zeit werden der Schaden, den er zufügt, sowie sein Bewegungs- und Standardangriffstempo erhöht. Wenn er dabei ein gegnerisches Pokémon mit einem Standardangriff trifft, wird die Aufladezeit der Attacke verkürzt. Mit jedem Einsatz der Attacke wird der zugefügte Schaden erhöht (bis zu 3-mal).
 Pkm_SkillDesc_6767_001	Verbesserung: Wenn der Anwender die ausgewählte Stelle erreicht und sich in seinem Umkreis gegnerische Pokémon befinden, wird zusätzlich sein Bewegungstempo erhöht.
 Pkm_SkillDesc_6768_001	Der Anwender fliegt zum ausgewählten Pokémon und stößt es weg. Gegnerischen Pokémon innerhalb der Wirkungsfläche wird Schaden zugefügt und sie werden ebenfalls weggestoßen. Außerdem wird das Bewegungstempo getroffener gegnerischer Pokémon für kurze Zeit verringert. Beim Einsatz der Attacke fällt die derzeitige Aufladezeit von Multischuppe weg.
 Pkm_SkillDesc_6769_001	Verbesserung: Falls der Anwender beim Einsatz dieser Attacke unter verringertem Bewegungstempo leidet, wird dieser Effekt aufgehoben.
 Pkm_SkillDesc_6770_001	Der Anwender entfacht heißen Atem in der ausgewählten Richtung. Trifft die Attacke ein gegnerisches Pokémon, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
 Pkm_SkillDesc_6771_001	Der Anwender nimmt ein gegnerisches Pokémon ins Visier und bereitet sich darauf vor, es mit einem Lichtstrahl anzugreifen. Dabei vernichtet er alles, was sich auf dem Boden zwischen ihm und dem Ziel befindet. Wird das gegnerische Pokémon von diesem Lichtstrahl getroffen, erleidet es Schaden. Zusätzlich wird ihm Schaden in Höhe eines bestimmten Anteils seiner maximalen KP zugefügt. Nach Einsatz der Attacke kann der Anwender für kurze Zeit nicht handeln.
 Pkm_SkillDesc_6772_001	Verbesserung: Der vom Anwender erlittene Schaden wird beim Einsatz und während der Vorbereitungszeit dieser Attacke verringert.
-Pkm_SkillDesc_6773_001	Der Anwender stampft wütend auf den Boden und fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu. Außerdem wird der Effekt des zuletzt verwendeten verstärkten Angriffs erneut ausgelöst.\nSolange der Anwender tobt, erfolgen seine Standardangriffe schneller und werden zu verstärkten Angriffen, die nur in Nahkampfreichweite treffen. Wenn der Wutanfall endet, kann der Anwender für kurze Zeit nicht handeln.
+Pkm_SkillDesc_6773_001	Der Anwender stampft wütend auf den Boden und fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu. Außerdem wird der Effekt des zuletzt verwendeten verstärkten Angriffs erneut ausgelöst.\nSolange der Anwender tobt, erfolgen seine Standardangriffe schneller und werden zu verstärkten Angriffen, die in Nahkampfreichweite treffen. Wenn der Wutanfall endet, kann der Anwender für kurze Zeit nicht handeln.
 Pkm_SkillDesc_6774_001	Verbesserung: Wenn der Anwender beim Toben eine Störung erleidet, wird deren Wirkungsdauer verkürzt.
 Pkm_SkillDesc_6775_001	Der Anwender fliegt hoch in die Lüfte und schlägt anschließend zusammen mit Meteoriten auf der ausgewählten Stelle auf. Dadurch wird gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt und sie werden hochgeschleudert. Je weiter die ausgewählte Stelle vom Anwender entfernt ist, desto größer der Anteil der Unite-Attackenleiste, der auf dem Weg dorthin verbraucht wird. Außerdem ist der Anwender während der Wirkungsdauer dieser Attacke immun gegenüber Störungen.
 Pkm_SkillDesc_6776_001	Multischuppe: Effekt ist für die Dauer der Aufladezeit der Fähigkeit nicht verfügbar.
@@ -24,14 +24,47 @@ OpsEvents_Guide_Btn_7123_001	Facebook
 OpsEvents_Guide_Btn_7124_001	YouTube
 System_Settings_Privacy_Option_7411_001	Trainer-Info verbergen
 System_Settings_Privacy_Tips_7412_001	Trainer-Info wird verborgen
+System_Profile_Signature_Category_7481_001	Spielstil
+System_Friends_Invite_Profile_Desc_7482_001	Trainer von {0}
+System_Profile_Signature_Category_7483_001	Kampfstil
+System_Profile_Signature_Category_7485_001	Wesen
+System_Profile_Signature_7487_001	Locker
+System_Profile_Signature_7488_001	Ernst
+System_Profile_Signature_7489_001	Auf Suche nach Freunden
+System_Profile_Signature_7490_001	Sammler
+System_Profile_Signature_7491_001	Offensiv
+System_Profile_Signature_7492_001	Defensiv
+System_Profile_Signature_7493_001	Strategisch
+System_Profile_Signature_7495_001	Mutig
+System_Profile_Signature_7508_001	Froh
+System_Profile_Signature_7509_001	Sanft
+System_Profile_Signature_7510_001	Locker
+System_Profile_Signature_7511_001	Robust
+System_Profile_Signature_7512_001	Still
+System_Profile_Signature_7521_001	Label
+System_Profile_Signature_Title_7522_001	Zugewiesene Labels: {0}
+System_Profile_Signature_Tips_7523_001	Du hast die maximale Anzahl an Labels zugewiesen.
 System_Login_PTCS_Tips_7524_001	Die Authentifizierung für den Zugriff auf dein Pokémon-Trainer-Club-Konto konnte nicht eingeholt werden. Bitte überprüfe den Status deines Pokémon-Trainer-Club-Kontos.
 System_Login_PTCS_Tips_7525_001	Möchtest du das Spiel fortsetzen, ohne ein Pokémon-Trainer-Club-Konto zu nutzen?
 System_Login_PTCS_Tips_Btn_7526_001	Diese Nachricht nicht mehr anzeigen
 System_Login_PTCS_Tips_Btn_7527_001	Nächste Überprüfung
-System_Trainner_Avatar_Tips_7528_001	Du hast Sticker oder einen Rahmen verwendet, die du nicht besitzt.\nMöchtest du die Änderungen verwerfen und das zuletzt gespeicherte Unite-Foto verwenden?
+System_Trainner_Avatar_Tips_7528_001	Du hast ein Deko-Element verwendet, das du nicht besitzt. Möchtest du die Änderungen verwerfen und das zuletzt gespeicherte Unite-Foto verwenden?
 System_Trainner_Avatar_Btn_7529_001	Änderungen verwerfen
 Battle_Guild_Invite_List_7530_001	Spieler online: {0}/{1}
 Battle_Guild_Invite_Tips_7531_001	In einem Team für ein Unite-Crew-Event
+System_Download_Tips_7350_001	Daten werden heruntergeladen...
+System_Download_Tips_7351_001	Diese Daten wurden noch nicht heruntergeladen.
+System_Download_Tips_7535_001	Der Daten-Download wurde nicht abgeschlossen.
+System_Download_Resource_Type_7536_001	Pokémon-Holowear-Daten (in Kämpfen)
+System_Download_Resource_Type_7355_001	Pokémon-Holowear-Daten (außerhalb von Kämpfen)
+System_Download_Resource_Type_7356_001	Bilddaten (außerhalb von Kämpfen)
+System_Download_Resource_Type_7358_001	Bilddaten (in Kämpfen)
+System_Download_Resource_Type_7359_001	Pokémon-Holowear-Hintergründe
+System_Download_Resource_Type_7360_001	Sprachdaten
+System_Download_Resource_Type_7361_001	Daten außerhalb von Kämpfen
+System_Download_Resource_Type_7362_001	Daten der wilden Pokémon
+System_Download_Resource_Type_7363_001	Charakterdaten
+System_Download_Resource_Type_7364_001	Videodaten
 Battle_Invite_Guild_Event_Tips_7548_001	Unite-Crew-Event läuft
 Battle_ServerPerformance_Data_7549_001	Ping: {0} ms
 OpsEvent_Event_Title_5910_002	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
@@ -44,12 +77,15 @@ Battle_Guide_Tips_6989_001	Im zentralen Areal können durch das Besiegen wilder 
 Battle_Guide_Tips_6991_001	Empfohlene Kategorie: [Name:PokemonName Idx="1" ]
 Battle_Guide_Tips_6971_001	(Die empfohlenen Kategorien sind nur ein Vorschlag. Am wichtigsten ist es, dass du dir die grundlegenden Strategien einprägst und dein Pokémon an die Zusammensetzung deines Teams anpasst!)
 Battle_Guide_Title_6854_001	Routen
-Friend_Blacklist_FriendToBlacklist_PromptContent_002	{0} ist mit dir befreundet. Möchtest du diesen Spieler trotzdem blockieren?
-Chat_Block_Prompt_Text_002	Möchtest du {0} blockieren?
-Mail_TextTitle_10_002	Erneutes Senden von ausstehenden Belohnungen
+Friend_Blacklist_FriendToBlacklist_PromptContent_002	{0} ist mit dir befreundet. Möchtest du diesen Spieler trotzdem blockieren?\n\n<color=#fa6414><size=20>Solange du den Spieler blockierst, kannst du keine seiner Freundschaftsanfragen sehen oder annehmen.</size></color>
+Chat_Block_Prompt_Text_002	Möchtest du {0} blockieren?\n\n<color=#fa6414><size=20>Solange du den Spieler blockierst, kannst du keine seiner Freundschaftsanfragen sehen oder annehmen.</size></color>
+Mail_TextTitle_10_002	Erneutes Senden von nicht angenommenen Belohnungen
 System_Email_Valid_Days_7581_001	Läuft in {0} [Grm:Qty S="Tag" P="Tagen" ] ab
+System_Email_Valid_ManyDays_8161_001	Läuft in 99 Tagen oder mehr ab
 System_Email_Valid_Hours_7582_001	Läuft in {0} [Grm:Qty S="Stunde" P="Stunden" ] ab
 System_Email_Valid_Mins_7583_001	Läuft in {0} [Grm:Qty S="Minute" P="Minuten" ] ab
 OpsEvents_Task_Progress_7631_001	Heute erhalten: {0}/{1}
+OpsEvents_Title_8068_001	Punkte-Herausforderung
+OpsEvents_Desc_8069_001	Wenn du während dieses Events die erforderliche Gesamtpunktzahl eines Tages erreichst, kannst du die Belohnungen für diesen Tag erhalten. Du kannst Punkte in Rangkämpfen, Normalen Kämpfen und Schnellen Kämpfen sammeln (CPU-Matches sind ausgeschlossen).
+OpsEvents_Task_Status_Btn_001	Nicht begonnen
 RankInfoWgt_ScoreReason3_002	♦-Verlustschutz: −{0}
-Announcement_Template_Hotfix_8805_001	Zeitpunkt des Updates:\n20.12.2021 um 07:00 Uhr\n\nVersion nach Durchführung des Updates:\nVersion 1.3.1.7\n\nInhalt des Updates:\n・Fehlerbehebungen\n・Funktionsänderungen\n・Textkorrekturen\n\nFalls das Update nicht erfolgt ist, starte das Spiel bitte neu, um es durchzuführen.\n\n\nUm Unite-Kämpfe ausgeglichener zu gestalten, wurden einige Statuswerte und Attacken angepasst.\n\nÄnderungen:\n・Bisaflor: Blättertanz\nEffekt auf den Anwender wurde geschwächt\n・Bisaflor: Solarstrahl\nAufladezeit wurde verkürzt\n・Bisaflor: Matschbombe\nReichweite wurde vergrößert\n・Bisaflor: Unite-Attacke: Pflanzenwut\nFolgende Werte wurden angepasst:\nWirkungsfläche\n\n・Knuddeluff: Unite-Attacke: Sternengesang\nSchild, der durch die Attacke gewährt wird, wurde geschwächt\nWirkungsdauer des Effekts auf den Anwender wurde verkürzt\n\n・Zeraora: Funkensprung\nZugefügter Schaden wurde verringert\n・Zeraora: Stromstoß\nFehlerbehebungen\n\n・Guardevoir: Mondgewalt\nAufladezeit wurde verlängert\nAttacke wurde geschwächt\n・Guardevoir: Psychoschock\nZugefügter Schaden wurde verringert\n・Guardevoir: Seher\nFehlerbehebungen\n\n・Cottomi: Grasmixer\nZugefügter Schaden wurde verringert\n・Cottomi: Baumwollsaat\nZugefügter Schaden wurde erhöht\nAufladezeit wurde verkürzt\nWirkungsdauer des Effekts auf gegnerische Pokémon wurde verlängert\nEffekt auf gegnerische Pokémon wurde gestärkt\nEffekt auf den Anwender wurde gestärkt\n\n・Castellith: verstärkter Angriff\nZugefügter Schaden wurde erhöht\n\n・Fruyal: Dreifach-Axel\nEffekt auf den Anwender wurde geschwächt\n\n・Lahmus: Dösigkeit\nÄnderung zu Das Pokémon speichert verlorene KP für kurze Zeit. Wenn es ein gegnerisches Pokémon mit einer Attacke trifft, nutzt es diesen Speicher, um einen Teil seiner KP zu regenerieren. Außerdem wird die Spezial-Verteidigung des Gegners für kurze Zeit verringert.\nStatuswerte wurden erhöht\n・Lahmus: Siedewasser\nZugefügter Schaden wurde erhöht\nEffekt auf den Anwender wurde gestärkt\nEffekt auf gegnerische Pokémon wurde gestärkt\n・Lahmus: Amnesie+\nÄnderung zu Verbesserung: Die Spezial-Verteidigung des Anwenders wird erhöht.\n\n・Silvarro: Schattenfessel\nAufladezeit wurde verkürzt\n・Silvarro: Blättersturm\nAufladezeit wurde verkürzt\nReichweite wurde vergrößert\nEffekt auf gegnerische Pokémon wurde gestärkt\nZugefügter Schaden wurde erhöht\n・Silvarro: Blattwerk\nZugefügter Schaden wurde erhöht\n\n・Liberlo: Feuerfeger+\nEffekt auf den Anwender wurde gestärkt\n・Liberlo: Offenlegung\nAufladezeit wurde verkürzt\n\n・Pikachu: Donnerschock\nZugefügter Schaden wurde erhöht\n・Pikachu: Volttackle\nZugefügter Schaden wurde erhöht\n・Pikachu: Unite-Attacke: Blitzgewitter\nLadegeschwindigkeit der Unite-Attackenleiste wurde erhöht\n\n・Feelinara: Schallwelle\nFehlerbehebungen\n\n・Remota-Stadion: Krebscorps\nFehlerbehebungen

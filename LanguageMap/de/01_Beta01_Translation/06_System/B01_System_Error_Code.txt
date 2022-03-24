@@ -30,7 +30,7 @@ HeroSelection_ErrTips_1040_001	Du hast diese Route bereits ausgewählt.
 Error_Code_3001_001	Zeitüberschreitung bei der Ranglistensuche. Bitte versuche es später erneut.
 Prize_Has_Acclaimed_001	Du hast diese Belohnung bereits erhalten.
 Shop_Pay_NotEnough_001	Unzureichende Zahlungsmittel.
-Friend_AddFriend_SentAgain_001	Du hast diesem Trainer bereits eine Freundschaftsanfrage gesendet.
+Friend_AddFriend_SentAgain_001	Du hast diesem Trainer bereits eine Freundschaftsanfrage gesandt.
 Friend_AddFriend_SelfFull_001	Deine Freundesliste ist voll.
 Login_WrongSN_Tips_001	Dieses Konto ist bereits auf einem anderen Gerät angemeldet.
 Shop_Item_Owned_Tips_001	Du besitzt dieses Item bereits.
@@ -111,7 +111,7 @@ Friend_InviteToRoom_13011_001	Du kannst momentan nicht um Teilnahme bitten.
 Friend_InviteToRoom_UnableAddedRoom_001	Du kannst momentan keine anderen Trainer hinzufügen.
 Shop_Item_SelectFirst_001	Ein Fehler ist aufgetreten. Bitte wähle die Items erneut aus.
 MatchRoom_ErrTips_ChgposWait_001	Bitte warte auf eine Antwort des anderen Trainers.
-RoomTip_BecomeMaster_001	Du hast die Teamleitung übernommen.
+RoomTip_BecomeMaster_001	Du hast die Team-Leitung übernommen.
 Profile_Defeat_001	Niederlage
 Error_Code_2204_001	Dieser Trainer nimmt gerade an einem Kampf teil.
 Error_Code_2205_001	Du befindest dich bereits in einer Lobby.
@@ -155,8 +155,8 @@ Lobby_NetworkError_ReConnect_OverForGoSplash	Ein Netzwerkfehler ist aufgetreten.
 Observe_Error_Ended_001	Dieser Kampf ist vorbei, aber du kannst anderen Kämpfen zuschauen.
 Observe_Error_Full_001	Die maximale Zuschauerzahl wurde überschritten.
 Error_Code_13019_##	Du kannst keine weiteren Spieler blockieren.
-Error_Code_2164_001	Deine derzeitige Verbindung ist instabil, weshalb empfohlen wird, deine Netzwerkumgebung zu ändern. Möchtest du trotzdem mit der Spielersuche fortfahren?
-Error_Code_2165_001	Die Netzwerkumgebung mindestens eines Team-Mitglieds ist instabil. Möchtest du trotzdem mit der Spielersuche fortfahren?
+Error_Code_2164_001	Deine derzeitige Verbindung ist instabil, weshalb empfohlen wird,\ndeine Netzwerkumgebung zu ändern.\nMöchtest du trotzdem mit der Spielersuche fortfahren?
+Error_Code_2165_001	Die Netzwerkumgebung mindestens eines Team-Mitglieds ist instabil.\nMöchtest du trotzdem mit der Spielersuche fortfahren?
 Error_Code_2166_002	Kartenwechsel in: {0}
 ErrorCode_13008_002	Diese Freundschaftsanfrage konnte nicht angenommen werden.
 OutSideBag_FullToEmail_Tips_001	In deiner Itembox ist nicht genügend Platz. Fehlende Items wurden dir per Nachricht zugesandt.

@@ -52,7 +52,7 @@ Banner_Title_Large_2_001	Consigue un pase de combate
 Banner_Title_Large_4_002	Novedad
 Banner_Title_Large_6_002	Novedad en los energipremios
 Banner_Title_2_001	¡Has obtenido a [Name:PokemonName Idx="1" ] Hiphopero!
-AvatarSuit_1002000138_001	[Name:PokemonName Idx="1" ] Baya
+AvatarSuit_1002000138_Common_001	[Name:PokemonName Idx="1" ] Baya
 Total_Score_Acquired_001	Anota {0} puntos
 NewbieChallenge_FifthDay_Tips_002	¡La recompensa del día 5 es el accesorio del conjunto [Name:PokemonName Idx="1" ]!
 NewbieChallenge_FourthDay_Tips_002	¡La recompensa del día 4 es la parte para la espalda del conjunto [Name:PokemonName Idx="1" ]!
@@ -69,7 +69,7 @@ Banner_PkmStyle_5118_001	Baya
 Banner_Title_5199_001	Consigue un pase de combate
 OpsEvent_Task_5149_Common_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ] en Ciudad Álgida
 OpsEvent_Task_5150_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] en las velozonas de Ciudad Álgida
-OpsEvent_Task_5151_001	Recoge {0} Baya[Grm:Qty P="s" ] Zidra en Ciudad Álgida
+OpsEvent_Task_5151_001	Consume {0} Baya[Grm:Qty P="s" ] Zidra en Ciudad Álgida
 OpsEvent_Task_5152_001	Reúne energía sin dueño por valor de {0} puntos en Ciudad Álgida
 OpsEvent_Task_5153_Common_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ] en el Parque Aural
 OpsEvent_Task_5154_001	Usa las cintas transportadoras del Parque Aural {0}[Grm:nbsp ]s

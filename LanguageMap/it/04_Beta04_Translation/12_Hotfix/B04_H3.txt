@@ -1,0 +1,185 @@
+Pkm_AvatarName_8882_001	Stile chic
+Avatar_Suit_Name_7612_001	Set chic
+Avatar_Suit_Name_7613_001	Set avorio
+Avatar_Frame_Desc_8864_001	Inclusa con Stile archeologo ([Name:PokemonName Idx="1" ])\n
+System_BattlePass_Task_Confirm_9380_001	Vuoi aggiornare le missioni giornaliere?
+System_BattlePass_Task_Confirm_Tips_9381_001	Le missioni giornaliere sono state aggiornate.
+Pkm_SkillName_8164_001	Metalpesante
+Pkm_SkillName_8165_001	Concentrazione
+Pkm_SkillName_8166_001	Cannonflash
+Pkm_SkillName_8167_001	Dragopulsar
+Pkm_SkillName_8168_001	Ferrartigli
+Pkm_SkillName_8169_001	Codadrago
+Pkm_SkillName_8171_001	Cannonflash[Grm:nbsp ]+
+Pkm_SkillName_8172_001	Dragopulsar[Grm:nbsp ]+
+Pkm_SkillName_8173_001	Codadrago[Grm:nbsp ]+
+Pkm_SkillDesc_8175_001	Annulla per una volta l'effetto di lancio in aria o di respinta. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.\n
+Pkm_SkillDesc_8176_001	Effetto Metalpesante: l'effetto non si attiva durante il tempo di ricarica dell'abilità.\n
+Pkm_SkillDesc_8177_001	Il Pokémon lancia un raggio laser dalla bocca che infligge danni agli avversari colpiti. Ogni terzo attacco base diventa un attacco potenziato che produce un laser più lungo, infliggendo ingenti danni a tutti gli avversari colpiti.
+Pkm_SkillDesc_8178_001	Riduce per un po' i danni subiti. Se l'attacco base successivo va a segno, infligge danni aggiuntivi (fino a un massimo di tre volte).
+Pkm_SkillDesc_8179_001	Il Pokémon squarcia il terreno verso la direzione selezionata, infliggendo danni agli avversari nell'area d'effetto e riducendone la velocità di movimento per un po'. Dopodiché, per un breve periodo di tempo, se il Pokémon usa un attacco base o un attacco potenziato, concentra tutta la luce del suo corpo e la rilascia in un raggio laser di portata più lunga, che infligge danni a tutti gli avversari colpiti. I danni inflitti dagli attacchi potenziati sono più ingenti di quelli inflitti dagli attacchi base e inoltre riducono la velocità di movimento per un po'.
+Pkm_SkillDesc_8180_001	Potenziata: per un po' rende incapaci di agire gli avversari che si trovano dove il terreno viene squarciato.
+Pkm_SkillDesc_8181_001	Dopo aver accumulato forza, il Pokémon infligge danni agli avversari nell'area d'effetto. La sua velocità di movimento diminuisce mentre accumula forza, ma più a lungo lo fa, più aumentano i danni inflitti e l'ampiezza dell'area d'effetto. Dopo aver imparato questa mossa, ogni volta che il Pokémon infligge dei danni agli avversari, questi ultimi vengono contrassegnati con un marcatore danni. Colpendoli con Dragopulsar, gli infligge danni aggiuntivi in base al numero di marcatori, che spariscono subito dopo; se li manda KO, il tempo di ricarica di questa mossa si riduce e i tre attacchi base successivi infliggono danni aggiuntivi, riducendo ulteriormente il tempo di ricarica di questa mossa se vanno a segno.
+Pkm_SkillDesc_8182_001	Potenziata: chi la usa recupera PS se manda KO i Pokémon della squadra avversaria con questa mossa.
+Pkm_SkillDesc_8183_001	Il Pokémon attacca con i suoi duri artigli. Se la mossa va a segno, infligge danni agli avversari e ne riduce la velocità di movimento per un po'. Dopo l'utilizzo della mossa, l'attacco base successivo diventa un attacco potenziato.
+Pkm_SkillDesc_8184_001	Il Pokémon respinge gli avversari e retrocede leggermente per il contraccolpo. Dopo l'utilizzo della mossa, l'attacco base successivo diventa un attacco potenziato. Ha un massimo di due utilizzi.
+Pkm_SkillDesc_8185_001	Potenziata: se va a segno, infligge danni aggiuntivi agli avversari.
+Pkm_SkillDesc_8186_001	Il Pokémon scaglia una roccia e fa levitare i suoi frammenti nella zona indicata, infliggendo danni continui agli avversari nell'area d'effetto e riducendone la velocità di movimento per un po'. Se la roccia colpisce un avversario prima di raggiungere la zona indicata, l'area d'effetto si svilupperà attorno a quell'avversario. Se gli avversari subiscono danni un certo numero di volte, non potranno muoversi per un po'. Dopo l'utilizzo della mossa, l'attacco base successivo diventa un attacco potenziato. Ha un massimo di due utilizzi.
+Pkm_SkillDesc_8187_001	Potenziata: aumenta il numero di utilizzi massimi della mossa.
+Pkm_SkillDesc_8188_001	Il Pokémon lancia un raggio laser tutt'intorno in direzione del suolo. Se colpisce gli avversari, gli infligge danni, mentre il Pokémon stesso viene protetto da uno scudo e vede il proprio Attacco aumentare per un po'. Più avversari colpisce, più l'effetto scudo viene potenziato e più l'Attacco aumenta. Dopo aver lanciato il raggio laser, gli avversari nell'area d'effetto subiscono ulteriori danni. Il terreno percorso dal raggio laser continua a bruciare e gli avversari che entrano in contatto con il cerchio di fiamme subiscono danni e vedono ridotta la velocità di movimento per un po'.
+System_Achievement_Task_Desc_9391_001	Congela i Pokémon della squadra avversaria con Scendineve almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9392_001	Esordiente Scendineve
+System_Achievement_Title_9393_001	Specialista Scendineve
+System_Achievement_Title_9394_001	Master Scendineve
+System_Achievement_Task_Desc_9395_001	Recupera almeno {0} PS con Indifferenza in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9396_001	Esordiente Indifferenza
+System_Achievement_Title_9397_001	Specialista Indifferenza
+System_Achievement_Title_9398_001	Master Indifferenza
+System_Achievement_Task_Desc_9399_001	Manda KO con un attacco potenziato almeno {0} Pokémon della squadra avversaria in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9400_001	Esordiente attacchi potenziati
+System_Achievement_Title_9401_001	Specialista attacchi potenziati
+System_Achievement_Title_9402_001	Master attacchi potenziati
+System_Achievement_Task_Desc_9403_001	Scotta i Pokémon della squadra avversaria almeno {0} volt[Grm:Qty S="a" P="e" ] con Lanciafiamme e poi colpiscili con attacchi base in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9404_001	Esordiente scottature
+System_Achievement_Title_9405_001	Specialista scottature
+System_Achievement_Title_9406_001	Master scottature
+System_Achievement_Task_Desc_9407_001	Infliggi danni aggiuntivi ai Pokémon della squadra avversaria con Aiutofuoco almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9408_001	Esordiente Aiutofuoco
+System_Achievement_Title_9409_001	Specialista Aiutofuoco
+System_Achievement_Title_9410_001	Master Aiutofuoco
+System_Achievement_Task_Desc_9411_001	Attacca i Pokémon della squadra avversaria alle spalle con Inseguimento o Inseguimento[Grm:nbsp ]+ e riduci il tempo di ricarica della mossa almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9412_001	Esordiente Inseguimento
+System_Achievement_Title_9413_001	Specialista Inseguimento
+System_Achievement_Title_9414_001	Master Inseguimento
+System_Achievement_Task_Desc_9415_001	Proteggi gli alleati almeno {0} volt[Grm:Qty S="a" P="e" ] con Cotonscudo o Cotonscudo[Grm:nbsp ]+ in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9416_001	Esordiente Cotonscudo
+System_Achievement_Title_9417_001	Specialista Cotonscudo
+System_Achievement_Title_9418_001	Master Cotonscudo
+System_Achievement_Task_Desc_9419_001	Colpisci almeno {0} volt[Grm:Qty S="a" P="e" ] i Pokémon della squadra avversaria con Rutto o Rutto[Grm:nbsp ]+ mentre corri sotto l'effetto di Supplica o Supplica[Grm:nbsp ]+ in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9420_001	Esordiente Rutto
+System_Achievement_Title_9421_001	Specialista Rutto
+System_Achievement_Title_9422_001	Master Rutto
+System_Achievement_Task_Desc_9423_001	Attacca con Sciagura o Sciagura[Grm:nbsp ]+ i Pokémon della squadra avversaria affetti da problemi di stato e riduci il tempo di ricarica della mossa almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9424_001	Esordiente Sciagura
+System_Achievement_Title_9425_001	Specialista Sciagura
+System_Achievement_Title_9426_001	Master Sciagura
+System_Achievement_Task_Desc_9427_001	Colpisci {0} Pokémon della squadra avversaria usando una sola volta Cucitura d'Ombra o Cucitura d'Ombra[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9428_001	Esordiente Cucitura d'Ombra
+System_Achievement_Title_9429_001	Specialista Cucitura d'Ombra
+System_Achievement_Title_9430_001	Master Cucitura d'Ombra
+System_Achievement_Task_Desc_9431_001	Manda KO i Pokémon della squadra avversaria almeno {0} volt[Grm:Qty S="a" P="e" ] sotto l'effetto della furia scatenata da Oltraggio o Oltraggio[Grm:nbsp ]+ in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9432_001	Esordiente Oltraggio
+System_Achievement_Title_9433_001	Specialista Oltraggio
+System_Achievement_Title_9434_001	Master Oltraggio
+System_Achievement_Task_Desc_9435_001	Colpisci almeno {0} volt[Grm:Qty S="a" P="e" ] i Pokémon della squadra avversaria con Gigassorbimento o Gigassorbimento[Grm:nbsp ]+ in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9436_001	Esordiente Gigassorbimento
+System_Achievement_Title_9437_001	Specialista Gigassorbimento
+System_Achievement_Title_9438_001	Master Gigassorbimento
+System_Achievement_Task_Desc_9439_001	Mantieni un legame creato tramite Barattoscudo o Barattoscudo[Grm:nbsp ]+ per almeno {0} second[Grm:Qty S="o" P="i" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9440_001	Esordiente Barattoscudo
+System_Achievement_Title_9441_001	Specialista Barattoscudo
+System_Achievement_Title_9442_001	Master Barattoscudo
+System_Achievement_Task_Desc_9443_001	Addormenta almeno {0} Pokémon della squadra avversaria allo stesso tempo con Canto o Canto[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9444_001	Esordiente Canto
+System_Achievement_Title_9445_001	Specialista Canto
+System_Achievement_Title_9446_001	Master Canto
+System_Achievement_Task_Desc_9447_001	Colpisci i Pokémon della squadra avversaria con l'esplosione causata da Divinazione o Divinazione[Grm:nbsp ]+ e riduci il tempo di ricarica della mossa almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9448_001	Esordiente Divinazione
+System_Achievement_Title_9449_001	Specialista Divinazione
+System_Achievement_Title_9450_001	Master Divinazione
+System_Achievement_Task_Desc_9451_001	Respingi allo stesso tempo almeno {0} Pokémon della squadra avversaria con Idropompa o Idropompa[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9452_001	Esordiente Idropompa
+System_Achievement_Title_9453_001	Specialista Idropompa
+System_Achievement_Title_9454_001	Master Idropompa
+System_Achievement_Task_Desc_9455_001	Respingi dei Pokémon della squadra avversaria contro un ostacolo con Forbice X o Forbice X[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9456_001	Esordiente Forbice X
+System_Achievement_Title_9457_001	Specialista Forbice X
+System_Achievement_Title_9458_001	Master Forbice X
+System_Achievement_Task_Desc_9459_001	Manda KO almeno {0} Pokémon della squadra avversaria con Surf o Surf[Grm:nbsp ]+ in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9460_Common_001	Esordiente Surf ([Name:PokemonName Idx="1" ])
+System_Achievement_Title_9461_Common_001	Specialista Surf ([Name:PokemonName Idx="1" ])
+System_Achievement_Title_9462_Common_001	Master Surf ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_9463_001	Colpisci i Pokémon della squadra avversaria da lontano con Granvoce o Granvoce[Grm:nbsp ]+ e infliggi almeno {0} danni in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9464_001	Esordiente Granvoce
+System_Achievement_Title_9465_001	Specialista Granvoce
+System_Achievement_Title_9466_001	Master Granvoce
+System_Achievement_Task_Desc_9467_001	Colpisci allo stesso tempo almeno {0} Pokémon della squadra avversaria con Dinamipugno o Dinamipugno[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9468_001	Esordiente Dinamipugno
+System_Achievement_Title_9469_001	Specialista Dinamipugno
+System_Achievement_Title_9470_001	Master Dinamipugno
+System_Achievement_Task_Desc_9471_001	Attira almeno {0} Pokémon della squadra avversaria con Scarica o Scarica[Grm:nbsp ]+ in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9472_001	Esordiente Scarica
+System_Achievement_Title_9473_001	Specialista Scarica
+System_Achievement_Title_9474_001	Master Scarica
+System_Achievement_Task_Desc_9475_001	Lancia in aria allo stesso tempo almeno {0} Pokémon della squadra avversaria con Pesobomba o Pesobomba[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9476_001	Esordiente Pesobomba
+System_Achievement_Title_9477_001	Specialista Pesobomba
+System_Achievement_Title_9478_001	Master Pesobomba
+System_Achievement_Task_Desc_9479_001	Colpisci i Pokémon della squadra avversaria con Baldeali o Baldeali[Grm:nbsp ]+ e usa su di loro un attacco potenziato per ridurre il tempo di ricarica di Aeroassalto, Aeroassalto[Grm:nbsp ]+, Nitrocarica o Nitrocarica[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9480_001	Esordiente Baldeali
+System_Achievement_Title_9481_001	Specialista Baldeali
+System_Achievement_Title_9482_001	Master Baldeali
+System_Achievement_Task_Desc_9483_001	Colpisci i Pokémon della squadra avversaria designati come bersaglio con Extrarapido o Extrarapido[Grm:nbsp ]+ e azzera il tempo di ricarica della mossa almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9484_001	Esordiente Extrarapido
+System_Achievement_Title_9485_001	Specialista Extrarapido
+System_Achievement_Title_9486_001	Master Extrarapido
+System_Achievement_Task_Desc_9487_001	Manda KO i Pokémon della squadra avversaria con Energisfera o Energisfera[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9488_001	Esordiente Energisfera
+System_Achievement_Title_9489_001	Specialista Energisfera
+System_Achievement_Title_9490_001	Master Energisfera
+System_Achievement_Task_Desc_9491_001	Colpisci almeno {0} Pokémon della squadra avversaria usando solo una volta Triplo Axel o Triplo Axel[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9492_001	Esordiente Triplo Axel
+System_Achievement_Title_9493_001	Specialista Triplo Axel
+System_Achievement_Title_9494_001	Master Triplo Axel
+System_Achievement_Task_Desc_9495_001	Lancia in aria allo stesso tempo almeno {0} Pokémon della squadra avversaria con Uovobomba o Uovobomba[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9496_001	Esordiente Uovobomba
+System_Achievement_Title_9497_001	Specialista Uovobomba
+System_Achievement_Title_9498_001	Master Uovobomba
+System_Achievement_Task_Desc_9499_001	Congela i Pokémon della squadra avversaria distruggendo le stalattiti fatte cadere con Scagliagelo o Scagliagelo[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Title_9500_001	Esordiente Scagliagelo
+System_Achievement_Title_9501_001	Specialista Scagliagelo
+System_Achievement_Title_9502_001	Master Scagliagelo
+System_Achievement_Task_Desc_9503_001	Colpisci i Pokémon della squadra avversaria con Surf o Surf[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+OpsEvents_Banner_Title_9507_001	È iniziato l'evento "Si alzi il sipario"!
+OpsEvents_Banner_Desc_9508_001	Puoi completare le missioni per ottenere degli Holowear!
+OpsEvents_Banner_Title_9509_001	È iniziato l'evento "Ritorno in scena"!
+OpsEvents_Banner_Desc_9510_001	Puoi completare le missioni per ottenere delle ricompense!
+OpsEvents_EventCenter_Title_9511_001	Si alzi il sipario
+OpsEvents_EventCenter_Desc_9512_001	Puoi collezionare le chiavi musicali per ottenere delle ricompense!
+OpsEvents_EventCenter_Title_9513_001	Bonus di accesso musicale
+OpsEvents_EventCenter_Desc_9514_001	Puoi effettuare l'accesso durante l'evento ed esibirti in un'esecuzione musicale. Puoi ricevere delle ricompense se la performance ne è all'altezza!
+OpsEvents_EventCenter_Title_9515_001	Lezioni quotidiane
+OpsEvents_EventCenter_Desc_9516_001	Puoi completare le missioni giornaliere e ottenere delle ricompense!
+OpsEvents_EventCenter_Title_9517_001	Missioni "Ritorno in scena"
+OpsEvents_EventCenter_Desc_9518_001	Puoi completare le missioni e ottenere delle ricompense!
+OpsEvents_EventCenter_Tips_9519_001	Tocca per l'esibizione
+OpsEvents_EventCenter_Tips_9520_001	<emoji=101> Esibizione
+OpsEvents_EventCenter_Tips_Btn_9521_001	Riproduci
+OpsEvents_EventCenter_Tips_9522_001	Effettua l'accesso e ottieni:
+OpsEvents_Item_Name_9523_001	Chiavi musicali
+OpsEvents_Item_Desc_9524_001	Puoi collezionare le chiavi musicali e scambiarle con delle ricompense.
+OpsEvents_EventCenter_Title_9525_001	Evento delle uova
+OpsEvents_EventCenter_Title_9526_001	Bonus di accesso delle uova
+OpsEvents_EventCenter_Title_9527_001	Missioni giornaliere delle uova
+OpsEvents_EventCenter_Title_9528_001	Scambio uova
+OpsEvents_EventCenter_Title_9529_001	Missioni di sostegno per le lotte competitive
+OpsEvents_Item_Name_9530_001	Uovo
+OpsEvents_Item_Desc_9531_001	Puoi raccogliere le uova e scambiarle con delle ricompense.
+System_DailyTask_Tips_9532_001	Ci sono delle missioni giornaliere non ancora completate!
+System_DailyTask_Tips_9533_001	Cominciamo con una prima vittoria per oggi!
+System_Item_Source_Desc_9542_001	Come ricompensa stagionale
+Pkm_Attack_Desc_9563_001	Gli effetti degli attacchi base differiscono se il Pokémon cambia forma.
+System_Achievement_Trainner_Info_Desc_9564_001	Tramite traguardi
+System_Login_Failed_Tips_9570_001	ID supporto usato in precedenza: {0}
+Pkm_Skill_Desc_7321_002	Il Pokémon crea una foresta maledetta che infligge danni agli avversari nell'area d'effetto, li lancia in aria e ne riduce la velocità di movimento per un po'. Se la mossa va a segno colpendo un avversario, per un po' tutti i Pokémon della squadra alleata gli infliggono danni addizionali con i loro attacchi base.\nUsando questa mossa Unite, il Pokémon viene protetto da uno scudo. Se colpisce i Pokémon della squadra avversaria, l'effetto scudo si potenzia in base ai colpi mandati a segno. Finché questo scudo è attivo, gli effetti che fanno recuperare PS al Pokémon sono più efficaci.
+Pkm_SkillDesc_9594_003	Il Pokémon carica gli avversari a una velocità incredibile. Se subito dopo aver sferrato questa mossa usa un attacco base, infligge più danni. Inoltre, se la mossa colpisce un avversario designato come obiettivo, il tempo di ricarica si azzera e il Pokémon recupera PS. Dopo che il Pokémon ha appreso questa mossa, gli avversari vicini possono essere automaticamente designati come obiettivi. Tuttavia, deve passare un po' di tempo prima che lo stesso avversario venga designato di nuovo, in quanto non è possibile farlo due volte di fila.
+Pkm_SkillDesc_9596_003	Il Pokémon infligge danni agli avversari nell'area d'effetto. Utilizzando Extrarapido su un avversario colpito, si attiverà il suo effetto speciale. Il prossimo utilizzo di Crescipugno dopo questa mossa Unite infligge più danni.
+Pkm_SkillDesc_9595_003	Il Pokémon brandisce un osso con cui scatena una raffica di colpi sugli avversari, infliggendogli danni, respingendoli e designandoli come obiettivo di Extrarapido. Con l'ultimo colpo lancia l'osso lontano; usando la mossa una seconda volta, il Pokémon si precipita dove si trova l'osso e infligge danni agli avversari nei dintorni.
+Pkm_SkillDesc_9593_002	Infligge danni continui. Quando il Pokémon si evolve, la portata dei suoi attacchi base aumenta. Se colpisce un avversario affetto da scottatura, infligge danni aggiuntivi.
+Battle_Map_Help_Desc_9660_001	Allo Stadio Mare, [Name:PokemonName Idx="1" ] appare {0} minut[Grm:Qty S="o" P="i" ] dopo l'inizio della lotta, lungo il percorso superiore o lungo il percorso inferiore. Se mandato KO, riapparirà {1} second[Grm:Qty S="o" P="i" Idx="1" ] dopo, ma [Name:PokemonName Idx="3" ] scomparirà dopo la comparsa di [Name:PokemonName Idx="2" ].
+Pkm_Skill_Desc_7436_003	Il Pokémon fa comparire per un po' un grande scudo che gli fa guadagnare un contatore potenza e lo protegge con un effetto scudo, respingendo inoltre gli avversari davanti a sé. Quando lo scudo sparisce, il Pokémon effettua una nuova respinta davanti a sé, e se questa va a segno, guadagna un altro contatore potenza e riduce per un po' la velocità di movimento dell'avversario respinto. Inoltre, anche se il Pokémon perde tutti i PS ottenuti con l'effetto scudo prima che questo sparisca, effettua ugualmente una respinta davanti a sé, guadagnando un altro contatore potenza incondizionatamente.
+OpsEvents_CDK_Tips_7393_002	1. Gli strumenti ottenuti inserendo il codice regalo ti verranno inviati tramite messaggio.\n2. Puoi conservare un massimo di {0} messaggi. Se superi il numero massimo, il messaggio più vecchio verrà cancellato. Assicurati di avere abbastanza spazio nei messaggi prima di effettuare lo scambio.\n3. Ritira i regali il più presto possibile: saranno disponibili solo per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ] dalla ricezione del messaggio.\n4. Attenzione: anche i codici regalo hanno una durata e una volta scaduti non possono più essere utilizzati.\n5. Dopo aver effettuato lo scambio, potrebb[Grm:Qty S="e" P="ero" Idx="2" ] volerci {2} or[Grm:Qty S="a" P="e" Idx="2" ] prima che i regali vengano inviati.
+Battle_Map_Help_Statium_Desc2_002	Allo Stadio Mare, [Name:PokemonName Idx="1" ] appare {0} minut[Grm:Qty S="o" P="i" ] dopo l'inizio della lotta. Se mandato KO, non riapparirà più.
+Pkm_Skill_Name_9678_001	Mossa Unite: Duraldisastro
+Pkm_Skill_Desc_7428_002	Il Pokémon può passare dalla Forma Spada alla Forma Scudo e viceversa.\nSferrando mosse che utilizzano la spada assume la Forma Spada; in questa forma, la sua velocità di movimento e il suo Attacco aumentano, e i suoi attacchi base diventano più veloci. Sferrando mosse che utilizzano lo scudo, invece, il Pokémon assume la Forma Scudo, che ne aumenta la Difesa e la Difesa Speciale.
+Pkm_SkillDesc_9167_002	Il Pokémon attacca gli avversari di fronte a sé, infliggendogli danni. Se ha almeno un contatore potenza, l'attacco base diventa un attacco potenziato: il Pokémon si lancia contro gli avversari, infliggendogli danni e rendendoli incapaci di agire per un po'. Se va a segno, questo attacco fa recuperare PS al Pokémon e riduce il tempo di ricarica di Spadasolenne e Ombrartigli. Quando il Pokémon sferra un attacco potenziato, viene rimosso un contatore potenza.

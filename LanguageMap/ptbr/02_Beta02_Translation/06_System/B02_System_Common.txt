@@ -1,0 +1,97 @@
+Community_Button_Content_001	Unite Squad
+Friend_Platform_ConnectFriend_NoFriend_002	Nenhum amigo de {0} para adicionar.
+Friend_Platform_ConnectFriend_Tips_002	Ativar a opção Convidar amigos lhe permitirá fazer amizade com jogadores que usam {0}.\nAtivar a opção Convidar amigos?\n\n<color=#fa6414><size=20>Apenas amigos de {1} serão exibidos.</size></color>
+New_Digital_Identity_001	×{0}
+Offline_Tips_SinglePlayerMode_Btn_001	Sair do jogo?
+Purchase_Disabled_Tips_001	Você não pode usar este recurso no momento.
+Share_Facebook_001	Compartilhar no Facebook
+System_Chat_Invoice_001	[System] Alguns jogadores não podem ver este texto.
+Questionnaire_Description	Receba cupons Aeos e moedas Aeos.
+System_Download_Tips_5181_001	Você não está conectado[Grm:Gen F="a" ] ao Wi-Fi. É recomendada uma conexão de Wi-Fi para fazer downloads.
+System_Common_Download_Btn_001	Download
+Energy_ResetWeekly_CountDown_001	Energia semanal\nredefinida em:
+SinglePlayerMode_Exit_Confirm_001	Desativar modo off-line?
+System_Common_OpenID_Tips_5289_001	Copiado.
+System_Advertisement_Title_001	Uso de dados
+System_Login_Cancelled_Tips_001	Início de sessão cancelado.
+System_Login_Failed_5392_001	Falha ao iniciar sessão. Tente mais tarde.
+System_Login_Failed_5394_001	Falha ao iniciar sessão. (Código de erro: {0})
+System_UserAgreement_Update_Confirm_001	Os Termos de Uso foram atualizados. Revise e aceite os novos termos.
+System_Download_ResourceType_5522_001	Dados de áudio
+System_Download_ResourceType_5523_001	Download de dados
+System_Error_Tips_5583_001	Você já resgatou esta recompensa.
+Error_Code_2113_001	A versão do jogo não corresponde. Não é possível entrar no lobby.
+AppStore_Communication_Error_Tips_001	Ocorreu um erro durante a comunicação com a App Store. No momento, talvez você não consiga resgatar ou comprar gemas Aeos.
+GooglePlay_Communication_Error_Tips_001	Ocorreu um erro durante a comunicação com o Google Play. No momento, talvez você não consiga resgatar ou comprar gemas Aeos.
+Item_Currency_Desc_6137_001	Moedas Aeos obtidas em batalhas desta semana: {0}/{1}
+Item_Use_Confirmation_6138_001	Usar {0}?
+Item_Currency_Tips_6139_001	Limite de moedas Aeos redefinido em {0}
+Item_Currency_Tips_6140_001	Multiplica por {1} o número de moedas Aeos ganhas após as batalhas por {0} [Grm:Qty S="dias" P="dias" ].
+Item_Use_Tips_6141_001	Não é possível usar {0}.
+Item_Use_Tips_6142_001	Você atingiu o limite semanal de moedas Aeos ganhas em batalhas.
+NewbieChallenge_FinishBtn_Tips_PLural_002	Concluído
+System_Download_Tips_6119_001	Os dados que ainda não foram baixados podem ser baixados no menu principal.
+System_Download_Tips_6121_001	Espaço de armazenamento insuficiente no seu dispositivo. Libere espaço no seu dispositivo e tente baixar novamente.
+System_Download_Tips_6122_001	Espaço livre suficiente no armazenamento do seu dispositivo. Você pode retomar o download.
+System_Download_Tips_6123_001	Aproximadamente {0} MB de dados precisam ser baixados para jogar o jogo com gráficos de alta qualidade. Deseja baixar esses dados?
+System_Download_Tips_6124_001	<color=#fa6414>O status do download pode ser verificado no canto inferior esquerdo do menu principal.</color>
+System_Download_Tips_6125_001	Não mostrar de novo até o próximo início de sessão
+System_Download_Tips_6126_001	Conexão com o Wi-Fi estabelecida.\nOs dados serão baixados automaticamente. ({0}[Grm:nbsp ]MB restante[Grm:Qty P="s" ].)
+System_Download_Tips_6127_001	A sua conexão Wi-Fi caiu. O download foi pausado, mas {0}[Grm:nbsp ]MB ainda [Grm:Qty S="deve ser baixado" P="devem ser baixados" ]. Usar os dados móveis do seu dispositivo para continuar o download?
+System_Download_Tips_6128_001	Você não está conectado ao Wi-Fi. Usar os dados móveis do seu dispositivo para fazer o download? Dados restantes para download: {0} MB
+System_Download_ResourceType_6147_001	Dados do sistema
+System_Download_Resource_Tips_6154_001	Os seguintes itens serão baixados um por um em ordem.
+System_Download_Resource_Tips_6155_001	Baixando dados. Tente mais tarde.
+System_Download_Resource_Tips_6156_001	<size=36>{0}[Grm:nbsp ]MB</size> restante[Grm:Qty P="s" ]
+System_Download_Resource_StopBtn_001	Cancelar download
+System_Download_Resource_WaitBtn_001	OK
+System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} MB</color>
+System_Download_Resource_Tips_6176_001	Download concluído. Hora de começar a jogar!
+System_Download_Resource_Tips_6177_001	Cancelar o download?
+System_Download_Resource_Type_6178_001	Dados de gráficos de alta qualidade
+System_Download_Resource_Tips_6179_001	(Os downloads pausados podem ser retomados no menu de configurações.)
+System_Download_Resource_Tips_6180_001	Notificação
+System_Download_Resource_Tips_6181_001	Espaço de armazenamento insuficiente no seu dispositivo. Libere espaço no seu dispositivo antes de fazer o download de {0}.
+FriendSys_SendFinish_002	Pedido de amizade enviado
+System_Settings_Option_6186_001	Ocultar os nomes de Treinadores de outros jogadores assim que a organização de partida for concluída
+System_Settings_Option_6187_001	Ocultar ID do lobby
+System_Settings_Tips_6188_001	ID do lobby oculta
+System_Setttings_Volume_Try_Btn_001	Verificar volume
+Login_CreateGuestBtn_Text_001	Criar conta
+Login_RelateAccoutBtn_Text_001	Transferir acesso aos dados
+Login_GameDataCheck_Text_001	Transferir o acesso aos seguintes dados salvos para continuar jogando?\nNome de Treinador[Grm:Gen F="a" ]: {0}\nNível: {1}
+Login_GameDataCheck_Text_Male_001	Transferir o acesso aos seguintes dados salvos para continuar jogando?\nNome de Treinador[Grm:Gen F="a" ]: {0}\nNível: {1}
+Login_GameDataCheck_Text_Female_001	Transferir o acesso aos seguintes dados salvos para continuar jogando?\nNome de Treinador[Grm:Gen F="a" ]: {0}\nNível: {1}
+System_Settings_Title_6315_001	Informação da batalha
+System_Settings_Name_Option_6316_001	Mostrar o nome de Treinador[Grm:Gen F="a" ] sobre a barra de PS
+EntryCard_Amount_Limit_Tips_6136_001	Adesivos: 
+Login_FixBtn_Text_001	Limpar o cache? Após esta operação, o jogo será reiniciado e os dados serão baixados novamente.\n\nObs: os dados salvos não serão excluídos.
+System_Common_Btn_Quit_001	Sair
+System_Common_Btn_Ignore_Quit_001	Sair sem salvar
+System_Common_Btn_Continue_001	Continue editando
+System_Download_Status_Finished_001	Download concluído
+System_Download_Option_6326_001	Permitir downloads de dados adicionais
+System_Download_Tips_6327_001	Atualização automática de dados de gráficos de alta qualidade
+System_Download_Tips_6329_001	Para jogar com gráficos de alta qualidade, primeiro você deve concluir o download dos dados do sistema e, em seguida, escolher baixar os dados de gráficos de alta qualidade no menu de configurações.
+System_Download_Reconnect_Btn_001	Reconectar agora
+System_Download_Later_Btn_001	Tentar depois
+System_Download_Mobile_Btn_001	Baixar usando dados móveis do dispositivo
+System_Download_Pause_Btn_001	Pausar download
+System_Download_Reconnect_Tips_001	Download interrompido devido à conexão de rede instável. Reconectar-se à internet?
+System_Download_Success_Tips_001	Dados de gráficos de alta qualidade baixados.
+System_Chat_Empty_Tips_001	Nenhum histórico de bate-papo encontrado.
+System_Chat_Tips_6340_001	Você pode conversar com outros jogadores.
+System_Trainner_Info_Empty_Tips_001	Nenhuma visualização
+System_Battle_Prep_Tips_6342_001	Rota não escolhida.
+System_Battle_Prep_Tips_6343_001	Nenhum Pokémon encontrado.
+System_Permission_Access_Tips_6345_001	A permissão para acessar as fotos, vídeos e arquivos do seu dispositivo é necessária para usar a função de compartilhamento em Pokémon[Grm:nbsp ]UNITE.
+System_Permission_Access_Tips_6346_001	Negar permissão para acessar fotos, vídeos e arquivos do seu dispositivo impedirá o uso da função de compartilhamento do jogo. Se desejar usar a função de compartilhamento depois de negar a permissão de acesso, você deve, primeiro, conceder permissão de acesso nas configurações do seu dispositivo.
+System_Permission_Access_Tips_6347_001	Conceda permissão de acesso a Pokémon[Grm:nbsp ]UNITE nas configurações do seu dispositivo.
+Trainner_Profile_Male_001	Informação de Treinador
+Trainner_Profile_Female_001	Informação de Treinador
+System_Help_Title34_Male_001	Informação de Treinador
+System_Help_Title34_Female_001	Informação de Treinador
+BattleSettings_Control_Cursor_Basic_002	Posição fixa
+NewbieChallenge_FinishBtn_Task_Tips_001	Concluído
+System_AD_Disclaimer_Agree_001	Eu concordo
+System_AD_Disclaimer_Disagree_001	Eu não concordo

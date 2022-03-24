@@ -8,7 +8,7 @@ OpsEvent_Calendar_5816_001	Samedi
 OpsEvent_Calendar_Name_001	Calendrier\nd'évènements
 OpsEvent_Collect_Tips_5882_001	Durée limitée
 OpsEvent_Countdown_End_5818_001	Disponible pendant {0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h
-OpsEvent_Countdown_Start_5817_001	Disponible dans {0} [Grm:nbsp ]j, {1}[Grm:nbsp ]h
+OpsEvent_Countdown_Start_5817_001	Disponible dans {0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h
 OpsEvent_Event_Title_5910_001	Permis Unité à volonté[Grm:nbsp ]: pour parties normales et parties rapides[Grm:nbsp ]!
 OpsEvent_Event_Title_5910_002	Permis Unité à volonté[Grm:nbsp ]: pour parties normales et parties rapides[Grm:nbsp ]!
 OpsEvent_EventName_5809_001	Évènement spécial
@@ -29,13 +29,14 @@ OpsEvent_Reward_Name_5890_001	Cadeau
 OpsEvent_Reward_Tips_5894_001	Vous pouvez choisir {0} cadeau[Grm:Qty P="x" ] parmi les suivants.
 OpsEvent_Rewards_Note_6115_001	Disponible[Grm:nbsp ]: 
 OpsEvent_Rewards_Note_6116_001	Vous pouvez choisir {0} cadeau[Grm:Qty P="x" ] parmi les suivants.
-OpsEvent_Share_Tips_5899_001	Utilisez la fonction «[Grm:nbsp ]Partager[Grm:nbsp ]» pour obtenir une récompense [Grm:nbsp ]! (Une fois.)
+OpsEvent_Share_Tips_5899_001	Utilisez la fonction «[Grm:nbsp ]Partager[Grm:nbsp ]» pour obtenir une récompense[Grm:nbsp ]! (Une fois.)
 OpsEvent_Stage2_Tips_5902_001	Vous pouvez échanger les flocons de neige restants contre des Tickets Æos[Grm:nbsp ]!
 OpsEvent_Status_Tips_5820_001	L'évènement n'a pas encore commencé.
 OpsEvent_SubTitle_5889_001	Cadeaux spéciaux
 OpsEvent_TaskDesc_5678_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un écart d'au moins {1} [Grm:Qty S="point" P="points" Idx="1" ]
 OpsEvent_TaskDesc_5679_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon différents
 OpsEvent_TaskDesc_5680_001	Lancer {0} [Grm:Qty S="partie normale" P="parties normales" ] avec des Pokémon de rôles différents
+OpsEvent_TaskDesc_5681_001	Marquer un total de {0} [Grm:Qty S="panier" P="paniers" ] avec au moins {1} Pokémon [Grm:Qty S="allié" P="alliés" Idx="1" ] sur l'objectif en même temps que vous
 OpsEvent_TaskDesc_5682_001	Utiliser une capacité Unité {0} fois
 OpsEvent_TaskDesc_5683_001	Inviter un ami dans votre équipe {0} fois
 OpsEvent_TaskDesc_5684_001	Utiliser le chat rapide dans un salon {0} fois
@@ -75,6 +76,7 @@ OpsEvents_ItemDesc_6259_001	Le Pokémon se sert du vent pour avancer rapidement 
 OpsEvents_Item_Skill_Effect_6261_001	Augmente la vitesse de fonte.
 OpsEvents_ItemName_6262_001	Cadeau
 OpsEvents_ItemName_6263_001	Gros cadeau
+Banner_Title_5665_001	[Name:PokemonName Idx="1" ] samouraï
 OpsEvents_Title_6216_001	Défi de score total
 OpsEvents_Title_6218_001	Cadeaux spéciaux
 OpsEvents_Title_6219_001	Missions quotidiennes musicales
@@ -94,6 +96,12 @@ AvatarSuit_Name_6489_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: 
 AvatarSuit_Name_6490_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: bas
 AvatarSuit_Name_6491_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: accessoire (divers)
 AvatarSuit_Name_6492_001	Tenue «[Grm:nbsp ]sur son 31[Grm:nbsp ]»[Grm:nbsp ]: chaussures
+AvatarSuit_Name_6493_001	Tenue punk
+AvatarSuit_Name_6494_001	Tenue punk[Grm:nbsp ]: accessoire (tête)
+AvatarSuit_Name_6495_001	Tenue punk[Grm:nbsp ]: haut
+AvatarSuit_Name_6496_001	Tenue punk[Grm:nbsp ]: bas
+AvatarSuit_Name_6497_001	Tenue punk[Grm:nbsp ]: chaussettes
+AvatarSuit_Name_6498_001	Tenue punk[Grm:nbsp ]: chaussures
 AvatarSuit_Name_6499_001	Tenue de rock
 AvatarSuit_Name_6500_001	Tenue de rock[Grm:nbsp ]: haut
 AvatarSuit_Name_6501_001	Tenue de rock[Grm:nbsp ]: bas
@@ -124,11 +132,11 @@ AvatarSuit_Name_6528_001	Bonnet rouge festif
 AvatarSuit_Name_6529_001	Chaussettes festives
 AvatarSuit_Name_6530_001	Gants rouges festifs
 AvatarSuit_Name_6531_Common_001	Bonnet ([Name:PokemonName Idx="1" ])
-Banner_Title_6561_001	sportif
+Banner_Title_6561_001	Style sportif
 Banner_Title_6563_001	Les fêtes à Æos[Grm:nbsp ]!
-Banner_Title_6565_001	en smoking
-Banner_Title_6566_001	cuisinier
-Banner_Title_6568_001	électricien
+Banner_Title_6565_001	Style smoking
+Banner_Title_6566_001	Style cuisinier
+Banner_Title_6568_001	Style électricien
 Banner_Desc_6571_001	[Name:PokemonName Idx="1" ] festif\n[Name:PokemonName Idx="2" ] gâteau
 Banner_Desc_6572_001	[Name:PokemonName Idx="1" ] musical\n[Name:PokemonName Idx="2" ] musical
 Banner_Desc_6573_001	[Name:PokemonName Idx="1" ] en smoking\n[Name:PokemonName Idx="2" ] en smoking\n[Name:PokemonName Idx="3" ] en smoking
@@ -142,7 +150,7 @@ Banner_ItemDesc_6595_001	[Name:PokemonName Idx="1" ] cuisinier\nTenue de cuisine
 OpsEvents_Amount_Tips_6625_001	Nombre[Grm:nbsp ]
 OpsEvent_Name_6624_001	Missions quotidiennes
 EventCenter_EventDesc_6041_001	En participant à des Combats Unité, vous pouvez rassembler des flocons de neige. Ils permettent de dévoiler les parties cachées des silhouettes présentes sur la photo[Grm:nbsp ]! Des récompenses sont également disponibles. C'est l'occasion de se donner à fond[Grm:nbsp ]! Rassemblez de nombreux flocons de neige et complétez la photo[Grm:nbsp ]!\n\nLe nombre de flocons de neige que vous pouvez obtenir dépend de la carte et du type de partie que vous lancez[Grm:nbsp ]:\n・dans «[Grm:nbsp ]Bataille de boules de neige à Pergéliville[Grm:nbsp ]![Grm:nbsp ]»[Grm:nbsp ]: {0}\n・à Pergéliville, dans l'Arène Outremer et au Jardin des Senteurs[Grm:nbsp ]: {1}\n・en partie normale[Grm:nbsp ]: {2}\n・en partie classée[Grm:nbsp ]: {3}\nVous pouvez obtenir jusqu'à {4} [Grm:Qty S="flocon" P="flocons" Idx="4" ] de neige par jour.
-Banner_Title_7043_001	festif
+Banner_Title_7043_001	Style festif
 System_Shop_TagName_7044_001	Populaires
 System_Shop_TagName_7045_001	Offres
 System_Shop_TagName_7046_001	Limités

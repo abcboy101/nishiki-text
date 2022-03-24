@@ -1,0 +1,152 @@
+Pkm_Skill_Desc_7441_001	當地圖分為我方區域和對方區域時，會隨機在位於對方區域的樹果底下生成洞，將該樹果傳送至[Name:PokemonName Idx="1" ]的前方。對方區域內沒有樹果時，若地圖上有掉落的億奧斯能量，則會將億奧斯能量傳送至胡帕所在之處。\n發動後在對方區域內沒有樹果可傳送時，會縮短這個特性下次的等待時間。
+Pkm_Skill_Desc_7442_001	第三次普通攻擊為強化普通攻擊，會向對方寶可夢發射光線並造成傷害。\n變為解放胡帕時，每次普通攻擊會向自身周圍最多兩隻的對方寶可夢發射光線並造成傷害。
+Pkm_Skill_Desc_7443_001	對指定範圍內的對方寶可夢造成傷害，並使其在短時間內無法動彈。
+Pkm_Skill_Desc_7444_001	在原地生成圓環，移動到指定的寶可夢所在的位置。\n移動到目的地後對附近的對方寶可夢造成傷害，並將其擊退。接著放出兩團詭異的火焰，對命中的對方寶可夢造成傷害，並在短時間內降低其移動速度。\n這個招式可在一定時間內連續使用兩次。使用第二次後，能回到最初生成圓環的地點。使用招式的期間內若有被「戲法」連結的我方寶可夢在附近，則該寶可夢也能移動到最初生成圓環的地點。該寶可夢還會在移動後回復部分HP。
+Pkm_Skill_Desc_7445_001	強化內容：使用招式後的短時間內會進入守住狀態。
+Pkm_Skill_Desc_7446_001	朝前方施放影子團，對接觸到的對方寶可夢造成傷害，並在短時間內降低其移動速度和特防。\n若在影子命中對方寶可夢後的一定時間內以招式或強化普通攻擊命中該寶可夢，將追加一次傷害，並使其在短時間內無法動彈。\n在使用招式的期間內，若附近有以「戲法」連結的我方寶可夢，則還會從該寶可夢的位置朝相同對手施放一個影子團。
+Pkm_Skill_Desc_7447_001	強化內容：影子在消失前會先迸裂。被迸裂的影子接觸到的對方寶可夢會受到與接觸到影子團的對方寶可夢相同的影響。
+Pkm_Skill_Desc_7448_001	朝指定方向施放念力，對最先接觸的對方寶可夢造成傷害。\n念力會追隨該對方寶可夢，並在一定時間後引發爆炸。對爆炸範圍內的對方寶可夢造成傷害，並在短時間內降低其移動速度。
+Pkm_Skill_Desc_7449_001	在指定地點生成大型圓環，對範圍內的對方寶可夢造成傷害。\n一定時間後，胡帕自身和處於範圍內的我方寶可夢會被送回開始點，並在短時間內提高移動速度。在開始點等待一段時間就會開始回復HP，但也能用移動返回圓環所在的位置。\n若我方仍保有前得分區，則可指定在該處生成圓環。在上路或下路的前得分區放置圓環後，另一側分路的前得分區也會開啟圓環，使胡帕自身和我方寶可夢能移動。移動後會在短時間內提高移動速度，但需經過一定的等待時間才能再次移動。前得分區已被破壞時可利用中得分區代替，但這個招式無法對後得分區使用。
+Pkm_Skill_Desc_7450_001	強化內容：圓環附近的我方寶可夢朝圓環移動時，會提高其移動速度。
+Pkm_Skill_Desc_7451_001	用圓環與一隻我方寶可夢相連結。連結的雙方皆會在短時間內提高移動速度，並獲得護盾效果。若胡帕使出「暗影球」或普通攻擊，另一端的圓環也會放出相同的招式或攻擊。\n這個招式用於胡帕自身時，也能使自身在短時間內提高移動速度並獲得護盾效果，且「暗影球」造成的傷害會增加。
+Pkm_Skill_Desc_7452_001	強化內容：以圓環連結的我方寶可夢對對方寶可夢造成傷害時，該我方寶可夢會回復HP。
+Pkm_Skill_Desc_7453_001	在短時間內變為解放[Name:PokemonName Idx="1" ]。提高HP上限，並在指定好的地點生成圓環。每隻我方寶可夢皆能移動至該圓環的地點一次。\n成為解放[Name:PokemonName Idx="2" ]的期間內，[Name:PokemonName Idx="3" ]使用的招式會變為「異次元猛攻」和「幻象光線」。\n在解放[Name:PokemonName Idx="4" ]的形態下無法得分和發動特性。
+Pkm_Skill_Desc_7454_001	讓手臂出現在指定的空間內，發動激烈的攻擊。對範圍內的對方寶可夢造成傷害，並使其在短時間內無法動彈。
+Pkm_Skill_Desc_7455_001	朝前方發射光線進行橫掃式的攻擊，命中對方寶可夢時會對其造成傷害。自身在使用招式的期間內不會被妨礙。
+Pkm_Skill_Desc_7456_001	異次元洞產生的效果：\n在等待時間內無法移動。
+System_Achievements_Desc_8071_001	累計{1}次連續打倒{0}隻對方寶可夢
+System_Achievements_Desc_8072_001	在剩餘HP為{0}％以下的狀態，累計打倒{1}隻對方寶可夢
+System_Achievements_Desc_8073_001	在1場對戰中獲得{0}分以上
+System_Achievements_Desc_8074_001	累計打斷{0}次得分
+System_Achievements_Desc_8075_001	累計對[Name:PokemonName Idx="1" ]造成{0}次致命傷害
+System_Achievements_Desc_8076_001	在因[Name:PokemonName Idx="1" ]而發生故障的得分區累計獲得{0}分以上
+System_Achievements_Desc_8077_001	累計拾取文柚果或沙鱗果共{0}個
+System_Achievements_Desc_8078_001	累計和隊友一起打倒[Name:PokemonName Idx="1" ]{0}次
+System_Achievements_Desc_8079_001	累計使用超級彈跳裝置擊飛{0}隻對方寶可夢
+System_Achievements_Desc_8081_001	和好友組隊贏得{0}場對戰
+System_Achievements_Desc_8082_001	在對戰結束後的結算畫面獲得{0}個讚
+System_Achievements_Desc_8083_001	參加集結社團活動並獲得{0}套貼紙
+System_Achievements_Desc_8084_001	獲得{0}件訓練家時裝
+System_Achievements_Desc_8085_001	將{0}個持有物強化至{1}級
+System_Achievements_Desc_8086_001	獲得{0}張集結參賽證
+System_Achievements_Desc_8087_001	訓練家等級到達{0}級
+System_Achievements_Name_8089_001	3連打倒的新手
+System_Achievements_Name_8090_001	4連打倒的新手
+System_Achievements_Name_8091_001	5連打倒的新手
+System_Achievements_Name_8092_001	反擊新手
+System_Achievements_Name_8093_001	得分新手
+System_Achievements_Name_8094_001	得分區守門新手
+System_Achievements_Name_8095_001	新手級終結者
+System_Achievements_Name_8096_001	高速得分新手
+System_Achievements_Name_8097_001	大食客
+System_Achievements_Name_8098_001	[Name:PokemonName Idx="1" ]KO新手
+System_Achievements_Name_8099_001	彈跳攻擊新手
+System_Achievements_Name_8100_001	億奧斯的新面孔
+System_Achievements_Name_8101_001	合作無間
+System_Achievements_Name_8102_001	人見人愛
+System_Achievements_Name_8103_001	貼紙愛好者
+System_Achievements_Name_8104_001	流行新鮮人
+System_Achievements_Name_8105_001	持有物愛好者
+System_Achievements_Name_8106_001	參賽證愛好者
+System_Achievements_Name_8107_001	新手訓練家
+System_Achievements_Name_8108_001	MVP新手
+System_Achievements_Name_8109_001	3連打倒的專家
+System_Achievements_Name_8110_001	4連打倒的專家
+System_Achievements_Name_8111_001	5連打倒的專家
+System_Achievements_Name_8112_001	反擊專家
+System_Achievements_Name_8113_001	得分專家
+System_Achievements_Name_8114_001	得分區守門好手
+System_Achievements_Name_8115_001	專家級終結者
+System_Achievements_Name_8116_001	高速得分專家
+System_Achievements_Name_8117_001	大胃王
+System_Achievements_Name_8118_001	[Name:PokemonName Idx="1" ]KO專家
+System_Achievements_Name_8119_001	彈跳攻擊專家
+System_Achievements_Name_8120_001	億奧斯的大名人
+System_Achievements_Name_8121_001	團結一心
+System_Achievements_Name_8122_001	當紅寵兒
+System_Achievements_Name_8123_001	貼紙收藏家
+System_Achievements_Name_8124_001	穿搭行家
+System_Achievements_Name_8125_001	持有物博士
+System_Achievements_Name_8126_001	參賽證收藏家
+System_Achievements_Name_8127_001	中堅訓練家
+System_Achievements_Name_8128_001	MVP專家
+System_Achievements_Name_8129_001	3連打倒的大師
+System_Achievements_Name_8130_001	4連打倒的大師
+System_Achievements_Name_8131_001	5連打倒的大師
+System_Achievements_Name_8132_001	反擊大師
+System_Achievements_Name_8133_001	得分大師
+System_Achievements_Name_8134_001	得分區守門老手
+System_Achievements_Name_8135_001	大師級終結者
+System_Achievements_Name_8136_001	高速得分大師
+System_Achievements_Name_8137_001	無底胃
+System_Achievements_Name_8138_001	[Name:PokemonName Idx="1" ]KO大師
+System_Achievements_Name_8139_001	彈跳攻擊大師
+System_Achievements_Name_8140_001	億奧斯的萬人迷
+System_Achievements_Name_8141_001	團隊之寶
+System_Achievements_Name_8142_001	風雲人物
+System_Achievements_Name_8143_001	貼紙狂熱迷
+System_Achievements_Name_8144_001	時尚教主
+System_Achievements_Name_8145_001	持有物狂熱迷
+System_Achievements_Name_8146_001	參賽證狂熱迷
+System_Achievements_Name_8147_001	資深訓練家
+System_Achievements_Name_8148_001	MVP大師
+Sytem_Achievements_Entrance_8149_001	成就
+Sytem_Achievements_Title_8149_001	成就點數
+System_Achievements_Type_8153_001	對戰
+System_Achievements_Type_8154_001	挑戰
+System_Achievements_Type_8155_001	社交
+System_Achievements_Type_8156_001	戰術
+System_Achievements_Title_8157_001	成就（類型1）
+System_Achievements_Title_8158_001	成就（類型2）
+System_Achievements_Tips_NXOnly_8159_001	任務進度：{0}
+Pkm_SkillDesc_7632_001	使用集結招式後的短時間內會變為解放[Name:PokemonName Idx="1" ]。
+Pkm_SkillDesc_7633_001	[Name:PokemonName Idx="1" ]能透過使用招式在刀劍形態和盾牌形態間切換。
+Pkm_SkillName_7634_001	[Name:PokemonName Idx="1" ]（懲戒胡帕）
+Pkm_SkillName_7635_001	[Name:PokemonName Idx="1" ]（解放胡帕）
+Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ]（刀劍形態）
+Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ]（盾牌形態）
+Pkm_AvatarName_8876_001	特別風格
+Battle_Mode_Name_7585_001	瑪爾競技場：全馬力對戰
+Battle_Mode_HeroBanned_Notice_7587_001	這隻寶可夢無法在這個模式中使用。
+Battle_UnlimitedMode_Help_7625_001	在全馬力對戰中，寶可夢的招式等待時間會大幅縮短，得分速度也會變快。
+Battle_UnlimitedMode_Help_Title_7627_001	規則說明
+OpsEvents_EventTitle_8929_001	天天全馬力對戰！
+OpsEvents_TaskDesc_8930_001	參加{0}場全馬力對戰
+OpsEvents_TaskDesc_8931_001	贏得{0}場全馬力對戰
+OpsEvents_Banner_Title_8932_001	快速對戰新模式登場
+OpsEvents_Banner_Desc_8933_001	限時開放全馬力對戰！
+OpsEvents_EventTitle_8934_001	全馬力任務
+OpsEvents_EventTitle_8935_001	Pokémon[Grm:nbsp ]Day特別道具
+OpsEvents_EventDesc_8937_001	歡慶Pokémon[Grm:nbsp ]Day！
+OpsEvents_EventDesc_8938_001	累計登入2天就能得到特別T恤和特別帽！
+Avatar_Suit_Name_7601_001	開拓套裝
+Avatar_Suit_Name_7602_001	開拓套裝：髮飾
+Avatar_Suit_Name_7603_001	開拓套裝：上衣
+Avatar_Suit_Name_7604_001	開拓套裝：飾品
+Avatar_Suit_Name_7605_001	開拓套裝：鞋子
+OpsEvents_Label_Status_8962_001	常設活動
+System_BattleResult_Like_Text_8963_001	漂亮的一戰！
+System_BattleResult_Like_Text_8964_001	漂亮的一戰！
+System_BattleResult_Like_Text_8965_001	厲害！
+System_BattleResult_Like_Text_8966_001	打得漂亮！
+System_Share_BattlePass_LevelUp_Title_8967_001	通行證等級提升！
+System_Share_BattlePass_LevelUp_Desc_8968_001	通行證等級：<color=#FFEA00>{0}</color>
+System_Share_BattlePass_LevelUp_Desc_8969_001	我總共領取了<color=#FFEA00>{0}</color>個對戰通行證報酬！
+System_Share_BattlePass_LevelUp_Desc_8970_001	我總共擁有<color=#FFEA00>{0}</color>張集結參賽證！
+System_Share_SuitOwned_8973_001	我的第<color=#FFEA00>{0}</color>件時裝
+System_Share_TrainnerPhoto_8974_001	對戰場數
+Pkm_SkillDesc_9166_001	劈砍前方的對方寶可夢，對其造成傷害。\n若強化普通攻擊的進度條至少有一格，普通攻擊會變為強化普通攻擊。\n發動強化普通攻擊時會快速貫穿對方寶可夢並對其造成傷害。\n每次發動強化普通攻擊時，會消耗一格強化普通攻擊的進度條。
+Pkm_SkillDesc_9167_001	劈砍前方的對方寶可夢，對其造成傷害。\n若強化普通攻擊的進度條至少有一格，普通攻擊會變為強化普通攻擊。\n發動強化普通攻擊時會朝對方寶可夢衝撞，對其造成傷害並使其在短時間內無法動彈。\n攻擊命中時會回復HP，並縮短「聖劍」、「暗影爪」的招式等待時間。\n每次發動強化普通攻擊時，會消耗一格強化普通攻擊的進度條。
+ErroCode_Falilure_General_001	遊戲發生異常。
+System_Help_Desc_34_002	在訓練家資訊的畫面中，可編輯訓練家照片及確認對戰紀錄。\n\n\n個人資料：\n可確認和編輯訓練家的照片。\n\n在正面可用訓練家的表情、姿勢，以及貼紙、邊框等，設計出獨一無二的訓練家照片。\n在背面可登錄自己擅長的分路及經常上線的時段。\n\n此外，在「我的訪客」裡可看到來參觀自己的訓練家照片的玩家。\n\n\n頭像框：\n可用獲得的頭像框裝飾個人頭像。\n\n\n對戰紀錄：\n可查看過去的對戰數據。\n※人機對戰和自訂對戰的結果不會影響場均得分、對戰場數和勝率。\n\n\n公平競賽分：\n可查看目前的公平競賽分。達到一定分數後可獲得報酬。\n\n\n常用寶可夢：\n可查看該名訓練家經常使用的寶可夢。\n※人機對戰和自訂對戰的數據不列入計算。
+Pkm_SkillName_9355_001	集結招式：解放光環
+Avatar_Suit_Name_9379_001	開拓套裝：下身
+Pkm_SkillDes_5_MrMime_002	對「光牆」或「屏障」、魔牆人偶自身、防守互換狀態下的寶可夢周圍的對方寶可夢發動招式。招式命中對方寶可夢時造成傷害，並在短時間內降低其特防。受到雙重以上的「精神強念」的對方寶可夢會在短時間內無法動彈。
+OpsEvents_CDK_Email_Subject_7405_Single_001	兌換的道具已經送達
+OpsEvents_CDK_Email_Content_7406_Single_001	隨信送上您使用兌換碼兌換的道具。\n請從附件收下。
+System_Events_Exchange_Tips_9544_001	開啟兌換提醒
+System_Events_Exchange_Tips_9545_001	關閉兌換提醒
+Pkm_Skill_Desc_7436_002	短時間內會在原地架起大盾。大盾出現的同時會使強化普通攻擊的進度條累積一格，擊退前方的對方寶可夢並使其在短時間內降低移動速度，自身獲得護盾效果。\n大盾消失時會朝前方再發動一次擊退。若有對方寶可夢因此被擊退，強化普通攻擊的進度條會再累積一格。\n此外，由護盾效果得到的HP在大盾消失前就耗盡時，也會朝前方發動擊退。這時強化普通攻擊的進度條將無條件再累積一格。
+Pkm_Skill_Desc_7438_002	朝指定方向衝撞，對命中的對方寶可夢造成傷害。\n強化普通攻擊的進度條會累積一格，隨後會在短時間內用特殊的盾保護自身。這個盾無法防止妨礙效果，但可使傷害無效。盾在承受攻擊後會消失，並使強化普通攻擊的進度條累積一格，同時縮短這個招式的等待時間。
+Pkm_SkillDes_10_MrMime_002	招式命中時，將命中的寶可夢與自身連結，互換雙方的防禦和特防。\n若連結的是對方寶可夢，會對其造成持續傷害，並在短時間內降低其移動速度。這時自身的移動速度會提高。\n若連結的是我方寶可夢，會提高該寶可夢和自身的移動速度。\n只要不和連結的寶可夢相距過遠使連接消失，或將目標轉移至其他寶可夢，上述招式效果就會一直持續。
+Pkm_SkillDes_10_Vulpix_002	跳向指定地點，在周圍產生極光，減少自身和招式範圍內的我方寶可夢受到的傷害。\n在招式範圍內時會提高自身的移動速度，且每次普通攻擊都變為強化普通攻擊。用強化普通攻擊造成傷害時，會回復自身HP。

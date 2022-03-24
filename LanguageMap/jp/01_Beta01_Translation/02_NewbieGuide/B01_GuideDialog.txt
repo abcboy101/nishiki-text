@@ -1,7 +1,5 @@
 Tutorial_Dialog_Text_60003_001	エナジーリワードをタップ
 Tutorial_GuideDialog_Text2_902_001	野生ポケモンを捕まえた！
-GuideDialog_Text1_912_##	エナジーを拾って\nゴールしよう！
-Tutorial_Tips_NS_50002_001	<emoji=106>でトレーナーレベルを\n確認してみよう
 Tutorial_Dialog_NS_60003_001	エナジーを転送してみよう
 Tutorial_Dialog_NS_60004_001	<emoji=103>/<emoji=106>でランクマッチに\n切り替え
 Tutorial_Dialog_Text_220_001	今からゴールすると、\nスコアが<color=#ff7c00>2倍</color>になるよ！
@@ -19,7 +17,6 @@ Tutorial_Dialog_Text_916_001	タップしてユナイトわざを覚えよう！
 Tutorial_Dialog_Text_918_001	タップして強力な<color=#ff7c00>ユナイトわざ</color>を\n使ってみよう！
 Tutorial_Dialog_Text_922_001	<color=#ff7c00>通常攻撃</color>で戦ってみよう！
 Tutorial_GuideDialog_Text2_915_002	{0}/[Name:Number Idx="1" ]
-Tutorial_Tips_NS_60012_001	<emoji=109>でメニューを開こう
 Tutorial_Dialog_Text_60015_001	クイックバトルに参加できる\nようになりました
 Tutorial_Dialog_Text_60016_001	タップして\nクイックバトルに参加
 Tutorial_Dialog_Text_60017_001	ユナイトライセンスを\n確認しよう
@@ -31,13 +28,9 @@ Tutorial_Dialog_NS_60007_001	練習を始めよう
 Tutorial_Dialog_NS_60008_001	チュートリアルの続きを\n確認しよう
 Tutorial_Dialog_NS_60016_001	<emoji=103>/<emoji=106>でクイックバトルに切り替え
 Pkm_Name_Common_001	[Name:PokemonName Idx="1" ]
-Tutorial_Dialog_Text_431_001	[Name:PokemonName Idx="1" ]がまた現れた！KOすると味方のチームにいいことがあるぞ！
-Tutorial_Dialog_Text_433_001	みんなが[Name:PokemonName Idx="1" ]と戦いはじめたよ！味方のチームに加わろう！
-Tutorial_Dialog_Text_434_001	[Name:PokemonName Idx="1" ]をKOするとバトルが有利に進められるんだ！
-Tutorial_Dialog_Text_435_001	[Name:PokemonName Idx="1" ]のKOで、相手の全ゴールエリアが故障した！
 GuideDialog_Text1_4361_##	<color=#e91919>ミドルゴールエリア</color>を\n<color=#160600>壊そう</color>
 GuideDialog_Text1_439_##	<color=#e91919>フロントゴールエリア</color>を\n<color=#160600>壊そう</color>
-Tutorial_Dialog_Text_929_001	[Name:PokemonName Idx="1" ]を\nKOしよう！
+Tutorial_Dialog_Text_929_Common_001	[Name:PokemonName Idx="1" ]を\nKOしよう！
 Tutorial_Dialog_Text_60020_001	タップしてエナジーを\n1回転送してみよう
 Tutorial_Dialog_Text_60029_001	タップしてバトル準備をしよう
 Tutorial_Dialog_Text_60039_001	タップしてもちものを\n確認しよう
@@ -58,17 +51,11 @@ Tutorial_Dialog_Text_917_001	いいぞ！そのまま<color=#ff7c00>前に進も
 GuideDialog_Text1_451_001	<color=#160600>チームメイトを助けて</color>\n<color=#e91919>[Name:PokemonName Idx="1" ]</color>をKOしよう！
 GuideDialog_Text1_441_##	<color=#160600>味方のポケモンを\n助けに行こう</color>！
 GuideDialog_Text1_440_##	トレーニング終了！
-Tutorial_Dialog_Text_430_001	上ルートで戦闘開始！チームメイトを支援して[Name:PokemonName Idx="1" ]をKOしよう！
 Tutorial_Dialog_Text_60036_001	タップして\nミッションを確認しよう
 Tutorial_Dialog_Text_60043_001	タップしてもちものを\n確認しよう
-Tutorial_Dialog_NS_60036_001	<emoji=112>でバトルパスミッションを確認してみよう
 Tutorial_Dialog_NS_60043_001	もちものを確認
 TrainerJourney_Guide_Tip	バトルに参加してトレーナーレベルを上げ、報酬をもっと手に入れよう！
 Tutorial_Dialog_NS_10461_001	<emoji=5>で効果を確認しよう
-GuideDialog_TextInSwitch1_10505_001	<emoji=6><color=#ff7c00>を押して</color>[Name:SkillName Idx="1" ]で攻撃してみよう。
-GuideDialog_TextInSwitch1_10506_001	<emoji=6><color=#ff7c00>を押しながら</color>、わざを出したい方向に<emoji=13>を倒すんだ。
-GuideDialog_TextInSwitch1_10507_001	わざをキャンセルするには、<emoji=6><color=#ff7c00>を押したまま</color>、<emoji=2><color=#ff7c00>を押そう</color>。
-Tutorial_Dialog_NS_10916_001	<emoji=11>でユナイトわざを覚えよう
 Tutorial_Dialog_NS_60046_002	ショッピングをしよう
 Tutorial_Dialog_Text_421_001	[Name:PokemonName Idx="1" ]をKOしたね！\nいまから少しのあいだ、<color=#ff7c00>シールド</color>効果を得られるよ。
 Tutorial_Dialog_Text_422_001	能力上昇をうまく利用して、[Name:PokemonName Idx="1" ]をKOしよう。\n[Name:PokemonName Idx="1" ]をKOすると、少しのあいだ<color=#ff7c00>シールド</color>効果が得られるよ。
@@ -93,4 +80,3 @@ GuideDialogue_Tutorial2_Camp2	相手エリア
 Tutorial_Dialog_Text_60002_001	タップしてユナイトバトル\n事務局に入ろう
 GuideDialog_Text_5144_001	<emoji=15>長押しで選択
 GuideDialog_Text2_924_001	ここを<color=#ff7c00>タップ</color>すると<color=#ff7c00>ゴール</color>できるよ！
-Tutorial_Dialog_NS2_924_001	<emoji=9>短押しでゴールしよう！

@@ -1,0 +1,69 @@
+System_Referee_Pause_Btn_001	Pausa
+System_Referee_Pause_Info_6846_001	Solicitud de pausa: {0}
+System_Referee_RoleName_6847_001	Equipo morado
+System_Referee_RoleName_6848_001	Equipo naranja
+System_Referee_RoleName_6849_001	Espectador
+System_Referee_Resume_Btn_001	Reanudar
+System_Referee_Pause_Info_6851_001	Se ha pausado el combate.
+System_Referee_Pause_Info_6852_001	Solicitud de reanudación: {0}
+System_Referee_RoleName_6853_001	Espectadores
+System_Settings_QuickChat_6855_001	Ajustes del chat rápido
+System_Settings_QuickChat_6856_001	Mensajes disponibles
+System_Settings_QuickChat_6857_001	Mensajes seleccionados
+System_Settings_QuickChat_6858_001	Defensa
+System_Settings_QuickChat_6859_001	Ataque
+System_Settings_QuickChat_6860_001	Comunicación
+System_Return_Event_Btn_6973_001	Ver eventos
+System_Return_Event_Title_6974_001	¡Hola de nuevo!
+System_Return_Event_Btn_6975_001	Combatir
+System_Return_Event_Title_6976_001	Premio por iniciar sesión
+System_Return_Event_Title_6977_001	Calentamiento
+System_Return_Event_Btn_6978_001	Colocar foto
+System_Return_Event_Tips_6979_001	¡Has colocado la foto!
+System_Return_Event_Info_6981_001	Siguiente reinicio: {0}
+System_Return_Event_Title_6982_001	Elige una licencia Unite
+System_Return_Event_Tips_6984_001	Ya tienes este artículo. Se cambiará por lo siguiente:
+System_Return_Event_Info_6986_001	¿Qué tal ha ido el Combate Unite después de tanto tiempo? Hay recompensas esperándote. ¡Ya puedes recogerlas!
+System_Return_Tips_7098_001	Ya has obtenido la recompensa de hoy. ¡Pásate de nuevo mañana!
+System_Friends_Relation_5566_001	Compi
+System_Friends_Relation_5567_001	Colega
+System_Friends_Relation_5568_001	Gran colega
+System_Friends_Relation_5569_001	Colega del alma
+System_Friends_Delete_Confirm_001	Si eliminas a esta persona, vuestro nivel de amistad se perderá. ¿Quieres continuar? Esta acción no puede deshacerse.
+System_Relationship_Rule_Title_6052_001	Amistad
+System_Relationship_Rule_Desc_6053_001	El nivel de amistad aumenta al llegar a un valor determinado.
+System_Relationship_Rule_Desc_6054_001	Aumento de la amistad
+System_Relationship_Rule_Desc_6055_001	Disponible al alcanzar el nivel de amistad {0}.
+System_Relationship_Rule_Desc_6056_001	Combatir juntos
+System_Email_VersionUpdate_Tips_7002_001	Actualiza el juego a la última versión para recibir este artículo.
+System_BattleInvite_VersionMismatch_Tips_7003_001	No se puede formar equipo porque la versión del juego no coincide.
+System_JoinBattle_VersionMismatch_Tips_7004_001	No se puede acceder a la antesala porque la versión del juego de algún participante no coincide con la tuya.
+Languages_Change_10_001	हिंदी
+Languages_Change_11_001	Bahasa Indonesia
+Languages_Change_12_001	Português (Brasil)
+Languages_Change_13_001	Pусский
+Languages_Change_14_001	ไทย
+Languages_Change_15_001	Türkçe
+System_Friends_Tab_Name_7100_001	Mismo equipo recientemente
+System_Friends_Tab_Desc_7100_001	Entrenadores con los que has formado equipo recientemente (excepto amigos).
+System_Friends_Relation_Combined_7099_001	{1} de {0}
+System_Settings_QuickChat_6993_001	¿Quieres restablecer los ajustes predeterminados?
+System_Return_WelcomeMessage_6972_001	¿Qué tal estás? Llevabas {0} día[Grm:Qty P="s" ] sin pasarte por Æos. Ya que estás aquí, ¿por qué no participas en un combate[Grm:nbsp ]Unite junto a {1}? Te ha echado mucho de menos... Además, en cuanto termines el combate te obsequiaré con {2}[Grm:nbsp ]moneda[Grm:Qty P="s" Idx="2" ][Grm:nbsp ]Æos y... ¡alguna cosilla más!
+System_Return_Rewards_Title_7407_001	Conjunto [Name:PokemonName Idx="1" ]\n(Préstamo de {0} día[Grm:Qty P="s" ])
+System_Return_Rewards_Desc_7407_001	Puedes usar el conjunto [Name:PokemonName Idx="1" ] durante {0} día[Grm:Qty P="s" ].
+System_Settings_Privacy_Option_7614_001	Rechazar invitaciones a equipos de jugadores que no sean tus amigos
+System_Settings_Privacy_Status_7615_001	Invisible temporalmente (volverás a aparecer en línea al reiniciar el juego)
+System_Settings_Privacy_Status_7616_001	Invisible permanentemente (cambia los ajustes para volver a aparecer en línea)
+System_Friends_Reject_Option_7629_001	Rechazar y bloquear
+Error_Code_7630_001	No se puede cambiar, ya que alguno de los participantes es un espectador. Inténtalo de nuevo.
+MatchRoom_ErrTips_2149_002	El combate no puede comenzar hasta que no haya al menos un Entrenador que no esté controlado por la CPU.
+System_Settings_Privacy_Friendship_8162_001	Mostrar niveles de amistad
+Guild_Activity_StartTime_002	Comienzo del evento: {0}
+Guild_Activity_TimeToEnd_002	Final del evento: {0}
+GeneralTimeFormatDateTime_002	{2:D2}/{1:D2}/{0:D4} ({3:D2}:{4:D2})
+SystemHelp_MapHelp_StandardBattles_002	Mapa: Estadio Maremagno (5 contra 5)\nDuración: 10 minutos\nTipos disponibles: encuentro aleatorio y contra la CPU\n\n1) Encuentro aleatorio: se te emparejará al azar con otros jugadores de similar destreza, pero también puedes invitar a tus amigos para aunar fuerzas.\n\n2) Contra la CPU: te enfrentarás a un equipo formado por cinco Entrenadores. Puedes unirte al emparejamiento de forma individual, o bien invitar a tus amigos.
+SystemHelp_MapHelp_QuickBattles_002	Los combates rápidos se celebran en tres mapas distintos que van rotando diariamente. Las reglas cambian según el mapa.\n1) Estadio Mare\n2) Parque Aural\n3) Ciudad Álgida\n\nLos tipos encuentro aleatorio y contra la CPU están disponibles en los tres.\n\n1) Encuentro aleatorio: se te emparejará al azar con otros jugadores de similar destreza, pero también puedes invitar a tus amigos para aunar fuerzas.\n\n2) Contra la CPU: te enfrentarás a un equipo formado por cinco Entrenadores. Puedes unirte al emparejamiento de forma individual, o bien invitar a tus amigos.
+BattlePass_HistoryTitle_002	Resumen
+System_Trainner_Avatar_Tips_7528_002	Se han usado sellos o bordes que no tienes.\n¿Quieres descartar los cambios y restablecer la última foto Unite guardada?
+System_Time_Duration_General_8959_001	{0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min
+System_Time_Duration_General_8960_001	{0}[Grm:nbsp ]h {1}[Grm:nbsp ]min

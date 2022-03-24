@@ -1,7 +1,6 @@
 Pkm_SkillDes_4_Bulbasaur_001	Verbesserung: Die Wirkungsfläche der Attacke wird vergrößert.
 Pkm_SkillDes_1_Absol_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der gegnerischen Pokémon Schaden zufügt und ihre Verteidigung verringert. Wenn dieser Angriff nur ein gegnerisches Pokémon trifft, fügt er zusätzlichen Schaden zu.
 Pkm_SkillDes_10_Bulbasaur_001	Der Anwender verstreut Blütenblätter im Umkreis. Sein Bewegungstempo wird für kurze Zeit erhöht und gegnerischen Pokémon innerhalb der Wirkungsfläche wird Schaden über Zeit zugefügt.
-Pkm_SkillDes_5_Froakie_001	Der Anwender reitet auf einer Welle, fügt gegnerischen Pokémon Schaden zu und regeneriert KP. Wenn durch diese Attacke ein gegnerisches Pokémon besiegt wird, fällt ihre derzeitige Aufladezeit weg. Außerdem fügt sie gegnerischen Pokémon mit niedrigen KP mehr Schaden zu.
 Pkm_SkillDes_3_Pikachu_001	Der Anwender fängt ein gegnerisches Pokémon in einem Netz aus Elektrizität, fügt ihm Schaden zu und macht es bewegungsunfähig.
 Pkm_SkillName_PowerUpPlus_001	Steigerungshieb+
 Pkm_SkillDes_5_Lucario_001	Der Anwender lädt seine Kraft auf, um einen mächtigen Angriff auszuführen. Während die Attacke lädt, wird zwar sein Bewegungstempo verringert, doch dafür steigt sein Angriff zunehmend und sein erlittener Schaden wird ebenfalls verringert. Anschließend prescht der Anwender in die ausgewählte Richtung und entfesselt die Attacke. Je niedriger die verbleibenden KP getroffener gegnerischer Pokémon sind, desto mehr Schaden fügt diese Attacke zu. Wenn die Attacke trifft, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff. Jedes Mal, wenn diese Attacke ein gegnerisches Pokémon trifft, wird ihre Aufladezeit verkürzt.
@@ -43,7 +42,6 @@ Pkm_SkillName_HydroPump_001	Hydropumpe
 Pkm_SkillDes_3_Squirtle_001	Der Anwender schießt Wasser auf die ausgewählte Stelle. Das Bewegungstempo gegnerischer Pokémon innerhalb der Wirkungsfläche wird für kurze Zeit verringert.
 Pkm_SkillName_FlameBurst_001	Funkenflug
 Pkm_SkillName_PollenPuff_001	Pollenknödel
-Pkm_SkillDes_2_Ralts_001	Der Anwender greift in einer Geraden in der ausgewählten Richtung an.
 Pkm_SkillName_MeteorMash_001	Sternenhieb
 Pkm_SkillName_VoltTackle_001	Volttackle
 Pkm_SkillDes_8_Froakie_001	Der Anwender verlässt blitzschnell seine aktuelle Position und erzeugt Ebenbilder, die ihn im Kampf unterstützen.
@@ -61,7 +59,6 @@ Pkm_SkillName_DoubleTeamPlus_001	Doppelteam+
 Pkm_SkillName_WaterSpout_001	Fontränen
 Pkm_SkillName_WaterShurikenPlus_001	Wasser-Shuriken+
 Pkm_SkillName_VoltTacklePlus_001	Volttackle+
-Pkm_SkillDes_10_Lucario_001	Der Anwender führt eine Angriffsserie aus, die gegnerischen Pokémon Schaden zufügt.
 Pkm_SkillDes_2_Machop_001	Der Anwender greift gegnerische Pokémon mit einem gezielten Schlag an.
 Pkm_SkillName_Rest_001	Erholung
 Pkm_SkillDes_7_Gossifleur_001	Der Anwender stellt bei sich und verbündeten Pokémon im Umkreis KP wieder her.
@@ -70,19 +67,16 @@ Pkm_SkillName_Earthquake_001	Erdbeben
 Pkm_SkillName_HeavySlam_001	Rammboss
 Pokemon_USkillName_Common_4	Unite-Attacke
 Pkm_SkillName_BlockPlus_001	Rückentzug+
-Pkm_SkillDes_3_Lucario_001	Der Anwender prescht mit atemberaubender Geschwindigkeit vorwärts. Trifft er dabei ein gegnerisches Pokémon aus nächster Nähe, fällt die derzeitige Aufladezeit der Attacke weg und der Anwender regeneriert KP. Wird jedoch wiederholt dasselbe Ziel getroffen, fällt die Aufladezeit der Attacke nicht weg. Wenn der Anwender unmittelbar im Anschluss an diese Attacke einen Standardangriff einsetzt, fügt dieser zusätzlichen Schaden zu.
 Pkm_SkillName_DynamicPunch_001	Wuchtschlag
 Pkm_SkillName_ExtremeSpeedPlus_001	Turbotempo+
 Pkm_SkillDes_4_Charmander_001	Verbesserung: Der durch die Attacke und Verbrennungen zugefügte Schaden wird erhöht.
 Pkm_SkillDes_4_Ralts_001	Verbesserung: Die Aufladezeit der Attacke wird verkürzt.
-Pkm_SkillDes_12_Lucario_001	Der Anwender fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu. Nach Einsatz der Unite-Attacke fügt sein nächster Steigerungshieb zusätzlichen Schaden zu.
 Pkm_SkillName_CrossChop_001	Kreuzhieb
 Pkm_SkillName_Synthesis_001	Synthese
 Pkm_SkillName_ThunderPlus_001	Donner+
 Pkm_SkillName_PsychoCutPlus_001	Psychoklinge+
 Pkm_SkillName_Dig_001	Schaufler
 Pkm_SkillName_ThunderboltPlus_001	Donnerblitz+
-Pkm_SkillDes_10_Ralts_001	Der Anwender löst eine zeitversetzte Explosion aus. Wenn diese ein Pokémon trifft, das dem gegnerischen Team angehört, wird die Aufladezeit der Attacke verkürzt.
 Pkm_SkillDes_2_Gossifleur_001	Der Anwender greift mit Blättern an. Wenn die Attacke trifft, wird das Bewegungstempo gegnerischer Pokémon für kurze Zeit verringert.
 Pkm_SkillName_SludgeBombPlus_001	Matschbombe+
 Pkm_SkillDes_2_Pikachu_001	Der Anwender gibt Elektrizität ab und fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu. Außerdem werden diese für kurze Zeit paralysiert.
@@ -99,7 +93,6 @@ Pkm_SkillDes_2_Squirtle_001	Der Anwender bespritzt gegnerische Pokémon mit Wass
 Pkm_SkillName_DreamEater_001	Traumfresser
 Pkm_SkillName_RazorLeaf_001	Rasierblatt
 Pkm_SkillName_BoneRushPlus_001	Knochenhatz+
-Pkm_SkillDes_12_Ralts_001	Der Anwender krümmt an der ausgewählten Stelle den Raum, wodurch gegnerische Pokémon dorthin gezogen werden. Sie erleiden Schaden und werden weggestoßen, sobald der Raum wieder in seinen ursprünglichen Zustand zurückkehrt.
 Pkm_SkillName_FutureSight_001	Seher
 Pkm_SkillName_SolarBeam_001	Solarstrahl
 Pkm_SkillDes_1_Gossifleur_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der Flaum an gegnerischen Pokémon hinterlässt. Das Bewegungstempo gegnerischer Pokémon, an denen Flaum haftet, wird für kurze Zeit verringert und sie erleiden durch Standardangriffe des Anwenders zusätzlichen Schaden.
@@ -112,11 +105,8 @@ Pkm_SkillName_Bulldoze_001	Dampfwalze
 Pkm_SkillDes_5_Charmander_001	Der Anwender greift mit einem feurigen Schlag an. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt, sie werden weggestoßen und sie erleiden Verbrennungen.
 Pkm_SkillDes_1_Fletchling_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der einen Wirbel aus Feuer erzeugt, welcher gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt. Selbst wenn der Anwender nach zwei Standardangriffen länger nicht kämpft, wird sein nächster Angriff zu einem verstärkten Angriff.
 Pkm_SkillDes_2_Fletchling_001	Der Anwender fliegt zu einem gegnerischen Pokémon und greift es dreimal an.
-Pkm_SkillDes_4_Fletchling_001	Der Anwender hüllt sich in Flammen, fliegt in die ausgewählte Richtung und greift gegnerische Pokémon in seinem Weg an. Außerdem wird sein Bewegungstempo für kurze Zeit erhöht.
-Pkm_SkillDes_8_Fletchling_001	Verbesserung: Wenn die Attacke trifft, ignorieren die Attacken und Standardangriffe des Anwenders für kurze Zeit teilweise die Verteidigung gegnerischer Pokémon.
-Pkm_SkillDes_5_Fletchling_001	Der Anwender fliegt zum ausgewählten gegnerischen Pokémon und fügt ihm Schaden zu. Außerdem wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
+Pkm_SkillDes_8_Fletchling_001	Verbesserung: Wenn die Attacke trifft, ignorieren die Attacken und Standardangriffe des Anwenders für kurze Zeit einen Teil der Verteidigung gegnerischer Pokémon.
 Pkm_SkillDes_3_Fletchling_001	Der Anwender fliegt zur ausgewählten Stelle und greift wiederholt an. Anschließend kann er in eine ausgewählte Richtung preschen.
-Pkm_SkillDes_6_Fletchling_001	Der Anwender steigt empor. Durch den erneuten Einsatz der Attacke stürzt er sich auf die ausgewählte Stelle und greift an, wodurch gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt wird. Außerdem wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
 Pkm_SkillDes_10_Fletchling_001	Verbesserung: Wenn die Attacke trifft, werden gegnerische Pokémon hochgeschleudert.
 Pkm_SkillDes_7_Fletchling_001	Der Anwender hüllt sich in Flammen, fliegt zur ausgewählten Stelle und fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu. Wenn die Attacke trifft, erleidet der Anwender zwar Rückstoßschaden, aber wenn er innerhalb einer bestimmten Zeit einen verstärkten Angriff durchführt, fällt die derzeitige Aufladezeit von Nitroladung oder Aero-Ass weg.
 Pkm_SkillDes_11_Fletchling_001	Verbesserung: Der durch das Treffen der Attacke erlittene Rückstoßschaden wird verringert.
@@ -129,7 +119,6 @@ Pkm_SkillDes_2_Vulpix_001	Der Anwender greift mit eisigem Atem an. Wenn die Atta
 Pkm_SkillDes_3_Vulpix_001	Der Anwender bläst frostiges Eis zur ausgewählten Stelle. Dieses formt eine Wand, die am Boden nicht passiert werden kann. Nach einer kurzen Zeit schmilzt die Wand und bricht zusammen, wodurch gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt wird.
 Pkm_SkillDes_5_Vulpix_001	Der Anwender greift mit einem mächtigen Lichtkegel an. Wenn die Attacke trifft, werden gegnerische Pokémon handlungsunfähig.
 Pkm_SkillDes_6_Vulpix_001	Verbesserung: Die Attacke fügt zusätzlichen Schaden zu und gegnerische Pokémon bleiben länger handlungsunfähig.
-Pkm_SkillDes_7_Vulpix_001	Der Anwender greift mit eiskalter Luft an. Wenn die Attacke trifft, wird gegnerische Pokémon innerhalb der Wirkungsfläche Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert.
 Pkm_SkillDes_8_Vulpix_001	Der Anwender entfesselt vor sich einen heftigen Schneesturm in zwei Böen. Mit der ersten Böe wird gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert. Mit der zweiten Böe wird gegnerischen Pokémon innerhalb der Wirkungsfläche erneut Schaden zugefügt und sie werden weggestoßen. Trifft die zweite Böe auf ein Hindernis, wird allen gegnerischen Pokémon im Umkreis Schaden zugefügt.
 Pkm_SkillDes_10_Vulpix_001	Der Anwender lässt eine Aurora im Umkreis entstehen, die seinen und den von verbündeten Pokémon erlittenen Schaden innerhalb der Wirkungsfläche verringert. Außerdem wird während der Wirkungsdauer dieser Attacke das Bewegungstempo des Anwenders erhöht und alle seine Standardangriffe werden zu verstärkten Angriffen, solange er sich innerhalb der Wirkungsfläche der Aurora befindet.
 Pkm_SkillDes_12_Vulpix_001	Der Anwender greift mit frostigem Schnee und Eis an. Wenn die Attacke trifft, wird gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt. Sind diese eingefroren, erleiden sie zusätzlichen Schaden.
@@ -140,26 +129,18 @@ Pkm_SkillDes_8_Machop_001	Der Anwender springt zur ausgewählten Stelle und grei
 Pkm_SkillDes_1_Ralts_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt und für kurze Zeit ihre Spezial-Verteidigung verringert, wenn sie getroffen werden.
 Pkm_SkillDes_2_Slowpoke_001	Der Anwender greift an, indem er mit voller Kraft Wasser verspritzt. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert. Durch das Gedrückthalten der Attacke vergrößert sich ihre Wirkungsfläche und sie fügt zusätzlichen Schaden zu.
 Pkm_SkillDes_5_Slowpoke_001	Der Anwender prescht auf Wellen reitend vorwärts. Die erste Welle fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu und sie werden hochgeschleudert. Daraufhin folgen ihm zwei weitere Wellen, die gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügen und für kurze Zeit ihr Bewegungstempo verringern.
-Pkm_SkillDes_7_Slowpoke_001	Durch Müßiggang regeneriert der Anwender für kurze Zeit kontinuierlich KP. Wenn diese Attacke unterbrochen wird, fällt der regenerierte Wert niedriger aus.
-Pkm_SkillDes_8_Slowpoke_001	Der Anwender reduziert den noch ausstehenden Schaden und wird nach Einsatz der Attacke für kurze Zeit immun gegenüber Störungen. Außerdem wird seine Verteidigung erhöht und der nächste Einsatz von Siedewasser oder Surfer fügt zusätzlichen Schaden zu.
-Pkm_SkillDes_9_Slowpoke_001	Verbesserung: Der Spezial-Angriff des Anwenders wird erhöht.
 Pkm_SkillDes_10_Slowpoke_001	Der Anwender bringt ein gegnerisches Pokémon durch Psycho-Kräfte zum Schweben. Durch den erneuten Einsatz der Attacke wird dieses zum Anwender gezogen.
-Pkm_SkillDes_11_Slowpoke_001	Verbesserung: Die Attacke wird schneller ausgeführt und hat eine größere Reichweite.
 Pkm_SkillDes_12_Slowpoke_001	Der Anwender starrt ein Pokémon, das dem gegnerischen Team angehört, an, wodurch diesem Schaden zugefügt und es festgehalten wird. Außerdem erhält der Anwender einen Schild und ist während der Wirkungsdauer dieser Attacke immun gegenüber Störungen.
 Pkm_SkillDes_2_Gastly_001	Der Anwender greift mit mehreren unheimlichen Flammen an. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt und sie erleiden Verbrennungen.
 Pkm_SkillDes_1_MrMime_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der getroffenen gegnerischen Pokémon zusätzlichen Schaden zufügt und sie hochschleudert.
 Pkm_SkillDes_2_MrMime_001	Der Anwender errichtet an der ausgewählten Stelle eine Lichtwand, die nicht von gegnerischen Pokémon passiert werden kann.
 Pkm_SkillDes_3_MrMime_001	Der Anwender errichtet an der ausgewählten Stelle eine halbdurchsichtige Wand, die nicht von gegnerischen Pokémon passiert werden kann. Diese Attacke verfügt über zwei Aufladungen.
-Pkm_SkillDes_5_MrMime_001	Der Anwender entfesselt telekinetische Energie um sich herum, auf von Schutztausch betroffene gegnerische Pokémon sowie auf die Wirkungsbereiche von Lichtschild und Barriere. Wenn die Attacke trifft, fügt sie gegnerischen Pokémon Schaden zu und verringert für kurze Zeit ihre Spezial-Verteidigung. Außerdem werden mehrmals getroffene gegnerische Pokémon für kurze Zeit handlungsunfähig.
-Pkm_SkillDes_6_MrMime_001	Verbesserung: Die Attacke fügt zusätzlichen Schaden zu und gegnerische Pokémon bleiben länger handlungsunfähig.
 Pkm_SkillDes_7_MrMime_001	Der Anwender klatscht in die Hände, wodurch gegnerische Pokémon vor ihm weggestoßen werden.
 Pkm_SkillDes_8_MrMime_001	Der Anwender greift in einer Geraden vor sich an. Gegnerischen Pokémon wird Schaden zugefügt und sie werden weggestoßen. Wenn diese dabei auf ein Hindernis treffen, erleiden sie zusätzlichen Schaden und werden für kurze Zeit handlungsunfähig. Ist Schutztausch bei einem gegnerischen Pokémon aktiv, wird dieses nicht weggestoßen, erleidet dafür aber mehr Schaden und wird für kurze Zeit handlungsunfähig.
 Pkm_SkillDes_10_MrMime_001	Wenn die Attacke trifft, tauscht der Anwender für kurze Zeit seinen Verteidigungs- und Spezial-Verteidigungs-Wert mit dem getroffenen Pokémon. Trifft die Attacke ein gegnerisches Pokémon, erleidet es Schaden über Zeit und sein Bewegungstempo wird für kurze Zeit verringert, während das Bewegungstempo des Anwenders erhöht wird. Trifft die Attacke ein verbündetes Pokémon, werden dessen Bewegungstempo und das des Anwenders für kurze Zeit erhöht.
 Pkm_SkillDes_11_MrMime_001	Verbesserung: Während der Wirkungsdauer dieser Attacke werden beim Anwender und dem verbündeten Pokémon kontinuierlich KP wiederhergestellt.
 Pkm_SkillDes_3_Ralts_001	Wenn die Attacke ein gegnerisches Pokémon trifft oder ihre maximale Distanz zurückgelegt hat, wird gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden über Zeit zugefügt und deren Bewegungstempo sowie Spezial-Verteidigung werden für kurze Zeit verringert.
 Pkm_SkillDes_2_Gible_001	Der Anwender stampft auf den Boden und fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu.
-Pkm_SkillDes_8_Gible_001	Der Anwender gräbt sich unter die Erde und bewegt sich blitzschnell in die ausgewählte Richtung. Wenn er auf ein gegnerisches Pokémon trifft oder die maximale Distanz zurückgelegt hat, taucht er wieder auf. Gegnerische Pokémon, die sich zu diesem Zeitpunkt innerhalb der Wirkungsfläche befinden, erleiden Schaden und werden hochgeschleudert.
-Pkm_SkillDes_10_Gible_001	Der Anwender greift zweimal mit seinen Klauen vor sich an. Mit dem ersten Angriff fügt er gegnerischen Pokémon Schaden zu und sie werden hochgeschleudert. Mit dem zweiten Angriff richtet er zusätzlichen Schaden an. Nach Ende der Attacke erfolgen die Standardangriffe des Anwenders schneller.
 Pkm_SkillDes_10_Froakie_002	Der Anwender erzeugt eine Rauchwolke und verlässt rollend seine aktuelle Position. Anschließend wird er unsichtbar und sein Bewegungstempo wird für kurze Zeit erhöht. Außerdem wird sein nächster Standardangriff zu einem verstärkten Angriff.
 Pkm_SkillDes_5_Gossifleur_001	Der Anwender greift mit scharfem Blattwerk in der Form eines Tornados an. Diese Attacke hinterlässt eine Spur, die das Bewegungstempo verbündeter Pokémon erhöht, die sich darin befinden.
 Pkm_SkillName_Peck_001	Pikser
@@ -212,10 +193,8 @@ Pkm_SkillDes_6_Squirtle_001	Der Anwender greift an, indem er mit Hochdruck Wasse
 Pkm_SkillDes_10_Squirtle_001	Der Anwender surft auf einer Welle, durch die gegnerische Pokémon weggestoßen und handlungsunfähig werden. Während der Wirkungsdauer dieser Attacke ist der Anwender immun gegenüber Störungen. Außerdem kann er zum Ende der Attacke in eine ausgewählte Richtung springen.
 Pkm_SkillDes_12_Machop_001	Das Bewegungstempo, der Angriff, die Verteidigung und Spezial-Verteidigung des Anwenders werden für kurze Zeit erhöht. Bei erneutem Einsatz führt dieser eine Angriffsserie aus, die gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt und sie wegstößt. Der letzte Schlag fügt besonders hohen Schaden zu.
 Pkm_SkillDes_7_Gastly_001	Der Anwender greift mit seiner Zunge an und zieht ein gegnerisches Pokémon zu sich.
-Pkm_SkillDes_7_Ralts_001	Nachdem der Anwender diese Attacke erlernt hat, erhöht sich sein mit Standardangriffen zugefügter Schaden bis zum Ende des Kampfes. Beim Einsatz der Attacke teleportiert sich der Anwender zur ausgewählten Stelle und fügt mit dem nächsten Standardangriff noch mehr zusätzlichen Schaden zu.
 Pkm_SkillDes_8_Ralts_002	Der Anwender entfesselt an der ausgewählten Stelle drei Angriffe. Jedes Mal, wenn diese Attacke ein gegnerisches Pokémon trifft, wird ihre Aufladezeit verkürzt.
 Pkm_SkillDes_12_Absol_001	Der Anwender führt vor sich eine Reihe schlitzender Angriffe aus. Diese Attacke schließt mit Klauen aus unglaublicher Energie ab, die gegnerischen Pokémon zusätzlichen Schaden zufügen und sie wegstoßen.
-Pkm_SkillDes_5_Gible_001	Der Anwender nimmt Anlauf und stürzt sich mit einem Angriff auf die ausgewählte Stelle, wodurch gegnerische Pokémon weggestoßen werden. Während er Anlauf nimmt, kann er Drachenklaue einsetzen, um beide Attacken zu kombinieren.
 Pkm_SkillDes_2_Froakie_001	Der Anwender greift mit Blasen an, die das Bewegungstempo gegnerischer Pokémon für kurze Zeit verringern, wenn diese getroffen werden.
 Pkm_SkillDes_7_Froakie_001	Der Anwender prescht vorwärts und hinterlässt an seiner vorigen Position einen Doppelgänger.
 Pkm_SkillDes_12_Froakie_001	Der Anwender schleudert einen riesigen Wasser-Shuriken auf die ausgewählte Stelle. Wenn diese Unite-Attacke trifft, wird allen gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert. Daraufhin explodiert der Wasser-Shuriken und fügt allen gegnerischen Pokémon im Wirkungsbereich erneut Schaden zu und sie werden hochgeschleudert. Am Ende der Unite-Attacke kann der Anwender zu einer ausgewählten Stelle springen.
@@ -273,7 +252,6 @@ Pkm_SkillDesc_1000112_001	Der Anwender entzieht gegnerischen Pokémon innerhalb 
 Pkm_SkillDes_8_Charmander_001	Der Anwender greift mit einer gewaltigen Feuersbrunst an, die Flammen auf dem Boden hinterlässt. Diese fügen gegnerischen Pokémon Schaden über Zeit zu und verringern für kurze Zeit ihr Bewegungstempo.
 Pkm_SkillDes_10_Charmander_001	Der Anwender hüllt sich in Flammen, prescht vorwärts und gegnerische Pokémon werden dabei hochgeschleudert. Außerdem erhält der Anwender einen Schild.
 Pkm_SkillDes_2_Lucario_001	Der Anwender prescht blitzschnell vorwärts und fügt dabei getroffenen gegnerischen Pokémon Schaden zu.
-Pkm_SkillDes_12_Squirtle_001	Der Anwender dreht sich mit hoher Geschwindigkeit, wodurch sich das Angriffsmuster seiner Standardangriffe sowie von Hydropumpe und Fontränen verändert. Außerdem wird er für die Dauer der Attacke immun gegenüber Störungen, die derzeitige Aufladezeit von Hydropumpe und Fontränen fällt nach Einsatz der Attacke weg und der nächste Standardangriff des Anwenders nach Ende der Attacke wird zu einem verstärkten Angriff.
 Pkm_SkillDes_1_Gastly_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, bei dem sich der Anwender auf das gegnerische Pokémon stürzt und ihm Schaden zufügt.
 Pkm_SkillDes_8_Gastly_001	Der Anwender greift mit einem gruseligen Ball an, der das Bewegungstempo und die Spezial-Verteidigung getroffener gegnerischer Pokémon für kurze Zeit verringert.
 Pkm_SkillDes_10_Gastly_001	Der Anwender verschwindet und taucht an der ausgewählten Stelle wieder auf, wodurch er allen gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt. Ist eines von ihnen von einem Statusproblem betroffen, so erleidet es zusätzlichen Schaden und die Aufladezeit dieser Attacke wird verkürzt. Nach Einsatz der Attacke wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.\n
@@ -281,17 +259,13 @@ Pkm_SkillDes_12_Gastly_001	Der Anwender springt zur ausgewählten Stelle, wird u
 Pkm_SkillDes_5_Ralts_001	Der Anwender greift an und bewegt sich dabei rückwärts. Wenn die Attacke trifft, fügt sie gegnerischen Pokémon in einer kegelförmigen Wirkungsfläche Schaden zu. Außerdem wird das getroffene Pokémon, das sich am nächsten zum Anwender befindet, für kurze Zeit handlungsunfähig.
 Pkm_SkillDes_11_Absol_001	Verbesserung: Wenn die Attacke trifft, erfolgen die Standardangriffe des Anwenders für kurze Zeit schneller.
 Pkm_SkillDes_1_Gible_001	Jeder fünfte Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt und einen Teil der KP des Anwenders regeneriert. Wenn der verstärkte Angriff trifft, erfolgen seine Standardangriffe außerdem für kurze Zeit für jede Attacke oder jeden Standardangriff, die ein gegnerisches Pokémon treffen, schneller.
-Pkm_SkillDes_4_Gible_001	Verbesserung: Das Bewegungstempo gegnerischer Pokémon innerhalb der Wirkungsfläche wird für kurze Zeit verringert.
-Pkm_SkillDes_3_Gible_001	Der Anwender springt hoch in die Luft und schlägt mit großer Wucht auf dem Boden auf, wodurch er gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt.
 Pkm_SkillDes_7_Gible_001	Der Anwender schleudert Sand auf gegnerische Pokémon. Wenn die Attacke trifft, wird ihr Sichtfeld für kurze Zeit eingeschränkt und ihr Bewegungstempo verringert. Außerdem wird das Bewegungstempo des Anwenders erhöht und seine Standardangriffe erfolgen schneller.
-Pkm_SkillDes_9_Gible_001	Verbesserung: Nachdem sich der Anwender aus der Erde gräbt, wird dessen erlittener Schaden für kurze Zeit verringert.
 Pkm_SkillDes_12_Gible_001	Der Anwender führt eine Angriffsserie aus, während er vorwärts prescht. Mit dem letzten Schlag werden gegnerische Pokémon hochgeschleudert, der Anwender wird im Gegenzug aber für kurze Zeit handlungsunfähig.
 Pkm_SkillDes_4_Gossifleur_001	Verbesserung: Wenn der Ball aus Pollen an einem gegnerischen Pokémon haften bleibt, wird ihm außerdem Schaden über Zeit zugefügt. Bleibt er an einem verbündeten Pokémon haften, wird dessen erlittener Schaden verringert.
 Pkm_SkillDes_3_Gossifleur_001	Der Anwender wirft einen Ball aus Pollen, der an einem Pokémon haften bleibt. Gegnerischen Pokémon wird dadurch Schaden zugefügt, während bei verbündeten Pokémon KP wiederhergestellt werden.
 Pkm_SkillName_Attack_001	Standardangriff
 Pkm_SkillName_SurfPlus_001	Surfer+
 Pkm_SkillName_PsychicPlus_001	Psychokinese+
-Pkm_SkillDes_1_Charmander_001	Dieser Standardangriff fügt Schaden über Zeit zu und hat eine größere Reichweite, nachdem sich der Anwender entwickelt. Außerdem wird gegnerischen Pokémon, die unter Verbrennungen leiden, durch diesen Standardangriff zusätzlicher Schaden zugefügt.
 Pkm_SkillDes_12_Charmander_001	Der Anwender steigt in die Luft empor und kann über Hindernisse hinwegfliegen. Während der Wirkungsdauer dieser Unite-Attacke fügen seine Standardangriffe mehr Schaden zu und gegnerische Pokémon erleiden Verbrennungen. Außerdem regeneriert der Anwender mit jedem Treffer KP. Bei erneutem Einsatz der Unite-Attacke schnappt sich der Anwender ein gegnerisches Pokémon und schleudert es zu Boden.
 Pkm_SkillDes_1_Pikachu_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der gegnerischen Pokémon zusätzlichen Schaden zufügt und sie für kurze Zeit paralysiert.
 Pkm_SkillDes_11_Snorlax_001	Verbesserung: Der vom Anwender erlittene Schaden wird während der Wirkungsdauer dieser Attacke verringert.
@@ -310,14 +284,12 @@ Pkm_SkillDes_2_Scorbunny_001	Der Anwender stößt eine kleine Flamme aus. Wenn d
 Pkm_SkillDes_4_Scorbunny_001	Verbesserung: Wenn die Attacke trifft, wird die Aufladezeit von Nitroladung oder Offenlegung verkürzt.
 Pkm_SkillDes_3_Scorbunny_001	Der Anwender kickt einen Ball aus Feuer in die ausgewählte Richtung. Wenn die Attacke trifft, fügt sie gegnerischen Pokémon Schaden zu und diese erleiden für kurze Zeit Verbrennungen.
 Pkm_SkillDes_6_Scorbunny_001	Verbesserung: Wenn die Attacke trifft, erfolgen die Standardangriffe des Anwenders für kurze Zeit schneller.
-Pkm_SkillDes_5_Scorbunny_001	Der Anwender greift mit einem feurigen Sprungtritt an. Mit dieser Attacke landet er garantiert einen Volltreffer. Getroffene gegnerische Pokémon werden weggestoßen und sie erleiden für kurze Zeit Verbrennungen. Außerdem ist der Anwender während der Wirkungsdauer dieser Attacke immun gegenüber Störungen.
 Pkm_SkillDes_7_Scorbunny_001	Der Anwender bewegt sich blitzschnell zur ausgewählten Stelle. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt.
 Pkm_SkillDes_9_Scorbunny_001	Verbesserung: Nach Ende der Attacke verringert der nächste verstärkte Angriff des Anwenders für kurze Zeit das Bewegungstempo des getroffenen gegnerischen Pokémon.
 Pkm_SkillDes_8_Scorbunny_001	Der Anwender hüllt sich in Flammen und prescht vorwärts. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt.
 Pkm_SkillDes_11_Scorbunny_001	Verbesserung: Nach Einsatz der Attacke regenerieren die nächsten drei Standardangriffe des Anwenders KP, wenn diese treffen.
 Pkm_SkillDes_10_Scorbunny_001	Der Anwender wird für kurze Zeit unverwundbar und sein Bewegungstempo wird erhöht.
 Pkm_SkillDes_12_Scorbunny_001	Der Anwender erschafft einen gigantischen Ball aus Flammen und kickt ihn zur ausgewählten Stelle, wo dieser eine heftige Schockwelle verursacht, die allen gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt. Wenn diese Unite-Attacke trifft, wird das Bewegungstempo des Anwenders für kurze Zeit erhöht.
-PkmTool_SkillDes_1_XAttack_001	Erhöht für kurze Zeit den Angriff und Spezial-Angriff des Pokémon.
 PkmTool_SkillDes_1_Potion_001	Regeneriert einen Teil der KP des Pokémon.
 PkmTool_SkillDes_1_FullHeal_001	Heilt alle Statusprobleme des Pokémon und macht es für kurze Zeit immun gegenüber Störungen.
 PkmTool_SkillDes_1_EjectButton_001	Bewegt das Pokémon augenblicklich zur ausgewählten Stelle.
@@ -348,7 +320,6 @@ PkmTool_SkillName_XSpeed_001	X-Initiative
 Pkm_SkillName_Flail_001	Dreschflegel
 Pkm_SkillDes_1_Bulbasaur_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der gegnerischen Pokémon zusätzlichen Schaden zufügt und sie zwischen den Ranken des Anwenders sammelt.
 Pkm_SkillDes_1_Lucario_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, bei dem der Anwender eine Angriffsserie mit einem Knochen ausführt. Gegnerische Pokémon innerhalb der Wirkungsfläche erleiden Schaden und werden hochgeschleudert.
-Pkm_SkillDes_8_Lucario_001	Der Anwender führt eine Angriffsserie aus, wodurch gegnerischen Pokémon Schaden über Zeit zugefügt wird und diese weggestoßen werden. Der letzte Knochen fliegt besonders weit und beim erneuten Einsatz der Attacke bewegt sich der Anwender blitzschnell an die Stelle, an der sich dieser Knochen befindet, wodurch gegnerischen Pokémon im Umkreis Schaden zugefügt wird.
 Pkm_SkillDes_3_Snorlax_001	Der Anwender prescht mit dem Bauch voran vorwärts. Wenn die Attacke trifft, fügt sie gegnerischen Pokémon Schaden zu und das erste getroffene Pokémon wird weggestoßen. Nach Einsatz der Attacke wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
 Pkm_SkillDes_5_Snorlax_001	Der Anwender lässt sich mit seinem ganzen Körpergewicht auf den Boden fallen. Gegnerischen Pokémon innerhalb der Wirkungsfläche wird Schaden zugefügt und sie werden hochgeschleudert.
 Pkm_SkillDes_6_Snorlax_001	Der Anwender wird unruhig, wodurch sich sein Bewegungstempo für kurze Zeit erhöht. Je niedriger seine KP sind, desto mehr Schaden fügen seine Standardangriffe zu. Außerdem wird das Bewegungstempo getroffener gegnerischer Pokémon für kurze Zeit verringert.
@@ -356,7 +327,6 @@ Pkm_SkillDes_4_Snorlax_001	Der Anwender schläft an Ort und Stelle ein, um KP zu
 Pkm_SkillDes_7_Snorlax_001	Der Anwender erzeugt mit ausgebreiteten Armen eine Mauer, wodurch er einen Schild erhält. Die Mauer kann von gegnerischen Pokémon nicht passiert werden und sie werden weggestoßen, wenn sie auf diese treffen.
 Pkm_SkillDes_8_Snorlax_001	Der Anwender gibt ein gewaltiges Gähnen von sich, das getroffene gegnerische Pokémon in Schlaf versetzt.
 Pkm_SkillDes_10_Machop_001	Der Anwender wird immun gegenüber Störungen und sein Bewegungstempo wird erhöht. Wenn sein nächster Standardangriff trifft, fügt dieser zusätzlichen Schaden zu und wirft das gegnerische Pokémon zu Boden, wodurch es handlungsunfähig wird. Nach Ende der Attacke wird die Volltrefferquote für kurze Zeit erhöht und die Standardangriffe des Anwenders erfolgen schneller.
-Pkm_SkillDes_3_Gastly_001	Wenn die Attacke trifft, wird das gegnerische Pokémon in Schlaf versetzt. Sollte sich ein schlafendes gegnerisches Pokémon im Umkreis des Anwenders befinden, taucht er bei erneutem Einsatz der Attacke hinter diesem auf und greift an. Dabei regeneriert er KP und die Aufladezeit von Spukball oder Matschbombe wird verringert. Nach Einsatz der Attacke wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
 Pkm_SkillDes_3_Absol_001	Der Anwender greift mit Klingen aus Psycho-Energie an. Wenn die Attacke trifft, wird das Bewegungstempo des gegnerischen Pokémon für kurze Zeit verringert. Außerdem fügen die nächsten drei Standardangriffe des Anwenders dem getroffenen Pokémon zusätzlichen Schaden zu.
 Pkm_SkillDes_1_Froakie_001	Wenn ein Standardangriff aus großer Entfernung trifft, verringert sich die Aufladezeit von Blubber, Wasser-Shuriken oder Surfer. Trifft er hingegen aus nächster Nähe, ist der zusätzlich zugefügte Schaden umso höher, je niedriger die verbleibenden KP des gegnerischen Pokémon sind. Zudem wird jeder dritte Standardangriff zu einem verstärkten Angriff. Trifft dieser aus großer Entfernung, erhöht sich der gegnerischen Pokémon zugefügte Schaden und ihr Bewegungstempo wird für kurze Zeit verringert. Trifft er aus nächster Nähe, erhöht sich stattdessen der zugefügte Schaden.
 Pkm_SkillDes_1_Cramorant_001	Jeder vierte Standardangriff wird zu einem verstärkten Angriff, bei dem der Anwender Pikuda oder andere Pokémon auf gegnerische Pokémon spuckt. Gegnerischen Pokémon im Umkreis eines getroffenen Pokémon wird ebenfalls Schaden zugefügt.
@@ -404,10 +374,8 @@ Pkm_SkillDes_5_Jigglypuff_001	Der Anwender feuert einen mächtigen Lichtblitz au
 Pkm_SkillDes_7_Jigglypuff_002	Der Anwender erhält einen Schild und rollt vorwärts. Wenn er dabei gegnerische Pokémon trifft, werden diese weggestoßen. Trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung und die derzeitige Aufladezeit von Klaps, Duplexhieb oder Zauberschein fällt weg.
 Pkm_SkillDes_9_Jigglypuff_001	Verbesserung: Gegnerische Pokémon werden länger hochgeschleudert.
 Pkm_SkillDes_11_Jigglypuff_001	Verbesserung: Gegnerische Pokémon werden länger in Schlaf versetzt.
-Pkm_SkillDes_10_Jigglypuff_001	Der Anwender singt, wodurch das Bewegungstempo aller gegnerischen Pokémon im Umkreis für kurze Zeit verringert wird. Wenn sich gegnerische Pokémon länger innerhalb der Wirkungsfläche dieser Attacke aufhalten, werden sie für kurze Zeit in Schlaf versetzt und ihre Verteidigung sowie Spezial-Verteidigung werden verringert.
 Pkm_SkillDesc_1003940_001	Der Anwender lässt eine Melodie erklingen, wodurch er sich und allen verbündeten Pokémon im Umkreis einen Schild gewährt. Außerdem heilt er die Statusprobleme aller betroffenen Pokémon und macht sie für kurze Zeit immun gegenüber Störungen.
 Pkm_SkillDes_6_Lucario_001	Verbesserung: Während der Anwender Kraft sammelt, ist er immun gegenüber Störungen.
-PkmTool_SkillDes_1_Gear_001	Erzeugt eine Rauchwolke, die das Bewegungstempo gegnerischer Pokémon für kurze Zeit erheblich verringert.
 Pkm_SkillDes_1_Chansey_001	Nachdem eine bestimmte Zeit vergangen ist, wird der Standardangriff des Anwenders zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt.
 Pkm_SkillDes_2_Chansey_001	Der Anwender greift die ausgewählte Stelle mit einem Hieb an. Wenn die Attacke trifft, wird gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert.
 Pkm_SkillDes_4_Chansey_001	Verbesserung: Das Bewegungstempo gegnerischer Pokémon, die hochgeschleudert wurden, wird für kurze Zeit verringert.
@@ -444,7 +412,6 @@ Pkm_SkillName6_PLus_Zeraora_001	Stromstoß+
 Pkm_SkillDesc1_Zeraora_001	Der Anwender prescht blitzschnell vorwärts. Dadurch erfolgen seine Standardangriffe für kurze Zeit schneller.
 Pkm_SkillDesc2_Zeraora_001	Der Anwender prescht mit atemberaubender Geschwindigkeit vorwärts. Wenn die Attacke trifft, fügt sie gegnerischen Pokémon Schaden zu und die Standardangriffe des Anwenders erfolgen für kurze Zeit schneller. Bei erneutem Einsatz der Attacke innerhalb einer bestimmten Zeit kehrt er sofort an den Ausgangsort zurück.
 Pkm_SkillDesc2_Plus_Zeraora_001	Verbesserung: Der durch die Attacke zugefügte Schaden wird erhöht und die Standardangriffe des Anwenders erfolgen noch schneller.
-Pkm_SkillDesc3_Zeraora_001	Der Anwender lässt Strom durch seinen Körper fließen und springt auf ein gegnerisches Pokémon zu. Wenn die Attacke trifft, wird diesem Schaden zugefügt. Setzt der Anwender einen Standardangriff ein, bevor er beim ausgewählten Ziel ankommt, stürmt er stattdessen das nächste gegnerische Pokémon an und fügt diesem Schaden zu. Diese Attacke kann bis zu dreimal in Folge eingesetzt werden.
 Pkm_SkillDesc3_Plus_Zeraora_001	Verbesserung: Setzt der Anwender einen Standardangriff ein, bevor er beim ausgewählten Ziel ankommt, regeneriert er zusätzlich KP.
 Pkm_SkillDesc4_Zeraora_001	Der Anwender stürzt sich auf ein gegnerisches Pokémon und greift mit scharfen Klauen an. Durch den letzten Angriff dieser Attacke wird das Ziel hochgeschleudert.
 Pkm_SkillDesc5_Zeraora_001	Der Anwender greift mit Elektrizität an, fügt gegnerischen Pokémon im Umkreis Schaden zu und erhält einen Schild, wenn die Attacke trifft. Nach Ende dieser Attacke zieht der Anwender paralysierte gegnerische Pokémon zu sich und fügt ihnen erneut Schaden zu, wodurch sie handlungsunfähig werden.

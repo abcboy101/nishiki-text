@@ -155,8 +155,8 @@ Lobby_NetworkError_ReConnect_OverForGoSplash	Erreur réseau. Veuillez vous recon
 Observe_Error_Ended_001	Cette partie est terminée. Vous pouvez en visionner une autre.
 Observe_Error_Full_001	Maximum de spectateurs atteint.
 Error_Code_13019_##	Vous ne pouvez pas bloquer plus de joueurs.
-Error_Code_2164_001	Connexion instable. Nous vous conseillons de changer de connexion Internet. Voulez-vous poursuivre la recherche de joueurs[Grm:nbsp ]?
-Error_Code_2165_001	La connexion Internet d'un ou plusieurs de vos coéquipiers est instable. Voulez-vous poursuivre la recherche de joueurs[Grm:nbsp ]?
+Error_Code_2164_001	Connexion instable. Nous vous conseillons de changer de connexion Internet.\nVoulez-vous poursuivre la recherche de joueurs[Grm:nbsp ]?
+Error_Code_2165_001	La connexion Internet d'un ou plusieurs de vos coéquipiers est instable.\nVoulez-vous poursuivre la recherche de joueurs[Grm:nbsp ]?
 Error_Code_2166_002	Temps jusqu'au changement de carte[Grm:nbsp ]: {0}
 ErrorCode_13008_002	Impossible d'accepter la demande d'ami.
 OutSideBag_FullToEmail_Tips_001	Espace insuffisant dans l'inventaire. Les objets ont été envoyés dans vos messages.

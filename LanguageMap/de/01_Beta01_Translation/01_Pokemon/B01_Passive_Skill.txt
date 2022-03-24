@@ -13,7 +13,6 @@ Pkm_TalentName_Static_001	Statik
 Pkm_TalentName_Torrent_001	Sturzbach
 Pkm_TalentDes_1_Vulpix_001	Erzeugt Schneefall, der gegnerischen Pokémon Schaden zufügt und ihr Bewegungstempo für kurze Zeit verringert. Außerdem wird mit verstärkten Angriffen und Attacken (mit Ausnahme von Auroraschleier) Schnee auf gegnerische Pokémon geschleudert. Wenn diese mehrmals von Schnee getroffen werden, werden sie für kurze Zeit eingefroren.
 Pkm_TalentDes_1_Gible_001	Wirft einen Teil des Schadens, der durch Nahkampf-Angriffe erlitten wird, auf Gegner zurück.
-Pkm_TalentDes_1_Slowpoke_001	Erlittener Schaden verringert die KP des Pokémon nur schrittweise. Der noch ausstehende Schaden wird reduziert, wenn ein gegnerisches Pokémon durch eine seiner Attacken Schaden erleidet. Außerdem wird die Spezial-Verteidigung des Gegners für kurze Zeit verringert.
 Pkm_TalentDes_1_Absol_001	Erhöht die Volltrefferquote.
 Pkm_TalentDes_1_Machop_001	Erhöht den Angriff des Pokémon, wenn es von einem Statusproblem betroffen ist.
 Pkm_TalentDes_1_Gossifleur_001	Wenn der erlittene Schaden dieses Pokémon einen bestimmten Wert überschreitet, regeneriert es KP und sein Bewegungstempo wird für kurze Zeit erhöht. Gleichzeitig verursacht es Schaden am Gegner und verringert für kurze Zeit dessen Bewegungstempo.
@@ -26,7 +25,7 @@ Pkm_TalentDes_1_Squirtle_001	Bei einem KP-Wert von 50 % oder weniger erhöhen si
 Pkm_TalentDes_1_Charmander_001	Bei einem KP-Wert von 50 % oder weniger erhöht sich die Volltrefferquote.
 Pkm_TalentDes_1_Froakie_001	Bei einem KP-Wert von 50 % oder weniger erhöhen sich der Angriffs-Wert und das Bewegungstempo des Pokémon.
 Pkm_TalentDes_1_Gastly_001	Wenn dieses Pokémon gerade nicht kämpft, erhöht sich sein Bewegungstempo.
-Pkm_TalentDes_1_MrMime_001	Nach dem Einsatz einer Attacke wird der erlittene Schaden dieses Pokémon für kurze Zeit verringert.
+Pkm_TalentDes_1_MrMime_001	Nach Einsatz einer Attacke wird der erlittene Schaden dieses Pokémon für kurze Zeit verringert.
 Pkm_TalentDes_1_Pikachu_001	Wenn dieses Pokémon Schaden erleidet, werden alle gegnerischen Pokémon im Umkreis für kurze Zeit paralysiert. Nachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
 Pkm_TalentName_GaleWings_001	Orkanschwingen
 Pkm_TalentName_SnowWarning_001	Hagelalarm
@@ -34,10 +33,9 @@ Pkm_TalentName_Oblivious_001	Dösigkeit
 Pkm_TalentName_Filter_001	Filter
 Pkm_TalentDes_1_Dwebble_001	Jedes Mal, wenn dieses Pokémon einen bestimmten KP-Wert verliert, erhöhen sich seine Verteidigung und Spezial-Verteidigung.
 Pkm_TalentDes_1_Scorbunny_001	Setzt das Pokémon eine Attacke ein, so wird sein nächster Standardangriff zu einem verstärkten Angriff. Wenn es ein gegnerisches Pokémon mit einem Standardangriff oder einer Attacke trifft, fängt dieses Feuer, wodurch es nach einer bestimmten Anzahl weiterer Angriffe zusätzlichen Schaden erleidet. Bei einem KP-Wert von 50 % oder weniger erfolgen die Standardangriffe des Pokémon schneller und die Volltrefferquote erhöht sich für kurze Zeit.
-Pkm_TalentDes_1_Cramorant_001	Nach dem Einsatz bestimmter Attacken fängt sich dieses Pokémon mit dem Schnabel Beute. Erleidet es anschließend Schaden, kontert es, indem es die Beute wieder ausspuckt. Die Art und der Effekt der Beute sind abhängig vom jeweiligen KP-Wert des Pokémon.
+Pkm_TalentDes_1_Cramorant_001	Nach Einsatz bestimmter Attacken fängt sich dieses Pokémon mit dem Schnabel Beute. Erleidet es anschließend Schaden, kontert es, indem es die Beute wieder ausspuckt. Die Art und der Effekt der Beute sind abhängig vom jeweiligen KP-Wert des Pokémon.
 Pkm_TalentName_Sturdy_001	Robustheit
 Pkm_TalentName_GulpMissile_001	Würggeschoss
-Pkm_TalentDes_1_Jigglypuff_001	Wenn das Pokémon aus nächster Nähe von einem gegnerischen Angriff getroffen wird, verliebt sich das gegnerische Pokémon für kurze Zeit. Verliebte Pokémon nähern sich verzaubert dem Pokémon mit dieser Fähigkeit.
 Pkm_TalentName_CuteCharm_001	Charmebolzen
 Pkm_Skill_Desc_10113900_##	Heilt alle Statusprobleme des Pokémon. Nachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
 Pkm_SkillName_10113900_001	Innere Kraft

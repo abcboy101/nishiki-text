@@ -63,7 +63,7 @@ Shop_PreOff	Dernière chance[Grm:nbsp ]!
 MATCHROOM_TRANSFER_ROOM	Changer de chef d'équipe
 Ranking_Pokemon	Classement par Pokémon
 BattleSettings_Control_HeadLock	Icônes de visée automatique
-Chat_Page_Block_Cancel_002	Débloquer
+Chat_Page_Block_Cancel_002	Désactiver sourdine
 Common_Pokemon_Text_1	Pokémon
 Tutorial_GuideDialogue_Tutorial2_Lane_2	Zone centrale
 Ranking_Scoring	Classement par score
@@ -149,7 +149,7 @@ BattlePass_Title_001	Pass de combat
 NS_SaveAndQuit	Sauvegarder et quitter
 MATCHROOM_ROOM_KICKED_OUT	Vous avez été [Grm:Gen M="exclu" F="exclue" ] du salon.
 NS_SkillEnterEditMode	Choisir d'autres capacités
-FriendSys_LastOnlineDayAgo	En ligne il y a {0} jour(s)
+FriendSys_LastOnlineDayAgo	En ligne il y a {0} jour[Grm:Qty P="s" ] ou plus
 TalentGrowth_ReplaceLearning_BtnText1_1	Niveau <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	Je vais dans la zone centrale[Grm:nbsp ]!
 Lobby_BattleExitAbnormallyTitle_Normal	La partie ne s'est pas terminée correctement.
@@ -201,7 +201,7 @@ DebrisShop_PokemonFragment	Tickets Holo-costume
 Role_Equip_Room_Goto_Beauty	Apparence
 Common_HP_1	PV
 MATCHROOM_MODE_RACE_ROOM	Partie normale[Grm:nbsp ]: avec des amis
-Skill_CDText	Récupération[Grm:nbsp ]: 
+Skill_CDText	Récupération[Grm:nbsp ]:
 NS_Settlement_Tip3	Revenir au salon[Grm:nbsp ]?
 MATCHROOM_MODE_PLAYGROUND_MATCH	Partie rapide[Grm:nbsp ]: aléatoire
 FriendSys_IniviteJoinTeam	Inviter dans l'équipe
@@ -306,7 +306,7 @@ LobbySearchRoom_Title	Erreur d'identifiant de salon
 Settlement_Treatment	PV soignés
 NewbieChallenge_FinishBtn_Tips_001	Terminé
 Settings_VolumeHigh	Maximum
-FriendSys_ComeFrom	Origine[Grm:nbsp ]:
+FriendSys_ComeFrom	Origine[Grm:nbsp ]: 
 TrainingGM_CloseAI	Attaques désactivées
 FriendSys_FromRoom	Équipiers récents
 Energy_Probability	Chances d'obtention
@@ -322,7 +322,6 @@ Shop_Price	Prix
 Tutorial_Newbie_RewardHero_Congrats_001	Reçu[Grm:nbsp ]!
 FriendSys_InBatting	En combat
 Training_GM_Invincible_001	Invulnérable
-Settlement_Common_Button_Continue_001	Suivant
 PokemonBox_Follow_Text_001	Favori
 PokemoBox_SetFollowSucess	Vous avez choisi votre Pokémon favori.
 Setting_LanguageChange	Changer
@@ -432,7 +431,6 @@ InBattle_RetryReCon	La reconnexion a échoué.
 BattleSettings_Control_CancelMode_CancelSkill	Annuler
 RoleCreate_NameLabel	[Grm:Gen M="Dresseur" F="Dresseuse" ][Grm:nbsp ]: 
 FriendSys_SendFinish	Demande envoyée
-RankInfoWgt_ScoreReason3	Prévention de perte de rang[Grm:nbsp ]: - {0}
 RankInfoWgt_ScoreReason2	Bonus de victoires consécutives ({0} ou plus)[Grm:nbsp ]: +[Grm:nbsp ]{1}
 BattleSettings_Control_Controller_Adjust	Ajuster
 Settlement_Time_Min	{0}:{1}
@@ -453,8 +451,7 @@ Settlement_ReportPage_Result_Pending_Tips_001	Votre signalement a été reçu, e
 Settlement_ReportPage_ResultText_001	Résultat du signalement[Grm:nbsp ]: 
 Settlement_ReportPage_Result_Text_Pending_001	Confirmation
 Settlement_ReportPage_Result_Title_001	Résultat du signalement
-BattlePass_Free	GRATUIT
-Common_AnyToClose_001	Toucher l'écran pour fermer
+BattlePass_Free	Sans frais
 NewbieChallengeMain_MissionCompleted_GetBtn_001	Recevoir
 Lobby_SearchRoom_Content	Entrez l'identifiant du salon.
 Login_PressText_001	Appuyez sur
@@ -485,7 +482,7 @@ BattlePass_BuyPassElitePassTitle	Pass premium plus
 BattlePass_BuyPassNormalPassTitle	Pass premium
 BattlePass_BuyPassSuccess	Échange effectué[Grm:nbsp ]!
 BattlePass_ChallengeTaskCnt	Missions de saison terminées
-Operation_Activity_Daily_001	Quotidienne
+Operation_Activity_Daily_001	Missions quotidiennes
 BattlePass_DailyTaskCnt	Missions quotidiennes terminées
 BattlePass_Expired_Tips_001	Expirée
 BattlePass_GetRewarded	Récupérée
@@ -562,7 +559,6 @@ Tutorial_TRAININGCAMP_SELECT_OTHER_001	Choisir
 Buttom_Report_001	Signaler
 NewbieDialogPage_SelectHero_002	Voulez-vous choisir {0}[Grm:nbsp ]?
 Tutorial_NPCDialog_10002_1_001	Maintenant, essaye un Combat Unité en <color=#ff7c00>5 contre 5</color> avec <color=#ff7c00>d'autres Dresseurs</color>[Grm:nbsp ]! Ton Pokémon sera [Name:PokemonName Idx="1" ][Grm:nbsp ]!
-Tutorial_NPCDialog_10001_1_001	C'est parti[Grm:nbsp ]! Tu vas t'exercer avec le [Name:PokemonName Idx="1" ] du centre de recherche[Grm:nbsp ]!
 BattleGMNpcInfo_Title_Effect	Données
 BattleGMNpcInfo_Title_Prop	Stats
 BattlePass_BuyPassTip	Vous ne recevrez pas les points de combat qui dépassent le maximum. Voulez-vous vraiment poursuivre cet échange[Grm:nbsp ]?
@@ -867,7 +863,7 @@ InBattle_Info_AllySurrenderedTips	Votre équipe a déclaré forfait. L'équipe a
 InBattle_Function_SurrenderPanelTitle	Vote (forfait)
 InBattle_Function_NSSurrenderPanelButtonInfo	Maintenez <emoji=15> appuyé pour voter.
 DebrisShop_RoleDebrisDeficiency	Vous n'avez pas assez de Tickets mode.
-DebrisShop_PurchasePrompt	Voulez-vous échanger <color=#fb7831>{0}</color> contre [<color=#fb7831>{1}</color>][Grm:nbsp ]?
+DebrisShop_PurchasePrompt	Voulez-vous échanger <color=#fb7831>{0}</color> contre <color=#fb7831>{1}</color>[Grm:nbsp ]?
 DebrisShop_AvatarFragment	Tickets mode
 Credit_Deduce_Reason_1	Inactivité pendant la partie
 BattleSettings_System_CDDecimal	Afficher les décimales dans les délais\nde récupération
@@ -875,8 +871,8 @@ BattleSettings_Control_Aim_Aids_Title	Paramètres d'aide à la visée
 Newbie_TitleDesc1	0
 Activity_Task_Offline	Chargement des évènements...
 Chat_Ask_Clear_Friend_History	Voulez-vous effacer l'historique du chat[Grm:nbsp ]?
-Chat_Block_Prompt_Text_001	Voulez-vous bloquer {0}[Grm:nbsp ]?
-Chat_Cancel_Block_Prompt_Text	Voulez-vous débloquer {0}[Grm:nbsp ]?
+Chat_Block_Prompt_Text_001	Voulez-vous activer la sourdine pour {0}[Grm:nbsp ]?
+Chat_Cancel_Block_Prompt_Text	Voulez-vous désactiver la sourdine pour {0}[Grm:nbsp ]?
 Chat_Clear_Friend_History	Effacer l'historique du chat
 Chat_NS_Menu_LookUp_Friend_Info	Informations de joueur
 Chat_NS_Menu_Private	Chat privé
@@ -936,8 +932,6 @@ RoleCreate_RealInfo	N'utilisez ni votre véritable nom, ni aucune information su
 Settlement_Damage	Dégâts infligés
 Settlement_Hurt	Dégâts subis
 RankMatch_SeasonAward_TitleText_001	Récompenses (saison {0})
-Text_DmgNum_Split	[Grm:nbsp ]
-Text_Num_Split	[Grm:nbsp ]
 Operation_System_LookUp_001	Voir
 Chat_Covention_Title	Conditions d'utilisation du chat
 Chat_Covention_Content	En utilisant ce jeu, vous acceptez nos Conditions d'utilisation et notre Code de conduite, qui incluent une liste d'actions interdites permettant de garantir la sécurité des utilisateurs. Ces règles sont renforcées par un système de surveillance automatisée incluant un système de surveillance du chat vocal. Quand un incident est signalé, le système enregistre l'audio juste avant le signalement, le transcrit, et le sauvegarde. Tout enregistrement est effacé immédiatement après transcription, et tout autre enregistrement est effacé de façon régulière. En utilisant les chats vocaux et textuels, vous acceptez et consentez à la surveillance automatisée de vos chats, audio compris, ainsi que décrit précédemment. Si vous ne voulez pas que vos écrits et votre voix soient vérifiés par une technologie automatique, veuillez refuser ci-dessous. Si vous refusez, vous ne pourrez accéder ni au chat textuel ni au chat vocal. Vous pouvez également activer ou désactiver les fonctions de chat dans les paramètres du jeu.

@@ -136,8 +136,8 @@ AvatarItem_1004013107_001	Chapeau de paille (café)
 AvatarItem_1004013207_001	Chapeau de paille (écru)
 AvatarItem_1004016208_001	Baskets en toile (vert)
 AvatarItem_1004016308_001	Baskets en toile (noir)
-AvatarItem_1004016605_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (divers)
-AvatarSuit_1004210000_Shoes_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: chaussures
+AvatarItem_1004016605_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (divers)
+AvatarSuit_1004210000_Shoes_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: chaussures
 AvatarItem_1004016614_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: haut et bas
 AvatarItem_1004011801_001	Ensemble tricoté (café)
 AvatarItem_1004011901_001	Ensemble tricoté (écru)
@@ -157,20 +157,20 @@ PokemonAvatarPreview_Desc	L'Holo-costume apparaîtra sur le Pokémon quand il au
 PokemonAvatarPreview_Title	Aperçu de l'Holo-costume
 AvatarItem_1004015609001	Chaussures montantes (blanc)
 AvatarSuit_1004200000_001	Tenue marine
-AvatarSuit_1004240000_001	Tenue [Name:PokemonName Idx="1" ]
+AvatarSuit_1004240000_Common_001	Tenue [Name:PokemonName Idx="1" ]
 AvatarName_1004300000_##	Tenue d'athlète
 AvatarItem_1004015809_001	Chaussures montantes (noir)
-AvatarSuit_1004210000_Top_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: haut
-AvatarSuit_1004210000_Bottoms_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: bas
+AvatarSuit_1004210000_Top_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: haut
+AvatarSuit_1004210000_Bottoms_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: bas
 AvatarSuit_1004220000_Back_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (dos)
-AvatarSuit_1004220000_Hands_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (divers)
-AvatarSuit_1004210000_Head_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (tête)
-AvatarSuit_1004210000_Socks_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: chaussettes
+AvatarSuit_1004220000_Hands_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (divers)
+AvatarSuit_1004210000_Head_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (tête)
+AvatarSuit_1004210000_Socks_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: chaussettes
 AvatarSuit_1004018607_001	Bonnet ([Name:PokemonName Idx="1" ])
 AvatarSuit_1004000701_001	Chemise et pull (jaune)
 AvatarSuit_1004000703_001	Pantalon à carreaux (gris)
 AvatarSuit_1004000708_001	Chaussettes (rayure jaune)
-AvatarSuit_1004014407_001	Serre-tête ([Name:PokemonName Idx="1" ])
+AvatarSuit_1004014407_Common_001	Serre-tête ([Name:PokemonName Idx="1" ])
 AvatarSuit_1004032305_001	Gants anti-froid (vert)
 AvatarSuit_1004032705_001	Gants en cuir à fourrure (orange)
 AvatarSuit_1004032905_001	Montre digitale (vert citron)
@@ -194,7 +194,7 @@ AvatarSuit_1004004801_002	T-shirt à manches longues à imprimé (blanc)
 AvatarSuit_1004004901_002	T-shirt à manches longues à imprimé (vert)
 PkmAvatar_1006008002_001	[Name:PokemonName Idx="1" ] sportif
 AvatarSuit_1004290000_001	Tenue de travail
-AvatarItem_4250_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (dos)
+AvatarItem_4250_Common_001	Tenue [Name:PokemonName Idx="1" ][Grm:nbsp ]: accessoire (dos)
 AvatarItem_1004005001_Male_001	Tenue de pique-nique[Grm:nbsp ]: haut
 AvatarItem_1004005001_Female_001	Tenue de pique-nique[Grm:nbsp ]: haut
 AvatarItem_1004005003_Male_001	Tenue de pique-nique[Grm:nbsp ]: bas

@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	Etiket Ekle
+Guild_AddLabel_CurrentSelected	Seçilen: {0}/3
+Guild_Apply_AllRefuse	Tümünü Reddet
+Guild_Apply_AllRefuse_Tips	Unite ekibine katılma isteklerinin tümü reddedildi.
+Guild_Apply_All_Check	Ne yapmak istiyorsunuz?
+Guild_Apply_Btn	Ekibe Katılma İstekleri
+Guild_Apply_Null	Unite ekibine katılma isteği bulunamadı.
+Guild_Create_Btn	Unite Ekibi Oluştur
+Guild_Create_Check	“<color=#fb7831>{0}</color>” adında bir Unite ekibi oluşturulsun mu?
+Guild_Create_Success_Tips	Unite ekibi oluşturuldu.
+Guild_Declaration	Unite Ekibi Açıklaması
+Guild_Establish_Btn	Unite Ekibi Oluştur
+Guild_Establish_Desc	Bir Unite ekibi oluşturun ve ekip üyelerinizle gücünüze güç katın!
+Guild_HomePage	Ana Sayfa
+Guild_JoinApply_Tips	Unite ekibine katılma isteği gönderildi.
+Guild_JoinNow_Btn	Hemen Katıl
+Guild_Join_Btn	Unite Ekibine Katıl
+Guild_Join_Desc	Bir Unite ekibine katılın ve takımınızla birlikte mücadele edin!
+Guild_Join_Limited	Katılım Kısıtlamaları
+Guild_Join_Limited_Free	Tüm Oyunculara Açık
+Guild_Join_Limited_Need_Approva	Onay Gerekli
+Guild_Label	Ekip Etiketleri
+Guild_LeavingMessage	Ekip Sohbeti
+Guild_LeavingMessage_Tips	Lütfen eylemlerinizin arasında biraz zaman geçmesini bekleyin.
+Guild_Member	Üye
+Guild_Member_Plural_001	Üye
+Guild_Member_Operation_2	Profili Gör
+Guild_Member_Operation_3	Ekip Liderini Değiştir
+Guild_Member_Operation_4	Unite Ekibinden Çıkar
+Guild_Member_PlayerName	Eğitmen Adı
+Guild_Member_Position	Pozisyon
+Guild_Member_State	Durum
+Guild_Name	Unite Ekibi Adı
+Guild_President	Ekip Lideri
+Guild_President_Short_001	Lider
+Guild_President_Info	Ekip Lideri Profili
+Guild_QuitMsg	{0} Unite ekibinden ayrıldı.
+Guild_Quit_Btn	Ekipten Ayrıl
+Guild_Quit_Check	Unite ekibinden ayrılmak istediğinizden emin misiniz?
+Guild_Quit_Ntf	Unite ekibinden ayrıldınız.
+Guild_Quit_President_Check	Ayrılırsanız Unite ekibi otomatik olarak dağıtılacak. Ekipten ayrılmak istediğinizden emin misiniz?
+Guild_Quit_President_Tips	Lider, Unite ekibinde hâlâ üye varken ekipten ayrılamaz.
+Guild_RemoveMember_Check	{0}, Unite ekibinden çıkarılsın mı?
+Guild_RemoveMember_Tips	Lütfen eylemlerinizin arasında biraz zaman geçmesini bekleyin.
+Guild_Save_Check	Değişiklikler kaydedilsin mi?
+Guild_Search	Unite Ekibi Araması
+Guild_Search_Desc	Ekip adı, kimliği veya etiketiyle arayın.
+Guild_Search_Label	Etiket Araması
+Guild_Setting_Ntf	Değişiklik yapıldı.
+Guild_Setting_Tips	Lütfen eylemlerinizin arasında biraz zaman geçmesini bekleyin.
+Guild_TransferMsg	{0}, artık ekip lideri değil. Yeni lider {1} oldu.
+Guild_Transfer_Check	{0}, ekip lideri yapılsın mı?
+Guild_Transfer_Tips	Ekip lideri değişti.
+Guild_AddLabel_NS	Ekle
+Common_QuitNow_Text_001	Hemen Ayrıl
+Guild_JoinApply_Btn	Katılma İsteği Gönder
+Guild_JoinNow_Tips	Unite ekibine katıldınız.
+Guild_RemoveMember_Ntf	Üye çıkarıldı.
+Guild_Remove_Msg	Unite ekibinden çıkarıldınız.
+Guild_Search_Empty_Desc	Unite ekibi bulunamadı.
+Operation_System_Guild_001	Unite Ekibi
+FriendSys_GuildFiend	Ekip Arkadaşları
+Guild_ID	Kimlik:
+Guild_ID_WithVariable_001	Kimlik: {0}
+Guild_Member_Account	Üye: {0}/{1}
+Guild_President_Name	Ekip Lideri:\n{0}
+Guild_President_Name_Short_001	Lider: {0}
+Guild_LeavingMessage_Edit	Yazmak için dokunun
+Guild_Name_New	Unite ekibi adını girmek için dokunun (en fazla 15 karakter).
+Guild_Name_New_NXOnly_001	Unite ekibi adını girin (en fazla 15 karakter).
+Guild_Declaration_New	Unite ekibi açıklamasını girmek için dokunun (en fazla 100 karakter)
+Guild_Declaration_New_NXOnly_001	Unite ekibi açıklamasını girin (en fazla 100 karakter)
+Community_ReportMessage_Btn_001	Yorumu Bildir
+GuildInfo_ReportPage_SuccessTips_001	Rapor alındı. İlgili Unite ekibiyle ilgili bir sorun tespit edilirse ceza uygulanacak.
+GuildInfo_ReportPage_Type1_001	Diğer oyuncuları rahatsız edebilecek içerik
+GuildInfo_ReportPage_Type2_001	Cinsel içerik/şiddet içeriği
+GuildInfo_ReportPage_Type3_001	Olası reklamcılık
+GuildInfo_ReportPage_Type4_001	Olası dolandırıcılık
+GuildInfo_ReportPage_Type5_001	Aşağılayıcı/zararlı içerik
+Guild_ErrorTips_5080	Bu Unite ekibi ismi zaten kullanılıyor.
+Guild_ErrorTips_5081	Ekibe katılma isteği zaten gönderildi.
+Guild_ErrorTips_5082	Bekleyen ekibe katılma isteği sayısı üst sınırı aştı.
+Guild_ErrorTips_5083	Unite ekibine zaten katıldınız.
+Guild_ErrorTips_5084	Unite ekibi bulunamadı.
+Guild_ErrorTips_5085	Unite ekibinde hâlâ üyeler var.
+Guild_ErrorTips_5086	Bu eylemi yalnızca ekip lideri gerçekleştirebilir.
+Guild_ErrorTips_5087	Bu oyuncu Unite ekibinde değil.
+Guild_ErrorTips_5088	Bu oyuncu zaten başka bir Unite ekibine katılmış.
+Guild_ErrorTips_5089	Bu Unite ekibi maksimum üye sayısına ulaştı.
+Guild_ErrorTips_5090	Bu Unite ekibi ismi kullanılamıyor.
+Guild_ErrorTips_5091	Bu Unite ekibi açıklaması kullanılamıyor.
+Guild_ErrorTips_5092	Bir Unite ekibine katılma isteği zaten yolladınız. Bir istek daha göndermek için beklemeniz gerekir.
+Guild_ErrorTips_5093	Unite ekibi etiketi sayısı gereksinimleri karşılamıyor.
+Guild_Label_5261_001	Acemiler Katılabilir
+Guild_Label_5262_001	Gözü Uzmanlıkta Olanlar Katılabilir
+Guild_Label_5263_001	Uzmanlar Katılabilir
+Guild_Label_5264_001	Dereceli Maç Hayranları
+Guild_Label_5265_001	Standart Maç Hayranları
+Guild_Label_5266_001	Hızlı Maç Hayranları
+Guild_Label_5269_Common_001	[Name:PokemonName Idx="1" ] Katılabilir
+Guild_Label_5274_001	Asya'daki Eğitmenler Katılabilir
+Guild_Label_5275_001	Okyanusya'daki Eğitmenler Katılabilir
+Guild_Label_5276_001	Kuzey Amerika'daki Eğitmenler Katılabilir
+Guild_Label_5277_001	Güney Amerika'daki Eğitmenler Katılabilir
+Guild_Label_5278_001	Avrupa'daki Eğitmenler Katılabilir
+Guild_Label_5279_001	Afrika'daki Eğitmenler Katılabilir
+Guild_Label_5280_001	Tüm Oyuncular Katılabilir
+Guild_Label_5281_001	Gündüz Oynayan Eğitmenler Katılabilir
+Guild_Label_5282_001	Gece Oynayan Eğitmenler Katılabilir
+Guild_Label_5283_001	Uzman Rütbeliler Katılabilir
+Guild_Label_5284_001	Süper Rütbeliler Katılabilir
+Guild_Label_5285_001	Kıdemli Rütbeliler Katılabilir
+Guild_Label_5286_001	Ultra Rütbeliler Katılabilir
+Guild_Label_5287_001	Usta Rütbeliler Katılabilir
+Guild_Apply_Agree_Prompt_001	Unite ekibine katılma isteklerinin tümü kabul edilsin mi?
+Guild_Apply_Refuse_Prompt_001	Unite ekibine katılma isteklerinin tümü reddedilsin mi?
+Guild_Apply_Agree_Tips_4	Unite ekibine katılma isteklerinin tümü kabul edildi.
+Help_Guid_Intro_001	Unite ekipleri, 30'a kadar üyenin katılabileceği Eğitmen gruplarıdır. Kendiniz bir ekip oluşturarak veya başka bir Eğitmenin oluşturduğu bir ekip bulup katılma isteği göndererek bir Unite ekibine katılabilirsiniz.\n\nNot: “Onay Gerekli” etiketine sahip bir Unite ekibine katılabilmeniz için ekip liderinin sizin katılma isteğinizi onaylaması gerekir.\n\nBir Unite ekibine katıldığınızda ekibin diğer üyeleriyle iletişime geçebilirsiniz.\n\nİki tür Unite ekibi üyeliği vardır: ekip lideri ve üye. Yalnızca ekip lideri katılma isteklerini onaylayabilir ve Unite ekibinin bilgilerini düzenleyebilir.
+Guild_ReportResult_Notice_5322_001	Ekip içindeki sorunlu davranışlardan dolayı Unite ekibiniz dağıtıldı.
+Guild_ReportResult_Notice_5323_001	Unite ekibinizin adında bir sorun tespit edildi. Ekibinizin adı değiştirildi.
+Guild_ReportResult_Notice_5324_001	Unite ekibinizin açıklamasında bir sorun tespit edildi. Ekibinizin açıklaması değiştirildi.
+Guild_Quick_Message_5379_001	Merhaba.
+Guild_Quick_Message_5380_001	Hoş geldin!
+Guild_Quick_Message_5381_001	Maça girebilecek var mı?
+Guild_Quick_Message_5382_001	Beni takımınıza alın!
+Guild_Quick_Message_5383_001	Üzgünüm! Takım dolu!
+Guild_Quick_Message_5384_001	Arkadaş arıyorum.
+Guild_Quick_Message_5385_001	Bir ara bir daha oynayalım!
+Guild_Quick_Message_5386_001	Tebrikler!
+Guild_Quick_Message_5387_001	Hadi arkadaş olalım!
+Guild_Quick_Message_5388_001	Vay!
+Guild_Apply_Tips_6162_001	Katılma isteği listesi dolu.
+Guild_Apply_Tips_6163_001	{0} tarafından gönderilen katılma isteği kabul edildi.
+Guild_Apply_Tips_6164_001	Maksimum üye sayısına ulaşıldı.
+Guild_Apply_Tips_6165_001	Katılma isteği artık geçerli değil.
+Guild_Apply_Tips_6166_001	{0} oyuncunun katılma isteği kabul edildi
+Guild_Apply_Tips_6167_001	Maksimum üye sayısına ulaşıldı. İşlem tamamlanamadı.
+Guild_Apply_Tips_6168_001	{0} oyuncunun katılma isteği kabul edildi ancak işlemin bir kısmı tamamlanamadı.
+Guild_Apply_Tips_6169_001	Katılma isteği reddedildi.
+Guild_Apply_Tips_6170_001	Verilerde sorun tespit edildi. Lütfen daha sonra tekrar deneyin.
+Guild_Apply_Tips_6171_001	Katılma kısıtlamalarını değiştirirseniz istek listesi sıfırlanacak. Devam edilsin mi?
+Guild_Notice_Email_Subject_6172_001	Unite Ekibi Bildirimi
+Guild_Transfer_Notice_001	{0} ekibinin lideri oldunuz!
+Guild_Leave_Notice_001	Artık {0} ekibinin üyesi değilsiniz.
+Help_Guild_Title_001	Unite Ekipleri

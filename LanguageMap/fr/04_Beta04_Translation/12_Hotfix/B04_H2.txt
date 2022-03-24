@@ -1,0 +1,152 @@
+Pkm_Skill_Desc_7441_001	Lorsque la carte est divisée entre la zone alliée et la zone adverse, [Name:PokemonName Idx="1" ] fait apparaître de manière aléatoire une brèche en dessous d'une Baie se trouvant dans la zone adverse, et la téléporte devant lui. Lorsqu'il n'y a pas de Baies dans la zone adverse mais que de l'énergie Æos est tombée au sol quelque part sur le terrain, celle-ci est téléportée jusqu'à lui de la même manière.\nSi aucune Baie n'a été téléportée depuis la zone adverse, le délai de récupération de ce talent est réduit jusqu'à sa prochaine activation.
+Pkm_Skill_Desc_7442_001	La troisième attaque de base est renforcée et inflige des dégâts aux adversaires avec des rayons de lumière.\nLorsque le lanceur est sous sa forme Hoopa Déchaîné, chacune de ses attaques de base libère des rayons de lumière aux alentours, ce qui peut infliger des dégâts à un maximum de deux Pokémon adverses proches.
+Pkm_Skill_Desc_7443_001	Les Pokémon adverses se trouvant dans la zone d'effet indiquée subissent des dégâts et ne peuvent plus agir pendant une courte durée.
+Pkm_Skill_Desc_7444_001	Le lanceur crée un portail en dessous de lui avec un de ses anneaux, puis se téléporte jusqu'au Pokémon indiqué. Les Pokémon adverses se trouvant à proximité de l'endroit où il réapparaît subissent des dégâts et sont repoussés. Le lanceur projette ensuite deux flammes maléfiques d'affilée, ce qui inflige des dégâts aux Pokémon adverses touchés et réduit leur vitesse de déplacement pendant une courte durée.\nCette capacité peut être utilisée deux fois de suite pendant une durée déterminée. Lors de la deuxième utilisation, le lanceur peut retourner à l'endroit d'où il s'était téléporté à l'origine. Pendant la durée de cette capacité, le Pokémon qui est connecté au lanceur grâce à Tour de Magie peut aussi se téléporter vers le portail d'où Hoopa s'était téléporté à l'origine.\nLe Pokémon allié qui se téléporte ainsi récupère alors une partie de ses PV.
+Pkm_Skill_Desc_7445_001	Amélioration[Grm:nbsp ]: le lanceur devient invulnérable pendant une courte durée après l'utilisation de la capacité.
+Pkm_Skill_Desc_7446_001	Le lanceur projette une masse d'ombre vers l'avant, ce qui inflige des dégâts aux Pokémon adverses touchés et réduit leur vitesse de déplacement ainsi que leur Défense Spéciale pendant une courte durée. Si, pendant une durée déterminée après avoir touché un Pokémon adverse avec cette capacité, le lanceur touche à nouveau ce Pokémon adverse avec une capacité ou une attaque renforcée, ce dernier subit des dégâts supplémentaires une fois et ne peut plus agir pendant une courte durée. Si un Pokémon allié connecté au lanceur grâce à la capacité Tour de Magie se trouve à proximité pendant que le lanceur utilise cette capacité, une masse d'ombre est aussi projetée en direction du même Pokémon adverse depuis l'endroit où se tient ce Pokémon allié.
+Pkm_Skill_Desc_7447_001	Amélioration[Grm:nbsp ]: la masse d'ombre explose avant de disparaître. Si l'explosion touche des Pokémon adverses, ceux-ci subissent les mêmes effets que s'ils avaient été touchés par la masse d'ombre.
+Pkm_Skill_Desc_7448_001	Le lanceur focalise ses pouvoirs psychiques dans la direction indiquée, ce qui inflige des dégâts au premier Pokémon adverse touché. Ces pouvoirs psychiques s'attachent à ce Pokémon et déclenchent une explosion différée autour de lui. L'explosion inflige des dégâts aux Pokémon adverses dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée.
+Pkm_Skill_Desc_7449_001	Le lanceur fait apparaître à l'endroit indiqué un grand anneau qui inflige des dégâts aux Pokémon adverses dans la zone d'effet.\nAprès un certain laps de temps, Hoopa et les Pokémon alliés se trouvant dans la zone d'effet sont ramenés à la base et leur vitesse de déplacement est augmentée pendant une courte durée. Une fois dans la base, l'effet de régénération de PV se déclenchera s'ils attendent quelques instants, mais ils peuvent aussi choisir de retourner à l'anneau qui les a téléportés.\nLe lanceur peut désigner un objectif extérieur de son équipe qui n'a pas encore été détruit comme zone d'apparition de l'anneau. Dans ce cas, l'anneau ouvre un passage vers l'objectif extérieur de la voie opposée, que Hoopa et les Pokémon alliés peuvent emprunter pour se téléporter entre la voie du haut et la voie du bas. Lorsqu'un Pokémon se téléporte, sa vitesse de déplacement augmente pendant une courte durée. Un temps d'attente est nécessaire avant de pouvoir se téléporter à nouveau.\nSi un objectif extérieur est détruit, cette capacité peut être utilisée sur l'objectif intérieur, mais pas sur l'objectif final.
+Pkm_Skill_Desc_7450_001	Amélioration[Grm:nbsp ]: augmente la vitesse de déplacement des Pokémon alliés proches qui se dirigent vers l'anneau.
+Pkm_Skill_Desc_7451_001	Le lanceur crée un lien entre un Pokémon allié et lui grâce à un anneau, ce qui augmente leur vitesse de déplacement et leur octroie un bouclier pendant une courte durée. Lorsque Hoopa utilise Ball'Ombre ou son attaque de base, la même attaque est lancée depuis l'anneau auquel il est connecté.\nCette capacité peut aussi être lancée sur Hoopa lui-même. Dans ce cas aussi, sa vitesse de déplacement augmente et il obtient un bouclier pendant une courte durée. En outre, les dégâts infligés par Ball'Ombre sont augmentés.
+Pkm_Skill_Desc_7452_001	Amélioration[Grm:nbsp ]: soigne les PV du Pokémon allié connecté au lanceur via l'anneau lorsqu'il inflige des dégâts à un Pokémon adverse.
+Pkm_Skill_Desc_7453_001	Le lanceur prend sa forme [Name:PokemonName Idx="1" ] Déchaîné pendant une courte durée. Ses PV max augmentent et il déploie un de ses anneaux à l'endroit indiqué. Chaque Pokémon allié peut se téléporter une fois vers cet anneau.\nQuand il est sous sa forme [Name:PokemonName Idx="2" ] Déchaîné, les capacités du lanceur se transforment en Furie Dimension et Rafale Psy. Il ne peut pas marquer de panier et son talent ne peut pas se déclencher tant qu'il est sous cette forme.\n
+Pkm_Skill_Desc_7454_001	Le lanceur fait apparaître à l'endroit indiqué une multitude de bras qui se déchaînent. Les Pokémon adverses dans la zone d'effet subissent des dégâts et ne peuvent plus agir pendant une courte durée.
+Pkm_Skill_Desc_7455_001	Le lanceur balaie la zone devant lui avec un étrange rayon qui inflige des dégâts aux Pokémon adverses touchés. Le lanceur est insensible aux contrôles de foule pendant qu'il utilise cette capacité.
+Pkm_Skill_Desc_7456_001	TrouDimensionnel[Grm:nbsp ]:\ntéléportation impossible durant le délai de récupération de cette capacité.
+System_Achievements_Desc_8071_001	Mettre K.O. {0} Pokémon adverses d'affilée {1} fois au total
+System_Achievements_Desc_8072_001	Mettre K.O. {1} Pokémon adverse[Grm:Qty P="s" Idx="1" ] en ayant {0}[Grm:nbsp ]% de PV restants ou moins
+System_Achievements_Desc_8073_001	Marquer {0} [Grm:Qty S="point" P="points" ] ou plus en une partie
+System_Achievements_Desc_8074_001	Bloquer un total de {0} [Grm:Qty S="panier" P="paniers" ]
+System_Achievements_Desc_8075_001	Donner le coup de grâce à [Name:PokemonName Idx="1" ] {0} fois
+System_Achievements_Desc_8076_001	Marquer un total de {0} [Grm:Qty S="point" P="points" ] ou plus sur un objectif affaibli par [Name:PokemonName Idx="1" ]
+System_Achievements_Desc_8077_001	Ramasser un total de {0} [Grm:Qty S="Baie" P="Baies" ] Sitrus ou [Grm:Qty S="Baie" P="Baies" ] Sailak
+System_Achievements_Desc_8078_001	Mettre K.O. [Name:PokemonName Idx="1" ] un total de {0} fois en équipe
+System_Achievements_Desc_8079_001	Repousser un total de {0} Pokémon [Grm:Qty S="adverse" P="adverses" ] en utilisant le tremplin de super saut
+System_Achievements_Desc_8081_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] en formant une équipe avec des amis
+System_Achievements_Desc_8082_001	Parvenir à un total de {0} «[Grm:nbsp ]Bravo[Grm:nbsp ]![Grm:nbsp ]» sur l'écran des résultats après un combat
+System_Achievements_Desc_8083_001	Obtenir {0} [Grm:Qty S="lot" P="lots" ] d'autocollants en participant à un évènement de club Unité
+System_Achievements_Desc_8084_001	Obtenir {0} [Grm:Qty S="article" P="articles" ] de mode
+System_Achievements_Desc_8085_001	Améliorer {0} [Grm:Qty S="objet tenu" P="objets tenus" ] jusqu'au grade {1}
+System_Achievements_Desc_8086_001	Obtenir {0} permis Unité
+System_Achievements_Desc_8087_001	Atteindre le niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ] {0}
+System_Achievements_Name_8089_001	3 K.O. d'affilée (Débutant)
+System_Achievements_Name_8090_001	4 K.O. d'affilée (Débutant)
+System_Achievements_Name_8091_001	5 K.O. d'affilée (Débutant)
+System_Achievements_Name_8092_001	Revanche (Débutant)
+System_Achievements_Name_8093_001	Un bon point (Débutant)
+System_Achievements_Name_8094_001	Bloque-paniers (Débutant)
+System_Achievements_Name_8095_001	Coup de grâce (Débutant)
+System_Achievements_Name_8096_001	Panier éclair (Débutant)
+System_Achievements_Name_8097_001	Grosse faim (Débutant)
+System_Achievements_Name_8098_001	[Name:PokemonName Idx="1" ] K.O.[Grm:nbsp ]! (Débutant)
+System_Achievements_Name_8099_001	Attaques de haut vol (Débutant)
+System_Achievements_Name_8100_001	Populaire (Débutant)
+System_Achievements_Name_8101_001	Travail d'équipe (Débutant)
+System_Achievements_Name_8102_001	Plébiscite (Débutant)
+System_Achievements_Name_8103_001	Fan d'autocollants (Débutant)
+System_Achievements_Name_8104_001	Icône de la mode (Débutant)
+System_Achievements_Name_8105_001	Fan d'objets tenus (Débutant)
+System_Achievements_Name_8106_001	Fan de permis (Débutant)
+System_Achievements_Name_8107_001	Montée de niveau (Débutant)
+System_Achievements_Name_8108_001	Star de l'équipe (Débutant)
+System_Achievements_Name_8109_001	3 K.O. d'affilée (Intermédiaire)
+System_Achievements_Name_8110_001	4 K.O. d'affilée (Intermédiaire)
+System_Achievements_Name_8111_001	5 K.O. d'affilée (Intermédiaire)
+System_Achievements_Name_8112_001	Revanche (Intermédiaire)
+System_Achievements_Name_8113_001	Un bon point (Intermédiaire)
+System_Achievements_Name_8114_001	Bloque-paniers (Intermédiaire)
+System_Achievements_Name_8115_001	Coup de grâce (Intermédiaire)
+System_Achievements_Name_8116_001	Panier éclair (Intermédiaire)
+System_Achievements_Name_8117_001	Grosse faim (Intermédiaire)
+System_Achievements_Name_8118_001	[Name:PokemonName Idx="1" ] K.O.[Grm:nbsp ]! (Intermédiaire)
+System_Achievements_Name_8119_001	Attaques de haut vol (Intermédiaire)
+System_Achievements_Name_8120_001	Populaire (Intermédiaire)
+System_Achievements_Name_8121_001	Travail d'équipe (Intermédiaire)
+System_Achievements_Name_8122_001	Plébiscite (Intermédiaire)
+System_Achievements_Name_8123_001	Fan d'autocollants (Intermédiaire)
+System_Achievements_Name_8124_001	Icône de la mode (Intermédiaire)
+System_Achievements_Name_8125_001	Fan d'objets tenus (Intermédiaire)
+System_Achievements_Name_8126_001	Fan de permis (Intermédiaire)
+System_Achievements_Name_8127_001	Montée de niveau (Intermédiaire)
+System_Achievements_Name_8128_001	Star de l'équipe (Intermédiaire)
+System_Achievements_Name_8129_001	3 K.O. d'affilée (Avancé)
+System_Achievements_Name_8130_001	4 K.O. d'affilée (Avancé)
+System_Achievements_Name_8131_001	5 K.O. d'affilée (Avancé)
+System_Achievements_Name_8132_001	Revanche (Avancé)
+System_Achievements_Name_8133_001	Un bon point (Avancé)
+System_Achievements_Name_8134_001	Bloque-paniers (Avancé)
+System_Achievements_Name_8135_001	Coup de grâce (Avancé)
+System_Achievements_Name_8136_001	Panier éclair (Avancé)
+System_Achievements_Name_8137_001	Grosse faim (Avancé)
+System_Achievements_Name_8138_001	[Name:PokemonName Idx="1" ] K.O.[Grm:nbsp ]! (Avancé)
+System_Achievements_Name_8139_001	Attaques de haut vol (Avancé)
+System_Achievements_Name_8140_001	Populaire (Avancé)
+System_Achievements_Name_8141_001	Travail d'équipe (Avancé)
+System_Achievements_Name_8142_001	Plébiscite (Avancé)
+System_Achievements_Name_8143_001	Fan d'autocollants (Avancé)
+System_Achievements_Name_8144_001	Icône de la mode (Avancé)
+System_Achievements_Name_8145_001	Fan d'objets tenus (Avancé)
+System_Achievements_Name_8146_001	Fan de permis (Avancé)
+System_Achievements_Name_8147_001	Montée de niveau (Avancé)
+System_Achievements_Name_8148_001	Star de l'équipe (Avancé)
+Sytem_Achievements_Entrance_8149_001	Succès
+Sytem_Achievements_Title_8149_001	Points de succès
+System_Achievements_Type_8153_001	Combat
+System_Achievements_Type_8154_001	Défi
+System_Achievements_Type_8155_001	Communauté
+System_Achievements_Type_8156_001	Stratégie
+System_Achievements_Title_8157_001	Succès (Catégorie 1)
+System_Achievements_Title_8158_001	Succès (Catégorie 2)
+System_Achievements_Tips_NXOnly_8159_001	Progression[Grm:nbsp ]: {0}
+Pkm_SkillDesc_7632_001	Le lanceur prend sa forme [Name:PokemonName Idx="1" ] Déchaîné pendant une courte durée après utilisation de sa capacité Unité.
+Pkm_SkillDesc_7633_001	[Name:PokemonName Idx="1" ] peut alterner entre sa Forme Assaut et sa Forme Parade en utilisant des capacités.
+Pkm_SkillName_7634_001	[Name:PokemonName Idx="1" ] (Hoopa Enchaîné)
+Pkm_SkillName_7635_001	[Name:PokemonName Idx="1" ] (Hoopa Déchaîné)
+Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ] (Forme Assaut)
+Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ] (Forme Parade)
+Pkm_AvatarName_8876_001	Commémoratif
+Battle_Mode_Name_7585_001	Partie frénétique dans l'Arène Outremer
+Battle_Mode_HeroBanned_Notice_7587_001	Ce Pokémon ne peut pas être utilisé dans ce mode de jeu.
+Battle_UnlimitedMode_Help_7625_001	Dans les parties frénétiques, le délai de récupération des capacités de Pokémon est grandement réduit. La vitesse de panier est quant à elle augmentée.
+Battle_UnlimitedMode_Help_Title_7627_001	Détails des règles
+OpsEvents_EventTitle_8929_001	Parties frénétiques quotidiennes[Grm:nbsp ]!
+OpsEvents_TaskDesc_8930_001	Lancer {0} [Grm:Qty S="partie frénétique" P="parties frénétiques" ]
+OpsEvents_TaskDesc_8931_001	Remporter {0} [Grm:Qty S="partie frénétique" P="parties frénétiques" ]
+OpsEvents_Banner_Title_8932_001	Un nouveau mode de partie rapide est disponible[Grm:nbsp ]!
+OpsEvents_Banner_Desc_8933_001	Parties frénétiques accessibles pour une durée limitée[Grm:nbsp ]!
+OpsEvents_EventTitle_8934_001	Missions frénétiques
+OpsEvents_EventTitle_8935_001	Objets spéciaux de la Journée[Grm:nbsp ]Pokémon
+OpsEvents_EventDesc_8937_001	Fêtons la Journée[Grm:nbsp ]Pokémon[Grm:nbsp ]!
+OpsEvents_EventDesc_8938_001	Vous pouvez gagner une casquette et un T-shirt spéciaux en vous connectant deux jours au total[Grm:nbsp ]!
+Avatar_Suit_Name_7601_001	Tenue de ranch
+Avatar_Suit_Name_7602_001	Tenue de ranch[Grm:nbsp ]: accessoire (tête)
+Avatar_Suit_Name_7603_001	Tenue de ranch[Grm:nbsp ]: haut
+Avatar_Suit_Name_7604_001	Tenue de ranch[Grm:nbsp ]: accessoire (divers)
+Avatar_Suit_Name_7605_001	Tenue de ranch[Grm:nbsp ]: chaussures
+OpsEvents_Label_Status_8962_001	Évènements réguliers
+System_BattleResult_Like_Text_8963_001	Beau combat[Grm:nbsp ]!
+System_BattleResult_Like_Text_8964_001	Beau combat[Grm:nbsp ]!
+System_BattleResult_Like_Text_8965_001	Bien joué[Grm:nbsp ]!
+System_BattleResult_Like_Text_8966_001	C'était super[Grm:nbsp ]!
+System_Share_BattlePass_LevelUp_Title_8967_001	Niveau du Pass de combat augmenté[Grm:nbsp ]!
+System_Share_BattlePass_LevelUp_Desc_8968_001	Niveau du Pass de combat[Grm:nbsp ]: <color=#FFEA00>{0}</color>
+System_Share_BattlePass_LevelUp_Desc_8969_001	J'ai gagné <color=#FFEA00>{0}</color> récompense[Grm:Qty P="s" ] de Pass de combat, jusqu'ici[Grm:nbsp ]!
+System_Share_BattlePass_LevelUp_Desc_8970_001	J'ai <color=#FFEA00>{0}</color> permis Unité, au total[Grm:nbsp ]!
+System_Share_SuitOwned_8973_001	Article de mode nº[Grm:nbsp ]<color=#FFEA00>{0}</color>
+System_Share_TrainnerPhoto_8974_001	Nombre de combats
+Pkm_SkillDesc_9166_001	Le lanceur inflige des dégâts en tailladant les Pokémon adverses se trouvant devant lui.\nS'il dispose d'au moins une charge de renforcement, son attaque de base est renforcée. Dans ce cas-là, le lanceur inflige des dégâts en transperçant les Pokémon adverses à toute vitesse.\nÀ chaque fois qu'une attaque renforcée est utilisée, une charge de renforcement est consommée.
+Pkm_SkillDesc_9167_001	Le lanceur inflige des dégâts en tailladant les Pokémon adverses se trouvant devant lui.\nS'il dispose d'au moins une charge de renforcement, son attaque de base est renforcée. Dans ce cas-là, le lanceur percute les Pokémon adverses, ce qui leur inflige des dégâts et les empêche d'agir pendant une courte durée. Lorsque cette attaque renforcée touche une cible, le lanceur récupère des PV, et le délai de récupération de Lame Sainte et Griffe Ombre est réduit.\nÀ chaque fois qu'une attaque renforcée est utilisée, une charge de renforcement est consommée.
+ErroCode_Falilure_General_001	Une erreur s'est produite.
+System_Help_Desc_34_002	Sur l'écran des infos de Dresseur, les joueurs peuvent éditer leur photo Unité ou encore voir leurs statistiques de combat.\n\nLe profil[Grm:nbsp ]:\nPermet aux joueurs de voir et d'éditer leur photo Unité.\n\nSur la face recto de votre carte, vous pouvez changer votre expression du visage ou votre pose, ainsi que les autocollants ou le cadre afin de créer une photo Unité unique et originale.\n\nSur la face verso, vous pouvez indiquer vos postes préférés, et les plages horaires durant lesquelles vous vous connectez la plupart du temps.\n\nDe plus, les visites récentes vous indiquent les joueurs venus regarder votre photo Unité.\n\nLe cadre d'avatar[Grm:nbsp ]:\nPermet aux joueurs de décorer l'icône de leur avatar grâce aux cadres d'avatar qu'ils possèdent.\n\nLes statistiques[Grm:nbsp ]:\nPermet aux joueurs de voir les données des parties auxquelles ils ont participé.\nLe score moyen, le nombre de combats et le pourcentage de victoires des parties contre l'ordinateur ou personnalisées ne sont pas comptabilisés.\n\nLes points d'esprit sportif[Grm:nbsp ]:\nPermet aux joueurs de voir leurs points d'esprit sportif. Les joueurs ayant des points d'esprit sportif élevés peuvent obtenir des récompenses.\n\nLes Pokémon favoris[Grm:nbsp ]:\nPermet aux joueurs de voir les Pokémon qu'ils utilisent souvent.\nLes données des parties contre l'ordinateur ou personnalisées n'y apparaissent pas.\n
+Pkm_SkillName_9355_001	Capacité Unité[Grm:nbsp ]: Portail Déchaîné
+Avatar_Suit_Name_9379_001	Tenue de ranch[Grm:nbsp ]: bas
+Pkm_SkillDes_5_MrMime_002	Attaque avec des ondes télékinétiques les Pokémon adverses se trouvant à proximité du lanceur, de n'importe quel Mur Lumière ou Bouclier qu'il a créé, et des Pokémon adverses affectés par Permugarde. Les Pokémon adverses touchés subissent des dégâts et leur Défense Spéciale est réduite pendant une courte durée. Si un Pokémon adverse est touché par plusieurs ondes en même temps, il ne peut plus agir pendant une courte durée.
+OpsEvents_CDK_Email_Subject_7405_Single_001	Envoi d'un objet obtenu avec un code cadeau
+OpsEvents_CDK_Email_Content_7406_Single_001	Veuillez trouver ci-joint l'objet que vous avez échangé avec un code cadeau.
+System_Events_Exchange_Tips_9544_001	Rappel d'échange activé
+System_Events_Exchange_Tips_9545_001	Rappel d'échange désactivé
+Pkm_Skill_Desc_7436_002	Le lanceur brandit un grand bouclier devant lui pendant une courte durée, et obtient ainsi une charge de renforcement. Les Pokémon adverses se trouvant devant le bouclier sont repoussés et leur vitesse de déplacement est réduite pendant une courte durée. Le lanceur bénéficie d'un effet de bouclier.\nLorsque le bouclier disparaît, il repousse à nouveau ce qui se trouve devant lui. Si un Pokémon adverse est repoussé ainsi, le lanceur obtient une autre charge de renforcement. \nPar ailleurs, si le lanceur perd tous les PV qu'il avait récupérés avec l'effet du bouclier avant que ce dernier n'ait disparu de lui-même, le bouclier repousse ce qui se trouve devant lui. Le lanceur obtient alors automatiquement une autre charge de renforcement.
+Pkm_Skill_Desc_7438_002	Le lanceur charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés.\nIl obtient une charge de renforcement, et est protégé par un bouclier spécial pendant une courte durée. Ce bouclier ne le protège pas des contrôles de foule, mais le rend insensible aux dégâts. Quand le bouclier bloque une attaque ennemie, il disparaît. Le lanceur obtient alors une charge de renforcement, et le délai de récupération de la capacité est réduit.
+Pkm_SkillDes_10_MrMime_002	Le lanceur crée un lien avec le Pokémon touché et échange sa Défense et sa Défense Spéciale avec lui.\nSi le lanceur est lié à un Pokémon adverse, il réduit la vitesse de déplacement de ce dernier tout en lui infligeant des dégâts sur la durée, et voit sa propre vitesse de déplacement augmenter.\nS'il est lié à un Pokémon allié, il augmente la vitesse de déplacement de ce dernier pendant une courte durée. Dans les deux cas, le lien perdure indéfiniment, sauf si le lanceur et le Pokémon auquel il est connecté s'éloignent trop l'un de l'autre ou si le lanceur essaie d'utiliser cette capacité sur une autre cible.
+Pkm_SkillDes_10_Vulpix_002	Le lanceur saute vers l'endroit indiqué et fait apparaître une aurore qui réduit les dégâts qu'il subit ainsi que ceux subis par ses alliés dans la zone d'effet. Sa vitesse de déplacement augmente et ses attaques de base sont renforcées tant qu'il se trouve dans la zone. Il récupère également des PV lorsqu'il inflige des dégâts avec ses attaques renforcées.

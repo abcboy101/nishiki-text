@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	Tambahkan Label
+Guild_AddLabel_CurrentSelected	Dipilih: {0}/3
+Guild_Apply_AllRefuse	Tolak Semua
+Guild_Apply_AllRefuse_Tips	Semua permintaan gabung dengan pasukan UNITE ditolak.
+Guild_Apply_All_Check	Apa yang ingin kamu lakukan?
+Guild_Apply_Btn	Permintaan Gabung Pasukan
+Guild_Apply_Null	Tidak ada permintaan gabung dengan pasukan UNITE yang ditemukan.
+Guild_Create_Btn	Buat Pasukan UNITE
+Guild_Create_Check	Buat pasukan UNITE dengan nama “<color=#fb7831>{0}</color>”?
+Guild_Create_Success_Tips	Pasukan UNITE dibuat.
+Guild_Declaration	Deskripsi Pasukan UNITE
+Guild_Establish_Btn	Buat Pasukan UNITE
+Guild_Establish_Desc	Buat pasukan UNITE, dan menjadi kuat bersama anggota pasukanmu!
+Guild_HomePage	Beranda
+Guild_JoinApply_Tips	Permintaan gabung pasukan terkirim.
+Guild_JoinNow_Btn	Gabung Sekarang
+Guild_Join_Btn	Gabung dengan Pasukan UNITE
+Guild_Join_Desc	Gabung dengan pasukan UNITE, dan bertempur bersama sebagai tim!
+Guild_Join_Limited	Sistem Penerimaan
+Guild_Join_Limited_Free	Terbuka untuk Semua Pemain
+Guild_Join_Limited_Need_Approva	Perlu Persetujuan
+Guild_Label	Label Pasukan
+Guild_LeavingMessage	Obrolan Pasukan
+Guild_LeavingMessage_Tips	Mohon coba lagi setelah beberapa saat.
+Guild_Member	Anggota
+Guild_Member_Plural_001	Anggota
+Guild_Member_Operation_2	Tampilkan Profil
+Guild_Member_Operation_3	Ubah Pemimpin Pasukan
+Guild_Member_Operation_4	Keluarkan dari Pasukan UNITE
+Guild_Member_PlayerName	Nama Pelatih
+Guild_Member_Position	Jabatan
+Guild_Member_State	Status
+Guild_Name	Nama Pasukan UNITE
+Guild_President	Pemimpin Pasukan
+Guild_President_Short_001	Pemimpin
+Guild_President_Info	Profil Pemimpin Pasukan
+Guild_QuitMsg	{0} meninggalkan pasukan UNITE.
+Guild_Quit_Btn	Keluar dari Pasukan
+Guild_Quit_Check	Yakin ingin keluar dari pasukan UNITE?
+Guild_Quit_Ntf	Kamu meninggalkan pasukan UNITE.
+Guild_Quit_President_Check	Pasukan UNITE akan dibubarkan secara otomatis jika kamu keluar. Yakin ingin keluar dari pasukan?
+Guild_Quit_President_Tips	Pemimpin pasukan tidak dapat meninggalkan pasukan UNITE jika masih ada anggota di dalam pasukan.
+Guild_RemoveMember_Check	Yakin ingin mengeluarkan {0} dari pasukan UNITE?
+Guild_RemoveMember_Tips	Mohon coba lagi setelah beberapa saat.
+Guild_Save_Check	Simpan perubahan?
+Guild_Search	Pencarian Pasukan UNITE
+Guild_Search_Desc	Cari berdasarkan label, ID, atau nama pasukan.
+Guild_Search_Label	Pencarian Label
+Guild_Setting_Ntf	Perubahan berhasil disimpan.
+Guild_Setting_Tips	Mohon coba lagi setelah beberapa saat
+Guild_TransferMsg	Pemimpin pasukan diganti dari {0} menjadi {1}.
+Guild_Transfer_Check	Jadikan {0} pemimpin pasukan?
+Guild_Transfer_Tips	Pemimpin pasukan diganti.
+Guild_AddLabel_NS	Tambahkan
+Common_QuitNow_Text_001	Keluar Sekarang
+Guild_JoinApply_Btn	Bergabung
+Guild_JoinNow_Tips	Bergabung ke Pasukan UNITE.
+Guild_RemoveMember_Ntf	Mengeluarkan Anggota
+Guild_Remove_Msg	Kamu dikeluarkan dari pasukan UNITE.
+Guild_Search_Empty_Desc	Tidak ada pasukan UNITE yang ditemukan.
+Operation_System_Guild_001	Pasukan UNITE
+FriendSys_GuildFiend	Teman Pasukan
+Guild_ID	ID: 
+Guild_ID_WithVariable_001	ID: {0}
+Guild_Member_Account	Anggota: {0}/{1}
+Guild_President_Name	Pemimpin Pasukan:\n{0}
+Guild_President_Name_Short_001	Pemimpin: {0}
+Guild_LeavingMessage_Edit	Ketuk untuk mengetik
+Guild_Name_New	Ketuk untuk memasukkan nama pasukan UNITE (maksimal 15 karakter).
+Guild_Name_New_NXOnly_001	Masukkan nama pasukan UNITE (maksimal 15 karakter).
+Guild_Declaration_New	Ketuk untuk memasukkan deskripsi pasukan UNITE (maksimal 100 karakter)
+Guild_Declaration_New_NXOnly_001	Masukkan deskripsi pasukan UNITE (maksimal 100 karakter)
+Community_ReportMessage_Btn_001	Laporkan Komentar
+GuildInfo_ReportPage_SuccessTips_001	Laporan diterima. Penalti akan diberlakukan jika ditemukan adanya pelanggaran dalam pasukan UNITE.
+GuildInfo_ReportPage_Type1_001	Berisi konten yang dapat merusak kenyamanan pemain lain
+GuildInfo_ReportPage_Type2_001	Berisi konten kekerasan/seksual
+GuildInfo_ReportPage_Type3_001	Dugaan komersial
+GuildInfo_ReportPage_Type4_001	Dugaan penipuan
+GuildInfo_ReportPage_Type5_001	Berisi konten yang membahayakan/menghina
+Guild_ErrorTips_5080	Nama pasukan UNITE tersebut telah terdaftar.
+Guild_ErrorTips_5081	Permintaan bergabung ke pasukan sudah dikirim.
+Guild_ErrorTips_5082	Jumlah permintaan bergabung ke pasukan yang menunggu konfirmasi telah melebihi batas maksimum.
+Guild_ErrorTips_5083	Kamu sudah bergabung dengan pasukan UNITE.
+Guild_ErrorTips_5084	Pasukan UNITE tidak ditemukan.
+Guild_ErrorTips_5085	Masih ada anggota dalam pasukan UNITE.
+Guild_ErrorTips_5086	Tindakan yang hanya dapat dilakukan oleh pemimpin pasukan.
+Guild_ErrorTips_5087	Pemain tersebut tidak berada dalam pasukan UNITE.
+Guild_ErrorTips_5088	Pemain tersebut sudah bergabung dengan pasukan UNITE lainnya.
+Guild_ErrorTips_5089	Pasukan UNITE tersebut sudah mencapai jumlah maksimum anggotanya.
+Guild_ErrorTips_5090	Nama pasukan UNITE tersebut tidak bisa digunakan.
+Guild_ErrorTips_5091	Deskripsi pasukan UNITE tersebut tidak bisa digunakan.
+Guild_ErrorTips_5092	Kamu sudah mengirimkan permintaan bergabung ke pasukan UNITE. Mohon tunggu untuk dapat mengirimkan permintaan lagi.
+Guild_ErrorTips_5093	Jumlah label pasukan UNITE tidak memenuhi syarat.
+Guild_Label_5261_001	Menerima Pemula
+Guild_Label_5262_001	Menerima Pelatih Penuh Ambisi
+Guild_Label_5263_001	Menerima Para Ahli
+Guild_Label_5264_001	Penggemar Pertandingan Peringkat
+Guild_Label_5265_001	Penggemar Pertarungan Standar
+Guild_Label_5266_001	Penggemar Pertarungan Singkat
+Guild_Label_5269_Common_001	Menerima [Name:PokemonName Idx="1" ]
+Guild_Label_5274_001	Menerima Pelatih Asia
+Guild_Label_5275_001	Menerima Pelatih Oseania
+Guild_Label_5276_001	Menerima Pelatih Amerika Utara
+Guild_Label_5277_001	Menerima Pelatih Amerika Selatan
+Guild_Label_5278_001	Menerima Pelatih Eropa
+Guild_Label_5279_001	Menerima Pelatih Afrika
+Guild_Label_5280_001	Menerima Pelatih Aktif Setiap Saat
+Guild_Label_5281_001	Menerima Pelatih Aktif\nPagi Hari
+Guild_Label_5282_001	Menerima Pelatih Aktif Malam Hari
+Guild_Label_5283_001	Menerima Peringkat Hiper
+Guild_Label_5284_001	Menerima Peringkat Super
+Guild_Label_5285_001	Menerima Peringkat Elite
+Guild_Label_5286_001	Menerima Peringkat Eksper
+Guild_Label_5287_001	Menerima Peringkat Master
+Guild_Apply_Agree_Prompt_001	Terima semua permintaan gabung dengan pasukan UNITE?
+Guild_Apply_Refuse_Prompt_001	Tolak semua permintaan gabung dengan pasukan UNITE?
+Guild_Apply_Agree_Tips_4	Semua permintaan gabung dengan pasukan UNITE diterima.
+Help_Guid_Intro_001	Pasukan UNITE adalah perserikatan untuk Pelatih Pokémon yang anggotanya bisa diisi sampai dengan 30 orang. Kamu bisa membuat pasukan UNITE-mu sendiri atau bergabung dengan pasukan lainnya yang dibentuk oleh Pelatih lainnya dengan cara mengirimkan permintaan bergabung.\n\nCatatan: Kamu baru bisa bergabung dengan pasukan UNITE yang berlabel “Perlu Persetujuan” setelah permintaan bergabungmu disetujui oleh pemimpin pasukan.\n\nKamu dapat berkomunikasi dengan anggota lain dalam pasukan jika bergabung dengan pasukan UNITE.\n\nSusunan pasukan UNITE terdiri dari pemimpin pasukan dan anggota. Hanya pemimpin pasukan yang dapat menyetujui permintaan bergabung dan mengubah informasi pasukan.
+Guild_ReportResult_Notice_5322_001	Pasukan UNITE-mu dibubarkan karena adanya perilaku yang bermasalah dalam pasukan.
+Guild_ReportResult_Notice_5323_001	Ditemukan masalah dengan nama pasukan UNITE-mu. Nama pasukan sudah diganti.
+Guild_ReportResult_Notice_5324_001	Ditemukan masalah dengan deskripsi pasukan UNITE-mu. Deskripsi pasukan sudah diganti.
+Guild_Quick_Message_5379_001	Halo.
+Guild_Quick_Message_5380_001	Selamat Datang!
+Guild_Quick_Message_5381_001	Ada yang siap bertarung sekarang?
+Guild_Quick_Message_5382_001	Masukkan aku ke dalam timmu!
+Guild_Quick_Message_5383_001	Maaf! Tim penuh!
+Guild_Quick_Message_5384_001	Aku mencari teman.
+Guild_Quick_Message_5385_001	Ayo bertarung lagi kapan-kapan!
+Guild_Quick_Message_5386_001	Selamat!
+Guild_Quick_Message_5387_001	Ayo berteman!
+Guild_Quick_Message_5388_001	Wow!
+Guild_Apply_Tips_6162_001	Daftar permintaan bergabung penuh.
+Guild_Apply_Tips_6163_001	Menerima permintaan bergabung dari {0}.
+Guild_Apply_Tips_6164_001	Mencapai batas maksimum jumlah anggota.
+Guild_Apply_Tips_6165_001	Permintaan bergabung sudah tidak valid.
+Guild_Apply_Tips_6166_001	Permintaan bergabung dari {0} orang pemain diterima.
+Guild_Apply_Tips_6167_001	Mencapai batas maksimum jumlah anggota. Operasi tidak dapat diselesaikan.
+Guild_Apply_Tips_6168_001	Menerima permintaan bergabung dari {0} orang pemain, tapi sebagian dari operasi ini tidak dapat diselesaikan.
+Guild_Apply_Tips_6169_001	Permintaan bergabung ditolak.
+Guild_Apply_Tips_6170_001	Ditemukan adanya penyimpangan data. Coba lagi nanti.
+Guild_Apply_Tips_6171_001	Mengubah sistem penerimaan akan me-reset daftar permintaan bergabung. Lanjutkan?
+Guild_Notice_Email_Subject_6172_001	Notifikasi Pasukan UNITE
+Guild_Transfer_Notice_001	Kamu sekarang adalah pemimpin pasukan {0}!
+Guild_Leave_Notice_001	Kamu telah keluar dari {0}.
+Help_Guild_Title_001	Pasukan UNITE

@@ -1,0 +1,152 @@
+Pkm_Skill_Desc_7441_001	In battles where the map is divided into an ally team side and an opposing team side, this Ability creates a hole under one of the Berries on the opposing team’s side (chosen at random) and warps it to right in front of [Name:PokemonName Idx="1" ]. If there are no Berries on the opposing team’s side but there is Aeos energy on the ground, then some energy is warped in front of Hoopa instead.\nIn the event that no Berries from the opposing team’s side were warped, the cooldown until this Ability’s next use is reduced.
+Pkm_Skill_Desc_7442_001	Becomes a boosted attack with every third attack, dealing damage to opposing Pokémon by unleashing a beam of light.\nWhen Hoopa is unbound, it unleashes beams of light with every basic attack, dealing damage to up to two nearby opposing Pokémon.
+Pkm_Skill_Desc_7443_001	Deals damage to opposing Pokémon in the designated area of effect, leaving them unable to act for a short time.
+Pkm_Skill_Desc_7444_001	Hoopa creates a ring under itself and warps to a designated Pokémon’s location, dealing damage to nearby opposing Pokémon at that location and shoving them. Hoopa then shoots two sinister flames that deal damage to opposing Pokémon they hit and decrease their movement speed for a short time.\nThis move can be used a second time within a set amount of time. If used a second time, Hoopa can return to the initial location where it warped from.\nWhen using this move, if there is a nearby ally Pokémon that is linked by Trick, that ally can also warp to the initial ring’s location. The ally Pokémon that warps in this way will recover some HP.
+Pkm_Skill_Desc_7445_001	Upgrade: Makes the user invincible for a short time when this move is used.
+Pkm_Skill_Desc_7446_001	Has the user unleash a shadowy blob in front of itself, dealing damage to opposing Pokémon it hits and decreasing their movement speed and Sp. Def for a short time. If the user then hits the same opposing Pokémon with a move or boosted attack within a set amount of time, it deals additional damage to the opposing Pokémon and leaves them unable to act for a short time.\nWhen using this move, if there is a nearby ally Pokémon linked by Trick, this move will also unleash a shadowy blob at the same target from that ally’s location.
+Pkm_Skill_Desc_7447_001	Upgrade: The shadowy blob will now explode before it disappears. Opposing Pokémon hit by the explosion are affected as if they were hit by the shadowy blob itself.
+Pkm_Skill_Desc_7448_001	Has the user unleash a telekinetic force in the designated direction, dealing damage to the first opposing Pokémon it hits. The telekinetic force clings to that Pokémon and then causes a delayed explosion. The explosion deals damage to opposing Pokémon in the area of effect and decreases their movement speed for a short time.
+Pkm_Skill_Desc_7449_001	Hoopa creates a large ring at the designated location, dealing damage to opposing Pokémon in the area of effect. After a set amount of time, Hoopa and any ally Pokémon in the area of effect will return to their base, and their movement speed will be increased for a short time. Ally Pokémon that return to their base in this manner must wait a short time before the HP recovery from being in their base triggers. These ally Pokémon can also warp back to where the large ring was created.\nAn intact ally forward goal zone can also be designated as the location where the large ring is created. Creating the ring on the forward goal zone of the top path will also create a ring on the forward goal zone of the bottom path, and vice versa. All ally Pokémon, including Hoopa, can use these rings to warp between the two goal zones, and their movement speed will be increased for a short time after warping. After an ally Pokémon warps, there is a set cooldown before that ally can use these rings again.\nIf a path’s forward goal zone is destroyed, the middle goal zone on the same path will take its place. This move cannot be used on base goal zones.
+Pkm_Skill_Desc_7450_001	Upgrade: Also increases the movement speed of ally Pokémon near the ring when they are heading toward it.
+Pkm_Skill_Desc_7451_001	Hoopa creates a link between itself and an ally Pokémon using a ring, increasing both of their movement speeds and granting them each a shield for a short time.\nWhen Hoopa uses Shadow Ball or performs a basic attack, the ring on the linked Pokémon also unleashes the same move or attack. \nHoopa can also use this move on itself, increasing Hoopa’s movement speed and granting itself a shield for a short time. Additionally, it increases the damage dealt by Shadow Ball.
+Pkm_Skill_Desc_7452_001	Upgrade: Also restores the linked ally Pokémon’s HP when it deals damage to opposing Pokémon.
+Pkm_Skill_Desc_7453_001	Transforms the user into [Name:PokemonName Idx="1" ] Unbound for a short time, increasing the user’s max HP and creating a ring at the designated location. Each ally Pokémon can warp to the ring’s location once only.\nAs [Name:PokemonName Idx="2" ] Unbound, the user’s moves change to Hyperspace Fury and Psybeam.\nAs [Name:PokemonName Idx="4" ] Unbound, the user cannot score goals or activate its Ability.
+Pkm_Skill_Desc_7454_001	Has the user unleash a barrage of attacks in the designated area with its many arms, dealing damage to opposing Pokémon in the area of effect and leaving them unable to act for a short time.
+Pkm_Skill_Desc_7455_001	Has the user fire a peculiar ray in front of itself in a horizontal sweeping motion, dealing damage to opposing Pokémon it hits. The user becomes immune to hindrances while using this move.
+Pkm_Skill_Desc_7456_001	Hyperspace Hole Effect: Cannot warp during cooldown.
+System_Achievements_Desc_8071_001	Knock out {0} opposing Pokémon in a row a total of {1} [Grm:Qty S="time" P="times" Idx="1" ]
+System_Achievements_Desc_8072_001	With {0}% or less remaining HP, knock out a total of {1} opposing Pokémon
+System_Achievements_Desc_8073_001	Score {0} or more points in a single battle
+System_Achievements_Desc_8074_001	Block a total of {0} [Grm:Qty S="goal" P="goals" ]
+System_Achievements_Desc_8075_001	Deal the final blow to [Name:PokemonName Idx="1" ] a total of {0} [Grm:Qty S="time" P="times" ]
+System_Achievements_Desc_8076_001	Score a total of {0} or more points in goal zones made defenseless by [Name:PokemonName Idx="1" ]
+System_Achievements_Desc_8077_001	Pick up a total of {0} Sitrus [Grm:Qty S="Berry" P="Berries" ] or Salac [Grm:Qty S="Berry" P="Berries" ]
+System_Achievements_Desc_8078_001	Defeat [Name:PokemonName Idx="1" ] with your team a total of {0} [Grm:Qty S="time" P="times" ]
+System_Achievements_Desc_8079_001	Using the superjump springboard, land near and throw a total of {0} opposing Pokémon
+System_Achievements_Desc_8081_001	Team up with your friends and win {0} [Grm:Qty S="time" P="times" ]
+System_Achievements_Desc_8082_001	Receive praise (“Good job!”) on the battle results screen {0} [Grm:Qty S="time" P="times" ]
+System_Achievements_Desc_8083_001	Participate in Unite squad events and obtain {0} sticker [Grm:Qty S="set" P="sets" ]
+System_Achievements_Desc_8084_001	Obtain {0} fashion [Grm:Qty S="item" P="items" ]
+System_Achievements_Desc_8085_001	Upgrade {0} held [Grm:Qty S="item" P="items" ] to grade {1}
+System_Achievements_Desc_8086_001	Obtain {0} Unite [Grm:Qty S="license" P="licenses" ]
+System_Achievements_Desc_8087_001	Reach Trainer level {0}
+System_Achievements_Name_8089_001	3-KO Streak - Beginner
+System_Achievements_Name_8090_001	4-KO Streak - Beginner
+System_Achievements_Name_8091_001	5-KO Streak - Beginner
+System_Achievements_Name_8092_001	Daring Fighter - Beginner
+System_Achievements_Name_8093_001	Scorer - Beginner
+System_Achievements_Name_8094_001	Goal Blocker - Beginner
+System_Achievements_Name_8095_001	Finisher - Beginner
+System_Achievements_Name_8096_001	Fast Scorer - Beginner
+System_Achievements_Name_8097_001	Gourmand - Beginner
+System_Achievements_Name_8098_001	[Name:PokemonName Idx="1" ] Defeater - Beginner
+System_Achievements_Name_8099_001	Superjump Attacker - Beginner
+System_Achievements_Name_8100_001	Aeos’s Most Prominent - Beginner
+System_Achievements_Name_8101_001	Team Player - Beginner
+System_Achievements_Name_8102_001	Celebrated Player - Beginner
+System_Achievements_Name_8103_001	Sticker Collector - Beginner
+System_Achievements_Name_8104_001	Trendsetter - Beginner
+System_Achievements_Name_8105_001	Held Item Collector - Beginner
+System_Achievements_Name_8106_001	Unite License Collector - Beginner
+System_Achievements_Name_8107_001	Rising Trainer - Beginner
+System_Achievements_Name_8108_001	MVP - Beginner
+System_Achievements_Name_8109_001	3-KO Streak - Expert
+System_Achievements_Name_8110_001	4-KO Streak - Expert
+System_Achievements_Name_8111_001	5-KO Streak - Expert
+System_Achievements_Name_8112_001	Daring Fighter - Expert
+System_Achievements_Name_8113_001	Scorer - Expert
+System_Achievements_Name_8114_001	Goal Blocker - Expert
+System_Achievements_Name_8115_001	Finisher - Expert
+System_Achievements_Name_8116_001	Fast Scorer - Expert
+System_Achievements_Name_8117_001	Gourmand - Expert
+System_Achievements_Name_8118_001	[Name:PokemonName Idx="1" ] Defeater - Expert
+System_Achievements_Name_8119_001	Superjump Attacker - Expert
+System_Achievements_Name_8120_001	Aeos’s Most Prominent - Expert
+System_Achievements_Name_8121_001	Team Player - Expert
+System_Achievements_Name_8122_001	Celebrated Player - Expert
+System_Achievements_Name_8123_001	Sticker Collector - Expert
+System_Achievements_Name_8124_001	Trendsetter - Expert
+System_Achievements_Name_8125_001	Held Item Collector - Expert
+System_Achievements_Name_8126_001	Unite License Collector - Expert
+System_Achievements_Name_8127_001	Rising Trainer - Expert
+System_Achievements_Name_8128_001	MVP - Expert
+System_Achievements_Name_8129_001	3-KO Streak - Master
+System_Achievements_Name_8130_001	4-KO Streak - Master
+System_Achievements_Name_8131_001	5-KO Streak - Master
+System_Achievements_Name_8132_001	Daring Fighter - Master
+System_Achievements_Name_8133_001	Scorer - Master
+System_Achievements_Name_8134_001	Goal Blocker - Master
+System_Achievements_Name_8135_001	Finisher - Master
+System_Achievements_Name_8136_001	Fast Scorer - Master
+System_Achievements_Name_8137_001	Gourmand - Master
+System_Achievements_Name_8138_001	[Name:PokemonName Idx="1" ] Defeater - Master
+System_Achievements_Name_8139_001	Superjump Attacker - Master
+System_Achievements_Name_8140_001	Aeos’s Most Prominent - Master
+System_Achievements_Name_8141_001	Team Player - Master
+System_Achievements_Name_8142_001	Celebrated Player - Master
+System_Achievements_Name_8143_001	Sticker Collector - Master
+System_Achievements_Name_8144_001	Trendsetter - Master
+System_Achievements_Name_8145_001	Held Item Collector - Master
+System_Achievements_Name_8146_001	Unite License Collector - Master
+System_Achievements_Name_8147_001	Rising Trainer - Master
+System_Achievements_Name_8148_001	MVP - Master
+Sytem_Achievements_Entrance_8149_001	Achievements
+Sytem_Achievements_Title_8149_001	Achievement Points
+System_Achievements_Type_8153_001	Battle
+System_Achievements_Type_8154_001	Challenge
+System_Achievements_Type_8155_001	Social
+System_Achievements_Type_8156_001	Strategy
+System_Achievements_Title_8157_001	Achievements (Type[Grm:nbsp ]1)
+System_Achievements_Title_8158_001	Achievements (Type[Grm:nbsp ]2)
+System_Achievements_Tips_NXOnly_8159_001	Mission Progress: {0}
+Pkm_SkillDesc_7632_001	[Name:PokemonName Idx="1" ] becomes unbound for a short time after using its Unite Move.
+Pkm_SkillDesc_7633_001	[Name:PokemonName Idx="1" ] can switch between Blade Forme and Shield Forme by using certain moves.
+Pkm_SkillName_7634_001	[Name:PokemonName Idx="1" ] - Hoopa Confined
+Pkm_SkillName_7635_001	[Name:PokemonName Idx="1" ] - Hoopa Unbound
+Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ] - Blade Forme
+Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ] - Shield Forme
+Pkm_AvatarName_8876_001	Special Style
+Battle_Mode_Name_7585_001	Full-Fury Battle in Mer[Grm:nbsp ]Stadium
+Battle_Mode_HeroBanned_Notice_7587_001	This Pokémon cannot be used in this format.
+Battle_UnlimitedMode_Help_7625_001	In full-fury battles, Pokémon move cooldowns are greatly reduced and the goal-scoring speed is increased.
+Battle_UnlimitedMode_Help_Title_7627_001	Rules
+OpsEvents_EventTitle_8929_001	Daily Full-Fury Battles!
+OpsEvents_TaskDesc_8930_001	Participate in {0} full-fury [Grm:Qty S="battle" P="battles" ]
+OpsEvents_TaskDesc_8931_001	Win {0} full-fury [Grm:Qty S="battle" P="battles" ]
+OpsEvents_Banner_Title_8932_001	New Type of Quick Battle Available!
+OpsEvents_Banner_Desc_8933_001	Full-fury battles unlocked for a limited time!
+OpsEvents_EventTitle_8934_001	Full-Fury Missions
+OpsEvents_EventTitle_8935_001	Pokémon[Grm:nbsp ]Day Special Items
+OpsEvents_EventDesc_8937_001	Let’s celebrate Pokémon[Grm:nbsp ]Day!
+OpsEvents_EventDesc_8938_001	If you log in for a total of two days, you can get a special T-shirt and a special hat!
+Avatar_Suit_Name_7601_001	Pioneer Set
+Avatar_Suit_Name_7602_001	Pioneer Set: Headwear
+Avatar_Suit_Name_7603_001	Pioneer Set: Innerwear
+Avatar_Suit_Name_7604_001	Pioneer Set: Accessory
+Avatar_Suit_Name_7605_001	Pioneer Set: Shoes
+OpsEvents_Label_Status_8962_001	Non-timed Event
+System_BattleResult_Like_Text_8963_001	Nice Battle!
+System_BattleResult_Like_Text_8964_001	Nice Battle!
+System_BattleResult_Like_Text_8965_001	Good Job!
+System_BattleResult_Like_Text_8966_001	Nice Play!
+System_Share_BattlePass_LevelUp_Title_8967_001	Battle Pass Level Up!
+System_Share_BattlePass_LevelUp_Desc_8968_001	Battle pass level: <color=#FFEA00>{0}</color>
+System_Share_BattlePass_LevelUp_Desc_8969_001	I’ve received <color=#FFEA00>{0}</color> battle pass [Grm:Qty S="reward" P="rewards" ] so far!
+System_Share_BattlePass_LevelUp_Desc_8970_001	I’ve obtained <color=#FFEA00>{0}</color> Unite [Grm:Qty S="license" P="licenses" ] so far!
+System_Share_SuitOwned_8973_001	Fashion item number <color=#FFEA00>{0}</color>
+System_Share_TrainnerPhoto_8974_001	No. of Battles
+Pkm_SkillDesc_9166_001	The user slashes at opposing Pokémon in front of itself, dealing damage to them. If the boost count is one or more, the user’s basic attack becomes a boosted attack. The boosted attack swiftly pierces through opposing Pokémon, dealing damage. Every boosted attack consumes one boost count.
+Pkm_SkillDesc_9167_001	The user slashes at opposing Pokémon in front of itself, dealing damage to them. If the boost count is one or more, the user’s basic attack becomes a boosted attack. The boosted attack rams opposing Pokémon, dealing damage and leaving them unable to act for a short time. Additionally, the attack restores the user’s HP and reduces the cooldown of Sacred Sword and Shadow Claw when it hits. Every boosted attack consumes one boost count.
+ErroCode_Falilure_General_001	An error occurred.
+System_Help_Desc_34_002	On the Trainer Info screen, players can edit their Unite snapshot, view their battle record, and more.\n\nProfile:\nAllows the player to view and edit their Unite snapshot.\nOn the front of the Unite snapshot, players can change their Trainer’s expression and pose, choose different stickers and frames, and more to create their own unique Unite snapshot.\nOn the back, they can set their favorite areas and active online times.\nAlso, players who have viewed your Unite snapshot will be displayed in Recent Views.\n\nPortrait Frame:\nPlayers can use portrait frames to decorate their portraits.\n\nBattle Record:\nDisplays data from the battles the player has participated in.\n(The results for CPU and friendly matches are not reflected in the average score, the number of battles, and the win rate.)\n\nFair-Play Points:\nDisplays the player’s fair-play points. Players with high fair-play points can receive rewards here.\n\nFavorite Pokémon:\nDisplays the Pokémon most often used by the player.\n(Does not display results for CPU matches and custom battles.)
+Pkm_SkillName_9355_001	Unite Move: Rings Unbound
+Avatar_Suit_Name_9379_001	Pioneer Set: Bottoms
+Pkm_SkillDes_5_MrMime_002	Releases a telekinetic blast on opposing Pokémon that are near the user, near any guard-swapped Pokémon, or near any Light Screen or Barrier walls created by the user, damaging all opposing Pokémon hit by the blasts and lowering their Sp. Def for a short time. If an opposing Pokémon is hit by multiple overlapping blasts, that Pokémon is also left unable to act for a short time.
+OpsEvents_CDK_Email_Subject_7405_Single_001	Gift Code Item
+OpsEvents_CDK_Email_Content_7406_Single_001	Here is the item received in exchange for the gift code.\nPlease claim the attached item.
+System_Events_Exchange_Tips_9544_001	Exchange Reminder: On
+System_Events_Exchange_Tips_9545_001	Exchange Reminder: Off
+Pkm_Skill_Desc_7436_002	Has the user focus in place for a short time to create a great shield on itself.\nWhen the great shield appears, the user shoves opposing Pokémon that are in front of it, decreasing their movement speed for a short time. At the same time, the boost count increases by one and the user receives a shield effect.\nWhen the great shield disappears, the user again performs a shoving motion in front of itself, and if any opposing Pokémon are shoved, the boost count increases by one.\nIf all of the HP that is gained from the user’s shield effect is depleted before the great shield would have disappeared on its own, the user performs a shoving motion in front of itself, but in this case, it increases the boost count by one unconditionally.
+Pkm_Skill_Desc_7438_002	Has the user barrel in the designated direction, dealing damage to any opposing Pokémon it hits.\nAlso increases the boost count by one, and the user protects itself with a special shield for a short time afterward. This shield doesn’t protect the user from hindrances, but it can nullify damage. When the shield blocks an attack, it disappears, the user’s boost count is increased by one, and this move’s cooldown is reduced.
+Pkm_SkillDes_10_MrMime_002	Creates a link between the user and the Pokémon this move hits, swapping the user’s Defense and Sp. Def stats with those of the linked Pokémon.\nIf the linked Pokémon is an opposing Pokémon, this move deals damage over time to it and decreases its movement speed while also increasing the user’s movement speed.\nIf the linked Pokémon is an ally Pokémon, this move increases the movement speed of that Pokémon and the user.\nThese effects will persist as long as the two Pokémon remain linked. The link will disappear if the user and the linked Pokémon are too far apart, if the user attempts to target another Pokémon, or by other factors.
+Pkm_SkillDes_10_Vulpix_002	Has the user leap to the designated location and create an aurora around itself that reduces damage received by the user and ally Pokémon in the area of effect. While the user is inside the aurora, its movement speed is increased and its basic attacks become boosted attacks. These boosted attacks restore the user’s HP when they deal damage.

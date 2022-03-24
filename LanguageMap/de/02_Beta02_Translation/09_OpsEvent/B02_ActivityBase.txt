@@ -40,4 +40,4 @@ OpsEvent_TaskDesc_5579_001	Bedecke ein Pokémon {0}-mal mit einem Kürbis.
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0} ×{1}: {2} %
 OpsEvent_Task_5033_001	Gewinne mit [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="Kampf" P="Kämpfe" ].
 OpsEvents_Exchange_Amount_Desc_001	Tauschmöglichkeiten
-OpsEvent_Task_5030_001	Gewinne mit einem [Name:PokemonName Idx="1" ]-Pokémon {0} [Grm:Qty S="Kampf" P="Kämpfe" ].
+OpsEvent_Task_5030_Common_001	Gewinne mit einem [Name:PokemonName Idx="1" ]-Pokémon {0} [Grm:Qty S="Kampf" P="Kämpfe" ].

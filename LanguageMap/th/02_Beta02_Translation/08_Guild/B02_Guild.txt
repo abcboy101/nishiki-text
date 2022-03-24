@@ -1,0 +1,145 @@
+Guild_AddLabel_Btn	เพิ่มแท็ก
+Guild_AddLabel_CurrentSelected	เลือกแล้ว: {0}/3
+Guild_Apply_AllRefuse	ปฏิเสธทั้งหมด
+Guild_Apply_AllRefuse_Tips	คำขอเข้าร่วมหน่วยยูไนต์ถูกปฏิเสธทั้งหมด
+Guild_Apply_All_Check	คุณต้องการทำอะไร?
+Guild_Apply_Btn	คำขอเข้าร่วมหน่วย
+Guild_Apply_Null	ไม่พบคำขอเข้าร่วมหน่วยยูไนต์
+Guild_Create_Btn	สร้างหน่วยยูไนต์
+Guild_Create_Check	สร้างหน่วยยูไนต์ชื่อ "<color=#fb7831>{0}</color>" หรือไม่?
+Guild_Create_Success_Tips	สร้างหน่วยยูไนต์แล้ว
+Guild_Declaration	คำอธิบายหน่วยยูไนต์
+Guild_Establish_Btn	สร้างหน่วยยูไนต์
+Guild_Establish_Desc	สร้างหน่วยยูไนต์\nและแข็งแกร่งขึ้นไปด้วยกันกับ\nเพื่อนสมาชิกในหน่วยของคุณ!
+Guild_HomePage	หน้าหลัก
+Guild_JoinApply_Tips	ส่งคำขอเข้าร่วมหน่วยยูไนต์แล้ว
+Guild_JoinNow_Btn	เข้าร่วมทันที
+Guild_Join_Btn	เข้าร่วมหน่วยยูไนต์
+Guild_Join_Desc	เข้าร่วมหน่วยยูไนต์ และแบตเทิลร่วมกันเป็นทีม!
+Guild_Join_Limited	ข้อจำกัดการเข้าร่วม
+Guild_Join_Limited_Free	เปิดสำหรับผู้เล่นทั้งหมด
+Guild_Join_Limited_Need_Approva	ต้องผ่านการอนุมัติ
+Guild_Label	แท็กของหน่วย
+Guild_LeavingMessage	แชทหน่วย
+Guild_LeavingMessage_Tips	กรุณาเว้นระยะเวลาก่อนดำเนินการต่อ
+Guild_Member	สมาชิก
+Guild_Member_Plural_001	สมาชิก
+Guild_Member_Operation_2	ดูโพรไฟล์
+Guild_Member_Operation_3	เปลี่ยนหัวหน้าหน่วย
+Guild_Member_Operation_4	เตะออกจากหน่วยยูไนต์
+Guild_Member_PlayerName	ชื่อเทรนเนอร์
+Guild_Member_Position	ตำแหน่ง
+Guild_Member_State	สภาวะ
+Guild_Name	ชื่อหน่วยยูไนต์
+Guild_President	หัวหน้าหน่วย
+Guild_President_Short_001	หัวหน้า
+Guild_President_Info	โพรไฟล์ของหัวหน้าหน่วย
+Guild_QuitMsg	{0} ออกจากหน่วยยูไนต์แล้ว
+Guild_Quit_Btn	ออกจากหน่วย
+Guild_Quit_Check	คุณแน่ใจว่าต้องการออกจากหน่วยยูไนต์หรือไม่?
+Guild_Quit_Ntf	คุณออกจากหน่วยยูไนต์แล้ว
+Guild_Quit_President_Check	หากคุณออก หน่วยยูไนต์จะยุบโดยอัตโนมัติ คุณแน่ใจว่าต้องการออกจากหน่วยหรือไม่?
+Guild_Quit_President_Tips	หากยังมีสมาชิกอื่นอยู่ หัวหน้าหน่วยจะไม่สามารถออกจากหน่วยยูไนต์ได้
+Guild_RemoveMember_Check	คุณแน่ใจว่าต้องการเตะ {0} ออกจากหน่วยยูไนต์หรือไม่?
+Guild_RemoveMember_Tips	กรุณาเว้นระยะเวลาก่อนดำเนินการต่อ
+Guild_Save_Check	บันทึกการเปลี่ยนแปลงหรือไม่?
+Guild_Search	ค้นหาหน่วยยูไนต์
+Guild_Search_Desc	ค้นหาตามชื่อหน่วย, ID หรือแท็ก
+Guild_Search_Label	ค้นหาแท็ก
+Guild_Setting_Ntf	เปลี่ยนสำเร็จ
+Guild_Setting_Tips	กรุณาเว้นระยะเวลาก่อนดำเนินการต่อ
+Guild_TransferMsg	หัวหน้าหน่วยเปลี่ยนจาก {0} เป็น {1}
+Guild_Transfer_Check	มอบหมายให้ {0} เป็นหัวหน้าหน่วยหรือไม่?
+Guild_Transfer_Tips	เปลี่ยนหัวหน้าหน่วยแล้ว
+Guild_AddLabel_NS	เพิ่ม
+Common_QuitNow_Text_001	ออกทันที
+Guild_JoinApply_Btn	คำขอเข้าร่วม
+Guild_JoinNow_Tips	เข้าร่วมหน่วยยูไนต์แล้ว
+Guild_RemoveMember_Ntf	เตะสมาชิกออกแล้ว
+Guild_Remove_Msg	คุณออกจากหน่วยยูไนต์แล้ว
+Guild_Search_Empty_Desc	ไม่พบหน่วยยูไนต์
+Operation_System_Guild_001	หน่วยยูไนต์
+FriendSys_GuildFiend	เพื่อนหน่วย
+Guild_ID	ID: 
+Guild_ID_WithVariable_001	ID: {0}
+Guild_Member_Account	สมาชิก: {0}/{1}
+Guild_President_Name	หัวหน้าหน่วย:\n{0}
+Guild_President_Name_Short_001	หัวหน้า: {0}
+Guild_LeavingMessage_Edit	แตะเพื่อพิมพ์
+Guild_Name_New	แตะเพื่อกรอกชื่อหน่วยยูไนต์ (สูงสุด 15 ตัวอักษร)
+Guild_Name_New_NXOnly_001	ป้อนชื่อหน่วยยูไนต์ (สูงสุด 15 ตัวอักษร)
+Guild_Declaration_New	แตะเพื่อกรอกคำอธิบายหน่วยยูไนต์ (สูงสุด 100 ตัวอักษร)
+Guild_Declaration_New_NXOnly_001	กรอกคำอธิบายหน่วยยูไนต์ (สูงสุด 100 ตัวอักษร)
+Community_ReportMessage_Btn_001	รายงานความคิดเห็น
+GuildInfo_ReportPage_SuccessTips_001	ได้รับรายงานแล้ว จะดำเนินการลงโทษหากพบปัญหากับหน่วยยูไนต์ที่เกี่ยวข้อง
+GuildInfo_ReportPage_Type1_001	เนื้อหาที่อาจทำให้ผู้เล่นคนอื่นไม่พอใจ
+GuildInfo_ReportPage_Type2_001	เนื้อหาที่เกี่ยวกับเรื่องเพศ/มีความรุนแรง
+GuildInfo_ReportPage_Type3_001	อาจมีการโฆษณา
+GuildInfo_ReportPage_Type4_001	อาจมีการหลอกลวง
+GuildInfo_ReportPage_Type5_001	เนื้อหาที่ดูหมิ่น/เป็นอันตราย
+Guild_ErrorTips_5080	มีหน่วยยูไนต์ที่ใช้ชื่อนั้นแล้ว
+Guild_ErrorTips_5081	ยื่นคำขอเข้าร่วมหน่วยแล้ว
+Guild_ErrorTips_5082	จำนวนคำขอเข้าร่วมหน่วยที่กำลังรอการดำเนินการเกินขีดจำกัดสูงสุดแล้ว
+Guild_ErrorTips_5083	คุณได้เข้าร่วมหน่วยยูไนต์แล้ว
+Guild_ErrorTips_5084	ไม่พบหน่วยยูไนต์
+Guild_ErrorTips_5085	ยังมีสมาชิกเหลืออยู่ในหน่วยยูไนต์
+Guild_ErrorTips_5086	สามารถทำได้เฉพาะหัวหน้าหน่วยเท่านั้น
+Guild_ErrorTips_5087	ผู้เล่นคนนั้นไม่อยู่ในหน่วยยูไนต์
+Guild_ErrorTips_5088	ผู้เล่นคนนั้นได้เข้าร่วมหน่วยยูไนต์อื่นแล้ว
+Guild_ErrorTips_5089	หน่วยยูไนต์นี้มีจำนวนสมาชิกถึงจำนวนสูงสุดแล้ว
+Guild_ErrorTips_5090	ไม่สามารถใช้ชื่อหน่วยยูไนต์นั้นได้
+Guild_ErrorTips_5091	ไม่สามารถใช้คำอธิบายหน่วยยูไนต์นี้ได้
+Guild_ErrorTips_5092	คุณได้ส่งคำขอเข้าร่วมหน่วยยูไนต์แล้ว กรุณาเว้นระยะเวลา หากต้องการส่งใหม่
+Guild_ErrorTips_5093	จำนวนแท็กของหน่วยยูไนต์ไม่เป็นไปตามข้อกำหนด
+Guild_Label_5261_001	ยินดีต้อนรับ\nมือสมัครเล่น
+Guild_Label_5262_001	ยินดีต้อนรับ\nผู้ทะเยอทะยาน
+Guild_Label_5263_001	ยินดีต้อนรับ\nผู้มีฝีมือ
+Guild_Label_5264_001	ยินดีต้อนรับผู้ชื่นชอบ\nการแข่งจัดอันดับ
+Guild_Label_5265_001	ยินดีต้อนรับผู้ชื่นชอบ\nแบตเทิลมาตรฐาน
+Guild_Label_5266_001	ยินดีต้อนรับผู้ชื่นชอบ\nแบตเทิลด่วน
+Guild_Label_5269_Common_001	ยินดีต้อนรับ[Name:PokemonName Idx="1" ]
+Guild_Label_5274_001	ยินดีต้อนรับเทรนเนอร์\nชาวเอเชีย
+Guild_Label_5275_001	ยินดีต้อนรับเทรนเนอร์\nชาวโอเชียเนีย
+Guild_Label_5276_001	ยินดีต้อนรับเทรนเนอร์\nชาวอเมริกาเหนือ
+Guild_Label_5277_001	ยินดีต้อนรับเทรนเนอร์\nชาวอเมริกาใต้
+Guild_Label_5278_001	ยินดีต้อนรับเทรนเนอร์\nชาวยุโรป
+Guild_Label_5279_001	ยินดีต้อนรับเทรนเนอร์\nชาวแอฟริกา
+Guild_Label_5280_001	ยินดีต้อนรับเทรนเนอร์\nที่พร้อมแบตเทิลทุกเวลา
+Guild_Label_5281_001	ยินดีต้อนรับเทรนเนอร์\nที่อยู่ตอนกลางวัน
+Guild_Label_5282_001	ยินดีต้อนรับเทรนเนอร์\nที่อยู่ตอนกลางคืน
+Guild_Label_5283_001	ยินดีต้อนรับ\nระดับไฮเปอร์
+Guild_Label_5284_001	ยินดีต้อนรับ\nระดับซูเปอร์
+Guild_Label_5285_001	ยินดีต้อนรับ\nระดับเอลีต
+Guild_Label_5286_001	ยินดีต้อนรับ\nระดับเอ็กซ์เพิร์ต
+Guild_Label_5287_001	ยินดีต้อนรับ\nระดับมาสเตอร์
+Guild_Apply_Agree_Prompt_001	อนุมัติคำขอเข้าร่วมหน่วยยูไนต์ทั้งหมดหรือไม่?
+Guild_Apply_Refuse_Prompt_001	ปฏิเสธคำขอเข้าร่วมหน่วยยูไนต์ทั้งหมดหรือไม่?
+Guild_Apply_Agree_Tips_4	อนุมัติคำขอเข้าร่วมหน่วยยูไนต์ทั้งหมดแล้ว
+Help_Guid_Intro_001	หน่วยยูไนต์เป็นกลุ่มที่สามารถมีสมาชิกเทรนเนอร์ได้ถึง 30 คน\nคุณสามารถเข้าร่วมหน่วยยูไนต์ด้วยการสร้างขึ้นมาเอง\nหรือค้นหาหน่วยยูไนต์ที่คนอื่นสร้าง แล้วส่งคำขอเข้าร่วม\nหมายเหตุ: หน่วยยูไนต์ที่มีป้ายกำกับว่า "ต้องผ่านการอนุมัติ"\nคำขอเข้าร่วมของคุณจะต้องได้รับการอนุมัติจากหัวหน้าหน่วยก่อน\n\nการเป็นสมาชิกหน่วยยูไนต์จะทำให้คุณสามารถสื่อสารกับ\nสมาชิกคนอื่น ๆ ของหน่วยได้\n\nสมาชิกหน่วยยูไนต์จะถูกแบ่งออกเป็น หัวหน้าหน่วย และสมาชิก\nมีเพียงหัวหน้าหน่วยเท่านั้นที่สามารถอนุมัติคำขอเข้าร่วม\nและแก้ไขข้อมูลของหน่วยยูไนต์ได้
+Guild_ReportResult_Notice_5322_001	หน่วยยูไนต์ของคุณถูกสลายแล้วเนื่องจากพฤติกรรมที่มีปัญหาภายในหน่วย
+Guild_ReportResult_Notice_5323_001	พบปัญหาเกี่ยวกับชื่อหน่วยยูไนต์ของคุณ ชื่อหน่วยถูกเปลี่ยนแล้ว
+Guild_ReportResult_Notice_5324_001	พบปัญหาเกี่ยวกับคำอธิบายหน่วยยูไนต์ของคุณ คำอธิบายหน่วยถูกเปลี่ยนแล้ว
+Guild_Quick_Message_5379_001	สวัสดี
+Guild_Quick_Message_5380_001	ยินดีต้อนรับ!
+Guild_Quick_Message_5381_001	ตอนนี้มีใครว่างแบตเทิลกันไหม?
+Guild_Quick_Message_5382_001	เพิ่มฉันเข้าไปในทีมของคุณด้วย!
+Guild_Quick_Message_5383_001	ขอโทษด้วย! ทีมเต็มแล้ว!
+Guild_Quick_Message_5384_001	กำลังหาเพื่อนอยู่
+Guild_Quick_Message_5385_001	ว่าง ๆ มาแบตเทิลด้วยกันอีกนะ!
+Guild_Quick_Message_5386_001	ยินดีด้วย!
+Guild_Quick_Message_5387_001	มาเป็นเพื่อนกันเถอะ!
+Guild_Quick_Message_5388_001	ว้าว!
+Guild_Apply_Tips_6162_001	รายการคำขอเข้าร่วมเต็มแล้ว
+Guild_Apply_Tips_6163_001	อนุมัติคำขอเข้าร่วมของ {0} แล้ว
+Guild_Apply_Tips_6164_001	สมาชิกถึงจำนวนจำกัดสูงสุดแล้ว
+Guild_Apply_Tips_6165_001	คำขอเข้าร่วมใช้ไม่ได้อีกต่อไปแล้ว
+Guild_Apply_Tips_6166_001	อนุมัติคำขอเข้าร่วมสำหรับผู้เล่น {0} คนแล้ว
+Guild_Apply_Tips_6167_001	สมาชิกถึงจำนวนจำกัดสูงสุดแล้ว ไม่สามารถดำเนินการให้เสร็จสิ้นได้
+Guild_Apply_Tips_6168_001	อนุมัติคำขอเข้าร่วมสำหรับผู้เล่น {0} คนแล้ว แต่ไม่สามารถดำเนินการบางส่วนได้
+Guild_Apply_Tips_6169_001	คำขอเข้าร่วมถูกปฏิเสธแล้ว
+Guild_Apply_Tips_6170_001	พบข้อมูลผิดปกติ กรุณาลองอีกครั้งในภายหลัง
+Guild_Apply_Tips_6171_001	การเปลี่ยนข้อจำกัดการเข้าร่วมจะรีเซ็ตรายการ\nคำขอเข้าร่วม ต้องการดำเนินการต่อหรือไม่?
+Guild_Notice_Email_Subject_6172_001	การแจ้งเตือนหน่วยยูไนต์
+Guild_Transfer_Notice_001	ตอนนี้คุณเป็นหัวหน้าหน่วย {0} แล้ว!
+Guild_Leave_Notice_001	คุณไม่ได้เป็นสมาชิกของ {0} แล้ว
+Help_Guild_Title_001	หน่วยยูไนต์

@@ -1,0 +1,152 @@
+Pkm_Skill_Desc_7441_001	当地图分为友方区域和对方区域时，会在对方队伍的树果下方随机产生空洞，并把树果送至[Name:PokemonName Idx="1" ]面前。对方区域没有树果时，如有掉落在地图上的亿奥斯能量，将会以同样的方式送至胡帕面前。\n发动后在对方区域没有树果可传送时，会缩短这个特性下次的等待时间。
+Pkm_Skill_Desc_7442_001	第三次普通攻击为强化普通攻击，向对方宝可梦发射光线并造成伤害。\n变为解放胡帕时，每次普通攻击最多会对两只周围的对方宝可梦发射光线并造成伤害。
+Pkm_Skill_Desc_7443_001	对指定范围内的对方宝可梦造成伤害，并在短时间内使其无法动弹。
+Pkm_Skill_Desc_7444_001	在脚下展开圆环，移动至指定的宝可梦所在的地点。对移动目的地附近的对方宝可梦造成伤害并将其击退。随后放出两团诡异的火焰，命中对方宝可梦时造成伤害，并在短时间内降低其移动速度。\n此招式可在一定时间内连续使用两次。第二次使用后，可返回最初展开圆环的地点。使用招式时，若附近有用“戏法”连接的友方宝可梦，该宝可梦也会一起移动至圆环的初始地点。移动的友方宝可梦将回复部分体力。
+Pkm_Skill_Desc_7445_001	强化内容：使用招式后，在短时间内进入守住状态。
+Pkm_Skill_Desc_7446_001	向前方放出一团影子，对接触到的对方宝可梦造成伤害，并在短时间内降低其移动速度和特防。\n影子命中后的一定时间内，用招式或强化普通攻击命中对方宝可梦时，造成一次追加伤害并在短时间内使其无法动弹。\n招式期间，若附近有用“戏法”连接的友方宝可梦，从该宝可梦的位置也会向相同对手放出一团影子。
+Pkm_Skill_Desc_7447_001	强化内容：影子会先迸裂再消失。接触到迸裂的影子的对方宝可梦所受到的影响与接触到整团影子的对方宝可梦相同。
+Pkm_Skill_Desc_7448_001	向指定方向放出念力。对首个接触的对方宝可梦造成伤害。\n念力会跟随该对方宝可梦，并在一定时间后引发爆炸，对爆炸范围内的对方宝可梦造成伤害，并在短时间内降低其移动速度。
+Pkm_Skill_Desc_7449_001	在指定地点生成一个大圆环，对范围内的对方宝可梦造成伤害。\n一定时间后，胡帕自身和此时处于范围内的友方宝可梦会被送回开始点，并在短时间内提高移动速度。在开始点需要等待一段时间才会开始回复体力，但也可移动回圆环所在地点。\n若还留有友方的前得分区，则可指定该处生成圆环。在上路或下路的前得分区放置圆环后，在反方向分路的前得分区也会开启圆环，包括胡帕自身在内的友方宝可梦可以进行移动。移动后，会在短时间内提高移动速度，且需要经过一定的等待时间后才能再次移动。当前得分区已被破坏时，将以中得分区取而代之，但此招式无法对后得分区使用。
+Pkm_Skill_Desc_7450_001	强化内容：圆环周围的友方宝可梦向圆环移动时，提高其移动速度。
+Pkm_Skill_Desc_7451_001	用圆环与一只友方宝可梦进行连接。该宝可梦和胡帕自身会在短时间内提高移动速度，并获得护盾效果。胡帕使用“暗影球”或普通攻击后，另一端的圆环也会放出相同的招式或攻击。\n此招式也可对胡帕自身使用，也会在短时间内提高移动速度并获得护盾效果，且使用“暗影球”时会增加造成的伤害。
+Pkm_Skill_Desc_7452_001	强化内容：用圆环连接的友方宝可梦对对方宝可梦造成伤害时，回复该友方宝可梦的体力。
+Pkm_Skill_Desc_7453_001	在短时间内变为解放[Name:PokemonName Idx="1" ]。增加最大体力，并在指定好的地点生成圆环。友方宝可梦可移动到圆环所在的地点，每只仅限一次。\n变为解放[Name:PokemonName Idx="2" ]的期间内，[Name:PokemonName Idx="3" ]的招式将变为“异次元猛攻”和“幻象光线”。在变为解放[Name:PokemonName Idx="4" ]的期间内无法得分和发动特性。
+Pkm_Skill_Desc_7454_001	让手臂出现在指定的空间内，猛烈地进行攻击。对范围内的对方宝可梦造成伤害，并使其在短时间内无法动弹。
+Pkm_Skill_Desc_7455_001	向前方横扫式地发射光线进行攻击，招式命中对方宝可梦时造成伤害。在招式期间内，自身不会被妨碍。
+Pkm_Skill_Desc_7456_001	异次元洞引发的效果：\n在等待时间内无法移动。
+System_Achievements_Desc_8071_001	累计{1}次连续打倒{0}只对方宝可梦
+System_Achievements_Desc_8072_001	在剩余体力为{0}%以下的状态，累计打倒{1}只对方宝可梦
+System_Achievements_Desc_8073_001	在1场对战中得到{0}分以上
+System_Achievements_Desc_8074_001	累计打断{0}次得分
+System_Achievements_Desc_8075_001	累计对[Name:PokemonName Idx="1" ]造成{0}次致命伤害
+System_Achievements_Desc_8076_001	在因[Name:PokemonName Idx="1" ]发生故障的得分区累计得到{0}分以上
+System_Achievements_Desc_8077_001	累计拾取文柚果或沙鳞果共{0}个
+System_Achievements_Desc_8078_001	累计与队友合作打倒{0}次[Name:PokemonName Idx="1" ]
+System_Achievements_Desc_8079_001	累计使用超级弹跳装置击飞{0}只对方宝可梦
+System_Achievements_Desc_8081_001	和好友组队赢下{0}次对战
+System_Achievements_Desc_8082_001	在对战结束后的结算画面获得{0}个点赞
+System_Achievements_Desc_8083_001	参加集结社团活动并获得{0}套贴纸
+System_Achievements_Desc_8084_001	获取{0}件训练家时装
+System_Achievements_Desc_8085_001	将{0}个持有物强化至{1}级
+System_Achievements_Desc_8086_001	获得{0}张集结参赛证
+System_Achievements_Desc_8087_001	训练家等级达到{0}级
+System_Achievements_Name_8089_001	3连打倒的新手
+System_Achievements_Name_8090_001	4连打倒的新手
+System_Achievements_Name_8091_001	5连打倒的新手
+System_Achievements_Name_8092_001	反击新手
+System_Achievements_Name_8093_001	得分新手
+System_Achievements_Name_8094_001	得分区守门新星
+System_Achievements_Name_8095_001	新手级终结者
+System_Achievements_Name_8096_001	高速射门新手
+System_Achievements_Name_8097_001	大胃王
+System_Achievements_Name_8098_001	打倒[Name:PokemonName Idx="1" ]的新手
+System_Achievements_Name_8099_001	弹跳攻击新手
+System_Achievements_Name_8100_001	亿奥斯的新面孔
+System_Achievements_Name_8101_001	漂亮的合作
+System_Achievements_Name_8102_001	备受欢迎
+System_Achievements_Name_8103_001	贴纸爱好者
+System_Achievements_Name_8104_001	时尚新人
+System_Achievements_Name_8105_001	持有物爱好者
+System_Achievements_Name_8106_001	参赛证爱好者
+System_Achievements_Name_8107_001	新手训练家
+System_Achievements_Name_8108_001	全场最佳新星
+System_Achievements_Name_8109_001	3连打倒的专家
+System_Achievements_Name_8110_001	4连打倒的专家
+System_Achievements_Name_8111_001	5连打倒的专家
+System_Achievements_Name_8112_001	反击专家
+System_Achievements_Name_8113_001	得分专家
+System_Achievements_Name_8114_001	得分区守门专家
+System_Achievements_Name_8115_001	专家级终结者
+System_Achievements_Name_8116_001	高速射门专家
+System_Achievements_Name_8117_001	超级大胃王
+System_Achievements_Name_8118_001	打倒[Name:PokemonName Idx="1" ]的专家
+System_Achievements_Name_8119_001	弹跳攻击专家
+System_Achievements_Name_8120_001	亿奥斯的大名人
+System_Achievements_Name_8121_001	团结一致
+System_Achievements_Name_8122_001	鲜花掌声
+System_Achievements_Name_8123_001	贴纸收藏家
+System_Achievements_Name_8124_001	穿搭达人
+System_Achievements_Name_8125_001	持有物博士
+System_Achievements_Name_8126_001	参赛证收藏家
+System_Achievements_Name_8127_001	骨干训练家
+System_Achievements_Name_8128_001	全场最佳专家
+System_Achievements_Name_8129_001	3连打倒的大师
+System_Achievements_Name_8130_001	4连打倒的大师
+System_Achievements_Name_8131_001	5连打倒的大师
+System_Achievements_Name_8132_001	反击大师
+System_Achievements_Name_8133_001	得分大师
+System_Achievements_Name_8134_001	得分区守门大师
+System_Achievements_Name_8135_001	大师级终结者
+System_Achievements_Name_8136_001	高速射门大师
+System_Achievements_Name_8137_001	无敌大胃王
+System_Achievements_Name_8138_001	打倒[Name:PokemonName Idx="1" ]的大师
+System_Achievements_Name_8139_001	弹跳攻击大师
+System_Achievements_Name_8140_001	亿奥斯的万人迷
+System_Achievements_Name_8141_001	一心同体
+System_Achievements_Name_8142_001	众星捧月
+System_Achievements_Name_8143_001	贴纸狂热粉
+System_Achievements_Name_8144_001	潮流缔造者
+System_Achievements_Name_8145_001	持有物狂热粉
+System_Achievements_Name_8146_001	参赛证狂热粉
+System_Achievements_Name_8147_001	资深训练家
+System_Achievements_Name_8148_001	全场最佳大师
+Sytem_Achievements_Entrance_8149_001	成就
+Sytem_Achievements_Title_8149_001	成就积分
+System_Achievements_Type_8153_001	对战
+System_Achievements_Type_8154_001	挑战
+System_Achievements_Type_8155_001	社交
+System_Achievements_Type_8156_001	策略
+System_Achievements_Title_8157_001	成就（类型1）
+System_Achievements_Title_8158_001	成就（类型2）
+System_Achievements_Tips_NXOnly_8159_001	任务进度：{0}
+Pkm_SkillDesc_7632_001	使用集结招式后短时间内，变为解放[Name:PokemonName Idx="1" ]。
+Pkm_SkillDesc_7633_001	[Name:PokemonName Idx="1" ]可通过使用招式在刀剑形态和盾牌形态间切换。
+Pkm_SkillName_7634_001	[Name:PokemonName Idx="1" ]（惩戒胡帕）
+Pkm_SkillName_7635_001	[Name:PokemonName Idx="1" ]（解放胡帕）
+Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ]（刀剑形态）
+Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ]（盾牌形态）
+Pkm_AvatarName_8876_001	特别风格
+Battle_Mode_Name_7585_001	玛尔竞技场：全马力对战
+Battle_Mode_HeroBanned_Notice_7587_001	这只宝可梦无法在此模式中使用。
+Battle_UnlimitedMode_Help_7625_001	在全马力对战中，宝可梦的招式等待时间会大幅缩短。同时，得分速度也会变快。
+Battle_UnlimitedMode_Help_Title_7627_001	规则说明
+OpsEvents_EventTitle_8929_001	天天全马力对战！
+OpsEvents_TaskDesc_8930_001	参加{0}场全马力对战
+OpsEvents_TaskDesc_8931_001	赢下{0}场全马力对战
+OpsEvents_Banner_Title_8932_001	快速对战新模式登场
+OpsEvents_Banner_Desc_8933_001	限时开放全马力对战！
+OpsEvents_EventTitle_8934_001	全马力任务
+OpsEvents_EventTitle_8935_001	Pokémon[Grm:nbsp ]Day特别道具
+OpsEvents_EventDesc_8937_001	欢庆Pokémon[Grm:nbsp ]Day！
+OpsEvents_EventDesc_8938_001	累计登录两天即可获得特别T恤和特别帽！
+Avatar_Suit_Name_7601_001	开拓套装
+Avatar_Suit_Name_7602_001	开拓套装：发饰
+Avatar_Suit_Name_7603_001	开拓套装：上衣
+Avatar_Suit_Name_7604_001	开拓套装：饰品
+Avatar_Suit_Name_7605_001	开拓套装：鞋子
+OpsEvents_Label_Status_8962_001	常设活动
+System_BattleResult_Like_Text_8963_001	精彩的对战！
+System_BattleResult_Like_Text_8964_001	精彩的对战！
+System_BattleResult_Like_Text_8965_001	超赞！
+System_BattleResult_Like_Text_8966_001	打得漂亮！
+System_Share_BattlePass_LevelUp_Title_8967_001	通行证等级提升！
+System_Share_BattlePass_LevelUp_Desc_8968_001	通行证等级：<color=#FFEA00>{0}</color>
+System_Share_BattlePass_LevelUp_Desc_8969_001	我总共领取了<color=#FFEA00>{0}</color>个对战通行证报酬！
+System_Share_BattlePass_LevelUp_Desc_8970_001	我总共收集了<color=#FFEA00>{0}</color>张集结参赛证！
+System_Share_SuitOwned_8973_001	我的第<color=#FFEA00>{0}</color>件时装
+System_Share_TrainnerPhoto_8974_001	比赛场数
+Pkm_SkillDesc_9166_001	劈砍前方的对方宝可梦并对其造成伤害。\n若强化普通攻击的进度条已累积一格以上，普通攻击将变为强化普通攻击，发动时会快速贯穿对方宝可梦并对其造成伤害。\n每次发动强化普通攻击时，强化普通攻击的进度条将消耗一格。
+Pkm_SkillDesc_9167_001	劈砍前方的对方宝可梦，对其造成伤害。\n若强化普通攻击的进度条已累积一格以上，普通攻击将变为强化普通攻击，发动时会冲撞对方宝可梦，对其造成伤害并在短时间内使其无法动弹。命中时回复体力，并缩短“圣剑”、“暗影爪”的等待时间。\n每次发动强化普通攻击时，强化普通攻击的进度条将消耗一格。
+ErroCode_Falilure_General_001	游戏发生异常。
+System_Help_Desc_34_002	在训练家信息的画面可以编辑训练家照片，确认对战记录。\n\n\n个人资料：\n可确认或编辑训练家照片。\n\n在正面可以通过变更训练家的表情、姿势，或变更贴纸和头像框，制作独一无二的训练家照片。\n在背面可以设置自己擅长的位置或经常登录的时间段。\n\n另外，来看自己的训练家照片的玩家会显示在“我的访客”当中。\n\n\n头像框：\n可使用获得的头像框装饰自己的头像。\n\n\n对战记录：\n可查看已参加对战的数据。\n※人机对战和自定义对战的数据，不会统计到场均得分、比赛场数、胜率中。 \n\n\n公平竞赛分:\n可以确认自己的公平竞赛分。达到一定分数后可以获得报酬。\n\n\n常用宝可梦：\n可以确认该训练家经常选择的宝可梦。\n※不会反映人机对战和自定义对战的结果。
+Pkm_SkillName_9355_001	集结招式：解放光环
+Avatar_Suit_Name_9379_001	开拓套装：下装
+Pkm_SkillDes_5_MrMime_002	对位于“光墙”、“屏障”、魔墙人偶自身、防守互换状态下的宝可梦周围的对方宝可梦发动招式。招式命中对方宝可梦时造成伤害并在短时间内降低其特防。若对方宝可梦受到双重以上的“精神强念”，则会在短时间内无法动弹。
+OpsEvents_CDK_Email_Subject_7405_Single_001	发送礼物兑换码所兑换的道具
+OpsEvents_CDK_Email_Content_7406_Single_001	您有通过礼物兑换码兑换的道具，请从附件中查收。
+System_Events_Exchange_Tips_9544_001	开启兑换提醒
+System_Events_Exchange_Tips_9545_001	关闭兑换提醒
+Pkm_Skill_Desc_7436_002	在短时间内原地架起巨大的盾牌。盾牌出现的同时强化普通攻击的进度条将累积一格，击退前方的对方宝可梦并使其在短时间内降低移动速度，自身获得护盾效果。\n盾牌消失时，再次向前方进行击退，若有对方宝可梦被击退，强化普通攻击的进度条将再累积一格。\n此外，通过护盾效果获得的体力在盾牌消失之前全部耗尽时，也会向前方进行击退。此时强化普通攻击的进度条将无条件地再累积一格。
+Pkm_Skill_Desc_7438_002	向指定方向冲撞，命中对方宝可梦时造成伤害。\n强化普通攻击的进度条将累积一格，随后在短时间内用特殊的盾牌保护自身。此盾牌无法防止妨碍效果，但可使伤害无效。承受攻击后盾牌将消失，强化普通攻击的进度条将累积一格，同时缩短此招式的等待时间。
+Pkm_SkillDes_10_MrMime_002	招式命中时，将命中的宝可梦与自身连接在一起，互换双方防御、特防。\n若连接的是对方宝可梦，则造成持续伤害，并在降低其移动速度的同时提高自身移动速度。\n若连接的是友方宝可梦，则在短时间内提高该宝可梦和自身的移动速度。\n只要自身未与连接的宝可梦距离过远使连接消失，或将目标转移至别的宝可梦，上述的招式效果会一直持续。
+Pkm_SkillDes_10_Vulpix_002	跳向指定地点，让周围产生极光，减少自身以及招式范围内的友方宝可梦受到的伤害。\n在招式范围内时还会提高自身的移动速度，并且每次普通攻击都将变为强化普通攻击。用强化普通攻击造成伤害时，会回复自身体力。

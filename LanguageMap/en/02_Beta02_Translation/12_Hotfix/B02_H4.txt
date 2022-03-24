@@ -4,9 +4,7 @@ Pkm_SkillName_6292_001	Long Reach
 Pkm_SkillDesc_6293_001	Deals increased damage to distant opposing Pokémon.
 Pkm_SkillDesc_6294_001	Increases the speed of basic attacks for a short time after one hits. This effect can stack, and with every third activation of this effect, basic attacks become boosted attacks for a short time. These boosted attacks fire more quills, but the damage dealt by each quill is decreased.
 Pkm_SkillDesc_6295_001	Pelts leaves in the designated direction, dealing damage to opposing Pokémon hit by them. For a short time after using this move, the user’s Attack and basic attack speed are increased.
-Pkm_SkillDesc_6296_001	Summons whirling razor leaves. For a short time after using this move, the user’s Attack and basic attack speed are increased. In addition, the user’s basic attacks can target multiple opposing Pokémon for a short time.
 Pkm_SkillDesc_6297_001	Upgrade: Increases the user’s basic attack damage the higher the opposing Pokémon’s remaining HP is.
-Pkm_SkillDesc_6298_001	Charges power before firing quills in the designated direction. Damage dealt by quills increases the longer power is charged, but movement speed is decreased while charging. If this move hits after power is charged to the maximum, it can stitch the opposing Pokémon’s shadow to the ground. The affected Pokémon receives damage upon moving a set distance from that location, and its movement speed is decreased for a short time.
 Pkm_SkillDesc_6299_001	Upgrade: Deals increased damage to opposing Pokémon with low remaining HP.
 Pkm_SkillDesc_6300_001	Deals damage to opposing Pokémon and decreases their movement speed for a short time.
 Pkm_SkillDesc_6301_001	Creates a tempest of sharp leaves, dealing damage to opposing Pokémon it hits and decreasing their movement speed for a short time. At point-blank range, it also shoves opposing Pokémon it hits.
@@ -19,7 +17,7 @@ Pkm_SkillDesc_6311_001	Boosted Attack Effect: The Pokémon can fire more quills.
 Banner_Title_Small_5725_001	Checkered Style
 Banner_Title_Large_5726_001	Special Sale
 Banner_Title_Small_5727_001	Masked Style
-Pkm_Avatar_Name_6360_001	Masked Style: [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_6360_Common_001	Masked Style: [Name:PokemonName Idx="1" ]
 Banner_Title_Small_5728_001	On Sale at Aeos Emporium
 Banner_Title_Small_5729_001	Adept Style
 EventCenter_Event_Title_5712_001	Intense Battle Training\nAttacker
@@ -51,5 +49,3 @@ Banner_Desc_7102_001	If you log in after the December 9, 2021, update, you can r
 OpsEvents_Countdown_7105_001	Available for 
 Pkm_SkillName_5306_001	Astonish
 Pkm_SkillDesc3_Zeraora_002	Has the user leap at an opposing Pokémon while electrically charged, dealing damage to them. If the user uses its basic attack before reaching its target Pokémon, the user will instead leap at an opposing Pokémon, dealing damage to it. This move can be used up to three times before it goes on cooldown.
-Announcement_Template_Hotfix_7367_001	Update Date/Time\n2021-11-10 at 07:00\n\nPost-Update Version\nVer. 1.2.1.11\n\nUpdate Details\n• Bug Fixes\n• Text Fixes\n• Shop Updates\n\nIf the app has not been updated on your device, please restart the app to apply this update.\n\n\nChanges have been made to some Pokémon stats and moves to adjust the balance of Unite Battles.\n\nDetails\n• Greedent: Cheek Pouch\nHP restoration decreased.\n• Greedent: Covet\nBug Fixes\n• Greedent: Belch\nCooldown lengthened.\nDamage dealt to opposing Pokémon decreased.\n• Greedent: Stuff Cheeks\nShield effect weakened.\n• Greedent: Bullet Seed\nDamage dealt to opposing Pokémon increased.\n• Greedent: Unite Move: Berry Belly Flop\nBug Fixes\n\n• Alolan Ninetales\nThe following stats have been increased:\nSp. Atk\n• Alolan Ninetales: Blizzard\nCooldown reduced.\nDamage dealt to opposing Pokémon increased.\n\n• Gardevoir: Psychic\nEffects on opposing Pokémon strengthened.\nDamage dealt to opposing Pokémon increased.\nCooldown reduced.\n\n• Sylveon: Unite Move: Fairy Frolic\nBug Fixes\n\n• Pikachu: Thunder\nBug Fixes\n\n• Garchomp: Rough Skin\nBug Fixes\n\n• Potion\nEffect strengthened.\n\n• X Speed\nEffect strengthened.\n\n• Full Heal\nBug Fixes
-Announcement_Template_Hotfix_7466_001	Update Date/Time\n2021-11-16 at 07:00\n\nPost-Update Version\nVer. 1.2.1.12\n\nUpdate Details\n• Bug Fixes\n• Spec Changes\n• Text Fixes\n\nIf the app has not been updated on your device, please restart the app to apply this update.

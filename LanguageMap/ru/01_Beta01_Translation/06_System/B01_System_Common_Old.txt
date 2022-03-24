@@ -1,0 +1,938 @@
+FriendSys_GameMode	{0} против {1}
+Lobby_Rank_000	Рейтинги
+MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	Этот сезон завершён.
+TalentGrowthPageTitle_001	Прогресс
+MATCHROOM_MODE_RACE_MATCH_MACHINE	Стандартная битва: CPU-матч 
+Friend_AddFriend_AgreeAll_001	Принять всё
+NS_AdjustBranch_001	Настройки дорожки
+TalentGrowthUSkillLearningPanelTitle2	Покемон изучает свою <color=#f6f5bf>атаку Unite</color>.
+EnrtyCard_Empty_Battle_001	Битвы не найдены.
+Login_btnLogout	Выйти
+Role_Equip_Oper_Equio_CancleAndExit	Нет (выйти из меню одежды)
+Profile_Tab3	Portrait Frame
+TrainnerInfo_PlayerInfo_1	Профиль
+BattleInfo_2	Статистика битв
+FriendSys_SendAddFriendMsgSucc	Отправлен запрос на дружбу.
+NS_INPUT	Ввод
+Common_AnyToContinue_001	Коснитесь экрана, чтобы продолжить.
+RewardGain_UsePromp	Открыть сейчас
+Settings_Audio_Broadcast_001	Комментатор
+PokemonBox_Flexible	Мобильность
+RankMatch_SeasonAward_Tips_001	Награды сезона
+BattleSettings_Control_SkillLock_HeadIcon	Значок
+InBattle_Retry	Подключение...
+OUTSIDEBAG_USE_SUCCESS_TIPS	Используемые предметы.
+Pokemon_BattleStatus_Miss_001	Промах
+Settings_MainTitle_001	Настройки
+TalentGrowthSkillToggleText	Атаки
+RankMatch_RankedDivisionInfo_Title_001	О рангах
+Trainer_Avatar_Name_1	Модные
+Setting_LanguageSet	Язык
+Settings_System_Display_001	Настройки экрана
+RoleCreate_Card	Registration Complete
+OutSideBag_SellTab	Продать:
+SeverupdateTips_txt	Сервер обновлён. Перезапустите игру.
+matchroomrank_MasterScoreRankTxt	Мировой рейтинг: {0}
+BattleSettings_Control_Camera_Touch	Сдвиг
+Operation_Pkm_LookUp_001	Информация о Покемонах
+Friend_InviteToRoom_Invite_001	Приглашение
+Mail_PleaseSelectMail	Выберите в списке сообщение для просмотра.
+RoleCreate_Personal_Clothes_1	Фиолетовый набор Unite
+RoleCreate_Personal_Clothes_0	Оранжевый набор Unite
+InBatlle_FinalStretchTips_001	Финишная прямая
+Mail_SendTime_Today	Сегодня
+Setting_LanguageChangeTips	Хотите переключиться на другой язык?\n\nНовый язык: {0}\n\nИгра будет перезапущена.
+TrainingGM_Monster	Дикие Покемоны
+BattleSettings_Control_CancelMode_Basic	Сдвиг на значок (по умолчанию)
+OutSideBag_SellTip2	Продать этот предмет?
+Operation_System_Owned_001	Есть у вас
+Profile_IDText_001	ИД Тренера:
+HeroSelection_Lock	Подтвердить
+Lobby_Search_InputRoomNum	Введите ИД лобби
+FriendSys_OnGame	На матче
+Settings_UIFrame_Low_001	Низкая
+BattleSettings_Control_Cursor_TouchPos	Возврат в точку касания (при управлении сдвигом)
+MATCHING_MATCH_CANCEL	Отменить подбор соперников
+Tutorial_GuideDialogue_Tutorial2_Lane_3	Нижняя дорожка
+Lobby_BattleExitAbnormallyContent_Normal	Connection error. Please try again later.
+TrainingGM_EnemyName	Партнёр по тренировкам
+TalentGrowthLevelTip	Ур.[Grm:nbsp ]<size=38>{0}</size>
+Settlement_Return	Главное меню
+Login_Auth_Fail	Срок действия ваших учётных данных для входа истёк. Войдите повторно.
+Shop_PreOff	Sale Ending Soon
+MATCHROOM_TRANSFER_ROOM	Сменить лидера команды
+Ranking_Pokemon	Рейтинги по Покемонам
+BattleSettings_Control_HeadLock	Значок наведения на цель
+Chat_Page_Block_Cancel_002	Включить звук
+Common_Pokemon_Text_1	Покемоны
+Tutorial_GuideDialogue_Tutorial2_Lane_2	Центральная зона
+Ranking_Scoring	Рейтинги по очкам
+FriendSys_TargetInTeam	Этот игрок уже в лобби.
+TrainingGM_CDZero	Перезарядки атак
+PokemonBox_FollowBtn	Сделать любимым
+MATCHROOM_CHANGE_MAP	Сменить карту
+Ranking_Winning	Рейтинги по сериям побед
+FriendSys_GameFiend	В игре
+Operation_System_Buy_001	Получить
+Hud_BufferEffectSuppressive	Стыковка
+GMDPS_PhyDmg	Урон базовой атаки:
+Growth_Path_Evolution_001	Эволюция
+MATCHROOM_QUITE_ROOM_CONFRIM	Выйти из лобби?
+SkillBranch_NoPokemon	<color=red>Сначала необходимо получить лицензию Unite для Покемона.</color>
+Common_Defend_4	Защита
+Ranking_PMRanking_WinNumTitle_001	Количество побед
+FriendSys_InviteSucc	Отправлен запрос в команду.
+GMDPS_TotalDmg	Общий урон:
+Settings_Audio_BroadcastVolume_001	Громкость комментатора
+Common_Attack_3	Атака
+TrainingGM_OpenAI	Атаки вкл/выкл
+RoleCreate_Step2Title	Выберите своё <color=#FE9A2D>лицо</color>.
+FriendSys_InviteNone	У вас нет запросов на дружбу.
+BATTLE_SETTINGWIDGET_HIGHT	High Quality
+MATCHROOM_BACKTO_ROOM_TITLE	Подбор соперников не начался.
+TrainnerInfo_Positive_Title_001	Пользовательские
+Mail_Delete	Удалить
+BattleSettings_Control_TargetSelectClosest	Ближайший
+TrainingGM_EnemyPokemon	Покемоны-противники
+HeldItem_Recommend_Text2	Рекомендации
+Settlement_DataView_DataSelection_TotalData_001	Счёт
+BattleSettings_HandleMargin	Положение панели передвижения (по горизонтали)
+HeadFrame_Type_All0	Все
+Operation_System_EstimatedGet_001	Total Sale Amount
+TalentGrowthMutexLearningPanelTitle2	Покемон может изучить две приведённые ниже атаки в указанном вами порядке.
+TalentGrowthMutexLearningPanelTitle1	Ур.[Grm:nbsp ]<size=48>{0}</size>, ур.[Grm:nbsp ]<size=48>{1}</size>
+FriendSys_GameStartXXTimeAgo	Минут с начала матча: {0}
+Common_Replace_Pokemon_001	Сменить Покемона
+TrainnerInfo_FriendShip_001	Дружеский матч
+Chat_Page_AddFriend1	Добавить друга
+CommonTip_ConLost	Подключение прервано.
+Energy_Lottery_AllPrizes	Показать награды
+FriendSys_IDSearchPlayerResults	Игроки с ИД Тренера {0}
+Settle_Accounts_SumAll_001	Всего
+BattleSettings_Control_Camera_Joystick	Джойстик
+BattleSettings_Control_SkillLock_Basic	Панель передвижения
+DebrisShop_PokemonDebrisDeficiency	Недостаточно билетов на Холо-костюмы.
+FriendSys_TeamAdmissionCheck	Запрос на вступление в команду
+OutSideBag_EmptyTip	Выберите предмет, чтобы просмотреть сведения о нём.
+Energy_BuyTips	{0}?\nСколько вам нужно?
+Login_Fail	Ошибка входа. Проверьте подключение к интернету и повторите попытку.
+OutSideBag_UseTip	Этот предмет нельзя использовать.
+Trainner_Profile_001	Информация о Тренере
+TrainnerInfo_FrequentlyPokemon_001	Любимый Покемон
+Operation_System_Details_001	Выбрать
+BattleSettings_Control_Camera_Fast	Высокая
+TrainnerInfo_ManMachine_001	CPU-матч 
+Friend_Status_Online_001	В сети
+BattleSettings_Control_Cursor	Положение панели передвижения
+BattleSettings_Control_CancelMode_Distance	Сдвиг в сторону
+HeroSelection_Moveset2_Text_2	Набор атак[Grm:nbsp ]2
+BattleSettings_Control_TargetSelectLeasthpRatio	Минимум оставшихся ОЖ (в процентах)
+BattleSettings_System_Brightness	Яркость
+Tutorial_GuideDialogue_Tutorial2_Lane_1	Верхняя дорожка
+NS_PurchaseResultTips_Gold	Не хватает: <color=#ff7a32>{0}</color>. Нужно ещё <color=#ff7a32>{1}</color>.
+Operation_System_Open_001	Вкл
+Switch_SellItemNum_Confirm	{name1}? How many would you like to sell?
+TrainnerInfo_SessionCnt_001	Количество битв
+Common_WhiteToClose_001	Коснитесь экрана, чтобы закрыть.
+Avatar_Fashion_Hair_001	Волосы
+System_Friend_001	Друзья
+RoleCreate_Step1Title	Выберите свою <color=#FE9A2D>внешность</color>.
+Role_Equip_Room_Zoom	Масштаб
+Operation_System_Yes_001	Да
+Info_Common_000	Подробные сведения
+InBattle_Settlement_DrawTips_001	В случае ничьей проигрывает команда, которая последней сравняла счёт.
+Settings_Audio_Music_Volume_001	Громкость фоновой музыки
+FriendSys_SearchFiend	Поиск друзей
+Mail_SendTime_JustNow_001	Сейчас
+FriendSys_NewFriend	Новые друзья
+BattlePass_Title_001	Боевой пропуск
+NS_SaveAndQuit	Сохранить и выйти из меню настроек
+MATCHROOM_ROOM_KICKED_OUT	Вы были удалены из лобби.
+NS_SkillEnterEditMode	Изменить набор атак
+FriendSys_LastOnlineDayAgo	В сети не менее {0}[Grm:nbsp ][Grm:Qty_RU S="дня" P="дней" O="дней" ] назад
+TalentGrowth_ReplaceLearning_BtnText1_1	Ур. <size=30>{0}</size>
+HeroSelection_BranchAdjust_Middle	Я отправляюсь в центральную зону!
+Lobby_BattleExitAbnormallyTitle_Normal	Матч не был завершён.
+RankedMatch_ScoreDisplay_ActivePoints_001	Очки за результат
+SYS_COPY_SUCCESS	ИД Тренера скопирован.
+Hud_BufferEffectSleep	Спит
+PokemonBox_Control	Очки
+BattleSettings_Control_Cursor_Basic	Фиксировано (по умолчанию)
+FriendSys_LastOnlineHourAgo	В сети {0} [Grm:Qty_RU S="час" P="часа" O="часов" ] назад
+Common_Level_1	Уровень
+FriendSys_IsMatching	Вы не можете собрать команду друзей, пока идёт подбор соперников.
+MatchRoom_Switch_btn_Add_Machine	Добавить CPU
+PokemonBox_CannotSetFollow	У вас нет лицензии Unite для этого Покемона.
+TrainnerInfo_Empty_Pkm_001	Данные отсутствуют.
+FriendSys_DelFiendFreshRoom	Вы не можете приглашать игроков, которых нет в вашем списке друзей.
+FriendSys_AllFiend	Все
+AvatarPreviewTitle	Просмотр
+Operation_System_NextStep_001	Далее
+FriendSys_EnemyTeam	Противники
+MATCHROOM_CHANGE_POS_REQ	{0} хочет поменяться местами. 
+MATCHROOM_ROOM_STARTGAME_CONFRIM	Начать битву?
+NewbieChallenge_MainMission_NotFinish_Tips_001	Выполняется
+FriendSys_Offline7DayAgo	В сети 7 дней назад
+NewbieRewardHero_SkillDesc	Описание атаки
+HeroSelection_HeroEmptyTips	Выберите Покемона для участия в битве.
+Ranking_Ranking	Место
+Settings_Audio_Sound_Volume_001	Громкость звуковых эффектов
+FriendSys_FromFriendSearch	Поиск друзей
+OutSideBag_Tab2	Новые предметы
+NS_Settlement_Tip2	Снова на битву?
+OutSideBag_ItemSell_Price	Цена продажи
+MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	Новый сезон ещё не начался.
+NS_PlayerInfo	Информация о партнёре по команде
+System_Mail_001	Почта
+signalCommunicate_Response	ОК!
+OutSideBag_EmptyTip2	Предметы не найдены.
+Chat_Covention_Refuse_001	Отклонить
+Role_Equip_Romm_Shop	Магазины
+MATCHROOM_MODE_PLAYGROUND_MATCH_MACHINE	Быстрая битва: CPU-матч 
+Ranking_GetWinRate	Процент побед
+BattleSettings_Control_TargetSelectLeasthp	Минимум оставшихся ОЖ (значение)
+MATCHING_SUCCESSFUL	Соперники успешно подобраны!
+Login_Disclaimer_DialogConfirm	Agree
+Pokemon_SkillTag_Range_001	Область
+OutSideBag_Sell	Продать
+Chat_Page_Invite_Friend_001	Пригласить друзей
+BattleSettings_Control_Camera	Чувствительность камеры
+DebrisShop_PokemonFragment	Обмен билетов на Холо-костюм
+Role_Equip_Room_Goto_Beauty	Смена имиджа
+Common_HP_1	ОЖ
+MATCHROOM_MODE_RACE_ROOM	Стандартная битва: дружеский матч
+Skill_CDText	Перезарядка:
+NS_Settlement_Tip3	Вернуться в лобби?
+MATCHROOM_MODE_PLAYGROUND_MATCH	Быстрая битва: случайный матч
+FriendSys_IniviteJoinTeam	Пригласить в команду
+Settings_Audio_Music_001	Фоновая музыка
+NS_HeroSortCatgLeft_001	По умолчанию
+Settings_Audio_001	Звук
+HeroSelection_SkillRcmd_ReplaceLevel	По достижении <color=red>ур. {0}</color> вы можете выбрать одну из двух приведённых ниже атак.
+Ranking_PMRanking_WinRateTitle_001	% побед
+REVIVE_DESC_CAR_SCORE	Ненабр. очки
+Common_Score_1	Счёт
+Settings_Audio_Sound_001	Звуковые эффекты
+BattleSettings_Control_TargetSelect	Приоритет наведения на противников
+Ranking_Dan	Доска рейтингов
+HeroSelection_Moveset1_Text_1	Набор атак 1
+Profile_Defeat_Color	<color=#8250FA>ПОРАЖЕНИЕ</color>
+NS_Settlement_Tip1	Вернуться в главное меню?
+RoleCreate_Step3Title	Выберите свою <color=#FE9A2D>причёску</color>.
+FriendSys_SearchResultIsNotExist	Игроки не найдены.
+GMDPS_TickDmg	Урон в секунду:
+FriendSys_RequestJoinTeam	Запрос на вступление \nв команду
+OutSideBag_Tab3	Призовые пакеты
+Shop_DefaultSort	По умолчанию
+Shop_PriceDownSort	Цена: от высокой к низкой
+FriendSys_InviteDesc	Давайте сражаться вместе!
+HeroSelection_HeroAlreadyChosenByOthers	Этот Покемон уже выбран другим Тренером.\nВыберите другого Покемона.
+NS_ExpandHeroList	Все Покемоны
+BattleSettings_System_BrightnessHigh	Ярко
+Ranking_ThumbUp	Рейтинги по похвалам
+Common_KO_001	Нокаут
+Settings_Recommend_001	Рекомендуемые
+Shop_PreOffTime	Доступно в течение: 
+BattleSettings_Control_CancelMode	Управление отменой атак
+Common_Save_Text_001	Сохранить
+RoleCreate_NameTitle1	Добро пожаловать на остров Эйос!
+Ranking_BeFabulousCnt	Получены похвалы
+LobbySearchRoom_Content	<color=#f6bf27ff>ИД лобби должен содержать {0} [Grm:Qty_RU S="цифру" P="цифры" O="цифр" ]. Повторите попытку.</color>
+FriendSys_ForbiddenAddSelf	Вы не можете добавить себя в свой список друзей.
+Common_No_001	Нет
+Role_Equip_BackTips	Снарядить выбранными предметами?
+Pokemon_OverView	Общая информация
+MATCHROOM_MODE_PLAYGROUND_ROOM	Быстрая битва: дружеский матч
+Settings_Control_001	Управление
+Pokemon_Avatar_Title_2	Холо-костюм
+Friend_AddFriend_BulkOperations_001	Групповые операции
+HeroSelection_SkillRcmd_ChooseTag	Автонабор
+BattleSettings_Control_Vibrate	Функция вибрации
+Shop_PreSale	Coming Soon!
+FriendSys_BulkOperationsTips	Выберите выполняемую операцию.
+GMDPS_MagicDmg	Урон атаки: 
+OutSideBag_Tab4	Одноразовые предметы
+HeldItem_2	Держимые предметы
+TrainerItem_21	Боевые предметы
+Ranking_Global	Глобальный
+Operation_System_Use_001	Использ.
+Settlement_ReStart	Снова на битву
+Hud_BufferEffectDizzy	Не может действовать
+RoleCreate_Step5Title	Выберите свой <color=#FE9A2D>цвет волос</color>.
+matchroomrank_MasterScoreRankNotInRank	Без рейтинга
+RoleCreate_Named_Input_001	Введите имя Тренера
+Ranking_PlayerScore	Общий счёт (рейтинговые матчи)
+FriendSys_InTeam	В команде
+FriendSys_Search	Поиск
+OutSideBag_Tab7_Text_7	Другие
+FriendSys_Ignore	Отклонить
+PokemonBox_GetPokemonTips	Требуется лицензия Unite.
+HeroSelection_FreeTagText	Featured
+Operation_System_Filter_001	Фильтр
+HeroSelection_BranchAdjust_Lower	Я пойду по нижней дорожке!
+MATCHROOM_ROOM_ID	ИД лобби:
+Mail_GetAll	Получить все
+Friend_AddFriend_InviteList_001	Запросы
+FriendSys_FriendInvite	Запросы на дружбу
+FriendSys_MyFiend	Друзья
+Shop_NotOwn	Нет у вас
+TalentGrowthReplaceLearningMiddleText	Только один
+FriendSys_ExactSearchResults	Результаты поиска (точное совпадение)
+Ranking_NoRank	-
+OUTSIDEBAG_NS_USE_CONFRIM	Использовать предмет?
+Shop_Shop6	Предметы
+BattleSettings_Control_AtkModeAdvance	Продвинутое управление
+BattleSettings_Control_AtkMode	Управление атаками
+MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	Текущий ранг
+Pokemon_OtherDes_Second_001	с
+Energy_Lottery_MultiDraw	Обмен {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
+Shop_TimeH	{0}ч 
+Profile_Time_Min	м
+Login_GameStart_Text_001	Начать
+Shop_TimeD	{0}д 
+OUTSIDEBAG_SELL_SUCCESS_TIPS	Выбранные проданы.
+MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	Высший ранг в этом сезоне:
+Friend_HaveNoFriend_001	Нет друзей для отображения.
+Settings_Logout	Выйти
+Settings_AudioRelated_001	Звук
+RoleCreate_InputHolder	Имя Тренера
+Settings_ToggleOff_001	Выкл
+Shop_PriceUpSort	Цена: от низкой к высокой
+Energy_DuplicatePropReplacement	Дублирующийся предмет. Преобразовано в:
+MATCHROOM_ROOM_CHANGEPOS_OK	Успешно изменено.
+HeroSelection_SavedAsUserDefined	Новый набор атак сохранён.
+GMDPS_CtrlTimeLen	Продолжительность помехи: 
+LobbySearchRoom_Title	Ошибка ИД лобби
+Settlement_Treatment	Восстановл.
+NewbieChallenge_FinishBtn_Tips_001	Выполнено
+Settings_VolumeHigh	Высокая
+FriendSys_ComeFrom	Откуда:[Grm:nbsp ]
+TrainingGM_CloseAI	Атаки вкл/выкл
+FriendSys_FromRoom	Недавний партнёр
+Energy_Probability	Предлагаемые обменные курсы
+MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	По окончании сезона даются награды в зависимости от вашего высшего ранга в этом сезоне.
+PokemoBox_GainTime_001	Порядок получения
+Operation_System_PrizeDetail_001	Сведения о награде
+Quality_Highest	Макс.
+MATCHROOM_QUITE_ROOM_RETIREMENT	Сохранить и вернуться
+BattleSettings_System_BrightnessLow	Тёмный
+Operation_System_BuyTips	Обмен
+FriendSys_SelfTeam	Союзники
+Shop_Price	Цена
+Tutorial_Newbie_RewardHero_Congrats_001	Получено!
+FriendSys_InBatting	На матче
+Training_GM_Invincible_001	Неуязвимость
+PokemonBox_Follow_Text_001	Любимый
+PokemoBox_SetFollowSucess	Обновлён любимый Покемон.
+Setting_LanguageChange	Изменить
+MATCHROOM_VS	<size=22>{0}</size> <size=20>ПРОТИВ</size> <size=22>{1}</size>
+Friend_AddFriend_NeverAccept_001	Блокировать запросы
+Shop_Shop4	Войти
+TrainingGM_LevelUp	+1 уровень
+Friend_AddFriend_HasBeenFriend_001	Этот игрок уже является вашим другом.
+Shop_Shop2	Мода
+Shop_ItemDetail	Сведения о предмете
+Common_Loading	Загрузка
+PkmEquipCategory_All	Все
+BattleSettings_Control_Controller	Корректировка положения панели передвижения и её перемещение по горизонтали.
+FriendSys_LastOnlineMinuteAgo	В сети {0} [Grm:Qty_RU S="минуту" P="минуты" O="минут" ] назад
+Login_btnPWAuth_001	Войти
+Energy_Item_UnUse_001	Удалить
+System_Quick_Btn_001	Быстрый
+Button_GetRewad_001	Забрать
+Settings_UIFrame_Middle_001	Средн.
+Common_PokemonMove	Набор атак
+Login_btnTouristAuth	Гость
+OutSideBag_SellTip	Этот предмет нельзя продать.
+Hud_ImmuneControl	Неудержимый
+TrainnerInfo_EvenlyScore_001	Средн. счёт
+RoleCreate_NameTip1	Введите имя своего Тренера.
+RoleCreate_NameTip2	Задать это имя Тренера?
+Profile_Victory_Color	<color=#E68B45>ПОБЕДА</color>
+Hud_BufferEffectImprisonment	Обездвижен
+BattleResync	Переподключение...
+TalentGrowthReplaceLearningPanelTitle2	Покемон может по вашему выбору изучить одну из двух приведённых ниже атак.
+NewbieGift_TitleDesc	Бонусы за вход обновляются ежедневно в 0:00 (UTC). Для получения войдите в игру!
+BattleSettings_Control_SkillLock	Настройки нацеливания атак
+Switch_UseItemNum_Confirm	{name1}? How many would you like to use?
+BattleSettings_Control_TitleSkillOp	Управление атаками Покемонов
+Ranking_ChangeSuccess	Успешно изменено.
+RoleCreate_RoleConfirm	Подтвердить выбор?
+OUTSIDEBAG_NS_SELL_CONFRIM	Продать выбранные?
+PokemonBox_PutTime_Text_001	Порядок появления
+FriendSys_InviteJoinMyRoom	Примите меня в свою команду!
+BattleSettings_Control_TitleSkillOp2	Положение панели (по горизонтали)
+Back2Login	Return to the log-in screen?
+Setting_LanguageSelect	Выбор языка
+Lobby_BattleExitAbnormallyTitle_GameEnd_001	Битва завершена.
+NewbieGift_RewarDate	День <color=#FFF94A>{0}</color>
+MATCHROOM_ROOM_WAIT_SETTLEMENT	Расчёт...
+TalentGrowth_SkillDetails_001	Описание атак
+Settlement_ErrorTips	Истекло время ожидания. Возврат в главное меню.
+FriendSys_InviteFriendDesc	Отличная работа! Не хотите подружиться? Давайте как-нибудь снова сразимся вместе!
+RoleEquipPage_NoEquip	Предметы не найдены.
+BattleSettings_Control_TitleBasic	Базовые настройки управления
+Beauty_Quit_Text	Несохранённые изменения будут утеряны. Продолжить?
+Shop_PreSaleTime	Доступно через:
+Mail_SendTime_FewDaysAgo_001	{0} [Grm:Qty_RU S="день" P="дня" O="дней" ] назад
+MATCHROOM_MODE_RACE_MATCH	Стандартная битва: случайный матч
+MATCHROOM_REMOVE_PLAYER	Удалить из лобби
+Signal_Warning	Внимание
+Friend_AddFriend_IgnoreAll_001	Отклонить всё
+Lobby_Search	Поиск лобби
+Friend_SegmentName_001	Без рейтинговых матчей
+Activity_Task_Status_GetRewardSuccess	Получено
+FloatWord_NotHaveTarget	Без цели
+Settings_QualityWarning	Использовать эту настройку не рекомендуется. Изменить?
+NS_PayMethods	Выберите, что вы хотите обменять.
+matchroomrank_invite_division_txt	Принимаемые ранги: {0}
+URL_Jump	Tap Here
+EnergyPrizePage_OtherReward	Другие
+FriendSys_FromBattleResult	Недавняя битва
+Hud_BufferEffectFrozen	Заморожен
+Chat_Type_Room_001	Лобби
+MATCHROOM_LEAVE_001	Выйти из лобби
+FriendSys_AcceptApplication	Блокировка запросов на дружбу вкл/выкл
+Mail_Type_System	Системные сообщения
+Beauty_ButtomTips	При выборе параметра изменится ваш внешний вид здесь.
+BattleSettings_Control_AtkModeBasic	Управление по умолчанию
+RoleCreate_Step4Title	Выберите свой <color=#FE9A2D>модный стиль</color>.
+Mail_EmptyMailTips	Нет сообщений для отображения.
+FriendSys_FriendOnline	Друзья в сети: {0}/{1}
+Role_Equip_Room_Beauty_5	Смена имиджа
+TalentGrowth_ReplaceLearning_PanelTitle1	Ур. <size=48>{0}</size>
+Mail_DeleteAll	Удалить все
+TrainingGM_MyPokemon	Покемоны-союзники
+FriendSys_DeletaFriendTips	Удалить <color=#FF0000>{0}</color> из вашего списка друзей?
+Settlement_FinalPage_Button_ReturnRoom_001	Вернуться в лобби
+Mail_Type_Personal	Уведомления друзей
+Settlement_Player_Win_001	ПОБЕДА
+Settlement_Level	Уровень {0}
+TalentGrowthMutexLearningBtnText1	Ур. <size=30>{0}</size>\nУр. <size=30>{1}</size>
+Chat_Covention_Agree_001	Принять
+BattleSettings_SkillMargin	Положение панели передвижения (по горизонтали)
+Mail_ConfirmDeleteMultipleMails	Удалить все прочитанные сообщения?
+HeroSelection_BranchAdjust_Upper	Я пойду по верхней дорожке!
+FriendSys_DenyInvite	К сожалению, {0} отклоняет ваше приглашение.
+Login_NS_Help_Text_001	Справка
+OutSideBag_ItemSell_Title	Продать предмет
+Friend_SearchFriend_SearchTips_001	Введите ИД Тренера для поиска.
+InBattle_KOReviewWidget_RevivingTips_001	Оживление...
+Mail_ReadAll	Отметить все как прочитанные
+Operation_System_LockerRoom_001	Одежда
+BattleSettings_Control_AutoAtk	Автоматические базовые атаки
+MATCHING_ExitTip	Прекратить подбор соперников?
+HeadFrame_Goto_Acquired_001	Получить
+BattleSettings_Control_Camera_Slow	Низкая
+TrainnerInfo_RandomMatch_001	Случайный матч
+Lobby_BattleExitAbnormallyContent_GameEnd	Результаты битвы можно просмотреть в разделе статистики битв на экране информации о Тренере. Если битва не была завершена, статистика может отображаться некорректно.
+Mail_ConfirmDeleteSingleMail	Удалить это сообщение?
+InBattle_RetryReCon	Не удалось переподключиться.
+BattleSettings_Control_CancelMode_CancelSkill	Отмена
+RoleCreate_NameLabel	Trainer: 
+FriendSys_SendFinish	Request Sent
+RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
+BattleSettings_Control_Controller_Adjust	Корректировать
+Settlement_Time_Min	{0}:{1}
+Settings_System_001	Системные настройки
+Operation_System_Notice_001	Уведомления
+BattlePass_SeasonHalf_Down_001	Вторая половина
+BattlePass_TreasureBox_001	Награда за макс. уровень
+BeautyShop_Item_Current_001	Сейчас
+Operation_System_Change_001	Изменить
+Common_PMChose_Title_001	Выбор Покемона
+Observe_VS_001	ПРОТИВ
+RankMatch_RankAward_Getaward_Tips_001	Требования для получения:
+OutSideBag_Count_Text_001	Есть у вас:
+Profile_MatchDetails_001	Подробные сведения
+Settlement_ReportPage_Inputtext_Tips_001	Укажите причину обращения (не более 140 символов)
+Settlement_ReportPage_Chose_Tips_001	Выберите причину для этого обращения.
+Settlement_ReportPage_Result_Pending_Tips_001	Ваше обращение получено. Спасибо.
+Settlement_ReportPage_ResultText_001	Результат обращения: 
+Settlement_ReportPage_Result_Text_Pending_001	Подтверждение
+Settlement_ReportPage_Result_Title_001	Результат обращения
+BattlePass_Free	Бесплатные
+NewbieChallengeMain_MissionCompleted_GetBtn_001	Забрать
+Lobby_SearchRoom_Content	Введите ИД лобби
+Login_PressText_001	Нажмите
+Login_StartText_001	чтобы начать
+Activity_TimeFormat	{0}-{1}-{2}
+Activity_TimeInfoText	Продолжительность события: <color=#FFF21A>{0} – {1}</color>
+Common_SpAttack_5	Особ. Атк
+Common_SpDefence_6	Особ. Защ
+BATTLE_SWITCH_KEYMAP_10	Передвижение
+BATTLE_SWITCH_KEYMAP_11	Нацеливание атаки
+BattleSetting_SWITCH_KEYMAP_12	Отмена атаки
+BATTLE_SWITCH_KEYMAP_14	Показать карту
+BATTLE_SWITCH_KEYMAP_15	Открыть меню
+BATTLE_SWITCH_KEYMAP_17	Мини-карта
+BATTLE_SWITCH_KEYMAP_2	Атака 1
+BATTLE_SWITCH_KEYMAP_3	Атака 2
+BATTLE_SWITCH_KEYMAP_5	Изучить атаку 1
+BATTLE_SWITCH_KEYMAP_6	Изучить атаку 2
+Tutorial_TutorialTriggerTips_Text1_20021_7	Суперпрыжок
+BATTLE_SWITCH_KEYMAP_8	Быстрый чат
+BattlePass_BPLevel	Уровень боевого пропуска
+BattlePass_ButtonGetReward	Забрать все
+BattlePass_ButtonGetSpecialCard	Боевой пропуск
+BattlePass_BuyLevelTip	Обмен на <color=#ff9c00><size=30>{0}</size></color> [Grm:Qty_RU S="уровень" P="уровня" O="уровней" ]
+BattlePass_BuyLevel_AddExp	+{0} Battle Pass Levels
+BattlePass_BuyLevel_Success	Успешно! Теперь у вас боевой пропуск {0}-го уровня!
+BattlePass_BuyPassElitePassTitle	Премиум-пропуск плюс
+BattlePass_BuyPassNormalPassTitle	Премиум-пропуск
+BattlePass_BuyPassSuccess	Успешный обмен!
+BattlePass_ChallengeTaskCnt	Выполненные миссии сезона
+Operation_Activity_Daily_001	Ежедневная миссия
+BattlePass_DailyTaskCnt	Выполненные ежедневные миссии
+BattlePass_Expired_Tips_001	Срок истёк
+BattlePass_GetRewarded	Получено
+BattlePass_GoTo	Вперёд!
+BattlePass_HaveNoTask	Эти миссии не открыты.
+BattlePass_HistoryTitle	Статистика сезона
+BattlePass_LevelBought	Обмен на уровни
+BattlePass_LevelBuyTip	Обмен <color=#ff9c00><size=20>{0}–{1}</size></color> уровней позволит вам немедленно получить следующие награды.
+BattlePass_PayDescription	Награды <color=#FFF21A><size=48>боевого пропуска</size></color>
+BattlePass_Reward	Награды
+BattlePass_RewardDetail	Reward Details
+BattlePass_RewardDetailTip	Откройте призовую коробку боевого пропуска, и у вас будет определённый шанс на получение следующих наград.
+BattlePass_SeasonTask	Сезонные миссии
+BattlePass_SeasonTitle_Num_001	Сезон {0}
+BattlePass_Task	Миссии
+BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
+BattlePass_TotalExp	Всего очков боевого пропуска
+BattlePass_TreasureBoxCnt	Полученные призовые коробки боевого пропуска
+BattlePass_TreasureBoxCntLabel	Неполученные призовые коробки боевого пропуска: <color=#FCE23D>{0}</color>/{1}
+BattlePass_TreasureBoxDescLabel	Даже достигнув максимального уровня боевого пропуска вы сможете получать <color=#FF9C00>1</color> призовую коробку боевого пропуска за [Grm:Qty_RU S="каждое" P="каждые" O="каждые" ] <color=#FF9C00>{0}</color> [Grm:Qty_RU S="набранное очко" P="набранных очка" O="набранных очков" ] боевого пропуска. В очереди ожидания на получение может одновременно находиться <color=#FF9C00>{1}</color> [Grm:Qty_RU S="призовая коробка" P="призовых коробки" O="призовых коробок" Idx="1" ].
+BattlePass_Week	Неделя {0}
+BattlePass_WeeklyTaskCnt	Выполненные еженедельные миссии
+BattlePass_WhetherGoto	Взяться за эту миссию?
+BattleSettings_Control_Aim_Aids	Помощь в нацеливании
+BattleSettings_Control_Aim_Aids_Close	Помощь выкл
+BattleSettings_Control_Aim_Aids_Direction_Angle	Помощь в нацеливании: правильный угол\n(направленные атаки)
+BattleSettings_Control_Aim_Aids_Dist	Помощь в нацеливании: правильная дистанция\n(атаки по зоне)
+BattleSettings_Control_Aim_Aids_Intelligence	Умный помощник
+BattleSettings_Control_Aim_Aids_Off	Помощь в нацеливании выкл
+BattleSettings_Control_Aim_Aids_Off_Direction_Angle	Помощь в нацеливании: неправильный угол\n(направленные атаки)
+BattleSettings_Control_Aim_Aids_Off_Dist	Помощь в нацеливании: неправильная дистанция\n(атаки по зоне)
+BattleSettings_Control_Aim_Aids_Select	Для игроков, не знакомых с функцией помощи в нацеливании.
+BattleSettings_Control_Aim_Aids_Sensitivity	Чувствительн.
+BattleSettings_Control_Aim_Aids_Sensitivity_Num	Чувствительность помощника в нацеливании
+BattleSettings_Control_Aim_Aids_Sensitivity_Select	Знающим функцию помощи в нацеливании.
+BattleSettings_Control_Camera_Minimap_Zoom_In	Мини-карта скрыта
+BattleSettings_Control_Camera_Minimap_Zoom_Out	Мини-карта отображается
+BattleSettings_Control_Pursuit	Дистанция погони в движении
+BattleSettings_Control_Pursuit_Normal	Стандартная
+Beauty_Design_Change	Подтвердить
+Beauty_Design_Change_Success	Внешний вид изменён!
+CDN_DOWNLOAD_ERROR	Ошибка подключения. Повторите попытку позже.
+ClothesBuyTips_NotSelect	Выберите предмет для обмена.
+EarnLotteryEnergy	Получайте энергию, участвуя в битвах.
+Energy_Lottery_EuipItem	Контейнер бонусной энергии
+NewLottery_FreeEnergyData	Еженедельная энергия
+HeroSelectionPage_AlternativeWidge_SelectWay_Defalut	Задать дорожку
+HeroSelectionPage_AlternativeWidge_SelectWay_Down	Нижняя дорожка
+HeroSelectionPage_AlternativeWidge_SelectWay_Mid	Центральная зона
+HeroSelectionPage_AlternativeWidge_SelectWay_Up	Верхняя дорожка
+TrainnerInfo_Edit_001	Изменить
+PokemonBox_Moveset_NS_Title_001	Набор атак
+HeroSelectionPage_AlternativeWidget_SelectWay	Дорожка на карте
+HeroSelectionPage_Btn_Alternative	Подготовка к битве
+HeroSelection_Lack	Добавьте, чтобы повысить эффективность команды:\n{0}
+HeroSelection_Select_Route_Tips	Изменить набор атак
+HeroSelection_SkillUpgradeStr	Повышается до атаки <color=#fb7831>{1}</color>, когда Покемон достигает <color=#fb7831>ур. {0}</color>.
+Languages_Change_1_001	简体中文
+Languages_Change_2_001	日本語
+Languages_Change_3_001	English
+LobbyRetryConnectToRelay	Переподключение...
+Lobby_Battle	Битва Unite
+LoginWakeUp_Tip	You are attempting to log in with a different account than last time. Proceed with this account?
+Login_InputUserName	Enter your ID and password.
+Login_tips2	©Pokémon, 2021. ©Nintendo/Creatures Inc./GAME FREAK inc., 1995–2021. ©Tencent, 2021.
+Purchase_TwoMoneyChoice_001	 и 
+MATCHROOM_ROOM_RANK_RACE_PLAYER1	О рангах
+MATCHROOM_ROOM_RANK_RACE_SEASON_ENDLEVEL	Конечный ранг
+MATCHROOM_ROOM_RANK_RACE_SEASON_STARTLEVEL	Начальный ранг
+MatchCountDown_Go	Вперёд!
+MatchCountDown_Ready	Внимание...
+Matching_Room_Result_Ready	Готовы: {0}/{1}
+Tutorial_TRAININGCAMP_SELECT_OTHER_001	Выбрать
+Buttom_Report_001	Сообщить
+NewbieDialogPage_SelectHero_002	Вы точно хотите выбрать {0}?
+Tutorial_NPCDialog_10002_1_001	Отлично! Попробуем провести битву Unite <color=#ff7c00>5 на 5</color> с <color=#ff7c00>другими Тренерами</color>! Вашим Покемоном будет <color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
+BattleGMNpcInfo_Title_Effect	Данные
+BattleGMNpcInfo_Title_Prop	Характеристики
+BattlePass_BuyPassTip	Очки боевого пропуска сверх установленного максимума не будут отображаться. Продолжить?
+BattleSettings_Control_CameraSkillOffset	Камера следит за атаками
+BattleSettings_Control_CameraSkillOffsetSlider	Follow Camera Sensitivity
+BattleSettings_Control_StrengthenAttack_001	Индикатор усиленной атаки
+BattleSettings_SetDefault	Установить все по умолчанию
+BattleSettings_SetDefaultTips_001	Восстановить значения по умолчанию для всех настроек?
+BattleSettings_SetDefaultTips2_NS	Восстановлены значения по умолчанию для всех настроек.
+BattleSettings_SetDefault_NS	Установить все по умолчанию
+BattleSettings_System_Name	Показать имена Тренеров
+BattleSettings_System_Outline	Контуры
+BattleSettings_Voice	Настройки голосового чата
+BattleSettings_Voice_Headset	Входящие
+BattleSettings_Voice_HeadsetRange	Диапазон входящих
+BattleSettings_Voice_Micro	Исходящие
+BattleSettings_Voice_MicroRange	Диапазон исходящих
+BattleSettings_Voice_Title	Голосовой чат
+System_Activity_Title_001	События
+Again_Input	Повторить ввод
+AvatarTest_Backpack	Спина
+AvatarTest_BodySuit	Верх и низ
+AvatarTest_Bottom	Низ
+AvatarTest_HairColor	Hair Color
+AvatarTest_Hand	Аксессуары
+AvatarTest_Hat	Головные уборы и аксессуары
+AvatarTest_Head	Face
+AvatarTest_Headwear	Headwear
+AvatarTest_Outerwear	Верхняя одежда
+AvatarTest_Shoes	Shoes
+AvatarTest_Socks	Носки
+AvatarTest_Top	Innerwear
+BannedGameInfo	Вас временно отстранили от участия в битвах за выход из подобранной команды.
+BannedGameInfoDetail	Отстранение будет снято через {0:D2}:{1:D2}:{2:D2}.\nЕсли вас отстранят несколько раз за один день, сроки отстранения будут последовательно суммироваться.
+BattleSettings_Control_SkillSensitivity	Чувствительность панели передвижения
+BattleSettings_Help_jtpy_text1	Фиксированная камера
+BattleSettings_Help_jtpy_text2	Камера автоматически следит за атаками
+BattleSettings_Help_jtyd_text1	<color=#ffed2a>Проведите</color> пальцем рядом с панелью передвижения, чтобы переместить камеру и просмотреть карту.
+BattleSettings_Help_AtkModeAdvance_Tips_1	<emoji=1> атакует находящихся рядом Покемонов-противников
+BattleSettings_Help_ns_sdms_text3	<emoji=2> атакует находящихся рядом диких Покемонов
+BattleSettings_Help_ns_sdtx_text1	Отображает значки для находящихся рядом Покемонов-противников.\nЧтобы атаковать, <color=#ffed2a>наклоните</color> <emoji=13> для выбора значка.
+BattleSettings_Help_sdms_text2	Коснитесь, чтобы атаковать <color=#ffed2a>диких Покемонов</color>.
+BattleSettings_Help_zssd_text1	<color=#ffed2a>Перетаскивайте атаки на значок Покемона</color>, выбранного в качестве цели.
+Settings_UIFrame_High_001	Высокая
+BattleVoiceTips_Mic2TeamMember	Используется канал, в котором исходящие сообщения голосового чата доступны только приглашённым участникам команды.
+BattleVoiceTips_Mic2TeamWhole	Используется канал, в котором исходящие сообщения голосового чата доступны всей команде.
+BattleVoiceTips_MicClose	Микрофон выключен.
+BattleVoiceTips_NotInRoom	Не удалось войти в комнату чата.
+BattleVoiceTips_OpenSpeakerBeforeMic	Для передачи голосовых сообщений необходимо включить входящие сообщения голосового чата.
+BattleVoiceTips_OpenTeamMemberChannelCondi	Не удалось перейти в канал только для приглашённых участников.
+BattleVoiceTips_Speaker2TeamMember	Используется канал, в котором принимаются входящие сообщения голосового чата только от друзей.
+BattleVoiceTips_Speaker2TeamWhole	Используется канал, в котором принимаются входящие сообщения голосового чата от всей команды.
+BattleVoiceTips_VoiceChatClose	Голосовой чат выключен.
+BattleVoice_TeamMember	Команда: приглашённ.
+BattleVoice_TeamWhole	Команда: все
+Confirm_UseName	Задать это имя Тренера?
+ENM_CREDIT_DEDUCE_REASON_ACCUSATION_HANGUP	Бездействие в битве
+Credit_Deduce_Reason_3	Умышленный нокаут себе
+Credit_Deduce_Reason_4	Помехи партнёрами по команде
+Credit_Deduce_Reason_5	Использование читерских приёмов
+DebrisShop_EmptyShopTips	Не найдены предметы для обмена.
+Debris_Exchange_001	Обмен
+ENM_CREDIT_DEDUCE_REASON_NOT_CONFIRM_MATCH	Выход из подобранной команды
+EnergyAccelerate_Energy_EnergyNameText	Контейнер накопления энергии
+Operation_System_Using_1	Использ.
+EnergyBase_Energy_CurrentEnergyText	Состояние контейнера энергии
+Energy_Center_DailyNum	Получено сегодня: {0}/{1}
+Energy_Center_Title_001	Призовая энергия
+Energy_Rule_Title	Призовая энергия
+GM_Settings_NPCInfo	Подменная кукла
+HEADFRAME_TYPE_PKMAVATAR	Набор с Холо-костюмом
+HeadFrame_Detail_Empty_Tip	Выберите рамку аватара слева, чтобы просмотреть подробные сведения.
+HeadFrame_Detail_Tip_Avatar	Можно получить в наборе \nс Холо-костюмом
+HeadFrame_Filter_Prompt_ShowText	Фильтр по способу получения рамки аватара.
+HeldItem_List_UnSelect_Text	Выберите держимый предмет.
+ItemUse_GetAward_ConfrimTip	Выбор сделан верно?
+ItemUse_GetAward_Select_ItemNumTip	Выберите предметы: {0}/{1}
+LeaveFashionShop	Уже уходите из магазина? Все незавершённые операции обмена будут отменены.
+OutSideBag_Title_001	Коробка для предметов
+Operation_System_Shop_0	Магазины
+MatchRoom_Matching_BottomTip	Идет поиск участников. Подождите.
+MatchRoom_Matching_EstimatedMathing	Примерное время ожидания: {0:D2}:{1:D2}
+MatchRoom_Matching_NoEstimatedTime	Примерное время ожидания: неизвестно
+Modify_MainOwer_Name	Вы хотите изменить имя Тренера на <color=#ff7c00>{0}</color>?
+Modify_MainOwer_Name_RemainTime	Имя Тренера было изменено {0}. Если вы хотите снова изменить его, придётся подождать.\n<color=#ff7c00>{1}</color>
+Modify_Success	Имя изменено!
+NS_Fabulous	Отличная работа!
+NewLottery_ChargingProgress	Энергия
+NewLottery_EnergyOwned	Есть у вас: {0}
+NewLottery_ResidualEnergy	Оставшаяся энергия
+NewLottery_RewardPreview	Призовая энергия
+NewbieGift_Title	Подарки за первые 14 дней игры
+NewbieRewardHero_Description	Выберите <color=#ff7c00>лицензию Unite</color>!
+OutSideBag_AoescoinDouble_Remainingtime1	{0} [Grm:Qty_RU S="день" P="дня" O="дней" ]
+OutSideBag_AoescoinDouble_Remainingtime2	{0} [Grm:Qty_RU S="час" P="часа" O="часов" ]
+System_Remainingtime_Min_3	{0}м
+System_Remainingtime_Sec_4	{0}с
+Outsideitem_AoescoinDouble_Use1	Добавлено усиление на {1} [Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ] для предмета {0}.
+PersonSettle_AddSpeed	Активировано накопление энергии!
+PersonSettle_Energy	Энергия Эйос
+Item_Acquired_Access_001	Можно получить в событии
+PokemonBox_Assist	Поддержка
+PokemonBox_Survival	Выносливость
+PokemonBox_Technical	Нападение
+Pokemon_Get_Share_Number	[Grm:Qty_RU S="Получена" P="Получены" O="Получено" ] {0} [Grm:Qty_RU S="лицензия" P="лицензии" O="лицензий" ] Unite!
+Ranking_WinningCnt	Статистика победных серий
+Ranking_Winning_SelectMode	Для какого режима битвы вы хотите просмотреть рейтинги по победным сериям?
+Recharge_Gem_1	Платные
+Recharge_Gem_2	Бесплатные
+Pay_Gem_Buy_001	Покупка самоцветов Эйос
+Refrash_Time_Tip	Имя вашего Тренера будет изменено. Карту смены имени можно использовать не чаще, чем раз в <color=#ff7c00>{0}</color> [Grm:Qty_RU S="день" P="дня" O="дней" ].
+Operation_System_BtnKnow_001	Закрыть
+Report_Feedback_Tips	Аккаунты, на счету которых менее 80 очков за игру по правилам, теряют право участвовать в рейтинговых матчах. Если очков меньше 60, аккаунт не может участвовать в стандартных битвах в случайных матчах. Не забывайте соблюдать правила во время битв Unite.
+Report_Title	Сообщение о пользователе <color=#ff7a32>{0}</color>
+Room_Dismiss_Timeout	Лобби закрыто из-за превышения времени бездействия.
+Room_Dismiss_UpdateServer	Не удалось создать лобби. Повторите попытку позже.
+Settings_Switch	Настройки кнопок
+Settings_Switch_ConfirmTips	Восстановить <color=#FF7E00>значения по умолчанию</color> для всех настроек управления?
+Settings_Switch_Reset	Восстановить все
+Settings_Switch_ResetToDefalut	Восстановлены значения по умолчанию для настроек управления.
+Settings_Switch_SaveSuccess	Сохранено
+Settings_Switch_Swap	Настройки управления изменены.
+Settings_UIFrameTarget	Частота кадров
+Settings_VolumeLow	Низкая
+Common_Share_001	Поделиться
+Settlement_Player_Pokemon	Бонус для начинающих
+Share_Page_Level_Up	Повышение уровня!
+Operation_Share_UnLock_001	Открыта новая функция
+Shop_Common_Description	В Эмпориуме Эйос вы можете купить модные предметы для Тренера и много чего ещё.
+Shop_Filter_Content	Выберите параметры фильтра.
+Shop_Filter_SortType	Выберите параметры сортировки.
+Shop_Purchase_Limited	Доступное для получения количество ограничено
+Shop_Purchase_Limited_Tips	У вас уже максимальное количество этих предметов.
+Shop_Shop1	Комитет по битвам Unite
+Shop_Shop3	Зирко Трейдинг
+Shop_Unselect_Item	Выберите предмет.
+Common_ProfanityWord_Tips_1	Содержит недопустимые слова.
+Switch_TargetNull	Нет
+TRAININGCAMP_DESC	Ознакомьтесь с правилами и потренируйтесь.
+TRAININGCAMP_DES_ISLAND	Правила и базовые принципы управления.
+TRAININGCAMP_DES_PRATICE	Потренируйтесь в \nбитвах с Покемонами\nна выбор.
+Tutorial_TRAININGCAMP_TITLE_001	Обучение
+TRAININGCAMP_START_CONFIRM	Начать тренировочный сеанс?
+TRAININGCAMP_SUBTITLE	Предлагаем <color=#000000>{0} [Grm:Qty_RU S="курс" P="курса" O="курсов" ] обучения</color>!
+TRAININGCAMP_SWITCH_TIP	Коснитесь своего значка, а затем значка партнёра по тренировкам, чтобы выбрать Покемонов.
+Operation_System_MaxLevel_001	Макс. уровень
+TrainerJourney_Newbie_Pokemon	Если выбрать Покемона с этой отметкой, вы получите дополнительно <color=#FFF94A>{0}</color> [Grm:Qty_RU S="Боевое Очко" P="Боевых Очка" O="Боевых Очков" ].
+TrainerJourney_Title	Уровень Тренера
+TrainerLevelUp	Повышение уровня Тренера
+Voice_Nodevice_Forbidden	Голосовой чат недоступен, поскольку не найдено входное аудиоустройство.
+Voice_Open_Forbidden	Голосовой чат недоступен, поскольку у вас нет партнёров по команде.
+Wrong_Platform_Tip	Incorrect platform. Log in again?
+NewbieChallenge_GetRewardTips_001	Забрать награду
+PkmTicket_Name_001	Лицензия Unite
+PkmTicket_Name_Plural_001	Лицензии Unite
+Avatar_Refresh_Notice	Предварительный просмотр предмета будет сброшен. Продолжить?
+BannedGameTip	Ограничения для аккаунта
+BattlePass_BPLevelStr	Уровень: {0}
+BattlePass_BoxExp	<color=#FF9C00>{0}</color>/{1}
+BattlePass_CurrentTaskFinishCount	{0}<color=#4D8E96>/{1}</color>
+BattlePass_Exp	<color=#FF9C00>{0}</color><color=#000000>/{1}</color>
+BattlePass_Level	Уровень боевого пропуска
+BattleSettings_Control_Aim_Aids_Direction_Angle_Max	45
+BattleSettings_Control_Aim_Aids_Direction_Angle_Min	25
+BattleSettings_Control_Aim_Aids_Dist_Max	5
+BattleSettings_Control_Aim_Aids_Dist_Min	2
+BattleSettings_Control_Aim_Aids_Off_Dist_Max	4
+BattleSettings_Control_Aim_Aids_Off_Dist_Min_001	1
+BattleSettings_Control_Aim_Aids_Sensitivity_Num_Max	10
+BattleSettings_Control_NormalAtkChaseMode_001	Режим погони в движении
+Chat_All_MsgStr	<color=#ffd181>{0}</color>:{1}
+Chat_Search_Friend	Поиск друзей
+Connector_AuthFailed_TipText	Срок авторизации аккаунта истёк. Выполните вход снова.
+Credit_Current	Текущие очки за игру по правилам
+Credit_Deduce_Reason_6	Выход из подобранной команды
+Credit_Level1	Требуется улучшение
+Credit_Level2	Средне
+Credit_Level3	Хорошо
+Credit_Level4	Превосходно
+Credit_LevelLabel1	Доступные для получения награды за очки за игру по правилам
+Credit_LevelLabel2	Недоступные для получения награды за очки за игру по правилам
+Credit_LevelLabel3	Отстранение от рейтинговых матчей
+Credit_LevelLabel4	Отстранение от стандартных битв в случайных матчах
+PlayerInfo_Credit_ScoringInterval_001	{0}–{1}
+Credit_Record	Статистика наказаний
+Credit_Record_Lab2	Режим битвы
+Credit_Record_Lab3	Причина
+Credit_Record_Lab4	Снятые очки
+PlayerInfo_CreditPoint_Name_001	Очки за игру по правилам
+ENM_HANGUP_TYPE_MALICIOUS	Бездействие в битве (умышленное)
+ENM_HANGUP_TYPE_MILD	Бездействие в битве (кратковременное)
+ENM_HANGUP_TYPE_SEVERE	Бездействие в битве (продолжительное)
+EnergyItemAutoUsed	Получен контейнер накопления энергии. Чтобы использовать возможности этого контейнера, установите его на экране призовой энергии.
+EnergyUsedSuccessed	Установлен контейнер энергии. Сразу после завершения следующей битвы вы начнёте получать бонусную энергию.
+Energy_RuleDesc	Призовая энергия
+EntrCard_TotleSessionCnt	Всего битв
+EntrCard_TotleWinRate	Общий процент побед
+EntryCard_AllSession	Все сезоны
+TrainnerInfo_ComPkm_Menu_1	Выберите сезон.
+EntryCard_Battle_Menu2	Выберите режим битвы.
+EntryCard_CurSession	Текущий сезон
+EntryCard_FrequentlyPokemon_Current	Данные текущего сезона
+EntryCard_HeadFrame	Рамка аватара
+EntryCard_HistoryRank	Высший ранг по статистике
+EntryCard_HistoryVisitor	Прошлые просмотры: 
+EntryCard_MatchNum	Количество битв
+EntryCard_MyVisitor	Просмотры
+EntryCard_Online_Time	Время активности в сети
+EntryCard_Route	Любимые зоны
+EntryCard_SeasonRank	Ранг в текущем сезоне
+EntryCard_Switch_btn_check	Проверить
+EntryCard_Switch_btn_turn	Перевернуть фото Unite
+EntryCard_Switch_btn_visit	Просмотры профиля
+EntryCard_TodayVisitor	Просмотры за сегодня: 
+EntryCard_Visitor	Недавние просмотры
+EntryCard_Visitor_Hour	{0} [Grm:Qty_RU S="час" P="часа" O="часов" ] назад
+EntryCard_Visitor_Minute	{0} [Grm:Qty_RU S="минуту" P="минуты" O="минут" ] назад
+EntryCard_Visitor_Month	{0} [Grm:Qty_RU S="месяц" P="месяца" O="месяцев" ] назад
+EntryCard_Visitor_Year	{0} [Grm:Qty_RU S="год" P="года" O="лет" ] назад
+Entrycard_Online1_1	Ежедневно
+Entrycard_Online1_2	В будни
+Entrycard_Online1_3	По выходным
+Entrycard_Online2_1	Утром
+Entrycard_Online2_2	Во второй половине дня
+Entrycard_Online2_4	В любое время
+FriendSys_PlatformName	{0} ({1})
+HeldItem_Recommend_001	Образцы наборов
+Operation_System_LevelUp2	Усиление
+HeldItem_CarryTypeSelect_NS	Что нужно сделать с этим держимым предметом?
+HeldItem_EmptyTips	Нет держимых предметов
+HeldItem_Empty_Tips	Не снаряжён держимыми предметами.
+HeldItem_LevelUp_Cost	Цена:
+HeldItem_LevelUp_MaxTips	Предметы максимального уровня усилить нельзя.
+HeldItem_LevelUp_NotEnough	Недостаточно улучшителей предметов.
+HeldItem_LevelUp_Success	Успешное усиление.
+HeldItem_Property_10	Скорость зарядки атаки Unite
+HeldItem_Property_14	Коэффициент критических ударов
+HeldItem_Property_15	Урон от критических ударов
+HeldItem_Property_17	Перезарядка
+Tutorial_TutorialTriggerTips_Text1_20010_2	Восстановление ОЖ
+HeldItem_Property_7	Скорость базовой атаки
+HeldItem_Property_8	Скорость передвижения
+HeldItem_Tab1	Дать предметы
+HeldItem_Tab2	Все держимые предметы
+HeldItem_UnlockText1	{0} уровень Тренера
+HeldItem_UnlockTitle	Требования для открытия
+HeroSelectionPage_NS_Phase1	Выберите Покемона.
+HeroSelectionPage_NS_Phase2	Выберите Холо-костюм.
+HeroSelection_LockTips	Preparations complete! The battle will start shortly.
+Lobby_MultiplayerRanking	多人排位
+Tutorial_NewbieBattle_DescTitle_1_001	Тренировка
+Lottery_Energy_Choose	Какой контейнер установить?
+MATCHROOM_CHANGE_PLAYERPOS	Изменение положения
+Mail_Type_Report	Уведомления о наказаниях
+Match_Sccessee_NoSure_PromptBox_Tips	Очки за игру по правилам присуждаются в случае честной игры в зависимости от типа битвы.\nСтандартная битва в случайном матче: +2 очка\nСтандартная битва в CPU-матче: +1 очко\nРейтинговый матч: +2 очка\nВ день может быть присуждено не более 5 очков за игру по правилам.
+NewbieChallengeMain_Top_Title	Испытание для начинающих
+Npc_Agao	Зирко
+Npc_Ago_OtherIntroduce	Этот билет на прокат Холо-костюма для вас! Попробуйте этот Холо-костюм и узнайте, понравится ли он вам. Будем ждать вашего решения!
+OutsideBag_ItemNum_001	{0}
+Outside_Setting_AvatarPreview	Показать модные предметы с движениями Тренера
+PokemonBox_Exchange	Обмен
+PokemonBox_ObtainWay_Other	Этот предмет нельзя получить путем обмена.
+PokemonBox_Obtain_None	На данный момент недоступно.
+Ranking_PlayerInfo	Информация о Тренере
+Remain_TiYanTime	Срок истекает через 
+ReportPage_SucessTxt1	Благодарим вас за обращение. Пользователь <color=#ff7c00>{0}</color> получит следующее наказание:
+ReportPage_SucessTxt2	Очки за игру по правилам: −{0}
+Pokemon_Fashion_Name_001	Холо-костюм
+RoomTip_ErrRoomMatching	Эту операцию нельзя выполнить во время подбора соперников.
+RoomTip_MatchCancle	Подбор соперников отменён.
+Settlement_GuideLose	Попробуйте ещё раз!
+Settlement_GuideLose_PreDesc	未通过
+Tutorial_Settlement_GuideWin_001	Обучение пройдено! Поздравляем!
+Settlement_LevelUp_Text1	Проверьте ваш <color=#ffb321>уровень Тренера</color>.
+Share_OperationFailed	При выполнении операции произошла ошибка.
+Share_SaveToAlbumFail	При сохранении произошла ошибка.
+Share_SaveToAlbumSuccess	Сохранено в альбоме.
+Share_ShareSuccess	Успешно поделились.
+Shop_Recharge_Doubled_Gift	Первый раз:\nСамоцветы Эйос ×2!
+Shop_Recharge_Extra_Gift	Бонусные самоцветы Эйос
+Sure_Use_PkmTiYanCard	Использовать эту ограниченную лицензию?
+Switch_Purchase_MultiConfirm	Обменять {0} на выбранный предмет?
+Switch_Purchase_SingleConfirm	Obtain {1} of this item by exchanging {0}?
+TalentGrowthOccupationType	<color=#000000>{0}</color>
+TrainerItemSelectPage_Title	Выберите боевой предмет
+TrainerItem_Skill_CD	Перезарядка: {0} с
+TrainerJourney_Tips_Item	Чтобы открыть эту награду, заработайте больше Боевых Очков в битвах.
+Use_Avatar_Tip	You do not own the Unite license necessary to use that Pokémon Holowear.
+Use_Time_Ntf	Предмет будет действовать ещё менее пяти минут.
+Name_ChangeCard_001	Карта смены имени
+SystemUnlock_Tips	{1} откроется на {0} уровне Тренера.
+ui_BattleSettingsPage_CameraSkillOffset_HighText	Far
+ui_BattleSettingsPage_CameraSkillOffset_LowText	Close
+Settings_Camera	Чувствительность камеры
+MATCHROOM_ROOM_TIMELIMITED_MAP	Open for Battles
+Lobby_PreMatch	Battle Prep
+InBattle_SettingWidget_SurrenderTimesUsedUp	Вы не можете сдаться снова.
+InBattle_SettingWidget_SurrenderTimesRemain	Осталось применений: {0}
+InBattle_SettingWidget_SurrenderButton	Сдаться
+InBattle_Info_EnemySurrenderedTips	Команда противника сдалась. Ваша команда побеждает.
+InBattle_Info_AllySurrenderedTips	Ваша команда сдалась. Команда противника побеждает.
+InBattle_Function_SurrenderPanelTitle	Голосовать за сдачу
+InBattle_Function_NSSurrenderPanelButtonInfo	Удерживайте <emoji=15>, чтобы проголосовать.
+DebrisShop_RoleDebrisDeficiency	Недостаточно модных билетов.
+DebrisShop_PurchasePrompt	Обменять <color=#fb7831>{0}</color> на <color=#fb7831>{1}</color>?
+DebrisShop_AvatarFragment	Обмен модных билетов
+Credit_Deduce_Reason_1	Бездействие в битве
+BattleSettings_System_CDDecimal	Показать десятичные значения перезарядки
+BattleSettings_Control_Aim_Aids_Title	Настройки помощи в нацеливании
+Newbie_TitleDesc1	0
+Activity_Task_Offline	Загрузка событий...
+Chat_Ask_Clear_Friend_History	Очистить историю чата?
+Chat_Block_Prompt_Text_001	Выключить звук {0}?
+Chat_Cancel_Block_Prompt_Text	Включить звук {0}?
+Chat_Clear_Friend_History	Очистить историю чата
+Chat_NS_Menu_LookUp_Friend_Info	Информация об игроке
+Chat_NS_Menu_Private	Закрытый чат
+Chat_Page_Block_001	Блокировать
+Chat_Page_Block_002	Блокировать
+Chat_Page_Btn_Send_Emoji	Наклейки
+Chat_Page_Cancel_Block_001	Разблокировать
+Chat_Page_Hint_Friend_Together_Not_Enough	В закрытом чате вы можете общаться только с другом, \nс которым провели не менее пяти битв. ({0}/5)
+Chat_Page_Hint_No_Friend	Нет друзей для общения в чате.
+Chat_Page_Input_Field_Placeholder	Коснитесь для ввода (не более 49 символов)
+Chat_Page_Look_Up_Card	Профиль
+Chat_Page_Player_Enter_Room	[Система] {0} входит в чат.
+Chat_Page_Player_Leave_Room	[System] {0} left the chat.
+Chat_Page_With_Friend	Чат: <color=#ffc850>{0}</color>
+Chat_Picture_001	Наклейка
+Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分のチャット記録が資料としてアップロードされます。
+FunctionEntryOnNS_GMEntryButton	Параметры тренировок
+FunctionEntryOnNS_ScoreButton	Табло
+GeneralTimeFormatDate	{0:D4}-{1:D2}-{2:D2}
+HeldItem_RecommendEquip_Tips1	У вас нет держимых предметов для этого образца набора.
+HeldItem_RecommendEquip_Tips3	Покемону были переданы только те держимые предметы из этого образца набора, которые есть у вас.
+HeldItem_RecommendEquip_Tips4	Недостаточно ячеек для держимых предметов.
+HeldItem_RecommendEquip_Tips5	Не удалось дать этот образец набора Покемону.
+HeldItem_RecommendEquip_Type0	Мастер {0}
+NS_PurchaseResultTips_Coupons	Требуется: <color=#ff7a32>{0} ×{1}</color>. Хотите купить самоцветы Эйос?
+NS_PurchaseResultTips_Dimond	Требуется: <color=#ff7a32>{0} ×{1}</color>. Добавить <color=#ff7a32>{3} ×{2}</color>, чтобы провести обмен?
+NewLottery_NoSpeedUpItem	Нет контейнера накопления энергии
+NewLottery_PayEnergyData	Бонусная энергия
+NewbieChallengeMainPage_NS_Rules	Rules
+NewbieChallengeMain_ChallengeWidget_Title	Day {0} Missions and Rewards
+NewbieChallengeMain_Top_Subtitle	Tons of rewards to be earned!
+NewbieChallengeMain_Top_Time_ChallengeOver	Испытание заканчивается через {0}[Grm:nbsp ]д {1}[Grm:nbsp ]ч {2}[Grm:nbsp ]м
+NewbieChallengeMain_Top_Time_EntranceClosed	Срок получения награды истекает через {0} д {1} ч {2} м
+NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	Проверить награду
+NewbieChallengeTaskDetailChallengeWidget_NS_ChooseOperation	Что вы хотите сделать?
+NewbieChallenge_Entrance_name	Испытание
+NewbieChallenge_Entrance_tips	Вы можете брать миссии <color=#ff9000>{0}-го дня</color>!
+Login_Tourist_Text_001	Гостевой аккаунт
+SettleBoardInBattle_Score	+{0}
+Shop_NoItem_Sold	Предметы недоступны.
+TrainerLevelUp_UnlockName_Item	Доступны для получения.
+UnopenRechargeFunction	Покупка самоцветов Эйос не открыта.
+BattleSettings_Help_Confirm	Закрыть
+BattleSettings_Help_qhpg_text1	<color=#ffed2a>Отображает индикатор</color> готовности усиленной атаки.
+Global_BirthdayInputPage_BirthdayDefautText	- -
+Chat_Covention_Url	https://www.apppokemon.com/pokemon-unite/chat/chat001/ru/
+Global_AgreementPage_PrivacyPolicy	Уведомление о конфиденциальности
+Global_AgreementPage_PrivacyPolicyAgree	Принять Уведомление о конфиденциальности
+Global_AgreementPage_ReadUserAgreementTips	Прочитайте и примите условия использования.
+Global_AgreementPage_Title	Условия использования и Уведомление о конфиденциальности
+Global_AgreementPage_UserAgreement	Условия использования
+Global_AgreementPage_UserAgreementAgree	Принять условия использования
+Chat_Ban_Prompt	Ваш доступ к функции чата был приостановлен на {0} из-за нарушения наших условий использования, в том числе наших правил поведения. По любым вопросам обращайтесь к нашим условиям использования и правилам поведения: \nhttps://www.apppokemon.com/pokemon-unite/kiyaku/rule/
+Chat_Report_Operation	Неприемлимые действия в чате
+Chat_Report_Success_Tip	Ваше обращение получено. Спасибо.
+RoleCreate_RealInfo	Не используйте своё настоящее имя или любую другую информацию, которая позволяет идентифицировать вашу личность.
+Settlement_Damage	Нанесено урона
+Settlement_Hurt	Получено урона
+RankMatch_SeasonAward_TitleText_001	Награды сезона {0}
+Operation_System_LookUp_001	Просмотр
+Chat_Covention_Title	Условия использования чата
+Chat_Covention_Content	Используя эту игру, вы принимаете наши условия использования и правила поведения, включая перечень запрещённых действий в целях обеспечения безопасности пользователей. Контроль за соблюдением этих правил осуществляется автоматическими способами, а в некоторых случаях — вручную модераторами. Используя функции голосового и текстового чатов, вы соглашаетесь, что любая деятельность в чате может контролироваться автоматическими способами или вручную модераторами. Если вы не согласны с этими условиями, откажитесь от них ниже. Если вы откажетесь принять эти условия, функции текстового и голосового чатов будут вам недоступны. Вы также можете выключить или включить функции чата в настройках игры.
+Login_btnReportIssue	Report Issue and view ToU/PN

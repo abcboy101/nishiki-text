@@ -1,0 +1,43 @@
+Login_ConnectDir_NetworkError	โหลดไม่สำเร็จ โปรดลองอีกครั้งในภายหลัง
+Login_ConnectDir_NetworkError_ReConnect	กำลังเชื่อมต่อใหม่...
+Login_ConnectGameSever_NetworkError	เชื่อมต่อกับเซิร์ฟเวอร์ไม่สำเร็จ\nโปรดลองอีกครั้งในภายหลัง
+Login_ConnectGameSever_NetworkError_ReConnect	กำลังเชื่อมต่อกับเซิร์ฟเวอร์ใหม่...
+Login_Global_CombineDataBeginGame	บัญชีนี้มีข้อมูลเทรนเนอร์อยู่แล้ว ใช้บัญชีนี้เล่นต่อหรือไม่?
+Login_Global_CreateDataBeginGame	สร้างข้อมูลบันทึกใหม่และเริ่มเกมหรือไม่?
+Login_Global_LoginRoleInfo	ชื่อเทรนเนอร์: {0} เทรนเนอร์เลเวล: {1}
+Login_Global_NoCombinePtcsData	ไม่มีข้อมูลบันทึกที่สามารถย้ายการเข้าถึงได้
+Login_Global_RelevanceDesc	หากคุณเคยเล่น Pokémon[Grm:nbsp ]UNITE โดยใช้หนึ่งในแพลตฟอร์มต่อไปนี้และเชื่อมโยงบัญชีแล้ว\nคุณสามารถใช้บัญชีของคุณสำหรับแพลตฟอร์มนั้นเพื่อล็อกอินสู่เกมได้
+Login_Global_RelevanceTitle	เลือกแพลตฟอร์มที่จะใช้ล็อกอิน
+Login_Global_SelectLoginType	เลือกวิธีการล็อกอิน
+Login_Global_Facebook_001	Facebook
+Login_Global_NoRelate_Text_001	ไม่เชื่อมโยงตอนนี้
+Login_Global_btnNsMobile	ย้ายการเข้าถึงไปยังข้อมูลบันทึกเวอร์ชันสมาร์ตโฟน
+Login_Global_btnNsMobileDesc	ไม่พบข้อมูลบันทึก Pokémon[Grm:nbsp ]UNITE ในบัญชี Nintendo นี้\nหากคุณเคยเล่นเวอร์ชันสมาร์ตโฟนแล้วและต้องการย้ายข้อมูลบันทึกนั้น\nคุณต้องเชื่อมโยงเวอร์ชันมือถือกับบัญชี Nintendo หรือบัญชีโปเกมอนเทรนเนอร์คลับก่อน
+Login_Global_btnNsNewGame	เริ่มเกมใหม่
+Login_Global_btnNsPTCS	โอนถ่ายการเข้าถึงข้อมูลโดยใช้\nโปเกมอนเทรนเนอร์คลับ
+Login_NetworkError_ConnectColdDownTime	เกิดข้อผิดพลาดทางเครือข่าย โปรดลองอีกครั้งใน {0} วินาที
+Login_Network_NoAvailable	เกิดข้อผิดพลาดทางเครือข่าย โปรดลองอีกครั้งในภายหลัง
+Global_LanguageSelectPage_PromptText	ดำเนินการต่อด้วยภาษานี้หรือไม่?
+Global_LanguageSelectPage_PromptTips	สามารถเปลี่ยนในภายหลังได้
+Global_LanguageSelectPage_Title	คุณต้องการใช้ภาษาอะไร?
+Global_NationSelectPage_PromptText	ประเทศ/ภูมิภาคต่อไปนี้ถูกต้องหรือไม่?\n<color=#FA6400>{0}</color>\n\n<color=#FA3232>เมื่อยืนยันแล้วจะไม่สามารถเปลี่ยนแปลงได้อีก</color>
+Global_NationSelectPage_TitleText	เลือกประเทศหรือภูมิภาคที่คุณอาศัยอยู่
+Global_RelateAccountPage_AlreadyRelated_TipsText	บัญชีนี้ถูกใช้ในการเชื่อมโยงแล้ว กรุณาใช้บัญชีอื่นในการล็อกอิน
+Global_RelateAccountPage_BindFailed_TipsText	การเชื่อมโยงล้มเหลว กรุณาลองอีกครั้ง
+Global_RelateAccountPage_CantBind_TipsText	ไม่สามารถเชื่อมโยงบัญชีนี้ได้ โปรดใช้บัญชีอื่น
+Global_RelateAccountPage_DontRelate_PromptText	เริ่มเกมโดยไม่เชื่อมโยงบัญชีหรือไม่?
+Global_RelateAccountWidget_UsePTCS_Tips	ใช้บัญชีโปเกมอนเทรนเนอร์คลับโดยผ่านพ่อแม่หรือผู้ปกครอง
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	กรุณาใช้บัญชีของคุณเอง หากคุณประสบปัญหาในการสร้างหรือล็อกอินบัญชีโปเกมอนเทรนเนอร์คลับ โปรดให้พ่อแม่หรือผู้ปกครองช่วยเหลือคุณ
+Global_RelatePTCSWidget_DataExist_ConfirmText	เชื่อมโยงอีกครั้ง
+Global_RelatePTCSWidget_DataExist_MenuDecText	บัญชีโปเกมอนเทรนเนอร์คลับนี้เชื่อมโยงกับบัญชีอื่นแล้ว โปรดใช้บัญชีโปเกมอนเทรนเนอร์คลับที่ยังไม่มีการเชื่อมโยงใด ๆ
+Global_RelateAccountPage_DecText	เลือกวิธีการล็อกอิน
+Global_RelateAccountWidget_CancelIDFA_Tips	ปิดการอนุญาต IDFA จากเมนูการตั้งค่าของอุปกรณ์มือถือของคุณ
+Global_RelatePTCSWidget_DecText	เชื่อมโยงกับบัญชีโปเกมอนเทรนเนอร์คลับของคุณหรือไม่?
+Global_RelatePTCSWidget_TitileText	เชื่อมโยงบัญชีโปเกมอนเทรนเนอร์คลับ
+Login_PTCS_AgeCheckFail_001	การตรวจสอบสิทธิ์สำหรับบัญชีโปเกมอนเทรนเนอร์คลับ\nที่คุณเชื่อมโยงหมดอายุแล้ว โปรดล็อกอินอีกครั้ง
+Login_PTCS_WrongAccount_001	บัญชีโปเกมอนเทรนเนอร์คลับนี้ยังไม่ได้ถูกเชื่อมโยง\nโปรดล็อกอินด้วยบัญชีที่เชื่อมโยงแล้ว
+Login_PTCS_SuccessTips_001	ล็อกอินสำเร็จ อัปเดตการตรวจสอบสิทธิ์บัญชีโปเกมอนเทรนเนอร์คลับของคุณแล้ว
+Global_AgeRequirPage_NS_DecText_002	The Pokémon Company จะดึงข้อมูลอายุจากบัญชี Nintendo ของผู้ใช้\n\nข้อมูลนี้ใช้สำหรับการทำงานของเกม Pokémon[Grm:nbsp ]UNITE เท่านั้น
+Global_BirthdayInputPage_Description_002	Pokémon[Grm:nbsp ]UNITE จะดึงข้อมูลอายุจากผู้ใช้\n\nข้อมูลนี้ใช้สำหรับการทำงานของเกม Pokémon[Grm:nbsp ]UNITE เท่านั้น
+Global_PTCSBinding_NS_ConfirmBtnText_001	เชื่อมโยงบัญชี
+Login_NationSelect_37_002	อื่น ๆ

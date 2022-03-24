@@ -1,34 +1,27 @@
 Tutorial_NPCDialog_RoleName1_001	Erbie
 Tutorial_NPCDialog_RoleName2_001	Professor Phos
-Tutorial_NPCDialog_10000_1_001	Willkommen auf der <color=#ff7c00>Aeos-Insel</color>! Ich bin <color=#ff7c00>Professor Phos</color>, die Leiterin des Aeos-Forschungsinstituts.
 Tutorial_NPCDialog_10000_2_001	Auf dieser Insel gibt es eine einzigartige Energie, der ich auf den Grund zu gehen versuche... die <color=#ff7c00>Aeos-Energie</color>.
 Tutorial_NPCDialog_10000_3_001	Du bist gerade erst hier angekommen, nicht wahr? Dann bist du sicher einer der <color=#ff7c00>Pokémon-Trainer</color>, die wegen der Gerüchte um die <color=#ff7c00>Unite-Kämpfe</color> herkommen.
 Tutorial_NPCDialog_10000_4_001	In <color=#ff7c00>Unite-Kämpfen</color> machen Pokémon von der Aeos-Energie Gebrauch, die ich eben erwähnt habe. Wenn du dein Glück versuchen willst, solltest du dich aber zuerst mit den Regeln vertraut machen.
 Tutorial_NPCDialog_10000_5_001	Dabei kann dir mein Assistent helfen. <color=#ff7c00>Erbie</color>, wärst du so freundlich?
-Tutorial_NPCDialog_10000_6_001	Natürlich, Professorin. Überlassen Sie das nur mir! Schön, dich kennenzulernen, Trainer. Dann erklär ich dir mal, wie genau Unite-Kämpfe funktionieren!
 Tutorial_NPCDialog_11000_1_001	Da wären wir! Das hier ist ein Übungsgelände, der perfekte Ort also, um sich die Grundlagen von Unite-Kämpfen anzueignen!
 Tutorial_NPCDialog_11000_2_001	Bei <color=#ff7c00>Unite-Kämpfen</color> treten Pokémon in Teams gegeneinander an! Das Team, das am Ende eines Kampfes die höchste Punktzahl erreicht hat, gewinnt.
 Tutorial_NPCDialog_11000_3_001	Am besten beginnst du damit, dein Pokémon in die Mitte des Übungsgeländes zu bewegen.
-Tutorial_NPCDialog_11001_2_001	Sammle mithilfe deines Unite-Balls <color=#ff7c00>Aeos-Energie</color>, die du dann nutzen kannst, um in gegnerischen <color=#ff7c00>Punktezonen</color> Treffer zu landen. So erzielst du <color=#ff7c00>Punkte</color> für dein Team!
 Tutorial_NPCDialog_11001_5_001	Wie ich sehe, hat sich in deinem Unite-Ball bereits einiges an Aeos-Energie angesammelt. Versuch doch gleich mal, einen <color=#ff7c00>Treffer</color> zu erzielen!
 NPCDialog_Text_11003_1_001	<color=#ff7c00>Treffer!</color> Mach weiter so und sammle <color=#ff7c00>Aeos-Energie</color>, um noch mehr <color=#ff7c00>Punkte</color> zu erzielen!
 Tutorial_NPCDialog_11004_1_001	Oha! Ein gegnerisches [Name:PokemonName Idx="1" ] <color=#ff7c00>verteidigt die Punktezone</color>. Besiege es!
 Tutorial_NPCDialog_11005_1_001	Gut gemacht! Ich würde sagen, dass du für einen Übungs-Teamkampf im <color=#ff7c00>Stadion</color> bereit bist.
 Tutorial_NPCDialog_12000_1_001	Das ist das <color=#ff7c00>Mare-Stadion</color>, einer der Veranstaltungsorte echter Unite-Kämpfe! Der lilafarbene Bereich stellt das <color=#ff7c00>verbündete Gebiet</color> dar, während der orangefarbene Bereich das <color=#ff7c00>gegnerische Gebiet</color> repräsentiert.
-Tutorial_NPCDialog_12001_1_001	Hier siehst du eine <color=#ff7c00>Punktezone des gegnerischen Teams</color>. Wenn du Aeos-Energie gesammelt hast, kannst du dort <color=#ff7c00>Treffer</color> landen!
-Tutorial_NPCDialog_12002_1_001	Und hier haben wir eine der <color=#ff7c00>Punktezonen deines Teams</color>. Wenn sich dein Pokémon in einer brenzligen Lage befindet, kann es eine von ihnen aufsuchen, um <color=#ff7c00>KP wiederherzustellen</color>.
 Tutorial_NPCDialog_12003_1_001	Also gut, dann stürz dich doch mal gemeinsam mit deinem Team in den Kampf! Und keine Sorge, ich werde zusehen und dir weitere Tipps geben.
 NPCDialog_Text_12003_2_001	Das Team, das <color=#ff7c00>innerhalb des Zeitlimits mehr Punkte erzielt</color>, gewinnt! Viel Erfolg!
 Tutorial_NPCDialog_12003_3_001	Das [Name:PokemonName Idx="1" ], das du dir ausgeliehen hast, beginnt den Kampf als <color=#ff7c00>[Name:PokemonName Idx="2" ] auf Level[Grm:nbsp ]1</color>. Wenn es während des Kampfes <color=#ff7c00>im Level aufsteigt</color>, wird es sich irgendwann <color=#ff7c00>entwickeln</color>!
 Tutorial_NPCDialog_12003_4_001	Sobald der Kampf beginnt, solltest du <color=#ff7c00>wilde Pokémon</color> besiegen, um Aeos-Energie zu sammeln.
-Tutorial_NPCDialog_12004_1_001	Die <color=#ff7c00>KP</color> deines Pokémon sind gefährlich niedrig! Du kannst es zu einer der <color=#ff7c00>Punktezonen deines Teams</color> bewegen, um dort KP wiederherzustellen.
 Tutorial_NPCDialog_12005_1_001	Ah! Dein Pokémon hat eine <color=#ff7c00>gegnerische Tempowechselzone</color> betreten. In diesem Fall wird sein Bewegungstempo verringert. In einer verbündeten Tempowechselzone hingegen wird es erhöht. Mach dir diesen Kniff zunutze!
 NPCDialog_Text_12006_1_001	Du scheinst ein Händchen für Unite-Kämpfe zu haben! Dein Pokémon hat sich zu [Name:PokemonName Idx="1" ] <color=#ff7c00>entwickelt</color>!
 Tutorial_NPCDialog_12006_2_001	Wenn dein Pokémon wilde oder gegnerische Pokémon besiegt, erhält es dafür Erfahrungspunkte, durch die es im Level aufsteigen kann. Manchmal kommt es vor, dass sich ein Pokémon nach einem Levelaufstieg während des Kampfes <color=#ff7c00>entwickelt</color>, so wie in deinem Fall gerade.
 Tutorial_NPCDialog_12006_3_001	Sammle weitere <color=#ff7c00>Erfahrungspunkte</color>, damit es die nächste Entwicklungsstufe erreicht!
 Tutorial_NPCDialog_12007_1_001	Dein Pokémon scheint eine neue Attacke erlernen zu können!
 Tutorial_NPCDialog_12007_2_001	Entscheide dich für <color=#ff7c00>eine</color>!
-Tutorial_NPCDialog_12008_1_001	[Name:PokemonName Idx="1" ] ist im zentralen Areal aufgetaucht!
 NPCDialog_Text_12008_2_001	Du machst es deinem Team leichter, zu punkten, indem du <color=#ff7c00>[Name:PokemonName Idx="1" ] besiegst</color>. Aber es wäre zu riskant, sich ihm allein zu stellen. <color=#ff7c00>Kämpfe also an der Seite deiner Verbündeten</color>!
 Tutorial_NPCDialog_12009_1_001	Wenn du <color=#ff7c00>beim Punkten angegriffen</color> wirst, <color=#ff7c00>verhindert</color> dies deinen Treffer.
 Tutorial_NPCDialog_20025_2_001	Na, wie war’s? Konntest du dich mit den Unite-Kampf-Regeln vertraut machen?
@@ -50,18 +43,15 @@ Tutorial_NPCDialog_20012_1_001	Hier kannst du deinen Trainer-Level einsehen sowi
 Tutorial_NPCDialog_20018_1_001	Wie ich sehe, hast du einen <color=#ff7c00>Trank</color> erhalten! Setzt du diesen im Kampf ein, werden sofort einige KP deines Pokémon wiederhergestellt. Probier es doch einfach mal aus!
 Tutorial_NPCDialog_20014_1_001	Mit der <color=#ff7c00>Anfänger-Herausforderung</color> ist der Startschuss für ein neues Event gefallen. Als Trainer, den es gerade erst zur Aeos-Insel verschlagen hat, solltest du dir diese auf keinen Fall entgehen lassen!
 Tutorial_NPCDialog_12006_4_001	Außerdem kann dein Pokémon nun eine neue <color=#ff7c00>Attacke</color> erlernen. Wähle nach Belieben eine aus!
-Tutorial_NPCDialog_11008_2_001	Wird dein Pokémon jedoch besiegt, haben deine Gegner die Chance, dessen Einheiten Aeos-Energie aufzusammeln. Sei also vorsichtig, wenn du gegnerische Pokémon bekämpfst!
 Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ] ist im <color=#ff7c00>Level aufgestiegen</color>! Zeit, eine <color=#ff7c00>neue Attacke</color> zu erlernen!
 NPCDialog_Text_11007_1_001	Sobald die <color=#ff7c00>Unite-Attackenleiste</color> zu <color=#ff7c00>100 %</color> aufgeladen ist, kann dein Pokémon seine besonders mächtige <color=#ff7c00>Unite-Attacke</color> einsetzen!
-NPCDialog_Text_11008_1_001	Besiegst du ein gegnerisches Pokémon, kann es vorkommen, dass es ein paar Einheiten seiner gesammelten <color=#ff7c00>Aeos-Energie fallen lässt</color>. Vergiss nicht, diese aufzusammeln, wenn du welche siehst!
-NPCDialog_Text_12014_1_001	Wenn dein Pokémon <color=#ff7c00>besiegt</color> wird, <color=#ff7c00>lässt es ein paar seiner Einheiten gesammelter Aeos-Energie fallen</color>. Aber das ist kein Grund, den Kopf in den Sand zu stecken! Kurz darauf <color=#ff7c00>kehrt es mit vollen KP in die Basis zurück</color>, sodass ihr euch erneut in den Kampf stürzen könnt!
 Tutorial_NPCDialog_20008_1_001	Hier kannst du deine <color=#ff7c00>Kampf-Items</color> überprüfen. Hast du schon mal eines eingesetzt?
 NPCDialog_Text_20008_2_001	Wenn du sie richtig einsetzt, können <color=#ff7c00>Kampf-Items</color> das Spiel <color=#ff7c00>zu deinen Gunsten</color> entscheiden.
 Tutorial_NPCDialog_20008_3_001	Es gibt zahlreiche Kampf-Items mit unterschiedlichen Effekten. Du solltest sie mal im Kampf ausprobieren, wenn du weitere erhältst!
 Tutorial_NPCDialog_30001_1_001	Hey! Lass mich dir erklären, was es mit Kampfpässen auf sich hat.
 Tutorial_NPCDialog_30001_2_001	Erfülle Missionen, damit dein <color=#ff7c00>Kampfpass</color> im <color=#ff7c00>Level</color> aufsteigt. Dafür kannst du allerlei <color=#ff7c00>Belohnungen</color> erhalten!
 Tutorial_NPCDialog_30002_1_001	Hier kannst du dir die wöchentlich wechselnden Missionen ansehen.
-Tutorial_NPCDialog_30002_2_001	Schau wieder hier vorbei, um deinen Kampfpass-Level zu erhöhen, sobald du ein paar Missionen erledigt hast!
+Tutorial_NPCDialog_30002_2_001	Schau wieder hier vorbei, um deinen Kampfpass-Level zu erhöhen, sobald du ein paar Missionen abgeschlossen hast!
 Tutorial_NPCDialog_30012_1_001	Wenn du die getragenen Items deines Pokémon wechselst, werden andere seiner Statuswerte verstärkt.
 Tutorial_NPCDialog_30012_2_001	Indem du deinem Pokémon Items zum Tragen gibst, kannst du ihm Vorteile im Kampf verschaffen.
 Tutorial_NPCDialog_30021_1_001	Oh! Wie ich sehe, kannst du jetzt <color=#ff7c00>getragene Items verstärken</color>. Damit lassen sich die Effekte, die sie auf den Träger haben, weiter verbessern.
@@ -70,8 +60,6 @@ Tutorial_NPCDialog_30021_3_001	Zum Verstärken von getragenen Items benötigst d
 Tutorial_NPCDialog_30011_1_001	Hast du einem Pokémon schon mal Items zum Tragen gegeben? Wenn du deinem Pokémon <color=#ff7c00>getragene Items</color> gibst, kannst du seine <color=#ff7c00>Statuswerte</color> erhöhen.
 NPCDialog_Text_12001_3_001	Wenn sich <color=#ff7c00>mehrere Team-Mitglieder</color> in einer Punktezone versammeln, können sie allesamt <color=#ff7c00>schneller Treffer erzielen</color>!
 Tutorial_NPCDialog_20015_1_001	Hier kannst du die ersten Tutorials wiederholen oder dich an den fortgeschrittenen Tutorials versuchen. Wirf doch mal einen Blick darauf, sobald du dich besser mit Kämpfen auskennst.
-Tutorial_NPCDialog_12000_3_001	Die Karte ist in <color=#ff7c00>eine obere und eine untere Route</color> aufgeteilt. Auf diesen Routen befinden sich die <color=#ff7c00>Punktezonen</color> beider Teams.
-Tutorial_NPCDialog_12000_4_001	Wenn du mithilfe von Aeos-Energie in einer <color=#ff7c00>gegnerischen Punktezone</color> einen Treffer erzielst, erhält <color=#ff7c00>dein Team dafür Punkte</color>!
 Tutorial_NPCDialog_13001_1_001	Willkommen! Na, kennst du dich langsam schon mit Unite-Kämpfen aus?
 Tutorial_NPCDialog_13001_2_001	Jetzt ist es an der Zeit, zu lernen, wie du <color=#ff7c00>die Richtung einer Attacken auswählen</color> und wie du sie <color=#ff7c00>abbrechen</color> kannst.
 NPCDialog_Text_13001-3_001	In diesem Tutorial wirst du mit [Name:PokemonName Idx="1" ] antreten!
@@ -80,9 +68,6 @@ NPCDialog_Text_13003-1_##	Du kannst die <color=#ff7c00>Richtung</color> einer At
 NPCDialog_Text_13003-2_001	Ziele mit [Name:SkillName Idx="1" ] und besiege <color=#ff7c00>[Name:PokemonName Idx="2" ]</color>!
 Tutorial_NPCDialog_13004_1_001	Du kannst eine Attacke abbrechen, indem du deinen Finger zum <color=#ff7c00>Abbruch-Icon</color> rechts oben bewegst.
 Tutorial_NPCDialog_13004_2_001	Versuch mal, [Name:SkillName Idx="1" ] <color=#ff7c00>abzubrechen</color>!
-NPCDialog_Text_13005_1_001	<color=#ff7c00>Drücke</color> <emoji=6>, um eine Attacke einzusetzen. Dadurch wird <color=#ff7c00>automatisch ein Pokémon anvisiert</color> und die Attacke gegen dieses eingesetzt.
-NPCDialog_Text_13006-1_##	Du kannst die Richtung einer Attacke bestimmen, indem du <emoji=6> <color=#ff7c00>gedrückt hältst</color> und <emoji=13> in die gewünschte Richtung <color=#ff7c00>neigst</color>!
-NPCDialog_Text_13007-1_##	Wenn du eine Attacke abbrechen möchtest, <color=#ff7c00>drücke</color> <emoji=2>, <color=#ff7c00>ehe du</color> <emoji=6> <color=#ff7c00>loslässt</color>.
 Tutorial_NPCDialog_20021_3_001	Lass uns zuerst ins <color=#ff7c00>Unite-Kampfbüro</color> gehen!
 NPCDialog_Text_20022-2_##	Du kannst mithilfe von Aeos-Juwelen oder Aeos-Münzen <color=#ff7c00>Unite-Lizenzen</color> erhalten.
 NPCDialog_Text_20024-1_##	Hier kannst du mit <color=#ff7c00>Aeos-Münzen</color> oder <color=#ff7c00>Aeos-Juwelen</color> <color=#ff7c00>Unite-Lizenzen</color> erhalten.

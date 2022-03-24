@@ -1,0 +1,104 @@
+ActivityBase_TaskName1_001	Inicie uma sessão no jogo
+Activity_Task_OwnTicket_001	Obtenha {0} [Grm:Qty S="licença" P="licenças" ] Unite
+ActivityBase_Rank_Battle_001	Participe de uma partida ranqueada {0} [Grm:Qty S="vez" P="vezes" ]
+Activity_Task_WinRank_001	Ganhe uma partida ranqueada {0} [Grm:Qty S="vez" P="vezes" ]
+ActivityBase_LiMoTe_Battle_001	Participe de uma batalha padrão (Estádio Mar Remoto) {0} [Grm:Qty S="vez" P="vezes" ]
+Activity_Task_WinLiMoTe_001	Vença uma batalha padrão (Estádio Mar Remoto) {0} [Grm:Qty S="vez" P="vezes" ]
+Operation_Activity_LiMoTeMVP_001	Torne-se MVP em uma batalha padrão (Estádio Mar Remoto) {0} [Grm:Qty S="vez" P="vezes" ]
+Activity_Task_Questionnaire_Title_001	Opinião
+Activity_Base_BGTitle4_001	14 dias de presentes de boas-vindas
+Activity_Base_BGTitle4_Banner_001	14 dias de presentes de boas-vindas
+Operation_Activity_DailyAnyBattle_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] todos os dias
+ActivityBase_TaskName2_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ]
+Activity_Office_TaskName_001	Missões do Centro de Pesquisa Aeos
+Activity_BG_Title_001	É hora de uma Batalha Unite!
+ActivityBase_TaskName11_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ]
+ActivityBase_TaskName10_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ]
+ActivityBase_TaskName9_001	Marque um total de {0} [Grm:Qty S="gol" P="gols" ]
+ActivityBase_TaskName8_001	Use esteiras rolantes por um total de {0} [Grm:Qty S="segundo" P="segundos" ]
+ActivityBase_TaskName6_001	Pegue {0} [Grm:Qty S="ponto" P="pontos" ] de energia no chão
+ActivityBase_TaskName5_001	Pegue {0} [Grm:Qty S="Fruta" P="Frutas" ] Sitrus
+ActivityBase_TaskName4_001	Elimine um total de {0} Pokémon oponentes com a velocidade de movimento deles aumentada
+OpsEvent_TaskDesc_314_001	Elimine [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total
+Operation_Activity_BreakScore_001	Bloqueie um total de {0} [Grm:Qty S="gol" P="gols" ]
+Operation_Activity_DefeatPkm_001	Nocauteie um total de {0} Pokémon [Grm:Qty S="oponente" P="oponentes" ]
+Activity_Avatar_Acquired_001	Obtenha {0} [Grm:Qty S="item" P="itens" ] fashion
+Operation_Activity_ScoreAcquired_001	Marque um total de {0} pontos
+ActivityBase_Any_Battle_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ]
+Activity_Base_BGTitle3_001	Desafio de batalha rápida:\nEstádio Mar
+Activity_Base_BGTitle2_001	Desafio de batalha rápida:\nParque Auroma
+Activity_Base_BGTitle1_001	Desafio de batalha rápida:\nCidade de Criópolis
+Setting_System_OSS_001	Informações sobre direitos autorais
+Activity_Base_BGTitle5_001	Desafio de batalha rápida:\nCidade de Criópolis
+Activity_Base_BGTitle6_001	Desafio de batalha rápida:\nParque Auroma
+Activity_Base_BGTitle7_001	Desafio de batalha rápida:\nEstádio Mar
+OpsEvent_Activity_Title_64_##	Treinamento de batalha intenso
+OpsEvent_Activity_Title_64_Common_002	Event Missions\nRound [Name:Number Idx="1" ]
+OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
+OpsEvent_Activity_Title_68_##	Missões de partidas ranqueadas
+OpsEvent_TaskDesc_281_##	Use {0} [Grm:Qty S="cartão" P="cartões" ] de moeda Aeos +
+OpsEvent_TaskDesc_282_##	Use {0} [Grm:Qty S="cartão" P="cartões" ] de Pontos de Batalha +
+OpsEvent_TaskDesc_285_##	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] padrão
+OpsEvent_TaskDesc_288_##	Vença {0} [Grm:Qty S="partida" P="partidas" ] [Grm:Qty S="ranqueada" P="ranqueadas" ]
+OpsEvent_TaskDesc_301_##	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um item de batalha equipado
+OpsEvent_TaskDesc_302_##	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um item de segurar
+OpsEvent_TaskDesc_303_##	Faça um total de {0} [Grm:Qty S="assistência" P="assistências" ]
+OpsEvent_TaskDesc_318_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com a seguinte função: [Name:PokemonName Idx="1" ]
+OpsEvent_TaskDesc_307_##	Torne-se MVP {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvent_TaskDesc_309_##	Marque {0} ou mais pontos em uma única batalha
+OpsEvent_TaskDesc_320_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com [Name:PokemonName Idx="1" ]
+ActivityBase_Fast_Battle_001	Participe de {0} [Grm:Qty S="batalha rápida" P="batalhas rápidas" ]
+Banner_Title_Large_2_001	Passe de batalha disponível!
+Banner_Title_Large_4_002	Novidade!
+Banner_Title_Large_6_002	Nova recompensa de energia!
+Banner_Title_2_001	 [Name:PokemonName Idx="1" ]: Estilo Hip-Hop obtido
+AvatarSuit_1002000138_Common_001	[Name:PokemonName Idx="1" ]: Estilo Fruta
+Total_Score_Acquired_001	Marque um total de {0} pontos
+NewbieChallenge_FifthDay_Tips_002	A recompensa do 5º dia é o conjunto [Name:PokemonName Idx="1" ]: acessório!
+NewbieChallenge_FourthDay_Tips_002	A recompensa do 4º dia é o conjunto [Name:PokemonName Idx="1" ]: mochila!
+NewbieChallenge_SecondDay_Tips_002	A recompensa do 2º dia é o conjunto [Name:PokemonName Idx="1" ]: parte superior!
+NewbieChallenge_SeventhDay_Tips_002	A recompensa do 7º dia é a licença Unite para [Name:PokemonName Idx="1" ]!
+NewbieChallenge_SixthDay_Tips_002	A recompensa do 6º dia é o conjunto [Name:PokemonName Idx="1" ]: calçados!
+NewbieChallenge_ThirdDay_Tips_002	A recompensa do 3º dia é o conjunto [Name:PokemonName Idx="1" ]: parte inferior!
+Operation_Activity_Daily_Plural_001	Missões diárias
+Banner_PkmStyle_5114_001	Estilo Hip-Hop
+Banner_PkmStyle_5115_001	Estilo Capitão
+Banner_PkmStyle_5116_001	Estilo Heroico
+Banner_PkmStyle_5117_001	Estilo Piloto
+Banner_PkmStyle_5118_001	Estilo Fruta
+Banner_Title_5199_001	Passe de batalha disponível!
+OpsEvent_Task_5149_Common_001	Na Cidade de Criópolis, derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total
+OpsEvent_Task_5150_001	Na Cidade de Criópolis, nocauteie um total de {0} oponentes em áreas velozes
+OpsEvent_Task_5151_001	Na Cidade de Criópolis, pegue um total de {0} [Grm:Qty S="Fruta" P="Frutas" ] Sitrus
+OpsEvent_Task_5152_001	Na Cidade de Criópolis, pegue {0} [Grm:Qty S="ponto" P="pontos" ] de energia no chão
+OpsEvent_Task_5153_Common_001	No Parque Auroma, derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total
+OpsEvent_Task_5154_001	No Parque Auroma, use esteiras rolantes por um total de {0} [Grm:Qty S="segundo" P="segundos" ]
+OpsEvent_Task_5155_001	No Parque Auroma, marque um total de {0} pontos
+OpsEvent_Task_5156_001	No Parque Auroma, marque um total de {0} [Grm:Qty S="gol" P="gols" ]
+OpsEvent_Task_5157_001	No Estádio Mar, participe de {0} [Grm:Qty S="batalha rápida" P="batalhas rápidas" ]
+OpsEvent_Task_5158_001	No Estádio Mar, vença {0} [Grm:Qty S="batalha rápida" P="batalhas rápidas" ]
+OpsEvent_Task_5159_001	No Estádio Mar, marque um total de {0} pontos
+OpsEvent_Task_5160_001	No Estádio Mar, elimine um total de {0} Pokémon oponentes
+OpsEvent_Task_5161_001	Faça um total de {0} [Grm:Qty S="assistência" P="assistências" ]
+OpsEvent_Task_5162_001	Marque um total de {0} [Grm:Qty S="gol" P="gols" ]
+OpsEvent_Task_5163_001	Torne-se MVP um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvent_Task_5164_001	Nocauteie um total de {0} Pokémon [Grm:Qty S="oponente" P="oponentes" ]
+OpsEvent_Task_5165_001	Derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total em batalhas padrão
+OpsEvent_Task_5166_001	Derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total em partidas ranqueadas
+OpsEvent_Task_5167_001	No Estádio Mar, derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total
+OpsEvent_Task_5171_001	Use the “Gather here!” quick chat message {0} [Grm:Qty S="time" P="times" ]
+Banner_Title_5203_001	Início da nova temporada
+OpsEvent_Task_5204_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a battle item equipped
+OpsEvent_Task_5205_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a held item
+OpsEvent_Task_5206_Common_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] como: [Name:PokemonName Idx="1" ]
+OpsEvent_Task_5207_001	Torne-se MVP {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvent_Task_5208_001	Pegue {0} [Grm:Qty S="ponto" P="pontos" ] de energia no chão
+OpsEvent_Task_5209_001	Marque um total de {0} pontos
+OpsEvent_Task_5213_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] como: [Name:PokemonName Idx="1" ]
+Banner_Label_Featured_001	Em destaque
+OpsEvents_RemainTime_001	Próxima redefinição em {0}
+OpsEvent_Title_5475_001	Presente comemorativo de lançamento
+OpsEvent_TaskName_5476_001	Jogo lançado!
+OpsEvent_TaskName_5477_001	7 dias desde o lançamento!
+OpsEvent_TaskName_5478_001	14 dias desde o lançamento!
+OpsEvent_TaskName_5479_001	30 dias desde o lançamento!

@@ -13,7 +13,6 @@ Pkm_TalentName_Static_001	Statik
 Pkm_TalentName_Torrent_001	Torrent
 Pkm_TalentDes_1_Vulpix_001	Ce Pokémon fait tomber la neige, ce qui inflige des dégâts aux Pokémon adverses et réduit leur vitesse de déplacement pendant une courte durée. De plus, ses capacités (à part Voile Aurore) et ses attaques renforcées lui font projeter de la neige. Si un Pokémon adverse est touché par de la neige plusieurs fois de suite, il est gelé pendant une courte durée.
 Pkm_TalentDes_1_Gible_001	Lorsque ce Pokémon est touché par une attaque au corps à corps, il renvoie une partie des dégâts subis à l'adversaire.
-Pkm_TalentDes_1_Slowpoke_001	Les PV de ce Pokémon baissent graduellement lorsqu'il subit des dégâts. S'il touche un Pokémon adverse avec une capacité, il peut annuler une partie de ces dégâts en attente et réduire la Défense Spéciale de ce Pokémon adverse pendant une courte durée.
 Pkm_TalentDes_1_Absol_001	Augmente le taux de critiques de ce Pokémon.
 Pkm_TalentDes_1_Machop_001	Augmente l'Attaque de ce Pokémon lorsqu'il subit une altération de statut.
 Pkm_TalentDes_1_Gossifleur_001	Lorsque ce Pokémon subit des dégâts au-delà d'un certain seuil, il inflige des dégâts aux ennemis et réduit leur vitesse de déplacement pendant une courte durée. De plus, il récupère des PV et sa vitesse de déplacement est augmentée pendant une courte durée.
@@ -37,11 +36,10 @@ Pkm_TalentDes_1_Scorbunny_001	Lorsque le Pokémon utilise une capacité, sa proc
 Pkm_TalentDes_1_Cramorant_001	Après avoir utilisé certaines capacités, ce Pokémon se saisit d'une proie. Lorsqu'il subit des dégâts, il contre-attaque en la crachant sur le Pokémon adverse. Le type de proie et l'effet provoqué par la contre-attaque changent en fonction des PV restants du Pokémon.
 Pkm_TalentName_Sturdy_001	Fermeté
 Pkm_TalentName_GulpMissile_001	Dégobage
-Pkm_TalentDes_1_Jigglypuff_001	Quand ce Pokémon subit une attaque rapprochée d'un Pokémon adverse, il l'attire pendant une courte durée. Les Pokémon adverses attirés se déplacent automatiquement vers le lanceur.
 Pkm_TalentName_CuteCharm_001	Joli Sourire
 Pkm_Skill_Desc_10113900_##	Guérit toutes les altérations de statut du lanceur. Une fois activé, ce talent passe en récupération.
 Pkm_SkillName_10113900_001	Médic Nature
 Pokemon_SkillName_Back_9	À la base
 Pkm_SkillDes_1_Score_001	Vous pouvez accumuler de l'énergie Æos, entre autres, en mettant K.O. des Pokémon sauvages. En marquant des paniers sur les objectifs adverses avec cette énergie accumulée, vous obtiendrez des points. La quantité d'énergie que les Pokémon peuvent avoir sur eux augmente avec leur niveau.
 Pkm_OtherDes_UniteBall_001	Unité Ball
-Pkm_SkillDesc_Passive_Zeraora_001	Éclair Fou[Grm:nbsp ]:\nAugmente la longueur des combos possibles.
+Pkm_SkillDesc_Passive_Zeraora_001	Éclair Fou[Grm:nbsp ]:\naugmente la longueur des combos possibles.

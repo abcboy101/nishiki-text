@@ -1,7 +1,6 @@
 Pkm_SkillDes_4_Bulbasaur_001	Potenziata: aumenta l'area d'effetto della mossa.
 Pkm_SkillDes_1_Absol_001	Ogni terzo attacco base diventa un attacco potenziato che infligge danni ai Pokémon avversari e ne riduce per un po' la Difesa. Se colpisce un solo Pokémon avversario, infligge ancora più danni.
 Pkm_SkillDes_10_Bulbasaur_001	Sparge tutt'intorno dei petali che aumentano per un po' la velocità di movimento del Pokémon. Infligge danni continui agli avversari nell'area d'effetto.
-Pkm_SkillDes_5_Froakie_001	Il Pokémon cavalca un'onda, infliggendo danni agli avversari e recuperando PS. Se la mossa manda KO un Pokémon avversario, il suo tempo di ricarica si azzera. Inoltre, questa mossa infligge danni maggiori ai Pokémon con meno PS.
 Pkm_SkillDes_3_Pikachu_001	Intrappola un Pokémon avversario in una tela elettrica che lo immobilizza e gli infligge danni.
 Pkm_SkillName_PowerUpPlus_001	Crescipugno[Grm:nbsp ]+
 Pkm_SkillDes_5_Lucario_001	Il Pokémon accumula forza per poi sferrare un potente attacco. Mentre accumula forza, la sua velocità di movimento è ridotta, ma il suo Attacco sale progressivamente e i danni subiti diminuiscono. Dopodiché, il Pokémon si lancia nella direzione indicata, sferrando la mossa e infliggendo tanti più danni agli avversari quanto più bassi sono i loro PS rimanenti. Se la mossa va a segno, il successivo attacco base diventa un attacco potenziato. Il tempo di ricarica di questa mossa si riduce ogni volta che una mossa del Pokémon va a segno.
@@ -43,11 +42,10 @@ Pkm_SkillName_HydroPump_001	Idropompa
 Pkm_SkillDes_3_Squirtle_001	Spruzza dell'acqua che infligge danni ai Pokémon avversari nell'area d'effetto e ne riduce per un po' la velocità di movimento.
 Pkm_SkillName_FlameBurst_001	Pirolancio
 Pkm_SkillName_PollenPuff_001	Sferapolline
-Pkm_SkillDes_2_Ralts_001	Il Pokémon attacca in linea retta nella direzione indicata.
 Pkm_SkillName_MeteorMash_001	Meteorpugno
 Pkm_SkillName_VoltTackle_001	Locomovolt
 Pkm_SkillDes_8_Froakie_001	Il Pokémon si allontana rapidamente dalla sua posizione, creando delle copie illusorie che lo aiutano nella lotta.
-Pkm_SkillDes_5_Absol_001	Il Pokémon balza nella direzione indicata, sferrando immediatamente l'attacco base successivo. Se questo colpisce il Pokémon avversario alle spalle, il tempo di ricarica della mossa si riduce.
+Pkm_SkillDes_5_Absol_001	Il Pokémon balza nella direzione indicata, sferrando immediatamente l'attacco base successivo. Se colpisce il Pokémon avversario alle spalle, il tempo di ricarica della mossa si riduce.
 Pkm_SkillDes_2_Charmander_001	Il Pokémon sputa delle fiamme. Se la mossa va a segno, scotta gli avversari e aumenta la propria velocità di movimento per un po'.
 Pkm_SkillName_Lick_001	Leccata
 Pkm_SkillName_Tackle_001	Azione
@@ -61,7 +59,6 @@ Pkm_SkillName_DoubleTeamPlus_001	Doppioteam[Grm:nbsp ]+
 Pkm_SkillName_WaterSpout_001	Zampillo
 Pkm_SkillName_WaterShurikenPlus_001	Acqualame[Grm:nbsp ]+
 Pkm_SkillName_VoltTacklePlus_001	Locomovolt[Grm:nbsp ]+
-Pkm_SkillDes_10_Lucario_001	Colpisce ripetutamente i Pokémon avversari, infliggendogli danni.
 Pkm_SkillDes_2_Machop_001	Colpisce i Pokémon avversari con una poderosa manata.
 Pkm_SkillName_Rest_001	Riposo
 Pkm_SkillDes_7_Gossifleur_001	Fa recuperare PS al Pokémon e agli alleati nei dintorni.
@@ -70,19 +67,16 @@ Pkm_SkillName_Earthquake_001	Terremoto
 Pkm_SkillName_HeavySlam_001	Pesobomba
 Pokemon_USkillName_Common_4	Mossa Unite
 Pkm_SkillName_BlockPlus_001	Blocco[Grm:nbsp ]+
-Pkm_SkillDes_3_Lucario_001	Il Pokémon carica gli avversari a una velocità incredibile. Se colpisce da una distanza molto ravvicinata, il tempo di ricarica della mossa viene azzerato e il Pokémon recupera PS. Tuttavia, non è possibile continuare ad azzerare il tempo di ricarica se la mossa colpisce in successione lo stesso avversario. L'attacco base usato subito dopo questa mossa infligge più danni.
 Pkm_SkillName_DynamicPunch_001	Dinamipugno
 Pkm_SkillName_ExtremeSpeedPlus_001	Extrarapido[Grm:nbsp ]+
 Pkm_SkillDes_4_Charmander_001	Potenziata: aumenta i danni inflitti dalla mossa e dalla scottatura.
 Pkm_SkillDes_4_Ralts_001	Potenziata: il tempo di ricarica della mossa viene ridotto.
-Pkm_SkillDes_12_Lucario_001	Infligge danni ai Pokémon avversari nell'area d'effetto. Il prossimo utilizzo di Crescipugno dopo questa mossa Unite infligge più danni.
 Pkm_SkillName_CrossChop_001	Incrocolpo
 Pkm_SkillName_Synthesis_001	Sintesi
 Pkm_SkillName_ThunderPlus_001	Tuono[Grm:nbsp ]+
 Pkm_SkillName_PsychoCutPlus_001	Psicotaglio[Grm:nbsp ]+
 Pkm_SkillName_Dig_001	Fossa
 Pkm_SkillName_ThunderboltPlus_001	Fulmine[Grm:nbsp ]+
-Pkm_SkillDes_10_Ralts_001	Produce un'esplosione a scoppio ritardato. Se colpisce un Pokémon della squadra avversaria, il tempo di ricarica della mossa si riduce.
 Pkm_SkillDes_2_Gossifleur_001	Lancia delle foglie che diminuiscono la velocità di movimento del Pokémon avversario per un po'.
 Pkm_SkillName_SludgeBombPlus_001	Fangobomba[Grm:nbsp ]+
 Pkm_SkillDes_2_Pikachu_001	Rilascia dell'elettricità che infligge danni a un Pokémon avversario nell'area d'effetto, paralizzandolo per un po'.
@@ -99,7 +93,6 @@ Pkm_SkillDes_2_Squirtle_001	Emette un getto d'acqua che respinge i Pokémon avve
 Pkm_SkillName_DreamEater_001	Mangiasogni
 Pkm_SkillName_RazorLeaf_001	Foglielama
 Pkm_SkillName_BoneRushPlus_001	Ossoraffica[Grm:nbsp ]+
-Pkm_SkillDes_12_Ralts_001	Distorce lo spazio nella zona indicata, attirando al centro i Pokémon avversari. Quando l'effetto scompare, gli infligge danni e li respinge.
 Pkm_SkillName_FutureSight_001	Divinazione
 Pkm_SkillName_SolarBeam_001	Solarraggio
 Pkm_SkillDes_1_Gossifleur_001	Ogni terzo attacco base diventa un attacco potenziato che appiccica della lanugine su un Pokémon avversario. Gli attacchi base diretti a questo avversario infliggono più danni e riducono per un po' la sua velocità di movimento.
@@ -112,11 +105,8 @@ Pkm_SkillName_Bulldoze_001	Battiterra
 Pkm_SkillDes_5_Charmander_001	Il Pokémon sferra un pugno di fuoco, infliggendo danni agli avversari e respingendoli. I Pokémon avversari respinti vengono scottati.
 Pkm_SkillDes_1_Fletchling_001	Ogni terzo attacco base diventa un attacco potenziato che crea un vortice di fuoco, infliggendo danni ai Pokémon avversari nell'area d'effetto. Questo attacco potenziato rimane pronto anche se il Pokémon smette di partecipare attivamente alla lotta dopo i primi due attacchi.
 Pkm_SkillDes_2_Fletchling_001	Il Pokémon vola verso un avversario e lo attacca tre volte di fila.
-Pkm_SkillDes_4_Fletchling_001	Il Pokémon si riveste di fiamme e vola nella direzione indicata, attaccando gli avversari sul suo cammino e aumentando la propria velocità di movimento per un po'.
 Pkm_SkillDes_8_Fletchling_001	Potenziata: quando va a segno, per un breve tempo le mosse e gli attacchi base ignorano in parte la Difesa dei Pokémon avversari.
-Pkm_SkillDes_5_Fletchling_001	Il Pokémon vola verso il Pokémon avversario indicato, infliggendogli danni e trasformando il prossimo attacco base in un attacco potenziato.
 Pkm_SkillDes_3_Fletchling_001	Il Pokémon vola nella direzione indicata, attaccando ripetutamente gli avversari. Dopo aver attaccato, il Pokémon può fuggire nella direzione scelta.
-Pkm_SkillDes_6_Fletchling_001	Il Pokémon spicca il volo. Se usa la mossa una seconda volta, si lancia in picchiata sulla zona indicata, infliggendo danni agli avversari nell'area d'effetto e trasformando il prossimo attacco base in un attacco potenziato.
 Pkm_SkillDes_10_Fletchling_001	Potenziata: lancia i Pokémon avversari in aria.
 Pkm_SkillDes_7_Fletchling_001	Il Pokémon si riveste di fiamme e si lancia in picchiata sulla zona indicata, infliggendo danni agli avversari nell'area d'effetto. Quando la mossa va a segno, il Pokémon subisce danni da contraccolpo, ma se usa un attacco potenziato entro un certo tempo, il tempo di ricarica di Aeroassalto o Nitrocarica viene azzerato.
 Pkm_SkillDes_11_Fletchling_001	Potenziata: quando va a segno, riduce i danni subiti dal Pokémon.
@@ -129,7 +119,6 @@ Pkm_SkillDes_2_Vulpix_001	Il Pokémon attacca con un alito gelido che diminuisce
 Pkm_SkillDes_3_Vulpix_001	Colpisce la zona indicata con una brezza glaciale che si solidifica in un impenetrabile muro di ghiaccio. Dopo un po' di tempo il muro si scioglie, infliggendo danni ai Pokémon avversari nell'area d'effetto.
 Pkm_SkillDes_5_Vulpix_001	Il Pokémon attacca con un potente cono di luce che rende i Pokémon avversari incapaci di agire.
 Pkm_SkillDes_6_Vulpix_001	Potenziata: aumenta i danni inflitti e rende i Pokémon avversari incapaci di agire per più tempo.
-Pkm_SkillDes_7_Vulpix_001	Attacca con un vento gelato che, se va a segno, infligge danni ai Pokémon avversari nell'area d'effetto, abbassandone per un po' la velocità di movimento.
 Pkm_SkillDes_8_Vulpix_001	Scatena due tormente che si abbattono sui Pokémon avversari in linea retta. La prima infligge danni agli avversari nell'area d'effetto e diminuisce per un po' la loro velocità di movimento. La seconda infligge ulteriori danni agli avversari nell'area d'effetto e li respinge. Inoltre, se questa seconda tormenta incontra un ostacolo, infligge danni a tutti i Pokémon avversari nei dintorni del punto di impatto.
 Pkm_SkillDes_10_Vulpix_001	Materializza attorno al Pokémon un'aurora che riduce i danni subiti da se stesso e dagli alleati nell'area d'effetto. Inoltre, finché il Pokémon si trova nell'area d'effetto della mossa, la sua velocità di movimento aumenta e tutti i suoi attacchi base diventano attacchi potenziati.
 Pkm_SkillDes_12_Vulpix_001	Il Pokémon attacca con ghiaccio e neve, infliggendo danni ai Pokémon avversari nell'area d'effetto. Se un avversario è congelato, subisce ancora più danni.
@@ -140,26 +129,18 @@ Pkm_SkillDes_8_Machop_001	Il Pokémon salta nella zona indicata e colpisce gli a
 Pkm_SkillDes_1_Ralts_001	Ogni terzo attacco base diventa un attacco potenziato che infligge danni ai Pokémon avversari nell'area d'effetto e ne riduce la Difesa Speciale per un po'.
 Pkm_SkillDes_2_Slowpoke_001	Spruzza un potente getto d'acqua che infligge danni ai Pokémon avversari e ne riduce per un po' la velocità di movimento. Tenendo premuto il pulsante della mossa, la sua area d'effetto diventa più grande e infligge più danni.
 Pkm_SkillDes_5_Slowpoke_001	Il Pokémon si lancia in avanti a cavallo di un'onda, infliggendo danni agli avversari nell'area d'effetto e lanciandoli in aria. Dopodiché, la mossa produce altre due onde, che infliggono danni agli avversari nell'area d'effetto e ne riducono la velocità di movimento per un po'.
-Pkm_SkillDes_7_Slowpoke_001	Il Pokémon viene colto da un attacco di pigrizia e si riposa, recuperando PS continuamente per un po' di tempo. Se il riposo viene interrotto, il recupero di PS si riduce.
-Pkm_SkillDes_8_Slowpoke_001	Permette al Pokémon di annullare parte dei danni non ancora subiti. Dopo aver usato questa mossa, per un po' il Pokémon è immune agli ostacoli e la sua Difesa aumenta. Inoltre, i danni inflitti da Idrovampata o Surf aumentano (solo per una volta).
-Pkm_SkillDes_9_Slowpoke_001	Potenziata: aumenta l'Attacco Speciale.
 Pkm_SkillDes_10_Slowpoke_001	Solleva un Pokémon avversario sfruttando poteri psichici. Se usata una seconda volta, il bersaglio viene attirato verso il Pokémon.
-Pkm_SkillDes_11_Slowpoke_001	Potenziata: aumenta la velocità di esecuzione della mossa e la sua portata.
 Pkm_SkillDes_12_Slowpoke_001	Il Pokémon fissa un Pokémon della squadra avversaria, infliggendogli ripetutamente danni e imprigionandolo. Inoltre, questa mossa protegge il Pokémon con uno scudo e, mentre è in uso, lo rende immune agli ostacoli.
 Pkm_SkillDes_2_Gastly_001	Attacca con fiamme sinistre che infliggono danni ai Pokémon avversari e li scottano.
 Pkm_SkillDes_1_MrMime_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni e lancia in aria il Pokémon avversario.
 Pkm_SkillDes_2_MrMime_001	Crea un muro di luce nella zona indicata, impedendo il passaggio dei Pokémon avversari.
 Pkm_SkillDes_3_MrMime_001	Crea una barriera semitrasparente nella zona indicata, impedendo ai Pokémon avversari di passare. Ha un massimo di due utilizzi.
-Pkm_SkillDes_5_MrMime_001	Sprigiona onde psichiche attorno a chi la usa, agli avversari sotto l'effetto della mossa Barattoscudo e nei dintorni di Schermoluce o Barriera. Se va a segno, infligge danni e diminuisce per un po' la Difesa Speciale degli avversari; quelli colpiti più volte vengono anche resi incapaci di agire per un po'.
-Pkm_SkillDes_6_MrMime_001	Potenziata: aumenta i danni inflitti e rende i Pokémon avversari incapaci di agire per più tempo.
 Pkm_SkillDes_7_MrMime_001	Il Pokémon batte le mani, respingendo gli avversari di fronte a sé.
 Pkm_SkillDes_8_MrMime_001	Il Pokémon attacca dritto di fronte a sé, infliggendo danni agli avversari e respingendoli. Se i Pokémon respinti colpiscono un ostacolo, subiscono più danni e vengono resi incapaci di agire per un po'. Gli avversari sotto l'effetto di Barattoscudo non vengono respinti, ma subiscono più danni e vengono resi incapaci di agire per un po'.
 Pkm_SkillDes_10_MrMime_001	Scambia per un po' la Difesa e la Difesa Speciale di chi la usa con quelle del Pokémon colpito. Se usata su un avversario gli infligge danni continui e per un po' ne abbassa la velocità di movimento aumentando la propria. Se usata su un alleato, invece, aumenta la velocità di movimento sia dell'alleato che di se stesso per un po'.
 Pkm_SkillDes_11_MrMime_001	Potenziata: mentre la mossa è in uso, fa recuperare PS in modo continuo a se stesso e all'alleato.
 Pkm_SkillDes_3_Ralts_001	Quando colpisce un Pokémon avversario o raggiunge la fine del raggio d'azione, infligge danni continui agli avversari nell'area d'effetto e ne riduce per un po' la velocità di movimento e la Difesa.
 Pkm_SkillDes_2_Gible_001	Colpisce energicamente il suolo, infliggendo danni ai Pokémon avversari nell'area d'effetto.
-Pkm_SkillDes_8_Gible_001	Il Pokémon scompare sottoterra, muovendosi rapidamente nella direzione indicata. Quando entra in contatto con un avversario o quando la mossa raggiunge la fine del raggio d'azione, il Pokémon riemerge, infliggendo danni agli avversari nell'area d'effetto e lanciandoli in aria.
-Pkm_SkillDes_10_Gible_001	Il Pokémon attacca di fronte a sé due volte con gli artigli, infliggendo danni agli avversari. Il primo attacco li lancia anche in aria e il secondo infligge ancora più danni. Dopo aver utilizzato questa mossa, la velocità dei propri attacchi base aumenta per un po'.
 Pkm_SkillDes_10_Froakie_002	Il Pokémon crea una cortina fumogena e rotola via, per poi diventare invisibile. Questa mossa aumenta per un po' la velocità di movimento di chi la usa e trasforma il prossimo attacco base in un attacco potenziato.
 Pkm_SkillDes_5_Gossifleur_001	Scatena un tornado di foglie affilatissime. Se un Pokémon alleato si trova sulla scia di questo tornado, la sua velocità di movimento aumenta per un po'.
 Pkm_SkillName_Peck_001	Beccata
@@ -212,10 +193,8 @@ Pkm_SkillDes_6_Squirtle_001	Il Pokémon attacca spruzzando un violento getto d'a
 Pkm_SkillDes_10_Squirtle_001	Il Pokémon cavalca un'onda e attacca i Pokémon avversari, respingendoli e rendendoli incapaci di agire. Mentre questa mossa è in uso, il Pokémon è immune agli ostacoli e, quando la mossa termina, può saltare nella direzione indicata.
 Pkm_SkillDes_12_Machop_001	Aumenta per un po' la velocità di movimento, l'Attacco, la Difesa e la Difesa Speciale del Pokémon. Se usata una seconda volta, il Pokémon sferra una scarica di pugni, infliggendo danni agli avversari nell'area d'effetto e respingendoli. L'ultimo pugno infligge una quantità di danni ancora più alta.
 Pkm_SkillDes_7_Gastly_001	Il Pokémon attacca con la lingua e attira verso di sé un avversario.
-Pkm_SkillDes_7_Ralts_001	Dopo aver imparato la mossa, il Pokémon infligge più danni con i suoi attacchi base fino alla fine della lotta. Quando usa la mossa, il Pokémon si teletrasporta nella zona indicata e infligge ancora più danni con il suo attacco base successivo.
 Pkm_SkillDes_8_Ralts_002	Colpisce la zona indicata tre volte. Ogni volta che va a segno, il tempo di ricarica si riduce.
 Pkm_SkillDes_12_Absol_001	Attacca di fronte a sé sferrando una raffica di colpi e conclude con delle potentissime lame di energia che infliggono ancora più danni ai Pokémon avversari e li respingono.
-Pkm_SkillDes_5_Gible_001	Il Pokémon indietreggia, poi si lancia nella direzione indicata, respingendo gli avversari. Mentre indietreggia, può utilizzare la mossa Dragartigli combinando le due mosse.
 Pkm_SkillDes_2_Froakie_001	Il Pokémon attacca con delle bolle che riducono per un po' la velocità di movimento del Pokémon avversario.
 Pkm_SkillDes_7_Froakie_001	Il Pokémon balza in avanti, lasciandosi dietro un pupazzo Sostituto.
 Pkm_SkillDes_12_Froakie_001	Il Pokémon lancia un enorme shuriken d'acqua nella direzione indicata, infliggendo danni agli avversari nell'area d'effetto e riducendo per un po' la loro velocità di movimento. Dopo qualche attimo lo shuriken esplode, infliggendo ulteriori danni ai Pokémon avversari e lanciandoli in aria. Dopo la fine della mossa Unite, il Pokémon può balzare nella direzione indicata.
@@ -273,7 +252,6 @@ Pkm_SkillDesc_1000112_001	Assorbe i PS dei Pokémon avversari nell'area d'effett
 Pkm_SkillDes_8_Charmander_001	Lancia fiamme roventi che infliggono danni continui ai Pokémon avversari finché bruciano e riducono per un po' la loro velocità di movimento.
 Pkm_SkillDes_10_Charmander_001	Il Pokémon si riveste di fiamme e carica gli avversari, lanciandoli in aria. In quel momento, il Pokémon è protetto da uno scudo.
 Pkm_SkillDes_2_Lucario_001	Il Pokémon balza in avanti a una velocità vertiginosa, infliggendo danni agli avversari con cui entra in contatto.
-Pkm_SkillDes_12_Squirtle_001	Il Pokémon rotea rapidamente su se stesso, modificando lo stile di attacco di Idropompa, Zampillo e degli attacchi base. Usando questa mossa, il tempo di ricarica di Idropompa e Zampillo è azzerato. Mentre la mossa è in uso, il Pokémon diventa immune agli ostacoli. Inoltre, l'attacco base successivo diventa un attacco potenziato.
 Pkm_SkillDes_1_Gastly_001	Ogni terzo attacco base diventa un attacco potenziato, con il quale il Pokémon si scaglia sull'avversario infliggendogli danni.
 Pkm_SkillDes_8_Gastly_001	Lancia una palla di oscurità che riduce la velocità di movimento e la Difesa Speciale dei Pokémon avversari.
 Pkm_SkillDes_10_Gastly_001	Il Pokémon scompare per poi riapparire nella zona indicata e infliggere danni agli avversari nell'area d'effetto. Se colpisce un avversario affetto da problemi di stato, gli infligge ancora più danni e il tempo di ricarica della mossa viene ridotto. L'attacco base usato dopo questa mossa diventa un attacco potenziato.
@@ -281,17 +259,13 @@ Pkm_SkillDes_12_Gastly_001	Il Pokémon salta alla zona indicata, diventando invi
 Pkm_SkillDes_5_Ralts_001	Il Pokémon indietreggia e attacca. Infligge danni agli avversari in un'area d'effetto a forma di cono e rende l'avversario più vicino incapace di agire per un po'.
 Pkm_SkillDes_11_Absol_001	Potenziata: quando la mossa va a segno, aumenta la velocità degli attacchi base per un po'.
 Pkm_SkillDes_1_Gible_001	Ogni quinto attacco base diventa un attacco potenziato che infligge più danni agli avversari e fa recuperare PS al Pokémon. Per un po' di tempo dopo che un attacco potenziato va a segno, gli attacchi base diventano più veloci ogni volta che un attacco base o una mossa colpiscono un avversario.
-Pkm_SkillDes_4_Gible_001	Potenziata: riduce per un po' la velocità di movimento dei Pokémon avversari nell'area d'effetto.
-Pkm_SkillDes_3_Gible_001	Il Pokémon salta in alto per poi atterrare violentemente, infliggendo danni agli avversari nell'area d'effetto.
 Pkm_SkillDes_7_Gible_001	Il Pokémon attacca lanciando della sabbia agli avversari, oscurando parte del loro campo visivo e riducendo la loro velocità di movimento per un po' quando la mossa va a segno. Allo stesso tempo, la velocità di movimento e la velocità degli attacchi base del Pokémon aumentano.
-Pkm_SkillDes_9_Gible_001	Potenziata: riduce per un po' i danni subiti dal Pokémon una volta che riemerge da sottoterra.
 Pkm_SkillDes_12_Gible_001	Il Pokémon balza in avanti sferrando una serie di devastanti attacchi. L'ultimo colpo lancia in aria gli avversari, ma rende il Pokémon incapace di agire per un po'.
 Pkm_SkillDes_4_Gossifleur_001	Potenziata: se la sfera di polline si attacca a un Pokémon avversario gli infligge danni continui, mentre se si attacca a un Pokémon alleato fa sì che subisca meno danni e gli fa recuperare PS.
 Pkm_SkillDes_3_Gossifleur_001	Lancia una sfera di polline che si attacca a un Pokémon. Se si tratta di un Pokémon avversario gli infligge danni, mentre se si tratta di un Pokémon alleato gli fa recuperare PS.
 Pkm_SkillName_Attack_001	Attacco base
 Pkm_SkillName_SurfPlus_001	Surf[Grm:nbsp ]+
 Pkm_SkillName_PsychicPlus_001	Psichico[Grm:nbsp ]+
-Pkm_SkillDes_1_Charmander_001	Infligge danni continui. Quando il Pokémon si evolve, la portata dei suoi attacchi base aumenta. Se colpisce un avversario affetto da scottatura, gli infligge ancora più danni.
 Pkm_SkillDes_12_Charmander_001	Il Pokémon si alza in volo, muovendosi liberamente sopra ogni ostacolo. Mentre questa mossa Unite è in uso, gli attacchi base del Pokémon infliggono più danni e scottano gli avversari. Inoltre, ogni volta che il Pokémon infligge danni a un avversario, recupera PS. Se usa la stessa mossa una seconda volta su un Pokémon della squadra avversaria, lo afferra e lo abbatte al suolo.
 Pkm_SkillDes_1_Pikachu_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni e paralizza gli avversari per un po'.
 Pkm_SkillDes_11_Snorlax_001	Potenziata: il Pokémon subisce meno danni mentre questa mossa è in uso.
@@ -310,14 +284,12 @@ Pkm_SkillDes_2_Scorbunny_001	Il Pokémon sputa una piccola fiammata che infligge
 Pkm_SkillDes_4_Scorbunny_001	Potenziata: quando va a segno, il tempo di ricarica di Nitrocarica o Fintoattacco viene ridotto.
 Pkm_SkillDes_3_Scorbunny_001	Il Pokémon calcia una palla infuocata nella direzione indicata, infliggendo danni agli avversari e scottandoli per un po'.
 Pkm_SkillDes_6_Scorbunny_001	Potenziata: se va a segno, aumenta per un po' la velocità degli attacchi base.
-Pkm_SkillDes_5_Scorbunny_001	Colpisce l'avversario con un calcio volante che sprigiona fiamme. Questa mossa manda sempre a segno un brutto colpo, respinge l'avversario e lo scotta per un po'. Inoltre, mentre la mossa è in uso, il Pokémon è immune agli ostacoli.
 Pkm_SkillDes_7_Scorbunny_001	Il Pokémon si muove rapidamente nella direzione indicata, infliggendo danni agli avversari che colpisce.
 Pkm_SkillDes_9_Scorbunny_001	Potenziata: l'attacco potenziato che viene sferrato dopo la fine di questa mossa riduce per un po' la velocità di movimento del Pokémon avversario.
 Pkm_SkillDes_8_Scorbunny_001	Il Pokémon si riveste di fiamme e carica gli avversari, infliggendogli danni.
 Pkm_SkillDes_11_Scorbunny_001	Potenziata: il Pokémon recupera PS con ogni attacco base che va a segno successivamente, fino a un massimo di tre.
 Pkm_SkillDes_10_Scorbunny_001	Aumenta per un po' la velocità di movimento del Pokémon e lo rende invincibile.
 Pkm_SkillDes_12_Scorbunny_001	Il Pokémon crea un'enorme palla di fuoco e la calcia nella direzione indicata. La palla emette delle impetuose onde d'urto, infliggendo danni agli avversari nell'area d'effetto. Inoltre, se questa mossa Unite va a segno, la velocità di movimento del Pokémon aumenta per un po'.
-PkmTool_SkillDes_1_XAttack_001	Aumenta per un po' l'Attacco e l'Attacco Speciale del Pokémon.
 PkmTool_SkillDes_1_Potion_001	Fa recuperare un po' di PS al Pokémon.
 PkmTool_SkillDes_1_FullHeal_001	Cura il Pokémon da tutti i problemi di stato e lo rende immune agli ostacoli per un po'.
 PkmTool_SkillDes_1_EjectButton_001	Sposta subito il Pokémon nella direzione indicata.
@@ -348,7 +320,6 @@ PkmTool_SkillName_XSpeed_001	Velocità X
 Pkm_SkillName_Flail_001	Flagello
 Pkm_SkillDes_1_Bulbasaur_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni e attira gli avversari tra le liane del Pokémon.
 Pkm_SkillDes_1_Lucario_001	Ogni terzo attacco base diventa un attacco potenziato che colpisce più volte i Pokémon avversari con un osso, infliggendo loro danni e lanciandoli in aria.
-Pkm_SkillDes_8_Lucario_001	Il Pokémon brandisce un osso con cui scatena una raffica di colpi sugli avversari, infliggendogli danni e respingendoli. Con l'ultimo colpo lancia l'osso lontano; utilizzando la mossa una seconda volta, il Pokémon si precipita dove si trova l'osso e infligge danni agli avversari nei dintorni.
 Pkm_SkillDes_3_Snorlax_001	Il Pokémon carica con la sua grande pancia, infliggendo danni agli avversari e respingendo il primo avversario che colpisce. L'attacco base successivo all'uso di questa mossa diventa un attacco potenziato.
 Pkm_SkillDes_5_Snorlax_001	Il Pokémon colpisce il terreno con il suo corpo pesantissimo, infliggendo danni agli avversari nell'area d'effetto e lanciandoli in aria.
 Pkm_SkillDes_6_Snorlax_001	Il Pokémon entra in uno stato di agitazione, e la sua velocità di movimento aumenta per un po'. Meno sono i suoi PS, più danni infliggono i suoi attacchi base. Quando vanno a segno, riducono per un po' la velocità di movimento degli avversari.
@@ -356,7 +327,6 @@ Pkm_SkillDes_4_Snorlax_001	Il Pokémon si addormenta, recuperando PS e intralcia
 Pkm_SkillDes_7_Snorlax_001	Il Pokémon si protegge con uno scudo e allarga le braccia creando una barriera invalicabile che respinge gli avversari.
 Pkm_SkillDes_8_Snorlax_001	Il Pokémon fa un grande sbadiglio, facendo addormentare gli avversari nell'area d'effetto.
 Pkm_SkillDes_10_Machop_001	Aumenta la velocità di movimento del Pokémon e lo rende immune agli ostacoli. Il successivo attacco base che va a segno infligge più danni e abbatte l'avversario al suolo, rendendolo incapace di agire. Quando la mossa finisce, la probabilità di mandare a segno brutti colpi e la velocità degli attacchi base aumentano per un po'.
-Pkm_SkillDes_3_Gastly_001	Se va a segno, addormenta gli avversari. Se usata una seconda volta su un avversario addormentato nei dintorni, il Pokémon appare dietro di lui e lo attacca, recuperando PS e riducendo il tempo di ricarica di Palla Ombra e Fangobomba. L'attacco base usato dopo questa mossa diventa un attacco potenziato.
 Pkm_SkillDes_3_Absol_001	Il Pokémon materializza una lama di energia psichica con cui colpisce gli avversari, riducendone per un po' la velocità di movimento. Inoltre, i Pokémon colpiti da questa mossa subiscono più danni dagli attacchi base successivi, fino a un massimo di tre.
 Pkm_SkillDes_1_Froakie_001	Quando un attacco base va a segno da una lunga distanza riduce il tempo di ricarica di Bolla, Acqualame o Surf. Se colpisce da distanza ravvicinata, invece, infligge tanti più danni quanto più bassi sono i PS rimanenti dell'avversario. Ogni terzo attacco base diventa un attacco potenziato. Se questo va a segno da una lunga distanza, infligge più danni e riduce per un po' la velocità di movimento dell'avversario. Se colpisce da distanza ravvicinata, infligge più danni.
 Pkm_SkillDes_1_Cramorant_001	Ogni quarto attacco base diventa un attacco potenziato con cui il Pokémon sputa contro gli avversari Arrokuda o un altro Pokémon che ha nel becco. Se questo attacco va a segno, infligge danni anche ai Pokémon avversari nei dintorni del bersaglio.
@@ -404,10 +374,8 @@ Pkm_SkillDes_5_Jigglypuff_001	Il Pokémon emette un potente raggio di luce nella
 Pkm_SkillDes_7_Jigglypuff_002	Il Pokémon si protegge con uno scudo e rotola rapidamente, lanciando in aria gli avversari che colpisce lungo il tragitto. Se urta un ostacolo cambia direzione e il tempo di ricarica di Botta, Doppiasberla o Magibrillio si azzera.
 Pkm_SkillDes_9_Jigglypuff_001	Potenziata: l'avversario lanciato in aria resta in aria per più tempo.
 Pkm_SkillDes_11_Jigglypuff_001	Potenziata: l'avversario rimane addormentato per più tempo.
-Pkm_SkillDes_10_Jigglypuff_001	Il Pokémon intona una canzone che riduce per un po' la velocità di movimento degli avversari nei dintorni. Se un avversario indugia nell'area d'effetto della mossa, si addormenta per un po' e la sua Difesa e la sua Difesa Speciale diminuiscono.
 Pkm_SkillDesc_1003940_001	Il Pokémon si lancia in un balletto che protegge con uno scudo se stesso e gli alleati nei dintorni, curando i loro problemi di stato e rendendoli immuni agli ostacoli per un po'.
 Pkm_SkillDes_6_Lucario_001	Potenziata: mentre accumula energia, il Pokémon è immune agli ostacoli.
-PkmTool_SkillDes_1_Gear_001	Produce una cortina di fumo che riduce di molto la velocità di movimento dei Pokémon avversari per un po' di tempo.
 Pkm_SkillDes_1_Chansey_001	Dopo un certo tempo, gli attacchi base diventano attacchi potenziati che infliggono più danni.
 Pkm_SkillDes_2_Chansey_001	Il Pokémon attacca sferrando un colpo nella direzione indicata, infliggendo danni ai Pokémon avversari nell'area d'effetto e riducendone per un po' la velocità di movimento.
 Pkm_SkillDes_4_Chansey_001	Potenziata: riduce per un po' la velocità di movimento dei Pokémon avversari lanciati in aria.
@@ -444,7 +412,6 @@ Pkm_SkillName6_PLus_Zeraora_001	Sprizzalampo[Grm:nbsp ]+
 Pkm_SkillDesc1_Zeraora_001	Il Pokémon fa uno scatto rapido e la velocità dei suoi attacchi base aumenta per un po'.
 Pkm_SkillDesc2_Zeraora_001	Il Pokémon fa uno scatto fulmineo, infliggendo danni agli avversari che colpisce e aumentando per un po' la velocità dei suoi attacchi base. Se la mossa viene usata di nuovo entro un certo tempo, il Pokémon scatta immediatamente alla posizione di partenza.
 Pkm_SkillDesc2_Plus_Zeraora_001	Potenziata: aumenta i danni inflitti e aumenta ulteriormente la velocità degli attacchi base.
-Pkm_SkillDesc3_Zeraora_001	Il Pokémon si ricopre di elettricità e balza sugli avversari, infliggendogli danni. Se sferra un attacco base prima di raggiungere il bersaglio, si lancia contro l'avversario più vicino, infliggendogli danni. Questa mossa può essere usata fino a tre volte di fila.
 Pkm_SkillDesc3_Plus_Zeraora_001	Potenziata: il Pokémon recupera PS se sferra un attacco base prima di raggiungere il bersaglio.
 Pkm_SkillDesc4_Zeraora_001	Il Pokémon balza sull'avversario, colpendolo più volte con i suoi artigli affilati. L'ultimo colpo lancia in aria l'avversario.
 Pkm_SkillDesc5_Zeraora_001	Colpisce i Pokémon avversari nei dintorni con una scarica elettrica, infliggendogli danni e proteggendo il Pokémon con uno scudo quando va a segno. Dopo l'esecuzione della mossa, il Pokémon attira a sé i Pokémon avversari affetti da paralisi, infliggendogli danni un'altra volta e rendendoli incapaci di agire.

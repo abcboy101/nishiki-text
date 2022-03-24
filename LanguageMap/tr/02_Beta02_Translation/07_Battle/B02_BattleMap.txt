@@ -1,0 +1,78 @@
+Battle_Map_Help_AuromaPark_Desc1_001	Bir Pokémon gol attıktan sonra Pokémon'un takımının aynı gol bölgesinde attığı goller kısa bir süreliğine iki katı puan alır!
+Battle_Map_Help_AuromaPark_Desc2_001	İkiye katlama etkisi belirli bir süre sonra biter ancak takımınızdan bir Pokémon etki hâlâ aktifken gol atarsa etkinin geri sayımı baştan başlar. Bununla birlikte rakip bir Pokémon gol atarsa etki hemen sona erer.
+Battle_Map_Help_AuromaPark_Desc3_001	Bir Pokémon yürüyen banttayken otomatik olarak okların yönüne taşınır.
+Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ], yanına en fazla {0} [Name:PokemonName Idx="2" ] çağırır. Çağırdığı miktar yakındaki diğer Pokémon'ların sayısına göre değişir (vahşi Pokémon'lar hariç).
+Battle_Map_Help_AuromaPark_Desc5_001	[Name:PokemonName Idx="1" ] haritada rastgele yerlerde ortaya çıkar. Onu alt etmeniz için önce sinir bozucu Işınlanma hareketini halletmeniz gerekir.
+Battle_Map_Help_AuromaPark_Desc6_001	[Name:PokemonName Idx="1" ] takımınız tarafından alt edildikten sonra takımınızın gol hızı kısa bir süreliğine artar ve golleri engellenemez hâle gelir.
+Battle_Map_Help_AuromaPark_Overview_001	Vahşi Pokémon'ları alt etmek için en uygun an ne zamandır? Takımınızın arka arkaya gol atması için nasıl hareket etmeniz gerekir? Zafere giden yol sağlam bir stratejiden geçer.
+Battle_Map_Help_Main_SubDes1_001	Maç süresi {0} dakikadır. Maç sona erdiğinde en yüksek toplam puana sahip takım kazanır.
+Battle_Map_Help_Main_SubDes2_1_001	Bir Unite Topu'nda depolayabileceğiniz Aeos enerjisi miktarı sınırlıdır.
+Battle_Map_Help_Main_SubDes2_2_001	{0}–{1}. Sv. Pokémon: Maks. {2}
+Battle_Map_Help_Main_SubDes3_1_001	Birden fazla takım arkadaşı aynı gol bölgesinde toplanırsa tüm takım arkadaşlarının oradaki gol hızı artar.\n\nGol hızının artma miktarı gol bölgesinde yanınızdaki takım arkadaşı sayısına göre artar.
+Battle_Map_Help_Main_SubDes3_2_001	{0} takım arkadaşı: Gol hızında %{1} artış
+Battle_Map_Help_Main_SubDes4_001	{0} dakika kaldığında maç son düzlüğe girer. Bu süre zarfında vahşi Pokémon'lar evrimleşirler ve alt edildiklerinde daha fazla Aeos enerjisi verirler. Ek olarak son düzlükte atılan goller iki katı puan kazandırır.
+Battle_Map_Help_Main_SubDesc3_1_001	Pokémon'u üsse döndürür. Bu eylem biraz zaman alır.
+Battle_Map_Help_Main_SubDesc3_2_SP_002	Hızlı sohbeti kullanarak “Baskıya devam!”, “Geri çekilin!” ve “Burada toplanın!” gibi kısa mesajlar yollayabilirsiniz.\n\nHızlı sohbet düğmesine basılı tutup düğmeyi bir hareket düğmesine sürükleyerek hareketin hazır olup olmadığını hızlı sohbet mesajı olarak yollayabilirsiniz.
+Battle_Map_Help_Main_SubDesc3_2_NS_002	<emoji=117> kullanarak hızlı sohbet panelini açıp <emoji=114> ile bir mesaj seçin.\n\nHızlı sohbet paneli açıkken bir hareket düğmesine basarak o hareketin hazır olup olmadığını bir hızlı sohbet mesajı olarak gönderebilirsiniz.
+Battle_Map_Help_Main_SubDesc4_1_001	Pokémon hareket edemez hâle gelir.
+Battle_Map_Help_Main_SubDesc4_2_001	Pokémon sersemler ve eylemsiz kalır.
+Battle_Map_Help_Main_SubDesc4_3_001	Pokémon uykuya dalar ve eylemsiz kalır. Belirli bir süre geçtikten sonra hasar alırsa uyanır. Ayrıca Pokémon hasar almasa da belirli bir süre geçtikten sonra kendi kendine uyanır.
+Battle_Map_Help_Main_SubDesc4_4_001	Pokémon donar ve eylemsiz kalır.
+Battle_Map_Help_Main_SubDesc4_5_001	Pokémon bağlanır ve eylemsiz kalır. Durdurulamaz durumuna sahip Pokémon'lara karşı etkilidir.
+Battle_Map_Help_Main_SubDesc4_6_001	Pokémon felç, hareketsiz bırakma, uyku, donma ve etkisiz hâle getirme durum etkilerine karşı bağışıklık kazanır ve yavaşlatılamaz, itilemez ve fırlatılamaz.
+Battle_Map_Help_Main_SubDesc4_7_001	Pokémon durdurulamaz etkileri ve hasara karşı bağışıklık kazanır.
+Battle_Map_Help_Main_SubTitle1_001	Galibiyet Şartları
+Battle_Map_Help_Main_SubTitle2_001	Unite Topu Kapasitesi
+Battle_Map_Help_Main_SubTitle3_001	Gol Asisti
+Battle_Map_Help_Main_SubTitle3_2_001	Hızlı Sohbet
+Battle_Map_Help_Main_Title1_001	Maç Özeti
+Battle_Map_Help_Main_Title3_001	Diğer Özellikler
+Battle_Map_Help_Main_Title4_001	Durumlar
+Battle_Map_Help_Popup_Tips_001	Daha fazla bilgi için yukarıdaki simgelerin tümünü kontrol et.
+Battle_Map_Help_ShivreCity_Desc1_001	[Name:PokemonName Idx="1" ] belirli bir miktar hasar aldığında Kendini Yok Et geri sayımı başlar. [Name:PokemonName Idx="1" ], Kendini Yok Et kullandığında yakındaki Pokémon'lar ağır hasar alıp kısa bir süreliğine eylemsiz kalırlar.
+Battle_Map_Help_ShivreCity_Desc2_001	[Name:PokemonName Idx="1" ] alt etmek yakındaki rakip Pokémon'lara hasar vermenizi sağlayacak. Ayrıca takımınızdaki Pokémon'ların aldığı hasarın bir kısmı kısa bir süreliğine iptal edilecek ve rakip Pokémon'ların hareket hızı düşecek.
+Battle_Map_Help_ShivreCity_Desc3_001	Bu ayrıca takımınızın gol bölgesinde rakip Pokémon'ların gol atmadan önce yok etmesi gereken bir buz bariyeri ortaya çıkarır.
+Battle_Map_Help_ShivreCity_Overview_001	Maç kazanmak rakipleri nakavt etmekten ibaret değildir. Oyun sahasında iyi hareket etmeniz de gerekir!
+Battle_Map_Help_ShivreCity_SubDesc1_001	Shivre Şehri'nde yalnızca kendi nakavt ettiğiniz rakip Pokémon'lardan değil, yaptığınız asistlerden de Aeos enerjisi kazanabilirsiniz. Unite Topunuz maksimum kapasiteye ulaştığında gol hızınız bir kereliğe mahsus artar.
+Battle_Map_Help_ShivreCity_SubDesc2_001	Ek olarak Unite Topunuz zaman geçtikçe otomatik olarak Aeos enerjisiyle dolar.
+Battle_Map_Help_ShivreCity_SubDesc3_001	Burada Pokémon'lar nakavt edildiğinde tıpkı diğer haritalarda olduğu gibi biraz Aeos enerjisi düşürürler.
+Battle_Map_Help_ShivreCity_SubTitle_001	Aeos Enerjisi Toplama
+Battle_Map_Help_Statium_Desc1_001	Rakip takımı kontrol altında tutarken [Name:PokemonName Idx="1" ] alt edin. İşte zafere giden yol bu!
+Battle_Map_Help_Statium_Desc2_001	Mer Stadyumu'nda maç başladıktan {0} [Grm:Qty S="saniye" P="saniye" ] sonra [Name:PokemonName Idx="1" ] ortaya çıkar. Alt edildikten {1} [Grm:Qty S="saniye" P="saniye" Idx="1" ] sonra yeniden ortaya çıkar.
+Battle_Map_Help_Statium_Desc3_1_001	[Name:PokemonName Idx="1" ] alt ettiğinizde Pokémon'unuz turuncu bir aura kazanır. Pokémon'unuz bu auraya sahipken saldırıları isabet ettiğinde rakip Pokémon'ların hareket hızını kısa bir süreliğine düşürür.
+Battle_Map_Help_Statium_Desc3_2_001	[Name:PokemonName Idx="1" ] alt ettiğinizde Pokémon'unuz mor bir aura kazanır. Pokémon'unuz bu auraya sahipken saldırıları isabet ettiğinde SP'si azalmış vahşi Pokémon'lara fazladan hasar verir.
+Battle_Map_Help_Statium_Desc3_3_001	Üst yol yakınlarında [Name:PokemonName Idx="1" ] ortaya çıkar. Alt edildiğinde rakip takımın gol bölgelerinden birine gider ve bölgeyi savunmasız bırakır.
+Battle_Map_Help_Statium_Desc3_4_001	[Name:PokemonName Idx="1" ] alt ettiğinizde takımınızdaki Pokémon'lar bol miktarda Tcrb. Puanı ve bir kalkan kazanır. Pokémon'lar kalkana sahipken aldıları hasarın bir kısmı iptal edilir.
+Battle_Map_Help_Statium_Desc3_5_001	Remoat Stadyumu'nda son düzlükte [Name:PokemonName Idx="1" ] ortaya çıkar.
+Battle_Map_Help_Statium_Desc3_6_001	[Name:PokemonName Idx="1" ] alt ettiğinizde takımınızdaki Pokémon'ların her biri Aeos enerjisi kazanır ve rakiplerinizin hepsinin tüm gol bölgeleri savunmasız kalır.
+Battle_Map_Help_Statium_Desc3_7_001	Ayrıca [Name:PokemonName Idx="1" ] tarafından yapılan Gök Gürültüsü saldırısı rakip takımdaki tüm Pokémon'ları kısa bir süreliğine eylemsiz bırakır.
+Battle_Map_Help_Statium_Settings_Desc1_001	Takımınızın gol bölgelerinde Pokémon'unuz bir kalkan kazanacak ve SP'si yenilenecek.
+Battle_Map_Help_Statium_Settings_Desc10_001	<emoji=116> düğmesine basın, ardından <emoji=114> ile nereye ineceğinizi seçin. <emoji=112> düğmesine basarak o konuma zıplayın.
+Battle_Map_Help_Statium_Settings_Desc11_001	Salac Meyveleri toplandıklarında hareket hızını kısa bir süreliğine artırır.
+Battle_Map_Help_Statium_Settings_Desc12_001	Sitrus Meyveleri toplandıklarında SP yeniler. Bu meyveler yok edilene kadar ileri gol bölgelerinde ortaya çıkmaya devam eder.
+Battle_Map_Help_Statium_Settings_Desc2_001	Savunmasız gol bölgeleri, Pokémon'lara SP yenilemesi veya kalkan sağlamaz.
+Battle_Map_Help_Statium_Settings_Desc3_001	[Name:PokemonName Idx="1" ] rakibin gol bölgelerinden birine girdiğinde girdiği gol bölgesi savunmasız kalır.\n\n[Name:PokemonName Idx="2" ] alt ettiğinizde rakibin tüm gol bölgeleri savunmasız kalır.
+Battle_Map_Help_Statium_Settings_Desc4_001	Rakiplerden birinin gol bölgesine Aeos enerjisi bırakırsanız takımınız puan kazanır.
+Battle_Map_Help_Statium_Settings_Desc5_001	Alt gol bölgesi hariç tüm gol bölgelerinden kazanılabilecek puanlar sınırlıdır. Puan sınırına ulaşılan gol bölgesi yok olur. Gol bölgesi yok olduktan sonra puan kazanmak için sonraki gol bölgesine gidin.
+Battle_Map_Help_Statium_Settings_Desc6_001	Rakip takımın gol bölgelerinden biri savunmasızken takımınızın o gol bölgesindeki gol hızı büyük miktarda artar.
+Battle_Map_Help_Statium_Settings_Desc7_001	Maç başladıktan {0} dakika sonra takımların üslerinin yakınında birer süper sıçrama tahtası ortaya çıkar.
+Battle_Map_Help_Statium_Settings_Desc8_001	Yere indiğinde etrafınızdaki rakip Pokémon'lar fırlatılır.
+Battle_Map_Help_Statium_Settings_Desc9_001	Süper sıçrama düğmesine dokunup nereye ineceğinizi seçerek o konuma zıplayabilirsiniz.
+Battle_Map_Help_Statium_SubDesc1_001	Harita, biri üst biri alt olmak üzere iki yola ayrılmıştır. Hem sizin takımınızın hem rakip takımın gol bölgeleri bu yollarda bulunur. Bu yolların çevresinde ve haritanın ortasında çeşitli vahşi Pokémon'lar ortaya çıkar. Bu vahşi Pokémon'ları alt ederek Aeos enerjisi toplayabilirsiniz.
+Battle_Map_Help_Statium_SubTitle1_001	Harita
+Battle_Map_Help_Statium_SubTitle2_001	Harita Özellikleri
+Battle_Map_Help_Title_001	Maç Rehberi
+Battle_Map_Help_Title_NS_001	Harita Yardımı
+Map_Close_Countdown_DH_001	Harita {0} g {1} sa boyunca kullanılabilir
+Map_Close_Countdown_DH_002	Harita <color=#e6b643>{0} g {1} sa</color> boyunca kullanılabilir
+Map_Close_Countdown_HM_001	Map available for {0}h {1}m
+Map_Close_Countdown_HM_002	Harita <color=#e6b643>{0} sa {1} dk</color> boyunca kullanılabilir
+Map_Close_Countdown_MS_001	Map available for {0}m {1}s
+Map_Close_Countdown_MS_002	Harita <color=#e6b643>{0} dk {1} sn</color> boyunca kullanılabilir
+Map_Open_Countdown_DH_001	Map available in {0}d {1}h
+Map_Open_Countdown_DH_002	Harita <color=#e6b643>{0} g {1} sa</color> sonra kullanılabilir
+Map_Open_Countdown_HM_001	Map available in {0}h {1}m
+Map_Open_Countdown_HM_002	Harita <color=#e6b643>{0} sa {1} dk</color> sonra kullanılabilir
+Map_Open_Countdown_MS_001	Map available in {0}m {1}s
+Map_Open_Countdown_MS_002	Harita <color=#e6b643>{0} dk {1} sn</color> sonra kullanılabilir
+Battle_Map_Help_Statium_5228_001	Pokémon'lar maçlara takımlarının üssünde başlar. Üste Pokémon'unuz neredeyse anında SP yeniler ve nakavt edildikten sonra burada tekrar ortaya çıkar.

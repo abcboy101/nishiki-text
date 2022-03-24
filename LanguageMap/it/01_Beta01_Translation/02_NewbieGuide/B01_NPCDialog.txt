@@ -1,34 +1,27 @@
 Tutorial_NPCDialog_RoleName1_001	Erbie
 Tutorial_NPCDialog_RoleName2_001	Professoressa Phos
-Tutorial_NPCDialog_10000_1_001	Benvenut[Grm:Gen M="o" F="a" ] all'<color=#ff7c00>Isola di Heos</color>!\nIo sono <color=#ff7c00>Phos</color>, la direttrice dell'Istituto di Ricerca Heos.
 Tutorial_NPCDialog_10000_2_001	Il mio campo di ricerca è l'<color=#ff7c00>energia Heos</color>, un misterioso tipo di energia che si trova dappertutto qui sull'<color=#ff7c00>Isola di Heos</color>.
 Tutorial_NPCDialog_10000_3_001	Tu invece sei appena arrivat[Grm:Gen M="o" F="a" ], vero? Dall'aspetto si direbbe che sei [Grm:Gen M="un " F="un'" ]<color=#ff7c00>[Grm:Gen M="Allenatore" F="Allenatrice" ]</color>. Fammi indovinare... sei venut[Grm:Gen M="o" F="a" ] perché hai sentito parlare delle <color=#ff7c00>Lotte Unite</color>, o sbaglio?
 Tutorial_NPCDialog_10000_4_001	Le <color=#ff7c00>Lotte Unite</color> sono lotte Pokémon che si svolgono utilizzando l'energia Heos. Se vuoi prendere parte anche tu a queste lotte, dovrai innanzitutto impararne le regole. Ti spiego subito.
 Tutorial_NPCDialog_10000_5_001	Anzi, forse è meglio chiedere a <color=#ff7c00>Erbie</color>, uno dei nostri ricercatori. Ti spiegherà tutto lui.
-Tutorial_NPCDialog_10000_6_001	Lasci fare a me, Professoressa Phos! \nPiacere di conoscerti. Ti dirò tutto ciò che c'è da sapere sulle Lotte Unite!
 Tutorial_NPCDialog_11000_1_001	Eccoci al campo allenamento!\nIl posto ideale per imparare le basi delle Lotte Unite.
 Tutorial_NPCDialog_11000_2_001	Nelle <color=#ff7c00>Lotte Unite</color>, i Pokémon si affrontano in squadre! Chi vince e chi perde viene deciso in base al punteggio delle due squadre allo scadere del tempo.
 Tutorial_NPCDialog_11000_3_001	Come prima cosa prova a muoverti all'interno del campo.
-Tutorial_NPCDialog_11001_2_001	Se accumuli <color=#ff7c00>energia Heos</color> nella tua Unite Ball e la depositi nelle <color=#ff7c00>aree goal</color> avversarie, guadagnerai <color=#ff7c00>punti</color> per la tua squadra!
 Tutorial_NPCDialog_11001_5_001	Vedo che hai accumulato dell'energia Heos nella tua Unite Ball... È arrivato il momento di usarla per fare <color=#ff7c00>goal</color>!
 NPCDialog_Text_11003_1_001	<color=#ff7c00>Gooooal</color>! Ben fatto! Continua ad accumulare <color=#ff7c00>energia Heos</color> e aumenta il tuo <color=#ff7c00>punteggio</color>!
 Tutorial_NPCDialog_11004_1_001	Ohi ohi! Un [Name:PokemonName Idx="1" ] della squadra avversaria <color=#ff7c00>sta difendendo l'area goal</color>. Mandalo KO!
 Tutorial_NPCDialog_11005_1_001	Ottimo lavoro! Adesso andiamo allo <color=#ff7c00>stadio</color> e cimentiamoci in una lotta a squadre.
 Tutorial_NPCDialog_12000_1_001	Benvenut[Grm:Gen M="o" F="a" ] allo <color=#ff7c00>Stadio Mare</color>, una delle arene usate anche per le Lotte Unite vere e proprie! Quella viola è l'<color=#ff7c00>area alleata</color>, mentre quella arancione è l'<color=#ff7c00>area avversaria</color>.
-Tutorial_NPCDialog_12001_1_001	Questa è una delle <color=#ff7c00>aree goal avversarie</color>. Accumula più energia Heos possibile e rilasciala qui per fare <color=#ff7c00>goal</color>!
-Tutorial_NPCDialog_12002_1_001	Questa invece è una delle <color=#ff7c00>aree goal della tua squadra</color>. Qui puoi <color=#ff7c00>recuperare PS</color>, quindi tornaci se le cose si mettono male!
 Tutorial_NPCDialog_12003_1_001	Ma ora bando alle ciance: che la lotta abbia inizio! Non temere, io sarò qui per darti qualche dritta al momento giusto!
 NPCDialog_Text_12003_2_001	E ricorda: si aggiudica la <color=#ff7c00>vittoria</color> la squadra che <color=#ff7c00>alla fine della partita</color> avrà guadagnato <color=#ff7c00>più punti</color>! Buona fortuna!
 Tutorial_NPCDialog_12003_3_001	All'inizio della lotta, il tuo [Name:PokemonName Idx="1" ] sarà un <color=#ff7c00>[Name:PokemonName Idx="2" ] di L. 1</color>... Ma <color=#ff7c00>salendo di livello</color> durante la lotta, potrà <color=#ff7c00>evolversi</color>!
 Tutorial_NPCDialog_12003_4_001	La prima cosa da fare a inizio lotta è mandare KO i <color=#ff7c00>Pokémon selvatici</color> e accumulare energia Heos.
-Tutorial_NPCDialog_12004_1_001	Il tuo Pokémon ha pochi <color=#ff7c00>PS</color>! Entra in un'<color=#ff7c00>area goal della tua squadra</color> per recuperarli!
 Tutorial_NPCDialog_12005_1_001	Oh, sei entrat[Grm:Gen M="o" F="a" ] in un'<color=#ff7c00>area cambio marcia avversaria</color>! La tua velocità di movimento diminuisce nelle aree cambio marcia avversarie, mentre aumenta in quelle alleate. Tienilo a mente!
 NPCDialog_Text_12006_1_001	Allora, ti stai divertendo con le Lotte Unite?\nVedo che il tuo Pokémon si è <color=#ff7c00>evoluto</color> in [Name:PokemonName Idx="1" ]!
 Tutorial_NPCDialog_12006_2_001	Mandando KO Pokémon selvatici e Pokémon della squadra avversaria potrai guadagnare Punti Esperienza. Come hai visto, quando i tuoi Pokémon salgono di livello potrebbero <color=#ff7c00>evolversi</color>!
 Tutorial_NPCDialog_12006_3_001	Guadagna altri <color=#ff7c00>Punti Esperienza</color> e fai evolvere di nuovo il tuo Pokémon!
 Tutorial_NPCDialog_12007_1_001	Il tuo Pokémon può imparare una nuova mossa!
 Tutorial_NPCDialog_12007_2_001	Scegline <color=#ff7c00>una</color>.
-Tutorial_NPCDialog_12008_1_001	È apparso [Name:PokemonName Idx="1" ] nell'area centrale!
 NPCDialog_Text_12008_2_001	<color=#ff7c00>Mandando [Name:PokemonName Idx="1" ] KO</color> potrai segnare goal più facilmente, ma sconfiggerlo è difficile! <color=#ff7c00>Affrontalo assieme ai tuoi compagni di squadra</color>!
 Tutorial_NPCDialog_12009_1_001	Se <color=#ff7c00>subisci un attacco mentre stai cercando di segnare un goal</color>, l'azione verrà <color=#ff7c00>interrotta</color>.
 Tutorial_NPCDialog_20025_2_001	Allora, com'è andata? Hai imparato le regole delle Lotte Unite?
@@ -50,11 +43,8 @@ Tutorial_NPCDialog_20012_1_001	Qui puoi vedere il tuo livello [Grm:Gen M="Allena
 Tutorial_NPCDialog_20018_1_001	Vedo che hai ottenuto una <color=#ff7c00>Pozione</color>! Ti servirà per far recuperare istantaneamente un po' di PS al tuo Pokémon. Prova a usarla durante una lotta!
 Tutorial_NPCDialog_20014_1_001	È cominciata la <color=#ff7c00>Sfida primi passi</color>, fatta apposta per gli Allenatori appena approdati sull'Isola di Heos! Non perdertela, mi raccomando!
 Tutorial_NPCDialog_12006_4_001	Ah, ora che il tuo Pokémon è cresciuto può imparare una nuova <color=#ff7c00>mossa</color>... Seleziona pure quella che preferisci!
-Tutorial_NPCDialog_11008_2_001	Invece, se sarà il tuo Pokémon ad andare KO, parte della tua energia Heos potrà essere raccolta dagli altri Pokémon. Tienilo a mente quando lotti contro gli avversari!
 Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ] è <color=#ff7c00>salito di livello</color>! Adesso può imparare una <color=#ff7c00>nuova mossa</color>.
 NPCDialog_Text_11007_1_001	Caricando l'<color=#ff7c00>indicatore Unite</color> al <color=#ff7c00>100%</color> potrai sferrare delle mosse potentissime note come <color=#ff7c00>mosse Unite</color>!
-NPCDialog_Text_11008_1_001	Quando un Pokémon della squadra avversaria va KO, parte della sua <color=#ff7c00>energia Heos</color> potrebbe cadere <color=#ff7c00>per terra</color>. Se la vedi, non dimenticarti di raccoglierla!
-NPCDialog_Text_12014_1_001	Se il tuo Pokémon va <color=#ff7c00>KO</color>, <color=#ff7c00>lascia cadere un po' dell'energia che aveva raccolto</color>. Ma niente paura! <color=#ff7c00>Comincerà subito a recuperare le forze</color> e non appena avrà fatto il pieno di PS tornerà alla base e sarà pronto a lanciarsi di nuovo nella lotta!
 Tutorial_NPCDialog_20008_1_001	Qui puoi controllare i tuoi <color=#ff7c00>strumenti lotta</color>.\nHai già provato a utilizzarne uno?
 NPCDialog_Text_20008_2_001	Se usati strategicamente, gli <color=#ff7c00>strumenti lotta</color> possono darti un <color=#ff7c00>gran vantaggio</color> nella lotta!
 Tutorial_NPCDialog_20008_3_001	Ci sono tanti strumenti lotta con effetti diversi. Se ne ottieni uno, la cosa migliore da fare è provare a utilizzarlo direttamente sul campo!
@@ -70,8 +60,6 @@ Tutorial_NPCDialog_30021_3_001	Tuttavia, per effettuare questo potenziamento ser
 Tutorial_NPCDialog_30011_1_001	Hai già provato ad assegnare uno strumento a un Pokémon?\nAssegnando uno <color=#ff7c00>strumento</color> a un Pokémon, potrai aumentare le sue <color=#ff7c00>statistiche</color> durante la lotta.
 NPCDialog_Text_12001_3_001	Se <color=#ff7c00>più compagni di squadra</color> sono nella stessa area goal, ci vorrà <color=#ff7c00>meno tempo per segnare</color>!
 Tutorial_NPCDialog_20015_1_001	Qui potrai rinfrescarti la memoria con i tutorial di base e affrontare i tutorial per giocatori di livello intermedio. Dagli un'occhiata quando ti sentirai più a tuo agio con le regole della lotta!
-Tutorial_NPCDialog_12000_3_001	Questo stadio è diviso in due percorsi, <color=#ff7c00>superiore e inferiore</color>... E lungo i percorsi ci sono le <color=#ff7c00>aree goal</color> delle rispettive squadre.
-Tutorial_NPCDialog_12000_4_001	Depositando l'energia Heos nelle <color=#ff7c00>aree goal avversarie</color> potrai fare <color=#ff7c00>punti</color>!
 Tutorial_NPCDialog_13001_1_001	Benvenut[Grm:Gen M="o" F="a" ]!\nAllora, come va con le Lotte Unite? Ci stai prendendo la mano?
 Tutorial_NPCDialog_13001_2_001	Qui potrai imparare come <color=#ff7c00>prendere la mira</color> e come <color=#ff7c00>annullare le mosse</color>!
 NPCDialog_Text_13001-3_001	In questo tutorial ti allenerai in compagnia di [Name:PokemonName Idx="1" ]!
@@ -80,9 +68,6 @@ NPCDialog_Text_13003-1_##	Facendo <color=#ff7c00>scorrere il dito sull'icona del
 NPCDialog_Text_13003-2_001	Regola la direzione di [Name:SkillName Idx="1" ] e manda KO <color=#ff7c00>[Name:PokemonName Idx="2" ]</color>!
 Tutorial_NPCDialog_13004_1_001	Facendo scorrere il dito fino alla <color=#ff7c00>croce</color> in alto a destra, la mossa verrà annullata.
 Tutorial_NPCDialog_13004_2_001	Prova ad <color=#ff7c00>annullare</color> [Name:SkillName Idx="1" ]!
-NPCDialog_Text_13005_1_001	<color=#ff7c00>Premi</color> <emoji=6> per <color=#ff7c00>prendere di mira automaticamente i Pokémon</color> e sferrare una mossa.
-NPCDialog_Text_13006-1_##	<color=#ff7c00>Usa</color> <emoji=13> <color=#ff7c00>mentre tieni premuto</color> <emoji=6> per scegliere la direzione della mossa!
-NPCDialog_Text_13007-1_##	Per annullare una mossa, <color=#ff7c00>premi</color> <emoji=2> mentre <color=#ff7c00>tieni premuto</color> <emoji=6>! Facile, no?
 Tutorial_NPCDialog_20021_3_001	Tanto per cominciare andiamo all'<color=#ff7c00>Associazione Lotta Unite</color>!
 NPCDialog_Text_20022-2_##	Puoi scambiare le tue gemme Heos o le tue monete Heos con le <color=#ff7c00>licenze Unite</color>. Se c'è un Pokémon che ti interessa, prova a ottenere la sua licenza!
 NPCDialog_Text_20024-1_##	Qui puoi ottenere varie <color=#ff7c00>licenze Unite</color> scambiandole con <color=#ff7c00>monete Heos</color> o <color=#ff7c00>gemme Heos</color>.

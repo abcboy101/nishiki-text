@@ -13,5 +13,5 @@ HeldItem_EffectDesc_Eos5_SP_001	Erzielt der Träger einen Treffer, steigt sein S
 HeldItem_EffectDesc_Leftovers_001	Stellt pro Sekunde {@SkillEffect1Para2%} der maximalen KP des Trägers wieder her, wenn dieser gerade nicht kämpft.
 HeldItem_Desc_ExpShare_001	Verfügt der Träger über die geringsten Erfahrungspunkte im Team, erhält er pro Sekunde zusätzlich {@SkillEffect1Para2} EP. Außerdem erhalten Verbündete, die in seiner Nähe ein wildes Pokémon besiegen, etwas mehr EP.
 HeldItem_EffectDesc_AssaultVest_001	Gewährt dem Träger einen Schild in Höhe von {@SkillEffect1Para5%} seiner maximalen KP, der ihn vor Spezial-Angriffs-Schaden schützt, wenn dieser gerade nicht kämpft.
-HeldItem_EffectDesc_RockyHelmet_001	Erleidet der Träger einen bestimmten Schadenswert, fügt er allen gegnerischen Pokémon im Umkreis Schaden in Höhe von {@SkillEffect1Para5%} seiner maximalen KP zu.
+HeldItem_EffectDesc_RockyHelmet_001	Erleidet der Träger einen bestimmten Schadenswert, fügt er allen gegnerischen Pokémon im Umkreis Schaden in Höhe von {@SkillEffect1Para5%} ihrer maximalen KP zu.
 HeldItem_EffectDesc_ShellBell_001	Stellt mindestens {@SkillEffect1Para2} KP des Trägers wieder her, wenn eine seiner Attacken trifft. Je höher der Spezial-Angriff des Trägers ist, desto mehr KP werden wiederhergestellt.

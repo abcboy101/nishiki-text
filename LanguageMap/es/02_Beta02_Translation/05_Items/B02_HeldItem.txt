@@ -32,8 +32,8 @@ HeldItem_ItemDesc_6386_001	Aumenta temporalmente el Ataque al recibir daño. Cua
 HeldItem_ItemDesc_Upgrade_6384_001	Tras usar un movimiento, aumenta el daño infligido con el siguiente ataque básico en {@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque del usuario, más lo incrementará. Si la lleva un Pokémon experto en combates cuerpo a cuerpo, también reduce temporalmente la velocidad de desplazamiento de los Pokémon rivales al infligir el daño adicional.
 HeldItem_ItemDesc_Upgrade_6385_001	Aumenta el daño infligido con movimientos en {@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque Especial, más lo incrementará.
 HeldItem_ItemDesc_Upgrade_6386_001	Aumenta temporalmente el Ataque un {@SkillEffect1Para2%} o más al recibir daño. Cuantas más veces se reciba daño, más se incrementará el Ataque.
-HeldItem_BuffDesc_6384_001	Garra afilada:\nDaño del siguiente ataque básico[Grm:nbsp ]↑
-HeldItem_BuffDesc_6386_001	Seguro Debilidad:\nAtaque[Grm:nbsp ]↑
+HeldItem_BuffDesc_6384_001	Garra afilada: Daño del siguiente ataque básico[Grm:nbsp ]↑
+HeldItem_BuffDesc_6386_001	Seguro Debilidad: Ataque[Grm:nbsp ]↑
 HeldItem_Upgrade_Compare_Details_001	Nivel actual: {0}\nNivel tras usar este objeto: {1}
 HeldItem_Upgrade_Confirm_Tips_6439_001	¿Quieres mejorar este objeto equipado al Nv.[Grm:nbsp ]{0}?\nRecibirás un reembolso de {1} ficha[Grm:Qty P="s" Idx="1" ] potenciadora[Grm:Qty P="s" Idx="1" ].
 HeldItem_Upgrade_Confirm_Tips_6440_001	Este objeto es muy valioso. ¡Piensa bien cómo usarlo!

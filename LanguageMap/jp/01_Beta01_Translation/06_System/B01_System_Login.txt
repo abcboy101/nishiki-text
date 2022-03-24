@@ -3,7 +3,7 @@ Login_ConnectDir_NetworkError_ReConnect	再接続しています…
 Login_ConnectGameSever_NetworkError	サーバーの接続に失敗しました。\n時間を置いてもう一度お試しください。
 Login_ConnectGameSever_NetworkError_ReConnect	サーバーに再接続しています…
 Login_Global_CombineDataBeginGame	すでにトレーナー情報が存在するアカウントです。このアカウントでゲームを続けますか？
-Login_Global_CreateDataBeginGame	新しくセーブデータを作成してゲームを始めますか？
+Login_Global_CreateDataBeginGame	新しくセーブデータを作成して\nゲームを始めますか？
 Login_Global_LoginRoleInfo	トレーナー名：{0} トレーナーレベル：{1}
 Login_Global_NoCombinePtcsData	引き継げるセーブデータがありません。
 Login_Global_RelevanceDesc	対象のプラットフォームで『Pokémon[Grm:nbsp ]UNITE』をプレイしたことがあり、アカウント連携済みの場合、\nそのプラットフォームのアカウントでゲームにログインし、データの続きから遊ぶことができます。

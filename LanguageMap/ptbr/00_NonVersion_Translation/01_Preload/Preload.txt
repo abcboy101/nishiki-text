@@ -1,0 +1,63 @@
+ConnGame_Content	<color=#141e26>A batalha terminou.</color>
+Payfailed_Title_001	Erro
+LobbyReconnecting	Conectando-se ao servidor...
+ServerupdateErrorTips_content	A atualização do jogo falhou. Reinicie o aplicativo e tente outra vez.
+ConnectRelayFailed_Context	Erro de rede. A conexão com o servidor foi perdida.
+ConnectRelayFailed_Retry	Reconectar
+ConnectRelayFailed_Title	Erro de rede
+VERSION_UPDATE_CHECK_RES_MAP	Verificando dados...
+VERSION_UPDATE_CHECK_RES_VER	Verificando a versão do jogo...
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Baixando o pacote de instalação... Tamanho: {0}/{1}[Grm:nbsp ]MB\nVelocidade: {2}/s
+VERSION_UPDATE_DOWNLOAD_MERGE	Verificando pacote de instalação...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Baixando dados de atualização... Tamanho: {0}[Grm:nbsp ]MB\nVelocidade: {1}/s
+VERSION_UPDATE_DO_EXTRACTION	Preparando para iniciar o jogo...
+VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Erro de rede. Verifique sua conexão com a internet e tente outra vez.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
+Login_Skip_Text_001	Pular
+VERSION_UPDATE_NOTICE_SURE_UPDATE	Uma atualização está disponível.
+Version_Update_Button_001	Atualizar
+VERSION_UPDATE_NOTICE_TITLE	Notificação de atualização
+VERSION_UPDATE_NOTICE_WIFI_TIPS	É recomendável atualizar via Wi-Fi.
+VERSION_UPDATE_START_CHECK_RES_UPDATE	Verificando dados de atualização...
+VERSION_UPDATE_START_ENTER_GAME	Iniciando sessão...
+Message_Title	Notificação
+Ui_Common_KBFormat	{0}[Grm:nbsp ]KB
+Ui_Common_MBFormat	{0}[Grm:nbsp ]MB
+Ui_Common_PercentFormat	{0}[Grm:nbsp ]%
+Operation_Activity_Notice_001	Confirmar
+BattleSettings_Quitgame_001	Abandonar
+Operation_System_Retry_001	Tentar de novo
+Common_Quit_Text_001	Fechar
+Exception_MessageOk	OK
+Exception_MessageCancel	Não mostrar de novo.
+Exception_MessageTitle	重大错误
+Operation_System_Confirm_001	Selecionar
+Login_BtnReplay_001	Replay
+Login_Global_Nologin_Text_001	Não iniciar sessão agora
+CG_Skip_Tip_NS_001	Aperte qualquer botão para pular.
+CG_Skip_Tip_001	Toque na tela para pular.
+Text_Num_Dot	,
+System_Loading_Error_4962_001	Pacote de instalação incompleto. Desinstale o aplicativo e baixe-o novamente na Google Play Store.
+System_Tips_MicroAccess_001	Você precisa conceder acesso ao microfone do seu dispositivo para usar o bate-papo por voz.
+System_Tips_PhotoAccess_001	Você precisa conceder permissão para acesso às fotos no seu dispositivo.
+System_Tips_PrivacySettings_001	Permita o rastreamento nas configurações de privacidade do seu dispositivo.
+Version_Update_Tips1_Desc_001	Espaço de armazenamento insuficiente para atualizar. Libere espaço de armazenamento no seu dispositivo e tente outra vez.
+Version_Update_Tips1_Title_001	Espaço no dispositivo insuficiente
+Login_GameError_Tips_001	Ocorreu um erro ao iniciar a sessão. Reinicie o jogo.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Erro de rede. Verifique sua conexão com a internet e tente outra vez ou jogue no modo off-line.
+Offline_Tips_SinglePlayerMode_001	Modo Off-line
+System_Confirm_Common_001	OK
+fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_en_Bold
+Global_AgeRequirPage_NS_MenuQuitText	Sair do jogo
+System_Download_Tips_5187_001	É necessário baixar uma atualização de {0}[Grm:nbsp ]MB. Baixar agora?\nObs: você não está conectado ao Wi-Fi. É recomendada uma conexão de Wi-Fi para fazer downloads.
+Operation_System_Cancel_001	Cancelar
+Login_ServerNoOpen_Tips_001	O servidor ainda não abriu. Aguarde a notificação de abertura.
+Login_ServerNoOpen_Tips_002	ervidor está em manutenção. Aguarde até receber uma notificação sobre o fim da manutenção.
+Text_DmgNum_Split	,
+Text_Num_Split	,
+Common_AnyToContinue_NS_001	Press any button to continue
+System_Return_Tips_SPOnly_7056_001	O botão Voltar não pode ser usado nesta tela.
+System_Return_Tips_6337_001	Tocar novamente encerrará o jogo.
+Common_AnyToClose_001	Toque na tela para fechar.
+Settlement_Common_Button_Continue_001	Próximo

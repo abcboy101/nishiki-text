@@ -149,7 +149,7 @@ BattlePass_Title_001	Battle Pass
 NS_SaveAndQuit	Save and Exit Settings
 MATCHROOM_ROOM_KICKED_OUT	You were removed from the lobby.
 NS_SkillEnterEditMode	Change Moveset
-FriendSys_LastOnlineDayAgo	Online {0} [Grm:Qty S="day" P="days" ] ago
+FriendSys_LastOnlineDayAgo	Online {0} or more days ago
 TalentGrowth_ReplaceLearning_BtnText1_1	Lv. <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	I’ll go to the central area!
 Lobby_BattleExitAbnormallyTitle_Normal	Match did not end properly.
@@ -322,7 +322,6 @@ Shop_Price	Cost
 Tutorial_Newbie_RewardHero_Congrats_001	Received!
 FriendSys_InBatting	In Match
 Training_GM_Invincible_001	Invincible
-Settlement_Common_Button_Continue_001	Next
 PokemonBox_Follow_Text_001	Favorite
 PokemoBox_SetFollowSucess	Favorite Pokémon updated.
 Setting_LanguageChange	Change
@@ -432,7 +431,6 @@ InBattle_RetryReCon	Failed to reconnect.
 BattleSettings_Control_CancelMode_CancelSkill	Cancel
 RoleCreate_NameLabel	Trainer: 
 FriendSys_SendFinish	Request Sent
-RankInfoWgt_ScoreReason3	Rank Decrease Prevention: −{0}
 RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
 BattleSettings_Control_Controller_Adjust	Adjust
 Settlement_Time_Min	{0}:{1}
@@ -453,8 +451,7 @@ Settlement_ReportPage_Result_Pending_Tips_001	Your report has been received. Tha
 Settlement_ReportPage_ResultText_001	Report Result: 
 Settlement_ReportPage_Result_Text_Pending_001	Confirming
 Settlement_ReportPage_Result_Title_001	Report Result
-BattlePass_Free	Free
-Common_AnyToClose_001	Tap the screen to close.
+BattlePass_Free	No cost
 NewbieChallengeMain_MissionCompleted_GetBtn_001	Claim
 Lobby_SearchRoom_Content	Enter Lobby ID
 Login_PressText_001	Press
@@ -562,7 +559,6 @@ Tutorial_TRAININGCAMP_SELECT_OTHER_001	Select
 Buttom_Report_001	Report
 NewbieDialogPage_SelectHero_002	Are you sure you wish to select {0}?
 Tutorial_NPCDialog_10002_1_001	All right, let’s try a <color=#ff7c00>5-on-5</color> Unite Battle with some <color=#ff7c00>other Trainers</color>! Your Pokémon will be <color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
-Tutorial_NPCDialog_10001_1_001	Let’s go ahead and have a little practice with the research institute’s [Name:PokemonName Idx="1" ].
 BattleGMNpcInfo_Title_Effect	Data
 BattleGMNpcInfo_Title_Prop	Stats
 BattlePass_BuyPassTip	Battle pass points that exceed the maximum limit will not be reflected. Are you sure you want to proceed?
@@ -875,8 +871,8 @@ BattleSettings_Control_Aim_Aids_Title	Aim Assist Settings
 Newbie_TitleDesc1	0
 Activity_Task_Offline	Loading events...
 Chat_Ask_Clear_Friend_History	Clear chat history?
-Chat_Block_Prompt_Text_001	Block {0}?
-Chat_Cancel_Block_Prompt_Text	Unblock {0}?
+Chat_Block_Prompt_Text_001	Mute {0}?
+Chat_Cancel_Block_Prompt_Text	Unmute {0}?
 Chat_Clear_Friend_History	Clear chat history
 Chat_NS_Menu_LookUp_Friend_Info	Player Info
 Chat_NS_Menu_Private	Private Chat
@@ -936,8 +932,6 @@ RoleCreate_RealInfo	Do not use your real name or anything that may reveal your i
 Settlement_Damage	Dmg. Dealt
 Settlement_Hurt	Dmg. Taken
 RankMatch_SeasonAward_TitleText_001	Season {0} Rewards
-Text_DmgNum_Split	,
-Text_Num_Split	,
 Operation_System_LookUp_001	View
 Chat_Covention_Title	Chat Terms of Use
 Chat_Covention_Content	By using this game you agree to our Terms of Use and Code of Conduct, which include a list of Prohibited Actions to help keep users safe. These rules are also enforced by automated means and, in some instances, human moderators. By using the voice and text chat functions, you agree and consent to both automated and human review and enforcement over chat activity. If you do not agree, please opt out below. If you opt out, you will not be able to access the text and voice chat features. You also can disable/enable the chat features through your Game Settings.

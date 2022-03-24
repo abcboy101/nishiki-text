@@ -36,6 +36,7 @@ OpsEvent_SubTitle_5889_001	Special Gift
 OpsEvent_TaskDesc_5678_001	Win {0} [Grm:Qty S="battle" P="battles" ] by {1} [Grm:Qty S="point" P="points" Idx="1" ] or more
 OpsEvent_TaskDesc_5679_001	Win {0} [Grm:Qty S="battle" P="battles" ] with different Pokémon
 OpsEvent_TaskDesc_5680_001	Participate in {0} standard [Grm:Qty S="battle" P="battles" ] with Pokémon of different roles
+OpsEvent_TaskDesc_5681_001	Score a total of {0} [Grm:Qty S="goal" P="goals" ] with {1} or more ally Pokémon in the same goal zone
 OpsEvent_TaskDesc_5682_001	Use a Unite Move {0} [Grm:Qty S="time" P="times" ]
 OpsEvent_TaskDesc_5683_001	Invite a friend to form a team {0} [Grm:Qty S="time" P="times" ]
 OpsEvent_TaskDesc_5684_001	Use quick chat {0} [Grm:Qty S="time" P="times" ] in the lobby
@@ -75,6 +76,7 @@ OpsEvents_ItemDesc_6259_001	Propels the user forward into a dash, shoving any op
 OpsEvents_Item_Skill_Effect_6261_001	Melting Speed Increased
 OpsEvents_ItemName_6262_001	Present
 OpsEvents_ItemName_6263_001	Big Present
+Banner_Title_5665_001	Armor Style: [Name:PokemonName Idx="1" ]
 OpsEvents_Title_6216_001	Total Score Challenge
 OpsEvents_Title_6218_001	Special Gift
 OpsEvents_Title_6219_001	Daily Collection Missions
@@ -94,6 +96,12 @@ AvatarSuit_Name_6489_001	Suit Set: Innerwear
 AvatarSuit_Name_6490_001	Suit Set: Bottoms
 AvatarSuit_Name_6491_001	Suit Set: Accessory
 AvatarSuit_Name_6492_001	Suit Set: Shoes
+AvatarSuit_Name_6493_001	Punk Set
+AvatarSuit_Name_6494_001	Punk Set: Headwear
+AvatarSuit_Name_6495_001	Punk Set: Innerwear
+AvatarSuit_Name_6496_001	Punk Set: Bottoms
+AvatarSuit_Name_6497_001	Punk Set: Socks
+AvatarSuit_Name_6498_001	Punk Set: Shoes
 AvatarSuit_Name_6499_001	Rock Set
 AvatarSuit_Name_6500_001	Rock Set: Innerwear
 AvatarSuit_Name_6501_001	Rock Set: Bottoms

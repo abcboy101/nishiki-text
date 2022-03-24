@@ -1,0 +1,58 @@
+BattleSetting_MapPosition_BottomRight	Parte inferior direita da tela (recomendado para controles de toque)
+BattleSetting_MapPosition_TopLeft	Parte superior esquerda da tela (padrão)
+BattleSettings_CombinationKeyLearnSkill	Combinação de botões
+BattleSettings_Control_HoldScore	Controles de pontuação
+BattleSettings_Control_MapPosition	Posição do minimapa
+BattleSettings_Control_SkillLearnMode	Controles de aprendizagem de movimento
+BattleSettings_HoldScoreOn	Botão pressionado
+BattleSettings_QuitObserve	Parar de assistir
+BattleSettings_SingleKeyLearnSkill	Botão único
+BattleSettings_System_OutlineInCameraBoundary	Destacar contornos para Pokémon oponentes nas bordas da tela
+Battle_ManagedAI	Confirmar
+Battle_ManagedAI_Context	Um companheiro de equipe deixou a batalha. Quer que o Pokémon dele seja controlado por IA?
+Battle_ManagedAI_No	Fique na base.
+Battle_ManagedAI_Yes	Lute comigo!
+Switch_Battle_MiniMap_PackUpMap	Ocultar minimapa
+Switch_Battle_MiniMap_SendSignal	Enviar bate-papo rápido
+Switch_Battle_ScreenTouch_ReviewArea	Ver mapa
+Switch_Battle_ScreenTouch_Tips	Mova <emoji=13> para ver o mapa
+MatchRoom_MapTime_LimitedTips	{0:D4}-{1:D2}-{2:D2} {3:D2}:{4:D2}:{5:D2} – {6:D4}-{7:D2}-{8:D2} {9:D2}:{10:D2}:{11:D2}
+MatchRoom_MapTime_TimeTick	{0:D2}:{1:D2}
+MatchRoom_RankAwardPage_ColorProcess	<color=#ffffff>{0}/{1}</color>
+MatchRoom_RankAwardPage_TaskCondDesc_Color	<color=#ffffff>{0}</color> {1}
+MatchRoom_RankAwardPage_TaskCondDesc_Normal	{0} {1}
+MatchRoom_RankInfoWidget_MasterScore	X{0}
+MatchRoom_RankLevelsWidget_StageNameSPZero	0 - {0}
+MatchRoom_RankLevelsWidget_NameText	<color=#FFFFFF>{0}</color>
+MATCHROOM_ROOM_SELF_COLOR	<color=#FFFF00>{0}</color>
+NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
+Settlement_BattleReview	Revisar a batalha
+Settlement_BattleReview_ChangData_Enemy	Equipe oponente
+Settlement_BattleReview_ChangData_Friendly	Equipe aliada
+BackToRoom_CreditNotEnough_Member	Pontos de fair-play insuficientes. Não é possível retornar ao lobby.
+BackToRoom_CreditNotEnough_Teamleader	Não é possível retornar ao lobby porque o jogador que o criou não possui pontos de fair-play suficientes. Retorne ao menu principal.
+InBattle_FPSInfo	FPS: {0}
+InBattle_KOReviewWidget_DamagePercentage	({0}%)
+MATCHROOM_ROOM_RANK_RACE_Tips2	Não é possível iniciar o pareamento com quatro jogadores na equipe.
+Settlement_AllExp	Total
+Settlement_BattleReview_CheckScorePoint_Close	Fechar
+Settlement_BattleReview_CheckScorePoint_Member	Exibir detalhes de pontuação
+Settlement_BattleReview_DoublePointTips	Reta final
+BattleSettings_Help_jtpy_text3	A câmera segue automaticamente o movimento\ne amplia o campo de visão em sua direção.
+BattleSettings_Help_sdtx_text1	Exibe ícones de Pokémon oponentes próximos.\n<color=#ffed2a>Toque</color> no ícone de um Pokémon para atacá-lo.
+InBattle_WildPokemon_Plural	Pokémon selvagens
+InBattle_WildPokemon_Singular	Pokémon selvagem
+BattleSettings_SlideLeft	Esquerda
+BattleSettings_SliderRight	Direita
+Lobby_Arena_Short	Padrão
+Lobby_Rank_Short	Ranqueada
+Lobby_PlayGround_Short	Rápida
+Common_Assists_001	Assistência
+BATTLE_SWITCH_KEYMAP_22	Ver detalhes
+MatchRoom_MapTime_LimitedTips1	{0:D2}:{1:D2}:{2:D2} – {3:D2}:{4:D2}:{5:D2}
+BattleSettings_Control_IndicatorFollowTarget	A mira do movimento segue alvos próximos
+BattleSettings_Control_IndicatorFollowJoystick	A mira do movimento segue a direção de locomoção
+Hint_Info_Context-1_##	{0}+ Bônus de pontuação: +{1}
+Match_Success_Confirm_Button_002	Pronto
+FriendSys_JoinRomDesc	Vamos batalhar juntos!\nMe coloque na sua equipe!
+Battle_Invite_Limit_Tips_001	Você precisa esperar pelo menos {0} [Grm:Qty S="segundo" P="segundos" ] antes de convidar o mesmo Treinador de novo.

@@ -36,6 +36,7 @@ OpsEvent_SubTitle_5889_001	Regali speciali
 OpsEvent_TaskDesc_5678_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un vantaggio di almeno {1} punt[Grm:Qty S="o" P="i" Idx="1" ].
 OpsEvent_TaskDesc_5679_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con Pokémon differenti.
 OpsEvent_TaskDesc_5680_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] standard con Pokémon di ruoli differenti.
+OpsEvent_TaskDesc_5681_001	Segna un totale di {0} goal con almeno {1} altr[Grm:Qty S="o" P="i" Idx="1" ] Pokémon alleat[Grm:Qty S="o" P="i" Idx="1" ] nella stessa area goal.
 OpsEvent_TaskDesc_5682_001	Usa le mosse Unite {0} volt[Grm:Qty S="a" P="e" ].
 OpsEvent_TaskDesc_5683_001	Invita un amico a formare una squadra {0} volt[Grm:Qty S="a" P="e" ].
 OpsEvent_TaskDesc_5684_001	Usa la chat veloce nella lobby {0} volt[Grm:Qty S="a" P="e" ].
@@ -55,7 +56,7 @@ OpsEvent_Item_SkillDesc_6106_001	Crea all'istante un'area speciale attorno a chi
 EventCenter_Label_6037_001	Prestiti licenze a volontà!
 EventCenter_Title_6036_001	Lotta senza tregua!
 EventCenter_Title_6037_001	Insieme, Unite!
-NewbieGift_TitleDesc_001	Le ricompense vengono aggiornate ogni giorno alle ore {0}. Effettua l'accesso per riceverle!
+NewbieGift_TitleDesc_001	Le ricompense sono aggiornate ogni giorno alle ore {0}. Accedi per riceverle!
 EventCenter_Finish_Btn_001	Vai
 EventCenter_Event_Status_Closed_001	Da sbloccare
 EventCenter_EventDesc_6039_001	Completa le missioni, raccogli le lucine e illumina l'albero!\nTi aspettano delle ricompense speciali. Prova a raccogliere più lucine che puoi!
@@ -75,6 +76,7 @@ OpsEvents_ItemDesc_6259_001	Permette di sfruttare il vento a favore per effettua
 OpsEvents_Item_Skill_Effect_6261_001	Velocità di scioglimento[Grm:nbsp ]↑
 OpsEvents_ItemName_6262_001	Regalo
 OpsEvents_ItemName_6263_001	Regalone
+Banner_Title_5665_001	Stile armatura ([Name:PokemonName Idx="1" ])
 OpsEvents_Title_6216_001	Sfida punteggio totale
 OpsEvents_Title_6218_001	Regali speciali
 OpsEvents_Title_6219_001	Missioni di raccolta giornaliere
@@ -94,6 +96,12 @@ AvatarSuit_Name_6489_001	Set elegante: parte superiore
 AvatarSuit_Name_6490_001	Set elegante: parte inferiore
 AvatarSuit_Name_6491_001	Set elegante: accessorio
 AvatarSuit_Name_6492_001	Set elegante: scarpe
+AvatarSuit_Name_6493_001	Set punk
+AvatarSuit_Name_6494_001	Set punk: accessorio capelli
+AvatarSuit_Name_6495_001	Set punk: parte superiore
+AvatarSuit_Name_6496_001	Set punk: parte inferiore
+AvatarSuit_Name_6497_001	Set punk: calzini
+AvatarSuit_Name_6498_001	Set punk: scarpe
 AvatarSuit_Name_6499_001	Set rock
 AvatarSuit_Name_6500_001	Set rock: parte superiore
 AvatarSuit_Name_6501_001	Set rock: parte inferiore

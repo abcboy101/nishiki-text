@@ -13,5 +13,5 @@ HeldItem_EffectDesc_Eos5_SP_001	Aumentan el Ataque Especial en {@SkillEffect1Par
 HeldItem_EffectDesc_Leftovers_001	Restablecen un {@SkillEffect1Para2%} de los PS máximos por segundo al no estar en combate.
 HeldItem_Desc_ExpShare_001	Si se tiene la experiencia más baja del equipo, proporciona {@SkillEffect1Para2} puntos de experiencia extra por segundo. También aporta algo de experiencia extra a los aliados cercanos que derroten Pokémon salvajes.
 HeldItem_EffectDesc_AssaultVest_001	Al no estar en combate, otorga un escudo contra Ataques Especiales equivalente al {@SkillEffect1Para5%} de los PS máximos.
-HeldItem_EffectDesc_RockyHelmet_001	Inflige a los Pokémon rivales cercanos un daño equivalente al {@SkillEffect1Para5%} de sus PS máximos cuando se recibe cierta cantidad de daño.
+HeldItem_EffectDesc_RockyHelmet_001	Inflige a los Pokémon rivales cercanos un daño equivalente al {@SkillEffect1Para5%} de los PS máximos de cada uno cuando se recibe cierta cantidad de daño.
 HeldItem_EffectDesc_ShellBell_001	Restablece un mínimo de {@SkillEffect1Para2} PS al acertar con un movimiento. Cuanto mayor sea el Ataque Especial, más PS restablecerá.

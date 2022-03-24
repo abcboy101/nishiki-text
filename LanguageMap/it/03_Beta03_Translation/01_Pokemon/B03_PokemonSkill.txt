@@ -9,6 +9,15 @@ Pkm_SkillName_Dragonite_5536_001	Oltraggio
 Pkm_SkillName_Dragonite_5537_001	Oltraggio[Grm:nbsp ]+
 Pkm_SkillName_Dragonite_5538_001	Pelledura
 Pkm_SkillName_Dragonite_5539_001	Multisquame
+Pkm_SkillName_Hoopa_5309_001	Spettrotuffo
+Pkm_SkillName_Hoopa_5310_001	Forodimensionale
+Pkm_SkillName_Hoopa_5311_001	Raggiro
+Pkm_SkillName_Hoopa_5312_001	Urtodimensionale
+Pkm_SkillName_Hoopa_5313_001	Psicoraggio
+Pkm_SkillName_Hoopa_5314_001	Prestigiatore
+Pkm_SkillName_Hoopa_5609_001	Spettrotuffo[Grm:nbsp ]+
+Pkm_SkillName_Hoopa_5611_001	Forodimensionale[Grm:nbsp ]+
+Pkm_SkillName_Hoopa_5612_001	Raggiro[Grm:nbsp ]+
 Pkm_SkillName_6598_001	Regalità
 Pkm_SkillDesc_6599_001	Se il Pokémon viene ostacolato, la durata dell'effetto è ridotta.
 Pkm_SkillDesc_6600_001	Quando il Pokémon viene ostacolato, la durata dell'effetto è ridotta. La quarta volta che si utilizza una mossa (che non sia una mossa Unite) o un attacco potenziato, questo ha effetti aggiuntivi.
@@ -26,7 +35,6 @@ Pkm_SkillDesc_6613_001	Il Pokémon sferra tre calci rotanti consecutivi nella di
 Pkm_SkillDesc_6615_001	Il Pokémon spicca un gran salto e attacca gli avversari con un calcio. Se la mossa va a segno, infligge danni agli avversari e li rende incapaci di agire per un po'.\n\nEffetto Regalità: il Pokémon recupera PS se la mossa va a segno.
 Pkm_SkillDesc_6617_001	Il Pokémon si muove nella direzione indicata roteando su se stesso e infliggendo danni agli avversari lungo il tragitto. Se la mossa va a segno, aumenta per un po' la propria velocità di movimento.
 Pkm_SkillDesc_6618_001	Il Pokémon sferra un calcio volante nella direzione indicata. Se va a segno, infligge danni agli avversari e ne riduce per un po' l'Attacco. Gli avversari che vengono a contatto con la scia lasciata dal calcio subiscono danni e la loro velocità di movimento diminuisce per un po'.\n\nEffetto Regalità: il Pokémon è protetto da uno scudo quando sferra questa mossa.
-Pkm_SkillDesc_6620_001	Il Pokémon effettua una scivolata nella direzione indicata, infliggendo danni agli avversari lungo il tragitto e riducendone per un po' la velocità di movimento. Dopodiché il Pokémon sferra un attacco nella direzione opposta, infliggendo danni agli avversari e respingendoli.\n\nEffetto Regalità: il Pokémon è protetto da uno scudo quando sferra questa mossa.
 Pkm_SkillDesc_6614_001	Potenziata: aumenta i danni inflitti.
 Pkm_SkillDesc_6622_001	Il Pokémon si scaglia su un Pokémon della squadra avversaria, sollevandolo in aria con un potente calcio e infliggendogli danni con una raffica di calci aerei. Inoltre, recupera PS quando atterra alla fine della raffica.\nMentre si trovano in aria, [Name:PokemonName Idx="1" ] e l'avversario colpito sono immuni dagli effetti delle altre mosse.
 Pkm_SkillDesc_6623_001	Effetto Triplo Axel: i danni inflitti e la velocità degli attacchi base aumentano.
@@ -35,9 +43,8 @@ Pkm_SkillDes_6_MrMime_002	Potenziata: diminuisce per un po' la velocità di movi
 Pkm_USkillName_6959_001	Mossa Unite: Pioggia Meteoritica
 Pkm_USkillName_6960_001	Mossa Unite: Calci Regali
 Pkm_TalentDes_1_Snorlax_002	Se il Pokémon si sposta nella direzione di una bacca, la sua velocità di movimento aumenta. Inoltre, l'effetto delle bacche che mangia viene potenziato.
-Pkm_SkillDes_3_Gible_002	Il Pokémon salta in alto per poi atterrare violentemente, infliggendo per un po' danni continui agli avversari nell'area d'effetto.
 Pkm_SkillDes_12_Squirtle_002	Il Pokémon rotea rapidamente su se stesso, infliggendo danni continui ai Pokémon nei dintorni e modificando lo stile di attacco di Idropompa, Zampillo e degli attacchi base. Usando questa mossa, il tempo di ricarica di Idropompa e Zampillo è azzerato. Mentre la mossa è in uso, il Pokémon diventa immune agli ostacoli. Inoltre, l'attacco base successivo diventa un attacco potenziato.
-Pkm_SkillDes_5_Froakie_002	Il Pokémon cavalca un'onda, infliggendo danni agli avversari e recuperando PS. Se la mossa manda KO un Pokémon avversario, il suo tempo di ricarica si azzera. Inoltre, questa mossa infligge per una volta danni aggiuntivi ai Pokémon con meno PS.
+Pkm_SkillDes_5_Froakie_002	Il Pokémon cavalca un'onda, infliggendo danni agli avversari e recuperando PS. Se la mossa manda KO un Pokémon avversario, il suo tempo di ricarica si azzera. Inoltre, questa mossa infligge danni aggiuntivi ai Pokémon con meno PS rimanenti.
 Pkm_SkillDes_7_Ralts_002	Dopo aver imparato la mossa, il Pokémon infligge più danni con i suoi attacchi base e con la mossa Confusione fino alla fine della lotta. Quando usa questa mossa, il Pokémon si teletrasporta nella zona indicata e il successivo attacco base diventa un attacco potenziato.
 Pkm_TalentDes_1_Jigglypuff_002	Quando il Pokémon subisce attacchi a corto raggio, l'avversario che lo ha attaccato se ne infatua per un po'. Gli avversari infatuati si sentono attratti dal Pokémon con questa abilità e non possono fare a meno di avvicinarsi a lui. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
 Pkm_SkillDes_2_Ralts_002	Il Pokémon attacca in linea retta nella direzione indicata, infliggendo danni agli avversari colpiti e riducendone per un po' la velocità di movimento.
@@ -46,7 +53,7 @@ Pkm_SkillDes_12_Ralts_002	Distorce lo spazio nella zona indicata, attirando al c
 Pkm_SkillDes_11_Vulpix_002	Potenziata: riduce ulteriormente i danni subiti dai Pokémon alleati e il tempo di ricarica della mossa stessa.
 Pkm_SkillDes_10_Jigglypuff_002	Il Pokémon intona una canzone che riduce per un po' la velocità di movimento degli avversari nei dintorni. Gli avversari che rimangono all'interno dell'area d'effetto della mossa per un certo numero di secondi si addormentano per un po', e la loro Difesa e la loro Difesa Speciale diminuiscono. Mentre la mossa è in uso, la velocità di movimento del Pokémon aumenta per un po'.
 Pkm_SkillDes_7_Slowpoke_002	Il Pokémon viene colto da un attacco di pigrizia e si riposa, recuperando PS continuamente per un po'. Se durante il riposo il Pokémon si muove, usa un attacco base o una mossa, o se viene ostacolato, il recupero di PS si riduce.
-Pkm_TalentDes_1_Slowpoke_002	Il Pokémon mette da parte per un po' i PS persi. Se colpisce un avversario con una mossa, può recuperare alcuni dei PS messi da parte, abbassando inoltre per un po' la Difesa Speciale dell'avversario.
-Pkm_SkillDes_8_Slowpoke_002	Permette al Pokémon di annullare parte dei danni non ancora subiti. Dopo aver usato questa mossa, per un po' il Pokémon è immune agli ostacoli e la sua Difesa aumenta. Inoltre, i danni inflitti da Idrovampata o Surf aumentano (solo per una volta).
+Pkm_TalentDes_1_Slowpoke_002	Il Pokémon mette da parte per un po' i PS persi. Se colpisce un avversario con una mossa, può recuperare un po' di PS utilizzando quelli messi da parte, abbassando inoltre per un po' la Difesa Speciale dell'avversario.
+Pkm_SkillDes_8_Slowpoke_002	Permette al Pokémon di recuperare un po' di PS utilizzando quelli messi da parte. Dopo aver usato questa mossa, per un po' il Pokémon è immune agli ostacoli e la sua Difesa aumenta.
 Pkm_SkillDes_9_Slowpoke_002	Potenziata: aumenta la Difesa Speciale.
 Pkm_SkillDes_5_Scorbunny_002	Colpisce l'avversario con un calcio volante che sprigiona fiamme, poi balza nella direzione indicata. Se questa mossa va a segno, risulta sempre in un brutto colpo, respinge l'avversario e lo scotta per un po'. Inoltre, mentre la mossa è in uso, il Pokémon è immune agli ostacoli.

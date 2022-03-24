@@ -63,7 +63,7 @@ Shop_PreOff	Ultimi pezzi!
 MATCHROOM_TRANSFER_ROOM	Cambia leader
 Ranking_Pokemon	Classifiche Pokémon
 BattleSettings_Control_HeadLock	Icona mirino
-Chat_Page_Block_Cancel_002	Sblocca
+Chat_Page_Block_Cancel_002	Ripristina
 Common_Pokemon_Text_1	Pokémon
 Tutorial_GuideDialogue_Tutorial2_Lane_2	Area centrale
 Ranking_Scoring	Classifiche punteggio
@@ -149,7 +149,7 @@ BattlePass_Title_001	Pass di lotta
 NS_SaveAndQuit	Salva e chiudi
 MATCHROOM_ROOM_KICKED_OUT	Ti hanno rimosso dalla lobby.
 NS_SkillEnterEditMode	Cambia set mosse
-FriendSys_LastOnlineDayAgo	Online {0} giorn[Grm:Qty S="o" P="i" ] fa
+FriendSys_LastOnlineDayAgo	Online {0} o più giorni fa
 TalentGrowth_ReplaceLearning_BtnText1_1	L. <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	Andrò all'area centrale!
 Lobby_BattleExitAbnormallyTitle_Normal	La lotta è terminata in modo anomalo.
@@ -232,7 +232,7 @@ BattleSettings_System_BrightnessHigh	Max
 Ranking_ThumbUp	Classifiche popolarità
 Common_KO_001	KO
 Settings_Recommend_001	Consigliato
-Shop_PreOffTime	Disponibilità:
+Shop_PreOffTime	Disponibilità: 
 BattleSettings_Control_CancelMode	Annullamento mosse
 Common_Save_Text_001	Salva
 RoleCreate_NameTitle1	Ti diamo il benvenuto sull'Isola di Heos!
@@ -306,7 +306,7 @@ LobbySearchRoom_Title	ID lobby errato.
 Settlement_Treatment	PS recuperati
 NewbieChallenge_FinishBtn_Tips_001	Completato
 Settings_VolumeHigh	Max
-FriendSys_ComeFrom	Da:
+FriendSys_ComeFrom	Da: 
 TrainingGM_CloseAI	Attacchi
 FriendSys_FromRoom	Compagni di squadra recenti
 Energy_Probability	Tasso di comparsa
@@ -322,7 +322,6 @@ Shop_Price	Prezzo
 Tutorial_Newbie_RewardHero_Congrats_001	Complimenti!
 FriendSys_InBatting	Sta lottando
 Training_GM_Invincible_001	Invincibile
-Settlement_Common_Button_Continue_001	Avanti
 PokemonBox_Follow_Text_001	Preferito
 PokemoBox_SetFollowSucess	Hai scelto questo Pokémon come preferito.
 Setting_LanguageChange	Cambia
@@ -432,7 +431,6 @@ InBattle_RetryReCon	Riconnessione non riuscita.\n
 BattleSettings_Control_CancelMode_CancelSkill	Annulla
 RoleCreate_NameLabel	[Grm:Gen M="Allenatore" F="Allenatrice" ]:
 FriendSys_SendFinish	Richiesta inviata
-RankInfoWgt_ScoreReason3	Prevenzione abbassamento rango: -{0}
 RankInfoWgt_ScoreReason2	Bonus vittorie consecutive ({0} o più): +{1}
 BattleSettings_Control_Controller_Adjust	Regola
 Settlement_Time_Min	{0} m {1} s
@@ -445,7 +443,7 @@ Operation_System_Change_001	Scambia
 Common_PMChose_Title_001	Scegli un Pokémon
 Observe_VS_001	VS
 RankMatch_RankAward_Getaward_Tips_001	Requisiti ricompensa:
-OutSideBag_Count_Text_001	Nel box:
+OutSideBag_Count_Text_001	Nel box: 
 Profile_MatchDetails_001	Info
 Settlement_ReportPage_Inputtext_Tips_001	Descrivi il motivo della segnalazione (massimo 140 caratteri).
 Settlement_ReportPage_Chose_Tips_001	Scegli i motivi della segnalazione.
@@ -454,7 +452,6 @@ Settlement_ReportPage_ResultText_001	Risultato della segnalazione:
 Settlement_ReportPage_Result_Text_Pending_001	Verifica in corso
 Settlement_ReportPage_Result_Title_001	Risultato della segnalazione
 BattlePass_Free	Senza costo
-Common_AnyToClose_001	Tocca lo schermo per uscire.
 NewbieChallengeMain_MissionCompleted_GetBtn_001	Ricevi
 Lobby_SearchRoom_Content	Inserisci un ID lobby.
 Login_PressText_001	Premi
@@ -478,7 +475,7 @@ BATTLE_SWITCH_KEYMAP_8	Chat veloce
 BattlePass_BPLevel	Livello del pass di lotta
 BattlePass_ButtonGetReward	Ricevi tutto
 BattlePass_ButtonGetSpecialCard	Ottieni pass di lotta
-BattlePass_BuyLevelTip	Scambia con <color=#ff9c00><size=30>{0}</size></color> livell[Grm:Qty S="o" P="i" ]
+BattlePass_BuyLevelTip	Scambia per <color=#ff9c00><size=30>{0}</size></color> livell[Grm:Qty S="o" P="i" ]
 BattlePass_BuyLevel_AddExp	Livello del pass di lotta +{0}
 BattlePass_BuyLevel_Success	Operazione completata! Il tuo pass di lotta è ora di livello {0}!
 BattlePass_BuyPassElitePassTitle	Pass premium plus
@@ -492,8 +489,8 @@ BattlePass_GetRewarded	Ricevuto
 BattlePass_GoTo	Vai!
 BattlePass_HaveNoTask	Queste missioni non sono ancora state sbloccate.
 BattlePass_HistoryTitle	Attività
-BattlePass_LevelBought	Scambia con livelli
-BattlePass_LevelBuyTip	Scambiando con <color=#ff9c00><size=20>{0} - {1}</size></color> livelli potrai ottenere immediatamente le seguenti ricompense.
+BattlePass_LevelBought	Ottieni livelli
+BattlePass_LevelBuyTip	Effettuando lo scambio e passando dal livello <color=#ff9c00><size=20>{0} a {1}</size></color>, potrai ottenere immediatamente le seguenti ricompense.
 BattlePass_PayDescription	Ricompense <color=#FFF21A><size=48>pass di lotta</size></color>
 BattlePass_Reward	Ricompense
 BattlePass_RewardDetail	Dettagli delle ricompense
@@ -562,7 +559,6 @@ Tutorial_TRAININGCAMP_SELECT_OTHER_001	Seleziona
 Buttom_Report_001	Segnala
 NewbieDialogPage_SelectHero_002	Hai scelto {0}. Va bene?
 Tutorial_NPCDialog_10002_1_001	Adesso proviamo una Lotta Unite <color=#ff7c00>5 contro 5</color> con <color=#ff7c00>altri Allenatori</color>! Il tuo Pokémon sarà <color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
-Tutorial_NPCDialog_10001_1_001	Innanzitutto alleniamoci con [Name:PokemonName Idx="1" ] dell'Istituto di Ricerca Heos!
 BattleGMNpcInfo_Title_Effect	Dati
 BattleGMNpcInfo_Title_Prop	Statistiche
 BattlePass_BuyPassTip	I punti pass di lotta che superano il numero massimo non verranno calcolati. Vuoi proseguire?
@@ -875,8 +871,8 @@ BattleSettings_Control_Aim_Aids_Title	Impostazioni mira assistita
 Newbie_TitleDesc1	0
 Activity_Task_Offline	Caricamento evento...
 Chat_Ask_Clear_Friend_History	Vuoi cancellare la cronologia dei messaggi?
-Chat_Block_Prompt_Text_001	Vuoi bloccare {0}?
-Chat_Cancel_Block_Prompt_Text	Vuoi sbloccare {0}?
+Chat_Block_Prompt_Text_001	Vuoi silenziare {0}?
+Chat_Cancel_Block_Prompt_Text	Vuoi smettere di silenziare {0}?
 Chat_Clear_Friend_History	Cancella la cronologia dei messaggi
 Chat_NS_Menu_LookUp_Friend_Info	Info utente
 Chat_NS_Menu_Private	Chat privata
@@ -935,9 +931,7 @@ Chat_Report_Success_Tip	Ti ringraziamo per la segnalazione.
 RoleCreate_RealInfo	Non usare il tuo vero nome o altre informazioni personali.
 Settlement_Damage	Danni inflitti
 Settlement_Hurt	Danni subiti
-RankMatch_SeasonAward_TitleText_001	Ricompense\ndella stagione {0}
-Text_DmgNum_Split	.
-Text_Num_Split	.
+RankMatch_SeasonAward_TitleText_001	Ricompense della stagione {0}
 Operation_System_LookUp_001	Vedi
 Chat_Covention_Title	Termini di utilizzo della chat
 Chat_Covention_Content	Utilizzando questo gioco acconsenti ai nostri termini di utilizzo e al nostro codice di condotta, che includono una lista di azioni vietate per permettere agli utenti di giocare in sicurezza. Queste regole sono implementate da sistemi di controllo automatizzati e, in alcuni casi, da moderatori. Utilizzando le funzioni di chat vocale e di testo, acconsenti al fatto che le attività svolte nella suddetta chat siano sottoposte alla revisione di sistemi di controllo automatizzati e di moderatori, al fine dell'implementazione delle regole di cui sopra. \nSe non accetti, ti preghiamo di esprimere il tuo dissenso qui sotto; in tal caso, non potrai accedere alle funzioni di chat vocale e di testo. \nPotrai inoltre attivare e disattivare le funzioni di chat anche dalla sezione "Impostazioni di sistema".

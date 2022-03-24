@@ -1,7 +1,5 @@
 Tutorial_Dialog_Text_60003_001	Touchez «[Grm:nbsp ]Récompenses d'énergie[Grm:nbsp ]».
 Tutorial_GuideDialog_Text2_902_001	Vous avez capturé un Pokémon sauvage[Grm:nbsp ]!
-GuideDialog_Text1_912_##	Ramasse l'énergie pour marquer[Grm:nbsp ]!
-Tutorial_Tips_NS_50002_001	Appuyez sur <emoji=106> pour consulter votre niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ].
 Tutorial_Dialog_NS_60003_001	Transmutez de l'énergie.
 Tutorial_Dialog_NS_60004_001	Naviguez d'un mode à l'autre avec <emoji=103>/<emoji=106>.
 Tutorial_Dialog_Text_220_001	Maintenant, les points <color=#ff7c00>comptent double</color>[Grm:nbsp ]!
@@ -19,7 +17,6 @@ Tutorial_Dialog_Text_916_001	Touche ici pour enseigner sa capacité Unité à to
 Tutorial_Dialog_Text_918_001	Touche ici pour tester la puissance de ta <color=#ff7c00>capacité Unité</color>[Grm:nbsp ]!
 Tutorial_Dialog_Text_922_001	Ton Pokémon peut utiliser des <color=#ff7c00>attaques de base</color> pour se battre[Grm:nbsp ]!
 Tutorial_GuideDialog_Text2_915_002	Score actuel[Grm:nbsp ]: {0}/[Name:Number Idx="1" ]
-Tutorial_Tips_NS_60012_001	Appuyez sur <emoji=109> pour ouvrir le menu.
 Tutorial_Dialog_Text_60015_001	Vous pouvez maintenant lancer des parties rapides.
 Tutorial_Dialog_Text_60016_001	Touchez ici pour lancer une partie rapide.
 Tutorial_Dialog_Text_60017_001	Affichez les permis Unité.
@@ -31,13 +28,9 @@ Tutorial_Dialog_NS_60007_001	Commencez un entraînement.
 Tutorial_Dialog_NS_60008_001	Consultez le contenu des tutoriels suivants.
 Tutorial_Dialog_NS_60016_001	Appuyez sur <emoji=103>/<emoji=106> pour passer en partie rapide.
 Pkm_Name_Common_001	[Name:PokemonName Idx="1" ]
-Tutorial_Dialog_Text_431_001	[Name:PokemonName Idx="1" ] vient de réapparaître[Grm:nbsp ]! En le mettant K.O., votre équipe profitera d'un avantage[Grm:nbsp ]!
-Tutorial_Dialog_Text_433_001	Votre équipe a commencé à combattre [Name:PokemonName Idx="1" ][Grm:nbsp ]! Rejoignez-les[Grm:nbsp ]!
-Tutorial_Dialog_Text_434_001	En mettant [Name:PokemonName Idx="1" ] K.O., vous pourrez faire tourner le combat en votre faveur[Grm:nbsp ]!
-Tutorial_Dialog_Text_435_001	[Name:PokemonName Idx="1" ] est K.O.[Grm:nbsp ]! Tous les objectifs ennemis sont affaiblis[Grm:nbsp ]!
 GuideDialog_Text1_4361_##	<color=#160600>Détruisez </color><color=#e91919>l'objectif intérieur</color>.
 GuideDialog_Text1_439_##	<color=#160600>Détruisez </color><color=#e91919>l'objectif extérieur</color>.
-Tutorial_Dialog_Text_929_001	Mettez [Name:PokemonName Idx="1" ] K.O.[Grm:nbsp ]!
+Tutorial_Dialog_Text_929_Common_001	Mettez [Name:PokemonName Idx="1" ] K.O.[Grm:nbsp ]!
 Tutorial_Dialog_Text_60020_001	Touchez ici pour transmuter de l'énergie une fois.
 Tutorial_Dialog_Text_60029_001	Touchez ici pour vous préparer au combat.
 Tutorial_Dialog_Text_60039_001	Touchez ici pour voir les objets tenus.
@@ -58,17 +51,11 @@ Tutorial_Dialog_Text_917_001	Très bien[Grm:nbsp ]! Continue à <color=#ff7c00>f
 GuideDialog_Text1_451_001	<color=#160600>Aidez vos alliés</color> à mettre <color=#e91919>[Name:PokemonName Idx="1" ]</color> K.O.[Grm:nbsp ]!
 GuideDialog_Text1_441_##	<color=#160600>Aidez vos alliés</color>[Grm:nbsp ]!
 GuideDialog_Text1_440_##	Entraînement terminé[Grm:nbsp ]!
-Tutorial_Dialog_Text_430_001	Vos alliés se battent sur la voie du haut[Grm:nbsp ]! Aidez-les à mettre [Name:PokemonName Idx="1" ] K.O.[Grm:nbsp ]!
 Tutorial_Dialog_Text_60036_001	Touchez ici pour voir les missions du Pass de combat.
 Tutorial_Dialog_Text_60043_001	Touchez ici pour voir les objets tenus.
-Tutorial_Dialog_NS_60036_001	Appuyez sur <emoji=112> pour voir les missions du Pass de combat.
 Tutorial_Dialog_NS_60043_001	Voir les objets tenus
 TrainerJourney_Guide_Tip	Vous pouvez obtenir plus de récompenses en lançant des parties et en montant votre niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ][Grm:nbsp ]!
 Tutorial_Dialog_NS_10461_001	Appuyez sur <emoji=5> pour voir les effets.
-GuideDialog_TextInSwitch1_10505_001	<color=#ff7c00>Appuyez</color> sur <emoji=6> pour attaquer avec [Name:SkillName Idx="1" ].
-GuideDialog_TextInSwitch1_10506_001	<color=#ff7c00>Maintenez</color> <emoji=6> <color=#ff7c00>appuyé</color> et orientez <emoji=13> dans la direction où vous voulez utiliser la capacité.
-GuideDialog_TextInSwitch1_10507_001	Pour annuler une capacité, <color=#ff7c00>appuyez</color> sur <emoji=2> <color=#ff7c00>tout en maintenant <emoji=6> appuyé</color>.
-Tutorial_Dialog_NS_10916_001	Appuyez sur <emoji=11> pour apprendre la capacité Unité.
 Tutorial_Dialog_NS_60046_002	Faites les boutiques.
 Tutorial_Dialog_Text_421_001	Bravo[Grm:nbsp ]! Vous avez mis [Name:PokemonName Idx="1" ] K.O.[Grm:nbsp ]!\nVotre Pokémon vient donc de gagner un <color=#ff7c00>bouclier</color> qui le protègera pendant une courte durée.
 Tutorial_Dialog_Text_422_001	Mettez [Name:PokemonName Idx="1" ] K.O. en tirant parti de vos bonus.\nSi vous y parvenez, votre Pokémon gagnera un bouclier pendant une courte durée.
@@ -93,4 +80,3 @@ GuideDialogue_Tutorial2_Camp2	Zone adverse
 Tutorial_Dialog_Text_60002_001	Touchez ici pour vous rendre au Bureau des Combats Unité.
 GuideDialog_Text_5144_001	Maintenez <emoji=15> appuyé pour choisir.
 GuideDialog_Text2_924_001	<color=#ff7c00>Touchez</color> ici pour <color=#ff7c00>marquer</color>[Grm:nbsp ]!
-Tutorial_Dialog_NS2_924_001	Appuyez sur <emoji=9> pour marquer[Grm:nbsp ]!

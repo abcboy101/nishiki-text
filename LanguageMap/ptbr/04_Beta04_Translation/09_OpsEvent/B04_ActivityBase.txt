@@ -1,0 +1,119 @@
+OpsEvents_TaskDesc_6746_001	Adicione mais {0} [Grm:Qty S="jogador" P="jogadores" ] à sua lista de amigos
+OpsEvents_TaskDesc_6747_001	Confira {0} [Grm:Qty S="retrato" P="retratos" ] Unite
+OpsEvents_TaskDesc_6748_001	Use o Movimento Unite {0} [Grm:Qty S="vez" P="vezes" ] em uma batalha
+OpsEvents_TaskDesc_6749_001	Marque {0} ou mais pontos em uma área do gol da base
+BattlePass_Task_Title__6741_001	Missões semanais
+Chat_Voice_Settlement_Tips_6742_001	Esta configuração se aplicará apenas a esta batalha. Você pode desligar o bate-papo por voz nas configurações do menu principal.
+OpsEvents_NewVersionForecast_6964_001	Dia {0}
+Pkm_AvatarName_7057_Common_001	[Name:PokemonName Idx="1" ]: Estilo Sagrado
+Pkm_AvatarName_7058_Common_001	[Name:PokemonName Idx="1" ]: Estilo Hip-Hop
+Pkm_AvatarName_7059_001	[Name:PokemonName Idx="1" ]: Estilo Mestre-cuca
+Pkm_AvatarName_7060_001	[Name:PokemonName Idx="1" ]: Estilo Espacial
+Pkm_AvatarName_7061_Common_001	[Name:PokemonName Idx="1" ]: Estilo Soneca
+OpsEvents_Task_Btn_7065_001	Caminhar
+OpsEvents_Task_Tips_7066_001	Parabéns por finalizar o evento!\nCramorant parece feliz por ter caminhado com você até o fim!
+OpsEvents_Task_Tips_7067_001	Cramorant está descansando. Volte amanhã para uma caminhada!
+OpsEvents_Task_Result_7068_001	Nos vemos amanhã!
+OpsEvents_Task_Tips_7069_001	Chance de bônus! Você pode escolher mais uma caixa!
+OpsEvents_Task_Tips_7070_001	Você resgatou todas as caixas de hoje. Volte amanhã!
+OpsEvents_Item_Name_7071_001	Donut
+OpsEvents_Task_Tips_7072_001	Faça donuts para desbloquear recompensas!
+OpsEvents_Task_Desc_7073_001	Ingredientes
+OpsEvents_Task_Desc_7074_001	Receita
+OpsEvents_Task_Btn_7075_001	Obter ingredientes
+OpsEvents_Task_Btn_7076_001	Cozinhando
+OpsEvents_Task_Tips_7077_001	Ao fazer muitos donuts, você pode receber a licença Unite de [Name:PokemonName Idx="1" ]!
+OpsEvents_Task_Tips_7078_001	Toque nos ingredientes para colocá-los no forno!
+OpsEvents_Task_Tips_7079_001	Pressione <emoji=101> para colocar os ingredientes no forno
+OpsEvents_Task_Tips_7080_001	Você pode fazer {0} [Grm:Qty S="donut" P="donuts" ]
+OpsEvents_Task_Tips_7081_001	Você fez {0} [Grm:Qty S="donut" P="donuts" ] e obteve {1} [Grm:Qty S="cupom" P="cupons" Idx="1" ]! 
+OpsEvents_Task_Title_7082_001	Dia de Pokémon
+OpsEvents_Task_Title_7083_001	Holowear em promoção!
+Banner_Title_7084_001	Comece seu passeio diário com Cramorant!
+Banner_Desc_7084_001	Vá caminhar com o Cramorant e conseguir Holowear!
+Banner_Title_7086_001	Começa o evento especial\ndo Dia de Pokémon!
+Banner_Desc_7086_001	Participe do evento para obter a licença Unite de [Name:PokemonName Idx="1" ] e outras recompensas fabulosas!
+OpsEvents_Title_7015_001	Passeio diário com Cramorant
+OpsEvents_Desc_7015_001	Caminhe com [Name:PokemonName Idx="1" ] e encontre uma variedade de recompensas!\nAo completar as missões daquele dia, vocês avançarão para próxima etapa juntos.
+OpsEvents_Tips_7015_001	Caminhando com [Name:PokemonName Idx="1" ]...
+OpsEvents_Title_7018_001	Colheita de Frutas com Greedent
+OpsEvents_Desc_7018_001	Parece que Greedent está colhendo Frutas. Também parece que os Treinadores que ajudam recebem algo em troca. Entregue muitas Frutas e ganhe recompensas!
+OpsEvents_Title_7020_001	Desafio da caixa Hiperespaço
+OpsEvents_Title_Linebreak_7020_001	Desafio da caixa Hiperespaço
+OpsEvents_Tips_7020_001	Selecione {0} [Grm:Qty S="caixa" P="caixas" ].
+OpsEvents_Desc_7022_001	Selecione uma caixa para obter os seus itens! Se você tiver sorte, poderá ter a chance de selecionar outra caixa!
+OpsEvents_Title_7023_001	Cozinha
+OpsEvents_Desc_7023_001	Complete missões e obtenha os ingredientes para os donuts! A cada {0} [Grm:Qty S="donut feito" P="donuts feitos" ], você poderá ganhar {1} [Grm:Qty S="cupom" P="cupons" Idx="1" ] Aeos. Se você fizer um total de {2} donuts, poderá obter a licença Unite de [Name:PokemonName Idx="2" ]!
+OpsEvents_Tag_7025_001	Missão especial de hoje
+OpsEvents_ItemName_7026_001	Farinha para donuts
+OpsEvents_ItemDesc_7026_001	Farinha para fazer donuts.
+OpsEvents_Title_7028_001	Evento especial de [Name:PokemonName Idx="1" ]
+OpsEvents_Desc_7028_001	Participe do evento e experimente a licença temporária de [Name:PokemonName Idx="1" ]! Você terá a chance não só de ganhar recompensas por concluir missões, mas também de obter a licença Unite de [Name:PokemonName Idx="2" ]!
+OpsEvents_Btn_7028_001	Participar agora
+OpsEvents_Title_7031_001	Licença temporária obtida
+OpsEvents_Desc_7031_001	Você obteve a licença temporária de [Name:PokemonName Idx="1" ]. Tente participar de uma batalha com [Name:PokemonName Idx="1" ]!
+OpsEvents_Tips_7031_001	Expira em: {0}
+OpsEvents_Title_7034_001	Campanha de energia +
+OpsEvents_Tips_7036_001	{0} a caminho!
+System_Purchase_Bundle_Title_001	Obter conjunto
+System_Purchase_Bundle_Tips_5600_001	Itens deste conjunto que você não possui:
+System_Purchase_Bundle_Tips_5601_001	Gemas Aeos faltantes para obter: {0}
+OpsEvents_Task_Title_7326_001	Missões de batalha rápida
+OpsEvents_Task_Title_7327_001	Curso rápido de assistência!
+OpsEvents_Task_Title_7328_001	Missões de Doce
+OpsEvents_Task_Title_7329_001	Troca de corações
+OpsEvents_Item_Name_7330_001	Coração
+OpsEvents_Item_Desc_7330_001	Colete corações e troque-os por itens.
+OpsEvents_Task_Title_7332_001	Missão de Novo Xerife
+OpsEvents_Task_Title_7333_001	Troca de distintivos
+OpsEvents_Item_Name_7334_001	Distintivo de prata
+OpsEvents_Item_Desc_7334_001	Colete distintivos de prata e troque-os por itens.
+OpsEvents_Item_Name_7336_001	Distintivo de ouro
+OpsEvents_Item_Desc_7336_001	Colete distintivos de ouro e troque-os por itens.
+Avatar_Frame_Source_7338_Common_001	Incluído com estilo Fronteira: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7339_001	Incluído com [Name:PokemonName Idx="1" ]: Estilo Elegante
+Avatar_Frame_Source_7340_Common_001	Incluído com estilo Sagrado: [Name:PokemonName Idx="1" ]
+OpsEvents_Task_Title_7341_001	Bônus doce de início de sessão
+OpsEvents_Task_Title_7342_001	Bônus de Novo Xerife de início de sessão
+ActivityBase_TaskName5_002	Pegue {0} [Grm:Qty S="Fruta" P="Frutas" ] Sitrus para recuperar PS
+OpsEvents_BP05_Name_001	Novo Xerife na Cidade
+OpsEvents_BP06_Name_001	Espetáculo UNITE
+Avatar_Suit_Name_7590_001	Conjunto Ranqueado Unite (Temporada 3)
+Avatar_Suit_Name_7591_001	Conjunto Ranqueado Unite (Temporada 3): cabeça
+Avatar_Suit_Name_7592_001	Conjunto Ranqueado Unite (Temporada 3): parte superior e inferior
+Avatar_Suit_Name_7593_001	Conjunto Ranqueado Unite (Temporada 3): luvas
+Avatar_Suit_Name_7594_001	Conjunto Ranqueado Unite (Temporada 3): meias
+Avatar_Suit_Name_7595_001	Conjunto Ranqueado Unite (Temporada 3): calçados
+Avatar_Suit_Name_7598_001	Conjunto Fronteira
+Avatar_Suit_Name_7599_001	Conjunto Fronteira: cabeça
+Avatar_Suit_Name_7600_001	Conjunto Fronteira: parte superior e inferior
+Banner_Title_6564_001	Estilo Concerto
+Banner_Title_6567_001	Estilo Noite Estrelada
+Banner_Title_6560_001	Estilo Armadura
+OpsEvents_ItemName_8854_001	Faixa de cabeça de ([Name:PokemonName Idx="1" ]) (Aluguel de {0} [Grm:Qty S="dia" P="dias" ])
+OpsEvents_ItemDesc_8854_001	Permite equipar a Faixa de cabeça de ([Name:PokemonName Idx="1" ]) por {0} [Grm:Qty S="dia" P="dias" ].
+OpsEvents_ItemName_8856_001	Caixa de seleção de Licença temporária de {0} [Grm:Qty S="dia" P="dias" ] 
+OpsEvents_ItemDesc_8856_001	Concede {0} [Grm:Qty S="Licença temporária" P="Licenças temporárias" ] de {1} [Grm:Qty S="dia" P="dias" ] a sua escolha.
+OpsEvents_Title_8885_001	Eventos em destaque
+OpsEvents_Title_8886_001	Eventos diário
+OpsEvents_Title_8887_001	Evento do Ano-novo Lunar
+OpsEvents_Title_8888_001	Presente especial
+OpsEvents_Title_8889_001	Bônus de início de sessão
+OpsEvents_Desc_8890_001	{0}º dia
+OpsEvents_ItemName_8891_001	Caixa de artigos fashion
+OpsEvents_ItemDesc_8891_001	Permite que você escolha {0} deste[Grm:Qty P="s" ] [Grm:Qty S="conjunto" P="conjuntos" ]: Conjunto [Name:PokemonName Idx="1" ], Conjunto Mágico, Conjunto Bombeiro e Conjunto Vigilante.
+OpsEvents_ItemName_8893_001	Caixa de Licença Unite
+OpsEvents_ItemDesc_8893_001	Permite obter {0} [Grm:Qty S="uma licença" P="licenças" ] Unite de sua escolha da caixa.
+OpsEvents_ItemName_8896_001	Caixa de artigos fashion de aluguel
+OpsEvents_ItemDesc_8896_001	Permite que você escolha {4} deste[Grm:Qty P="s" ] [Grm:Qty S="conjunto" P="conjuntos" ]: Conjunto [Name:PokemonName Idx="1" ] (aluguel de {0} [Grm:Qty S="dia" P="dias" ]), Conjunto Mágico (aluguel de {1} [Grm:Qty S="dia" P="dias" ]), Conjunto Bombeiro (aluguel de {2} [Grm:Qty S="dia" P="dias" ]) e Conjunto Vigilante (aluguel de {3} [Grm:Qty S="dia" P="dias" ]).
+OpsEvents_ItemName_8898_001	Caixa de Licença temporária
+OpsEvents_ItemDesc_8899_Common_001	Você pode escolher uma licença temporária de {0} [Grm:Qty S="dia" P="dias" ] de um Pokémon com a função [Name:PokemonName Idx="1" ].
+OpsEvents_ItemName_8905_001	Presente de comemoração
+OpsEvents_ItemDesc_8907_001	Pode ser trocado por certos itens durante o evento Ano-Novo Lunar.
+OpsEvents_Tips_8912_001	Missões especiais
+OpsEvents_Banner_Title_8913_001	O evento de início de sessão do Ano-Novo Lunar começou!
+OpsEvents_Banner_Title_8914_001	Um evento especial começou!
+OpsEvents_Banner_Title_8915_001	A promoção de Ano-Novo Lunar começou!
+OpsEvents_Banner_Desc_8916_001	Inicie uma sessão para resgatar suas recompensas!
+OpsEvents_Banner_Title_8917_001	Holowear estilo Noite Estrelada já disponível!
+OpsEvents_Banner_Title_8918_001	A promoção de 50% em Holowear já está valendo!

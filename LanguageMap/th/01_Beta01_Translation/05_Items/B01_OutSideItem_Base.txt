@@ -1,0 +1,57 @@
+Item_EosTicket_Name_001	ตั๋วเอออส
+OutSideItem_Base_ItemDetail1_001	ได้รับเป็นรางวัลในฤดูกาลการแข่งจัดอันดับ\nรวมถึงจากอีเวนต์ หรือแหล่งอื่น ๆ
+PkmTicket_Common_Desc_001	อนุญาตให้นำ[Name:PokemonName Idx="1" ]เข้าร่วมแบตเทิลได้
+PkmTicket_TypeName_Common_001	ใบอนุญาตยูไนต์: [Name:PokemonName Idx="1" ]
+OutSideItem_Detail_1000000003_##	สามารถรับได้จากเมนูซื้อเพชรเอออส
+Item_EosCoin_Name_001	เหรียญเอออส
+Pay_Gem_Name_9	เพชรเอออส
+PkmAvatar_ExchangeItem_Desc_002	สามารถแลกเปลี่ยนเป็นโฮโลแวร์ของโปเกมอน\nบางชนิดได้ที่เซอร์โคเทรดดิ้ง
+TrainerAvatar_ExchangeItem_Desc_002	สามารถแลกเปลี่ยนเป็นไอเท็มแฟชั่น\nบางชนิดได้ที่ศูนย์การค้าเอออส
+OutSideItem_Detail_1002000045_##	อัตราการได้รับ:\nตั๋วเอออส ×[Name:Number Idx="2" ] ใบ: [Name:Number Idx="1" ]%\nตั๋วแฟชั่น ×[Name:Number Idx="4" ] ใบ: [Name:Number Idx="3" ]%\nตั๋วโฮโลแวร์ ×[Name:Number Idx="6" ] ใบ: [Name:Number Idx="5" ]%
+Item_DoubleCoin_Desc_001	จำนวนเหรียญเอออสที่ได้รับหลังแบตเทิล\nคูณ {1} เป็นเวลา {0} วัน\n\nโปรดทราบว่าหากคุณได้รับเหรียญเอออส\nสูงสุดประจำสัปดาห์แล้ว ไอเท็มนี้จะไม่เกิด\nเอฟเฟกต์ใด ๆ
+Name_Change_CoolTime_001	ใช้เปลี่ยนชื่อเทรนเนอร์ของคุณได้\nเมื่อเปลี่ยนแล้วคุณจะไม่สามารถเปลี่ยนชื่อ\nเทรนเนอร์ได้อีกเป็นเวลาสามวัน
+Energy_Accelerated_Desc_001	ถังที่มีพลังงานเอออสอยู่ {0} หน่วย\nเมื่อติดตั้งจะได้รับพลังงานเพิ่มเติมหลังแบตเทิล {1} เท่า จากปริมาณปกติ
+Energe_Item_Supply_001	จ่ายพลังงานเพิ่ม {0} หน่วยให้กับถังพลังงานหลัก
+OutSideItemDetail-1002001001_001	ใช้เพื่ออัปเกรดไอเท็มถือ
+OutSideItem_Details_1002001002_001	เพิ่มแดเมจของการโจมตีปกติ
+HeldItem_Desc_ExpShare_Simple_001	เพิ่มค่าประสบการณ์ติดตัวที่ได้รับ\nเมื่อมีค่าประสบการณ์น้อยที่สุดในทีม\nนอกจากนี้เมื่อเพื่อนร่วมทีมที่อยู่ใกล้เคียง\nเอาชนะโปเกมอนป่าได้ เพื่อนคนนั้น\nจะได้รับค่าประสบการณ์เพิ่มขึ้นเล็กน้อย
+OutSideItemDetail_1002001016_002	เมื่อโปเกมอนไม่ได้ต่อสู้อยู่ จะมอบโล่ที่ลบล้างแดเมจจากการโจมตีพิเศษ
+OutsideItem_Detail_1002001017_##	เมื่อผู้ถือได้รับแดเมจจะสร้างแดเมจให้กับโปเกมอนฝ่ายตรงข้ามที่อยู่ใกล้เคียง
+Battlepass_TreasureBox_Title_001	กล่องรางวัล\nบัตรผ่านแบตเทิล
+EosCoin_Accelerated_Name_001	บัตรเพิ่มเหรียญเอออส {0} วัน
+EosCoin_Accelerated_Name_LineBreak_001	บัตรเพิ่มเหรียญเอออส {0} วัน
+Energe_Accelerate_Item_001	ถังเพิ่มพลังงาน (ความเร็ว × {0})
+Energe_Accelerate_Item_LineBreak_001	ถังเพิ่มพลังงาน (ความเร็ว × {0})
+Energe_Item_Added_001	ถังพลังงานพิเศษ
+OutSideItemName_1002001001_001	ชุดอัปเกรดไอเท็มถือ
+HeldItem_ItemName_MuscleBand_001	ผ้าคาดหัวแห่งพละกำลัง
+HeldItem_ItemName_ScopeLens_001	เลนส์โฟกัส
+HeldItem_ItemName_ShellBell_001	กระดิ่งเปลือกหอย
+HeldItem_ItemName_WiseGlasses_001	แว่นผู้รอบรู้
+HeldItem_ItemName_FocusBand_001	ผ้าคาดหัวนักสู้
+HeldItem_ItemName_Eos1_001	เครื่องขยายพลังงาน
+HeldItem_ItemName_FloatStone_001	หินเบา
+HeldItem_ItemName_Eos2_001	บาเรียคู่หู
+HeldItem_ItemName_Eos3_001	เกราะเสริมโกล
+HeldItem_ItemName_Eos5_001	ดัมบ์เบลล์เลือดร้อน
+HeldItem_ItemName_Eos6_001	แว่นเสริมพลัง
+HeldItem_ItemName_Leftovers_001	อาหารเหลือ
+HeldItem_ItemName_ExpShare_001	อุปกรณ์ช่วยเรียนรู้
+HeldItem_ItemName_AssaultVest_001	เสื้อเกราะกันการโจมตี
+HeldItem_ItemName_RockyHelmet_001	หมวกกันน็อกขรุขระ
+PkmTool_SkillDes_1_XSpeed_001	เพิ่มความเร็วการเคลื่อนที่ของโปเกมอนและ\nป้องกันไม่ให้ความเร็วเคลื่อนที่ลดลง\nเป็นระยะเวลาสั้น ๆ
+PkmAvatar_1006028202_001	สไตล์ชุดแฟชั่น: [Name:PokemonName Idx="1" ]
+PkmAvatar_1006014302_Common_001	สไตล์ชายหาด: [Name:PokemonName Idx="1" ]
+PkmAvatar_1002004001_Common_001	สไตล์ศักดิ์สิทธิ์: [Name:PokemonName Idx="1" ]
+Trainer_Avatar_TicketName_001	ตั๋วแฟชั่น
+Pkm_Avatar_TicketName_001	ตั๋วโฮโลแวร์
+OutSideItemDetail_1002001007_001	หลังจากใช้ท่ายูไนต์\nแดเมจที่ทำใส่โปเกมอนฝ่ายตรงข้าม\nจะสูงขึ้นเป็นระยะเวลาสั้น ๆ
+PkmTool_SkillDes_1_Tail_001	ทำให้โปเกมอนป่าไม่สามารถทำอะไรได้\nเป็นระยะเวลาสั้น ๆ และแดเมจที่ทำใส่\nโปเกมอนเหล่านั้นจะสูงขึ้นอีกด้วย
+OutSideItem_Detail_1002000132_001	เพิ่มจำนวนแต้มแบตเทิลที่ได้รับเป็น 2 เท่า\nหลังจากเสร็จสิ้นแบตเทิลเป็นเวลา {0} วัน
+OutSideItem_Source_1002001002_##	สามารถหาได้จากศูนย์การค้าเอออส
+Common_Level_Grade_1	เกรด
+Energy_Open_One_001	แลกเปลี่ยน
+Energy_Open_Five_001	แลกเปลี่ยน {0} ครั้ง
+Energy_Lottery_NewEuipItem_001	ถังพลังงาน
+Item_EosCoin_UsageDesc_001	คุณสามารถแลกเปลี่ยนเหรียญเอออสเป็น\nใบอนุญาตยูไนต์ได้ที่คณะกรรมการยูไนต์\nแบตเทิล และแลกเป็นไอเท็มอื่น ๆ\nอีกมากมายได้ที่ศูนย์การค้าเอออส
+Energy_Item_Used_Tips_001	คุณต้องการใช้เท่าไหร่?

@@ -149,7 +149,7 @@ BattlePass_Title_001	對戰通行證
 NS_SaveAndQuit	儲存並退出
 MATCHROOM_ROOM_KICKED_OUT	您已經被請離大廳。
 NS_SkillEnterEditMode	更換招式路線
-FriendSys_LastOnlineDayAgo	{0}天前上線過
+FriendSys_LastOnlineDayAgo	超過{0}天前上線
 TalentGrowth_ReplaceLearning_BtnText1_1	等級<size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	我去中央區域
 Lobby_BattleExitAbnormallyTitle_Normal	對戰未正常結束。
@@ -322,7 +322,6 @@ Shop_Price	售價
 Tutorial_Newbie_RewardHero_Congrats_001	恭喜獲得
 FriendSys_InBatting	對戰中
 Training_GM_Invincible_001	守住
-Settlement_Common_Button_Continue_001	繼續
 PokemonBox_Follow_Text_001	我的最愛
 PokemoBox_SetFollowSucess	已設定為我的最愛。
 Setting_LanguageChange	切換語言
@@ -432,7 +431,6 @@ InBattle_RetryReCon	重新連線失敗。
 BattleSettings_Control_CancelMode_CancelSkill	取消
 RoleCreate_NameLabel	訓練家：
 FriendSys_SendFinish	已發送
-RankInfoWgt_ScoreReason3	降段保護機制：-{0}
 RankInfoWgt_ScoreReason2	{0}連勝以上：+{1}
 BattleSettings_Control_Controller_Adjust	調整
 Settlement_Time_Min	{0}分{1}秒
@@ -454,7 +452,6 @@ Settlement_ReportPage_ResultText_001	檢舉結果：
 Settlement_ReportPage_Result_Text_Pending_001	待確認
 Settlement_ReportPage_Result_Title_001	檢舉結果
 BattlePass_Free	免費
-Common_AnyToClose_001	點擊螢幕任意處關閉
 NewbieChallengeMain_MissionCompleted_GetBtn_001	可領取
 Lobby_SearchRoom_Content	請輸入大廳編號
 Login_PressText_001	按下
@@ -562,7 +559,6 @@ Tutorial_TRAININGCAMP_SELECT_OTHER_001	選擇
 Buttom_Report_001	檢舉
 NewbieDialogPage_SelectHero_002	確定要選擇{0}嗎？
 Tutorial_NPCDialog_10002_1_001	那麼，你就跟<color=#ff7c00>其他訓練家</color>來一場<color=#ff7c00>5對5</color>的集結對戰吧！你的寶可夢是[Name:PokemonName Idx="1" ]！
-Tutorial_NPCDialog_10001_1_001	先跟我和研究所的[Name:PokemonName Idx="1" ]一起去練習吧！
 BattleGMNpcInfo_Title_Effect	數據
 BattleGMNpcInfo_Title_Prop	能力值
 BattlePass_BuyPassTip	超出通行證最高等級的通行證點數將作廢。確定要購買嗎？
@@ -875,8 +871,8 @@ BattleSettings_Control_Aim_Aids_Title	瞄準輔助設定
 Newbie_TitleDesc1	0
 Activity_Task_Offline	正在讀取活動資料……
 Chat_Ask_Clear_Friend_History	確定要刪除聊天紀錄嗎？
-Chat_Block_Prompt_Text_001	確定要封鎖{0}嗎？
-Chat_Cancel_Block_Prompt_Text	確定要解除對{0}的封鎖嗎？
+Chat_Block_Prompt_Text_001	確定要將{0}靜音嗎？
+Chat_Cancel_Block_Prompt_Text	確定要解除{0}的靜音嗎？
 Chat_Clear_Friend_History	刪除聊天紀錄
 Chat_NS_Menu_LookUp_Friend_Info	玩家資訊
 Chat_NS_Menu_Private	個別聊天
@@ -936,8 +932,6 @@ RoleCreate_RealInfo	請勿輸入真實個人資訊。
 Settlement_Damage	給予傷害
 Settlement_Hurt	受到傷害
 RankMatch_SeasonAward_TitleText_001	第{0}賽季報酬
-Text_DmgNum_Split	,
-Text_Num_Split	,
 Operation_System_LookUp_001	查看
 Chat_Covention_Title	關於聊天功能之使用
 Chat_Covention_Content	用戶使用本遊戲時，即表示已同意本公司的使用條款及行為規範（包括遵守為保護用戶而禁止的所有行為）。\n\n本公司會自動及手動確認用戶是否遵守以上規定。\n當用戶使用語音或文字聊天功能時，即表示已同意本公司對聊天內容進行自動及手動監測。\n\n若用戶不同意，請拒絕使用聊天功能。不同意時，將無法使用語音及文字聊天功能，但遊戲本身可繼續遊玩。用戶亦可從設定畫面開啟／關閉聊天功能。

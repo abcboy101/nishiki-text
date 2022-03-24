@@ -40,4 +40,4 @@ OpsEvent_TaskDesc_5579_001	Fai indossare una zucca ai Pokémon {0} volt[Grm:Qty 
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}:[Grm:nbsp ]{2}%
 OpsEvent_Task_5033_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con [Name:PokemonName Idx="1" ].
 OpsEvents_Exchange_Amount_Desc_001	Scambi possibili
-OpsEvent_Task_5030_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonName Idx="1" ].
+OpsEvent_Task_5030_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonName Idx="1" ].

@@ -1,0 +1,17 @@
+HeldItem_ItemName_Eos4_001	บิสกิตเอออส
+HeldItem_EffectDesc_WiseGlasses_001	พลังโจมตีพิเศษเพิ่มขึ้น {@SkillEffect1Para2%}
+HeldItem_EffectDesc_MuscleBand_001	เมื่อโจมตีปกติโดนเป้าหมาย แดเมจจะเพิ่มขึ้น {@SkillEffect1Para2%}\nของ HP ที่เหลืออยู่ของโปเกมอนฝ่ายตรงข้าม
+HeldItem_EffectDesc_FocusBand_001	เมื่อ HP เหลือน้อย จะฟื้นฟู {@SkillEffect1Para2%} ของ HP ที่เสียไป\nทุก ๆ วินาที เป็นเวลา 3 วินาที
+HeldItem_EffectDesc_Eos1_002	เมื่อใช้ท่ายูไนต์ แดเมจที่สร้างจะเพิ่มขึ้น {@SkillEffect1Para2%}\nเป็นระยะเวลาสั้น ๆ
+HeldItem_EffectDesc_FloatStone_001	เมื่อโปเกมอนไม่ได้ต่อสู้อยู่\nความเร็วการเคลื่อนที่จะเพิ่มขึ้น {@SkillEffect1Para2%}
+HeldItem_EffectDesc_Eos2_001	เมื่อใช้ท่ายูไนต์ โปเกมอนพันธมิตรรอบข้าง\nและผู้ใช้จะได้รับเอฟเฟกต์โล่\nเท่ากับ {@SkillEffect1Para5%} ของ HP สูงสุด ของแต่ละตัว
+HeldItem_EffectDesc_Eos3_001	ขณะที่กำลังพยายามชู้ตโกล จะได้รับเอฟเฟกต์โล่\nเท่ากับ {@SkillEffect1Para5%} ของ HP สูงสุด\nและจะไม่ถูกขัดจังหวะตอนชู้ตโกลในตอนที่ยังมีโล่
+HeldItem_EffectDesc_Eos4_001	เมื่อชู้ตโกลสำเร็จ HP สูงสุดจะเพิ่มขึ้น {@SkillEffect1Para2}
+HeldItem_EffectDesc_Eos5_001	เมื่อชู้ตโกลสำเร็จ พลังโจมตีจะเพิ่มขึ้น {@SkillEffect1Para2}
+HeldItem_EffectDesc_ScopeLens_001	เพิ่มแดเมจเมื่อโจมตีปกติติดคริติคอล\nยิ่งพลังโจมตีสูง แดเมจก็จะยิ่งเพิ่มมากขึ้นเท่านั้น
+HeldItem_EffectDesc_Eos5_SP_001	เมื่อชู้ตโกลสำเร็จ พลังโจมตีพิเศษจะเพิ่มขึ้น {@SkillEffect1Para2}
+HeldItem_EffectDesc_Leftovers_001	เมื่อโปเกมอนไม่ได้ต่อสู้อยู่\nจะฟื้นฟู {@SkillEffect1Para2%} ของ HP สูงสุดทุกวินาที
+HeldItem_Desc_ExpShare_001	เมื่อค่าประสบการณ์ของคุณมีน้อยที่สุดในทีม จะได้รับ\nค่าประสบการณ์เพิ่ม {@SkillEffect1Para2} ต่อวินาที\nและเมื่อเพื่อนร่วมทีมที่อยู่ใกล้เอาชนะโปเกมอนป่าได้\nเพื่อนร่วมทีมคนนั้นก็จะได้รับค่าประสบการณ์เพิ่มขึ้น\nเล็กน้อย
+HeldItem_EffectDesc_AssaultVest_001	เมื่อโปเกมอนไม่ได้ต่อสู้อยู่ จะได้รับโล่ที่ทำให้การโจมตีพิเศษ\nเท่ากับ {@SkillEffect1Para5%} ของ HP สูงสุดไร้ผล
+HeldItem_EffectDesc_RockyHelmet_001	เมื่อได้รับแดเมจจำนวนหนึ่ง จะสร้างแดเมจให้กับ\nโปเกมอนฝ่ายตรงข้ามที่อยู่รอบข้างเท่ากับ\n{@SkillEffect1Para5%} ของ HP สูงสุด ของโปเกมอนเหล่านั้น
+HeldItem_EffectDesc_ShellBell_001	เมื่อโดนเป้าหมาย จะฟื้นฟู HP ของผู้ใช้ {@SkillEffect1Para2} ขึ้นไป\nยิ่งพลังโจมตีพิเศษสูง ก็จะยิ่งฟื้นฟู HP มากขึ้นเท่านั้น

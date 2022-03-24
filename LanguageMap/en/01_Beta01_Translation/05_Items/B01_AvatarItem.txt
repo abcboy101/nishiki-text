@@ -136,8 +136,8 @@ AvatarItem_1004013107_001	Straw Hat (Mocha)
 AvatarItem_1004013207_001	Straw Hat (Off-White)
 AvatarItem_1004016208_001	Canvas Shoes (Green)
 AvatarItem_1004016308_001	Canvas Shoes (Black)
-AvatarItem_1004016605_001	[Name:PokemonName Idx="1" ] Set: Accessory
-AvatarSuit_1004210000_Shoes_001	[Name:PokemonName Idx="1" ] Set: Shoes
+AvatarItem_1004016605_Common_001	[Name:PokemonName Idx="1" ] Set: Accessory
+AvatarSuit_1004210000_Shoes_Common_001	[Name:PokemonName Idx="1" ] Set: Shoes
 AvatarItem_1004016614_Common_001	[Name:PokemonName Idx="1" ] Set: Tops and Bottoms
 AvatarItem_1004011801_001	Layered Knit Vest (Mocha)
 AvatarItem_1004011901_001	Layered Knit Vest (Off-White)
@@ -157,20 +157,20 @@ PokemonAvatarPreview_Desc	This Holowear will display once the Pokémon reaches L
 PokemonAvatarPreview_Title	Holowear Preview
 AvatarItem_1004015609001	Air-Cushioned Shoes (White)
 AvatarSuit_1004200000_001	Sailor Set
-AvatarSuit_1004240000_001	[Name:PokemonName Idx="1" ] Set
+AvatarSuit_1004240000_Common_001	[Name:PokemonName Idx="1" ] Set
 AvatarName_1004300000_##	Sporty Set
 AvatarItem_1004015809_001	Air-Cushioned Shoes (Black)
-AvatarSuit_1004210000_Top_001	[Name:PokemonName Idx="1" ] Set: Innerwear
-AvatarSuit_1004210000_Bottoms_001	[Name:PokemonName Idx="1" ] Set: Bottoms
+AvatarSuit_1004210000_Top_Common_001	[Name:PokemonName Idx="1" ] Set: Innerwear
+AvatarSuit_1004210000_Bottoms_Common_001	[Name:PokemonName Idx="1" ] Set: Bottoms
 AvatarSuit_1004220000_Back_001	[Name:PokemonName Idx="1" ] Set: Back Item
-AvatarSuit_1004220000_Hands_001	[Name:PokemonName Idx="1" ] Set: Accessory
-AvatarSuit_1004210000_Head_001	[Name:PokemonName Idx="1" ] Set: Headwear
-AvatarSuit_1004210000_Socks_001	[Name:PokemonName Idx="1" ] Set: Socks
+AvatarSuit_1004220000_Hands_Common_001	[Name:PokemonName Idx="1" ] Set: Accessory
+AvatarSuit_1004210000_Head_Common_001	[Name:PokemonName Idx="1" ] Set: Headwear
+AvatarSuit_1004210000_Socks_Common_001	[Name:PokemonName Idx="1" ] Set: Socks
 AvatarSuit_1004018607_001	Pokémon Face Hat ([Name:PokemonName Idx="1" ])
 AvatarSuit_1004000701_001	Shirt and Sweater (Yellow)
 AvatarSuit_1004000703_001	Checkered Pants (Gray)
 AvatarSuit_1004000708_001	Socks (Yellow Striped)
-AvatarSuit_1004014407_001	Headband ([Name:PokemonName Idx="1" ])
+AvatarSuit_1004014407_Common_001	Headband ([Name:PokemonName Idx="1" ])
 AvatarSuit_1004032305_001	Warm Gloves (Green)
 AvatarSuit_1004032705_001	Fur and Leather Gloves (Orange)
 AvatarSuit_1004032905_001	Digital Wristwatch (Lime Green)
@@ -194,7 +194,7 @@ AvatarSuit_1004004801_002	Design Long-Sleeve Shirt (White)
 AvatarSuit_1004004901_002	Design Long-Sleeve Shirt (Green)
 PkmAvatar_1006008002_001	Training Style: [Name:PokemonName Idx="1" ]
 AvatarSuit_1004290000_001	Work Set
-AvatarItem_4250_001	[Name:PokemonName Idx="1" ] Set: Back Item
+AvatarItem_4250_Common_001	[Name:PokemonName Idx="1" ] Set: Back Item
 AvatarItem_1004005001_Male_001	Gingham Set: Innerwear
 AvatarItem_1004005001_Female_001	Gingham Set: Innerwear
 AvatarItem_1004005003_Male_001	Gingham Set: Bottoms

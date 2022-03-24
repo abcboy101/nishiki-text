@@ -1,0 +1,63 @@
+ConnGame_Content	<color=#141e26>Битва завершена.</color>
+Payfailed_Title_001	Ошибка
+LobbyReconnecting	Подключение к серверу...
+ServerupdateErrorTips_content	Не удалось обновить игру. Перезапустите приложение и повторите попытку.
+ConnectRelayFailed_Context	Ошибка сети. Подключение к серверу потеряно.
+ConnectRelayFailed_Retry	Повторное подключение
+ConnectRelayFailed_Title	Ошибка сети
+VERSION_UPDATE_CHECK_RES_MAP	Проверка данных...
+VERSION_UPDATE_CHECK_RES_VER	Проверка версии игры...
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Скачивание пакета установки... Размер:[Grm:nbsp ]{0}/{1} МБ, скорость:[Grm:nbsp ]{2}/с
+VERSION_UPDATE_DOWNLOAD_MERGE	Проверка пакета установки...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Скачивание данных обновления... Размер:[Grm:nbsp ]{0} МБ, скорость:[Grm:nbsp ]{1}/с
+VERSION_UPDATE_DO_EXTRACTION	Подготовка к запуску игры...
+VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Ошибка сети. Проверьте подключение к интернету и повторите попытку.
+VERSION_UPDATE_NOTICE_REWARD_TIPS	
+Login_Skip_Text_001	Пропустить
+VERSION_UPDATE_NOTICE_SURE_UPDATE	Доступно обновление.
+Version_Update_Button_001	Обновить
+VERSION_UPDATE_NOTICE_TITLE	Уведомление об обновлении
+VERSION_UPDATE_NOTICE_WIFI_TIPS	Для обновления рекомендуется использовать подключение к сети Wi-Fi.
+VERSION_UPDATE_START_CHECK_RES_UPDATE	Проверка данных обновления...
+VERSION_UPDATE_START_ENTER_GAME	Выполняется вход...
+Message_Title	Уведомление
+Ui_Common_KBFormat	{0} КБ
+Ui_Common_MBFormat	{0} МБ
+Ui_Common_PercentFormat	{0} %
+Operation_Activity_Notice_001	Подтверждение
+BattleSettings_Quitgame_001	Выйти из битвы
+Operation_System_Retry_001	Повторить
+Common_Quit_Text_001	Закрыть
+Exception_MessageOk	ОК
+Exception_MessageCancel	Больше не показывать.
+Exception_MessageTitle	重大错误
+Operation_System_Confirm_001	Выбрать
+Login_BtnReplay_001	Повторить
+Login_Global_Nologin_Text_001	Не входить сейчас
+CG_Skip_Tip_NS_001	Нажмите любую кнопку, чтобы пропустить.
+CG_Skip_Tip_001	Коснитесь экрана, чтобы пропустить.
+Text_Num_Dot	.
+System_Loading_Error_4962_001	Incomplete installation package. Please uninstall the app and download it again from the Google Play Store.
+System_Tips_MicroAccess_001	You must grant access to your device’s microphone in order to use voice chat.
+System_Tips_PhotoAccess_001	You must grant permission to access your device’s photos.
+System_Tips_PrivacySettings_001	Please allow tracking from Settings > Privacy on your device.
+Version_Update_Tips1_Desc_001	Недостаточно места для выполнения обновления. Освободите место на устройстве и повторите попытку.
+Version_Update_Tips1_Title_001	Недостаточно места на устройстве
+Login_GameError_Tips_001	Ошибка входа. Перезапустите игру.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Ошибка сети. Проверьте подключение к интернету и повторите попытку или играйте в автономном режиме.
+Offline_Tips_SinglePlayerMode_001	Автономный режим
+System_Confirm_Common_001	ОК
+fontGroup_0	Nishiki_Font_en
+fontGroup_1	Nishiki_Font_en_Bold
+Global_AgeRequirPage_NS_MenuQuitText	Выйти из игры
+System_Download_Tips_5187_001	Требуется скачать обновление размером {0} МБ. Скачать?\nПримечание. Вы не подключены к сети Wi-Fi. Для скачивания рекомендуется подключиться к сети Wi-Fi.
+Operation_System_Cancel_001	Отмена
+Login_ServerNoOpen_Tips_001	Сервер ещё не открыт. Дождитесь уведомления об открытии.
+Login_ServerNoOpen_Tips_002	Идёт техническое обслуживание сервера. Дождитесь уведомления об окончании обслуживания.
+Text_DmgNum_Split	,
+Text_Num_Split	,
+Common_AnyToContinue_NS_001	Press any button to continue
+System_Return_Tips_SPOnly_7056_001	Кнопка «Назад» на этом экране недоступна.
+System_Return_Tips_6337_001	Коснитесь ещё раз, чтобы выйти из игры.
+Common_AnyToClose_001	Коснитесь экрана, чтобы закрыть.
+Settlement_Common_Button_Continue_001	Далее

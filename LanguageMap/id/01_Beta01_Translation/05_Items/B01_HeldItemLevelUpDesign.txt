@@ -1,0 +1,17 @@
+HeldItem_ItemName_Eos4_001	Biskuit Aeos
+HeldItem_EffectDesc_WiseGlasses_001	Meningkatkan Serangan Khusus sebesar {@SkillEffect1Para2%}.
+HeldItem_EffectDesc_MuscleBand_001	Ketika Serangan Dasar mengenai lawan, kerusakannya meningkat sebesar {@SkillEffect1Para2%} dari sisa jumlah HP Pokémon lawan.
+HeldItem_EffectDesc_FocusBand_001	Memulihkan setiap HP yang berkurang sebanyak {@SkillEffect1Para2%} per detik selama tiga detik ketika Pokémon memiliki sisa HP yang rendah.
+HeldItem_EffectDesc_Eos1_002	Setelah menggunakan Jurus UNITE, kerusakan disebabkan akan meningkat sebesar {@SkillEffect1Para2%} untuk sesaat.
+HeldItem_EffectDesc_FloatStone_001	Kecepatan Gerakan meningkat sebesar {@SkillEffect1Para2%} ketika Pokémon tidak berada dalam pertarungan.
+HeldItem_EffectDesc_Eos2_001	Ketika menggunakan Jurus UNITE, diri sendiri dan Pokémon teman yang memiliki HP terendah akan mendapatkan perisai yang setara dengan {@SkillEffect1Para5%} dari HP maksimum mereka.
+HeldItem_EffectDesc_Eos3_001	Mendapatkan efek perisai yang setara dengan {@SkillEffect1Para5%} dari HP maksimum saat berusaha mencetak gol. Menjadi kebal terhadap gangguan saat mencetak gol selama efek perisai aktif.
+HeldItem_EffectDesc_Eos4_001	Ketika Pokémon mencetak gol, HP maksimumnya meningkat sebesar {@SkillEffect1Para2}.
+HeldItem_EffectDesc_Eos5_001	Ketika Pokémon mencetak gol, Serangannya meningkat sebesar {@SkillEffect1Para2}.
+HeldItem_EffectDesc_ScopeLens_001	Meningkatkan jumlah kerusakan saat Serangan Dasar mengenai titik kritis lawan. Semakin besar serangannya, semakin besar kerusakan yang disebabkan.
+HeldItem_EffectDesc_Eos5_SP_001	Ketika mencetak gol, Serangan Khusus meningkat sebesar {@SkillEffect1Para2}.
+HeldItem_EffectDesc_Leftovers_001	Ketika sedang tidak bertarung, {@SkillEffect1Para2%} HP maksimum yang hilang akan pulih setiap detiknya.
+HeldItem_Desc_ExpShare_001	Menambahkan {@SkillEffect1Para2} Poin Pengalaman saat memiliki jumlah Poin Pengalaman terendah di dalam tim. Selain itu, jika Pokémon tim terdekat meng-KO Pokémon liar, Pokémon tersebut akan mendapatkan lebih banyak Poin Pengalaman.
+HeldItem_EffectDesc_AssaultVest_001	Memberikan efek perisai yang dapat meniadakan kerusakan Serangan Khusus yang setara {@SkillEffect1Para5%} dari HP maksimum ketika Pokémon sedang tidak berada dalam pertarungan.
+HeldItem_EffectDesc_RockyHelmet_001	Ketika menerima sejumlah kerusakan tertentu, kerusakan tersebut diberikan ke Pokémon lawan di dekatnya yang setara {@SkillEffect1Para5%} dari HP maksimum Pokémon tersebut.
+HeldItem_EffectDesc_ShellBell_001	Minimum {@SkillEffect1Para2} HP akan pulih ketika jurus mengenai Pokémon lawan. Semakin tinggi Serangan Khusus yang dikeluarkan, semakin banyak pula HP yang dipulihkannya.

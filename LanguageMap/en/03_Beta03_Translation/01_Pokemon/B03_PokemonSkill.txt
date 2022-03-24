@@ -9,9 +9,18 @@ Pkm_SkillName_Dragonite_5536_001	Outrage
 Pkm_SkillName_Dragonite_5537_001	Outrage+
 Pkm_SkillName_Dragonite_5538_001	Marvel Scale
 Pkm_SkillName_Dragonite_5539_001	Multiscale
+Pkm_SkillName_Hoopa_5309_001	Phantom Force
+Pkm_SkillName_Hoopa_5310_001	Hyperspace Hole
+Pkm_SkillName_Hoopa_5311_001	Trick
+Pkm_SkillName_Hoopa_5312_001	Hyperspace Fury
+Pkm_SkillName_Hoopa_5313_001	Psybeam
+Pkm_SkillName_Hoopa_5314_001	Magician
+Pkm_SkillName_Hoopa_5609_001	Phantom Force+
+Pkm_SkillName_Hoopa_5611_001	Hyperspace Hole+
+Pkm_SkillName_Hoopa_5612_001	Trick+
 Pkm_SkillName_6598_001	Queenly Majesty
 Pkm_SkillDesc_6599_001	When a hindrance is inflicted on the Pokémon, decreases the duration of its effects.
-Pkm_SkillDesc_6600_001	When a hindrance is inflicted on the Pokémon, decreases the duration of its effects. After using any combination of three boosted basic attacks or moves, the next boosted basic attack or move used will apply the Queenly Majesty buff effect to the Pokémon (not including Unite Moves).
+Pkm_SkillDesc_6600_001	When a hindrance is inflicted on the Pokémon, decreases the duration of its effects. After using any combination of three boosted basic attacks or moves, the next move used will apply that move’s Queenly Majesty buff effect to the Pokémon (not including Unite Moves).
 Pkm_SkillName_6602_001	Triple Axel
 Pkm_SkillName_6603_001	Triple Axel +
 Pkm_SkillName_6604_001	Stomp
@@ -26,7 +35,6 @@ Pkm_SkillDesc_6613_001	Has the user spin-kick three times in the designated dire
 Pkm_SkillDesc_6615_001	Has the user jump up high and attack opposing Pokémon with its feet. When this move hits, it deals damage to opposing Pokémon and leaves them unable to act for a short time.\n\nQueenly Majesty Effect: Restores HP when this move hits.
 Pkm_SkillDesc_6617_001	Has the user spin in the designated direction, dealing damage to any opposing Pokémon it hits. When this move hits, it raises the user’s movement speed for a short time.
 Pkm_SkillDesc_6618_001	Has the user perform a flying kick in the designated direction, dealing damage to opposing Pokémon it hits and decreasing their Attack for a short time. Opposing Pokémon that make contact with the flying kick’s wake receive damage and have their movement speed decreased for a short time.\n\nQueenly Majesty Effect: Grants the user a shield when this move is used.
-Pkm_SkillDesc_6620_001	Has the user slide in the designated direction, dealing damage to opposing Pokémon it hits and decreasing their movement speed for a short time. This is followed by an attack in the opposite direction, which deals damage to and shoves opposing Pokémon.\n\nQueenly Majesty Effect: Grants the user a shield when this move is used.
 Pkm_SkillDesc_6614_001	Upgrade: Increases damage dealt by this move.
 Pkm_SkillDesc_6622_001	Has the user leap toward a Pokémon from the opposing team and kick it high into the air before showering it with a series of kicks while airborne and dealing damage. The moment the user lands on the ground after the series of kicks, it recovers HP. \nWhile airborne, [Name:PokemonName Idx="1" ] and the opposing Pokémon that is being kicked are not affected by other moves.
 Pkm_SkillDesc_6623_001	Triple Axel Effect: Damage dealt and basic attack speed increased.
@@ -35,9 +43,8 @@ Pkm_SkillDes_6_MrMime_002	Upgrade: Also decreases the movement speed of opposing
 Pkm_USkillName_6959_001	Unite Move: Draco Impact
 Pkm_USkillName_6960_001	Unite Move: Queen Ascendant
 Pkm_TalentDes_1_Snorlax_002	Increases the Pokémon’s movement speed when moving toward Berries. Increases the effects gained from eating Berries.
-Pkm_SkillDes_3_Gible_002	Has the user jump high into the air and crash forcefully to the ground, dealing damage over time to opposing Pokémon in the area of effect for a short time.
 Pkm_SkillDes_12_Squirtle_002	Has the user spin rapidly, dealing damage over time to nearby opposing Pokémon. Changes the mechanics of the user’s basic attacks as well as its Hydro Pump and Water Spout moves. Using this move resets the cooldown of Hydro Pump or Water Spout. While this move is in effect, the user becomes immune to hindrances. In addition, the user’s next basic attack after this move ends becomes a boosted attack.
-Pkm_SkillDes_5_Froakie_002	Has the user ride a wave, dealing damage to opposing Pokémon and restoring the user’s HP. If this move knocks out an opposing Pokémon, its cooldown is reset. In addition, this move deals increased damage to opposing Pokémon with low HP once.
+Pkm_SkillDes_5_Froakie_002	Has the user ride a wave, dealing damage to opposing Pokémon and restoring the user’s HP. If this move knocks out an opposing Pokémon, its cooldown is reset. This move also deals additional damage to opposing Pokémon with low remaining HP.
 Pkm_SkillDes_7_Ralts_002	After learning this move, the user’s basic attack and Confusion damage is increased until the end of the battle. When using this move, the user warps to the designated area, making its next basic attack a boosted attack.
 Pkm_TalentDes_1_Jigglypuff_002	When the Pokémon is hit by an opposing Pokémon’s attack at close range, it makes that opposing Pokémon infatuated for a short time. Infatuated opposing Pokémon become enthralled and approach the infatuating Pokémon against their will. This Ability goes on cooldown after it’s triggered.
 Pkm_SkillDes_2_Ralts_002	Attacks straight in the designated direction, dealing damage to opposing Pokémon it hits and decreasing their movement speed for a short time.
@@ -46,7 +53,7 @@ Pkm_SkillDes_12_Ralts_002	Warps space in the designated area, drawing in opposin
 Pkm_SkillDes_11_Vulpix_002	Upgrade: Reduces this move’s cooldown and further reduces damage ally Pokémon receive.
 Pkm_SkillDes_10_Jigglypuff_002	Has the user sing, decreasing the movement speed of nearby opposing Pokémon for a short time. Opposing Pokémon that do not leave the move’s area of effect within a set period of time are put to sleep for a short time, which also decreases their Defense and Sp. Def. Using this move increases the user’s movement speed for a short time.
 Pkm_SkillDes_7_Slowpoke_002	Has the user slack off, continually restoring its HP for a short time. \nWhile the user is slacking off, if the user moves, performs a basic attack, uses a move, has a hindrance inflicted on it, or is otherwise interrupted, the HP restoration effect continues at decreased power.
-Pkm_TalentDes_1_Slowpoke_002	Has the Pokémon store up lost HP for a short time. When hitting an opposing Pokémon with a move, the Pokémon restores some of its HP using the stored-up HP, and it also decreases the opposing Pokémon’s Sp. Def for a short time.
-Pkm_SkillDes_8_Slowpoke_002	Allows the user to nullify some damage before it takes effect. For a short time after using this move, the user becomes immune to hindrances and gains increased Defense. This move also increases the damage dealt by the next use of Scald or Surf.
+Pkm_TalentDes_1_Slowpoke_002	Has the Pokémon store up lost HP for a short time. When hitting an opposing Pokémon with a move, the Pokémon recovers some of its HP using the stored-up HP, and it also decreases the opposing Pokémon’s Sp. Def for a short time.
+Pkm_SkillDes_8_Slowpoke_002	Has the user recover some of its HP using its stored-up lost HP. For a short time after using this move, the user becomes immune to hindrances and gains increased Defense.
 Pkm_SkillDes_9_Slowpoke_002	Upgrade: Increases Sp. Def.
 Pkm_SkillDes_5_Scorbunny_002	Has the user perform a fiery flying kick. The user then jumps in the designated direction. When this move hits, it is always a critical hit, and it shoves opposing Pokémon and leaves them burned for a short time. In addition, the user becomes immune to hindrances while using this move.

@@ -1,7 +1,6 @@
 Pkm_SkillDes_4_Bulbasaur_001	Tras la mejora, el área de efecto es mayor.
 Pkm_SkillDes_1_Absol_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño y reduce la Defensa. En caso de golpear a un solo rival, inflige daño adicional.
 Pkm_SkillDes_10_Bulbasaur_001	Dispersa pétalos a su alrededor, que aumentan temporalmente su velocidad de desplazamiento e infligen daño continuo a los rivales en el área de efecto.
-Pkm_SkillDes_5_Froakie_001	Se abalanza sobre los rivales montado sobre la cresta de una ola y les inflige daño, además de recuperar algunos PS. En caso de derrotar a un rival con este movimiento, el siguiente tiempo de recarga se reduce a cero. Inflige daño adicional a los rivales que tienen pocos PS.
 Pkm_SkillDes_3_Pikachu_001	Atrapa a un rival con una red eléctrica y, además de infligirle daño, lo inmoviliza.
 Pkm_SkillName_PowerUpPlus_001	Puño Incremento[Grm:nbsp ]+
 Pkm_SkillDes_5_Lucario_001	Acumula poder para lanzar un poderoso golpe que aumenta su Ataque de forma gradual. Durante ese tiempo, su velocidad de desplazamiento y el daño recibido disminuyen. Luego se lanza en la dirección seleccionada e inflige más daño a los rivales cuantos menos PS tengan, además de convertir el siguiente ataque básico en un ataque potenciado al acertar. El tiempo de recarga de este movimiento se reduce cada vez que acierta con otro movimiento.
@@ -43,7 +42,6 @@ Pkm_SkillName_HydroPump_001	Hidrobomba
 Pkm_SkillDes_3_Squirtle_001	Escupe agua a la ubicación seleccionada, lo que inflige daño a los rivales en el área de efecto y reduce temporalmente su velocidad de desplazamiento.
 Pkm_SkillName_FlameBurst_001	Pirotecnia
 Pkm_SkillName_PollenPuff_001	Bola de Polen
-Pkm_SkillDes_2_Ralts_001	Ataca en línea recta en la dirección seleccionada.
 Pkm_SkillName_MeteorMash_001	Puño Meteoro
 Pkm_SkillName_VoltTackle_001	Placaje Eléctrico
 Pkm_SkillDes_8_Froakie_001	Se aleja rápidamente de la ubicación actual y crea copias de sí mismo que le ayudan a combatir.
@@ -61,7 +59,6 @@ Pkm_SkillName_DoubleTeamPlus_001	Doble Equipo[Grm:nbsp ]+
 Pkm_SkillName_WaterSpout_001	Salpicar
 Pkm_SkillName_WaterShurikenPlus_001	Shuriken de Agua[Grm:nbsp ]+
 Pkm_SkillName_VoltTacklePlus_001	Placaje Eléctrico[Grm:nbsp ]+
-Pkm_SkillDes_10_Lucario_001	Ataca varias veces a los rivales y les inflige daño.
 Pkm_SkillDes_2_Machop_001	Propina un manotazo cortante a los rivales.
 Pkm_SkillName_Rest_001	Descanso
 Pkm_SkillDes_7_Gossifleur_001	Restablece algunos de sus PS y de los aliados cercanos.
@@ -70,19 +67,16 @@ Pkm_SkillName_Earthquake_001	Terremoto
 Pkm_SkillName_HeavySlam_001	Cuerpo Pesado
 Pokemon_USkillName_Common_4	Movimiento Unite
 Pkm_SkillName_BlockPlus_001	Bloqueo[Grm:nbsp ]+
-Pkm_SkillDes_3_Lucario_001	Embiste a gran velocidad y, si acierta, recupera PS y se elimina el tiempo de recarga de este movimiento. Si acierta repetidamente al mismo objetivo, no se elimina el tiempo de recarga. El ataque básico que se use inmediatamente después inflige daño adicional.
 Pkm_SkillName_DynamicPunch_001	Puño Dinámico
 Pkm_SkillName_ExtremeSpeedPlus_001	Velocidad Extrema[Grm:nbsp ]+
 Pkm_SkillDes_4_Charmander_001	Tras la mejora, el movimiento y sus quemaduras infligen más daño.
 Pkm_SkillDes_4_Ralts_001	Tras la mejora, el tiempo de recarga de este movimiento es menor.
-Pkm_SkillDes_12_Lucario_001	Inflige daño a los rivales en el área de efecto. Si acierta, el siguiente Puño Incremento causará daño adicional.
 Pkm_SkillName_CrossChop_001	Tajo Cruzado
 Pkm_SkillName_Synthesis_001	Síntesis
 Pkm_SkillName_ThunderPlus_001	Trueno[Grm:nbsp ]+
 Pkm_SkillName_PsychoCutPlus_001	Psicocorte[Grm:nbsp ]+
 Pkm_SkillName_Dig_001	Excavar
 Pkm_SkillName_ThunderboltPlus_001	Rayo[Grm:nbsp ]+
-Pkm_SkillDes_10_Ralts_001	Provoca una explosión tras una breve demora. Si la conflagración alcanza a un rival, el tiempo de recarga del movimiento se reduce.
 Pkm_SkillDes_2_Gossifleur_001	Ataca al rival lanzándole hojas, lo que reduce temporalmente su velocidad de desplazamiento.
 Pkm_SkillName_SludgeBombPlus_001	Bomba Lodo[Grm:nbsp ]+
 Pkm_SkillDes_2_Pikachu_001	Lanza una descarga eléctrica que inflige daño y paraliza temporalmente a los rivales que se encuentran en el área de efecto.
@@ -99,7 +93,6 @@ Pkm_SkillDes_2_Squirtle_001	Ataca lanzando un chorro de agua que empuja a los ri
 Pkm_SkillName_DreamEater_001	Comesueños
 Pkm_SkillName_RazorLeaf_001	Hoja Afilada
 Pkm_SkillName_BoneRushPlus_001	Ataque Óseo[Grm:nbsp ]+
-Pkm_SkillDes_12_Ralts_001	Deforma el espacio en la ubicación seleccionada y atrae a los rivales hacia ella. Cuando el espacio vuelve a la normalidad, les inflige daño y los empuja.
 Pkm_SkillName_FutureSight_001	Premonición
 Pkm_SkillName_SolarBeam_001	Rayo Solar
 Pkm_SkillDes_1_Gossifleur_001	El tercer ataque básico consecutivo es un ataque potenciado que adhiere algodón a los rivales, lo que aumenta el daño que les inflige con ataques básicos y reduce temporalmente su velocidad de desplazamiento.
@@ -112,11 +105,8 @@ Pkm_SkillName_Bulldoze_001	Terratemblor
 Pkm_SkillDes_5_Charmander_001	Golpea a los rivales con un puñetazo ardiente que les inflige daño y los empuja, además de provocarles quemaduras.
 Pkm_SkillDes_1_Fletchling_001	El tercer ataque básico consecutivo es un ataque potenciado que genera un vórtice ígneo, el cual inflige daño a los rivales en un área de efecto. Las cargas para el ataque potenciado no se pierden al no estar en combate.
 Pkm_SkillDes_2_Fletchling_001	Vuela hacia un rival y lo ataca tres veces.
-Pkm_SkillDes_4_Fletchling_001	Se envuelve en llamas y vuela en la dirección seleccionada, dañando a los rivales que encuentra en su camino. Además, la velocidad de desplazamiento aumenta temporalmente.
 Pkm_SkillDes_8_Fletchling_001	Tras la mejora, los movimientos y los ataques básicos ignoran temporalmente parte de la Defensa de los rivales alcanzados.
-Pkm_SkillDes_5_Fletchling_001	Vuela hasta el rival seleccionado y le inflige daño. Además, el siguiente ataque básico es un ataque potenciado.
 Pkm_SkillDes_3_Fletchling_001	Vuela hasta la ubicación seleccionada y ataca varias veces, tras lo que puede alejarse en la dirección seleccionada.
-Pkm_SkillDes_6_Fletchling_001	Emprende el vuelo y, cuando se reactiva, se lanza en picado a la ubicación seleccionada e inflige daño a los rivales en el área de efecto. Además, el siguiente ataque básico es un ataque potenciado.
 Pkm_SkillDes_10_Fletchling_001	Tras la mejora, lanza por los aires a los rivales.
 Pkm_SkillDes_7_Fletchling_001	Se lanza volando a la ubicación seleccionada envuelto en llamas y se inflige daño a sí mismo y a los rivales en el área de efecto. Si usa un ataque potenciado durante un período de tiempo después de este movimiento, se elimina el tiempo de recarga de Golpe Aéreo o Nitrocarga.
 Pkm_SkillDes_11_Fletchling_001	Tras la mejora, el daño que recibe al acertar es menor.
@@ -129,7 +119,6 @@ Pkm_SkillDes_2_Vulpix_001	Exhala un gélido aliento con el que daña a los rival
 Pkm_SkillDes_3_Vulpix_001	Exhala un gélido aliento hacia la ubicación seleccionada para atacar a los rivales. El hielo se convierte en un muro que impide el paso y, al cabo de un tiempo, se derrite e inflige daño a los rivales en el área de efecto.
 Pkm_SkillDes_5_Vulpix_001	Ataca a los rivales con un potente rayo de luz en forma de cono y los incapacita.
 Pkm_SkillDes_6_Vulpix_001	Tras la mejora, inflige más daño y la incapacitación dura más.
-Pkm_SkillDes_7_Vulpix_001	Ataca a los rivales en el área de efecto con un viento gélido que inflige daño y reduce temporalmente su velocidad de desplazamiento.
 Pkm_SkillDes_8_Vulpix_001	Desata dos intensas ventiscas en línea recta. La primera inflige daño a los rivales en el área de efecto y reduce temporalmente su velocidad de desplazamiento, mientras que la segunda inflige daño y los empuja, además de dañar a los rivales que estén cerca si se topa con un obstáculo.
 Pkm_SkillDes_10_Vulpix_001	Crea una aurora que reduce el daño que reciben tanto él como sus aliados. Además, aumenta la potencia de los ataques básicos y la velocidad de desplazamiento mientras permanecen en el área de efecto.
 Pkm_SkillDes_12_Vulpix_001	Desata una tormenta de hielo y nieve que inflige daño a los rivales en el área de efecto. Los rivales que estén congelados recibirán daño adicional.
@@ -140,26 +129,18 @@ Pkm_SkillDes_8_Machop_001	Salta a la ubicación seleccionada dañando e incapaci
 Pkm_SkillDes_1_Ralts_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño a los rivales en un área de efecto y reduce temporalmente su Defensa Especial.
 Pkm_SkillDes_2_Slowpoke_001	Ataca a los rivales con un potente chorro de agua que inflige daño y reduce temporalmente su velocidad de desplazamiento. Si se mantiene pulsado el botón del movimiento, el área de efecto aumenta e inflige daño adicional.
 Pkm_SkillDes_5_Slowpoke_001	Se abalanza en línea recta sobre los rivales cabalgando las olas. La primera de ellas inflige daño y lanza por los aires a los rivales en el área de efecto, mientras que la segunda, además de infligir daño, reduce temporalmente la velocidad de desplazamiento.
-Pkm_SkillDes_7_Slowpoke_001	Se pone a descansar, con lo que recupera temporalmente PS de forma gradual. El efecto curativo del movimiento se reduce si se interrumpe el descanso.
-Pkm_SkillDes_8_Slowpoke_001	Elimina parte del daño que aún no ha recibido y, tras usar el movimiento, se vuelve temporalmente imparable y aumenta su Defensa. Además, el siguiente Escaldar o Surf inflige daño adicional.
-Pkm_SkillDes_9_Slowpoke_001	Tras la mejora, aumenta el Ataque Especial permanentemente.
 Pkm_SkillDes_10_Slowpoke_001	Hace levitar a un rival mediante poderes psíquicos y, si se reactiva el movimiento, lo atrae hacia sí mismo.
-Pkm_SkillDes_11_Slowpoke_001	Tras la mejora, la velocidad y el alcance del movimiento son mayores.
 Pkm_SkillDes_12_Slowpoke_001	Mira fijamente a un Pokémon del equipo rival, dejándolo atado e infligiéndole daño varias veces. También erige un escudo y se vuelve imparable mientras el movimiento está activo.
 Pkm_SkillDes_2_Gastly_001	Lanza varias llamas siniestras que infligen daño y provocan quemaduras a los rivales.
 Pkm_SkillDes_1_MrMime_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional y lanza por los aires a los rivales.
 Pkm_SkillDes_2_MrMime_001	Crea una pantalla de luz en la ubicación seleccionada que impide el paso a los rivales.
 Pkm_SkillDes_3_MrMime_001	Crea un muro transparente en la ubicación seleccionada que impide el paso a los rivales. Se puede usar un máximo de dos veces seguidas.
-Pkm_SkillDes_5_MrMime_001	Emite ondas que infligen daño y reducen temporalmente la Defensa Especial tanto cerca de cualquier barrera o pantalla de luz como alrededor de sí mismo y de los rivales bajo los efectos de Cambiadefensa. Los rivales alcanzados por más de una onda resultan incapacitados temporalmente.
-Pkm_SkillDes_6_MrMime_001	Tras la mejora, inflige más daño y la incapacitación dura más.
 Pkm_SkillDes_7_MrMime_001	Da una palmada y empuja a los rivales que tiene enfrente.
 Pkm_SkillDes_8_MrMime_001	Ataca en línea recta e inflige daño a los rivales, además de empujarlos. Si chocan con un obstáculo, reciben daño adicional y quedan incapacitados temporalmente. Los rivales bajo los efectos de Cambiadefensa reciben daño adicional y resultan incapacitados temporalmente en lugar de ser empujados.
 Pkm_SkillDes_10_MrMime_001	Intercambia la Defensa y la Defensa Especial con otro Pokémon y aumenta la velocidad de desplazamiento. Si el Pokémon alcanzado es un rival, le inflige daño continuo y reduce su velocidad de desplazamiento. En caso de ser un aliado, su velocidad de desplazamiento también aumenta.
 Pkm_SkillDes_11_MrMime_001	Tras la mejora, restablece de forma gradual sus PS y los del aliado mientras está activo.
 Pkm_SkillDes_3_Ralts_001	Lanza un proyectil que, cuando golpea a un rival o alcanza la máxima distancia, inflige daño continuo a los rivales en el área de efecto, además de reducir temporalmente su Defensa Especial y su velocidad de desplazamiento.
 Pkm_SkillDes_2_Gible_001	Golpea enérgicamente el suelo e inflige daño a los rivales en el área de efecto.
-Pkm_SkillDes_8_Gible_001	Se mueve a toda velocidad bajo tierra en la dirección seleccionada y emerge cuando pasa por debajo de un rival o al alcanzar la distancia máxima, lo que inflige daño y lanza por los aires a los rivales en el área de efecto.
-Pkm_SkillDes_10_Gible_001	Se lanza hacia delante y efectúa dos ataques con las garras que infligen daño a los rivales. Además, el primero lanza por los aires a los rivales y el segundo inflige daño adicional. Tras el movimiento, la velocidad de ataque aumenta temporalmente.
 Pkm_SkillDes_10_Froakie_002	Deja tras de sí una pantalla de humo y se aleja de esa ubicación. Justo después se vuelve invisible, aumenta temporalmente su velocidad de desplazamiento y su próximo ataque básico es un ataque potenciado.
 Pkm_SkillDes_5_Gossifleur_001	Ataca con un ciclón de hojas afiladas, el cual deja una estela a su paso que aumenta temporalmente la velocidad de desplazamiento de los aliados.
 Pkm_SkillName_Peck_001	Picotazo
@@ -212,10 +193,8 @@ Pkm_SkillDes_6_Squirtle_001	Expulsa agua a mucha presión y daña a los rivales,
 Pkm_SkillDes_10_Squirtle_001	Se sube a la cresta de una ola y se abalanza sobre los rivales, a los que empuja e incapacita. Además, se vuelve inmune mientras usa el movimiento y, cuando termina, salta en la dirección seleccionada.
 Pkm_SkillDes_12_Machop_001	Aumenta temporalmente la velocidad de desplazamiento, el Ataque, la Defensa y la Defensa Especial. Al reactivarlo, asesta varios golpes consecutivos e inflige daño a los rivales en el área de efecto, además de empujarlos. El último golpe es especialmente devastador.
 Pkm_SkillDes_7_Gastly_001	Da un lengüetazo al rival y lo atrae.
-Pkm_SkillDes_7_Ralts_001	Al aprender este movimiento, sus ataques básicos infligen daño adicional hasta el final del combate. Al usarlo, se teletransporta a la ubicación seleccionada y el siguiente ataque básico inflige un daño aún mayor.
 Pkm_SkillDes_8_Ralts_002	Ataca tres veces seguidas en la ubicación seleccionada. El tiempo de recarga del movimiento se reduce cada vez que golpea a un rival.
 Pkm_SkillDes_12_Absol_001	Lanza varios tajos en la ubicación seleccionada. El último despide una energía colosal e inflige daño adicional, además de empujar a los rivales.
-Pkm_SkillDes_5_Gible_001	Tras retroceder un poco, se lanza en la dirección seleccionada y ataca a los rivales, a los que también empuja. Puede combinarse con Garra Dragón durante el retroceso.
 Pkm_SkillDes_2_Froakie_001	Ataca con burbujas creadas a partir de espuma. Cuando una golpea a un rival, reduce temporalmente su velocidad de desplazamiento.
 Pkm_SkillDes_7_Froakie_001	Crea un muñeco sustituto que deja en su lugar, a la vez que se desplaza.
 Pkm_SkillDes_12_Froakie_001	Lanza una enorme estrella ninja de agua a la ubicación seleccionada que inflige daño a los rivales en el área de efecto y reduce temporalmente su velocidad de desplazamiento. Justo a continuación, dicha estrella explota y vuelve a infligir daño a los rivales en el área de efecto, además de lanzarlos por los aires. Al terminar el movimiento Unite, puede saltar en la dirección seleccionada.
@@ -273,7 +252,6 @@ Pkm_SkillDesc_1000112_001	Absorbe energía vital de los rivales que se encuentra
 Pkm_SkillDes_8_Charmander_001	Lanza una enorme llamarada que incinera el suelo e inflige daño continuo a los rivales, además de reducir temporalmente su velocidad de desplazamiento.
 Pkm_SkillDes_10_Charmander_001	Se envuelve en fuego y carga contra los rivales. Tras lanzarlos por los aires, erige un escudo a su alrededor.
 Pkm_SkillDes_2_Lucario_001	Embiste a una velocidad de vértigo e inflige daño a los rivales con los que entra en contacto.
-Pkm_SkillDes_12_Squirtle_001	Gira sobre sí mismo a gran velocidad, lo que modifica tanto sus ataques básicos como los movimientos Hidrobomba y Salpicar. Al usar este movimiento, el tiempo de recarga de Hidrobomba y Salpicar se elimina y, mientras está activo, el Pokémon se vuelve imparable. Tras el movimiento, el siguiente ataque básico es un ataque potenciado.
 Pkm_SkillDes_1_Gastly_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño a los rivales contra los que se abalanza.
 Pkm_SkillDes_8_Gastly_001	Lanza una bola oscura y siniestra que reduce temporalmente la velocidad de desplazamiento y la Defensa Especial del rival al que golpea.
 Pkm_SkillDes_10_Gastly_001	Se camufla hasta llegar a la ubicación seleccionada y, al reaparecer allí, inflige daño a los rivales en el área de efecto. Si golpea a un rival que sufre un problema de estado, le inflige daño adicional y el tiempo de recarga de este movimiento se reduce. Además, el siguiente ataque básico es un ataque potenciado.
@@ -281,17 +259,13 @@ Pkm_SkillDes_12_Gastly_001	Tras saltar a la ubicación seleccionada, se vuelve i
 Pkm_SkillDes_5_Ralts_001	Ataca y se desplaza ligeramente en la dirección opuesta. Al acertar, incapacita temporalmente al primer rival al que alcance e inflige daño en un área de efecto con forma de cono.
 Pkm_SkillDes_11_Absol_001	Tras la mejora, la velocidad de ataque aumenta temporalmente al acertar.
 Pkm_SkillDes_1_Gible_001	El quinto ataque básico consecutivo es un ataque potenciado que inflige daño adicional y restablece algunos PS. Si lo acierta, su velocidad de ataque aumenta durante un breve período de tiempo cada vez que golpea a un rival con ataques básicos o movimientos.
-Pkm_SkillDes_4_Gible_001	Tras la mejora, reduce temporalmente la velocidad de desplazamiento de los rivales en el área de efecto.
-Pkm_SkillDes_3_Gible_001	Salta muy alto y, tras aterrizar con violencia, inflige daño a los rivales en el área de efecto.
 Pkm_SkillDes_7_Gible_001	Lanza arena a los rivales, lo que reduce su velocidad de desplazamiento y su campo de visión y, al acertar, aumenta su propia velocidad de ataque y de desplazamiento.
-Pkm_SkillDes_9_Gible_001	Tras la mejora, reduce temporalmente el daño recibido tras salir a la superficie.
 Pkm_SkillDes_12_Gible_001	Se abalanza en la dirección seleccionada y asesta una serie de potentes ataques. Además, lanza por los aires a los rivales y se incapacita a sí mismo temporalmente con el último golpe.
 Pkm_SkillDes_4_Gossifleur_001	Tras la mejora, inflige daño continuo si se adhiere a un rival o reduce el daño recibido y restablece los PS del aliado al que se adhiere.
 Pkm_SkillDes_3_Gossifleur_001	Lanza una bola de polen que se adhiere a los Pokémon e inflige daño a los rivales, a la vez que restablece los PS de los aliados.
 Pkm_SkillName_Attack_001	Ataque básico
 Pkm_SkillName_SurfPlus_001	Surf[Grm:nbsp ]+
 Pkm_SkillName_PsychicPlus_001	Psíquico[Grm:nbsp ]+
-Pkm_SkillDes_1_Charmander_001	Los ataques básicos infligen daño continuo y causan daño adicional a los rivales que sufren quemaduras. Tras evolucionar, el alcance de la llamarada aumenta.
 Pkm_SkillDes_12_Charmander_001	Vuela con total libertad e ignora cualquier obstáculo. Mientras usa el movimiento Unite, recupera PS al infligir daño y sus ataques básicos infligen daño adicional, además de provocar quemaduras. Al reactivar este movimiento Unite contra un Pokémon del equipo rival, lo agarra al vuelo y lo estampa contra el suelo.
 Pkm_SkillDes_1_Pikachu_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional y paraliza temporalmente al rival.
 Pkm_SkillDes_11_Snorlax_001	Tras la mejora, reduce el daño recibido durante su uso.
@@ -310,14 +284,12 @@ Pkm_SkillDes_2_Scorbunny_001	Lanza una pequeña llama que inflige daño y provoc
 Pkm_SkillDes_4_Scorbunny_001	Tras la mejora, reduce el tiempo de recarga de Nitrocarga y Amago al acertar.
 Pkm_SkillDes_3_Scorbunny_001	Chuta un balón de fuego en la dirección seleccionada que inflige daño a los rivales y provoca quemaduras temporalmente.
 Pkm_SkillDes_6_Scorbunny_001	Tras la mejora, la velocidad de ataque aumenta temporalmente al acertar.
-Pkm_SkillDes_5_Scorbunny_001	Da una patada voladora llameante y, luego, salta en la dirección seleccionada. Siempre asesta un golpe crítico si acierta, además de empujar y provocar quemaduras temporales al rival. Se vuelve imparable mientras usa este movimiento.
 Pkm_SkillDes_7_Scorbunny_001	Se lanza rápidamente en la dirección seleccionada e inflige daño a los rivales en su trayectoria.
 Pkm_SkillDes_9_Scorbunny_001	Tras la mejora, el siguiente ataque potenciado que se asesta a un rival tras usar este movimiento reduce temporalmente su velocidad de desplazamiento.
 Pkm_SkillDes_8_Scorbunny_001	Ataca envuelto en fuego e inflige daño a los rivales que alcanza.
 Pkm_SkillDes_11_Scorbunny_001	Tras la mejora, los siguientes tres ataques básicos que golpeen a un rival después de usar este movimiento restablecen PS.
 Pkm_SkillDes_10_Scorbunny_001	Aumenta temporalmente la velocidad de desplazamiento y se vuelve invencible mientras usa el movimiento.
 Pkm_SkillDes_12_Scorbunny_001	Crea una enorme bola de fuego y la chuta a la ubicación seleccionada, infligiendo daño a los rivales en el área de efecto con su explosión. Además, aumenta temporalmente la velocidad de desplazamiento al acertar.
-PkmTool_SkillDes_1_XAttack_001	Aumenta temporalmente el Ataque y el Ataque Especial.
 PkmTool_SkillDes_1_Potion_001	Restablece algunos PS.
 PkmTool_SkillDes_1_FullHeal_001	Cura los problemas de estado de tu Pokémon y lo vuelve imparable temporalmente.
 PkmTool_SkillDes_1_EjectButton_001	Desplaza al Pokémon de inmediato en la dirección seleccionada.
@@ -348,7 +320,6 @@ PkmTool_SkillName_XSpeed_001	Velocidad X
 Pkm_SkillName_Flail_001	Azote
 Pkm_SkillDes_1_Bulbasaur_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional, además de atraer a los rivales hacia las lianas.
 Pkm_SkillDes_1_Lucario_001	El tercer ataque básico consecutivo es un ataque potenciado que golpea varias veces con un hueso, lo que inflige daño a los rivales en un área de efecto y los lanza por los aires.
-Pkm_SkillDes_8_Lucario_001	Blande un hueso con el que ataca varias veces, lo que inflige daño a los rivales y los empuja. En el último golpe lanza el hueso bien lejos y, en caso de reactivar el movimiento, corre hasta esa ubicación e inflige daño a los rivales a su alrededor.
 Pkm_SkillDes_3_Snorlax_001	Embiste con su enorme tripa e inflige daño a los rivales, empujando al primero que golpea. Tras usar el movimiento, el siguiente ataque básico es un ataque potenciado.
 Pkm_SkillDes_5_Snorlax_001	Aprovecha su enorme peso para aplastar a los rivales en el área de efecto, infligiéndoles daño y lanzándolos por los aires.
 Pkm_SkillDes_6_Snorlax_001	Entra en un estado de agitación durante el que su velocidad de desplazamiento aumenta temporalmente y sus ataques básicos infligen más daño cuantos menos PS le queden. Al acertar, sus ataques básicos reducen temporalmente la velocidad de desplazamiento de los Pokémon rivales.
@@ -356,7 +327,6 @@ Pkm_SkillDes_4_Snorlax_001	Se queda dormido en el acto y recupera algunos PS. Ad
 Pkm_SkillDes_7_Snorlax_001	Extiende ambos brazos para crear un muro y recibe un escudo. Los rivales no pueden atravesar este muro y se ven empujados hacia atrás si chocan contra él.
 Pkm_SkillDes_8_Snorlax_001	Emite un sonoro bostezo que adormece a los rivales alcanzados.
 Pkm_SkillDes_10_Machop_001	Se vuelve imparable y aumenta su velocidad de desplazamiento. El siguiente ataque básico inflige daño adicional e inmoviliza al rival después de estamparlo contra el suelo, tras lo que el índice de golpe crítico y la velocidad de ataque aumentan temporalmente.
-Pkm_SkillDes_3_Gastly_001	Adormece al rival al que alcance. Al reactivar el movimiento, se mueve con sigilo y ataca por la espalda al rival al que haya adormecido, con lo que recupera PS y reduce el tiempo de recarga de Bola Sombra o Bomba Lodo. Además, el siguiente ataque básico es un ataque potenciado.
 Pkm_SkillDes_3_Absol_001	Ataca a los rivales con cuchillas formadas por energía psíquica y reduce temporalmente su velocidad de desplazamiento. Además, los siguientes tres ataques básicos les infligen daño adicional.
 Pkm_SkillDes_1_Froakie_001	Los ataques básicos a larga distancia reducen el tiempo de recarga de Burbuja, Shuriken de Agua o Surf. A poca distancia, infligen más daño cuantos menos PS le queden al rival. El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional y reduce temporalmente la velocidad de desplazamiento si se asesta a larga distancia, y que inflige aún más daño si se asesta a poca distancia.
 Pkm_SkillDes_1_Cramorant_001	El cuarto ataque básico consecutivo es un ataque potenciado que escupe una presa, lo que inflige daño a los rivales cercanos al objetivo.
@@ -404,10 +374,8 @@ Pkm_SkillDes_5_Jigglypuff_001	Emite una potente luz en la dirección seleccionad
 Pkm_SkillDes_7_Jigglypuff_002	Rueda a toda velocidad y erige un escudo a su alrededor. Mientras rueda, lanza por los aires a los rivales que alcanza. Si choca contra un obstáculo, cambia de dirección y elimina el tiempo de recarga de Destructor, de Doble Bofetón y de Brillo Mágico.
 Pkm_SkillDes_9_Jigglypuff_001	Tras la mejora, los rivales permanecen en el aire más tiempo.
 Pkm_SkillDes_11_Jigglypuff_001	Tras la mejora, los rivales permanecen dormidos más tiempo.
-Pkm_SkillDes_10_Jigglypuff_001	Entona una canción que reduce temporalmente la velocidad de desplazamiento de los rivales a su alrededor. Si permanecen un tiempo en el área de efecto, los duerme y reduce su Defensa y su Defensa Especial.
 Pkm_SkillDesc_1003940_001	Comienza un recital con el que proporciona un escudo a los aliados cercanos y a sí mismo, además de curar sus problemas de estado y de volverlos imparables temporalmente.
 Pkm_SkillDes_6_Lucario_001	Tras la mejora, se vuelve imparable mientras acumula energía.
-PkmTool_SkillDes_1_Gear_001	Crea una nube de humo que reduce mucho la velocidad de desplazamiento de los rivales temporalmente.
 Pkm_SkillDes_1_Chansey_001	Cada cierto tiempo, su siguiente ataque básico se convierte en un ataque potenciado que inflige daño adicional.
 Pkm_SkillDes_2_Chansey_001	Golpea en la dirección seleccionada e inflige daño a los rivales en el área de efecto, además de reducir temporalmente su velocidad de desplazamiento.
 Pkm_SkillDes_4_Chansey_001	Tras la mejora, reduce temporalmente la velocidad de desplazamiento de los rivales a los que lanza por los aires.
@@ -444,7 +412,6 @@ Pkm_SkillName6_PLus_Zeraora_001	Voltio Cruel[Grm:nbsp ]+
 Pkm_SkillDesc1_Zeraora_001	Se mueve a toda velocidad en la dirección seleccionada y, después, aumenta temporalmente su velocidad de ataque.
 Pkm_SkillDesc2_Zeraora_001	Se mueve a toda velocidad en la dirección seleccionada e inflige daño a los rivales en su trayectoria, además de aumentar temporalmente su velocidad de ataque. Si se reactiva antes de cierto período de tiempo, regresa raudo a la ubicación original.
 Pkm_SkillDesc2_Plus_Zeraora_001	Tras la mejora, inflige más daño y su velocidad de ataque aumenta aún más.
-Pkm_SkillDesc3_Zeraora_001	Se abalanza envuelto en electricidad contra un rival y le inflige daño. Si realiza un ataque básico antes de llegar al objetivo, embiste al rival más cercano y le provoca daño. Este movimiento se puede usar tres veces seguidas.
 Pkm_SkillDesc3_Plus_Zeraora_001	Tras la mejora, recupera PS si realiza un ataque básico antes de llegar al objetivo.
 Pkm_SkillDesc4_Zeraora_001	Se abalanza contra un rival y lo ataca con sus afiladas garras. El último de los zarpazos lanza por los aires al objetivo.
 Pkm_SkillDesc5_Zeraora_001	Emite una descarga eléctrica que inflige daño a los rivales a su alrededor y, al acertar, recibe un escudo. Tras terminar el movimiento, inflige daño, atrae e incapacita a los rivales que estén paralizados.

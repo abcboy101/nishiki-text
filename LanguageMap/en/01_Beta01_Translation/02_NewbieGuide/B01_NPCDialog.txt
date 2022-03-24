@@ -1,34 +1,27 @@
 Tutorial_NPCDialog_RoleName1_001	Erbie
 Tutorial_NPCDialog_RoleName2_001	Professor Phorus
-Tutorial_NPCDialog_10000_1_001	Welcome to <color=#ff7c00>Aeos Island</color>!\nMy name is <color=#ff7c00>Phorus</color>. I am the head of the Aeos Research Institute.
 Tutorial_NPCDialog_10000_2_001	I perform research on the mysterious energy known as <color=#ff7c00>Aeos energy</color>, which pervades <color=#ff7c00>Aeos Island</color>.
 Tutorial_NPCDialog_10000_3_001	You’re new here to the island, aren’t you. And you have the look of a <color=#ff7c00>Pokémon Trainer</color> about you. I suppose you came after hearing rumors of our <color=#ff7c00>Unite Battles</color>?
 Tutorial_NPCDialog_10000_4_001	<color=#ff7c00>Unite Battles</color> are Pokémon battles that make use of Aeos energy. But you’ll have to learn the rules before you participate in Unite Battles yourself.
 Tutorial_NPCDialog_10000_5_001	I’ll have one of our researchers, <color=#ff7c00>Erbie</color>, take care of explaining the rules to you.
-Tutorial_NPCDialog_10000_6_001	Leave it to me, Professor Phorus!\nNice to meet you, Trainer. If an explanation of Unite Battles is what you need, then I’m your man!
 Tutorial_NPCDialog_11000_1_001	Here we are! This is the Practice Area!\nThis is the perfect place to learn the basics of Unite Battles.
 Tutorial_NPCDialog_11000_2_001	<color=#ff7c00>Unite Battles</color> are battles in which Pokémon form teams to face off against each other! The winner of these battles is decided by the final score of both teams when time runs out.
 Tutorial_NPCDialog_11000_3_001	Let’s start by practicing moving around here in the Practice Area.
-Tutorial_NPCDialog_11001_2_001	Collecting <color=#ff7c00>Aeos energy</color> in your Unite Ball and scoring a goal with that energy in one of the opposing team’s <color=#ff7c00>goal zones</color> will net you <color=#ff7c00>points</color> for your team.
 Tutorial_NPCDialog_11001_5_001	I see you’ve collected some Aeos energy in your Unite Ball. Try scoring a <color=#ff7c00>goal</color>!
 NPCDialog_Text_11003_1_001	<color=#ff7c00>Goooal!</color> That’s the spirit! Keep collecting <color=#ff7c00>Aeos energy</color> to increase your <color=#ff7c00>score</color>!
 Tutorial_NPCDialog_11004_1_001	Uh-oh! Looks like an opposing [Name:PokemonName Idx="1" ] <color=#ff7c00>is defending the goal zone</color>. You’ll have to defeat that [Name:PokemonName Idx="1" ]!
 Tutorial_NPCDialog_11005_1_001	Nicely done! All right. Next, let’s head over to the <color=#ff7c00>stadium</color> to practice a team battle.
 Tutorial_NPCDialog_12000_1_001	This is <color=#ff7c00>Mer Stadium</color>. It’s one of the actual venues for Unite Battles! The area shown in purple is <color=#ff7c00>your team’s area</color>, and the orange is <color=#ff7c00>your opponents’ area</color>.
-Tutorial_NPCDialog_12001_1_001	This is one of <color=#ff7c00>the opposing team’s goal zones</color>. You can score <color=#ff7c00>goals</color> in these with the Aeos energy you collect.
-Tutorial_NPCDialog_12002_1_001	This is one of <color=#ff7c00>your team’s goal zones</color>. You can <color=#ff7c00>recover HP</color> in these, making them very useful when you’re in a pinch!
 Tutorial_NPCDialog_12003_1_001	All right. Let’s go ahead and try out a team battle. Don’t worry, I’ll be here to give you advice when you need it, so just go out and have fun!
 NPCDialog_Text_12003_2_001	The team that <color=#ff7c00>scores the most points before time runs out</color> wins! Give it your best shot!
 Tutorial_NPCDialog_12003_3_001	[Name:PokemonName Idx="1" ] starts battles as a <color=#ff7c00>Lv. 1 [Name:PokemonName Idx="2" ]</color>. It then <color=#ff7c00>levels up</color> as the battle progresses and gradually <color=#ff7c00>evolves</color>!
 Tutorial_NPCDialog_12003_4_001	Once the battle begins, you’ll first want to defeat <color=#ff7c00>wild Pokémon</color> to collect Aeos energy.
-Tutorial_NPCDialog_12004_1_001	Your Pokémon’s <color=#ff7c00>HP</color> is low! You can recover HP by quickly entering <color=#ff7c00>one of your team’s goal zones</color>!
 Tutorial_NPCDialog_12005_1_001	Aha! Looks like you’ve run into one of the opposing team’s <color=#ff7c00>speed flux zones</color>. Those will decrease your movement speed. However, your movement speed will increase in your own team’s speed flux zones, so be sure to make good use of them!
 NPCDialog_Text_12006_1_001	Are you enjoying this Unite Battle?\nI see your Pokémon has <color=#ff7c00>evolved</color> into [Name:PokemonName Idx="1" ]!
 Tutorial_NPCDialog_12006_2_001	You gain Exp. Points by defeating wild Pokémon or knocking out Pokémon from the opposing team. As Pokémon level up, they may <color=#ff7c00>evolve</color> mid-battle as yours just did.
 Tutorial_NPCDialog_12006_3_001	Go out and earn <color=#ff7c00>more Exp. Points</color> to evolve again!
 Tutorial_NPCDialog_12007_1_001	It looks like your Pokémon can learn a new move.
 Tutorial_NPCDialog_12007_2_001	Choose a <color=#ff7c00>move</color> to teach your Pokémon!
-Tutorial_NPCDialog_12008_1_001	[Name:PokemonName Idx="1" ] appeared in the central area!
 NPCDialog_Text_12008_2_001	<color=#ff7c00>Defeating [Name:PokemonName Idx="1" ]</color> makes it easier for your team to score! But watch out—[Name:PokemonName Idx="2" ] isn’t easy to take on alone. <color=#ff7c00>Battle it with your teammates</color>!
 Tutorial_NPCDialog_12009_1_001	If you <color=#ff7c00>get attacked while scoring a goal</color>, your attempt to score will be <color=#ff7c00>blocked</color>.
 Tutorial_NPCDialog_20025_2_001	How was it? Did you get a feel for how Unite Battles work?
@@ -50,11 +43,8 @@ Tutorial_NPCDialog_20012_1_001	Here you can check your Trainer level and the com
 Tutorial_NPCDialog_20018_1_001	I see you got yourself a <color=#ff7c00>Potion</color>. You can use a Potion during battle to immediately restore some of your Pokémon’s HP. Try it out for yourself in a battle!
 Tutorial_NPCDialog_20014_1_001	We’ve started a new event for Trainers who have just arrived on Aeos Island. We call it the <color=#ff7c00>Beginner Challenge</color>. I hope you’ll try it out!
 Tutorial_NPCDialog_12006_4_001	It looks like your Pokémon has grown and can now learn a new move.\nGo ahead and choose a <color=#ff7c00>move</color>!
-Tutorial_NPCDialog_11008_2_001	On the other hand, this means that your opponents may also pick up your hard-earned Aeos energy if they knock you out. Keep this in mind when battling against the opposing team!
 Tutorial_NPCDialog_11006_1_001	[Name:PokemonName Idx="1" ] <color=#ff7c00>leveled up</color>!\nTime to learn a <color=#ff7c00>new move</color>!
 NPCDialog_Text_11007_1_001	Once your <color=#ff7c00>Unite Move gauge</color> charges to <color=#ff7c00>100%</color>, you can unleash your superstrong <color=#ff7c00>Unite Move</color>.
-NPCDialog_Text_11008_1_001	When you knock out a Pokémon from the opposing team, it may <color=#ff7c00>drop</color> some of the <color=#ff7c00>Aeos energy</color> it was carrying. Be sure to pick it up if you see it!
-NPCDialog_Text_12014_1_001	When your Pokémon is <color=#ff7c00>knocked out</color>, <color=#ff7c00>it drops some of the Aeos energy it had collected</color>. But there’s no time to be down about it! The Pokémon will soon <color=#ff7c00>revive</color> at the base with full HP ready to dive right back into the battle!
 Tutorial_NPCDialog_20008_1_001	Have you tried using a battle item yet?\nYou can check your <color=#ff7c00>battle items</color> here.
 NPCDialog_Text_20008_2_001	Making good use of <color=#ff7c00>battle items</color> can swing a battle <color=#ff7c00>in your favor</color>.
 Tutorial_NPCDialog_20008_3_001	There are many battle items with all sorts of effects. Be sure to try them out in battle when you receive new ones!
@@ -70,8 +60,6 @@ Tutorial_NPCDialog_30021_3_001	However, you’ll need some <color=#ff7c00>item e
 Tutorial_NPCDialog_30011_1_001	Have you given any of your Pokémon held items yet?\nYou can increase the <color=#ff7c00>stats</color> of your Pokémon in battle by giving them <color=#ff7c00>held items</color>.
 NPCDialog_Text_12001_3_001	If <color=#ff7c00>multiple teammates</color> gather in a single goal zone, <color=#ff7c00>goals can be scored faster</color>!
 Tutorial_NPCDialog_20015_1_001	Here you can review the first tutorial or try out some other tutorials for intermediate Trainers. Check them out once you get used to battles.
-Tutorial_NPCDialog_12000_3_001	The map is split into <color=#ff7c00>two paths—one on the top and one on the bottom</color>. Both teams’ <color=#ff7c00>goal zones</color> are located on these paths.
-Tutorial_NPCDialog_12000_4_001	Successfully depositing Aeos energy in an <color=#ff7c00>opposing goal zone</color> will earn <color=#ff7c00>points for your team</color>!
 Tutorial_NPCDialog_13001_1_001	Welcome!\nHave you gotten the hang of Unite Battles?
 Tutorial_NPCDialog_13001_2_001	Here you can learn how to <color=#ff7c00>aim and cancel moves</color>!
 NPCDialog_Text_13001-3_001	In this tutorial, you’ll practice with [Name:PokemonName Idx="1" ]!
@@ -80,9 +68,6 @@ NPCDialog_Text_13003-1_##	You can <color=#ff7c00>aim</color> a move by <color=#f
 NPCDialog_Text_13003-2_001	Aim carefully with [Name:SkillName Idx="1" ], and knock out <color=#ff7c00>[Name:PokemonName Idx="2" ]</color>!
 Tutorial_NPCDialog_13004_1_001	You can cancel a move by sliding your finger to the <color=#ff7c00>cancel icon</color> on the top right of the screen.
 Tutorial_NPCDialog_13004_2_001	Let’s practice by <color=#ff7c00>canceling</color> [Name:SkillName Idx="1" ]!
-NPCDialog_Text_13005_1_001	<color=#ff7c00>Press</color> <emoji=6> to use a move and <color=#ff7c00>automatically</color> unleash it <color=#ff7c00>on your target Pokémon</color>.
-NPCDialog_Text_13006-1_##	You can change the direction of a move by <color=#ff7c00>holding down</color> <emoji=6> and <color=#ff7c00>tilting</color> <emoji=13>!
-NPCDialog_Text_13007-1_##	If you want to cancel a move, <color=#ff7c00>press</color> <emoji=2> <color=#ff7c00>before you let go of</color> <emoji=6>. That will let you cancel the move.
 Tutorial_NPCDialog_20021_3_001	First, let’s head to the <color=#ff7c00>Unite Battle Committee</color>!
 NPCDialog_Text_20022-2_##	You can obtain a Pokémon’s <color=#ff7c00>Unite license</color> by exchanging Aeos gems or Aeos coins.
 NPCDialog_Text_20024-1_##	You can obtain <color=#ff7c00>Unite licenses</color> here by exchanging <color=#ff7c00>Aeos coins</color> or <color=#ff7c00>Aeos gems</color>.
