@@ -35,7 +35,7 @@ Friend_AddFriend_SelfFull_001	Sua lista de amigos está cheia.
 Login_WrongSN_Tips_001	Já foi iniciada uma sessão com esta conta em outro dispositivo.
 Shop_Item_Owned_Tips_001	Você já tem este item.
 Login_RegionNoOpen_Tips_001	Você não pode entrar no jogo a partir da sua região atual.
-Login_BannedForGame_Tips_001	Esta conta foi suspensa até {0} devido a violação(ões) de nossos Termos de Uso. Entre em contato com o suporte ao cliente para mais informações.
+Login_BannedForGame_Tips_001	Esta conta foi suspensa até {0} devido a violação(ões) dos nossos Termos de Uso. Entre em contato com o suporte ao cliente para obter ajuda.
 Friend_AddFriend_ToSelf_001	Você não pode enviar um pedido de amizade para si [Grm:Gen M="mesmo" F="mesma" ].
 PkmBox_NoLicence_Text_001	Você não tem a licença Unite para este Pokémon.
 Shop_Max_Buy_001	Você já possui a quantidade máxima deste item.
@@ -53,7 +53,7 @@ Prize_Not_Acquired_001	Nenhuma recompensa para resgatar.
 Mail_Text-Mail_TextContent_2301_001	Esta mensagem já foi excluída.
 Error_Code_Text_1008_001	Este lobby está cheio.
 Item_Not_Sell_001	Este item não pode ser vendido.
-Login_BannedForAgreement_Tips_001	Esta conta foi suspensa até {0}. Entre em contato com o suporte ao cliente para mais informações.
+Login_BannedForAgreement_Tips_001	Esta conta foi suspensa até {0}. Entre em contato com o suporte ao cliente para obter ajuda.
 Friend_InviteToRoom_NotFriend_001	Este Treinador não está na sua lista de amigos.
 Friend_InviteToRoom_Offline_001	Este Treinador está off-line.
 MatchRoom_ErrTips_NewRoomFail_001	Falha ao criar lobby. Tente mais tarde.
@@ -104,9 +104,9 @@ Friend_AddFriend_BeenFriend_001	Você já é [Grm:Gen M="amigo" F="amiga" ] dest
 Error_Code_2202_001	O lobby não foi encontrado.
 OutSideBag_NoRoom_Tips_001	Espaço insuficiente no seu inventário.
 NetworkError_Tips_Friend_NotReady_001	Carregando no momento. Tente mais tarde.
-Login_WrongPassword_Tips_001	Incorrect password.
+Login_WrongPassword_Tips_001	Senha incorreta
 Error_Code_3002_001	Ocorreu um erro durante a busca por ranque. Tente mais tarde.
-Login_BannedForSafety_Tips_001	Esta conta foi suspensa até {0} devido a ações que colocam em risco a segurança do jogo. Entre em contato com o suporte ao cliente para mais informações.
+Login_BannedForSafety_Tips_001	Esta conta foi suspensa até {0} devido a violação(ões) dos nossos Termos de Uso.\nEntre em contato com o suporte ao cliente para obter ajuda.
 Friend_InviteToRoom_13011_001	No momento, você não pode pedir para participar.
 Friend_InviteToRoom_UnableAddedRoom_001	Você não pode adicionar outros Treinadores agora.
 Shop_Item_SelectFirst_001	Ocorreu um erro. Selecione os itens novamente.

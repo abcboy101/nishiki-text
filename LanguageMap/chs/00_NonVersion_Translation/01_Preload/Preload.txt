@@ -30,7 +30,6 @@ Operation_System_Retry_001	重试
 Common_Quit_Text_001	退出
 Exception_MessageOk	确定
 Exception_MessageCancel	不再显示
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	选择
 Login_BtnReplay_001	重播
 Login_Global_Nologin_Text_001	暂不登录
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	此画面中无法使用“返回”键。
 System_Return_Tips_6337_001	再点击一次则会退出游戏。
 Common_AnyToClose_001	点击屏幕任意处关闭。
 Settlement_Common_Button_Continue_001	继续
+System_Update_Failure_Tips_9169_001	检测出数据异常，请重试。
+System_Update_Failure_Tips_9772_001	数据异常。\n如有问题，请联系客服。
+Exception_MessageTitle	重大错误

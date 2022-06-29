@@ -310,7 +310,6 @@ FriendSys_ComeFrom	Da:
 TrainingGM_CloseAI	Attacchi
 FriendSys_FromRoom	Compagni di squadra recenti
 Energy_Probability	Tasso di comparsa
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Le ricompense sono assegnate alla fine di ogni stagione in base al rango più alto raggiunto.
 PokemoBox_GainTime_001	Ottenuti
 Operation_System_PrizeDetail_001	Dettagli delle ricompense
 Quality_Highest	Massimo
@@ -418,7 +417,7 @@ Login_NS_Help_Text_001	Aiuto
 OutSideBag_ItemSell_Title	Vendi strumento
 Friend_SearchFriend_SearchTips_001	Inserisci l'ID Allenatore da cercare.
 InBattle_KOReviewWidget_RevivingTips_001	Rientro...
-Mail_ReadAll	Segna tutto come già letto.
+Mail_ReadAll	Segna tutto come già letto
 Operation_System_LockerRoom_001	Camerino
 BattleSettings_Control_AutoAtk	Attacchi base automatici
 MATCHING_ExitTip	Vuoi annullare la ricerca di altri giocatori?
@@ -565,7 +564,7 @@ BattlePass_BuyPassTip	I punti pass di lotta che superano il numero massimo non v
 BattleSettings_Control_CameraSkillOffset	Muovi telecamera con le mosse
 BattleSettings_Control_CameraSkillOffsetSlider	Sensibilità movimento telecamera
 BattleSettings_Control_StrengthenAttack_001	Mostra attacchi potenziati
-BattleSettings_SetDefault	Resetta tutte le impostazioni
+BattleSettings_SetDefault	Resetta
 BattleSettings_SetDefaultTips_001	Vuoi resettare tutte le impostazioni?
 BattleSettings_SetDefaultTips2_NS	Le impostazioni sono state resettate.
 BattleSettings_SetDefault_NS	Resetta tutte le impostazioni
@@ -823,7 +822,7 @@ PokemonBox_Exchange	Scambia
 PokemonBox_ObtainWay_Other	Non ottenibile tramite scambio
 PokemonBox_Obtain_None	Non disponibile ora.
 Ranking_PlayerInfo	Vedi info Allenatore
-Remain_TiYanTime	Fine del prestito tra
+Remain_TiYanTime	Fine del prestito tra 
 ReportPage_SucessTxt1	Ti ringraziamo per la segnalazione. <color=#ff7c00>{0}</color> riceverà la seguente sanzione:
 ReportPage_SucessTxt2	Punti fair play: -{0}
 Pokemon_Fashion_Name_001	Holowear

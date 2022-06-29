@@ -1,5 +1,5 @@
 Pkm_Growth_Evolve_Btn_001	विवरण
-Pkm_Growth_Evolve_Tips_001	जब पोकेमॉन विकसित होता है, तो इसकी बेसिक अटैक के इफ़ेक्ट बदल जाते हैं।
+Pkm_Growth_Evolve_Tips_001	जब पोकेमॉन विकसित होता है, तो उसके बेसिक अटैक के इफ़ेक्ट बदल जाते हैं।
 Pkm_Overview_Tips_ActivitySuit_001	यह होलोवेयर केवल ईवेंट से प्राप्त किया जा सकता है।
 Pkm_Overview_Tips_Confirmation_001	क्या आप सचमुच इस होलोवेयर को चुनना चाहते/चाहती हैं?
 Pkm_Overview_Tips_WithSuit_001	यह होलोवेयर पहले से इस्तेमाल में है।
@@ -7,9 +7,9 @@ PkmUniteLicense_5013_Common_001	{0}-डे का रेंटल लाइस�
 PkmUniteLicense_5013_Desc_Common_001	[Name:PokemonName Idx="1" ] को {0} दिन के लिए बैटल में भाग लेने की अनुमति देता है
 Shop_PokemonAvatar_GotoDesc_001	होलोवेयर का विवरण
 PkmAvatar_Missing_Tips_001	इस पोकेमॉन के लिए कोई होलोवेयर उपलब्ध नहीं हैं।
-Pkm_Growth_Evolve_Tips2_001	जब पोकेमॉन विकसित होता है, तो इसकी योग्यता  बदल जाती है।
-Pkm_Growth_Evolve_Tips3_001	जब यह पोकेमॉन विकसित होता है, तो इसका पराक्रम और बेसिक हमला बदल जाते हैं।
-Pkm_UniqueAbility_Tag_001	योग्यता
+Pkm_Growth_Evolve_Tips2_001	जब पोकेमॉन विकसित होता है, तो उसकी एबिलिटी बदल जाती है।
+Pkm_Growth_Evolve_Tips3_001	जब यह पोकेमॉन विकसित होता है, तो इसका पराक्रम और बेसिक अटैक बदल जाते हैं।
+Pkm_UniqueAbility_Tag_001	एबिलिटी
 Avatar_Wear_Status_Tips_001	पोकेमॉन का रूप बदल दिया गया।
-Avatar_Equip_Now_Btn_001	सुसज्जित हों
-Avatar_Equip_Status_On_001	सुसज्जित
+Avatar_Equip_Now_Btn_001	सेट करें
+Avatar_Equip_Status_On_001	सेट हो रहा

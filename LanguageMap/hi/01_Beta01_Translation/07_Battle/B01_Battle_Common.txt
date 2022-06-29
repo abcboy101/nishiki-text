@@ -29,7 +29,7 @@ NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
 Settlement_BattleReview	बैटल की समीक्षा करें
 Settlement_BattleReview_ChangData_Enemy	दुश्मन टीम
 Settlement_BattleReview_ChangData_Friendly	दोस्त टीम
-BackToRoom_CreditNotEnough_Member	फ़ेयर-प्ले पॉइंट का़फी नहीं: लॉबी में नहीं लौट पा रहे।
+BackToRoom_CreditNotEnough_Member	फ़ेयर-प्ले पॉइंट अपर्याप्त: लॉबी में नहीं लौट पा रहे।
 BackToRoom_CreditNotEnough_Teamleader	लॉबी में नहीं लौट सकते, क्योंकि इसे बनाने वाले प्लेयर के पास पर्याप्त फ़ेयर-प्ले पॉइंट मौजूद नहीं हैं। मेन मेन्यू में वापस जाएँ।
 InBattle_FPSInfo	FPS: {0}
 InBattle_KOReviewWidget_DamagePercentage	({0}%)
@@ -39,7 +39,7 @@ Settlement_BattleReview_CheckScorePoint_Close	बंद करें
 Settlement_BattleReview_CheckScorePoint_Member	स्कोर का विवरण देखें
 Settlement_BattleReview_DoublePointTips	अंतिम प्रयास का समय
 BattleSettings_Help_jtpy_text3	कैमरा अपने आप\nमूव को फ़ॉलो करता है और अपनी दिशा में व्यू का दायरा बढ़ाता है।
-BattleSettings_Help_sdtx_text1	आस-पास मौजूद विरोधी पोकेमॉन के आइकॉन डिस्प्ले करता है। \n<color=#ffed2a>किसी पोकेमॉन पर हमला करने के लिए </color> पोकेमॉन आइकॉन पर टैप करें।
+BattleSettings_Help_sdtx_text1	आस-पास मौजूद विरोधी पोकेमॉन के आइकॉन डिस्प्ले करता है। \n<color=#ffed2a>किसी पोकेमॉन पर अटैक करने के लिए </color> पोकेमॉन आइकॉन पर टैप करें।
 InBattle_WildPokemon_Plural	वाइल्ड पोकेमॉन
 InBattle_WildPokemon_Singular	वाइल्ड पोकेमॉन
 BattleSettings_SlideLeft	बाएँ/लेफ़्ट

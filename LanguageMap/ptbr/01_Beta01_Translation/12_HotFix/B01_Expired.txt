@@ -1,31 +1,31 @@
-Activity_Base_LoginTask_001	Log-In Bonus:
-Activity_Fourteenth_Time_001	Event Duration:
-Activity_Get	Event Rewards
-Activity_Task_Tips	All right! Let’s try a mission!
-ActivityBase_challenge_Battle_001	Battle Challenge
-ActivityBase_TaskDesc23_Common_001	Deal damage to [Name:PokemonName Idx="1" ] and defeat it once, with you or one of your teammates dealing the final blow
-Banner_Title_7_001	Complete missions and receive rewards
-Banner_Title_Large_3_001	Battle Pass Level [Name:Number Idx="1" ] Reward
-Battle_ManagedAI_SWITCH_ChooseBtn	Select
-BATTLE_SCORE_FEEDBACK_HOST	Goal!
-BATTLE_SETTINGWIDGET_TIPS	Leave the battle?
-BATTLE_SWITCH_KEYMAP_16	Menu Toggle
-BATTLE_SWITCH_KEYMAP_18	Respond to Quick Chat
-BATTLE_SWITCH_KEYMAP_19	Attack Wild Pokémon
-BattlePass_ArrivedCount	Completed: {0}/{1}
-BattlePass_DeadLine	End Date
-Battlepass_Exp_001	Battle Pass Points
-BattlePass_HintConfirmBuyPass	Obtain this battle pass?
-BattlePass_NotEnoughCoins	Insufficient Aeos gems to exchange for this battle pass.
-BattlePass_TaskFinishDesc	Completed 
+Activity_Base_LoginTask_001	Bônus de início de sessão:
+Activity_Fourteenth_Time_001	Duração do evento:
+Activity_Get	Recompensas de evento
+Activity_Task_Tips	Muito bem! Vamos tentar uma missão!
+ActivityBase_challenge_Battle_001	Desafio de batalha
+ActivityBase_TaskDesc23_Common_001	Cause dano a [Name:PokemonName Idx="1" ] e derrote-o uma vez, sendo o golpe final desferido por você ou um de seus companheiros de equipe
+Banner_Title_7_001	Complete missões e receba recompensas
+Banner_Title_Large_3_001	Recompensa de nível [Name:Number Idx="1" ] do passe de batalha
+Battle_ManagedAI_SWITCH_ChooseBtn	Selecionar
+BATTLE_SCORE_FEEDBACK_HOST	Gol!
+BATTLE_SETTINGWIDGET_TIPS	Quer sair da batalha?
+BATTLE_SWITCH_KEYMAP_16	Alternar menu
+BATTLE_SWITCH_KEYMAP_18	Responder bate-papo rápido
+BATTLE_SWITCH_KEYMAP_19	Atacar Pokémon selvagem
+BattlePass_ArrivedCount	Concluído: {0}/{1}
+BattlePass_DeadLine	Data final
+Battlepass_Exp_001	Pontos do passe de batalha
+BattlePass_HintConfirmBuyPass	Deseja obter esse passe de batalha?
+BattlePass_NotEnoughCoins	Gemas Aeos insuficientes para trocar por esse passe de batalha.
+BattlePass_TaskFinishDesc	Concluído
 Chat	Bate-papo
-Chat_NewMsg	New <color=#000000>{0}</color>
-Chat_Page_Hint_Friend_Blocked	You have blocked that friend.
-Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> entered the lobby.
-Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> left the lobby.
-Combination_Purchased	Already Owned
-Credit_Score_H5	Check fair-play point details.
-CustomService	Customer Support
+Chat_NewMsg	Nova <color=#000000>{0}</color>
+Chat_Page_Hint_Friend_Blocked	Você bloqueou esse amigo.
+Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> entrou no lobby.
+Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> saiu do lobby.
+Combination_Purchased	Já possui
+Credit_Score_H5	Verificar detalhes de pontos de fair-play.
+CustomService	Suporte ao cliente
 DebrisShop_FindPrompt	Obtain this Pokémon’s Unite license in the <color=#fb7831>Unite Battle Committee</color>?
 DebrisShop_PreCondition	Obtain the Unite license first.
 Energy_EstimatedCost_001	Required Aeos Gems
@@ -37,7 +37,7 @@ EntryCard_Positive_Quit	Quit editing?
 Error_Code_14013_##	Choose your innerwear.
 Error_Code_14014_##	Choose your bottoms.
 ExitAndSave_Text_001	Save and Quit
-First_Payment_Get	Claim
+First_Payment_Get	Resgatar
 First_Payment_Text	Promoção
 GAME_FUNCTION_NOT_OPEN	This feature has not been unlocked.
 Global_RelateAccountPage_NoBirthdate_TipsText	Could not obtain age information from Nintendo Account.
@@ -45,7 +45,7 @@ HEADFRAME_ACTIVITY_GIFT	Event
 HeadFrame_Empty_Tip	No portrait frames.
 HeldItem_Level_NotEnough_Tips	Trainer level not high enough.
 HeldItem_Locked	Ainda não desbloqueado
-HeldItem_Main_Button_Back_001	View List
+HeldItem_Main_Button_Back_001	Ver lista
 HeldItem_Main_Tips_Repeated_001	That item is already being held by a Pokémon.
 HeldItem_Main_Tips_SlotNotEnough_001	Insufficient held item slots.
 HeldItem_RecommendEquip_Type4	Support
@@ -66,7 +66,7 @@ InBattle_NSScoreboard_CloseTips	Press <Emoji=2> to close
 Item_Box_HasItem_AutoResolve	Duplicate items are converted into different items.
 ItemUse_GetAward_SelectNum	Amount Selected
 Lobby_SwitchX_SystemGuide	Menu
-Login_Global_ContinueGame	Continuar partida
+Login_Global_ContinueGame	Continuar
 Login_Global_CreateNewRole	Trainer Registration
 Login_textPassword	Enter Password
 MatchRoom_ErrTips_1010_001	You cannot enter multiple lobbies at the same time.
@@ -94,14 +94,13 @@ NS_OR	Or
 NS_PokemonInfo	Pokémon Details
 NS_SaveAndQuitTitle	Save and return to the previous screen?
 Open_Times_NotEnough_001	Insufficient number of exchanges.
-OutSideBag_AoescoinDouble_Remainingtime5	{0} [Grm:Qty S="battle" P="battles" ]
+OutSideBag_AoescoinDouble_Remainingtime5	{0} [Grm:Qty S="batalha" P="batalhas" ]
 OutSideBag_UseTab	Use:
 OutSideItem_Base_ItemDetail3_001	Battle Pass Points
 PersonSettle_Proficiency	Pontos de Batalha
 Pkm_AvatarTickets_PreCondition_001	You must first obtain the Pokémon’s Unite license in order to use this item.
 Pkm_BattleStatus_NotEnoughEnergy_001	Gauge not charged
 Pkm_SkillDes_2_Snorlax_001	Increases the user’s basic attack damage the lower the user’s HP is.
-Pkm_SkillName_910011306_##	Heal Bell
 PkmBox_SameLicence_Text_001	You already have a Unite license for that Pokémon.
 Pokemon_FashionGain_Coin	Aeos Coins +{0}
 Pokemon_FashionGain_Energy	Aeos Energy +{0}
@@ -143,7 +142,6 @@ Switch_Lottery_PressA_001	Push
 Switch_Parentmode_ChatTips	Players with Parental Control restrictions in place cannot use the chat function.
 Switchback2LoginText	Return to Log-In
 System_Friend_Rank_001	Friend Rankings
-System_Help_Content_18_002	With certain conditions met, players can receive two types of rewards from ranked matches: season mission rewards and final rewards.\n\nSeason Mission Rewards:\nPlayers can receive these rewards by participating in the designated number of ranked matches and reaching the designated rank each season.\n(You can receive these rewards by revisiting the Ranked Match screen after completing a mission.)\n\nFinal Rewards:\nPlayers can receive these rewards after a season ends based on the highest rank they reached during that season.\n(You can receive these after each season ends.)
 SystemUnlock_Name_14_001	Replay
 SystemUnlock_Name_19_001	Desafio dos Novatos
 SystemUnlock_Name_22_001	Melhoria de itens de segurar

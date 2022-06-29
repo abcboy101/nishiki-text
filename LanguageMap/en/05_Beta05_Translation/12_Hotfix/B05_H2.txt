@@ -1,0 +1,66 @@
+Pkm_Skill_Name_10048_001	Lunge
+OpsEvents_Event_Title_10211_001	The Fighter Is Here!
+OpsEvents_Event_Title_10212_001	Fight Training
+OpsEvents_Event_Title_10213_001	Fight Challenge
+OpsEvents_Event_Title_10214_001	Peak Condition Exchange
+OpsEvents_Event_Title_10215_001	Victory Challenge
+OpsEvents_Event_Title_10216_001	Peak Condition
+OpsEvents_Event_Title_10217_001	Catch ’Em Bonus
+OpsEvents_Event_Title_10218_001	Catch ’Em Challenge
+OpsEvents_Event_Title_10219_001	Battle Missions
+OpsEvents_Item_Name_10220_001	Points
+OpsEvents_Task_Desc_10221_001	Daily Mission Progress: {0}/{1}
+OpsEvents_Task_Desc_10222_001	Now’s your chance to participate in lots of Catch ’Em battles!\nYou earn points every time you complete a daily mission or a battle mission, and you can earn rewards based on the amount of points you collected!\nThe amount of points you can earn is different for every mission, so make sure to check each mission before you try it.
+OpsEvents_Item_Desc_10223_001	You can collect points to earn rewards!
+OpsEvents_Task_Desc_10224_001	Participate in a Catch ’Em battle {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Task_Desc_10225_001	Participate in a standard battle or a quick battle other than a Catch ’Em battle {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Task_Desc_10226_Common_001	Catch [Name:PokemonName Idx="1" ] or [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Task_Desc_10230_001	Catch a Pokémon {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Task_Desc_10231_001	In a single battle, catch {0} different Pokémon
+OpsEvents_Task_Desc_10232_001	Knock out opposing Pokémon with a caught Pokémon {0} [Grm:Qty S="time" P="times" ]
+Battle_Map_Name_120248_001	Catch ’Em
+Battle_Mode_Catch_Guide_Title_10249_001	Swap
+Battle_Mode_Catch_Guide_Tips_10250_001	Which wild Pokémon should you defeat? When should you swap to one?\nMaking these decisions effectively will lead you to victory.
+Battle_Mode_Catch_Guide_Title_10251_001	How to Swap
+Battle_Mode_Catch_Guide_Tips_10252_001	When you catch a wild Pokémon, a Pokémon icon will replace the battle item icon. You can swap to the Pokémon you caught by selecting this icon. To swap back to your original Pokémon, select the icon again.
+Battle_Mode_Catch_Guide_Title_10253_001	The Unique Effect of Legendary Pokémon Moves
+Battle_Mode_Catch_Guide_Tips_10254_001	When [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="1" ], or [Name:PokemonName Idx="3" ] hits a goal zone with Zap Cannon, Ice Beam, or Hyper Beam, respectively, that Pokémon can make that goal zone defenseless.
+Battle_Mode_Catch_Guide_Tips_10255_001	Swap to the wild Pokémon you caught.\nThe moment you swap, nearby opposing Pokémon will be shoved.
+Battle_Mode_Catch_Guide_Tips_10256_001	Swap back to your original Pokémon.
+Pkm_Skill_Name_10257_001	Ice Beam
+Pkm_Skill_Name_10258_001	Stomping Tantrum
+Pkm_Skill_Name_10259_001	Zap Cannon
+Pkm_Skill_Name_10261_001	Giga Impact
+Pkm_Skill_Name_10262_001	Explosion
+Pkm_Skill_Name_10263_001	Hail
+Pkm_Skill_Desc_10264_001	Has the user cause a tremendous explosion, dealing damage to opposing Pokémon in the area of effect and leaving them unable to act. The user loses all of its HP when the explosion occurs.
+Pkm_Skill_Desc_10265_001	Has the user release an electrical discharge, dealing damage to nearby opposing Pokémon and decreasing their movement speed.
+Pkm_Skill_Desc_10266_001	Has the user attack with a shot of water, dealing damage to opposing Pokémon it hits and shoving them.
+Pkm_Skill_Desc_10267_001	Has the user drain HP from opposing Pokémon in the area of effect, dealing damage to them and restoring the user’s HP when it hits.
+Pkm_Skill_Desc_10268_001	Has the user stomp down on the ground, dealing damage to opposing Pokémon in the area of effect and throwing them.
+Pkm_Skill_Desc_10269_001	Has the user charge forward, dealing damage to opposing Pokémon in its path and shoving them.
+Pkm_Skill_Desc_10270_001	Has the user harden its body’s surface like iron, greatly increasing its Defense and Sp. Def.
+Pkm_Skill_Desc_10271_001	Has the user shoot an icy-cold beam of energy, dealing damage to opposing Pokémon hit by the beam and decreasing their movement speed.
+Pkm_Skill_Desc_10272_001	Has the user attack with a shot of water, dealing damage to opposing Pokémon it hits and shoving them.
+Pkm_Skill_Desc_10273_001	Has the user lunge at an opposing Pokémon, dealing damage to it.
+NewText_60	Has the user attack with a shot of water, dealing damage to opposing Pokémon it hits and shoving them.
+Pkm_Skill_Desc_10275_001	Has the user stomp down on the ground with its front legs, dealing damage to opposing Pokémon in the area of effect and throwing them.
+Pkm_Skill_Desc_10276_001	Has the user summon a hailstorm around itself, dealing damage to opposing Pokémon in the area of effect.
+Pkm_Skill_Desc_10277_001	Has the user shoot an icy-cold beam of energy, dealing damage to opposing Pokémon hit by the beam and decreasing their movement speed.\nIf this move hits a goal zone, it makes that goal zone defenseless.
+Pkm_Skill_Desc_10278_001	Has the user drop wicked thunderbolts around itself, dealing damage to opposing Pokémon in the area of effect.
+Pkm_Skill_Desc_10279_001	Has the user fire an electric blast like a cannon, dealing damage to opposing Pokémon hit by the blast and decreasing their movement speed.\nIf this move hits a goal zone, it makes that goal zone defenseless.
+Pkm_Skill_Desc_10280_001	Has the user stomp down hard on the ground with its sturdy legs, dealing damage to opposing Pokémon in the area of effect and throwing them.
+Pkm_Skill_Desc_10281_001	Has the user fire a powerful beam, dealing damage to opposing Pokémon hit by the beam and decreasing their movement speed.\nIf this move hits a goal zone, it makes that goal zone defenseless.
+OpsEvents_Banner_Title_10287_001	New Type of Quick Battle Available
+OpsEvents_Banner_Title_10299_001	Start of New Event
+System_Match_Tips_10300_001	Searching for players by using expanded matchmaking parameters...
+System_Achievement_Task_Desc_9403_002	In a single battle, hit Pokémon from the opposing team with a basic attack after leaving them burned with Flamethrower or Flamethrower+ {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_BattleResult_Like_Text_8964_002	A worthy opponent!
+System_Subscription_Purchase_Btn_11585_001	To Store
+Login_Region_List_11679_001	Peru
+Login_Region_List_11680_001	Chile
+Login_Region_List_11681_001	Colombia
+Login_Region_List_11682_001	Argentina
+Login_Region_List_11683_001	Israel
+System_Subscription_Purchase_Tips_11702_001	Item unlocked!
+System_Subscription_Purchase_Tips_11703_001	Only usable while you are a UNITE Club member.

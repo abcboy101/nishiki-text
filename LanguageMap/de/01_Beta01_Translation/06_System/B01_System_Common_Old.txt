@@ -12,7 +12,7 @@ Role_Equip_Oper_Equio_CancleAndExit	Kleiderschrank verlassen
 Profile_Tab3	Rahmen
 TrainnerInfo_PlayerInfo_1	Profil
 BattleInfo_2	Kampfchronik
-FriendSys_SendAddFriendMsgSucc	Die Freundschaftsanfrage wurde versendet.
+FriendSys_SendAddFriendMsgSucc	Die Freundschaftsanfrage wurde versandt.
 NS_INPUT	Eingabe
 Common_AnyToContinue_001	Tippe zum Fortfahren auf den Bildschirm.
 RewardGain_UsePromp	Jetzt öffnen
@@ -81,7 +81,7 @@ MATCHROOM_QUITE_ROOM_CONFRIM	Möchtest du die Lobby verlassen?
 SkillBranch_NoPokemon	<color=red>Dafür wird eine Unite-Lizenz benötigt.</color>
 Common_Defend_4	Verteidigung
 Ranking_PMRanking_WinNumTitle_001	Siege
-FriendSys_InviteSucc	Die Team-Anfrage wurde versendet.
+FriendSys_InviteSucc	Die Team-Anfrage wurde versandt.
 GMDPS_TotalDmg	Gesamtschaden:
 Settings_Audio_BroadcastVolume_001	Sprecherlautstärke
 Common_Attack_3	Angriff
@@ -256,7 +256,7 @@ HeldItem_2	Getragene Items
 TrainerItem_21	Kampf-Items
 Ranking_Global	Global
 Operation_System_Use_001	Verwenden
-Settlement_ReStart	Erneut versuchen
+Settlement_ReStart	Neuer Kampf
 Hud_BufferEffectDizzy	Handlungsunfähig
 RoleCreate_Step5Title	Wähle deine <color=#FE9A2D>Haarfarbe</color>.
 matchroomrank_MasterScoreRankNotInRank	Ohne Rang
@@ -310,7 +310,6 @@ FriendSys_ComeFrom	Von:
 TrainingGM_CloseAI	Angriffe
 FriendSys_FromRoom	Voriges Team-Mitglied
 Energy_Probability	Erscheinungsrate
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Belohnungen werden nach Ende einer Saison vergeben und basieren auf deinem höchsten erreichten Rang.
 PokemoBox_GainTime_001	Nach Erhalt
 Operation_System_PrizeDetail_001	Belohnungsdetails
 Quality_Highest	Maximal
@@ -430,7 +429,7 @@ Mail_ConfirmDeleteSingleMail	Möchtest du diese Nachricht löschen?
 InBattle_RetryReCon	Die Verbindung konnte nicht wiederhergestellt werden.
 BattleSettings_Control_CancelMode_CancelSkill	Abbrechen
 RoleCreate_NameLabel	Trainer:
-FriendSys_SendFinish	Anfrage versendet
+FriendSys_SendFinish	Anfrage versandt
 RankInfoWgt_ScoreReason2	{0}er-Siegesserien-Bonus: +{1}
 BattleSettings_Control_Controller_Adjust	Anpassen
 Settlement_Time_Min	{0}:{1}

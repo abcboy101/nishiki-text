@@ -1,0 +1,139 @@
+Trainner_SuitName_9574_001	Set minatore: scarpe
+System_Achievement_Task_Desc_10325_001	Lancia in aria allo stesso tempo almeno {0} Pokémon della squadra avversaria con Spadasolenne o Spadasolenne[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10326_001	Esordiente Spadasolenne
+System_Achievement_Name_10327_001	Specialista Spadasolenne
+System_Achievement_Name_10328_001	Master Spadasolenne
+System_Achievement_Task_Desc_10329_001	Assieme a un Pokémon alleato legato al tuo Pokémon da Raggiro o Raggiro[Grm:nbsp ]+, lancia una massa di almeno due ombre con Palla Ombra o Palla Ombra[Grm:nbsp ]+ e colpisci {0} volt[Grm:Qty S="a" P="e" ] i Pokémon della squadra avversaria, rendendoli incapaci di agire, in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10330_001	Esordiente Palla Ombra ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10331_001	Specialista Palla Ombra ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10332_001	Master Palla Ombra ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_10333_001	Colpisci allo stesso tempo almeno {0} Pokémon della squadra avversaria con il secondo attacco sbloccato da Mazzuolegno o Mazzuolegno[Grm:nbsp ]+, rendendoli incapaci di agire (per un totale di {1} volt[Grm:Qty S="a" P="e" ]).
+System_Achievement_Name_10334_001	Esordiente Mazzuolegno
+System_Achievement_Name_10335_001	Specialista Mazzuolegno
+System_Achievement_Name_10336_001	Master Mazzuolegno
+System_Achievement_Task_Desc_10337_001	Colpisci i Pokémon della squadra avversaria da lontano con un attacco base dopo aver attivato Idrondata o Idrondata[Grm:nbsp ]+ e infliggi almeno {0} dann[Grm:Qty S="o" P="i" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10338_001	Esordiente Idrondata
+System_Achievement_Name_10339_001	Specialista Idrondata
+System_Achievement_Name_10340_001	Master Idrondata
+System_Achievement_Task_Desc_10341_001	Manda KO i Pokémon della squadra avversaria con Dragopulsar o Dragopulsar[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10342_001	Esordiente Dragopulsar
+System_Achievement_Name_10343_001	Specialista Dragopulsar
+System_Achievement_Name_10344_001	Master Dragopulsar
+OpsEvents_Event_Title_10345_001	Sfida a frotte per la vittoria
+OpsEvents_Event_Btn_10346_001	Sfida
+OpsEvents_Event_Desc_10347_001	Scegli tra i Pokémon indicati e <color=#fff55c>vinci le lotte</color>!
+OpsEvents_Event_Rule_10348_001	Durante l'evento, partecipa alle lotte con il Pokémon indicato e vinci {0} [Grm:Qty S="volta" P="volte" ] per completare la sfida (le lotte personalizzate e il campo allenamento non vengono contati ai fini della sfida).\nCompleta la sfida con {1} Pokémon per ricevere tutte le ricompense!
+OpsEvents_Event_Tips_10349_001	Questo Pokémon fa parte dell'evento Sfida a frotte per la vittoria. Vinci una lotta per completare la sfida! Buona fortuna!
+OpsEvents_Event_Email_Subject_10351_001	Ricompense della Sfida a frotte per la vittoria non ritirate
+OpsEvents_Event_Email_Content_10352_001	Grazie per aver partecipato alla Sfida a frotte per la vittoria.\nTi inviamo in questo messaggio le ricompense non ancora ritirate.
+System_Purchase_Bill_Title_10353_001	Cronologia delle gemme Heos
+System_Purchase_Bill_Note_10354_001	Cronologia
+System_Purchase_Bill_AmountDcreased_10355_001	-{0}
+System_Purchase_Records_Desc_10356_001	{0} ×{1}
+System_Purchase_Records_Tips_10357_001	La cronologia delle gemme Heos contiene solo le ultime {0} transazioni.
+System_Purchase_Records_Tips_10358_001	Non risulta alcuna transazione di gemme Heos.
+OpsEvents_Item_Name_10234_001	Accessorio capelli speciale (A)
+OpsEvents_Item_Name_10235_001	Accessorio capelli speciale (B)
+OpsEvents_Item_Name_10236_001	Accessorio capelli speciale (C)
+OpsEvents_Item_Name_10237_001	Accessorio capelli speciale (D)
+OpsEvents_Item_Name_10238_001	Accessorio capelli speciale (E)
+OpsEvents_Item_Name_10239_001	Adesivo speciale (A)
+OpsEvents_Item_Name_10240_001	Adesivo speciale (B)
+OpsEvents_Item_Name_10241_001	Adesivo speciale (C)
+OpsEvents_Item_Name_10242_001	Adesivo speciale (D)
+OpsEvents_Item_Name_10243_001	Adesivo speciale (E)
+OpsEvents_Item_Name_10244_001	Sfondo speciale (A)
+OpsEvents_Item_Name_10245_001	Posa speciale (A)
+OpsEvents_Event_Title_10246_001	Campagna speciale per la vigilia del 1° anniversario!
+OpsEvents_Event_Desc_10247_001	Puoi completare le missioni per ottenere degli strumenti speciali!
+OpsEvents_Event_Title_11432_001	Sfida Unite
+OpsEvents_Event_Desc_11433_001	Maggior numero\ndi vittorie finora\nin un girone: {0}/{1}
+OpsEvents_Event_Btn_10434_001	Inizia Sfida
+OpsEvents_Event_Btn_10435_001	Resetta
+OpsEvents_Event_Desc_11436_001	Vittorie in questo girone: {0}/{1}
+OpsEvents_Event_Rules_11437_001	1. L'obiettivo di questa sfida è vincere il maggior numero di volte in un girone, che consiste di un massimo di {0} [Grm:Qty S="lotta rapida" P="lotte rapide" ]. Verrà incluso il risultato di tutte le lotte rapide a cui partecipi durante l'evento.\n2. Puoi anche resettare manualmente un girone attualmente in corso, purché tu abbia partecipato a più di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]. Potrai così iniziare un nuovo girone.\n3. Alla fine dell'evento le ricompense non ancora ritirate ti verranno inviate nei messaggi.
+OpsEvents_Event_Tips_11438_001	Girone concluso!
+OpsEvents_Event_Tips_11439_001	Vittorie ottenute in questo girone: {0}/{1}
+OpsEvents_Event_Btn_10440_001	Inizia un nuovo girone
+OpsEvents_Event_Desc_11441_001	Sfida Unite ({0}/{1})
+OpsEvents_Event_Tips_11442_001	Vuoi cancellare tutti i dati di questo girone e iniziarne uno nuovo?\nNota: il tuo record di vittorie ottenute in un girone non verrà cancellato.
+OpsEvents_Email_Subject_11443_001	Ricompense della Sfida Unite non ritirate
+OpsEvents_Email_Content_11444_001	Ti inviamo in allegato a questo messaggio le ricompense non ancora ritirate della Sfida Unite.
+OpsEvents_Event_Title_11445_001	Campagna "invita un amico"
+OpsEvents_Banner_Title_11446_001	Puoi invitare amici per ottenere ricompense!
+OpsEvents_Banner_Content_11447_001	Puoi invitare amici per ottenere ricompense!\nAnche gli amici che inviti riceveranno regali.
+OpsEvents_Banner_Btn_11448_001	Vedi info
+OpsEvents_Event_Desc_11449_001	Puoi invitare degli amici per ottenere delle ricompense!
+OpsEvents_Event_Desc_11450_001	Puoi usare il codice invito dei tuoi amici per ottenere delle ricompense!
+OpsEvents_Event_Desc_11451_001	Codice invito
+OpsEvents_Event_Tips_Desc_11452_001	Inserisci il codice invito.
+OpsEvents_Event_Btn_11453_001	Copia
+OpsEvents_Event_Btn_11454_001	Collega
+OpsEvents_Event_Tips_11455_001	Puoi usare il codice invito dei tuoi amici per completare delle missioni e ottenere delle ricompense!
+OpsEvents_Event_Tips_11456_001	Questo codice invito è già stato collegato.
+OpsEvents_Event_Tips_11457_001	Questo codice invito non esiste.
+OpsEvents_Event_Tips_11458_001	Hai usato il codice invito del tuo amico.\nPuoi completare le missioni "invita un amico"!
+OpsEvents_Event_Btn_11459_001	Vai alle missioni
+OpsEvents_Event_Title_11460_001	Missioni "invita un amico"
+OpsEvents_Event_Desc_11461_001	Puoi usare il codice invito del tuo amico!
+OpsEvents_Email_Subject_11462_001	Ricompense della campagna "invita un amico"
+OpsEvents_Email_Content_11463_001	{0}, la persona che hai invitato, ha completato la missione "invita un amico"!\nPuoi trovare le ricompense in allegato a questo messaggio.
+OpsEvents_Event_Tips_11472_001	Disponibile al livello Allenat[Grm:Gen M="ore" F="rice" ] {0}.
+OpsEvents_Item_Name_11473_001	Regalo "invita un amico" nº {0}
+OpsEvents_Item_Desc_11474_001	Aprendo un regalo "invita un amico",\navrai la possibilità di ottenere\nuna delle seguenti ricompense\n(la probabilità è fissa per ogni\nricompensa):
+System_Help_Desc_11491_002	Nella schermata info [Grm:Gen M="Allenatore" F="Allenatrice" ] potrai personalizzare la tua foto Unite, consultare i dati di lotta e altro ancora.\n\nProfilo\nQui potrai vedere e personalizzare la tua foto Unite.\n\nDal lato frontale potrai modificare l'espressione e la posa, applicare adesivi, cambiare la cornice e altro ancora per rendere la tua foto Unite davvero unica. Dal retro della foto, invece, potrai impostare i tuoi percorsi preferiti e la fascia oraria in cui effettui l'accesso più di frequente.\n\nInoltre, i giocatori che hanno visto il tuo profilo verranno visualizzati in "Visite recenti".\n\nCornice icona\nQui potrai decorare la tua icona con le cornici a tua disposizione.\n\nFumetto per la chat\nQui potrai cambiare il tuo fumetto per la chat, scegliendone uno tra quelli a tua disposizione.\n\nDati di lotta\nQui potrai consultare vari dati in merito alle lotte a cui hai partecipato. Le lotte contro la CPU e le lotte personalizzate non vengono registrate in questa sezione.\n\nPunti fair play\nQui potrai controllare i tuoi punti fair play. Se hai abbastanza punti, qui potrai ricevere delle ricompense.\n\nPokémon più scelti\nQui potrai vedere quali sono i Pokémon scelti più spesso. I Pokémon scelti nelle lotte contro la CPU e nelle lotte personalizzate non compaiono in questa sezione.
+OpsEvents_Item_Name_11614_001	Adesivo (Evento 001)
+System_Battle_Result_Score_11687_001	Risarcimento per l'inattività del compagno di squadra durante la lotta: +{0}
+System_Achievements_Title_8157_002	Traguardi Allenat[Grm:Gen M="ore" F="rice" ]
+System_Achievements_Title_8158_002	Traguardi Pokémon
+System_Subscription_Footnote_11695_001	Vuoi visualizzare ulteriori informazioni?
+System_Subscription_Footnote_11697_001	Annulla
+HeldItem_Effect_Desc_11725_002	Quando utilizza la mossa Unite, il Pokémon e l'alleato nei dintorni con meno PS ricevono uno scudo corrispondente a una parte ({@SkillEffect1Para5%}) dei PS massimi di chi ha l'oggetto.
+System_Friends_Invite_Tips_11730_001	Non sono stati soddisfatti i requisiti.
+System_Report_Email_Subject_11733_001	Risultato segnalazione (successo)
+System_Report_Email_Content_11734_001	Abbiamo confermato che il giocatore “{1}”, che hai segnalato in una lotta ({0}), si è comportato in modo problematico.\nQuesto giocatore verrà penalizzato con una sottrazione di {2} punt[Grm:Qty S="o" P="i" Idx="2" ] fair play.\nGrazie per averci aiutato a migliorare l'esperienza delle lotte Unite.
+System_Report_Email_Subject_11735_001	Inattività di un compagno di squadra durante la lotta.
+System_Report_Email_Content_11736_001	È stato confermato che uno o più dei tuoi compagni di squadra trovati tramite matchmaking sono stati inattivi durante una lotta che ha avuto luogo di recente ({0}).\nCome risarcimento, i tuoi punti attività sono stati aumentati di {1}. Promettiamo di aumentare ulteriormente i nostri sforzi allo scopo di offrire un ambiente di gioco migliore per tutti i giocatori rispettosi come te.\nGrazie per la collaborazione.
+System_Report_Email_Content_11737_001	È stato confermato che uno o più dei tuoi compagni di squadra trovati tramite matchmaking sono stati inattivi durante una lotta che ha avuto luogo di recente ({0}).\nCi stiamo impegnando per effettuare controlli più rigorosi contro questo genere di comportamenti.\nInoltre, come risarcimento, abbiamo aumentato il tuo rango master di {1}.\nCi auguriamo che continuerai a divertirti con Pokémon[Grm:nbsp ]UNITE.
+OpsEvents_Item_Desc_11726_001	Permette di scegliere e ottenere {0} dei seguenti set in prestito per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ]: Set [Name:PokemonName Idx="1" ], Set elegante, Set addestramento, Set punk.
+OpsEvents_Item_Desc_11727_Common_001	Potrai scegliere {0} licenz[Grm:Qty S="a" P="e" ] prestito da {1} giorn[Grm:Qty S="o" P="i" Idx="1" ] di Pokémon a scelta dalla seguente lista:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Event_Title_11747	Sfida per la vittoria
+System_Return_Task_Desc_11750_001	Fai squadra con gli Allenatori che hanno l'icona di bentornato e partecipa a una lotta!
+System_Return_Event_Title_11751_001	Evento Allenatori di ritorno
+System_Return_Label_11752_001	Allenatore di ritorno
+System_Coin_Limit_Tips_11753_001	Questo amico ha già ricevuto il numero massimo di monete Heos oggi.
+Pkm_SkillDesc_8185_002	Potenziata: se va a segno, l'attacco base successivo o la mossa successiva del Pokémon infligge danni aggiuntivi agli avversari.
+Pkm_Skill_Desc_9630_002	Il Pokémon prende di mira un avversario e, qualche secondo più tardi, infligge danni agli avversari nell'area d'effetto attorno al Pokémon preso di mira. Mentre prende di mira il Pokémon avversario, tutte le sue mosse si concentrano quanto più possibile su quest'ultimo. Ogni volta che le mosse vanno a segno, il tempo di ricarica di Divinazione si riduce.\nSe il Pokémon avversario preso di mira va KO prima di subire danni nell'area d'effetto, Psicoshock o Veicolaforza diventano disponibili nella loro versione potenziata per un po', per un solo utilizzo. Se si usa la versione potenziata di Psicoshock, questa scaglia verso un punto designato dei raggi psichici potenziati che esplodono a loro volta, infliggendo danni ai Pokémon avversari nell'area d'effetto indicata. Se si usa la versione potenziata di Veicolaforza, viene sprigionato un numero più elevato di onde di potere psichico. Inoltre, quando queste colpiscono un avversario, il Pokémon che ha usato la mossa recupera PS.
+Pkm_SkillDes_12_Squirtle_003	Il Pokémon rotea rapidamente su se stesso, infliggendo danni continui ai Pokémon nei dintorni e modificando lo stile di attacco di Idropompa, Zampillo e degli attacchi base. Usando questa mossa, il tempo di ricarica di Idropompa e Zampillo è azzerato. Mentre la mossa è in uso, il Pokémon diventa immune agli ostacoli. Inoltre, l'attacco base successivo diventa un attacco potenziato.
+Pkm_SkillDes_3_Dwebble_002	Crea una spaccatura nel terreno lungo la direzione indicata, infliggendo danni ai Pokémon avversari nell'area d'effetto, diminuendo per un po' la loro velocità di movimento e creando una barriera di roccia. Utilizzando la mossa una seconda volta, la barriera viene distrutta.
+Pkm_Skill_Desc_11760_001	Potenziata: incrementa la diminuzione della velocità di movimento del Pokémon avversario.
+System_Purchase_Btn_11762_001	Ottieni
+Battle_Map_Help_Main_SubDesc4_6_002	Il Pokémon diventa immune agli ostacoli. Diventa inoltre immune alla paralisi, al congelamento e al sonno; non può subire la riduzione della velocità di movimento né essere immobilizzato, respinto o lanciato in aria; non può subire effetti che oscurino il suo campo visivo; non gli si può impedire di agire.
+Pkm_Skill_Ninetales_Skill1_002	Il Pokémon scatena due tormente che si abbattono sugli avversari in linea retta. La prima infligge danni agli avversari nell'area d'effetto e diminuisce per un po' la loro velocità di movimento. La seconda infligge danni agli avversari nell'area d'effetto e li respinge. Inoltre, se questa seconda tormenta incontra un ostacolo, infligge danni continui a tutti i Pokémon avversari nei dintorni del punto di impatto e diminuisce per un po' la loro velocità di movimento.
+System_Share_SuitOwned_8973_002	Articolo di moda n° <color=#ff00ba><size=38>{0}</size></color>
+HelpSystem_TextContent_24_002	Mappa: Stadio Pelago (5 VS 5)\nDurata lotta: 10 minuti\n\nNelle lotte competitive il rango dei singoli giocatori viene stabilito a ogni stagione. Al termine di ogni stagione, i giocatori potranno ricevere delle ricompense in base al loro rango.\n\nComposizione delle squadre\nI giocatori possono partecipare alle lotte competitive da soli o in squadre da due, tre o cinque persone (loro stessi inclusi).\nNota: se si prende parte alla lotta come squadra, ci può essere al massimo una differenza di due ranghi tra i vari giocatori.\n\nSalire di rango\nVincendo una lotta competitiva, i giocatori ottengono ♦. Ottenendo il numero massimo di ♦ e vincendo un'altra lotta, un giocatore salirà di classe o, se si trova già nella classe più alta all'interno di un rango, salirà di rango, entrando a far parte della classe più bassa del rango successivo.\n\nScendere di rango\nA tutti i ranghi tranne il principiante, i giocatori perdono ♦ quando perdono una lotta competitiva. Perdendo una lotta dopo aver perso tutti i ♦, il giocatore scenderà di classe o, se si trova nella classe più bassa all'interno di un rango, scenderà di rango, entrando a far parte della classe più alta del rango inferiore.\nNota: i giocatori che fanno parte del rango master non scendono di classe né di rango.\n\nI punti attività\nAl termine di ogni lotta competitiva (eccezion fatta per i casi in cui verrà registrata inattività durante la lotta) verranno accumulati dei punti attività. Raggiungendo il numero massimo di punti attività si potrà ottenere un ♦ al termine di una lotta competitiva. I punti attività accumulati al termine della lotta saranno maggiori se ad esempio si segnano molti punti nel corso di una lotta, o se si vince più volte consecutivamente.\n\nI punti attività possono impedire di scendere di rango\nSe al momento di scendere di rango un giocatore ha abbastanza punti attività da superare la linea bianca, può mantenere il rango corrente tramite una detrazione di quei punti.\n\nI punti attività possono impedire di perdere ♦\nSe al momento di perdere ♦ un giocatore ha abbastanza punti attività da superare la linea bianca, può evitare di perdere ♦ tramite una detrazione di quei punti.\n\nIl rango master\nIl punteggio dei giocatori nel rango master aumenta con ogni vittoria nelle lotte competitive e diminuisce con ogni sconfitta.
+System_Subscription_Btn_9342_002	Ulteriori informazioni
+System_Subscription_Outlook_Desc_9346_002	Disponibile come benefit per gli abbonati al Club Unite
+OpsEvents_Task_Title_11916_001	Missioni ripetibili: 
+Pkm_Skill_Name_11915_002	Il Pokémon materializza una lama di energia psichica con cui colpisce gli avversari, riducendone per un po' la velocità di movimento. Inoltre, i Pokémon colpiti da questa mossa subiscono danni aggiuntivi dagli attacchi base successivi, fino a un massimo di tre volte.
+OpsEvents_Event_Title_11915_001	Sfida scontro
+OpsEvents_Event_Title_11916_001	Sfida cattura e lotta
+System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
+System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
+System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
+System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+Pkm_Skill_Demo_11920_001	Ability Name
+Pkm_Skill_Demo_11921_001	Ability Description
+Pkm_Skill_Demo_11922_001	Basic Move 1
+Pkm_Skill_Demo_11923_001	Basic Move 2
+Pkm_Skill_Demo_11924_001	Move A1
+Pkm_Skill_Demo_11925_001	Move A2
+Pkm_Skill_Demo_11926_001	Move B1
+Pkm_Skill_Demo_11927_001	Move B2
+Pkm_Skill_Demo_11928_001	Unite Move
+Pkm_Skill_Demo_11929_001	Move Description
+System_Subscription_Confirmation_Desc_11964_001	Vuoi sottoscrivere un abbonamento al Club Unite ({0} al mese)?
+System_Subscription_Confirmation_Btn_11965_001	Vai al Nintendo eShop
+System_Subscription_Confirmation_Btn_11966_001	Vai allo Store
+System_Subscription_Help_9350_002	1. Benefit per gli abbonati al Club Unite\nSe ti abboni al Club Unite, puoi ricevere i seguenti benefit:\n\n• Benefit per il primo abbonamento: {4}\n• Holowear del mese\n• Prova di licenze Unite aggiuntive ({0} alla settimana)\n• Prova di Holowear Pokémon ({1} alla settimana)\n• Cornici icona e fumetti per la chat riservati agli abbonati\n• Articoli di moda scontati ({2}%) per una sola settimana dopo l'uscita. Questo sconto non è cumulabile. Verrà applicato solo lo sconto maggiore.\n• {3} gemm[Grm:Qty S="a" P="e" Idx="3" ] Heos senza costo al giorno\n\nPuoi ricevere e usare le gemme Heos giornaliere e altri benefit del Club Unite solo sulla piattaforma che hai usato per l'abbonamento (la versione per Nintendo[Grm:nbsp ]Switch oppure quella per dispositivi mobili).\n\nPuoi accedere ad alcuni benefit del Club Unite (tra cui gemme Heos e Holowear in prova) solo sulla piattaforma che hai usato per l'abbonamento. Tuttavia, puoi accedere ad alcuni oggetti ricevuti come benefit del Club Unite (come ad esempio Holowear standard e articoli di moda) su entrambe le versioni.\n\nPuoi usare i benefit subito dopo aver sottoscritto l'abbonamento. L'aggiornamento avverrà nei seguenti giorni:\n• Prova di licenze Unite aggiuntive: ogni lunedì\n• Prova di Holowear Pokémon: ogni lunedì\n• Holowear del mese: il primo giorno del mese\n\nL'Holowear del mese in cui si sottoscrive l'abbonamento può essere utilizzato subito dopo aver effettuato l'accesso al gioco. L'Holowear del mese successivo può essere utilizzato a partire dal primo giorno del mese successivo se l'abbonamento al Club Unite è ancora attivo.\n\n2. Rinnovamento automatico dell'abbonamento\nDopo aver sottoscritto l'abbonamento al Club Unite, esso viene rinnovato automaticamente ogni mese.\nNota: l'aggiornamento automatico potrebbe non avvenire in alcuni paesi o regioni o in base all'età degli utenti.\n\nSe hai impostato un rinnovo automatico e non vuoi che l'abbonamento venga rinnovato automaticamente, annulla il rinnovo automatico del tuo abbonamento sulla piattaforma su cui è stato sottoscritto almeno 48 ore (su Nintendo Switch) o 24 ore (su dispositivo mobile) prima della fine del periodo di fatturazione in corso. Potrai ritirare i benefit relativi all'attuale periodo di validità dell'abbonamento, anche dopo la sospensione del rinnovo automatico.\nSe il tuo abbonamento non sarà rinnovato, verrà automaticamente cancellato alla fine del periodo dell'abbonamento.\n\nPotrai tuttavia usare alcuni dei benefit ottenuti durante il periodo di validità dell'abbonamento, come ad esempio strumenti e gemme Heos, anche dopo la sua cancellazione.\n\n3. Piattaforma usata per l'abbonamento\nSe stai usando lo stesso account per giocare sia alla versione per Nintendo[Grm:nbsp ]Switch sia a quella per dispositivi mobili di Pokémon[Grm:nbsp ]UNITE, puoi sottoscrivere l'abbonamento al Club Unite solo in una delle due versioni alla volta. Puoi inoltre usare gli articoli ottenuti come benefit solo nella versione per Nintendo[Grm:nbsp ]Switch o per dispositivi mobili usata per sottoscrivere l'abbonamento. Se un determinato benefit coincide con uno strumento che hai già, può essere sostituito.
+System_Subscription_Email_Subject_11979_001	Poiché hai disdetto l'abbonamento al Club Unite prima del ciclo {0}, riceverai un rimborso e non potrai più usufruire dei seguenti benefit:\n{1}\n{2}\n{3}

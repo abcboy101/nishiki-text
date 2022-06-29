@@ -35,7 +35,7 @@ Friend_AddFriend_SelfFull_001	Your friend list is full.
 Login_WrongSN_Tips_001	That account is already logged in on another device.
 Shop_Item_Owned_Tips_001	You already have that item.
 Login_RegionNoOpen_Tips_001	You cannot log in to the game from your current region.
-Login_BannedForGame_Tips_001	This account has been suspended until {0} due to violation(s) of our Terms of Use. Please inquire with customer support for more information.
+Login_BannedForGame_Tips_001	This account has been suspended until {0} due to violation(s) of our Terms of Use. For assistance, please visit the customer support page.
 Friend_AddFriend_ToSelf_001	You cannot send a friend request to yourself.
 PkmBox_NoLicence_Text_001	You do not have a Unite license for that Pokémon.
 Shop_Max_Buy_001	You already own the maximum amount of that item.
@@ -53,7 +53,7 @@ Prize_Not_Acquired_001	There are no claimable rewards.
 Mail_Text-Mail_TextContent_2301_001	That mail message has already been deleted.
 Error_Code_Text_1008_001	That lobby is full.
 Item_Not_Sell_001	That item cannot be sold.
-Login_BannedForAgreement_Tips_001	This account has been suspended until {0}. Please inquire with customer support for more information.
+Login_BannedForAgreement_Tips_001	This account has been suspended until {0}. For assistance, please visit the customer support page.
 Friend_InviteToRoom_NotFriend_001	That Trainer is not your friend.
 Friend_InviteToRoom_Offline_001	That Trainer is currently offline.
 MatchRoom_ErrTips_NewRoomFail_001	Failed to create lobby. Please try again later.
@@ -106,7 +106,7 @@ OutSideBag_NoRoom_Tips_001	There is not enough space in your item box.
 NetworkError_Tips_Friend_NotReady_001	Currently loading. Please try again later.
 Login_WrongPassword_Tips_001	Incorrect password.
 Error_Code_3002_001	An error occurred during the ranking search. Please try again later.
-Login_BannedForSafety_Tips_001	This account has been suspended until {0} due to actions that jeopardize the safety of the game. Please inquire with customer support for more information.
+Login_BannedForSafety_Tips_001	This account has been suspended until {0} due to violation(s) of our Terms of Use. For assistance, please visit the customer support page.
 Friend_InviteToRoom_13011_001	You cannot currently request to participate.
 Friend_InviteToRoom_UnableAddedRoom_001	You cannot add other Trainers right now.
 Shop_Item_SelectFirst_001	An error occurred. Please reselect items.

@@ -1,0 +1,139 @@
+Trainner_SuitName_9574_001	Bergbau-Schuhe
+System_Achievement_Task_Desc_10325_001	Schleudere {1}-mal jeweils mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon durch den Einsatz von Sanctoklinge oder Sanctoklinge+ hoch.
+System_Achievement_Name_10326_001	Sanctoklinge (Neuling)
+System_Achievement_Name_10327_001	Sanctoklinge (Amateur)
+System_Achievement_Name_10328_001	Sanctoklinge (Profi)
+System_Achievement_Task_Desc_10329_001	Verbinde dich jeweils {0}-mal in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" ] durch Trickbetrug oder Trickbetrug+ mit einem verbündeten Pokémon und schleudere nach dem Verbinden durch den Einsatz von Spukball oder Spukball+ gleichzeitig zwei gruselige Bälle auf gegnerische Pokémon und mache sie durch Treffer handlungsunfähig.
+System_Achievement_Name_10330_001	Spukball (Neuling) ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10331_001	Spukball (Amateur) ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10332_001	Spukball (Profi) ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_10333_001	Triff insgesamt {1}-mal mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon gleichzeitig mit dem Folgeangriff von Holzhammer oder Holzhammer+ und mache sie dadurch handlungsunfähig.
+System_Achievement_Name_10334_001	Holzhammer (Neuling)
+System_Achievement_Name_10335_001	Holzhammer (Amateur)
+System_Achievement_Name_10336_001	Holzhammer (Profi)
+System_Achievement_Task_Desc_10337_001	Triff nach dem Einsatz von Nassschweif oder Nassschweif+ in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] gegnerische Pokémon mit Standardangriffen aus der Ferne und füge ihnen jeweils eine Schadensmenge von insgesamt mindestens {0} zu.
+System_Achievement_Name_10338_001	Nassschweif (Neuling)
+System_Achievement_Name_10339_001	Nassschweif (Amateur)
+System_Achievement_Name_10340_001	Nassschweif (Profi)
+System_Achievement_Task_Desc_10341_001	Besiege in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" ] jeweils mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon mit Drachenpuls oder Drachenpuls+.
+System_Achievement_Name_10342_001	Drachenpuls (Neuling)
+System_Achievement_Name_10343_001	Drachenpuls (Amateur)
+System_Achievement_Name_10344_001	Drachenpuls (Profi)
+OpsEvents_Event_Title_10345_001	Siegertypen-\nHerausforderung
+OpsEvents_Event_Btn_10346_001	Loslegen
+OpsEvents_Event_Desc_10347_001	Wähle eines der verfügbaren Pokémon aus und <color=#fff55c>gewinne Kämpfe</color>!
+OpsEvents_Event_Rule_10348_001	Nimm während des Events mit ausgewählten Pokémon an Kämpfen teil und gewinne {0}-mal, um die Herausforderung abzuschließen.\nPersonalisierte Kämpfe und das Übungsgelände werden bei dieser Herausforderung nicht anerkannt. Schließe die Herausforderung mit {1} Pokémon ab, um alle Belohnungen zu erhalten!
+OpsEvents_Event_Tips_10349_001	Dieses Pokémon nimmt an der Siegertypen-\nHerausforderung teil. Gewinne einen Kampf mit ihm, um die Herausforderung abzuschließen! Viel Erfolg!
+OpsEvents_Event_Email_Subject_10351_001	Nicht angenommene Belohnungen für die Siegertypen-Herausforderung
+OpsEvents_Event_Email_Content_10352_001	Vielen Dank, dass du an der Siegertypen-Herausforderung teilgenommen hast!\nWir haben dieser Nachricht die Belohnungen beigefügt, die du bisher noch nicht angenommen hast.
+System_Purchase_Bill_Title_10353_001	Transaktionschronik für Aeos-Juwelen
+System_Purchase_Bill_Note_10354_001	Chronik
+System_Purchase_Bill_AmountDcreased_10355_001	-{0}
+System_Purchase_Records_Desc_10356_001	{0} ×{1}
+System_Purchase_Records_Tips_10357_001	Die Transaktionschronik für Aeos-Juwelen zeigt nur die letzten {0} Aufzeichnungen an.
+System_Purchase_Records_Tips_10358_001	Es gibt keine Einträge in der Transaktionschronik für Aeos-Juwelen.
+OpsEvents_Item_Name_10234_001	Spezial-Kopfbedeckung (A)
+OpsEvents_Item_Name_10235_001	Spezial-Kopfbedeckung (B)
+OpsEvents_Item_Name_10236_001	Spezial-Kopfbedeckung (C)
+OpsEvents_Item_Name_10237_001	Spezial-Kopfbedeckung (D)
+OpsEvents_Item_Name_10238_001	Spezial-Kopfbedeckung (E)
+OpsEvents_Item_Name_10239_001	Spezial-Sticker (A)
+OpsEvents_Item_Name_10240_001	Spezial-Sticker (B)
+OpsEvents_Item_Name_10241_001	Spezial-Sticker (C)
+OpsEvents_Item_Name_10242_001	Spezial-Sticker (D)
+OpsEvents_Item_Name_10243_001	Spezial-Sticker (E)
+OpsEvents_Item_Name_10244_001	Spezial-Hintergrund (A)
+OpsEvents_Item_Name_10245_001	Spezial-Pose (A)
+OpsEvents_Event_Title_10246_001	Countdown-Aktion zum einjährigen Jubiläum
+OpsEvents_Event_Desc_10247_001	Du kannst Missionen abschließen, um besondere Items zu erhalten!
+OpsEvents_Event_Title_11432_001	Unite-\nHerausforderungskampf
+OpsEvents_Event_Desc_11433_001	Höchste Anzahl\nan Siegen pro\nRunde: {0}/{1}
+OpsEvents_Event_Btn_10434_001	Herausforderung beginnen
+OpsEvents_Event_Btn_10435_001	Zurücksetzen
+OpsEvents_Event_Desc_11436_001	Siege in dieser Runde: {0}/{1}
+OpsEvents_Event_Rules_11437_001	1. Das Ziel dieser Herausforderung ist es, in einer Runde, die aus maximal {0} Schnellen Kämpfen besteht, so oft wie möglich zu gewinnen. Dafür werden die Ergebnisse aller Schnellen Kämpfe einberechnet, an denen du während des Events teilnimmst.\n2. Wenn du bereits an mehr als {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] teilgenommen hast, ist es außerdem möglich, eine laufende Runde zurückzusetzen. Dadurch wird eine neue Runde begonnen.\n3. Am Ende des Events werden dir alle noch nicht angenommenen Belohnungen unter „Nachrichten“ zugesandt.
+OpsEvents_Event_Tips_11438_001	Runde abgeschlossen
+OpsEvents_Event_Tips_11439_001	Siege in dieser Runde: {0}/{1}
+OpsEvents_Event_Btn_10440_001	Neue Runde beginnen
+OpsEvents_Event_Desc_11441_001	Unite-\nHerausforderungskampf ({0}/{1})
+OpsEvents_Event_Tips_11442_001	Möchtest du eine neue Runde beginnen und die Resultate dieser Runde löschen?\n(Deine Höchstzahl an Siegen pro Runde wird nicht gelöscht.)
+OpsEvents_Email_Subject_11443_001	Nicht angenommene Belohnungen für den Unite-Herausforderungskampf
+OpsEvents_Email_Content_11444_001	Wir haben dieser Nachricht deine Belohnungen aus dem Unite-Herausforderungskampf beigefügt, die du bisher noch nicht angenommen hast.
+OpsEvents_Event_Title_11445_001	Aktion zum Einladen von Freunden
+OpsEvents_Banner_Title_11446_001	Du kannst Freunde einladen, um Belohnungen zu erhalten!
+OpsEvents_Banner_Content_11447_001	Du kannst Freunde einladen, um Belohnungen zu erhalten!\nDie von dir eingeladenen Freunde erhalten ebenfalls Geschenke.
+OpsEvents_Banner_Btn_11448_001	Details ansehen
+OpsEvents_Event_Desc_11449_001	Du kannst Freunde einladen, um Belohnungen zu erhalten!
+OpsEvents_Event_Desc_11450_001	Du kannst den Einladungscode deines Freundes nutzen, um Belohnungen zu erhalten!
+OpsEvents_Event_Desc_11451_001	Einladungscode
+OpsEvents_Event_Tips_Desc_11452_001	Einladungscode eingeben
+OpsEvents_Event_Btn_11453_001	Kopieren
+OpsEvents_Event_Btn_11454_001	Verbinden
+OpsEvents_Event_Tips_11455_001	Du kannst den Einladungscode deines Freundes nutzen und Missionen abschließen, um Belohnungen zu erhalten!
+OpsEvents_Event_Tips_11456_001	Dieser Einladungscode ist bereits verbunden.
+OpsEvents_Event_Tips_11457_001	Dieser Einladungscode existiert nicht.
+OpsEvents_Event_Tips_11458_001	Du hast den Einladungscode aktiviert. Versuche nun, die Freundschaftsmissionen abzuschließen!
+OpsEvents_Event_Btn_11459_001	Missionen
+OpsEvents_Event_Title_11460_001	Freundschaftsmissionen
+OpsEvents_Event_Desc_11461_001	Du kannst den Einladungscode deines Freundes nutzen!
+OpsEvents_Email_Subject_11462_001	Belohnungen für die Aktion zum Einladen von Freunden
+OpsEvents_Email_Content_11463_001	Hier sind deine Belohnungen dafür, dass {0} nach deiner Einladung die Freundschaftsmission abgeschlossen hat.\nBitte nimm sie an.
+OpsEvents_Event_Tips_11472_001	Wird mit dem Erreichen von Trainer-Level {0} freigeschaltet.
+OpsEvents_Item_Name_11473_001	Geschenk Nr. {0} für das\nEinladen von Freunden
+OpsEvents_Item_Desc_11474_001	Wenn du ein Freundschaftsgeschenk öffnest, hast du die Chance, eine der folgenden Belohnungen zu erhalten (Erscheinungsrate variiert je nach Belohnung):
+System_Help_Desc_11491_002	Über die Trainer-Info kannst du unter anderem dein Unite-Foto bearbeiten und einen Blick auf deine Kampfchronik werfen.\n\nProfil:\nHier kannst du dein Unite-Foto ansehen und bearbeiten. Auf der Vorderseite des Unite-Fotos kannst du unter anderem die Mimik und Pose deiner Figur verändern sowie unterschiedliche Sticker und Rahmen auswählen, um dem Foto deine persönliche Note zu verleihen. Auf der Rückseite kannst du deine bevorzugte Route oder deine Online-Zeiten angeben. Außerdem werden Spieler, die sich dein Unite-Foto angesehen haben, unter „Kürzliche Aufrufe“ vermerkt.\n\nRahmen:\nHier kannst du dein Unite-Foto mit einem der verfügbaren Rahmen verzieren.\n\nSprechblasen für den Chat:\nHier kannst du die Sprechblasen für den Chat, die sich in deinem Besitz befinden, beliebig ändern.\n\nKampfchronik:\nHier kannst du einen Blick auf die Daten der Kämpfe werfen, an denen du teilgenommen hast. (Ergebnisse von CPU-Matches sowie Personalisierten Kämpfen werden nicht in der durchschnittlichen Punktzahl, Anzahl an Kämpfen und Siegesrate reflektiert.)\n\nFairplay-Punkte:\nHier werden deine Fairplay-Punkte angezeigt. Besitzt du viele Fairplay-Punkte, kannst du Belohnungen erhalten.\n\nMeistgewählte Pokémon:\nHier kannst du dir ansehen, mit welchen Pokémon du bevorzugt antrittst. (Ergebnisse von CPU-Matches sowie Personalisierten Kämpfen werden nicht angezeigt.)
+OpsEvents_Item_Name_11614_001	Sticker (Event 001)
+System_Battle_Result_Score_11687_001	Inaktivität eines Team-Mitglieds im Kampf: +{0}
+System_Achievements_Title_8157_002	Trainer-Erfolge
+System_Achievements_Title_8158_002	Pokémon-Erfolge
+System_Subscription_Footnote_11695_001	Möchtest du mehr Informationen?
+System_Subscription_Footnote_11697_001	Abbrechen
+HeldItem_Effect_Desc_11725_002	Setzt der Träger seine Unite-Attacke ein, verleiht er sich selbst sowie dem verbündeten Pokémon im Umkreis, das über den niedrigsten KP-Wert verfügt, einen Schild in Höhe von {@SkillEffect1Para5%} der maximalen KP des Trägers.
+System_Friends_Invite_Tips_11730_001	Du erfüllst leider nicht die Voraussetzungen.
+System_Report_Email_Subject_11733_001	Ergebnis der Meldung (Erfolg)
+System_Report_Email_Content_11734_001	Wir bestätigen hiermit das Fehlverhalten des Spielers „{1}“, den du am {0} in einem Kampf gemeldet hast.\nDer Spieler wird mit dem Abzug von {2} [Grm:Qty S="Fairplay-Punkt" P="Fairplay-Punkten" ] bestraft werden.\nVielen Dank, dass du uns hilfst, das Spielerlebnis im Unite-Kampf zu verbessern.
+System_Report_Email_Subject_11735_001	Inaktivität eines Team-Mitglieds im Kampf
+System_Report_Email_Content_11736_001	In einem Kampf am {0} wurde mindestens eines deiner über die Spielersuche gefundenen Team-Mitglieder als inaktiv bestätigt.\nDafür wurden deine Aktivitätspunkte um {1} erhöht. Wir bemühen uns, das Spielerlebnis für rücksichtsvolle Spieler wie dich weiterhin zu verbessern.\nVielen Dank für deine Mithilfe.
+System_Report_Email_Content_11737_001	In einem Kampf am {0} wurde mindestens eines deiner über die Spielersuche gefundenen Team-Mitglieder als inaktiv bestätigt.\nWir arbeiten daran, derartiges Verhalten fortan strenger zu kontrollieren.\nAußerdem haben wir deinen Meister-Rang um {1} erhöht.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht.
+OpsEvents_Item_Desc_11726_001	Du kannst dir {0} der folgenden Sets für {1} [Grm:Qty S="Tag" P="Tage" ] leihen: [Name:PokemonName Idx="1" ]-Set, Anzugs-Set, Kampftrainings-Set und Punk-Set.
+OpsEvents_Item_Desc_11727_Common_001	Du kannst {0} [Grm:Qty S="Leihlizenz" P="Leihlizenzen" ] ({1} [Grm:Qty S="Tag" P="Tage" Idx="1" ]) für Pokémon deiner Wahl aus der folgenden Liste erhalten:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Event_Title_11747	Sieges-\nHerausforderung
+System_Return_Task_Desc_11750_001	Bilde ein Team mit Trainern mit dem Rückkehr-Symbol und nimm an einem Kampf teil!
+System_Return_Event_Title_11751_001	Willkommen-Zurück-Event
+System_Return_Label_11752_001	Rückkehr-Trainer
+System_Coin_Limit_Tips_11753_001	Dieser Freund hat heute bereits die maximale Anzahl an Aeos-Münzen erhalten.
+Pkm_SkillDesc_8185_002	Verbesserung: Nachdem die Attacke trifft, fügen der nächste Standardangriff oder die nächste Attacke des Anwenders gegnerischen Pokémon zusätzlichen Schaden zu, wenn dadurch ein Treffer erzielt wird.
+Pkm_Skill_Desc_9630_002	Der Anwender fasst ein gegnerisches Pokémon ins Auge und fügt wenige Sekunden später allen gegnerischen Pokémon innerhalb der Wirkungsfläche um das erfasste Pokémon herum Schaden zu.\nFür die Dauer der Zielerfassung nehmen auch alle übrigen Attacken des Anwenders nach Möglichkeit das erfasste gegnerische Pokémon ins Visier. Jedes Mal, wenn eine dieser Attacken Schaden verursacht, wird die Aufladezeit von Seher verkürzt.\nWenn das erfasste Pokémon dem gegnerischen Team angehört und besiegt wird, bevor der Flächenschaden in Kraft tritt, kann für kurze Zeit mit Psychoschock oder Kraftvorrat einmalig mehr Schaden zugefügt werden. Bei Psychoschock hat dies zur Folge, dass stärkere Energiewellen zum Angreifen einer ausgewählten Stelle erzeugt werden, welche eine Explosion verursachen, die gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt. Bei Kraftvorrat hingegen wird eine höhere Menge an Psycho-Kräften freigesetzt, die im Fall eines Treffers KP des Anwenders regenerieren.
+Pkm_SkillDes_12_Squirtle_003	Der Anwender dreht sich mit hoher Geschwindigkeit, wodurch gegnerischen Pokémon im Umkreis Schaden über Zeit zugefügt wird. Außerdem verändert sich das Angriffsmuster seiner Standardangriffe sowie von Hydropumpe und Fontränen. Außerdem wird er für die Dauer der Attacke immun gegenüber Störungen, die derzeitige Aufladezeit von Hydropumpe und Fontränen fällt nach Einsatz der Attacke weg und der nächste Standardangriff des Anwenders nach Ende der Attacke wird zu einem verstärkten Angriff.
+Pkm_SkillDes_3_Dwebble_002	Der Anwender reißt an der ausgewählten Stelle den Boden auf, fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu, verringert für kurze Zeit ihr Bewegungstempo und erschafft ein Hindernis aus Felsen. Bei erneutem Einsatz der Attacke verschwindet das Hindernis.
+Pkm_Skill_Desc_11760_001	Verbesserung: Das Bewegungstempo gegnerischer Pokémon wird noch stärker verringert, wenn die Attacke trifft.
+System_Purchase_Btn_11762_001	Erhalten
+Battle_Map_Help_Main_SubDesc4_6_002	Das Pokémon wird immun gegenüber Störungen. Dadurch kann sein Bewegungstempo nicht verringert werden und es kann nicht paralysiert, weggestoßen oder hochgeschleudert werden. Außerdem wird es immun gegenüber Effekten, die sein Sichtfeld einschränken, und es kann auch nicht in Schlaf versetzt, eingefroren, bewegungsunfähig oder handlungsunfähig werden.
+Pkm_Skill_Ninetales_Skill1_002	Der Anwender entfesselt einen heftigen Schneesturm in zwei Böen nach vorn. Mit der ersten Böe wird gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert. Mit der zweiten Böe wird gegnerischen Pokémon innerhalb der Wirkungsfläche erneut Schaden zugefügt und sie werden weggestoßen. Trifft die zweite Böe auf ein Hindernis, wird allen gegnerischen Pokémon im Umkreis des Aufpralls Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert.
+System_Share_SuitOwned_8973_002	Modeartikel Nummer <color=#ff00ba><size=38>{0}</size></color>
+HelpSystem_TextContent_24_002	Karte: Remota-Stadion (5 gegen 5)\nDauer: 10 Minuten\n\nRangkämpfe folgen einem Saisonsystem, bei dem Spieler in Ranglisten kämpfen. Während einer Saison können Spieler, die bestimmte Ränge erreichen, Belohnungen entsprechend des erzielten Rangs erhalten.\n\nTeam-Zusammenstellung:\nSpieler können allein oder in einer Gruppe aus 2, 3 oder 5 Spielern an Rangkämpfen teilnehmen.\nBeim Erstellen eines Teams zur Teilnahme an Rangkämpfen gilt es zu beachten, dass der Rangunterschied zwischen Team-Mitgliedern maximal zwei Ränge betragen darf.\n\nRangaufstiege:\nFür Siege in Rangkämpfen erhältst du ♦. Hast du genügend davon gesammelt, steigst du mit einem darauffolgenden Sieg in der Klasse deines Rangs auf. Befindest du dich bereits in der höchsten Klasse deines Rangs, musst du diese Bedingung erneut erfüllen, um im Rang selbst aufzusteigen. Daraufhin wirst du der niedrigsten Klasse deines neuen Rangs zugeteilt.\n\nRangabstiege:\nFür Niederlagen in Rangkämpfen werden dir ♦ abgezogen (mit Ausnahme von Spielern des Anfänger-Rangs). Wenn du alle ♦ verlierst, steigst du mit der darauffolgenden Niederlage in der Klasse deines Rangs ab. Befindest du dich bereits in der niedrigsten Klasse deines Rangs und erfüllst diese Bedingung erneut, steigst du im Rang selbst ab. Daraufhin wirst du der höchsten Klasse deines neuen Rangs zugeteilt. Im Meister-Rang gibt es keine Rang- und Klassenabstiege.\n\nAktivitätspunkte:\nFür jeden Rangkampf, den du absolvierst, erhältst du Aktivitätspunkte, außer es wurde Inaktivität im Kampf festgestellt. Hast du die Höchstmenge an Aktivitätspunkten erhalten, so bekommst du am Ende des Rangkampfes einen ♦. Du kannst mehr Aktivitätspunkte erhalten, indem du beispielsweise viele Punkte in einem Rangkampf erzielst oder eine lange Siegesserie hast.\n\nVerhindere mithilfe von Aktivitätspunkten den Rangabstieg:\nWenn deine Aktivitätspunkte die weiße Linie auf der Anzeige übersteigen, können diese verrechnet werden, um einen drohenden Rangabstieg abzuwenden.\n\nVerhindere mithilfe von Aktivitätspunkten den Verlust von ♦:\nWenn deine Aktivitätspunkte die weiße Linie auf der Anzeige übersteigen, können diese verrechnet werden, um einen drohenden Verlust von ♦ abzuwenden.\n\nMeister-Rang:\nIm Meister-Rang erhöht sich deine Meister-Rangwertung mit jedem Sieg, während sie mit jeder Niederlage abnimmt.
+System_Subscription_Btn_9342_002	Mehr Infos
+System_Subscription_Outlook_Desc_9346_002	Als Bonus des Unite-Abos erhältlich
+OpsEvents_Task_Title_11916_001	Wiederholbare Missionen:
+Pkm_Skill_Name_11915_002	Der Anwender greift mit Klingen aus Psycho-Energie an. Wenn die Attacke trifft, wird das Bewegungstempo des gegnerischen Pokémon für kurze Zeit verringert. Außerdem fügen die nächsten Attacken des Anwenders dem getroffenen gegnerischen Pokémon zusätzlichen Schaden zu (bis zu 3-mal).
+OpsEvents_Event_Title_11915_001	Kampftrainings-\nHerausforderung
+OpsEvents_Event_Title_11916_001	Fangkampf-\nHerausforderung
+System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
+System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
+System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
+System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+Pkm_Skill_Demo_11920_001	Ability Name
+Pkm_Skill_Demo_11921_001	Ability Description
+Pkm_Skill_Demo_11922_001	Basic Move 1
+Pkm_Skill_Demo_11923_001	Basic Move 2
+Pkm_Skill_Demo_11924_001	Move A1
+Pkm_Skill_Demo_11925_001	Move A2
+Pkm_Skill_Demo_11926_001	Move B1
+Pkm_Skill_Demo_11927_001	Move B2
+Pkm_Skill_Demo_11928_001	Unite Move
+Pkm_Skill_Demo_11929_001	Move Description
+System_Subscription_Confirmation_Desc_11964_001	Möchtest du ein Unite-Abo erwerben ({0} pro Monat)?
+System_Subscription_Confirmation_Btn_11965_001	Zum Nintendo eShop
+System_Subscription_Confirmation_Btn_11966_001	Zum Store
+System_Subscription_Help_9350_002	1. Boni für Unite-Abonnenten\nWenn du ein Unite-Abo abschließt, kannst du die folgenden Boni erhalten:\n\n・ Bonus für neue Abonnenten: {4}\n・ Holowear des Monats\n・ {0} zusätzliche kostenlose Unite-[Grm:Qty S="Lizenz" P="Lizenzen" ] pro Woche\n・ Ausgeliehene Holowear ({1}-mal pro Woche)\n・ Spezielle Rahmen sowie Sprechblasen für den Chat nur für Abonnenten\n・ Neue Modeartikel sind für die Dauer von einer Woche nach ihrem Erscheinen um {2} % ermäßigt. (Diese Ermäßigung kann nicht mit anderen Ermäßigungen kombiniert werden; es gilt lediglich die höhere Ermäßigung.)\n・ {3} [Grm:Qty S="kostenloses Aeos-Juwel" P="kostenlose Aeos-Juwelen" Idx="3" ] täglich\n\nDu kannst deine täglichen Aeos-Juwelen und andere Boni des Unite-Abos ausschließlich auf der Plattform annehmen, auf der du auch dein Unite-Abo abgeschlossen hast: entweder über die Nintendo[Grm:nbsp ]Switch-Version oder die Mobilgerät-Version des Spiels.\n\nGewisse Abonnenten-Boni einschließlich täglicher Aeos-Juwelen und ausgeliehener Holowear kannst du ausschließlich auf der Plattform annehmen, auf der du auch das Unite-Abo abgeschlossen hast. Items wie gewöhnliche Holowear und Modeartikel für Trainer, die du als Abonnenten-Boni erhalten hast, können jedoch über beide Versionen des Spiels genutzt werden.\n\nDeine Boni kannst du sofort nach Abschluss des Abos benutzen. Die Aktualisierungen erfolgen jeweils folgendermaßen:\n・ Jeden Montag für kostenlose Unite-Lizenzen\n・ Jeden Montag für ausgeliehene Holowear\n・ Am ersten Tag des Monats für die Holowear des Monats\n\nDie Holowear des Monats für den Monat, in dem du dein Unite-Abo abschließt, kannst du gleich nach der Anmeldung nutzen. Die Holowear des Monats für den Folgemonat kann ab dem ersten Tag dieses Monats genutzt werden, solange dein Unite-Abo noch aktiv ist.\n\n2. Automatische Abo-Verlängerung\nJe nach Land, Region oder Alter kann es sein, dass dein Unite-Abo nach Abschluss jeden Monat automatisch verlängert wird.\n\nWenn du nicht möchtest, dass dein Unite-Abo automatisch verlängert wird, deaktiviere die Funktion bitte mindestens 48 Stunden (Nintendo Switch) oder 24 Stunden (Mobilgerät-Version) vor Ablauf des aktuellen Abrechnungszyklus auf der Plattform, auf der du dein Unite-Abo abgeschlossen hast.\nAuch ohne automatische Verlängerung des Abos erhältst du noch die Boni des laufenden Zyklus.\nWenn du die Verlängerung deines Unite-Abos deaktivierst, wird es nach dem Abo-Ablaufdatum automatisch gekündigt.\n\nDie Items und Aeos-Juwelen, die du als Boni für Unite-Abonnenten erhalten hast, kannst du auch noch nach dem Ende deines Abos nutzen.\n\n3. Die Plattform, auf der du dein Unite-Abo abgeschlossen hast\nWenn du die Mobilgerät-Version und die Nintendo[Grm:nbsp ]Switch-Version von Pokémon[Grm:nbsp ]UNITE mit demselben Account spielst, kannst du nur auf einer der beiden Plattformen ein Unite-Abo abschließen. Du kannst deine Boni nur auf der Plattform erhalten und benutzen, auf der du dein Unite-Abo abgeschlossen hast: entweder auf der Nintendo[Grm:nbsp ]Switch-Version oder auf der Mobilgerät-Version.\nAußerdem werden bestimmte erhaltene Bonus-Items, die du bereits besitzt, in andere Items umgewandelt.
+System_Subscription_Email_Subject_11979_001	Da dein Unite-Abo vor dem {0}. Zyklus gekündigt wurde, erhältst du eine Rückerstattung und kannst nicht mehr von den folgenden Boni profitieren:\n{1}\n{2}\n{3}

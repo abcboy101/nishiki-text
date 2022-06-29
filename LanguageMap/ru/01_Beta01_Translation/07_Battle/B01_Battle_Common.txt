@@ -22,7 +22,7 @@ MatchRoom_RankAwardPage_ColorProcess	<color=#ffffff>{0}/{1}</color>
 MatchRoom_RankAwardPage_TaskCondDesc_Color	<color=#ffffff>{0}</color> {1}
 MatchRoom_RankAwardPage_TaskCondDesc_Normal	{0} {1}
 MatchRoom_RankInfoWidget_MasterScore	X{0}
-MatchRoom_RankLevelsWidget_StageNameSPZero	0 - {0}
+MatchRoom_RankLevelsWidget_StageNameSPZero	0-{0}
 MatchRoom_RankLevelsWidget_NameText	<color=#FFFFFF>{0}</color>
 MATCHROOM_ROOM_SELF_COLOR	<color=#FFFF00>{0}</color>
 NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
@@ -48,7 +48,7 @@ Lobby_Arena_Short	Стандартная
 Lobby_Rank_Short	Рейтинговый
 Lobby_PlayGround_Short	Быстрая
 Common_Assists_001	Помощь
-BATTLE_SWITCH_KEYMAP_22	Показать сведения
+BATTLE_SWITCH_KEYMAP_22	Подробнее
 MatchRoom_MapTime_LimitedTips1	{0:D2}:{1:D2}:{2:D2} – {3:D2}:{4:D2}:{5:D2}
 BattleSettings_Control_IndicatorFollowTarget	Прицел атаки фиксируется на ближних целях
 BattleSettings_Control_IndicatorFollowJoystick	Прицел атаки следует за движением

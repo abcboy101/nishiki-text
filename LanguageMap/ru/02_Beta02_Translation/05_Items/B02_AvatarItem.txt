@@ -10,7 +10,7 @@ AvatarItem_4242_001	Простой набор: верхняя одежда
 AvatarItem_4243_001	Простой набор: обувь
 AvatarItem_4922_001	Брюки с узором из ромбов (зелёные)
 AvatarItem_4923_001	Капри (чёрные)
-AvatarItem_4951_002	Аутентичная накидка: ([Name:PokemonName Idx="1" ])
+AvatarItem_4951_Common_002	Аутентичная накидка: ([Name:PokemonName Idx="1" ])
 AvatarSuit_4924_001	Набор с килтом
 AvatarSuit_4924_Bottoms_001	Набор с килтом: низ
 AvatarSuit_4924_Out_001	Набор с килтом: верхняя одежда
@@ -48,7 +48,6 @@ AvatarItem_5178_001	Юбка с узором из ромбов (зелёная)
 AvatarItem_5179_001	Юбка до колен (чёрная)
 AvtarSuit_5223_001	Набор фокусника: верх и низ
 Avatar_NotAvailable_Tips_001	На данный момент недоступно.
-Avatar_Frame_Source_5485_001	Входит в священный стиль: [Name:PokemonName Idx="1" ]
 Avatar_Frame_Source_5486_001	Входит в космический стиль: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5584_001	Набор костюмированной вечеринки
 Avatar_ItemName_5585_001	Набор костюмированной вечеринки: верх и низ

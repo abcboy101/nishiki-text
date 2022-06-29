@@ -26,11 +26,11 @@ Activity_Avatar_Acquired_001	{0} ट्रेनर फ़ैशन आइटम �
 Operation_Activity_ScoreAcquired_001	कुल {0} पॉइंट स्कोर करें
 ActivityBase_Any_Battle_001	{0} बैटल में भाग लें
 Activity_Base_BGTitle3_001	क्विक बैटल चैलेंज़:\nमेर स्टेडियम
-Activity_Base_BGTitle2_001	क्विक बैटल चैलेंज़:\nऔरोमा पार्क
+Activity_Base_BGTitle2_001	क्विक बैटल चैलेंज़:\nऑरोमा पार्क
 Activity_Base_BGTitle1_001	क्विक बैटल चैलेंज़:\nशिवर सिटी
-Setting_System_OSS_001	कॉपीराइट सूचना
+Setting_System_OSS_001	कॉपीराइट जानकारी
 Activity_Base_BGTitle5_001	क्विक बैटल चैलेंज़:\nशिवर सिटी
-Activity_Base_BGTitle6_001	क्विक बैटल चैलेंज़:\nऔरोमा पार्क
+Activity_Base_BGTitle6_001	क्विक बैटल चैलेंज़:\nऑरोमा पार्क
 Activity_Base_BGTitle7_001	क्विक बैटल चैलेंज़:\nमेर स्टेडियम
 OpsEvent_Activity_Title_64_##	प्रचंड बैटल ट्रेनिंग
 OpsEvent_Activity_Title_64_Common_002	Event Missions\nRound [Name:Number Idx="1" ]
@@ -71,10 +71,10 @@ OpsEvent_Task_5149_Common_001	शिवर सिटी में [Name:PokemonN
 OpsEvent_Task_5150_001	शिवर सिटी में गति बदलाव ज़ोन के कुल {0} दुश्मनों को KO करें
 OpsEvent_Task_5151_001	शिवर सिटी में कुल {0} साइट्र्स बेरी लें
 OpsEvent_Task_5152_001	शिवर सिटी में ग्राउंड से {0} एनर्जी प्वाइंट लें
-OpsEvent_Task_5153_Common_001	औरोमा पार्क में कुल [Name:PokemonName Idx="1" ] {0} को हराएँ बार
-OpsEvent_Task_5154_001	औरोमा पार्क में कुल {0} के लिए कन्वेयर लेन का इस्तेमाल करें सेकेंड
-OpsEvent_Task_5155_001	ऑरोमा पार्क में कुल {0} पॉइंट स्कोर करें
-OpsEvent_Task_5156_001	औरोमा पार्क में कुल {0} स्कोर करें गोल
+OpsEvent_Task_5153_Common_001	ऑरोमा पार्क में कुल [Name:PokemonName Idx="1" ] {0} को हराएँ बार
+OpsEvent_Task_5154_001	ऑरोमा पार्क में कुल {0} के लिए कन्वेयर लेन का इस्तेमाल करें सेकेंड
+OpsEvent_Task_5155_001	 ऑरोमा पार्क में कुल {0} पॉइंट स्कोर करें
+OpsEvent_Task_5156_001	ऑरोमा पार्क में कुल {0} स्कोर करें गोल
 OpsEvent_Task_5157_001	मेर स्टेडियम में {0} क्विक बैटल में भाग लें
 OpsEvent_Task_5158_001	मेर स्टेडियम में {0} क्विक बैटल जीतें
 OpsEvent_Task_5159_001	मेर स्टेडियम में कुल {0} पॉइंट स्कोर करें
@@ -94,10 +94,9 @@ OpsEvent_Task_5206_Common_001	बैटल [Name:PokemonName Idx="1" ] में
 OpsEvent_Task_5207_001	MVP {0} बार बनें
 OpsEvent_Task_5208_001	ग्राउंड से {0} एनर्जी प्वाइंट लें
 OpsEvent_Task_5209_001	कुल {0} पॉइंट स्कोर करें
-OpsEvent_Task_5213_001	बैटल [Name:PokemonName Idx="1" ] में {0}के तौर पर भाग लें
 Banner_Label_Featured_001	फ़ीचर्ड
 OpsEvents_RemainTime_001	अगला रीसेट {0} में
-OpsEvent_Title_5475_001	यादगार रिलीज़ गिफ़्ट
+OpsEvent_Title_5475_001	यादगार गिफ़्ट रिलीज़ करें
 OpsEvent_TaskName_5476_001	गेम रिलीज़ किया गया!
 OpsEvent_TaskName_5477_001	रिलीज़ किए सात दिन हुए!
 OpsEvent_TaskName_5478_001	रिलीज़ किए चौदह दिन हुए!

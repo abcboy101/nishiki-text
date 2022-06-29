@@ -26,10 +26,10 @@ OpsEvents_Title_6383_001	滿級體驗活動
 HeldItem_ItemName_6384_001	銳利之爪
 HeldItem_ItemName_6385_001	講究眼鏡
 HeldItem_ItemName_6386_001	弱點保險
-HeldItem_ItemDesc_6384_001	使用招式後的下次普通攻擊會增加傷害。若讓擅長近距離戰鬥的寶可夢攜帶，該次普通攻擊還會使命中的對方寶可夢在短時間內降低移動速度。
+HeldItem_ItemDesc_6384_001	使用招式後的下次普通攻擊會增加傷害。若讓近距離類別的寶可夢攜帶，該次普通攻擊還會使命中的對方寶可夢在短時間內降低移動速度。
 HeldItem_ItemDesc_6385_001	招式命中時增加傷害。
 HeldItem_ItemDesc_6386_001	受到傷害時，在短時間內提高自身的攻擊。受到傷害的次數越多，攻擊提高越多。
-HeldItem_ItemDesc_Upgrade_6384_001	使用招式後，下次普通攻擊會追加一次{@SkillEffect1Para2}以上的傷害。攻擊越高，追加的傷害越多。若讓擅長近距離戰鬥的寶可夢攜帶，該次追加傷害命中對方寶可夢時，還會在短時間內降低其移動速度。
+HeldItem_ItemDesc_Upgrade_6384_001	使用招式後，下次普通攻擊會追加一次{@SkillEffect1Para2}以上的傷害。攻擊越高，追加的傷害越多。若讓近距離類別的寶可夢攜帶，該次追加傷害命中對方寶可夢時，還會在短時間內降低其移動速度。
 HeldItem_ItemDesc_Upgrade_6385_001	招式命中時追加一次{@SkillEffect1Para2}以上的傷害。特攻越高，追加的傷害越多。
 HeldItem_ItemDesc_Upgrade_6386_001	受到傷害時，在短時間內提高自身的攻擊{@SkillEffect1Para2%}以上。受到傷害的次數越多，攻擊提高越多。
 HeldItem_BuffDesc_6384_001	普通攻擊造成的傷害增加。

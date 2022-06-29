@@ -41,7 +41,7 @@ RoleCreate_Personal_Clothes_1	बैंगनी यूनाइट सेट
 RoleCreate_Personal_Clothes_0	ऑरेंज यूनाइट सेट
 InBatlle_FinalStretchTips_001	अंतिम प्रयास
 Mail_SendTime_Today	आज
-Setting_LanguageChangeTips	क्या आप अपनी भाषा को निम्नलिखित भाषा में बदलना चाहते/चाहती हैं?\n\nनई भाषा: {0}\n\nइससे गेम रीस्टार्ट हो जाएगा।
+Setting_LanguageChangeTips	क्या आप अपनी भाषा को निम्नलिखित भाषा में बदलना चाहते हैं?\n\nनई भाषा: {0}\n\nइससे गेम रीस्टार्ट हो जाएगा।
 TrainingGM_Monster	वाइल्ड पोकेमॉन
 BattleSettings_Control_CancelMode_Basic	ऑइकॉन की ओर खिसकाएँ (डिफ़ॉल्ट)
 OutSideBag_SellTip2	इस आइटम को बेच दें?
@@ -75,7 +75,7 @@ Ranking_Winning	स्ट्रीक रैंकिंग जीतें
 FriendSys_GameFiend	इन-गेम
 Operation_System_Buy_001	प्राप्त करें
 Hud_BufferEffectSuppressive	बाउंड
-GMDPS_PhyDmg	बेसिक हमला से नुकसान:
+GMDPS_PhyDmg	बेसिक अटैक से नुकसान:
 Growth_Path_Evolution_001	एवोलूशन
 MATCHROOM_QUITE_ROOM_CONFRIM	लॉबी छोड़ दें?
 SkillBranch_NoPokemon	<color=red>पहले आपको पोकेमॉन का यूनाइट लाइसेंस हासिल करना होगा।</color>
@@ -84,8 +84,8 @@ Ranking_PMRanking_WinNumTitle_001	जीतों की संख्या
 FriendSys_InviteSucc	टीम रिक्वेस्ट भेज दी है।
 GMDPS_TotalDmg	कुल नुकसान:
 Settings_Audio_BroadcastVolume_001	एनाउंसर वॉल्यूम
-Common_Attack_3	हमला
-TrainingGM_OpenAI	हमला ऑन/ऑफ़
+Common_Attack_3	अटैक
+TrainingGM_OpenAI	अटैक ऑन/ऑफ़
 RoleCreate_Step2Title	अपना <color=#FE9A2D>चेहरा</color> चुनें।
 FriendSys_InviteNone	आपके पास कोई फ़्रेंड रिक्वेस्ट मौजूद नहीं है।
 BATTLE_SETTINGWIDGET_HIGHT	हाई क्वालिटी
@@ -153,7 +153,7 @@ FriendSys_LastOnlineDayAgo	ऑनलाइन {0} या ज्यादा द�
 TalentGrowth_ReplaceLearning_BtnText1_1	लेवल <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	मैं सेंट्रल एरिया में जाऊँगा/जाऊँगी!
 Lobby_BattleExitAbnormallyTitle_Normal	मैच ठीक से ख़त्म नहीं हुआ।
-RankedMatch_ScoreDisplay_ActivePoints_001	परफॉर्मेंस पॉइंट
+RankedMatch_ScoreDisplay_ActivePoints_001	परफ़ॉर्मेंस पॉइंट
 SYS_COPY_SUCCESS	ट्रेनर ID कॉपी की गई:
 Hud_BufferEffectSleep	नींद में
 PokemonBox_Control	स्कोरिंग
@@ -282,7 +282,7 @@ Ranking_NoRank	-
 OUTSIDEBAG_NS_USE_CONFRIM	आइटम इस्तेमाल करें?
 Shop_Shop6	आइटम
 BattleSettings_Control_AtkModeAdvance	एडवांस्ड कंट्रोल
-BattleSettings_Control_AtkMode	हमला कंट्रोल
+BattleSettings_Control_AtkMode	अटैक कंट्रोल
 MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	मौजूदा रैंक
 Pokemon_OtherDes_Second_001	s
 Energy_Lottery_MultiDraw	{0} बार एक्सचेंज करें
@@ -307,10 +307,9 @@ Settlement_Treatment	रिकवरी
 NewbieChallenge_FinishBtn_Tips_001	पूरा किया गया
 Settings_VolumeHigh	हाई
 FriendSys_ComeFrom	प्रेषक: 
-TrainingGM_CloseAI	हमला ऑन/ऑफ़
+TrainingGM_CloseAI	अटैक ऑन/ऑफ़
 FriendSys_FromRoom	हालिया टीममेट
 Energy_Probability	पेशकश की दरें
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	कोई भी सीज़न समाप्त होने के बाद उस सीज़न के दौरान हासिल की गई आपकी सर्वोच्च रैंक के आधार पर रिवॉर्ड दिए जाते हैं।
 PokemoBox_GainTime_001	हासिल हुए ऑर्डर
 Operation_System_PrizeDetail_001	रिवॉर्ड का विवरण
 Quality_Highest	उच्चतम
@@ -340,7 +339,7 @@ Login_btnPWAuth_001	लॉग इन करें
 Energy_Item_UnUse_001	हटाएँ
 System_Quick_Btn_001	त्वरित/शीघ्र
 Button_GetRewad_001	क्लेम
-Settings_UIFrame_Middle_001	दवा/इलाज/दवाएँ/चिकित्सा
+Settings_UIFrame_Middle_001	मध्यम
 Common_PokemonMove	मूवसेट
 Login_btnTouristAuth	मेहमान
 OutSideBag_SellTip	वह आइटम नहीं बेचा जा सकता।
@@ -420,7 +419,7 @@ Friend_SearchFriend_SearchTips_001	सर्च करने के लिए �
 InBattle_KOReviewWidget_RevivingTips_001	रिवाइव कर रहा है...
 Mail_ReadAll	ऑल रेड को मार्क करें
 Operation_System_LockerRoom_001	अलमारी
-BattleSettings_Control_AutoAtk	ऑटोमैटिक बेसिक हमला
+BattleSettings_Control_AutoAtk	ऑटोमैटिक बेसिक अटैक
 MATCHING_ExitTip	मैचमेकिंग बंद करें?
 HeadFrame_Goto_Acquired_001	प्राप्त करें
 BattleSettings_Control_Camera_Slow	लो
@@ -442,7 +441,7 @@ BeautyShop_Item_Current_001	मौजूदा
 Operation_System_Change_001	परिवर्तन/बदलाव/चेंज
 Common_PMChose_Title_001	पोकेमॉन चुनें
 Observe_VS_001	VS
-RankMatch_RankAward_Getaward_Tips_001	दावे के लिए ज़रूरी चीज़ें:
+RankMatch_RankAward_Getaward_Tips_001	क्लेम के लिए ज़रूरी चीज़ें:
 OutSideBag_Count_Text_001	प्राप्त किया गया: 
 Profile_MatchDetails_001	विवरण
 Settlement_ReportPage_Inputtext_Tips_001	कृपया अपनी रिपोर्ट का कारण बताएँ। (अधिकतम 140 कैरेक्टर)
@@ -451,7 +450,7 @@ Settlement_ReportPage_Result_Pending_Tips_001	आपकी रिपोर्ट
 Settlement_ReportPage_ResultText_001	रिपोर्ट का परिणाम: 
 Settlement_ReportPage_Result_Text_Pending_001	कन्फ़र्म/पुष्टि कर रहा है
 Settlement_ReportPage_Result_Title_001	रिपोर्ट का परिणाम
-BattlePass_Free	कोई लागत नहीं
+BattlePass_Free	फ़्री
 NewbieChallengeMain_MissionCompleted_GetBtn_001	क्लेम
 Lobby_SearchRoom_Content	लॉबी ID एंटर करें
 Login_PressText_001	स्टार्ट करने
@@ -490,7 +489,7 @@ BattlePass_GoTo	गो!
 BattlePass_HaveNoTask	ये मिशन अनब्लॉक नहीं किए गए हैं।
 BattlePass_HistoryTitle	सीज़न का रिकॉर्ड
 BattlePass_LevelBought	लेवल का एक्सचेंज करना
-BattlePass_LevelBuyTip	<color=#ff9c00><size=20>{0}–{1}</size></color> लेवल को एक्सचेंज करके आप तुरंत निम्नलिखित रिवॉर्ड प्राप्त कर सकते/सकती हैं।
+BattlePass_LevelBuyTip	<color=#ff9c00><size=20>{0}–{1}</size></color> लेवल को एक्सचेंज करके आप तुरंत निम्नलिखित रिवॉर्ड प्राप्त कर सकते हैं।
 BattlePass_PayDescription	<color=#FFF21A><size=48>बैटल पास</size></color> रिवॉर्ड
 BattlePass_Reward	रिवॉर्ड
 BattlePass_RewardDetail	रिवॉर्ड का विवरण
@@ -557,14 +556,14 @@ MatchCountDown_Ready	रेडी...
 Matching_Room_Result_Ready	{0}/{1} रेडी
 Tutorial_TRAININGCAMP_SELECT_OTHER_001	चुनें
 Buttom_Report_001	रिपोर्ट
-NewbieDialogPage_SelectHero_002	क्या आप पक्क्के तौर पर {0} सेलेक्ट करना चाहते/चाहती हैं?
+NewbieDialogPage_SelectHero_002	क्या आप पक्क्के तौर पर {0} सेलेक्ट करना चाहते हैं?
 Tutorial_NPCDialog_10002_1_001	ठीक है, तो आइए किन्हीं दूसरे ट्रेनर के साथ एक <color=#ff7c00>5-ऑन-5</color> यूनाइट बैटल हो जाए <color=#ff7c00></color>! आपका पोकेमॉन <color=#ff7c00>[Name:PokemonName Idx="1" ]</color> होगा!
 BattleGMNpcInfo_Title_Effect	डेटा
-BattleGMNpcInfo_Title_Prop	स्टाट
+BattleGMNpcInfo_Title_Prop	स्टैट
 BattlePass_BuyPassTip	अधिकतम सीमा पार करने वाले बैटल पास पॉइंट नहीं दिखाए जाएँगे। क्या पक्के तौर पर आप आगे बढ़ना चाहते हैं?
 BattleSettings_Control_CameraSkillOffset	कैमरा मूव को फ़ॉलो करता है
 BattleSettings_Control_CameraSkillOffsetSlider	कैमरे की संवेदनशीलता को फ़ॉलो करें
-BattleSettings_Control_StrengthenAttack_001	बूस्टेड हमला गेज़
+BattleSettings_Control_StrengthenAttack_001	बूस्टेड अटैक बार
 BattleSettings_SetDefault	सभी को डिफ़ॉल्ट पर रीसेट करें
 BattleSettings_SetDefaultTips_001	हर सेटिंग को उसके डिफ़ॉल्ट वैल्यू पर रीसेट कर दें?
 BattleSettings_SetDefaultTips2_NS	हर सेटिंग को उसके डिफ़ॉल्ट वैल्यू पर रीसेट कर दिया गया है।
@@ -596,12 +595,12 @@ BannedGameInfoDetail	आपके भाग लेने पर लगाया 
 BattleSettings_Control_SkillSensitivity	मूव पैनल संवेदनशीलता
 BattleSettings_Help_jtpy_text1	जगह पर कैमरा लगाया गया
 BattleSettings_Help_jtpy_text2	कैमरा मूव को अपने आप फ़ॉलो करता है
-BattleSettings_Help_jtyd_text1	मूव पैनल के पास अपनी फ़िंगर <color=#ffed2a>स्लाइड करके</color> आप कैमरे को मूव कर सकते/सकती हैं और मैप देख सकते/सकती हैं।
-BattleSettings_Help_AtkModeAdvance_Tips_1	<emoji=1> आस-पास मौजूद विरोधी पोकेमॉन पर हमला करता है
-BattleSettings_Help_ns_sdms_text3	<emoji=2> आस-पास मौजूद वाइल्ड पोकेमॉन पर हमला करता है
-BattleSettings_Help_ns_sdtx_text1	इससे आसपास मौजूद विरोधी पोकेमॉन के आइकॉन दिखाई पड़ेंगे।\nआप किसी आइकॉन को चुनने के लिए <color=#ffed2a>टिल्ट करके</color> <emoji=13> हमला कर सकते/सकती हैं।
-BattleSettings_Help_sdms_text2	<color=#ffed2a>वाइल्ड पोकेमॉन</color>पर हमला करने के लिए टैप करें।
-BattleSettings_Help_zssd_text1	<color=#ffed2a>आप जिस पोकेमॉन को टार्गेट करना चाहते/चाहती हैं</color> उसके आइकॉन के ऊपर मूव को ड्रैग करें।
+BattleSettings_Help_jtyd_text1	मूव पैनल के पास अपनी फ़िंगर <color=#ffed2a>स्लाइड करके</color> आप कैमरे को मूव कर सकते हैं और मैप देख सकते हैं।
+BattleSettings_Help_AtkModeAdvance_Tips_1	<emoji=1> आस-पास मौजूद विरोधी पोकेमॉन पर अटैक करता है
+BattleSettings_Help_ns_sdms_text3	<emoji=2> आस-पास मौजूद वाइल्ड पोकेमॉन पर अटैक करता है
+BattleSettings_Help_ns_sdtx_text1	इससे आसपास मौजूद विरोधी पोकेमॉन के आइकॉन दिखाई पड़ेंगे।\nआप किसी आइकॉन को चुनने के लिए <color=#ffed2a>टिल्ट करके</color> <emoji=13> अटैक कर सकते हैं।
+BattleSettings_Help_sdms_text2	<color=#ffed2a>वाइल्ड पोकेमॉन</color>पर अटैक करने के लिए टैप करें।
+BattleSettings_Help_zssd_text1	<color=#ffed2a>आप जिस पोकेमॉन को टार्गेट करना चाहते हैं</color> उसके आइकॉन के ऊपर मूव को ड्रैग करें।
 Settings_UIFrame_High_001	हाई
 BattleVoiceTips_Mic2TeamMember	किसी ऐसे चैनल पर स्विच किया गया, जो ऑउटगोइंग वॉइस चैट को केवल आमंत्रित टीम मेंबर तक ही सीमित रखता है।
 BattleVoiceTips_Mic2TeamWhole	किसी ऐसे चैनल पर स्विच किया गया, जो पूरी टीम को ऑउटगोइंग वॉइस चैट की अनुमति देता है।
@@ -642,7 +641,7 @@ Operation_System_Shop_0	शॉप
 MatchRoom_Matching_BottomTip	प्रतिभागियों की खोज की जा रही है। कृपया प्रतीक्षा करें।
 MatchRoom_Matching_EstimatedMathing	अनुमानित प्रतीक्षा समय: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	अनुमानित प्रतीक्षा समय: अज्ञात
-Modify_MainOwer_Name	क्या आप अपना ट्रेनर नाम बदलकर <color=#ff7c00>{0}</color>करना चाहते/चाहती हैं?
+Modify_MainOwer_Name	क्या आप अपना ट्रेनर नाम बदलकर <color=#ff7c00>{0}</color>करना चाहते हैं?
 Modify_MainOwer_Name_RemainTime	ट्रेनर नाम {0}को बदला गया। आपको इसे दोबारा बदलने के लिए इंतज़ार करना चाहिए।\n<color=#ff7c00>{1}</color>
 Modify_Success	नाम बदला जा चुका है!
 NS_Fabulous	बहुत अच्छे!
@@ -665,7 +664,7 @@ PokemonBox_Survival	सहनशीलता
 PokemonBox_Technical	फ़ाइट पावर
 Pokemon_Get_Share_Number	{0} यूनाइट लाइसेंस प्राप्त हुआ!
 Ranking_WinningCnt	स्ट्रीक रिकॉर्ड जीतें
-Ranking_Winning_SelectMode	आप किस बैटल मोड की विन-स्ट्रीक रैंकिंग देखना चाहते/चाहती हैं?
+Ranking_Winning_SelectMode	आप किस बैटल मोड की विन-स्ट्रीक रैंकिंग देखना चाहते हैं?
 Recharge_Gem_1	पेड
 Recharge_Gem_2	नॉन-पेड
 Pay_Gem_Buy_001	एऑस जेम ख़रीदें
@@ -767,7 +766,7 @@ EntryCard_HistoryVisitor	पिछले व्यू:
 EntryCard_MatchNum	बैटल की संख्या
 EntryCard_MyVisitor	व्यू
 EntryCard_Online_Time	ऐक्टिव ऑनलाइन समय
-EntryCard_Route	पसंदीदा क्षेत्र
+EntryCard_Route	पसंदीदा एरिया
 EntryCard_SeasonRank	मौजूदा सीज़न रैंक
 EntryCard_Switch_btn_check	जाँच करें
 EntryCard_Switch_btn_turn	यूनाइट स्नैपशॉट को फ़्लिप करें
@@ -787,7 +786,7 @@ Entrycard_Online2_4	किसी भी समय
 FriendSys_PlatformName	{0} ({1})
 HeldItem_Recommend_001	उदाहरण सेट
 Operation_System_LevelUp2	अपग्रेड
-HeldItem_CarryTypeSelect_NS	आप इस कैरी आइटम का क्या करना चाहते/चाहती हैं?
+HeldItem_CarryTypeSelect_NS	आप इस कैरी आइटम का क्या करना चाहते हैं?
 HeldItem_EmptyTips	कोई हेल्ड आइटम मौजूद नहीं
 HeldItem_Empty_Tips	कोई आइटम होल्ड नहीं
 HeldItem_LevelUp_Cost	लागत:
@@ -799,7 +798,7 @@ HeldItem_Property_14	क्रिटिकल-हिट रेट
 HeldItem_Property_15	क्रिटिकल-हिट से नुकसान
 HeldItem_Property_17	कूलडाउन
 Tutorial_TutorialTriggerTips_Text1_20010_2	HP रिकवरी
-HeldItem_Property_7	बेसिक हमला की रफ़्तार
+HeldItem_Property_7	बेसिक अटैक की रफ़्तार
 HeldItem_Property_8	मूवमेंट की गति
 HeldItem_Tab1	आइटम दें
 HeldItem_Tab2	सभी हेल्ड आइटम
@@ -855,7 +854,7 @@ ui_BattleSettingsPage_CameraSkillOffset_LowText	Close
 Settings_Camera	कैमरे की सेंसिटीविटी
 MATCHROOM_ROOM_TIMELIMITED_MAP	बैटल के लिए खुला है
 Lobby_PreMatch	बैटल की तैयारी
-InBattle_SettingWidget_SurrenderTimesUsedUp	आप दोबारा सरेंडर नहीं कर सकते/सकतीं।
+InBattle_SettingWidget_SurrenderTimesUsedUp	आप दोबारा सरेंडर नहीं कर सकते।
 InBattle_SettingWidget_SurrenderTimesRemain	बचे हुए इस्तेमाल: {0}
 InBattle_SettingWidget_SurrenderButton	हार मानना
 InBattle_Info_EnemySurrenderedTips	दुश्मन टीम ने हार मान ली। आपकी टीम जीत गई।
@@ -880,7 +879,7 @@ Chat_Page_Block_001	ब्लॉक
 Chat_Page_Block_002	ब्लॉक
 Chat_Page_Btn_Send_Emoji	स्टिकर्स
 Chat_Page_Cancel_Block_001	अनब्लॉक करें
-Chat_Page_Hint_Friend_Together_Not_Enough	आप केवल उसी दोस्त के साथ प्राइवेट चैट कर सकते/सकती हैं, जिसके साथ आप पाँच या इससे अधिक बार बैटल कर चुके/चुकी हैं। ({0}/5)
+Chat_Page_Hint_Friend_Together_Not_Enough	आप केवल उसी दोस्त के साथ प्राइवेट चैट कर सकते हैं, जिसके साथ आप पाँच या इससे अधिक बार बैटल कर चुके हैं। ({0}/5)
 Chat_Page_Hint_No_Friend	चैट करने के लिए एक भी दोस्त उपलब्ध नहीं है।
 Chat_Page_Input_Field_Placeholder	टाइप करने के लिए टैप करें (49 कैरेक्टर या इससे कम)
 Chat_Page_Look_Up_Card	प्रोफ़ाइल
@@ -909,14 +908,14 @@ NewbieChallengeMain_Top_Time_EntranceClosed	रिवॉर्ड क्ले�
 NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	रिवॉर्ड की जाँच करें
 NewbieChallengeTaskDetailChallengeWidget_NS_ChooseOperation	आप क्या करना चाहते हैं?
 NewbieChallenge_Entrance_name	चैलेंज
-NewbieChallenge_Entrance_tips	अब आप <color=#ff9000>दिन के {0}</color> मिशन हाथ में ले सकते/सकती हैं!
+NewbieChallenge_Entrance_tips	अब आप <color=#ff9000>दिन के {0}</color> मिशन हाथ में ले सकते हैं!
 Login_Tourist_Text_001	गेस्ट अकाउंट
 SettleBoardInBattle_Score	+{0}
 Shop_NoItem_Sold	कोई आइटम उपलब्ध नहीं है।
 TrainerLevelUp_UnlockName_Item	क्लेम करने के लिए उपलब्ध आइटम।
 UnopenRechargeFunction	एऑस जेम की ख़रीदारी अभी अनलॉक नहीं हुई है।
 BattleSettings_Help_Confirm	बंद करें
-BattleSettings_Help_qhpg_text1	<color=#ffed2a>एक गेज़ डिस्प्ले करता है</color> जो किसी बूस्टेड हमला के रेडी हो जाने का इशारा करता है।
+BattleSettings_Help_qhpg_text1	<color=#ffed2a>एक बार डिस्प्ले करता है</color> जो किसी बूस्टेड अटैक के रेडी हो जाने का इशारा करता है।
 Global_BirthdayInputPage_BirthdayDefautText	- -
 Chat_Covention_Url	https://www.apppokemon.com/pokemon-unite/chat/chat001/hi/
 Global_AgreementPage_PrivacyPolicy	गोपनीयता नोटिस
@@ -934,5 +933,5 @@ Settlement_Hurt	नुकसान ली गई
 RankMatch_SeasonAward_TitleText_001	सीज़न {0} रिवॉर्ड
 Operation_System_LookUp_001	व्यू/दृश्य
 Chat_Covention_Title	चैट इस्तेमाल की शर्तें
-Chat_Covention_Content	इस गेम को खेलकर आप इस्तेमाल की हमारी शर्तों और आचार संहिता से सहमति जताते/जताती हैं, जिसमें यूज़र को सुरक्षित रखने के लिए मना किए गए कामों की सूची शामिल है। ये नियम स्वचालित साधनों के जरिए लागू होते हैं और कुछ मामलों में मॉडरेट करने वाले लोग भी इन्हें लागू करते हैं। वॉइस और टेक्स्ट चैट फ़ंक्शन का इस्तेमाल करके आप चैट गतिविधि की स्वचालित व मानवीय समीक्षा करने तथा उस पर अमल करने को राज़ी होते हैं, तथा इन कार्रवाइयों के साथ अपनी सहमति जताते/जताती हैं। यदि आप सहमत नहीं हैं, तो कृपया नीचे ऑप्ट आउट करें। अगर आप ऑप्ट आउट करते/करती हैं, तो टेक्स्ट और वॉइस चैट सुविधाओं तक नहीं पहुँच पाएँगे/पाएँगी। आप अपनी गेम सेटिंग्स के माध्यम से चैट फ़ीचर्स को डिसेबल/एनेबल भी कर सकते/सकती हैं।
+Chat_Covention_Content	इस गेम को खेलकर आप इस्तेमाल की हमारी शर्तों और आचार संहिता से सहमति जताते हैं, जिसमें यूज़र को सुरक्षित रखने के लिए मना किए गए कामों की सूची शामिल है। ये नियम स्वचालित साधनों के जरिए लागू होते हैं और कुछ मामलों में मॉडरेट करने वाले लोग भी इन्हें लागू करते हैं। वॉइस और टेक्स्ट चैट फ़ंक्शन का इस्तेमाल करके आप चैट गतिविधि की स्वचालित व मानवीय समीक्षा करने तथा उस पर अमल करने को राज़ी होते हैं, तथा इन कार्रवाइयों के साथ अपनी सहमति जताते हैं। यदि आप सहमत नहीं हैं, तो कृपया नीचे ऑप्ट आउट करें। अगर आप ऑप्ट आउट करते हैं, तो टेक्स्ट और वॉइस चैट सुविधाओं तक नहीं पहुँच पाएँगे। आप अपनी गेम सेटिंग्स के माध्यम से चैट फ़ीचर्स को डिसेबल/एनेबल भी कर सकते हैं।
 Login_btnReportIssue	Report Issue and view ToU/PN

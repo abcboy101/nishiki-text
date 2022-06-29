@@ -21,7 +21,7 @@ ActivityBase_TaskName5_001	Pegue {0} [Grm:Qty S="Fruta" P="Frutas" ] Sitrus
 ActivityBase_TaskName4_001	Elimine um total de {0} Pokémon oponentes com a velocidade de movimento deles aumentada
 OpsEvent_TaskDesc_314_001	Elimine [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total
 Operation_Activity_BreakScore_001	Bloqueie um total de {0} [Grm:Qty S="gol" P="gols" ]
-Operation_Activity_DefeatPkm_001	Nocauteie um total de {0} Pokémon [Grm:Qty S="oponente" P="oponentes" ]
+Operation_Activity_DefeatPkm_001	Nocauteie um total de {0} Pokémon oponente[Grm:Qty P="s" ]
 Activity_Avatar_Acquired_001	Obtenha {0} [Grm:Qty S="item" P="itens" ] fashion
 Operation_Activity_ScoreAcquired_001	Marque um total de {0} pontos
 ActivityBase_Any_Battle_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ]
@@ -33,7 +33,7 @@ Activity_Base_BGTitle5_001	Desafio de batalha rápida:\nCidade de Criópolis
 Activity_Base_BGTitle6_001	Desafio de batalha rápida:\nParque Auroma
 Activity_Base_BGTitle7_001	Desafio de batalha rápida:\nEstádio Mar
 OpsEvent_Activity_Title_64_##	Treinamento de batalha intenso
-OpsEvent_Activity_Title_64_Common_002	Event Missions\nRound [Name:Number Idx="1" ]
+OpsEvent_Activity_Title_64_Common_002	Missões de evento\nRodada [Name:Number Idx="1" ]
 OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
 OpsEvent_Activity_Title_68_##	Missões de partidas ranqueadas
 OpsEvent_TaskDesc_281_##	Use {0} [Grm:Qty S="cartão" P="cartões" ] de moeda Aeos +
@@ -86,15 +86,14 @@ OpsEvent_Task_5164_001	Nocauteie um total de {0} Pokémon [Grm:Qty S="oponente" 
 OpsEvent_Task_5165_001	Derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total em batalhas padrão
 OpsEvent_Task_5166_001	Derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total em partidas ranqueadas
 OpsEvent_Task_5167_001	No Estádio Mar, derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ] no total
-OpsEvent_Task_5171_001	Use the “Gather here!” quick chat message {0} [Grm:Qty S="time" P="times" ]
+OpsEvent_Task_5171_001	Use a mensagem rápida de bate-papo “Juntem-se aqui!” {0} [Grm:Qty S="vez" P="vezes" ]
 Banner_Title_5203_001	Início da nova temporada
-OpsEvent_Task_5204_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a battle item equipped
-OpsEvent_Task_5205_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a held item
+OpsEvent_Task_5204_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um item de batalha equipado
+OpsEvent_Task_5205_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um item de segurar
 OpsEvent_Task_5206_Common_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] como: [Name:PokemonName Idx="1" ]
 OpsEvent_Task_5207_001	Torne-se MVP {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvent_Task_5208_001	Pegue {0} [Grm:Qty S="ponto" P="pontos" ] de energia no chão
 OpsEvent_Task_5209_001	Marque um total de {0} pontos
-OpsEvent_Task_5213_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] como: [Name:PokemonName Idx="1" ]
 Banner_Label_Featured_001	Em destaque
 OpsEvents_RemainTime_001	Próxima redefinição em {0}
 OpsEvent_Title_5475_001	Presente comemorativo de lançamento

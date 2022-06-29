@@ -110,10 +110,10 @@ Battle_Mode_Name_7585_001	Pertarungan Kekuatan Penuh di[Grm:nbsp ]Stadium Mer
 Battle_Mode_HeroBanned_Notice_7587_001	Pokémon ini tidak dapat digunakan pada mode ini.
 Battle_UnlimitedMode_Help_7625_001	Dalam Pertarungan Kekuatan Penuh, masa tunggu jurus Pokémon menjadi sangat singkat. Selain itu, kecepatan mencetak gol juga meningkat.
 Battle_UnlimitedMode_Help_Title_7627_001	Penjelasan Peraturan
-OpsEvents_EventTitle_8929_001	Pertarungan Kekuatan Penuh setiap hari!
+OpsEvents_EventTitle_8929_001	Pertarungan Kekuatan Penuh Setiap Hari!
 OpsEvents_TaskDesc_8930_001	Ayo ikut serta Pertarungan Kekuatan Penuh {0} kali
 OpsEvents_TaskDesc_8931_001	Menangkan Pertarungan Kekuatan Penuh {0} kali
-OpsEvents_Banner_Title_8932_001	Mode baru Pertarungan Singkat telah rilis
+OpsEvents_Banner_Title_8932_001	Mode Baru Pertarungan Singkat Telah Rilis
 OpsEvents_Banner_Desc_8933_001	Pertarungan Kekuatan Penuh telah dibuka untuk periode terbatas!
 OpsEvents_EventTitle_8934_001	Misi Kekuatan Penuh
 OpsEvents_EventTitle_8935_001	Item Khusus Pokémon[Grm:nbsp ]Day
@@ -124,21 +124,21 @@ Avatar_Suit_Name_7602_001	Setelan Pionir: Aksesoris Kepala
 Avatar_Suit_Name_7603_001	Setelan Pionir: Dalaman
 Avatar_Suit_Name_7604_001	Setelan Pionir: Aksesoris
 Avatar_Suit_Name_7605_001	Setelan Pionir: Sepatu
+System_PkmPreview_Help_Content_7348_002	Tersedia beberapa Lisensi UNITE Pokémon untuk diuji coba oleh semua pelatih pada Pertarungan Standar dan Pertarungan Singkat di Komite Pertarungan UNITE. <color=#ff6e18> *Pertandingan Peringkat tidak termasuk ranah uji coba. </color>\n\nLisensi UNITE uji coba ini berubah setiap minggunya, dan akan diatur ulang pada <color=#ff6e18>{0}</color>.\n\nSaat membuka daftar Pokémon, terdapat tanda jam yang terletak di kiri atas Pokémon yang sedang diuji coba.\n*Tanda jam tidak akan ditampilkan jika sudah memiliki Lisensi UNITE untuk Pokémon tersebut.
 OpsEvents_Label_Status_8962_001	Acara Reguler
 System_BattleResult_Like_Text_8963_001	Nice Battle!
 System_BattleResult_Like_Text_8964_001	Nice Battle!
 System_BattleResult_Like_Text_8965_001	Kerja Bagus!
 System_BattleResult_Like_Text_8966_001	Permainan Bagus!
 System_Share_BattlePass_LevelUp_Title_8967_001	Level Tiket Pertarungan meningkat!
-System_Share_BattlePass_LevelUp_Desc_8968_001	Level: <color=#FFEA00>{0}</color>
+System_Share_BattlePass_LevelUp_Desc_8968_001	Level Tiket Pertarungan: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	Jumlah Hadiah Tiket Pertarungan yang diterima sejauh ini: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8970_001	Total Lisensi UNITE yang terkumpul sebanyak <color=#FFEA00>{0}</color> lembar!
 System_Share_SuitOwned_8973_001	Item Busana ke-<color=#FFEA00>{0}</color>
 System_Share_TrainnerPhoto_8974_001	Jumlah Pertarungan
 Pkm_SkillDesc_9166_001	Menebas dan menyebabkan kerusakan ke Pokémon lawan yang berada di depan.\nTerjadi Peningkatan Serangan pada Serangan Dasar jika Batang Penghitung Penguat Serangan tersisa lebih dari satu.\nSerangan setelah Peningkatan Serangan terjadi akan menembus lawan dengan cepat dan menyebabkan kerusakan kepada Pokémon lawan.\nMengonsumsi satu Batang Penghitung Penguat Serangan setiap terjadi Peningkatan Serangan.
-Pkm_SkillDesc_9167_001	Menebas dan menyebabkan kerusakan ke Pokémon lawan yang berada di depan.\nTerjadi Peningkatan Serangan pada Serangan Dasar jika Batang Penghitung Penguat Serangan tersisa lebih dari satu.\nMenerjang Pokémon lawan, menyebabkan kerusakan, dan membuat mereka tidak dapat bergerak untuk sesaat.\nHP akan pulih, masa tunggu dari Pedang Suci dan Shadow Claw berkurang jika serangan ini mengenai lawan.\nMengonsumsi satu Batang Penghitung Penguat Serangan setiap Peningkatan Serangan terjadi.
 ErroCode_Falilure_General_001	Terjadi kesalahan.
-System_Help_Desc_34_002	Pada layar Info Pelatih, pemain dapat mengedit potret UNITE, melihat rekor pertarungan, dan lain sebagainya.\n\nProfil:\nPemain dapat melihat dan mengedit potret UNITE mereka.\nDi bagian depan potret UNITE, pemain dapat mengganti ekspresi dan pose Pelatih, memilih bingkai dan stiker, serta masih banyak lagi untuk membuat potret UNITE unik milik mereka sendiri.\nDi bagian belakang, pemain dapat mengatur area favorit dan jumlah waktu daring aktif mereka.\nSerta, pemain yang melihat potret UNITE-mu akan ditampilkan di Pengunjung Terbaru.\n\nBingkai Foto:\nPemain dapat menggunakan bingkai foto untuk menghiasi potret mereka.\n\nRekor Pertarungan:\nMenampilkan data dari pertarungan yang pernah diikuti pemain.\n(Tidak menampilkan hasil Pertandingan CPU dan Pertandingan Kustom.)\n\nPoin Sportivitas:\nMenampilkan poin sportivitas pemain. Pemain dengan poin sportivitas yang tinggi dapat menerima hadiah di sini.\n\nPokémon Favorit:\nMenampilkan Pokémon yang paling sering digunakan oleh pemain.\n(Tidak menampilkan hasil Pertandingan CPU dan Pertandingan Kustom.)
+System_Help_Desc_34_002	Pada layar Info Pelatih, pemain dapat mengedit potret UNITE, melihat rekor pertarungan, dan lain sebagainya.\n\nProfil:\nPemain dapat melihat dan mengedit potret UNITE mereka.\nDi bagian depan potret UNITE, pemain dapat mengganti ekspresi dan pose Pelatih, memilih bingkai dan stiker, serta masih banyak lagi untuk membuat potret UNITE unik milik mereka sendiri.\nDi bagian belakang, pemain dapat mengatur area favorit dan jumlah waktu daring aktif mereka.\nSerta, pemain yang melihat potret UNITE-mu akan ditampilkan di Pengunjung Terbaru.\n\nBingkai Foto:\nPemain dapat menggunakan bingkai foto untuk menghiasi potret mereka.\n\nRekor Pertarungan:\nMenampilkan data dari pertarungan yang pernah diikuti pemain.\n(Tidak menampilkan hasil Pertandingan CPU dan Pertarungan Kustom.)\n\nPoin Sportivitas:\nMenampilkan poin sportivitas pemain. Pemain dengan poin sportivitas yang tinggi dapat menerima hadiah di sini.\n\nPokémon Favorit:\nMenampilkan Pokémon yang paling sering digunakan oleh pemain.\n(Tidak menampilkan hasil Pertandingan CPU dan Pertarungan Kustom.)
 Pkm_SkillName_9355_001	Jurus UNITE: Ring Cahaya Kebebasan
 Avatar_Suit_Name_9379_001	Setelan Pionir: Bawahan
 Pkm_SkillDes_5_MrMime_002	Efek jurus Dinding Cahaya atau Penghalang Mr. Mime aktif terhadap Pokémon lawan saat dalam kondisi Guard Swap dengan Mr. Mime atau dengan Pokémon lain di sekitarnya. Menyebabkan kerusakan dan mengurangi Pertahanan Khusus Pokémon lawan untuk sesaat ketika jurus ini berhasil mengenai lawan. Pokémon lawan tidak dapat bergerak untuk sesaat jika terkena jurus ini sebanyak dua atau tiga kali.

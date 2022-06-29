@@ -13,7 +13,7 @@ Name_Change_CoolTime_001	आपके ट्रेनर नाम को बद
 Energy_Accelerated_Desc_001	{0} एऑस एनर्जी वाला टैंक। बैटल के बाद सामान्य मात्रा से {1} गुना बराबर अतिरिक्त एनर्जी प्रदान करता है।
 Energe_Item_Supply_001	मुख्य एनर्जी टैंक को {0} अतिरिक्त एनर्जी सप्लाई करता है।
 OutSideItemDetail-1002001001_001	कैरी आइटम को अपग्रेड करने के लिए इस्तेमाल किया गया।
-OutSideItem_Details_1002001002_001	बेसिक हमला से होने वाले नुकसान को बढ़ाता है।
+OutSideItem_Details_1002001002_001	बेसिक अटैक से होने वाले नुकसान को बढ़ाता है।
 HeldItem_Desc_ExpShare_Simple_001	पोकेमॉन के निष्क्रिय एक्स्पर्ट पॉइंट लाभ में बढ़ोत्तरी करता है, जबकि अपनी टीम में इसके सबसे कम एक्स्पर्ट पॉइंट होते हैं। इसके अलावा, जब कोई नज़दीकी टीममेट किसी वाइल्ड पोकेमॉन को हरा देता है, तो उस टीममेट को कुछ ज़्यादा एक्स्पर्ट पॉइंट मिलते हैं।
 OutSideItemDetail_1002001016_002	जब पोकेमॉन कॉम्बैट में नहीं होता, तो इसे एक शील्ड प्रदान करता है जो स्पेशल अटैक के नुकसान को बेअसर कर देती है।
 OutsideItem_Detail_1002001017_##	होल्डर का नुकसान होने पर आस-पास मौजूद विरोधी पोकेमॉन को नुकसान पहुँचाता है।
@@ -33,7 +33,7 @@ HeldItem_ItemName_Eos1_001	एनर्जी एम्लीफ़ायर
 HeldItem_ItemName_FloatStone_001	फ़्लोट स्टोन
 HeldItem_ItemName_Eos2_001	कॉमरेड बैरियर
 HeldItem_ItemName_Eos3_001	स्कोर शील्ड
-HeldItem_ItemName_Eos5_001	हमला वेट
+HeldItem_ItemName_Eos5_001	अटैक वेट
 HeldItem_ItemName_Eos6_001	स्पेशल अटैक स्पेक
 HeldItem_ItemName_Leftovers_001	लेफ़्टओवर्स
 HeldItem_ItemName_ExpShare_001	एक्स्पर्ट शेयर
@@ -42,7 +42,6 @@ HeldItem_ItemName_RockyHelmet_001	रॉकी हेलमेट
 PkmTool_SkillDes_1_XSpeed_001	कुछ समय के लिए आपके पोकेमॉन के मूवमेंट की गति बढ़ाता है और इसे घटने से रोकता है।
 PkmAvatar_1006028202_001	फ़ैशनेबल स्टाइल: [Name:PokemonName Idx="1" ]
 PkmAvatar_1006014302_Common_001	बीच स्टाइल: [Name:PokemonName Idx="1" ]
-PkmAvatar_1002004001_Common_001	सैक्रेड स्टाइल: [Name:PokemonName Idx="1" ]
 Trainer_Avatar_TicketName_001	फ़ैशन टिकट
 Pkm_Avatar_TicketName_001	होलोवेयर टिकट
 OutSideItemDetail_1002001007_001	पोकेमॉन द्वारा अपने यूनाइट मूव का इस्तेमाल किए जाने के बाद उससे कुछ समय के लिए विरोधी पोकेमॉन को अधिक नुकसान पहुँचता है।

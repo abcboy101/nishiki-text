@@ -16,14 +16,12 @@ Pkm_SkillName_8173_001	Cauda do Dragão+
 Pkm_SkillDesc_8175_001	Impede que o Pokémon seja lançado ou empurrado uma vez.\nEsta Habilidade entra em recarga após ser ativada.
 Pkm_SkillDesc_8176_001	Efeito Metal Pesado: o efeito desta Habilidade não ativa duante a recarga.
 Pkm_SkillDesc_8177_001	Lança um poderoso feixe de luz pela boca, causando dano aos Pokémon oponentes atingidos.\nCada terceiro ataque vira um ataque potenciado, lançando um feixe maior que causa grande dano a todos os Pokémon oponentes que atingir.
-Pkm_SkillDesc_8178_001	Reduz o dano recebido por um curto período.\nOs próximos ataques básicos causarão dano extra ao Pokémon oponente atingido (até 3 vezes no total).
 Pkm_SkillDesc_8179_001	Rompe o solo na direção designada, causando dano aos Pokémon oponentes na área de efeito e reduzindo a velocidade de movimento deles por um curto período.\nLogo após, quando um ataque básico ou potenciado for lançado, concentra a energia da luz e a solta de uma só vez como um canhão de luz por um curto período. Esses ataques de canhão têm alcance maior e causam dano a todos os Pokémon oponentes atingidos. Os ataques de canhão potenciados causam mais dano do que os ataques básicos, e também reduzem a velocidade de movimento dos Pokémon oponentes atingidos por um curto período.
 Pkm_SkillDesc_8180_001	Melhoria: os Pokémon oponentes na área de efeito do solo partido também não conseguem agir temporariamente.
 Pkm_SkillDesc_8181_001	Carrega antes de causar dano aos Pokémon oponentes na área de efeito.\nA velocidade de movimento é reduzida durante o carregamento que, quanto mais longo for, maiores serão a área de efeito do movimento e o dano causado.\nDepois que aprender esse movimento, qualquer Pokémon oponente a quem esse Pokémon causar dano receberá um marcador de dano.\nO Pokémon oponente marcado atingido por Pulso do Dragão receberá dano extra a cada marcador afixado e, então, todos os marcadores serão removidos. Ainda, se esse movimento nocautear um Pokémon oponente, seu tempo de recarga será menor, e cada um dos próximos 3 ataques básicos causará dano extra e reduzirá ainda mais o tempo de recarga desse movimento a cada ataque acertado.
 Pkm_SkillDesc_8182_001	Melhoria: também recupera PS quando um Pokémon oponente for nocauteado com esse movimento.
 Pkm_SkillDesc_8183_001	Realiza um ataque com garras afiadas, causando dano ao Pokémon oponente atingido e reduzindo a velocidade de movimento dele por um curto período.\nApós o uso deste movimento, o ataque básico seguinte se torna um ataque potenciado.
 Pkm_SkillDesc_8184_001	Empurra um Pokémon oponente e se afasta um pouco para trás. O ataque básico seguinte se torna um ataque potenciado. Um máximo de dois usos pode ser mantido em reserva para este movimento.
-Pkm_SkillDesc_8185_001	Melhoria: esse movimento causa dano extra aos Pokémon oponentes atingidos.
 Pkm_SkillDesc_8186_001	Cria um campo de pedras levitadas na área designada ao arremessar uma pedra na direção designada. O campo causa dano contínuo aos Pokémon oponentes na área de efeito e reduzindo velocidade de movimento deles por um curto período. Se a pedra arremessada atingir um Pokémon oponente antes de chegar à área designada, a área de efeito será centralizada onde a pedra atingiu o Pokémon.\nO Pokémon oponente atingido um certo número de vezes ficará imóvel por um curto período.\nApós esse movimento, o ataque básico seguinte se torna um ataque potenciado. Um máximo de dois usos pode ser mantido em reserva para este movimento.
 Pkm_SkillDesc_8187_001	Melhoria: aumenta o máximo de usos em reserva para esse movimento.
 Pkm_SkillDesc_8188_001	Gira enquanto dispara um feixe de luz no chão, formando um círculo de varredura ao seu redor. Se o feixe atingir, causa dano aos Pokémon oponentes na área de efeito e concede um escudo a si mesmo, aumentando seu Ataque por curto período. O efeito do escudo e aumento de Ataque são fortalecidos a cada Pokémon oponente atingido pelo feixe de luz. Quando o feixe de luz é disparado, qualquer Pokémon oponente na área de efeito receberá dano. Um anel flamejante é deixado no local onde o feixe de luz tocou o chão, e o Pokémon que tocar nesse anel recebe dano e redução de velocidade de movimento por curto período.\n
@@ -47,7 +45,7 @@ System_Achievement_Task_Desc_9407_001	Cause dano extra aos Pokémon oponentes co
 System_Achievement_Title_9408_001	Incêndio (Novato)
 System_Achievement_Title_9409_001	Incêndio (Expert)
 System_Achievement_Title_9410_001	Incêndio (Mestre)
-System_Achievement_Task_Desc_9411_001	Ataque Pokémon oponentes por trás com Perseguição ou Perseguição+ para reduzir a recarga do movimento {0} ou mais vezes em uma única batalha (total de {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ])
+System_Achievement_Task_Desc_9411_001	Reduza a recarga de Perseguição ou Perseguição+ {0} vezes ou mais na mesma batalha ao atacar Pokémon oponentes por trás após usar o movimento (total de {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ])
 System_Achievement_Title_9412_001	Perseguição (Novato)
 System_Achievement_Title_9413_001	Perseguição (Expert)
 System_Achievement_Title_9414_001	Perseguição (Mestre)
@@ -71,11 +69,11 @@ System_Achievement_Task_Desc_9431_001	Noucauteie Pokémon oponentes enquanto pis
 System_Achievement_Title_9432_001	Ultraje (Novato)
 System_Achievement_Title_9433_001	Ultraje (Expert)
 System_Achievement_Title_9434_001	Ultraje (Mestre)
-System_Achievement_Task_Desc_9435_001	Acerte Pokémon oponentes {0} ou mais vezes com Gigadreno ou Gigadreno+ em uma única batalha ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Task_Desc_9435_001	Acerte Pokémon oponentes {0} ou mais vezes com Gigadreno ou Gigadreno+ em uma única batalha ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
 System_Achievement_Title_9436_001	Gigadreno (Novato)
 System_Achievement_Title_9437_001	Gigadreno (Expert)
 System_Achievement_Title_9438_001	Gigadreno (Mestre)
-System_Achievement_Task_Desc_9439_001	Mantenha o vínculo criado com Troca de Defesa ou Troca de Defesa+ por {0} ou mais segundos em uma única batalha ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Task_Desc_9439_001	Mantenha o vínculo criado com Troca de Defesa ou Troca de Defesa+ por {0} ou mais segundos em uma única batalha ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
 System_Achievement_Title_9440_001	Troca de Defesa (Novato)
 System_Achievement_Title_9441_001	Troca de Defesa (Expert)
 System_Achievement_Title_9442_001	Troca de Defesa (Mestre)
@@ -91,11 +89,11 @@ System_Achievement_Task_Desc_9451_001	Empurre {0} ou mais Pokémon oponentes ao 
 System_Achievement_Title_9452_001	Jato d'Água (Novato)
 System_Achievement_Title_9453_001	Jato d'Água (Expert)
 System_Achievement_Title_9454_001	Jato d'Água (Mestre)
-System_Achievement_Task_Desc_9455_001	Empurre o Pokémon oponente contra um obstáculo {0} ou mais vezes com Tesoura X ou Tesoura X+ em uma única batalha ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Task_Desc_9455_001	Empurre o Pokémon oponente contra um obstáculo {0} ou mais vezes com Tesoura X ou Tesoura X+ em uma única batalha ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
 System_Achievement_Title_9456_001	Tesoura X (Novato)
 System_Achievement_Title_9457_001	Tesoura X (Expert)
 System_Achievement_Title_9458_001	Tesoura X (Mestre)
-System_Achievement_Task_Desc_9459_001	Nocauteie {0} ou mais Pokémon oponentes com Surfar ou Surfar+ em uma única batalha ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Task_Desc_9459_001	Nocauteie {0} ou mais Pokémon oponentes com Surfar ou Surfar+ em uma única batalha ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
 System_Achievement_Title_9460_Common_001	[Name:PokemonName Idx="1" ]: Surfar (Novato)
 System_Achievement_Title_9461_Common_001	[Name:PokemonName Idx="1" ]: Surfar (Expert)
 System_Achievement_Title_9462_Common_001	[Name:PokemonName Idx="1" ]: Surfar (Mestre)
@@ -107,7 +105,7 @@ System_Achievement_Task_Desc_9467_001	Acerte {0} ou mais Pokémon oponentes ao m
 System_Achievement_Title_9468_001	Soco Dinâmico (Novato)
 System_Achievement_Title_9469_001	Soco Dinâmico (Expert)
 System_Achievement_Title_9470_001	Soco Dinâmico (Mestre)
-System_Achievement_Task_Desc_9471_001	Puxe {0} ou mais Pokémon oponentes com Descarga ou Descarga+ em uma única batalha ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Task_Desc_9471_001	Puxe {0} ou mais Pokémon oponentes com Descarga ou Descarga+ em uma única batalha ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
 System_Achievement_Title_9472_001	Descarga (Novato)
 System_Achievement_Title_9473_001	Descarga (Expert)
 System_Achievement_Title_9474_001	Descarga (Mestre)
@@ -135,7 +133,7 @@ System_Achievement_Task_Desc_9495_001	Lance {0} ou mais Pokémon da equipe opone
 System_Achievement_Title_9496_001	Ovo Bomba (Novato)
 System_Achievement_Title_9497_001	Ovo Bomba (Expert)
 System_Achievement_Title_9498_001	Ovo Bomba (Mestre)
-System_Achievement_Task_Desc_9499_001	Congele o Pokémon oponente {0} ou mais vezes destruindo o sincelo derrubado por Choque de Gelo ou Choque de Gelo+ em uma única batalha ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Task_Desc_9499_001	Congele o Pokémon oponente {0} ou mais vezes destruindo o sincelo derrubado por Choque de Gelo ou Choque de Gelo+ em uma única batalha ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
 System_Achievement_Title_9500_001	Choque de Gelo (Novato)
 System_Achievement_Title_9501_001	Choque de Gelo (Expert)
 System_Achievement_Title_9502_001	Choque de Gelo (Mestre)
@@ -159,9 +157,9 @@ OpsEvents_EventCenter_Tips_9522_001	Inicie sessão para ganhar:
 OpsEvents_Item_Name_9523_001	Música
 OpsEvents_Item_Desc_9524_001	Você pode colecionar músicas e trocá-las por recompensas.
 OpsEvents_EventCenter_Title_9525_001	Evento do Ovo
-OpsEvents_EventCenter_Title_9526_001	Bônus de Ovo de início de sessão
-OpsEvents_EventCenter_Title_9527_001	Missões Diárias de Ovo
-OpsEvents_EventCenter_Title_9528_001	Troca de Ovos
+OpsEvents_EventCenter_Title_9526_001	Bônus de ovo de início de sessão
+OpsEvents_EventCenter_Title_9527_001	Missões diárias de ovo
+OpsEvents_EventCenter_Title_9528_001	Troca de ovos
 OpsEvents_EventCenter_Title_9529_001	Missões de apoio para partidas ranqueadas
 OpsEvents_Item_Name_9530_001	Ovo
 OpsEvents_Item_Desc_9531_001	Você pode colecionar ovos e trocá-los por recompensas.
@@ -180,6 +178,6 @@ Battle_Map_Help_Desc_9660_001	No Estádio Mar, [Name:PokemonName Idx="1" ] apare
 Pkm_Skill_Desc_7436_003	Foca em um lugar por um curto período para criar um grande escudo sobre si.\nQuando o grande escudo aparece, empurra os Pokémon oponentes que estão na sua frente. Ao mesmo tempo, o contador de potência aumenta em um e recebe um efeito de escudo.\nQuando o grande escudo desaparece, executa novamente um movimento de empurrão para frente. Se algum Pokémon oponente for empurrado, a velocidade de movimento dele é reduzida e o contador de potência aumenta em um.\nSe o total de PS obtido com o efeito de escudo se esgotar antes de o grande escudo desaparecer sozinho, executa um movimento de empurrão para frente, mas, neste caso, aumenta o contador de potência em um incondicionalmente.
 OpsEvents_CDK_Tips_7393_002	1. Os itens obtidos digitando o código de presente serão enviados para a sua caixa de mensagens. \n2. Não é possível salvar mais do que {0} [Grm:Qty S="mensagem" P="mensagens" ]. Se o limite for excedido, as mensagens mais antigas serão excluídas. Verifique a disponibilidade da caixa de mensagens antes de digitar um código de presente.\n3. Resgate os presentes ganhos o mais rápido possível. Eles expiram {1} [Grm:Qty S="dia" P="dias" Idx="1" ] após aparecerem na sua caixa de mensagens.\n4. Os códigos de presente também têm datas de validade. Observe que códigos de presente expirados não podem ser usados.\n5. Depois de resgatar o código, o presente pode demorar até {2} [Grm:Qty S="hora" P="horas" Idx="2" ] para ser recebido.
 Battle_Map_Help_Statium_Desc2_002	No Estádio Mar, [Name:PokemonName Idx="1" ] aparece {0} [Grm:Qty S="minuto" P="minutos" ] após o início da batalha. Quando derrotado, não aparecerá novamente.
-Pkm_Skill_Name_9678_001	Movimento Unite：Ruína Giratória
+Pkm_Skill_Name_9678_001	Movimento Unite: Ruína Giratória
 Pkm_Skill_Desc_7428_002	Permite alternar entre Forma Lâmina e Forma Escudo. \nUsar um movimento de lâmina faz com que mude para Forma Lâmina, aumentando a velocidade de movimento, Ataque e velocidade do ataque básico. Usar um movimento de escudo faz com que mude para Forma Escudo, e sua Defesa e Def. Esp. aumentam.
 Pkm_SkillDesc_9167_002	Colide com os Pokémon oponentes à frente, causando dano a eles. Se o contador de potência estiver em um ou mais, o seu ataque básico torna-se um ataque potenciado. O ataque potenciado faz com que colida com Pokémon oponentes, causando dano e deixando-os incapazes de agir por um curto período. Além disso, o ataque potenciado restaura seus próprios PS e reduz a recarga da Espada Sagrada e da Garra Sombria quando acerta. Cada ataque potenciado consome um contador de potência.

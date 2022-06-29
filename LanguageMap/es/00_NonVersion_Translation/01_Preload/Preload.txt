@@ -30,7 +30,6 @@ Operation_System_Retry_001	Reintentar
 Common_Quit_Text_001	Cerrar
 Exception_MessageOk	Vale
 Exception_MessageCancel	No mostrar de nuevo
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Seleccionar
 Login_BtnReplay_001	Repetir
 Login_Global_Nologin_Text_001	Iniciar sesión luego
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	En esta pantalla no puede utilizarse el botó
 System_Return_Tips_6337_001	Si tocas de nuevo, el juego se cerrará.
 Common_AnyToClose_001	Toca para cerrar.
 Settlement_Common_Button_Continue_001	Siguiente
+System_Update_Failure_Tips_9169_001	Se ha detectado un error en los datos. Inténtalo de nuevo.
+System_Update_Failure_Tips_9772_001	Se ha detectado un error en los datos. Visita la página de atención al cliente para obtener ayuda.
+Exception_MessageTitle	重大错误

@@ -1,0 +1,66 @@
+Pkm_Skill_Name_10048_001	Plancha
+OpsEvents_Event_Title_10211_001	¡Ya está aquí el púgil!
+OpsEvents_Event_Title_10212_001	Entrenamiento de lucha
+OpsEvents_Event_Title_10213_001	Desafío de lucha
+OpsEvents_Event_Title_10214_001	Canje de Guerreros en la cima
+OpsEvents_Event_Title_10215_001	Desafío de victorias
+OpsEvents_Event_Title_10216_001	Guerreros en la cima
+OpsEvents_Event_Title_10217_001	Premio de combate captura
+OpsEvents_Event_Title_10218_001	Desafío de combate captura
+OpsEvents_Event_Title_10219_001	Misiones de combate
+OpsEvents_Item_Name_10220_001	Puntos
+OpsEvents_Task_Desc_10221_001	Progreso de la misión diaria: {0}/{1}
+OpsEvents_Task_Desc_10222_001	¡Es tu ocasión de participar en un montón de combates captura!\nObtendrás puntos cada vez que completes una misión diaria o de combate, y podrás recibir recompensas según la cantidad de puntos que reúnas.\nLa cantidad de puntos que puedes conseguir varía según la misión, así que asegúrate de comprobarlas todas antes de empezar.
+OpsEvents_Item_Desc_10223_001	¡Puedes reunir puntos para obtener recompensas!
+OpsEvents_Task_Desc_10224_001	Participa en {0} [Grm:Qty S="combate" P="combates" ] captura
+OpsEvents_Task_Desc_10225_001	Participa {0} [Grm:Qty S="vez" P="veces" ] en un combate normal o un combate rápido que no sea un combate captura
+OpsEvents_Task_Desc_10226_Common_001	Captura a [Name:PokemonName Idx="1" ] o [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvents_Task_Desc_10230_001	Captura un Pokémon {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvents_Task_Desc_10231_001	Captura {0} Pokémon distintos en un mismo combate
+OpsEvents_Task_Desc_10232_001	Derrota a Pokémon rivales con un Pokémon capturado {0} [Grm:Qty S="vez" P="veces" ]
+Battle_Map_Name_120248_001	Combate captura
+Battle_Mode_Catch_Guide_Title_10249_001	Relevar
+Battle_Mode_Catch_Guide_Tips_10250_001	¿A qué Pokémon salvaje deberías derrotar? ¿Cuándo deberías hacer un relevo?\n¡Tomar decisiones con cuidado es el camino a la victoria!
+Battle_Mode_Catch_Guide_Title_10251_001	Cómo relevar
+Battle_Mode_Catch_Guide_Tips_10252_001	Cuando atrapes a un Pokémon salvaje, su icono reemplazará el del objeto de combate. Puedes relevar a tu Pokémon por el que hayas capturado mediante dicho icono. Para volver a cambiar a tu Pokémon inicial, selecciona otra vez el icono.
+Battle_Mode_Catch_Guide_Title_10253_001	Efecto especial de Pokémon legendarios
+Battle_Mode_Catch_Guide_Tips_10254_001	Cuando [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="1" ] o [Name:PokemonName Idx="3" ] ataquen una base con Electrocañón, Rayo Hielo o Hiperrayo respectivamente, pueden dejarla vulnerable.
+Battle_Mode_Catch_Guide_Tips_10255_001	Cambia al Pokémon salvaje que hayas capturado.\nCuando hagas el relevo, se empujará a los Pokémon rivales cercanos.
+Battle_Mode_Catch_Guide_Tips_10256_001	Vuelve a cambiar a tu Pokémon inicial.
+Pkm_Skill_Name_10257_001	Rayo Hielo
+Pkm_Skill_Name_10258_001	Pataleta
+Pkm_Skill_Name_10259_001	Electrocañón
+Pkm_Skill_Name_10261_001	Gigaimpacto
+Pkm_Skill_Name_10262_001	Explosión
+Pkm_Skill_Name_10263_001	Granizo
+Pkm_Skill_Desc_10264_001	Provoca una gran explosión que inflige daño a los rivales en el área de efecto y los incapacita. Pierde todos sus PS al usar este movimiento.
+Pkm_Skill_Desc_10265_001	Emite una descarga eléctrica que inflige daño a los rivales cercanos, además de reducir su velocidad de desplazamiento.
+Pkm_Skill_Desc_10266_001	Ataca lanzando un chorro de agua que inflige daño a los rivales y los empuja.
+Pkm_Skill_Desc_10267_001	Absorbe energía vital de los rivales que se encuentran en el área de efecto, con lo que les inflige daño y restablece sus propios PS al acertar.
+Pkm_Skill_Desc_10268_001	Golpea enérgicamente el suelo, lo que inflige daño a los rivales en el área de efecto y los lanza por los aires.
+Pkm_Skill_Desc_10269_001	Se abalanza hacia delante e inflige daño a los rivales a los que alcanza, además de empujarlos.
+Pkm_Skill_Desc_10270_001	Endurece su cuerpo como si fuera de hierro y aumenta mucho su Defensa y Defensa Especial.
+Pkm_Skill_Desc_10271_001	Lanza un rayo de energía gélida que inflige daño a los rivales y reduce su velocidad de desplazamiento.
+Pkm_Skill_Desc_10272_001	Ataca lanzando un chorro de agua que inflige daño a los rivales y los empuja.
+Pkm_Skill_Desc_10273_001	Se abalanza con todas sus fuerzas sobre un rival y le inflige daño.
+NewText_60	Ataca lanzando un chorro de agua que inflige daño a los rivales y los empuja.
+Pkm_Skill_Desc_10275_001	Golpea enérgicamente el suelo con las patas delanteras, lo que inflige daño a los rivales en el área de efecto y los lanza por los aires.
+Pkm_Skill_Desc_10276_001	Invoca una tormenta de granizo a su alrededor que inflige daño a los rivales en el área de efecto.
+Pkm_Skill_Desc_10277_001	Lanza un rayo de energía gélida que inflige daño a los rivales y reduce su velocidad de desplazamiento. Si acierta a una base rival, la deja vulnerable.
+Pkm_Skill_Desc_10278_001	Hace que caigan poderosos rayos a su alrededor que infligen daño a los rivales en el área de efecto.
+Pkm_Skill_Desc_10279_001	Lanza una poderosa descarga eléctrica que inflige daño y reduce la velocidad de desplazamiento de los rivales en el área de efecto. Si acierta a una base rival, la deja vulnerable.
+Pkm_Skill_Desc_10280_001	Golpea enérgicamente el suelo con sus poderosas patas, lo que inflige daño a los rivales en el área de efecto y los lanza por los aires.
+Pkm_Skill_Desc_10281_001	Lanza un potente rayo que inflige daño a los rivales y reduce su velocidad de desplazamiento. Si acierta a una base rival, la deja vulnerable.
+OpsEvents_Banner_Title_10287_001	Nuevo tipo de combate rápido disponible
+OpsEvents_Banner_Title_10299_001	Inicio del nuevo evento
+System_Match_Tips_10300_001	Buscando jugadores con criterios de emparejamiento más amplios...
+System_Achievement_Task_Desc_9403_002	Golpea {0} [Grm:Qty S="vez" P="veces" ] en un mismo combate a Pokémon rivales con un ataque básico tras haber utilizado Lanzallamas o Lanzallamas[Grm:nbsp ]+ contra ellos (en {1} combate[Grm:Qty P="s" Idx="1" ])
+System_BattleResult_Like_Text_8964_002	¡Buen combate!
+System_Subscription_Purchase_Btn_11585_001	Ir a la tienda
+Login_Region_List_11679_001	Perú
+Login_Region_List_11680_001	Chile
+Login_Region_List_11681_001	Colombia
+Login_Region_List_11682_001	Argentina
+Login_Region_List_11683_001	Israel
+System_Subscription_Purchase_Tips_11702_001	¡Artículo desbloqueado!
+System_Subscription_Purchase_Tips_11703_001	Solo disponible para miembros Unite.

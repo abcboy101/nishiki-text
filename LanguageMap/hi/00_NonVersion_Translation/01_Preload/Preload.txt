@@ -1,4 +1,4 @@
-ConnGame_Content	<color=#141e26>लड़ाई ख़त्म हो चुकी है।</color>
+ConnGame_Content	<color=#141e26>बैटल ख़त्म हो चुकी है।</color>
 Payfailed_Title_001	एरर
 LobbyReconnecting	सर्वर से कनेक्ट हो रहा है...
 ServerupdateErrorTips_content	गेम का अपडेट विफल हो गया। कृपया ऐप को रीस्टार्ट करें और फिर से कोशिश करें।
@@ -7,43 +7,42 @@ ConnectRelayFailed_Retry	फिर से कनेक्ट करें
 ConnectRelayFailed_Title	नेटवर्क एरर
 VERSION_UPDATE_CHECK_RES_MAP	डेटा की जांच हो रही है...
 VERSION_UPDATE_CHECK_RES_VER	गेम वर्ज़न की जाँच की जा रही है...
-VERSION_UPDATE_DOWNLOAD_APK_FORMAT	इंस्टालेशन पैकेज डाउनलोड हो रहा है... आकार: {0}/{1} MB, स्पीड: {2}/s
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	इंस्टालेशन पैकेज डाउनलोड हो रहा है... साइज़: {0}/{1} MB, स्पीड: {2}/s
 VERSION_UPDATE_DOWNLOAD_MERGE	इंस्टोलेशन पैकेज की जाँच की जा रही है...
-VERSION_UPDATE_DOWNLOAD_RES_FORMAT	अपडेट डेटा डाउनलोड हो रहा है... आकार: {0} MB, स्पीड: {1}/s
-VERSION_UPDATE_DO_EXTRACTION	गेम शुरू करने की तैयारी कर रहा है...
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	अपडेट डेटा डाउनलोड हो रहा है... साइज़: {0} MB, स्पीड: {1}/s
+VERSION_UPDATE_DO_EXTRACTION	गेम शुरू करने की तैयारी हो रही है...
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	नेटवर्क एरर। कृपया अपने इंटरनेट कनेक्शन की जाँच करें और फिर से कोशिश करें।
 VERSION_UPDATE_NOTICE_REWARD_TIPS	
-Login_Skip_Text_001	छोड़ें
+Login_Skip_Text_001	स्किप
 VERSION_UPDATE_NOTICE_SURE_UPDATE	एक अपडेट उपलब्ध है।
 Version_Update_Button_001	अपडेट करें
 VERSION_UPDATE_NOTICE_TITLE	अपडेट की सूचना
 VERSION_UPDATE_NOTICE_WIFI_TIPS	अपडेट करने के लिए वाई-फ़ाई का इस्तेमाल करने की सिफ़ारिश की जाती है।
-VERSION_UPDATE_START_CHECK_RES_UPDATE	अपडेट डेटा की जाँच कर रहा है...
+VERSION_UPDATE_START_CHECK_RES_UPDATE	अपडेट डेटा की जाँच हो रही है...
 VERSION_UPDATE_START_ENTER_GAME	लॉग इन हो रहा है...
 Message_Title	सूचना
 Ui_Common_KBFormat	{0} KB
 Ui_Common_MBFormat	{0} MB
 Ui_Common_PercentFormat	{0}%
 Operation_Activity_Notice_001	पुष्टि करें
-BattleSettings_Quitgame_001	लड़ाई छोड़ें
+BattleSettings_Quitgame_001	बैटल छोड़ें
 Operation_System_Retry_001	दुबारा प्रयास करें
 Common_Quit_Text_001	बंद करें
 Exception_MessageOk	OK (ठीक है)
 Exception_MessageCancel	दोबारा न दिखाएं।
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	चुनें
-Login_BtnReplay_001	रिप्ले करें
+Login_BtnReplay_001	रीप्ले करें
 Login_Global_Nologin_Text_001	अभी लॉग इन न करें
 CG_Skip_Tip_NS_001	स्किप करने के लिए कोई बटन दबाएं।
 CG_Skip_Tip_001	स्किप करने के लिए स्क्रीन को टैप करें।
 Text_Num_Dot	.
 System_Loading_Error_4962_001	इंस्टोलेशन पैकेज पूरा नहीं है। कृपया इस ऐप को अनइंस्टोल करें तथा इसे Google Play Store से दुबारा डाउनलोड करें।
-System_Tips_MicroAccess_001	वॉइस चैट के इस्तेमाल के लिए आपको अपने डिवाइस के माइक्रोफ़ोन तक पहुंच प्रदान करनी होगी।
-System_Tips_PhotoAccess_001	आपको अपने डिवाइस की फ़ोटो तक पहुंचने की अनुमति देनी होगी।
+System_Tips_MicroAccess_001	वॉइस चैट के इस्तेमाल के लिए आपको अपने डिवाइस के माइक्रोफ़ोन एक्सेस प्रदान करना होगा।
+System_Tips_PhotoAccess_001	आपको अपने डिवाइस की फ़ोटो को एक्सेस करने की अनुमति देनी होगी।
 System_Tips_PrivacySettings_001	कृपया अपने डिवाइस पर Settings > Privacy से ट्रैकिंग की अनुमति दें।
 Version_Update_Tips1_Desc_001	अपडेट करने के लिए स्टोरेज में पर्याप्त जगह नहीं। कृपया अपने डिवाइस पर स्टोरेज की कुछ जगह खाली करें तथा दुबारा प्रयास करें।
 Version_Update_Tips1_Title_001	डिवाइस स्टोरेज पर्याप्त नहीं
-Login_GameError_Tips_001	कोई लॉग-इन ग़लती हुई। कृपया यह गेम दुबारा शुरू करें।
+Login_GameError_Tips_001	लॉग-इन में कोई ग़लती हुई। कृपया यह गेम दुबारा शुरू करें।
 Offline_Tips_Error_SinglePlayerMode_Content_001	नेटवर्क एरर। कृपया अपने इंटरनेट कनेक्शन की जाँच करें तथा फिर से प्रयास करें, या ऑफ़लाइन मोड में खेलें।
 Offline_Tips_SinglePlayerMode_001	ऑफ़लाइन मोड
 System_Confirm_Common_001	OK (ठीक है)
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	इस स्क्रीन पर बैक
 System_Return_Tips_6337_001	दोबारा टैप करने से गेम क्विट हो जाएगा।
 Common_AnyToClose_001	बंद करने के लिए स्क्रीन को टैप करें।
 Settlement_Common_Button_Continue_001	Next (आगे/अगला)
+System_Update_Failure_Tips_9169_001	डेटा एरर का पता चला है। कृपया दोबारा प्रयास करें।
+System_Update_Failure_Tips_9772_001	डेटा में गड़बड़ी पाई गई। मदद पाने के लिए कृपया ग्राहक सहायता पेज पर जाएँ।
+Exception_MessageTitle	重大错误

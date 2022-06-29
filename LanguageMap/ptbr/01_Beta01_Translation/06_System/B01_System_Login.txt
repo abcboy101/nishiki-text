@@ -2,23 +2,23 @@ Login_ConnectDir_NetworkError	Falha ao carregar. Tente mais tarde.
 Login_ConnectDir_NetworkError_ReConnect	Reconectando...
 Login_ConnectGameSever_NetworkError	Falha ao conectar com o servidor. Tente mais tarde.
 Login_ConnectGameSever_NetworkError_ReConnect	Reconectando ao servidor...
-Login_Global_CombineDataBeginGame	Trainer info already exists for this account. Continue playing with this account?
+Login_Global_CombineDataBeginGame	Essa conta já contém Informação de Treinador. Deseja continuar jogando com essa conta?
 Login_Global_CreateDataBeginGame	Criar novos dados salvos e iniciar o jogo?
-Login_Global_LoginRoleInfo	Trainer Name: {0} Trainer Level: {1}
+Login_Global_LoginRoleInfo	Nome do Treinador：{0} Nível do Treinador：{1}
 Login_Global_NoCombinePtcsData	Não há dados salvos para transferir o acesso.
 Login_Global_RelevanceDesc	Se você jogou Pokémon UNITE usando uma das seguintes plataformas e já vinculou sua conta, também pode usar sua conta daquela plataforma para iniciar uma sessão no jogo.
 Login_Global_RelevanceTitle	Escolha uma plataforma para iniciar sessão.
 Login_Global_SelectLoginType	Escolha um método para iniciar sessão.
 Login_Global_Facebook_001	Facebook
 Login_Global_NoRelate_Text_001	Não vincular agora
-Login_Global_btnNsMobile	Transfer Access to Mobile Device Save Data
+Login_Global_btnNsMobile	Transferir acesso aos dados guardados para um dispositivo móvel
 Login_Global_btnNsMobileDesc	Não há dados salvos de Pokémon[Grm:nbsp ]UNITE nesta Conta Nintendo. Se você já jogou a versão para dispositivo móvel e deseja transferir o acesso aos dados salvos, deve primeiro vincular a versão do dispositivo móvel a uma Conta Nintendo ou Clube de Treinadores de Pokémon.
 Login_Global_btnNsNewGame	Começar nova partida
 Login_Global_btnNsPTCS	Transferir o acesso aos dados usando\no Clube de Treinadores de Pokémon
 Login_NetworkError_ConnectColdDownTime	Erro de rede. Tente de novo em {0} [Grm:Qty S="segundo" P="segundos" ].
 Login_Network_NoAvailable	Erro de rede. Tente mais tarde.
 Global_LanguageSelectPage_PromptText	Continuar com o idioma selecionado?
-Global_LanguageSelectPage_PromptTips	This can be changed later.
+Global_LanguageSelectPage_PromptTips	Isso pode ser alterado depois.
 Global_LanguageSelectPage_Title	Qual idioma você gostaria de usar?
 Global_NationSelectPage_PromptText	O seguinte país/região está correto?\n<color=#FA6400>{0}</color>\n\n<color=#FA3232>Isto não pode ser alterado depois de confirmado.</color>
 Global_NationSelectPage_TitleText	Escolha seu país ou região de residência.

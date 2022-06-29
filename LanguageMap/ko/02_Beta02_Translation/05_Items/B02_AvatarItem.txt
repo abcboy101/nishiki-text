@@ -10,7 +10,7 @@ AvatarItem_4242_001	심플스타일세트:\n아우터
 AvatarItem_4243_001	심플스타일세트:\n슈즈
 AvatarItem_4922_001	다이아무늬팬츠\n(그린)
 AvatarItem_4923_001	칠부팬츠\n(블랙)
-AvatarItem_4951_002	페어룩상의\n([Name:PokemonName Idx="1" ])
+AvatarItem_4951_Common_002	페어룩상의\n([Name:PokemonName Idx="1" ])
 AvatarSuit_4924_001	킬트세트
 AvatarSuit_4924_Bottoms_001	킬트세트:\n보텀스
 AvatarSuit_4924_Out_001	킬트세트:\n아우터
@@ -48,7 +48,6 @@ AvatarItem_5178_001	다이아무늬스커트\n(그린)
 AvatarItem_5179_001	무릎스커트\n(블랙)
 AvtarSuit_5223_001	매지션세트:\n상의&보텀스
 Avatar_NotAvailable_Tips_001	지금은 획득할 수 없습니다.
-Avatar_Frame_Source_5485_001	신성스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
 Avatar_Frame_Source_5486_001	우주스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
 Avatar_ItemName_5584_001	가장무도회세트
 Avatar_ItemName_5585_001	가장무도회세트:\n상의&보텀스

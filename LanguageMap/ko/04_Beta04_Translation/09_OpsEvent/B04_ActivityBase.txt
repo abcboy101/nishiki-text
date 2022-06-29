@@ -1,3 +1,6 @@
+System_Email_ItemExpired_Subject_001	사용 기한이 지난 아이템에 대하여
+System_Email_ItemExpired_Content_001	<color=#fb7831>{0}×{1}</color>의 사용 기한이 지나 <color=#fb7831>에오스 코인×{2}</color>으로 교환되었습니다. 이 메일에 첨부되어 있는 내용을 받아 주세요.
+System_ItemExpired_Popup_001	아이템의 사용 기한이 지났습니다.
 OpsEvents_TaskDesc_6746_001	친구를 {0}명 늘리자
 OpsEvents_TaskDesc_6747_001	{0}명의 트레이너 포토를 보자
 OpsEvents_TaskDesc_6748_001	1번의 배틀에서 {0}번 유나이트 기술을 사용하자
@@ -7,8 +10,6 @@ Chat_Voice_Settlement_Tips_6742_001	이 설정은 이 배틀에서만 적용됩�
 OpsEvents_NewVersionForecast_6964_001	Day {0}
 Pkm_AvatarName_7057_Common_001	신성스타일:\n[Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7058_Common_001	힙합스타일:\n[Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7059_001	쿡스타일:\n[Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7060_001	우주스타일:\n[Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7061_Common_001	꿈나라스타일:\n[Name:PokemonName Idx="1" ]
 OpsEvents_Task_Btn_7065_001	산책하기
 OpsEvents_Task_Tips_7066_001	이벤트 클리어 축하해!\n마지막까지 함께 산책해서 윽우지도 기쁜 것 같아.

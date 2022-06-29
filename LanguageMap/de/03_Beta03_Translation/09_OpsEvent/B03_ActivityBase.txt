@@ -10,7 +10,6 @@ OpsEvent_Collect_Tips_5882_001	Zeitlich begrenzt
 OpsEvent_Countdown_End_5818_001	Noch verfügbar für: {0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.
 OpsEvent_Countdown_Start_5817_001	Verfügbar in: {0} [Grm:Qty S="Tag" P="Tagen" ] und {1} Std.
 OpsEvent_Event_Title_5910_001	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
-OpsEvent_Event_Title_5910_002	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
 OpsEvent_EventName_5809_001	Spezial-Event
 OpsEvent_EventName_5823_001	Lichter-Herausforderung
 OpsEvent_EventName_5824_001	Foto-Herausforderung
@@ -134,7 +133,6 @@ AvatarSuit_Name_6530_001	Festliche Handschuhe (rot)
 AvatarSuit_Name_6531_Common_001	Mütze ([Name:PokemonName Idx="1" ])
 Banner_Title_6561_001	Sport
 Banner_Title_6563_001	Unite-Winterzauber!
-Banner_Title_6565_001	Smoking
 Banner_Title_6566_001	Küche
 Banner_Title_6568_001	Elektriker
 Banner_Desc_6571_001	Winterzauber ([Name:PokemonName Idx="1" ])\nTorte ([Name:PokemonName Idx="2" ])

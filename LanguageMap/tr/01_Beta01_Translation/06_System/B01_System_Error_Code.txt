@@ -35,7 +35,7 @@ Friend_AddFriend_SelfFull_001	Arkadaş listeniz dolu.
 Login_WrongSN_Tips_001	Bu hesap başka bir cihazda oturum açmış.
 Shop_Item_Owned_Tips_001	Bu eşya sizde zaten var.
 Login_RegionNoOpen_Tips_001	Bulunduğunuz bölgeden oyuna giremezsiniz.
-Login_BannedForGame_Tips_001	Bu hesap, Kullanım Koşullarımızın ihlâl edilmesi nedeniyle {0} tarihine kadar askıya alındı. Daha fazla bilgi için lütfen müşteri desteğiyle iletişime geçin.
+Login_BannedForGame_Tips_001	Bu hesap, Kullanım Koşullarımızın ihlal edilmesi nedeniyle {0} tarihine kadar askıya alındı. Yardım için lütfen müşteri desteği sayfasını ziyaret edin.
 Friend_AddFriend_ToSelf_001	Kendinize arkadaşlık isteği gönderemezsiniz.
 PkmBox_NoLicence_Text_001	Bu Pokémon için Unite lisansınız yok.
 Shop_Max_Buy_001	Bu eşyadan elinizde zaten maksimum sayıda var.
@@ -53,7 +53,7 @@ Prize_Not_Acquired_001	Alınabilir ödül yok.
 Mail_Text-Mail_TextContent_2301_001	Bu mesaj zaten silindi.
 Error_Code_Text_1008_001	Lobi dolu.
 Item_Not_Sell_001	Bu eşya satılamaz.
-Login_BannedForAgreement_Tips_001	Bu hesap {0} tarihine kadar askıya alındı. Daha fazla bilgi için lütfen müşteri desteğiyle iletişime geçin.
+Login_BannedForAgreement_Tips_001	Bu hesap {0} tarihine kadar askıya alındı. Yardım için lütfen müşteri desteği sayfasını ziyaret edin.
 Friend_InviteToRoom_NotFriend_001	Bu Eğitmen, arkadaşınız değil.
 Friend_InviteToRoom_Offline_001	Eğitmen şu an çevrimdışı.
 MatchRoom_ErrTips_NewRoomFail_001	Lobi oluşturulamadı. Lütfen daha sonra tekrar deneyin.
@@ -106,7 +106,7 @@ OutSideBag_NoRoom_Tips_001	Eşya kutunuzda yeterli yer yok.
 NetworkError_Tips_Friend_NotReady_001	Şu an yükleniyor. Lütfen daha sonra tekrar deneyin.
 Login_WrongPassword_Tips_001	Incorrect password.
 Error_Code_3002_001	Sıralama aramasında bir hata oluştu. Lütfen daha sonra tekrar deneyin.
-Login_BannedForSafety_Tips_001	Bu hesap, oyunun güvenliğini tehlikeye atan eylemler nedeniyle {0} tarihine kadar askıya alındı. Daha fazla bilgi için lütfen müşteri desteğiyle iletişime geçin.
+Login_BannedForSafety_Tips_001	Bu hesap, Kullanım Koşullarımızın ihlal edilmesi nedeniyle {0} tarihine kadar askıya alındı. Yardım için lütfen müşteri desteği sayfasını ziyaret edin.
 Friend_InviteToRoom_13011_001	Şu an katılma talebinde bulunamazsınız.
 Friend_InviteToRoom_UnableAddedRoom_001	Şu an başka Eğitmen ekleyemezsiniz.
 Shop_Item_SelectFirst_001	Bir hata oluştu. Lütfen eşyaları yeniden seçin.

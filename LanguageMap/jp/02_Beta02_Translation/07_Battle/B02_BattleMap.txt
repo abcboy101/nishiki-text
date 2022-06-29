@@ -2,7 +2,7 @@ Battle_Map_Help_AuromaPark_Desc1_001	スコアを入れたゴールエリアで�
 Battle_Map_Help_AuromaPark_Desc2_001	2倍になる効果は一定時間後に終了してしまいますが、時間内に味方のポケモンが\nゴールを決めるたび、終了までのカウントダウンを最初からやり直せます。\nただし、相手のポケモンにゴールを決められると、その瞬間に効果は終了します。
 Battle_Map_Help_AuromaPark_Desc3_001	ポケモンがうごくほどうに乗ると、矢印の方向へ自動的に移動します。
 Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ]は、最大{0}匹の[Name:PokemonName Idx="2" ]を呼び寄せます。\n呼び寄せる数は、野生ポケモン以外のポケモンが近くに何匹いるかで変わります。
-Battle_Map_Help_AuromaPark_Desc5_001	マップには[Name:PokemonName Idx="1" ]がランダムに出現しますが、[Name:PokemonName Idx="2" ]をKOするには、気まぐれなテレポートにうまく対処する必要があります。
+Battle_Map_Help_AuromaPark_Desc5_001	マップには[Name:PokemonName Idx="1" ]がランダムに出現しますが、[Name:PokemonName Idx="2" ]をKOするには、\n気まぐれなテレポートにうまく対処する必要があります。
 Battle_Map_Help_AuromaPark_Desc6_001	[Name:PokemonName Idx="1" ]をKOすると、少しのあいだ味方のポケモンのゴール速度がアップし、\nまた、ゴールを阻止されなくなります。
 Battle_Map_Help_AuromaPark_Overview_001	野生ポケモンをどんなタイミングでKOするか？連続ゴールのためにチームメイトと\nどう連携するか？しっかりした戦略が勝利のカギです。
 Battle_Map_Help_Main_SubDes1_001	バトル時間は{0}分。バトル終了時に合計スコアの高いほうが勝ちです｡
@@ -10,7 +10,7 @@ Battle_Map_Help_Main_SubDes2_1_001	貯めておけるエオスエナジーには
 Battle_Map_Help_Main_SubDes2_2_001	ポケモンのレベル{0}～{1}：上限{2}
 Battle_Map_Help_Main_SubDes3_1_001	複数のチームメイトが同じゴールエリアに集まると、そこにいるチームメイトみんなの\nゴール速度がアップします。\nどのくらい速くなるかは、自分以外のポケモンが何匹集まっているかで決まります。
 Battle_Map_Help_Main_SubDes3_2_001	{0}匹：ゴール速度{1}%アップ
-Battle_Map_Help_Main_SubDes4_001	バトル終了前の{0}分間はラストスパートタイムです。野生ポケモンが進化し、KOしたときのスコアが増えます。さらに、この時間帯にゴールすると得点が2倍になります。
+Battle_Map_Help_Main_SubDes4_001	バトル終了前の{0}分間はラストスパートタイムです。\n野生ポケモンが進化し、KOしたときのスコアが増えます。\nさらに、この時間帯にゴールすると得点が2倍になります。
 Battle_Map_Help_Main_SubDesc3_1_001	スタート地点に戻ります。しばらく時間がかかります。
 Battle_Map_Help_Main_SubDesc3_2_SP_002	クイックチャットでは「どんどん行こう！」、「撤退！」、「集合！」などの合図を\n送信できます。クイックチャットボタンを押したまま、わざボタンの位置まで\nスライドすると、わざの準備状態をクイックチャットで発信できます。\n
 Battle_Map_Help_Main_SubDesc3_2_NS_002	<emoji=117>でクイックチャットパネルを開き、<emoji=114>で送信内容を選択します。\nクイックチャットのパネルを開きながらわざボタンを押すと、わざの準備状態を\nクイックチャットで発信できます。

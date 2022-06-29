@@ -30,7 +30,6 @@ Operation_System_Retry_001	Erneut versuchen
 Common_Quit_Text_001	Schließen
 Exception_MessageOk	OK
 Exception_MessageCancel	Nicht mehr anzeigen
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Auswählen
 Login_BtnReplay_001	Intro wiederholen
 Login_Global_Nologin_Text_001	Jetzt nicht anmelden
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	Auf diesem Bildschirm kann die „Zurück“-
 System_Return_Tips_6337_001	Bei erneutem Tippen wird das Spiel beendet.
 Common_AnyToClose_001	Tippe zum Schließen auf den Bildschirm.
 Settlement_Common_Button_Continue_001	Weiter
+System_Update_Failure_Tips_9169_001	Ein Datenfehler wurde gefunden. \nBitte versuche es erneut.
+System_Update_Failure_Tips_9772_001	Es liegt ein Datenproblem vor. Bitte besuche die Internetseite des Kundenservice, um mehr zu erfahren.
+Exception_MessageTitle	重大错误

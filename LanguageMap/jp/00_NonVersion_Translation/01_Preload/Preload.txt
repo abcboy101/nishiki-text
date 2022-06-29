@@ -30,7 +30,6 @@ Operation_System_Retry_001	リトライ
 Common_Quit_Text_001	閉じる
 Exception_MessageOk	OK
 Exception_MessageCancel	今後表示しない
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	選択
 Login_BtnReplay_001	リプレイ
 Login_Global_Nologin_Text_001	今はログインしない
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	この画面では「戻る」ボタンを使
 System_Return_Tips_6337_001	もう一度タップするとゲームを終了します。
 Common_AnyToClose_001	画面をタップして閉じる。
 Settlement_Common_Button_Continue_001	次へ
+System_Update_Failure_Tips_9169_001	データのエラーが検出されました。\nもう一度お試しください。
+System_Update_Failure_Tips_9772_001	データに異常があります。\n詳細はカスタマーサポートにお問い合わせください。
+Exception_MessageTitle	重大错误

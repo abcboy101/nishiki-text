@@ -1,3 +1,6 @@
+System_Email_ItemExpired_Subject_001	Предметы с истёкшим сроком действия
+System_Email_ItemExpired_Content_001	Истёк срок действия следующих предметов: <color=#fb7831>{0} ×{1}</color>\nОни были преобразованы в <color=#fb7831>{2} [Grm:Qty_RU S="монету" P="монеты" O="монет" Idx="2" ] Эйос</color>, которые можно получить из этого сообщения.
+System_ItemExpired_Popup_001	Срок действия этого предмета истёк.
 OpsEvents_TaskDesc_6746_001	Добавьте ещё {0}[Grm:nbsp ][Grm:Qty_RU S="игрока" P="игроков" O="игроков" ] в свой список друзей
 OpsEvents_TaskDesc_6747_001	Проверьте {0}[Grm:nbsp ]фото Unite
 OpsEvents_TaskDesc_6748_001	Используйте атаку Unite {0}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" ] в одной битве
@@ -7,8 +10,6 @@ Chat_Voice_Settlement_Tips_6742_001	Эта настройка будет дей�
 OpsEvents_NewVersionForecast_6964_001	День[Grm:nbsp ]{0}
 Pkm_AvatarName_7057_Common_001	Священный стиль: [Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7058_Common_001	Стиль хип-хоп: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7059_001	Поварской стиль: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7060_001	Космический стиль: [Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7061_Common_001	Сонный стиль: [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Btn_7065_001	Прогуляться
 OpsEvents_Task_Tips_7066_001	Поздравляем с завершением события! \nКраморант был рад прогуляться с вами до конца!

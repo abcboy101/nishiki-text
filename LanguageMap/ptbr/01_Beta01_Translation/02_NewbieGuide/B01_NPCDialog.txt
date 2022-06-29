@@ -39,7 +39,7 @@ Tutorial_NPCDialog_20009_1_001	[Grm:Gen M="Bem-vindo" F="Bem-vinda" ] ao <color=
 Tutorial_NPCDialog_20009_2_001	Novas missões e recompensas aparecem aqui, uma após a outra ao longo da semana. É bom ficar de olho todos os dias. O desafio dura 30 dias!
 Tutorial_NPCDialog_20010_1_001	[Grm:Gen M="Bem-vindo" F="Bem-vinda" ] às <color=#ff7c00>partidas ranqueadas</color>!\nNas partidas ranqueadas, os resultados de cada batalha afetarão seu <color=#ff7c00>ranque de Treinador</color>. Mal posso esperar para ver como você se sairá!
 Tutorial_NPCDialog_20011_1_001	[Grm:Gen M="Bem-vindo" F="Bem-vinda" ] às <color=#ff7c00>batalhas rápidas</color>! Os locais de batalha, limite de tempo e regras são diferentes das batalhas padrão, assim, você pode desfrutar de uma variedade de estilos de batalha. Esse é o grande lance das batalhas rápidas! Além disso, os <color=#ff7c00>locais de batalha mudam diariamente</color>, não deixe de conferir as regras com antecedência!
-Tutorial_NPCDialog_20012_1_001	Aqui você pode verificar o seu nível de Treinador e os presentes comemorativos por ter alcançado cada nível.
+Tutorial_NPCDialog_20012_1_001	Aqui você pode verificar o seu nível de Treinador[Grm:Gen F="a" ] e os presentes comemorativos por ter alcançado cada nível.
 Tutorial_NPCDialog_20018_1_001	Vejo que você conseguiu uma <color=#ff7c00>Poção</color>. Você pode usar uma Poção durante a batalha para restaurar imediatamente parte dos PS do seu Pokémon. Experimente em uma batalha!
 Tutorial_NPCDialog_20014_1_001	Demos início a um novo evento para Treinadores que acabaram de chegar à Ilha de Aeos. Chamamos de <color=#ff7c00>Desafio dos Novatos</color>. Você não pode perder!
 Tutorial_NPCDialog_12006_4_001	Parece que seu Pokémon está progredindo e agora pode aprender um novo movimento. Vá em frente e escolha um <color=#ff7c00>movimento</color>!
@@ -82,5 +82,5 @@ Tutorial_NPCDialog_20033_1_001	Quando uma área do gol é destruída, <color=#ff
 NPCDialog_Text_20020-1_002	Você pode trocar suas <color=#ff7c00>gemas Aeos</color> por <color=#ff7c00>licenças Unite</color>! Visite o <color=#ff7c00>Comitê de Batalha Unite</color>!
 NPCDialog_Text_20001-1_002	Você pode trocar suas <color=#ff7c00>moedas Aeos</color> por <color=#ff7c00>licenças Unite</color>! Visite o <color=#ff7c00>Comitê de Batalha Unite</color>!
 Tutorial_NPCDialog_11001_3_001	A vitória vai para a equipe que marcar mais pontos nas áreas do gol do oponente antes que o tempo acabe.
-Tutorial_Dialog_Text_503_001	Hit [Name:PokemonName Idx="1" ] with <color=#d24b1c>Pyro Ball</color>
-Tutorial_Dialog_Text_501_001	Knock out [Name:PokemonName Idx="1" ] with <color=#d24b1c>Pyro Ball</color>
+Tutorial_Dialog_Text_503_001	Acerte [Name:PokemonName Idx="1" ] com a <color=#d24b1c>Bola Incendiária</color>
+Tutorial_Dialog_Text_501_001	Nocauteie [Name:PokemonName Idx="1" ] com a <color=#d24b1c>Bola Incendiária</color>

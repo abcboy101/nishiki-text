@@ -62,7 +62,7 @@ Pkm_SkillName_VoltTacklePlus_001	Volt Vuruşu+
 Pkm_SkillDes_2_Machop_001	Rakip Pokémon'lara elinin yanıyla keskin bir darbe indirir.
 Pkm_SkillName_Rest_001	Dinlen
 Pkm_SkillDes_7_Gossifleur_001	Kullanıcının ve yakındaki dost Pokémon'ların SP'lerini yeniler.
-Pkm_SkillName_DreamEaterPlus_001	Rüya Yiyicisi+
+Pkm_SkillName_DreamEaterPlus_001	Rüya Yiyen+
 Pkm_SkillName_Earthquake_001	Deprem
 Pkm_SkillName_HeavySlam_001	Ağır Vuruş
 Pokemon_USkillName_Common_4	Unite Hareketi
@@ -90,7 +90,7 @@ Pkm_SkillName_DoubleTeam_001	İkili Takım
 Pkm_SkillDes_7_Pikachu_001	Güçlü bir elektrik patlamasıyla saldırarak etki alanındaki rakip Pokémon'lara hasar verir ve onları eylemsiz bırakır.
 Pkm_SkillName_RapidSpin_001	Seri Dönüş
 Pkm_SkillDes_2_Squirtle_001	Bir su darbesiyle saldırarak rakip Pokémon'ları iter ve hareket hızlarını kısa bir süreliğine düşürür.
-Pkm_SkillName_DreamEater_001	Rüya Yiyicisi
+Pkm_SkillName_DreamEater_001	Rüya Yiyen
 Pkm_SkillName_RazorLeaf_001	Jilet Yaprak
 Pkm_SkillName_BoneRushPlus_001	Kemik Hücumu+
 Pkm_SkillName_FutureSight_001	Gelecek Görüşü
@@ -317,12 +317,12 @@ PkmTool_SkillName_Potion_001	İksir
 PkmTool_SkillName_FullHeal_001	Tam İyileştirme
 PkmTool_SkillName_EjectButton_001	Fırlatma Tuşu
 PkmTool_SkillName_XSpeed_001	X Hızı
-Pkm_SkillName_Flail_001	Salla
+Pkm_SkillName_Flail_001	Debelenme
 Pkm_SkillDes_1_Bulbasaur_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek fazladan hasar verir. Yükseltilmiş saldırı ayrıca rakip Pokémon'ları kullanıcının sarmaşıklarının içine doğru çeker.
 Pkm_SkillDes_1_Lucario_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek bir kemikle saldırı kombosu yapar. Etki alanındaki rakip Pokémon'lara hasar verir ve onları fırlatır.
 Pkm_SkillDes_3_Snorlax_001	Kullanıcının göbeği önde ileri atılarak çarptığında hasar vermesini ve temas ettiği ilk rakip Pokémon'u itmesini sağlar. Bu hareketten sonra kullanıcının sonraki temel saldırısı yükseltilmiş saldırıya dönüşür.
 Pkm_SkillDes_5_Snorlax_001	Kullanıcının ağır vücudunu yere çarpıp, etki alanındaki rakip Pokémon'lara hasar vererek onları fırlatmasını sağlar.
-Pkm_SkillDes_6_Snorlax_001	Kullanıcı sallanarak kısa bir süreliğine hareket hızı kazanır. Kullanıcının temel saldırı hasarını eksik SP'siyle doğru orantılı olarak artırır ve ayrıca temel saldırılar isabet ettiğinde rakip Pokémon'ların hareket hızlarını kısa bir süreliğine düşürür.
+Pkm_SkillDes_6_Snorlax_001	Kullanıcı debelenerek kısa bir süreliğine hareket hızı kazanır. Kullanıcının temel saldırı hasarını eksik SP'siyle doğru orantılı olarak artırır ve ayrıca temel saldırılar isabet ettiğinde kısa bir süreliğine rakip Pokémonların hareket hızlarını düşürür.
 Pkm_SkillDes_4_Snorlax_001	Kullanıcının olduğu yerde uykuya dalıp SP yenilemesini sağlar. Hareketin etki süresi boyunca kullanıcının takımında olmayan tüm Pokémon'ların hareketlerini engeller.
 Pkm_SkillDes_7_Snorlax_001	Kullanıcının kollarını ayırarak bir duvar oluşturmasını sağlar ve kullanıcıya bir kalkan verir. Rakip Pokémon'ların duvardan geçmesini engeller ve duvara temas eden rakipleri iter.
 Pkm_SkillDes_8_Snorlax_001	Kullanıcının gürültülü bir şekilde esneyerek rakip Pokémon'ları yatıştırıp uyuşuk bir hâle sokmasını ve bu hareketin isabet ettiği rakip Pokémon'ları uyutmasını sağlar.
@@ -340,7 +340,7 @@ Pkm_SkillDes_8_Cramorant_001	Güçlü bir rüzgâr oluşturarak rüzgâra kapıl
 Pkm_SkillDes_11_Cramorant_001	Geliştirme: Bir hava bıçağı rakip bir Pokémon'a her çarptığında kullanıcının SP'sini yeniler.
 Pkm_SkillDes_10_Cramorant_001	Kullanıcının arada mesafe oluşturmak için geri giderken birçok hava bıçağı fırlatmasını sağlar. Etki alanındaki rakip Pokémon'lara hasar verir ve isabet ettiğinde hareketin dolum süresini azaltır.
 Pkm_SkillDes_12_Cramorant_001	Kullanıcının bulunduğu konumda bir birikinti oluşturur. Kullanıcı devamlı olarak ağzıyla birikintiden Arrokuda yakalayarak en yakındaki rakip Pokémon'a tükürür. Kullanıcı bu hareket etkinken hareket edemez veya başka hareketler kullanamaz.
-Pkm_SkillName_FlailPlus_001	Salla+
+Pkm_SkillName_FlailPlus_001	Debelenme+
 Pkm_SkillName_YawnPlus_001	Esneme+
 Pkm_SkillName_Whirlpool_001	Girdap
 Pkm_SkillName_Dive_001	Dalış
@@ -395,11 +395,11 @@ Pkm_SkillName_EggBombPlus_001	Yumurta Bombası+
 Pkm_SkillName_EggBomb_001	Yumurta Bombası
 Pkm_SkillName_HelpingHand_001	Yardım Eli
 Pkm_SkillName_HelpingHandPlus_001	Yardım Eli+
-Pkm_SkillName_HealPulse_001	Şifa Nabzı
+Pkm_SkillName_HealPulse_001	Şifa Dalgası
 Pkm_SkillName_SoftBoiledPlus_001	Rafadan+
 Pkm_SkillName_SoftBoiled_001	Rafadan
-Pkm_SkillName_SafeguardPlus_001	Cankurtaran+
-Pkm_SkillName_Safeguard_001	Cankurtaran
+Pkm_SkillName_SafeguardPlus_001	Önlem+
+Pkm_SkillName_Safeguard_001	Önlem
 Pkm_SkillName1_Zeraora_001	Çeviklik
 Pkm_SkillName2_Zeraora_001	Volt Değişimi
 Pkm_SkillName2_Plus_Zeraora_001	Volt Değişimi+

@@ -30,7 +30,6 @@ Operation_System_Retry_001	ลองใหม่
 Common_Quit_Text_001	ปิด
 Exception_MessageOk	ตกลง
 Exception_MessageCancel	ไม่แสดงอีก
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	เลือก
 Login_BtnReplay_001	รีเพลย์
 Login_Global_Nologin_Text_001	อย่าล็อกอินตอนนี้
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	ไม่สามารถใช้ปุ่
 System_Return_Tips_6337_001	การแตะอีกครั้งจะทำให้ออกจากเกม
 Common_AnyToClose_001	แตะหน้าจอเพื่อปิด
 Settlement_Common_Button_Continue_001	ถัดไป
+System_Update_Failure_Tips_9169_001	ตรวจพบข้อผิดพลาดของข้อมูล \nกรุณาลองใหม่อีกครั้ง
+System_Update_Failure_Tips_9772_001	พบข้อมูลผิดปกติ\nโปรดสอบถามรายละเอียดจากฝ่ายสนับสนุนลูกค้า
+Exception_MessageTitle	重大错误

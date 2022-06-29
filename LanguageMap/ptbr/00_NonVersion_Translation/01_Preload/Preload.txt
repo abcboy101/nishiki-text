@@ -30,7 +30,6 @@ Operation_System_Retry_001	Tentar de novo
 Common_Quit_Text_001	Fechar
 Exception_MessageOk	OK
 Exception_MessageCancel	Não mostrar de novo.
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Selecionar
 Login_BtnReplay_001	Replay
 Login_Global_Nologin_Text_001	Não iniciar sessão agora
@@ -56,8 +55,11 @@ Login_ServerNoOpen_Tips_001	O servidor ainda não abriu. Aguarde a notificação
 Login_ServerNoOpen_Tips_002	ervidor está em manutenção. Aguarde até receber uma notificação sobre o fim da manutenção.
 Text_DmgNum_Split	,
 Text_Num_Split	,
-Common_AnyToContinue_NS_001	Press any button to continue
+Common_AnyToContinue_NS_001	Aperte qualquer botão para continuar
 System_Return_Tips_SPOnly_7056_001	O botão Voltar não pode ser usado nesta tela.
 System_Return_Tips_6337_001	Tocar novamente encerrará o jogo.
 Common_AnyToClose_001	Toque na tela para fechar.
 Settlement_Common_Button_Continue_001	Próximo
+System_Update_Failure_Tips_9169_001	Erro de dados detectado. Tente novamente.
+System_Update_Failure_Tips_9772_001	Anomalia de dados encontrada. Para obter ajuda, visite a página de suporte ao cliente.
+Exception_MessageTitle	重大错误

@@ -35,7 +35,7 @@ Friend_AddFriend_SelfFull_001	Votre liste d'amis est pleine.
 Login_WrongSN_Tips_001	Ce compte est déjà connecté sur un autre appareil.
 Shop_Item_Owned_Tips_001	Vous possédez déjà cet objet.
 Login_RegionNoOpen_Tips_001	Vous ne pouvez pas vous connecter au jeu depuis votre région actuelle.
-Login_BannedForGame_Tips_001	Ce compte a été suspendu pour violation de nos Conditions d'utilisation. Fin de la suspension[Grm:nbsp ]: {0}. Pour plus d'informations, veuillez vous adresser au service client.
+Login_BannedForGame_Tips_001	Ce compte a été suspendu pour violation de nos Conditions d'utilisation. Fin de la suspension[Grm:nbsp ]: {0}. Pour obtenir de l'aide, veuillez consulter la page du service client.
 Friend_AddFriend_ToSelf_001	Vous ne pouvez pas vous envoyer une demande d'ami à vous-même.
 PkmBox_NoLicence_Text_001	Vous ne possédez pas le permis Unité pour ce Pokémon.
 Shop_Max_Buy_001	Vous ne pouvez pas obtenir davantage d'exemplaires de cet objet.
@@ -53,7 +53,7 @@ Prize_Not_Acquired_001	Aucune récompense à récupérer
 Mail_Text-Mail_TextContent_2301_001	Vous avez déjà supprimé ce message.
 Error_Code_Text_1008_001	Ce salon est plein.
 Item_Not_Sell_001	Vous ne pouvez pas vendre cet objet.
-Login_BannedForAgreement_Tips_001	Ce compte a été suspendu (fin de la suspension[Grm:nbsp ]: {0}). Pour plus d'informations, veuillez vous adresser au service client.
+Login_BannedForAgreement_Tips_001	Ce compte a été suspendu (fin de la suspension[Grm:nbsp ]: {0}). Pour obtenir de l'aide, veuillez consulter la page du service client.
 Friend_InviteToRoom_NotFriend_001	Cette personne n'est pas dans votre liste d'amis.
 Friend_InviteToRoom_Offline_001	Cette personne est hors ligne.
 MatchRoom_ErrTips_NewRoomFail_001	Échec de la création du salon. Veuillez réessayer plus tard.
@@ -106,7 +106,7 @@ OutSideBag_NoRoom_Tips_001	Votre inventaire est plein.
 NetworkError_Tips_Friend_NotReady_001	Chargement en cours. Veuillez réessayer plus tard.
 Login_WrongPassword_Tips_001	Mot de passe incorrect.
 Error_Code_3002_001	Une erreur est survenue lors de la recherche de votre classement. Veuillez réessayer plus tard.
-Login_BannedForSafety_Tips_001	Ce compte a été suspendu jusqu'au {0} pour cause d'actions nuisibles à la sécurité du jeu. Pour plus d'informations, veuillez vous adresser au service client.
+Login_BannedForSafety_Tips_001	Ce compte a été suspendu pour non-respect de nos Conditions d'utilisation. Fin de la suspension[Grm:nbsp ]: {0}. Pour obtenir de l'aide, veuillez consulter la page du service client.
 Friend_InviteToRoom_13011_001	Vous ne pouvez pas demander à participer pour le moment.
 Friend_InviteToRoom_UnableAddedRoom_001	Vous ne pouvez pas ajouter d'autres personnes pour le moment.
 Shop_Item_SelectFirst_001	Une erreur est survenue. Veuillez choisir à nouveau un objet.

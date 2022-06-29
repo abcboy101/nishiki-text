@@ -8,18 +8,18 @@ Pkm_SkillName_9364_001	Mulinello[Grm:nbsp ]+
 Pkm_SkillName_9365_001	Idrondata
 Pkm_SkillName_9366_001	Idrondata[Grm:nbsp ]+
 Pkm_SkillDesc_9367_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni agli avversari che si trovano nell'area di effetto a forma di cono davanti al Pokémon.
-Pkm_SkillDesc_9368_001	Il Pokémon si lancia in avanti, infliggendo danni agli avversari colpiti e rendendoli incapaci di agire per un po'.
-Pkm_SkillDesc_9369_001	Utilizzando questa mossa, il Pokémon aumenta la sua velocità di movimento per un po' e con il suo attacco base successivo si lancia sugli avversari nell'area d'effetto e li colpisce ripetutamente, infliggendogli danni e rendendoli incapaci di agire per un po'.
+Pkm_SkillDesc_9368_001	Il Pokémon si lancia nella direzione indicata, infliggendo danni agli avversari colpiti e rendendoli incapaci di agire per un po'.
+Pkm_SkillDesc_9369_001	Utilizzando questa mossa, il Pokémon aumenta la sua velocità di movimento per un po' e con il suo attacco base successivo si lancia su uno degli avversari nell'area d'effetto e lo colpisce ripetutamente, infliggendogli danni e rendendolo incapace di agire per un po'.
 Pkm_SkillDesc_9370_001	Potenziata: quando la mossa è in uso, la velocità di movimento aumenta ulteriormente, e il tempo di ricarica si riduce.
 Pkm_SkillDesc_9371_001	Il Pokémon lancia un getto d'acqua davanti a sé. Se va a segno, riduce per un po' la velocità di movimento dell'avversario e infligge danni a tutti gli avversari che si trovano nella zona d'effetto intorno all'avversario colpito. Dopodiché, il getto d'acqua si dirige automaticamente verso il prossimo bersaglio, per un massimo di tre bersagli consecutivi, incluso il primo avversario colpito. Ad ogni colpo, l'effetto prodotto è lo stesso del primo. Mentre il getto d'acqua avanza, il Pokémon può effettuare un breve spostamento verso la direzione indicata.
 Pkm_SkillDesc_9372_001	Potenziata: il massimo di volte che il getto d'acqua può colpire aumenta di due.
 Pkm_SkillDesc_9373_001	Il Pokémon attacca lanciando un getto di bolle a forma di cono. Infligge danni agli avversari nell'area d'effetto e ne riduce la velocità di movimento per un po'. Il Pokémon può muoversi mentre usa la mossa.
-Pkm_SkillDesc_9374_001	Per il po' il Pokémon può muoversi assieme a quattro mulinelli. Se questi colpiscono gli avversari, gli infliggono danni e fanno recuperare PS al Pokémon che ha usato la mossa. La quantità di PS recuperata aumenta se a essere colpiti sono i Pokémon della squadra avversaria.
+Pkm_SkillDesc_9374_001	Per un po' il Pokémon può muoversi assieme a quattro mulinelli. Se questi colpiscono gli avversari, gli infliggono danni e fanno recuperare PS al Pokémon che ha usato la mossa. La quantità di PS recuperata aumenta se a essere colpiti sono i Pokémon della squadra avversaria.
 Pkm_SkillDesc_9375_001	Potenziata: il tempo di ricarica della mossa si riduce e la quantità di PS recuperati aumenta.
 Pkm_SkillDesc_9376_001	Dopo l'uso di questa mossa, la velocità e la portata dei tre attacchi base successivi del Pokémon aumentano. Se questi attacchi base colpiscono a distanza, infliggono più danni, permettono al Pokémon di recuperare PS e possono ignorare la Difesa e lo scudo degli avversari colpiti.
 Pkm_SkillDesc_9377_001	Potenziata: dopo l'attivazione della mossa, se il Pokémon colpisce gli avversari a distanza con i tre attacchi base successivi, il tempo di ricarica di tutte le sue mosse si riduce.
-Pkm_SkillDesc_9378_001	Il Pokémon si batte la pancia tre volte e si protegge con uno scudo. Ad ogni colpo, perde PS, ma in cambio aumenta il suo Attacco. Mentre si batte la pancia, può continuare a muoversi. Subito dopo, mira a un avversario e si lancia verso di lui, infliggendo danni a tutti gli avversari che incontra lungo il tragitto e lanciandoli in aria.
-Pkm_Skill_Desc_9543_001	Il Pokémon manda sempre a segno un brutto colpo se infligge danni a un solo avversario; se invece colpisce due o più avversari non realizzerà un brutto colpo.
+Pkm_SkillDesc_9378_001	Il Pokémon mira a un avversario e si batte la pancia tre volte, proteggendosi con uno scudo. Ad ogni colpo, perde PS, ma in cambio aumenta il suo Attacco. Mentre si batte la pancia, può continuare a muoversi. Subito dopo, si lancia verso il Pokémon che ha preso di mira, infliggendo danni a tutti gli avversari che incontra lungo il tragitto e lanciandoli in aria.
+Pkm_Skill_Desc_9543_001	Il Pokémon manda sempre a segno un brutto colpo se infligge danni a un solo avversario; se invece colpisce due o più avversari nello stesso momento non realizzerà un brutto colpo.
 System_Emoji_Tips_9562_001	Visibile dopo l'aggiornamento del gioco.
 System_Guild_Event_Tips_9590_001	Per partecipare all'evento di questa Cerchia Unite devi prima aggiornare il gioco scaricando l'ultima versione.
 OpsEvents_CDK_Tips_7404_002	<color=#ff7c00>Il codice regalo è stato scambiato</color>. Consulta i messaggi per ritirare il regalo. Il regalo verrà inviato entro 48 ore.
@@ -34,3 +34,4 @@ Pkm_Skill_Desc_7436_004	Il Pokémon fa comparire per un po' un grande scudo che 
 System_Achievement_Task_Desc_9439_002	Manda a segno Barattoscudo o Barattoscudo[Grm:nbsp ]+ su un alleato o un Pokémon della squadra avversaria e mantieni il legame stabilito per almeno {0} second[Grm:Qty S="o" P="i" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
 System_Settings_Privacy_Option_9770_001	Impostazioni privacy
 System_Achievements_Desc_8077_002	Raccogli una Baccacedro o una Baccasalak e usufruisci dei suoi effetti (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
+System_Share_Copywrite_9878_001	©2021 Pokémon. ©1995-2021 Nintendo/Creatures Inc./GAME FREAK inc. ©2021 Tencent

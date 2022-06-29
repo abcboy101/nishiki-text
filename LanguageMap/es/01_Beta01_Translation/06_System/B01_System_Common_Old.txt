@@ -310,7 +310,6 @@ FriendSys_ComeFrom	Origen:
 TrainingGM_CloseAI	Ataques
 FriendSys_FromRoom	Mismo equipo recientemente
 Energy_Probability	Tasa de aparición
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Al final de la temporada se entregan las recompensas del rango más alto que consigas.
 PokemoBox_GainTime_001	Obtención
 Operation_System_PrizeDetail_001	Detalles
 Quality_Highest	Máximos
@@ -823,7 +822,7 @@ PokemonBox_Exchange	Cambiar
 PokemonBox_ObtainWay_Other	No está a la venta.
 PokemonBox_Obtain_None	No está a la venta actualmente.
 Ranking_PlayerInfo	Ver perfil
-Remain_TiYanTime	Validez
+Remain_TiYanTime	Validez: 
 ReportPage_SucessTxt1	Gracias por tu denuncia. <color=#ff7c00>{0}</color> recibirá la siguiente penalización:
 ReportPage_SucessTxt2	-{0}[Grm:nbsp ]PD
 Pokemon_Fashion_Name_001	Holoatuendos

@@ -22,7 +22,7 @@ OpsEvent_Task_5221_001	रैंक मैचों में MVP{0}बार �
 OpsEvent_Daily_InteractionTask_Title_001	सोशल डेली मिशन
 PkmAvatar_Prefix_5487_001	स्पेस स्टाइल
 PkmAvatar_Prefix_5490_001	बेडटाइम स्टाइल
-PkmAvatar_Prefix_5491_001	सैक्रेड स्टाइल
+PkmAvatar_Prefix_5491_001	सेक्रेड स्टाइल
 PkmAvatar_Prefix_5492_001	फ़ायरफ़ाइटर स्टाइल
 PkmAvatar_Prefix_5493_001	सूट स्टाइल
 OpsEvents_Desc_5497_001	Pumpkins are everywhere as Halloween comes to Pokémon[Grm:nbsp ]UNITE! Check out the special rewards as well!
@@ -38,6 +38,6 @@ OpsEvent_TaskName_5577_001	Fourteen days since release!
 OpsEvent_TaskName_5578_001	Thirty days since release!
 OpsEvent_TaskDesc_5579_001	Put a pumpkin on a Pokémon’s head {0} [Grm:Qty S="time" P="times" ]
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0} ×{1}: {2}%
-OpsEvent_Task_5033_001	से {0} बैटल जीतें [Name:PokemonName Idx="1" ]
+OpsEvent_Task_5033_001	[Name:PokemonName Idx="1" ] से {0} बैटल जीतें
 OpsEvents_Exchange_Amount_Desc_001	संभावित एक्सचेंज
-OpsEvent_Task_5030_Common_001	निम्नलिखित रोल से{0} बैटल जीतें: [Name:PokemonName Idx="1" ]
+OpsEvent_Task_5030_Common_001	निम्नलिखित रोल:  [Name:PokemonName Idx="1" ] से{0} बैटल जीतें

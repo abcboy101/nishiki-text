@@ -1,3 +1,6 @@
+System_Email_ItemExpired_Subject_001	Süresi Geçen Eşyalar
+System_Email_ItemExpired_Content_001	Şu eşyaların süresi doldu: <color=#fb7831>{0} ×{1}</color>\nBu eşyalar <color=#fb7831>{2} Aeos parasına</color> dönüştürüldü. Aeos paraları bu mesajdan alınabilir.
+System_ItemExpired_Popup_001	Eşyanın süresi doldu.
 OpsEvents_TaskDesc_6746_001	Arkadaş listenize {0} oyuncu daha ekleyin
 OpsEvents_TaskDesc_6747_001	{0} Unite fotoğrafı inceleyin
 OpsEvents_TaskDesc_6748_001	Bir maçta bir Unite Hareketini {0} kere kullanın
@@ -7,8 +10,6 @@ Chat_Voice_Settlement_Tips_6742_001	Bu ayar yalnızca bu maç için geçerli ola
 OpsEvents_NewVersionForecast_6964_001	{0}. Gün
 Pkm_AvatarName_7057_Common_001	Kutsal Tarz: [Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7058_Common_001	Hip-Hop Tarzı: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7059_001	Aşçı Tarzı: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7060_001	Uzay Tarzı: [Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7061_Common_001	Pijama Tarzı: [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Btn_7065_001	Yürüyüşe çık
 OpsEvents_Task_Tips_7066_001	Etkinliği tamamladığınız için tebrik ederiz! Cramorant sizinle sonuna kadar yürüyebildiği için mutlu görünüyor!

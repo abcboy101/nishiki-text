@@ -32,7 +32,6 @@ Pkm_SkillDesc_Greedent_5789_001	Der Anwender fügt gegnerischen Pokémon innerha
 Pkm_SkillDesc_Greedent_5803_001	Dem Anwender wird für kurze Zeit ein Schild gewährt und er lässt Beeren vor sich fallen.
 Pkm_SkillDesc_Greedent_5792_001	Der Anwender lässt mehrere Beeren fallen, die verzehrt werden können, um KP wiederherzustellen. Falls bei der KP-Wiederherstellung sein maximaler KP-Wert überschritten wird, wird ihm ein Schild in Höhe dieses Überschusses gewährt. Erblickt der Anwender während der Wirkungsdauer dieser Attacke eine Beere, erhöht sich sein Bewegungstempo für kurze Zeit.
 Pkm_SkillDesc_Greedent_5793_001	Verbesserung: Die Anzahl der Beeren, die der Anwender aus dem Schweif fallen lässt, wird erhöht.
-Pkm_SkillDesc_Greedent_5794_001	Der Anwender stürmt beherzt los, wodurch er getroffenen gegnerischen Pokémon Schaden zufügt und diese hochgeschleudert werden. Außerdem lässt er beim Rennen Beeren aus dem Fell fallen. Verzehrt er diese, erhöht sich für kurze Zeit sein Bewegungstempo. Je mehr Beeren er verzehrt, desto mehr erhöht sich sein Bewegungstempo. Zusätzlich kann der Anwender während der Wirkungsdauer dieser Attacke Tackle, Rülpser sowie Kugelsaat einsetzen. Beim Einsatz der Attacke fallen die Aufladezeiten von Tackle und Rülpser weg.
 Pkm_SkillDesc_Greedent_5795_001	Verbesserung: Der durch diese Attacke verursachte Schaden sowie die Häufigkeit, mit der Beeren herunterfallen, werden erhöht.
 Pkm_SkillDesc_Greedent_5808_001	Der Anwender verzehrt Beeren und stellt so KP wieder her. Anschließend stürzt er sich auf die ausgewählte Stelle, fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu und diese werden hochgeschleudert. Als Nächstes verspeist der Anwender eine spezielle Beere, wodurch er für kurze Zeit unbegrenzt viele Beeren in seinem Schweif horten kann und die Aufladezeit sämtlicher Attacken entfällt.
 OpsEvent_ItemDesc_5826_001	Während dieses Events kannst du Kürbisse sammeln und sie gegen allerlei Items eintauschen.
@@ -90,8 +89,8 @@ AvatarSuit_Name_6477_001	Expeditions-Socken
 OpsEvents_Trainner_Item_Desc_6630_001	Du kannst dein Unite-Foto aktualisieren.
 OpsEvents_Trainner_Item_Desc_6637_001	Du kannst dein Unite-Foto aktualisieren.
 OpsEvents_Trainner_Item_Desc_6638_001	Du kannst dein Unite-Foto aktualisieren.
-System_Friends_Team_Invite_001	Die Team-Anfrage wurde versendet.
-System_Friends_Team_Apply_001	Die Team-Anfrage wurde versendet.
+System_Friends_Team_Invite_001	Die Team-Anfrage wurde versandt.
+System_Friends_Team_Apply_001	Die Team-Anfrage wurde versandt.
 BattlePass_Season_Name_6113_001	Strahlender Sonnenschein
 OpsEvents_SkillName_6659_001	Kürbisschubser
 OpsEvents_SkillDesc_6659_001	Der Anwender stößt einen Kürbis kräftig weg. Trifft dieser Kürbis ein gegnerisches Pokémon, wird dieses hochgeschleudert, und trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung.

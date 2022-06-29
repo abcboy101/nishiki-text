@@ -30,7 +30,6 @@ Operation_System_Retry_001	Coba lagi
 Common_Quit_Text_001	Tutup
 Exception_MessageOk	OKE
 Exception_MessageCancel	Jangan tampilkan lagi.
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Pilih
 Login_BtnReplay_001	Putar ulang
 Login_Global_Nologin_Text_001	Jangan Login Sekarang
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	Tombol Kembali tidak dapat digunakan pada lay
 System_Return_Tips_6337_001	Ketuk sekali lagi untuk keluar dari game.
 Common_AnyToClose_001	Ketuk layar untuk menutup.
 Settlement_Common_Button_Continue_001	Selanjutnya
+System_Update_Failure_Tips_9169_001	Kesalahan data terdeteksi.\nMohon coba sekali lagi.
+System_Update_Failure_Tips_9772_001	Ditemukan adanya penyimpangan data.\nSilakan hubungi dukungan pelanggan untuk detailnya.
+Exception_MessageTitle	重大错误

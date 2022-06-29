@@ -10,7 +10,7 @@ TrainerAvatar_ExchangeItem_Desc_002	Troque por certos itens fashion de Treinador
 OutSideItem_Detail_1002000045_##	Probabilidade de aparecimento:\nCupom Aeos ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ]%\nCupom fashion ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ]%\nCupom fashion ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ]%
 Item_DoubleCoin_Desc_001	Multiplica por {1} o número de moedas Aeos recebidas após as batalhas durante {0} [Grm:Qty S="dia" P="dias" ].\n\nObs: se você já tiver ganhado o máximo semanal de moedas Aeos, este item não terá efeito.
 Name_Change_CoolTime_001	Use para alterar o seu nome de Treinador[Grm:Gen F="a" ]. Você só pode alterá-lo uma vez a cada três dias.
-Energy_Accelerated_Desc_001	Uma cápsula com {0} energia[Grm:Qty P="s" ] Aeos. Fornece energia adicional após a batalha equivalente a {1} vez[Grm:Qty P="es" ] a quantidade normal.
+Energy_Accelerated_Desc_001	Uma cápsula com {0} energia[Grm:Qty P="s" ] Aeos. Fornece energia adicional após a batalha equivalente a {1} vez[Grm:Qty P="es" Idx="1" ] a quantidade normal.
 Energe_Item_Supply_001	Fornece {0} energias extras para a cápsula de energia principal.
 OutSideItemDetail-1002001001_001	Use para melhorar itens de segurar.
 OutSideItem_Details_1002001002_001	Aumenta o dano do ataque básico.
@@ -42,13 +42,12 @@ HeldItem_ItemName_RockyHelmet_001	Capacete de Pedra
 PkmTool_SkillDes_1_XSpeed_001	Por um curto período, aumenta a velocidade de movimento do seu Pokémon e evita que sua velocidade de movimento seja reduzida.
 PkmAvatar_1006028202_001	[Name:PokemonName Idx="1" ]: Estilo Elegante
 PkmAvatar_1006014302_Common_001	[Name:PokemonName Idx="1" ]: Estilo Praia 
-PkmAvatar_1002004001_Common_001	[Name:PokemonName Idx="1" ]: Estilo Sagrado
 Trainer_Avatar_TicketName_001	Cupons fashion
 Pkm_Avatar_TicketName_001	Cupons de Holowear
 OutSideItemDetail_1002001007_001	O Pokémon causa mais dano aos Pokémon oponentes por um curto período depois de usar o Movimento Unite.
 PkmTool_SkillDes_1_Tail_001	Incapacita Pokémon selvagens por um curto período e também aumenta o dano causado a eles.
 OutSideItem_Detail_1002000132_001	Durante {0} [Grm:Qty S="dia" P="dias" ], dobra a quantidade de Pontos de Batalha recebidos após concluir batalhas.
-OutSideItem_Source_1002001002_##	Obtainable from Aeos Emporium
+OutSideItem_Source_1002001002_##	Pode ser obtido(a) no Empório Aeos
 Common_Level_Grade_1	Grau
 Energy_Open_One_001	Trocar
 Energy_Open_Five_001	Trocar {0} [Grm:Qty S="vez" P="vezes" ]

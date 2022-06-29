@@ -30,7 +30,6 @@ Operation_System_Retry_001	Повторить
 Common_Quit_Text_001	Закрыть
 Exception_MessageOk	ОК
 Exception_MessageCancel	Больше не показывать.
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Выбрать
 Login_BtnReplay_001	Повторить
 Login_Global_Nologin_Text_001	Не входить сейчас
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	Кнопка «Назад» на этом э�
 System_Return_Tips_6337_001	Коснитесь ещё раз, чтобы выйти из игры.
 Common_AnyToClose_001	Коснитесь экрана, чтобы закрыть.
 Settlement_Common_Button_Continue_001	Далее
+System_Update_Failure_Tips_9169_001	Обнаружена ошибка данных. Повторите попытку.
+System_Update_Failure_Tips_9772_001	Обнаружена аномалия в данных. Обратитесь за помощью в службу поддержки.
+Exception_MessageTitle	重大错误

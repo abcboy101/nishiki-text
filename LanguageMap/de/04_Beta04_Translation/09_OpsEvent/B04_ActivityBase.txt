@@ -1,3 +1,6 @@
+System_Email_ItemExpired_Subject_001	Abgelaufene Items
+System_Email_ItemExpired_Content_001	Die Nutzungszeit von <color=#fb7831>{0} ×{1}</color> ist abgelaufen und [Grm:Qty S="das Item wurde" P="die Items wurden" Idx="1" ] in <color=#fb7831>{2} [Grm:Qty S="Aeos-Münze" P="Aeos-Münzen" Idx="2" ]</color> umgewandelt. Sie [Grm:Qty S="wurde" P="wurden" Idx="2" ] dieser Nachricht beigefügt.
+System_ItemExpired_Popup_001	Die Nutzungszeit dieses Items ist abgelaufen.
 OpsEvents_TaskDesc_6746_001	Füge {0} [Grm:Qty S="neuen Freund" P="neue Freunde" ] zu deiner Freundesliste hinzu.
 OpsEvents_TaskDesc_6747_001	Sieh dir {0} [Grm:Qty S="Unite-Foto" P="Unite-Fotos" ] an.
 OpsEvents_TaskDesc_6748_001	Setze in einem Kampf {0}-mal eine Unite-Attacke ein.
@@ -7,8 +10,6 @@ Chat_Voice_Settlement_Tips_6742_001	Diese Einstellung gilt nur für diesen Kampf
 OpsEvents_NewVersionForecast_6964_001	Tag {0}
 Pkm_AvatarName_7057_Common_001	Erhabenheit ([Name:PokemonName Idx="1" ])
 Pkm_AvatarName_7058_Common_001	Hip-Hop ([Name:PokemonName Idx="1" ])
-Pkm_AvatarName_7059_001	Küche ([Name:PokemonName Idx="1" ])
-Pkm_AvatarName_7060_001	Weltraum ([Name:PokemonName Idx="1" ])
 Pkm_AvatarName_7061_Common_001	Pyjama ([Name:PokemonName Idx="1" ])
 OpsEvents_Task_Btn_7065_001	Spazieren gehen
 OpsEvents_Task_Tips_7066_001	Glückwunsch, du hast das Event abgeschlossen!\nUrgl scheint sehr glücklich darüber zu sein, dich bis zum Ende des Spaziergangs begleitet zu haben.

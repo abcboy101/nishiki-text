@@ -310,7 +310,6 @@ FriendSys_ComeFrom	Origine[Grm:nbsp ]:
 TrainingGM_CloseAI	Attaques désactivées
 FriendSys_FromRoom	Équipiers récents
 Energy_Probability	Chances d'obtention
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Vous recevrez des récompenses à la fin de la saison en fonction de votre rang le plus élevé durant celle-ci.
 PokemoBox_GainTime_001	Ordre d'obtention
 Operation_System_PrizeDetail_001	Détails des récompenses
 Quality_Highest	Maximum
@@ -481,7 +480,7 @@ BattlePass_BuyLevel_Success	Votre Pass de combat est désormais de niveau {0}[Gr
 BattlePass_BuyPassElitePassTitle	Pass premium plus
 BattlePass_BuyPassNormalPassTitle	Pass premium
 BattlePass_BuyPassSuccess	Échange effectué[Grm:nbsp ]!
-BattlePass_ChallengeTaskCnt	Missions de saison terminées
+BattlePass_ChallengeTaskCnt	Missions saisonnières terminées
 Operation_Activity_Daily_001	Missions quotidiennes
 BattlePass_DailyTaskCnt	Missions quotidiennes terminées
 BattlePass_Expired_Tips_001	Expirée

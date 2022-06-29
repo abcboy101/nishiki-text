@@ -16,14 +16,12 @@ Pkm_SkillName_8173_001	Ejderha Kuyruğu+
 Pkm_SkillDesc_8175_001	Pokémon'u bir kereliğine fırlatılmaktan veya itilmekten korur.\nYetenek etkinleştikten sonra dolum süresi başlar.
 Pkm_SkillDesc_8176_001	Ağır Metal Etkisi: Yeteneğin etkisi dolum süresindeyken tetiklenmez.
 Pkm_SkillDesc_8177_001	Kullanıcının ağzıyla şiddetli bir ışık patlaması yaratarak isabet ettirdiği rakip Pokémon'lara hasar vermesini sağlar.\nÜç saldırıda bir yükseltilmiş saldırıya dönüşerek isabet ettiği tüm rakip Pokémon'lara büyük miktarda hasar veren uzun bir ışık huzmesi gönderir.
-Pkm_SkillDesc_8178_001	Kullanıcının aldığı hasarı kısa bir süreliğine azaltır.\nSonrasında kullancının temel saldırıları isabet ettiğinde rakip Pokémon'lara fazladan hasar verir (toplam 3 kereye kadar).
 Pkm_SkillDesc_8179_001	Kullanıcının zemini belirlenen yönde parçalayarak etki alanındaki rakip Pokémon'lara hasar vermesini ve hareket hızlarını kısa bir süreliğine düşürmesini sağlar.\nSonra kısa bir süre boyunca, kullanıcı temel veya yükseltilmiş saldırı yaptığında tüm ışık enerjisini toplayıp tek seferde bir ışık topu olarak serbest bırakır. Bu top saldırıları yüksek menzillidir ve ışığın isabet ettiği tüm rakip Pokémon'lara hasar verirler. Yükseltilmiş top saldırıları temel top saldırılarından daha fazla hasar verir ve ayrıca isabet ettikleri rakip Pokémon'ların hareket hızını kısa bir süreliğine düşürür.
 Pkm_SkillDesc_8180_001	Geliştirme: Parçalanmış zeminin etki alanındaki rakip Pokémon'lar kısa bir süreliğine eylemsiz kalır.
 Pkm_SkillDesc_8181_001	Güç toplayıp etki alanındaki rakip Pokémon'lara hasar verir.\nGüç biriktirilirken kullanıcının hareket hızı düşer ancak hareketin etki alanı ve verdiği hasar güç biriktikçe büyür.\nKullanıcı bu hareketi öğrendikten sonra hasar verilen tüm rakip Pokémon'lara bir hasar işareti konur. Ejderha Darbesi işaretli bir rakip Pokémon'a isabet ettiğinde bu rakibe her hasar işareti için fazladan hasar verir ve tüm hasar işaretlerini kaldırır. Ek olarak bu hareketle rakip bir Pokémon nakavt edilirse hareketin dolum süresi kısalır ve kullanıcının sonraki üç temel saldırısı isabet ettiğinde fazladan hasar verip hareketin dolum süresini daha da kısaltır.
 Pkm_SkillDesc_8182_001	Geliştirme: Ayrıca bu hareketle rakip takımdan bir Pokémon nakavt edilirse kullanıcı SP yeniler.
 Pkm_SkillDesc_8183_001	Kullanıcının keskin pençelerle saldırarak isabet ettirdiği rakip Pokémon'lara hasar vermesini ve kısa bir süreliğine hareket hızlarını düşürmesini sağlar.\nBu hareket kullanıldıktan sonra kullanıcının sıradaki saldırısı yükseltilmiş saldırıya dönüşür.
 Pkm_SkillDesc_8184_001	Kullanıcının rakip Pokémon'ları itip kısa bir mesafe geri gitmesini sağlar. Daha sonra kullanıcının sıradaki temel saldırısı yükseltilmiş saldırıya dönüşür. Bu hareketin en fazla iki kullanımı yedekte tutulabilir.
-Pkm_SkillDesc_8185_001	Geliştirme: Hareket isabet ettiğinde rakip Pokémon'lara fazladan hasar verir.
 Pkm_SkillDesc_8186_001	Kullanıcının belirlenen bölgeye taş fırlatarak havada süzülen taşlardan bir alan oluşturmasını sağlar. Bu alan, etki alanındaki rakip Pokémon'lara süreli hasar verir ve hareket hızlarını kısa bir süreliğine düşürür. Fırlatılan taş, belirlenen bölgeye ulaşmadan rakip bir Pokémon'a isabet ederse etki alanının merkezi taşın o Pokémon'a isabet ettiği yer olur.\nRakip bir Pokémon bu hareketten belirli bir sayıda tekrar hasar alırsa kısa bir süreliğine hareketsiz kalır.\nBu hareket kullanıldıktan sonra kullanıcının sonraki temel saldırısı yükseltilmiş saldırıya dönüşür.\nBu hareketin en fazla iki kullanımı yedekte tutulabilir.
 Pkm_SkillDesc_8187_001	Geliştirme: Hareketin maksimum yedek sayısını artırır.
 Pkm_SkillDesc_8188_001	Kullanıcının dönerek çevresine süpüren bir çember şeklinde bir ışık huzmesi ateşlemesini sağlar. Bu huzme rakip bir Pokémon'a isabet ederse ona hasar verir, kullanıcıya kalkan sağlar ve kısa bir süreliğine kullanıcının saldırısını artırır. Işık huzmesinden isabet alan rakip Pokémon sayısı arttıkça kalkan etkisi de saldırı artışı da güçlenir.\nIşık huzmesi ateşlendiği anda etki alanında bulunan tüm rakip Pokémon'lara hasar verilir.\nIşık huzmesinin yere değdiği noktada yanan bir halka kalır. Bu yanan halkaya dokunan rakip Pokémon'lar hasar alır ve bu Pokémon'ların hareket hızları kısa bir süreliğine azalır.
@@ -47,7 +45,7 @@ System_Achievement_Task_Desc_9407_001	Tek bir maçta Yanıcı ile rakip Pokémon
 System_Achievement_Title_9408_001	Yanıcı - Acemi
 System_Achievement_Title_9409_001	Yanıcı - Uzman
 System_Achievement_Title_9410_001	Yanıcı - Usta
-System_Achievement_Task_Desc_9411_001	Tek bir maçta rakip Pokémon'lara Takip ya da Takip+ ile arkadan saldırarak hareketin dolum süresini {0} ya da daha fazla kez düşürün (toplam {1} maç)
+System_Achievement_Task_Desc_9411_001	Tek bir maçta hareketi kullandıktan sonra rakip Pokémon'lara Takip ya da Takip+ ile arkadan saldırarak hareketin dolum süresini {0} ya da daha fazla kez düşürün (toplam {1} maç)
 System_Achievement_Title_9412_001	Takip - Acemi
 System_Achievement_Title_9413_001	Takip - Uzman
 System_Achievement_Title_9414_001	Takip - Usta
@@ -67,10 +65,10 @@ System_Achievement_Task_Desc_9427_001	Ruh Kelepçesi ya da Ruh Kelepçesi+'yı t
 System_Achievement_Title_9428_001	Ruh Kelepçesi - Acemi
 System_Achievement_Title_9429_001	Ruh Kelepçesi - Uzman
 System_Achievement_Title_9430_001	Ruh Kelepçesi - Usta
-System_Achievement_Task_Desc_9431_001	Tek bir maçta Kudurma ya da Kudurma+ etkisi altındayken {0} ya da daha fazla kez rakip Pokémon nakavt edin (toplam {1} maç)
-System_Achievement_Title_9432_001	Kudurma - Acemi
-System_Achievement_Title_9433_001	Kudurma - Uzman
-System_Achievement_Title_9434_001	Kudurma - Usta
+System_Achievement_Task_Desc_9431_001	Tek bir maçta Öfke Krizi ya da Öfke Krizi+ etkisi altındayken {0} ya da daha fazla kez rakip Pokémon nakavt edin (toplam {1} maç)
+System_Achievement_Title_9432_001	Öfke Krizi - Acemi
+System_Achievement_Title_9433_001	Öfke Krizi - Uzman
+System_Achievement_Title_9434_001	Öfke Krizi - Usta
 System_Achievement_Task_Desc_9435_001	Tek bir maçta rakip Pokémon'lara {0} veya daha fazla kez Giga Emiş ya da Giga Emiş+ isabet ettirin (toplam {1} maç)
 System_Achievement_Title_9436_001	Giga Emiş - Acemi
 System_Achievement_Title_9437_001	Giga Emiş - Uzman

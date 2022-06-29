@@ -149,7 +149,7 @@ BattlePass_Title_001	บัตรผ่านแบตเทิล
 NS_SaveAndQuit	บันทึกและออกจากการตั้งค่า
 MATCHROOM_ROOM_KICKED_OUT	คุณถูกเตะออกจากล็อบบี้
 NS_SkillEnterEditMode	เปลี่ยนเซ็ตท่า
-FriendSys_LastOnlineDayAgo	ออนไลน์เมื่อ {0} วันที่ผ่านมา
+FriendSys_LastOnlineDayAgo	ออนไลน์เมื่อ {0} วันขึ้นไปที่ผ่านมา
 TalentGrowth_ReplaceLearning_BtnText1_1	เลเวล <size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	ฉันจะไปยังพื้นที่กลาง!
 Lobby_BattleExitAbnormallyTitle_Normal	การแข่งขันไม่ได้จบอย่างถูกต้อง
@@ -310,7 +310,6 @@ FriendSys_ComeFrom	จาก:
 TrainingGM_CloseAI	เปิด/ปิดการโจมตี
 FriendSys_FromRoom	เพื่อนร่วมทีมล่าสุด
 Energy_Probability	อัตราการดรอป
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	มอบรางวัลให้คุณหลังจากสิ้นสุดฤดูกาล\nตามระดับสูงสุดของคุณในระหว่างฤดูกาลนั้น
 PokemoBox_GainTime_001	ตามลำดับการได้รับ
 Operation_System_PrizeDetail_001	รายละเอียดรางวัล
 Quality_Highest	สูงสุด
@@ -433,7 +432,7 @@ RoleCreate_NameLabel	เทรนเนอร์:
 FriendSys_SendFinish	ส่งเรียบร้อย
 RankInfoWgt_ScoreReason2	โบนัสชนะต่อเนื่อง ({0} ครั้งขึ้นไป): +{1}
 BattleSettings_Control_Controller_Adjust	ปรับ
-Settlement_Time_Min	{0} นาที {1} วิ
+Settlement_Time_Min	{0} นาที {1} วินาที
 Settings_System_001	การตั้งค่าระบบ
 Operation_System_Notice_001	การแจ้งเตือน
 BattlePass_SeasonHalf_Down_001	ครึ่งหลังของฤดูกาล

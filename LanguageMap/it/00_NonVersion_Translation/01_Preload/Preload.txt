@@ -30,7 +30,6 @@ Operation_System_Retry_001	Riprova
 Common_Quit_Text_001	Chiudi
 Exception_MessageOk	Ok
 Exception_MessageCancel	Non mostrare più
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Ok
 Login_BtnReplay_001	Replay
 Login_Global_Nologin_Text_001	Non effettuare l'accesso ora
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	In questa schermata non è possibile utilizza
 System_Return_Tips_6337_001	Tocca di nuovo per uscire dal gioco.
 Common_AnyToClose_001	Tocca lo schermo per uscire.
 Settlement_Common_Button_Continue_001	Avanti
+System_Update_Failure_Tips_9169_001	Abbiamo rilevato un errore nei dati.\nRiprova.
+System_Update_Failure_Tips_9772_001	È stata riscontrata un'anomalia nei dati.\nPer ulteriori informazioni, visita la pagina dell'assistenza clienti.
+Exception_MessageTitle	重大错误

@@ -1,0 +1,29 @@
+OpsEvents_SpecialEvent_Title_9288_001	Ежедневные работы в саду
+OpsEvents_SpecialEvent_Desc_9289_001	Коснитесь для полива
+OpsEvents_SpecialEvent_Desc_9290_001	Входите в игру каждый день и поливайте дерево!
+OpsEvents_SpecialEvent_Rules_9291_001	Входите в игру ежедневно и поливайте дерево, чтобы заработать цветочные монеты! Вы также сможете получать дополнительные награды за достижение определённых объёмов полива.
+OpsEvents_SpecialEvent_Title_9292_001	Ежедневные миссии ～Поке-кабуки～
+OpsEvents_SpecialEvent_Desc_9294_001	Вы можете получить: 
+OpsEvents_SpecialEvent_Desc_9295_001	Срок проката Холо-костюма завершается: {0}
+OpsEvents_SpecialEvent_Rules_9296_001	Во время события вы можете выполнять ежедневные миссии для получения цветочных монет!\nПринимая участие в событии, вы можете получить ограниченную лицензию на {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ] для Покемона [Name:PokemonName Idx="1" ]. Также вы можете получить в прокат Холо-костюм Покемона [Name:PokemonName Idx="2" ] в стиле хаппи, который можно использовать до завершения события.
+OpsEvents_SpecialEvent_Rules_9297_001	Во время события вы можете выполнять ежедневные миссии для получения цветочных монет!\nПринимая участие в событии, вы можете получить ограниченную лицензию на {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ] для Покемона [Name:PokemonName Idx="1" ]. Также вы можете получить в прокат Холо-костюм Покемона [Name:PokemonName Idx="2" ] в стиле Поке-кабуки, который можно использовать до завершения события.
+OpsEvents_SpecialEvent_Title_9298_001	Еженедельный подарок
+OpsEvents_SpecialEvent_Title_9299_001	Ежедневный подарок
+OpsEvents_SpecialEvent_Rules_9300_001	Каждый день вы можете проводить {0}[Grm:nbsp ][Grm:Qty_RU S="битву" P="битвы" O="битв" ] и получать {1}[Grm:nbsp ][Grm:Qty_RU S="цветочную монету" P="цветочные монеты" O="цветочных монет" Idx="1" ].
+OpsEvents_SpecialEvent_Desc_9301_001	Один раз в неделю вы можете получить дополнительные цветочные монеты, участвуя в битвах любого из следующих типов.\n• [Name:ModeName Idx="1" ]\n• [Name:ModeName Idx="2" ]\n• [Name:ModeName Idx="3" ]
+OpsEvents_SpecialEvent_Desc_9302_001	Награда за участие в {0}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" ] (будет сбрасываться ежедневно):
+OpsEvents_SpecialEvent_Desc_9303_001	Оставшиеся битвы
+OpsEvents_SpecialEvent_Desc_9304_001	Обмен цветочных монет
+OpsEvents_SpecialEvent_Desc_9305_001	Полученные за предметы цветочные монеты можно обменять в обменных киосках!\nВсего есть {0}[Grm:nbsp ][Grm:Qty_RU S="обменный киоск" P="обменных киоска" O="обменных киосков" ]. Сначала открывается киоск номер[Grm:nbsp ]{1}, а позднее по ходу сезона[Grm:nbsp ]— киоск номер[Grm:nbsp ]{2}.\nПосле завершения события на вашу почту будет отправлено сообщение, содержащее {4}[Grm:nbsp ][Grm:Qty_RU S="монету" P="монеты" O="монет" Idx="4" ] Эйос за [Grm:Qty_RU S="каждую" P="каждые" O="каждые" Idx="3" ] {3}[Grm:nbsp ][Grm:Qty_RU S="цветочную монету" P="цветочные монеты" O="цветочных монет" Idx="3" ]. Не забудьте забрать их!
+OpsEvents_SpecialEvent_Desc_9306_001	Обменный киоск номер[Grm:nbsp ]{0}
+OpsEvents_SpecialEvent_Desc_9307_001	Уже скоро...
+OpsEvents_SpecialEvent_Desc_9308_001	До открытия {0}
+OpsEvents_SpecialEvent_Banner_Desc_9309_001	Вы можете поливать дерево каждый день для получения наград!
+OpsEvents_SpecialEvent_Banner_Desc_9310_001	Вы можете выполнять миссии для получения цветочных монет!
+OpsEvents_SpecialEvent_Banner_Desc_9311_001	Стиль Поке-кабуки: в обменном киоске теперь доступен [Name:PokemonName Idx="1" ]!
+OpsEvents_SpecialEvent_Banner_Desc_9312_001	Вы можете принимать участие в битвах и получать цветочные монеты!
+OpsEvents_SpecialEvent_ItemName_9313_001	Цветочная монета
+OpsEvents_SpecialEvent_ItemDesc_9314_001	Вы можете собирать цветочные монеты и обменивать их на предметы.
+OpsEvents_Task_Desc_9876_Common_001	Стиль хаппи: прокат Холо-костюма Покемона  [Name:PokemonName Idx="1" ]
+OpsEvents_Theme_Title_9914_001	Выходные Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Theme_Desc_9915_001	Идёт кампания по сбору бонусных монет Эйос!

@@ -39,7 +39,7 @@ OpsEvents_CDK_Title_7392_001	Avvertenze
 OpsEvents_CDK_Tips_7393_001	1. Gli strumenti ottenuti inserendo il codice regalo ti verranno inviati tramite messaggio.\n2. Puoi conservare un massimo di {0} messaggi. Se superi il numero massimo, il messaggio più vecchio verrà cancellato. Assicurati di avere abbastanza spazio nei messaggi prima di effettuare lo scambio.\n3. Ritira i regali il più presto possibile: saranno disponibili solo per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ] dalla ricezione del messaggio.\n4. Attenzione: anche i codici regalo hanno una durata e una volta scaduti non possono più essere utilizzati.
 OpsEvents_CDK_Btn_7394_001	Scambia
 OpsEvents_CDK_Tips_7395_001	Inserisci il codice regalo.
-OpsEvents_CDK_Title_7397_001	Scambio non riuscito.
+OpsEvents_CDK_Title_7397_001	Scambio non riuscito
 OpsEvents_CDK_Tips_7398_001	Questo codice regalo è già stato scambiato con degli strumenti e non può più essere utilizzato.
 OpsEvents_CDK_Tips_7400_001	Questo codice regalo è già stato utilizzato.
 OpsEvents_CDK_Tips_7401_001	Hai raggiunto il limite di codici regalo utilizzabili.
@@ -83,7 +83,6 @@ System_Settings_Signal_8757_001	Mostra info sul ritardo nella comunicazione
 Pkm_SkillName_8861_001	Mossa Unite: Fendente Fatale
 Battle_Help_Title_8859_001	Le lotte personalizzate
 Battle_Help_Desc_8860_001	Con le lotte personalizzate puoi invitare i tuoi amici e lottare assieme a loro. Inoltre, scegliendo il ruolo di cameraman, puoi assistere alla lotta in tempo reale.\nNota: le missioni evento e del pass di lotta non possono essere completate tramite le lotte personalizzate.
-Pkm_SkillName_8920_001	Il Pokémon mena un fendente, infliggendo danni agli avversari di fronte a sé. Se ha almeno un contatore potenza, l'attacco base diventa un attacco potenziato con cui il Pokémon sferra un rapido affondo che infligge danni agli avversari. A ogni attacco potenziato, viene rimosso un contatore potenza.
 Pkm_SkillDesc_8948_002	Il Pokémon si riveste di fiamme e vola nella direzione indicata, attaccando gli avversari sul suo cammino. Se la mossa va a segno, la sua velocità di movimento aumenta per un po'.
 System_BattlePass_Rewards_Desc_8921_001	Raggiungi gli obiettivi e ottieni le ricompense stagionali speciali!
 System_BattlePass_Rewards_Desc_8922_001	Strumenti speciali rango master

@@ -94,14 +94,13 @@ NS_OR	Or
 NS_PokemonInfo	Pokémon Details
 NS_SaveAndQuitTitle	Save and return to the previous screen?
 Open_Times_NotEnough_001	Insufficient number of exchanges.
-OutSideBag_AoescoinDouble_Remainingtime5	{0} [Grm:Qty S="battle" P="battles" ]
+OutSideBag_AoescoinDouble_Remainingtime5	{0} Pertarungan
 OutSideBag_UseTab	Use:
 OutSideItem_Base_ItemDetail3_001	Battle Pass Points
-PersonSettle_Proficiency	Battle Points
+PersonSettle_Proficiency	Poin Pertarungan
 Pkm_AvatarTickets_PreCondition_001	You must first obtain the Pokémon’s Unite license in order to use this item.
 Pkm_BattleStatus_NotEnoughEnergy_001	Gauge not charged
 Pkm_SkillDes_2_Snorlax_001	Increases the user’s basic attack damage the lower the user’s HP is.
-Pkm_SkillName_910011306_##	Heal Bell
 PkmBox_SameLicence_Text_001	You already have a Unite license for that Pokémon.
 Pokemon_FashionGain_Coin	Aeos Coins +{0}
 Pokemon_FashionGain_Energy	Aeos Energy +{0}
@@ -143,9 +142,8 @@ Switch_Lottery_PressA_001	Push
 Switch_Parentmode_ChatTips	Players with Parental Control restrictions in place cannot use the chat function.
 Switchback2LoginText	Return to Log-In
 System_Friend_Rank_001	Friend Rankings
-System_Help_Content_18_002	With certain conditions met, players can receive two types of rewards from ranked matches: season mission rewards and final rewards.\n\nSeason Mission Rewards:\nPlayers can receive these rewards by participating in the designated number of ranked matches and reaching the designated rank each season.\n(You can receive these rewards by revisiting the Ranked Match screen after completing a mission.)\n\nFinal Rewards:\nPlayers can receive these rewards after a season ends based on the highest rank they reached during that season.\n(You can receive these after each season ends.)
 SystemUnlock_Name_14_001	Replay
-SystemUnlock_Name_19_001	Beginner Challenge
+SystemUnlock_Name_19_001	Tantangan Pemula
 SystemUnlock_Name_22_001	Peningkatan Item Pegangan
 SystemUnlock_System	{0} will be unlocked once you have earned {1} Battle Points.
 Trainer_Level_NotEnough_001	Trainer level not high enough.

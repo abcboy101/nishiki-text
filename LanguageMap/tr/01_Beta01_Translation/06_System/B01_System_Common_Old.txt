@@ -310,7 +310,6 @@ FriendSys_ComeFrom	Gönderen:
 TrainingGM_CloseAI	Saldırılar Açık/Kapalı
 FriendSys_FromRoom	Yakın Zamandaki Takım Arkadaşı
 Energy_Probability	Teklif Oranları
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	Ödüller, sezon sona erdiğinde o sezon boyunca ulaştığınız en yüksek rütbeye göre verilir.
 PokemoBox_GainTime_001	Edinme Tarihine Göre Sırala
 Operation_System_PrizeDetail_001	Ödül Ayrıntıları
 Quality_Highest	En Yüksek
@@ -386,7 +385,7 @@ FloatWord_NotHaveTarget	Hedef Yok
 Settings_QualityWarning	Bu ayar önerilmiyor. Yine de devam edilsin mi?
 NS_PayMethods	Takas etmek istediğinizi seçin.
 matchroomrank_invite_division_txt	Katılabilen rütbeler: {0}
-URL_Jump	Tap Here
+URL_Jump	Buraya Dokun
 EnergyPrizePage_OtherReward	Diğer
 FriendSys_FromBattleResult	Yakın Zamanda Maç Yapıldı
 Hud_BufferEffectFrozen	Dondurulmuş
@@ -489,7 +488,7 @@ BattlePass_GetRewarded	Alınmış
 BattlePass_GoTo	Başla!
 BattlePass_HaveNoTask	Bu görevlerin kilidi açılmadı.
 BattlePass_HistoryTitle	Sezon Geçmişi
-BattlePass_LevelBought	Seviyeyle Takas Et\n
+BattlePass_LevelBought	Seviyeyle Takas Et
 BattlePass_LevelBuyTip	<color=#ff9c00><size=20>{0}–{1}</size></color>. Seviye ile takas yapmak hemen şu ödülleri almanızı sağlayacak.
 BattlePass_PayDescription	<color=#FFF21A><size=48>Mücadele Bileti</size></color> Ödülleri
 BattlePass_Reward	Ödüller
@@ -773,7 +772,7 @@ EntryCard_Switch_btn_check	Kontrol Et
 EntryCard_Switch_btn_turn	Unite Fotoğrafını Çevir
 EntryCard_Switch_btn_visit	Profil Görüntülemelerini Göster
 EntryCard_TodayVisitor	Bugünkü Görüntülemeler:
-EntryCard_Visitor	Yakındaki Görüntülemeler
+EntryCard_Visitor	Son Görüntülemeler
 EntryCard_Visitor_Hour	{0} saat önce
 EntryCard_Visitor_Minute	{0} dakika önce
 EntryCard_Visitor_Month	{0} ay önce

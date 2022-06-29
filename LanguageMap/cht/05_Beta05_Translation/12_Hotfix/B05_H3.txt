@@ -1,0 +1,139 @@
+Trainner_SuitName_9574_001	發掘套裝：鞋子
+System_Achievement_Task_Desc_10325_001	用「聖劍」或「聖劍+」同時擊飛{0}隻以上對方隊伍的寶可夢（累計{1}次）
+System_Achievement_Name_10326_001	聖劍見習生
+System_Achievement_Name_10327_001	聖劍專家
+System_Achievement_Name_10328_001	聖劍大師
+System_Achievement_Task_Desc_10329_001	在1場對戰中{0}次，和用「戲法」或「戲法+」連結的我方寶可夢一起使出共2發「暗影球」或「暗影球+」，命中對方隊伍的寶可夢並使其無法動彈（累計{1}場對戰）
+System_Achievement_Name_10330_001	暗影球見習生（[Name:PokemonName Idx="1" ]）
+System_Achievement_Name_10331_001	暗影球專家（[Name:PokemonName Idx="1" ]）
+System_Achievement_Name_10332_001	暗影球大師（[Name:PokemonName Idx="1" ]）
+System_Achievement_Task_Desc_10333_001	用「木槌」或「木槌+」的第2階段的攻擊，同時命中{0}隻以上對方隊伍的寶可夢並使其無法動彈（累計{1}次）
+System_Achievement_Name_10334_001	木槌見習生
+System_Achievement_Name_10335_001	木槌專家
+System_Achievement_Name_10336_001	木槌大師
+System_Achievement_Task_Desc_10337_001	在1場對戰中發動「水流尾」或「水流尾+」，接著用普通攻擊從遠處命中對方隊伍的寶可夢，合計造成{0}以上的傷害（累計{1}場對戰）
+System_Achievement_Name_10338_001	水流尾見習生
+System_Achievement_Name_10339_001	水流尾專家
+System_Achievement_Name_10340_001	水流尾大師
+System_Achievement_Task_Desc_10341_001	在1場對戰中{0}次以上用「龍之波動」或「龍之波動+」打倒對方隊伍的寶可夢（累計{1}場對戰）
+System_Achievement_Name_10342_001	龍之波動見習生
+System_Achievement_Name_10343_001	龍之波動專家
+System_Achievement_Name_10344_001	龍之波動大師
+OpsEvents_Event_Title_10345_001	寶可夢勝利挑戰
+OpsEvents_Event_Btn_10346_001	挑戰
+OpsEvents_Event_Desc_10347_001	從對象中選擇寶可夢來<color=#fff55c>贏得對戰</color>吧！
+OpsEvents_Event_Rule_10348_001	在活動期間內，用指定的寶可夢參加對戰，並贏得{0}次勝利，即可完成挑戰（自訂對戰和練習場的對戰不列入計算）。\n完成{1}隻寶可夢的挑戰，就能獲得所有報酬！
+OpsEvents_Event_Tips_10349_001	您選擇的是「寶可夢勝利挑戰」的指定寶可夢。贏得對戰就算完成挑戰！加油！
+OpsEvents_Event_Email_Subject_10351_001	尚未領取的「寶可夢勝利挑戰」報酬
+OpsEvents_Event_Email_Content_10352_001	感謝您參加「寶可夢勝利挑戰」。\n您在本活動中有報酬尚未領取，所以透過郵件附件將報酬發送給您，請收下。
+System_Purchase_Bill_Title_10353_001	寶石的使用紀錄
+System_Purchase_Bill_Note_10354_001	查看紀錄
+System_Purchase_Bill_AmountDcreased_10355_001	-{0}
+System_Purchase_Records_Desc_10356_001	{0}×{1}
+System_Purchase_Records_Tips_10357_001	僅保留最近{0}筆寶石的使用紀錄。
+System_Purchase_Records_Tips_10358_001	沒有寶石的使用紀錄。
+OpsEvents_Item_Name_10234_001	特別髮飾（A）
+OpsEvents_Item_Name_10235_001	特別髮飾（B）
+OpsEvents_Item_Name_10236_001	特別髮飾（C）
+OpsEvents_Item_Name_10237_001	特別髮飾（D）
+OpsEvents_Item_Name_10238_001	特別髮飾（E）
+OpsEvents_Item_Name_10239_001	特別貼紙（A）
+OpsEvents_Item_Name_10240_001	特別貼紙（B）
+OpsEvents_Item_Name_10241_001	特別貼紙（C）
+OpsEvents_Item_Name_10242_001	特別貼紙（D）
+OpsEvents_Item_Name_10243_001	特別貼紙（E）
+OpsEvents_Item_Name_10244_001	特別背景（A）
+OpsEvents_Item_Name_10245_001	特別動作（A）
+OpsEvents_Event_Title_10246_001	1週年將至！特別活動
+OpsEvents_Event_Desc_10247_001	完成任務，獲得特別道具吧！
+OpsEvents_Event_Title_11432_001	集結挑戰賽
+OpsEvents_Event_Desc_11433_001	目前為止的單輪\n最多勝場數：{0}/{1}
+OpsEvents_Event_Btn_10434_001	開始挑戰
+OpsEvents_Event_Btn_10435_001	重置
+OpsEvents_Event_Desc_11436_001	本輪勝場數：{0}/{1}
+OpsEvents_Event_Rules_11437_001	1.以最多{0}場快速對戰為一輪，挑戰單輪的最多勝場數。在活動期間內參加的所有快速對戰都會列入勝敗計算。\n2.在一輪挑戰的途中，也可手動重置（必須已挑戰{1}場以上）。重置之後，即會開始新一輪的挑戰。\n3.活動結束時尚未領取的報酬將透過郵件發送。
+OpsEvents_Event_Tips_11438_001	本輪結束
+OpsEvents_Event_Tips_11439_001	本輪勝場數：{0}/{1}
+OpsEvents_Event_Btn_10440_001	開始新的一輪
+OpsEvents_Event_Desc_11441_001	集結挑戰賽（{0}/{1}）
+OpsEvents_Event_Tips_11442_001	確定要刪除這一輪的紀錄，開始新的一輪嗎？\n※會保留「目前為止的單輪最多勝場數」。
+OpsEvents_Email_Subject_11443_001	尚未領取的「集結挑戰賽」報酬
+OpsEvents_Email_Content_11444_001	您在「集結挑戰賽」中有報酬尚未領取，所以透過郵件將報酬發送給您。
+OpsEvents_Event_Title_11445_001	朋友邀請活動
+OpsEvents_Banner_Title_11446_001	邀請朋友，獲得報酬吧！
+OpsEvents_Banner_Content_11447_001	透過邀請朋友來獲得報酬吧！\n受邀請的朋友也會有禮物喔！
+OpsEvents_Banner_Btn_11448_001	查看詳情
+OpsEvents_Event_Desc_11449_001	透過邀請朋友來得到以下的報酬
+OpsEvents_Event_Desc_11450_001	連動邀請碼來得到以下的報酬
+OpsEvents_Event_Desc_11451_001	邀請碼
+OpsEvents_Event_Tips_Desc_11452_001	輸入要連動的邀請碼
+OpsEvents_Event_Btn_11453_001	複製
+OpsEvents_Event_Btn_11454_001	連動
+OpsEvents_Event_Tips_11455_001	連動邀請碼後，完成任務即可獲得報酬！
+OpsEvents_Event_Tips_11456_001	這個邀請碼已完成連動。
+OpsEvents_Event_Tips_11457_001	這個邀請碼不存在。
+OpsEvents_Event_Tips_11458_001	已連動朋友的邀請碼。\n去完成朋友邀請任務吧！
+OpsEvents_Event_Btn_11459_001	前往任務
+OpsEvents_Event_Title_11460_001	朋友邀請任務
+OpsEvents_Event_Desc_11461_001	連動朋友的邀請碼
+OpsEvents_Email_Subject_11462_001	透過「朋友邀請活動」獲得的報酬
+OpsEvents_Email_Content_11463_001	您邀請的朋友{0}完成了朋友邀請任務！\n請從附件收下報酬。
+OpsEvents_Event_Tips_11472_001	訓練家等級到達{0}時開放。
+OpsEvents_Item_Name_11473_001	朋友邀請禮物No.{0}
+OpsEvents_Item_Desc_11474_001	開啟朋友邀請禮物將有一定機率可獲得以下報酬。
+System_Help_Desc_11491_002	在訓練家資訊的畫面中，可編輯訓練家照片及確認對戰紀錄。\n\n\n個人資料：\n可確認和編輯訓練家照片。\n\n在正面可變更訓練家的表情和動作，以及用貼紙、頭像框設計出獨一無二的訓練家照片。\n在背面可登錄自己擅長的分路及經常上線的時段。\n\n此外，在「我的訪客」裡可看到來參觀自己的訓練家照片的玩家。\n\n\n頭像框：\n可用擁有的頭像框變更個人頭像。\n\n\n對話框：\n可用擁有的對話框變更自己的聊天用對話框。\n\n\n對戰紀錄：\n可查看過去對戰的數據。\n※人機對戰和自訂對戰的數據不列入場均得分、對戰場數和勝率之計算。\n\n\n公平競賽分：\n可查看目前的公平競賽分。達到一定分數後可獲得報酬。\n\n\n常用寶可夢：\n可查看該名訓練家經常使用的寶可夢。\n※人機對戰和自訂對戰的數據不列入計算。
+OpsEvents_Item_Name_11614_001	貼紙（活動001）
+System_Battle_Result_Score_11687_001	配對隊友放置對戰的補償：+{0}
+System_Achievements_Title_8157_002	訓練家成就
+System_Achievements_Title_8158_002	寶可夢成就
+System_Subscription_Footnote_11695_001	請選擇要進行的操作。
+System_Subscription_Footnote_11697_001	否
+HeldItem_Effect_Desc_11725_002	使用集結招式後，為自身和周圍HP最低的我方寶可夢提供相當於自身HP上限{@SkillEffect1Para5%}之護盾效果。
+System_Friends_Invite_Tips_11730_001	不符合條件，所以無法連動。
+System_Report_Email_Subject_11733_001	檢舉結果通知（已成立）
+System_Report_Email_Content_11734_001	經調查，您在{0}的比賽中檢舉之玩家{1}確實有不當行為。\n該玩家將受到公平競賽分-{2}分之懲處。\n感謝您協助維護良好的集結對戰環境。
+System_Report_Email_Subject_11735_001	隊友放置對戰的補償
+System_Report_Email_Content_11736_001	經調查，您在{0}的比賽中配對到的隊友確實有放置對戰之行為。\n作為補償，我們將為您的活躍點數增加{1}。在此同時，我們也會更加致力為公平競賽的玩家們打造良好的對戰環境。\n今後還希望您不吝繼續予以協助。
+System_Report_Email_Content_11737_001	經調查，您在{0}的比賽中配對到的隊友確實有放置對戰之行為。\n今後我們將更加嚴格地取締這類行為。\n作為補償，我們已為您的大師段位積分增加{1}。\n今後也請繼續支持《Pokémon[Grm:nbsp ]UNITE》。
+OpsEvents_Item_Desc_11726_001	可從[Name:PokemonName Idx="1" ]套裝、西裝套裝、鍛鍊套裝、龐克套裝中任選{0}組租用{1}天。
+OpsEvents_Item_Desc_11727_Common_001	可從下列任選{0}張寶可夢的租用參賽證（{1}天）。\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Event_Title_11747	勝利挑戰
+System_Return_Task_Desc_11750_001	和帶有回歸圖示的訓練家組隊參加對戰
+System_Return_Event_Title_11751_001	回歸訓練家協力活動
+System_Return_Label_11752_001	回歸訓練家
+System_Coin_Limit_Tips_11753_001	這位好友今天收到的億奧斯幣已到達上限。
+Pkm_SkillDesc_8185_002	強化內容：招式命中後，普通攻擊或下一個招式命中對方寶可夢時，會追加1次傷害。
+Pkm_Skill_Desc_9630_002	鎖定1隻對方寶可夢。數秒後以該寶可夢為中心，對範圍內的對方寶可夢造成傷害。\n在鎖定的期間，[Name:PokemonName Idx="1" ]的其他招式也會優先攻擊被鎖定的對方寶可夢，且每次造成傷害時，都會縮短預知未來的等待時間。\n若鎖定的對象為對方隊伍的寶可夢，且該寶可夢在鎖定期間被打倒，[Name:PokemonName Idx="2" ]的「精神衝擊」或「輔助力量」會在短時間內增強1次。\n「精神衝擊」增強後，會將更強力的念力波聚集在一個點並引發爆炸，對範圍內的對方寶可夢造成傷害；「輔助力量」增強後，會放射更多精神力量，並在命中時回復自身的HP。
+Pkm_SkillDes_12_Squirtle_003	快速旋轉身體，對周圍的對方寶可夢造成持續傷害，並改變自身的普通攻擊、「水炮」、「噴水」之攻擊方式。\n使用招式時，「水炮」、「噴水」的招式等待時間立即歸零。在使用招式的期間內，自身會獲得妨礙抗性。招式結束後的下一次普通攻擊變為強化普通攻擊。
+Pkm_SkillDes_3_Dwebble_002	朝指定地點撕裂地面，對範圍內的對方寶可夢造成傷害並生成岩石障礙物。招式命中對方寶可夢後，會在短時間內降低其移動速度。\n再次使用招式時將清除障礙物。
+Pkm_Skill_Desc_11760_001	強化內容：招式命中時，降低對方寶可夢移動速度的效果會加強。
+System_Purchase_Btn_11762_001	購買
+Battle_Map_Help_Main_SubDesc4_6_002	可防止以下狀態：移動速度降低、麻痺、無法移動、無法動彈、睡眠、冰凍、擊退、擊飛、黑暗。
+Pkm_Skill_Ninetales_Skill1_002	朝前方刮出2次猛烈的暴風雪。\n第1次暴風雪會對範圍內的對方寶可夢造成傷害，並在短時間內降低其移動速度。\n第2次暴風雪會對範圍內的對方寶可夢造成傷害，並將其擊退。此外，第2次暴風雪接觸到障礙物時，會對障礙物周圍的對方寶可夢造成持續傷害，並在短時間內降低其移動速度。
+System_Share_SuitOwned_8973_002	我的第<color=#ff00ba><size=38>{0}</size></color>件時裝
+HelpSystem_TextContent_24_002	使用地圖：黎莫特競技場（5對5）\n比賽時間：10分鐘\n\n排位賽是為玩家決定段位的賽季制模式。在賽季期間內到達一定的段位時，可得到對應該段位的報酬。\n\n組隊規則：\n玩家可單獨參加排位賽，也可組成2人、3人、5人的隊伍參賽。\n\n※組隊參加排位賽時，隊友間的段位差距以2個段位為限。\n\n提升段位的條件：\n在排位賽獲勝可獲得♦。在集滿♦的狀態下再贏得1場排位賽，就會提升階位。到達該段位的最高階位後，再次達成提升階位的條件將會提升段位。段位提升後，會從該段位的最低階位開始。\n\n段位降低的條件：\n新手段位以外的玩家在排位賽敗北將失去♦。在失去所有♦的狀態下再輸1場排位賽，將會降低階位。降至該段位的最低階位後，再次達到降低階位的條件將會降低段位。段位降低後，會從降低後段位的最高階位開始。\n\n※大師段位的玩家不會被降低階位和段位。\n\n關於活躍點數：\n在單場排位賽中若沒有發生放置對戰之行為，將會在對戰結束時獲得活躍點數。活躍點數若到達最大值，會在排位賽的對戰結束時額外獲得♦。在對戰中獲得大量分數，或連續獲勝都能增加活躍點數的獲得量。\n\n關於活躍點數對段位降低的保護措施：\n若排位賽頁面的活躍點數超過計量槽中的白線，在觸發降低段位的條件時，將扣除相應的活躍點數以維持段位。\n\n關於活躍點數對失去♦的保護措施：\n若排位賽頁面的活躍點數超過計量槽中的白線，在觸發失去♦的條件時，將扣除相應的活躍點數以保留♦。\n\n進入大師段位後：\n在大師段位的排位賽中，勝利會使大師段位積分增加，敗北會使大師段位積分減少。
+System_Subscription_Btn_9342_002	詳情
+System_Subscription_Outlook_Desc_9346_002	此為UNITE會員專用的特典
+OpsEvents_Task_Title_11916_001	可重複挑戰的任務：
+Pkm_Skill_Name_11915_002	用實體化的精神利刃進行攻擊。招式命中時在短時間內降低對方寶可夢的移動速度。\n此外，對該對方寶可夢造成傷害時會產生追加傷害（最多3次）。
+OpsEvents_Event_Title_11915_001	鬥士挑戰
+OpsEvents_Event_Title_11916_001	捉來齊對戰挑戰
+System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
+System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
+System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
+System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+Pkm_Skill_Demo_11920_001	Ability Name
+Pkm_Skill_Demo_11921_001	Ability Description
+Pkm_Skill_Demo_11922_001	Basic Move 1
+Pkm_Skill_Demo_11923_001	Basic Move 2
+Pkm_Skill_Demo_11924_001	Move A1
+Pkm_Skill_Demo_11925_001	Move A2
+Pkm_Skill_Demo_11926_001	Move B1
+Pkm_Skill_Demo_11927_001	Move B2
+Pkm_Skill_Demo_11928_001	Unite Move
+Pkm_Skill_Demo_11929_001	Move Description
+System_Subscription_Confirmation_Desc_11964_001	確定要加入UNITE會員嗎？\n（月費{0}）
+System_Subscription_Confirmation_Btn_11965_001	前往Nintendo eShop
+System_Subscription_Confirmation_Btn_11966_001	前往應用程式商店
+System_Subscription_Help_9350_002	1. UNITE會員特典\n加入UNITE會員可享以下特典。\n\n・首次入會特典：{4}\n・獲得「本月的電子服」\n・免費體驗集結參賽證（{0}張/週）\n・免費體驗寶可夢電子服（{1}件/週）\n・會員專用的特別的頭像框和聊天對話框\n・新時裝上架後，限期1週折扣{2}％。此折扣不能和其他折扣並用，屆時會自動適用折扣較大的一方。\n・每天獲得{3}個免費寶石\n\n特典的領取或體驗，寶石的獲得與使用，僅限在辦理入會手續的Nintendo[Grm:nbsp ]Switch版或智慧型手機版其中一個平台進行。\n\n加入會員後即可開始使用特典。特典的更新時間如下。\n・免費體驗集結參賽證：每週一\n・免費體驗寶可夢電子服：每週一\n・獲得「本月的電子服」：每月1日\n・入會當月的電子服在加入會員並登入遊戲後即可使用。下個月的「本月的電子服」只要在該月1日時會員資格有效，即可使用。\n\n2. 關於契約之自動續約\n加入UNITE會員後，會員資格會每個月自動續約。\n※在部分國家和地區，或受玩家年齡的影響，有可能不會自動續約。\n\n若不希望自動續約，請在目前的會員有效期間內由加入時使用的平台解除續約。\n即使已經解除續約，在會員有效期間內仍可使用特典。\n若無續約，就會在會員有效期間後自動退出UNITE會員。\n\n退出UNITE會員後，於會員期間得到的道具和寶石仍能繼續使用。\n\n3. 關於加入時使用的平台\n若玩家使用同一個帳號在Nintendo[Grm:nbsp ]Switch版和智慧型手機版遊玩，則只能由其中一個平台加入會員。特典僅限在加入會員時使用的Nintendo[Grm:nbsp ]Switch版或智慧型手機版其中一方使用。\n此外，若特典和玩家已擁有的道具重複，則可能會被轉換為其他道具。
+System_Subscription_Email_Subject_11979_001	由於您加入UNITE會員未滿{0}期就解約，我們已退款並回收{1}、{2}、{3}。

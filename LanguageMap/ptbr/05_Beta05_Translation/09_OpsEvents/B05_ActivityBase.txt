@@ -1,0 +1,29 @@
+OpsEvents_SpecialEvent_Title_9288_001	Jardinagem diária
+OpsEvents_SpecialEvent_Desc_9289_001	Toque para regar
+OpsEvents_SpecialEvent_Desc_9290_001	Entre diariamente para regar a árvore!
+OpsEvents_SpecialEvent_Rules_9291_001	Entre diariamente para regar a árvore e ganhar florimoedas! Você também pode ganhar recompensas extras ao alcançar marcos depois de regar um certo número de vezes.
+OpsEvents_SpecialEvent_Title_9292_001	Missão diária: Pokébuki
+OpsEvents_SpecialEvent_Desc_9294_001	Você pode ganhar:
+OpsEvents_SpecialEvent_Desc_9295_001	O aluguel de Holowear termina em {0}
+OpsEvents_SpecialEvent_Rules_9296_001	Você pode completar missões diárias durante o evento e juntar florimoedas!\nAo participar do evento, você pode obter uma licença limitada de {0} dia(s) de [Name:PokemonName Idx="1" ] e o aluguel de Holowear de [Name:PokemonName Idx="2" ]: Estilo Happi, que poderá ser usado até o fim do evento.
+OpsEvents_SpecialEvent_Rules_9297_001	Conclua missões diárias durante o evento para juntar florimoedas!\nAo participar do evento, você pode obter uma licença limitada de {0} [Grm:Qty P="dias" ] de[Name:PokemonName Idx="1" ] e o aluguel de Holowear de [Name:PokemonName Idx="2" ]: Estilo Pokébuki, que poderá ser usado até o fim do evento.
+OpsEvents_SpecialEvent_Title_9298_001	Presente semanal
+OpsEvents_SpecialEvent_Title_9299_001	Presente diário
+OpsEvents_SpecialEvent_Rules_9300_001	Você pode lutar {0} [Grm:Qty S="vez" P="vezes" ] todos os dias para ganhar {1} [Grm:Qty S="florimoeda" P="florimoedas" Idx="1" ].
+OpsEvents_SpecialEvent_Desc_9301_001	Você pode ganhar mais florimoedas uma vez por semana. Basta participar das batalhas abaixo:\n• [Name:ModeName Idx="1" ]\n• [Name:ModeName Idx="2" ]\n• [Name:ModeName Idx="3" ]
+OpsEvents_SpecialEvent_Desc_9302_001	Recompensa obtida pela participação em {0} [Grm:Qty S="batalha" P="batalhas" ] (atualizado diariamente):
+OpsEvents_SpecialEvent_Desc_9303_001	Batalhas restantes
+OpsEvents_SpecialEvent_Desc_9304_001	Troca de Florimoedas
+OpsEvents_SpecialEvent_Desc_9305_001	Você pode trocar todas as florimoedas que juntou por itens nos postos de troca!\nNo total, são {0} postos de troca. Conforme a temporada avança, eles abrirão na seguinte ordem: primeiro, posto nº {1}; depois, posto nº {2}.\nApós o fim do evento, a cada {3} florimoeda[Grm:Qty P="s" Idx="3" ], enviaremos {4} [Grm:Qty S="moeda" P="moedas" Idx="4" ] Aeos para você por mensagem de correio. Não se esqueça de pegar as suas!
+OpsEvents_SpecialEvent_Desc_9306_001	Posto de troca nº[Grm:nbsp ]{0}
+OpsEvents_SpecialEvent_Desc_9307_001	Em breve...
+OpsEvents_SpecialEvent_Desc_9308_001	Abertura em {0}
+OpsEvents_SpecialEvent_Banner_Desc_9309_001	Regue a árvore todos os dias para ganhar recompensas!
+OpsEvents_SpecialEvent_Banner_Desc_9310_001	Você pode concluir missões para ganhar florimoedas!
+OpsEvents_SpecialEvent_Banner_Desc_9311_001	[Name:PokemonName Idx="1" ]: Estilo Pokébuki agora está disponível no posto de troca!
+OpsEvents_SpecialEvent_Banner_Desc_9312_001	Você pode participar de batalhas para juntar florimoedas!
+OpsEvents_SpecialEvent_ItemName_9313_001	Florimoeda
+OpsEvents_SpecialEvent_ItemDesc_9314_001	Você pode juntar florimoedas e trocá-las por itens.
+OpsEvents_Task_Desc_9876_Common_001	Aluguel de Holowear ([Name:PokemonName Idx="1" ]: Estilo Happi)
+OpsEvents_Theme_Title_9914_001	Fim de Semana Pokémon[Grm:nbsp ]UNITE 
+OpsEvents_Theme_Desc_9915_001	Campanha de moedas Aeos adicionais em progresso!

@@ -35,7 +35,7 @@ Friend_AddFriend_SelfFull_001	Deine Freundesliste ist voll.
 Login_WrongSN_Tips_001	Dieses Konto ist bereits auf einem anderen Gerät angemeldet.
 Shop_Item_Owned_Tips_001	Du besitzt dieses Item bereits.
 Login_RegionNoOpen_Tips_001	Du kannst dich von deiner derzeitigen Region aus nicht im Spiel anmelden.
-Login_BannedForGame_Tips_001	Dieses Konto wurde aufgrund mindestens eines Verstoßes gegen unsere Nutzungsbedingungen bis zum {0} gesperrt. Bitte wende dich an den Kundenservice, um mehr zu erfahren.
+Login_BannedForGame_Tips_001	Dieses Konto wurde aufgrund mindestens eines Verstoßes gegen unsere Nutzungsbedingungen bis zum {0} gesperrt. Bitte besuche die Internetseite des Kundenservice, um mehr zu erfahren.
 Friend_AddFriend_ToSelf_001	Du kannst dir selbst keine Freundschaftsanfrage senden.
 PkmBox_NoLicence_Text_001	Du besitzt keine Unite-Lizenz für dieses Pokémon.
 Shop_Max_Buy_001	Du besitzt bereits die maximale Anzahl an Exemplaren dieses Items.
@@ -53,14 +53,14 @@ Prize_Not_Acquired_001	Es sind keine Belohnungen vorhanden, die du erhalten kön
 Mail_Text-Mail_TextContent_2301_001	Diese Nachricht wurde bereits gelöscht.
 Error_Code_Text_1008_001	Diese Lobby ist voll.
 Item_Not_Sell_001	Dieses Item kann nicht verkauft werden.
-Login_BannedForAgreement_Tips_001	Dieses Konto wurde bis zum {0} gesperrt. Bitte wende dich an den Kundenservice, um mehr zu erfahren.
+Login_BannedForAgreement_Tips_001	Dieses Konto wurde bis zum {0} gesperrt. Bitte besuche die Internetseite des Kundenservice, um mehr zu erfahren.
 Friend_InviteToRoom_NotFriend_001	Du bist nicht mit diesem Trainer befreundet.
 Friend_InviteToRoom_Offline_001	Dieser Trainer ist offline.
 MatchRoom_ErrTips_NewRoomFail_001	Das Erstellen der Lobby ist fehlgeschlagen. Bitte versuche es später erneut.
 Item_Not_Use_001	Dieses Item kann nicht eingesetzt werden.
 Error_Code_Text_1013_001	Der Kampf konnte nicht begonnen werden. Bitte versuche es später erneut.
 MatchRoom_ErrTips_ChgposCancel_001	Der Trainer hat den Positionswechsel abgebrochen.
-Chat_Input_Refused_001	Diese Nachricht kann nicht versendet werden.
+Chat_Input_Refused_001	Diese Nachricht kann nicht versandt werden.
 Friend_Invite_Tips_13012_001	Dieser Trainer kann momentan nicht eingeladen werden.
 Avatar_Owned_Tips_001	Du besitzt diesen Modeartikel bereits.
 TrainerJourney_ErrTips_NotMeetExp_Get_001	Die Voraussetzungen für den Erhalt sind nicht erfüllt.
@@ -106,7 +106,7 @@ OutSideBag_NoRoom_Tips_001	In deiner Itembox ist nicht genügend Platz.
 NetworkError_Tips_Friend_NotReady_001	Ladevorgang... Bitte versuche es später erneut.
 Login_WrongPassword_Tips_001	Das Passwort ist falsch.
 Error_Code_3002_001	Bei der Ranglistensuche ist ein Fehler aufgetreten. Bitte versuche es später erneut.
-Login_BannedForSafety_Tips_001	Dieses Konto wurde aufgrund von Verhalten, das die Sicherheit des Spiels gefährdet, bis zum {0} gesperrt. Bitte wende dich an den Kundenservice, um mehr zu erfahren.
+Login_BannedForSafety_Tips_001	Dieses Konto wurde aufgrund mindestens eines Verstoßes gegen unsere Nutzungsbedingungen bis zum {0} gesperrt. Bitte besuche die Internetseite des Kundenservice, um mehr zu erfahren.
 Friend_InviteToRoom_13011_001	Du kannst momentan nicht um Teilnahme bitten.
 Friend_InviteToRoom_UnableAddedRoom_001	Du kannst momentan keine anderen Trainer hinzufügen.
 Shop_Item_SelectFirst_001	Ein Fehler ist aufgetreten. Bitte wähle die Items erneut aus.

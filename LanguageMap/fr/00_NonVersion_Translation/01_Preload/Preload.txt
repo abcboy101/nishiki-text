@@ -30,7 +30,6 @@ Operation_System_Retry_001	Réessayer
 Common_Quit_Text_001	Fermer
 Exception_MessageOk	OK
 Exception_MessageCancel	Ne plus afficher ce message
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	OK
 Login_BtnReplay_001	Rejouer
 Login_Global_Nologin_Text_001	Ne pas se connecter maintenant
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	Vous ne pouvez pas utiliser le bouton «[Grm:
 System_Return_Tips_6337_001	Touchez encore une fois pour quitter le jeu.
 Common_AnyToClose_001	Toucher l'écran pour fermer
 Settlement_Common_Button_Continue_001	Suivant
+System_Update_Failure_Tips_9169_001	Une erreur a été détectée dans les données.\nVeuillez réessayer.
+System_Update_Failure_Tips_9772_001	Erreur de données. Pour obtenir de l'aide, veuillez consulter la page du service client.
+Exception_MessageTitle	重大错误

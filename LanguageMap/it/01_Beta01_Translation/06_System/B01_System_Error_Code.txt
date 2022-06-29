@@ -35,7 +35,7 @@ Friend_AddFriend_SelfFull_001	La tua lista amici è piena.
 Login_WrongSN_Tips_001	Questo account è già in uso su un altro dispositivo.
 Shop_Item_Owned_Tips_001	Hai già questo strumento.
 Login_RegionNoOpen_Tips_001	Non puoi effettuare l'accesso al gioco dalla tua regione attuale.
-Login_BannedForGame_Tips_001	Questo account è stato sospeso per violazione dei Termini di utilizzo fino a: {0}. Per ulteriori informazioni contatta l'assistenza clienti.
+Login_BannedForGame_Tips_001	Questo account è stato sospeso per violazione dei Termini di utilizzo fino a: {0}. Per ulteriori informazioni, visita la pagina dell'assistenza clienti.
 Friend_AddFriend_ToSelf_001	Non puoi inviare una richiesta di amicizia a te stess[Grm:Gen M="o" F="a" ].
 PkmBox_NoLicence_Text_001	Non possiedi la licenza Unite per questo Pokémon.
 Shop_Max_Buy_001	Hai già il numero massimo di unità di questo strumento.
@@ -53,7 +53,7 @@ Prize_Not_Acquired_001	Non ci sono ricompense da ritirare.
 Mail_Text-Mail_TextContent_2301_001	Questo messaggio è già stato cancellato.
 Error_Code_Text_1008_001	La lobby è piena.
 Item_Not_Sell_001	Questo strumento non può essere venduto.
-Login_BannedForAgreement_Tips_001	Questo account è stato sospeso fino a: {0}. Per ulteriori informazioni contatta l'assistenza clienti.
+Login_BannedForAgreement_Tips_001	Questo account è stato sospeso fino a: {0}. Per ulteriori informazioni, visita la pagina dell'assistenza clienti.
 Friend_InviteToRoom_NotFriend_001	Questa persona non è nella tua lista amici.
 Friend_InviteToRoom_Offline_001	Al momento questa persona è offline.
 MatchRoom_ErrTips_NewRoomFail_001	Si è verificato un errore durante la creazione della lobby. Riprova più tardi.
@@ -106,7 +106,7 @@ OutSideBag_NoRoom_Tips_001	Non c'è abbastanza spazio nel box strumenti.
 NetworkError_Tips_Friend_NotReady_001	Caricamento in corso. Riprova più tardi.
 Login_WrongPassword_Tips_001	Password errata.
 Error_Code_3002_001	Si è verificato un errore durante la ricerca di classifiche. Riprova più tardi.
-Login_BannedForSafety_Tips_001	Questo account è stato sospeso per comportamenti che minacciano la sicurezza del gioco fino a: {0}. Per ulteriori informazioni contatta l'assistenza clienti.
+Login_BannedForSafety_Tips_001	Questo account è stato sospeso per aver violato i nostri Termini di utilizzo fino a: {0}. Per ulteriori informazioni, visita la pagina dell'assistenza clienti.
 Friend_InviteToRoom_13011_001	Al momento non puoi inviare una richiesta di partecipazione.
 Friend_InviteToRoom_UnableAddedRoom_001	Al momento non puoi aggiungere altre persone.
 Shop_Item_SelectFirst_001	Si è verificato un errore. Riprova a selezionare gli strumenti.

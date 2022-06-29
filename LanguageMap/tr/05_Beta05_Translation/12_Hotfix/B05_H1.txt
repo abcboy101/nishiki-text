@@ -1,0 +1,59 @@
+Pkm_Skill_Name_9606_001	Beklenti
+Pkm_Skill_Name_9607_001	Büyülü Sekme
+Pkm_Skill_Name_9611_001	Depolanmış Güç
+Pkm_Skill_Name_9612_001	Depolanmış Güç+
+Pkm_Skill_Name_9613_001	Hırla
+Pkm_Skill_Name_9615_001	Psişik Işın+
+Pkm_Skill_Desc_9618_001	Pokémon bir engellemeden etkilendiğinde engelleme iptal edilir ve Pokémon kısa bir süreliğine engellemelere karşı bağışıklık kazanır.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_9619_001	Pokémon bir engellemeden etkilendiğinde engelleme iptal edilir ve Pokémon kısa bir süreliğine engellemelere karşı bağışıklık kazanır. Aynı zamanda bu yetenek engelleme uygulamaya çalışan rakip Pokémon'a hasar verir ve hareket hızını kısa bir süreliğine azaltır.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_9620_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek isabet ettiğinde fazladan hasar verir.
+Pkm_Skill_Desc_9621_001	Belirli bir süre geçtiğinde yükseltilmiş saldırıya dönüşerek kullanıcının önünde bir ışın ateşler.\nIşın isabet ettiği rakip Pokémon'lara fazladan hasar verir ve hareket hızlarını kısa bir süreliğine azaltır.
+Pkm_Skill_Desc_9622_001	Rakip Pokémon'lara yıldız şeklinde ışınlar atıp onlara hasar verir.
+Pkm_Skill_Desc_9623_001	Kullanıcının psişik mermileri somutlaştırıp belirlenen konuma fırlatmasını sağlar. Mermiler, isabet ettikleri rakip Pokémon'lara hasar verir ve hareket hızlarını kısa bir süreliğine azaltır.\nRakip bir Pokémon'a psişik mermilerin hepsi isabet ederse o Pokémon kısa bir süreliğine eylemsiz bırakılır.
+Pkm_Skill_Desc_9624_001	Geliştirme: Mermilerin hızını artırır.
+Pkm_Skill_Desc_9625_001	Kullanıcının etki alanındaki rastgele rakip Pokémon'lara psişik güç patlamaları gönderip onlara hasar vermesini ve hareket hızlarını kısa bir süreliğine azaltmasını sağlar.\nKullanıcı, belirli bir zaman geçtikçe veya kullanıcı bir rakip Pokémon'a yükseltilmiş temel saldırı isabet ettirdiğinde bir psişik güç patlamasını saklar. Aynı anda en fazla beş psişik güç patlaması saklanabilir.\nBu hareket kullanıldıktan sonra kullanıcının hareket hızı kısa bir süreliğine artar.
+Pkm_Skill_Desc_9626_001	Geliştirme: Ayrıca kalan SP'sinin yüzdesi düşük olan rakip Pokémon'lara fazladan hasar verir.
+Pkm_Skill_Desc_9627_001	Kullanıcının belirlenen rakip Pokémon'a hırlayarak hasar vermesini ve hareket hızını kısa bir süreliğine azaltmasını sağlar.
+Pkm_Skill_Desc_9628_001	Kullanıcının belirlenen yöne doğru özel bir ışın ateşlemesini sağlar. Işın, rakip bir Pokémon'a isabet ederse ilk isabet ettiği Pokémon'dan sonra bölünerek menzildeki diğer rakip Pokémon'lara hasar verir. Bölünen ışınlar, ışının isabet ettiği ilk rakip Pokémon'un maks. SP'si ne kadar yüksekse o kadar fazla hasar verir. Ayrıca ışının ilk isabet ettiği Pokémon'un hareket hızı azalır veya eylemsiz bırakılır. Bu etkiler, bölünen ışınların isabet ettiği Pokémon'lara da uygulanır.
+Pkm_Skill_Desc_9629_001	Geliştirme: Eylemsiz bırakılan rakip Pokémon'lara fazladan hasar verir. Psişik Işın ilk hedefinden sonra ayrılırsa ayrılan ışınları da isabet ettikleri rakip Pokémon'lara fazladan hasar verir ve onları eylemsiz bırakır.
+Pkm_Skill_Desc_9630_001	Kullanıcının rakip bir Pokémon'a kilitlenmesini ve birkaç saniye sonra, kilitlendiği Pokémon'un merkezde olduğu bir etki alanındaki rakip Pokémon'lara hasar vermesini sağlar. Kilitlendiği Pokémon'un kalan SP'si ne kadar azsa o kadar çok hasar verilir.\nKullanıcı, rakip bir Pokémon'a kilitlenmiş durumdayken kullanıcının diğer hareketleri de mümkün oldukça o Pokémon'u hedef alır. Bu hareketlerden biri her hasar verdiğinde Gelecek Görüşü'nün dolum süresi azalır.\nKilitlendiği Pokémon rakip takımdaysa ve etki alanı hasarı verilmeden önce nakavt edilirse tekli güçlenmiş Psikoşok veya Depolanmış Güç kısa bir süreliğine kullanılabilir hâle gelir. Psikoşok güçlendiğinde belirlenen konuma daha güçlü psişik mermiler fırlatarak patlamaya neden olur ve etki alanındaki rakip Pokémon'lara hasar verir. Depolanmış Güç güçlendiğinde fazladan psişik güç patlamaları göndererek patlamalar isabet ettiğinde kullanıcının SP'sini yeniler.
+Pkm_Skill_Desc_9631_001	Geliştirme: [Name:PokemonName Idx="1" ] tarafından kullanılan Gelecek Görüşü rakip Pokémon'a kilitlendiğinde kullanıcı bu Pokémon'lara fazladan hasar verir.
+Pkm_Skill_Desc_9632_001	Kullanıcının etki alanındaki rakip Pokémon'ları havaya fırlatıp psişik güç kullanarak onları havada bekletmesini sağlar. Gecikmenin ardından bir patlama olur ve bu patlama etki alanındaki rakip Pokémon'lara hasar verip onları iter.
+Pkm_Skill_Name_9641_001	Ateş Dönüşü+
+Pkm_Skill_Desc_9644_001	Pokémon SP'si düşükken bir hareket kullandığında rakip Pokémon'lara bir ateş topuyla ek hasar verir.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_9646_001	Kullanıcının kendi önüne küçük bir alev atıp isabet ettirdiği rakip Pokémon'lara hasar vermesini sağlar.
+Pkm_Skill_Desc_9647_001	Kullanıcının ileriye doğru yoğun, yakıp yıkan bir ateş fırlatıp isabet ettirdiği rakip Pokémon'lara hasar vermesini sağlar. Ateş ilerledikçe arkasında alev bölgesi bırakır ve burada bir patlama oluşarak etki alanındaki rakip Pokémon'lara hasar verir.
+Pkm_Skill_Desc_9648_001	Geliştirme: Fazladan hasar verir.
+Pkm_Skill_Desc_9649_001	Kullanıcının öne doğru özel, sıcak bir ateş topu göndermesini sağlar. Bu ateş topu rakip bir Pokémon'a isabet ederse patlayarak etki alanındaki rakip Pokémon'lara hasar verir.
+Pkm_Skill_Desc_9650_001	Geliştirme: Ayrıca bu hareket isabet ederse tüm hareketlerin dolum sürelerini azaltır.\nRakip takımdan bir Pokémon'a isabet ederse dolum süreleri daha da azalır.
+Pkm_Skill_Desc_9651_001	Kullanıcının belirlenen alana üç şeytani alev fırlatmasını sağlar. Bu alevler daha sonra patlayarak isabet ettiği rakip Pokémon'lara hasar verir ve hareket hızlarını kısa bir süreliğine azaltır.
+Pkm_Skill_Desc_9652_001	Kullanıcının belirlenen alanda ateş girdabı oluşturmasını sağlar. Girdap, otomatik olarak en yakındaki rakip Pokémon'a doğru giderek etki alanına yakalanan tüm rakip Pokémon'lara kısa bir süreliğine süreli hasar verir ve hareket hızlarını azaltır.\nBelirli bir süre geçtikten sonra veya rakip bir Pokémon girdabın merkezine yakalanınca alevlerin yoğunluğu artar. Bu alevlerin verdiği süreli hasar oranını artırır ve aynı zamanda rakip Pokémon'ları kısa bir süreliğine eylemsiz bırakır.
+Pkm_Skill_Desc_9653_001	Geliştirme: Bu hareketin alevleri yoğunlaştığında etki alanındaki rakip Pokémon'lara verdiği hasarı artırır.
+Pkm_Skill_Desc_9654_001	Kullanıcının belirlenen yöne doğru hücum etmesini sağlar. Hücum bittiğinde menzilde herhangi bir rakip Pokémon varsa kullanıcı saldırmak için üç alev çağırır. Alevler hasar verir ve rakip Pokémon'un hareket hızını kısa bir süreliğine azaltır. Bu hareket aynı zamanda Ateş Patlaması veya Mistik Alev kullanılırken de kullanılabilir.
+Pkm_Skill_Desc_9655_001	Geliştirme: Bu hareket kullanıldığında kullanıcının hareket hızını kısa bir süreliğine artırır.
+Pkm_Skill_Desc_9656_001	Belirlenen etki alanında bulunan rakip Pokémon'lara süreli hasar verir. İsabet ettirilen rakip Pokémon'ların hareket hızı azalır ve SP yenileme etkileri kısa bir süreliğine zayıflar.
+Pkm_Skill_Desc_9657_001	Yanma Etkisi: Bu yeteneğin etkisi, dolum süresindeyken tetiklenmez.
+Pkm_Skill_Desc_9740_002	Geliştirme: İleri doğru atılma, rakip bir Pokémon'a isabet ederse kullanıcının SP'si yenilenir.
+OpsEvents_Task_Desc_9877_Common_001	Pokébuki Tarzı: Kiralık [Name:PokemonName Idx="1" ] Hologiysisi
+OpsEvents_Theme_Title_9922_001	Unite Maç Komitesi Özel Görevi
+OpsEvents_Theme_Progress_9925_001	Görev puanı: {0}/{1}
+OpsEvents_Task_Desc_9926_001	Görevi tamamladığınız için tebrikler!\nŞimdi [Name:PokemonName Idx="1" ] Unite lisansını alabilirsiniz!
+OpsEvents_Theme_Help_9927_001	1. Etkinlik başladığında haftalık ve günlük görevleri tamamlayarak görev puanı toplayabilirsiniz.\n2. Hedeflenen miktarda görev puanı topladıktan sonra Unite Maç Komitesi özel görevi tamamlanacak ve [Name:PokemonName Idx="1" ] Unite lisansını alabileceksiniz!
+System_Help_Desc_9958_002	Aeos Pazarı'nda oyuncular moda eşyaları, çıkartmalar, tutulabilen eşyalar ve diğer eşyalar için alışveriş yapabilmenin yanında Eğitmenlerinin görünüşünü de değiştirebilir.
+Pkm_Skill_Name_10297_001	Unite Hareketi: Psişik Güneş
+Pkm_Skill_Name_10298_001	Unite Hareketi: Havai Fişek
+Pkm_Skill_Desc_7316_002	Kullanıcının belirlenen yönde bir darbe indirip rakip Pokémon'lara hasar vermesini ve isabet ettiğinde kısa bir süreliğine hareket hızlarını düşürmesini sağlar. Aynı zamanda kullanıcının SP'si kısa bir süreliğine kademeli olarak iyileşmeye başlar.
+Pkm_SkillDesc_8178_002	Kullanıcının aldığı hasarı kısa bir süreliğine azaltır.\nBu hareket kullanıldıktan sonra kullanıcının sonraki üç temel saldırısı veya yükseltilmiş saldırısı isabet ettikleri rakip Pokémon'lara fazladan hasar verir.
+Pkm_Skill_Name_10583_001	Geliştirme: Ayrıca bu hareketi kullanırken kullanıcının savunmasını ve Öz. Sav.'ını artırır.
+Pkm_Skill_Name_10584_002	Pokémon'a rakip bir yakın dövüş Pokémon'u saldırdığında alınan hasarın bir kısmı saldıran Pokémon'a geri yansıtılır.
+Pkm_Skill_Desc_10586_001	Bu Yetenek, haritanın dost ve rakip bölgelere ayrıldığı maçlarda rakip takımın (rastgele seçilen) meyvelerinden birinin altında bir delik açar ve [Name:PokemonName Idx="1" ] meyveyi önüne ışınlar. Rakip takımın bölgesinde meyve olmaması ama yerde Aeos enerjisi olması durumunda enerjinin bir kısmı Hoopa'nın önüne ışınlanır.\nRakip takımın bölgesinden hiç meyve ışınlanmaması durumunda Yeteneğin sonraki kullanımına kadar olan dolum süresi azalır.
+HeldItem_EffectDesc_10587_002	Pokémon gol atmaya çalışırken maksimum SP'sinin {%@SkillEffect1Para5} kadarına eş değer bir kalkan kazanır. Pokémon'un seviyesi ne kadar yüksekse kalkan da o kadar güçlü olur. Kalkan korumasındayken Pokémon'un golleri engellenemez.
+System_Subscription_Desc_9329_002	Her gün <color=#ffffff><size=40>{0}</size></color>
+OpsEvents_Item_Name_10589_001	Acemi Başlangıç Kutusu
+OpsEvents_Item_Desc_10590_001	Aşağıdaki eşyaları içeren bir fırsat kutusu:\n\n• Ekstra enerji tankı ×{0} \n• Enerji yükseltme tankı ×{1} \n• Maç Puanı artırma kartı ×{2} ({3} gün)\n• Aeos parası artırma kartı ×{4} ({5} gün) \n\nBonus: Eşya geliştirici ×{6}
+System_Subscription_Desc_10585_001	UNITE Kulübü üyeliğinizi iptal etmek istiyorsanız iptal etme sürecine lütfen üye olmak için kullandığınız platform ekranının hesap ayarlarından başlayın.\n\nUNITE Kulübü üyeliğinizi iptal ettikten sonra, üyelik sırasında aldığınız Aeos cevherlerini kullanmaya devam edebilirsiniz.\n\nAncak iptal işlemi ücret iadesini içeriyorsa, iptal ettikten sonra ayın Hologiysisini kullanamazsınız.
+Trainner_Profile_Signature_Title_10591_001	Etiket Ekle
+System_HeldItem_Level_10595_001	Mevcut Seviye
+Pkm_Skill_Desc_10620_002	Kullanıcının rakip bir Pokémon'a saldırmak için bir açıklık aramasını sağlayarak bu süre boyunca kullanıcının ve rakip Pokémon'un hareket hızını azaltır. Kısa bir süre sonra kullanıcı rakip Pokémon'a saldırmak için enerji toplar. Ancak kullanıcı enerji yüklemeden hasar alır veya saldırıya uğrarsa hemen saldırır ve rakip Pokémon'u iter.
+OpsEvents_Item_Name_11464_001	Portre çerçevesi (üyelik avantajı)
+Login_Copywrite_Info_9746_001	©2021 Pokémon. ©1995-2021 Nintendo/Creatures Inc./GAME FREAK inc. ©2021 Tencent

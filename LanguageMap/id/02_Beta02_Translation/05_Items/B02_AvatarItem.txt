@@ -10,7 +10,7 @@ AvatarItem_4242_001	Setelan Sederhana: Pakaian Luar
 AvatarItem_4243_001	Setelan Sederhana: Sepatu
 AvatarItem_4922_001	Celana Pola Berlian (Hijau)
 AvatarItem_4923_001	Celana Kapri (Hitam)
-AvatarItem_4951_002	Atasan yang Serasi ([Name:PokemonName Idx="1" ])
+AvatarItem_4951_Common_002	Atasan yang Serasi ([Name:PokemonName Idx="1" ])
 AvatarSuit_4924_001	Setelan Kilt
 AvatarSuit_4924_Bottoms_001	Setelan Kilt: Bawahan
 AvatarSuit_4924_Out_001	Setelan Kilt: Pakaian Luar
@@ -48,7 +48,6 @@ AvatarItem_5178_001	Rok Pola Berlian (Hijau)
 AvatarItem_5179_001	Rok Sepanjang Lutut (Hitam)
 AvtarSuit_5223_001	Setelan Pesulap: Atasan dan Bawahan
 Avatar_NotAvailable_Tips_001	Tidak tersedia saat ini
-Avatar_Frame_Source_5485_001	Disertai dengan Wujud Suci: [Name:PokemonName Idx="1" ]
 Avatar_Frame_Source_5486_001	Disertai dengan Wujud Ruang Angkasa: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5584_001	Wujud Pesta Kostum
 Avatar_ItemName_5585_001	Setelan Pesta Kostum: Atasan dan Bawahan

@@ -14,7 +14,7 @@ Tutorial_Dialog_Text_60012_001	मेन्यू खोलने के लि�
 GuideDialog_Text1_906_001	मूव करने के लिए <color=#ff7c00>लेफ़्ट मूवमेंट पैनल</color> का इस्तेमाल करें।
 GuideDialog_Text1_915_002	<color=#e91919>[Name:Number Idx="1" ]</color> पॉइंट स्कोर करें
 Tutorial_Dialog_Text_916_001	अपना यूनाइट मूव सीखने के लिए टैप करें!
-Tutorial_Dialog_Text_918_001	अपने पॉवरफ़ुल <color=#ff7c00>यूनाइट मूव</color> को आज़माने के लिए टैप करें!
+Tutorial_Dialog_Text_918_001	अपने पावरफ़ुल <color=#ff7c00>यूनाइट मूव</color> को आज़माने के लिए टैप करें!
 Tutorial_Dialog_Text_922_001	अपने <color=#ff7c00>बेसिक अटैक</color> के दम पर फ़ाइटिंग की कोशिश करें!
 Tutorial_GuideDialog_Text2_915_002	{0}/[Name:Number Idx="1" ]
 Tutorial_Dialog_Text_60015_001	क्विक बैटल अनलॉक कर दी गई हैं!
@@ -30,7 +30,7 @@ Tutorial_Dialog_NS_60016_001	क्विक बैटल पर स्विच
 Pkm_Name_Common_001	[Name:PokemonName Idx="1" ]
 GuideDialog_Text1_4361_##	इस <color=#e91919>मिडिल गोल ज़ोन</color> को <color=#160600>तबाह करें</color>।
 GuideDialog_Text1_439_##	इस<color=#e91919>फॉरवर्ड गोल ज़ोन </color> को<color=#160600>तबाह करें</color>।
-Tutorial_Dialog_Text_929_Common_001	Knock out [Name:PokemonName Idx="1" ]!
+Tutorial_Dialog_Text_929_Common_001	[Name:PokemonName Idx="1" ] को पछाड़े!  
 Tutorial_Dialog_Text_60020_001	एक बार एनर्जी एक्सचेंज करने के लिए टैप करें
 Tutorial_Dialog_Text_60029_001	Tap to prepare for battle
 Tutorial_Dialog_Text_60039_001	कैरी आइटम की जाँच करने के लिए टैप करें
@@ -44,7 +44,7 @@ GuideDialog_Text1_222_##	<color=#ff7c00>एऑस एनर्जी</color> ब
 Tutorial_Tips_32001_001	कुछ HP रिकवर करें!
 Tutorial_Dialog_Text_224_001	मैं बॉटम पाथ की सिफ़ारिश करता हूँ!
 Tutorial_Dialog_Text_60032_001	डे 1 चैलेंज की जाँच करें।
-Tutorial_Dialog_Text_60034_001	अब आप बैटल आइटम का इस्तेमाल कर सकते/सकती हैं।
+Tutorial_Dialog_Text_60034_001	अब आप बैटल आइटम का इस्तेमाल कर सकते हैं।
 GuideDialog_Text1_932_##	अपना <color=#e91919>पहला गोल </color><color=#160600 स्कोर </color>करें!
 Tutorial_Dialog_Text_928_001	सँभल के! एक वाइल्ड [Name:PokemonName Idx="1" ]!
 Tutorial_Dialog_Text_917_001	बहुत अच्छे! आगे <color=#ff7c00>बढ़ते रहें </color>!
@@ -59,8 +59,8 @@ Tutorial_Dialog_NS_10461_001	इफ़ेक्ट्स की जाँच कर
 Tutorial_Dialog_NS_60046_002	शॉप पर जाएँ
 Tutorial_Dialog_Text_421_001	[Name:PokemonName Idx="1" ] को परास्त कर दिया गया! अब कुछ समय के लिए आपके पास <color=#ff7c00>शील्ड</color> मौजूद है।
 Tutorial_Dialog_Text_422_001	हराने के लिए क्षमता बढ़ाव का इस्तेमाल करें [Name:PokemonName Idx="1" ]! [Name:PokemonName Idx="1" ] को हराने से आपको कुछ समय के लिए <color=#ff7c00>शील्ड</color> हासिल हो जाएगी।
-Tutorial_Dialog_Text_423_001	[Name:PokemonName Idx="1" ] को परास्त कर दिया गया! कम HP वाले वाइल्ड पोकेमॉन के खिलाफ़ आपके हमला से उन्हें कुछ समय के लिए ज़्यादा नुकसान पहुँचेगा।
-Tutorial_Dialog_Text_425_001	[Name:PokemonName Idx="1" ] को परास्त कर दिया गया! इस क्षमता बढ़ाव के दम पर आपके हमला से <color=#ff7c00>विरोधी पोकेमॉन के मूवमेंट की गति कुछ समय के लिए घट सकती है</color>।
+Tutorial_Dialog_Text_423_001	[Name:PokemonName Idx="1" ] को परास्त कर दिया गया! कम HP वाले वाइल्ड पोकेमॉन के खिलाफ़ आपके अटैक से उन्हें कुछ समय के लिए ज़्यादा नुकसान पहुँचेगा।
+Tutorial_Dialog_Text_425_001	[Name:PokemonName Idx="1" ] को परास्त कर दिया गया! इस क्षमता बढ़ाव के दम पर आपके अटैक से <color=#ff7c00>विरोधी पोकेमॉन के मूवमेंट की गति कुछ समय के लिए घट सकती है</color>।
 GuideDialog_Text_461_001	इफ़ेक्ट की जाँच करने के लिए टैप और होल्ड करें
 GuideDialog_Text1_501_001	[Name:PokemonName Idx="2" ] को पछाड़ने के लिए <color=#e91919>[Name:SkillName Idx="1" ]</color> का इस्तेमाल करें
 Tutorial_Dialog_Text_502_001	आइए, इस बात की समीक्षा करें कि मूव का इस्तेमाल कैसे किया जाए!
@@ -79,4 +79,4 @@ GuideDialogue_Tutorial2_Camp1	दोस्त का एरिया (Ally Area)
 GuideDialogue_Tutorial2_Camp2	दुश्मन का एरिया (Opponent Area)
 Tutorial_Dialog_Text_60002_001	यूनाइट बैटल कमेटी में एंटर करने के लिए टैप करें
 GuideDialog_Text_5144_001	सेलेक्ट करने के लिए <emoji=15> को दबाएँ और होल्ड करें
-GuideDialog_Text2_924_001	<color=#ff7c00>गोल स्कोर करने</color> के लिए आप यहाँ <color=#ff7c00>टैप</color> कर सकते/सकती हैं!
+GuideDialog_Text2_924_001	<color=#ff7c00>गोल स्कोर करने</color> के लिए आप यहाँ <color=#ff7c00>टैप</color> कर सकते हैं!

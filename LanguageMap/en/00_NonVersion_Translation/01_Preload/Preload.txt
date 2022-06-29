@@ -30,7 +30,6 @@ Operation_System_Retry_001	Retry
 Common_Quit_Text_001	Close
 Exception_MessageOk	OK
 Exception_MessageCancel	Don’t show again.
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Select
 Login_BtnReplay_001	Replay
 Login_Global_Nologin_Text_001	Don’t Log In Now
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	The Back button cannot be used on this screen
 System_Return_Tips_6337_001	Tapping again will quit the game.
 Common_AnyToClose_001	Tap the screen to close.
 Settlement_Common_Button_Continue_001	Next
+System_Update_Failure_Tips_9169_001	Data error detected. Please try again.
+System_Update_Failure_Tips_9772_001	Data anomaly found. For assistance, please visit the customer support page.
+Exception_MessageTitle	重大错误

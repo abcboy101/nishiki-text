@@ -30,7 +30,6 @@ Operation_System_Retry_001	재접속
 Common_Quit_Text_001	닫기
 Exception_MessageOk	OK
 Exception_MessageCancel	더 이상 표시하지 않기
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	선택
 Login_BtnReplay_001	리플레이
 Login_Global_Nologin_Text_001	지금은 로그인하지 않기
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	이 화면에서는 "돌아가기" 버튼을 
 System_Return_Tips_6337_001	다시 터치하면 게임을 종료합니다.
 Common_AnyToClose_001	터치해서 닫기
 Settlement_Common_Button_Continue_001	다음
+System_Update_Failure_Tips_9169_001	데이터에서 에러가 검출되었습니다.\n다시 시도해 주십시오.
+System_Update_Failure_Tips_9772_001	데이터에 오류가 있습니다.\n자세한 내용은 고객 서포트로 문의해 주십시오.
+Exception_MessageTitle	重大错误

@@ -1,6 +1,6 @@
 Pkm_SkillDesc_6760_001	Pokémon bir durum etkisi altındayken savunmasını artırır.
 Pkm_SkillDesc_6761_001	Pokémon'un aldığı hasarı kısa bir süreliğine azaltır. Bu yetenek tetiklendikten sonra dolum süresi başlar.
-Pkm_SkillDesc_6762_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek kullanıcının önüne su fışkırtmasını sağlar. Bu yükseltilmiş saldırı isabet ettiği rakip Pokémon'lara hasar verir ve kullanıcının hareketlerinin dolum süresini azaltır. Su saldırısı ayrıca isabet ettiğinde kullanıcının SP'sini yenileme etkisine sahiptir.
+Pkm_SkillDesc_6762_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek ileri yönde su fışkırtır. Yükseltilmiş saldırı isabet ettiği rakip Pokémon'lara hasar verir ve kullanıcının tüm hareketlerinin dolum süresini azaltır. Su saldırısı ayrıca isabet ettiğinde kullanıcının SP'sini yenileme etkisine sahiptir.
 Pkm_SkillDesc_6763_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek isabet ettiğinde rakip Pokémon'lara hasar verir ve kullanıcının tüm hareketlerinin dolum süresini azaltır. Yükseltilmiş saldırı her kullanımda su ve elektrik saldırısı arasında geçiş yapar. Su saldırısı isabet ederse Dratini'nin yükseltilmiş temel saldırısıyla aynı ilave etkiyi tetikler. Elektrik saldırısı isabet ederse rakip Pokémon'ları kısa bir süreliğine eylemsiz bırakır.
 Pkm_SkillDesc_6764_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek isabet ettiğinde rakip Pokémon'lara hasar verir ve kullanıcının tüm hareketlerinin dolum süresini azaltır. Yükseltilmiş saldırı her kullanımda su, elektrik ve ateş saldırısı arasında bu sırayla geçiş yapar. Su veya elektrik saldırısı isabet ederse Dragonair'ın yükseltilmiş temel saldırısıyla aynı ilave etkiyi tetikler. Ateş saldırısı isabet ederse rakip Pokémon'lara fazladan hasar verir.
 Pkm_SkillDesc_6765_001	Bir burgaç yaratır ve burgacı belirlenen yöne göndererek isabet ettiği rakip Pokémon'lara hasar verir ve hareket hızlarını kısa bir süreliğine düşürür.
@@ -16,7 +16,7 @@ Pkm_SkillDesc_6774_001	Geliştirme: Kullanıcı öfkeliyken üzerindeki engellem
 Pkm_SkillDesc_6775_001	Kullanıcının yükseklere uçup belirlenen bölgeye kuyruklu yıldızlar eşliğinde çakılarak etki alanındaki rakip Pokémon'lara hasar vermesini ve onları fırlatmasını sağlar. Unite Hareketi göstergesi kullanıcının uçuş mesafesine göre eksilir. Bu Unite Hareketi kullanılırken kullanıcı engellemelere bağışıklık kazanır.
 Pkm_SkillDesc_6776_001	Çok Ölçekli Etkisi: Bu yeteneğin etkisi dolum süresinde tetiklenmez.
 Pkm_SkillDesc_6777_001	Ejderha Dansı Etkisi: Hasar artar.
-Pkm_SkillDesc_6778_001	Kudurma Etkisi: Tüm temel saldırılar, saldırı hızı artmış yükseltilmiş özel yakın dövüş saldırılarına dönüşür.
+Pkm_SkillDesc_6778_001	Öfke Krizi Etkisi: Tüm temel saldırılar, saldırı hızı artmış yükseltilmiş özel yakın dövüş saldırılarına dönüşür.
 OpsEvents_Guide_Title_7120_001	Son haberlere göz atın!
 OpsEvents_Guide_Desc_7120_001	Resmi hesapları takip ederek ödüller kazanın!
 OpsEvents_Guide_Btn_7122_001	Twitter

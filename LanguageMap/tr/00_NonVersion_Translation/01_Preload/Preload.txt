@@ -30,7 +30,6 @@ Operation_System_Retry_001	Yeniden Dene
 Common_Quit_Text_001	Kapat
 Exception_MessageOk	Tamam
 Exception_MessageCancel	Tekrar gösterme.
-Exception_MessageTitle	重大错误
 Operation_System_Confirm_001	Seç
 Login_BtnReplay_001	Tekrar Oyna
 Login_Global_Nologin_Text_001	Şimdi Oturum Açma
@@ -61,3 +60,6 @@ System_Return_Tips_SPOnly_7056_001	Geri düğmesi bu ekranda kullanılamaz.
 System_Return_Tips_6337_001	Tekrar dokunarak oyundan çıkabilirsiniz.
 Common_AnyToClose_001	Kapatmak için ekrana dokunun.
 Settlement_Common_Button_Continue_001	Sonraki
+System_Update_Failure_Tips_9169_001	Veri hatası tespit edildi. Lütfen tekrar deneyin.
+System_Update_Failure_Tips_9772_001	Veri anomalisi bulundu. Yardım için lütfen müşteri destek sayfasını ziyaret edin.
+Exception_MessageTitle	重大错误

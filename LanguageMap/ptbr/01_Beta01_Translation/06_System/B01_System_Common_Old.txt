@@ -9,7 +9,7 @@ TalentGrowthUSkillLearningPanelTitle2	O Pokémon aprende seu <color=#f6f5bf>Movi
 EnrtyCard_Empty_Battle_001	Nenhuma batalha encontrada.
 Login_btnLogout	Sair
 Role_Equip_Oper_Equio_CancleAndExit	Não (sair do vestuário)
-Profile_Tab3	Portrait Frame
+Profile_Tab3	Moldura
 TrainnerInfo_PlayerInfo_1	Perfil
 BattleInfo_2	Histórico
 FriendSys_SendAddFriendMsgSucc	Pedido de amizade enviado.
@@ -29,7 +29,7 @@ RankMatch_RankedDivisionInfo_Title_001	Sobre ranques
 Trainer_Avatar_Name_1	Fashion
 Setting_LanguageSet	Idioma
 Settings_System_Display_001	Exibição da tela
-RoleCreate_Card	Registration Complete
+RoleCreate_Card	Cadastro completo
 OutSideBag_SellTab	Vender:
 SeverupdateTips_txt	Servidor atualizado. Reinicie o jogo.
 matchroomrank_MasterScoreRankTxt	Classificação mundial: {0}
@@ -54,12 +54,12 @@ Settings_UIFrame_Low_001	Baixa
 BattleSettings_Control_Cursor_TouchPos	Mover para a posição de toque (para controles deslizantes)
 MATCHING_MATCH_CANCEL	Cancelar pareamento
 Tutorial_GuideDialogue_Tutorial2_Lane_3	Rota inferior
-Lobby_BattleExitAbnormallyContent_Normal	Connection error. Please try again later.
+Lobby_BattleExitAbnormallyContent_Normal	Erro de conexão. Tente novamente mais tarde.
 TrainingGM_EnemyName	Parceiro de treino
 TalentGrowthLevelTip	Nv. <size=38>{0}</size>
 Settlement_Return	Menu principal
 Login_Auth_Fail	A sua sessão expirou. Inicie uma sessão novamente.
-Shop_PreOff	Sale Ending Soon
+Shop_PreOff	A promoção acabará em breve
 MATCHROOM_TRANSFER_ROOM	Mudar líder da equipe
 Ranking_Pokemon	Classificações por Pokémon
 BattleSettings_Control_HeadLock	Ícone de mira
@@ -88,7 +88,7 @@ Common_Attack_3	Ataque
 TrainingGM_OpenAI	Ataques lig./des.
 RoleCreate_Step2Title	Escolha seu <color=#FE9A2D>rosto</color>.
 FriendSys_InviteNone	Você não tem pedidos de amizade.
-BATTLE_SETTINGWIDGET_HIGHT	High Quality
+BATTLE_SETTINGWIDGET_HIGHT	Alta qualidade
 MATCHROOM_BACKTO_ROOM_TITLE	O pareamento ainda não começou.
 TrainnerInfo_Positive_Title_001	Personalizado
 Mail_Delete	Excluir
@@ -98,7 +98,7 @@ HeldItem_Recommend_Text2	Recomendado
 Settlement_DataView_DataSelection_TotalData_001	Placar
 BattleSettings_HandleMargin	Posicionamento do painel de movimento (horizontal)
 HeadFrame_Type_All0	Tudo
-Operation_System_EstimatedGet_001	Total Sale Amount
+Operation_System_EstimatedGet_001	Valor total de venda
 TalentGrowthMutexLearningPanelTitle2	O Pokémon pode aprender os dois movimentos abaixo na ordem que você escolher.
 TalentGrowthMutexLearningPanelTitle1	Nv. <size=48>{0}</size>, Nv. <size=48>{1}</size>
 FriendSys_GameStartXXTimeAgo	Minutos desde o início da partida: {0}
@@ -131,7 +131,7 @@ BattleSettings_System_Brightness	Brilho
 Tutorial_GuideDialogue_Tutorial2_Lane_1	Rota superior
 NS_PurchaseResultTips_Gold	<color=#ff7a32>{0}</color> Insuficientes. Você precisa de mais <color=#ff7a32>{1}</color>.
 Operation_System_Open_001	Lig.
-Switch_SellItemNum_Confirm	{name1}? How many would you like to sell?
+Switch_SellItemNum_Confirm	{name1}? Quantas unidades você gostaria de vender?
 TrainnerInfo_SessionCnt_001	Nº de batalhas
 Common_WhiteToClose_001	Toque na tela para fechar.
 Avatar_Fashion_Hair_001	Cabelo
@@ -192,7 +192,7 @@ MATCHROOM_MODE_PLAYGROUND_MATCH_MACHINE	Batalha rápida: partida contra IA
 Ranking_GetWinRate	% de vitórias
 BattleSettings_Control_TargetSelectLeasthp	Menor PS restante
 MATCHING_SUCCESSFUL	Pareamento completo!
-Login_Disclaimer_DialogConfirm	Agree
+Login_Disclaimer_DialogConfirm	Aceito
 Pokemon_SkillTag_Range_001	Área
 OutSideBag_Sell	Vender
 Chat_Page_Invite_Friend_001	Convidar amigos
@@ -248,7 +248,7 @@ Pokemon_Avatar_Title_2	Holowear
 Friend_AddFriend_BulkOperations_001	Selecionar múltiplos
 HeroSelection_SkillRcmd_ChooseTag	Automático
 BattleSettings_Control_Vibrate	Vibração
-Shop_PreSale	Coming Soon!
+Shop_PreSale	Em breve!
 FriendSys_BulkOperationsTips	Selecione a operação que quer executar.
 GMDPS_MagicDmg	dano do movimento: 
 OutSideBag_Tab4	Itens consumíveis
@@ -267,7 +267,7 @@ FriendSys_Search	Procurar
 OutSideBag_Tab7_Text_7	Outros
 FriendSys_Ignore	Rejeitar
 PokemonBox_GetPokemonTips	Licença Unite necessária.
-HeroSelection_FreeTagText	Featured
+HeroSelection_FreeTagText	Em destaque
 Operation_System_Filter_001	Filtro
 HeroSelection_BranchAdjust_Lower	Eu vou para a rota inferior!
 MATCHROOM_ROOM_ID	ID do lobby: 
@@ -310,7 +310,6 @@ FriendSys_ComeFrom	De:
 TrainingGM_CloseAI	Ataques lig./des.
 FriendSys_FromRoom	Companheiro de equipe recente
 Energy_Probability	Probabilidade de aparecimento
-MATCHROOM_ROOM_RANK_RACE_AWARD_GETAWARD_TIP	As recompensas são concedidas após o término da temporada de acordo com o ranque mais alto alcançado.
 PokemoBox_GainTime_001	Obtido em
 Operation_System_PrizeDetail_001	Detalhes de recompensa
 Quality_Highest	Altíssima
@@ -354,7 +353,7 @@ BattleResync	Reconectando...
 TalentGrowthReplaceLearningPanelTitle2	O Pokémon pode aprender um dos dois movimentos abaixo à sua escolha.
 NewbieGift_TitleDesc	Os bônus de início de sessão são atualizados todos os dias à 0h UTC. Receba essas recompensas iniciando uma sessão!
 BattleSettings_Control_SkillLock	Configurações de movimento de mira
-Switch_UseItemNum_Confirm	{name1}? How many would you like to use?
+Switch_UseItemNum_Confirm	{name1}? Quantas unidades você gostaria de usar?
 BattleSettings_Control_TitleSkillOp	Controles de movimento do Pokémon
 Ranking_ChangeSuccess	Mudança realizada.
 RoleCreate_RoleConfirm	Quer continuar?
@@ -362,7 +361,7 @@ OUTSIDEBAG_NS_SELL_CONFRIM	Vender?
 PokemonBox_PutTime_Text_001	Lançado em
 FriendSys_InviteJoinMyRoom	Me convide para sua equipe!
 BattleSettings_Control_TitleSkillOp2	Posicionamento do painel (horizontal)
-Back2Login	Return to the log-in screen?
+Back2Login	Deseja voltar à tela de início de sessão?
 Setting_LanguageSelect	Seleção de idioma
 Lobby_BattleExitAbnormallyTitle_GameEnd_001	A batalha terminou.
 NewbieGift_RewarDate	Dia <color=#FFF94A>{0}</color>
@@ -386,7 +385,7 @@ FloatWord_NotHaveTarget	Nenhum alvo
 Settings_QualityWarning	Esta configuração não é recomendada. Mudar mesmo assim?
 NS_PayMethods	Escolha o que você gostaria de trocar.
 matchroomrank_invite_division_txt	Ranques elegíveis: {0}
-URL_Jump	Tap Here
+URL_Jump	Toque aqui
 EnergyPrizePage_OtherReward	Outros
 FriendSys_FromBattleResult	Batalha recente
 Hud_BufferEffectFrozen	Congelado
@@ -429,9 +428,9 @@ Lobby_BattleExitAbnormallyContent_GameEnd	Veja os resultados das batalhas em his
 Mail_ConfirmDeleteSingleMail	Excluir esta mensagem?
 InBattle_RetryReCon	Falha ao reconectar.
 BattleSettings_Control_CancelMode_CancelSkill	Cancelar
-RoleCreate_NameLabel	Trainer: 
-FriendSys_SendFinish	Request Sent
-RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
+RoleCreate_NameLabel	Treinador:
+FriendSys_SendFinish	Solicitação enviada
+RankInfoWgt_ScoreReason2	Bônus de sequência de vitórias ({0}+ vitórias): +{1}
 BattleSettings_Control_Controller_Adjust	Ajustar
 Settlement_Time_Min	{0}:{1}
 Settings_System_001	Configurações do sistema
@@ -493,7 +492,7 @@ BattlePass_LevelBought	Troca por níveis
 BattlePass_LevelBuyTip	Trocar por <color=#ff9c00><size=20>{0}–{1}</size></color> níveis lhe permitirá receber imediatamente as seguintes recompensas.
 BattlePass_PayDescription	Recompensas do <color=#FFF21A><size=48>passe de batalha</size></color>
 BattlePass_Reward	Recompensas
-BattlePass_RewardDetail	Reward Details
+BattlePass_RewardDetail	Detalhes da recompensa
 BattlePass_RewardDetailTip	Abrir uma caixa de prêmios do passe de batalha fornecerá uma certa porcentagem de chance de receber as seguintes recompensas.
 BattlePass_SeasonTask	Temporada
 BattlePass_SeasonTitle_Num_001	Temporada {0}
@@ -545,8 +544,8 @@ Languages_Change_2_001	日本語
 Languages_Change_3_001	English
 LobbyRetryConnectToRelay	Reconectando...
 Lobby_Battle	Batalha Unite
-LoginWakeUp_Tip	You are attempting to log in with a different account than last time. Proceed with this account?
-Login_InputUserName	Enter your ID and password.
+LoginWakeUp_Tip	Você está tentando iniciar a sessão com uma conta diferente da usada na última vez. Deseja continuar com essa conta?
+Login_InputUserName	Digite sua ID e senha.
 Login_tips2	©2021 Pokémon. ©1995–2021 Nintendo/Creatures Inc./GAME FREAK inc. ©2021 Tencent.
 Purchase_TwoMoneyChoice_001	 e 
 MATCHROOM_ROOM_RANK_RACE_PLAYER1	Sobre ranques
@@ -563,7 +562,7 @@ BattleGMNpcInfo_Title_Effect	Dados
 BattleGMNpcInfo_Title_Prop	Atributos
 BattlePass_BuyPassTip	Os pontos do passe de batalha que excederem o limite máximo não serão levados em consideração. Prosseguir mesmo assim?
 BattleSettings_Control_CameraSkillOffset	A câmera segue movimentos
-BattleSettings_Control_CameraSkillOffsetSlider	Follow Camera Sensitivity
+BattleSettings_Control_CameraSkillOffsetSlider	Seguir sensibilidade da câmera
 BattleSettings_Control_StrengthenAttack_001	Medidor de ataque potenciado
 BattleSettings_SetDefault	Redefinir tudo para o padrão
 BattleSettings_SetDefaultTips_001	Redefinir todas as configurações para o padrão?
@@ -579,18 +578,18 @@ BattleSettings_Voice_MicroRange	Alcance do envio
 BattleSettings_Voice_Title	Bate-papo por voz
 System_Activity_Title_001	Eventos
 Again_Input	Insira novamente
-AvatarTest_Backpack	Back Item
+AvatarTest_Backpack	Mochila
 AvatarTest_BodySuit	Superior e inferior
 AvatarTest_Bottom	Inferior
-AvatarTest_HairColor	Hair Color
+AvatarTest_HairColor	Cor de cabelo
 AvatarTest_Hand	Acessório
 AvatarTest_Hat	Cabeça
-AvatarTest_Head	Face
-AvatarTest_Headwear	Headwear
+AvatarTest_Head	Rosto
+AvatarTest_Headwear	Cabeça
 AvatarTest_Outerwear	Casaco
-AvatarTest_Shoes	Shoes
+AvatarTest_Shoes	Calçados
 AvatarTest_Socks	Meias
-AvatarTest_Top	Innerwear
+AvatarTest_Top	Parte superior
 BannedGameInfo	Você foi temporariamente [Grm:Gen M="proibido" F="proibida" ] de participar de batalhas por abandonar uma equipe pareada.
 BannedGameInfoDetail	Você deverá esperar {0:D2}:{1:D2}:{2:D2} para participar novamente.\nProibições subsequentes que ocorrerem no mesmo dia serão mais longas, progressivamente.
 BattleSettings_Control_SkillSensitivity	Sensibilidade do painel de movimento
@@ -710,7 +709,7 @@ TrainerJourney_Title	Nível de Treinador[Grm:Gen F="a" ]
 TrainerLevelUp	Nível de Treinador[Grm:Gen F="a" ] +1
 Voice_Nodevice_Forbidden	O bate-papo por voz não pode ser usado porque nenhum dispositivo de entrada de áudio foi encontrado.
 Voice_Open_Forbidden	O bate-papo por voz não pode ser usado porque você não tem companheiros de equipe.
-Wrong_Platform_Tip	Incorrect platform. Log in again?
+Wrong_Platform_Tip	Plataforma incorreta. Deseja iniciar a sessão novamente?
 NewbieChallenge_GetRewardTips_001	Resgatar recompensa
 PkmTicket_Name_001	Licença Unite
 PkmTicket_Name_Plural_001	Licenças Unite
@@ -807,7 +806,7 @@ HeldItem_UnlockText1	Nível de Treinador[Grm:Gen F="a" ] {0}
 HeldItem_UnlockTitle	Requisitos de desbloqueio
 HeroSelectionPage_NS_Phase1	Selecione um Pokémon.
 HeroSelectionPage_NS_Phase2	Selecione o Holowear.
-HeroSelection_LockTips	Preparations complete! The battle will start shortly.
+HeroSelection_LockTips	Preparativos concluídos! A batalha começará em breve.
 Lobby_MultiplayerRanking	多人排位
 Tutorial_NewbieBattle_DescTitle_1_001	Treinamento
 Lottery_Energy_Choose	Qual cápsula você gostaria de instalar?
@@ -841,20 +840,20 @@ Shop_Recharge_Doubled_Gift	Primeira vez:\n×2 gemas Aeos!
 Shop_Recharge_Extra_Gift	Gemas Aeos extras
 Sure_Use_PkmTiYanCard	Usar esta licença limitada?
 Switch_Purchase_MultiConfirm	Trocar {0} pelo item selecionado?
-Switch_Purchase_SingleConfirm	Obtain {1} of this item by exchanging {0}?
+Switch_Purchase_SingleConfirm	Deseja obter {1} desse item em troca de {0}?
 TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Selecionar item de batalha
 TrainerItem_Skill_CD	Recarga: {0} s
 TrainerJourney_Tips_Item	Ganhe mais Pontos de Batalha em batalhas para desbloquear esta recompensa.
-Use_Avatar_Tip	You do not own the Unite license necessary to use that Pokémon Holowear.
+Use_Avatar_Tip	Você não tem a licença Unite necessária para usar este Holowear Pokémon.
 Use_Time_Ntf	Menos de cinco minutos restantes de duração do item.
 Name_ChangeCard_001	Cartão troca-nome
 SystemUnlock_Tips	{1} desbloqueia no nível de Treinador[Grm:Gen F="a" ] {0}.
-ui_BattleSettingsPage_CameraSkillOffset_HighText	Far
-ui_BattleSettingsPage_CameraSkillOffset_LowText	Close
+ui_BattleSettingsPage_CameraSkillOffset_HighText	Longe
+ui_BattleSettingsPage_CameraSkillOffset_LowText	Perto
 Settings_Camera	Sensibilidade da câmera
-MATCHROOM_ROOM_TIMELIMITED_MAP	Open for Battles
-Lobby_PreMatch	Battle Prep
+MATCHROOM_ROOM_TIMELIMITED_MAP	Aberto para batalhas
+Lobby_PreMatch	Preparativos para batalha
 InBattle_SettingWidget_SurrenderTimesUsedUp	Você não pode se render de novo.
 InBattle_SettingWidget_SurrenderTimesRemain	Usos restantes: {0}
 InBattle_SettingWidget_SurrenderButton	Render-se
@@ -885,13 +884,13 @@ Chat_Page_Hint_No_Friend	Nenhum amigo disponível para bater papo.
 Chat_Page_Input_Field_Placeholder	Toque para digitar (até 49 caracteres)
 Chat_Page_Look_Up_Card	Perfil
 Chat_Page_Player_Enter_Room	[System] {0} entrou no bate-papo.
-Chat_Page_Player_Leave_Room	[System] {0} left the chat.
+Chat_Page_Player_Leave_Room	[System] {0} deixou o bate-papo.
 Chat_Page_With_Friend	Bate-papo: <color=#ffc850>{0}</color>
 Chat_Picture_001	Adesivo
 Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分のチャット記録が資料としてアップロードされます。
 FunctionEntryOnNS_GMEntryButton	Opções de treinamento
 FunctionEntryOnNS_ScoreButton	Placar
-GeneralTimeFormatDate	{0:D4}-{1:D2}-{2:D2}
+GeneralTimeFormatDate	{2:D2}/{1:D2}/{0:D4}
 HeldItem_RecommendEquip_Tips1	Você não possui os itens de segurar para este conjunto recomendado.
 HeldItem_RecommendEquip_Tips3	Apenas os itens de segurar que você possui neste conjunto recomendando foram dados ao Pokémon.
 HeldItem_RecommendEquip_Tips4	Você não tem espaços de itens de segurar suficientes.
@@ -901,9 +900,9 @@ NS_PurchaseResultTips_Coupons	Você precisa de <color=#ff7a32>{0} ×{1}</color>.
 NS_PurchaseResultTips_Dimond	Você precisa de <color=#ff7a32>{0} ×{1}</color>. Adicionar <color=#ff7a32>{3} ×{2}</color> para fazer a troca?
 NewLottery_NoSpeedUpItem	Nenhuma cápsula de energia +
 NewLottery_PayEnergyData	Energia extra
-NewbieChallengeMainPage_NS_Rules	Rules
-NewbieChallengeMain_ChallengeWidget_Title	Day {0} Missions and Rewards
-NewbieChallengeMain_Top_Subtitle	Tons of rewards to be earned!
+NewbieChallengeMainPage_NS_Rules	Regras
+NewbieChallengeMain_ChallengeWidget_Title	Missões e recompensas do dia {0}
+NewbieChallengeMain_Top_Subtitle	Um montão de recompensas para receber!
 NewbieChallengeMain_Top_Time_ChallengeOver	O desafio termina em {0} d {1} h {2} m
 NewbieChallengeMain_Top_Time_EntranceClosed	O período de resgate de prêmios termina em {0} d {1} h {2} m
 NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	Ver recompensa

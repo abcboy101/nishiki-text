@@ -16,18 +16,16 @@ Pkm_SkillName_8173_001	Ekor Naga+
 Pkm_SkillDesc_8175_001	Meniadakan hempasan dan dorongan yang diterima untuk satu kali.\nMemerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
 Pkm_SkillDesc_8176_001	Efek Heavy Metal: Efek Heavy Metal tidak terpicu selama masa tunggunya.
 Pkm_SkillDesc_8177_001	Memancarkan cahaya tajam dari mulut dan menyebabkan kerusakan kepada Pokémon lawan yang terkena. Terjadi Peningkatan Serangan pada Serangan Dasar ketiga, kemudian menembakkan sinar panjang yang dapat menyebabkan kerusakan besar ketika berhasil mengenai Pokémon lawan.
-Pkm_SkillDesc_8178_001	Mengurangi kerusakan yang diterima untuk sesaat.\nDapat menyebabkan satu kali kerusakan tambahan jika Serangan Dasar selanjutnya berhasil mengenai Pokémon lawan (total sampai tiga Pokémon).
 Pkm_SkillDesc_8179_001	Menghancurkan tanah di area yang ditunjuk, menyebabkan kerusakan, dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat.\nUntuk sesaat setelahnya, jika menggunakan Serangan Dasar atau terjadi Peningkatan Serangan, cahaya yang ada di dalam tubuh berkumpul menjadi satu, dan dapat ditembakkan. Jangkauannya menjadi lebih panjang dan menyebabkan kerusakan pada semua Pokémon lawan yang terkena serangan ini.\nKerusakan yang disebabkan setelah Peningkatan Serangan jauh lebih besar daripada Serangan Dasar. Selain itu, memiliki efek pengurangan Kecepatan Gerakan Pokémon lawan untuk sesaat.
 Pkm_SkillDesc_8180_001	Peningkatan: Pokémon lawan yang berada di tanah yang rusak tidak dapat bergerak untuk sesaat.
 Pkm_SkillDesc_8181_001	Menyebabkan kerusakan ke Pokémon lawan setelah mengisi kekuatan.\nSelama pengisian, Kecepatan Gerakan akan menurun. Namun, semakin lama pengisian dilakukan, area terdampak jurus meluas, kerusakan yang disebabkan pun meningkat.\nJika mempelajari jurus ini, dapat memberikan penanda kerusakan kepada Pokémon lawan setiap kali berhasil menyebabkan kerusakan ke Pokémon tersebut.\nLalu, saat menggunakan jurus "Aura Naga", dapat menyebabkan kerusakan tambahan sesuai dengan jumlah penanda kerusakan yang diberikan setiap kali jurus berhasil mengenai lawan.\nSemua penanda kerusakan akan hilang saat lawan terkena jurus, ditambah lagi, masa tunggu jurus ini akan berkurang jika berhasil membuat Pokémon lawan KO.\nSetelah itu, jika Serangan Dasar berhasil mengenai Pokémon lawan hingga tiga kali, kerusakan tambahan akan diberikan setiap kali serangan mengenai lawan, dan masa tunggu jurus menjadi semakin singkat.
 Pkm_SkillDesc_8182_001	Peningkatan: Memulihkan HP jika ada Pokémon lawan yang KO ketika terkena jurus ini.
 Pkm_SkillDesc_8183_001	Menyerang dengan cakar keras.\nMenyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan yang terkena jurus ini.\nTerjadi Peningkatan Serangan pada Serangan Dasar berikutnya setelah penggunaan jurus ini
 Pkm_SkillDesc_8184_001	Mendorong Pokémon lawan. Jurus ini juga membuat diri sendiri terhempas mundur. \nTerjadi Peningkatan Serangan pada Serangan Dasar berikutnya setelah menggunakan jurus ini. Maksimum dua kali penggunaan dapat disimpan untuk jurus ini.
-Pkm_SkillDesc_8185_001	Peningkatan: Menyebabkan satu kali kerusakan tambahan pada Pokémon lawan yang terkena jurus ini.
 Pkm_SkillDesc_8186_001	Melayangkan pecahan batu besar ke area yang ditunjuk. Menyebabkan kerusakan secara berkelanjutan dan mengurangi Kecepatan Gerakan Pokémon lawan pada area terdampak untuk sesaat. \nApabila batu besar mengenai Pokémon lawan sebelum tiba ke area yang ditunjuk, kisaran puing-puing akan berputar di sekitar Pokémon lawan tersebut.\nPokémon lawan yang berkali-kali menerima kerusakan menjadi tidak dapat bergerak untuk sesaat.\nTerjadi Peningkatan Serangan pada Serangan Dasar berikutnya setelah penggunaan jurus.\nJumlah maksimum penggunaan jurus adalah dua kali.
 Pkm_SkillDesc_8187_001	Peningkatan: Meningkatkan jumlah maksimum penggunaan yang dapat disimpan untuk jurus ini.
 Pkm_SkillDesc_8188_001	Menembakkan sorotan cahaya ke tanah di area sekitar. Jika sorotan cahaya berhasil mengenai Pokémon lawan, menyebabkan kerusakan, mendapatkan efek perisai untuk diri sendiri, dan meningkatkan kekuatan Serangan.\nSemakin banyak Pokémon lawan yang terkena sorotan cahaya, efek perisai dan kekuatan Serangan pun meningkat. Dapat sekali lagi menyebabkan kerusakan ke Pokémon lawan yang berada di area terdampak setelah menembakkan sorotan cahaya.\nJejak dari sorotan cahaya akan terus terbakar. Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan yang terkena area terbakar untuk sesaat.
-System_Achievement_Task_Desc_9391_001	Bekukan Pokémon lawan dengan jurus Menurunkan Salju lebih dari {0} kali pada pertarungan tunggal\n(Total {1} pertarungan)
+System_Achievement_Task_Desc_9391_001	Bekukan Pokémon lawan dengan jurus Menurunkan Salju lebih dari {0} kali pada pertarungan tunggal (Total {1} pertarungan)
 System_Achievement_Title_9392_001	Menurunkan Salju - Pemula
 System_Achievement_Title_9393_001	Menurunkan Salju - Eksper
 System_Achievement_Title_9394_001	Menurunkan Salju - Master
@@ -79,7 +77,7 @@ System_Achievement_Task_Desc_9439_001	Dalam pertarungan tunggal, pertahankan ika
 System_Achievement_Title_9440_001	Guard Swap - Pemula
 System_Achievement_Title_9441_001	Guard Swap - Eksper
 System_Achievement_Title_9442_001	Guard Swap - Master
-System_Achievement_Task_Desc_9443_001	Buat lebih dari {0} Pokémon lawan tertidur secara bersamaan dengan jurus Menyanyi atau Menyanyi+\n(Total {1} kali)
+System_Achievement_Task_Desc_9443_001	Buat lebih dari {0} Pokémon lawan tertidur secara bersamaan dengan jurus Menyanyi atau Menyanyi+ (Total {1} kali)
 System_Achievement_Title_9444_001	Menyanyi - Pemula
 System_Achievement_Title_9445_001	Menyanyi - Eksper
 System_Achievement_Title_9446_001	Menyanyi - Master

@@ -1,0 +1,59 @@
+Pkm_Skill_Name_9606_001	Anticipation
+Pkm_Skill_Name_9607_001	Magic Bounce
+Pkm_Skill_Name_9611_001	Stored Power
+Pkm_Skill_Name_9612_001	Stored Power+
+Pkm_Skill_Name_9613_001	Growl
+Pkm_Skill_Name_9615_001	Psybeam+
+Pkm_Skill_Desc_9618_001	When the Pokémon would be affected by a hindrance, the hindrance is negated, and the Pokémon becomes immune to hindrances for a short time.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_9619_001	When the Pokémon would be affected by a hindrance, the hindrance is negated, and the Pokémon becomes immune to hindrances for a short time. At the same time, this Ability deals damage to the opposing Pokémon that attempted to inflict the hindrance and decreases its movement speed for a short time.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_9620_001	Becomes a boosted attack with every third attack, dealing increased damage when it hits.
+Pkm_Skill_Desc_9621_001	Becomes a boosted attack whenever a set amount of time passes, firing a beam in front of the user.\nThe beam deals increased damage to opposing Pokémon it hits and decreases their movement speed for a short time.
+Pkm_Skill_Desc_9622_001	Shoots star-shaped rays at opposing Pokémon, dealing damage to them.
+Pkm_Skill_Desc_9623_001	Has the user materialize psychic projectiles and hurl them at a designated location, dealing damage to opposing Pokémon hit by the projectiles and decreasing their movement speed for a short time.\nIf an opposing Pokémon is hit by all of these psychic projectiles, that Pokémon is left unable to act for a short time.
+Pkm_Skill_Desc_9624_001	Upgrade: Increases the speed at which the projectiles travel.
+Pkm_Skill_Desc_9625_001	Has the user unleash blasts of psychic power at random opposing Pokémon in the area of effect, dealing damage to them and decreasing their movement speed for a short time.\nThe user stores one blast of psychic power whenever a set amount of time passes, or after the user hits an opposing Pokémon with a boosted basic attack. Up to five blasts of psychic power can be stored at once.\nAfter this move is used, the user’s movement speed increases for a short time.
+Pkm_Skill_Desc_9626_001	Upgrade: Also deals additional damage to opposing Pokémon with a low percentage of remaining HP.
+Pkm_Skill_Desc_9627_001	Has the user growl at a designated opposing Pokémon, dealing damage and decreasing its movement speed for a short time.
+Pkm_Skill_Desc_9628_001	Has the user fire a peculiar ray in the designated direction. If the ray hits an opposing Pokémon, it will then split beyond the first Pokémon hit and deal damage to other opposing Pokémon in range. These split rays deal more damage the higher the max HP of the first Pokémon hit by the ray. Furthermore, if the first Pokémon hit by the ray has its movement speed decreased or is unable to act, those same effects will be applied to the Pokémon hit by the split rays.
+Pkm_Skill_Desc_9629_001	Upgrade: Deals additional damage to opposing Pokémon that are unable to act. If Psybeam then splits beyond its initial target, its split rays will also deal additional damage to opposing Pokémon they hit and leave unable to act.
+Pkm_Skill_Desc_9630_001	Has the user lock on to an opposing Pokémon, then deal damage a few seconds later to opposing Pokémon in an area of effect centered on the locked-on Pokémon. More damage is dealt the lower the locked-on Pokémon’s remaining HP is.\nWhile the user is locked on to an opposing Pokémon, its other moves will target that Pokémon whenever possible. Each time one of these moves deals damage, Future Sight’s cooldown is reduced.\nIf the locked-on Pokémon is on the opposing team and is knocked out before the area-of-effect damage is dealt, a single powered-up use of Psyshock or Stored Power becomes available for a short time. When Psyshock is powered up, it hurls stronger psychic projectiles at a designated location that also cause an explosion, dealing damage to opposing Pokémon in the area of effect. When Stored Power is powered up, it unleashes an increased number of psychic power blasts and restores the user’s HP when the blasts hit.\n
+Pkm_Skill_Desc_9631_001	Upgrade: The user deals increased damage to the opposing Pokémon that [Name:PokemonName Idx="1" ]’s Future Sight is locked on to.
+Pkm_Skill_Desc_9632_001	Has the user throw opposing Pokémon in the area of effect into the air and suspend them using psychic power. After a delay, an explosion occurs that deals damage to opposing Pokémon in the area of effect and shoves them.
+Pkm_Skill_Name_9641_001	Fire Spin+
+Pkm_Skill_Desc_9644_001	When the Pokémon uses a move while at low remaining HP, it deals additional damage with a fireball to opposing Pokémon.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_9646_001	Has the user shoot a small flame in front of itself, dealing damage to opposing Pokémon it hits.
+Pkm_Skill_Desc_9647_001	Has the user launch intense, all-consuming fire in a forward direction, dealing damage to opposing Pokémon it hits. As the fire travels, it leaves behind a zone of flames in which a delayed explosion will occur, dealing damage to opposing Pokémon in the area of effect.
+Pkm_Skill_Desc_9648_001	Upgrade: Deals increased damage.
+Pkm_Skill_Desc_9649_001	Has the user unleash a special, hot ball of fire in a forward direction. If it hits an opposing Pokémon, the fire will explode, dealing damage to opposing Pokémon in the area of effect.
+Pkm_Skill_Desc_9650_001	Upgrade: Also reduces cooldowns of all moves if this move hits.\nIf it hits a Pokémon from the opposing team, the cooldowns are reduced even further.
+Pkm_Skill_Desc_9651_001	Has the user conjure up three sinister flames and launch them toward the designated area. These flames then explode, dealing damage to opposing Pokémon hit by the explosion and decreasing their movement speed for a short time.
+Pkm_Skill_Desc_9652_001	Has the user create a vortex of fire in the designated area. The vortex automatically moves toward the nearest opposing Pokémon, dealing damage over time to all opposing Pokémon caught in the area of effect for a short time and decreasing their movement speed.\nAfter a set amount of time passes or an opposing Pokémon is caught in the center of the vortex, the flames increase in intensity. This increases the rate at which the flames deal damage over time, and it also leaves the opposing Pokémon unable to act for a short time.
+Pkm_Skill_Desc_9653_001	Upgrade: Increases the damage this move deals to opposing Pokémon in the area of effect when its flames have intensified.
+Pkm_Skill_Desc_9654_001	Has the user charge forward in the designated direction. If there are any opposing Pokémon in range when the charge ends, the user summons three flames to attack. The flames deal damage and decrease opposing Pokémon’s movement speed for a short time. This move can be used while also using Fire Blast or Mystical Fire.
+Pkm_Skill_Desc_9655_001	Upgrade: Increases the user’s movement speed for a short time when this move is used.
+Pkm_Skill_Desc_9656_001	Deals damage over time to opposing Pokémon in the designated area of effect. Opposing Pokémon that are hit have decreased movement speed and weakened HP recovery effects for a short time.
+Pkm_Skill_Desc_9657_001	Blaze Effect: This Ability’s effect does not trigger during its cooldown.
+Pkm_Skill_Desc_9740_002	Upgrade: Restores the user’s HP if the straight-ahead dash hits an opposing Pokémon.
+OpsEvents_Task_Desc_9877_Common_001	Pokébuki Style: [Name:PokemonName Idx="1" ] Holowear rental
+OpsEvents_Theme_Title_9922_001	Unite Battle Committee Special Mission
+OpsEvents_Theme_Progress_9925_001	Mission points: {0}/{1}
+OpsEvents_Task_Desc_9926_001	Congratulations on completing the mission!\nYou can now claim the Unite license for [Name:PokemonName Idx="1" ]!
+OpsEvents_Theme_Help_9927_001	1. Once the event has begun, you can collect mission points by completing weekly missions and daily missions.\n2. After you collect the target amount of mission points, the Unite Battle Committee special mission will be completed, and you’ll be able to claim the Unite license for [Name:PokemonName Idx="1" ]!
+System_Help_Desc_9958_002	At Aeos Emporium, players can shop for fashion items, stickers, held items, and other goods—as well as change their Trainer’s appearance.
+Pkm_Skill_Name_10297_001	Unite Move: Psychic Solare
+Pkm_Skill_Name_10298_001	Unite Move: Fanciful Fireworks
+Pkm_Skill_Desc_7316_002	Has the user jab in the designated direction, dealing damage to opposing Pokémon and decreasing their movement speed for a short time when it hits. At the same time, the user’s HP begins to gradually recover for a short time.
+Pkm_SkillDesc_8178_002	Reduces the damage the user receives for a short time.\nAfter this move is used, the user’s next three basic or boosted attacks deal additional damage to opposing Pokémon they hit.
+Pkm_Skill_Name_10583_001	Upgrade: Also increases the user’s Defense and Sp. Def while using this move.
+Pkm_Skill_Name_10584_002	When the Pokémon is attacked by an opposing Melee Pokémon, a portion of the damage received is reflected back at the attacker.
+Pkm_Skill_Desc_10586_001	In battles where the map is divided into an ally team side and an opposing team side, this Ability creates a hole under one of the Berries on the opposing team’s side (chosen at random) and warps it to right in front of [Name:PokemonName Idx="1" ]. If there are no Berries on the opposing team’s side but there is Aeos energy on the ground, then some energy is warped in front of Hoopa instead.\nIn the event that no Berries from the opposing team’s side were warped, the cooldown until this Ability’s next use is reduced.
+HeldItem_EffectDesc_10587_002	While the Pokémon is attempting to score a goal, it is granted a shield equal to {@SkillEffect1Para5%} of its max HP. The higher the Pokémon’s level, the stronger the shield will be. The Pokémon’s goals cannot be interrupted while it is shielded.
+System_Subscription_Desc_9329_002	<color=#ffffff><size=26>{0}</size></color> per day
+OpsEvents_Item_Name_10589_001	Beginner Support Box
+OpsEvents_Item_Desc_10590_001	A bargain box containing the following items:\n\n• Extra-energy tank ×{0}\n• Energy boost tank ×{1}\n• Battle Point boost card ({3} [Grm:Qty S="day" P="days" Idx="3" ]) ×{2}\n• Aeos coin boost card ({5} [Grm:Qty S="day" P="days" Idx="5" ]) ×{4}\n\nBonus: Item enhancer ×{6}
+System_Subscription_Desc_10585_001	If you wish to cancel your UNITE Club membership, please begin the cancellation process from the account settings screen of the platform you used to become a member.\n\nYou can still use items or Aeos gems that you obtained while you were a member even after canceling your UNITE Club membership.\n\nHowever, if a cancellation involves a refund, then after the cancellation, you will no longer be able to use the Holowear of the month.
+Trainner_Profile_Signature_Title_10591_001	Add Label
+System_HeldItem_Level_10595_001	Current Level
+Pkm_Skill_Desc_10620_002	Has the user look for an opening to attack an opposing Pokémon, decreasing the movement speed of the user and the opposing Pokémon for the duration. After a short time, the user charges to attack the opposing Pokémon. However, if the user receives damage or gets attacked before it charges, it attacks immediately, dealing increased damage and shoving the opposing Pokémon.
+OpsEvents_Item_Name_11464_001	Portrait frame (membership benefit)
+Login_Copywrite_Info_9746_001	©2021 Pokémon. ©1995-2021 Nintendo/Creatures Inc./GAME FREAK inc. ©2021 Tencent

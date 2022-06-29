@@ -66,7 +66,7 @@ InBattle_NSScoreboard_CloseTips	กด [Grm:nbsp ]<Emoji=2>[Grm:nbsp ] เพื
 Item_Box_HasItem_AutoResolve	Duplicate items are converted into different items.
 ItemUse_GetAward_SelectNum	Amount Selected
 Lobby_SwitchX_SystemGuide	Menu
-Login_Global_ContinueGame	Continue Game
+Login_Global_ContinueGame	ดำเนินการแข่งขันต่อ
 Login_Global_CreateNewRole	Trainer Registration
 Login_textPassword	Enter Password
 MatchRoom_ErrTips_1010_001	You cannot enter multiple lobbies at the same time.
@@ -94,14 +94,13 @@ NS_OR	Or
 NS_PokemonInfo	Pokémon Details
 NS_SaveAndQuitTitle	Save and return to the previous screen?
 Open_Times_NotEnough_001	Insufficient number of exchanges.
-OutSideBag_AoescoinDouble_Remainingtime5	{0} [Grm:Qty S="battle" P="battles" ]
+OutSideBag_AoescoinDouble_Remainingtime5	แบตเทิล {0} ครั้ง
 OutSideBag_UseTab	Use:
 OutSideItem_Base_ItemDetail3_001	Battle Pass Points
-PersonSettle_Proficiency	Battle Points
+PersonSettle_Proficiency	แต้มแบตเทิล
 Pkm_AvatarTickets_PreCondition_001	You must first obtain the Pokémon’s Unite license in order to use this item.
 Pkm_BattleStatus_NotEnoughEnergy_001	Gauge not charged
 Pkm_SkillDes_2_Snorlax_001	Increases the user’s basic attack damage the lower the user’s HP is.
-Pkm_SkillName_910011306_##	Heal Bell
 PkmBox_SameLicence_Text_001	You already have a Unite license for that Pokémon.
 Pokemon_FashionGain_Coin	Aeos Coins +{0}
 Pokemon_FashionGain_Energy	Aeos Energy +{0}
@@ -130,7 +129,7 @@ Settlement_BattleReview_MoreData	See More
 Settlement_FirstPage_NameForDead_001	Fainted
 Settlement_MVP	MVP
 Settlement_Player_Exp	แต้มแบตเทิล
-Share_Page_Get_Item	ไอเทมใหม่!
+Share_Page_Get_Item	ไอเท็มใหม่!
 Share_Page_UnLock_Map	Map Unlocked
 Shop_Affairs_Description	The Unite Battle Committee issues Unite licenses.
 Shop_Coin_NoEnought_Tips	Insufficient {0}.
@@ -143,10 +142,9 @@ Switch_Lottery_PressA_001	Push
 Switch_Parentmode_ChatTips	ผู้เล่นที่ตั้งค่าการเฝ้าดูแลไว้ไม่สามารถใช้ฟังก์ชันแชทได้
 Switchback2LoginText	Return to Log-In
 System_Friend_Rank_001	Friend Rankings
-System_Help_Content_18_002	With certain conditions met, players can receive two types of rewards from ranked matches: season mission rewards and final rewards.\n\nSeason Mission Rewards:\nPlayers can receive these rewards by participating in the designated number of ranked matches and reaching the designated rank each season.\n(You can receive these rewards by revisiting the Ranked Match screen after completing a mission.)\n\nFinal Rewards:\nPlayers can receive these rewards after a season ends based on the highest rank they reached during that season.\n(You can receive these after each season ends.)
 SystemUnlock_Name_14_001	Replay
 SystemUnlock_Name_19_001	คำท้าบีกินเนอร์
-SystemUnlock_Name_22_001	การอัปเกรดไอเทมถือ
+SystemUnlock_Name_22_001	การอัปเกรดไอเท็มถือ
 SystemUnlock_System	{0} will be unlocked once you have earned {1} Battle Points.
 Trainer_Level_NotEnough_001	Trainer level not high enough.
 TrainerExpGift_Tips_500_001	เอาชนะในการแข่งจัดอันดับ เพื่อมุ่งสู่ระดับที่สูงขึ้นกันเถอะ!

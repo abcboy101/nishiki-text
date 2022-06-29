@@ -1,0 +1,139 @@
+Trainner_SuitName_9574_001	Conjunto Minero: calzado
+System_Achievement_Task_Desc_10325_001	Lanza por los aires a {0} Pokémon rivales o más al mismo tiempo utilizando Espada Santa o Espada Santa[Grm:nbsp ]+ ({1} [Grm:Qty S="vez" P="veces" Idx="1" ])
+System_Achievement_Name_10326_001	Cuenta con mi espada (Principiante)
+System_Achievement_Name_10327_001	Cuenta con mi espada (Experto)
+System_Achievement_Name_10328_001	Cuenta con mi espada (Maestro)
+System_Achievement_Task_Desc_10329_001	Usa Bola Sombra o Bola Sombra[Grm:nbsp ]+ mientras tienes a un aliado vinculado con Truco o Truco[Grm:nbsp ]+ para golpear a Pokémon rivales con dos bolas lúgubres a la vez e incapacitarlos {0} [Grm:Qty S="vez" P="veces" ] en un mismo combate (en {1} combate[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Name_10330_001	[Name:PokemonName Idx="1" ]: Sombra aquí, sombra allá (Principiante)
+System_Achievement_Name_10331_001	[Name:PokemonName Idx="1" ]: Sombra aquí, sombra allá (Experto)
+System_Achievement_Name_10332_001	[Name:PokemonName Idx="1" ]: Sombra aquí, sombra allá (Maestro)
+System_Achievement_Task_Desc_10333_001	Golpea y deja incapacitados a {0} Pokémon rivales o más al mismo tiempo utilizando la segunda fase de Mazazo o Mazazo[Grm:nbsp ]+ ({1} [Grm:Qty S="vez" P="veces" Idx="1" ])
+System_Achievement_Name_10334_001	Y con el mazo dando (Principiante)
+System_Achievement_Name_10335_001	Y con el mazo dando (Experto)
+System_Achievement_Name_10336_001	Y con el mazo dando (Maestro)
+System_Achievement_Task_Desc_10337_001	Inflige {0} puntos de daño o más a Pokémon rivales en un mismo combate con ataques básicos a distancia tras haber utilizado Acua Cola o Acua Cola[Grm:nbsp ]+ (en {1} combate[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Name_10338_001	Daños cola-terales (Principiante)
+System_Achievement_Name_10339_001	Daños cola-terales (Experto)
+System_Achievement_Name_10340_001	Daños cola-terales (Maestro)
+System_Achievement_Task_Desc_10341_001	Derrota a Pokémon rivales {0} veces o más en un mismo combate con Pulso Dragón o Pulso Dragón[Grm:nbsp ]+ (en {1} combate[Grm:Qty P="s" Idx="1" ])
+System_Achievement_Name_10342_001	¿Te echas un pulso? (Principiante)
+System_Achievement_Name_10343_001	¿Te echas un pulso? (Experto)
+System_Achievement_Name_10344_001	¿Te echas un pulso? (Maestro)
+OpsEvents_Event_Title_10345_001	Victorias a docenas
+OpsEvents_Event_Btn_10346_001	¡Vamos!
+OpsEvents_Event_Desc_10347_001	¡Elige uno de los Pokémon designados y <color=#fff55c>gana combates</color>!
+OpsEvents_Event_Rule_10348_001	Durante el evento, participa en combates con los Pokémon indicados y gana {0} [Grm:Qty S="vez" P="veces" ] para completar el desafío. Ten en cuenta que los combates personalizados y los combates librados en el área de entrenamiento no sirven.\n¡Completa el desafío con {1} Pokémon para obtener todas las recompensas!
+OpsEvents_Event_Tips_10349_001	Este Pokémon forma parte del evento Victorias a docenas. ¡Gana un combate para completar el desafío! ¡Buena suerte!
+OpsEvents_Event_Email_Subject_10351_001	Recompensas pendientes del evento Victorias a docenas
+OpsEvents_Event_Email_Content_10352_001	¡Gracias por participar en el evento Victorias a docenas!\n\nTe adjuntamos las recompensas pendientes del evento.
+System_Purchase_Bill_Title_10353_001	Historial de transacciones de gemas Æos
+System_Purchase_Bill_Note_10354_001	Historial
+System_Purchase_Bill_AmountDcreased_10355_001	-{0}
+System_Purchase_Records_Desc_10356_001	{0} ×{1}
+System_Purchase_Records_Tips_10357_001	El historial de transacciones de gemas Æos solo muestra las últimas {0} transacciones.
+System_Purchase_Records_Tips_10358_001	No hay ninguna transacción de gemas Æos registrada.
+OpsEvents_Item_Name_10234_001	Accesorio cabeza especial (A)
+OpsEvents_Item_Name_10235_001	Accesorio cabeza especial (B)
+OpsEvents_Item_Name_10236_001	Accesorio cabeza especial (C)
+OpsEvents_Item_Name_10237_001	Accesorio cabeza especial (D)
+OpsEvents_Item_Name_10238_001	Accesorio cabeza especial (E)
+OpsEvents_Item_Name_10239_001	Sello especial (A)
+OpsEvents_Item_Name_10240_001	Sello especial (B)
+OpsEvents_Item_Name_10241_001	Sello especial (C)
+OpsEvents_Item_Name_10242_001	Sello especial (D)
+OpsEvents_Item_Name_10243_001	Sello especial (E)
+OpsEvents_Item_Name_10244_001	Fondo especial (A)
+OpsEvents_Item_Name_10245_001	Pose especial (A)
+OpsEvents_Event_Title_10246_001	¡Promoción especial por la víspera del primer aniversario!
+OpsEvents_Event_Desc_10247_001	Puedes completar misiones para obtener objetos especiales.
+OpsEvents_Event_Title_11432_001	Combate desafío Unite
+OpsEvents_Event_Desc_11433_001	Máx. número de\nvictorias en una\nronda: {0}/{1}
+OpsEvents_Event_Btn_10434_001	Comenzar desafío
+OpsEvents_Event_Btn_10435_001	Reiniciar
+OpsEvents_Event_Desc_11436_001	Victorias en esta ronda: {0}/{1}
+OpsEvents_Event_Rules_11437_001	1. El objetivo de este desafío es ganar todos los combates posibles en una misma ronda, que consta de un número máximo de {0} combates rápidos. Se tendrán en cuenta los resultados de todos los combates rápidos en los que participes durante el evento.\n2. Puedes reiniciar una ronda manualmente mientras aún esté en progreso. Para ello, tienes que haber participado en al menos {1} combate[Grm:Qty P="s" Idx="1" ]. Al hacerlo, se iniciará una nueva ronda.\n3. Las recompensas pendientes de recibir al terminar el evento se te enviarán en un mensaje.
+OpsEvents_Event_Tips_11438_001	Ronda finalizada
+OpsEvents_Event_Tips_11439_001	Victorias en esta ronda: {0}/{1}
+OpsEvents_Event_Btn_10440_001	Nueva ronda
+OpsEvents_Event_Desc_11441_001	Combate desafío Unite ({0}/{1})
+OpsEvents_Event_Tips_11442_001	¿Quieres borrar todos los datos de esta ronda y empezar una nueva?\nNo perderás el récord de victorias conseguidas en una ronda.
+OpsEvents_Email_Subject_11443_001	Recompensas del combate desafío Unite pendientes
+OpsEvents_Email_Content_11444_001	Te adjuntamos las recompensas pendientes del combate desafío Unite.
+OpsEvents_Event_Title_11445_001	Promoción Invita a un amigo
+OpsEvents_Banner_Title_11446_001	¡Puedes invitar a amigos para obtener recompensas!
+OpsEvents_Banner_Content_11447_001	¡Puedes invitar a amigos para obtener recompensas! Las personas a las que invites también recibirán regalos.
+OpsEvents_Banner_Btn_11448_001	Ver en detalle
+OpsEvents_Event_Desc_11449_001	¡Puedes invitar a amigos para conseguir recompensas!
+OpsEvents_Event_Desc_11450_001	Puedes usar el código de invitación de un amigo para conseguir recompensas:
+OpsEvents_Event_Desc_11451_001	Código de invitación
+OpsEvents_Event_Tips_Desc_11452_001	Introducir código de invitación
+OpsEvents_Event_Btn_11453_001	Copiar
+OpsEvents_Event_Btn_11454_001	Vincular
+OpsEvents_Event_Tips_11455_001	¡Puedes usar el código de invitación de un amigo y completar misiones para recibir recompensas!
+OpsEvents_Event_Tips_11456_001	Este código de invitación ya está vinculado.
+OpsEvents_Event_Tips_11457_001	Este código de invitación no existe.
+OpsEvents_Event_Tips_11458_001	Has usado el código de invitación de tu amigo. ¡A completar misiones de Invita a un amigo!
+OpsEvents_Event_Btn_11459_001	Ver misiones
+OpsEvents_Event_Title_11460_001	Misiones de Invita a un amigo
+OpsEvents_Event_Desc_11461_001	¡Puedes usar el código de invitación de tu amigo!
+OpsEvents_Email_Subject_11462_001	Recompensas de la promoción Invita a un amigo
+OpsEvents_Email_Content_11463_001	¡La persona que invitaste, {0}, ha completado la misión de Invita a un amigo! Adjuntamos tu recompensa en este mensaje. ¡Que la disfrutes!
+OpsEvents_Event_Tips_11472_001	Disponible a partir del Nv.[Grm:nbsp ]{0} de Entrenador[Grm:Gen F="a" ].
+OpsEvents_Item_Name_11473_001	Regalo n.º[Grm:nbsp ]{0} por invitar\na un amigo
+OpsEvents_Item_Desc_11474_001	Al abrir un regalo por invitar a un amigo, puedes obtener una de las siguientes recompensas (cada una tiene cierta probabilidad de aparecer):
+System_Help_Desc_11491_002	En la pantalla de información de Entrenador[Grm:Gen F="a" ] puedes personalizar tu foto Unite y ver tus estadísticas de combate, entre otras cosas.\n\nPerfil:\nTe permite ver y editar tu foto Unite.\n\nEn el anverso puedes elegir la expresión y la pose de tu personaje, así como decorar la foto a tu gusto con sellos, bordes y fondos.\n\nEn el reverso, puedes especificar en qué zonas del mapa prefieres jugar y cuándo sueles conectarte.\n\nTambién puedes ver qué otros jugadores han visitado tu perfil en la sección Ver visitas.\n\nMarco:\nTe permite decorar tu icono con los marcos que has conseguido.\n\nBocadillos de diálogo del chat:\nPuedes cambiar los bocadillos de diálogo del chat por cualquiera de los que tengas.\n\nEstadísticas:\nTe permite ver en detalle los combates en los que has participado. La puntuación media, el número de combates y el porcentaje de victorias no incluyen los resultados de los combates contra la CPU ni de los combates personalizados.\n\nPuntos de deportividad:\nTe permite ver tu puntuación actual. Si tienes suficientes puntos, puedes recibir recompensas en esta sección.\n\nPokémon más usados:\nTe permite ver los Pokémon que has utilizado más a menudo. Los combates contra la CPU y los combates personalizados no aparecen reflejados.
+OpsEvents_Item_Name_11614_001	Sello (Evento 001)
+System_Battle_Result_Score_11687_001	Participación pasiva de un aliado durante el combate: +{0}
+System_Achievements_Title_8157_002	Logros de Entrenador[Grm:Gen F="a" ]
+System_Achievements_Title_8158_002	Logros de Pokémon
+System_Subscription_Footnote_11695_001	¿Quieres más información?
+System_Subscription_Footnote_11697_001	Cancelar
+HeldItem_Effect_Desc_11725_002	Al usar el movimiento Unite, otorga a tu Pokémon y al aliado cercano que menos PS tenga un escudo equivalente al {@SkillEffect1Para5%} de los PS máximos del portador.
+System_Friends_Invite_Tips_11730_001	No cumples los requisitos.
+System_Report_Email_Subject_11733_001	Resultado de la denuncia (aceptada)
+System_Report_Email_Content_11734_001	Se ha verificado que el jugador "{1}", al que habías denunciado en un combate disputado en esta fecha y hora: {0}, mostraba una conducta problemática.\n\nComo penalización, se le restarán {2} punto[Grm:Qty P="s" Idx="2" ] de deportividad.\n\nGracias por ayudarnos a mejorar los Combates Unite.
+System_Report_Email_Subject_11735_001	Participación pasiva de un aliado durante el combate
+System_Report_Email_Content_11736_001	Se ha verificado la participación pasiva de uno o más de tus aliados encontrados con el sistema de emparejamiento en un combate disputado en esta fecha y hora: {0}.\n\nComo compensación, hemos sumado {1} PA a tu marcador. Estamos trabajando para ofrecer la mejor experiencia de juego posible a los jugadores comprometidos como tú.\n\nGracias por tu cooperación.
+System_Report_Email_Content_11737_001	Se ha verificado la participación pasiva de uno o más de tus aliados encontrados con el sistema de emparejamiento en un combate disputado en esta fecha y hora: {0}.\n\nEstamos trabajando para ser más estrictos con este tipo de conductas.\n\nComo compensación, tu rango Maestro ha subido {1} [Grm:Qty S="punto" P="puntos" Idx="1" ].\n\nEsperamos que sigas disfrutando de Pokémon[Grm:nbsp ]Unite.
+OpsEvents_Item_Desc_11726_001	Puedes elegir {0} de los siguientes conjuntos de préstamo ({1} día[Grm:Qty P="s" Idx="1" ]): Conjunto [Name:PokemonName Idx="1" ], Conjunto Formal, Conjunto Marcial y Conjunto Punk.
+OpsEvents_Item_Desc_11727_Common_001	Puedes elegir {0} [Grm:Qty S="licencia temporal" P="licencias temporales" ] ({1} día[Grm:Qty P="s" Idx="1" ]) de entre las siguientes:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Event_Title_11747	Desafío de victorias
+System_Return_Task_Desc_11750_001	¡Forma equipo con Entrenadores que tengan el icono de Entrenador reincorporado y participa en un combate!
+System_Return_Event_Title_11751_001	Evento de reincorporación
+System_Return_Label_11752_001	Entrenador reincorporado
+System_Coin_Limit_Tips_11753_001	Este amigo ya ha recibido el máximo de monedas Æos que puede obtener hoy.
+Pkm_SkillDesc_8185_002	Tras la mejora, el siguiente movimiento o ataque básico inflige daño adicional a los rivales a los que acierta.
+Pkm_Skill_Desc_9630_002	Fija a un Pokémon rival como blanco y, unos segundos más tarde, inflige daño a todos los rivales que tenga alrededor. Además, el tiempo de recarga de Premonición se reducirá cada vez que golpee a un rival con otro movimiento y, mientras dure el efecto, sus otros movimientos apuntarán al Pokémon objetivo siempre que sea posible. Si el blanco es un Pokémon del equipo rival y es derrotado antes de que se inflija el daño en área, podrá usar Psicocarga o Poder Reserva mejorados una vez durante un breve período de tiempo. Con la mejora, Psicocarga emite proyectiles psíquicos más potentes que provocan explosiones e infligen daño a los rivales en el área de efecto. Por otro lado, Poder Reserva lanza más ataques psíquicos y restablece PS si aciertan.
+Pkm_SkillDes_12_Squirtle_003	Gira sobre sí mismo a gran velocidad, lo que inflige daño continuo a los rivales cercanos y modifica tanto sus propios ataques básicos como los movimientos Hidrobomba y Salpicar. Al usar este movimiento, el tiempo de recarga de Hidrobomba y Salpicar se elimina y, mientras está activo, adquiere resiliencia a las restricciones. Tras el movimiento, el siguiente ataque básico es un ataque potenciado.
+Pkm_SkillDes_3_Dwebble_002	Resquebraja el suelo en la ubicación seleccionada, inflige daño a los rivales en el área de efecto y reduce temporalmente su velocidad de desplazamiento, además de levantar un muro de piedra que impide el paso. Reactivar el movimiento destruye dicho muro.
+Pkm_Skill_Desc_11760_001	Tras la mejora, reduce aún más la velocidad de desplazamiento de los rivales a los que alcanza.
+System_Purchase_Btn_11762_001	Adquirir
+Battle_Map_Help_Main_SubDesc4_6_002	El Pokémon se vuelve imparable, lo que lo hace inmune a los estados paralizado, inmovilizado, incapacitado, dormido, congelado, empujado y lanzado; así como a los efectos de reducción del campo de visión y de la velocidad de desplazamiento.
+Pkm_Skill_Ninetales_Skill1_002	Desata dos intensas ventiscas en línea recta. La primera inflige daño a los rivales en el área de efecto y reduce temporalmente su velocidad de desplazamiento, mientras que la segunda los daña y empuja. Además, si se topa con algún obstáculo, la segunda ventisca inflige daño continuo a los rivales que estén cerca y también reduce temporalmente su velocidad de desplazamiento.
+System_Share_SuitOwned_8973_002	Artículo de moda n.º[Grm:nbsp ]<color=#ff00ba><size=38>{0}</size></color>
+HelpSystem_TextContent_24_002	Mapa: Estadio Maremagno (5 contra 5)\nDuración: 10 minutos\n\nLos combates clasificatorios influyen en el rango de los jugadores y se dividen en temporadas. Los jugadores que alcancen determinados rangos pueden recibir recompensas de parte del CCU al final de cada temporada según su rango.\n\nFormar equipos:\nPuedes participar en los combates clasificatorios de forma individual, o bien formando un equipo de dos, tres o cinco jugadores.\n\nEn los combates clasificatorios, la diferencia de rangos entre jugadores no puede ser mayor de dos a la hora de formar equipos.\n\nSubir de rango:\nPor cada combate clasificatorio que ganes, recibirás un ♦. Si ganas de nuevo cuando tu medidor de ♦ esté lleno, subirás de clase. Si repites este proceso estando en la clase más alta de tu rango actual, subirás de rango y empezarás en la clase 1 de tu nuevo rango.\n\nBajar de rango:\nPor cada combate clasificatorio que pierdas, se te restará un ♦ (menos en el rango Principiante). Si pierdes de nuevo cuando tu medidor de ♦ esté vacío, bajarás de clase. Si repites este proceso estando en la clase más baja de tu rango actual, bajarás de rango y empezarás en la clase más alta de tu nuevo rango.\n\nEn el rango Maestro no se puede bajar de rango ni de clase.\n\nPuntos de actividad (PA):\nAl concluir cada combate clasificatorio acumularás puntos de actividad (excepto si se abandona el combate). Una vez que alcances el máximo de PA, recibirás un ♦ tras finalizar el combate clasificatorio. Podrás reunir más PA consiguiendo puntuaciones altas en combates o prolongando tu racha de victorias, por ejemplo.\n\nEvitar la bajada de rango mediante PA:\nCuando los PA rebasan la línea blanca de la barra y corras el riesgo de bajar de rango, puedes evitarlo si usas PA a cambio para así mantener el rango actual.\n\nRango Maestro:\nAl ganar combates clasificatorios en este rango, tu puntuación del rango Maestro aumentará y, al perder combates, disminuirá.
+System_Subscription_Btn_9342_002	Más información
+System_Subscription_Outlook_Desc_9346_002	Disponible como bonificación de la membresía Unite
+OpsEvents_Task_Title_11916_001	Misiones repetibles:
+Pkm_Skill_Name_11915_002	Ataca a los rivales con cuchillas de energía psíquica y reduce temporalmente su velocidad de desplazamiento. Además, sus siguientes tres ataques básicos infligen daño adicional.
+OpsEvents_Event_Title_11915_001	Desafío de lucha
+OpsEvents_Event_Title_11916_001	Desafío de combate captura
+System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
+System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
+System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
+System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+Pkm_Skill_Demo_11920_001	Ability Name
+Pkm_Skill_Demo_11921_001	Ability Description
+Pkm_Skill_Demo_11922_001	Basic Move 1
+Pkm_Skill_Demo_11923_001	Basic Move 2
+Pkm_Skill_Demo_11924_001	Move A1
+Pkm_Skill_Demo_11925_001	Move A2
+Pkm_Skill_Demo_11926_001	Move B1
+Pkm_Skill_Demo_11927_001	Move B2
+Pkm_Skill_Demo_11928_001	Unite Move
+Pkm_Skill_Demo_11929_001	Move Description
+System_Subscription_Confirmation_Desc_11964_001	¿Quieres adquirir una membresía Unite ({0} al mes)?
+System_Subscription_Confirmation_Btn_11965_001	Ir a Nintendo eShop
+System_Subscription_Confirmation_Btn_11966_001	Ir a la tienda
+System_Subscription_Help_9350_002	1. Bonificaciones de la membresía Unite\nAl hacerte con una membresía Unite, recibirás las siguientes bonificaciones:\n\n• Primera membresía: {4}\n• Holoatuendo del mes\n• Licencias Unite de prueba adicionales ({0} por semana)\n• Holoatuendos de prueba ({1} conjunto[Grm:Qty P="s" Idx="1" ] por semana)\n• Marcos especiales y bocadillos de diálogo del chat\n• {2}[Grm:nbsp ]% de descuento en los nuevos artículos de moda durante una semana tras su puesta a la venta (este descuento no puede combinarse con otros; se aplicará el descuento más alto)\n• {3} gema[Grm:Qty P="s" ] Æos diaria[Grm:Qty P="s" ] sin coste\n\nSolo podrás recibir las gemas Æos diarias y las demás bonificaciones de la membresía Unite en la plataforma para la que hayas obtenido la membresía, ya sea en la versión de Nintendo[Grm:nbsp ]Switch o en la versión móvil.\n\nCiertas bonificaciones de la membresía Unite, como las gemas Æos diarias y los holoatuendos de prueba, solo estarán disponibles en la plataforma para la que hayas obtenido la membresía. Por el contrario, podrás disponer de otros objetos recibidos con la membresía, como los holoatuendos que no son de prueba y los artículos de moda, en cualquiera de las plataformas.\n\nPuedes obtener las bonificaciones nada más adquirir la membresía. A continuación detallamos los períodos de actualización de algunas de las recompensas.\n• Licencias Unite de prueba adicionales sin coste: cada lunes\n• Holoatuendos de prueba sin coste: cada lunes\n• Holoatuendo del mes: el primer día de cada mes\n\nEl holoatuendo del mes perteneciente al mes en el que adquieras la membresía se puede usar nada más iniciar sesión en el juego, y el del mes siguiente, a partir del primer día de dicho mes si tu membresía sigue activa.\n\n2. Renovación automática de la membresía\nDependiendo de tu país, región y edad, es posible que la membresía Unite se renueve de forma automática cada mes.\n\nSi tu membresía está configurada para que se renueve automáticamente, pero no quieres que sea así, anúlala en la plataforma que usaste y al menos 48 horas (en Nintendo Switch) o 24 horas (en dispositivos móviles) antes de que termine el período de facturación actual. Aunque canceles la suscripción, podrás seguir obteniendo las bonificaciones del período actual. Una vez anulada, si no renuevas tu membresía Unite, se cancelará automáticamente.\n\nAunque el período de validez haya terminado, podrás seguir usando los artículos y gemas que hayas obtenido durante tu membresía.\n\n3. Plataforma de la membresía\nAunque uses la misma cuenta para jugar tanto en Nintendo[Grm:nbsp ]Switch como en dispositivos móviles, solo puedes obtener la membresía en una de estas plataformas, por lo que solo podrás recibir las bonificaciones en dicha plataforma. Además, los artículos de las bonificaciones podrían cambiarse por otros si ya los tienes.
+System_Subscription_Email_Subject_11979_001	Puesto que has cancelado tu membresía Unite antes del final del ciclo ({0}), recibirás un reembolso y perderás las siguientes bonificaciones:\n{1}\n{2}\n{3}
