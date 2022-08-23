@@ -141,7 +141,7 @@ Pkm_SkillDes_10_MrMime_001	Swaps the user’s Defense and Sp. Def stats with tho
 Pkm_SkillDes_11_MrMime_001	Upgrade: Also continually restores the HP of the user and the ally Pokémon while this move is in effect.
 Pkm_SkillDes_3_Ralts_001	After hitting an opposing Pokémon or traveling its maximum distance, deals damage over time to opposing Pokémon in the area of effect. If this move deals damage over time due to hitting an opposing Pokémon, it also decreases the Sp. Def and movement speed of that Pokémon for a short time.
 Pkm_SkillDes_2_Gible_001	Has the user stomp down on the ground, dealing damage to opposing Pokémon in the area of effect.
-Pkm_SkillDes_10_Froakie_002	Creates a smokescreen and has the user roll away from its current location. Immediately afterward, the user begins sneaking and has its movement speed increased for a short time. This also makes its next basic attack a boosted attack.
+Pkm_SkillDes_10_Froakie_002	Creates a smokescreen and has the user roll away from its current location. Immediately afterward, the user enters stealth and has its movement speed increased for a short time. This also makes its next basic attack a boosted attack.
 Pkm_SkillDes_5_Gossifleur_001	Attacks with a tornado of sharp leaves, leaving a path in its wake that increases ally Pokémon’s movement speed for a short time.
 Pkm_SkillName_Peck_001	Peck
 Pkm_SkillName_FlameCharge_001	Flame Charge
@@ -255,7 +255,7 @@ Pkm_SkillDes_2_Lucario_001	Has the user lunge forward at a speed that makes it a
 Pkm_SkillDes_1_Gastly_001	Becomes a boosted attack with every third attack, lunging at an opposing Pokémon and dealing damage.
 Pkm_SkillDes_8_Gastly_001	Hurls a shadowy blob at the target, decreasing the movement speed and Sp. Def of opposing Pokémon for a short time when it hits.
 Pkm_SkillDes_10_Gastly_001	Has the user disappear and move to the designated location, dealing damage to opposing Pokémon in the area of effect when the user reappears. If this hits an opposing Pokémon that is afflicted by a status condition, it deals increased damage and its cooldown is reduced. The user’s next basic attack after this move becomes a boosted attack.
-Pkm_SkillDes_12_Gastly_001	Has the user jump to the designated area and start sneaking with increased movement speed. If the Unite Move is used again, it deals damage to opposing Pokémon in the area of effect and decreases their movement speed for a short time.
+Pkm_SkillDes_12_Gastly_001	Has the user jump to the designated area and enter stealth with increased movement speed. If the Unite Move is used again, it deals damage to opposing Pokémon in the area of effect and decreases their movement speed for a short time.
 Pkm_SkillDes_5_Ralts_001	Has the user attack while moving back to create distance. When the move’s blast hits, it deals damage to opposing Pokémon in a cone and leaves the opposing Pokémon closest to the user unable to act for a short time.
 Pkm_SkillDes_11_Absol_001	Upgrade: Increases basic attack speed for a short time when this move hits.
 Pkm_SkillDes_1_Gible_001	Becomes a boosted attack with every fifth attack, dealing increased damage and restoring the user’s HP. For a short time after a boosted attack hits, every time one of the user’s basic attacks or moves hits an opposing Pokémon, the user’s basic attack speed is increased.

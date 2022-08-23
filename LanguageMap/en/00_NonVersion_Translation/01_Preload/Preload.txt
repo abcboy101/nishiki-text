@@ -63,3 +63,11 @@ Settlement_Common_Button_Continue_001	Next
 System_Update_Failure_Tips_9169_001	Data error detected. Please try again.
 System_Update_Failure_Tips_9772_001	Data anomaly found. For assistance, please visit the customer support page.
 Exception_MessageTitle	重大错误
+System_BackgroundDownload_Tips_9896_001	When you’re connected to Wi-Fi, the data download will continue even when the game is minimized or running in the background.
+System_BackgroundDownload_Tips_9897_001	Download complete. We hope you continue to enjoy Pokémon[Grm:nbsp ]UNITE.
+System_BackgroundDownload_Tips_9898_001	Could not proceed with background data download because you are not connected to Wi-Fi.
+System_BackgroundDownload_Tips_9899_001	Download failed due to insufficient free space on your device.
+System_BackgroundDownload_Tips_9900_001	An unknown error has occurred. Background data update canceled.
+System_Notification_Download_10416_001	Downloading data in the background
+System_Settings_Download_Option_10417_001	Download update data before logging in
+System_Launch_Error_Tips_11962_001	An error occurred while starting the game. Please try again.

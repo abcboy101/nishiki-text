@@ -1,6 +1,6 @@
 FriendSys_GameMode	{0}vs{1}
 Lobby_Rank_000	ランキング
-MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	本シーズンはすでに終了しました。
+MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	本シリーズはすでに終了しました。
 TalentGrowthPageTitle_001	成長ルート
 MATCHROOM_MODE_RACE_MATCH_MACHINE	スタンダードバトル-CPU戦
 Friend_AddFriend_AgreeAll_001	すべて承認
@@ -18,7 +18,7 @@ Common_AnyToContinue_001	画面をタップして続ける。
 RewardGain_UsePromp	すぐに開ける
 Settings_Audio_Broadcast_001	アナウンス
 PokemonBox_Flexible	機動能力
-RankMatch_SeasonAward_Tips_001	シーズン報酬
+RankMatch_SeasonAward_Tips_001	シリーズ報酬
 BattleSettings_Control_SkillLock_HeadIcon	アイコン
 InBattle_Retry	通信中…
 OUTSIDEBAG_USE_SUCCESS_TIPS	アイテムを使用しました。
@@ -181,7 +181,7 @@ FriendSys_FromFriendSearch	フレンド検索
 OutSideBag_Tab2	新しい道具
 NS_Settlement_Tip2	もういちどバトルをしますか？
 OutSideBag_ItemSell_Price	売却単価
-MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	新シーズンはまだ始まっていません。
+MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	新シリーズはまだ始まっていません。
 NS_PlayerInfo	チームメイト情報
 System_Mail_001	メール
 signalCommunicate_Response	了解！
@@ -291,7 +291,7 @@ Profile_Time_Min	分
 Login_GameStart_Text_001	START
 Shop_TimeD	{0}日
 OUTSIDEBAG_SELL_SUCCESS_TIPS	アイテムを売却しました。
-MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	今シーズンの最高ランク：
+MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	今シリーズの最高ランク：
 Friend_HaveNoFriend_001	フレンドはいません。
 Settings_Logout	ログアウト
 Settings_AudioRelated_001	オーディオ
@@ -494,7 +494,7 @@ BattlePass_PayDescription	<color=#FFF21A><size=48>バトルパス</size></color>
 BattlePass_Reward	報酬
 BattlePass_RewardDetail	報酬説明
 BattlePass_RewardDetailTip	バトルパスギフトを開けると、一定の確率で以下の報酬を獲得できます。
-BattlePass_SeasonTask	シーズン
+BattlePass_SeasonTask	シーズンミッション
 BattlePass_SeasonTitle_Num_001	第{0}シーズン
 BattlePass_Task	ミッション
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
@@ -751,15 +751,15 @@ ENM_HANGUP_TYPE_MALICIOUS	バトルの放棄（悪質）
 ENM_HANGUP_TYPE_MILD	バトルの放棄（短時間）
 ENM_HANGUP_TYPE_SEVERE	バトルの放棄（長時間）
 EnergyItemAutoUsed	エナジーブーストタンクを購入しました。エナジーリワードメニューから使用できます。
-EnergyUsedSuccessed	セットしました。次のバトル終了後からエナジーにボーナスがつきます。
+EnergyUsedSuccessed	セットしました。次のバトル終了後から\nエナジーにボーナスがつきます。
 Energy_RuleDesc	エナジーリワードについて
 EntrCard_TotleSessionCnt	バトル総数
 EntrCard_TotleWinRate	総合勝率
-EntryCard_AllSession	すべてのシーズン
-TrainnerInfo_ComPkm_Menu_1	シーズンを選んでください。
+EntryCard_AllSession	すべてのシリーズ
+TrainnerInfo_ComPkm_Menu_1	シリーズを選んでください。
 EntryCard_Battle_Menu2	バトルモードを選んでください。
-EntryCard_CurSession	本シーズン
-EntryCard_FrequentlyPokemon_Current	本シーズンのデータ
+EntryCard_CurSession	本シリーズ
+EntryCard_FrequentlyPokemon_Current	本シリーズのデータ
 EntryCard_HeadFrame	アイコンフレーム
 EntryCard_HistoryRank	最高ランク記録
 EntryCard_HistoryVisitor	過去のあしあと：
@@ -767,7 +767,7 @@ EntryCard_MatchNum	バトル数
 EntryCard_MyVisitor	あしあと
 EntryCard_Online_Time	オンラインの時間帯
 EntryCard_Route	得意なポジション
-EntryCard_SeasonRank	本シーズンのランク
+EntryCard_SeasonRank	本シリーズのランク
 EntryCard_Switch_btn_check	確認
 EntryCard_Switch_btn_turn	トレーナーフォトをめくる
 EntryCard_Switch_btn_visit	あしあとを見る
@@ -930,7 +930,7 @@ Chat_Report_Success_Tip	通報を確認しました。ありがとうござい�
 RoleCreate_RealInfo	自分の名前など、個人の特定につながる情報は入力しないでください。
 Settlement_Damage	与えたダメージ
 Settlement_Hurt	受けたダメージ
-RankMatch_SeasonAward_TitleText_001	第{0}シーズン報酬
+RankMatch_SeasonAward_TitleText_001	第{0}シリーズ報酬
 Operation_System_LookUp_001	見る
 Chat_Covention_Title	チャット機能の利用について
 Chat_Covention_Content	各ユーザーは、本ゲームの利用にあたって、当社の利用規約および行動規範\n（ユーザー保護のための禁止行為一覧を含みます）に同意しています。\n\n当該規定の遵守状況は、自動またはマニュアルで当社により確認されます。\n音声およびテキストチャット機能の使用により、チャットに対する自動または\nマニュアルでのモニタリングの両方に同意したことになります。\n\n同意しない場合は、以下でオプトアウトしてください。\nオプトアウトすると、音声およびテキストチャット機能には\nアクセスできなくなりますが、ゲームの利用自体は継続できます。\n\nなお、ゲーム設定画面から別途チャット機能を無効/有効にすることもできます。\n

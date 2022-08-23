@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	Чт.
 OpsEvent_Calendar_5815_001	Пт.
 OpsEvent_Calendar_5816_001	Сб.
 OpsEvent_Calendar_Name_001	Календарь событий
-OpsEvent_Collect_Tips_5882_001	Limited Time
+OpsEvent_Collect_Tips_5882_001	Сезонная распродажа
 OpsEvent_Countdown_End_5818_001	Доступно в течение {0}д {1}ч
 OpsEvent_Countdown_Start_5817_001	Доступно через {0}д {1}ч
 OpsEvent_Event_Title_5910_001	Use all Unite licenses in standard and quick battles as much as you like!
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	Красные перчатки (праздничные
 AvatarSuit_Name_6531_Common_001	Шапка-Покемон ([Name:PokemonName Idx="1" ])
 Banner_Title_6561_001	Тренировочный стиль
 Banner_Title_6563_001	Unite Holiday!
+Banner_Title_6565_001	Смокинговый стиль
 Banner_Title_6566_001	Стиль шеф-повара
 Banner_Title_6568_001	Энергетический стиль
 Banner_Desc_6571_001	Holiday Style: [Name:PokemonName Idx="1" ]\nCake Style: [Name:PokemonName Idx="2" ]
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	By participating in Unite Battles and collecting 
 Banner_Title_7043_001	Праздничный стиль
 System_Shop_TagName_7044_001	Популярные
 System_Shop_TagName_7045_001	Распродажа
-System_Shop_TagName_7046_001	Ограничено по времени
+System_Shop_TagName_7046_001	Особая распродажа
 OpsEvents_Task_Desc_7047_001	Используйте трамплин для суперпрыжков в общей сложности {0}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" ]
 OpsEvents_Task_Desc_7048_001	Используйте трамплин для суперпрыжков в рейтинговых матчах в общей сложности {0}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" ]
 OpsEvents_Task_Desc_7050_001	Забейте в общей сложности {0}[Grm:nbsp ][Grm:Qty_RU S="гол" P="гола" O="голов" ] в рейтинговых матчах
@@ -162,7 +163,7 @@ OpsEvents_Task_Desc_7054_001	Выполните в общей сложности
 OpsEvents_Task_Desc_7055_001	Победите в общей сложности {0}[Grm:nbsp ][Grm:Qty_RU S="Покемона" P="Покемонов" O="Покемонов" ] из команды противника в рейтинговых матчах
 Avatar_Frame_Source_7343_001	Входит в тёмный костюмный стиль: [Name:PokemonName Idx="1" ]
 Avatar_Frame_Source_7344_001	Входит в праздничный стиль: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7345_001	Входит в тортиковый стиль: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7345_001	Входит в стиль торта: [Name:PokemonName Idx="1" ]
 OpsEvents_Items_Desc_General_001	Собирайте для получения наград.
 OpsEvents_TaskName_6635_002	Commemorative Gift
 OpsEvents_TaskDesc_6635_002	Thank you for playing Pokémon[Grm:nbsp ]UNITE. Your commemorative gift is attached and ready to be claimed.

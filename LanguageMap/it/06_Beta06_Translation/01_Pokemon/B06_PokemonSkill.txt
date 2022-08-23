@@ -1,0 +1,92 @@
+Pkm_Skill_Name_10046_001	Ultraboost
+Pkm_Skill_Name_10047_001	Megapugno
+Pkm_Skill_Name_10049_001	Assalto[Grm:nbsp ]+
+Pkm_Skill_Name_10050_001	Abbattimento
+Pkm_Skill_Name_10051_001	Abbattimento[Grm:nbsp ]+
+Pkm_Skill_Name_10052_001	Pungiglione
+Pkm_Skill_Name_10053_001	Sanguisuga
+Pkm_Skill_Name_10054_001	Sanguisuga[Grm:nbsp ]+
+Pkm_Skill_Name_10055_001	Troppoforte
+Pkm_Skill_Name_10056_001	Troppoforte[Grm:nbsp ]+
+Pkm_Skill_Desc_10150_001	Quando il Pokémon manda KO un membro della squadra avversaria o fornisce un assist ai compagni di squadra per permettergli di realizzare un KO, la sua velocità di movimento e la velocità del suo attacco base aumentano per un po'.\nInoltre, ogni volta che colpisce un Pokémon della squadra avversaria con attacchi base o certe mosse, la sua barra della forza si riempie. Viceversa, la barra si svuota periodicamente di {1} line[Grm:Qty S="a" P="e" Idx="1" ] quando il Pokémon non sta partecipando attivamente alla lotta. È possibile accumulare fino a un massimo di {0} line[Grm:Qty S="a" P="e" ].
+Pkm_Skill_Desc_10150_002	Quando il Pokémon manda KO un Pokémon della squadra avversaria, o fornisce un assist ai compagni di squadra per permettergli di realizzare un KO, la sua velocità di movimento e la velocità del suo attacco base aumentano per un po'.\nInoltre, ogni volta che colpisce un avversario con attacchi base o certe mosse, la sua barra della forza si riempie. Viceversa, quando il Pokémon non sta partecipando attivamente alla lotta, la barra perde periodicamente {1} line[Grm:Qty S="a" P="e" Idx="1" ]. È possibile accumulare fino a un massimo di {0} line[Grm:Qty S="a" P="e" ].
+Pkm_Skill_Desc_10151_001	Ogni volta che un attacco base colpisce un Pokémon della squadra avversaria, la barra della forza aumenta di {0} line[Grm:Qty S="a" P="e" ]. \nOgni tre attacchi base diventa un attacco potenziato che sferra due pugni consecutivi e fa recuperare PS al Pokémon.
+Pkm_Skill_Desc_10152_001	Il Pokémon si muove nella direzione indicata e colpisce il suolo con un pugno vigoroso la cui onda d'urto infligge danni agli avversari nell'area d'effetto. Se la mossa va a segno, la barra della forza aumenta di {0} line[Grm:Qty S="a" P="e" ] per ogni Pokémon colpito della squadra avversaria.
+Pkm_Skill_Desc_10153_001	Il Pokémon si lancia con tutte le sue forze nella direzione indicata, infliggendo danni agli avversari e riducendone l'Attacco per un po'. La barra della forza del Pokémon, inoltre, aumenta di {0} line[Grm:Qty S="a" P="e" ] per ogni Pokémon colpito della squadra avversaria. Quando si usa questa mossa, la velocità dell'attacco base del Pokémon aumenta per un po'.\nÈ possibile accumulare fino a un massimo di {1} utilizz[Grm:Qty S="o" P="i" Idx="1" ].
+Pkm_Skill_Desc_10154_001	Potenziata: aumenta l'Attacco per un po' quando la mossa colpisce Pokémon della squadra avversaria. Più avversari vengono colpiti, più aumenta l'Attacco.
+Pkm_Skill_Desc_10155_001	Il Pokémon sferra un montante all'avversario nella direzione indicata, infliggendogli danni e lanciandolo in aria. Mentre l'avversario colpito è in aria, il Pokémon può usare di nuovo la mossa ed eseguire un secondo attacco che fa schiantare l'avversario sul terreno, infliggendo danni a tutti i Pokémon avversari nell'area d'effetto attorno al Pokémon colpito. Se invece non procede con il secondo attacco, il Pokémon colpito cade da solo a terra, infliggendo comunque danni a tutti i Pokémon avversari che si trovano attorno al suo punto d'impatto. Inoltre, la mossa aumenta la barra della forza del Pokémon di {0} line[Grm:Qty S="a" P="e" ] per ogni Pokémon colpito della squadra avversaria.
+Pkm_Skill_Desc_10156_001	Potenziata: aumenta l'area d'effetto in cui vengono inflitti danni quando il Pokémon avversario preso di mira tocca il terreno. Inoltre, la barra della forza aumenterà di {0} line[Grm:Qty S="a" P="e" ] per ogni Pokémon della squadra avversaria che ha subito danni da questa mossa.
+Pkm_Skill_Desc_10157_001	Il Pokémon infligge danni a un avversario nella direzione indicata consumando l'intera barra della forza e lo rende incapace di agire per un po'. I danni aumentano in base al numero di linee consumate.\nSe il Pokémon manda KO un avversario, recupera PS.
+Pkm_Skill_Desc_10158_001	Il Pokémon colpisce e blocca un Pokémon avversario nella direzione indicata, infliggendogli danni continui mentre recupera PS. La mossa consuma l'intera barra della forza. Il numero di colpi e la quantità dei danni inflitti aumenta in base al numero delle linee consumate.\nLa mossa termina se, per qualunque ragione, il Pokémon è incapace di agire o se il Pokémon avversario bloccato riesce a liberarsi usando Pulsantefuga o altro.
+Pkm_Skill_Desc_10159_001	Potenziata: i danni inflitti da questa mossa aumentano a ogni colpo.
+Pkm_Skill_Desc_10160_001	Il Pokémon corre nella direzione indicata e afferra un avversario, consumando l'intera barra della forza. Dopodiché, scaglia con tutte le sue forze l'avversario a terra, infliggendo danni a tutti i Pokémon avversari nell'area d'effetto. I danni inflitti e l'effetto scudo garantito dalla mossa aumentano in base al numero delle linee consumate.
+Pkm_Skill_Desc_10161_001	Potenziata: azzera il tempo di ricarica della mossa quando la barra della forza si riempie al massimo.
+Pkm_Skill_Desc_10162_001	Il Pokémon vola a gran velocità nell'area d'effetto, infliggendo danni a tutti gli avversari colpiti. Dopodiché, prende di mira gli avversari con la più bassa percentuale di PS e si getta a capofitto su di loro per infliggergli ulteriori danni.
+Pkm_Skill_Desc_10162_002	Il Pokémon vola a gran velocità nell'area d'effetto, infliggendo danni a tutti gli avversari al suo interno. Dopodiché, prende di mira l'avversario con la più bassa percentuale di PS tra quelli colpiti e si getta a capofitto su di esso per infliggergli ulteriori danni.
+Pkm_Skill_Name_10163_001	Fugafacile
+Pkm_Skill_Name_10164_001	Mantelneve
+Pkm_Skill_Name_10166_001	Gelolancia
+Pkm_Skill_Name_10167_001	Gelolancia[Grm:nbsp ]+
+Pkm_Skill_Name_10169_001	Ventogelato[Grm:nbsp ]+
+Pkm_Skill_Name_10170_001	Colpocoda
+Pkm_Skill_Name_10172_001	Geloscheggia[Grm:nbsp ]+
+Pkm_Skill_Name_10173_001	Liofilizzazione
+Pkm_Skill_Name_10174_001	Liofilizzazione[Grm:nbsp ]+
+Pkm_Skill_Desc_10176_001	Se affetto da un ostacolo, il Pokémon ne nega gli effetti e diventa invisibile e invincibile per un po'. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_10178_001	Il Pokémon crea attorno a sé {0} stell[Grm:Qty S="a" P="e" ] e, per un po', a ogni attacco base andato a segno, una stella viene lanciata sull'avversario, infliggendogli danni aggiuntivi. In caso di attacco potenziato, le stelle lanciate sull'avversario sono 2.
+Pkm_Skill_Desc_10179_001	Potenziata: i Pokémon avversari colpiti dai cristalli di ghiaccio subiscono danni aggiuntivi in base a una percentuale dei loro PS massimi.
+Pkm_Skill_Desc_10180_001	Il Pokémon si muove di poco nella direzione indicata e, con il suo attacco base successivo, infligge danni al Pokémon avversario scagliandogli contro tutti i cristalli di ghiaccio accumulati e recuperandone un ugual numero. Quando il Pokémon avversario è colpito da almeno un cristallo di ghiaccio, diminuisce per un po' la sua velocità di movimento. L'effetto è maggiore in base al numero di cristalli che vanno a segno. Se il Pokémon non ha accumulato cristalli di ghiaccio, al momento dell'utilizzo della mossa ne ottiene {0}.
+Pkm_Skill_Desc_10181_001	Il Pokémon agita la coda verso gli avversari, infliggendo danni e diminuendone la velocità di movimento, la Difesa e la Difesa Speciale per un po'. Inoltre, trasforma il successivo attacco base in un attacco potenziato.
+Pkm_Skill_Desc_10182_001	Potenziata: aumenta la velocità degli attacchi base per tutta la durata della mossa.
+Pkm_Skill_Desc_10183_001	Potenziata: il Pokémon ottiene {0} cristall[Grm:Qty S="o" P="i" ] di ghiaccio aggiuntiv[Grm:Qty S="o" P="i" ] per ogni avversario colpito dalle esplosioni generate dalla mossa.
+Pkm_Skill_Desc_10605_001	Se affetto da un ostacolo, il Pokémon ne nega gli effetti e diventa invincibile per un po'. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_10608_001	Ogni {0} attacchi base diventa un attacco potenziato che infligge più danni e dona al Pokémon {1} cristall[Grm:Qty S="o" P="i" Idx="1" ] di ghiaccio per ogni colpo andato a segno.
+Pkm_Skill_Desc_10609_001	Il Pokémon scaglia in rapida successione tutti i cristalli di ghiaccio accumulati sull'avversario indicato. Se il Pokémon non ha accumulato cristalli di ghiaccio, al momento dell'utilizzo della mossa ne ottiene e ne lancia {0}. Nel momento dell'impatto, i cristalli si infrangono, infliggendo danni agli avversari nell'area d'effetto. Questo accade anche nel caso in cui i cristalli di ghiaccio colpiscono avversari non presi di mira da questa mossa. I danni inflitti dai cristalli allo stesso Pokémon avversario aumentano a ogni colpo. Dopo l'utilizzo della mossa, il tempo di attivazione di Geloscheggia e Liofilizzazione viene ridotto.
+Pkm_Skill_Desc_10610_001	Aumenta per un po' la velocità di movimento. Dopodiché, gli attacchi base del Pokémon hanno per un po' velocità maggiore e scagliano blocchi di ghiaccio, mentre la velocità di movimento degli avversari colpiti dai blocchi di ghiaccio si riduce per un po'. Ogni volta che il Pokémon colpisce un avversario con un blocco di ghiaccio, ottiene {0} cristall[Grm:Qty S="o" P="i" ] di ghiaccio. Il Pokémon ottiene {1} cristall[Grm:Qty S="o" P="i" Idx="1" ] se la mossa è utilizzata mentre si lanciano cristalli di ghiaccio con Gelolancia oppure se usata dopo Ventogelato, prima di aver esaurito i cristalli scagliati dal suo successivo attacco base.
+Pkm_Skill_Desc_10611_001	Il Pokémon lancia un getto d'aria gelida davanti a sé e il suo Attacco Speciale aumenta per un po'. Quando il getto d'aria colpisce un Pokémon avversario o supera una certa distanza, genera un'esplosione che infligge danni a tutti gli avversari nell'area d'effetto. Il Pokémon ottiene {0} cristall[Grm:Qty S="o" P="i" ] di ghiaccio per ogni avversario colpito dall'esplosione. Inoltre, l'esplosione lascia dietro di sé una zona ghiacciata che riduce la velocità di movimento e congela per un po' gli avversari rimasti per un certo periodo di tempo al suo interno.
+Pkm_Skill_Desc_10612_001	Il Pokémon effettua un ampio balzo, creando davanti a sé una zona ghiacciata che infligge danni agli avversari nell'area d'effetto. All'interno della zona ghiacciata, il Pokémon ottiene periodicamente {0} cristall[Grm:Qty S="o" P="i" ] di ghiaccio e la sua velocità di movimento aumenta, mentre quella degli avversari diminuisce.
+Pkm_Skill_Name_11535_001	Corposcontro
+Pkm_Skill_Name_11540_001	Adunata
+Pkm_Skill_Name_11541_001	Rete Vischiosa
+Pkm_Skill_Name_11544_001	Raggioscossa
+Pkm_Skill_Name_11543_001	Ondashock
+Pkm_Skill_Name_11555_001	Ventogelato & Rocciotomba
+Pkm_Skill_Name_11556_001	Ondashock & Rocciotomba
+Pkm_Skill_Name_11557_001	Ventogelato & Ondashock
+Pkm_Skill_Name_11558_001	Sbriciolmano
+Pkm_Skill_Name_11587_001	Muta
+Pkm_Skill_Name_11588_001	Sabbiafiume
+Pkm_Skill_Name_11589_001	Morso
+Pkm_Skill_Name_11590_001	Neropulsar
+Pkm_Skill_Name_11591_001	Neropulsar[Grm:nbsp ]+
+Pkm_Skill_Name_11592_001	Forzantica
+Pkm_Skill_Name_11593_001	Forzantica[Grm:nbsp ]+
+Pkm_Skill_Name_11594_001	Lucidatura
+Pkm_Skill_Name_11595_001	Pietrataglio
+Pkm_Skill_Name_11596_001	Pietrataglio[Grm:nbsp ]+
+Pkm_Skill_Name_11597_001	Sabbiotomba
+Pkm_Skill_Name_11598_001	Sabbiotomba[Grm:nbsp ]+
+Pkm_Skill_Desc_11599_001	Quando il Pokémon subisce un certo numero di danni, il suo Attacco aumenta per un po'. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_11600_001	Quando subisce un certo numero di danni, il Pokémon guarisce da tutti i problemi di stato e viene protetto da uno scudo. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_11601_001	Il Pokémon scatena per un po' attorno a sé una tempesta di sabbia che aumenta la sua Difesa e la sua Difesa Speciale e infligge danni ai Pokémon avversari nei dintorni.
+Pkm_Skill_Desc_11602_001	Ogni {0} attacchi base diventa un attacco potenziato che infligge più danni.
+Pkm_Skill_Desc_11603_001	Il Pokémon infligge danni agli avversari che ha di fronte. Se i loro PS sono al di sotto di una certa percentuale, o se scendono sotto una certa percentuale a causa di questa mossa, li rende incapaci di agire per un po'.
+Pkm_Skill_Desc_11604_001	Il Pokémon emana di fronte a sé una nebbia oscura in forma di semicerchio, infliggendo danni agli avversari colpiti. Questi diventano incapaci di agire per un po' se i loro PS sono al di sotto di una certa percentuale, o se scendono al di sotto di tale percentuale a causa di questa mossa.\nLa mossa infligge danni aggiuntivi quando colpisce un ulteriore avversario entro un certo limite di tempo.\nSe il Pokémon usa la mossa mentre Forzantica aumenta la sua forza perforante, questo gli permette di ignorare la Difesa e gli scudi degli avversari per un periodo di tempo più lungo.
+Pkm_Skill_Desc_11605_001	Potenziata: il tempo di ricarica della mossa viene ridotto.
+Pkm_Skill_Desc_11606_001	Il Pokémon accumula forza e scatena un'onda d'urto che infligge danni ai Pokémon avversari nei dintorni e li rende incapaci di agire per un po'.\nMentre accumula forza è protetto da uno scudo, diventa resistente agli ostacoli e la sua velocità di movimento aumenta.\nSe l'onda d'urto colpisce gli avversari, la forza perforante del Pokémon aumenta, permettendogli di ignorare la Difesa e gli scudi degli avversari per un certo periodo.\nQuando colpisce un avversario, il Pokémon può scatenare una seconda onda d'urto di fronte a sé, infliggendo danni ai Pokémon avversari e diminuendo la loro velocità di movimento per un po'. Se colpisce di nuovo degli avversari, il Pokémon ottiene un secondo scudo, la cui forza è proporzionale al numero di avversari colpiti dalla seconda onda d'urto; questo scudo raggiunge la sua forza massima se [Grm:Qty S="viene colpito" P="vengono colpiti" ] {0} Pokémon.
+Pkm_Skill_Desc_11607_001	Potenziata: aumenta l'effetto degli scudi.
+Pkm_Skill_Desc_11608_001	Il Pokémon si lancia alla carica nella direzione indicata, infliggendo danni a tutti gli avversari che colpisce. Se la mossa va a segno, il suo Attacco aumenta per un po'.
+Pkm_Skill_Desc_11609_001	Il Pokémon infligge tanti più danni agli avversari nell'area d'effetto quanto più vicini si trovano a lui. È possibile usare questa mossa {0} volt[Grm:Qty S="a" P="e" ] entro un certo limite di tempo e la sua area d'effetto si allarga a ogni uso.
+Pkm_Skill_Desc_11610_001	Potenziata: aumenta i danni inflitti.
+Pkm_Skill_Desc_11611_001	Il Pokémon fa un singolo balzo nella direzione indicata, infliggendo danni agli avversari che colpisce durante il salto e rendendoli incapaci di agire per un po'. L'urto che provoca atterrando dà vita a un turbine di sabbia nel punto d'impatto, che infligge danni continui e diminuisce la velocità di movimento dei Pokémon avversari nell'area d'effetto.\nMentre il Pokémon è nel turbine di sabbia, subisce danni ridotti e può ignorare la Difesa e gli scudi degli avversari, e usando di nuovo la mossa attirerà a sé gli avversari che si trovano di fronte.
+Pkm_Skill_Desc_11612_001	Potenziata: aumenta il lasso di tempo in cui il turbine di sabbia rimane nel punto d'impatto.
+Pkm_Skill_Desc_11613_001	Il Pokémon esplode di rabbia e va su tutte le furie, aumentando la sua velocità di movimento per un po'. Se ostacolato, torna al suo stato normale più rapidamente del solito.\nMentre il Pokémon è su tutte le furie, il suo attacco base cambia e infligge ancora più danni. Inoltre, manda immediatamente KO qualsiasi Pokémon colpito della squadra avversaria i cui PS scendono sotto una certa percentuale.
+Pkm_Skill_Buff_Desc_11971_001	Effetto Dentistretti: l'Attacco aumenta.
+Pkm_Skill_Buff_Desc_11972_001	Effetto Dentistretti: l'effetto non si attiva durante il tempo di ricarica dell'abilità.
+Pkm_Skill_Buff_Desc_11973_001	Effetto Muta: l'effetto non si attiva durante il tempo di ricarica dell'abilità.
+Pkm_Skill_Buff_Desc_11974_001	Effetto Lucidatura: i danni inflitti aumentano.
+Pkm_Skill_Buff_Desc_11975_001	Effetto Forzantica: infligge danni ignorando la Difesa e gli scudi degli avversari.
+Pkm_Skill_Buff_Desc_11976_001	Effetto Sabbiatomba: infligge danni ignorando la Difesa e gli scudi degli avversari.
+Pkm_Skill_Name_12224_001	Mossa Unite: Terreno Glaciale
+Pkm_Skill_Name_12225_001	Mossa Unite: Schianto Nerboruto
+Pkm_Skill_Name_12226_001	Mossa Unite: Ira Tirannica

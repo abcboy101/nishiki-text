@@ -1,0 +1,96 @@
+System_Badge_Title_9969_001	Pokémon boost emblems
+System_Badge_Tab_Name_9970_001	Emblem Dex
+System_Badge_Tab_Name_9971_001	Configure Boost Emblems
+System_Badge_Tab_Name_9972_001	Owned
+System_Badge_Quality_9973_001	Bronze
+System_Badge_Quality_9974_001	Silver
+System_Badge_Quality_9975_001	Gold
+System_Badge_Name_9977_001	Boost Emblem: {0}
+System_Badge_Merge_Btn_9978_001	Merge
+System_Badge_Merge_Tips_9979_001	Merge {0} bronze boost emblems to get a silver boost emblem?
+System_Badge_Merge_Tips_9980_001	The boost emblems you are attempting to merge are currently equipped.\nDo you still wish to proceed?
+System_Badge_Merge_Tips_9981_001	Not enough Pokémon boost emblems.
+System_Badge_Status_9982_001	Not Owned
+System_Badge_Plan_9983_001	Custom Loadout 1
+System_Badge_Plan_9984_001	Custom Loadout 2
+System_Badge_Plan_9985_001	Custom Loadout 3
+System_Badge_Desc_9986_001	Current Effect
+System_Badge_Btn_9987_001	Effect description
+System_Badge_Plan_Btn_9988_001	Recommended Loadout
+System_Badge_Plan_Type_9989_001	Attack
+System_Badge_Plan_Type_9990_001	Defense
+System_Badge_Plan_Type_9991_001	Movement speed
+System_Badge_Plan_Type_9992_001	HP
+System_Badge_Plan_Type_9993_001	Sp. Atk
+System_Badge_Plan_Type_9994_001	Sp. Def
+System_Badge_Plan_Tips_9995_001	Choose this loadout?
+System_Badge_Plan_Tips_9996_001	You must first collect the necessary Pokémon boost emblems for this loadout.
+System_Badge_Plan_Tips_9997_001	Loadout active
+System_Badge_Equip_Btn_10000_001	Equip
+System_Badge_Plan_Title_10001_001	Choose loadout
+System_Badge_Plan_Tips_10004_001	Enter loadout name
+System_Badge_Plan_Tips_10005_001	Loadout changed
+System_Badge_Plan_Tips_10006_001	You do not own all the necessary Pokémon boost emblems.\nChange anyway?
+System_Badge_Plan_Merge_10007_001	The boost emblems have been merged.
+System_Badge_Change_Btn_10008_001	Change
+System_Badge_Collection_Note_10009_001	Boost Emblems Owned: 
+System_Badge_Merge_Option_10011_001	Merge (Silver)
+System_Badge_Filter_Option_10013_001	Filter
+System_Badge_Plan_Option_10015_001	Change Loadout Name
+System_Badge_Merge_Option_10016_001	Merge (Gold)
+System_Badge_Effect_Type_10017_001	White
+System_Badge_Effect_Type_10018_001	Blue
+System_Badge_Effect_Type_10019_001	Purple
+System_Badge_Effect_Type_10020_001	Red
+System_Badge_Effect_Type_10021_001	Yellow
+System_Badge_Effect_Type_10022_001	Brown
+System_Badge_Effect_Type_10023_001	Pink
+System_Badge_Effect_Type_10024_001	Green
+System_Badge_Effect_Type_10025_001	Navy
+System_Badge_Effect_Type_10026_001	Black
+System_Badge_Effect_Desc_10027_001	+{1@SkillEffect1Para2%} HP
+System_Badge_Effect_Desc_10028_001	+{1@SkillEffect1Para2%} Defense
+System_Badge_Effect_Desc_10029_001	+{1@SkillEffect1Para2%} Sp. Def
+System_Badge_Effect_Desc_10030_001	+{1@SkillEffect1Para2%} Attack
+System_Badge_Effect_Desc_10031_001	+{1@SkillEffect1Para2%} basic attack speed
+System_Badge_Effect_Desc_10032_001	−{1@SkillEffect1Para2%} hindrance effect duration
+System_Badge_Effect_Desc_10033_001	+{1@SkillEffect1Para2%} movement speed when out of combat
+System_Badge_Effect_Desc_10034_001	+{1@SkillEffect1Para2%} Sp. Atk
+System_Badge_Effect_Desc_10035_001	+{1@SkillEffect1Para2%} Unite Move charge rate
+System_Badge_Effect_Desc_10036_001	{1@SkillEffect1Para2%} move cooldown reduction
+System_Badge_Merge_Tips_10037_001	Merge {0} silver boost emblems into 1 gold boost emblem?
+System_Help_Title_10389_001	Emblem Dex
+System_Help_Desc_10390_001	Here you can view the Pokémon boost emblems you have collected.\nThe boost emblems of any one Pokémon are listed together regardless of their grade.\n\n1. You can filter by grade, color, or effect to quickly find the boost emblems you want to view.\n\n2. If you own more than one of the same Pokémon boost emblem, you can merge bronze emblems into silver emblems and silver emblems into gold emblems. Aeos coins are required for merging.\n\n3. Merging is not always successful. If merging fails, the Pokémon boost emblems used as materials will remain in your Emblem Dex. However, please note that any Aeos coins used will not be returned to you.
+System_Help_Title_10391_001	Equipping Pokémon Boost Emblems
+System_Help_Desc_10392_001	Pokémon Boost Emblem Effects\n\n1. Different Pokémon boost emblems have different colors and effects. Equipping boost emblems of the same color that depict different Pokémon will further strengthen their effects.\n\n2. You can equip a maximum of 10 Pokémon boost emblems, and their effects will change depending on the color combination.\n\n3. On this screen, you can view the effects of each color as well as the Pokémon boost emblems of each color.\n\n\nRecommended Loadouts\n\n1. You can quickly find combinations you may want to use by selecting Recommended Loadout.\n2. Combinations are sorted by color and effect, and they’re based on the Pokémon boost emblems you currently own.
+System_Help_Title_10393_001	Color Details
+System_Help_Title_10395_001	Pokémon boost emblems of this color
+System_Help_Desc_10396_001	This loadout uses Pokémon boost emblems that you do not own.\nOnly part of the loadout is displayed here.
+System_Badge_Footnote_10408_001	Owned
+System_Badge_Footnote_10409_001	All
+System_Badge_Tips_10410_001	No boost emblems found.
+System_BossRush_Result_Desc_10411_001	Points Earned
+System_BossRush_Result_Desc_10413_001	Time Taken
+System_BossRush_Result_Title_10414_001	Squad Ranking Rewards
+System_BossRush_Result_Tips_10415_001	After the event ends, you’ll receive rewards based on your Unite squad’s ranking.
+System_BossRush_Status_10419_001	The event has ended.
+System_Badge_Plan_Switch_Tips_10571_001	One or more boost emblems are missing.\nPlease check the contents of this loadout.
+System_Badge_Plan_Switch_Tips_10571_002	Any boost emblems you own for this loadout have been equipped. Please fill the remaining empty slots manually.
+System_Badge_Error_Tips_10601_001	Contains invalid words.
+System_Badge_Error_Tips_10602_001	Not enough Pokémon boost emblems.
+System_Badge_Desc_11720_001	Combining a certain number of Pokémon boost emblems of the same color can produce special effects.\n\nNumber of emblems and the effect produced: 
+System_Badge_Title_11721_001	Boost emblems of this color: 
+System_Badge_Merge_Tips_11767_001	Not enough Aeos coins.
+System_Badge_Merge_Tips_11768_001	Merge Failed
+System_Badge_Merge_Tips_11769_001	Not unlocked yet.
+System_Badge_Pkm_Select_Tips_11770_001	This type of play does not support boost emblems.
+System_Badge_Merge_Tips_11773_001	When a merge fails, Aeos coins will be consumed, but boost emblems will remain.
+System_Badge_Merge_Tips_11774_001	Success rate
+System_Badge_Plan_Tips_11922_001	Loadout name is too long.
+System_Badge_Filter_Type_11932_001	Grade
+System_Badge_Filter_Type_11933_001	Color
+System_Badge_Filter_Type_11934_001	Effect
+System_Badge_Merge_Tips_11944_001	Boost emblems have been returned.
+System_Badge_Merge_Confirm_11945_001	Save and quit?
+System_Badge_Guide_Tips_11989_001	Don’t underestimate the effects of boost emblems. You can try them out in battles now!
+System_Badge_Guide_Tips_11990_001	Finish equipping boost emblems with <emoji=102>, then go and experience their effects in battle!

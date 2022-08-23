@@ -1,4 +1,87 @@
+BattlePass_Name_9778_001	Pass de combat saison 9[Grm:nbsp ]: [Name:PokemonName Idx="1" ] groupe de musique
+OpsEvents_Banner_Title_9840_001	Style groupe de musique
+OpsEvents_Banner_Title_9841_001	Style rock and roll
+OpsEvents_Banner_Title_9843_001	Style kimono
+OpsEvents_Banner_Title_9844_001	Style chanteuse
+OpsEvents_Banner_Title_9847_001	Style noble
+Avatar_Frame_Source_Desc_Common_9848_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] groupe de musique.
+Avatar_Frame_Source_Desc_Common_9849_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] rock and roll.
+BattlePass_Shop_Name_9867_001	Zone d'échange
+OpsEvents_Shop_Name_9868_001	Boutique bonnes affaires du 1er anniversaire
+OpsEvents_Shop_Event_Tab_9869_001	-{0} %
+OpsEvents_Shop_Event_Tab_9869_002	<size=110>{0}</size>[Grm:nbsp ]<size=56>%</size> de réduction
+OpsEvents_Shop_Event_Tips_9870_001	Vous pouvez éclater un ballon au choix pour obtenir un coupon[Grm:nbsp ]!
+OpsEvents_Shop_Event_Btn_9871_001	Éclater
+OpsEvents_Shop_Event_Tips_9872_001	Vous avez obtenu un coupon[Grm:nbsp ]! Félicitations[Grm:nbsp ]!
+OpsEvents_Shop_Event_Tips_9873_001	Coupon pour la Boutique bonnes affaires du 1er anniversaire obtenu[Grm:nbsp ]!
+OpsEvents_Shop_Event_Tips_9874_001	Vous pouvez obtenir un coupon sans frais[Grm:nbsp ]!
+OpsEvents_Shop_Event_Limit_9875_001	Obtenus[Grm:nbsp ]: {0}/{1}
+OpsEvents_Shop_Rewards_Title_9928_001	Médailles de renfort
+OpsEvents_Shop_Rewards_Title_9929_001	Articles de mode
+OpsEvents_Task_Title_9930_001	Progressons en équipe !
+OpsEvents_Task_Desc_9931_001	Formez une équipe et participez à une [Name:ModeName Idx="1" ][Grm:nbsp ]!\nAinsi, vous pourrez gagner des points d'activité supplémentaires avec le bonus de classement d'équipe.
+OpsEvents_Task_Bonus_Desc_9932_001	Bonus de classement d'équipe[Grm:nbsp ]: {0}/{1} restant[Grm:Qty P="s" ]
+OpsEvents_Task_Bonus_Desc_9933_001	Bonus de classement d'équipe[Grm:nbsp ]: {0}/{1} restant[Grm:Qty P="s" ] aujourd'hui
+OpsEvents_Task_Bonus_Desc_9934_001	Bonus de classement d'équipe[Grm:nbsp ]: +[Grm:nbsp ]{0}
+OpsEvents_Task_Rule_9935_001	Durant cet évènement, quand deux Dresseurs ou plus rejoignent le même salon dans une [Name:ModeName Idx="1" ], ils peuvent recevoir des points d'activité supplémentaires avec le bonus de classement d'équipe à la fin du combat.\n\nLe bonus de classement d'équipe reçu dépend du rang du Dresseur. Cependant, si le Dresseur paraît inactif pendant un combat, il ne recevra pas de points d'activité à la fin de ce combat. De plus, chaque Dresseur ne peut obtenir de points d'activité supplémentaires avec le bonus de classement d'équipe que {0} fois par jour.\n\nLes Dresseurs de rang Maître ne recevant pas de points d'activité, ils ne sont pas directement concernés par cet évènement. Ils peuvent cependant mettre leurs talents à profit pour aider d'autres Dresseurs à obtenir des points d'activité supplémentaires avec le bonus de classement d'équipe[Grm:nbsp ]!
+OpsEvents_Task_Bonus_Tips_9945_001	Cet évènement est conçu pour aider les Dresseurs en dessous du rang Maître à obtenir des points d'activité.\nLes Dresseurs de rang Maître comme vous peuvent faire équipe avec eux pour les aider[Grm:nbsp ]!
+OpsEvents_Task_Title_9947_001	Bonus de classement d'équipe
+OpsEvents_Task_Bonus_Tips_9957_001	Vous avez atteint la limite journalière de bonus de classement d'équipe.
+OpsEvents_Task_Title_10040_001	Boîte cadeaux de connexion 7 jours
+OpsEvents_Task_Subtitle_10041_001	Échangez {0} Gemme[Grm:Qty P="s" ] Æos contre une Boîte cadeaux de connexion {1} jour[Grm:Qty P="s" Idx="1" ]
+OpsEvents_Task_Subtitle_10042_001	 et vous pourrez tenter d'obtenir tous les cadeaux en vous connectant le nombre de jours requis sur une période de {0} jours[Grm:nbsp ]!
+OpsEvents_Purchase_Tips_10043_001	Échanger contre une Boîte cadeaux de connexion[Grm:nbsp ]?
+OpsEvents_Banner_Tips_10044_001	Ne plus afficher ce message.
+OpsEvents_Event_Rule_10045_001	Du {1}/{0} au {3}/{2}, vous pouvez échanger {4} Gemme[Grm:Qty P="s" Idx="4" ] Æos contre une Boîte cadeaux de connexion {5} jours.\n\n・ La Boîte cadeaux de connexion {6} jour[Grm:Qty P="s" Idx="6" ] expire {7} jours après obtention. Si vous vous connectez {8} jours au total durant cette période, vous recevrez tous les cadeaux disponibles.\n\n・ Une fois la Boîte cadeaux expirée, vous ne pourrez plus recevoir les cadeaux. Veillez donc à les récupérer à temps.
+OpsEvents_Item_Name_10302_001	Autocollant spécial (CMP)
+OpsEvents_Item_Name_10305_001	Boîte d'Holo-costumes
+OpsEvents_Item_Desc_10306_001	Vous permet d'obtenir {0}\nHolo-costume[Grm:Qty P="s" ] au choix\ndans cette boîte.
+OpsEvents_Banner_Title_10314_001	Des Médailles de renfort sont disponibles[Grm:nbsp ]!
+OpsEvents_Banner_Desc_10315_001	Rassemblez des Médailles de renfort[Grm:nbsp ]!
+OpsEvents_Event_Title_10316_001	Défi glacial de Givrali
+OpsEvents_Item_Name_10317_001	Points de mission
+OpsEvents_Item_Desc_10318_001	Vous pouvez collecter des points de mission pour obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_Event_Desc_10319_001	Vous pouvez remplir les missions quotidiennes pour collecter des points de mission et obtenir des récompenses.
 OpsEvents_Event_Desc_10320_001	Début du défi[Grm:nbsp ]: {0} jour[Grm:Qty P="s" Idx="1" ]
+OpsEvents_Item_Name_10322_001	T-shirt spécial (CMP)
+OpsEvents_Review_Entrance_10366_001	Pokémon[Grm:nbsp ]UNITE[Grm:nbsp ]: 1re année
+OpsEvents_Review_DataType_10367_001	Pokémon le plus utilisé
+OpsEvents_Review_DataType_10369_001	Rang le plus élevé
+OpsEvents_Review_DataType_10370_001	Plus grande série de victoires
+OpsEvents_Review_DataType_10372_001	Score total[Grm:nbsp ]:
+OpsEvents_Review_Points_10373_001	{0}
+OpsEvents_Review_Share_Tips_10374_001	Vous pouvez obtenir des récompenses en utilisant la fonction «[Grm:nbsp ]Partager[Grm:nbsp ]»[Grm:nbsp ]!
+OpsEvents_Review_Share_Content_10375_001	Grâce à vous, nous fêtons notre 1er anniversaire[Grm:nbsp ]! Dorénavant, la vie sur l'Île d'Æos ne fera que s'améliorer[Grm:nbsp ]!
+OpsEvents_Task_Desc_10376_001	Récompense obtenue en lançant {0} [Grm:Qty S="partie classée" P="parties classées" ] (réinitialisation hebdomadaire)[Grm:nbsp ]:
+OpsEvents_Event_Desc_10377_001	Parties restantes
+OpsEvents_Event_Title_10378_001	Progressons en équipe !
+OpsEvents_Event_Title_10380_001	Cadeau d'anniversaire
+OpsEvents_Event_Title_10381_001	Missions quotidiennes
+OpsEvents_Event_Title_10382_001	Défi partie classée hebdomadaire
+OpsEvents_Event_Desc_10384_001	En vous connectant chaque jour, vous pourrez recevoir une boîte cadeaux.
+OpsEvents_Event_Title_10385_001	Défi gâteau d'anniversaire
+OpsEvents_Item_Name_10386_001	Glaçage
+OpsEvents_Item_Desc_10387_001	Vous pouvez collecter du glaçage pour obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_Event_Desc_10388_001	Vous pouvez remplir des missions pour collecter du glaçage[Grm:nbsp ]!\nEn collectant du glaçage, non seulement vous obtiendrez des récompenses, mais votre gâteau grandira également chaque fois que vous rassemblerez une certaine quantité de glaçage[Grm:nbsp ]!\nRemplissez des missions pour créer un superbe gâteau[Grm:nbsp ]!
+OpsEvents_Event_Title_11467_001	Défis [Name:ModeName Idx="1" ]
+OpsEvents_Event_Desc_11468_Common_001	Lancer [Name:ModeName Idx="1" ] {0} fois
+OpsEvents_Event_Desc_11471_001	Le mode [Name:ModeName Idx="1" ] est en cours[Grm:nbsp ]!
+OpsEvents_Event_Title_11512_001	Le prochain Pokémon à débarquer sur l'Île d'Æos est...
+OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ] débarque sur l'Île d'Æos[Grm:nbsp ]!
+OpsEvents_Event_Notice_11514_001	Disponible dans {0} [Grm:Qty S="jour" P="jours" ]
+OpsEvents_Event_Subtitle_11516_001	Le prochain Pokémon à se joindre à la mêlée est...
+OpsEvents_Event_Tips_11577_001	Veuillez mettre le jeu à jour vers la dernière version.
+OpsEvents_Event_Title_11578_001	Cadeau spécial pour le 1er anniversaire
+OpsEvents_Review_Share_Desc_11580_001	Vous pouvez choisir {1} Holo-costume[Grm:Qty P="s" Idx="1" ] parmi ces <color=#fff721>{0}</color> lots[Grm:nbsp ]!
 OpsEvents_Banner_Title_11583_001	Offre spéciale de permis Unité
 OpsEvents_Banner_Title_11584_001	Permis Unité en solde[Grm:nbsp ]!
 OpsEvents_Event_Title_11684_001	Givrali bientôt disponible[Grm:nbsp ]!
+OpsEvents_Event_Desc_11925_001	Ouvrez votre cadeau pour découvrir ce que vous avez reçu.
+OpsEvents_Event_Desc_11926_001	Offre d'anniv.
+OpsEvents_Event_Title_11936_001	Évènement Boost d'énergie
+OpsEvents_Event_Title_11963_001	Place d'anniversaire
+OpsEvents_Event_Desc_11991_001	Si vous vous connectez un certain nombre de jours pendant l'évènement, vous pourrez recevoir des Boosts d'énergie[Grm:nbsp ]!
+OpsEvents_Event_Title_11992_001	Campagne cadeau de réservoir d'énergie bonus
+OpsEvents_Event_Desc_11993_001	Se connecter {0} jour[Grm:Qty P="s" ] en tout (réinitialisation hebdomadaire)
+OpsEvents_Event_Desc_11994_001	Si vous vous connectez un total de {0} jour[Grm:Qty P="s" ] par semaine pendant l'évènement, vous pourrez recevoir des réservoirs d'énergie bonus[Grm:nbsp ]!
+OpsEvents_Banner_Desc_11988_001	En célébration du 1er anniversaire, un Holo-costume spécial est maintenant disponible[Grm:nbsp ]! Pour les Dresseurs au rang Maître, de nouveaux objets spéciaux sont également disponibles[Grm:nbsp ]!

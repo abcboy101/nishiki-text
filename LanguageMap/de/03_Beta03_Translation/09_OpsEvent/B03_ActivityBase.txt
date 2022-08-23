@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	Donnerstag
 OpsEvent_Calendar_5815_001	Freitag
 OpsEvent_Calendar_5816_001	Samstag
 OpsEvent_Calendar_Name_001	Event-Kalender
-OpsEvent_Collect_Tips_5882_001	Zeitlich begrenzt
+OpsEvent_Collect_Tips_5882_001	Saisonverkauf
 OpsEvent_Countdown_End_5818_001	Noch verfügbar für: {0} [Grm:Qty S="Tag" P="Tage" ] und {1} Std.
 OpsEvent_Countdown_Start_5817_001	Verfügbar in: {0} [Grm:Qty S="Tag" P="Tagen" ] und {1} Std.
 OpsEvent_Event_Title_5910_001	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	Festliche Handschuhe (rot)
 AvatarSuit_Name_6531_Common_001	Mütze ([Name:PokemonName Idx="1" ])
 Banner_Title_6561_001	Sport
 Banner_Title_6563_001	Unite-Winterzauber!
+Banner_Title_6565_001	Smoking
 Banner_Title_6566_001	Küche
 Banner_Title_6568_001	Elektriker
 Banner_Desc_6571_001	Winterzauber ([Name:PokemonName Idx="1" ])\nTorte ([Name:PokemonName Idx="2" ])
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	Wenn du an Unite-Kämpfen teilnimmst und Schneefl
 Banner_Title_7043_001	Winterzauber
 System_Shop_TagName_7044_001	Beliebt
 System_Shop_TagName_7045_001	Angebot
-System_Shop_TagName_7046_001	Zeitlich begrenzt
+System_Shop_TagName_7046_001	Sonderverkauf
 OpsEvents_Task_Desc_7047_001	Verwende insgesamt {0}-mal das Supersprungfeld.
 OpsEvents_Task_Desc_7048_001	Verwende insgesamt {0}-mal das Supersprungfeld in Rangkämpfen.
 OpsEvents_Task_Desc_7050_001	Erziele insgesamt {0}-mal einen Treffer in Rangkämpfen.
@@ -164,5 +165,5 @@ Avatar_Frame_Source_7343_001	In der Gangster-Holowear für [Name:PokemonName Idx
 Avatar_Frame_Source_7344_001	In der Winterzauber-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
 Avatar_Frame_Source_7345_001	In der Torten-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
 OpsEvents_Items_Desc_General_001	Sammle sie, um Belohnungen zu erhalten.
-OpsEvents_TaskName_6635_002	Jubiläumsgeschenk
+OpsEvents_TaskName_6635_002	Feierliches Geschenk
 OpsEvents_TaskDesc_6635_002	Vielen Dank, dass du Pokémon[Grm:nbsp ]UNITE spielst! Zur Feier des Tages erhältst du das folgende Geschenk:

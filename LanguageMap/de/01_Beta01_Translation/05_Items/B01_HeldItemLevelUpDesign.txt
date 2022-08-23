@@ -8,7 +8,7 @@ HeldItem_EffectDesc_Eos2_001	Setzt der Träger eine Unite-Attacke ein, verleiht 
 HeldItem_EffectDesc_Eos3_001	Versucht der Träger, einen Treffer zu erzielen, erhält er einen Schild in Höhe von {@SkillEffect1Para5%} seiner maximalen KP. Während er über diesen Schild verfügt, können seine Treffer nicht unterbrochen werden.
 HeldItem_EffectDesc_Eos4_001	Erzielt der Träger einen Treffer, werden seine maximalen KP um {@SkillEffect1Para2} erhöht.
 HeldItem_EffectDesc_Eos5_001	Erzielt der Träger einen Treffer, wird sein Angriffs-Wert um {@SkillEffect1Para2} erhöht.
-HeldItem_EffectDesc_ScopeLens_001	Erhöht den Volltrefferschaden von Standardangriffen des Trägers. Je höher sein Angriffswert ist, desto größer fällt der Schadensbonus aus.
+HeldItem_EffectDesc_ScopeLens_001	Erhöht den Volltrefferschaden von Standardangriffen des Trägers. Je höher sein Angriffs-Wert ist, desto größer fällt der Schadensbonus aus.
 HeldItem_EffectDesc_Eos5_SP_001	Erzielt der Träger einen Treffer, wird sein Spezial-Angriffs-Wert um {@SkillEffect1Para2} erhöht.
 HeldItem_EffectDesc_Leftovers_001	Stellt pro Sekunde {@SkillEffect1Para2%} der maximalen KP des Trägers wieder her, wenn dieser gerade nicht kämpft.
 HeldItem_Desc_ExpShare_001	Verfügt der Träger über die geringsten Erfahrungspunkte im Team, erhält er pro Sekunde zusätzlich {@SkillEffect1Para2} EP. Außerdem erhalten Verbündete, die in seiner Nähe ein wildes Pokémon besiegen, etwas mehr EP.

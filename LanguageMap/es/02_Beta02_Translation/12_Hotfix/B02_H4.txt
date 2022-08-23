@@ -9,7 +9,7 @@ Pkm_SkillDesc_6299_001	Tras la mejora, inflige daño adicional a los rivales a l
 Pkm_SkillDesc_6300_001	Inflige daño al rival y reduce temporalmente su velocidad de desplazamiento.
 Pkm_SkillDesc_6301_001	Crea una tormenta de hojas puntiagudas en la ubicación seleccionada que inflige daño a los rivales y reduce temporalmente su velocidad de desplazamiento. Si golpea a un rival a bocajarro, también lo empuja.
 Pkm_SkillDesc_6302_001	Tras la mejora, reduce la velocidad de desplazamiento de los rivales durante más tiempo.
-Pkm_SkillDesc_6303_001	Inflige daño y reduce temporalmente la Defensa y la velocidad de desplazamiento de un rival en el área de efecto atrapándolo con su sombra. Al acertar, la velocidad de desplazamiento del usuario aumenta temporalmente.
+Pkm_SkillDesc_6303_001	Inflige daño y reduce temporalmente la Defensa y la velocidad de desplazamiento de un rival en el área de efecto atrapándolo con su sombra. Al acertar, su velocidad de desplazamiento aumenta temporalmente.
 Pkm_SkillDesc_6304_001	Tras la mejora, reduce la Defensa de los rivales aún más.
 Pkm_SkillDesc_6305_001	Inflige daño a los rivales disparando plumas cortantes en la dirección seleccionada. Después, dispara una pluma cortante enorme que inflige daño a los rivales en su trayectoria y que inflige daño adicional a quienes les queden pocos PS. Además, se vuelve imparable mientras este movimiento está activo, pero a cambio no es capaz de desplazarse.
 Pkm_SkillDesc_6310_001	Hoja Afilada: Daño infligido con ataques básicos[Grm:nbsp ]↑, golpea a varios rivales
@@ -48,4 +48,4 @@ Banner_Title_7102_001	Regalo de actualización
 Banner_Desc_7102_001	Si inicias sesión tras la actualización del 9 de diciembre de 2021, recibirás la licencia Unite de [Name:PokemonName Idx="1" ].
 OpsEvents_Countdown_7105_001	Disponible durante:
 Pkm_SkillName_5306_001	Impresionar
-Pkm_SkillDesc3_Zeraora_002	Se abalanza cargado de electricidad contra un rival y le inflige daño. Si realiza un ataque básico antes de llegar al objetivo, embiste al rival y le provoca daño. Este movimiento se puede usar tres veces seguidas.
+Pkm_SkillDesc3_Zeraora_002	Se abalanza cargado de electricidad contra un rival y le inflige daño. Si realiza un ataque básico antes de llegar al objetivo, salta sobre el rival y le inflige daño. Este movimiento se puede usar tres veces seguidas antes de que se active el tiempo de recarga.

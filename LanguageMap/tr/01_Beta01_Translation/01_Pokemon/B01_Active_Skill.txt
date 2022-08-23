@@ -141,7 +141,7 @@ Pkm_SkillDes_10_MrMime_001	İsabet ettiğinde kullanıcının ve başka bir Pok�
 Pkm_SkillDes_11_MrMime_001	Geliştirme: Ayrıca etki süresi boyunca devamlı olarak kullanıcının ve dost Pokémon'ların SP'sini yeniler.
 Pkm_SkillDes_3_Ralts_001	Rakip bir Pokémon'a isabet ettiğinde veya maksimum menziline ulaştığında etki alanındaki rakip Pokémon'lara süreli hasar verir. Hareket, rakip bir Pokémon'a isabet ederek süreli hasar verirse isabet ettiği Pokémon'un Öz. Sav.'ını ve hareket hızını kısa bir süreliğine düşürür.
 Pkm_SkillDes_2_Gible_001	Kullanıcının ayağını yere vurarak etki alanındaki rakip Pokémon'lara hasar vermesini sağlar.
-Pkm_SkillDes_10_Froakie_002	Bir duman perdesi oluşturur ve kullanıcının o anki yerinden yuvarlanarak uzaklaşmasını sağlar. Hemen sonrasında kullanıcı gizlice hareket etmeye başlar ve hareket hızı kısa bir süreliğine artar. Ayrıca sonraki temel saldırısı yükseltilmiş saldırıya dönüşür.
+Pkm_SkillDes_10_Froakie_002	Bir duman perdesi yaratır ve kullanıcının o anki yerinden yuvarlanarak uzaklaşmasını sağlar. Hemen sonrasında kullanıcı gizliliğe girer ve kısa bir süreliğine hareket hızı kazanır. Ayrıca sıradaki temel saldırı yükseltilmiş saldırıya dönüşür.
 Pkm_SkillDes_5_Gossifleur_001	Keskin yapraklardan oluşan bir hortumla saldırarak ardında dost Pokémon'ların hareket hızını kısa bir süreliğine artıran bir iz bırakır.
 Pkm_SkillName_Peck_001	Gagalama
 Pkm_SkillName_FlameCharge_001	Alev Saldırısı
@@ -255,7 +255,7 @@ Pkm_SkillDes_2_Lucario_001	Neredeyse gözle görülemeyecek bir hızla ileri at�
 Pkm_SkillDes_1_Gastly_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek rakip bir Pokémon'a atılır ve hasar verir.
 Pkm_SkillDes_8_Gastly_001	Hedefe gölgemsi bir top fırlatarak isabet ettiğinde rakip Pokémon'ların hareket hızını ve Öz. Sav.'larını kısa bir süreliğine düşürür.
 Pkm_SkillDes_10_Gastly_001	Kullanıcının ortadan kaybolup belirlenen konuma gitmesini ve yeniden ortaya çıktığında etki alanındaki rakip Pokémon'lara hasar vermesini sağlar. Bu saldırı durum etkisi altındaki bir rakip Pokémon'a isabet ederse fazladan hasar verir ve dolum süresi azalır. Kullanıcının bu saldırıdan sonraki ilk temel saldırısı yükseltilmiş saldırıya dönüşür.
-Pkm_SkillDes_12_Gastly_001	Kullanıcının belirlenen bölgeye zıplayıp artırılmış hareket hızıyla gizlice hareket etmesini sağlar. Unite Hareketi tekrar kullanılırsa etki alanındaki rakip Pokémon'lara hasar verir ve hareket hızlarını kısa bir süreliğine düşürür.
+Pkm_SkillDes_12_Gastly_001	Kullanıcının belirlenen alana zıplayıp artırılmış hareket hızıyla gizliliğe girmesini sağlar. Unite Hareketi tekrar kullanılırsa etki alanındaki rakip Pokémon'lara hasar verir ve hareket hızlarını kısa bir süreliğine düşürür.
 Pkm_SkillDes_5_Ralts_001	Kullanıcının arada mesafe oluşturmak için geri çekilirken saldırmasını sağlar. Hareketin patlaması isabet ettiğinde rakip Pokémon'lara koni şeklinde hasar verir ve kullanıcıya en yakın olan rakip Pokémon'u kısa bir süreliğine eylemsiz bırakır.
 Pkm_SkillDes_11_Absol_001	Geliştirme: Hareket isabet ettiğinde kısa bir süreliğine temel saldırı hızını artırır.
 Pkm_SkillDes_1_Gible_001	Beş saldırıda bir yükseltilmiş saldırıya dönüşerek fazladan hasar verir ve kullanıcının SP'sini yeniler. Yükseltilmiş saldırı isabet ettikten sonra kısa bir süreliğine kullanıcının temel saldırıları veya hareketleri rakip bir Pokémon'a her isabet ettiğinde kullanıcının hareket hızı artar.

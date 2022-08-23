@@ -1,4 +1,87 @@
+BattlePass_Name_9778_001	[Name:PokemonName Idx="1" ] Banda: 9.ª temporada del pase de combate
+OpsEvents_Banner_Title_9840_001	Banda
+OpsEvents_Banner_Title_9841_001	Rocanrol
+OpsEvents_Banner_Title_9843_001	Kimono
+OpsEvents_Banner_Title_9844_001	Cantante
+OpsEvents_Banner_Title_9847_001	Noble
+Avatar_Frame_Source_Desc_Common_9848_001	Incluido con [Name:PokemonName Idx="1" ] Banda.
+Avatar_Frame_Source_Desc_Common_9849_001	Incluido con [Name:PokemonName Idx="1" ] Rocanrol.
+BattlePass_Shop_Name_9867_001	Canje
+OpsEvents_Shop_Name_9868_001	Tienda de ofertas
+OpsEvents_Shop_Event_Tab_9869_001	-{0} %
+OpsEvents_Shop_Event_Tab_9869_002	<size=110>{0}</size>[Grm:nbsp ]<size=56>%</size> de descuento
+OpsEvents_Shop_Event_Tips_9870_001	¡Puedes hacer explotar el globo que elijas para conseguir un cupón!
+OpsEvents_Shop_Event_Btn_9871_001	Hacer explotar
+OpsEvents_Shop_Event_Tips_9872_001	¡Felicidades, has conseguido un cupón!
+OpsEvents_Shop_Event_Tips_9873_001	¡Has conseguido un cupón para la tienda de ofertas del primer aniversario!
+OpsEvents_Shop_Event_Tips_9874_001	¡Puedes conseguir un cupón sin coste!
+OpsEvents_Shop_Event_Limit_9875_001	En posesión: {0}/{1}
+OpsEvents_Shop_Rewards_Title_9928_001	Medallas potenciadoras
+OpsEvents_Shop_Rewards_Title_9929_001	Artículos de moda
+OpsEvents_Task_Title_9930_001	¡A subir de rango juntos!
+OpsEvents_Task_Desc_9931_001	¡Forma un equipo y participa en un [Name:ModeName Idx="1" ]! Así podrás conseguir puntos de actividad adicionales con la bonificación de rango por hacer equipo.
+OpsEvents_Task_Bonus_Desc_9932_001	Bonificaciones de rango por hacer equipo aún disponibles: {0}/{1}
+OpsEvents_Task_Bonus_Desc_9933_001	Bonificaciones de rango por hacer equipo disponibles hoy: {0}/{1}
+OpsEvents_Task_Bonus_Desc_9934_001	Bonificación de rango por equipo: +{0}
+OpsEvents_Task_Rule_9935_001	En este evento, cuando dos o más Entrenadores entren en la misma sala para un [Name:ModeName Idx="1" ], pueden obtener puntos de actividad adicionales después del combate gracias a la bonificación de rango por hacer equipo.\n\nLa bonificación que se obtiene depende del rango de cada Entrenador, y no se recibirán puntos de actividad en caso de participación pasiva. Además, cada jugador solo puede obtener puntos adicionales gracias a la bonificación de rango por hacer equipo un máximo de {0} ve[Grm:Qty S="z" P="ces" ] al día.\n\nLos Entrenadores del rango Maestro no pueden aprovechar esta bonificación, ya que no reciben puntos de actividad. ¡Pero pueden ayudar a otros Entrenadores que quieran obtener puntos de actividad adicionales!
+OpsEvents_Task_Bonus_Tips_9945_001	Este evento es para ayudar a quien esté por debajo del rango Maestro a conseguir PA. ¡Ayúdalos tanto como puedas!
+OpsEvents_Task_Title_9947_001	Bonificación de rango por hacer equipo
+OpsEvents_Task_Bonus_Tips_9957_001	Has alcanzado el límite diario de la bonificación de rango por hacer equipo.
+OpsEvents_Task_Title_10040_001	Lote de premios por iniciar sesión 7 días
+OpsEvents_Task_Subtitle_10041_001	Canjea {0} gema[Grm:Qty P="s" ] Æos por un lote de premios por iniciar sesión {1} día[Grm:Qty P="s" Idx="1" ] 
+OpsEvents_Task_Subtitle_10042_001	y, si inicias sesión los días necesarios, ¡podrás hacerte con todos!
+OpsEvents_Purchase_Tips_10043_001	¿Quieres recibir un lote de premios por iniciar sesión a cambio?
+OpsEvents_Banner_Tips_10044_001	No mostrar de nuevo.
+OpsEvents_Event_Rule_10045_001	Desde el {1}/{0} hasta el {3}/{2}, puedes canjear {4} gema[Grm:Qty P="s" Idx="4" ] Æos por un lote de premios por iniciar sesión {5} día[Grm:Qty P="s" Idx="5" ].\n\n• El lote de premios por iniciar sesión {6} día[Grm:Qty P="s" Idx="6" ] expira {7} día[Grm:Qty P="s" Idx="7" ] tras haberlo obtenido. Si inicias sesión {8} día[Grm:Qty P="s" Idx="8" ] durante dicho período, podrás recibir todos los premios que incluye.\n\n• Una vez transcurrido ese tiempo, ya no podrás recibir los premios, así que no te olvides de recogerlos.
+OpsEvents_Item_Name_10302_001	Sello especial del Mundial
+OpsEvents_Item_Name_10305_001	Caja de holoatuendos
+OpsEvents_Item_Desc_10306_001	Te permite elegir {0} holoatuendo[Grm:Qty P="s" ] de los que hay en la caja.
+OpsEvents_Banner_Title_10314_001	¡Ya están disponibles las medallas potenciadoras!
+OpsEvents_Banner_Desc_10315_001	¡Reúne medallas potenciadoras!
+OpsEvents_Event_Title_10316_001	Desafío gélido de Glaceon
+OpsEvents_Item_Name_10317_001	Puntos de misión
+OpsEvents_Item_Desc_10318_001	¡Puedes reunir puntos de misión para conseguir recompensas!
+OpsEvents_Event_Desc_10319_001	Puedes completar misiones diarias para obtener puntos de misión y conseguir recompensas.
 OpsEvents_Event_Desc_10320_001	El desafío comienza dentro de {0}[Grm:nbsp ]día[Grm:Qty P="s" ]
+OpsEvents_Item_Name_10322_001	Camiseta especial del Mundial
+OpsEvents_Review_Entrance_10366_001	Un año de Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Review_DataType_10367_001	Pokémon más usado
+OpsEvents_Review_DataType_10369_001	Rango más alto
+OpsEvents_Review_DataType_10370_001	Mayor racha de victorias
+OpsEvents_Review_DataType_10372_001	Puntuación total:
+OpsEvents_Review_Points_10373_001	{0}
+OpsEvents_Review_Share_Tips_10374_001	¡Comparte publicaciones para recibir recompensas!
+OpsEvents_Review_Share_Content_10375_001	¡Gracias por estar con nosotros durante nuestro primer año! Contigo, ¡Æos solo puede ir a mejor de aquí en adelante!
+OpsEvents_Task_Desc_10376_001	Recompensa por participar en {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ] (se actualiza cada semana): 
+OpsEvents_Event_Desc_10377_001	Combates restantes
+OpsEvents_Event_Title_10378_001	¡A subir de rango juntos!
+OpsEvents_Event_Title_10380_001	Regalo por el aniversario
+OpsEvents_Event_Title_10381_001	Misiones diarias
+OpsEvents_Event_Title_10382_001	Desafío semanal de combates clasificatorios
+OpsEvents_Event_Desc_10384_001	Puedes obtener una caja de regalos cada día al iniciar sesión.
+OpsEvents_Event_Title_10385_001	Desafío tarta de aniversario
+OpsEvents_Item_Name_10386_001	Glaseado
+OpsEvents_Item_Desc_10387_001	¡Puedes obtener recompensas con tu glaseado!
+OpsEvents_Event_Desc_10388_001	¡Puedes conseguir glaseado al completar misiones! No solo te permitirá recibir recompensas, sino que, además, ¡se añadirá una capa a tu tarta cada vez que reúnas cierta cantidad! ¡Sigue completando misiones para hacer una tarta de rechupete!
+OpsEvents_Event_Title_11467_001	Desafíos de [Name:ModeName Idx="1" ]
+OpsEvents_Event_Desc_11468_Common_001	Participa en la modalidad [Name:ModeName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvents_Event_Desc_11471_001	¡La modalidad [Name:ModeName Idx="1" ] está disponible!
+OpsEvents_Event_Title_11512_001	El próximo Pokémon en llegar a Æos es...
+OpsEvents_Event_Title_11513_Common_001	¡[Name:PokemonName Idx="1" ] llega a Æos!
+OpsEvents_Event_Notice_11514_001	Disponible dentro de {0} día[Grm:Qty P="s" ]
+OpsEvents_Event_Subtitle_11516_001	Y el próximo Pokémon en unirse a los combates es...
+OpsEvents_Event_Tips_11577_001	Actualiza el juego a la última versión.
+OpsEvents_Event_Title_11578_001	Regalo especial por el primer aniversario
+OpsEvents_Review_Share_Desc_11580_001	¡Puedes elegir {1} holoatuendo[Grm:Qty P="s" Idx="1" ] de entre estos <color=#fff721>{0}</color>!
 OpsEvents_Banner_Title_11583_001	Oferta especial de licencia Unite
 OpsEvents_Banner_Title_11584_001	¡Licencias Unite en oferta!
 OpsEvents_Event_Title_11684_001	Próximamente: ¡Glaceon!
+OpsEvents_Event_Desc_11925_001	Abre tu regalo para ver qué has recibido.
+OpsEvents_Event_Desc_11926_001	Oferta de aniversario
+OpsEvents_Event_Title_11936_001	Evento de tanques de multienergía
+OpsEvents_Event_Title_11963_001	Plaza del aniversario
+OpsEvents_Event_Desc_11991_001	Durante el evento, si inicias sesión un determinado número de días, ¡podrás recibir tanques de multienergía!
+OpsEvents_Event_Title_11992_001	Promoción de tanques de energía extra
+OpsEvents_Event_Desc_11993_001	Inicia sesión {0} día[Grm:Qty P="s" ] (se reinicia cada semana)
+OpsEvents_Event_Desc_11994_001	Durante el evento, si inicias sesión un total de {0} día[Grm:Qty P="s" ] cada semana, ¡podrás recibir tanques de energía extra!
+OpsEvents_Banner_Desc_11988_001	¡Con motivo del primer aniversario, hay disponible un holoatuendo especial! Además, los Entrenadores en el rango Maestro podrán hacerse con nuevos objetos especiales.

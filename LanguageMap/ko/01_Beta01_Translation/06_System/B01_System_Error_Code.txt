@@ -11,7 +11,7 @@ MatchRoom_ErrTips_ChgposRefuse_001	위치 변경이 거부되었습니다.
 Mail_Text-Mail_TextContent_2303_001	메일에 에러가 발생했습니다.\n잠시 후 다시 시도해 주십시오.
 Chat_Input_CoolTime_001	다음 발언까지 {0}초 기다려 주십시오.
 Error_Code_22002_001	참가하기 위해서는 유나이트 라이선스가 5장 이상 필요합니다.
-BattlePass_RankTask_NotOpen_001	랭크매치 시즌은 아직 시작되지 않았습니다.
+BattlePass_RankTask_NotOpen_001	랭크매치 시리즈는 아직 시작되지 않았습니다.
 Error_Code_Text_2104_001	트레이너가 로비를 떠났습니다.
 MatchRoom_ErrTips_SomeoneSettle_001	집계 중인 트레이너가 있습니다.
 Login_Banned_Tips_001	어카운트가 정지되었습니다.
@@ -19,7 +19,7 @@ Error_Code_Text_1003_001	이 배틀은 이미 시작되었습니다.
 Error_Code_3004_001	데이터 갱신은 시간을 두고 시도해 주십시오.
 MatchRoom_ErrTips_MapModeInvalid_001	개방되지 않은 맵입니다.
 Pay_Failure_Tips_001	게임을 재시작해 주십시오.\n과금 처리 중에 에러가 발생했을 가능성이 있습니다.
-Error_Code_22004_001	새 시즌이 시작되었습니다. 랭크매치를 확인해 봅시다!
+Error_Code_22004_001	새 시리즈가 시작되었습니다. 랭크매치를 확인해 봅시다!
 Login_DataError_Tips_001	데이터 에러. 다시 선택해 주십시오.
 Rewards_NoItem_Tips_001	현재 보상이 없습니다.
 Friend_Platform_OverTime_001	시간이 초과되었습니다. 잠시 후 다시 시도해 주십시오.
@@ -72,7 +72,7 @@ MatchRoom_ErrTips_Others_001	로비를 초기화하는 중입니다.
 Mail_Text-Mail_TextContent_2306_001	수령할 수 있는 아이템이 없습니다.
 Login_Platform_NoPlatformText_001	연동 대응 플랫폼의 어카운트를 사용하지 않고 로그인 중입니다.
 Shop_Operate_Frequently_001	조작을 위해서는 시간을 두고 다시 시도해 주십시오.
-MatchRoom_ErrTips_SomeoneHasNoMap_001	기간 한정 모드입니다. 지금은 맵을 열 수 없습니다.
+MatchRoom_ErrTips_SomeoneHasNoMap_001	개최되지 않은 모드입니다. 지금은 맵을 열 수 없습니다.
 BattlePass_Purchased_001	이미 배틀 패스를 구입했습니다.
 TrainnerInfo_ErrTips_5001_001	배틀 기록이 없습니다.
 Item_Not_Enough_001	아이템이 부족합니다.

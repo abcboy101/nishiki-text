@@ -1,5 +1,5 @@
 Item_EosTicket_Name_001	एऑस टिकट
-OutSideItem_Base_ItemDetail1_001	रैंक मैच के सीज़न रिवॉर्ड के साथ-साथ ईवेंट और अन्य स्रोतों से प्राप्त की गईं।
+OutSideItem_Base_ItemDetail1_001	रैंक मैच के सीज़न रिवॉर्ड के साथ-साथ ईवेंट और अन्य स्रोतों से प्राप्त कर सकते हैं।
 PkmTicket_Common_Desc_001	बैटल में [Name:PokemonName Idx="1" ] को ले जाने की इजाज़त देता है।
 PkmTicket_TypeName_Common_001	यूनाइट लाइसेंस: [Name:PokemonName Idx="1" ]
 OutSideItem_Detail_1000000003_##	एऑस जेम परचेज़ मेन्यू से लिया जा सकता है।
@@ -7,39 +7,39 @@ Item_EosCoin_Name_001	एऑस कॉइन
 Pay_Gem_Name_9	एऑस जेम
 PkmAvatar_ExchangeItem_Desc_002	ज़र्को ट्रेडिंग पर किसी ख़ास पोकेमॉन होलोवेयर के साथ एक्सचेंज किए जा सकते हैं।
 TrainerAvatar_ExchangeItem_Desc_002	एऑस एम्पोरियम पर किसी ख़ास ट्रेनर फ़ैशन आइटम के साथ एक्सचेंज किए जा सकते हैं।
-OutSideItem_Detail_1002000045_##	रेट की पेशकश:\nAeos टिकट्स ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ]%\nफ़ैशन टिकट ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ]% \nहोलोवेयर टिकट ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ]%
-Item_DoubleCoin_Desc_001	{0} के लिए बैटल के बाद अर्जित हुए एऑस कॉइन की संख्या को {1} गुना कर देता हैदिन।\n\nकृपया ध्यान दें कि यदि आपने एऑस कॉइन की अधिकतम साप्ताहिक संख्या पहले ही अर्जित कर ली है, तो इस आइटम का कोई इफ़ेक्ट नहीं पड़ेगा।
-Name_Change_CoolTime_001	आपके ट्रेनर नाम को बदलने की अनुमति देता है। एक बार बदलने पर आपका ट्रेनर नाम तीन दिनों तक फिर से नहीं बदला जा सकता।
+OutSideItem_Detail_1002000045_##	रेट की पेशकश:\nAeos टिकट ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ]%\nफ़ैशन टिकट ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ]% \nहोलोवेयर टिकट ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ]%
+Item_DoubleCoin_Desc_001	{0}दिन के लिए बैटल के बाद अर्जित हुए एऑस कॉइन की संख्या को {1} गुना कर देता है।\n\nकृपया ध्यान दें कि यदि आपने एऑस कॉइन की अधिकतम साप्ताहिक संख्या पहले ही कमा ली है, तो इस आइटम का कोई इफ़ेक्ट नहीं पड़ेगा।
+Name_Change_CoolTime_001	आपके ट्रेनर नाम को बदलने की अनुमति है। एक बार बदलने पर आपका ट्रेनर नाम तीन दिनों तक फिर से नहीं बदला जा सकता।
 Energy_Accelerated_Desc_001	{0} एऑस एनर्जी वाला टैंक। बैटल के बाद सामान्य मात्रा से {1} गुना बराबर अतिरिक्त एनर्जी प्रदान करता है।
 Energe_Item_Supply_001	मुख्य एनर्जी टैंक को {0} अतिरिक्त एनर्जी सप्लाई करता है।
 OutSideItemDetail-1002001001_001	कैरी आइटम को अपग्रेड करने के लिए इस्तेमाल किया गया।
 OutSideItem_Details_1002001002_001	बेसिक अटैक से होने वाले नुकसान को बढ़ाता है।
-HeldItem_Desc_ExpShare_Simple_001	पोकेमॉन के निष्क्रिय एक्स्पर्ट पॉइंट लाभ में बढ़ोत्तरी करता है, जबकि अपनी टीम में इसके सबसे कम एक्स्पर्ट पॉइंट होते हैं। इसके अलावा, जब कोई नज़दीकी टीममेट किसी वाइल्ड पोकेमॉन को हरा देता है, तो उस टीममेट को कुछ ज़्यादा एक्स्पर्ट पॉइंट मिलते हैं।
+HeldItem_Desc_ExpShare_Simple_001	पोकेमॉन के निष्क्रिय एक्सपीरियंस पॉइंट लाभ में बढ़ोत्तरी करता है, जबकि अपनी टीम में इसके सबसे कम एक्सपीरियंस पॉइंट होते हैं। इसके अलावा, जब कोई नज़दीकी टीममेट किसी वाइल्ड पोकेमॉन को हरा देता है, तो उस टीममेट को कुछ ज़्यादा एक्सपीरियंस पॉइंट मिलते हैं।
 OutSideItemDetail_1002001016_002	जब पोकेमॉन कॉम्बैट में नहीं होता, तो इसे एक शील्ड प्रदान करता है जो स्पेशल अटैक के नुकसान को बेअसर कर देती है।
-OutsideItem_Detail_1002001017_##	होल्डर का नुकसान होने पर आस-पास मौजूद विरोधी पोकेमॉन को नुकसान पहुँचाता है।
+OutsideItem_Detail_1002001017_##	नुकसान होने पर आस-पास मौजूद विरोधी पोकेमॉन को नुकसान पहुँचाता है।
 Battlepass_TreasureBox_Title_001	बैटल पास प्राइज़ बॉक्स
 EosCoin_Accelerated_Name_001	{0}-डे एऑस कॉइन बूस्ट कार्ड
 EosCoin_Accelerated_Name_LineBreak_001	{0}-डे एऑस कॉइन बूस्ट कार्ड
-Energe_Accelerate_Item_001	एनर्जी बूस्ट टैंक ({0}× रफ़्तार)
-Energe_Accelerate_Item_LineBreak_001	एनर्जी बूस्ट टैंक ({0}× रफ़्तार)
+Energe_Accelerate_Item_001	एनर्जी बूस्ट टैंक ({0}×स्पीड)
+Energe_Accelerate_Item_LineBreak_001	एनर्जी बूस्ट टैंक ({0}×स्पीड)
 Energe_Item_Added_001	एक्स्ट्रा-एनर्जी टैंक
 OutSideItemName_1002001001_001	आइटम बूस्टर
 HeldItem_ItemName_MuscleBand_001	मसल बैंड
 HeldItem_ItemName_ScopeLens_001	स्कोप लेंस
 HeldItem_ItemName_ShellBell_001	शेल बेल
-HeldItem_ItemName_WiseGlasses_001	वाइज़ ग्लास
+HeldItem_ItemName_WiseGlasses_001	चतुर चश्मा
 HeldItem_ItemName_FocusBand_001	फ़ोकस बैंड
-HeldItem_ItemName_Eos1_001	एनर्जी एम्लीफ़ायर
+HeldItem_ItemName_Eos1_001	एनर्जी ऐम्लीफ़ायर
 HeldItem_ItemName_FloatStone_001	फ़्लोट स्टोन
 HeldItem_ItemName_Eos2_001	कॉमरेड बैरियर
 HeldItem_ItemName_Eos3_001	स्कोर शील्ड
 HeldItem_ItemName_Eos5_001	अटैक वेट
 HeldItem_ItemName_Eos6_001	स्पेशल अटैक स्पेक
-HeldItem_ItemName_Leftovers_001	लेफ़्टओवर्स
-HeldItem_ItemName_ExpShare_001	एक्स्पर्ट शेयर
+HeldItem_ItemName_Leftovers_001	बचा हुआ खाना
+HeldItem_ItemName_ExpShare_001	एक्सपीरियंस शेयर
 HeldItem_ItemName_AssaultVest_001	असॉल्ट वेस्ट
 HeldItem_ItemName_RockyHelmet_001	रॉकी हेलमेट
-PkmTool_SkillDes_1_XSpeed_001	कुछ समय के लिए आपके पोकेमॉन के मूवमेंट की गति बढ़ाता है और इसे घटने से रोकता है।
+PkmTool_SkillDes_1_XSpeed_001	कुछ समय के लिए आपके पोकेमॉन के मूवमेंट की गति बढ़ाता है और उसे घटने से रोकता है।
 PkmAvatar_1006028202_001	फ़ैशनेबल स्टाइल: [Name:PokemonName Idx="1" ]
 PkmAvatar_1006014302_Common_001	बीच स्टाइल: [Name:PokemonName Idx="1" ]
 Trainer_Avatar_TicketName_001	फ़ैशन टिकट
@@ -47,10 +47,10 @@ Pkm_Avatar_TicketName_001	होलोवेयर टिकट
 OutSideItemDetail_1002001007_001	पोकेमॉन द्वारा अपने यूनाइट मूव का इस्तेमाल किए जाने के बाद उससे कुछ समय के लिए विरोधी पोकेमॉन को अधिक नुकसान पहुँचता है।
 PkmTool_SkillDes_1_Tail_001	कुछ समय के लिए वाइल्ड पोकेमॉन को कुछ भी करने लायक नहीं छोड़ता और उन पोकेमॉन को पहुँचा नुकसान भी बढ़ाता है।
 OutSideItem_Detail_1002000132_001	{0} दिन के लिए बैटल पूरी करने के बाद के बैटल पॉइंट्स की संख्या दोगुनी कर देता है।
-OutSideItem_Source_1002001002_##	एऑस एम्पोरियम से हासिल करने लायक
+OutSideItem_Source_1002001002_##	एऑस एम्पोरियम से हासिल कर सकते हैं।
 Common_Level_Grade_1	ग्रेड
 Energy_Open_One_001	एक्सचेंज
 Energy_Open_Five_001	{0} बार एक्सचेंज करें
 Energy_Lottery_NewEuipItem_001	एनर्जी टैंक
 Item_EosCoin_UsageDesc_001	आप यूनाइट बैटल कमेटी में यूनाइट लाइसेंस तथा एऑस एम्पोरियम में विभिन्न आइटम के साथ एऑस कॉइन एक्सचेंज कर सकते हैं।
-Energy_Item_Used_Tips_001	आप कितने क्वाइन इस्तेमाल करना चाहेंगे/चाहेंगी?
+Energy_Item_Used_Tips_001	आप कितने कॉइन इस्तेमाल करना चाहेंगे?

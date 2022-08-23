@@ -12,9 +12,9 @@ Login_Global_SelectLoginType	लॉग-इन का तरीका चुन�
 Login_Global_Facebook_001	Facebook
 Login_Global_NoRelate_Text_001	अभी लिंक न करें
 Login_Global_btnNsMobile	मोबाइल डिवाइस सेव डेटा तक पहुंच स्थानांतरित करें
-Login_Global_btnNsMobileDesc	इस निन्टेंडो खाते पर कोई पोकेमॉन[Grm:nbsp ]UNITE सेव डेटा नहीं मिला। यदि आप पहले ही मोबाइल डिवाइस वर्ज़न चला चुके हों तथा उस सेव डेटा तक एक्सेस ट्रांसफ़र करना चाहते हों, तो पहले मोबाइल डिवाइस वर्ज़न को किसी निन्टेंडो खाते अथवा पोकेमॉन ट्रेनर क्लब खाते से लिंक करना होगा।
+Login_Global_btnNsMobileDesc	इस निंटेंडो खाते पर कोई पोकेमॉन[Grm:nbsp ]UNITE सेव डेटा नहीं मिला। यदि आप पहले ही मोबाइल डिवाइस वर्ज़न चला चुके हों तथा उस सेव डेटा तक एक्सेस ट्रांसफ़र करना चाहते हों, तो पहले मोबाइल डिवाइस वर्ज़न को किसी निंटेंडो खाते अथवा पोकेमॉन ट्रेनर क्लब खाते से लिंक करना होगा।
 Login_Global_btnNsNewGame	नया गेम शुरू करें
-Login_Global_btnNsPTCS	\n पोकेमॉन ट्रेनर क्लब का इस्तेमाल करके डेटा तक पहुंच स्थानांतरित करें
+Login_Global_btnNsPTCS	पोकेमॉन ट्रेनर क्लब का इस्तेमाल करके डेटा का एक्सेस ट्रांसफ़र करें
 Login_NetworkError_ConnectColdDownTime	नेटवर्क एरर। कृपया {0} सेकेंड में दुबारा प्रयास करें।
 Login_Network_NoAvailable	नेटवर्क एरर। कृपया बाद में पुनः प्रयास करें।
 Global_LanguageSelectPage_PromptText	इस भाषा विकल्प के साथ आगे बढ़ें?
@@ -22,22 +22,22 @@ Global_LanguageSelectPage_PromptTips	इसे बाद में बदला 
 Global_LanguageSelectPage_Title	आप किस भाषा का प्रयोग करना चाहेंगे?
 Global_NationSelectPage_PromptText	क्या निम्नलिखित देश/क्षेत्र सही है? \n<color=#FA6400>{0}</color>\n\n<color=#FA3232> एक बार पुष्टि हो जाने पर इसे बदला नहीं जा सकता।</color>
 Global_NationSelectPage_TitleText	अपना देश अथवा निवास का क्षेत्र चुनें।
-Global_RelateAccountPage_AlreadyRelated_TipsText	खाता पहले से लिंक है। कृपया किसी अलग खाते से लॉग इन करें।
+Global_RelateAccountPage_AlreadyRelated_TipsText	अकाउंट पहले से लिंक है। कृपया किसी अलग खाते से लॉग इन करें।
 Global_RelateAccountPage_BindFailed_TipsText	लिंक विफ़ल हो गया। कृपया दुबारा प्रयास करें।
 Global_RelateAccountPage_CantBind_TipsText	इस खाते को लिंक नहीं किया जा सकता। कृपया किसी दूसरे खाते का प्रयोग करें।
-Global_RelateAccountPage_DontRelate_PromptText	खाता लिंक किए बिना गेम शुरू करें?
+Global_RelateAccountPage_DontRelate_PromptText	अकाउंट लिंक किए बिना गेम शुरू करें?
 Global_RelateAccountWidget_UsePTCS_Tips	माता-पिता या किसी अभिभावक के साथ पोकेमॉन ट्रेनर क्लब खाते का इस्तेमाल करें।
-Global_RelatePTCSWidget_AgeDiff_MenuDecText	कृपया अपने खुद के खाते का इस्तेमाल करें। यदि पोकेमॉन ट्रेनर क्लब खाते को बनाने या लॉग इन करने में आपको समस्याएं हो रही हों तो माता-पिता अथवा किसी अभिभावक की सहायता लें।
+Global_RelatePTCSWidget_AgeDiff_MenuDecText	कृपया अपने खुद के अकाउंट का इस्तेमाल करें। यदि पोकेमॉन ट्रेनर क्लब खाते को बनाने या लॉग इन करने में आपको समस्याएं हो रही हों तो माता-पिता अथवा किसी अभिभावक की सहायता लें।
 Global_RelatePTCSWidget_DataExist_ConfirmText	दुबारा लिंक करें
-Global_RelatePTCSWidget_DataExist_MenuDecText	वह पोकेमॉन ट्रेनर क्लब खाता पहले से ही किसी दूसरे खाते से लिंक है। कृपया किसी अनलिंक पोकेमॉन ट्रेनर क्लब खाते का इस्तेमाल करें।
+Global_RelatePTCSWidget_DataExist_MenuDecText	वह पोकेमॉन ट्रेनर क्लब अकाउंट पहले से ही किसी दूसरे खाते से लिंक है। कृपया किसी लिंक नहीं किए पोकेमॉन ट्रेनर क्लब अकाउंट का इस्तेमाल करें।
 Global_RelateAccountPage_DecText	लॉग-इन के तरीके का चयन करें
 Global_RelateAccountWidget_CancelIDFA_Tips	अपने मोबाइल डिवाइस के सेटिंग मेन्यू से IDFA परमीशंस बंद करें।
-Global_RelatePTCSWidget_DecText	अपने पोकेमॉन ट्रेनर क्लब खाते से लिंक करें?
-Global_RelatePTCSWidget_TitileText	पोकेमॉन ट्रेनर क्लब खाता लिंक करें
-Login_PTCS_AgeCheckFail_001	आपके लिंक किए गए पोकेमॉन ट्रेनर क्लब खाते का प्रमाणन समाप्त हो गया है। कृपया दुबारा लॉग इन करें।
-Login_PTCS_WrongAccount_001	उस पोकेमॉन ट्रेनर क्लब खाते को लिंक नहीं किया गया है। कृपया किसी लिंक्ड खाते से लॉग इन करें।
-Login_PTCS_SuccessTips_001	लॉग-इन सफ़ल रहा। आपके पोकेमॉन ट्रेनर क्लब खाते का प्रमाणन अपडेट कर दिया गया है।
-Global_AgeRequirPage_NS_DecText_002	पोकेमॉन कंपनी प्रयोक्ताओं के निन्टेंडो खाते से उम्र की जानकारी प्राप्त करती है।\n\nइस जानकारी का इस्तेमाल केवल Pokémon[Grm:nbsp ]UNITE में गेम चलाने के लिए किया जाता है।
+Global_RelatePTCSWidget_DecText	अपने पोकेमॉन ट्रेनर क्लब अकाउंट से लिंक करें?
+Global_RelatePTCSWidget_TitileText	पोकेमॉन ट्रेनर क्लब अकाउंट लिंक करें
+Login_PTCS_AgeCheckFail_001	आपके लिंक किए गए पोकेमॉन ट्रेनर क्लब अकाउंट का प्रमाणन समाप्त हो गया है। कृपया दुबारा लॉग इन करें।
+Login_PTCS_WrongAccount_001	उस पोकेमॉन ट्रेनर क्लब अकाउंट को लिंक नहीं किया गया है। कृपया किसी लिंक्ड खाते से लॉग इन करें।
+Login_PTCS_SuccessTips_001	लॉग-इन सफ़ल रहा। आपके पोकेमॉन ट्रेनर क्लब अकाउंट का प्रमाणन अपडेट कर दिया गया है।
+Global_AgeRequirPage_NS_DecText_002	पोकेमॉन कंपनी प्रयोक्ताओं के निंटेंडो खाते से उम्र की जानकारी प्राप्त करती है।\n\nइस जानकारी का इस्तेमाल केवल Pokémon[Grm:nbsp ]UNITE में गेम चलाने के लिए किया जाता है।
 Global_BirthdayInputPage_Description_002	Pokémon[Grm:nbsp ]UNITE अपने प्रयोक्ताओं से उम्र की जानकारी प्राप्त करती है।\n\nइस जानकारी का इस्तेमाल केवल Pokémon[Grm:nbsp ]UNITE में गेम चलाने के लिए किया जाता है।
-Global_PTCSBinding_NS_ConfirmBtnText_001	लिंक खाता
+Global_PTCSBinding_NS_ConfirmBtnText_001	लिंक अकाउंट
 Login_NationSelect_37_002	अन्य

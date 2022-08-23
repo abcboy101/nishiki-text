@@ -84,8 +84,8 @@ MatchRoom_ErrTips_Unconfirm_001	Confirm your participation in the battle.
 MATCHROOM_MODE_RANK	Standard Battle: Ranked Match
 MATCHROOM_ROOM_RANK_NS_VIEW_RACEHELP	Match Description
 MATCHROOM_ROOM_RANK_NS_VIEW_RANKHELP	Choose the description you would like to see.
-MATCHROOM_ROOM_RANK_RACE_SEASON_LISTINFO	Season Information
-MATCHROOM_ROOM_RANK_RACE_SEASON_TIME	Season Duration
+MATCHROOM_ROOM_RANK_RACE_SEASON_LISTINFO	ข้อมูลฤดูกาล
+MATCHROOM_ROOM_RANK_RACE_SEASON_TIME	ระยะเวลาฤดูกาล
 matchroommap_exp_not_enough	Not enough Battle Points.
 Newbie_RewardHero_NS_ConfirmHero	คุณต้องการเลือก {0} หรือไม่?
 Npc_Agao_Introduce	เฮ้เฮ้เฮ้เฮ้! เห็นคุณได้โฮโลแวร์มาแล้วนี่! รีบไปเอางานฝีมือของฉันไปใส่กับโปเกมอนของคุณเลย!
@@ -105,7 +105,7 @@ PkmBox_SameLicence_Text_001	You already have a Unite license for that Pokémon.
 Pokemon_FashionGain_Coin	Aeos Coins +{0}
 Pokemon_FashionGain_Energy	Aeos Energy +{0}
 Pokemon_FashionGain_PlayerExp	Battle Points +{0}
-PokemonBox_Buy	Obtain
+PokemonBox_Buy	ซื้อ
 Prize_No_Unlock_001	That reward cannot be earned yet.
 Profile_BattleCount	Total Battles:
 Profile_KillAvenge	Avg. No. of KOs

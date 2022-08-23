@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	목요일
 OpsEvent_Calendar_5815_001	금요일
 OpsEvent_Calendar_5816_001	토요일
 OpsEvent_Calendar_Name_001	이벤트\n캘린더
-OpsEvent_Collect_Tips_5882_001	기간 한정
+OpsEvent_Collect_Tips_5882_001	시즌 스페셜
 OpsEvent_Countdown_End_5818_001	종료까지: {0}일 {1}시간
 OpsEvent_Countdown_Start_5817_001	시작까지: {0}일 {1}시간
 OpsEvent_Event_Title_5910_001	스탠더드 배틀과 퀵 배틀에서\n모든 유나이트 라이선스를 원하는 대로 쓸 수 있다!
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	빨강장갑\n(홀리데이)
 AvatarSuit_Name_6531_Common_001	페이스캡\n([Name:PokemonName Idx="1" ])
 Banner_Title_6561_001	트레이닝스타일
 Banner_Title_6563_001	유나이트 홀리데이!
+Banner_Title_6565_001	턱시도스타일
 Banner_Title_6566_001	쿡스타일
 Banner_Title_6568_001	발전소스타일
 Banner_Desc_6571_001	홀리데이스타일: [Name:PokemonName Idx="1" ]\n케이크스타일: [Name:PokemonName Idx="2" ]
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	유나이트배틀에 참가해서 눈 결정을 
 Banner_Title_7043_001	홀리데이스타일
 System_Shop_TagName_7044_001	인기
 System_Shop_TagName_7045_001	세일
-System_Shop_TagName_7046_001	기간 한정
+System_Shop_TagName_7046_001	스페셜 세일
 OpsEvents_Task_Desc_7047_001	슈퍼 점프 패널을 합계 {0}번 사용하자
 OpsEvents_Task_Desc_7048_001	랭크매치에서 슈퍼 점프 패널을 합계 {0}번 사용하자
 OpsEvents_Task_Desc_7050_001	랭크매치에서 합계 {0}번 골을 넣자

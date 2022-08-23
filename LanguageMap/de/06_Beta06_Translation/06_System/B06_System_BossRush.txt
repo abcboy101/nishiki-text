@@ -1,0 +1,74 @@
+System_Game_Mode_Name_10092_001	Alle gegen Einen
+System_BossRush_Difficulty_10094_001	Leicht
+System_BossRush_Difficulty_10095_001	Mittel
+System_BossRush_Result_Desc_10099_001	Verdiente Punkte:
+System_BossRush_Result_Desc_10100_001	Punkte: 
+System_BossRush_Result_Desc_10101_001	Zeit: 
+System_BossRush_Result_Tips_10102_001	Neuer Rekord!
+System_BossRush_Result_Tips_10103_001	+{1} % Punkte für die Team-Bildung mit {0} anderen Unite-Crew-[Grm:Qty S="Mitglied" P="Mitgliedern" ]!
+System_BossRush_Result_Tips_10104_001	Glückwunsch zum Abschluss des Schwierigkeitsgrads „{0}“!
+System_BossRush_Redirect_Btn_10105_001	„Alle gegen Einen“ beginnen
+System_BossRush_Guild_Rewards_Title_10106_001	Gesamtpunktzahl und Belohnungen
+System_BossRush_Guild_Rewards_Desc_10107_001	Verdiente Punkte: {0}
+System_BossRush_Rank_Rewards_Tips_10109_001	Ranglisten-Belohnungen werden in {0} [Grm:Qty S="Tag" P="Tagen" ] berechnet.
+System_BossRush_Rank_Title_10110_001	Punkte
+System_BossRush_Rank_Tips_10111_001	Anzeigebereich auswählen
+System_BossRush_Rank_Filter_10113_001	Rang {0}–{1}
+System_BossRush_Rank_Title_10114_001	Ranglisten-Belohnungen
+System_BossRush_Rank_Tab_Name_10115_001	Unite-Crew-\nRangliste
+System_BossRush_Rank_Tab_Name_10116_001	Crew-Mitglieder-\nRangliste
+System_BossRush_Rank_Desc_10117_001	-
+System_BossRush_Rank_Title_10118_001	Höchste Punktzahl
+System_BossRush_Rank_Title_10119_001	Punkte
+System_BossRush_Rank_Email_Subject_10120_001	Unite-Crew-Ranglisten-Belohnung
+System_BossRush_Rank_Email_Content_10121_001	Herzlichen Glückwunsch!\nDeine Unite-Crew hat sich einen Platz auf der Rangliste für „Alle gegen Einen“ gesichert.\nDeine Belohnung wurde dieser Nachricht beigefügt. Bitte nimm sie an.
+System_BossRush_Rank_Help_Title_10122_001	Regeln
+System_BossRush_Task_Desc_10123_001	Besiege {0} [Grm:Qty S="starkes" P="starke" ] Pokémon in „Alle gegen Einen“.
+System_BossRush_Task_Desc_10124_001	Nimm {0}-mal an „Alle gegen Einen“ teil.
+System_BossRush_Task_Desc_10125_001	Verdiene insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ] in „Alle gegen Einen“.
+System_Rank_Desc_Common_10307_001	Rang: {0}
+System_BossRush_Guild_Rank_Desc_10308_001	Stelle deine Teamfähigkeit in einem brandneuen Event unter Beweis! Hierbei handelt es sich um eine punktebasierte Herausforderung, in der du dich nacheinander unglaublich starken Pokémon stellen kannst. Sammle so viele Punkte wie möglich, um Belohnungen zu erhalten. Wenn du ein Team mit anderen Mitgliedern deiner Unite-Crew bildest, kannst du außerdem Bonuspunkte erhalten!
+System_BossRush_Lobby_Tips_10309_001	Wenn du dich mit anderen Mitgliedern deiner Unite-Crew verbündest, kannst du bis zu {0} % mehr Punkte erreichen!
+System_BossRush_Lobby_Tips_10310_001	Deine Punktzahl steigt um {0} %. {1} [Grm:Qty S="weiteres Crew-Mitglied steigert" P="weitere Crew-Mitglieder steigern" Idx="1" ] deine Punktzahl um {2} %!
+System_BossRush_Lobby_Tips_10311_001	Fünf Crew-Mitglieder haben sich verbündet! Deine Punktzahl steigt um {0} %!
+System_BossRush_Result_Tips_10312_001	+{1} % Punktesteigerung aufgrund {0} Crew-[Grm:Qty S="Mitglieds" P="Mitglieder" ] im Team!
+System_BossRush_Result_Tips_10313_001	Verbünde dich nächstes Mal mit Crew-\nMitgliedern, um mehr Punkte zu sammeln!
+System_BossRush_Result_Rank_Tips_10363_001	Ranglisten
+System_BossRush_Result_Rank_Tips_10364_001	Unite-Crew Ranglisten:\n\n1. Unite-Crews, die mehr als {0} [Grm:Qty S="Punkt" P="Punkte" ] verdienen, tauchen in den Ranglisten auf.\n\n2. Die Punkte jedes einzelnen Crew-Mitglieds tragen zur Gesamtpunktzahl der Unite-Crew bei.\n\n3. Am Freitag nach dem Ende des Events erhältst du eine Belohnung, die sich nach dem finalen Rang deiner Unite-Crew richtet. Du kannst dir die Ranglisten-Belohnungen im Hauptbildschirm des Events ansehen.\n\n\nIndividuelle Ränge von Crew-Mitgliedern:\n\n1. Solange du ein Mitglied derselben Unite-Crew bist, werden alle Punkte, die du verdienst, deiner individuellen Gesamtpunktzahl angerechnet.\n\n2. Wenn du eine Unite-Crew verlässt, wird deine individuelle Gesamtpunktzahl zurückgesetzt. Die Gesamtpunktzahl der Unite-Crew ist davon jedoch nicht betroffen.\n\n\nNutzung von Cheat-Tools:\n\n1. Kontos von Trainern, die Cheat-Tools verwenden, werden vorübergehend gesperrt.\n\n2. Die Unite-Crews von Trainern, die Cheat-Tools verwenden, werden aus den Ranglisten entfernt und vor dem Erhalt potenzieller Ranglisten-Belohnungen aufgelöst.
+System_BossRush_Result_Tips_10573_001	Verbleibende Zeit: 
+System_BossRush_Share_Tips_10574_001	Rekord {0}-mal gebrochen!
+System_BossRush_Share_Tips_10575_001	Alle gegen Einen ({0})
+System_BossRush_Guild_Info_10576_001	Verdiente Punkte: {0}
+System_BossRush_Guild_Tips_10599_001	Du kannst Belohnungen erhalten, wenn du eine individuelle Gesamtpunktzahl von mehr als {0} verdient hast.
+System_BossRush_Guild_Tips_10600_001	In diesen Rängen wurden keine Unite-Crews gefunden. Bitte versuche es später erneut.
+System_BossRush_Tips_11466_001	Belohnungen für den Erstabschluss
+System_BossRush_Guide_Tips_11518_001	„Alle gegen Einen“ ist eine Herausforderung, in der du versuchst, innerhalb von {0} [Grm:Qty S="Minute" P="Minuten" ] drei Boss-Pokémon nacheinander zu besiegen.
+System_BossRush_Guide_Tips_11519_001	Wenn du bei dieser Herausforderung ein Team mit Mitgliedern deiner Unite-Crew bildest, kannst du Crew-Punkte verdienen, deren Anzahl auf dem erlittenen Schaden der Boss-Pokémon basiert.\nWenn du die drei Boss-Pokémon vor Ablauf des Zeitlimits besiegst, wird die verbleibende Zeit in Crew-Punkte umgewandelt.\nArbeitet als Crew-Mitglieder zusammen, um sie zu erledigen!
+System_BossRush_Guide_Tips_11520_001	Boss-Pokémon
+System_BossRush_Guide_Tips_11521_001	Es gibt drei Stufen von Boss-Pokémon: Normale Boss-Pokémon, Super-Boss-Pokémon und Hyper-Boss-Pokémon.\nWelche Pokémon repräsentativ für die jeweiligen Stufen antreten, findest du erst nach Kampfbeginn heraus.\nSobald ein Boss-Pokémon besiegt wurde, taucht ein Boss-Pokémon der nächsthöheren Stufe auf.
+System_BossRush_Guide_Tips_11522_001	Normale Boss-Pokémon (nur eines taucht auf): [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ] oder [Name:PokemonName Idx="3" ]
+System_BossRush_Guide_Tips_11523_001	Super-Boss-Pokémon (nur eines taucht auf): [Name:PokemonName Idx="1" ] oder [Name:PokemonName Idx="2" ]
+System_BossRush_Guide_Tips_11524_001	Hyper-Boss-Pokémon: [Name:PokemonName Idx="1" ]
+System_BossRush_Guide_Tips_11525_001	Pokémon-Stärkungen
+System_BossRush_Guide_Tips_11526_001	In „Alle gegen Einen“ werden die Statuswerte der herausfordernden Pokémon für den Kampf gegen die Boss-Pokémon verstärkt.\nZum Beispiel kann ein Verteidiger leichter die Aufmerksamkeit der Boss-Pokémon auf sich ziehen und die KP-Wiederherstellung bei Attacken von Pokémon, die als Unterstützer agieren, wird erhöht.
+System_BossRush_Guide_Tips_11527_001	Setzt verschiedene Pokémon ein, um euch den Boss-Pokémon zu stellen!
+System_BossRush_Guide_Tips_11528_001	Schwierigkeitsgrad
+System_BossRush_Guide_Tips_11529_001	Bei „Alle gegen Einen“ gibt es drei Schwierigkeitsgrade: „Leicht“, „Mittel“ und „Schwer“.\nJe höher der Schwierigkeitsgrad, desto stärker werden die Boss-Pokémon, gegen die du kämpfst, und desto mehr Punkte kannst du verdienen.
+System_BossRush_Guide_Tips_11530_001	Die Boss-Pokémon in den Schwierigkeitsgraden „Mittel“ und „Schwer“ verfügen über besondere Fähigkeiten.\nDiese ändern sich von Woche zu Woche.
+System_BossRush_Guide_Tips_11531_001	Schreckleiste
+System_BossRush_Guide_Tips_11532_001	Die Schreckleiste wird neben dem Boss-Pokémon angezeigt.\nAttacken, die das Boss-Pokémon stören oder festhalten, laden die Schreckleiste auf.
+System_BossRush_Guide_Tips_11533_001	Ist die Schreckleiste vollständig gefüllt, schreckt das Boss-Pokémon zurück und kann sich nicht bewegen.\nWährend dieser Zeit fügen ihm Angriffe zusätzlichen Schaden zu.
+System_BossRush_Buff_Desc_11559_001	Die Verteidigung des Boss-Pokémon ist gestiegen!
+System_BossRush_Buff_Desc_11560_001	Die Spezial-Verteidigung des Boss-Pokémon ist gestiegen!
+System_BossRush_Buff_Desc_11561_001	Der Angriff des Boss-Pokémon ist gestiegen!
+System_BossRush_Buff_Desc_11562_001	Der Spezial-Angriff des Boss-Pokémon ist gestiegen!
+System_BossRush_Buff_Desc_11563_001	Die maximalen KP des Boss-Pokémon sind gestiegen!
+System_BossRush_Buff_Desc_11564_001	Das Angriffstempo des Boss-Pokémon ist gestiegen!
+System_BossRush_Buff_Desc_11565_001	Die Aufladezeit der Attacken des Boss-Pokémon wurde verkürzt!
+System_BossRush_Boss_Notice_11566_001	[Name:PokemonName Idx="1" ] hat Blizzard eingesetzt!\nDu kannst ihm ausweichen, indem du dich hinter den Schneewehen versteckst!
+System_BossRush_Boss_Notice_11567_001	[Name:PokemonName Idx="1" ] hat Schockwelle eingesetzt!\nHalte dich von getroffenen verbündeten Pokémon fern!
+System_BossRush_Boss_Notice_11568_001	[Name:PokemonName Idx="1" ] hat Quetschgriff eingesetzt!\nNutze deine Angriffe, um verbündete Pokémon zu befreien!
+System_BossRush_Difficulty_11775_001	Schwer
+System_BossRush_Guild_Tips_12000_001	Bist du sicher, dass du deine Unite-Crew verlassen möchtest?\n(Nachdem das aktuelle Event „Alle gegen Einen“ endet, wirst du keine Crew-Ranglisten-Belohnungen mehr erhalten.)
+System_BossRush_Result_12001_001	Beendet!
+System_BossRush_Guild_Tips_12002_001	Wenn du die Unite-Crew verlässt, wird sie automatisch aufgelöst.\nMöchtest du sie trotzdem verlassen?\n(Nachdem das aktuelle Event „Alle gegen Einen“ endet, wirst du keine Crew-Ranglisten-Belohnungen mehr erhalten.)

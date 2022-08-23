@@ -494,7 +494,7 @@ BattlePass_PayDescription	Récompenses de <color=#FFF21A><size=48>Pass de combat
 BattlePass_Reward	Récompenses
 BattlePass_RewardDetail	Détails des récompenses
 BattlePass_RewardDetailTip	En ouvrant un cadeau de Pass de combat, vous avez un pourcentage fixe de chances d'obtenir les récompenses suivantes[Grm:nbsp ]:
-BattlePass_SeasonTask	Missions saisonnières
+BattlePass_SeasonTask	Missions de saison
 BattlePass_SeasonTitle_Num_001	Saison {0}
 BattlePass_Task	Missions
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
@@ -798,7 +798,7 @@ HeldItem_Property_14	Taux de critiques
 HeldItem_Property_15	Augmentation des dégâts des coups critiques
 HeldItem_Property_17	Délai de récupération
 Tutorial_TutorialTriggerTips_Text1_20010_2	Régénération des PV
-HeldItem_Property_7	Vitesse des attaques de base
+HeldItem_Property_7	Vitesse d'attaque
 HeldItem_Property_8	Vitesse de déplacement
 HeldItem_Tab1	Équiper
 HeldItem_Tab2	Tous les objets

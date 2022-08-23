@@ -11,7 +11,7 @@ MatchRoom_ErrTips_ChgposRefuse_001	配置換えを断られました。
 Mail_Text-Mail_TextContent_2303_001	メールにエラーが発生しました。\n時間を置いてもう一度お試しください。
 Chat_Input_CoolTime_001	次の発言まで{0}秒お待ちください。
 Error_Code_22002_001	参加にはユナイトライセンスが5枚以上必要です。
-BattlePass_RankTask_NotOpen_001	ランクマッチのシーズンがまだ始まっていません。
+BattlePass_RankTask_NotOpen_001	ランクマッチのシリーズがまだ始まっていません。
 Error_Code_Text_2104_001	トレーナーが退出しました。
 MatchRoom_ErrTips_SomeoneSettle_001	集計中のトレーナーがいます。
 Login_Banned_Tips_001	アカウントが停止されています。
@@ -19,7 +19,7 @@ Error_Code_Text_1003_001	このバトルは既に始まっています。
 Error_Code_3004_001	更新は時間を空けて行ってください。
 MatchRoom_ErrTips_MapModeInvalid_001	解放されていないマップです。
 Pay_Failure_Tips_001	ゲームの再起動をお願いします。\n課金処理中にエラーが発生したおそれがあります。
-Error_Code_22004_001	新シーズンが始まりました。ランクマッチをのぞいてみましょう！
+Error_Code_22004_001	新シリーズが始まりました。ランクマッチをのぞいてみましょう！
 Login_DataError_Tips_001	データエラー。再度選択してください。
 Rewards_NoItem_Tips_001	現在、報酬はありません。
 Friend_Platform_OverTime_001	タイムアウトしました。時間を置いてもう一度お試しください。
@@ -72,7 +72,7 @@ MatchRoom_ErrTips_Others_001	ロビーをリセット中です。
 Mail_Text-Mail_TextContent_2306_001	受け取れるアイテムはありません。
 Login_Platform_NoPlatformText_001	連携対応プラットフォームのアカウントを使わずにログインしています。
 Shop_Operate_Frequently_001	操作の間隔を空けて、もう一度お試しください。
-MatchRoom_ErrTips_SomeoneHasNoMap_001	期間限定のモードです。今はマップを開けません。
+MatchRoom_ErrTips_SomeoneHasNoMap_001	開催していないモードです。今はマップを開けません。
 BattlePass_Purchased_001	バトルパス購入済みです。
 TrainnerInfo_ErrTips_5001_001	バトル記録がありません。
 Item_Not_Enough_001	アイテムが足りません。

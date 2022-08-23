@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	木曜日
 OpsEvent_Calendar_5815_001	金曜日
 OpsEvent_Calendar_5816_001	土曜日
 OpsEvent_Calendar_Name_001	イベント\nカレンダー
-OpsEvent_Collect_Tips_5882_001	期間限定
+OpsEvent_Collect_Tips_5882_001	シーズンスペシャル
 OpsEvent_Countdown_End_5818_001	終了まで：{0}日と{1}時間
 OpsEvent_Countdown_Start_5817_001	開始まで：{0}日と{1}時間
 OpsEvent_Event_Title_5910_001	スタンダードバトルと\nクイックバトルで\n全てのユナイトライセンスが\n使い放題！
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	赤い手袋\n（ホリデー）
 AvatarSuit_Name_6531_Common_001	フェイスキャップ\n（[Name:PokemonName Idx="1" ]）
 Banner_Title_6561_001	トレーニングスタイル
 Banner_Title_6563_001	ユナイトホリデー！
+Banner_Title_6565_001	タキシードスタイル
 Banner_Title_6566_001	コックスタイル
 Banner_Title_6568_001	はつでんしょスタイル
 Banner_Desc_6571_001	ホリデースタイル‐[Name:PokemonName Idx="1" ]\nケーキスタイル‐[Name:PokemonName Idx="2" ]
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	ユナイトバトルに参加して雪の結晶�
 Banner_Title_7043_001	ホリデースタイル
 System_Shop_TagName_7044_001	人気
 System_Shop_TagName_7045_001	セール
-System_Shop_TagName_7046_001	期間限定
+System_Shop_TagName_7046_001	スペシャルセール
 OpsEvents_Task_Desc_7047_001	スーパージャンプパネルを累計{0}回使おう
 OpsEvents_Task_Desc_7048_001	ランクマッチでスーパージャンプパネルを累計{0}回使おう
 OpsEvents_Task_Desc_7050_001	ランクマッチで累計{0}回ゴールを決めよう

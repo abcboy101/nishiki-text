@@ -1,24 +1,4 @@
 Trainner_SuitName_9574_001	Conjunto Escavação: calçados
-System_Achievement_Task_Desc_10325_001	Lance {0} ou mais Pokémon oponentes ao mesmo tempo com Espada Sagrada ou Espada Sagrada+ (total de {1} [Grm:Qty S="vez" P="vezes" Idx="1" ])
-System_Achievement_Name_10326_001	Espada Sagrada (Novato)
-System_Achievement_Name_10327_001	Espada Sagrada (Expert)
-System_Achievement_Name_10328_001	Espada Sagrada (Mestre)
-System_Achievement_Task_Desc_10329_001	Em uma única batalha, junto de um Pokémon aliado vinculado por Travessura ou Travessura+, lance duas bolhas sombrias com Bola Sombria ou Bola Sombria+ e acerte Pokémon oponentes {0} [Grm:Qty S="vez" P="vezes" ], deixando-os incapazes de agir ({1} [Grm:Qty S="bataha" P="batalhas" Idx="1" ] no total)
-System_Achievement_Name_10330_001	[Name:PokemonName Idx="1" ]: Bola Sombria (Novato)
-System_Achievement_Name_10331_001	[Name:PokemonName Idx="1" ]: Bola Sombria (Expert)
-System_Achievement_Name_10332_001	[Name:PokemonName Idx="1" ]: Bola Sombria (Mestre)
-System_Achievement_Task_Desc_10333_001	Acerte {0} ou mais Pokémon oponentes ao mesmo tempo, sendo o ataque subsequente Martelo de Madeira ou Martelo de Madeira+, deixando-os incapazes de agir.  ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
-System_Achievement_Name_10334_001	Martelo de Madeira (Novato)
-System_Achievement_Name_10335_001	Martelo de Madeira (Expert)
-System_Achievement_Name_10336_001	Martelo de Madeira (Mestre)
-System_Achievement_Task_Desc_10337_001	Em uma única batalha, após ativar Aqua Cauda ou Aqua Cauda+, acerte Pokémon da equipe oponente com ataques básicos à distância, causando o total de {0} de dano ou mais ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
-System_Achievement_Name_10338_001	Aqua Cauda (Novato)
-System_Achievement_Name_10339_001	Aqua Cauda (Expert)
-System_Achievement_Name_10340_001	Aqua Cauda (Mestre)
-System_Achievement_Task_Desc_10341_001	Em uma única batalha, nocauteie Pokémon oponentes com Pulso do Dragão ou Pulso do Dragão+ {0} ou mais vezes ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
-System_Achievement_Name_10342_001	Pulso do Dragão (Novato)
-System_Achievement_Name_10343_001	Pulso do Dragão (Expert)
-System_Achievement_Name_10344_001	Pulso do Dragão (Mestre)
 OpsEvents_Event_Title_10345_001	Dezenas de Vitórias
 OpsEvents_Event_Btn_10346_001	Desafio
 OpsEvents_Event_Desc_10347_001	Escolha um dos Pokémon elegíveis e <color=#fff55c>vença batalhas</color>!
@@ -44,14 +24,15 @@ OpsEvents_Item_Name_10242_001	Adesivo especial (D)
 OpsEvents_Item_Name_10243_001	Adesivo especial (E)
 OpsEvents_Item_Name_10244_001	Fundo especial (A)
 OpsEvents_Item_Name_10245_001	Pose especial (A)
-OpsEvents_Event_Title_10246_001	Corra para o Primeiro aniversário! Campanha especial
+OpsEvents_Event_Title_10246_001	Preparação para o 1º aniversário! Campanha especial
 OpsEvents_Event_Desc_10247_001	Você pode concluir missões para ganhar itens especiais!
 OpsEvents_Event_Title_11432_001	Partida do Desafio Unite
 OpsEvents_Event_Desc_11433_001	Máximo de vitórias em\numa rodada até agora: {0}/{1}
 OpsEvents_Event_Btn_10434_001	Iniciar Desafio
 OpsEvents_Event_Btn_10435_001	Redefinir
 OpsEvents_Event_Desc_11436_001	Vitórias nessa rodada: {0}/{1}
-OpsEvents_Event_Rules_11437_001	1. O objetivo desse desafio é vencer o máximo de vezes possível na mesma rodada, que consiste em, no máximo, {0} batalhas rápidas. Serão incluídos os resultados de todas as batalhas rápidas que você participar durante o evento.\n2. Você também pode reiniciar uma rodada manualmente enquanto estiver em progresso (contanto que tenha participado de mais de {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ]). Isso iniciará uma nova rodada.\n3. Ao fim do evento, quaisquer recompensas não recebidas serão enviadas para seu correio.
+OpsEvents_Event_Rules_11437_001	1. O objetivo desse desafio é vencer o máximo de vezes possível na mesma rodada, que consiste em, no máximo, {0} batalhas rápidas. Serão incluídos os resultados de todas as batalhas rápidas que você participar durante o evento.\n2. Você também pode reiniciar uma rodada manualmente enquanto estiver em progresso (contanto que tenha participado de de {1} ou mais batalhas). Isso iniciará uma nova rodada.\n3. Ao fim do evento, quaisquer recompensas não recebidas serão enviadas para seu correio.
+OpsEvents_Event_Rules_11437_002	1. Esse evento consiste de batalhas rápidas. Serão incluídos os resultados de todas as batalhas rápidas que você participar durante o evento.\n2. Desafie-se para ver quantas vitórias seguidas você consegue em uma mesma rodada, com o máximo de {0} batalhas rápidas.\n3. Você também pode reiniciar uma rodada manualmente enquanto estiver em progresso (contanto que tenha participado de {1} ou mais batalhas). Isso iniciará uma nova rodada.\n4. Ao fim do evento, quaisquer recompensas não recebidas serão enviadas para seu correio.
 OpsEvents_Event_Tips_11438_001	Rodada completa
 OpsEvents_Event_Tips_11439_001	Vitórias nessa rodada: {0}/{1}
 OpsEvents_Event_Btn_10440_001	Iniciar nova rodada
@@ -98,7 +79,7 @@ System_Report_Email_Content_11737_001	Em uma batalha recente ({0}), um ou mais c
 OpsEvents_Item_Desc_11726_001	Permite que você escolha e obtenha {0} dos seguintes conjuntos como aluguel de {1} dia:\nConjunto de [Name:PokemonName Idx="1" ], Conjunto Formal, Conjunto Disciplinado e Conjunto Punk.
 OpsEvents_Item_Desc_11727_Common_001	Permite que você obtenha {0} [Grm:Qty S="licença temporária" P="licenças temporárias" ] de {1} [Grm:Qty S="dia" P="dias" ] para o Pokémon da lista abaixo que você quiser:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Event_Title_11747	Desafio da Vitória
-System_Return_Task_Desc_11750_001	Monte uma equipe com Treinadores que têm o ícone de Treinador regresso e participe de uma batalha!
+System_Return_Task_Desc_11750_001	Monte uma equipe com Treinadores que têm o ícone de Treinador retornando ao jogo e participe de uma batalha!
 System_Return_Event_Title_11751_001	Evento de apoio de Treinador regresso
 System_Return_Label_11752_001	Treinador regresso
 System_Coin_Limit_Tips_11753_001	Esse amigo já recebeu o máximo de moedas Aeos hoje.
@@ -107,21 +88,21 @@ Pkm_Skill_Desc_9630_002	Trava a mira em um Pokémon oponente e causa dano segund
 Pkm_SkillDes_12_Squirtle_003	Gira rapidamente, causando dano prolongado a Pokémon oponentes próximos. Muda a mecânica de seus ataques básicos, bem como seus movimentos Jato d'Água e Jato Aquático. Usar este movimento zera a recarga do Jato d'Água ou do Jato Aquático. Enquanto este movimento estiver em vigor, fica resistente a interferências. Além disso, o próximo ataque básico após o término deste movimento vira um ataque potenciado.
 Pkm_SkillDes_3_Dwebble_002	Fende o terreno em direção à área designada, causando dano aos Pokémon oponentes na área de efeito, diminuindo a velocidade de movimento deles por um curto período, e criando uma barricada de pedra. Se usado novamente, livra-se da barricada.
 Pkm_Skill_Desc_11760_001	Melhoria: aumenta a diminuição da velocidade deste movimento aos Pokémon oponentes por um curto período quando este movimento atinge o alvo.
-System_Purchase_Btn_11762_001	Obter
 Battle_Map_Help_Main_SubDesc4_6_002	O Pokémon fica imune a interferências e às condições de status Paralisado, Imobilizado, Adormecido, Congelado e Incapacitado, bem como aos efeitos que escurecerem a visão, e não pode ser desacelerado, empurrado ou lançado.
 Pkm_Skill_Ninetales_Skill1_002	Conjura uma nevasca uivante em duas explosões para frente. A primeira explosão causa dano aos Pokémon oponentes na área de efeito e diminui a velocidade de movimento deles por um curto período. A segunda explosão causa dano aos Pokémon oponentes na área de efeito e os empurra. Se a segunda explosão atingir um obstáculo, também causará dano várias vezes aos Pokémon oponentes próximos ao ponto de impacto e reduzirá a velocidade de movimento por um curto período.
 System_Share_SuitOwned_8973_002	Número do item fashion <color=#ff00ba><size=38>{0}</size></color>
-HelpSystem_TextContent_24_002	Mapa de batalha: Estádio Mar Remoto (5 contra 5)\nTempo de batalha: 10 minutos\n\nNo formato de partidas ranqueadas o ranque individual dos jogadores é decidido a cada temporada. Os jogadores podem receber recompensas referentes ao ranque alcançado.\n\nComposição da equipe:\nOs jogadores podem participar de partidas ranqueadas sozinhos. Eles também podem formar equipes de duas, três ou cinco pessoas.\n(Ao participar com uma equipe, há um limite nas diferenças de ranque entre os companheiros de equipe de no máximo dois ranques.)\n\nPromoção de ranque:\nVencer uma partida ranqueada premia o jogador com ♦s. Quando o jogador completa um conjunto de ♦s, vencer mais uma batalha aumentará a classe de seu ranque. Se o jogador estiver na classe mais alta de seu ranque e vencer uma batalha com essas condições atendidas, seu ranque aumentará em um. Quando o ranque de um jogador aumenta, sua classe se tornará a classe 1 do seu novo ranque.\n\nRebaixamento de ranque:\nEm todos ranques, exceto Novato, os jogadores perdem ♦s quando são derrotados em uma partida ranqueada. Se um jogador perder uma partida quando não tiver ♦s, sua classe de ranque diminuirá. Se ele estiver na classe mais baixa de seu ranque quando perder com essas condições atendidas, seu ranque cairá em um. Quando o ranque de um jogador diminui, sua classe torna-se a classe mais alta de seu novo ranque.\n(Os rebaixamentos de classe e de ranque não se aplicam ao ranque Mestre.)\n\nPontos de performance:\nCada vez que um jogador completa uma partida ranqueada, ele ganha pontos de performance (se um jogador ficar inativo na batalha, ele não ganhará pontos de performance). Ganhar a quantidade máxima de pontos de performance dá ao jogador um ♦. Marcar um grande número de pontos durante uma partida, realizar uma longa sequência de vitórias e outros fatores permitem que o jogador ganhe mais pontos de performance.\n\nPontos de performance para prevenção de rebaixamento de ranque:\nSe a quantidade de pontos de performance de um jogador ultrapassar a linha branca do medidor quando a sua classificação estiver prestes a cair, pontos de performance podem ser deduzidos para evitar um rebaixamento de ranque.\n\nRanque Mestre:\nA classificação de ranque Mestre de um jogador aumenta quando ele vence partidas ranqueadas e diminui quando ele perde.
+System_Share_SuitOwned_8973_003	Número do item fashion <color=#ff00ba><size=60>{0}</size></color>
+HelpSystem_TextContent_24_002	Mapa de batalha: Estádio Mar Remoto (5 contra 5)\nTempo de batalha: 10 minutos\n\nNo formato de partidas ranqueadas o ranque individual dos jogadores é decidido a cada temporada. Os jogadores podem receber recompensas referentes ao ranque alcançado.\n\nComposição da equipe:\nOs jogadores podem participar de partidas ranqueadas sozinhos. Eles também podem formar equipes de duas, três ou cinco pessoas.\n(Ao participar com uma equipe, há um limite nas diferenças de ranque entre os companheiros de equipe de no máximo dois ranques.)\n\nPromoção de ranque:\nVencer uma partida ranqueada premia o jogador com ♦s. Quando o jogador completa um conjunto de ♦s, vencer mais uma batalha aumentará a classe de seu ranque. Se o jogador estiver na classe mais alta de seu ranque e vencer uma batalha com essas condições atendidas, seu ranque aumentará em um. Quando o ranque de um jogador aumenta, sua classe se tornará a classe 1 do seu novo ranque.\n\nRebaixamento de ranque:\nEm todos ranques, exceto Novato, os jogadores perdem ♦s quando são derrotados em uma partida ranqueada. Se um jogador perder uma partida quando não tiver ♦s, sua classe de ranque diminuirá. Se ele estiver na classe mais baixa de seu ranque quando perder com essas condições atendidas, seu ranque cairá em um. Quando o ranque de um jogador diminui, sua classe torna-se a classe mais alta de seu novo ranque.\n(Os rebaixamentos de classe e de ranque não se aplicam ao ranque Mestre.)\n\nPontos de performance:\nCada vez que um jogador completa uma partida ranqueada, ele ganha pontos de performance (se um jogador ficar inativo na batalha, ele não ganhará pontos de performance). Ganhar a quantidade máxima de pontos de performance dá ao jogador um ♦. Marcar um grande número de pontos durante uma partida, realizar uma longa sequência de vitórias e outros fatores permitem que o jogador ganhe mais pontos de performance.\n\nPontos de performance para prevenção de rebaixamento de ranque:\nSe a quantidade de pontos de performance de um jogador ultrapassar a linha branca do medidor quando a sua classificação estiver prestes a cair, pontos de performance podem ser deduzidos para evitar um rebaixamento de ranque.\n\nPontos de performance para prevenção de perda de ♦:\nSe a quantidade de pontos de performance de um jogador estiver além da linha branca do medidor quando ele estiver prestes a perder um ♦, poderão ser deduzidos pontos de performance para evitar a perda de ♦.\n\n\nRanque Mestre:\nA classificação de ranque Mestre de um jogador aumenta quando ele vence partidas ranqueadas e diminui quando ele perde.
 System_Subscription_Btn_9342_002	Mais informações
 System_Subscription_Outlook_Desc_9346_002	Disponível como benefício de assinatura do Clube UNITE
 OpsEvents_Task_Title_11916_001	Missões repetíveis:
 Pkm_Skill_Name_11915_002	Ataca com lâminas formadas com poder psíquico que diminuem a velocidade de movimento dos Pokémon oponentes por um curto período ao acertá-los. Também aumenta o dano do ataque causado aos Pokémon oponentes afetados depois que este movimento o acerta (por até três ataques).
 OpsEvents_Event_Title_11915_001	Desafio de luta
 OpsEvents_Event_Title_11916_001	Desafio de Pegar e Batalhar
-System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
-System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
-System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
-System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+System_Questionaire_Reward_Desc_11940_001	Users who complete the survey will receive a code, which can be redeemed in Pokémon UNITE for items as a gratitude for cooperation.
+System_Questionaire_Reward_Desc_11941_001	Note: Users may complete the survey multiple times during the test, but the code will only be provided once.
+System_Questionaire_Reward_Email_Subject_11942_001	Thank you for your cooperation.
+System_Questionaire_Reward_Email_Content_11943_001	Thank you for completing the survey. Here is the code which can be redeemed in Pokémon UNITE: {0}
 Pkm_Skill_Demo_11920_001	Ability Name
 Pkm_Skill_Demo_11921_001	Ability Description
 Pkm_Skill_Demo_11922_001	Basic Move 1

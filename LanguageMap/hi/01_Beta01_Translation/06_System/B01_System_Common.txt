@@ -12,10 +12,10 @@ General_GameOverTime	{1:D2}/{2:D2} {3:D2}:{4:D2}
 Common_Loading_0	लोड हो रहा है
 Languages_Change_4_001	한국어
 Languages_Change_5_001	繁體中文
-Languages_Change_6_001	फ़ॉन्से
-Languages_Change_7_001	डॉयचे
-Languages_Change_8_001	एस्पेनिओल
-Languages_Change_9_001	इटालियानो
+Languages_Change_6_001	Français
+Languages_Change_7_001	Deutsch
+Languages_Change_8_001	Español
+Languages_Change_9_001	Italiano
 Questionnaire_Disclaimer	Answer Questionnaire (tapping here will open the questionnaire website)
 Questionnaire_Title	प्रश्नावली
 Shop_Recharge_Tips_Btn1	ग्राहक सहायता
@@ -25,9 +25,9 @@ Login_Global_AppVer	संस्करण: {0}_r{1} ({2})
 Login_Global_SuppotID	सहायता ID: {0}
 Settings_Title_ColorBlindness	कलरब्लाइंड सहायता
 Share_PokemonAvatar	पोकेमॉन होलोवेयर सेट नं.<color=#ffea00>{0}</color>
-Item_Desc_Currency	करेंसी का विवरण
+Item_Desc_Currency	करंसी का विवरण
 Shop_EosShop_Title	एऑस एम्पोरियम
-Chat_Text_Warn	अनुचित आचरण का पता चला है।\nकृपया टेक्स्ट चैट का इस्तेमाल करते समय ऐसी भाषा से बचें, जिससे दूसरे खिलाड़ियों को ठेस पहुँच सकती हो।
+Chat_Text_Warn	अनुचित आचरण का पता चला है।\nकृपया टेक्स्ट चैट का इस्तेमाल करते समय ऐसी भाषा का न प्रयोग करें, जिससे दूसरे खिलाड़ियों को ठेस पहुँच सकती हो।
 RankInfo_Score_Type1_001	×{0}
 RankInfo_Score_Type2_001	{0} ({1})
 Support_QRCode_Tips_001	Pokémon UNITE ग्राहक सहायता
@@ -48,7 +48,7 @@ Eshop_Communication_Error_Tips_001	Nintendo eShop कम्युनिकेश
 System_Restart_Btn_NX_001	रीस्टार्ट करें
 Settings_QualityWarning_Mobile_001	इस डिवाइस के लिए इस सेटिंग की सिफ़ारिश नहीं की गई है। हर हाल में बदलें?
 Pay_Gem_AcquiredTips_001	ख़रीदे गए एऑस जेम पर क्लेम सफल रहा।
-Chat_Text_Report_Feedback	आपके द्वारा भेजे गए टेक्स्ट चैट में अनुचित सामग्री मौजूद होने की पुष्टि हो चुकी है। कृपया ऐसी भाषा का इस्तेमाल करने से बचें, जो दूसरे खिलाड़ियों को अपमानजनक लगे।\n\n कृपया ध्यान दें कि बार-बार उल्लंघन होने से आपके टेक्स्ट चैट करने पर प्रतिबंध लग सकता है।
+Chat_Text_Report_Feedback	आपके द्वारा भेजे गए टेक्स्ट चैट में अनुचित शब्द मौजूद होने की पुष्टि हो चुकी है। कृपया ऐसी भाषा का इस्तेमाल न करें, जो दूसरे खिलाड़ियों को अपमानजनक लगे।\n\nकृपया ध्यान दें कि बार-बार उल्लंघन होने से आपके टेक्स्ट चैट करने पर प्रतिबंध लग सकता है।
 Chat_Text_Report_Punishment_001	हमारी आचार संहिता का उल्लंघन करने वाली हरकतों के कारण आपके टेक्स्ट चैट पर प्रतिबंध लगा दिया गया है।\n\nध्यान रखें कि हमारी इस्तेमाल की शर्तों और आचार संहिता का उल्लंघन होने से कुछ गेम फ़ंक्शन पर प्रतिबंध लग सकता है, जिसमें गेम तक आपकी पहुँच को सस्पेंड या ख़त्म करना शामिल है।\n\nप्रतिबंधों को {0}में हटा दिया जाएगा।
 Chat_NoAvailable_Tips_001	आप अभी टेक्स्ट चैट का इस्तेमाल नहीं कर सकते। कृपया बाद में दोबारा प्रयास करें।
 NameChange_NoAvailable_Tips_001	ट्रेनर का नाम नहीं बदल पाया। कृपया बाद में दोबारा प्रयास करें।

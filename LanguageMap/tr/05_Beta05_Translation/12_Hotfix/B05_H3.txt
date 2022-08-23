@@ -1,24 +1,4 @@
 Trainner_SuitName_9574_001	Kazı Seti: Ayakkabı
-System_Achievement_Task_Desc_10325_001	Kutsal Kılıç veya Kutsal Kılıç+ ile aynı anda rakip takımdan {0} veya daha fazla Pokémon fırlatın (toplam {1} kere)
-System_Achievement_Name_10326_001	Kutsal Kılıç - Acemi
-System_Achievement_Name_10327_001	Kutsal Kılıç - Uzman
-System_Achievement_Name_10328_001	Kutsal Kılıç - Usta
-System_Achievement_Task_Desc_10329_001	Tek bir maçta, Numara veya Numara+ ile bağlanmış dost bir Pokémon ile birlikte Gölge Topu veya Gölge Topu+ ile aynı anda toplam iki karanlık kütle gönderip {0} kere rakip takımdaki Pokémon'ları vurun ve onları eylemsiz bırakın (toplam {1} maç)
-System_Achievement_Name_10330_001	Gölge Topu - Acemi ([Name:PokemonName Idx="1" ])
-System_Achievement_Name_10331_001	Gölge Topu - Uzman ([Name:PokemonName Idx="1" ])
-System_Achievement_Name_10332_001	Gölge Topu - Usta ([Name:PokemonName Idx="1" ])
-System_Achievement_Task_Desc_10333_001	Tekrar Tahta Çeliç veya Tahta Çekiç+ saldırısıyla aynı anda rakip takımdan {0} veya daha fazla Pokémon'a isabet ettirerek onları eylemsiz bırakın (toplam {1} kere)
-System_Achievement_Name_10334_001	Tahta Çekiç - Acemi
-System_Achievement_Name_10335_001	Tahta Çekiç - Uzman
-System_Achievement_Name_10336_001	Tahta Çekiç - Usta
-System_Achievement_Task_Desc_10337_001	Tek bir maçta, Su Kuyruğu veya Su Kuyruğu+ etkinleştirildikten sonra uzak mesafeden rakip takımdaki Pokémon'lara temel saldırılar isabet ettirerek toplam {0} veya daha fazla hasar verin (toplam {1} maç)
-System_Achievement_Name_10338_001	Su Kuyruğu - Acemi
-System_Achievement_Name_10339_001	Su Kuyruğu - Uzman
-System_Achievement_Name_10340_001	Su Kuyruğu - Usta
-System_Achievement_Task_Desc_10341_001	Tek bir maçta, rakip takımdan Pokémon'ları Ejderha Darbesi veya Ejderha Darbesi+ ile {0} veya daha fazla kez nakavt edin (toplam {1} maç)
-System_Achievement_Name_10342_001	Ejderha Darbesi - Acemi
-System_Achievement_Name_10343_001	Ejderha Darbesi - Uzman
-System_Achievement_Name_10344_001	Ejderha Darbesi - Usta
 OpsEvents_Event_Title_10345_001	Düzinelerce Zafer
 OpsEvents_Event_Btn_10346_001	Mücadele
 OpsEvents_Event_Desc_10347_001	Uygun Pokémon'lardan seçim yapıp <color=#fff55c>maçları kazanın</color>!
@@ -44,14 +24,15 @@ OpsEvents_Item_Name_10242_001	Özel Çıkartma (D)
 OpsEvents_Item_Name_10243_001	Özel Çıkartma (E)
 OpsEvents_Item_Name_10244_001	Özel Arkaplan (A)
 OpsEvents_Item_Name_10245_001	Özel Poz (A)
-OpsEvents_Event_Title_10246_001	Birinci Yıl Dönümüne Hazırlık! Özel Kampanyası
+OpsEvents_Event_Title_10246_001	1. Yıl Dönümüne Hazırlık! Özel Kampanyası\n
 OpsEvents_Event_Desc_10247_001	Özel eşyalar kazanmak için görevleri tamamlayabilirsiniz!
 OpsEvents_Event_Title_11432_001	Unite Mücadelesi Maçı
 OpsEvents_Event_Desc_11433_001	Bir turda şimdiye kadar\nen yüksek galibiyet sayısı: {0}/{1}
 OpsEvents_Event_Btn_10434_001	Mücadeleyi Başlat
 OpsEvents_Event_Btn_10435_001	Sıfırla
 OpsEvents_Event_Desc_11436_001	Bu turdaki galibiyet: {0}/{1}
-OpsEvents_Event_Rules_11437_001	1. Bu görevin hedefi, bir turda olabildiğince fazla galibiyet almaktır. Bir turda en fazla {0} hızlı maç bulunur. Etkinlik boyunca katıldığınız tüm hızlı maçların sonucu dahil edilir.\n2. Aynı zamanda devam eden bir turu manuel olarak sıfırlayabilirsiniz ({1} üzeri maça katıldığınız takdirde). Bu işlem yeni bir tur başlatır.\n3. Etkinliğin sonunda alınmamış ödülleriniz postanıza gönderilir.
+OpsEvents_Event_Rules_11437_001	1. Bu görevin hedefi bir turda olabildiğince fazla galibiyet almaktır. Bir turda en fazla {0} hızlı maç bulunur. Etkinlik boyunca katıldığınız tüm hızlı maçların sonucu dâhil edilir.\n2. Aynı zamanda devam eden bir turu manuel olarak sıfırlayabilirsiniz ({1} veya daha fazla maça katıldığınız takdirde). Bu işlem yeni bir tur başlatır.\n3. Etkinliğin sonunda alınmamış ödülleriniz postanıza gönderilir.
+OpsEvents_Event_Rules_11437_002	1. Bu etkinlikte sadece hızlı maçlar yer alır. Etkinlik boyunca katıldığınız tüm hızlı maçların sonuçları dahil edilir.\n2. En fazla {0} hızlı maçtan oluşan bir turda kaç defa galibiyet alabileceğinizi görmek için sınırlarınızı zorlayın.\n3. Aynı zamanda devam eden bir turu manuel olarak sıfırlayabilirsiniz ({1} veya daha fazla maça katıldığınız takdirde). Bu işlem yeni bir tur başlatır.\n4. Etkinliğin sonunda alınmamış tüm ödülleriniz postanıza gönderilir.
 OpsEvents_Event_Tips_11438_001	Tur Tamamlandı
 OpsEvents_Event_Tips_11439_001	Bu turdaki galibiyet: {0}/{1}
 OpsEvents_Event_Btn_10440_001	Yeni Turu Başlat
@@ -107,10 +88,10 @@ Pkm_Skill_Desc_9630_002	Kullanıcının rakip bir Pokémon'a kilitlenmesini ve b
 Pkm_SkillDes_12_Squirtle_003	Kullanıcının hızla dönerek yakındaki rakip Pokémon'lara süreli hasar vermesini sağlar. Kullanıcının Su Pompası ve Su Fışkırtma hareketlerinin yanı sıra temel saldırılarının mekaniğini değiştirir. Bu hareketi kullanmak Su Pompası veya Su Fışkırtma'nın dolum süresini sıfırlar. Bu hareket etkinken kullanıcı engellemelere karşı dirençli hâle gelir. Ek olarak bu hareket sona erdikten sonra kullanıcının bir sonraki temel saldırısı yükseltilmiş saldırıya dönüşür.
 Pkm_SkillDes_3_Dwebble_002	Belirlenmiş bölgeye doğru yeri yararak etki alanındaki rakip Pokémon'lara hasar verir, hareket hızlarını kısa bir süreliğine düşürür ve taştan bir barikat yaratır.\nBu hareket tekrar kullanıldığında barikat ortadan kalkar.
 Pkm_Skill_Desc_11760_001	Geliştirme: İsabet ettiğinde bu hareketin rakip Pokémon'ların hareket hızlarını düşürme etkisini güçlendirir.
-System_Purchase_Btn_11762_001	Al
 Battle_Map_Help_Main_SubDesc4_6_002	Pokémon engellemelere karşı bağışıklık kazanır. Felç, hareketsiz bırakma, uyku, donma ve etkisiz hâle getirme durum etkilerinin yanı sıra görüş engelleme etkilerine de karşı bağışıklık kazanır ve yavaşlatılamaz, itilemez veya fırlatılamaz.
 Pkm_Skill_Ninetales_Skill1_002	İleri yönde patlayan iki adet muazzam tipi fırtınası çağırır. İlk patlama etki alanındaki rakip Pokémon'lara hasar verir ve hareket hızlarını kısa bir süreliğine düşürür. İkinci patlama etki alanındaki rakip Pokémon'lara hasar verir ve onları iter. İkinci patlama bir engele isabet ederse aynı zamanda çarpma noktasına yakın rakip Pokémon'lara birçok kez hasar verir ve hareket hızlarını kısa bir süreliğine düşürür.
 System_Share_SuitOwned_8973_002	<color=#ff00ba><size=38>{0}</size></color> numaralı Moda eşyası
+System_Share_SuitOwned_8973_003	<color=#ff00ba><size=60>{0}</size></color> numaralı Moda eşyası
 HelpSystem_TextContent_24_002	Maç Haritası: Remoat Stadyumu (5'e 5)\nMaç Süresi: 10 Dakika\n\nDereceli maç formatında oyuncuların rütbeleri her sezon bireysel olarak belirlenir. Bir sezonda belirli rütbelere ulaşan oyuncular ulaştıkları rütbeye göre ödül kazanabilir.\n\nTakım Yapısı:\nOyuncular dereceli maçlara tek başlarına katılabilirler. Aynı zamanda (kendileri dahil) iki, üç veya beş kişilik takımlar da oluşturabilirler.\n(Oluşturduğunuz takımla katılırken takım arkadaşları arasındaki rütbe farkını en fazla 2 olacak şekilde ayarlayın.)\n\nRütbe Artışı:\nZaferle sonuçlanan dereceli bir maç oyuncuya ♦ kazandırır. Oyuncu ♦ setini tamamladığında bir maç daha kazanmak rütbe sınıfının yükselmesini sağlar. Oyuncu rütbesi için en yüksek sınıftaysa ve bu şartları karşılarken bir maç kazanırsa bir rütbe yükselir. Oyuncunun rütbesi yükseldiğinde yeni rütbenin sınıfı bir olur.\n\nRütbe Düşüşü:\nAcemi hariç tüm rütbelerde bozgunla sonuçlanan dereceli bir maç oyuncuya ♦ kaybettirir. Oyuncu, hanesinde hiç ♦ yokken dereceli bir maç kaybederse rütbe sınıfı düşer. Oyuncu rütbesi için en düşük sınıftaysa ve bu şartları karşılarken bir mücadele kaybederse bir rütbe düşer. Oyuncunun rütbesi düştüğünde yeni rütbe, en yüksek sınıf olur.\n(Sınıf ve rütbe düşüşleri Usta rütbesini etkilemez.)\n\nPerformans Puanı:\nOyuncu her dereceli maç tamamladığında performans puanı kazanır (maç sırasında eylemsiz kaldığı belirlenen oyuncular performans puanı kazanmaz). En yüksek performans puanını kazanmak oyuncuya bir ♦ kazandırır. Maç esnasında yüksek sayıda puan almak, uzun bir kazanma serisi yakalamak ve bazı başka faktörler oyuncuya daha fazla performans puanı kazandırır.\n\nPerformans Puanıyla Rütbe Koruma:\nOyuncu rütbe düşmek üzereyken performans puanı göstergenin beyaz çizgisini geçmişse bir miktar performans puanı karşılığında mevcut rütbe korunabilir.\n\nPerformans Puanıyla ♦ Koruma:\nOyuncu ♦ kaybetmek üzereyken performans puanı göstergenin beyaz çizgisini geçmişse bir miktar performans puanı karşılığında ♦ korunabilir.\n\nUsta Rütbesi:\nUsta rütbeli oyuncuların Usta rütbe dereceleri dereceli maç kazandıklarında artıp kaybettiklerinde azalır.
 System_Subscription_Btn_9342_002	Daha Fazla Bilgi
 System_Subscription_Outlook_Desc_9346_002	UNITE Kulübü üyeliği avantajı olarak mevcuttur
@@ -118,10 +99,10 @@ OpsEvents_Task_Title_11916_001	Tekrar Edilebilir Görevler:
 Pkm_Skill_Name_11915_002	Kullanıcının isabet ettiğinde kısa bir süreliğine rakip Pokémon'ların hareket hızını azaltan, psişik güçle oluşturulmuş bıçaklarla saldırmasını sağlar. Ayrıca bu hareket isabet ettikten sonra, kullanıcının saldırıları etkilenen rakip Pokémon'lara fazladan hasar verir (en fazla üç defa).
 OpsEvents_Event_Title_11915_001	Dövüş Meydan Okuması
 OpsEvents_Event_Title_11916_001	Yakala Meydan Okuması
-System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
-System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
-System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
-System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+System_Questionaire_Reward_Desc_11940_001	Users who complete the survey will receive a code, which can be redeemed in Pokémon UNITE for items as a gratitude for cooperation.
+System_Questionaire_Reward_Desc_11941_001	Note: Users may complete the survey multiple times during the test, but the code will only be provided once.
+System_Questionaire_Reward_Email_Subject_11942_001	Thank you for your cooperation.
+System_Questionaire_Reward_Email_Content_11943_001	Thank you for completing the survey. Here is the code which can be redeemed in Pokémon UNITE: {0}
 Pkm_Skill_Demo_11920_001	Ability Name
 Pkm_Skill_Demo_11921_001	Ability Description
 Pkm_Skill_Demo_11922_001	Basic Move 1

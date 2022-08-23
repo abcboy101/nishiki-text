@@ -29,7 +29,7 @@ HeldItem_ItemName_6386_001	Seguro Debilidad
 HeldItem_ItemDesc_6384_001	Tras usar un movimiento, el siguiente ataque básico inflige daño adicional. Si la lleva un Pokémon que utiliza ataques básicos de corto alcance, este ataque básico también reduce temporalmente la velocidad de desplazamiento de los Pokémon rivales a los que acierta.
 HeldItem_ItemDesc_6385_001	Aumenta el daño infligido.
 HeldItem_ItemDesc_6386_001	Aumenta temporalmente el Ataque al recibir daño. Cuantas más veces se reciba daño, más aumentará el Ataque.
-HeldItem_ItemDesc_Upgrade_6384_001	Tras usar un movimiento, aumenta el daño infligido con el siguiente ataque básico en {@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque del usuario, más lo incrementará. Si la lleva un Pokémon que utiliza ataques básicos de corto alcance, también reduce temporalmente la velocidad de desplazamiento de los Pokémon rivales al infligir el daño adicional.
+HeldItem_ItemDesc_Upgrade_6384_001	Tras usar un movimiento, aumenta el daño infligido con el siguiente ataque básico en {@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque de tu Pokémon, más lo incrementará. Si la lleva un Pokémon que utiliza ataques básicos de corto alcance, también reduce temporalmente la velocidad de desplazamiento de los rivales al infligir el daño adicional.
 HeldItem_ItemDesc_Upgrade_6385_001	Aumenta el daño infligido con movimientos en {@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque Especial, más lo incrementará.
 HeldItem_ItemDesc_Upgrade_6386_001	Aumenta temporalmente el Ataque un {@SkillEffect1Para2%} o más al recibir daño. Cuantas más veces se reciba daño, más se incrementará el Ataque.
 HeldItem_BuffDesc_6384_001	Garra afilada: Daño del siguiente ataque básico[Grm:nbsp ]↑

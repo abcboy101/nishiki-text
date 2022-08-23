@@ -6,12 +6,15 @@ B01_SkillEffect.msbt
 B02_BattlePass.msbt
 B02_BattleMap.msbt
 B04_H3.msbt
+B06_H1.msbt
 B02_HeldItem.msbt
 B01_System_Error_Code.msbt
+B06_H2.msbt
 B04_H1.msbt
 B03_PokemonAvatar.msbt
 B01_H2.msbt
 B02_Newbie_Base.msbt
+B06_PokemonSkill.msbt
 B02_H3.msbt
 B01_H4.msbt
 B01_OutSideItem_Base.msbt
@@ -20,9 +23,11 @@ B01_ToB02.msbt
 B02_Battle_General.msbt
 B01_System_WatchBattle.msbt
 B01_NPCDialog.msbt
+B06_System_Badge.msbt
 B01_TrainerExpGift.msbt
 B05_H3.msbt
 B03_NS_Only.msbt
+B06_AvatarItem.msbt
 B05_H1.msbt
 Preload.msbt
 B01_System_Common_Old.msbt
@@ -35,6 +40,7 @@ B03_Tutorial.msbt
 B01_ActivityBase.msbt
 B01_Pokemon_Talent.msbt
 B01_AvatarItem.msbt
+B06_Battle_General.msbt
 B01_System_Settings.msbt
 MSTag_SkillName_temp.msbt
 B01_System_Login.msbt
@@ -42,6 +48,7 @@ B02_PokemonAvatar.msbt
 B02_Pokemon_Base.msbt
 B02_System_Common.msbt
 B02_H4.msbt
+B06_H3.msbt
 B02_Account.msbt
 B02_TrainerBase.msbt
 B01_System_Account.msbt
@@ -49,7 +56,7 @@ B01_Hint_Info.msbt
 B01_System_Help.msbt
 06_OpsEvents.msbt
 B04_Battle_General.msbt
-B03_H1.msbt
+B06_System_General.msbt
 B02_NS_Only.msbt
 B04_H4.msbt
 B01_GuideDialog.msbt
@@ -58,6 +65,7 @@ B05_Items.msbt
 B04_BattleSignalCommunicate.msbt
 B01_FashChatText.msbt
 B01_BattleSignalCommunicate.msbt
+ChinaOnly.msbt
 B01_AvatarSuit.msbt
 MSTag_MapName.msbt
 B02_ActivityBase.msbt
@@ -66,6 +74,7 @@ B04_H2.msbt
 B01_BattlePass.msbt
 B05_PokemonSkill.msbt
 B05_Guild.msbt
+B06_Tutorial.msbt
 B01_System_Mail_Text.msbt
 B01_BattleNotify.msbt
 B02_Guild.msbt
@@ -74,16 +83,19 @@ B01_SystemUnlock.msbt
 B05_H2.msbt
 B01_System_ReportText.msbt
 B01_Scene_Map.msbt
+B06_Dday0_Hotfix.msbt
 ProgramCodeOnly.msbt
 B01_System_Common.msbt
 Protofix.msbt
 B04_HeldItem.msbt
 B02_System_Help.msbt
+B06_System_BossRush.msbt
 B01_RankedMatch.msbt
 MSTag_ItemName.msbt
 B01_Passive_Skill.msbt
 B02_JP_Only.msbt
 B01_H3.msbt
+B06_System_Account_Delete.msbt
 B04_Tutorial.msbt
 B01_System_Friends.msbt
 B02_PokemonSkill.msbt
@@ -104,6 +116,8 @@ B04_System_General.msbt
 MSTag_PokemonName.msbt
 B01_HeldItem_Base.msbt
 B02_BattleNotify.msbt
+03_Trial_Server.msbt
+B03_H1.msbt
 B05_System_General.msbt
 B01_H5.msbt
 B01_Character.msbt

@@ -1,5 +1,5 @@
 Item_EosTicket_Name_001	エオスチケット
-OutSideItem_Base_ItemDetail1_001	ランクマッチのシーズン報酬やイベント\nなどで手に入れましょう。
+OutSideItem_Base_ItemDetail1_001	ランクマッチのシリーズ報酬やイベント\nなどで手に入れましょう。
 PkmTicket_Common_Desc_001	[Name:PokemonName Idx="1" ]がバトルに参加できるようになる。
 PkmTicket_TypeName_Common_001	ユナイトライセンス\n[Name:PokemonName Idx="1" ]
 OutSideItem_Detail_1000000003_##	ジェム購入のメニューから手に入ります。
@@ -10,7 +10,7 @@ TrainerAvatar_ExchangeItem_Desc_002	エオスマートで特定のファッシ�
 OutSideItem_Detail_1002000045_##	提供割合：\nエオスチケット[Name:Number Idx="2" ]枚…[Name:Number Idx="1" ]%\nファッションチケット[Name:Number Idx="4" ]枚…[Name:Number Idx="3" ]%\nホロウェアチケット[Name:Number Idx="6" ]枚…[Name:Number Idx="5" ]%
 Item_DoubleCoin_Desc_001	{0}日のあいだ、バトル終了後にもらえる\nエオスコインが{1}倍になる。\n\n既にエオスコインがウィークリー上限に\n達している場合は、このアイテムの\n効果を受けられません。\nご注意ください。
 Name_Change_CoolTime_001	トレーナー名を変更できる。\nいちど変更したトレーナー名は、\n3日のあいだ変更できない。
-Energy_Accelerated_Desc_001	エナジーが{0}入ったブースト効果付きのタンク。セットするとバトル終了後に\n通常の{1}倍のエオスエナジーが追加で手に入る。
+Energy_Accelerated_Desc_001	エナジーが{0}入ったブースト効果付きの\nタンク。セットするとバトル終了後に通常の{1}倍の\nエオスエナジーが追加で手に入る。
 Energe_Item_Supply_001	エナジータンクにボーナスエナジーを\n{0}補充する。
 OutSideItemDetail-1002001001_001	もちもののアップグレードに使う\nアイテム。
 OutSideItem_Details_1002001002_001	通常攻撃のダメージが増加する。

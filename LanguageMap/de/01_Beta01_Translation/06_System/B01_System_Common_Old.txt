@@ -457,8 +457,8 @@ Login_PressText_001	Drücke
 Login_StartText_001	zum Starten
 Activity_TimeFormat	{2}.{1}.{0}
 Activity_TimeInfoText	Event-Zeitraum: <color=#FFF21A>{0} – {1}</color>
-Common_SpAttack_5	Spezial-Angriff
-Common_SpDefence_6	Spezial-Verteidigung
+Common_SpAttack_5	Sp.-Ang.
+Common_SpDefence_6	Sp.-Vert.
 BATTLE_SWITCH_KEYMAP_10	Bewegen
 BATTLE_SWITCH_KEYMAP_11	Attacke zielen
 BattleSetting_SWITCH_KEYMAP_12	Attacke abbrechen
@@ -794,12 +794,12 @@ HeldItem_LevelUp_MaxTips	Du kannst keine Items verstärken, die sich bereits auf
 HeldItem_LevelUp_NotEnough	Du besitzt nicht genug Item-Verstärker.
 HeldItem_LevelUp_Success	Das Item wurde verstärkt.
 HeldItem_Property_10	Ladegeschwindigkeit der\nUnite-Attackenleiste
-HeldItem_Property_14	Volltrefferquote
-HeldItem_Property_15	Volltrefferschaden
+HeldItem_Property_14	Volltreffer-\nquote
+HeldItem_Property_15	Volltreffer-\nschaden
 HeldItem_Property_17	Aufladezeit
 Tutorial_TutorialTriggerTips_Text1_20010_2	KP-Wiederherstellung
 HeldItem_Property_7	Standardangriffstempo
-HeldItem_Property_8	Bewegungstempo
+HeldItem_Property_8	Bewegungs-\ntempo
 HeldItem_Tab1	Getragene Items geben
 HeldItem_Tab2	Alle getragenen Items
 HeldItem_UnlockText1	Trainer-Level {0}

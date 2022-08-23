@@ -591,7 +591,7 @@ AvatarTest_Shoes	Shoes
 AvatarTest_Socks	Носки
 AvatarTest_Top	Innerwear
 BannedGameInfo	Вас временно отстранили от участия в битвах за выход из подобранной команды.
-BannedGameInfoDetail	Отстранение будет снято через {0:D2}:{1:D2}:{2:D2}.\nЕсли вас отстранят несколько раз за один день, сроки отстранения будут последовательно суммироваться.
+BannedGameInfoDetail	Отстранение будет снято через {0:D2}:{1:D2}:{2:D2}.\nЕсли вас отстранят несколько раз за один день, сроки отстранения будут последовательно возрастать.
 BattleSettings_Control_SkillSensitivity	Чувствительность панели передвижения
 BattleSettings_Help_jtpy_text1	Фиксированная камера
 BattleSettings_Help_jtpy_text2	Камера автоматически следит за атаками

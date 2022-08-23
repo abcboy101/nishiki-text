@@ -72,7 +72,7 @@ MatchRoom_ErrTips_Others_001	Se está restableciendo la antesala.
 Mail_Text-Mail_TextContent_2306_001	No hay objetos que puedas recibir.
 Login_Platform_NoPlatformText_001	Has iniciado sesión sin utilizar una cuenta de una plataforma vinculada.
 Shop_Operate_Frequently_001	Deja pasar un tiempo entre acciones e inténtalo de nuevo.
-MatchRoom_ErrTips_SomeoneHasNoMap_001	No puedes abrir este mapa ahora mismo.\nEsta modalidad es de tiempo limitado.
+MatchRoom_ErrTips_SomeoneHasNoMap_001	No puedes abrir este mapa ahora mismo porque esta modalidad no está disponible.
 BattlePass_Purchased_001	Ya has adquirido este pase de combate.
 TrainnerInfo_ErrTips_5001_001	No hay estadísticas.
 Item_Not_Enough_001	No tienes suficientes objetos.
@@ -138,7 +138,7 @@ Error_Code_36001_001	No puedes denunciarte a ti mism[Grm:Gen M="o" F="a" ].
 Error_Code_36002_001	Ya has denunciado a esta persona.
 Error_Code_36003_001	Esta persona no ha participado en el combate anterior.
 Error_Code_36004_001	El motivo de esta denuncia no es válido.
-Error_Code_38001_001	El Desafío Novel ha terminado.
+Error_Code_38001_001	El Desafío novel ha terminado.
 Error_Code_38002_001	Ya has recibido esta recompensa.
 Error_Code_38003_001	Todavía no has desbloqueado esta misión.
 Error_Code_38004_001	Se ha producido un error al recibir la recompensa.

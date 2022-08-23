@@ -3,7 +3,7 @@ Battle_Map_Help_AuromaPark_Desc2_001	L'effet de points doublés est temporaire, 
 Battle_Map_Help_AuromaPark_Desc3_001	Quand un Pokémon monte sur un tapis roulant, il est déplacé automatiquement dans la direction indiquée par les flèches.
 Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ] appelle jusqu'à {0} [Name:PokemonName Idx="2" ] à ses côtés. Ce nombre change en fonction du nombre de Pokémon non sauvages qui se trouvent à proximité.
 Battle_Map_Help_AuromaPark_Desc5_001	[Name:PokemonName Idx="1" ] apparaît au hasard à travers la carte. Vous devrez gérer le caractère imprévisible de sa capacité Téléport pour pouvoir le mettre K.O.
-Battle_Map_Help_AuromaPark_Desc6_001	Quand [Name:PokemonName Idx="1" ] est mis K.O., la vitesse de panier des Pokémon de votre équipe augmente pendant une courte durée. De plus, pendant cette période, ils ne peuvent pas être interrompus quand ils marquent.
+Battle_Map_Help_AuromaPark_Desc6_001	Pendant une courte durée après avoir mis [Name:PokemonName Idx="1" ] K.O., la vitesse de panier des Pokémon de votre équipe augmente et leurs paniers ne peuvent plus être bloqués.
 Battle_Map_Help_AuromaPark_Overview_001	À quel moment mettre K.O. les Pokémon sauvages[Grm:nbsp ]? Comment se coordonner avec ses coéquipiers pour marquer des paniers en série[Grm:nbsp ]? Une stratégie efficace est la clé de la victoire.
 Battle_Map_Help_Main_SubDes1_001	Un combat dure {0} [Grm:Qty S="minute" P="minutes" ]. À la fin du temps réglementaire, l'équipe avec le score total le plus élevé gagne la partie.
 Battle_Map_Help_Main_SubDes2_1_001	Vous ne pouvez accumuler qu'une certaine quantité d'énergie Æos à la fois.

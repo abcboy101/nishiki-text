@@ -1,24 +1,4 @@
 Trainner_SuitName_9574_001	Conjunto Minero: calzado
-System_Achievement_Task_Desc_10325_001	Lanza por los aires a {0} Pokémon rivales o más al mismo tiempo utilizando Espada Santa o Espada Santa[Grm:nbsp ]+ ({1} [Grm:Qty S="vez" P="veces" Idx="1" ])
-System_Achievement_Name_10326_001	Cuenta con mi espada (Principiante)
-System_Achievement_Name_10327_001	Cuenta con mi espada (Experto)
-System_Achievement_Name_10328_001	Cuenta con mi espada (Maestro)
-System_Achievement_Task_Desc_10329_001	Usa Bola Sombra o Bola Sombra[Grm:nbsp ]+ mientras tienes a un aliado vinculado con Truco o Truco[Grm:nbsp ]+ para golpear a Pokémon rivales con dos bolas lúgubres a la vez e incapacitarlos {0} [Grm:Qty S="vez" P="veces" ] en un mismo combate (en {1} combate[Grm:Qty P="s" Idx="1" ])
-System_Achievement_Name_10330_001	[Name:PokemonName Idx="1" ]: Sombra aquí, sombra allá (Principiante)
-System_Achievement_Name_10331_001	[Name:PokemonName Idx="1" ]: Sombra aquí, sombra allá (Experto)
-System_Achievement_Name_10332_001	[Name:PokemonName Idx="1" ]: Sombra aquí, sombra allá (Maestro)
-System_Achievement_Task_Desc_10333_001	Golpea y deja incapacitados a {0} Pokémon rivales o más al mismo tiempo utilizando la segunda fase de Mazazo o Mazazo[Grm:nbsp ]+ ({1} [Grm:Qty S="vez" P="veces" Idx="1" ])
-System_Achievement_Name_10334_001	Y con el mazo dando (Principiante)
-System_Achievement_Name_10335_001	Y con el mazo dando (Experto)
-System_Achievement_Name_10336_001	Y con el mazo dando (Maestro)
-System_Achievement_Task_Desc_10337_001	Inflige {0} puntos de daño o más a Pokémon rivales en un mismo combate con ataques básicos a distancia tras haber utilizado Acua Cola o Acua Cola[Grm:nbsp ]+ (en {1} combate[Grm:Qty P="s" Idx="1" ])
-System_Achievement_Name_10338_001	Daños cola-terales (Principiante)
-System_Achievement_Name_10339_001	Daños cola-terales (Experto)
-System_Achievement_Name_10340_001	Daños cola-terales (Maestro)
-System_Achievement_Task_Desc_10341_001	Derrota a Pokémon rivales {0} veces o más en un mismo combate con Pulso Dragón o Pulso Dragón[Grm:nbsp ]+ (en {1} combate[Grm:Qty P="s" Idx="1" ])
-System_Achievement_Name_10342_001	¿Te echas un pulso? (Principiante)
-System_Achievement_Name_10343_001	¿Te echas un pulso? (Experto)
-System_Achievement_Name_10344_001	¿Te echas un pulso? (Maestro)
 OpsEvents_Event_Title_10345_001	Victorias a docenas
 OpsEvents_Event_Btn_10346_001	¡Vamos!
 OpsEvents_Event_Desc_10347_001	¡Elige uno de los Pokémon designados y <color=#fff55c>gana combates</color>!
@@ -51,7 +31,8 @@ OpsEvents_Event_Desc_11433_001	Máx. número de\nvictorias en una\nronda: {0}/{1
 OpsEvents_Event_Btn_10434_001	Comenzar desafío
 OpsEvents_Event_Btn_10435_001	Reiniciar
 OpsEvents_Event_Desc_11436_001	Victorias en esta ronda: {0}/{1}
-OpsEvents_Event_Rules_11437_001	1. El objetivo de este desafío es ganar todos los combates posibles en una misma ronda, que consta de un número máximo de {0} combates rápidos. Se tendrán en cuenta los resultados de todos los combates rápidos en los que participes durante el evento.\n2. Puedes reiniciar una ronda manualmente mientras aún esté en progreso. Para ello, tienes que haber participado en al menos {1} combate[Grm:Qty P="s" Idx="1" ]. Al hacerlo, se iniciará una nueva ronda.\n3. Las recompensas pendientes de recibir al terminar el evento se te enviarán en un mensaje.
+OpsEvents_Event_Rules_11437_001	1. El objetivo de este desafío es ganar todos los combates posibles en una misma ronda, que consta de un número máximo de {0} combates rápidos. Se tendrán en cuenta los resultados de todos los combates rápidos en los que participes durante el evento.\n\n2. Puedes reiniciar una ronda manualmente mientras esté en curso para comenzar una nueva, siempre y cuando hayas participado en al menos {1} combate[Grm:Qty P="s" Idx="1" ].\n\n3. Las recompensas pendientes de recibir al terminar el evento se enviarán en un mensaje.
+OpsEvents_Event_Rules_11437_002	1. Este evento consiste solo en combates rápidos y se tendrán en cuenta los resultados de todos los combates rápidos en los que participes mientras dure.\n\n2. Ponte a prueba para ver cuántos combates puedes ganar en una misma ronda, que consta de {0} combates rápidos como máximo.\n\n3. Puedes reiniciar una ronda manualmente mientras esté en curso para comenzar una nueva, siempre y cuando hayas participado en al menos {1} combate[Grm:Qty P="s" Idx="1" ].\n\n4. Las recompensas pendientes de recibir al terminar el evento se enviarán en un mensaje.
 OpsEvents_Event_Tips_11438_001	Ronda finalizada
 OpsEvents_Event_Tips_11439_001	Victorias en esta ronda: {0}/{1}
 OpsEvents_Event_Btn_10440_001	Nueva ronda
@@ -64,12 +45,12 @@ OpsEvents_Banner_Title_11446_001	¡Puedes invitar a amigos para obtener recompen
 OpsEvents_Banner_Content_11447_001	¡Puedes invitar a amigos para obtener recompensas! Las personas a las que invites también recibirán regalos.
 OpsEvents_Banner_Btn_11448_001	Ver en detalle
 OpsEvents_Event_Desc_11449_001	¡Puedes invitar a amigos para conseguir recompensas!
-OpsEvents_Event_Desc_11450_001	Puedes usar el código de invitación de un amigo para conseguir recompensas:
+OpsEvents_Event_Desc_11450_001	Usa el código y consigue recompensas:
 OpsEvents_Event_Desc_11451_001	Código de invitación
 OpsEvents_Event_Tips_Desc_11452_001	Introducir código de invitación
 OpsEvents_Event_Btn_11453_001	Copiar
 OpsEvents_Event_Btn_11454_001	Vincular
-OpsEvents_Event_Tips_11455_001	¡Puedes usar el código de invitación de un amigo y completar misiones para recibir recompensas!
+OpsEvents_Event_Tips_11455_001	¡Puedes usar un código para completar misiones y recibir recompensas!
 OpsEvents_Event_Tips_11456_001	Este código de invitación ya está vinculado.
 OpsEvents_Event_Tips_11457_001	Este código de invitación no existe.
 OpsEvents_Event_Tips_11458_001	Has usado el código de invitación de tu amigo. ¡A completar misiones de Invita a un amigo!
@@ -94,7 +75,7 @@ System_Report_Email_Subject_11733_001	Resultado de la denuncia (aceptada)
 System_Report_Email_Content_11734_001	Se ha verificado que el jugador "{1}", al que habías denunciado en un combate disputado en esta fecha y hora: {0}, mostraba una conducta problemática.\n\nComo penalización, se le restarán {2} punto[Grm:Qty P="s" Idx="2" ] de deportividad.\n\nGracias por ayudarnos a mejorar los Combates Unite.
 System_Report_Email_Subject_11735_001	Participación pasiva de un aliado durante el combate
 System_Report_Email_Content_11736_001	Se ha verificado la participación pasiva de uno o más de tus aliados encontrados con el sistema de emparejamiento en un combate disputado en esta fecha y hora: {0}.\n\nComo compensación, hemos sumado {1} PA a tu marcador. Estamos trabajando para ofrecer la mejor experiencia de juego posible a los jugadores comprometidos como tú.\n\nGracias por tu cooperación.
-System_Report_Email_Content_11737_001	Se ha verificado la participación pasiva de uno o más de tus aliados encontrados con el sistema de emparejamiento en un combate disputado en esta fecha y hora: {0}.\n\nEstamos trabajando para ser más estrictos con este tipo de conductas.\n\nComo compensación, tu rango Maestro ha subido {1} [Grm:Qty S="punto" P="puntos" Idx="1" ].\n\nEsperamos que sigas disfrutando de Pokémon[Grm:nbsp ]Unite.
+System_Report_Email_Content_11737_001	Se ha verificado la participación pasiva de uno o más de tus aliados encontrados con el sistema de emparejamiento en un combate disputado en esta fecha y hora: {0}.\n\nEstamos trabajando para ser más estrictos con este tipo de conductas.\n\nA cambio, tu rango Maestro ha subido {1} [Grm:Qty S="punto" P="puntos" Idx="1" ].\n\nEsperamos que sigas disfrutando de Pokémon[Grm:nbsp ]UNITE.
 OpsEvents_Item_Desc_11726_001	Puedes elegir {0} de los siguientes conjuntos de préstamo ({1} día[Grm:Qty P="s" Idx="1" ]): Conjunto [Name:PokemonName Idx="1" ], Conjunto Formal, Conjunto Marcial y Conjunto Punk.
 OpsEvents_Item_Desc_11727_Common_001	Puedes elegir {0} [Grm:Qty S="licencia temporal" P="licencias temporales" ] ({1} día[Grm:Qty P="s" Idx="1" ]) de entre las siguientes:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Event_Title_11747	Desafío de victorias
@@ -107,13 +88,13 @@ Pkm_Skill_Desc_9630_002	Fija a un Pokémon rival como blanco y, unos segundos m�
 Pkm_SkillDes_12_Squirtle_003	Gira sobre sí mismo a gran velocidad, lo que inflige daño continuo a los rivales cercanos y modifica tanto sus propios ataques básicos como los movimientos Hidrobomba y Salpicar. Al usar este movimiento, el tiempo de recarga de Hidrobomba y Salpicar se elimina y, mientras está activo, adquiere resiliencia a las restricciones. Tras el movimiento, el siguiente ataque básico es un ataque potenciado.
 Pkm_SkillDes_3_Dwebble_002	Resquebraja el suelo en la ubicación seleccionada, inflige daño a los rivales en el área de efecto y reduce temporalmente su velocidad de desplazamiento, además de levantar un muro de piedra que impide el paso. Reactivar el movimiento destruye dicho muro.
 Pkm_Skill_Desc_11760_001	Tras la mejora, reduce aún más la velocidad de desplazamiento de los rivales a los que alcanza.
-System_Purchase_Btn_11762_001	Adquirir
 Battle_Map_Help_Main_SubDesc4_6_002	El Pokémon se vuelve imparable, lo que lo hace inmune a los estados paralizado, inmovilizado, incapacitado, dormido, congelado, empujado y lanzado; así como a los efectos de reducción del campo de visión y de la velocidad de desplazamiento.
 Pkm_Skill_Ninetales_Skill1_002	Desata dos intensas ventiscas en línea recta. La primera inflige daño a los rivales en el área de efecto y reduce temporalmente su velocidad de desplazamiento, mientras que la segunda los daña y empuja. Además, si se topa con algún obstáculo, la segunda ventisca inflige daño continuo a los rivales que estén cerca y también reduce temporalmente su velocidad de desplazamiento.
 System_Share_SuitOwned_8973_002	Artículo de moda n.º[Grm:nbsp ]<color=#ff00ba><size=38>{0}</size></color>
-HelpSystem_TextContent_24_002	Mapa: Estadio Maremagno (5 contra 5)\nDuración: 10 minutos\n\nLos combates clasificatorios influyen en el rango de los jugadores y se dividen en temporadas. Los jugadores que alcancen determinados rangos pueden recibir recompensas de parte del CCU al final de cada temporada según su rango.\n\nFormar equipos:\nPuedes participar en los combates clasificatorios de forma individual, o bien formando un equipo de dos, tres o cinco jugadores.\n\nEn los combates clasificatorios, la diferencia de rangos entre jugadores no puede ser mayor de dos a la hora de formar equipos.\n\nSubir de rango:\nPor cada combate clasificatorio que ganes, recibirás un ♦. Si ganas de nuevo cuando tu medidor de ♦ esté lleno, subirás de clase. Si repites este proceso estando en la clase más alta de tu rango actual, subirás de rango y empezarás en la clase 1 de tu nuevo rango.\n\nBajar de rango:\nPor cada combate clasificatorio que pierdas, se te restará un ♦ (menos en el rango Principiante). Si pierdes de nuevo cuando tu medidor de ♦ esté vacío, bajarás de clase. Si repites este proceso estando en la clase más baja de tu rango actual, bajarás de rango y empezarás en la clase más alta de tu nuevo rango.\n\nEn el rango Maestro no se puede bajar de rango ni de clase.\n\nPuntos de actividad (PA):\nAl concluir cada combate clasificatorio acumularás puntos de actividad (excepto si se abandona el combate). Una vez que alcances el máximo de PA, recibirás un ♦ tras finalizar el combate clasificatorio. Podrás reunir más PA consiguiendo puntuaciones altas en combates o prolongando tu racha de victorias, por ejemplo.\n\nEvitar la bajada de rango mediante PA:\nCuando los PA rebasan la línea blanca de la barra y corras el riesgo de bajar de rango, puedes evitarlo si usas PA a cambio para así mantener el rango actual.\n\nRango Maestro:\nAl ganar combates clasificatorios en este rango, tu puntuación del rango Maestro aumentará y, al perder combates, disminuirá.
+System_Share_SuitOwned_8973_003	Artículo de moda n.º[Grm:nbsp ]<color=#ff00ba><size=60>{0}</size></color>
+HelpSystem_TextContent_24_002	Mapa: Estadio Maremagno (5 contra 5)\nDuración: 10 minutos\n\nLos combates clasificatorios influyen en el rango de los jugadores y se dividen en temporadas. Los jugadores que alcancen determinados rangos pueden recibir recompensas de parte del CCU durante cada temporada según su rango.\n\nFormación de equipos:\nPuedes participar en los combates clasificatorios individualmente, o bien formando un equipo de dos, tres o cinco jugadores.\n\nEn los combates clasificatorios, la diferencia de rangos entre jugadores no puede ser mayor de dos a la hora de formar equipos.\n\nSubida de rango:\nPor cada combate clasificatorio que ganes, recibirás un ♦. Si consigues otra victoria cuando tu medidor de ♦ esté lleno, subirás de clase. Si repites este proceso estando en la clase más alta de tu rango actual, subirás de rango y empezarás en la clase más baja de tu nuevo rango.\n\nBajada de rango:\nPor cada combate clasificatorio que pierdas, se te restará un ♦ (menos en el rango Principiante). Si pierdes de nuevo cuando tu medidor de ♦ esté vacío, bajarás de clase. Si repites este proceso estando en la clase más baja de tu rango actual, bajarás de rango y empezarás en la clase más alta de tu nuevo rango.\n\nEn el rango Maestro no se puede bajar de rango ni de clase.\n\nPuntos de actividad (PA):\nAl concluir cada combate clasificatorio acumularás puntos de actividad (a menos que se considere participación pasiva). Si alcanzas el máximo de PA, recibirás un ♦ al terminar. Podrás reunir más PA consiguiendo puntuaciones altas durante el combate o prolongando tu racha de victorias, por ejemplo.\n\nEvitar la bajada de rango mediante PA:\nSi tus PA rebasan la línea blanca de la barra en el momento en que vayas a bajar de rango, podrás evitarlo usando PA para mantener el rango actual.\n\nEvitar la pérdida de ♦ mediante PA:\nSi tus PA rebasan la línea blanca de la barra cuando vayas a perder ♦, podrás evitarlo usando PA a cambio.\n\nRango Maestro:\nAl ganar combates clasificatorios en este rango, tu puntuación del rango Maestro aumentará y, al perder combates, disminuirá.
 System_Subscription_Btn_9342_002	Más información
-System_Subscription_Outlook_Desc_9346_002	Disponible como bonificación de la membresía Unite
+System_Subscription_Outlook_Desc_9346_002	Disponible con la membresía Unite
 OpsEvents_Task_Title_11916_001	Misiones repetibles:
 Pkm_Skill_Name_11915_002	Ataca a los rivales con cuchillas de energía psíquica y reduce temporalmente su velocidad de desplazamiento. Además, sus siguientes tres ataques básicos infligen daño adicional.
 OpsEvents_Event_Title_11915_001	Desafío de lucha

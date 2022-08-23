@@ -1,0 +1,92 @@
+Pkm_Skill_Name_10046_001	Ultraimpulso
+Pkm_Skill_Name_10047_001	Megassoco
+Pkm_Skill_Name_10049_001	Estocada+
+Pkm_Skill_Name_10050_001	Derrubada
+Pkm_Skill_Name_10051_001	Derrubada+
+Pkm_Skill_Name_10052_001	Ferrão Letal
+Pkm_Skill_Name_10053_001	Suga-vidas
+Pkm_Skill_Name_10054_001	Suga-vidas+
+Pkm_Skill_Name_10055_001	Superpoder
+Pkm_Skill_Name_10056_001	Superpoder+
+Pkm_Skill_Desc_10150_001	Quando esse Pokémon nocauteia ou participa no nocaute de um Pokémon da equipe oponente, sua velocidade de movimento e de ataque básico é temporariamente aumentada.\nAinda, sempre que esse Pokémon acerta Pokémon oponentes com ataques básicos ou movimentos específicos, seu medidor muscular é carregado. Por outro lado, quando o Pokémon não está em combate, o medidor muscular é reduzido em {1} [Grm:Qty S="fração" P="frações" Idx="1" ] sempre após um tempo específico. Pode(m) ser armazenada(s) até {1} [Grm:Qty S="fração" P="frações" Idx="1" ] do medidor muscular.
+Pkm_Skill_Desc_10150_002	Quando esse Pokémon nocauteia ou participa no nocaute de um Pokémon da equipe oponente, sua velocidade de movimento e de ataque básico é temporariamente aumentada.\nAinda, sempre que esse Pokémon acerta Pokémon oponentes com ataques básicos ou movimentos específicos, seu medidor muscular é carregado. Por outro lado, quando o Pokémon não está em combate, o medidor muscular é reduzido em {1} [Grm:Qty S="fração" P="frações" Idx="1" ] sempre após um tempo específico. Pode(m) ser armazenada(s) até {1} [Grm:Qty S="fração" P="frações" Idx="1" ] do medidor muscular.
+Pkm_Skill_Desc_10151_001	Sempre que um Pokémon da equipe oponente é atingido com ataques básicos, o medidor muscular é carregado em {1} [Grm:Qty S="fração" P="frações" Idx="1" ]. \nO terceiro ataque consecutivo se transforma em ataque potenciado, dando dois socos consecutivos recuperando os PS do usuário.
+Pkm_Skill_Desc_10152_001	Move-se na direção escolhida antes de golpear o chão com um soco poderoso. O choque do soco causa dano aos Pokémon oponentes na área de efeito.\nSe esse movimento acertar um Pokémon da equipe oponente, o medidor muscular é aumentado em {0} [Grm:Qty S="fração" P="frações" Idx="1" ] a cada oponente atingido.
+Pkm_Skill_Desc_10153_001	Avança na direção designada, causando dano aos Pokémon oponentes e reduzindo o Ataque por um curto período. Se esse movimento acertar Pokémon oponentes, o medidor muscular do usuário é aumentado em {0} [Grm:Qty S="fração" P="frações" Idx="1" ] a cada oponente atingido. Depois de usar esse movimento, a velocidade do ataque básico é reduzida temporariamente.\nUm máximo de {1} [Grm:Qty S="uso" P="usos" Idx="1" ] pode ser mantido em reserva para este movimento.
+Pkm_Skill_Desc_10154_001	Melhoria: sempre que esse movimento atingir Pokémon oponentes, o seu Ataque será temporariamente aumentado. Quanto mais Pokémon oponentes são atingidos, maior será o seu Ataque.
+Pkm_Skill_Desc_10155_001	Dá um soco de gancho num Pokémon oponente, na direção escolhida, causando dano e lançando o oponente ao ar.\nEnquanto o Pokémon lançado está no ar, pode usar esse movimento novamente para realizar o ataque seguinte, que acerta o Pokémon e o lança ao solo, causando dano a todos os Pokémon oponentes na área de efeito, centralizada no Pokémon lançado ao solo.\nSe não der continuidade ao ataque de gancho inicial, o Pokémon oponente cairá no chão sozinho. Se isso acontecer, todos os Pokémon oponentes dentro da área de efeito (centralizada no ponto de impacto) ainda receberão dano.\nSe esse movimento causar dano a Pokémon oponentes, o medidor muscular do usuário é aumentado em {0} [Grm:Qty S="fração" P="frações" Idx="1" ] a cada oponente atingido.
+Pkm_Skill_Desc_10156_001	Melhoria: amplia a área de efeito no qual o dano é causado quando o Pokémon oponente alvejado por esse movimento atinge o chão.\nAinda, o medidor muscular do usuário será aumentado em {0} [Grm:Qty S="fração" P="frações" Idx="1" ] a cada Pokémon oponente que receber dano do movimento.
+Pkm_Skill_Desc_10157_001	Consome todo o medidor muscular e causa dano a um Pokémon oponente, na direção designada, deixando-o incapaz de agir por um curto período. Quanto mais frações do medidor muscular forem consumidas, maior será o dano causado por esse movimento.\nSe o movimento nocautear um Pokémon oponente, recuperará PS.
+Pkm_Skill_Desc_10158_001	Agarra e contém um Pokémon oponente, na direção designada, causando dano com o tempo, enquanto recupera PS.\nEsse movimento consome todo o medidor muscular. O número de acertos e o dano causado por acerto aumenta de acordo com as frações do medidor muscular consumidas.\nEsse movimento termina se o usuário se tornar incapaz de agir por qualquer motivo, ou se o Pokémon oponente escapar usando um Botão de Fuga ou por outros meios.
+Pkm_Skill_Desc_10159_001	Melhoria: também aumenta o dano causado por esse movimento a cada acerto.
+Pkm_Skill_Desc_10160_001	Consome todo o medidor muscular, corre na direção escolhida e agarra um Pokémon oponente. Então, golpeia o Pokémon oponente ao chão, com força total, causando dano aos Pokémon oponentes na área de efeito.\nO dano causado por esse movimento e o efeito de escudo que ele proporciona, aumenta conforme frações do medidor muscular são consumidas.
+Pkm_Skill_Desc_10161_001	Melhoria: redefine a recarga desse movimento quando o medidor muscular chega ao máximo.
+Pkm_Skill_Desc_10162_001	Faz o usuário voar em alta velocidade, causando dano aos Pokémon oponentes na área de efeito. Em seguida, o usuário alveja o Pokémon oponente com a menor porcentagem de PS entre os atingidos e o ataca do céu, causando dano, novamente, a esse mesmo Pokémon.
+Pkm_Skill_Desc_10162_002	Faz o usuário voar em alta velocidade, causando dano aos Pokémon oponentes na área de efeito. Em seguida, o usuário alveja o Pokémon oponente com a menor porcentagem de PS entre os atingidos e o ataca do céu, causando dano, novamente, a esse mesmo Pokémon.
+Pkm_Skill_Name_10163_001	Dar no Pé
+Pkm_Skill_Name_10164_001	Manto Nevado
+Pkm_Skill_Name_10166_001	Lança Congelada
+Pkm_Skill_Name_10167_001	Lança Congelada+
+Pkm_Skill_Name_10169_001	Vento Congelante+
+Pkm_Skill_Name_10170_001	Cauda Chicote
+Pkm_Skill_Name_10172_001	Caco de Gelo+
+Pkm_Skill_Name_10173_001	Liofilização
+Pkm_Skill_Name_10174_001	Liofilização+
+Pkm_Skill_Desc_10176_001	Quando o Pokémon está para ser afetado por uma interferência, ela é recusada, e o Pokémon começa a se esgueirar e se torna temporariamente invencível.\nEsta Habilidade entra em recarga após ser ativada.
+Pkm_Skill_Desc_10178_001	Cria {0} [Grm:Qty S="estrela" P="estrelas" ] ao redor do usuário. Logo após, e por curto período, sempre que o usuário acertar um Pokémon oponente com um ataque básico, uma das estrelas (ou, no caso de ataque potenciado, duas estrelas) será disparada ou causará dano extra àquele Pokémon.
+Pkm_Skill_Desc_10179_001	Melhoria: o Pokémon oponente atingido por cada cristal de gelo lançado receberá dano extra equivalente a uma porcentagem determinada do máximo de seus PS.
+Pkm_Skill_Desc_10180_001	O usuário percorre uma curta distância na direção escolhida, e seu ataque básico seguinte dispara todos os cristais de gelo armazenados contra um Pokémon oponente, causando dano a ele. Então, o usuário recupera o mesmo número de cristais que disparou.\nSe o usuário atingir o mesmo Pokémon oponente com {1} ou mais cristais, a velocidade de movimento do Pokémon atingido será reduzida por um curto período. Quanto mais cristais de gelo acertarem esse Pokémon, maior será o efeito de redução de velocidade de movimento.\nSe não tiver cristais de gelo quando o movimento for utilizado, o usuário ganhará {0} [Grm:Qty S="cristal" P="cristais" ] de gelo.\n
+Pkm_Skill_Desc_10181_001	Faz o usuário abanar o rabo para um Pokémon oponente, causando dano e reduzindo a Defesa, Def. Esp. e velocidade de movimento do Pokémon temporariamente.\nO ataque básico seguinte se tornará um ataque potenciado.
+Pkm_Skill_Desc_10182_001	Melhoria: também aumenta a velocidade de ataque básico do usuário durante o tempo de efeito do movimento.
+Pkm_Skill_Desc_10183_001	Melhoria: ganha {0} [Grm:Qty S="cristal" P="cristais" ] de gelo a cada Pokémon oponente atingido pelas explosões desse movimento.
+Pkm_Skill_Desc_10605_001	Quando afetado por uma interferência, o Pokémon a rejeita e se torna temporariamente invencível. \nDepois de ativada, essa habilidade entra em recarga.
+Pkm_Skill_Desc_10608_001	Torna-se um ataque potenciado a cada {0} ataques, causando dano aumentado e dando {1} [Grm:Qty S="cristal" P="cristais" Idx="1" ] de gelo ao usuário quando o ataque básico atingir o oponente.
+Pkm_Skill_Desc_10609_001	Faz o usuário disparar todos os seus cristais de gelo armazenados rápida e continuadamente contra o Pokémon oponente escolhido. Se o usuário não tiver cristais de gelo quando esse movimento for usado, {0} [Grm:Qty S="cristal de gelo é criado" P="cristais de gelo são criados" ] instantaneamente e [Grm:Qty S="disparado" P="disparados" ].\nOs cristais se estilhaçam quando acertam o Pokémon alvejado, causando dano aos Pokémon oponentes na área de efeito. Cristais de gelo disparados podem acertar Pokémon oponentes que não sejam o alvo do movimento. Se isso acontecer, os cristais de gelo se estilhaçarão com o impacto, causando dano na área de efeito igualmente.\nOs cristais de gelo disparados por esse movimento têm o dano aumentado cada vez que acertam o mesmo Pokémon oponente.\nDepois que esse movimento é usado, a recarga do Caco de Gelo e Liofilização é reduzida.\n\n
+Pkm_Skill_Desc_10610_001	Aumenta a velocidade de movimento temporariamente. Depois, a velocidade do ataque básico do usuário aumenta por um curto período, e os ataques básicos mudam para ataques que atiram pedaços de gelo. Esses pedaços de gelo causam dano ao Pokémon oponente atingido e reduzem a velocidade de movimento dele por um curto período. Sempre que um pedaço de gelo acerta o alvo, o usuário ganha {1} [Grm:Qty S="cristal" P="cristais" Idx="1" ] de gelo.\nO usuário ganha {1} [Grm:Qty S="cristal" P="cristais" Idx="1" ] de gelo se o movimento for usado durante o arremesso de cristais de gelo com Lança Congelada, ou se for usado depois que o Vento Congelante tiver sido usado, mas antes que o usuário tenha lançado todos os seus cristais de gelo com seu ataque básico seguinte.
+Pkm_Skill_Desc_10611_001	Aumenta temporariamente o Atq. Esp. do usuário e dispara um golpe de ar congelante para frente. O golpe de ar explode ao atingir um Pokémon oponente ou depois de percorrer uma distância certa, causando dano ao Pokémon oponente na área de efeito. O usuário ganha {0} [Grm:Qty S="cristal" P="cristais" ] de gelo a cada Pokémon oponente atingido pela explosão, que também deixa uma área de gelo para trás.\nOs Pokémon oponentes que entrarem nessa área de gelo terão a velocidade de movimento reduzida. Se permanecerem na área de gelo por um tempo determinado, eles serão temporariamente congelados.
+Pkm_Skill_Desc_10612_001	Faz o usuário saltar alto, criando uma área de gelo à sua frente que causa dano aos Pokémon oponentes dentro da área de efeito.\nEnquanto o usuário estiver na área de gelo, sua velocidade de movimento é aumentada e ele ganha {0} [Grm:Qty S="cristal" P="cristais" ] de gelo a cada período determinado. A velocidade de movimento do Pokémon oponente na área de gelo é reduzida.
+Pkm_Skill_Name_11535_001	Pancada Corporal
+Pkm_Skill_Name_11540_001	Chamar a Família
+Pkm_Skill_Name_11541_001	Teia Pegajosa
+Pkm_Skill_Name_11544_001	Carga de Raio
+Pkm_Skill_Name_11543_001	Onda de Choques
+Pkm_Skill_Name_11555_001	Vento Congelante e Tumba de Rochas
+Pkm_Skill_Name_11556_001	Onda de Choques e Tumba de Rochas
+Pkm_Skill_Name_11557_001	Vento Congelante e Onda de Choques
+Pkm_Skill_Name_11558_001	Aperto Esmagador
+Pkm_Skill_Name_11587_001	Pele Vertente
+Pkm_Skill_Name_11588_001	Fluxo de Areia
+Pkm_Skill_Name_11589_001	Mordida
+Pkm_Skill_Name_11590_001	Pulso Sombrio
+Pkm_Skill_Name_11591_001	Pulso Sombrio+
+Pkm_Skill_Name_11592_001	Poder Ancestral
+Pkm_Skill_Name_11593_001	Poder Ancestral+
+Pkm_Skill_Name_11594_001	Polidor de Rocha
+Pkm_Skill_Name_11595_001	Gume de Pedra
+Pkm_Skill_Name_11596_001	Gume de Pedra+
+Pkm_Skill_Name_11597_001	Fosso de Areia
+Pkm_Skill_Name_11598_001	Fosso de Areia+
+Pkm_Skill_Desc_11599_001	Quando o Pokémon recebe uma certa quantidade de dano, seu Ataque é aumentado por um curto período. Esta Habilidade entra em recarga após ser ativada.
+Pkm_Skill_Desc_11600_001	Quando o Pokémon recebe uma certa quantidade de dano, todas as suas condições de status são anuladas, e ele recebe um escudo. Esta Habilidade entra em recarga após ser ativada.
+Pkm_Skill_Desc_11601_001	Invoca uma Tempestade de Areia ao redor do Pokémon por um curto período após usar um movimento. Isso aumenta a Defesa e Def. Esp. do Pokémon, além de causar dano ao Pokémon oponente por perto.
+Pkm_Skill_Desc_11602_001	Torna-se um ataque potenciado a cada {0} ataques, causando dano aumentado quando atinge o alvo.
+Pkm_Skill_Desc_11603_001	Causa dano ao Pokémon oponente em sua frente.\nSe os PS dos Pokémon oponentes estiverem abaixo do percentual estabelecido (ou ficarem abaixo desse percentual como resultado deste movimento), aquele Pokémon não poderá se mover temporariamente.
+Pkm_Skill_Desc_11604_001	Exala uma névoa sombria em movimento de varredura horizontal, causando dano a qualquer Pokémon oponente que acertar. Os Pokémon oponentes cujos PS restantes estiverem ou ficarem abaixo da porcentagem especificada como resultado desse movimento, ficarão temporariamente imóveis.\nSe esse movimento atingir um Pokémon oponente novamente dentro do prazo estabelecido, causará mais dano.\nSe esse movimento for usado enquanto a força de perfuração do usuário tiver sido aumentada pelo Poder Ancestral, poderá ignorar a Defesa do Pokémon oponente e efeitos de escudo por mais tempo.
+Pkm_Skill_Desc_11605_001	Melhoria: reduz a recarga desse movimento.
+Pkm_Skill_Desc_11606_001	Carrega antes de disparar uma onda de choques, que causa dano aos Pokémon oponentes próximos, deixando-os incapazes de agir por um curto período.\nEnquanto carrega, a velocidade de movimento do usuário é aumentada, ele ganha um escudo e se torna resistente a interferências.\nSe qualquer Pokémon oponente for atingido pela onda de choques, o poder de perfuração do usuário aumenta, permitindo que ele ignore a Defesa do Pokémon oponente e efeitos de escudo por um certo período.\nSe esse movimento acertar um Pokémon oponente, o usuário pode disparar uma segunda onda de choques à frente, causando dano ao Pokémon oponente e reduzindo sua velocidade de movimento temporariamente. Se essa segunda onda de choques for bem-sucedida, o usuário recebe outro escudo. A força desse escudo é proporcional ao número de Pokémon oponentes atingidos pela segunda onda de choques, chegando à força de escudo máxima se {0} Pokémon forem atingidos.
+Pkm_Skill_Desc_11607_001	Melhoria: reforça o efeito dos escudos concedidos por esse movimento.
+Pkm_Skill_Desc_11608_001	Ataca à frente, na direção escolhida, causando dano a quaisquer Pokémon oponentes que atingir.\nSe esse movimento atingir qualquer Pokémon oponente, o Ataque do usuário será temporariamente aumentado.
+Pkm_Skill_Desc_11609_001	Causa dano aos Pokémon oponentes na área de efeito, quanto mais próximo do usuário estiver o Pokémon oponente, maior será o dano.\nEsse movimento pode ser usado até {0} [Grm:Qty S="vez" P="vezes" ] dentro do período estabelecido, e a área de efeito é ampliada a cada uso. 
+Pkm_Skill_Desc_11610_001	Melhoria: aumenta o dano causado por esse movimento.
+Pkm_Skill_Desc_11611_001	Move-se na direção designada, causando dano aos Pokémon oponentes atingidos enquanto salta, deixando-os incapazes de agir por um curto período. Ao aterrissar, o choque do impacto causa uma nuvem de poeira que causa dano com o tempo e reduz a velocidade de movimento dos Pokémon oponentes dentro da área de efeito.\nSe esse movimento for usado novamente enquanto o usuário estiver dentro da nuvem de poeira, os Pokémon oponentes em sua frente serão atraídos. Ainda, enquanto estiver na nuvem de poeira, receberá dano reduzido e poderá ignorar a Defesa e efeitos de escudo do Pokémon oponente.
+Pkm_Skill_Desc_11612_001	Melhoria: aumenta a permanência da nuvem de poeira no ponto de impacto.
+Pkm_Skill_Desc_11613_001	Explode de raiva e entra em estado de fúria, aumentando sua velocidade de movimento temporariamente. Se for afetado por uma interferência, vai voltar ao normal mais rapidamente. Enquanto está em estado de fúria, o padrão de seus ataques básicos muda, e os ataques causam mais dano. Se um Pokémon da equipe oponente for atingido por esses ataques básicos quando seus PS estiverem abaixo de um percentual especificado, ele será imediatamente nocauteado.
+Pkm_Skill_Buff_Desc_11971_001	Efeito de Tenacidade: Ataque aumentado.
+Pkm_Skill_Buff_Desc_11972_001	Efeito de Tenacidade: o efeito desta Habilidade não é acionado durante a recarga.
+Pkm_Skill_Buff_Desc_11973_001	Efeito de Pele Vertente: o efeito desta Habilidade não é acionado durante a recarga.
+Pkm_Skill_Buff_Desc_11974_001	Efeito de Polidor de Rocha: dano causado aumentado.
+Pkm_Skill_Buff_Desc_11975_001	Efeito de Poder Ancestral: o dano causado ignora Defesa e efeitos de escudo.
+Pkm_Skill_Buff_Desc_11976_001	Efeito Fosso de Areia: o dano causado ignora Defesa e efeitos de escudo.
+Pkm_Skill_Name_12224_001	Movimento Unite: Palco Glacial
+Pkm_Skill_Name_12225_001	Movimento Unite：Pancada Ultrabombada
+Pkm_Skill_Name_12226_001	Movimento Unite：Fúria Tirânica

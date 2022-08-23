@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	Jeudi
 OpsEvent_Calendar_5815_001	Vendredi
 OpsEvent_Calendar_5816_001	Samedi
 OpsEvent_Calendar_Name_001	Calendrier\nd'évènements
-OpsEvent_Collect_Tips_5882_001	Durée limitée
+OpsEvent_Collect_Tips_5882_001	Offre saisonnière
 OpsEvent_Countdown_End_5818_001	Disponible pendant {0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h
 OpsEvent_Countdown_Start_5817_001	Disponible dans {0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h
 OpsEvent_Event_Title_5910_001	Permis Unité à volonté[Grm:nbsp ]: pour parties normales et parties rapides[Grm:nbsp ]!
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	Gants rouges festifs
 AvatarSuit_Name_6531_Common_001	Bonnet ([Name:PokemonName Idx="1" ])
 Banner_Title_6561_001	Style sportif
 Banner_Title_6563_001	Les fêtes à Æos[Grm:nbsp ]!
+Banner_Title_6565_001	Style smoking
 Banner_Title_6566_001	Style cuisinier
 Banner_Title_6568_001	Style électricien
 Banner_Desc_6571_001	[Name:PokemonName Idx="1" ] festif\n[Name:PokemonName Idx="2" ] gâteau
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	En participant à des Combats Unité, vous pouvez
 Banner_Title_7043_001	Style festif
 System_Shop_TagName_7044_001	Populaires
 System_Shop_TagName_7045_001	Offres
-System_Shop_TagName_7046_001	Limités
+System_Shop_TagName_7046_001	Offre spéciale
 OpsEvents_Task_Desc_7047_001	Utiliser le tremplin de super saut un total de {0} fois
 OpsEvents_Task_Desc_7048_001	Utiliser le tremplin de super saut un total de {0} fois en partie classée
 OpsEvents_Task_Desc_7050_001	Marquer un total de {0} [Grm:Qty S="panier" P="paniers" ] en partie classée

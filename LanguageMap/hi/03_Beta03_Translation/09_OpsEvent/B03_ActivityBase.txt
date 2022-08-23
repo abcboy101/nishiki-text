@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	गुरुवार
 OpsEvent_Calendar_5815_001	शुक्रवार
 OpsEvent_Calendar_5816_001	शनिवार
 OpsEvent_Calendar_Name_001	ईवेंट कैलेंडर
-OpsEvent_Collect_Tips_5882_001	Limited Time
+OpsEvent_Collect_Tips_5882_001	सीज़न स्पेशल
 OpsEvent_Countdown_End_5818_001	{0}दिन {1}घंटे के लिए उपलब्ध है
 OpsEvent_Countdown_Start_5817_001	{0}दिन {1}घंटे में उपलब्ध होगा
 OpsEvent_Event_Title_5910_001	Use all Unite licenses in standard and quick battles as much as you like!
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	रेड दस्ताने (हॉलिडे)
 AvatarSuit_Name_6531_Common_001	पोकेमॉन फ़ेस हैट ([Name:PokemonName Idx="1" ])
 Banner_Title_6561_001	ट्रेनिंग स्टाइल
 Banner_Title_6563_001	Unite Holiday!
+Banner_Title_6565_001	टक्सीडो स्टाइल
 Banner_Title_6566_001	कुक स्टाइल 
 Banner_Title_6568_001	पावरप्लांट स्टाइल
 Banner_Desc_6571_001	Holiday Style: [Name:PokemonName Idx="1" ]\nCake Style: [Name:PokemonName Idx="2" ]
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	By participating in Unite Battles and collecting 
 Banner_Title_7043_001	हॉलिडे स्टाइल
 System_Shop_TagName_7044_001	लोकप्रिय
 System_Shop_TagName_7045_001	सेल
-System_Shop_TagName_7046_001	सीमित समय
+System_Shop_TagName_7046_001	स्पेशल सेल
 OpsEvents_Task_Desc_7047_001	सुपरजंप स्प्रिंगबोर्ड का कुल {0} [Grm:Qty S="बार " P="बार" ]इस्तेमाल करें
 OpsEvents_Task_Desc_7048_001	रैंक मैचों में सुपरजंप स्प्रिंगबोर्ड का कुल {0} [Grm:Qty S="बार " P="बार" ]इस्तेमाल करें
 OpsEvents_Task_Desc_7050_001	रैंक मैचों‭ में कुल {0} [Grm:Qty S="गोल" P="गोल" ] स्कोर करें

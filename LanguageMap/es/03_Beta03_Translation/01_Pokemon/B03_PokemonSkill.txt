@@ -52,7 +52,7 @@ Pkm_SkillDes_10_Ralts_002	Provoca una explosión tras una breve demora. Si la co
 Pkm_SkillDes_12_Ralts_002	Deforma el espacio en la ubicación seleccionada e inflige daño continuo a los rivales, que se ven atraídos hacia el centro. Cuando todo vuelve a la normalidad, les causa daño una vez más y los empuja.
 Pkm_SkillDes_11_Vulpix_002	Tras la mejora, el tiempo de recarga del movimiento es menor y reduce aún más el daño que reciben los aliados.
 Pkm_SkillDes_10_Jigglypuff_002	Entona una canción que aumenta temporalmente su velocidad de desplazamiento y que reduce la de los rivales a su alrededor. Si los rivales permanecen cierto tiempo en el área de efecto, los duerme temporalmente y reduce tanto su Defensa como su Defensa Especial.
-Pkm_SkillDes_7_Slowpoke_002	Se pone a descansar plácidamente, con lo que recupera PS temporalmente de forma gradual. El efecto curativo se reduce si el usuario se desplaza o usa un ataque básico o un movimiento, así como si sufre cualquier tipo de restricción.
+Pkm_SkillDes_7_Slowpoke_002	Se pone a descansar plácidamente, con lo que recupera PS temporalmente de forma gradual. Si se mueve, realiza un ataque básico o un movimiento, se ve afectado por alguna restricción o se le interrumpe de cualquier otra manera, el efecto curativo continúa con menor potencia.
 Pkm_TalentDes_1_Slowpoke_002	Acumula temporalmente los PS que pierde. Si acierta a un rival con un movimiento, recupera parte de esos PS perdidos y reduce temporalmente la Defensa Especial del rival.
 Pkm_SkillDes_8_Slowpoke_002	Restablece algunos PS utilizando el daño acumulado. Tras usar el movimiento, se vuelve imparable y su Defensa aumenta temporalmente.
 Pkm_SkillDes_9_Slowpoke_002	Tras la mejora, aumenta la Defensa Especial.

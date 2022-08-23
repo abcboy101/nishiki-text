@@ -1,24 +1,4 @@
 Trainner_SuitName_9574_001	Setelan Penggali: Sepatu
-System_Achievement_Task_Desc_10325_001	Hempaskan lebih dari {0} Pokémon lawan secara bersamaan dengan jurus Pedang Suci atau Pedang Suci+ (Total {1} kali)
-System_Achievement_Name_10326_001	Pedang Suci - Pemula
-System_Achievement_Name_10327_001	Pedang Suci - Eksper
-System_Achievement_Name_10328_001	Pedang Suci - Master
-System_Achievement_Task_Desc_10329_001	Dalam pertarungan tunggal, kenakan total 2 jurus Shadow Ball atau Shadow Ball+ ke Pokémon lawan dan buat mereka tidak dapat bergerak, ketika sedang terhubung bersama Pokémon teman dengan jurus Trik atau Trik+ (Total {1} pertarungan)
-System_Achievement_Name_10330_001	Shadow Ball - Pemula ([Name:PokemonName Idx="1" ])
-System_Achievement_Name_10331_001	Shadow Ball - Eksper ([Name:PokemonName Idx="1" ])
-System_Achievement_Name_10332_001	Shadow Ball - Master ([Name:PokemonName Idx="1" ])
-System_Achievement_Task_Desc_10333_001	Buat serangan kedua dari jurus Palu Kayu atau Palu Kayu+ mengenai lebih dari {0} Pokémon lawan secara bersamaan, dan buat mereka menjadi tidak dapat bergerak (Total {1} kali)
-System_Achievement_Name_10334_001	Palu Kayu - Pemula
-System_Achievement_Name_10335_001	Palu Kayu - Eksper
-System_Achievement_Name_10336_001	Palu Kayu - Master
-System_Achievement_Task_Desc_10337_001	Setelah mengaktifkan jurus Aqua Tail atau Aqua Tail+, kenakan Serangan Dasar ke Pokémon lawan dari jarak jauh, lalu berikan total lebih dari {0} kerusakan dalam pertarungan tunggal (Total {1} pertarungan)
-System_Achievement_Name_10338_001	Aqua Tail - Pemula
-System_Achievement_Name_10339_001	Aqua Tail - Eksper
-System_Achievement_Name_10340_001	Aqua Tail - Master
-System_Achievement_Task_Desc_10341_001	Dalam pertarungan tunggal, buat Pokémon lawan KO dengan jurus Aura Naga atau Aura Naga+ lebih dari {0} kali (Total {1} pertarungan)
-System_Achievement_Name_10342_001	Aura Naga - Pemula
-System_Achievement_Name_10343_001	Aura Naga - Eksper
-System_Achievement_Name_10344_001	Aura Naga - Master
 OpsEvents_Event_Title_10345_001	Tantangan Kemenangan Pokémon
 OpsEvents_Event_Btn_10346_001	Tantangan
 OpsEvents_Event_Desc_10347_001	Ayo <color=#fff55c>menangkan pertarungan</color> dengan Pokémon yang kamu pilih dari dalam daftar pilihan!
@@ -51,7 +31,8 @@ OpsEvents_Event_Desc_11433_001	Jumlah kemenangan tertinggi\nhingga ronde saat in
 OpsEvents_Event_Btn_10434_001	Mulai Tantangan
 OpsEvents_Event_Btn_10435_001	Reset
 OpsEvents_Event_Desc_11436_001	Jumlah kemenangan ronde ini: {0}/{1}
-OpsEvents_Event_Rules_11437_001	1. Ini adalah tantangan untuk meraih lebih banyak kemenangan maksimum sebanyak {0} kali pada Pertarungan Singkat dalam 1 ronde Semua riwayat menang atau kalah pada Pertarungan Singkat yang diikuti selama periode acara berlangsung akan ditampilkan.\n2. Ronde juga dapat di-reset secara manual pada pertengahan ronde (dengan syarat telah mengikuti tantangan lebih dari {1} kali). Setelah di-reset, ronde baru akan dimulai.\n3. Hadiah yang belum diambil setelah acara selesai akan dikirimkan melalui surat.
+OpsEvents_Event_Rules_11437_001	1. Ini adalah tantangan untuk meraih lebih banyak kemenangan maksimum sebanyak {0} kali pada Pertarungan Singkat dalam 1 ronde Semua riwayat menang atau kalah pada Pertarungan Singkat yang diikuti selama periode acara berlangsung akan ditampilkan.\n2. Ronde juga dapat direset secara manual pada pertengahan ronde (dengan syarat telah mengikuti tantangan lebih dari {1} kali). Setelah direset, ronde baru akan dimulai.\n3. Hadiah yang belum diambil setelah acara selesai akan dikirimkan melalui surat.
+OpsEvents_Event_Rules_11437_002	1. Target acara ini hanya untuk Pertarungan Singkat. Semua riwayat menang atau kalah pada Pertarungan Singkat yang diikuti selama periode acara berlangsung akan ditampilkan.\n2. Ayo tantang berapa banyak Pertarungan Singkat yang dapat kamu menangkan dengan maksimum {0} kali Pertarungan Singkat dalam 1 ronde.\n3. Kamu juga dapat mereset ronde secara manual pada pertengahan ronde (dengan syarat telah mengikuti tantangan lebih dari {1} kali). Setelah direset, ronde baru akan dimulai.\n4. Hadiah yang belum diambil setelah acara selesai akan dikirimkan melalui surat.
 OpsEvents_Event_Tips_11438_001	Ronde selesai
 OpsEvents_Event_Tips_11439_001	Jumlah kemenangan ronde ini: {0}/{1}
 OpsEvents_Event_Btn_10440_001	Mulai Ronde Baru
@@ -94,7 +75,7 @@ System_Report_Email_Subject_11733_001	Notifikasi Hasil Laporan (Berhasil)
 System_Report_Email_Content_11734_001	Telah ditemukan tindakan yang bermasalah dari pemain {1} yang telah dilaporkan pada pertarungan {0}.\nPemain ini akan dikenakan penalti -{2} pada poin sportivitas.\nKami ucapkan terima kasih atas kerja samanya untuk membuat Pertarungan UNITE menjadi lebih baik.
 System_Report_Email_Subject_11735_001	Kompensasi untuk pengabaian pertarungan oleh rekan tim
 System_Report_Email_Content_11736_001	Telah ditemukan tindakan pengabaian pertarungan dari pemain {1} yang menjadi rekan tim dalam pencocokan pada pertarungan {0}.\nKami akan menambahkan {1} poin kinerja sebagai kompensasi, dan kami berjanji untuk melakukan upaya lebih lanjut untuk menciptakan lingkungan bermain yang jauh lebih baik bagi semua pemain yang baik sepertimu.\nTerima kasih atas kerja samanya.
-System_Report_Email_Content_11737_001	Telah ditemukan tindakan pengabaian pertarungan dari pemain {1} yang menjadi rekan timmu dalam pencocokan pada pertarungan {0}.\nTindakan serupa akan kami tindak lebih tegas untuk ke depannya.\nLalu dengan rendah hati, kami akan meningkatkan Tingkat Peringkat Mastermu sebesar {1} sebagai kompensasi.\nKami berharap para pemain dapat terus menikmati Pokémon[Grm:nbsp ]UNITE.
+System_Report_Email_Content_11737_001	Telah ditemukan tindakan pengabaian pertarungan dari pemain {1} yang menjadi rekan timmu dalam pencocokan pada pertarungan {0}.\nTindakan serupa akan kami tindak lebih tegas untuk ke depannya.\nLalu dengan rendah hati, kami akan meningkatkan Tingkatan Peringkat Mastermu sebesar {1} sebagai kompensasi.\nKami berharap para pemain dapat terus menikmati Pokémon[Grm:nbsp ]UNITE.
 OpsEvents_Item_Desc_11726_001	Dapat memilih {0} set rental dari Setelan [Name:PokemonName Idx="1" ], Setelan Jas, Setelan Siswa Disiplin, atau Setelan Punk selama {1} hari.
 OpsEvents_Item_Desc_11727_Common_001	Dapat memilih {0} lisensi rental ({1} hari) untuk Pokémon berikut:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Event_Title_11747	Tantangan Kemenangan
@@ -104,13 +85,13 @@ System_Return_Label_11752_001	Pelatih Yang Kembali
 System_Coin_Limit_Tips_11753_001	Teman ini telah mengirimkan koin Aeos hingga batas maksimum hari ini.
 Pkm_SkillDesc_8185_002	Peningkatan: Setelah jurus mengenai lawan, Serangan Dasar dan jurus berikutnya yang mengenai Pokémon lawan dapat menyebabkan satu kali kerusakan tambahan.
 Pkm_Skill_Desc_9630_002	Mengunci satu Pokémon lawan sebagai target. Setelah beberapa detik, menyebabkan kerusakan ke Pokémon lawan yang berada di area terdampak dengan berpusat pada Pokémon lawan yang dikunci sebagai target. Selama mengunci target, jurus lain dari [Name:PokemonName Idx="1" ] akan diprioritaskan untuk menyerang Pokémon lawan yang dikunci sebagai target, dan setiap kali menyebabkan kerusakan, masa tunggu jurus Penglihatan Masa Depan dipersingkat.\nJika ada Pokémon tim lawan yang dibuat KO saat mengunci target, kekuatan jurus Psyshock atau Assist Power [Name:PokemonName Idx="2" ] akan meningkat sekali untuk sesaat.\nKetika kekuatan jurus Assist Power meningkat, dapat melepaskan lebih banyak kekuatan psikokinesis, dan HP sendiri akan pulih ketika jurus berhasil mengenai Pokémon lawan.
-Pkm_SkillDes_12_Squirtle_003	Menyebabkan kerusakan secara berkelanjutkan kepada Pokémon lawan di sekitarnya dengan memutarkan tubuhnya dengan cepat.\nLalu, pola serangan dari Serangan Dasar, Pompa Air, dan Semburan Air berubah.\nMasa tunggu Pompa Air dan Semburan Air langsung di-reset saat menggunakan jurus ini.\nMendapatkan Resistensi Rintangan selama jurus ini aktif, serta terjadi Peningkatan Serangan pada Serangan Dasar berikutnya begitu jurus ini selesai digunakan.
-Pkm_SkillDes_3_Dwebble_002	Membelah tanah ke area yang ditunjuk, menyebabkan kerusakan kepada Pokémon lawan di area terdampak sambil menciptakan rintangan dari batu besar. Jurus akan mengurangi Kecepatan Gerakan Pokémon lawan yang terkena untuk sesaat. Rintangan akan menghilang jika jurus ini digunakan sekali lagi.
+Pkm_SkillDes_12_Squirtle_003	Menyebabkan kerusakan secara berkelanjutkan kepada Pokémon lawan di sekitarnya dengan memutarkan tubuhnya dengan cepat.\nLalu, pola serangan dari Serangan Dasar, Pompa Air, dan Semburan Air berubah.\nMasa tunggu Pompa Air dan Semburan Air langsung direset saat menggunakan jurus ini.\nMendapatkan Resistensi Rintangan selama jurus ini aktif, serta terjadi Peningkatan Serangan pada Serangan Dasar berikutnya begitu jurus ini selesai digunakan.
+Pkm_SkillDes_3_Dwebble_002	Membelah tanah ke area yang ditunjuk, menyebabkan kerusakan kepada Pokémon lawan di area terdampak sambil menciptakan penghalang dari batu besar. Jurus akan mengurangi Kecepatan Gerakan Pokémon lawan yang terkena untuk sesaat. Penghalang akan menghilang jika jurus ini digunakan sekali lagi.
 Pkm_Skill_Desc_11760_001	Peningkatan: Efek Penurunan Kecepatan Gerakan Pokémon lawan akan menguat ketika lawan terkena jurus ini.
-System_Purchase_Btn_11762_001	Beli
-Battle_Map_Help_Main_SubDesc4_6_002	Dapat mencegah kondisi sebagai berikut:\nKecepatan Gerakan menurun, lumpuh, tehenti, tidak berkutik, tertidur, membeku, terhempas, dan pandangan kabur.
-Pkm_Skill_Ninetales_Skill1_002	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan.\nPada badai salju pertama, menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat.\nPada badai salju kedua, selain menyebabkan kerusakan, juga menghempaskan Pokémon lawan pada area terdampak.\nJika badai salju kedua mengenai rintangan, dapat terus-menerus menyebabkan kerusakan dan mengurangi Kecepatan Gerakan untuk sesaat ke Pokémon lawan yang berada di sekitar titik tersebut.
+Battle_Map_Help_Main_SubDesc4_6_002	Dapat mencegah kondisi sebagai berikut:\nKecepatan Gerakan menurun, lumpuh, tehenti, tidak berkutik, tertidur, membeku, terhempas, dan gelap.
+Pkm_Skill_Ninetales_Skill1_002	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan.\nPada badai salju pertama, menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat.\nPada badai salju kedua, selain menyebabkan kerusakan, juga menghempaskan Pokémon lawan pada area terdampak.\nJika badai salju kedua mengenai penghalang, dapat terus-menerus menyebabkan kerusakan dan mengurangi Kecepatan Gerakan untuk sesaat ke Pokémon lawan yang berada di sekitar titik tersebut.
 System_Share_SuitOwned_8973_002	Item Busana ke-<color=#ff00ba><size=38>{0}</size></color>
+System_Share_SuitOwned_8973_003	Item Busana ke-<color=#ff00ba><size=60>{0}</size></color>
 HelpSystem_TextContent_24_002	Peta Pertarungan: Stadium Remoat (5-lawan-5)\nDurasi Pertarungan: 10 Menit\n\n\nPertandingan Peringkat adalah mode pertarungan untuk menemtukan peringkat pemain setiap serialnya. Jika mencapai peringkat tertentu selama masa serial, akan mendapatkan hadiah yang sesuai dengan peringkat tersebut.\n\nPembentukan Tim:\nPemain dapat ikut dalam Pertandingan Peringkat secara tunggal. Atau juga dapatmembentuk tim yang terdiri dari dua, tiga, atau lima pemain (termasuk diri mereka sendiri) untuk ikut berpartisipasi.\nJika mengikuti Pertandingan Peringkat dengan membentuk tim, jarak maksimum peringkat rekan tim adalah 2 tingkat.\n\nPeningkatan Peringkat:\nPemain dapat memperoleh ♦ jika memenangkan Pertandingan Peringkat. Pemain akan naik kelas jika memenangkan satu pertandingan saat ♦ yang dimiliki penuh. Jika pemain berada di kelas tertinggi dalam peringkat memenangkan pertarungan dengan kondisi ♦ penuh, peringkat mereka akan naik satu tingkat. Saat peringkat pemain meningkat. kelas mereka akan menjadi kelas satu dalam peringkat yang baru.\n\n\nPenurunan Peringkat:\nPada semua peringkat selain Pemula, pemain akan kehilangan ♦ saat mereka kalah dalam Pertandingan Peringkat. Jika seorang pemain kalah dalam pertandingan ketika mereka tidak memiliki ♦, kelas peringkat mereka akan diturunkan. Jika pemain yang berada di kelas terendah untuk peringkat mereka kalah dengan kondisi tidak memiliki ♦, peringkat mereka akan turun satu tingkat. Saat peringkat pemain menurun, kelas mereka akan menjadi kelas tertinggi dalam peringkat baru mereka.\n(Penurunan kelas dan peringkat tidak berlaku untuk peringkat Master.)\n\n\nPoin Kinerja:\nSetiap kali pemain menyelesaikan Pertandingan Peringkat, mereka mendapatkan poin kinerja. Pemain akan mendapatkan satu ♦ jika mencapai jumlah maksimum poin kinerja. Pemain dapat memperoleh poin kinerja lebih banyak dengan cara mencetak banyak skor selama pertandingan, membangun rentetan kemenangan beruntun.\n\n\nPoin Kinerja Untuk Pencegahan Penurunan Peringkat:\nJika pengukur Poin Kinerja telah melewati garis putih, peringkat dapat dipertahankan dengan pengurangan poin kinerja ketika peringkat dalam kondisi hampir turun.\n\nPoin Kinerja Untuk Pencegahan Pengurangan ♦:\nJika pengukur Poin Kinerja telah melewati garis putih, ♦ dapat dipertahankan dengan pengurangan poin kinerja ketika ♦ dalam kondisi hampir dikurangi.\n\n\nPeringkat Master:\nPemain peringkat Master akan memiliki tingkat peringkat Master yang akan ditingkatkan saat memenangkan Pertandingan Peringkat, dan dikurangi saat kalah.
 System_Subscription_Btn_9342_002	Detail
 System_Subscription_Outlook_Desc_9346_002	Dapat digunakan melalui keuntungan Keanggotaan UNITE
@@ -118,10 +99,10 @@ OpsEvents_Task_Title_11916_001	Misi yang Dapat Ditantang Berkali-Kali:
 Pkm_Skill_Name_11915_002	Menyerang menggunakan pedang yang dibentuk oleh kekuatan psikokinesis. Kecepatan Gerakan Pokémon lawan yang terkena jurus ini berkurang untuk sesaat. Selain itu, menyebabkan kerusakan tambahan terhadap Pokémon lawan tersebut ketika terkena kerusakan (Maksimal tiga kali).
 OpsEvents_Event_Title_11915_001	Tantangan Pertarungan
 OpsEvents_Event_Title_11916_001	Tantangan Tangkap dan Bertarung
-System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
-System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
-System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
-System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+System_Questionaire_Reward_Desc_11940_001	Users who complete the survey will receive a code, which can be redeemed in Pokémon UNITE for items as a gratitude for cooperation.
+System_Questionaire_Reward_Desc_11941_001	Note: Users may complete the survey multiple times during the test, but the code will only be provided once.
+System_Questionaire_Reward_Email_Subject_11942_001	Thank you for your cooperation.
+System_Questionaire_Reward_Email_Content_11943_001	Thank you for completing the survey. Here is the code which can be redeemed in Pokémon UNITE: {0}
 Pkm_Skill_Demo_11920_001	Ability Name
 Pkm_Skill_Demo_11921_001	Ability Description
 Pkm_Skill_Demo_11922_001	Basic Move 1

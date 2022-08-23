@@ -12,7 +12,7 @@ Pkm_SkillName_Decidueye_5742_001	Yaprak Fırtınası
 Pkm_SkillName_Decidueye_5743_001	Yaprak Fırtınası+
 Pkm_SkillName_Decidueye_5744_001	Gölge Sokulması
 Pkm_SkillName_Decidueye_5745_001	Gölge Sokulması+
-OpsEvents_ItemName_5746_001	Pumpkin
+OpsEvents_ItemName_5746_001	Bal Kabağı
 OpsEvents_ItemName_5747_001	Pumpkin Box
 Pkm_SkillName_Greedent_5785_001	Yanak Kesesi
 Pkm_SkillName_Greedent_5787_001	Mermi Tohumu
@@ -34,7 +34,7 @@ Pkm_SkillDesc_Greedent_5792_001	Kullanıcının birkaç Meyve düşürmesini sa�
 Pkm_SkillDesc_Greedent_5793_001	Geliştirme: Kullanıcının kuyruğundan düşürdüğü Meyve sayısını artırır.
 Pkm_SkillDesc_Greedent_5795_001	Geliştirme: Hareketin verdiği hasar ve Meyve düşme sıklığı artar.
 Pkm_SkillDesc_Greedent_5808_001	Kullanıcının SP yenilemek için bir Meyve yiyip belirlenen bölgeye atılarak etki alanındaki rakip Pokémon'lara hasar vermesini ve onları fırlatmasını sağlar. Daha sonra kullanıcı özel bir Meyve yer, bu Meyve kullanıcının tüm hareketlerinin dolum süresini sıfırlar ve kuyruğunda sakladığı Meyvelerin azalmasını kısa bir süreliğine engeller.
-OpsEvent_ItemDesc_5826_001	Collect pumpkins during the event to exchange them for various items.
+OpsEvent_ItemDesc_5826_001	Etkinlik süresince bal kabağı toplayıp çeşitli eşyalarla takas edin.
 OpsEvent_ItemDesc_5827_001	A box with pumpkins in it. If you’re lucky, there might be lots inside!
 OpsEvent_TaskDesc_5838_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
 OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
@@ -70,7 +70,7 @@ Avatar_ItemName_6193_001	Hava Yastıklı Ayakkabı (Kahverengi)
 Avatar_ItemName_6194_001	İş Seti: Dış Katman Giysisi (Mavi)
 EventCenter_Event_Title_5711_001	Intense Battle Training\nSupporter
 Pkm_SkillName_Unite_6317_001	Unite Hareketi: Göbek Çarpması
-Banner_Title_Small_6361_001	Costume Party Style
+Banner_Title_Small_6361_001	Kostüm Partisi Tarzı
 OpsEvents_Task_Desc_6362_001	Toplam {0} gün giriş yapın
 EventCenter_Exchange_Question_001	Kaç tane takas edilsin?
 EventCenter_Exchange_Tips_001	En fazla <color=#ff7a32>{0}</color> tane takas edebilirsiniz.

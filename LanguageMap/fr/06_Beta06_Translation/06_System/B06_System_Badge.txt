@@ -1,0 +1,96 @@
+System_Badge_Title_9969_001	Médailles de renfort Pokémon
+System_Badge_Tab_Name_9970_001	Index des \nMédailles
+System_Badge_Tab_Name_9971_001	Configurer les Médailles
+System_Badge_Tab_Name_9972_001	Quantité
+System_Badge_Quality_9973_001	Bronze
+System_Badge_Quality_9974_001	Argent
+System_Badge_Quality_9975_001	Or
+System_Badge_Name_9977_001	Médaille de renfort[Grm:nbsp ]: {0}
+System_Badge_Merge_Btn_9978_001	Fusionner
+System_Badge_Merge_Tips_9979_001	Fusionner {0} Médailles de renfort en bronze pour obtenir une Médaille de renfort en argent[Grm:nbsp ]?
+System_Badge_Merge_Tips_9980_001	Les Médailles de renfort Pokémon que vous souhaitez fusionner sont actuellement équipées.\nVoulez-vous continuer[Grm:nbsp ]?
+System_Badge_Merge_Tips_9981_001	Vous n'avez pas assez de Médailles de renfort Pokémon.
+System_Badge_Status_9982_001	Non possédée
+System_Badge_Plan_9983_001	Combinaison personnalisée 1
+System_Badge_Plan_9984_001	Combinaison personnalisée 2
+System_Badge_Plan_9985_001	Combinaison personnalisée 3
+System_Badge_Desc_9986_001	Effet actuel
+System_Badge_Btn_9987_001	Description de l'effet
+System_Badge_Plan_Btn_9988_001	Combinaison recommandée
+System_Badge_Plan_Type_9989_001	Attaque
+System_Badge_Plan_Type_9990_001	Défense
+System_Badge_Plan_Type_9991_001	Vitesse de déplacement
+System_Badge_Plan_Type_9992_001	PV
+System_Badge_Plan_Type_9993_001	Atq. Spé.
+System_Badge_Plan_Type_9994_001	Déf. Spé.
+System_Badge_Plan_Tips_9995_001	Choisir cette combinaison[Grm:nbsp ]?
+System_Badge_Plan_Tips_9996_001	Vous devez d'abord obtenir les Médailles de renfort Pokémon nécessaires pour cette combinaison.
+System_Badge_Plan_Tips_9997_001	Combinaison active
+System_Badge_Equip_Btn_10000_001	Équiper
+System_Badge_Plan_Title_10001_001	Choisir une combinaison
+System_Badge_Plan_Tips_10004_001	Entrez le nom de la combinaison
+System_Badge_Plan_Tips_10005_001	Combinaison changée
+System_Badge_Plan_Tips_10006_001	Vous ne possédez pas toutes les Médailles de renfort Pokémon nécessaires.\nVoulez-vous continuer[Grm:nbsp ]?
+System_Badge_Plan_Merge_10007_001	Les Médailles de renfort ont été fusionnées.
+System_Badge_Change_Btn_10008_001	Changer
+System_Badge_Collection_Note_10009_001	Médailles de renfort possédées[Grm:nbsp ]:
+System_Badge_Merge_Option_10011_001	Fusionner (argent)
+System_Badge_Filter_Option_10013_001	Filtre
+System_Badge_Plan_Option_10015_001	Changer le nom de la combinaison
+System_Badge_Merge_Option_10016_001	Fusionner (or)
+System_Badge_Effect_Type_10017_001	Blanc
+System_Badge_Effect_Type_10018_001	Bleu
+System_Badge_Effect_Type_10019_001	Violet
+System_Badge_Effect_Type_10020_001	Rouge
+System_Badge_Effect_Type_10021_001	Jaune
+System_Badge_Effect_Type_10022_001	Marron
+System_Badge_Effect_Type_10023_001	Rose
+System_Badge_Effect_Type_10024_001	Vert
+System_Badge_Effect_Type_10025_001	Bleu marine
+System_Badge_Effect_Type_10026_001	Noir
+System_Badge_Effect_Desc_10027_001	+{1@SkillEffect1Para2%} PV
+System_Badge_Effect_Desc_10028_001	+{1@SkillEffect1Para2%} Défense
+System_Badge_Effect_Desc_10029_001	+{1@SkillEffect1Para2%} Déf. Spé.
+System_Badge_Effect_Desc_10030_001	+{1@SkillEffect1Para2%} Attaque
+System_Badge_Effect_Desc_10031_001	+{1@SkillEffect1Para2%} vitesse d'attaque
+System_Badge_Effect_Desc_10032_001	-{1@SkillEffect1Para2%} durée du contrôle de foule
+System_Badge_Effect_Desc_10033_001	+{1@SkillEffect1Para2%} vitesse de déplacement en dehors des combats
+System_Badge_Effect_Desc_10034_001	+{1@SkillEffect1Para2%} Atq. Spé.
+System_Badge_Effect_Desc_10035_001	+{1@SkillEffect1Para2%} vitesse de chargement de la jauge Unité
+System_Badge_Effect_Desc_10036_001	-{1@SkillEffect1Para2%} délai de récupération
+System_Badge_Merge_Tips_10037_001	Fusionner {0} Médailles de renfort en argent pour obtenir une Médaille de renfort en or[Grm:nbsp ]?
+System_Help_Title_10389_001	Index des Médailles
+System_Help_Desc_10390_001	Vous pouvez voir ici les Médailles de renfort Pokémon que vous avez obtenues.\nLes Médailles de renfort d'un même Pokémon sont affichées ensemble quel que soit leur niveau.\n\n1. Vous pouvez filtrer les Médailles de renfort par grade, couleur ou effet pour les visualiser plus facilement.\n\n2. Si vous possédez plusieurs Médailles de renfort Pokémon identiques, vous pouvez fusionner des Médailles de renfort en bronze pour obtenir des Médailles de renfort en argent, et des Médailles de renfort en argent pour obtenir des Médailles de renfort en or. Des Pièces Æos sont nécessaires pour fusionner des Médailles de renfort.\n\n3. Fusionner les Médailles de renfort ne réussit pas à tous les coups. Si la fusion échoue, les Médailles de renfort utilisées resteront dans votre Index des Médailles. Cependant, veuillez noter que les Pièces Æos dépensées ne seront pas récupérées.
+System_Help_Title_10391_001	Équiper des Médailles de renfort Pokémon
+System_Help_Desc_10392_001	Effets des Médailles de renfort Pokémon\n\n1. Les Médailles de renfort Pokémon ont des couleurs et effets différents. Équiper des Médailles de renfort Pokémon de la même couleur mais représentant des Pokémon différents renforce leurs effets.\n\n2. Vous pouvez équiper 10 Médailles de renfort Pokémon maximum, et leurs effets changent en fonction de la combinaison de couleurs.\n\n3. Sur cet écran, vous pouvez voir les effets de chaque couleur, ainsi que les Médailles de renfort Pokémon de chaque couleur.\n\n\nCombinaisons recommandées\n\n1. Vous pouvez trouver rapidement des combinaisons en sélectionnant «[Grm:nbsp ]Combinaison recommandée[Grm:nbsp ]».\n\n2. Les combinaisons sont organisées par couleur et effet, et dépendent des Médailles de renfort Pokémon que vous possédez déjà.
+System_Help_Title_10393_001	Détails des couleurs
+System_Help_Title_10395_001	Médailles de renfort Pokémon de cette couleur
+System_Help_Desc_10396_001	Cette combinaison comporte des Médailles de renfort Pokémon que vous ne possédez pas.\nSeules certaines parties de la combinaison sont affichées.
+System_Badge_Footnote_10408_001	Possédées
+System_Badge_Footnote_10409_001	Toutes
+System_Badge_Tips_10410_001	Aucune Médaille de renfort trouvée.
+System_BossRush_Result_Desc_10411_001	Points obtenus 
+System_BossRush_Result_Desc_10413_001	Durée 
+System_BossRush_Result_Title_10414_001	Récompenses de classement de club
+System_BossRush_Result_Tips_10415_001	À la fin de l'évènement, vous recevrez des récompenses en fonction du classement de votre club Unité.
+System_BossRush_Status_10419_001	L'évènement est terminé.
+System_Badge_Plan_Switch_Tips_10571_001	Il manque au moins une Médaille de renfort.\nVeuillez vérifier le contenu de cette combinaison.
+System_Badge_Plan_Switch_Tips_10571_002	Les Médailles de renfort en votre possession qui correspondent à cette combinaison ont été équipées.\nVeuillez remplir manuellement les emplacements vides restants.
+System_Badge_Error_Tips_10601_001	Contient des mots interdits.
+System_Badge_Error_Tips_10602_001	Médailles de renfort Pokémon insuffisantes.
+System_Badge_Desc_11720_001	Fusionner un certain nombre de Médailles de renfort Pokémon de la même couleur peut générer des effets spéciaux.\n\nNombre de Médailles et effet généré[Grm:nbsp ]:
+System_Badge_Title_11721_001	Médailles de renfort de cette couleur[Grm:nbsp ]:
+System_Badge_Merge_Tips_11767_001	Vous n'avez pas assez de Pièces Æos.
+System_Badge_Merge_Tips_11768_001	Échec de la fusion
+System_Badge_Merge_Tips_11769_001	Non débloqué.
+System_Badge_Pkm_Select_Tips_11770_001	Ce format de jeu ne prend pas en charge les Médailles de renfort.
+System_Badge_Merge_Tips_11773_001	Si la fusion échoue, les Pièces Æos sont perdues, mais les Médailles de renfort restent intactes.
+System_Badge_Merge_Tips_11774_001	Taux de réussite
+System_Badge_Plan_Tips_11922_001	Le nom de la combinaison est trop long.
+System_Badge_Filter_Type_11932_001	Grade
+System_Badge_Filter_Type_11933_001	Couleur
+System_Badge_Filter_Type_11934_001	Effet
+System_Badge_Merge_Tips_11944_001	Les Médailles de renfort vous ont été restituées.
+System_Badge_Merge_Confirm_11945_001	Sauvegarder et quitter[Grm:nbsp ]?
+System_Badge_Guide_Tips_11989_001	Ne sous-estimez pas les effets des Médailles de renfort. Vous pouvez les essayer en combat dès maintenant[Grm:nbsp ]!
+System_Badge_Guide_Tips_11990_001	Finissez d'équiper les Médailles de renfort avec <emoji=102> et essayez leurs effets en combat[Grm:nbsp ]!

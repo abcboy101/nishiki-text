@@ -1,6 +1,6 @@
 FriendSys_GameMode	{0} vs {1}
 Lobby_Rank_000	Peringkat
-MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	Musim telah berakhir.
+MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	Serial ini telah berakhir.
 TalentGrowthPageTitle_001	Perkembangan
 MATCHROOM_MODE_RACE_MATCH_MACHINE	Pertarungan Standar: Pertandingan CPU
 Friend_AddFriend_AgreeAll_001	Terima Semua
@@ -18,7 +18,7 @@ Common_AnyToContinue_001	Ketuk layar untuk melanjutkan.
 RewardGain_UsePromp	Buka Sekarang
 Settings_Audio_Broadcast_001	Penyiar
 PokemonBox_Flexible	Mobilitas
-RankMatch_SeasonAward_Tips_001	Hadiah Musiman
+RankMatch_SeasonAward_Tips_001	Hadiah Serial
 BattleSettings_Control_SkillLock_HeadIcon	Ikon
 InBattle_Retry	Menyambungkan...
 OUTSIDEBAG_USE_SUCCESS_TIPS	Item digunakan.
@@ -145,7 +145,7 @@ Settings_Audio_Music_Volume_001	Volume BGM
 FriendSys_SearchFiend	Pencarian Teman
 Mail_SendTime_JustNow_001	Sekarang
 FriendSys_NewFriend	Teman Baru
-BattlePass_Title_001	Tiket Pertarungan
+BattlePass_Title_001	Tiket Pertarungan (TP)
 NS_SaveAndQuit	Simpan dan Keluar dari Pengaturan
 MATCHROOM_ROOM_KICKED_OUT	Kamu dikeluarkan dari lobi.
 NS_SkillEnterEditMode	Ubah set jurus
@@ -181,7 +181,7 @@ FriendSys_FromFriendSearch	Pencarian Teman
 OutSideBag_Tab2	Item Baru
 NS_Settlement_Tip2	Bertarung lagi?
 OutSideBag_ItemSell_Price	Harga Jual
-MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	Musim baru belum dimulai.
+MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	Serial baru belum dimulai.
 NS_PlayerInfo	Info Teman Satu Tim
 System_Mail_001	Surat
 signalCommunicate_Response	OKE!
@@ -291,7 +291,7 @@ Profile_Time_Min	m
 Login_GameStart_Text_001	Mulai
 Shop_TimeD	{0} hari
 OUTSIDEBAG_SELL_SUCCESS_TIPS	Item Terjual
-MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	Peringkat tertinggi musim ini:
+MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	Peringkat tertinggi serial ini:
 Friend_HaveNoFriend_001	Tidak ada teman untuk ditampilkan.
 Settings_Logout	Keluar
 Settings_AudioRelated_001	Audio
@@ -494,7 +494,7 @@ BattlePass_PayDescription	Hadiah <color=#FFF21A><size=48>Tiket Pertarungan</size
 BattlePass_Reward	Hadiah
 BattlePass_RewardDetail	Penjelasan hadiah
 BattlePass_RewardDetailTip	Dengan membuka kotak hadiah tiket pertarungan, kamu berkesempatan mendapatkan hadiah berikut dengan sejumlah persentase peluang.
-BattlePass_SeasonTask	Musim
+BattlePass_SeasonTask	Misi Musim
 BattlePass_SeasonTitle_Num_001	Musim ke-{0}
 BattlePass_Task	Misi
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
@@ -566,7 +566,7 @@ BattleSettings_Control_CameraSkillOffsetSlider	Sensitivitas Gerakan Kamera
 BattleSettings_Control_StrengthenAttack_001	Penunjuk Peningkatan Serangan
 BattleSettings_SetDefault	Reset Semua ke Default
 BattleSettings_SetDefaultTips_001	Reset semua pengaturan ke default?
-BattleSettings_SetDefaultTips2_NS	Semua pengaturan di-reset ke default-nya.
+BattleSettings_SetDefaultTips2_NS	Semua pengaturan direset ke default-nya.
 BattleSettings_SetDefault_NS	Reset Semua ke Default
 BattleSettings_System_Name	Lihat Nama Pelatih
 BattleSettings_System_Outline	Garis Besar
@@ -677,7 +677,7 @@ Room_Dismiss_UpdateServer	Gagal membuat lobi. Coba lagi nanti.
 Settings_Switch	Pengaturan Tombol
 Settings_Switch_ConfirmTips	Reset semua pengaturan kontrol ke <color=#FF7E00>default-nya</color>?
 Settings_Switch_Reset	Reset Semua
-Settings_Switch_ResetToDefalut	Pengaturan kontrol di-reset menjadi default.
+Settings_Switch_ResetToDefalut	Pengaturan kontrol direset menjadi default.
 Settings_Switch_SaveSuccess	Disimpan
 Settings_Switch_Swap	Pengaturan kontrol diubah.
 Settings_UIFrameTarget	Tingkat Bingkai
@@ -713,7 +713,7 @@ Wrong_Platform_Tip	Incorrect platform. Log in again?
 NewbieChallenge_GetRewardTips_001	Ambil Hadiah
 PkmTicket_Name_001	Lisensi UNITE
 PkmTicket_Name_Plural_001	Lisensi UNITE
-Avatar_Refresh_Notice	Pratinjau item akan di-reset. Lanjutkan?
+Avatar_Refresh_Notice	Pratinjau item akan direset. Lanjutkan?
 BannedGameTip	Pembatasan Akun
 BattlePass_BPLevelStr	Level: {0}
 BattlePass_BoxExp	<color=#FF9C00>{0}</color>/{1}
@@ -755,11 +755,11 @@ EnergyUsedSuccessed	Tangki energi terpasang. Bonus energi akan ditambahkan setel
 Energy_RuleDesc	Hadiah Energi
 EntrCard_TotleSessionCnt	Total Pertarungan
 EntrCard_TotleWinRate	Total Tingkat Kemenangan
-EntryCard_AllSession	Semua Musim
-TrainnerInfo_ComPkm_Menu_1	Pilih musim.
+EntryCard_AllSession	Semua Serial
+TrainnerInfo_ComPkm_Menu_1	Pilih Serial.
 EntryCard_Battle_Menu2	Pilih mode pertarungan.
-EntryCard_CurSession	Musim Saat Ini
-EntryCard_FrequentlyPokemon_Current	Data Musim Saat Ini
+EntryCard_CurSession	Serial Saat Ini
+EntryCard_FrequentlyPokemon_Current	Data Serial Saat Ini
 EntryCard_HeadFrame	Bingkai Foto
 EntryCard_HistoryRank	Rekor Peringkat Tertinggi
 EntryCard_HistoryVisitor	Pengunjung Sebelumnya:
@@ -767,7 +767,7 @@ EntryCard_MatchNum	Jumlah Pertarungan
 EntryCard_MyVisitor	Pengunjung
 EntryCard_Online_Time	Waktu Daring & Aktif
 EntryCard_Route	Area Favorit
-EntryCard_SeasonRank	Peringkat Musim Saat Ini
+EntryCard_SeasonRank	Peringkat Serial Saat Ini
 EntryCard_Switch_btn_check	Periksa
 EntryCard_Switch_btn_turn	Balik Potret UNITE
 EntryCard_Switch_btn_visit	Lihat Pengunjung
@@ -930,7 +930,7 @@ Chat_Report_Success_Tip	Laporan telah diterima. Terima kasih.
 RoleCreate_RealInfo	Mohon untuk tidak menggunakan nama asli atau apa pun yang dapat mengungkapkan identitas pribadi.
 Settlement_Damage	Hasil\nKerusakan
 Settlement_Hurt	Dampak\nKerusakan
-RankMatch_SeasonAward_TitleText_001	Hadiah Musim ke-{0}
+RankMatch_SeasonAward_TitleText_001	Hadiah Serial ke-{0}
 Operation_System_LookUp_001	Lihat
 Chat_Covention_Title	Ketentuan Penggunaan Obrolan
 Chat_Covention_Content	Dengan memainkan game ini, pengguna menyetujui Ketentuan Penggunaan dan Kode Etik kami yang di dalamnya termasuk daftar Tindakan Terlarang untuk membantu menjaga keamanan pengguna. Peraturan ini diawasi secara otomatis dan manual. Dengan menggunakan fitur obrolan suara dan teks, pengguna dianggap telah menyetujui ketentuan pengawasan baik secara otomatis maupun secara manual. Jika tidak setuju, Silakan pilih keluar di bawah ini. Jika telah keluar, pengguna tidak dapat mengakses fitur obrolan suara dan teks, tetapi tetap dapat lanjut bermain.\nFitur obrolan dapat diaktifkan/nonaktifkan melalui Pengaturan game.

@@ -1,5 +1,5 @@
 Battle_Map_Help_AuromaPark_Desc1_001	Setelah berhasil mencetak skor, seluruh gol yang dicetak oleh Pokémon teman di zona gol yang sama bernilai dua kali lipat untuk sesaat!
-Battle_Map_Help_AuromaPark_Desc2_001	Efek penggandaan skor berakhir setelah beberapa saat, namun hitungan mundur efek ini akan di-reset jika ada Pokémon teman yang berhasil mencetak gol saat efeknya masih aktif. Tetapi, jika Pokémon lawan berhasil mencetak gol, efeknya langsung berakhir pada saat itu juga.
+Battle_Map_Help_AuromaPark_Desc2_001	Efek penggandaan skor berakhir setelah beberapa saat, namun hitungan mundur efek ini akan direset jika ada Pokémon teman yang berhasil mencetak gol saat efeknya masih aktif. Tetapi, jika Pokémon lawan berhasil mencetak gol, efeknya langsung berakhir pada saat itu juga.
 Battle_Map_Help_AuromaPark_Desc3_001	Saat berdiri di jalur konveyor, Pokémon akan bergerak secara otomatis mengikuti arah panah.
 Battle_Map_Help_AuromaPark_Desc4_001	[Name:PokemonName Idx="1" ] memanggil hingga {0} [Name:PokemonName Idx="2" ] ke dekatnya. Jumlah yang dipanggilnya berubah berdasarkan jumlah Pokémon lain yang ada di dekatnya (tidak termasuk Pokémon liar).
 Battle_Map_Help_AuromaPark_Desc5_001	[Name:PokemonName Idx="1" ] muncul secara acak di peta. Untuk membuatnya KO, kamu harus mengatasi jurus Teleportasinya yang merepotkan.
@@ -31,7 +31,7 @@ Battle_Map_Help_Main_Title4_001	Kondisi
 Battle_Map_Help_Popup_Tips_001	Periksa setiap ikon di atas untuk informasi selengkapnya.
 Battle_Map_Help_ShivreCity_Desc1_001	Setelah menyebabkan sejumlah kerusakan ke [Name:PokemonName Idx="1" ], hitungan mundur jurus Menghancurkan Diri dimulai. Pokémon yang berada di sekitar [Name:PokemonName Idx="1" ] pada detik-detik penghancuran diri, akan menerima kerusakan besar dan tidak dapat bergerak untuk sesaat.
 Battle_Map_Help_ShivreCity_Desc2_001	[Name:PokemonName Idx="1" ] yang KO akan menyebabkan kerusakan pada Pokémon lawan terdekat. Selain itu, beberapa kerusakan yang diterima oleh Pokémon timmu akan ditiadakan, dan Kecepatan Gerakan Pokémon lawan akan berkurang untuk sesaat.
-Battle_Map_Help_ShivreCity_Desc3_001	Selain itu, barier es muncul di zona gol timmu. Pokémon lawan tidak dapat mencetak gol sebelum menghancurkan barier es.
+Battle_Map_Help_ShivreCity_Desc3_001	Selain itu, penghalang es muncul di zona gol timmu. Pokémon lawan tidak dapat mencetak gol sebelum menghancurkan penghalang es.
 Battle_Map_Help_ShivreCity_Overview_001	Tidak hanya dengan meng-KO lawan, kamu juga harus pandai bermanuver untuk memenangkan pertandingan!
 Battle_Map_Help_ShivreCity_SubDesc1_001	Di Kota Shivre, kamu bisa mengumpulkan energi Aeos tidak hanya saat Pokémon lawan KO, tapi juga saat kamu memberikan bantuan. Saat Bola UNITE-mu berada pada kapasitas maksimum, kecepatan mencetak golmu ditingkatkan hanya untuk satu kali.
 Battle_Map_Help_ShivreCity_SubDesc2_001	Selain itu, Bola UNITE-mu akan secara otomatis terisi dengan energi Aeos seiring berjalannya waktu.

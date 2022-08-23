@@ -36,7 +36,7 @@ matchroomrank_MasterScoreRankTxt	อันดับโลก: {0}
 BattleSettings_Control_Camera_Touch	เลื่อน
 Operation_Pkm_LookUp_001	ข้อมูลโปเกมอน
 Friend_InviteToRoom_Invite_001	คำเชิญ
-Mail_PleaseSelectMail	เลือกข้อความที่ต้องการดู\nจากรายการ
+Mail_PleaseSelectMail	เลือกจดหมายที่ต้องการดู\nจากรายการ
 RoleCreate_Personal_Clothes_1	เซ็ตยูไนต์สปอร์ต
 RoleCreate_Personal_Clothes_0	เซ็ตยูไนต์แอกทีฟ
 InBatlle_FinalStretchTips_001	โค้งสุดท้าย
@@ -257,7 +257,7 @@ TrainerItem_21	ไอเท็มต่อสู้
 Ranking_Global	ทั่วโลก
 Operation_System_Use_001	ใช้
 Settlement_ReStart	แบตเทิลอีกครั้ง
-Hud_BufferEffectDizzy	ไม่สามารถเคลื่อนไหวได้
+Hud_BufferEffectDizzy	เคลื่อนไหวไม่ได้
 RoleCreate_Step5Title	เลือก<color=#FE9A2D>สีผม</color>ของคุณ
 matchroomrank_MasterScoreRankNotInRank	ไม่ติดอันดับ
 RoleCreate_Named_Input_001	กรอกชื่อเทรนเนอร์
@@ -396,7 +396,7 @@ Mail_Type_System	จดหมายจากระบบ
 Beauty_ButtomTips	เปลี่ยนรูปลักษณ์ของคุณโดยเลือกตัวเลือกเหล่านี้
 BattleSettings_Control_AtkModeBasic	ค่าเริ่มต้นการควบคุม
 RoleCreate_Step4Title	เลือก<color=#FE9A2D>แฟชั่น</color>ของคุณ
-Mail_EmptyMailTips	ไม่มีข้อความให้แสดง
+Mail_EmptyMailTips	ไม่มีจดหมายให้แสดง
 FriendSys_FriendOnline	เพื่อนที่ออนไลน์อยู่: {0}/{1}
 Role_Equip_Room_Beauty_5	เปลี่ยนสไตล์
 TalentGrowth_ReplaceLearning_PanelTitle1	เลเวล <size=48>{0}</size>
@@ -481,8 +481,8 @@ BattlePass_BuyPassElitePassTitle	บัตรผ่านพรีเมีย�
 BattlePass_BuyPassNormalPassTitle	บัตรผ่านพรีเมียม
 BattlePass_BuyPassSuccess	แลกเปลี่ยนสำเร็จ!
 BattlePass_ChallengeTaskCnt	ภารกิจฤดูกาลที่เสร็จสิ้นแล้ว
-Operation_Activity_Daily_001	ภารกิจประจำวัน
-BattlePass_DailyTaskCnt	ภารกิจประจำวันที่เสร็จสิ้นแล้ว
+Operation_Activity_Daily_001	ภารกิจรายวัน
+BattlePass_DailyTaskCnt	ภารกิจรายวันที่เสร็จสิ้นแล้ว
 BattlePass_Expired_Tips_001	หมดอายุแล้ว
 BattlePass_GetRewarded	รับแล้ว
 BattlePass_GoTo	ไปเลย!
@@ -494,7 +494,7 @@ BattlePass_PayDescription	รางวัล<color=#FFF21A><size=48>บัตร
 BattlePass_Reward	รางวัล
 BattlePass_RewardDetail	รายละเอียดของรางวัล
 BattlePass_RewardDetailTip	มีโอกาสที่จะได้รับรางวัลต่อไปนี้\nเมื่อเปิดกล่องรางวัล\nบัตรผ่านแบตเทิล
-BattlePass_SeasonTask	ฤดูกาล
+BattlePass_SeasonTask	ภารกิจฤดูกาล
 BattlePass_SeasonTitle_Num_001	ฤดูกาลที่ {0}
 BattlePass_Task	ภารกิจ
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}

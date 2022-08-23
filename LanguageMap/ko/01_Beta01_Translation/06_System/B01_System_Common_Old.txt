@@ -1,6 +1,6 @@
 FriendSys_GameMode	{0} vs {1}
 Lobby_Rank_000	랭킹
-MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	이번 시즌은 이미 종료되었습니다.
+MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	이번 시리즈는 이미 종료되었습니다.
 TalentGrowthPageTitle_001	성장 과정
 MATCHROOM_MODE_RACE_MATCH_MACHINE	스탠더드 배틀: CPU전
 Friend_AddFriend_AgreeAll_001	전부 수락
@@ -18,7 +18,7 @@ Common_AnyToContinue_001	터치해서 계속하기
 RewardGain_UsePromp	바로 열기
 Settings_Audio_Broadcast_001	내레이션
 PokemonBox_Flexible	기동 능력
-RankMatch_SeasonAward_Tips_001	시즌 보상
+RankMatch_SeasonAward_Tips_001	시리즈 보상
 BattleSettings_Control_SkillLock_HeadIcon	아이콘
 InBattle_Retry	통신 중...
 OUTSIDEBAG_USE_SUCCESS_TIPS	아이템을 사용했습니다.
@@ -181,7 +181,7 @@ FriendSys_FromFriendSearch	친구 검색
 OutSideBag_Tab2	새로운 도구
 NS_Settlement_Tip2	다시 한번 배틀하겠습니까?
 OutSideBag_ItemSell_Price	판매가
-MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	새 시즌은 아직 시작되지 않았습니다.
+MATCHROOM_ROOM_RANK_RACE_SEASON__NOT_OPEN	새 시리즈는 아직 시작되지 않았습니다.
 NS_PlayerInfo	팀원 정보
 System_Mail_001	메일
 signalCommunicate_Response	알겠어!
@@ -291,7 +291,7 @@ Profile_Time_Min	분
 Login_GameStart_Text_001	START
 Shop_TimeD	{0}일 
 OUTSIDEBAG_SELL_SUCCESS_TIPS	아이템을 판매했습니다.
-MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	이번 시즌 최고 랭크:
+MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	이번 시리즈 최고 랭크:
 Friend_HaveNoFriend_001	친구가 없습니다.
 Settings_Logout	로그아웃
 Settings_AudioRelated_001	사운드
@@ -494,7 +494,7 @@ BattlePass_PayDescription	<color=#FFF21A><size=48>배틀 패스</size></color> �
 BattlePass_Reward	보상
 BattlePass_RewardDetail	보상 상세
 BattlePass_RewardDetailTip	배틀 패스 기프트를 열면 일정 확률로 아래 보상을 얻을 수 있습니다.
-BattlePass_SeasonTask	시즌
+BattlePass_SeasonTask	시즌 미션
 BattlePass_SeasonTitle_Num_001	제{0}시즌
 BattlePass_Task	미션
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
@@ -755,11 +755,11 @@ EnergyUsedSuccessed	세팅했습니다. 다음 배틀 종료 후부터 에너지
 Energy_RuleDesc	에너지 리워드에 대하여
 EntrCard_TotleSessionCnt	총 배틀 수
 EntrCard_TotleWinRate	종합 승률
-EntryCard_AllSession	모든 시즌
-TrainnerInfo_ComPkm_Menu_1	시즌을 선택해 주십시오.
+EntryCard_AllSession	모든 시리즈
+TrainnerInfo_ComPkm_Menu_1	시리즈를 선택해 주십시오.
 EntryCard_Battle_Menu2	배틀 모드를 선택해 주십시오.
-EntryCard_CurSession	이번 시즌
-EntryCard_FrequentlyPokemon_Current	이번 시즌의 데이터
+EntryCard_CurSession	이번 시리즈
+EntryCard_FrequentlyPokemon_Current	이번 시리즈의 데이터
 EntryCard_HeadFrame	아이콘 프레임
 EntryCard_HistoryRank	최고 랭크 기록
 EntryCard_HistoryVisitor	과거 발자취:
@@ -767,7 +767,7 @@ EntryCard_MatchNum	배틀 수
 EntryCard_MyVisitor	발자취
 EntryCard_Online_Time	온라인 시간대
 EntryCard_Route	잘하는 포지션
-EntryCard_SeasonRank	이번 시즌의 랭크
+EntryCard_SeasonRank	이번 시리즈의 랭크
 EntryCard_Switch_btn_check	확인
 EntryCard_Switch_btn_turn	트레이너 포토를 넘긴다
 EntryCard_Switch_btn_visit	발자취 보기
@@ -930,7 +930,7 @@ Chat_Report_Success_Tip	신고를 확인했습니다. 감사합니다.
 RoleCreate_RealInfo	실명 등 개인을 특정할 수 있는 정보는 피해 주십시오.
 Settlement_Damage	입힌 데미지
 Settlement_Hurt	받은 데미지
-RankMatch_SeasonAward_TitleText_001	제{0}시즌 정보
+RankMatch_SeasonAward_TitleText_001	제{0}시리즈 보상
 Operation_System_LookUp_001	보기
 Chat_Covention_Title	채팅 기능 이용에 대하여
 Chat_Covention_Content	각 유저는 본 게임 이용에 앞서 당사의 이용약관 및 행동 규범(유저 보호를 위한 금지 행위 일람을 포함합니다)에 동의하였습니다.\n\n해당 규정의 준수 상황은 자동 또는 수동으로 당사에 의해 확인됩니다.\n음성 및 텍스트 채팅 기능을 이용하면 채팅에 대해 자동 또는 수동으로 모니터링하는 것에 모두 동의한 것으로 간주합니다.\n\n동의하지 않는 경우에는 아래의 "동의하지 않는다"를 선택해 주십시오.\n동의하지 않으면 음성 및 텍스트 채팅 기능에는 접속할 수 없게 됩니다만 게임 이용 자체는 계속할 수 있습니다.\n\n또한 게임 설정 화면에서 별도 채팅 기능을 무효/유효로 바꿀 수도 있습니다.

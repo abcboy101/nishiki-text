@@ -351,7 +351,7 @@ Profile_Victory_Color	<color=#E68B45>胜利</color>
 Hud_BufferEffectImprisonment	无法移动
 BattleResync	正在重新连接中……
 TalentGrowthReplaceLearningPanelTitle2	{0}招式出现分支，可在以下2个招式中选择1个。
-NewbieGift_TitleDesc	每天上午8点（北京时间）更新登录奖励。登录游戏领取吧！
+NewbieGift_TitleDesc	每天上午8点（UTC+8）更新登录奖励。登录游戏领取吧！
 BattleSettings_Control_SkillLock	招式瞄准设置
 Switch_UseItemNum_Confirm	要使用几个{name1}呢？
 BattleSettings_Control_TitleSkillOp	招式操作方式
@@ -435,7 +435,7 @@ BattleSettings_Control_Controller_Adjust	开始调整
 Settlement_Time_Min	{0}分{1}秒
 Settings_System_001	系统设置
 Operation_System_Notice_001	公告
-BattlePass_SeasonHalf_Down_001	下半赛季
+BattlePass_SeasonHalf_Down_001	下半季
 BattlePass_TreasureBox_001	满级报酬
 BeautyShop_Item_Current_001	当前
 Operation_System_Change_001	更换
@@ -480,22 +480,22 @@ BattlePass_BuyLevel_Success	购买成功，通行证等级升至{0}级。
 BattlePass_BuyPassElitePassTitle	豪华通行证
 BattlePass_BuyPassNormalPassTitle	高级通行证
 BattlePass_BuyPassSuccess	购买成功！
-BattlePass_ChallengeTaskCnt	赛季任务完成数
+BattlePass_ChallengeTaskCnt	每季任务完成数
 Operation_Activity_Daily_001	每日任务
 BattlePass_DailyTaskCnt	每日任务达成数
 BattlePass_Expired_Tips_001	已过期
 BattlePass_GetRewarded	已领取
 BattlePass_GoTo	挑战
 BattlePass_HaveNoTask	任务暂未开放。
-BattlePass_HistoryTitle	赛季档案
+BattlePass_HistoryTitle	每季档案
 BattlePass_LevelBought	等级购买
 BattlePass_LevelBuyTip	购买<color=#ff9c00><size=20>  {0}-{1}  </size></color>级，可立即获得以下报酬。
 BattlePass_PayDescription	<color=#FFF21A><size=48>对战通行证</size></color>报酬
 BattlePass_Reward	报酬
 BattlePass_RewardDetail	报酬说明
 BattlePass_RewardDetailTip	开启通行证礼盒将有一定概率获得以下报酬。
-BattlePass_SeasonTask	赛季任务
-BattlePass_SeasonTitle_Num_001	第{0}赛季
+BattlePass_SeasonTask	每季任务
+BattlePass_SeasonTitle_Num_001	第{0}季
 BattlePass_Task	任务
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	累计通行证点数

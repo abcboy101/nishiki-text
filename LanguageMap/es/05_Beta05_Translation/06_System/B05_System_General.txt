@@ -5,15 +5,22 @@ System_BattlePass_Btn_9136_001	Actualizar
 System_Settings_Battle_NX_Title_9146_001	Mostrar información de combate
 System_Settings_Battle_NX_Desc_9146_001	Elimina las explicaciones de los movimientos y parte de los botones para que la interfaz sea más sencilla.
 System_SDK_Tips_9153_001	¿Aceptas que Pokémon[Grm:nbsp ]UNITE recopile datos para proporcionar un servicio, publicidad e información mejores? Esta información se utilizará de acuerdo a nuestra política de privacidad. Puedes jugar al juego aunque no des tu consentimiento.
-System_Battle_Result_Tips_9171_001	¡Bien jugado! ¡Hagámonos amigos!
+System_Battle_Result_Tips_9171_001	¡Bien jugado!\n¡Hagámonos amigos!
+System_Account_Connect_Option_9249_001	Google[Grm:nbsp ]Play Juegos
+System_Account_Connect_Tips_9250_001	Esta cuenta ya está vinculada.
+System_Chat_Channel_Tips_9202_001	No puedes hablar en este canal. Cambia a uno en el que te sea posible.
+System_Friends_Delete_Btn_9214_001	Eliminar de la lista de amigos
 System_Friends_Email_Content_9223_001	¡Has recibido un regalo de un amigo!
 System_Friends_Email_Subject_9223_001	¡Has recibido monedas Æos de un amigo!
 System_Friends_SendCoins_Tips_9225_001	Hoy no puedes enviar más regalos.
 System_Friends_SendCoins_Tips_9226_001	Hoy ya has enviado monedas Æos a este amigo.
 System_Friends_Trainner_Profile_Code_9229_001	Añadir a la lista de amigos mediante código 2D
+System_Purchase_Bundle_Confirm_001	Ya cuentas con, al menos, un artículo de este paquete.\n• En posesión:\n　{0}\n• Sin obtener:\n　{1}\n¿Te gustaría adquirir solo lo siguiente de todas formas?\n　{4}\n(Coste: {2}[Grm:nbsp ]{3})
 System_Report_Tips_9179_001	Puedes denunciar un máximo de {0} [Grm:Qty S="vez" P="veces" ] al mismo Entrenador en la antesala.
 System_Settings_Battle_Option_9194_001	Mostrar todo
 BattlePass_Task_Title_9192_001	Misiones prémium
+EngergyCenter_Transfer_Btn_Tips_9236_001	Canje sin coste
+EngergyCenter_Transfer_Rule_9238_001	Acumular energía:\nPuedes acumular energía Æos para energipremios participando en encuentros aleatorios y en combates de otros tipos. Cada vez que consigas acumular 100 unidades de energía Æos, podrás intercambiarla por un energipremio. Si usas tanques de multienergía, puedes acumular aún más.\nCada día, al iniciar sesión por primera vez, puedes canjear energía sin coste alguno en una ocasión. Los canjes sin coste no se pueden acumular ni pasar al día siguiente, así que utilízalos cuanto antes.\n\nLímite de energía:\nLa cantidad de energía Æos que puedes recibir tiene un límite semanal. Una vez alcanzado, no obtendrás más aunque combatas. La energía de los tanques de energía extra es independiente a la del límite semanal.\n\nCupo diario:\nPuedes recibir un máximo de 30 energipremios al día, sin contar el canje diario sin coste.\n
 System_Subscription_Notice_Title_9575_001	Darse de baja
 System_Subscription_Notice_Desc_9576_001	Si quieres anular tu membresía Unite, comienza el procedimiento de cancelación desde el menú de ajustes de la cuenta en la plataforma en la que la adquiriste.
 System_Subscription_Notice_SP_9577_001	No puedes disfrutar de las bonificaciones adquiridas mediante la membresía de la versión para Nintendo[Grm:nbsp ]Switch en la versión para móvil de Pokémon[Grm:nbsp ]UNITE.\nUsa la versión para Nintendo[Grm:nbsp ]Switch.
@@ -35,4 +42,4 @@ System_Team_Invite_Tips_10184_001	Esta persona no cumple los requisitos de rango
 System_Team_Invite_Tips_10185_001	Se ha enviado la invitación.
 System_Team_Invite_Tips_10186_001	Has invitado al Entrenador. Espera un momento.
 System_Team_Invite_Tips_10187_001	Parece que el destinatario no ha podido aceptar la invitación. Inténtalo de nuevo más tarde.
-System_Achievement_Task_Desc_9491_002	Golpea a {0} Pokémon rivales o más al mismo tiempo utilizando Triple Axel o Triple Axel[Grm:nbsp ]+ ({1} [Grm:Qty S="vez" P="veces" Idx="1" ])
+System_Achievement_Task_Desc_9491_002	Golpea a {0} Pokémon del equipo rival o más al mismo tiempo utilizando Triple Axel o Triple Axel[Grm:nbsp ]+ ({1} [Grm:Qty S="vez" P="veces" Idx="1" ])

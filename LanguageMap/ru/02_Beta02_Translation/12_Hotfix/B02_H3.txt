@@ -12,7 +12,7 @@ Pkm_SkillName_Decidueye_5742_001	Вихрь Листьев
 Pkm_SkillName_Decidueye_5743_001	Вихрь Листьев+
 Pkm_SkillName_Decidueye_5744_001	Сумеречный Проныра
 Pkm_SkillName_Decidueye_5745_001	Сумеречный Проныра+
-OpsEvents_ItemName_5746_001	Pumpkin
+OpsEvents_ItemName_5746_001	Тыква
 OpsEvents_ItemName_5747_001	Pumpkin Box
 Pkm_SkillName_Greedent_5785_001	Пухлые Щёчки
 Pkm_SkillName_Greedent_5787_001	Выстреливающие Семена
@@ -34,7 +34,7 @@ Pkm_SkillDesc_Greedent_5792_001	Пользователь роняет неско
 Pkm_SkillDesc_Greedent_5793_001	Усиление: увеличивает количество ягод, которые выпадают из хвоста пользователя.
 Pkm_SkillDesc_Greedent_5795_001	Усиление: увеличивает наносимый этой атакой урон и частоту, с которой выпадают ягоды.
 Pkm_SkillDesc_Greedent_5808_001	Пользователь съедает ягоду для восстановления ОЖ, после чего прыгает в заданную область, нанося урон находящимся в зоне действия Покемонам-противникам и отбрасывая их. Затем пользователь съедает особую ягоду, в результате чего сбрасывается перезарядка всех его атак и кратковременно не уменьшается количество припрятанных на его хвосте ягод.
-OpsEvent_ItemDesc_5826_001	Collect pumpkins during the event to exchange them for various items.
+OpsEvent_ItemDesc_5826_001	Собирайте тыквы во время события и обменивайте их на различные предметы.
 OpsEvent_ItemDesc_5827_001	A box with pumpkins in it. If you’re lucky, there might be lots inside!
 OpsEvent_TaskDesc_5838_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
 OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
@@ -70,7 +70,7 @@ Avatar_ItemName_6193_001	Ботинки на каблуке (коричневы�
 Avatar_ItemName_6194_001	Рабочий набор: верхняя одежда (синяя)
 EventCenter_Event_Title_5711_001	Intense Battle Training\nSupporter
 Pkm_SkillName_Unite_6317_001	Атака Unite: Прыжок в Ягоды
-Banner_Title_Small_6361_001	Costume Party Style
+Banner_Title_Small_6361_001	Стиль костюмированной вечеринки
 OpsEvents_Task_Desc_6362_001	Заходите в игру {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ]
 EventCenter_Exchange_Question_001	Сколько нужно обменять?
 EventCenter_Exchange_Tips_001	Вы можете обменять максимум <color=#ff7a32>{0}</color>.

@@ -1,24 +1,4 @@
 Trainner_SuitName_9574_001	Excavation Set: Shoes
-System_Achievement_Task_Desc_10325_001	Throw {0} or more Pokémon from the opposing team at the same time with Sacred Sword or Sacred Sword+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
-System_Achievement_Name_10326_001	Sacred Sword - Beginner
-System_Achievement_Name_10327_001	Sacred Sword - Expert
-System_Achievement_Name_10328_001	Sacred Sword - Master
-System_Achievement_Task_Desc_10329_001	In a single battle, together with an ally Pokémon linked by Trick or Trick+, unleash a total of two shadowy blobs at once with Shadow Ball or Shadow Ball+ and hit Pokémon from the opposing team, leaving them unable to act, {0} [Grm:Qty S="time" P="times" ] ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
-System_Achievement_Name_10330_001	Shadow Ball - Beginner ([Name:PokemonName Idx="1" ])
-System_Achievement_Name_10331_001	Shadow Ball - Expert ([Name:PokemonName Idx="1" ])
-System_Achievement_Name_10332_001	Shadow Ball - Master ([Name:PokemonName Idx="1" ])
-System_Achievement_Task_Desc_10333_001	Hit {0} or more Pokémon from the opposing team at the same time with the follow-up attack of Wood Hammer or Wood Hammer+, leaving them unable to act ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
-System_Achievement_Name_10334_001	Wood Hammer - Beginner
-System_Achievement_Name_10335_001	Wood Hammer - Expert
-System_Achievement_Name_10336_001	Wood Hammer - Master
-System_Achievement_Task_Desc_10337_001	In a single battle, after activating Aqua Tail or Aqua Tail+, hit Pokémon from the opposing team with basic attacks from a distance and deal a total of {0} or more damage ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
-System_Achievement_Name_10338_001	Aqua Tail - Beginner
-System_Achievement_Name_10339_001	Aqua Tail - Expert
-System_Achievement_Name_10340_001	Aqua Tail - Master
-System_Achievement_Task_Desc_10341_001	In a single battle, knock out Pokémon from the opposing team with Dragon Pulse or Dragon Pulse+ {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
-System_Achievement_Name_10342_001	Dragon Pulse - Beginner
-System_Achievement_Name_10343_001	Dragon Pulse - Expert
-System_Achievement_Name_10344_001	Dragon Pulse - Master
 OpsEvents_Event_Title_10345_001	Victory by the Dozen
 OpsEvents_Event_Btn_10346_001	Challenge
 OpsEvents_Event_Desc_10347_001	Choose from the eligible Pokémon, and <color=#fff55c>win battles</color>!
@@ -44,14 +24,15 @@ OpsEvents_Item_Name_10242_001	Special Sticker (D)
 OpsEvents_Item_Name_10243_001	Special Sticker (E)
 OpsEvents_Item_Name_10244_001	Special Background (A)
 OpsEvents_Item_Name_10245_001	Special Pose (A)
-OpsEvents_Event_Title_10246_001	Run-Up to the First Anniversary! Special Campaign
+OpsEvents_Event_Title_10246_001	Run-Up to the 1st Anniversary! Special Campaign
 OpsEvents_Event_Desc_10247_001	You can complete missions to earn special items!
 OpsEvents_Event_Title_11432_001	Unite Challenge Match
-OpsEvents_Event_Desc_11433_001	Highest number of wins\nin a round so far: {0}/{1}
+OpsEvents_Event_Desc_11433_001	Highest number\nof wins in a\nround so far: {0}/{1}
 OpsEvents_Event_Btn_10434_001	Start Challenge
 OpsEvents_Event_Btn_10435_001	Reset
 OpsEvents_Event_Desc_11436_001	Wins this round: {0}/{1}
-OpsEvents_Event_Rules_11437_001	1. The objective of this challenge is to win as many times as possible within a round, which consists of a maximum of {0} quick battles. The outcomes of all quick battles you participate in during the event will be included.\n2. You can also manually reset a round while it is in progress (provided you have participated in more than {1} [Grm:Qty S="battle" P="battles" Idx="1" ]). This will start a new round.\n3. At the end of the event, any unclaimed rewards will be sent to your mail.
+OpsEvents_Event_Rules_11437_001	1. The objective of this challenge is to win as many times as possible within a round, which consists of a maximum of {0} quick battles. The outcomes of all quick battles you participate in during the event will be included.\n2. You can also manually reset a round while it is in progress (provided you have participated in {1} or more battles). This will start a new round.\n3. At the end of the event, any unclaimed rewards will be sent to your mail.
+OpsEvents_Event_Rules_11437_002	1. This event only includes quick battles. The outcomes of all quick battles you participate in during the event will count.\n2. Challenge yourself to see how many times you can win within a round, which consists of a maximum of {0} quick battles.\n3. You can also manually reset a round while it is in progress (provided you have participated in {1} or more battles). This will start a new round.\n4. At the end of the event, any unclaimed rewards will be sent to your mail.
 OpsEvents_Event_Tips_11438_001	Round Complete
 OpsEvents_Event_Tips_11439_001	Wins this round: {0}/{1}
 OpsEvents_Event_Btn_10440_001	Start New Round
@@ -96,7 +77,7 @@ System_Report_Email_Subject_11735_001	Teammate Idling during Battle
 System_Report_Email_Content_11736_001	It’s been confirmed that during a recent battle ({0}), one or more of your teammates found via matchmaking had been idling.\nIn return, your performance points have been increased by {1}. We’re working to provide a better playing environment for all considerate players such as yourself.\nThank you for your continued cooperation.
 System_Report_Email_Content_11737_001	It’s been confirmed that during a recent battle ({0}), one or more of your teammates found via matchmaking had been idling.\nWe’re working to more strictly control this type of behavior moving forward.\nFurthermore, in return, we have increased your Master-rank rating by {1}.\nWe hope you continue to enjoy playing Pokémon[Grm:nbsp ]UNITE.
 OpsEvents_Item_Desc_11726_001	Allows you to choose and obtain {0} of the following sets as a {1}-day rental: [Name:PokemonName Idx="1" ] Set, Suit Set, Disciplined Set, and Punk Set.
-OpsEvents_Item_Desc_11727_Common_001	Allows you to obtain {0} {1}-Day Limited [Grm:Qty S="License" P="Licenses" ] for Pokémon of your choice from the list below:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Desc_11727_Common_001	Allows you to obtain {0} {1}-Day Limited [Grm:Qty S="License" P="Licenses" ] for a Pokémon of your choice from the list below:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Event_Title_11747	Victory Challenge
 System_Return_Task_Desc_11750_001	Form a team with Trainers that have the returning Trainer icon, and participate in a battle!
 System_Return_Event_Title_11751_001	Returning Trainer Support Event
@@ -107,10 +88,10 @@ Pkm_Skill_Desc_9630_002	Has the user lock on to an opposing Pokémon, then deal 
 Pkm_SkillDes_12_Squirtle_003	Has the user spin rapidly, dealing damage over time to nearby opposing Pokémon. Changes the mechanics of the user’s basic attacks as well as its Hydro Pump and Water Spout moves. Using this move resets the cooldown of Hydro Pump or Water Spout. While this move is in effect, the user becomes resistant to hindrances. In addition, the user’s next basic attack after this move ends becomes a boosted attack.
 Pkm_SkillDes_3_Dwebble_002	Splits open the ground toward the designated area, dealing damage to opposing Pokémon in the area of effect, decreasing their movement speed for a short time, and creating a barricade of rock.\nIf this move is used again, the barricade is removed.
 Pkm_Skill_Desc_11760_001	Upgrade: Strengthens this move’s movement speed decrease on opposing Pokémon when it hits.
-System_Purchase_Btn_11762_001	Obtain
 Battle_Map_Help_Main_SubDesc4_6_002	The Pokémon becomes immune to hindrances. It becomes immune to the paralyzed, immobilized, asleep, frozen, and incapacitated status conditions, as well as vision-obscuring effects, and it cannot be slowed, shoved, or thrown.
 Pkm_Skill_Ninetales_Skill1_002	Summons a howling blizzard in two blasts in a forward direction. The first blast deals damage to opposing Pokémon in the area of effect and decreases their movement speed for a short time. The second blast deals damage to opposing Pokémon in the area of effect and shoves them. If the second blast hits an obstacle, it also deals damage multiple times to opposing Pokémon near the point of impact and decreases their movement speed for a short time.
 System_Share_SuitOwned_8973_002	Fashion item number <color=#ff00ba><size=38>{0}</size></color>
+System_Share_SuitOwned_8973_003	Fashion item number <color=#ff00ba><size=60>{0}</size></color>
 HelpSystem_TextContent_24_002	Battle Map: Remoat Stadium (5-on-5)\nBattle Time: 10 Minutes\n\nIn the ranked match format, the ranks of individual players are decided each season. During a season, players who reach certain ranks can receive rewards based on the rank achieved.\n\nTeam Composition:\nPlayers can participate in ranked matches solo. They may also form teams of two, three, or five (including themselves) to participate.\n(When participating with a team you formed, please keep the rank difference between teammates to a maximum of two.)\n\nRank Increases:\nWinning a ranked match awards the player ♦s. When the player has a full set of ♦s, winning one more battle will increase their rank class. If the player is at the highest class for their rank and wins a battle with these conditions met, their rank itself will increase by one. When a player’s rank increases, their class will become class one for their new rank.\n\nRank Decreases:\nAt all ranks other than Beginner, players will lose ♦s when they lose a ranked match. If a player loses a match when they have no ♦s, their rank class will decrease. If they are at the lowest class for their rank when they lose with these conditions met, their rank itself will decrease by one. When a player’s rank decreases, their class will become the highest class for their new rank.\n(Class and rank decreases do not apply to Master rank.)\n\nPerformance Points:\nEach time a player completes a ranked match, they earn performance points (if a player is deemed to have been idling in battle, they will not earn performance points). Earning the maximum amount of performance points will award the player a ♦. Scoring a large number of points during a match, building up a long win streak, and other factors will allow the player to earn more performance points.\n\nPerformance Points for Rank Decrease Prevention:\nIf a player’s amount of performance points is past the gauge’s white line when the player’s rank is about to decrease, performance points may be deducted to prevent a decrease in rank.\n\nPerformance Points for ♦ Loss Prevention:\nIf a player’s amount of performance points is past the gauge’s white line when the player is about to lose a ♦, performance points may be deducted to prevent the loss of the ♦.\n\nMaster Rank:\nMaster rank players will have their Master rank rating increased when they win ranked matches and decreased when they lose.
 System_Subscription_Btn_9342_002	More Info
 System_Subscription_Outlook_Desc_9346_002	Available as a UNITE Club membership benefit
@@ -118,10 +99,10 @@ OpsEvents_Task_Title_11916_001	Repeatable Missions:
 Pkm_Skill_Name_11915_002	Has the user attack with blades formed by psychic power that decrease the movement speed of opposing Pokémon for a short time when the move hits. Also, after this move hits, the user’s attacks deal additional damage to the affected opposing Pokémon (up to three times).
 OpsEvents_Event_Title_11915_001	Fight Challenge
 OpsEvents_Event_Title_11916_001	Catch ’Em Challenge
-System_Questionaire_Reward_Desc_11940_001	填写问卷后获得奖励CDKEY邮件，可用于兑换正式服奖励。
-System_Questionaire_Reward_Desc_11941_001	注意：每期体验奖励只可获得一次，但是问卷可填写多次。
-System_Questionaire_Reward_Email_Subject_11942_001	感谢您的反馈！
-System_Questionaire_Reward_Email_Content_11943_001	训练家对于游戏的反馈非常有帮助，奉上奖励CDKEY：{0}。在正式服可进行奖励兑换，感谢您的支持！
+System_Questionaire_Reward_Desc_11940_001	Users who complete the survey will receive a code, which can be redeemed in Pokémon UNITE for items as a gratitude for cooperation.
+System_Questionaire_Reward_Desc_11941_001	Note: Users may complete the survey multiple times during the test, but the code will only be provided once.
+System_Questionaire_Reward_Email_Subject_11942_001	Thank you for your cooperation.
+System_Questionaire_Reward_Email_Content_11943_001	Thank you for completing the survey. Here is the code which can be redeemed in Pokémon UNITE: {0}
 Pkm_Skill_Demo_11920_001	Ability Name
 Pkm_Skill_Demo_11921_001	Ability Description
 Pkm_Skill_Demo_11922_001	Basic Move 1

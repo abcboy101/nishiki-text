@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	วันพฤหัส
 OpsEvent_Calendar_5815_001	วันศุกร์
 OpsEvent_Calendar_5816_001	วันเสาร์
 OpsEvent_Calendar_Name_001	ปฏิทินอีเวนต์
-OpsEvent_Collect_Tips_5882_001	จำกัดเฉพาะช่วง
+OpsEvent_Collect_Tips_5882_001	ฤดูกาลลดราคา
 OpsEvent_Countdown_End_5818_001	สิ้นสุดภายใน: {0} วัน {1} ชม.
 OpsEvent_Countdown_Start_5817_001	เริ่มภายใน: {0} วัน {1} ชม.
 OpsEvent_Event_Title_5910_001	ใช้ใบอนุญาตยูไนต์ทั้งหมด\nในแบตเทิลมาตรฐาน\nและแบตเทิลด่วน\nได้เท่าที่ต้องการ!
@@ -21,7 +21,7 @@ OpsEvent_Item_SkillName_6102_001	สโนว์บอล
 OpsEvent_Item_SkillName_6104_001	ควันส่งกลับ
 OpsEvent_Item_SkillName_6106_001	ระเบิดฟื้นฟู
 OpsEvent_My_Info_5872_001	แสง
-OpsEvent_Name_5870_001	ภารกิจท้าทาย
+OpsEvent_Name_5870_001	ภารกิจคำท้า
 OpsEvent_Progress_Tips_5903_001	เงาในรูปเปลี่ยนไปแล้ว!?
 OpsEvent_Redirect_Option_5819_001	ไอเท็มวันหยุด มีวางจำหน่ายแล้ว!
 OpsEvent_Reward_Name_5890_001	ของขวัญ
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	ถุงมือแดง (วันหยุด)
 AvatarSuit_Name_6531_Common_001	หมวกหน้าโปเกมอน ([Name:PokemonName Idx="1" ])
 Banner_Title_6561_001	สไตล์เทรนนิ่ง
 Banner_Title_6563_001	ยูไนต์ฮอลิเดย์!
+Banner_Title_6565_001	สไตล์ทักซิโด้
 Banner_Title_6566_001	สไตล์กุ๊ก
 Banner_Title_6568_001	สไตล์โรงไฟฟ้า
 Banner_Desc_6571_001	สไตล์ฮอลิเดย์: [Name:PokemonName Idx="1" ]\nสไตล์เค้ก: [Name:PokemonName Idx="2" ]
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	เมื่อเข้าร่วมยูไ�
 Banner_Title_7043_001	สไตล์ฮอลิเดย์
 System_Shop_TagName_7044_001	สุดฮิต
 System_Shop_TagName_7045_001	ลดราคา
-System_Shop_TagName_7046_001	จำกัดเฉพาะช่วง
+System_Shop_TagName_7046_001	ลดราคาพิเศษ
 OpsEvents_Task_Desc_7047_001	ใช้แท่นกระโดดไกลรวม {0} ครั้ง
 OpsEvents_Task_Desc_7048_001	ใช้แท่นกระโดดไกลรวม {0} ครั้ง ในการแข่งจัดอันดับ
 OpsEvents_Task_Desc_7050_001	ชู้ตโกลได้ทั้งหมด {0} ครั้ง ในการแข่งจัดอันดับ

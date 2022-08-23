@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	星期四
 OpsEvent_Calendar_5815_001	星期五
 OpsEvent_Calendar_5816_001	星期六
 OpsEvent_Calendar_Name_001	活动日历
-OpsEvent_Collect_Tips_5882_001	期间限定
+OpsEvent_Collect_Tips_5882_001	季节赠礼
 OpsEvent_Countdown_End_5818_001	距离结束还剩：{0}天{1}小时
 OpsEvent_Countdown_Start_5817_001	距离开始还剩：{0}天{1}小时
 OpsEvent_Event_Title_5910_001	在标准对战和快速对战中可随意使用所有集结参赛证！
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	红手套（佳节）
 AvatarSuit_Name_6531_Common_001	大脸帽（[Name:PokemonName Idx="1" ]）
 Banner_Title_6561_001	训练风格
 Banner_Title_6563_001	集结佳节！
+Banner_Title_6565_001	礼服风格
 Banner_Title_6566_001	厨师风格
 Banner_Title_6568_001	发电厂风格
 Banner_Desc_6571_001	佳节风格[Name:PokemonName Idx="1" ]、蛋糕风格[Name:PokemonName Idx="2" ]
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	通过参加集结对战收集雪之结晶，能�
 Banner_Title_7043_001	佳节风格
 System_Shop_TagName_7044_001	畅销
 System_Shop_TagName_7045_001	特惠
-System_Shop_TagName_7046_001	期间限定
+System_Shop_TagName_7046_001	特别促销
 OpsEvents_Task_Desc_7047_001	累计使用{0}次超级弹跳装置
 OpsEvents_Task_Desc_7048_001	在排位赛中累计使用{0}次超级弹跳装置
 OpsEvents_Task_Desc_7050_001	在排位赛中累计完成{0}次得分

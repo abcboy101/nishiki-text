@@ -1,4 +1,87 @@
+BattlePass_Name_9778_001	バトルパスシーズン9：\n【バンドスタイル-[Name:PokemonName Idx="1" ]】
+OpsEvents_Banner_Title_9840_001	バンドスタイル
+OpsEvents_Banner_Title_9841_001	ロックンロールスタイル
+OpsEvents_Banner_Title_9843_001	きものスタイル
+OpsEvents_Banner_Title_9844_001	うたひめスタイル
+OpsEvents_Banner_Title_9847_001	はくしゃくスタイル
+Avatar_Frame_Source_Desc_Common_9848_001	バンドスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
+Avatar_Frame_Source_Desc_Common_9849_001	ロックンロールスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
+BattlePass_Shop_Name_9867_001	引換所
+OpsEvents_Shop_Name_9868_001	1周年特別割引ショップ
+OpsEvents_Shop_Event_Tab_9869_001	{0}%引き
+OpsEvents_Shop_Event_Tab_9869_002	<size=110>{0}</size><size=56>%</size>引き
+OpsEvents_Shop_Event_Tips_9870_001	好きなバルーンを選んで、割引券をもらおう！
+OpsEvents_Shop_Event_Btn_9871_001	割る
+OpsEvents_Shop_Event_Tips_9872_001	やったね、割引券ゲット！
+OpsEvents_Shop_Event_Tips_9873_001	1周年特別割引ショップの割引券をゲット！
+OpsEvents_Shop_Event_Tips_9874_001	無料で割引券がもらえるよ、みんな集まれ！
+OpsEvents_Shop_Event_Limit_9875_001	購入数：{0}/{1}
+OpsEvents_Shop_Rewards_Title_9928_001	サポートメダル
+OpsEvents_Shop_Rewards_Title_9929_001	ファッション\nアイテム
+OpsEvents_Task_Title_9930_001	チームアップ＆\nランクアップ
+OpsEvents_Task_Desc_9931_001	チームを組んで[Name:ModeName Idx="1" ]に参加しよう！\nチームアップランクボーナスとして、\nアクティブポイントを追加獲得できるよ。
+OpsEvents_Task_Bonus_Desc_9932_001	チームアップランクボーナス：\nあと{0}/{1}回獲得可能
+OpsEvents_Task_Bonus_Desc_9933_001	チームアップランクボーナス：\n今日あと{0}/{1}回獲得可能
+OpsEvents_Task_Bonus_Desc_9934_001	チームアップランクボーナス：+{0}
+OpsEvents_Task_Rule_9935_001	イベント期間中、2名以上のトレーナーが\n[Name:ModeName Idx="1" ]で同じロビーに入ると、\nバトル後に「チームアップランクボーナス」として\n追加のアクティブポイントを獲得することができます。\n\n獲得できるチームアップランクボーナスは、トレーナーの\nランクによって異なります。ただし、バトルの放棄があったと\nみなされた場合は獲得できません。また、\n各トレーナーにつき1日{0}回までとなります。\n\nマスターランクのトレーナーにはアクティブポイントが\n付与されないため、自分自身はイベントの対象外です。\n代わりにその実力で、チームアップランクボーナス獲得を\n目指す他のトレーナーを手助けしてあげましょう！
+OpsEvents_Task_Bonus_Tips_9945_001	このイベントは、マスターランク未満のトレーナーのアクティブポイント獲得を応援するものです。\n既にマスターランクであるあなたと組みたいトレーナーが、ロビーでたくさん待っていますよ！今すぐバトルに向かいましょう！
+OpsEvents_Task_Title_9947_001	チームアップランクボーナス
+OpsEvents_Task_Bonus_Tips_9957_001	チームアップランクボーナスの獲得回数が\n本日の上限に達しました。
+OpsEvents_Task_Title_10040_001	7daysログインボーナス\nパック
+OpsEvents_Task_Subtitle_10041_001	{0}ジェムで{1}daysログインボーナスパックを購入し、
+OpsEvents_Task_Subtitle_10042_001	{0}日以内に目標ログイン日数をクリアしよう。めざせ全ギフト獲得！
+OpsEvents_Purchase_Tips_10043_001	ログインボーナスパックを購入しますか？
+OpsEvents_Banner_Tips_10044_001	今後表示しない。
+OpsEvents_Event_Rule_10045_001	・{5}daysログインボーナスパックは、{0}月{1}日から{2}月{3}日の\n期間内に{4}ジェムで購入することができます。\n\n・{6}daysログインボーナスパックの有効期限は、購入日から\n{7}日間です。期限内に合計{8}日ログインすると、\nすべてのギフトを受け取ることができます。\n\n・有効期限を過ぎるとギフトを受け取れなくなります。\n　取り忘れがないよう注意してください。
+OpsEvents_Item_Name_10302_001	スペシャルシール（WCS）
+OpsEvents_Item_Name_10305_001	ホロウェア\nセレクトボックス
+OpsEvents_Item_Desc_10306_001	ボックスの中から好きな\nホロウェアを{0}枚選べる。
+OpsEvents_Banner_Title_10314_001	サポートメダル登場！
+OpsEvents_Banner_Desc_10315_001	サポートメダルを集めよう！
+OpsEvents_Event_Title_10316_001	ひえひえグレイシア\nチャレンジ
+OpsEvents_Item_Name_10317_001	ミッションポイント
+OpsEvents_Item_Desc_10318_001	ミッションポイントを集めて、\n報酬を手に入れよう！
+OpsEvents_Event_Desc_10319_001	デイリーミッションをクリアしてミッションポイントを\n集めると、報酬が手に入るよ。
 OpsEvents_Event_Desc_10320_001	チャレンジ開始まで{0}日
+OpsEvents_Item_Name_10322_001	スペシャルTシャツ\n（WCS）
+OpsEvents_Review_Entrance_10366_001	Pokémon[Grm:nbsp ]UNITE 1stイヤーレコード
+OpsEvents_Review_DataType_10367_001	いちばんたくさん\n選んだポケモン
+OpsEvents_Review_DataType_10369_001	最高ランク
+OpsEvents_Review_DataType_10370_001	最高連勝記録
+OpsEvents_Review_DataType_10372_001	累計スコア
+OpsEvents_Review_Points_10373_001	{0}
+OpsEvents_Review_Share_Tips_10374_001	シェアで報酬を手に入れよう！
+OpsEvents_Review_Share_Content_10375_001	おかげさまで1周年！これからも楽しくなるエオス島ライフに乞うご期待！
+OpsEvents_Task_Desc_10376_001	ランクマッチ{0}回参加で報酬獲得\n（毎週リセットされます）
+OpsEvents_Event_Desc_10377_001	報酬を獲得できる\n残りバトル数
+OpsEvents_Event_Title_10378_001	チームアップ&\nランクアップ！
+OpsEvents_Event_Title_10380_001	アニバーサリー プレゼント
+OpsEvents_Event_Title_10381_001	デイリーミッション
+OpsEvents_Event_Title_10382_001	ウィークリーランクマッチチャレンジ
+OpsEvents_Event_Desc_10384_001	毎日のログインのたびに\nその日のギフトボックスを受け取れます。
+OpsEvents_Event_Title_10385_001	アニバーサリーケーキチャレンジ
+OpsEvents_Item_Name_10386_001	クリーム
+OpsEvents_Item_Desc_10387_001	クリームを集めて、報酬を手に入れよう！
+OpsEvents_Event_Desc_10388_001	ミッションをクリアして、クリームを集めよう！\nクリームを集めると報酬が手に入るだけでなく、\n一定数に達するたび、ケーキが一段高くなるよ！\nどんどんミッションに挑戦して、豪華なケーキを作っちゃおう。
+OpsEvents_Event_Title_11467_001	[Name:ModeName Idx="1" ]チャレンジミッション
+OpsEvents_Event_Desc_11468_Common_001	[Name:ModeName Idx="1" ]に{0}回参加しよう
+OpsEvents_Event_Desc_11471_001	好評[Name:ModeName Idx="1" ]開催チュウ！
+OpsEvents_Event_Title_11512_001	エオス島に新たなポケモンが……
+OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ]がエオス島に！
+OpsEvents_Event_Notice_11514_001	登場まで{0}日
+OpsEvents_Event_Subtitle_11516_001	次に参戦する\nポケモンは……？
+OpsEvents_Event_Tips_11577_001	ゲームを最新版にアップデートしてください。
+OpsEvents_Event_Title_11578_001	1周年記念 スペシャル\nプレゼント
+OpsEvents_Review_Share_Desc_11580_001	ホロウェア <color=#fff721>{0}</color>セットから 自由に{1}セット 選ぼう！
 OpsEvents_Banner_Title_11583_001	ユナイトライセンス\nスペシャルセール
 OpsEvents_Banner_Title_11584_001	セール中のユナイトライセンスをチェック！
-OpsEvents_Event_Title_11684_001	グレイシア、まもなく登場！
+OpsEvents_Event_Title_11684_001	グレイシア、\nまもなく登場！
+OpsEvents_Event_Desc_11925_001	プレゼントを開けてギフトを確認
+OpsEvents_Event_Desc_11926_001	アニバーサリーギフト
+OpsEvents_Event_Title_11936_001	エナジーブーストタンク\n獲得イベント
+OpsEvents_Event_Title_11963_001	アニバーサリー\n広場
+OpsEvents_Event_Desc_11991_001	イベント期間中に目標ログイン日数をクリアすると、エナジーブーストタンクがもらえるよ！
+OpsEvents_Event_Title_11992_001	ボーナスエナジータンク\n支給キャンペーン
+OpsEvents_Event_Desc_11993_001	累計{0}日ログインしよう\n（毎週リセットされます）
+OpsEvents_Event_Desc_11994_001	イベント期間中に毎週累計{0}日ログインすると、\nボーナスエナジータンクがもらえるよ！
+OpsEvents_Banner_Desc_11988_001	1stアニバーサリーを記念して､特別なホロウェアとマスターランクトレーナーへのスペシャルアイテムが登場！

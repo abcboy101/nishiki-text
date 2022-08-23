@@ -6,13 +6,13 @@ OpsEvent_Calendar_5814_001	Jueves
 OpsEvent_Calendar_5815_001	Viernes
 OpsEvent_Calendar_5816_001	Sábado
 OpsEvent_Calendar_Name_001	Calendario de eventos
-OpsEvent_Collect_Tips_5882_001	Tiempo limitado
+OpsEvent_Collect_Tips_5882_001	Oferta de temporada
 OpsEvent_Countdown_End_5818_001	Disponible durante: {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h
 OpsEvent_Countdown_Start_5817_001	Disponible dentro de: {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h
 OpsEvent_Event_Title_5910_001	¡Usa cualquier licencia Unite en combates normales y rápidos!
 OpsEvent_EventName_5809_001	Evento especial
-OpsEvent_EventName_5823_001	Desafío Lumínico
-OpsEvent_EventName_5824_001	Desafío Fotográfico
+OpsEvent_EventName_5823_001	Desafío lumínico
+OpsEvent_EventName_5824_001	Desafío fotográfico
 OpsEvent_Expired_Tips_5880_001	El evento ha finalizado.
 OpsEvent_Item_SkillName_6096_001	Cambiaposición
 OpsEvent_Item_SkillName_6098_001	Viscoimán
@@ -133,6 +133,7 @@ AvatarSuit_Name_6530_001	Guantes rojos festivos
 AvatarSuit_Name_6531_Common_001	Gorro [Name:PokemonName Idx="1" ]
 Banner_Title_6561_001	Entrenamiento
 Banner_Title_6563_001	¡Fiesta Unite!
+Banner_Title_6565_001	Esmoquin
 Banner_Title_6566_001	Chef
 Banner_Title_6568_001	Electricista
 Banner_Desc_6571_001	[Name:PokemonName Idx="1" ] Festivo\n[Name:PokemonName Idx="2" ] Pastel
@@ -151,7 +152,7 @@ EventCenter_EventDesc_6041_001	Al participar en Combates Unite recibirás copos 
 Banner_Title_7043_001	Festivo
 System_Shop_TagName_7044_001	Popular
 System_Shop_TagName_7045_001	Oferta
-System_Shop_TagName_7046_001	Tiempo limitado
+System_Shop_TagName_7046_001	Oferta especial
 OpsEvents_Task_Desc_7047_001	Usa el trampolín de supersalto {0} [Grm:Qty S="vez" P="veces" ]
 OpsEvents_Task_Desc_7048_001	Usa el trampolín de supersalto {0} [Grm:Qty S="vez" P="veces" ] en combates clasificatorios
 OpsEvents_Task_Desc_7050_001	Marca {0} tanto[Grm:Qty P="s" ] en combates clasificatorios
@@ -159,7 +160,7 @@ OpsEvents_Task_Desc_7051_001	Derrota a [Name:PokemonName Idx="1" ] {0} [Grm:Qty 
 OpsEvents_Task_Desc_7052_001	Gana {0} combate[Grm:Qty P="s" ] rápido[Grm:Qty P="s" ]
 OpsEvents_Task_Desc_7053_001	Consigue {0} punto[Grm:Qty P="s" ] en combates clasificatorios
 OpsEvents_Task_Desc_7054_001	Consigue {0} asistencia[Grm:Qty P="s" ] en combates clasificatorios
-OpsEvents_Task_Desc_7055_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] en combates clasificatorios
+OpsEvents_Task_Desc_7055_001	Derrota a {0} Pokémon del equipo rival en combates clasificatorios
 Avatar_Frame_Source_7343_001	Incluido con [Name:PokemonName Idx="1" ] Magnate.
 Avatar_Frame_Source_7344_001	Incluido con [Name:PokemonName Idx="1" ] Festivo.
 Avatar_Frame_Source_7345_001	Incluido con [Name:PokemonName Idx="1" ] Pastel.
