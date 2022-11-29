@@ -4,8 +4,8 @@ Pkm_Skill_Name_9611_001	Depolanmış Güç
 Pkm_Skill_Name_9612_001	Depolanmış Güç+
 Pkm_Skill_Name_9613_001	Hırla
 Pkm_Skill_Name_9615_001	Psişik Işın+
-Pkm_Skill_Desc_9618_001	Pokémon bir engellemeden etkilendiğinde engelleme iptal edilir ve Pokémon kısa bir süreliğine engellemelere karşı bağışıklık kazanır.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
-Pkm_Skill_Desc_9619_001	Pokémon bir engellemeden etkilendiğinde engelleme iptal edilir ve Pokémon kısa bir süreliğine engellemelere karşı bağışıklık kazanır. Aynı zamanda bu yetenek engelleme uygulamaya çalışan rakip Pokémon'a hasar verir ve hareket hızını kısa bir süreliğine azaltır.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_9618_001	Pokémon bir engellemeden etkilendiğinde engelleme iptal edilir ve Pokémon kısa bir süreliğine engellemelere karşı bağışıklık kazanır.\nBu Yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_9619_001	Pokémon bir engellemeden etkilendiğinde engelleme iptal edilir ve Pokémon kısa bir süreliğine engellemelere karşı bağışıklık kazanır. Aynı zamanda bu yetenek engelleme uygulamaya çalışan rakip Pokémon'a hasar verir ve hareket hızını kısa bir süreliğine azaltır.\nBu Yetenek tetiklendikten sonra dolum süresi başlar.
 Pkm_Skill_Desc_9620_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek isabet ettiğinde fazladan hasar verir.
 Pkm_Skill_Desc_9621_001	Belirli bir süre geçtiğinde yükseltilmiş saldırıya dönüşerek kullanıcının önünde bir ışın ateşler.\nIşın isabet ettiği rakip Pokémon'lara fazladan hasar verir ve hareket hızlarını kısa bir süreliğine azaltır.
 Pkm_Skill_Desc_9622_001	Rakip Pokémon'lara yıldız şeklinde ışınlar atıp onlara hasar verir.
@@ -20,7 +20,7 @@ Pkm_Skill_Desc_9630_001	Kullanıcının rakip bir Pokémon'a kilitlenmesini ve b
 Pkm_Skill_Desc_9631_001	Geliştirme: [Name:PokemonName Idx="1" ] tarafından kullanılan Gelecek Görüşü rakip Pokémon'a kilitlendiğinde kullanıcı bu Pokémon'lara fazladan hasar verir.
 Pkm_Skill_Desc_9632_001	Kullanıcının etki alanındaki rakip Pokémon'ları havaya fırlatıp psişik güç kullanarak onları havada bekletmesini sağlar. Gecikmenin ardından bir patlama olur ve bu patlama etki alanındaki rakip Pokémon'lara hasar verip onları iter.
 Pkm_Skill_Name_9641_001	Ateş Dönüşü+
-Pkm_Skill_Desc_9644_001	Pokémon SP'si düşükken bir hareket kullandığında rakip Pokémon'lara bir ateş topuyla ek hasar verir.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_9644_001	Pokémon SP'si düşükken bir hareket kullandığında rakip Pokémon'lara bir ateş topuyla ek hasar verir.\nBu Yetenek tetiklendikten sonra dolum süresi başlar.
 Pkm_Skill_Desc_9646_001	Kullanıcının kendi önüne küçük bir alev atıp isabet ettirdiği rakip Pokémon'lara hasar vermesini sağlar.
 Pkm_Skill_Desc_9647_001	Kullanıcının ileriye doğru yoğun, yakıp yıkan bir ateş fırlatıp isabet ettirdiği rakip Pokémon'lara hasar vermesini sağlar. Ateş ilerledikçe arkasında alev bölgesi bırakır ve burada bir patlama oluşarak etki alanındaki rakip Pokémon'lara hasar verir.
 Pkm_Skill_Desc_9648_001	Geliştirme: Fazladan hasar verir.
@@ -32,7 +32,7 @@ Pkm_Skill_Desc_9653_001	Geliştirme: Bu hareketin alevleri yoğunlaştığında 
 Pkm_Skill_Desc_9654_001	Kullanıcının belirlenen yöne doğru hücum etmesini sağlar. Hücum bittiğinde menzilde herhangi bir rakip Pokémon varsa kullanıcı saldırmak için üç alev çağırır. Alevler hasar verir ve rakip Pokémon'un hareket hızını kısa bir süreliğine azaltır. Bu hareket aynı zamanda Ateş Patlaması veya Mistik Alev kullanılırken de kullanılabilir.
 Pkm_Skill_Desc_9655_001	Geliştirme: Bu hareket kullanıldığında kullanıcının hareket hızını kısa bir süreliğine artırır.
 Pkm_Skill_Desc_9656_001	Belirlenen etki alanında bulunan rakip Pokémon'lara süreli hasar verir. İsabet ettirilen rakip Pokémon'ların hareket hızı azalır ve SP yenileme etkileri kısa bir süreliğine zayıflar.
-Pkm_Skill_Desc_9657_001	Yanma Etkisi: Bu yeteneğin etkisi, dolum süresindeyken tetiklenmez.
+Pkm_Skill_Desc_9657_001	Yanma Etkisi: Bu Yeteneğin etkisi dolum süresinde tetiklenmez.
 Pkm_Skill_Desc_9740_002	Geliştirme: İleri doğru atılma, rakip bir Pokémon'a isabet ederse kullanıcının SP'si yenilenir.
 OpsEvents_Task_Desc_9877_Common_001	Pokébuki Tarzı: Kiralık [Name:PokemonName Idx="1" ] Hologiysisi
 OpsEvents_Theme_Title_9922_001	Unite Maç Komitesi Özel Görevi

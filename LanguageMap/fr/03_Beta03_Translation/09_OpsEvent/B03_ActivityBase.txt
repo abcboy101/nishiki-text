@@ -20,8 +20,6 @@ OpsEvent_Item_SkillName_6100_001	Orbe de gravité
 OpsEvent_Item_SkillName_6102_001	Boule de neige
 OpsEvent_Item_SkillName_6104_001	Orbe de retour
 OpsEvent_Item_SkillName_6106_001	Bombe de régénération
-OpsEvent_My_Info_5872_001	Lumières
-OpsEvent_Name_5870_001	Défis
 OpsEvent_Progress_Tips_5903_001	On dirait que la silhouette sur la photo a changé... ?!
 OpsEvent_Redirect_Option_5819_001	Articles des fêtes disponibles[Grm:nbsp ]!
 OpsEvent_Reward_Name_5890_001	Cadeau
@@ -44,7 +42,7 @@ OpsEvent_TaskDesc_5686_001	Envoyer un message dans le chat à un ami {0} fois
 OpsEvent_TaskDesc_5687_001	Rejoindre {0} [Grm:Qty S="club" P="clubs" ] Unité
 OpsEvent_TaskDesc_5688_001	Regarder la partie d'un ami {0} fois
 OpsEvent_TaskDesc_5689_001	Actualiser la photo Unité {0} fois
-OpsEvent_TaskDesc_5691_001	Transmuter de l'énergie {0} fois
+OpsEvent_TaskDesc_5691_001	Échanger de l'énergie {0} fois
 EventCenter_Task_6051_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon de rôles différents
 OpsEvent_Item_SkillDesc_6096_001	Échange la position du lanceur avec celle du Pokémon de l'équipe adverse visé et réduit la vitesse de déplacement de ce Pokémon. Octroie également un bouclier au lanceur pendant une courte durée.
 OpsEvent_Item_SkillDesc_6098_001	Le lanceur utilise un aimant qui attire à lui un Pokémon adverse tout en réduisant sa vitesse de déplacement pendant une courte durée.
@@ -58,13 +56,7 @@ EventCenter_Title_6037_001	Communauté Unité[Grm:nbsp ]!
 NewbieGift_TitleDesc_001	Les récompenses sont réinitialisées tous les jours à {0}. Vous pouvez vous connecter pour les récupérer[Grm:nbsp ]!
 EventCenter_Finish_Btn_001	En avant[Grm:nbsp ]!
 EventCenter_Event_Status_Closed_001	Indisponible
-EventCenter_EventDesc_6039_001	Terminez des missions, rassemblez des lumières et allumez l'arbre afin d'obtenir des récompenses spéciales[Grm:nbsp ]!\nLa chasse aux lumières n'attend que vous[Grm:nbsp ]!
 EventCenter_EventDesc_6040_001	De nombreux cadeaux vous attendent durant l'évènement[Grm:nbsp ]!\n\nEn plus de cadeaux dont le contenu change aléatoirement tous les jours, vous pouvez recevoir jusqu'à 3 cadeaux spéciaux en choisissant celui que vous préférez parmi une sélection. Ces cadeaux spéciaux ne sont disponibles que pendant certains créneaux horaires, alors ne manquez pas votre chance[Grm:nbsp ]!\n\nVoilà de bonnes raisons de se connecter durant l'évènement[Grm:nbsp ]!
-EventCenter_Task_6046_001	Participer {0} fois à une «[Grm:nbsp ]Bataille de boules de neige à Pergéliville[Grm:nbsp ]![Grm:nbsp ]»
-EventCenter_Task_6047_001	Transformer un Pokémon adverse en bonhomme de neige {0} fois
-EventCenter_Task_6048_001	Réussir à utiliser un objet de combat spécial {0} fois
-EventCenter_Task_6049_001	Réaliser une assistance en aidant les alliés à transformer un Pokémon adverse en bonhomme de neige {0} fois
-EventCenter_Task_6050_001	Recevoir {0} [Grm:Qty S="cadeau" P="cadeaux" ] en partie
 Banner_Title_5667_001	Ténèbres absolues
 OpsEvents_ItemName_6255_001	Améliorateur d'objectif
 OpsEvents_ItemDesc_6255_001	Utilisé sur ou à proximité d'un objectif allié, cet objet améliore le bouclier et la restauration des PV octroyés aux Pokémon alliés par cet objectif pendant une courte durée.

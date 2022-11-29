@@ -1,0 +1,86 @@
+Pkm_Skill_Desc_12389_001	Unite Move Effect: Shield granted. Movement speed increased for a short time.
+Pkm_Skill_Desc_12390_001	Unite Move Effect: Shield granted. Movement speed increased for a short time. Reducing move cooldowns for a short time.
+Pkm_Skill_Desc_12391_001	Unite Move Effect: Shield granted. Movement speed and basic attack speed increased for a short time.
+Pkm_Skill_Desc_12392_001	Unite Move Effect: Shield granted. Movement speed and basic attack speed increased for a short time. Reducing move cooldowns for a short time.
+System_Achievement_Name_12509_001	Legendary Giant Defeater - Beginner
+System_Achievement_Name_12510_001	Legendary Giant Defeater - Expert
+System_Achievement_Name_12511_001	Legendary Giant Defeater - Master
+System_Achievement_Desc_12512_001	Defeat a Legendary giant ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], or [Name:PokemonName Idx="4" ]) with your team a total of {0} [Grm:Qty S="time" P="times" ]
+System_Achievement_Name_12513_001	Finisher - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_12514_001	Finisher - Expert ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_12515_001	Finisher - Master ([Name:PokemonName Idx="1" ])
+System_Achievement_Desc_12516_001	Deal the final blow to [Name:PokemonName Idx="1" ] a total of {0} [Grm:Qty S="time" P="times" ]
+Battle_Flash_Chat_12528_001	I’ll focus on fighting!
+Battle_Flash_Chat_12529_001	I’ll focus on scoring!
+Battle_Flash_Chat_12530_001	I’ll focus on leveling up!
+Battle_Flash_Chat_12531_001	I’ll help with leveling up!
+Battle_Flash_Chat_12532_001	I’ll focus on dealing damage!
+Battle_Flash_Chat_12533_001	I’ll hinder ’em!
+Battle_Flash_Chat_12534_001	I’ve got your back!
+Battle_Flash_Chat_12535_Common_001	[Name:PokemonType Idx="1" ] needed!
+System_Privacy_Notice_12540_001	Pokémon[Grm:nbsp ]UNITE collects the following information in order to ensure smooth operation, research usage trends, improve push notifications and ads, and prevent cheating.\n\n• Number of users, traffic data\n• Log-in credentials, play data\n• Performance-related errors\n\nThis information will be used in line with our Privacy Notice.\n\nYou can play Pokémon[Grm:nbsp ]UNITE even if you do not agree to the above.
+Announcement_VersionUpdate_12541_001	New achievement missions have been added.\nIn addition, the difficulty of achievement missions for Greedent, Absol, and Zeraora has been lowered.
+Pkm_Skill_Name_12542_001	Move Reset
+Pkm_Skill_Desc_12543_001	This Pokémon can reset all of its moves and learn new ones. Move Reset’s cooldown is reduced when the Pokémon knocks out or makes an assist on Pokémon on the opposing team or when the Pokémon scores a goal.
+System_Badge_Plan_Tips_12454_001	Loadouts can only be unlocked in order.
+System_Badge_Plan_Tips_12455_001	Not enough coins to unlock this loadout.
+System_Badge_Plan_Tips_12456_001	This loadout has already been unlocked.
+OpsEvents_Banner_Title_12569_001	Exchange Booth Updating Soon
+OpsEvents_Banner_Desc_12570_001	Don’t forget to make some exchanges!
+OpsEvents_Banner_Title_12571_001	Exchange Booth Updated
+OpsEvents_Banner_Desc_12572_001	Check out the new lineup!
+Announcement_Version_Update_12573_001	On 2022-09-12, the Holowear Ticket Exchange and Fashion Ticket Exchange will be updated. From this date on, the lineup will be updated periodically, and the required amount of tickets will be changed. Don’t forget to make some exchanges once they’re updated!
+System_Mode_Guide_Tips_12563_001	Check out [Name:ModeName Idx="1" ]!
+System_Privacy_Tips_Title_12550_001	Data Tracking
+OpsEvents_Task_Desc_12551_001	Mural fragment progress: {0}%
+Announcement_Version_Update_12560_001	New content has been added to the gallery. You can now read the Pokémon[Grm:nbsp ]UNITE Manga — Come On Over to Aeos Island!
+Pkm_Skill_Desc_12553_001	Agility Effect: Sprint gauge charge rate increased.
+Pkm_Skill_Desc_12554_001	Triple Trample Effect: Sprint gauge charge rate increased.
+System_Mode_Select_Tips_12555_001	Enter the lobby for [Name:ModeName Idx="1" ]?
+Battle_Buff_Desc_12650_001	Ally Pokémon’s Defense and Sp. Def increased for a short time.
+Battle_Buff_Desc_12651_001	Ally Pokémon’s Attack and Sp. Atk increased for a short time.
+Battle_Buff_Desc_12652_001	Ally Pokémon’s HP is gradually restoring for a short time.
+Battle_Buff_Desc_12653_001	Move cooldowns reduced for a short time.
+Battle_Lobby_Tips_12656_001	The chance of a legacy Trainer appearance increases the more times matchmaking is successful without an appearance.
+Battle_Buff_Desc_12657_001	While shield is active, goal-scoring speed increased and goals made unblockable.
+Battle_Buff_Broadcast_12658_001	Your team’s Defense and Sp. Def increased for a short time!
+Battle_Buff_Broadcast_12659_001	The opposing team’s Defense and Sp. Def increased for a short time!
+Battle_Buff_Broadcast_12660_001	The left team’s Defense and Sp. Def increased for a short time!
+Battle_Buff_Broadcast_12661_001	The right team’s Defense and Sp. Def increased for a short time!
+Battle_Buff_Broadcast_12662_001	Your team’s Attack and Sp. Atk increased for a short time!
+Battle_Buff_Broadcast_12663_001	The opposing team’s Attack and Sp. Atk increased for a short time!
+Battle_Buff_Broadcast_12664_001	The left team’s Attack and Sp. Atk increased for a short time!
+Battle_Buff_Broadcast_12665_001	The right team’s Attack and Sp. Atk increased for a short time!
+Battle_Buff_Broadcast_12666_001	Your team’s HP is gradually restoring for a short time!
+Battle_Buff_Broadcast_12667_001	The opposing team’s HP is gradually restoring for a short time!
+Battle_Buff_Broadcast_12668_001	The left team’s HP is gradually restoring for a short time!
+Battle_Buff_Broadcast_12669_001	The right team’s HP is gradually restoring for a short time!
+Battle_Buff_Broadcast_12670_001	Your team gained a shield that increases goal-scoring speed and makes score attempts unblockable!
+Battle_Buff_Broadcast_12671_001	The opposing team gained a shield that increases goal-scoring speed and makes score attempts unblockable!
+Battle_Buff_Broadcast_12672_001	The left team gained a shield that increases goal-scoring speed and makes score attempts unblockable!
+Battle_Buff_Broadcast_12673_001	The right team gained a shield that increases goal-scoring speed and makes score attempts unblockable!
+Battle_Buff_Broadcast_12674_001	[Name:PokemonName Idx="1" ] is advancing toward an ally goal zone.
+Battle_Buff_Broadcast_12675_001	[Name:PokemonName Idx="1" ] is advancing toward an opposing goal zone.
+Battle_Buff_Broadcast_12676_001	[Name:PokemonName Idx="1" ] is advancing toward a goal zone on the left.
+Battle_Buff_Broadcast_12677_001	[Name:PokemonName Idx="1" ] is advancing toward a goal zone on the right.
+Battle_Map_Guide_Tips_12698_001	The opposing goal zone will become defenseless when [Name:PokemonName Idx="1" ] reaches it. While the goal zone is defenseless, it will not restore HP or grant Pokémon a shield.
+Battle_Map_Guide_Tips_12699_001	[Name:PokemonName Idx="1" ] appears on the top path. When it is defeated, it advances toward one of the opposing team’s goal zones and makes that goal zone defenseless upon arrival.
+Battle_Map_Guide_Tips_12700_001	Defeating [Name:PokemonName Idx="1" ] will give your Pokémon an orange aura. While your Pokémon has this aura, it decreases the movement speed of opposing Pokémon for a short time.
+Battle_Map_Guide_Tips_12701_001	In [Name:MapName Idx="1" ], [Name:PokemonName Idx="2" ] appears during the final stretch. Defeating [Name:PokemonName Idx="3" ] will grant your team a shield that increases goal-scoring speed and makes score attempts unblockable.
+Battle_Map_Guide_Tips_12702_001	Defeating [Name:PokemonName Idx="1" ] will give your Pokémon a purple aura. While your Pokémon has this aura, its move cooldowns are reduced.
+Battle_Map_Guide_Tips_12703_001	In every battle, [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], or [Name:PokemonName Idx="3" ] will appear on the bottom path. Defeating [Name:PokemonName Idx="4" ] will increase your team’s HP recovery speed for a short time.
+Battle_Map_Guide_Tips_12704_001	In every battle, [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], or [Name:PokemonName Idx="3" ] will appear on the bottom path. Defeating [Name:PokemonName Idx="4" ] will increase your team’s Defense and Sp. Def for a short time.
+Battle_Map_Guide_Tips_12705_001	In every battle, [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], or [Name:PokemonName Idx="3" ] will appear on the bottom path. Defeating [Name:PokemonName Idx="4" ] will increase your team’s Attack and Sp. Atk for a short time.
+Battle_Map_Guide_Tips_12706_001	When [Name:PokemonName Idx="1" ] appears in the central area, air currents will appear in fixed areas of the map. When a Pokémon enters an air current, its movement speed increases for a short time. The number of air currents that appear changes depending on the number of destroyed goal zones. Air currents will not appear at the same location as a goal zone.
+Battle_Map_Guide_Help_12707_001	Battle Map: Theia Sky Ruins (5-on-5)\nBattle Time: 10 Minutes\nBattle Modes: Random Match, CPU Match\n\n1. Random Match\nThe system randomly matches players of comparable skill. You can invite friends to your team as well.\n\n2. CPU Match\nBattle against a team of five CPU Trainers. You can enter alone or invite friends to your lobby to go into battle together.
+Pkm_Skill_Branch_Overview_12708_001	Moveset 3
+Pkm_Skill_Branch_Overview_12709_001	Learn Move 3
+OpsEvents_Task_Name_11808_Common_001	Rayquaza’s Descent
+Pkm_Growth_Branch_Title_12711_001	Choose {1} of {0}
+OpsEvents_Item_Name_12714_001	Sticker (Event 002)
+System_Purchase_Progress_Btn_12715_001	Advance Progress
+System_Account_Delete_Tips_12717_001	Thank you for playing Pokémon[Grm:nbsp ]UNITE.\nWe hope to see you again.
+Pkm_Skill_Name_12886_001	Unite Move: Mystical Mirage
+Pkm_Skill_Name_12887_001	Unite Move: Green Illusion Dive
+Pkm_Skill_Name_12888_001	Unite Move: Red Illusion Dive
+Pkm_Skill_Name_12890_001	Unite Move: Triple Trample

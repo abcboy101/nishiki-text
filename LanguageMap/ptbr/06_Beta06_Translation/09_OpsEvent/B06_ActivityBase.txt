@@ -23,8 +23,8 @@ OpsEvents_Task_Desc_9931_001	Monte uma equipe e participe de [Name:ModeName Idx=
 OpsEvents_Task_Bonus_Desc_9932_001	Bônus de subida de ranque da equipe:\n{0}/{1} restantes
 OpsEvents_Task_Bonus_Desc_9933_001	Bônus de subida de ranque da equipe:\n{0}/{1} restantes hoje
 OpsEvents_Task_Bonus_Desc_9934_001	Bônus de subida de ranque da equipe: +{0}
-OpsEvents_Task_Rule_9935_001	Durante esse evento, quando dois ou mais Treinadores entrarem no mesmo lobby [Name:ModeName Idx="1" ], eles podem ganhar mais pontos de performance do Bônus de subida de ranque da equipe após a batalha.\n\nO Bônus de subida de ranque da equipe varia conforme o ranque do Treinador. Porém, caso seja constatado que esteve inativo em um batalha, ele não ganhará nenhum ponto de performance desta batalha. Ainda, cada Treinador pode ganhar mais pontos do Bônus de subida de ranque da equipe, sendo o máximo {0} [Grm:Qty S="vez" P="vezes" ] por dia.\n\nComo os Treinadores de ranque de Mestre não recebem pontos de performance, eles não podem participar desse evento. Em vez disso, podem usar suas habilidades para ajudar outros Treinadores que buscam ganhar pontos extras do Bônus de subida de ranque da equipe!
-OpsEvents_Task_Bonus_Tips_9945_001	Esse evento foi criado para ajudar os Treinadores abaixo do ranque de Mestre a ganhar pontos de performance.\nHá vários Treinadores que querem formar uma equipe com um Treinador com ranque de Mestre, como você! Dê uma mãozinha para eles agora mesmo!
+OpsEvents_Task_Rule_9935_001	Durante esse evento, quando dois ou mais Treinadores entrarem no mesmo lobby [Name:ModeName Idx="1" ], eles podem ganhar mais pontos de performance do Bônus de subida de ranque da equipe após a batalha.\n\nO Bônus de subida de ranque da equipe varia conforme o ranque do Treinador. Porém, caso seja constatado que esteve inativo em um batalha, ele não ganhará nenhum ponto de performance desta batalha. Ainda, cada Treinador pode ganhar mais pontos do Bônus de subida de ranque da equipe, sendo o máximo {0} [Grm:Qty S="vez" P="vezes" ] por dia.\n\nComo os Treinadores de ranque Mestre não recebem pontos de performance, eles não podem participar desse evento. Em vez disso, podem usar suas habilidades para ajudar outros Treinadores que buscam ganhar pontos extras do Bônus de subida de ranque da equipe!
+OpsEvents_Task_Bonus_Tips_9945_001	Esse evento foi criado para ajudar os Treinadores abaixo do ranque Mestre a ganharem pontos de performance.\nHá vários Treinadores que querem formar uma equipe com um Treinador com ranque Mestre, como você! Dê uma mãozinha para eles agora mesmo!
 OpsEvents_Task_Title_9947_001	Bônus de subida de ranque da equipe
 OpsEvents_Task_Bonus_Tips_9957_001	Você já alcançou o limite de hoje dos Bônus de subida de ranque da equipe.
 OpsEvents_Task_Title_10040_001	Pacote de prêmio de início de sessão por 7 dias
@@ -64,13 +64,14 @@ OpsEvents_Item_Name_10386_001	Cobertura
 OpsEvents_Item_Desc_10387_001	Você pode juntar cobertura para ganhar recompensas!
 OpsEvents_Event_Desc_10388_001	Você pode completar missões para coletar cobertura!\nColecionar cobertura não apenas dá recompensas como também deixa seu bolo cada vez mais alto, sempre que você coletar quantidades certas de cobertura!\nContinue aceitando as missões para fazer um bolo magnífico!
 OpsEvents_Event_Title_11467_001	Missões de desafio [Name:ModeName Idx="1" ]
-OpsEvents_Event_Desc_11468_Common_001	Participe da [Name:ModeName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_Event_Desc_11468_Common_001	Participe da modalidade [Name:ModeName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvents_Event_Desc_11471_001	[Name:ModeName Idx="1" ] a caminho!
 OpsEvents_Event_Title_11512_001	O próximo Pokémon que vai chegar à Ilha de Aeos é...
 OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ] está chegando à Ilha de Aeos!
 OpsEvents_Event_Notice_11514_001	Disponível em {0} [Grm:Qty S="dia" P="dias" ]
 OpsEvents_Event_Subtitle_11516_001	Qual será o próximo Pokémon a se juntar ao combate?
 OpsEvents_Event_Tips_11577_001	Atualize o jogo para a última versão.
+OpsEvents_Event_Tips_11577_002	Disponível no Comitê de Batalha Unite após a atualização de hoje.
 OpsEvents_Event_Title_11578_001	1º Aniversário — Presente especial
 OpsEvents_Review_Share_Desc_11580_001	Você pode escolher {1} [Grm:Qty S="conjunto" P="conjuntos" Idx="1" ] Holowear entre <color=#fff721>{0}</color> opções!
 OpsEvents_Banner_Title_11583_001	Oferta especial de licença Unite

@@ -14,12 +14,13 @@ System_Badge_Status_9982_001	प्राप्त नहीं किए गए
 System_Badge_Plan_9983_001	कस्टमाइज़ प्लैन  1
 System_Badge_Plan_9984_001	कस्टमाइज़ प्लैन  2
 System_Badge_Plan_9985_001	कस्टमाइज़ प्लैन  3
+System_Badge_Plan_Name_12150_Common_001	कस्टमाइज़ प्लैन [Name:Number Idx="1" ]
 System_Badge_Desc_9986_001	अभी का इफ़ेक्ट
 System_Badge_Btn_9987_001	इफ़ेक्ट का विवरण
 System_Badge_Plan_Btn_9988_001	रेकमेंडेड प्लैन 
 System_Badge_Plan_Type_9989_001	अटैक
 System_Badge_Plan_Type_9990_001	डिफ़ेंस
-System_Badge_Plan_Type_9991_001	मूवमेंट स्पीड
+System_Badge_Plan_Type_9991_001	मूवमेंट की गति
 System_Badge_Plan_Type_9992_001	HP
 System_Badge_Plan_Type_9993_001	स्पेशल अटैक
 System_Badge_Plan_Type_9994_001	स्पेशल डिफ़ेंस
@@ -57,6 +58,7 @@ System_Badge_Effect_Desc_10032_001	बाधा इफ़ेक्ट की अव
 System_Badge_Effect_Desc_10033_001	लड़ाई से दूर रहते हुए स्पीड {1@SkillEffect1Para2%} की बढ़त\n 
 System_Badge_Effect_Desc_10034_001	स्पेशल अटैक में{1@SkillEffect1Para2%} बढ़त
 System_Badge_Effect_Desc_10035_001	यूनाइट मूव की चार्ज रेट में {1@SkillEffect1Para2%} बढ़त
+System_Badge_Effect_Desc_10035_002	यूनाइट मूव के गेज के पूरे भरने तक का समय\n{@SkillEffect1Para2%}
 System_Badge_Effect_Desc_10036_001	अटैक का प्रतीक्षा समय {1@SkillEffect1Para2%} घटा
 System_Badge_Merge_Tips_10037_001	{0} सिल्वर बूस्ट मेडल्स को 1 गोल्ड बूस्ट मेडल में मर्ज कर दें?
 System_Help_Title_10389_001	मेडल डेक्स

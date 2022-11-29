@@ -1,0 +1,39 @@
+System_Acheivement_Desc_12031_001	Füge mithilfe der zeitversetzten Explosion, die nach dem Einsatz von Feuersturm oder Feuersturm+ in der hinterlassenen Feuerzone ausgelöst wird, in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] jeweils mindestens {0} gegnerischen Pokémon Schaden zu.
+System_Acheivement_Name_12032_001	Feuersturm (Neuling)
+System_Acheivement_Name_12033_001	Feuersturm (Amateur)
+System_Acheivement_Name_12034_001	Feuersturm (Profi)
+System_Acheivement_Desc_12035_001	Mache in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] jeweils mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" Idx="1" ] Pokémon durch den Einsatz von Psychoschock oder Psychoschock+ handlungsunfähig.
+System_Acheivement_Name_12036_001	Psychoschock (Neuling) ([Name:PokemonName Idx="1" ])
+System_Acheivement_Name_12037_001	Psychoschock (Amateur) ([Name:PokemonName Idx="1" ])
+System_Acheivement_Name_12038_001	Psychoschock (Profi) ([Name:PokemonName Idx="1" ])
+System_Badge_Plan_Name_12157_001	Verwende keine Pokémon-Stärkungsmedaillen
+System_Medal_Title_12162_001	Punkte-Emblem
+System_Medal_Title_12163_001	K.O.-Emblem
+System_Medal_Title_12164_001	Beteiligungsemblem
+System_Medal_Title_12165_001	Verteidigungsemblem
+System_Medal_Title_12166_001	Heilungsemblem
+System_Medal_Desc_12167_001	Du kannst dieses Emblem erhalten, wenn du eine bestimmte Mindestanzahl an Punkten erreichst. Je mehr Punkte du erzielt, desto höher wird der Rang des Emblems.
+System_Medal_Desc_12168_001	Du kannst dieses Emblem erhalten, wenn du eine bestimmte Mindestanzahl an gegnerischen Pokémon besiegst. Je mehr gegnerische Pokémon du besiegst, desto höher wird der Rang des Emblems.
+System_Medal_Desc_12169_001	Du kannst dieses Emblem erhalten, wenn du dich an einer bestimmten Mindestanzahl an K.O.s beteiligst. Je öfter du dich beteiligst, desto höher wird der Rang des Emblems.
+System_Medal_Desc_12170_001	Du kannst dieses Emblem erhalten, wenn dein Pokémon eine bestimmte Mindestmenge an Schaden erleidet. Je mehr Schaden es erleidet, desto höher wird der Rang des Emblems.
+System_Medal_Desc_12171_001	Du kannst dieses Emblem erhalten, wenn dein Pokémon eine bestimmte Mindestmenge an KP regeneriert hat. Je mehr KP es regeneriert hat, desto höher wird der Rang des Emblems.
+System_Medal_Title_12172_001	Embleme
+System_Medal_Type_12173_001	Gold-Emblem
+System_Medal_Type_12174_001	Silber-Emblem
+System_Medal_Type_12175_001	Bronze-Emblem
+System_Medal_Type_12176_001	Gold-Emblem ({0})
+System_Medal_Type_12177_001	Silber-Emblem ({0})
+System_Medal_Type_12178_001	Bronze-Emblem ({0})
+System_Medal_Type_12179_001	Kampfstil-Embleme
+System_Medal_Type_12180_001	Kampf-Embleme
+System_Badge_Btn_12393_001	Medaillen-Auswahl freischalten
+System_Badge_Tips_12395_001	Du hast leider nicht genug Aeos-Münzen zum Freischalten.
+System_Badge_Tips_12396_001	Benötigte Aeos-Münzen:
+System_Badge_Tips_12397_001	Freigeschaltet
+System_Medal_Type_12398_Common_001	[Name:PokemonType Idx="1" ]-Emblem
+System_Medal_Type_Desc_12403_Common_001	Du kannst Kampfstil-Embleme erhalten, indem du in Kämpfen hervorragende Leistungen erbringst. Je besser die Wertung deiner Aktivität beim Kämpfen mit [Name:PokemonType Idx="1" ]-Pokémon ausfällt, desto höher wird der Rang des entsprechenden Emblems.
+OpsEvents_Comics_Title_11713_001	Galerie
+System_BattlePass_Purchase_Tips_12410_001	Premium-Kampfpass+ verfügbar für: <color=#fcfb04>{0} [Grm:Qty S="Tag" P="Tage" ]</color>
+System_BattlePass_Purchase_Tips_12411_001	Nicht verfügbar
+System_Badge_Plan_Tips_12413_001	Möchtest du diese individuelle Auswahl freischalten?
+System_Season_End_Tips_12424_001	Die Rangkämpfe für diese Saison sind bald vorbei.

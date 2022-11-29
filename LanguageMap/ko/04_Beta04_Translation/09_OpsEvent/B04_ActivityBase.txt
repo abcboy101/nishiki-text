@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	사용 기한이 지난 아이템에 대하여
 System_Email_ItemExpired_Content_001	<color=#fb7831>{0}×{1}</color>의 사용 기한이 지나 <color=#fb7831>에오스 코인×{2}</color>으로 교환되었습니다. 이 메일에 첨부되어 있는 내용을 받아 주세요.
+System_Email_ItemExpired_Content_002	<color=#fb7831>{0}×{1}</color>의 사용 기한이 지나\n<color=#fb7831>{2}</color> {3}으로 교환되었습니다.\n이 메일에 첨부되어 있는 내용을 받아 주세요.
 System_ItemExpired_Popup_001	아이템의 사용 기한이 지났습니다.
 OpsEvents_TaskDesc_6746_001	친구를 {0}명 늘리자
 OpsEvents_TaskDesc_6747_001	{0}명의 트레이너 포토를 보자

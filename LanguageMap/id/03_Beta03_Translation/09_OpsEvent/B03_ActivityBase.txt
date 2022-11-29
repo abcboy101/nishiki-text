@@ -17,11 +17,9 @@ OpsEvent_Expired_Tips_5880_001	Acara Berakhir
 OpsEvent_Item_SkillName_6096_001	Repositioner
 OpsEvent_Item_SkillName_6098_001	Magnet Puller
 OpsEvent_Item_SkillName_6100_001	Gravity Smoke
-OpsEvent_Item_SkillName_6102_001	Snowball
+OpsEvent_Item_SkillName_6102_001	Bola Salju
 OpsEvent_Item_SkillName_6104_001	Returning Smoke
 OpsEvent_Item_SkillName_6106_001	Recovery Bomb
-OpsEvent_My_Info_5872_001	Lights
-OpsEvent_Name_5870_001	Challenge Missions
 OpsEvent_Progress_Tips_5903_001	The silhouette in the photo has changed?!
 OpsEvent_Redirect_Option_5819_001	Item liburan tersedia sekarang!
 OpsEvent_Reward_Name_5890_001	Hadiah
@@ -29,9 +27,9 @@ OpsEvent_Reward_Tips_5894_001	Silakan pilih dan ambil {0} dari hadiah berikut
 OpsEvent_Rewards_Note_6115_001	Periode Pengambilan:
 OpsEvent_Rewards_Note_6116_001	Silakan pilih dan ambil {0} dari hadiah berikut
 OpsEvent_Share_Tips_5899_001	Bagikan untuk menerima hadiah (hanya pertama kali)
-OpsEvent_Stage2_Tips_5902_001	You can exchange the remaining snowflakes for Aeos tickets!
+OpsEvent_Stage2_Tips_5902_001	Kristal Es yang tersisa dapat ditukarkan dengan Tiket Aeos!
 OpsEvent_Status_Tips_5820_001	Acara belum dimulai.
-OpsEvent_SubTitle_5889_001	Hadiah Khusus
+OpsEvent_SubTitle_5889_001	Hadiah Spesial
 OpsEvent_TaskDesc_5678_001	Menangkan {0} pertarungan dengan jarak skor {1} poin atau lebih
 OpsEvent_TaskDesc_5679_001	Menangkan {0} pertarungan dengan Pokémon yang berbeda
 OpsEvent_TaskDesc_5680_001	Ikut serta dalam {0} Pertarungan Standar bersama Pokémon yang berbeda peran
@@ -46,9 +44,9 @@ OpsEvent_TaskDesc_5688_001	Menonton pertarungan teman {0} kali
 OpsEvent_TaskDesc_5689_001	Perbarui Potret UNITE-mu {0} kali
 OpsEvent_TaskDesc_5691_001	Tukarkan energi untuk hadiah energi {0} kali
 EventCenter_Task_6051_001	Ikut serta dalam pertarungan bersama Pokémon yang berbeda peran {0} kali
-OpsEvent_Item_SkillDesc_6096_001	Switches the positions of the user and a Pokémon from the opposing team targeted by the user, decreasing the opposing Pokémon’s movement speed for a short time. Also grants the user a shield for a short time.
-OpsEvent_Item_SkillDesc_6098_001	Launches a magnet that pulls an opposing Pokémon toward the user when it hits and decreases that Pokémon’s movement speed for a short time.
-OpsEvent_Item_SkillDesc_6100_001	Shoots a puff of smoke that spreads out into a circular cloud if it hits an opposing Pokémon, decreasing the movement speed of opposing Pokémon in the area of effect for a short time. The smoke then pulls all opposing Pokémon in the area of effect to the center of the cloud, leaving them unable to act for a short time.
+OpsEvent_Item_SkillDesc_6096_001	Berganti posisi dengan Pokémon lawan yang diincar\ndan menurunkan Kecepatan Gerakan Pokémon tersebut untuk sesaat.\nKemudian, mendapatkan efek perisai untuk sesaat.
+OpsEvent_Item_SkillDesc_6098_001	Menembakkan magnet yang akan menarik Pokémon lawan mendekat\nserta menurunkan Kecepatan Gerakan Pokémon tersebut.
+OpsEvent_Item_SkillDesc_6100_001	Menembak kumpulan asap.\nKumpulan asap akan menyebar membentuk lingkaran dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak jika asap berhasil mengenai Pokémon lawan.\nKemudian, menarik Pokémon lawan yang berada di area terdampak ke pusat lingkaran\nserta membuat Pokémon tersebut menjadi tidak dapat berkutik. 
 OpsEvent_Item_SkillDesc_6102_001	Has the user become a large snowball and roll, dealing damage to opposing Pokémon it hits and throwing them.
 OpsEvent_Item_SkillDesc_6104_001	Shoots a puff of smoke that spreads out into a cloud if it hits an opposing Pokémon, returning all Pokémon from the opposing team in the area of effect to their base.
 OpsEvent_Item_SkillDesc_6106_001	Creates a special zone centered on the user that rapidly spreads out and shoves nearby opposing Pokémon. Continually restores the HP of ally Pokémon in the area of effect and increases the melting speed of ally Pokémon in the area of effect that have been turned into snowmen.
@@ -58,13 +56,7 @@ EventCenter_Title_6037_001	UNITE bersama!
 NewbieGift_TitleDesc_001	Hadiah diperbarui setiap hari jam {0}. Login untuk mengambil hadiah!
 EventCenter_Finish_Btn_001	Tantangan
 EventCenter_Event_Status_Closed_001	Belum dibuka
-EventCenter_EventDesc_6039_001	Collect lights to light up the tree! Lights are obtained by completing missions.\n\nSpecial rewards await if you light up the tree, so try collecting as many lights as you can!
 EventCenter_EventDesc_6040_001	Banyak hadiah yang menantimu selama acara berlangsung!\n\nSelain hadiah yang akan berganti secara acak setiap harinya, kamu juga mendapatkan kesempatan untuk memilih hadiah spesial yang kamu suka sampai tiga kali, lho!\n\nJangan lupa login selama acara berlangsung, ya!
-EventCenter_Task_6046_001	Ayo ikut serta {0} kali dalam Pertandingan Bola Salju di Kota Shivre
-EventCenter_Task_6047_001	Turn an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6048_001	Use {0} special battle [Grm:Qty S="item" P="items" ] successfully
-EventCenter_Task_6049_001	Assist teammates in turning an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6050_001	Obtain {0} [Grm:Qty S="present" P="presents" ] during battle
 Banner_Title_5667_001	Agent of Disaster
 OpsEvents_ItemName_6255_001	Goal Zone Booster
 OpsEvents_ItemDesc_6255_001	Increases the shield and HP recovery effects of an ally goal zone for a short time when used within or near that goal zone.
@@ -73,18 +65,18 @@ OpsEvents_ItemDesc_6257_001	Increases the goal-scoring speed charge to its max, 
 OpsEvents_ItemName_6259_001	Pokémon Propeller
 OpsEvents_ItemDesc_6259_001	Propels the user forward into a dash, shoving any opposing Pokémon it hits.
 OpsEvents_Item_Skill_Effect_6261_001	Melting Speed Increased
-OpsEvents_ItemName_6262_001	Present
-OpsEvents_ItemName_6263_001	Big Present
+OpsEvents_ItemName_6262_001	Hadiah
+OpsEvents_ItemName_6263_001	Hadiah Besar
 Banner_Title_5665_001	Wujud Baju Zirah: [Name:PokemonName Idx="1" ]
 OpsEvents_Title_6216_001	Tantangan\nTotal Skor
-OpsEvents_Title_6218_001	Hadiah Khusus
-OpsEvents_Title_6219_001	Daily Collection Missions
-OpsEvents_Title_6220_001	Melody Collection
+OpsEvents_Title_6218_001	Hadiah Spesial
+OpsEvents_Title_6219_001	Misi Koleksi Harian
+OpsEvents_Title_6220_001	Koleksi Melodi
 OpsEvents_ItemName_6221_001	Not Musik
 OpsEvents_ItemName_6222_001	Melodi
-OpsEvents_ItemDesc_6221_001	Collect musical notes, and exchange them for items.
-OpsEvents_ItemDesc_6222_001	Collect melodies, and exchange them for items.
-OpsEvents_Share_Slogan_6229_001	Collect snowflakes to complete the photo!
+OpsEvents_ItemDesc_6221_001	Kumpulkan not musik\ndan tukarkan dengan item!
+OpsEvents_ItemDesc_6222_001	Kumpulkan not musik\ndan tukarkan dengan item!
+OpsEvents_Share_Slogan_6229_001	Kumpulkan kristal salju\ndan selesaikan fotonya!
 OpsEvents_Giftbox_Tips_6237_001	Silakan pilih hadiah
 OpsEvents_ActionName_6271_001	Cheer
 OpsEvents_ActionName_6272_001	Pose
@@ -147,7 +139,7 @@ OpsEvents_TaskDesc_6593_001	Complete Intense Battle Training missions to earn re
 Banner_ItemDesc_6594_001	Holiday Style:\n[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 Banner_ItemDesc_6595_001	Cook Style: [Name:PokemonName Idx="1" ]\nCook Set
 OpsEvents_Amount_Tips_6625_001	Jumlah yang Terkumpul
-OpsEvent_Name_6624_001	Misi Harian\n
+OpsEvent_Name_6624_001	Misi Harian
 EventCenter_EventDesc_6041_001	By participating in Unite Battles and collecting snowflakes, you can reveal the parts of the photo hidden by the silhouette! Try your best to get the rewards! Collect lots of snowflakes, and complete the photo!\n\nThe number of obtainable snowflakes differs by map and battle type:\n• Snowball Battle in Shivre City: {0}\n• Shivre City, Mer Stadium, Auroma Park: {1}\n• Standard battles: {2}\n• Ranked matches: {3}\nThe maximum number of snowflakes obtainable in one day is {4}.
 Banner_Title_7043_001	Wujud Liburan
 System_Shop_TagName_7044_001	Populer
@@ -165,5 +157,5 @@ Avatar_Frame_Source_7343_001	Disertai dengan Wujud Setelan Jas Gelap: [Name:Poke
 Avatar_Frame_Source_7344_001	Disertai dengan Wujud Liburan: [Name:PokemonName Idx="1" ]
 Avatar_Frame_Source_7345_001	Disertai dengan Wujud Kue: [Name:PokemonName Idx="1" ]
 OpsEvents_Items_Desc_General_001	Kumpulkan untuk menerima hadiah.
-OpsEvents_TaskName_6635_002	Hadiah peringatan
-OpsEvents_TaskDesc_6635_002	Terima kasih untuk setia bermain\n"Pokémon[Grm:nbsp ]UNITE ".\nSilakan mengambil hadiah peringatan yang terlampir.
+OpsEvents_TaskName_6635_002	Hadiah Selebrasi
+OpsEvents_TaskDesc_6635_002	Terima kasih untuk setia bermain\n"Pokémon[Grm:nbsp ]UNITE ".\nSilakan mengambil hadiah selebrasi yang terlampir.

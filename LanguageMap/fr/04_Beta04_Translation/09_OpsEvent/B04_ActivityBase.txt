@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Les objets dont le délai d'utilisation est dépassé
 System_Email_ItemExpired_Content_001	Le délai d'utilisation des objets suivants est dépassé[Grm:nbsp ]: <color=#fb7831>{0}[Grm:nbsp ]×[Grm:nbsp ]{1}</color>.\nIls ont été transformés en <color=#fb7831>[Grm:Qty S="Pièce" P="Pièces" Idx="2" ] Æos[Grm:nbsp ]×[Grm:nbsp ]{2}</color>.\nVous [Grm:Qty S="la" P="les" Idx="2" ] trouverez [Grm:Qty S="jointe" P="jointes" Idx="2" ] à ce message.
+System_Email_ItemExpired_Content_002	Le délai d'utilisation des objets suivants est dépassé[Grm:nbsp ]: <color=#fb7831>{0}[Grm:nbsp ]×[Grm:nbsp ]{1}</color>.\nIls ont été transformés en <color=#fb7831>{3}[Grm:nbsp ]×[Grm:nbsp ]{2}</color>, que vous trouverez en pièce-jointe de ce message.
 System_ItemExpired_Popup_001	Le délai d'utilisation de cet objet est dépassé.
 OpsEvents_TaskDesc_6746_001	Ajouter {0} [Grm:Qty S="personne" P="personnes" ] à vos amis
 OpsEvents_TaskDesc_6747_001	Regarder la photo Unité de {0} [Grm:Qty S="personne" P="personnes" ]

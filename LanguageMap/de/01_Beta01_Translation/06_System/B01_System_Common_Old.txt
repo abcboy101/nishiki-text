@@ -118,7 +118,7 @@ Energy_BuyTips	Wie viele Exemplare des Items {0} möchtest du eintauschen?
 Login_Fail	Die Anmeldung ist fehlgeschlagen. Bitte überprüfe deine Internetverbindung und versuche es erneut.
 OutSideBag_UseTip	Dieses Item kann nicht eingesetzt werden.
 Trainner_Profile_001	Trainer-Info
-TrainnerInfo_FrequentlyPokemon_001	Meistgewählte Pokémon
+TrainnerInfo_FrequentlyPokemon_001	Meistgewähltes Pokémon
 Operation_System_Details_001	Auswählen
 BattleSettings_Control_Camera_Fast	Hoch
 TrainnerInfo_ManMachine_001	CPU-Match
@@ -433,6 +433,7 @@ FriendSys_SendFinish	Anfrage versandt
 RankInfoWgt_ScoreReason2	{0}er-Siegesserien-Bonus: +{1}
 BattleSettings_Control_Controller_Adjust	Anpassen
 Settlement_Time_Min	{0}:{1}
+Battle_Result_Time_12901_001	{0}:{1}
 Settings_System_001	System
 Operation_System_Notice_001	Mitteilungen
 BattlePass_SeasonHalf_Down_001	2. Hälfte der Saison
@@ -481,7 +482,7 @@ BattlePass_BuyPassElitePassTitle	Premium-Kampfpass+
 BattlePass_BuyPassNormalPassTitle	Premium-Kampfpass
 BattlePass_BuyPassSuccess	Der Tausch war erfolgreich!
 BattlePass_ChallengeTaskCnt	Abgeschlossene Saison-Missionen
-Operation_Activity_Daily_001	Tages-Mission
+Operation_Activity_Daily_001	Tages-Missionen
 BattlePass_DailyTaskCnt	Abgeschlossene Tages-Missionen
 BattlePass_Expired_Tips_001	Abgelaufen
 BattlePass_GetRewarded	Bereits erhalten
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	Belohnungsdetails
 BattlePass_RewardDetailTip	Wenn du ein Kampfpass-Geschenk öffnest, bekommst du mit einer gewissen Wahrscheinlichkeit die folgenden Belohnungen.
 BattlePass_SeasonTask	Saison-Missionen
 BattlePass_SeasonTitle_Num_001	Saison {0}
+BattlePass_SeasonTitle_Num_12867_001	Saison {0}
 BattlePass_Task	Missionen
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Gesamte Kampfpass-Punkte
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Spieler werden gesucht...
 MatchRoom_Matching_EstimatedMathing	Geschätzte Wartezeit: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Wartezeit: unbekannt
 Modify_MainOwer_Name	Möchtest du deinen Trainer-Namen zu <color=#ff7c00>{0}</color> ändern?
+Modify_MainOwer_Name_002	Möchtest du deinen Trainer-Namen zu {0} ändern?
 Modify_MainOwer_Name_RemainTime	Dein Trainer-Name wurde am {0} geändert. Du kannst ihn erneut ändern in: <color=#ff7c00>{1}</color>
 Modify_Success	Die Änderung war erfolgreich.
 NS_Fabulous	Sehr gut!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} [Grm:Qty S="Tag" P="Tage" ]
 OutSideBag_AoescoinDouble_Remainingtime2	{0} Std.
 System_Remainingtime_Min_3	{0} Min. 
 System_Remainingtime_Sec_4	{0} Sek.
+System_Remainingtime_Sec_12891_001	{0} Sek.
 Outsideitem_AoescoinDouble_Use1	Die Wirkung von „{0}“ wird um {1}[Grm:nbsp ][Grm:Qty S="Tag" P="Tage" Idx="1" ] verlängert.
 PersonSettle_AddSpeed	Ein Energie-Booster ist aktiv!
 PersonSettle_Energy	Aeos-Energie

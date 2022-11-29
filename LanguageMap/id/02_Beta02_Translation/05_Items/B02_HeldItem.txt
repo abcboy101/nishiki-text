@@ -20,8 +20,8 @@ HeldItem_Upgrade_Confirm_Tips_6377_001	确认将该持有物升至{0}级吗？�
 HeldItem_Upgrade_Confirm_Tips_6378_001	Ditingkatkan ke tingkat {0}.
 HeldItem_Status_Help_Title_001	Uji Coba-Kartu Penguat Item MAX
 HeldItem_Status_Level_001	Tingkat Uji Coba
-OpsEvents_Title_6381_001	Misi Dukungan: Penguat Item
-OpsEvents_Title_6382_001	Misi Penguatan Item Pegangan Super
+OpsEvents_Title_6381_001	Misi Dukungan:\nPenguat Item
+OpsEvents_Title_6382_001	Misi Penguatan\nItem Pegangan Super
 OpsEvents_Title_6383_001	Kampanye Uji Coba Tingkat MAX
 HeldItem_ItemName_6384_001	Cakar Tajam
 HeldItem_ItemName_6385_001	Kacamata Pilihan
@@ -29,8 +29,8 @@ HeldItem_ItemName_6386_001	Asuransi Kelemahan
 HeldItem_ItemDesc_6384_001	Setelah Pokémon menggunakan satu jurus, kerusakan yang disebabkan oleh Serangan Dasar selanjutnya meningkat. Selain itu, saat item ini dipegang oleh Pokémon serangan jarak dekat, Serangan Dasarnya juga mengurangi Kecepatan Gerakan Pokémon lawan untuk sesaat ketika mengenai sasaran.
 HeldItem_ItemDesc_6385_001	Meningkatkan kerusakan jurus saat mengenai sasaran.
 HeldItem_ItemDesc_6386_001	Meningkatkan kekuatan Serangan untuk sesaat ketika menerima kerusakan. Peningkatan kekuatan Serangan terus bertambah seiring banyaknya kerusakan yang diterima.
-HeldItem_ItemDesc_Upgrade_6384_001	Setelah Pokémon menggunakan satu jurus, melebihi minimal {@SkillEffect1Para2} kerusakan ditambahkan ke Serangan Dasar berikutnya untuk satu kali. Semakin kuat Serangannya, semakin banyak kerusakan tambahan yang dberikan. Saat item ini dipegang oleh Pokémon serangan jarak dekat, kerusakan tambahan ini juga mengurangi Kecepatan Gerakan Pokémon lawan untuk sesaat.
-HeldItem_ItemDesc_Upgrade_6385_001	Menyebabkan kerusakan tambah minimal {@SkillEffect1Para2} satu kali saat jurus mengenai Pokémon lawan. Semakin tinggi Serangan Khusus Pokémon, semakin banyak kerusakan tambahan yang disebabkan.
+HeldItem_ItemDesc_Upgrade_6384_001	Setelah Pokémon menggunakan satu jurus, melebihi minimal {@SkillEffect1Para2} kerusakan ditambahkan ke Serangan Dasar berikutnya untuk satu kali. Makin kuat Serangannya, makin banyak kerusakan tambahan yang dberikan. Saat item ini dipegang oleh Pokémon serangan jarak dekat, kerusakan tambahan ini juga mengurangi Kecepatan Gerakan Pokémon lawan untuk sesaat.
+HeldItem_ItemDesc_Upgrade_6385_001	Menyebabkan kerusakan tambah minimal {@SkillEffect1Para2} satu kali saat jurus mengenai Pokémon lawan. Makin tinggi Serangan Khusus Pokémon, makin banyak kerusakan tambahan yang disebabkan.
 HeldItem_ItemDesc_Upgrade_6386_001	Meningkatkan kekuatan Serangan minimal {@SkillEffect1Para2%} untuk sesaat ketika menerima kerusakan. Peningkatan kekuatan Serangan terus bertambah seiring dengan banyaknya kerusakan yang diterima.
 HeldItem_BuffDesc_6384_001	Kerusakan Serangan Dasar meningkat.
 HeldItem_BuffDesc_6386_001	Statistik Serangan meningkat.

@@ -20,8 +20,6 @@ OpsEvent_Item_SkillName_6100_001	Humo Centrador
 OpsEvent_Item_SkillName_6102_001	Bola de Nieve
 OpsEvent_Item_SkillName_6104_001	Humo Salida
 OpsEvent_Item_SkillName_6106_001	Bomba Curativa
-OpsEvent_My_Info_5872_001	Luces
-OpsEvent_Name_5870_001	Desafíos
 OpsEvent_Progress_Tips_5903_001	¡¿Acaso la silueta de la foto ha cambiado?!
 OpsEvent_Redirect_Option_5819_001	¡Artículos festivos disponibles!
 OpsEvent_Reward_Name_5890_001	Regalo
@@ -58,13 +56,7 @@ EventCenter_Title_6037_001	Uno para todos...\n¡y todos para Unite!
 NewbieGift_TitleDesc_001	Las recompensas se actualizan cada día a la siguiente hora: {0}. ¡Inicia sesión para recibirlas!
 EventCenter_Finish_Btn_001	¡Vamos!
 EventCenter_Event_Status_Closed_001	Por desbloquear
-EventCenter_EventDesc_6039_001	¡Completa misiones para reunir luces e iluminar el árbol!\n\nSi consigues iluminar el árbol obtendrás recompensas especiales, así que... ¡lúcete!
 EventCenter_EventDesc_6040_001	¡Este evento te depara toda clase de regalos!\n\nLos regalos varían cada día de forma aleatoria y, además, podrás elegir uno especial entre varias opciones. Tienes un máximo de tres oportunidades para conseguir un regalo especial, y solo durante una franja horaria concreta, así que... ¡no lo dejes escapar!\n\n¡Procura iniciar sesión mientras se celebra este evento!
-EventCenter_Task_6046_001	Participa {0} [Grm:Qty S="vez" P="veces" ] en ¡Bolazos de nieve en Ciudad Álgida!
-EventCenter_Task_6047_001	Convierte a rivales en muñecos de nieve {0} [Grm:Qty S="vez" P="veces" ]
-EventCenter_Task_6048_001	Utiliza con éxito un objeto de combate especial {0} [Grm:Qty S="vez" P="veces" ]
-EventCenter_Task_6049_001	Asiste a un aliado para que convierta en muñecos de nieve a los rivales {0} [Grm:Qty S="vez" P="veces" ]
-EventCenter_Task_6050_001	Consigue {0} regalo[Grm:Qty P="s" ] en los combates
 Banner_Title_5667_001	Oscuridad absoluta
 OpsEvents_ItemName_6255_001	Potenciabases
 OpsEvents_ItemDesc_6255_001	Si se utiliza cerca o dentro de una base aliada, potencia temporalmente el escudo y el poder curativo que esa base proporciona a tu equipo.
@@ -141,7 +133,7 @@ Banner_Desc_6572_001	[Name:PokemonName Idx="1" ] Concierto\n[Name:PokemonName Id
 Banner_Desc_6573_001	[Name:PokemonName Idx="1" ] Esmoquin\n[Name:PokemonName Idx="2" ] Esmoquin\n[Name:PokemonName Idx="3" ] Esmoquin
 Banner_Desc_6574_001	[Name:PokemonName Idx="1" ] Chef\n[Name:PokemonName Idx="2" ] Chef
 Banner_Title_6580_001	¡Que comience la fiesta!
-Banner_Title_6581_001	¡Reúne luces e ilumina el árbol!
+Banner_Title_6581_001	¡Reúne luces festivas e ilumina el árbol!
 Banner_Title_6582_001	¡Nuevos desafíos disponibles! Supéralos para obtener regalos especiales.
 OpsEvents_TaskDesc_6593_001	¡Completa las misiones de entrenamiento especial para recibir recompensas!\n\nSi recibes una licencia temporal y ya tienes la licencia Unite de ese Pokémon, ve al baúl y utilízala para convertirla en cupones Æos.
 Banner_ItemDesc_6594_001	[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ] y [Name:PokemonName Idx="5" ] Festivos

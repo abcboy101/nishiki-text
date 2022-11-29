@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Tentang Item kedaluwarsa
 System_Email_ItemExpired_Content_001	Karena masa berlaku item <color=#fb7831>{0}×{1}</color> telah kedaluwarsa, item telah ditukar menjadi <color=#fb7831> koin Aeos ×{2} </color>.\nSilakan ambil dari surat ini.
+System_Email_ItemExpired_Content_002	Karena masa berlaku item <color=#fb7831>{0}×{1}</color> telah kedaluwarsa, item telah ditukar menjadi <color=#fb7831>{2}</color>{3}.\nSilakan diambil.
 System_ItemExpired_Popup_001	Masa berlaku item telah kedaluwarsa.
 OpsEvents_TaskDesc_6746_001	Tambahkan {0} teman lagi di daftar temanmu
 OpsEvents_TaskDesc_6747_001	Ayo melihat {0} potret UNITE

@@ -433,6 +433,7 @@ FriendSys_SendFinish	已發送
 RankInfoWgt_ScoreReason2	{0}連勝以上：+{1}
 BattleSettings_Control_Controller_Adjust	調整
 Settlement_Time_Min	{0}分{1}秒
+Battle_Result_Time_12901_001	{0}分{1}秒
 Settings_System_001	系統設定
 Operation_System_Notice_001	公告
 BattlePass_SeasonHalf_Down_001	下半季
@@ -494,8 +495,9 @@ BattlePass_PayDescription	<color=#FFF21A><size=48>對戰通行證</size></color>
 BattlePass_Reward	報酬
 BattlePass_RewardDetail	報酬說明
 BattlePass_RewardDetailTip	開啟通行證禮盒將有一定機率獲得以下獎勵。
-BattlePass_SeasonTask	本季
+BattlePass_SeasonTask	每季任務
 BattlePass_SeasonTitle_Num_001	第{0}季
+BattlePass_SeasonTitle_Num_12867_001	第{0}賽季
 BattlePass_Task	任務
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	累計通行證點數
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	正在尋找參加者，請稍待片刻。
 MatchRoom_Matching_EstimatedMathing	預計時間：{0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	暫時無法預計時間
 Modify_MainOwer_Name	確定要更改訓練家名字為<color=#ff7c00>{0}</color>嗎？
+Modify_MainOwer_Name_002	確定要更改訓練家名字為{0}嗎？
 Modify_MainOwer_Name_RemainTime	您已經在{0}更改過訓練家名字。距離下次可變更還需等待：\n<color=#ff7c00>{1}</color>
 Modify_Success	已更改。
 NS_Fabulous	點讚
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0}天
 OutSideBag_AoescoinDouble_Remainingtime2	{0}小時
 System_Remainingtime_Min_3	{0}分
 System_Remainingtime_Sec_4	{0}秒
+System_Remainingtime_Sec_12891_001	{0}秒
 Outsideitem_AoescoinDouble_Use1	{0}的效果將增加{1}天。
 PersonSettle_AddSpeed	已加速！
 PersonSettle_Energy	億奧斯能量

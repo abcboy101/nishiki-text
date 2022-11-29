@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	"핼러윈 나이트 in 마레스타디움"에서 친
 OpsEvent_TaskDesc_5840_001	"핼러윈 나이트 in 마레스타디움"의 배틀에서 {0}번 승리하자
 OpsEvent_TaskDesc_5841_001	"핼러윈 나이트 in 마레스타디움"에서 친구와 함께 배틀에서 {0}번 승리하자
 OpsEvent_Guide_Tips_5842_001	호박을 던져 포켓몬에게 뒤집어씌운다. 호박을 뒤집어쓴 포켓몬은 원래 기술을 사용할 수 없으며 이전 상태로 돌아가는 데 일정 시간이 필요하다.
+OpsEvent_Guide_Tips_5842_002	호박을 던져 상대편 포켓몬에게 뒤집어씌운다.\n호박을 뒤집어쓴 상대편 포켓몬은\n원래 기술을 사용할 수 없으며\n이전 상태로 돌아가는 데 일정 시간이 필요하다.\n야생 포켓몬에게 명중하면 데미지를 주고\n행동 불가로 만들며 호박던지기의 대기 시간이 짧아진다.
 OpsEvent_Guide_Tips_5844_001	지정한 방향으로 빠르게 돌진해서 상대편 포켓몬을 밀쳐낸다.
+OpsEvent_Guide_Tips_5844_002	지정한 방향으로 빠르게 돌진해서\n맞은 상대편 포켓몬을 밀쳐낸다.\n상대 팀의 포켓몬에 명중하면\n자신이 호박을 쓰고 있는 시간이 짧아진다.
 Avatar_ItemName_5845_001	달인스타일:\n[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5846_Common_001	선샤인스타일:\n[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	신전스타일:\n[Name:PokemonName Idx="1" ]

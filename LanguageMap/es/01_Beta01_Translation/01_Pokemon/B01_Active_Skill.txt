@@ -133,12 +133,17 @@ Pkm_SkillDes_10_Slowpoke_001	Hace levitar a un rival mediante poderes psíquicos
 Pkm_SkillDes_12_Slowpoke_001	Mira fijamente a un Pokémon del equipo rival, dejándolo atado e infligiéndole daño varias veces. También erige un escudo y se vuelve imparable mientras el movimiento está activo.
 Pkm_SkillDes_2_Gastly_001	Lanza varias llamas siniestras que infligen daño y provocan quemaduras a los rivales.
 Pkm_SkillDes_1_MrMime_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional y lanza por los aires a los rivales.
+Pkm_Skill_Desc_12521_002	Cada cierto tiempo, su ataque básico se convierte en un ataque potenciado que inflige daño adicional y lanza por los aires a los rivales.
 Pkm_SkillDes_2_MrMime_001	Crea una pantalla de luz en la ubicación seleccionada que impide el paso a los rivales.
+Pkm_Skill_Desc_12523_002	Crea una pantalla de luz en la ubicación seleccionada que impide el paso a los rivales. Además, empuja e incapacita temporalmente a los rivales que haya en dicha ubicación al crear la pantalla.
 Pkm_SkillDes_3_MrMime_001	Crea un muro transparente en la ubicación seleccionada que impide el paso a los rivales. Se puede usar un máximo de dos veces seguidas.
+Pkm_Skill_Desc_12524_002	Crea un muro en la ubicación seleccionada que impide el paso a los rivales. Además, empuja e incapacita temporalmente a los rivales que haya en dicha ubicación al crear el muro.
 Pkm_SkillDes_7_MrMime_001	Da una palmada y empuja a los rivales que tiene enfrente.
 Pkm_SkillDes_8_MrMime_001	Ataca en línea recta e inflige daño a los rivales, además de empujarlos. Si chocan con un obstáculo, reciben daño adicional y quedan incapacitados temporalmente. Los rivales bajo los efectos de Cambiadefensa reciben daño adicional y resultan incapacitados temporalmente en lugar de ser empujados.
+Pkm_SkillDes_8_MrMime_002	Ataca en línea recta e inflige daño a los rivales, además de empujarlos. Si chocan con un obstáculo, reciben daño adicional y quedan incapacitados temporalmente. Los rivales bajo los efectos de Cambiafuerza reciben daño adicional y resultan incapacitados temporalmente en lugar de ser empujados.
 Pkm_SkillDes_10_MrMime_001	Intercambia la Defensa y la Defensa Especial con otro Pokémon y aumenta la velocidad de desplazamiento. Si el Pokémon alcanzado es un rival, le inflige daño continuo y reduce su velocidad de desplazamiento. En caso de ser un aliado, su velocidad de desplazamiento también aumenta.
 Pkm_SkillDes_11_MrMime_001	Tras la mejora, restablece de forma gradual sus PS y los del aliado mientras está activo.
+Pkm_Skill_Desc_12520_002	Tras la mejora, aumenta aún más el daño infligido por los aliados y reduce más el daño infligido por los rivales.
 Pkm_SkillDes_3_Ralts_001	Lanza un proyectil que, cuando golpea a un rival o alcanza la máxima distancia, inflige daño continuo a los rivales en el área de efecto, además de reducir temporalmente su Defensa Especial y su velocidad de desplazamiento.
 Pkm_SkillDes_2_Gible_001	Golpea enérgicamente el suelo e inflige daño a los rivales en el área de efecto.
 Pkm_SkillDes_10_Froakie_002	Deja tras de sí una pantalla de humo y se aleja de esa ubicación. Justo después se vuelve invisible, aumenta temporalmente su velocidad de desplazamiento y su próximo ataque básico es un ataque potenciado.
@@ -179,8 +184,8 @@ Pkm_SkillName_Psychic_001	Psíquico
 Pkm_SkillName_FakeOut_001	Sorpresa
 Pkm_SkillName_Confusion_001	Confusión
 Pkm_SkillName_ConfusionPlus_001	Confusión[Grm:nbsp ]+
-Pkm_SkillName_GuardSwap_001	Cambiadefensa
-Pkm_SkillName_GuardSwapPlus_001	Cambiadefensa[Grm:nbsp ]+
+Pkm_Skill_Name_12517_002	Cambiafuerza
+Pkm_Skill_Name_12518_002	Cambiafuerza[Grm:nbsp ]+
 Pkm_SkillDes_2_Bulbasaur_001	Lanza una gran semilla a la ubicación seleccionada que inflige daño a los rivales en el área de efecto.
 Pkm_SkillDes_7_Bulbasaur_001	Ataca varias veces consecutivas lanzando numerosas hojas afiladas que infligen daño a los rivales en el área de efecto.
 Pkm_SkillDes_8_Bulbasaur_001	Emite un intenso haz de luz que inflige daño a los rivales en el área de efecto.

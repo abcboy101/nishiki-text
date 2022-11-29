@@ -285,7 +285,7 @@ BattleSettings_Control_AtkModeAdvance	Kontrol Lanjutan
 BattleSettings_Control_AtkMode	Kontrol Serangan
 MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	Peringkat Saat Ini
 Pokemon_OtherDes_Second_001	dtk
-Energy_Lottery_MultiDraw	Tukarkan {0} kali
+Energy_Lottery_MultiDraw	Tukarkan\n{0} kali
 Shop_TimeH	{0} jam
 Profile_Time_Min	m
 Login_GameStart_Text_001	Mulai
@@ -433,6 +433,7 @@ FriendSys_SendFinish	Pengiriman selesai
 RankInfoWgt_ScoreReason2	Bonus kemenangan berturut-turut (kemenangan berturut-turut lebih dari {0}) ：+{1}
 BattleSettings_Control_Controller_Adjust	Sesuaikan
 Settlement_Time_Min	{0}m {1}dtk
+Battle_Result_Time_12901_001	{0}m {1}dtk
 Settings_System_001	Pengaturan Sistem
 Operation_System_Notice_001	Notifikasi
 BattlePass_SeasonHalf_Down_001	Paruh Kedua
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	Penjelasan hadiah
 BattlePass_RewardDetailTip	Dengan membuka kotak hadiah tiket pertarungan, kamu berkesempatan mendapatkan hadiah berikut dengan sejumlah persentase peluang.
 BattlePass_SeasonTask	Misi Musim
 BattlePass_SeasonTitle_Num_001	Musim ke-{0}
+BattlePass_SeasonTitle_Num_12867_001	Serial ke-{0}
 BattlePass_Task	Misi
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Total Poin Tiket Pertarungan
@@ -632,7 +634,7 @@ HEADFRAME_TYPE_PKMAVATAR	Set Holowear
 HeadFrame_Detail_Empty_Tip	Pilih bingkai foto di sebelah kiri untuk melihat detail.
 HeadFrame_Detail_Tip_Avatar	Diperoleh bersama Holowear
 HeadFrame_Filter_Prompt_ShowText	Filter menurut cara perolehan bingkai foto
-HeldItem_List_UnSelect_Text	Pilih item yang dipegang.
+HeldItem_List_UnSelect_Text	Pilih 1 Item Pegangan.
 ItemUse_GetAward_ConfrimTip	Apakah pilihan ini benar?
 ItemUse_GetAward_Select_ItemNumTip	Pilih item: {0}/{1}
 LeaveFashionShop	Berhenti berbelanja? Semua penukaran yang belum selesai akan dibatalkan.
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Mencari peserta. Mohon tunggu.
 MatchRoom_Matching_EstimatedMathing	Estimasi Waktu Tunggu: {0:D2}.{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Estimasi Waktu Tunggu:\nTidak Diketahui
 Modify_MainOwer_Name	Apakah kamu ingin mengubah nama Pelatihmu menjadi <color=#ff7c00>{0}</color>?
+Modify_MainOwer_Name_002	Ubah nama Pelatihmu menjadi {0}?
 Modify_MainOwer_Name_RemainTime	Nama Pelatih telah diubah pada {0}. Kamu harus menunggu untuk mengubahnya lagi.\n<color=#ff7c00>{1}</color>
 Modify_Success	Penggantian nama selesai!
 NS_Fabulous	Kerja bagus!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} hari
 OutSideBag_AoescoinDouble_Remainingtime2	{0} jam
 System_Remainingtime_Min_3	{0} menit
 System_Remainingtime_Sec_4	{0} detik
+System_Remainingtime_Sec_12891_001	{0} detik
 Outsideitem_AoescoinDouble_Use1	Efek pengingkatan {0} ditambahkan {1} hari.
 PersonSettle_AddSpeed	Peningkat Energi Aktif!
 PersonSettle_Energy	Energi Aeos

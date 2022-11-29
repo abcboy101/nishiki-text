@@ -1,4 +1,4 @@
-Avatar_Frame_Desc_8865_001	Denizci Tarzı ile birlikte: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Desc_8865_001	Denizci Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
 Pkm_SkillName_9356_001	Devasa Enerji
 Pkm_SkillName_9358_001	Sert Oyun
 Pkm_SkillName_9359_001	Sert Oyun+
@@ -32,6 +32,7 @@ System_Return_Task_Desc_9546_001	Isınma Puanı
 Pkm_Skill_Name_9679_001	Unite Hareketi: Göbek Darbesi
 Pkm_Skill_Desc_7436_004	Kullanıcının olduğu yerde kısa bir süre odaklanarak kendisi için büyük bir kalkan yaratmasını sağlar.\nBüyük kalkan ortaya çıktığında kullanıcı önündeki rakip Pokémon'ları iter ve hareket hızlarını kısa bir süreliğine düşürür. Aynı zamanda yükseltme sayısı bir artar ve kullanıcı bir kalkan etkisi kazanır.\nBüyük kalkan devam ederken yükseltme sayısı, kullanıcıya bir saldırı isabet ettiren her rakip Pokémon için bir artar. Maksimum iki artar.\nBüyük kalkan kaybolduğunda kullanıcı yeniden önündekileri iten bir hareket yapar. Herhangi bir rakip Pokémon itilirse yükseltme sayısı bir artar.\nKullanıcının kalkan etkisinden kazanılan tüm SP'si kalkan etkisi sona ermeden önce tüketilirse kullanıcı hemen önündekileri iten bir hareket yapar. Bu durumda yükseltme sayısı koşulsuz olarak bir artar.
 System_Achievement_Task_Desc_9439_002	Tek bir maçta Koruma Değişimi ya da Koruma Değişimi+ kullanarak dost bir Pokémon ile rakip takımdan bir Pokémon arasında bir bağlantı oluşturup bağlantıyı toplam {0} ya da daha fazla saniye boyunca koruyun (toplam {1} maç)
+System_Achievement_Task_Desc_9439_003	Tek bir maçta Güç Değişimi ya da Güç Değişimi+ kullanarak dost bir Pokémon ile rakip takımdan bir Pokémon arasında bir bağlantı oluşturup bağlantıyı toplam {0} ya da daha fazla saniye boyunca koruyun (toplam {1} maç)
 System_Settings_Privacy_Option_9770_001	Gizlilik Ayarları
 System_Achievements_Desc_8077_002	Sitrus Meyveleri veya Salac Meyveleri toplayıp etkilerini alın (toplam {0} kez)
 System_Share_Copywrite_9878_001	©2021 Pokémon. ©1995-2021 Nintendo/Creatures Inc./GAME FREAK inc. ©2021 Tencent

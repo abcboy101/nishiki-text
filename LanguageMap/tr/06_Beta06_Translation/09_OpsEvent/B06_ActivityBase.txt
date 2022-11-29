@@ -4,8 +4,8 @@ OpsEvents_Banner_Title_9841_001	Rock ’n’ Roll Tarzı
 OpsEvents_Banner_Title_9843_001	Kimono Tarzı
 OpsEvents_Banner_Title_9844_001	Şarkıcı Tarzı
 OpsEvents_Banner_Title_9847_001	Soylu Tarzı
-Avatar_Frame_Source_Desc_Common_9848_001	Müzik Grubu Tarzı ile birlikte: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_Desc_Common_9849_001	Rock ’n’ Roll Tarzı ile birlikte: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_Desc_Common_9848_001	Müzik Grubu Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
+Avatar_Frame_Source_Desc_Common_9849_001	Rock ’n’ Roll Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
 BattlePass_Shop_Name_9867_001	Takas Kulübesi
 OpsEvents_Shop_Name_9868_001	1. Yıl Dönümü İndirimli Mağaza
 OpsEvents_Shop_Event_Tab_9869_001	%{0} indirim
@@ -64,13 +64,14 @@ OpsEvents_Item_Name_10386_001	Krema
 OpsEvents_Item_Desc_10387_001	Krema toplayıp ödüller kazanabilirsiniz!
 OpsEvents_Event_Desc_10388_001	Görevleri tamamlayıp krema toplayın!\nKrema toplamak size ödül kazandırmakla kalmaz, belirli bir miktar topladığınızda pastanıza bir kat da ekler!\nGörkemli bir pasta hazırlamak için görevleri bitirmeye devam edin!
 OpsEvents_Event_Title_11467_001	[Name:ModeName Idx="1" ] Mücadelesi Görevleri
-OpsEvents_Event_Desc_11468_Common_001	{0} kere [Name:ModeName Idx="1" ] mücadelesine katılın
+OpsEvents_Event_Desc_11468_Common_001	{0} kez [Name:ModeName Idx="1" ] mücadelesine katılın
 OpsEvents_Event_Desc_11471_001	[Name:ModeName Idx="1" ] devam ediyor!
 OpsEvents_Event_Title_11512_001	Aeos Adası'na gelen sıradaki Pokémon...
 OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ], Aeos Adası'na geliyor!
 OpsEvents_Event_Notice_11514_001	{0} gün sonra mevcut olacak
 OpsEvents_Event_Subtitle_11516_001	Mücadeleye katılacak olan sonraki Pokémon...
 OpsEvents_Event_Tips_11577_001	Lütfen oyunu son sürüme güncelleyin.
+OpsEvents_Event_Tips_11577_002	Bugünkü güncellemeden sonra Unite Maç Komitesi'nde mevcut.
 OpsEvents_Event_Title_11578_001	1. Yıl Dönümü - Özel Hediye
 OpsEvents_Review_Share_Desc_11580_001	<color=#fff721>{0}</color> Hologiysi seti arasından {1} tanesini seçebilirsiniz!
 OpsEvents_Banner_Title_11583_001	Unite Lisansı Özel İndirimi

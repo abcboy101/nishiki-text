@@ -14,8 +14,9 @@ System_Badge_Status_9982_001	ยังไม่มี
 System_Badge_Plan_9983_001	แผนกำหนดเอง 1
 System_Badge_Plan_9984_001	แผนกำหนดเอง 2
 System_Badge_Plan_9985_001	แผนกำหนดเอง 3
+System_Badge_Plan_Name_12150_Common_001	แผนกำหนดเอง [Name:Number Idx="1" ]
 System_Badge_Desc_9986_001	เอฟเฟกต์ปัจจุบัน
-System_Badge_Btn_9987_001	รายละเอียด\nเอฟเฟกต์
+System_Badge_Btn_9987_001	เอฟเฟกต์
 System_Badge_Plan_Btn_9988_001	แผนแนะนำ
 System_Badge_Plan_Type_9989_001	พลังโจมตี
 System_Badge_Plan_Type_9990_001	พลังป้องกัน
@@ -57,6 +58,7 @@ System_Badge_Effect_Desc_10032_001	ระยะเวลาเมื่อถู
 System_Badge_Effect_Desc_10033_001	เมื่อไม่ได้ต่อสู้อยู่ ความเร็วการเคลื่อนที่เพิ่มขึ้น {1@SkillEffect1Para2%}
 System_Badge_Effect_Desc_10034_001	พลังโจมตีพิเศษเพิ่มขึ้น {1@SkillEffect1Para2%}
 System_Badge_Effect_Desc_10035_001	อัตราการชาร์จของท่ายูไนต์เพิ่มขึ้น {1@SkillEffect1Para2%}
+System_Badge_Effect_Desc_10035_002	เวลาจนกว่าท่ายูไนต์จะชาร์จเต็ม: {1@SkillEffect1Para1%}
 System_Badge_Effect_Desc_10036_001	เวลาคูลดาวน์ลดลง {1@SkillEffect1Para2%}
 System_Badge_Merge_Tips_10037_001	ประกอบเหรียญทอง 1 เหรียญ จากเหรียญสนับสนุนเงิน {0} เหรียญ
 System_Help_Title_10389_001	หนังสือภาพเหรียญ

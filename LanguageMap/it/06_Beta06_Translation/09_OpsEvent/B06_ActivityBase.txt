@@ -28,7 +28,7 @@ OpsEvents_Task_Bonus_Tips_9945_001	Questo evento è pensato per aiutare gli Alle
 OpsEvents_Task_Title_9947_001	Bonus squadra per il rango
 OpsEvents_Task_Bonus_Tips_9957_001	Hai raggiunto il limite giornaliero di bonus squadra per il rango.
 OpsEvents_Task_Title_10040_001	Pacco bonus di accesso sette giorni
-OpsEvents_Task_Subtitle_10041_001	Scambia {0} gemm[Grm:Qty S="a" P="e" ] Aeos con un pacco bonus di accesso per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ]
+OpsEvents_Task_Subtitle_10041_001	Scambia {0} gemm[Grm:Qty S="a" P="e" ] Heos con un pacco bonus di accesso per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ]
 OpsEvents_Task_Subtitle_10042_001	 e, nell'arco di {0} giorni, effettua l'accesso per il numero di giorni indicato. Puoi cercare di ottenere tutti i premi!
 OpsEvents_Purchase_Tips_10043_001	Vuoi ottenere in cambio questo pacco bonus di accesso?
 OpsEvents_Banner_Tips_10044_001	Non mostrare più
@@ -67,10 +67,11 @@ OpsEvents_Event_Title_11467_001	Sfide [Name:ModeName Idx="1" ]
 OpsEvents_Event_Desc_11468_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
 OpsEvents_Event_Desc_11471_001	[Name:ModeName Idx="1" ] in corso!
 OpsEvents_Event_Title_11512_001	Il prossimo Pokémon in arrivo sull'Isola di Heos è...
-OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ] è arrivato sull'Isola di Heos!
+OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ] arriva sull'Isola di Heos!
 OpsEvents_Event_Notice_11514_001	In arrivo tra {0} giorn[Grm:Qty S="o" P="i" ]
 OpsEvents_Event_Subtitle_11516_001	Quale sarà il prossimo Pokémon a unirsi alla mischia?
 OpsEvents_Event_Tips_11577_001	Aggiorna il gioco alla versione più recente.
+OpsEvents_Event_Tips_11577_002	Disponibile in seguito all'aggiornamento\ndi oggi.
 OpsEvents_Event_Title_11578_001	Regalo speciale per il primo anniversario
 OpsEvents_Review_Share_Desc_11580_001	Puoi scegliere {1} dei <color=#fff721>{0}</color> set di Holowear disponibili!
 OpsEvents_Banner_Title_11583_001	Offerta speciale licenza Unite

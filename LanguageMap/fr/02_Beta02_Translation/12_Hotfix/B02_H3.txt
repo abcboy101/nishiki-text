@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un 
 OpsEvent_TaskDesc_5840_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] lors de l'évènement «[Grm:nbsp ]Nuit d'Halloween dans l'Arène Outremer[Grm:nbsp ]»
 OpsEvent_TaskDesc_5841_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un ami lors de l'évènement «[Grm:nbsp ]Nuit d'Halloween dans l'Arène Outremer[Grm:nbsp ]»
 OpsEvent_Guide_Tips_5842_001	Lance une citrouille qui transforme un Pokémon. Un Pokémon transformé en citrouille ne peut plus utiliser ses capacités principales. Il lui faut un certain temps pour revenir à son état normal.
+OpsEvent_Guide_Tips_5842_002	Le lanceur jette une citrouille sur la tête d'un Pokémon adverse. Un Pokémon couvert par une citrouille ne peut plus utiliser ses propres capacités. Il lui faut un certain temps pour revenir à son état normal.\nToucher un Pokémon sauvage avec cette capacité lui inflige des dégâts et le rend incapable d'agir. Cela réduit également le délai de récupération de Lance-citrouille.
 OpsEvent_Guide_Tips_5844_001	Le lanceur se jette dans la direction indiquée et repousse les Pokémon adverses touchés.
+OpsEvent_Guide_Tips_5844_002	Le lanceur se jette dans la direction indiquée et repousse les Pokémon adverses touchés.\nToucher un Pokémon de l'équipe adverse réduit le temps pendant lequel une citrouille reste sur la tête du lanceur.
 Avatar_ItemName_5845_001	[Name:PokemonName Idx="1" ] au dojo
 Avatar_ItemName_5846_Common_001	[Name:PokemonName Idx="1" ] tropical
 Avatar_ItemName_5847_001	[Name:PokemonName Idx="1" ] au temple

@@ -20,8 +20,6 @@ OpsEvent_Item_SkillName_6100_001	Gravity Smoke
 OpsEvent_Item_SkillName_6102_001	Snowball
 OpsEvent_Item_SkillName_6104_001	Returning Smoke
 OpsEvent_Item_SkillName_6106_001	Recovery Bomb
-OpsEvent_My_Info_5872_001	Lights
-OpsEvent_Name_5870_001	Challenge Missions
 OpsEvent_Progress_Tips_5903_001	The silhouette in the photo has changed?!
 OpsEvent_Redirect_Option_5819_001	हॉलिडे आइटम अब उपलब्ध हैं!
 OpsEvent_Reward_Name_5890_001	Gift
@@ -58,13 +56,7 @@ EventCenter_Title_6037_001	सबके साथ जुड़ें!
 NewbieGift_TitleDesc_001	रिवॉर्ड प्रतिदिन {0}बजे अपडेट किए जाते हैं। उन्हें क्लेम करने के लिए लॉग इन करें!
 EventCenter_Finish_Btn_001	चैलेंज
 EventCenter_Event_Status_Closed_001	अभी तक अनलॉक नहीं हुआ
-EventCenter_EventDesc_6039_001	Collect lights to light up the tree! Lights are obtained by completing missions.\n\nSpecial rewards await if you light up the tree, so try collecting as many lights as you can!
 EventCenter_EventDesc_6040_001	इस ईवेंट में भाँति-भाँति के उपहार आपका इंतज़ार कर रहे हैं! \n\n\n\nहर दिन रैंडम तरीके से बदलने वाले उपहारों के अलावा आपके पास अनेक विकल्पों में से अपनी पसंद के विशेष उपहार चुनने के अवसर भी मौजूद हैं! केवल विशिष्ट अवधियों के दौरान विशेष उपहार खोलने के आपके पास तीन ही अवसर हैं, इसलिए उन्हें न चूकें! \n\n\n\nईवेंट की अवधि में लॉग इन का प्रयास जारी रखना न भूलें! 
-EventCenter_Task_6046_001	Participate in {0} Snowball Battle in Shivre City [Grm:Qty S="battle" P="battles" ]
-EventCenter_Task_6047_001	Turn an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6048_001	Use {0} special battle [Grm:Qty S="item" P="items" ] successfully
-EventCenter_Task_6049_001	Assist teammates in turning an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6050_001	Obtain {0} [Grm:Qty S="present" P="presents" ] during battle
 Banner_Title_5667_001	Agent of Disaster
 OpsEvents_ItemName_6255_001	Goal Zone Booster
 OpsEvents_ItemDesc_6255_001	Increases the shield and HP recovery effects of an ally goal zone for a short time when used within or near that goal zone.

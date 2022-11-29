@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Gli strumenti scaduti
 System_Email_ItemExpired_Content_001	Il periodo di validità di <color=#fb7831>{0} ×{1}</color> è terminato. In cambio riceverai <color=#fb7831>{2} monet[Grm:Qty S="a" P="e" Idx="2" ] Heos</color>, che potrai trovare in allegato a questo messaggio.
+System_Email_ItemExpired_Content_002	Il periodo di validità dei seguenti strumenti è terminato: <color=#fb7831>{0}×{1}</color>.\nRiceverai in cambio i seguenti strumenti, che potrai trovare in allegato a questo messaggio: <color=#fb7831>{3} ×{2}</color>.
 System_ItemExpired_Popup_001	Il periodo di validità per questo strumento è terminato.
 OpsEvents_TaskDesc_6746_001	Aggiungi {0} person[Grm:Qty S="a" P="e" ] alla tua lista amici.
 OpsEvents_TaskDesc_6747_001	Vedi {0} foto Unite.
@@ -82,7 +83,7 @@ OpsEvents_BP06_Name_001	Si alzi il sipario
 Avatar_Suit_Name_7590_001	Set competitivo (stagione 3)
 Avatar_Suit_Name_7591_001	Set competitivo (stagione 3): accessorio capelli
 Avatar_Suit_Name_7592_001	Set competitivo (stagione 3): completo
-Avatar_Suit_Name_7593_001	Set competitivo (stagione 3): accessorio
+Avatar_Suit_Name_7593_001	Set competitivo (stagione 3): guanti
 Avatar_Suit_Name_7594_001	Set competitivo (stagione 3): calze
 Avatar_Suit_Name_7595_001	Set competitivo (stagione 3): scarpe
 Avatar_Suit_Name_7598_001	Set far west

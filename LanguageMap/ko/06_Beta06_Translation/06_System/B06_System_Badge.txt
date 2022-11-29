@@ -14,6 +14,7 @@ System_Badge_Status_9982_001	미보유
 System_Badge_Plan_9983_001	커스터마이즈 플랜1
 System_Badge_Plan_9984_001	커스터마이즈 플랜2
 System_Badge_Plan_9985_001	커스터마이즈 플랜3
+System_Badge_Plan_Name_12150_Common_001	커스터마이즈 플랜[Name:Number Idx="1" ]
 System_Badge_Desc_9986_001	현재 효과
 System_Badge_Btn_9987_001	효과 설명
 System_Badge_Plan_Btn_9988_001	추천 플랜
@@ -57,6 +58,7 @@ System_Badge_Effect_Desc_10032_001	방해를 받았을 때 지속 시간 {1@Skil
 System_Badge_Effect_Desc_10033_001	전투에서 벗어나 있는 동안 이동 속도 {1@SkillEffect1Para2%} 업
 System_Badge_Effect_Desc_10034_001	특수공격 {1@SkillEffect1Para2%} 업
 System_Badge_Effect_Desc_10035_001	유나이트 기술 게이지 수집률 {1@SkillEffect1Para2%} 업
+System_Badge_Effect_Desc_10035_002	유나이트 기술 게이지가 가득 찰 때까지의 시간: {1@SkillEffect1Para1%}
 System_Badge_Effect_Desc_10036_001	기술 대기 시간 {1@SkillEffect1Para2%} 다운
 System_Badge_Merge_Tips_10037_001	실버 서포트 메달 {0}개를 골드 서포트 메달 1개로 합성하겠습니까?
 System_Help_Title_10389_001	메달 도감에 대하여

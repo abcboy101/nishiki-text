@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	和好友一起在萬聖夜瑪爾競技場參加{0}�
 OpsEvent_TaskDesc_5840_001	在萬聖夜瑪爾競技場贏得{0}場對戰
 OpsEvent_TaskDesc_5841_001	和好友一起在萬聖夜瑪爾競技場贏得{0}場對戰
 OpsEvent_Guide_Tips_5842_001	投出南瓜套住寶可夢，使其無法使用原有的招式。被套住的寶可夢會在一段時間後恢復原狀。
+OpsEvent_Guide_Tips_5842_002	投出南瓜套住對方寶可夢。被套住的寶可夢將無法使用原有的招式，且必須經過一段時間才會恢復原狀。\n命中野生寶可夢時會對其造成傷害，使其無法動彈，並縮短投南瓜的等待時間。
 OpsEvent_Guide_Tips_5844_001	朝指定方向快速衝撞，並擊退撞到的對方寶可夢。
+OpsEvent_Guide_Tips_5844_002	朝指定方向快速衝撞，並擊退接觸到的對方寶可夢。\n若命中對方隊伍的寶可夢，會縮短自身被南瓜套住的時間。
 Avatar_ItemName_5845_001	達人風格[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5846_Common_001	陽光風格[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	神殿風格[Name:PokemonName Idx="1" ]

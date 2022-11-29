@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty 
 OpsEvent_TaskDesc_5840_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
 OpsEvent_TaskDesc_5841_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
 OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.
+OpsEvent_Guide_Tips_5842_002	Has the user throw pumpkins onto opposing Pokémon’s heads. Opposing Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.\nHitting wild Pokémon with this move deals damage and leaves them incapacitated. It also reduces the cooldown of Pumpkin Toss.
 OpsEvent_Guide_Tips_5844_001	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.
+OpsEvent_Guide_Tips_5844_002	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.\nHitting Pokémon from the opposing team reduces the time a pumpkin remains on your head.
 Avatar_ItemName_5845_001	Adept Style: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5846_Common_001	Sunshine Style: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	Shrine Style: [Name:PokemonName Idx="1" ]

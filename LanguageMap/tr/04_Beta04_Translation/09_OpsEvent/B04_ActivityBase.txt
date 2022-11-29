@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Süresi Geçen Eşyalar
 System_Email_ItemExpired_Content_001	Şu eşyaların süresi doldu: <color=#fb7831>{0} ×{1}</color>\nBu eşyalar <color=#fb7831>{2} Aeos parasına</color> dönüştürüldü. Aeos paraları bu mesajdan alınabilir.
+System_Email_ItemExpired_Content_002	Şu eşyaların süresi doldu: <color=#fb7831>{0} ×{1}</color>.\nBu eşyalar şuna dönüştürüldü: <color=#fb7831>{3} ×{2}</color>. Bunları bu mesajdan alabilirsiniz.
 System_ItemExpired_Popup_001	Eşyanın süresi doldu.
 OpsEvents_TaskDesc_6746_001	Arkadaş listenize {0} oyuncu daha ekleyin
 OpsEvents_TaskDesc_6747_001	{0} Unite fotoğrafı inceleyin
@@ -71,9 +72,9 @@ OpsEvents_Item_Name_7334_001	Gümüş Rozet
 OpsEvents_Item_Desc_7334_001	Gümüş rozet toplayıp eşya karşılığında takas edin.
 OpsEvents_Item_Name_7336_001	Altın Rozet
 OpsEvents_Item_Desc_7336_001	Altın rozet toplayıp eşya karşılığında takas edin.
-Avatar_Frame_Source_7338_Common_001	Hudut Tarzı ile birlikte: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7339_001	Modaya Uygun Tarz ile birlikte: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7340_Common_001	Kutsal Tarz ile birlikte: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7338_Common_001	Hudut Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
+Avatar_Frame_Source_7339_001	Modaya Uygun Tarz: [Name:PokemonName Idx="1" ] ile birlikte
+Avatar_Frame_Source_7340_Common_001	Kutsal Tarz: [Name:PokemonName Idx="1" ] ile birlikte
 OpsEvents_Task_Title_7341_001	Tatlı Giriş Bonusu
 OpsEvents_Task_Title_7342_001	Yeni Şerif Giriş Bonusu
 ActivityBase_TaskName5_002	SP yenilemek için toplam {0} Sitrus Meyvesi toplayın

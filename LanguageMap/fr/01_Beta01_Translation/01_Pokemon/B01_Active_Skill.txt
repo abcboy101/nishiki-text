@@ -133,12 +133,17 @@ Pkm_SkillDes_10_Slowpoke_001	Fait léviter un Pokémon adverse grâce à un pouv
 Pkm_SkillDes_12_Slowpoke_001	Fixe intensément un Pokémon de l'équipe adverse, lui inflige des dégâts et lui applique un effet de ligotage. Le lanceur gagne un bouclier et il est insensible aux contrôles de foule durant l'effet de la capacité.
 Pkm_SkillDes_2_Gastly_001	Attaque en lançant plusieurs flammes maléfiques. Les Pokémon adverses touchés subissent des dégâts et sont brûlés.
 Pkm_SkillDes_1_MrMime_001	La troisième attaque de base est renforcée. Elle inflige plus de dégâts et projette les Pokémon adverses touchés dans les airs.
+Pkm_Skill_Desc_12521_002	L'attaque de base est renforcée chaque fois qu'un certain temps s'est écoulé. Elle inflige plus de dégâts et projette les Pokémon adverses touchés dans les airs.
 Pkm_SkillDes_2_MrMime_001	Crée un mur de lumière à l'endroit indiqué qui empêche les Pokémon adverses de passer.
+Pkm_Skill_Desc_12523_002	Crée un mur de lumière à l'endroit indiqué qui empêche les Pokémon adverses de passer.\nSi un Pokémon adverse est proche de l'endroit où le mur de lumière est créé, ce Pokémon est repoussé et ne peut plus agir pendant une courte durée.\n
 Pkm_SkillDes_3_MrMime_001	Érige un mur transparent à l'endroit indiqué qui empêche les Pokémon adverses de passer. La capacité a un maximum de 2 utilisations.
+Pkm_Skill_Desc_12524_002	Érige un mur transparent à l'endroit indiqué qui empêche les Pokémon adverses de passer.\nSi un Pokémon adverse est proche de l'endroit où le mur est créé, ce Pokémon est repoussé et ne peut plus agir pendant une courte durée.
 Pkm_SkillDes_7_MrMime_001	Le lanceur tape dans ses mains et repousse les Pokémon adverses qui se trouvent devant lui.
 Pkm_SkillDes_8_MrMime_001	Lance une attaque en ligne droite. Elle inflige des dégâts aux Pokémon adverses et les repousse. S'ils heurtent un obstacle, les dégâts infligés augmentent et ils ne peuvent plus agir pendant une courte durée. Si les Pokémon adverses sont affectés par Permugarde, ils ne sont pas repoussés, mais les dégâts infligés augmentent et ils ne peuvent plus agir pendant une courte durée.
+Pkm_SkillDes_8_MrMime_002	Lance une attaque en ligne droite. Elle inflige des dégâts aux Pokémon adverses et les repousse. S'ils heurtent un obstacle, les dégâts infligés augmentent et ils ne peuvent plus agir pendant une courte durée. Si les Pokémon adverses sont affectés par Permuforce, ils ne sont pas repoussés, mais les dégâts infligés augmentent et ils ne peuvent plus agir pendant une courte durée.
 Pkm_SkillDes_10_MrMime_001	Le lanceur échange sa Défense et sa Défense Spéciale avec le Pokémon touché pendant une courte durée. S'il touche un Pokémon adverse, il lui inflige des dégâts sur la durée et réduit sa vitesse de déplacement pendant une courte durée. S'il touche un Pokémon allié, il augmente la vitesse de déplacement de ce dernier pendant une courte durée. Dans les deux cas, le lanceur augmente sa vitesse de déplacement pendant une courte durée.
 Pkm_SkillDes_11_MrMime_001	Amélioration[Grm:nbsp ]: lors de l'utilisation, les PV du lanceur et du Pokémon allié sont continuellement soignés.
+Pkm_Skill_Desc_12520_002	Amélioration[Grm:nbsp ]: augmente encore plus la quantité de dégâts infligés par les Pokémon alliés et réduit encore plus ceux infligés par les Pokémon adverses.
 Pkm_SkillDes_3_Ralts_001	Quand cette capacité touche un Pokémon adverse ou atteint sa portée maximale, elle crée une zone d'effet circulaire. Les Pokémon adverses dans la zone subissent des dégâts sur la durée et leur Défense Spéciale ainsi que leur vitesse de déplacement sont réduites pendant une courte durée.
 Pkm_SkillDes_2_Gible_001	Piétine le sol et inflige des dégâts aux Pokémon adverses dans la zone d'effet.
 Pkm_SkillDes_10_Froakie_002	Le lanceur crée un écran de fumée et fait une roulade pour s'éloigner de sa position actuelle. Il devient invisible et sa vitesse de déplacement augmente pendant une courte durée. De plus, sa prochaine attaque de base est renforcée.
@@ -179,14 +184,14 @@ Pkm_SkillName_Psychic_001	Psyko
 Pkm_SkillName_FakeOut_001	Bluff
 Pkm_SkillName_Confusion_001	Choc Mental
 Pkm_SkillName_ConfusionPlus_001	Choc Mental[Grm:nbsp ]+
-Pkm_SkillName_GuardSwap_001	Permugarde
-Pkm_SkillName_GuardSwapPlus_001	Permugarde[Grm:nbsp ]+
+Pkm_Skill_Name_12517_002	Permuforce
+Pkm_Skill_Name_12518_002	Permuforce[Grm:nbsp ]+
 Pkm_SkillDes_2_Bulbasaur_001	Projette une grande graine à l'endroit indiqué. Celle-ci inflige des dégâts aux Pokémon adverses dans la zone d'effet.
 Pkm_SkillDes_7_Bulbasaur_001	Lance de nombreuses feuilles aiguisées en une succession d'attaques, infligeant des dégâts aux Pokémon adverses dans la zone d'effet.
 Pkm_SkillDes_8_Bulbasaur_001	Attaque en tirant un puissant rayon de lumière qui inflige des dégâts aux Pokémon adverses dans la zone d'effet.
 Pkm_SkillDes_3_Charmander_001	Attaque en crachant de puissantes flammes. Si la capacité touche un Pokémon adverse, elle le brûle, et la vitesse de déplacement du lanceur augmente pendant une courte durée.
 Pkm_SkillDes_7_Charmander_001	Crée un tourbillon de flammes qui engouffre les Pokémon adverses dans la zone d'effet. Les Pokémon touchés subissent des dégâts sur la durée et leur vitesse de déplacement est réduite pendant une courte durée.
-Pkm_SkillDes_4_Pikachu_002	Envoie une boule d'électricité qui inflige des dégâts aux Pokémon adverses dans la zone d'effet, et les paralyse pendant une courte durée. Plus les PV restants des Pokémon adverses sont bas, plus cette capacité inflige de dégâts.
+Pkm_SkillDes_4_Pikachu_002	Le lanceur envoie un orbe d'électricité qui inflige des dégâts aux Pokémon adverses dans la zone d'effet et les paralyse pendant une courte durée. Plus les PV restants des Pokémon adverses sont bas, plus cette capacité inflige de dégâts.
 Pkm_SkillDes_5_Pikachu_001	Attaque en faisant tomber la foudre, ce qui inflige des dégâts aux Pokémon adverses dans la zone d'effet.
 Pkm_SkillDes_7_Lucario_001	Attaque en donnant un coup de poing lancé à la vitesse d'un météore. Les Pokémon adverses touchés subissent des dégâts et sont repoussés.
 Pkm_SkillDes_6_Squirtle_001	Attaque avec un puissant jet d'eau qui inflige des dégâts aux Pokémon adverses touchés et les repousse.

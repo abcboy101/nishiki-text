@@ -14,6 +14,7 @@ System_Badge_Status_9982_001	未所持
 System_Badge_Plan_9983_001	カスタマイズプラン1
 System_Badge_Plan_9984_001	カスタマイズプラン2
 System_Badge_Plan_9985_001	カスタマイズプラン3
+System_Badge_Plan_Name_12150_Common_001	カスタマイズプラン[Name:Number Idx="1" ]
 System_Badge_Desc_9986_001	現在の効果
 System_Badge_Btn_9987_001	効果の説明
 System_Badge_Plan_Btn_9988_001	おまかせプラン
@@ -57,6 +58,7 @@ System_Badge_Effect_Desc_10032_001	妨害を受けたときの持続時間{1@Ski
 System_Badge_Effect_Desc_10033_001	戦闘から離れているあいだ、移動速度{1@SkillEffect1Para2%}アップ
 System_Badge_Effect_Desc_10034_001	特攻{1@SkillEffect1Para2%}アップ
 System_Badge_Effect_Desc_10035_001	ユナイトわざゲージの溜まりやすさ{1@SkillEffect1Para2%}アップ
+System_Badge_Effect_Desc_10035_002	ユナイトわざゲージ満タンまでの時間{1@SkillEffect1Para1%}
 System_Badge_Effect_Desc_10036_001	わざの待ち時間{1@SkillEffect1Para2%}ダウン
 System_Badge_Merge_Tips_10037_001	シルバーのサポートメダル{0}枚から、\nゴールド1枚を合成しますか？
 System_Help_Title_10389_001	メダル図鑑について
@@ -84,7 +86,7 @@ System_Badge_Merge_Tips_11767_001	エオスコインが足りません。
 System_Badge_Merge_Tips_11768_001	合成に失敗しました。
 System_Badge_Merge_Tips_11769_001	未解放
 System_Badge_Pkm_Select_Tips_11770_001	サポートメダル非対応のモードです。
-System_Badge_Merge_Tips_11773_001	合成に失敗すると、エオスコインだけが消費されます（サポートメダルはそのままです）。
+System_Badge_Merge_Tips_11773_001	合成に失敗すると、エオスコイン\nだけが消費されます（サポート\nメダルはそのままです）。
 System_Badge_Merge_Tips_11774_001	成功率
 System_Badge_Plan_Tips_11922_001	プラン名が長すぎます。
 System_Badge_Filter_Type_11932_001	レアリティ

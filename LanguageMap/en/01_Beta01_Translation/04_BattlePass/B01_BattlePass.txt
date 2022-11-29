@@ -12,6 +12,7 @@ Activity_Task_BattleVip_001	Become the MVP {0} [Grm:Qty S="time" P="times" ]
 Activity_Task_WinTimes_001	Win {0} [Grm:Qty S="battle" P="battles" ]
 BattlePass_DailyTask_Login_001	Log in daily
 BattlePass_BuyPassDesc_001	You can obtain either a premium pass or a premium pass plus. The premium pass plus starts from a higher level.
+System_BattlePass_Purchase_Desc_12412_002	You can obtain either a premium pass or a premium pass plus.\nThe premium pass plus starts at a higher battle pass level.\nThe premium pass plus is only available for {1} [Grm:Qty S="day" P="days" Idx="1" ] after the start of the season.
 BattlePass_ConfirmTips_Senior_001	Exchange for a premium pass?
 BattlePass_ConfirmTips_Lux_001	Exchange for a premium pass plus?
 Shop_UBC_LineBreak_001	Unite Battle\nCommittee

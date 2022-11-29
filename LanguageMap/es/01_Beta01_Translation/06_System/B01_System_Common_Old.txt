@@ -433,6 +433,7 @@ FriendSys_SendFinish	Solicitud enviada
 RankInfoWgt_ScoreReason2	Racha de {0} victorias: +{1}
 BattleSettings_Control_Controller_Adjust	Ajustar
 Settlement_Time_Min	{0}[Grm:nbsp ]min {1}[Grm:nbsp ]s
+Battle_Result_Time_12901_001	{0}[Grm:nbsp ]min {1}[Grm:nbsp ]s
 Settings_System_001	Ajustes de juego
 Operation_System_Notice_001	Avisos
 BattlePass_SeasonHalf_Down_001	2.ª parte
@@ -456,7 +457,7 @@ Lobby_SearchRoom_Content	Introduce el ID de antesala
 Login_PressText_001	Pulsa
 Login_StartText_001	para empezar
 Activity_TimeFormat	{2}/{1}/{0}
-Activity_TimeInfoText	Duración del evento: <color=#FFF21A>{0} - {1}</color>
+Activity_TimeInfoText	Duración evento: <color=#FFF21A>{0} - {1}</color>
 Common_SpAttack_5	Ataque Especial
 Common_SpDefence_6	Defensa Especial
 BATTLE_SWITCH_KEYMAP_10	Moverse
@@ -481,7 +482,7 @@ BattlePass_BuyPassElitePassTitle	Pase prémium plus
 BattlePass_BuyPassNormalPassTitle	Pase prémium
 BattlePass_BuyPassSuccess	¡Transacción completada!
 BattlePass_ChallengeTaskCnt	Misiones de temporada completadas
-Operation_Activity_Daily_001	Misión diaria
+Operation_Activity_Daily_001	Misiones diarias
 BattlePass_DailyTaskCnt	Misiones diarias completadas
 BattlePass_Expired_Tips_001	Expirada
 BattlePass_GetRewarded	Recibida
@@ -494,8 +495,9 @@ BattlePass_PayDescription	Recompensas de <color=#FFF21A>pase de combate</color>
 BattlePass_Reward	Recompensas
 BattlePass_RewardDetail	Detalles de las recompensas
 BattlePass_RewardDetailTip	Al abrir regalos de pase podrás conseguir lo siguiente:
-BattlePass_SeasonTask	De temporada
+BattlePass_SeasonTask	Misión de temporada
 BattlePass_SeasonTitle_Num_001	{0}.ª[Grm:nbsp ]temporada
+BattlePass_SeasonTitle_Num_12867_001	{0}.ª[Grm:nbsp ]temporada
 BattlePass_Task	Misiones
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Puntos de pase de combate totales
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Buscando participantes...
 MatchRoom_Matching_EstimatedMathing	Tiempo estimado: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Tiempo estimado: desconocido
 Modify_MainOwer_Name	¿Quieres que tu nuevo nombre sea <color=#ff7c00>{0}</color>?
+Modify_MainOwer_Name_002	¿Quieres cambiar tu nombre a {0}?
 Modify_MainOwer_Name_RemainTime	Cambiaste de nombre el {0}. Para volver a modificarlo, deberás esperar: <color=#ff7c00>{1}</color>
 Modify_Success	Cambio de nombre completado.
 NS_Fabulous	Felicitar
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0}[Grm:nbsp ]d
 OutSideBag_AoescoinDouble_Remainingtime2	{0}[Grm:nbsp ]h
 System_Remainingtime_Min_3	{0}[Grm:nbsp ]min 
 System_Remainingtime_Sec_4	{0}[Grm:nbsp ]s
+System_Remainingtime_Sec_12891_001	{0}[Grm:nbsp ]s
 Outsideitem_AoescoinDouble_Use1	Se ha[Grm:Qty P="n" Idx="1" ] añadido {1} día[Grm:Qty P="s" Idx="1" ] de efecto.
 PersonSettle_AddSpeed	¡Energía incrementada!
 PersonSettle_Energy	Energía Æos
@@ -670,7 +674,7 @@ Recharge_Gem_2	Sin coste
 Pay_Gem_Buy_001	Comprar gemas Æos
 Refrash_Time_Tip	Solo puedes cambiar de nombre una vez cada <color=#ff7c00>{0} días</color>.
 Operation_System_BtnKnow_001	Cerrar
-Report_Feedback_Tips	Los puntos de deportividad mínimos requeridos para los combates clasificatorios son 80, mientras que para los encuentros aleatorios en combates normales se necesitan al menos 60. Te recomendamos que juegues limpio cuando participes en Combates Unite.
+Report_Feedback_Tips	Los puntos de deportividad mínimos requeridos para los combates clasificatorios son 80, mientras que para los combates normales con emparejamientos aleatorios se necesitan al menos 60. Te recomendamos que juegues limpio cuando participes en Combates Unite.
 Report_Title	Denunciar a <color=#ff7a32>{0}</color>
 Room_Dismiss_Timeout	Se ha cerrado la antesala porque se ha excedido el tiempo de espera.
 Room_Dismiss_UpdateServer	No se ha podido crear la antesala. Inténtalo de nuevo más tarde.

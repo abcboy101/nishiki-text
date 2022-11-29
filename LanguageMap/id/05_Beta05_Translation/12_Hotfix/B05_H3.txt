@@ -1,4 +1,24 @@
 Trainner_SuitName_9574_001	Setelan Penggali: Sepatu
+System_Achievement_Task_Desc_10325_001	Hempaskan lebih dari {0} Pokémon lawan secara bersamaan dengan jurus Pedang Suci atau Pedang Suci+ (Total {1} kali)
+System_Achievement_Name_10326_001	Pedang Suci - Pemula
+System_Achievement_Name_10327_001	Pedang Suci - Eksper
+System_Achievement_Name_10328_001	Pedang Suci - Master
+System_Achievement_Task_Desc_10329_001	Bersama Pokémon teman yang terhubung Trik atau Trik+, kenakan dua Shadow Ball atau Shadow Ball+ ke Pokémon Lawan dan buat mereka tidak dapat berkutik sebanyak {0} kali di 1 pertarungan (Total {1} pertarungan)
+System_Achievement_Name_10330_001	Shadow Ball - Pemula ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10331_001	Shadow Ball - Eksper ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10332_001	Shadow Ball - Master ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_10333_001	Buat serangan kedua dari jurus Wood Hammer atau Wood Hammer+ mengenai lebih dari {0} Pokémon lawan secara bersamaan, dan buat mereka menjadi tidak dapat berkutik (Total {1} kali)
+System_Achievement_Name_10334_001	Wood Hammer - Pemula
+System_Achievement_Name_10335_001	Wood Hammer - Eksper
+System_Achievement_Name_10336_001	Wood Hammer - Master
+System_Achievement_Task_Desc_10337_001	Dalam pertarungan tunggal, buat jurus Aqua Tail, Aqua Tail+, atau Peningkatan Serangan mengenai Pokémon lawan dari jarak jauh lebih dari {0} kali (Total {1} pertarungan)
+System_Achievement_Name_10338_001	Aqua Tail - Pemula
+System_Achievement_Name_10339_001	Aqua Tail - Eksper
+System_Achievement_Name_10340_001	Aqua Tail - Master
+System_Achievement_Task_Desc_10341_001	Dalam pertarungan tunggal, buat Pokémon lawan KO dengan jurus Aura Naga atau Aura Naga+ lebih dari {0} kali (Total {1} pertarungan)
+System_Achievement_Name_10342_001	Aura Naga - Pemula
+System_Achievement_Name_10343_001	Aura Naga - Eksper
+System_Achievement_Name_10344_001	Aura Naga - Master
 OpsEvents_Event_Title_10345_001	Tantangan Kemenangan Pokémon
 OpsEvents_Event_Btn_10346_001	Tantangan
 OpsEvents_Event_Desc_10347_001	Ayo <color=#fff55c>menangkan pertarungan</color> dengan Pokémon yang kamu pilih dari dalam daftar pilihan!
@@ -88,7 +108,7 @@ Pkm_Skill_Desc_9630_002	Mengunci satu Pokémon lawan sebagai target. Setelah beb
 Pkm_SkillDes_12_Squirtle_003	Menyebabkan kerusakan secara berkelanjutkan kepada Pokémon lawan di sekitarnya dengan memutarkan tubuhnya dengan cepat.\nLalu, pola serangan dari Serangan Dasar, Pompa Air, dan Semburan Air berubah.\nMasa tunggu Pompa Air dan Semburan Air langsung direset saat menggunakan jurus ini.\nMendapatkan Resistensi Rintangan selama jurus ini aktif, serta terjadi Peningkatan Serangan pada Serangan Dasar berikutnya begitu jurus ini selesai digunakan.
 Pkm_SkillDes_3_Dwebble_002	Membelah tanah ke area yang ditunjuk, menyebabkan kerusakan kepada Pokémon lawan di area terdampak sambil menciptakan penghalang dari batu besar. Jurus akan mengurangi Kecepatan Gerakan Pokémon lawan yang terkena untuk sesaat. Penghalang akan menghilang jika jurus ini digunakan sekali lagi.
 Pkm_Skill_Desc_11760_001	Peningkatan: Efek Penurunan Kecepatan Gerakan Pokémon lawan akan menguat ketika lawan terkena jurus ini.
-Battle_Map_Help_Main_SubDesc4_6_002	Dapat mencegah kondisi sebagai berikut:\nKecepatan Gerakan menurun, lumpuh, tehenti, tidak berkutik, tertidur, membeku, terhempas, dan gelap.
+Battle_Map_Help_Main_SubDesc4_6_002	Dapat mencegah kondisi sebagai berikut:\nPenurunan Kecepatan Gerakan, lumpuh, tidak dapat bergerak, tidak berkutik, tertidur, membeku, terhempas, dan gelap.
 Pkm_Skill_Ninetales_Skill1_002	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan.\nPada badai salju pertama, menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat.\nPada badai salju kedua, selain menyebabkan kerusakan, juga menghempaskan Pokémon lawan pada area terdampak.\nJika badai salju kedua mengenai penghalang, dapat terus-menerus menyebabkan kerusakan dan mengurangi Kecepatan Gerakan untuk sesaat ke Pokémon lawan yang berada di sekitar titik tersebut.
 System_Share_SuitOwned_8973_002	Item Busana ke-<color=#ff00ba><size=38>{0}</size></color>
 System_Share_SuitOwned_8973_003	Item Busana ke-<color=#ff00ba><size=60>{0}</size></color>

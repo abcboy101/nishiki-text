@@ -1,4 +1,24 @@
 Trainner_SuitName_9574_001	Bergbau-Schuhe
+System_Achievement_Task_Desc_10325_001	Schleudere {1}-mal jeweils mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon durch den Einsatz von Sanctoklinge oder Sanctoklinge+ hoch.
+System_Achievement_Name_10326_001	Sanctoklinge (Neuling)
+System_Achievement_Name_10327_001	Sanctoklinge (Amateur)
+System_Achievement_Name_10328_001	Sanctoklinge (Profi)
+System_Achievement_Task_Desc_10329_001	Verbinde dich jeweils {0}-mal in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] durch Trickbetrug oder Trickbetrug+ mit einem verbündeten Pokémon. Triff danach durch den Einsatz von Spukball oder Spukball+ mit zwei gleichzeitigen gruseligen Bällen gegnerische Pokémon und mache sie dadurch handlungsunfähig.
+System_Achievement_Name_10330_001	Spukball (Neuling) ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10331_001	Spukball (Amateur) ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10332_001	Spukball (Profi) ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_10333_001	Triff insgesamt {1}-mal mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon gleichzeitig mit dem Folgeangriff von Holzhammer oder Holzhammer+ und mache sie dadurch handlungsunfähig.
+System_Achievement_Name_10334_001	Holzhammer (Neuling)
+System_Achievement_Name_10335_001	Holzhammer (Amateur)
+System_Achievement_Name_10336_001	Holzhammer (Profi)
+System_Achievement_Task_Desc_10337_001	Triff in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] nach dem Einsatz von Nassschweif oder Nassschweif+ jeweils mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon mit verstärkten Angriffen aus der Ferne.
+System_Achievement_Name_10338_001	Nassschweif (Neuling)
+System_Achievement_Name_10339_001	Nassschweif (Amateur)
+System_Achievement_Name_10340_001	Nassschweif (Profi)
+System_Achievement_Task_Desc_10341_001	Besiege in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] jeweils mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon mit Drachenpuls oder Drachenpuls+.
+System_Achievement_Name_10342_001	Drachenpuls (Neuling)
+System_Achievement_Name_10343_001	Drachenpuls (Amateur)
+System_Achievement_Name_10344_001	Drachenpuls (Profi)
 OpsEvents_Event_Title_10345_001	Siegertypen-\nHerausforderung
 OpsEvents_Event_Btn_10346_001	Loslegen
 OpsEvents_Event_Desc_10347_001	Wähle eines der verfügbaren Pokémon aus und <color=#fff55c>gewinne Kämpfe</color>!

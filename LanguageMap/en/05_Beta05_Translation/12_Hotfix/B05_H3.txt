@@ -1,4 +1,24 @@
 Trainner_SuitName_9574_001	Excavation Set: Shoes
+System_Achievement_Task_Desc_10325_001	Throw {0} or more Pokémon from the opposing team at the same time with Sacred Sword or Sacred Sword+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Name_10326_001	Sacred Sword - Beginner
+System_Achievement_Name_10327_001	Sacred Sword - Expert
+System_Achievement_Name_10328_001	Sacred Sword - Master
+System_Achievement_Task_Desc_10329_001	In a single battle, together with an ally Pokémon linked by Trick or Trick+, unleash a total of two shadowy blobs at once with Shadow Ball or Shadow Ball+ and hit Pokémon from the opposing team, leaving them unable to act, {0} [Grm:Qty S="time" P="times" ] ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Name_10330_001	Shadow Ball - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10331_001	Shadow Ball - Expert ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10332_001	Shadow Ball - Master ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_10333_001	Hit {0} or more Pokémon from the opposing team at the same time with the follow-up attack of Wood Hammer or Wood Hammer+, leaving them unable to act ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievement_Name_10334_001	Wood Hammer - Beginner
+System_Achievement_Name_10335_001	Wood Hammer - Expert
+System_Achievement_Name_10336_001	Wood Hammer - Master
+System_Achievement_Task_Desc_10337_001	In a single battle, after using Aqua Tail or Aqua Tail+, hit Pokémon from the opposing team from a distance with boosted basic attacks {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ])\n
+System_Achievement_Name_10338_001	Aqua Tail - Beginner
+System_Achievement_Name_10339_001	Aqua Tail - Expert
+System_Achievement_Name_10340_001	Aqua Tail - Master
+System_Achievement_Task_Desc_10341_001	In a single battle, knock out Pokémon from the opposing team with Dragon Pulse or Dragon Pulse+ {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievement_Name_10342_001	Dragon Pulse - Beginner
+System_Achievement_Name_10343_001	Dragon Pulse - Expert
+System_Achievement_Name_10344_001	Dragon Pulse - Master
 OpsEvents_Event_Title_10345_001	Victory by the Dozen
 OpsEvents_Event_Btn_10346_001	Challenge
 OpsEvents_Event_Desc_10347_001	Choose from the eligible Pokémon, and <color=#fff55c>win battles</color>!

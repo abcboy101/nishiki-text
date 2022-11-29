@@ -237,7 +237,7 @@ BattleSettings_Control_CancelMode	わざキャンセル操作
 Common_Save_Text_001	保存
 RoleCreate_NameTitle1	エオス島へようこそ！
 Ranking_BeFabulousCnt	いいね獲得数
-LobbySearchRoom_Content	<color=#f6bf27ff>ロビーIDは{0}ケタの数字です。もう一度入力してください。</color>
+LobbySearchRoom_Content	<color=#f6bf27ff>ロビーIDは{0}ケタの数字です。\nもう一度入力してください。</color>
 FriendSys_ForbiddenAddSelf	自分をフレンドに追加することはできません。
 Common_No_001	いいえ
 Role_Equip_BackTips	このアイテムを身につけますか？
@@ -433,6 +433,7 @@ FriendSys_SendFinish	送信完了
 RankInfoWgt_ScoreReason2	連勝ボーナス（{0}連勝以上）：+{1}
 BattleSettings_Control_Controller_Adjust	調節
 Settlement_Time_Min	{0}分{1}秒
+Battle_Result_Time_12901_001	{0}分{1}秒
 Settings_System_001	システム設定
 Operation_System_Notice_001	お知らせ
 BattlePass_SeasonHalf_Down_001	シーズン後半戦
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	報酬説明
 BattlePass_RewardDetailTip	バトルパスギフトを開けると、一定の確率で以下の報酬を獲得できます。
 BattlePass_SeasonTask	シーズンミッション
 BattlePass_SeasonTitle_Num_001	第{0}シーズン
+BattlePass_SeasonTitle_Num_12867_001	第{0}シリーズ
 BattlePass_Task	ミッション
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	バトルパスポイント累計
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	参加者を探しています。しばらくお待
 MatchRoom_Matching_EstimatedMathing	予測時間：{0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	予測時間：不明
 Modify_MainOwer_Name	トレーナー名を<color=#ff7c00>{0}</color>に変更しますか？
+Modify_MainOwer_Name_002	トレーナー名を{0}に変更しますか？
 Modify_MainOwer_Name_RemainTime	{0}にトレーナー名を変更\nしています。変更できるように\nなるまでしばらくお待ちください。\n変更できるまであと<color=#ff7c00>{1}</color>
 Modify_Success	変更しました。
 NS_Fabulous	いいね！
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0}日
 OutSideBag_AoescoinDouble_Remainingtime2	{0}時間
 System_Remainingtime_Min_3	{0}分
 System_Remainingtime_Sec_4	{0}秒
+System_Remainingtime_Sec_12891_001	{0}秒
 Outsideitem_AoescoinDouble_Use1	{0}の効果が{1}日追加されました。
 PersonSettle_AddSpeed	エナジーブースト中！
 PersonSettle_Energy	エオスエナジー

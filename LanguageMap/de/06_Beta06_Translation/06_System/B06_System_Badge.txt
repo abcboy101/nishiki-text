@@ -14,6 +14,7 @@ System_Badge_Status_9982_001	Nicht im Besitz
 System_Badge_Plan_9983_001	Individuelle Auswahl 1
 System_Badge_Plan_9984_001	Individuelle Auswahl 2
 System_Badge_Plan_9985_001	Individuelle Auswahl 3
+System_Badge_Plan_Name_12150_Common_001	Individuelle Auswahl [Name:Number Idx="1" ]
 System_Badge_Desc_9986_001	Aktueller Effekt
 System_Badge_Btn_9987_001	Effekt-Details
 System_Badge_Plan_Btn_9988_001	Empfohlene\nAuswahl
@@ -57,6 +58,7 @@ System_Badge_Effect_Desc_10032_001	−{1@SkillEffect1Para2%} Störungsdauer
 System_Badge_Effect_Desc_10033_001	+{1@SkillEffect1Para2%} Bewegungstempo außerhalb des Kampfes
 System_Badge_Effect_Desc_10034_001	+{1@SkillEffect1Para2%} Spezial-Angriff
 System_Badge_Effect_Desc_10035_001	+{1@SkillEffect1Para2%} Ladegeschwindigkeit der Unite-Attackenleiste
+System_Badge_Effect_Desc_10035_002	Aufladezeit der Unite-Attackenleiste: {1@SkillEffect1Para1%}
 System_Badge_Effect_Desc_10036_001	-{1@SkillEffect1Para2%} Aufladezeit-Verkürzung
 System_Badge_Merge_Tips_10037_001	Möchtest du {0} Silber-Stärkungsmedaillen zu einer Gold-Stärkungsmedaille verschmelzen?
 System_Help_Title_10389_001	Medaillendex

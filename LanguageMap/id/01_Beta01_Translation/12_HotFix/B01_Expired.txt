@@ -20,7 +20,7 @@ BattlePass_NotEnoughCoins	Insufficient Aeos gems to exchange for this battle pas
 BattlePass_TaskFinishDesc	Completed 
 Chat	Percakapan
 Chat_NewMsg	New <color=#000000>{0}</color>
-Chat_Page_Hint_Friend_Blocked	You have blocked that friend.
+Chat_Page_Hint_Friend_Blocked	Teman yang diblokir
 Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> memasuki lobi.
 Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> keluar dari lobi.
 Combination_Purchased	Dimiliki
@@ -38,7 +38,7 @@ Error_Code_14013_##	Choose your innerwear.
 Error_Code_14014_##	Choose your bottoms.
 ExitAndSave_Text_001	Save and Quit
 First_Payment_Get	Claim
-First_Payment_Text	Penawaran Khusus
+First_Payment_Text	Penawaran\nKhusus
 GAME_FUNCTION_NOT_OPEN	This feature has not been unlocked.
 Global_RelateAccountPage_NoBirthdate_TipsText	Could not obtain age information from Nintendo Account.
 HEADFRAME_ACTIVITY_GIFT	Event
@@ -64,7 +64,7 @@ Hud_ImmuneNegative	Impervious
 InBattle_KOReviewWidget_TotalDamage_001	Total Damage
 InBattle_NSScoreboard_CloseTips	Press <Emoji=2> to close
 Item_Box_HasItem_AutoResolve	Duplicate items are converted into different items.
-ItemUse_GetAward_SelectNum	Jumlah Dipilih:
+ItemUse_GetAward_SelectNum	Jumlah Terpilih
 Lobby_SwitchX_SystemGuide	Menu
 Login_Global_ContinueGame	OKE
 Login_Global_CreateNewRole	Registrasi Pelatih
@@ -105,7 +105,7 @@ PkmBox_SameLicence_Text_001	You already have a Unite license for that Pokémon.
 Pokemon_FashionGain_Coin	Aeos Coins +{0}
 Pokemon_FashionGain_Energy	Aeos Energy +{0}
 Pokemon_FashionGain_PlayerExp	Battle Points +{0}
-PokemonBox_Buy	Obtain
+PokemonBox_Buy	Dapatkan
 Prize_No_Unlock_001	That reward cannot be earned yet.
 Profile_BattleCount	Total Battles:
 Profile_KillAvenge	Avg. No. of KOs
@@ -163,7 +163,7 @@ Tutorial_Tips_21004_001	Movement Speed Increased
 Tutorial_Tips_30001_001	Cetak gol.
 Tutorial_Tips_30002_001	Kumpulkan energi dan cetak gol.
 Tutorial_Tips_30003_001	Saatnya mencetak gol!
-Tutorial_Tips_40105_001	<color=#ff7c03>Destroy</color> a goal zone.
+Tutorial_Tips_40105_001	<color=#ff7c03>Hancurkan</color> a goal zone.
 Tutorial_TutorialLevelName_001	Tutorial
 RechargeSucceed_tips	Berhasil mengambil permata Aeos yang dibeli.
 Item_Get_Access_001	Obtained from battles, events, and other sources.

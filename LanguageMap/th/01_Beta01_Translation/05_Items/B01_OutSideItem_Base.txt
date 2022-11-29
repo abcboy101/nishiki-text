@@ -16,7 +16,7 @@ OutSideItemDetail-1002001001_001	ใช้เพื่ออัปเกรด�
 OutSideItem_Details_1002001002_001	เพิ่มแดเมจของการโจมตีปกติ
 HeldItem_Desc_ExpShare_Simple_001	เพิ่มค่าประสบการณ์ติดตัวที่ได้รับ\nเมื่อมีค่าประสบการณ์น้อยที่สุดในทีม\nนอกจากนี้เมื่อเพื่อนร่วมทีมที่อยู่ใกล้เคียง\nเอาชนะโปเกมอนป่าได้ เพื่อนคนนั้น\nจะได้รับค่าประสบการณ์เพิ่มขึ้นเล็กน้อย
 OutSideItemDetail_1002001016_002	เมื่อโปเกมอนไม่ได้ต่อสู้อยู่ จะมอบโล่ที่ลบล้างแดเมจจากการโจมตีพิเศษ
-OutsideItem_Detail_1002001017_##	เมื่อผู้ถือได้รับแดเมจจะสร้างแดเมจให้กับโปเกมอนฝ่ายตรงข้ามที่อยู่ใกล้เคียง
+OutsideItem_Detail_1002001017_##	เมื่อผู้ถือได้รับแดเมจจะสร้างแดเมจให้กับ\nโปเกมอนฝ่ายตรงข้ามที่อยู่ใกล้เคียง
 Battlepass_TreasureBox_Title_001	กล่องรางวัล\nบัตรผ่านแบตเทิล
 EosCoin_Accelerated_Name_001	บัตรเพิ่มเหรียญเอออส {0} วัน
 EosCoin_Accelerated_Name_LineBreak_001	บัตรเพิ่มเหรียญเอออส {0} วัน
@@ -40,8 +40,8 @@ HeldItem_ItemName_ExpShare_001	อุปกรณ์ช่วยเรียน�
 HeldItem_ItemName_AssaultVest_001	เสื้อเกราะกันการโจมตี
 HeldItem_ItemName_RockyHelmet_001	หมวกกันน็อกขรุขระ
 PkmTool_SkillDes_1_XSpeed_001	เพิ่มความเร็วการเคลื่อนที่ของโปเกมอนและ\nป้องกันไม่ให้ความเร็วเคลื่อนที่ลดลง\nเป็นระยะเวลาสั้น ๆ
-PkmAvatar_1006028202_001	สไตล์ชุดแฟชั่น: [Name:PokemonName Idx="1" ]
-PkmAvatar_1006014302_Common_001	สไตล์ชายหาด: [Name:PokemonName Idx="1" ]
+PkmAvatar_1006028202_001	สไตล์ชุดแฟชั่น: \n[Name:PokemonName Idx="1" ]
+PkmAvatar_1006014302_Common_001	สไตล์ชายหาด: \n[Name:PokemonName Idx="1" ]
 Trainer_Avatar_TicketName_001	ตั๋วแฟชั่น
 Pkm_Avatar_TicketName_001	ตั๋วโฮโลแวร์
 OutSideItemDetail_1002001007_001	หลังจากใช้ท่ายูไนต์\nแดเมจที่ทำใส่โปเกมอนฝ่ายตรงข้าม\nจะสูงขึ้นเป็นระยะเวลาสั้น ๆ

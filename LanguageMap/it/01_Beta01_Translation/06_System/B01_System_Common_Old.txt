@@ -114,7 +114,7 @@ BattleSettings_Control_SkillLock_Basic	Pannello di movimento
 DebrisShop_PokemonDebrisDeficiency	Non hai abbastanza coupon Holowear.
 FriendSys_TeamAdmissionCheck	Accetta invito in squadra
 OutSideBag_EmptyTip	Seleziona uno degli strumenti a sinistra per visualizzarne la descrizione.
-Energy_BuyTips	Quante unità di {0} vuoi?
+Energy_BuyTips	{0}?\nQuante unità ne vuoi?
 Login_Fail	Accesso non riuscito. Controlla la connessione e riprova.
 OutSideBag_UseTip	Non puoi usare questo strumento.
 Trainner_Profile_001	Info [Grm:Gen M="Allenatore" F="Allenatrice" ]
@@ -433,6 +433,7 @@ FriendSys_SendFinish	Richiesta inviata
 RankInfoWgt_ScoreReason2	Bonus vittorie consecutive ({0} o più): +{1}
 BattleSettings_Control_Controller_Adjust	Regola
 Settlement_Time_Min	{0} m {1} s
+Battle_Result_Time_12901_001	{0} m {1} s
 Settings_System_001	Impostazioni di sistema
 Operation_System_Notice_001	Notifiche
 BattlePass_SeasonHalf_Down_001	Seconda metà stagione
@@ -456,7 +457,7 @@ Lobby_SearchRoom_Content	Inserisci un ID lobby.
 Login_PressText_001	Premi
 Login_StartText_001	per iniziare
 Activity_TimeFormat	{2}/{1}/{0}
-Activity_TimeInfoText	Durata dell'evento: <color=#FFF21A>{0} - {1}</color>
+Activity_TimeInfoText	Durata evento: <color=#FFF21A>{0} - {1}</color>
 Common_SpAttack_5	Attacco Speciale
 Common_SpDefence_6	Difesa Speciale
 BATTLE_SWITCH_KEYMAP_10	Movimento
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	Dettagli delle ricompense
 BattlePass_RewardDetailTip	Aprendo un regalo del pass di lotta, ci sarà una certa percentuale di possibilità di ottenere le seguenti ricompense.
 BattlePass_SeasonTask	Missioni stagionali
 BattlePass_SeasonTitle_Num_001	Stagione {0}
+BattlePass_SeasonTitle_Num_12867_001	Stagione {0}
 BattlePass_Task	Missioni
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Punti pass di lotta totali
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Ricerca dei partecipanti in corso. Attendi...
 MatchRoom_Matching_EstimatedMathing	Tempo stimato: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Tempo stimato: sconosciuto
 Modify_MainOwer_Name	Vuoi usare <color=#ff7c00>{0}</color> come nuovo nome [Grm:Gen M="Allenatore" F="Allenatrice" ]?
+Modify_MainOwer_Name_002	Vuoi usare {0} come nuovo nome [Grm:Gen M="Allenatore" F="Allenatrice" ]?
 Modify_MainOwer_Name_RemainTime	Ultima modifica al tuo nome: {0}. Per poterlo cambiare di nuovo devi aspettare un po'. Tempo rimanente: <color=#ff7c00>{1}</color>
 Modify_Success	Il nome è stato cambiato.
 NS_Fabulous	Ben fatto!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} g
 OutSideBag_AoescoinDouble_Remainingtime2	{0} h 
 System_Remainingtime_Min_3	{0} m 
 System_Remainingtime_Sec_4	{0} s
+System_Remainingtime_Sec_12891_001	{0} s
 Outsideitem_AoescoinDouble_Use1	{0}: effetto aggiunto per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ].
 PersonSettle_AddSpeed	Boost energia!
 PersonSettle_Energy	Energia Heos

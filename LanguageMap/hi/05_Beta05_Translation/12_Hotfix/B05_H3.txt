@@ -1,4 +1,24 @@
 Trainner_SuitName_9574_001	एक्स्केवेशन सेट: जूते
+System_Achievement_Task_Desc_10325_001	सेक्रेड सॉर्ड या सेक्रेड सॉर्ड + से विरोधी टीम के {0} या अधिक पोकेमॉन को एक साथ ({1} [Grm:Qty S="बार" P="बार" Idx="1" ] कुल) उछालें
+System_Achievement_Name_10326_001	सेक्रेड सॉर्ड - बिगिनर
+System_Achievement_Name_10327_001	सेक्रेड सॉर्ड - एक्सपर्ट
+System_Achievement_Name_10328_001	सेक्रेड सॉर्ड - मास्टर
+System_Achievement_Task_Desc_10329_001	किसी सिंगल बैटल में,  {0}[Grm:Qty S="बार" P="बार" ] ट्रिक या ट्रिक + से जुड़े किसी साथी पोकेमॉन के साथ, शैडो बॉल अथवा शैडो बॉल + छोड़ कर विरोधी टीम के पोकेमॉन को हिट करें, जिससे वे कुछ भी करने में असमर्थ हो जाएं।  (कुल{1} [Grm:Qty S="बैटल" P="बैटल" Idx="1" ] )
+System_Achievement_Name_10330_001	शैडो बॉल - बिगिनर ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10331_001	शैडो बॉल - एक्सपर्ट ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10332_001	शैडो बॉल - मास्टर ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_10333_001	वुड हैमर या वुड हैमर+ के फॉलो-अप अटैक के ज़रिए विरोधी टीम के {0} से ज़्यादा पोकेमॉन को एक साथ हिट करें, जिससे वे कुछ भी करने लायक न बचें (कुल {1} [Grm:Qty S="बार" P="बार" Idx="1" ] )
+System_Achievement_Name_10334_001	वुड हैमर - बिगिनर
+System_Achievement_Name_10335_001	वुड हैमर - एक्सपर्ट
+System_Achievement_Name_10336_001	वुड हैमर - मास्टर
+System_Achievement_Task_Desc_10337_001	किसी सिंगल बैटल में, ऐक्वा टेल या ऐक्वा टेल+ या बूस्टेड अटैक से विरोधी टीम के पोकेमॉन को दूर से {0} से अधिक बार हिट करें (कुल {1} [Grm:Qty S="बैटल" P="बैटल" Idx="1" ])
+System_Achievement_Name_10338_001	ऐक्वा टेल - बिगिनर
+System_Achievement_Name_10339_001	ऐक्वा टेल - एक्सपर्ट
+System_Achievement_Name_10340_001	ऐक्वा टेल - मास्टर
+System_Achievement_Task_Desc_10341_001	किसी सिंगल बैटल में, विरोधी टीम के पोकेमॉन को ड्रैगन पल्स या ड्रैगन पल्स+ के ज़रिए {0}से ज़्यादा बार नॉक आउट करें (कुल{1} [Grm:Qty S="बैटल" P="बैटल्स" Idx="1" ] )
+System_Achievement_Name_10342_001	ड्रैगन पल्स - बिगिनर
+System_Achievement_Name_10343_001	ड्रैगन पल्स - एक्सपर्ट
+System_Achievement_Name_10344_001	ड्रैगन पल्स - मास्टर
 OpsEvents_Event_Title_10345_001	पोकेमॉन विक्टरी चैलेंज
 OpsEvents_Event_Btn_10346_001	चैलेंज
 OpsEvents_Event_Desc_10347_001	योग्य पोकेमॉन में से चुनें, और <color=#fff55c>बैटल्स जीतें</color>!
@@ -96,7 +116,7 @@ HelpSystem_TextContent_24_002	बैटल मैप: रीमोट स्ट�
 System_Subscription_Btn_9342_002	और ज़्यादा जानकारी
 System_Subscription_Outlook_Desc_9346_002	यूनाइट मेंबरशिप के लाभों के जरिए उपलब्ध हैं
 OpsEvents_Task_Title_11916_001	अनगिनत बार चैलेंज कर पाने वाला मिशन : 
-Pkm_Skill_Name_11915_002	यूजर से साइकिक पावर के जरिए बनी ब्लेड से अटैक करके विरोधी पोकेमॉन को हिट करवाटा है, तो कुछ समय के लिए विरोधी के मूवमेंट की रफ़्तार घट जाती है। इसके अलावा ये मूव हिट होने के बाद, विरोधी पोकेमॉन को (तीन बार तक) अतिरिक्त नुकसान पहुँचता हैं।
+Pkm_Skill_Name_11915_002	यूजर से साइकिक पावर के जरिए बनी ब्लेड से अटैक करके विरोधी पोकेमॉन को हिट करवाटा है, तो कुछ समय के लिए विरोधी के मूवमेंट की गति घट जाती है। इसके अलावा ये मूव हिट होने के बाद, विरोधी पोकेमॉन को (तीन बार तक) अतिरिक्त नुकसान पहुँचता हैं।
 OpsEvents_Event_Title_11915_001	फ़ाइट चैलेंज
 OpsEvents_Event_Title_11916_001	कैच देम चैलेंज
 System_Questionaire_Reward_Desc_11940_001	Users who complete the survey will receive a code, which can be redeemed in Pokémon UNITE for items as a gratitude for cooperation.

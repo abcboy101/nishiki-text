@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	「ハロウィンナイト[Grm:nbsp ]in[Grm:nbsp ]�
 OpsEvent_TaskDesc_5840_001	「ハロウィンナイト[Grm:nbsp ]in[Grm:nbsp ]マールスタジアム」で\nバトルに{0}回勝利しよう
 OpsEvent_TaskDesc_5841_001	「ハロウィンナイト[Grm:nbsp ]in[Grm:nbsp ]マールスタジアム」で\nフレンドと一緒にバトルに{0}回勝利しよう
 OpsEvent_Guide_Tips_5842_001	カボチャを投げてポケモンにかぶせる。カボチャをかぶせられたポケモンは\n本来のわざが使えなくなり、元の状態へ戻るのに一定の時間が必要。
+OpsEvent_Guide_Tips_5842_002	カボチャを投げて相手のポケモンにかぶせる。\nカボチャをかぶせられた相手のポケモンは\n本来のわざが使えなくなり、\n元の状態へ戻るのに一定の時間が必要。\n野生ポケモンに命中すると、ダメージを与え、\n行動不能にし、カボチャなげの待ち時間が短くなる。
 OpsEvent_Guide_Tips_5844_001	指定した方向へ素早くぶつかっていき、\n当たった相手のポケモンをつきとばす。
+OpsEvent_Guide_Tips_5844_002	指定した方向へ素早くぶつかっていき、\n当たった相手のポケモンをつきとばす。\n相手チームのポケモンに命中すると、\n自分がカボチャをかぶっている時間が短くなる。
 Avatar_ItemName_5845_001	たつじんスタイル\n[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5846_Common_001	サンシャインスタイル\n[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	しんでんスタイル\n[Name:PokemonName Idx="1" ]

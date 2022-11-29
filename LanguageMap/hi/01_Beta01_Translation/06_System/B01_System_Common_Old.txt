@@ -395,7 +395,7 @@ FriendSys_AcceptApplication	ब्लॉक फ़्रेंड रिक्�
 Mail_Type_System	सिस्टम संदेश
 Beauty_ButtomTips	कोई विकल्प चुनने पर यहाँ आपका रूप बदल जाएगा।
 BattleSettings_Control_AtkModeBasic	डिफ़ॉल्ट कंट्रोल
-RoleCreate_Step4Title	अपना <color=#FE9A2D>फ़ैशन</color>चुनें।
+RoleCreate_Step4Title	अपना <color=#FE9A2D>फ़ैशन</color> चुनें।
 Mail_EmptyMailTips	डिस्प्ले करने के लिए कोई संदेश मौजूद नहीं।
 FriendSys_FriendOnline	ऑनलाइन फ़्रेंड: {0}/{1}
 Role_Equip_Room_Beauty_5	इमेज चेंज
@@ -433,6 +433,7 @@ FriendSys_SendFinish	रिक्वेस्ट भेज दी गई है
 RankInfoWgt_ScoreReason2	स्ट्रीक बोनस ({0}से ज्यादा लगातार जीत): +{1}
 BattleSettings_Control_Controller_Adjust	एडजस्ट करें
 Settlement_Time_Min	{0}:{1}
+Battle_Result_Time_12901_001	{0}मिनट :{1}सेकेंड
 Settings_System_001	सिस्टम सेटिंग्स
 Operation_System_Notice_001	सूचनाएँ
 BattlePass_SeasonHalf_Down_001	सेकेंड हाफ़
@@ -494,8 +495,9 @@ BattlePass_PayDescription	<color=#FFF21A><size=48>बैटल पास</size><
 BattlePass_Reward	रिवॉर्ड
 BattlePass_RewardDetail	रिवॉर्ड का विवरण
 BattlePass_RewardDetailTip	बैटल पास प्राइज़ बॉक्स खोलने से निम्नलिखित रिवॉर्ड प्राप्त करने के कुछ प्रतिशत अवसर मिलेंगे।
-BattlePass_SeasonTask	सीज़न
+BattlePass_SeasonTask	सीज़न मिशन 
 BattlePass_SeasonTitle_Num_001	सीज़न {0}
+BattlePass_SeasonTitle_Num_12867_001	सीज़न {0}
 BattlePass_Task	मिशन
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	कुल बैटल पास पॉइंट
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	प्रतिभागियों की खो�
 MatchRoom_Matching_EstimatedMathing	अनुमानित प्रतीक्षा समय: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	अनुमानित प्रतीक्षा समय: अज्ञात
 Modify_MainOwer_Name	क्या आप अपना ट्रेनर नाम बदलकर <color=#ff7c00>{0}</color>करना चाहते हैं?
+Modify_MainOwer_Name_002	क्या आप अपना ट्रेनर नाम बदलकर <color=#ff7c00>{0}</color>करना चाहते हैं?
 Modify_MainOwer_Name_RemainTime	ट्रेनर नाम {0} को बदला गया। आपको इसे दोबारा बदलने के लिए इंतज़ार करना चाहिए।\n<color=#ff7c00>{1}</color>
 Modify_Success	नाम बदला जा चुका है!
 NS_Fabulous	बहुत अच्छे!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} दिन
 OutSideBag_AoescoinDouble_Remainingtime2	{0} [Grm:Qty S="घंटा" P="घंटे" ]
 System_Remainingtime_Min_3	{0}मिनिट
 System_Remainingtime_Sec_4	{0} सेकेंड
+System_Remainingtime_Sec_12891_001	{0} सेकेंड
 Outsideitem_AoescoinDouble_Use1	{1}-दिन का बूस्ट {0} में ऐड किया गया।
 PersonSettle_AddSpeed	एनर्जी बूस्ट ऐक्टिव है!
 PersonSettle_Energy	एऑस एनर्जी

@@ -12,7 +12,7 @@ Pkm_SkillName_Decidueye_5742_001	लीफ़ स्टॉर्म
 Pkm_SkillName_Decidueye_5743_001	लीफ़ स्टॉर्म+
 Pkm_SkillName_Decidueye_5744_001	शैडो स्नीक
 Pkm_SkillName_Decidueye_5745_001	शैडो स्नीक+
-OpsEvents_ItemName_5746_001	पंपकिन
+OpsEvents_ItemName_5746_001	पम्पकिन
 OpsEvents_ItemName_5747_001	Pumpkin Box
 Pkm_SkillName_Greedent_5785_001	चीक पाउच
 Pkm_SkillName_Greedent_5787_001	बुलेट सीड
@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty 
 OpsEvent_TaskDesc_5840_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
 OpsEvent_TaskDesc_5841_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
 OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.
+OpsEvent_Guide_Tips_5842_002	पम्पकिन को विरोधी पोकेमॉन के सिर पर पहनाते हैं। जिस विरोधी पोकेमॉन को पम्पकिन पहनाया जाता है वह थोड़े समय के लिए अपने मूव नहीं इस्तेमाल कर पाएंगे और फिर से इस्तेमाल करने के लिए उन्हें कुछ समय इंतज़ार करना पड़ेगा।\nवाइल्ड पोकेमॉन को हिट करने पर ये मूव उन्हें नुकसान पहुंचाता है और वे कुछ समय के लिए हिल नहीं पाते । उसके ऊपर, पम्पकिन थ्रो का कूलडाउन समय भी कम हो जाता है।
 OpsEvent_Guide_Tips_5844_001	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.
+OpsEvent_Guide_Tips_5844_002	यूज़र निर्धारित दिशा में बहुत तेज़ी से आगे बढ़ता है और टकराने वाले पोकेमॉन को धक्का देकर उड़ा देता है।\nविरोधी पोकेमॉन को हिट करने पर पम्पकिन पहनने का समय कम हो जाता है।
 Avatar_ItemName_5845_001	एक्सपर्ट स्टाइल: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5846_Common_001	सनशाइन स्टाइल: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	श्राइन स्टाइल: [Name:PokemonName Idx="1" ]

@@ -78,3 +78,122 @@ Pkm_Skill_Name_12503_Trial__001	Unite Move: Tyrannical Rampage
 System_Survey_Title_Trial_12712_001	Theia Sky Ruins Questionnaire
 System_Survey_Title_Trial_12713_001	Dodrio&Scyther Questionnaire
 System_Battle_Map_Name_12193_Trial_001	Theia Sky Ruins
+Pkm_Skill_Name_11782_Trial_001	Tri Attack
+Pkm_Skill_Name_11783_Trial_001	Tri Attack+
+Pkm_Skill_Name_11784_Trial_001	Drill Peck
+Pkm_Skill_Name_11785_Trial_001	Drill Peck+
+Pkm_Skill_Name_11788_Trial_001	Agility+
+Pkm_Skill_Name_11789_Trial_001	Jump Kick
+Pkm_Skill_Name_11790_Trial_001	Jump Kick+
+Pkm_Skill_Desc_11791_Trial_001	The Pokémon’s movement speed increases when opposing Pokémon are nearby.\nWhile the Pokémon is moving, its sprint gauge charges. When its sprint gauge is full, the Pokémon starts running with increased movement speed.\nIf the Pokémon’s movement speed decreases below a set speed, the sprint gauge will rapidly deplete.\nWhen Doduo scores a goal, it evenly divides its collected Aeos energy into two portions and deposits them into the goal one at a time.\nAfter Doduo evolves into Dodrio, when it scores a goal, it evenly divides its collected Aeos energy into three portions and deposits them into the goal one at a time.
+Pkm_Skill_Desc_11792_Trial_001	Becomes a boosted attack with every third attack, dealing consecutive blows with each of the user’s heads.\nWhen the user’s sprint gauge is full, its basic attack will have it charge in the direction it’s facing and consume all of the sprint gauge. If this charging attack hits opposing Pokémon, all of the user’s move cooldowns are reduced.
+Pkm_Skill_Desc_11793_Trial_001	Has the user move forward while jabbing with its beaks.\nWhen the sprint gauge is full, the user instead charges forward while jabbing with its beaks.\nUsing this move fully consumes the sprint gauge.
+Pkm_Skill_Desc_11794_Trial_001	Has the user attack with its beaks in a cone in front of itself, dealing damage to opposing Pokémon and applying one of the following random effects: a decrease to Attack and damage over time for a set amount of time, a decrease to basic attack speed, or a decrease to movement speed.\nWhen the user’s sprint gauge is full, the user instead shoots out three projectiles—one red, one yellow, and one blue—in the designated direction. If a projectile hits an opposing Pokémon, the projectile deals damage and applies one of the aforementioned effects based on its color.\nAfter this move is used, the user’s next basic attack deals additional damage and restores some of the user’s HP.\nA maximum of two uses can be kept in reserve for this move.
+Pkm_Skill_Desc_11795_Trial_001	Upgrade: The user’s next basic attack after using this move restores more HP.\nWhen the user’s sprint gauge is full, this move’s cooldown is reduced. \n
+Pkm_Skill_Desc_11796_Trial_001	Has the user move forward while striking with its sharp beaks multiple times, dealing damage to opposing Pokémon it hits.\nWhen the user’s sprint gauge is full, the user dashes forward while striking with its sharp beaks multiple times, dealing damage to opposing Pokémon it hits and shoving them.\nUsing this move fully consumes the sprint gauge.
+Pkm_Skill_Desc_11797_Trial_001	Upgrade: Reduces this move’s cooldown.\nAlso, when this move hits opposing Pokémon, it restores a portion of the user’s HP based on the amount of damage dealt.
+Pkm_Skill_Desc_11798_Trial_001	Has the user dash forward, increasing its movement speed for a short time and dealing damage to opposing Pokémon it hits.\nThis move’s cooldown is reduced if it hits opposing Pokémon.
+Pkm_Skill_Desc_11799_Trial_001	Removes all status conditions from the user and charges its sprint gauge. Afterward, the user’s movement speed increases for a short time, and its sprint gauge charges faster.
+Pkm_Skill_Desc_11800_Trial_001	Upgrade: After this move is used, the user’s sprint gauge becomes fully charged.
+Pkm_Skill_Desc_11801_Trial_001	Has the user leap forward while kicking.\nIf this move makes contact with an opposing Pokémon or obstacle, the user leaps over it and stomps the ground when it lands, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed for a short time.\nIf this move makes contact with an opposing Pokémon or obstacle, the user’s sprint gauge charges.\nIf this move makes contact with an opposing Pokémon, its cooldown is reduced.
+Pkm_Skill_Desc_11802_Trial_001	Upgrade: When the user stomps the ground after leaping, opposing Pokémon in the area of effect are also left unable to act.
+Pkm_Skill_Desc_11803_Trial_001	Has the user run to the designated location. While running, the user is immune to hindrances.\nIf the user makes contact with opposing Pokémon while running, it deals damage to them and throws them into the air.\nWhen the user arrives at the designated location, its Attack increases for a short time, and it is granted a shield. Also, its sprint gauge charges faster for a short time.
+Pkm_Skill_Desc_12553_Trial_001	Agility Effect: Sprint gauge charge rate increased.
+Pkm_Skill_Desc_12554_Trial_001	Triple Trample Effect: Sprint gauge charge rate increased.
+Pkm_Skill_Name_12890_Trial_001	Unite Move: Triple Trample
+Pkm_Skill_Name_12426_Trial_001	Technician
+Pkm_Skill_Name_12429_Trial_001	Dual Wingbeat
+Pkm_Skill_Name_12430_Trial_001	Dual Wingbeat+
+Pkm_Skill_Name_12431_Trial_001	Double Hit
+Pkm_Skill_Name_12432_Trial_001	Double Hit+
+Pkm_Skill_Name_12433_Trial_001	Bullet Punch
+Pkm_Skill_Name_12434_Trial_001	Bullet Punch+
+Pkm_Skill_Name_12435_Trial_001	Swords Dance
+Pkm_Skill_Name_12436_Trial_001	Swords Dance+
+Pkm_Skill_Desc_12437_Trial_001	Becomes a boosted attack with every third attack, dealing additional damage and increasing the user’s movement speed for a short time.
+Pkm_Skill_Desc_12438_Trial_001	Becomes a boosted attack with every third attack, decreasing the movement speed of opposing Pokémon when it hits and increasing the user’s Defense for a short time. This Defense increase can stack.
+Pkm_Skill_Desc_12439_Trial_001	After this Pokémon uses a move, its next basic attack will change and deal two consecutive basic attacks instead. The second of these deals decreased damage.
+Pkm_Skill_Desc_12440_Trial_001	Has the user slash twice with its scythes in a cone in front of itself, dealing damage to opposing Pokémon it hits. The second slash deals more damage than the first.
+Pkm_Skill_Desc_12441_Trial_001	Has the user dash forward, dealing damage to opposing Pokémon it makes contact with along the way.
+Pkm_Skill_Desc_12442_Trial_001	Has the user slash in front of itself with both of its scythes, dealing damage to opposing Pokémon in the X-shaped area of effect. If this move deals damage to an opposing Pokémon in the center of the X-shaped area of effect, it restores the user’s HP.\nIf this move hits an opposing Pokémon, it can be used again within a set amount of time. If this move is used again, the user dashes in the designated direction, dealing damage to opposing Pokémon it makes contact with. The dash deals more damage the lower the opposing Pokémon’s HP is.
+Pkm_Skill_Desc_12443_Trial_001	Upgrade: Increases the damage dealt by this move.
+Pkm_Skill_Desc_12444_Trial_001	Has the user jump in the designated direction, dealing damage to opposing Pokémon it hits during the jump and applying a mark to them. After the user hits opposing Pokémon with this move, it jumps again in the designated direction. When the user lands, its next basic attack becomes a boosted attack and it charges at a nearby opposing Pokémon.\nIf a marked opposing Pokémon is knocked out, all of the user’s move cooldowns are reduced.
+Pkm_Skill_Desc_12445_Trial_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Desc_12446_Trial_001	Has the user dash in the designated direction and strike opposing Pokémon with tough punches. If this move hits opposing Pokémon, its cooldown is reduced, and the user recovers a portion of its HP based on the amount of damage dealt.\nIf Bullet Punch is used again within a set amount of time, the number of punches and the amount of damage dealt increase.\nThe number of punches increases from three to a maximum of five.
+Pkm_Skill_Desc_12447_Trial_001	Upgrade: Also grants a shield if this move hits opposing Pokémon.
+Pkm_Skill_Desc_12448_Trial_001	Has the user dash a short distance, increasing its Attack for a short time. \nWhile the user’s Attack is increased, the user’s eighth basic attack becomes an area-of-effect attack that pierces through opposing Pokémon in a line.
+Pkm_Skill_Desc_12449_Trial_001	Upgrade: Also reduces the damage the user receives from opposing Pokémon while dashing.
+Pkm_Skill_Desc_12450_Trial_001	Has the user dash and attack a designated Pokémon on the opposing team, then create five illusory copies of itself that each dash a set distance from the user. The copies deal damage to opposing Pokémon they make contact with and apply a mark to them. After a short time, the copies return to the user, dealing damage to opposing Pokémon they make contact with.\nThis move can be used again before the illusory copies return to the user. If it is used again, the user dashes in the designated direction and deals damage to opposing Pokémon it hits. At the end of the dash, the copies dash to the user’s location. If a copy makes contact with an opposing Pokémon while dashing, the copy deals damage to that Pokémon and disappears.\nIf a marked opposing Pokémon is knocked out, all of the user’s move cooldowns are reduced.
+Pkm_Skill_Desc_12451_Trial_001	Has the user dash before throwing consecutive punches at a designated Pokémon on the opposing team, decreasing that Pokémon’s movement speed. As the last punch is thrown, five illusory copies of the user are created that each dash a set distance from the user. If a copy hits an opposing Pokémon while dashing, it deals damage, decreases that Pokémon’s movement speed, then disappears.\nFor a short time, this move can be used again. If this move is used again, the user dashes in the designated direction and deals damage to opposing Pokémon it hits before punching the ground, dealing damage to opposing Pokémon in the area of effect. If the user hits a Pokémon on the opposing team while dashing, the user grabs that Pokémon and continues dashing. If the grabbed Pokémon hits an illusory copy, it will be left incapacitated.
+Pkm_Skill_Desc_12452_Trial_001	Swords Dance Effect: Attack increased.
+Pkm_Skill_Desc_12453_Trial_001	Technician Effect: The Pokémon’s next basic attack will deal two consecutive basic attacks.
+Pkm_Skill_Name_12887_Trial_001	Unite Move: Green Illusion Dive
+Pkm_Skill_Name_12888_Trial_001	Unite Move: Red Illusion Dive
+System_Survey_Title_Trial_13521_001	Questionnaire(new)
+Pkm_Skill_Name_12361_Trial_001	Magic Guard
+Pkm_Skill_Name_12363_Trial_001	Moonlight
+Pkm_Skill_Name_12364_Trial_001	Moonlight+
+Pkm_Skill_Name_12367_Trial_001	Disarming Voice
+Pkm_Skill_Name_12368_Trial_001	Gravity
+Pkm_Skill_Name_12369_Trial_001	Gravity+
+Pkm_Skill_Name_12370_Trial_001	Follow Me
+Pkm_Skill_Name_12371_Trial_001	Follow Me+
+Pkm_Skill_Desc_12372_Trial_001	The Pokémon receives a shield effect when it restores ally Pokémon’s HP. The strength of this shield is proportional to the amount of HP restored.
+Pkm_Skill_Desc_12373_Trial_001	Becomes a boosted attack with every third attack, dealing increased damage.
+Pkm_Skill_Desc_12374_Trial_001	Has the user immediately restore HP to itself and nearby ally Pokémon.
+Pkm_Skill_Desc_12375_Trial_001	Has the user continually restore HP to itself and nearby ally Pokémon for a short time. The user’s movement speed is increased while this move is active.
+Pkm_Skill_Desc_12376_Trial_001	Upgrade: Widens this move’s area of effect and increases the duration of its effects.
+Pkm_Skill_Desc_12377_Trial_001	Has the user attack nearby opposing Pokémon with an energy-draining kiss. Each opposing Pokémon hit by the kiss receives damage and releases an air kiss. These air kisses will travel to the user’s nearby ally Pokémon with the lowest HP and restore that Pokémon’s HP. If no ally Pokémon are near the user, the air kisses will return to the user and restore its HP.
+Pkm_Skill_Desc_12378_Trial_001	Upgrade: Widens this move’s area of effect and increases the amount of HP it restores.
+Pkm_Skill_Desc_12379_Trial_001	Has the user let out a charming cry, dealing damage to nearby opposing Pokémon and decreasing their movement speed for a short time.
+Pkm_Skill_Desc_12380_Trial_001	Has the user create a gravity zone centered on itself that persists for a set amount of time. Inside the gravity zone, the user’s basic attacks change and deal increased damage.\nOpposing Pokémon in the gravity zone have their movement speed decreased, with this movement speed-decreasing effect becoming stronger whenever a set amount of time passes. These opposing Pokémon are also unable to use dash moves.\nIf an opposing Pokémon attempts to enter the gravity zone with a dash move, the dash move is stopped and that Pokémon is left unable to act for a short time.
+Pkm_Skill_Desc_12381_Trial_001	Upgrade: Widens this move’s area of effect and increases the duration of its effects.
+Pkm_Skill_Desc_12382_Trial_001	Has the user move to the designated location while waving its finger, drawing the attention of opposing Pokémon it touches and opposing Pokémon near the designated location. Affected opposing Pokémon are forced to approach the user for a short time and attack it with their basic attacks.\nWhen this move is used, the user receives a shield effect.
+Pkm_Skill_Desc_12383_Trial_001	Upgrade: Increases the user’s Defense and Sp. Def when this move is used.
+Pkm_Skill_Desc_12384_Trial_001	Has the user waggle its finger, restoring HP to ally Pokémon in the area of effect. The lower an ally Pokémon’s HP is, the more HP this move restores to that ally.\nAfterward, the user gets a random move that it can perform by using its Unite Move again within a set amount of time. Note: Some random moves will activate immediately.
+Pkm_Skill_Name_12889_Trial_001	Unite Move: Wonder Wish
+Pkm_Skill_Name_13252_Trial_001	Illusion
+Pkm_SkillName4_Zeraora_Trial_001	Slash
+Pkm_Skill_Name_13254_Trial_001	Fury Swipes
+Pkm_Skill_Name_7423_Trial_001	Shadow Claw
+Pkm_Skill_Name_7463_Trial_001	Shadow Claw+
+Pkm_Skill_Name_13257_Trial_001	Cut
+Pkm_Skill_Name_13258_Trial_001	Cut+
+Pkm_Skill_Desc_13263_Trial_001	The Pokémon takes the form of a random wild Pokémon or Pokémon from the opposing team.\nThe Pokémon returns to its original form when it takes damage or uses a basic attack or move.
+Pkm_Skill_Desc_13264_Trial_001	Becomes a boosted attack with every third attack, dealing increased damage.
+Pkm_Skill_Desc_13265_Trial_001	Has the user dash in the designated direction, dealing damage to opposing Pokémon.
+Pkm_Skill_Desc_13266_Trial_001	Has the user dash in the designated direction, dealing damage to opposing Pokémon. If this move hits an opposing Pokémon, for a short time, it can be used again.
+Pkm_Skill_Desc_13267_Trial_001	Has the user dash in the designated direction, dealing damage to opposing Pokémon, and leaving them unable to act for a short time. If this move hits an opposing Pokémon near the end point of the dash, the Pokémon will be thrown instead of being left unable to act.
+Pkm_Skill_Desc_13268_Trial_001	Upgrade: Increases the length of time opposing Pokémon are thrown.
+Pkm_Skill_Desc_13269_Trial_001	Has the user dash in the designated direction, dealing damage to opposing Pokémon, and restoring the user's HP.
+Pkm_Skill_Desc_13270_Trial_001	Upgrade: Increases the amount of HP this move restores.
+Pkm_Skill_Desc_13271_Trial_001	For a short time, changes the user’s normal movement to dash attacks.\nAfter performing a dash attack, the user’s next basic attack changes to a special basic attack.\nDuring this move’s effect duration, whenever the user hits opposing Pokémon with other moves or special basic attacks, this move’s effect duration increases and the user is able to use Night Slash again.\nThis move’s effect duration ends if the user moves when it’s unable to use Night Slash.\nDuring this move’s effect duration, if the user hits opposing Pokémon with a total of six moves and/or special basic attacks, the user will jump into the air, and then while landing, slash a set area of effect, dealing damage to opposing Pokémon. The user recovers HP if it hits opposing Pokémon with this slashing attack. While jumping, the user is able to use Shadow Claw or Cut to move a set distance.
+Pkm_Skill_Desc_13272_Trial_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Desc_13273_Trial_001	Has the user dash in the designated direction, dealing damage to opposing Pokémon and reducing all of the user’s move cooldowns.\nIf this move hits opposing Pokémon, for a short time, the location where the dash started is marked, and the user is able to use this move again.\nIf this move is used again, the user dashes back to the marked location, dealing damage to opposing Pokémon. It also leaves a new mark where it started that dash.\nAs long as there is a mark, if the user uses another move, the mark will move to where the move was used.\nIf the user hits opposing Pokémon four times with either Feint Attack or other moves without interrupting the chain of marking, the next use of Feint Attack changes.\nIf this changed form of Feint Attack is used, the user leaps at the designated opposing Pokémon and deals damage to it before landing in the designated direction.
+Pkm_Skill_Desc_13274_Trial_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Desc_13275_Trial_001	Has the user release dark shockwaves, dealing damage to opposing Pokémon. Three shockwaves are released, and each one has an increasingly larger area of effect. The user is immune to hindrances while it is releasing shockwaves.
+Pkm_Skill_Name_13524_Trial_001	Unite Move: Nightfall Daze
+Pkm_Skill_Name_13276_Trial_001	Prankster
+Pkm_Skill_Name_13277_Trial_001	Thief
+Pkm_Skill_Name_13278_Trial_001	Astonish
+Pkm_Skill_Name_13279_Trial_001	Knock Off
+Pkm_Skill_Name_13280_Trial_001	Knock Off+
+Pkm_Skill_Name_13261_Trial_001	Feint Attack
+Pkm_Skill_Name_13262_Trial_001	Feint Attack+
+Pkm_Skill_Name_13285_Trial_001	Confuse Ray
+Pkm_Skill_Name_13286_Trial_001	Confuse Ray+
+Pkm_Skill_Desc_13287_Trial_001	When the Pokémon with this Ability is outside the visual range of Pokémon from the opposing team, it enters stealth and its movement speed increases.\nWhen the Pokémon with this Ability enters the visual range of a Pokémon from the opposing team, it does not immediately become visible but instead remains in stealth for a short time. This stealth lasts longer when approaching Pokémon from the opposing team from behind.\nThe Pokémon with this Ability exits stealth when it attacks.
+Pkm_Skill_Desc_13288_Trial_001	Becomes a boosted attack with every third attack, dealing damage to opposing Pokémon it hits and decreasing their movement speed for a short time.\nIf the user is in stealth when it hits an opposing Pokémon with a boosted attack, it will deal damage and apply a fear effect. Opposing Pokémon affected by fear will be forced to move away from the user.\nWhen the user enters stealth, it will be able to use the boosted attack immediately.
+Pkm_Skill_Desc_13289_Trial_001	Has the user dash in the designated direction, dealing damage to any opposing Pokémon it hits and decreasing their movement speed for a short time. If this move hits Pokémon from the opposing team, it steals a small amount of their Aeos energy. If those Pokémon do not have any Aeos energy, they will be left unable to act for a short time.
+Pkm_Skill_Desc_13290_Trial_001	Has the user attack in a cone in front of itself, dealing damage to opposing Pokémon and decreasing their movement speed for a short time.\nIf this move hits opposing Pokémon from behind, it deals increased damage and a greater decrease in movement speed.
+Pkm_Skill_Desc_13291_Trial_001	Has the user move in the designated direction and then back again while attacking around itself, dealing damage to opposing Pokémon hit by the attacks and leaving them unable to act for a short time.\nFor a short time afterward, this move can be used again. If it is, the user attacks in front of itself with its claws, dealing damage to opposing Pokémon it hits and throwing them.\nWhen either the first or second stage of this move hits opposing Pokémon, those Pokémon will drop some of their collected Aeos energy, and for a short time, they’ll be unable to pick up Aeos energy.\nWhen either stage of this move hits opposing Pokémon that do not have Aeos energy, those Pokémon will be left unable to act—and for a longer duration.\nWhile using this move, the user receives reduced damage.
+Pkm_Skill_Desc_13292_Trial_001	Upgrade: For a short time after this move is used, the next time the user picks up Aeos energy, the user recovers HP and has its movement speed increased.
+Pkm_Skill_Desc_13293_Trial_001	Has the user throw dummy Aeos energy to a designated location.\nWhile dummy Aeos energy remains at a location, that location and the area around it will be visible to the user.\nDummy Aeos energy can remain at up to five locations at a time.\nIf an opposing Pokémon picks up dummy Aeos energy, that energy explodes, dealing damage over time to that Pokémon and decreasing its movement speed for a short time.\nA maximum of three uses can be kept in reserve for this move.
+Pkm_Skill_Desc_13294_Trial_001	Upgrade: If an opposing Pokémon is knocked out while taking damage over time from this move, it will drop more Aeos energy than it normally would.
+Pkm_Skill_Desc_13295_Trial_001	For a short time, increases the user’s movement speed and has it enter stealth.\nWhile this move is active, the user’s next boosted basic attack deals additional damage.\nWhile this move is active, if the user exits stealth and is not immobilized by a hindrance, it will be able to enter stealth again.
+Pkm_Skill_Desc_13296_Trial_001	Upgrade: Increases the duration of this move’s effects.\nWhile this move is active and the user is in stealth, it will also gradually recover HP.
+Pkm_Skill_Desc_13297_Trial_001	Has the user shoot light from both of its eyes, dealing damage to opposing Pokémon in an area of effect in front of itself.\nPokémon from the opposing team hit by this move who are facing the user are left unable to act and start preparing to return to base. If they take damage before returning to base, the return effect is canceled, and they are left unable to act for a short time.\nOpposing Pokémon hit by this move who are not facing the user have their movement speed decreased for a short time.
+Pkm_Skill_Desc_13298_Trial_001	Knock Off Effect: Unable to pick up Aeos energy for the duration of this effect.
+Pkm_Skill_Desc_13396_Trial_001	Has the user fire a sinister ray in the designated direction, dealing damage to opposing Pokémon it hits. If this move hits Pokémon from the opposing team, it also leaves them confused.\nWhile confused, Pokémon are left unable to act and start continuously attacking nearby Pokémon with basic attacks. Confused Pokémon will target nearby Pokémon in the following order of priority: first, their ally Pokémon; then, wild Pokémon; last, Pokémon on the user’s team.
+Pkm_Skill_Desc_13397_Trial_001	Upgrade: Also increases the movement speed and basic attack speed of Pokémon from the opposing team while this move has left them confused.
+Pkm_Skill_Name_13525_Trial_001	Unite Move: Chaos Glower

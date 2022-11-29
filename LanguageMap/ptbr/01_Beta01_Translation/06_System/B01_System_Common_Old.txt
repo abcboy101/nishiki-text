@@ -433,6 +433,7 @@ FriendSys_SendFinish	Solicitação enviada
 RankInfoWgt_ScoreReason2	Bônus de sequência de vitórias ({0}+ vitórias): +{1}
 BattleSettings_Control_Controller_Adjust	Ajustar
 Settlement_Time_Min	{0}:{1}
+Battle_Result_Time_12901_001	{0}:{1}
 Settings_System_001	Configurações do sistema
 Operation_System_Notice_001	Notificações
 BattlePass_SeasonHalf_Down_001	2ª parte
@@ -481,7 +482,7 @@ BattlePass_BuyPassElitePassTitle	Passe premium plus
 BattlePass_BuyPassNormalPassTitle	Passe premium
 BattlePass_BuyPassSuccess	Troca realizada!
 BattlePass_ChallengeTaskCnt	Missões de temporada concluídas
-Operation_Activity_Daily_001	Missão diária
+Operation_Activity_Daily_001	Missões diárias
 BattlePass_DailyTaskCnt	Missões diárias concluídas
 BattlePass_Expired_Tips_001	Expirada
 BattlePass_GetRewarded	Resgatado
@@ -494,8 +495,9 @@ BattlePass_PayDescription	Recompensas do <color=#FFF21A><size=48>passe de batalh
 BattlePass_Reward	Recompensas
 BattlePass_RewardDetail	Detalhes da recompensa
 BattlePass_RewardDetailTip	Abrir uma caixa de prêmios do passe de batalha fornecerá uma certa porcentagem de chance de receber as seguintes recompensas.
-BattlePass_SeasonTask	Temporada
+BattlePass_SeasonTask	Missões de temporada
 BattlePass_SeasonTitle_Num_001	Temporada {0}
+BattlePass_SeasonTitle_Num_12867_001	Temporada {0}
 BattlePass_Task	Missões
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Total de pontos do passe de batalha
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Procurando participantes. Aguarde.
 MatchRoom_Matching_EstimatedMathing	Tempo de espera estimado: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Tempo de espera estimado: desconhecido
 Modify_MainOwer_Name	Deseja alterar o seu nome de Treinador[Grm:Gen F="a" ] para <color=#ff7c00>{0}</color>?
+Modify_MainOwer_Name_002	Deseja alterar o seu nome de Treinador[Grm:Gen F="a" ] para {0}?
 Modify_MainOwer_Name_RemainTime	Nome de Treinador[Grm:Gen F="a" ] alterado em {0}. Você deve esperar para alterá-lo novamente.\n<color=#ff7c00>{1}</color>
 Modify_Success	Renomeação concluída!
 NS_Fabulous	Bom trabalho!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} [Grm:Qty S="dia" P="dias" ]
 OutSideBag_AoescoinDouble_Remainingtime2	{0} [Grm:Qty S="hora" P="horas" ]
 System_Remainingtime_Min_3	{0} m
 System_Remainingtime_Sec_4	{0} [Grm:Qty S="segundo" P="segundos" ]
+System_Remainingtime_Sec_12891_001	{0} [Grm:Qty S="segundo" P="segundos" ]
 Outsideitem_AoescoinDouble_Use1	[Grm:Qty S="Foi adicionado" P="Foram adicionados" Idx="1" ] {1} dia[Grm:Qty P="s" Idx="1" ] de efeito para {0}.
 PersonSettle_AddSpeed	Energia + ativa!
 PersonSettle_Energy	Energia Aeos

@@ -232,7 +232,7 @@ BattleSettings_System_BrightnessHigh	สว่าง
 Ranking_ThumbUp	อันดับการชื่นชม
 Common_KO_001	KO
 Settings_Recommend_001	แนะนำ
-Shop_PreOffTime	จำหน่ายถึง: 
+Shop_PreOffTime	จำหน่ายอีก: 
 BattleSettings_Control_CancelMode	การควบคุมการยกเลิกท่า
 Common_Save_Text_001	บันทึก
 RoleCreate_NameTitle1	ยินดีต้อนรับสู่เกาะเอออส!
@@ -285,7 +285,7 @@ BattleSettings_Control_AtkModeAdvance	การควบคุมขั้นส
 BattleSettings_Control_AtkMode	การควบคุมการโจมตี
 MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	ระดับปัจจุบัน
 Pokemon_OtherDes_Second_001	วิ
-Energy_Lottery_MultiDraw	แลกเปลี่ยน {0} ครั้ง
+Energy_Lottery_MultiDraw	แลกเปลี่ยน\n {0} ครั้ง
 Shop_TimeH	{0} ชม. 
 Profile_Time_Min	นาที
 Login_GameStart_Text_001	เริ่ม
@@ -359,7 +359,7 @@ Ranking_ChangeSuccess	เปลี่ยนสำเร็จ
 RoleCreate_RoleConfirm	ยืนยันรายละเอียดเหล่านี้หรือไม่?
 OUTSIDEBAG_NS_SELL_CONFRIM	ขายไอเท็มเหล่านี้หรือไม่?
 PokemonBox_PutTime_Text_001	ตามลำดับความใหม่
-FriendSys_InviteJoinMyRoom	เพิ่มฉันเข้าไปในทีมของคุณด้วย!
+FriendSys_InviteJoinMyRoom	เพิ่มฉันเข้าทีมที!
 BattleSettings_Control_TitleSkillOp2	การวางแผง (แนวนอน)
 Back2Login	กลับไปที่หน้าล็อกอินหรือไม่?
 Setting_LanguageSelect	เลือกภาษา
@@ -433,6 +433,7 @@ FriendSys_SendFinish	ส่งเรียบร้อย
 RankInfoWgt_ScoreReason2	โบนัสชนะต่อเนื่อง ({0} ครั้งขึ้นไป): +{1}
 BattleSettings_Control_Controller_Adjust	ปรับ
 Settlement_Time_Min	{0} นาที {1} วินาที
+Battle_Result_Time_12901_001	{0} นาที {1} วินาที
 Settings_System_001	การตั้งค่าระบบ
 Operation_System_Notice_001	การแจ้งเตือน
 BattlePass_SeasonHalf_Down_001	ครึ่งหลังของฤดูกาล
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	รายละเอียดของรางวั�
 BattlePass_RewardDetailTip	มีโอกาสที่จะได้รับรางวัลต่อไปนี้\nเมื่อเปิดกล่องรางวัล\nบัตรผ่านแบตเทิล
 BattlePass_SeasonTask	ภารกิจฤดูกาล
 BattlePass_SeasonTitle_Num_001	ฤดูกาลที่ {0}
+BattlePass_SeasonTitle_Num_12867_001	ฤดูกาลที่ {0}
 BattlePass_Task	ภารกิจ
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	แต้มบัตรผ่านแบตเทิลรวม
@@ -557,7 +559,7 @@ Matching_Room_Result_Ready	{0}/{1} พร้อม
 Tutorial_TRAININGCAMP_SELECT_OTHER_001	เลือก
 Buttom_Report_001	รายงาน
 NewbieDialogPage_SelectHero_002	คุณแน่ใจว่าต้องการเลือก{0}หรือไม่?
-Tutorial_NPCDialog_10002_1_001	เอาล่ะ มาลองยูไนต์แบตเทิล <color=#ff7c00>5 ต่อ 5</color> กับ<color=#ff7c00>เทรนเนอร์อื่น ๆ</color> ดู! โปเกมอนของคุณคือ<color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
+Tutorial_NPCDialog_10002_1_001	เอาล่ะ มาลองยูไนต์แบตเทิล <color=#ff7c00>5 ต่อ 5</color> กับ<color=#ff7c00>เทรนเนอร์คนอื่น ๆ</color> ดู! โปเกมอนของคุณคือ<color=#ff7c00>[Name:PokemonName Idx="1" ]</color>!
 BattleGMNpcInfo_Title_Effect	ข้อมูล
 BattleGMNpcInfo_Title_Prop	ค่าพลัง
 BattlePass_BuyPassTip	แต้มบัตรผ่านแบตเทิลที่เกินขีดจำกัดสูงสุดจะไม่สะท้อนค่า คุณแน่ใจว่าต้องการดำเนินการต่อหรือไม่?
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	กำลังค้นหาผู้เข้า
 MatchRoom_Matching_EstimatedMathing	เวลารอโดยประมาณ: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	เวลารอโดยประมาณ: ไม่ทราบ
 Modify_MainOwer_Name	ต้องการเปลี่ยนชื่อเทรนเนอร์เป็น <color=#ff7c00>{0}</color> หรือไม่?
+Modify_MainOwer_Name_002	ต้องการเปลี่ยนชื่อเทรนเนอร์เป็น "{0}" หรือไม่?
 Modify_MainOwer_Name_RemainTime	เปลี่ยนชื่อเทรนเนอร์เมื่อ {0} คุณต้องรออีก <color=#ff7c00>{1}</color> เพื่อเปลี่ยนอีกครั้ง\n
 Modify_Success	เปลี่ยนชื่อสำเร็จแล้ว!
 NS_Fabulous	เยี่ยมเลย!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} วัน
 OutSideBag_AoescoinDouble_Remainingtime2	{0} ชั่วโมง
 System_Remainingtime_Min_3	{0} นาที 
 System_Remainingtime_Sec_4	{0} วินาที
+System_Remainingtime_Sec_12891_001	{0} วินาที
 Outsideitem_AoescoinDouble_Use1	เพิ่มเอฟเฟกต์{0} {1} วัน
 PersonSettle_AddSpeed	กำลังบูสต์พลังงาน!
 PersonSettle_Energy	พลังงานเอออส

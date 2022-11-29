@@ -5,8 +5,8 @@ OpsEvents_SpecialEvent_Rules_9291_001	ล็อกอินทุกวันแ
 OpsEvents_SpecialEvent_Title_9292_001	ภารกิจรายวัน\n~ตำนานศึกชิงบัลลังก์เอออส~
 OpsEvents_SpecialEvent_Desc_9294_001	รางวัลที่สามารถรับได้:
 OpsEvents_SpecialEvent_Desc_9295_001	วันที่สิ้นสุดการเช่าโฮโลแวร์: {0}
-OpsEvents_SpecialEvent_Rules_9296_001	ทำภารกิจรายวันให้เสร็จสิ้นในช่วงอีเวนต์ แล้วสะสมเหรียญดอกไม้กัน!\nเมื่อเข้าร่วมอีเวนต์จะได้รับใบอนุญาตชั่วคราวของ[Name:PokemonName Idx="1" ] ({0} วัน) และโฮโลแวร์ทดลอง "สไตล์ฮัปปิ ([Name:PokemonName Idx="2" ])" ที่สามารถใช้ได้จนสิ้นสุดอีเวนต์
-OpsEvents_SpecialEvent_Rules_9297_001	ทำภารกิจรายวันให้เสร็จสิ้นในช่วงอีเวนต์ แล้วสะสมเหรียญดอกไม้กัน!\nเมื่อเข้าร่วมอีเวนต์จะได้รับใบอนุญาตชั่วคราวของ[Name:PokemonName Idx="1" ] ({0} วัน) และโฮโลแวร์ทดลอง "สไตล์บัลลังก์เอออส ([Name:PokemonName Idx="2" ])" ที่สามารถใช้ได้จนสิ้นสุดอีเวนต์
+OpsEvents_SpecialEvent_Rules_9296_001	ทำภารกิจรายวันให้เสร็จสิ้นในช่วงอีเวนต์ แล้วสะสมเหรียญดอกไม้กัน!\nเมื่อเข้าร่วมอีเวนต์จะได้รับใบอนุญาตชั่วคราวของ[Name:PokemonName Idx="1" ] ({0} วัน) และโฮโลแวร์ทดลอง "สไตล์ฮัปปิ:  [Name:PokemonName Idx="2" ]" ที่สามารถใช้ได้จนสิ้นสุดอีเวนต์
+OpsEvents_SpecialEvent_Rules_9297_001	ทำภารกิจรายวันให้เสร็จสิ้นในช่วงอีเวนต์ แล้วสะสมเหรียญดอกไม้กัน!\nเมื่อเข้าร่วมอีเวนต์จะได้รับใบอนุญาตชั่วคราวของ[Name:PokemonName Idx="1" ] ({0} วัน) และโฮโลแวร์ทดลอง "สไตล์บัลลังก์เอออส: [Name:PokemonName Idx="2" ]" ที่สามารถใช้ได้จนสิ้นสุดอีเวนต์
 OpsEvents_SpecialEvent_Title_9298_001	ของขวัญรายสัปดาห์
 OpsEvents_SpecialEvent_Title_9299_001	ของขวัญรายวัน
 OpsEvents_SpecialEvent_Rules_9300_001	สามารถรับเหรียญดอกไม้ {1} เหรียญ โดยแบตเทิล {0} ครั้งได้ทุกวัน
@@ -24,6 +24,6 @@ OpsEvents_SpecialEvent_Banner_Desc_9311_001	สไตล์บัลลังก
 OpsEvents_SpecialEvent_Banner_Desc_9312_001	เข้าร่วมแบตเทิลแล้วสะสมเหรียญดอกไม้กัน!
 OpsEvents_SpecialEvent_ItemName_9313_001	เหรียญดอกไม้
 OpsEvents_SpecialEvent_ItemDesc_9314_001	รวบรวมเหรียญดอกไม้\nแล้วนำไปแลกไอเท็มต่าง ๆ
-OpsEvents_Task_Desc_9876_Common_001	โฮโลแวร์ทดลอง "สไตล์ฮัปปิ ([Name:PokemonName Idx="1" ])"
+OpsEvents_Task_Desc_9876_Common_001	โฮโลแวร์ทดลอง "สไตล์ฮัปปิ: [Name:PokemonName Idx="1" ]"
 OpsEvents_Theme_Title_9914_001	วันโปเกมอนยูไนต์
-OpsEvents_Theme_Desc_9915_001	ช่วงแคมเปญเพิ่มเหรียญเอออส
+OpsEvents_Theme_Desc_9915_001	แคมเปญเพิ่มเหรียญเอออส

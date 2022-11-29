@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	在万圣夜玛尔竞技场和好友一起参加{0}�
 OpsEvent_TaskDesc_5840_001	在万圣夜玛尔竞技场赢下{0}次对战
 OpsEvent_TaskDesc_5841_001	在万圣夜玛尔竞技场和好友一起赢下{0}次对战
 OpsEvent_Guide_Tips_5842_001	投出南瓜套住宝可梦。被南瓜套住的宝可梦将无法使用原本的招式，且需要经过一段时间后才能恢复原状。
+OpsEvent_Guide_Tips_5842_002	投出南瓜套住对方宝可梦。被南瓜套住的对方宝可梦将无法使用原有招式，且需要经过一段时间后才能恢复原状。\n南瓜命中野生宝可梦时，会对其造成伤害并使其无法动弹，同时会缩短投南瓜的等待时间。
 OpsEvent_Guide_Tips_5844_001	向指定方向快速冲撞，能击退撞到的对方宝可梦。
+OpsEvent_Guide_Tips_5844_002	向指定方向快速冲撞，能击退撞到的对方宝可梦。\n命中对方队伍的宝可梦时，会缩短自身被南瓜套住的时间。
 Avatar_ItemName_5845_001	达人风格[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5846_Common_001	阳光风格[Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	神殿风格[Name:PokemonName Idx="1" ]

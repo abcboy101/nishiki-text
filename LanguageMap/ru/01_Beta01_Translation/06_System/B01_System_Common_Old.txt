@@ -433,6 +433,7 @@ FriendSys_SendFinish	Request Sent
 RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
 BattleSettings_Control_Controller_Adjust	Корректировать
 Settlement_Time_Min	{0}:{1}
+Battle_Result_Time_12901_001	{0}:{1}
 Settings_System_001	Системные настройки
 Operation_System_Notice_001	Уведомления
 BattlePass_SeasonHalf_Down_001	Вторая половина
@@ -450,15 +451,15 @@ Settlement_ReportPage_Result_Pending_Tips_001	Ваше обращение пол
 Settlement_ReportPage_ResultText_001	Результат обращения: 
 Settlement_ReportPage_Result_Text_Pending_001	Подтверждение
 Settlement_ReportPage_Result_Title_001	Результат обращения
-BattlePass_Free	Бесплатные
+BattlePass_Free	Бесплатно
 NewbieChallengeMain_MissionCompleted_GetBtn_001	Забрать
 Lobby_SearchRoom_Content	Введите ИД лобби
 Login_PressText_001	Нажмите
 Login_StartText_001	чтобы начать
 Activity_TimeFormat	{0}-{1}-{2}
 Activity_TimeInfoText	Продолжительность события: <color=#FFF21A>{0} – {1}</color>
-Common_SpAttack_5	Особ. Атк
-Common_SpDefence_6	Особ. Защ
+Common_SpAttack_5	Особ. атака
+Common_SpDefence_6	Особ. защ.
 BATTLE_SWITCH_KEYMAP_10	Передвижение
 BATTLE_SWITCH_KEYMAP_11	Нацеливание атаки
 BattleSetting_SWITCH_KEYMAP_12	Отмена атаки
@@ -481,7 +482,7 @@ BattlePass_BuyPassElitePassTitle	Премиум-пропуск плюс
 BattlePass_BuyPassNormalPassTitle	Премиум-пропуск
 BattlePass_BuyPassSuccess	Успешный обмен!
 BattlePass_ChallengeTaskCnt	Выполненные миссии сезона
-Operation_Activity_Daily_001	Ежедневная миссия
+Operation_Activity_Daily_001	Ежедневные миссии
 BattlePass_DailyTaskCnt	Выполненные ежедневные миссии
 BattlePass_Expired_Tips_001	Срок истёк
 BattlePass_GetRewarded	Получено
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	Reward Details
 BattlePass_RewardDetailTip	Откройте призовую коробку боевого пропуска, и у вас будет определённый шанс на получение следующих наград.
 BattlePass_SeasonTask	Сезонные миссии
 BattlePass_SeasonTitle_Num_001	Сезон {0}
+BattlePass_SeasonTitle_Num_12867_001	Сезон {0}
 BattlePass_Task	Миссии
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Всего очков боевого пропуска
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Идет поиск участников. Подо�
 MatchRoom_Matching_EstimatedMathing	Примерное время ожидания: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Примерное время ожидания: неизвестно
 Modify_MainOwer_Name	Вы хотите изменить имя Тренера на <color=#ff7c00>{0}</color>?
+Modify_MainOwer_Name_002	Вы хотите изменить имя Тренера на {0}?
 Modify_MainOwer_Name_RemainTime	Имя Тренера было изменено {0}. Если вы хотите снова изменить его, придётся подождать.\n<color=#ff7c00>{1}</color>
 Modify_Success	Имя изменено!
 NS_Fabulous	Отличная работа!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} [Grm:Qty_RU S="день" P="дня"
 OutSideBag_AoescoinDouble_Remainingtime2	{0} [Grm:Qty_RU S="час" P="часа" O="часов" ]
 System_Remainingtime_Min_3	{0}м
 System_Remainingtime_Sec_4	{0}с
+System_Remainingtime_Sec_12891_001	{0}[Grm:nbsp ][Grm:Qty_RU S="секунда" P="секунды" O="секунд" ]
 Outsideitem_AoescoinDouble_Use1	Добавлено усиление на {1} [Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ] для предмета {0}.
 PersonSettle_AddSpeed	Активировано накопление энергии!
 PersonSettle_Energy	Энергия Эйос
@@ -903,8 +907,8 @@ NewLottery_PayEnergyData	Бонусная энергия
 NewbieChallengeMainPage_NS_Rules	Rules
 NewbieChallengeMain_ChallengeWidget_Title	Day {0} Missions and Rewards
 NewbieChallengeMain_Top_Subtitle	Tons of rewards to be earned!
-NewbieChallengeMain_Top_Time_ChallengeOver	Испытание заканчивается через {0}[Grm:nbsp ]д {1}[Grm:nbsp ]ч {2}[Grm:nbsp ]м
-NewbieChallengeMain_Top_Time_EntranceClosed	Срок получения награды истекает через {0} д {1} ч {2} м
+NewbieChallengeMain_Top_Time_ChallengeOver	Испытание закончится через {0}[Grm:nbsp ]д {1}[Grm:nbsp ]ч {2}[Grm:nbsp ]м
+NewbieChallengeMain_Top_Time_EntranceClosed	Срок получения награды закончится через {0} д {1} ч {2} м
 NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	Проверить награду
 NewbieChallengeTaskDetailChallengeWidget_NS_ChooseOperation	Что вы хотите сделать?
 NewbieChallenge_Entrance_name	Испытание
@@ -933,5 +937,5 @@ Settlement_Hurt	Получено урона
 RankMatch_SeasonAward_TitleText_001	Награды сезона {0}
 Operation_System_LookUp_001	Просмотр
 Chat_Covention_Title	Условия использования чата
-Chat_Covention_Content	Используя эту игру, вы принимаете наши условия использования и правила поведения, включая перечень запрещённых действий в целях обеспечения безопасности пользователей. Контроль за соблюдением этих правил осуществляется автоматическими способами, а в некоторых случаях — вручную модераторами. Используя функции голосового и текстового чатов, вы соглашаетесь, что любая деятельность в чате может контролироваться автоматическими способами или вручную модераторами. Если вы не согласны с этими условиями, откажитесь от них ниже. Если вы откажетесь принять эти условия, функции текстового и голосового чатов будут вам недоступны. Вы также можете выключить или включить функции чата в настройках игры.
+Chat_Covention_Content	Используя эту игру, вы принимаете наши условия использования и правила поведения, включая перечень запрещённых действий в целях обеспечения безопасности пользователей. Контроль за соблюдением этих правил осуществляется автоматическими способами, а в некоторых случаях – вручную модераторами. Используя функции голосового и текстового чатов, вы соглашаетесь, что любая деятельность в чате может контролироваться автоматическими способами или вручную модераторами. Если вы не согласны с этими условиями, откажитесь от них ниже. Если вы откажетесь принять эти условия, функции текстового и голосового чатов будут вам недоступны. Вы также можете выключить или включить функции чата в настройках игры.
 Login_btnReportIssue	Report Issue and view ToU/PN

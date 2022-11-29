@@ -14,6 +14,7 @@ System_Badge_Status_9982_001	Non in possesso
 System_Badge_Plan_9983_001	Combinazione personalizzata 1
 System_Badge_Plan_9984_001	Combinazione personalizzata 2
 System_Badge_Plan_9985_001	Combinazione personalizzata 3
+System_Badge_Plan_Name_12150_Common_001	Combinazione personalizzata [Name:Number Idx="1" ]
 System_Badge_Desc_9986_001	Effetto attuale
 System_Badge_Btn_9987_001	Descrizione dell'effetto
 System_Badge_Plan_Btn_9988_001	Combinazione consigliata
@@ -57,6 +58,7 @@ System_Badge_Effect_Desc_10032_001	-{1@SkillEffect1Para2%} durata dell'effetto d
 System_Badge_Effect_Desc_10033_001	+{1@SkillEffect1Para2%} velocità di movimento quando il Pokémon non sta partecipando attivamente alla lotta
 System_Badge_Effect_Desc_10034_001	+{1@SkillEffect1Para2%} Attacco Speciale
 System_Badge_Effect_Desc_10035_001	+{1@SkillEffect1Para2%} velocità di carica\ndell'indicatore Unite
+System_Badge_Effect_Desc_10035_002	Tempo di carica completa dell'indicatore Unite: {1@SkillEffect1Para1%}
 System_Badge_Effect_Desc_10036_001	-{1@SkillEffect1Para2%} tempo di ricarica delle mosse
 System_Badge_Merge_Tips_10037_001	Vuoi fondere {0} Medaglie rinforzo d'argento per ottenerne una d'oro?
 System_Help_Title_10389_001	Il Medagliedex

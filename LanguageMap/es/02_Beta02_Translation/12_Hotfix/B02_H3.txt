@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	Participa en {0} combate[Grm:Qty P="s" ] de Halloween
 OpsEvent_TaskDesc_5840_001	Gana {0} combate[Grm:Qty P="s" ] de Halloween en el Estadio Mare
 OpsEvent_TaskDesc_5841_001	Gana {0} combate[Grm:Qty P="s" ] de Halloween en el Estadio Mare con algún amigo
 OpsEvent_Guide_Tips_5842_001	Lanza calabazas a los Pokémon rivales. Los Pokémon encalabazados no podrán usar su repertorio de movimientos original hasta que transcurra cierto tiempo.
+OpsEvent_Guide_Tips_5842_002	Lanza calabazas a los Pokémon rivales. Los Pokémon encalabazados no podrán usar su repertorio de movimientos original hasta que transcurra cierto tiempo. Al golpear a Pokémon salvajes, les inflige daño, los deja incapacitados y, además, se reduce el tiempo de recarga de Calabazuca.
 OpsEvent_Guide_Tips_5844_001	Propina un veloz golpe en la dirección seleccionada y empuja a los Pokémon rivales a los que alcanza.
+OpsEvent_Guide_Tips_5844_002	Propina un veloz golpe en la dirección seleccionada y empuja a los Pokémon rivales a los que alcanza. Al golpear a Pokémon del equipo rival, se reduce el tiempo que la calabaza permanece en tu cabeza.
 Avatar_ItemName_5845_001	[Name:PokemonName Idx="1" ] Marcial
 Avatar_ItemName_5846_Common_001	[Name:PokemonName Idx="1" ] Tropical
 Avatar_ItemName_5847_001	[Name:PokemonName Idx="1" ] Templo

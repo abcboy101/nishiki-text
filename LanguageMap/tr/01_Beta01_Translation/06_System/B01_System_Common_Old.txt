@@ -433,6 +433,7 @@ FriendSys_SendFinish	Request Sent
 RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
 BattleSettings_Control_Controller_Adjust	Ayarla
 Settlement_Time_Min	{0}.{1}
+Battle_Result_Time_12901_001	{0}.{1}
 Settings_System_001	Sistem Ayarları
 Operation_System_Notice_001	Bildirimler
 BattlePass_SeasonHalf_Down_001	Sezonun İkinci Yarısı
@@ -481,7 +482,7 @@ BattlePass_BuyPassElitePassTitle	Premium Bilet +
 BattlePass_BuyPassNormalPassTitle	Premium Bilet
 BattlePass_BuyPassSuccess	Takas Başarılı!
 BattlePass_ChallengeTaskCnt	Sezon Görevleri Tamamlandı
-Operation_Activity_Daily_001	Günlük Görev
+Operation_Activity_Daily_001	Günlük Görevler
 BattlePass_DailyTaskCnt	Günlük Görevler Tamamlandı
 BattlePass_Expired_Tips_001	Süresi Dolmuş
 BattlePass_GetRewarded	Alınmış
@@ -494,8 +495,9 @@ BattlePass_PayDescription	<color=#FFF21A><size=48>Mücadele Bileti</size></color
 BattlePass_Reward	Ödüller
 BattlePass_RewardDetail	Reward Details
 BattlePass_RewardDetailTip	Mücadele bileti ödül kutusu açarak şu ödülleri almak için şansınızı deneyebilirsiniz.
-BattlePass_SeasonTask	Sezon
+BattlePass_SeasonTask	Sezon Görevleri
 BattlePass_SeasonTitle_Num_001	{0}. Sezon
+BattlePass_SeasonTitle_Num_12867_001	{0}. Sezon
 BattlePass_Task	Görevler
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Toplam Mücadele Bileti Puanı
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Katılımcı aranıyor. Lütfen bekleyin.
 MatchRoom_Matching_EstimatedMathing	Tahmini Bekleme Süresi: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Tahmini Bekleme Süresi: Bilinmiyor
 Modify_MainOwer_Name	Eğitmen adınızı <color=#ff7c00>{0}</color> olarak değiştirmek istiyor musunuz?
+Modify_MainOwer_Name_002	Eğitmen adınızı {0} olarak değiştirmek istiyor musunuz?
 Modify_MainOwer_Name_RemainTime	Eğitmen adı {0} olarak değiştirildi. Tekrar değişiklik yapmak için beklemelisiniz. <color=#ff7c00>{1}</color>
 Modify_Success	Ad değiştirildi!
 NS_Fabulous	Aferin!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} gün
 OutSideBag_AoescoinDouble_Remainingtime2	{0} saat
 System_Remainingtime_Min_3	{0} dk
 System_Remainingtime_Sec_4	{0} saniye
+System_Remainingtime_Sec_12891_001	{0} saniye
 Outsideitem_AoescoinDouble_Use1	Şuna {1} günlük yükseltme eklendi: {0}
 PersonSettle_AddSpeed	Enerji Yükseltme Etkin!
 PersonSettle_Energy	Aeos Enerjisi

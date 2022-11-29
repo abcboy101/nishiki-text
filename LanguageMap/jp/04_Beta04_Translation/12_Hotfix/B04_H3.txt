@@ -25,7 +25,7 @@ Pkm_SkillDesc_8184_001	相手のポケモンをつきとばす。その反動で
 Pkm_SkillDesc_8186_001	指定した範囲に岩の破片を漂わせ、範囲内にいる\n相手のポケモンに継続ダメージを与えて移動速度も\n少しのあいだ下げる。もし指定した範囲へ岩が\n到達する前に相手のポケモンと接触した場合、\n破片の範囲はその相手のポケモンを中心に展開\nする。\n相手のポケモンは何回もダメージを受けると少しの\nあいだ移動できなくなる。\nわざを使ったあと、次の通常攻撃が強化攻撃になる。\nわざの最大保有回数は2回。
 Pkm_SkillDesc_8187_001	アップグレード後は、わざの最大保有回数が増える。
 Pkm_SkillDesc_8188_001	周囲の地面に向けて、ぐるりと光線を放つ。相手のポケモンに命中すると、\nダメージを与え、自分はシールド効果を得て攻撃も少しのあいだ上がる。\nわざを命中させた相手のポケモンが多いほど、シールド効果は強くなり、\n攻撃も上がる。\n光線のあと、範囲内にいる相手のポケモンにもういちどダメージを与える。\n光線が通った跡は燃え続け、燃えている部分に触れた相手のポケモンは\nダメージを受けて移動速度も少しのあいだ下がる。
-System_Achievement_Task_Desc_9391_001	1バトルのあいだに「ゆきふらし」で相手チームのポケモンを{0}回以上こおり状態にしよう （累計{1}バトル）
+System_Achievement_Task_Desc_9391_001	1バトルのあいだに「ゆきふらし」で相手チームのポケモンを\n{0}回以上こおり状態にしよう （累計{1}バトル）
 System_Achievement_Title_9392_001	ゆきふらし見習い
 System_Achievement_Title_9393_001	ゆきふらしエキスパート
 System_Achievement_Title_9394_001	ゆきふらしマスター
@@ -33,7 +33,7 @@ System_Achievement_Task_Desc_9395_001	1バトルのあいだに「どんかん�
 System_Achievement_Title_9396_001	どんかん見習い
 System_Achievement_Title_9397_001	どんかんエキスパート
 System_Achievement_Title_9398_001	どんかんマスター
-System_Achievement_Task_Desc_9399_001	1バトルのあいだに強化攻撃で相手チームのポケモンを{0}匹以上KOしよう （累計{1}バトル）
+System_Achievement_Task_Desc_9399_001	1バトルのあいだに強化攻撃で相手チームのポケモンを\n{0}匹以上KOしよう （累計{1}バトル）
 System_Achievement_Title_9400_001	強化攻撃見習い
 System_Achievement_Title_9401_001	強化攻撃エキスパート
 System_Achievement_Title_9402_001	強化攻撃マスター
@@ -49,7 +49,7 @@ System_Achievement_Task_Desc_9411_001	背後から相手チームのポケモン
 System_Achievement_Title_9412_001	おいうち見習い
 System_Achievement_Title_9413_001	おいうちエキスパート
 System_Achievement_Title_9414_001	おいうちマスター
-System_Achievement_Task_Desc_9415_001	1バトルのあいだに{0}回以上、「コットンガード」または「コットンガード+」の わたげで味方のポケモンを守ろう （累計{1}バトル）
+System_Achievement_Task_Desc_9415_001	1バトルのあいだに{0}回以上、「コットンガード」または\n「コットンガード+」の わたげで\n味方のポケモンを守ろう （累計{1}バトル）
 System_Achievement_Title_9416_001	コットンガード見習い
 System_Achievement_Title_9417_001	コットンガードエキスパート
 System_Achievement_Title_9418_001	コットンガードマスター
@@ -69,15 +69,18 @@ System_Achievement_Task_Desc_9431_001	1バトルのあいだに合計{0}回以�
 System_Achievement_Title_9432_001	げきりん見習い
 System_Achievement_Title_9433_001	げきりんエキスパート
 System_Achievement_Title_9434_001	げきりんマスター
-System_Achievement_Task_Desc_9435_001	1バトルのあいだに合計{0}回以上、「ギガドレイン」または「ギガドレイン+」を 相手チームのポケモンに命中させよう （累計{1}バトル）
+System_Achievement_Task_Desc_9435_001	1バトルのあいだに合計{0}回以上、「ギガドレイン」または\n「ギガドレイン+」を相手チームのポケモンに\n命中させよう （累計{1}バトル）
 System_Achievement_Title_9436_001	ギガドレイン見習い
 System_Achievement_Title_9437_001	ギガドレインエキスパート
 System_Achievement_Title_9438_001	ギガドレインマスター
 System_Achievement_Task_Desc_9439_001	1バトルのあいだに合計{0}秒以上「ガードスワップ」または「ガードスワップ+」の つながりを保とう （累計{1}バトル）
 System_Achievement_Title_9440_001	ガードスワップ見習い
+System_Achievement_Title_9440_002	パワースワップ見習い
 System_Achievement_Title_9441_001	ガードスワップエキスパート
+System_Achievement_Title_9441_002	パワースワップエキスパート
 System_Achievement_Title_9442_001	ガードスワップマスター
-System_Achievement_Task_Desc_9443_001	「うたう」または「うたう+」で相手チームのポケモンを{0}匹以上同時にねむり状態にしよう （累計{1}回）
+System_Achievement_Title_9442_002	パワースワップマスター
+System_Achievement_Task_Desc_9443_001	「うたう」または「うたう+」で相手チームのポケモンを{0}匹以上同時に\nねむり状態にしよう （累計{1}回）
 System_Achievement_Title_9444_001	うたう見習い
 System_Achievement_Title_9445_001	うたうエキスパート
 System_Achievement_Title_9446_001	うたうマスター
@@ -93,15 +96,15 @@ System_Achievement_Task_Desc_9455_001	1バトルのあいだに{0}回以上、�
 System_Achievement_Title_9456_001	シザークロス見習い
 System_Achievement_Title_9457_001	シザークロスエキスパート
 System_Achievement_Title_9458_001	シザークロスマスター
-System_Achievement_Task_Desc_9459_001	1バトルのあいだに「なみのり」または「なみのり+」で相手チームのポケモンを{0}匹以上KOしよう （累計{1}バトル）
+System_Achievement_Task_Desc_9459_001	1バトルのあいだに「なみのり」または「なみのり+」で\n相手チームのポケモンを{0}匹以上KOしよう （累計{1}バトル）
 System_Achievement_Title_9460_Common_001	なみのり見習い（[Name:PokemonName Idx="1" ]）
 System_Achievement_Title_9461_Common_001	なみのりエキスパート（[Name:PokemonName Idx="1" ]）
 System_Achievement_Title_9462_Common_001	なみのりマスター（[Name:PokemonName Idx="1" ]）
-System_Achievement_Task_Desc_9463_001	「ハイパーボイス」または「ハイパーボイス+」を遠いところから相手チームのポケモンに命中させ、1バトルのあいだに合計{0}ダメージ以上与えよう （累計{1}バトル）
+System_Achievement_Task_Desc_9463_001	「ハイパーボイス」または「ハイパーボイス+」を遠いところから\n相手チームのポケモンに命中させ、1バトルのあいだに\n合計{0}ダメージ以上与えよう （累計{1}バトル）
 System_Achievement_Title_9464_001	ハイパーボイス見習い
 System_Achievement_Title_9465_001	ハイパーボイスエキスパート
 System_Achievement_Title_9466_001	ハイパーボイスマスター
-System_Achievement_Task_Desc_9467_001	「ばくれつパンチ」または「ばくれつパンチ+」を相手チームのポケモン{0}匹以上に 同時に命中させよう （累計{1}回）
+System_Achievement_Task_Desc_9467_001	「ばくれつパンチ」または「ばくれつパンチ+」を\n相手チームのポケモン{0}匹以上に 同時に命中させよう （累計{1}回）
 System_Achievement_Title_9468_001	ばくれつパンチ見習い
 System_Achievement_Title_9469_001	ばくれつパンチエキスパート
 System_Achievement_Title_9470_001	ばくれつパンチマスター
@@ -117,11 +120,11 @@ System_Achievement_Task_Desc_9479_001	1バトルのあいだに{0}回以上、�
 System_Achievement_Title_9480_001	ブレイブバード見習い
 System_Achievement_Title_9481_001	ブレイブバードエキスパート
 System_Achievement_Title_9482_001	ブレイブバードマスター
-System_Achievement_Task_Desc_9483_001	1バトルのあいだに{0}回以上、「しんそく」または「しんそく+」を、しんそくターゲットに設定されている相手チームのポケモンに命中させて、わざの待ち時間をすぐ0秒にしよう （累計{1}バトル）
+System_Achievement_Task_Desc_9483_001	1バトルのあいだに{0}回以上、「しんそく」または「しんそく+」を、\nしんそくターゲットに設定されている相手チームのポケモンに\n命中させて、わざの待ち時間をすぐ0秒にしよう （累計{1}バトル）
 System_Achievement_Title_9484_001	しんそく見習い
 System_Achievement_Title_9485_001	しんそくエキスパート
 System_Achievement_Title_9486_001	しんそくマスター
-System_Achievement_Task_Desc_9487_001	1バトルのあいだに合計{0}回以上、「エレキボール」または「エレキボール+」で 相手チームのポケモンをKOしよう （累計{1}バトル）
+System_Achievement_Task_Desc_9487_001	1バトルのあいだに合計{0}回以上、「エレキボール」または\n「エレキボール+」で相手チームのポケモンを\nKOしよう （累計{1}バトル）
 System_Achievement_Title_9488_001	エレキボール見習い
 System_Achievement_Title_9489_001	エレキボールエキスパート
 System_Achievement_Title_9490_001	エレキボールマスター
@@ -129,7 +132,7 @@ System_Achievement_Task_Desc_9491_001	「トリプルアクセル」または「
 System_Achievement_Title_9492_001	トリプルアクセル見習い
 System_Achievement_Title_9493_001	トリプルアクセルエキスパート
 System_Achievement_Title_9494_001	トリプルアクセルマスター
-System_Achievement_Task_Desc_9495_001	「タマゴばくだん」または「タマゴばくだん+」で相手チームのポケモンを{0}匹以上 同時にふきとばそう （累計{1}回）
+System_Achievement_Task_Desc_9495_001	「タマゴばくだん」または「タマゴばくだん+」で相手チームのポケモンを{0}匹以上同時にふきとばそう （累計{1}回）
 System_Achievement_Title_9496_001	タマゴばくだん見習い
 System_Achievement_Title_9497_001	タマゴばくだんエキスパート
 System_Achievement_Title_9498_001	タマゴばくだんマスター
@@ -165,7 +168,7 @@ OpsEvents_Item_Name_9530_001	エッグ
 OpsEvents_Item_Desc_9531_001	エッグを集めると、\n報酬と引き換えられます。
 System_DailyTask_Tips_9532_001	デイリーミッションに\n未クリアのミッションが待ってるよ
 System_DailyTask_Tips_9533_001	まずは今日の初勝利を\n飾ろう！
-System_Item_Source_Desc_9542_001	シーズン報酬で獲得
+System_Item_Source_Desc_9542_001	シリーズ報酬で獲得
 Pkm_Attack_Desc_9563_001	フォルムチェンジすると、通常攻撃の効果が変化します。
 System_Achievement_Trainner_Info_Desc_9564_001	アチーブメント報酬で獲得
 System_Login_Failed_Tips_9570_001	前回使用したSupport ID：{0}
@@ -173,7 +176,7 @@ Pkm_Skill_Desc_7321_002	のろいの森を作り出す。範囲内にいる相�
 Pkm_SkillDesc_9594_003	驚異的な速さで突進して攻撃する。\nわざを使った直後に通常攻撃を行うと、\nダメージが増加する。また、しんそくターゲットに\n設定されている相手のポケモンにわざが命中\nすると、わざの待ち時間がすぐ0秒になって\nHPも回復する。\nこのわざを覚えると、近くにいる相手のポケモンを\n自動的にしんそくターゲットに設定するように\nなる。ただし同じ相手のポケモンが設定対象に\nなるには一定の待ち時間が必要で、二重に\n設定することもできない。
 Pkm_SkillDesc_9596_003	範囲内にいる相手のポケモンにダメージを与える。\nダメージを与えた相手のポケモンは、しんそくターゲットに設定される。\nユナイトわざ使用後に「グロウパンチ」を使うと、与えるダメージが増加する。
 Pkm_SkillDesc_9595_003	ホネを使った連続攻撃をする。相手のポケモンに\nダメージを与えてつきとばし、しんそくターゲットに\n設定する。\n連続攻撃が終わるとき、ホネが遠くまで\n飛んでいく。もういちどわざを使えば、ホネが\n飛んで行った地点へ突撃し、周りにいる\n相手のポケモンにダメージを与えられる。
-Pkm_SkillDesc_9593_002	通常攻撃で連続ダメージを与えられる。進化すると通常攻撃の距離が長くなる。\n相手のポケモンがやけど状態の時は、通常攻撃で追加ダメージを与えられる。
+Pkm_SkillDesc_9593_003	通常攻撃で連続ダメージを与えられる。\n進化すると通常攻撃の距離が長くなる。\n自分のわざによってやけど状態になった相手のポケモンに、\n通常攻撃で追加ダメージを与えられる。
 Battle_Map_Help_Desc_9660_001	[Name:PokemonName Idx="1" ]は、マールスタジアムの上下ルートに、バトルが開始してから{0}分後に現れます。\nKOすると{1}秒後に再び現れますが、[Name:PokemonName Idx="2" ]出現後は[Name:PokemonName Idx="3" ]は姿を見せなくなります。
 Pkm_Skill_Desc_7436_003	少しのあいだ、その場で大きな盾を構える。\n盾を出現させると同時に強化カウンタが1つたまり、\n前方の相手のポケモンをつきとばして自分は\nシールド効果を獲得する。\n盾が消えるとき、もういちど前方につきとばしを\n仕掛ける。これでつきとばされた相手のポケモンが\nいれば、強化カウンタがもう1つたまり、その\n相手のポケモンは少しのあいだ移動速度が\n下がる。\nまた、シールド効果で獲得していた分のHPを\n盾が消える前にすべて失った場合も、前方に\nつきとばしを仕掛ける。このときは強化カウンタが\n無条件にもう1つたまる。
 OpsEvents_CDK_Tips_7393_002	1.ギフトコードを入力して手に入れたアイテムは、「メール」に送信されます。\n2.メールは最大{0}通までしか保存できません。上限を超えた場合は、\n一番古いメールが削除されます。事前にメールボックスの空きを確認してから\nギフト交換してください。\n3.交換したギフトは、なるべく早くお受け取りください。\n受信後{1}日で期限が切れます。\n4.ギフトコードにも有効期限があります。\n有効期限を過ぎたギフトコードは使用できませんので、ご注意ください。\n5.交換成功後、ギフトが送付されるまでには最大{2}時間かかります。\n予めご了承のうえ、しばらくお待ちください。

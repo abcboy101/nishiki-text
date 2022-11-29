@@ -15,11 +15,11 @@ Battle_Map_Help_Main_SubDesc3_1_001	Mengembalikan Pokémon ke pangkalan. Perinta
 Battle_Map_Help_Main_SubDesc3_2_SP_002	Dengan obrolan cepat, kamu dapat mengirim pesan singkat seperti, “Maju Terus!”, “Mundur!”, dan “Berkumpul!”\n\nDengan menahan tombol obrolan cepat dan menggesernya ke tombol jurus, kamu dapat mengirim kondisi kesiapan jurus sebagai obrolan cepat.
 Battle_Map_Help_Main_SubDesc3_2_NS_002	Buka panel obrolan cepat dengan <emoji=117>, dan pilih pesan dengan <emoji=114>.\n\nDengan menahan tombol jurus saat panel obrolan cepat terbuka, kamu dapat mengirim kondisi kesiapan jurus sebagai obrolan cepat.
 Battle_Map_Help_Main_SubDesc4_1_001	Pokémon menjadi tidak dapat bergerak.
-Battle_Map_Help_Main_SubDesc4_2_001	Pokémon menjadi pusing dan tidak dapat bergerak.
-Battle_Map_Help_Main_SubDesc4_3_001	Pokémon tertidur dan menjadi tidak dapat bergerak. Pokémon akan terbangun jika menerima kerusakan setelah beberapa jangka waktu. Pokémon juga akan terbangun dengan sendirinya setelah jangka waktu meskipun tidak menerima kerusakan.
-Battle_Map_Help_Main_SubDesc4_4_001	Pokémon membeku dan tidak dapat bergerak.
-Battle_Map_Help_Main_SubDesc4_5_001	Pokémon menjadi terikat dan tidak dapat bergerak. Efektif untuk melawan Pokémon dengan kondisi kebal rintangan.
-Battle_Map_Help_Main_SubDesc4_6_001	Dapat mencegah kondisi abnormal sebagai berikut:\nLumpuh, tidak dapat bergerak, tertidur, membeku, terhempas, Kecepatan Gerakan menurun.
+Battle_Map_Help_Main_SubDesc4_2_001	Pokémon menjadi pusing dan tidak dapat berkutik.
+Battle_Map_Help_Main_SubDesc4_3_001	Pokémon tertidur dan menjadi tidak dapat berkutik. Pokémon akan terbangun jika menerima kerusakan setelah beberapa jangka waktu. Pokémon juga akan terbangun dengan sendirinya setelah jangka waktu meskipun tidak menerima kerusakan.
+Battle_Map_Help_Main_SubDesc4_4_001	Pokémon membeku dan tidak dapat berkutik.
+Battle_Map_Help_Main_SubDesc4_5_001	Pokémon menjadi terikat dan tidak dapat berkutik. Efektif untuk melawan Pokémon dengan kondisi kebal rintangan.
+Battle_Map_Help_Main_SubDesc4_6_001	Dapat mencegah kondisi abnormal sebagai berikut:\nPenurunan Kecepatan Gerakan, lumpuh, tidak dapat bergerak, tidak dapat berkutik, tertidur, membeku, terhempas.
 Battle_Map_Help_Main_SubDesc4_7_001	Pokémon mendapatkan efek yang sama seperti kebal rintangan, serta efek kebal terhadap kerusakan.
 Battle_Map_Help_Main_SubTitle1_001	Syarat Kemenangan
 Battle_Map_Help_Main_SubTitle2_001	Kapasitas Bola UNITE
@@ -29,7 +29,7 @@ Battle_Map_Help_Main_Title1_001	Ringkasan Pertarungan
 Battle_Map_Help_Main_Title3_001	Fitur Lainnya
 Battle_Map_Help_Main_Title4_001	Kondisi
 Battle_Map_Help_Popup_Tips_001	Periksa setiap ikon di atas untuk informasi selengkapnya.
-Battle_Map_Help_ShivreCity_Desc1_001	Setelah menyebabkan sejumlah kerusakan ke [Name:PokemonName Idx="1" ], hitungan mundur jurus Menghancurkan Diri dimulai. Pokémon yang berada di sekitar [Name:PokemonName Idx="1" ] pada detik-detik penghancuran diri, akan menerima kerusakan besar dan tidak dapat bergerak untuk sesaat.
+Battle_Map_Help_ShivreCity_Desc1_001	Setelah menyebabkan sejumlah kerusakan ke [Name:PokemonName Idx="1" ], hitungan mundur jurus Menghancurkan Diri dimulai. Pokémon yang berada di sekitar [Name:PokemonName Idx="1" ] pada detik-detik penghancuran diri, akan menerima kerusakan besar dan tidak dapat berkutik untuk sesaat.
 Battle_Map_Help_ShivreCity_Desc2_001	[Name:PokemonName Idx="1" ] yang KO akan menyebabkan kerusakan pada Pokémon lawan terdekat. Selain itu, beberapa kerusakan yang diterima oleh Pokémon timmu akan ditiadakan, dan Kecepatan Gerakan Pokémon lawan akan berkurang untuk sesaat.
 Battle_Map_Help_ShivreCity_Desc3_001	Selain itu, penghalang es muncul di zona gol timmu. Pokémon lawan tidak dapat mencetak gol sebelum menghancurkan penghalang es.
 Battle_Map_Help_ShivreCity_Overview_001	Tidak hanya dengan meng-KO lawan, kamu juga harus pandai bermanuver untuk memenangkan pertandingan!
@@ -45,7 +45,7 @@ Battle_Map_Help_Statium_Desc3_3_001	[Name:PokemonName Idx="1" ] muncul di bagian
 Battle_Map_Help_Statium_Desc3_4_001	[Name:PokemonName Idx="1" ] yang KO akan memberikan Poin Pengalaman dengan jumlah yang besar dan efek perisai kepada Pokémon temanmu. Selama efek perisai aktif, sebagian kerusakan yang diterima akan ditiadakan.
 Battle_Map_Help_Statium_Desc3_5_001	Di Stadium Remoat, [Name:PokemonName Idx="1" ] muncul selama sesi terakhir.
 Battle_Map_Help_Statium_Desc3_6_001	[Name:PokemonName Idx="1" ] yang KO akan memberikan energi Aeos ke setiap Pokémon temanmu dan juga membuat semua zona gol lawanmu minim pertahanan.
-Battle_Map_Help_Statium_Desc3_7_001	Selain itu, Guntur [Name:PokemonName Idx="1" ] akan membuat Pokémon tim lawan tidak dapat bergerak untuk sesaat.
+Battle_Map_Help_Statium_Desc3_7_001	Selain itu, Guntur [Name:PokemonName Idx="1" ] akan membuat Pokémon tim lawan tidak dapat berkutik untuk sesaat.
 Battle_Map_Help_Statium_Settings_Desc1_001	Di zona gol timmu, Pokémonmu akan mendapat efek perisai dan HP-nya akan pulih.
 Battle_Map_Help_Statium_Settings_Desc10_001	Tekan <emoji=116>, lalu pilih titik pendaratan dengan <emoji=114>. Tekan <emoji=112> dan kamu akan melompat ke lokasi tersebut.
 Battle_Map_Help_Statium_Settings_Desc11_001	Beri Salac akan meningkatkan Kecepatan Gerakan untuk sesaat ketika diambil.

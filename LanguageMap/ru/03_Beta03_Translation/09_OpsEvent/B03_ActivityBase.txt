@@ -20,18 +20,16 @@ OpsEvent_Item_SkillName_6100_001	Gravity Smoke
 OpsEvent_Item_SkillName_6102_001	Snowball
 OpsEvent_Item_SkillName_6104_001	Returning Smoke
 OpsEvent_Item_SkillName_6106_001	Recovery Bomb
-OpsEvent_My_Info_5872_001	Lights
-OpsEvent_Name_5870_001	Challenge Missions
 OpsEvent_Progress_Tips_5903_001	The silhouette in the photo has changed?!
 OpsEvent_Redirect_Option_5819_001	Уже доступны праздничные предметы!
-OpsEvent_Reward_Name_5890_001	Gift
-OpsEvent_Reward_Tips_5894_001	Please choose {0} [Grm:Qty S="gift" P="gifts" ] to claim from the following.
-OpsEvent_Rewards_Note_6115_001	Claim period: 
-OpsEvent_Rewards_Note_6116_001	Please choose {0} [Grm:Qty S="gift" P="gifts" ] to claim from the following.
+OpsEvent_Reward_Name_5890_001	Подарок
+OpsEvent_Reward_Tips_5894_001	Выберите для получения {0}[Grm:nbsp ]из следующих подарков.
+OpsEvent_Rewards_Note_6115_001	Срок получения: 
+OpsEvent_Rewards_Note_6116_001	Выберите для получения {0}[Grm:nbsp ]из следующих подарков.
 OpsEvent_Share_Tips_5899_001	Поделитесь, чтобы получить награду! (Только 1 раз)
 OpsEvent_Stage2_Tips_5902_001	You can exchange the remaining snowflakes for Aeos tickets!
 OpsEvent_Status_Tips_5820_001	Событие ещё не началось.
-OpsEvent_SubTitle_5889_001	Special Gift
+OpsEvent_SubTitle_5889_001	Особый подарок
 OpsEvent_TaskDesc_5678_001	Победите в {0}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" ], набирая не менее {1}[Grm:nbsp ][Grm:Qty_RU S="очка" P="очков" O="очков" Idx="1" ]
 OpsEvent_TaskDesc_5679_001	Победите в {0}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" ] с разными Покемонами
 OpsEvent_TaskDesc_5680_001	Примите участие в {0}[Grm:nbsp ][Grm:Qty_RU S="стандартной битве" P="стандартных битвах" O="стандартных битвах" ] с Покемонами в разных ролях
@@ -58,13 +56,7 @@ EventCenter_Title_6037_001	UNITE объединяет!
 NewbieGift_TitleDesc_001	Награды обновляются ежедневно в[Grm:nbsp ]{0}. Чтобы забрать их, войдите в игру!
 EventCenter_Finish_Btn_001	Испытание
 EventCenter_Event_Status_Closed_001	Ещё не открыто
-EventCenter_EventDesc_6039_001	Collect lights to light up the tree! Lights are obtained by completing missions.\n\nSpecial rewards await if you light up the tree, so try collecting as many lights as you can!
 EventCenter_EventDesc_6040_001	A variety of gifts await you in this event! \n\nIn addition to gifts that change randomly every day, you also have the opportunity to pick special gifts you like from several choices! You have up to three chances to open special gifts, during specific periods only, so don’t let them pass you by!\n\nRemember to try to keep logging in during the event period!
-EventCenter_Task_6046_001	Participate in {0} Snowball Battle in Shivre City [Grm:Qty S="battle" P="battles" ]
-EventCenter_Task_6047_001	Turn an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6048_001	Use {0} special battle [Grm:Qty S="item" P="items" ] successfully
-EventCenter_Task_6049_001	Assist teammates in turning an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6050_001	Obtain {0} [Grm:Qty S="present" P="presents" ] during battle
 Banner_Title_5667_001	Полная темнота
 OpsEvents_ItemName_6255_001	Goal Zone Booster
 OpsEvents_ItemDesc_6255_001	Increases the shield and HP recovery effects of an ally goal zone for a short time when used within or near that goal zone.
@@ -75,7 +67,7 @@ OpsEvents_ItemDesc_6259_001	Propels the user forward into a dash, shoving any op
 OpsEvents_Item_Skill_Effect_6261_001	Melting Speed Increased
 OpsEvents_ItemName_6262_001	Present
 OpsEvents_ItemName_6263_001	Big Present
-Banner_Title_5665_001	Бронированный стиль: [Name:PokemonName Idx="1" ]
+Banner_Title_5665_001	Самурай: [Name:PokemonName Idx="1" ]
 OpsEvents_Title_6216_001	Испытание общего счёта
 OpsEvents_Title_6218_001	Особый подарок
 OpsEvents_Title_6219_001	Ежедневные миссии по сбору\n
@@ -89,53 +81,53 @@ OpsEvents_Giftbox_Tips_6237_001	Choose your gift.
 OpsEvents_ActionName_6271_001	Cheer
 OpsEvents_ActionName_6272_001	Pose
 Banner_Title_6291_Common_001	Training Style: [Name:PokemonName Idx="1" ]\nTraining Style: [Name:PokemonName Idx="2" ]
-AvatarSuit_Name_6487_001	Костюмный набор
-AvatarSuit_Name_6488_001	Костюмный набор: головные уборы и аксессуары
-AvatarSuit_Name_6489_001	Костюмный набор: верх
-AvatarSuit_Name_6490_001	Костюмный набор: низ
-AvatarSuit_Name_6491_001	Костюмный набор: аксессуары
-AvatarSuit_Name_6492_001	Костюмный набор: обувь
-AvatarSuit_Name_6493_001	Панковский набор
-AvatarSuit_Name_6494_001	Панковский набор: головные уборы и аксессуары
-AvatarSuit_Name_6495_001	Панковский набор: верх
-AvatarSuit_Name_6496_001	Панковский набор: низ
-AvatarSuit_Name_6497_001	Панковский набор: носки
-AvatarSuit_Name_6498_001	Панковский набор: обувь
-AvatarSuit_Name_6499_001	Рок-набор
-AvatarSuit_Name_6500_001	Рок-набор: верх
-AvatarSuit_Name_6501_001	Рок-набор: низ
-AvatarSuit_Name_6502_001	Рок-набор: обувь
-AvatarSuit_Name_6503_001	Рок-фестивальный набор
-AvatarSuit_Name_6504_001	Рок-фестивальный набор: верх и низ
-AvatarSuit_Name_6506_001	Рок-фестивальный набор: носки
-AvatarSuit_Name_6507_001	Рок-фестивальный набор: обувь
-AvatarSuit_Name_6508_001	Тёмный костюмный набор
-AvatarSuit_Name_6509_001	Тёмный костюмный набор: головные уборы и аксессуары
-AvatarSuit_Name_6510_001	Тёмный костюмный набор: верх
-AvatarSuit_Name_6512_001	Тёмный костюмный набор: низ
-AvatarSuit_Name_6514_001	Праздничный набор
-AvatarSuit_Name_6515_001	Праздничный набор: верх
-AvatarSuit_Name_6516_001	Праздничный набор: низ
-AvatarSuit_Name_6517_001	Праздничный набор: аксессуары
-AvatarSuit_Name_6518_001	Праздничный набор: носки
-AvatarSuit_Name_6519_001	Праздничный набор: обувь
-AvatarSuit_Name_6520_001	Поварской набор
-AvatarSuit_Name_6521_001	Поварской набор: головные уборы и аксессуары
-AvatarSuit_Name_6522_001	Поварской набор: верх и низ
-AvatarSuit_Name_6523_001	Поварской набор: носки
-AvatarSuit_Name_6524_001	Поварской набор: обувь
-AvatarSuit_Name_6525_001	Вязаное худи (праздничное)\n
-AvatarSuit_Name_6526_001	Полусапоги (праздничные)
-AvatarSuit_Name_6527_001	Гребешок с лентой (праздничный)
-AvatarSuit_Name_6528_001	Красная шапка (праздничная)
-AvatarSuit_Name_6529_001	Носки (праздничные)
-AvatarSuit_Name_6530_001	Красные перчатки (праздничные)
-AvatarSuit_Name_6531_Common_001	Шапка-Покемон ([Name:PokemonName Idx="1" ])
-Banner_Title_6561_001	Тренировочный стиль
+AvatarSuit_Name_6487_001	Набор Костюм
+AvatarSuit_Name_6488_001	Набор Костюм: головные уборы и аксессуары
+AvatarSuit_Name_6489_001	Набор Костюм: верх
+AvatarSuit_Name_6490_001	Набор Костюм: низ
+AvatarSuit_Name_6491_001	Набор Костюм: аксессуары
+AvatarSuit_Name_6492_001	Набор Костюм: обувь
+AvatarSuit_Name_6493_001	Набор Панк
+AvatarSuit_Name_6494_001	Набор Панк: головные уборы и аксессуары
+AvatarSuit_Name_6495_001	Набор Панк: верх
+AvatarSuit_Name_6496_001	Набор Панк: низ
+AvatarSuit_Name_6497_001	Набор Панк: носки
+AvatarSuit_Name_6498_001	Набор Панк: обувь
+AvatarSuit_Name_6499_001	Набор Рок
+AvatarSuit_Name_6500_001	Набор Рок: верх
+AvatarSuit_Name_6501_001	Набор Рок: низ
+AvatarSuit_Name_6502_001	Набор Рок: обувь
+AvatarSuit_Name_6503_001	Набор Рок-фестиваль
+AvatarSuit_Name_6504_001	Набор Рок-фестиваль: верх и низ
+AvatarSuit_Name_6506_001	Набор Рок-фестиваль: носки
+AvatarSuit_Name_6507_001	Набор Рок-фестиваль: обувь
+AvatarSuit_Name_6508_001	Набор Тёмный костюм
+AvatarSuit_Name_6509_001	Набор Тёмный костюм: головные уборы и аксессуары
+AvatarSuit_Name_6510_001	Набор Тёмный костюм: верх
+AvatarSuit_Name_6512_001	Набор Тёмный костюм: низ
+AvatarSuit_Name_6514_001	Набор Праздники
+AvatarSuit_Name_6515_001	Набор Праздники: верх
+AvatarSuit_Name_6516_001	Набор Праздники: низ
+AvatarSuit_Name_6517_001	Набор Праздники: аксессуары
+AvatarSuit_Name_6518_001	Набор Праздники: носки
+AvatarSuit_Name_6519_001	Набор Праздники: обувь
+AvatarSuit_Name_6520_001	Набор Повар
+AvatarSuit_Name_6521_001	Набор Повар: головные уборы и аксессуары
+AvatarSuit_Name_6522_001	Набор Повар: верх и низ
+AvatarSuit_Name_6523_001	Набор Повар: носки
+AvatarSuit_Name_6524_001	Набор Повар: обувь
+AvatarSuit_Name_6525_001	Вязаное худи (Праздники)\n
+AvatarSuit_Name_6526_001	Полусапоги (Праздники)
+AvatarSuit_Name_6527_001	Гребешок с лентой (Праздники)
+AvatarSuit_Name_6528_001	Красная шапка (Праздники)
+AvatarSuit_Name_6529_001	Носки (Праздники)
+AvatarSuit_Name_6530_001	Красные перчатки (Праздники)
+AvatarSuit_Name_6531_Common_001	Шапка [Name:PokemonName Idx="1" ]
+Banner_Title_6561_001	Тренировка
 Banner_Title_6563_001	Unite Holiday!
-Banner_Title_6565_001	Смокинговый стиль
-Banner_Title_6566_001	Стиль шеф-повара
-Banner_Title_6568_001	Энергетический стиль
+Banner_Title_6565_001	Смокинг
+Banner_Title_6566_001	Повар
+Banner_Title_6568_001	Электрик
 Banner_Desc_6571_001	Holiday Style: [Name:PokemonName Idx="1" ]\nCake Style: [Name:PokemonName Idx="2" ]
 Banner_Desc_6572_001	Concert Style: [Name:PokemonName Idx="1" ]\nConcert Style: [Name:PokemonName Idx="2" ]
 Banner_Desc_6573_001	Tuxedo Style: [Name:PokemonName Idx="1" ]\nTuxedo Style: [Name:PokemonName Idx="2" ]\nTuxedo Style: [Name:PokemonName Idx="3" ]
@@ -149,7 +141,7 @@ Banner_ItemDesc_6595_001	Cook Style: [Name:PokemonName Idx="1" ]\nCook Set
 OpsEvents_Amount_Tips_6625_001	Collected
 OpsEvent_Name_6624_001	Daily Missions
 EventCenter_EventDesc_6041_001	By participating in Unite Battles and collecting snowflakes, you can reveal the parts of the photo hidden by the silhouette! Try your best to get the rewards! Collect lots of snowflakes, and complete the photo!\n\nThe number of obtainable snowflakes differs by map and battle type:\n• Snowball Battle in Shivre City: {0}\n• Shivre City, Mer Stadium, Auroma Park: {1}\n• Standard battles: {2}\n• Ranked matches: {3}\nThe maximum number of snowflakes obtainable in one day is {4}.
-Banner_Title_7043_001	Праздничный стиль
+Banner_Title_7043_001	Праздники
 System_Shop_TagName_7044_001	Популярные
 System_Shop_TagName_7045_001	Распродажа
 System_Shop_TagName_7046_001	Особая распродажа
@@ -161,9 +153,9 @@ OpsEvents_Task_Desc_7052_001	Победите в {0}[Grm:nbsp ][Grm:Qty_RU S="б
 OpsEvents_Task_Desc_7053_001	Заработайте в общей сложности {0}[Grm:nbsp ][Grm:Qty_RU S="очко" P="очка" O="очков" ] в рейтинговых матчах
 OpsEvents_Task_Desc_7054_001	Выполните в общей сложности {0}[Grm:nbsp ][Grm:Qty_RU S="голевую передачу" P="голевые передачи" O="голевых передач" ] в рейтинговых матчах
 OpsEvents_Task_Desc_7055_001	Победите в общей сложности {0}[Grm:nbsp ][Grm:Qty_RU S="Покемона" P="Покемонов" O="Покемонов" ] из команды противника в рейтинговых матчах
-Avatar_Frame_Source_7343_001	Входит в тёмный костюмный стиль: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7344_001	Входит в праздничный стиль: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7345_001	Входит в стиль торта: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7343_001	Часть Холо-костюма Тёмный костюм: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7344_001	Часть Холо-костюма Праздники: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7345_001	Часть Холо-костюма Торт: [Name:PokemonName Idx="1" ]
 OpsEvents_Items_Desc_General_001	Собирайте для получения наград.
 OpsEvents_TaskName_6635_002	Commemorative Gift
 OpsEvents_TaskDesc_6635_002	Thank you for playing Pokémon[Grm:nbsp ]UNITE. Your commemorative gift is attached and ready to be claimed.

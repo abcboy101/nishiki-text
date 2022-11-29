@@ -13,7 +13,7 @@ System_Friends_Delete_Btn_9214_001	フレンドから削除
 System_Friends_Email_Content_9223_001	フレンドからプレゼントが届いたよ！
 System_Friends_Email_Subject_9223_001	フレンドからエオスコインが届いたよ！
 System_Friends_SendCoins_Tips_9225_001	今日はこれ以上プレゼントできません。
-System_Friends_SendCoins_Tips_9226_001	このフレンドには今日すでにエオスコインをプレゼントしています。
+System_Friends_SendCoins_Tips_9226_001	このフレンドには今日すでにエオスコインを\nプレゼントしています。
 System_Friends_Trainner_Profile_Code_9229_001	二次元コードをスキャンしてフレンドに追加
 System_Purchase_Bundle_Confirm_001	所有済みのアイテムと未所有のアイテムがセットになっています。\n・所有済みアイテム\n　{0}\n・未所有アイテム\n　{1}\n以下のみ単独で購入しますか？\n　{4}\n（価格：{2}{3}）
 System_Report_Tips_9179_001	ロビーで同じトレーナーを通報できるのは、{0}回までです。
@@ -42,4 +42,4 @@ System_Team_Invite_Tips_10184_001	トレーナーのランクが指定条件を�
 System_Team_Invite_Tips_10185_001	招待しました。
 System_Team_Invite_Tips_10186_001	トレーナーを招待しました。しばらくお待ちください。
 System_Team_Invite_Tips_10187_001	相手が招待に応えられなかったようです。\n時間を置いてもう一度お試しください。
-System_Achievement_Task_Desc_9491_002	「トリプルアクセル」または「トリプルアクセル+」を、1回で相手チームのポケモンに のべ{0}匹以上命中させよう （累計{1}回）
+System_Achievement_Task_Desc_9491_002	「トリプルアクセル」または「トリプルアクセル+」を、\n1回で相手チームのポケモンに\nのべ{0}匹以上命中させよう （累計{1}回）

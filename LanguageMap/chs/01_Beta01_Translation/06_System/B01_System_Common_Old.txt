@@ -433,6 +433,7 @@ FriendSys_SendFinish	已发送
 RankInfoWgt_ScoreReason2	{0}连胜以上：+{1}
 BattleSettings_Control_Controller_Adjust	开始调整
 Settlement_Time_Min	{0}分{1}秒
+Battle_Result_Time_12901_001	{0}分{1}秒
 Settings_System_001	系统设置
 Operation_System_Notice_001	公告
 BattlePass_SeasonHalf_Down_001	下半季
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	报酬说明
 BattlePass_RewardDetailTip	开启通行证礼盒将有一定概率获得以下报酬。
 BattlePass_SeasonTask	每季任务
 BattlePass_SeasonTitle_Num_001	第{0}季
+BattlePass_SeasonTitle_Num_12867_001	第{0}赛季
 BattlePass_Task	任务
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	累计通行证点数
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	当前匹配人数较少，请耐心等待。
 MatchRoom_Matching_EstimatedMathing	预测时间：{0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	暂时无法预测时间
 Modify_MainOwer_Name	确认要将训练家名称修改为<color=#ff7c00>{0}</color>吗？
+Modify_MainOwer_Name_002	确定要将训练家名称修改为{0}吗？
 Modify_MainOwer_Name_RemainTime	您已在{0}时变更过训练家名称，距离下次变更所需时间：<color=#ff7c00>{1}</color>
 Modify_Success	修改成功。
 NS_Fabulous	点赞
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0}日
 OutSideBag_AoescoinDouble_Remainingtime2	{0}时
 System_Remainingtime_Min_3	{0}分
 System_Remainingtime_Sec_4	{0}秒
+System_Remainingtime_Sec_12891_001	{0}秒
 Outsideitem_AoescoinDouble_Use1	{0}的效果将会增加{1}天。
 PersonSettle_AddSpeed	已加速！
 PersonSettle_Energy	亿奥斯能量

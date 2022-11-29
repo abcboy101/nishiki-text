@@ -20,8 +20,6 @@ OpsEvent_Item_SkillName_6100_001	Fumo gravità
 OpsEvent_Item_SkillName_6102_001	Palla di neve
 OpsEvent_Item_SkillName_6104_001	Fumo ritorno
 OpsEvent_Item_SkillName_6106_001	Bomba recupero
-OpsEvent_My_Info_5872_001	Lucine
-OpsEvent_Name_5870_001	Sfide
 OpsEvent_Progress_Tips_5903_001	Sembrerebbe che qualcosa sia cambiato nelle silhouette sulla foto...!
 OpsEvent_Redirect_Option_5819_001	Articoli festivi disponibili!
 OpsEvent_Reward_Name_5890_001	Regalo
@@ -58,13 +56,7 @@ EventCenter_Title_6037_001	Insieme, Unite!
 NewbieGift_TitleDesc_001	Le ricompense sono aggiornate ogni giorno alle ore {0}. Accedi per riceverle!
 EventCenter_Finish_Btn_001	Vai
 EventCenter_Event_Status_Closed_001	Da sbloccare
-EventCenter_EventDesc_6039_001	Completa le missioni, raccogli le lucine e illumina l'albero!\nTi aspettano delle ricompense speciali. Prova a raccogliere più lucine che puoi!
 EventCenter_EventDesc_6040_001	Durante l'evento ci sono tanti regali che aspettano solamente te!\n\nOltre ai regali che cambiano contenuto ogni giorno ci sono anche regali speciali, che ti permetteranno di scegliere liberamente la ricompensa che preferisci. Potrai avere la possibilità di aprire un regalo speciale fino a un massimo di tre volte, e solo durante una specifica fascia oraria. Non farteli sfuggire!\n\nNon dimenticarti di effettuare l'accesso durante l'evento!
-EventCenter_Task_6046_001	Partecipa {0} volt[Grm:Qty S="a" P="e" ] alla "Frenetica battaglia a palle di neve a Cryopolis!".
-EventCenter_Task_6047_001	Trasforma i Pokémon avversari in pupazzi di neve {0} volt[Grm:Qty S="a" P="e" ].
-EventCenter_Task_6048_001	Utilizza con successo uno strumento lotta speciale {0} volt[Grm:Qty S="a" P="e" ].
-EventCenter_Task_6049_001	Effettua un assist aiutando un compagno di squadra a trasformare i Pokémon avversari in pupazzi di neve {0} volt[Grm:Qty S="a" P="e" ].
-EventCenter_Task_6050_001	Ricevi {0} regal[Grm:Qty S="o" P="i" ] durante la lotta.
 Banner_Title_5667_001	Agente oscuro
 OpsEvents_ItemName_6255_001	Rinforzo area goal
 OpsEvents_ItemDesc_6255_001	Se utilizzato all'interno o in prossimità di una delle aree goal alleate, fa sì che quell'area goal conferisca uno scudo maggiore e ripristini più PS ai Pokémon della squadra alleata per un po'.
@@ -148,7 +140,7 @@ Banner_ItemDesc_6594_001	Stile festivo\n[Name:PokemonName Idx="1" ], [Name:Pokem
 Banner_ItemDesc_6595_001	Stile cuoco ([Name:PokemonName Idx="1" ])\nSet chef
 OpsEvents_Amount_Tips_6625_001	Raccolti
 OpsEvent_Name_6624_001	Missioni giornaliere
-EventCenter_EventDesc_6041_001	Partecipando alle Lotte Unite e raccogliendo fiocchi di neve, potrai svelare le parti della foto nascoste dalla silhouette.\nMetticela tutta per ottenere le ricompense in palio! Raccogli più fiocchi di neve che puoi e completa la foto!\n\nI fiocchi di neve ottenibili variano a seconda della mappa e della modalità di lotta:\n・Frenetica battaglia a palle di neve a Cryopolis!: {0}\n・Cryopolis, Stadio Mare, Parco Zefiro: {1}\n・Lotte standard: {2}\n・Lotte competitive: {3}\nÈ possibile ottenere un massimo di {4} fiocc[Grm:Qty S="o" P="hi" Idx="4" ] di neve al giorno.
+EventCenter_EventDesc_6041_001	Partecipando alle Lotte Unite e raccogliendo fiocchi di neve, potrai svelare le parti della foto nascoste dalla silhouette.\nMetticela tutta per ottenere le ricompense in palio! Raccogli più fiocchi di neve che puoi e completa la foto!\n\nI fiocchi di neve ottenibili variano a seconda della mappa e della modalità di lotta:\n・Palle di neve a Cryopolis!: {0}\n・Cryopolis, Stadio Mare, Parco Zefiro: {1}\n・Lotte standard: {2}\n・Lotte competitive: {3}\nÈ possibile ottenere un massimo di {4} fiocc[Grm:Qty S="o" P="hi" Idx="4" ] di neve al giorno.
 Banner_Title_7043_001	Stile festivo
 System_Shop_TagName_7044_001	Popolare
 System_Shop_TagName_7045_001	In saldo

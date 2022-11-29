@@ -133,12 +133,17 @@ Pkm_SkillDes_10_Slowpoke_001	Psişik güç kullanarak rakip Pokémon'ları havad
 Pkm_SkillDes_12_Slowpoke_001	Kullanıcının rakip takımdan bir Pokémon'a gözlerini dikmesini ve devamlı saldırarak hasar verip rakibi bağlamasını sağlar. Bu hareketi kullanırken kullanıcıya bir kalkan verir ve kullanıcıyı engellemelere karşı bağışık kılar.
 Pkm_SkillDes_2_Gastly_001	Şeytani ateşler fırlatarak rakip Pokémon'lara hasar verir ve isabet ettiğinde yanmalarını sağlar.
 Pkm_SkillDes_1_MrMime_001	Üç saldırıda bir yükseltilmiş saldırıya dönüşerek artırılmış hasar verir ve isabet ettiğinde rakip Pokémon'ları fırlatır.
+Pkm_Skill_Desc_12521_002	Belirli bir süre geçtikçe yükseltilmiş saldırıya dönüşerek fazladan hasar verir ve isabet ettiği rakip Pokémon'ları fırlatır.
 Pkm_SkillDes_2_MrMime_001	Belirlenen bölgede ışıktan bir duvar yaratarak rakip Pokémon'ların geçmesini engeller.
+Pkm_Skill_Desc_12523_002	Belirlenen bölgede ışıktan bir duvar yaratarak rakip Pokémon'ların geçmesini engeller.\nIşıktan duvarın yaratıldığı konumun yakınında rakip bir Pokémon varsa bu Pokémon itilir ve kısa bir süreliğine eylemsiz bırakılır.
 Pkm_SkillDes_3_MrMime_001	Belirlenen konumda yarı saydam bir duvar oluşturarak rakip Pokémon'ların geçmesini engeller. Bu hareketin en fazla iki kullanımı yedekte tutulabilir.
+Pkm_Skill_Desc_12524_002	Kullanıcı belirlenen bölgede sağlam bir duvar yaratarak rakip Pokémon'ların geçmesini engeller.\nIşıktan duvarın yaratıldığı konumun yakınında rakip bir Pokémon varsa bu Pokémon itilir ve kısa bir süreliğine eylemsiz bırakılır.
 Pkm_SkillDes_7_MrMime_001	Kullanıcı ellerini birbirine vurarak önündeki rakip Pokémon'ları iter.
 Pkm_SkillDes_8_MrMime_001	Kullanıcının doğrudan önüne saldırıp rakip Pokémon'a hasar vermesini ve rakibi itmesini sağlar. Bu hareket tarafından itilen rakip Pokémon bir engele çarparsa hareketten ilave hasar alır ve kısa bir süreliğine eylemsiz bırakılır. Rakip Pokémon'da koruma değişimi yapılmışsa itilmek yerine bu hareketten ilave hasar alır ve kısa bir süreliğine eylemsiz bırakılır.
+Pkm_SkillDes_8_MrMime_002	Kullanıcının doğrudan önüne saldırıp rakip Pokémon'a hasar vermesini ve rakibi itmesini sağlar. Bu hareket tarafından itilen rakip Pokémon bir engele çarparsa hareketten ilave hasar alır ve kısa bir süreliğine eylemsiz bırakılır. Rakip Pokémon'da güç değişimi yapılmışsa itilmek yerine bu hareketten ilave hasar alır ve kısa bir süreliğine eylemsiz bırakılır.
 Pkm_SkillDes_10_MrMime_001	İsabet ettiğinde kullanıcının ve başka bir Pokémon'un Savunma ve Öz. Sav. niteliklerini kısa bir süreliğine değiştirir. Rakip bir Pokémon'da kullanıldığında rakibe süreli hasar verir ve kullanıcının hareket hızını kısa bir süreliğine artırırken rakibinkini azaltır. Dost bir Pokémon'da kullanıldığında kısa bir süreliğine hem hedefin hem kullanıcının hareket hızını artırır.
 Pkm_SkillDes_11_MrMime_001	Geliştirme: Ayrıca etki süresi boyunca devamlı olarak kullanıcının ve dost Pokémon'ların SP'sini yeniler.
+Pkm_Skill_Desc_12520_002	Geliştirme: Dost Pokémon'ların verdiği hasar miktarını daha da artırır ve rakip Pokémon'ların verdiği hasar miktarını daha da azaltır.
 Pkm_SkillDes_3_Ralts_001	Rakip bir Pokémon'a isabet ettiğinde veya maksimum menziline ulaştığında etki alanındaki rakip Pokémon'lara süreli hasar verir. Hareket, rakip bir Pokémon'a isabet ederek süreli hasar verirse isabet ettiği Pokémon'un Öz. Sav.'ını ve hareket hızını kısa bir süreliğine düşürür.
 Pkm_SkillDes_2_Gible_001	Kullanıcının ayağını yere vurarak etki alanındaki rakip Pokémon'lara hasar vermesini sağlar.
 Pkm_SkillDes_10_Froakie_002	Bir duman perdesi yaratır ve kullanıcının o anki yerinden yuvarlanarak uzaklaşmasını sağlar. Hemen sonrasında kullanıcı gizliliğe girer ve kısa bir süreliğine hareket hızı kazanır. Ayrıca sıradaki temel saldırı yükseltilmiş saldırıya dönüşür.
@@ -179,8 +184,8 @@ Pkm_SkillName_Psychic_001	Psişik
 Pkm_SkillName_FakeOut_001	El Çırpma
 Pkm_SkillName_Confusion_001	Kafa Karışıklığı
 Pkm_SkillName_ConfusionPlus_001	Kafa Karışıklığı+
-Pkm_SkillName_GuardSwap_001	Koruma Değişimi
-Pkm_SkillName_GuardSwapPlus_001	Koruma Değişimi+
+Pkm_Skill_Name_12517_002	Güç Takası
+Pkm_Skill_Name_12518_002	Güç Takası+
 Pkm_SkillDes_2_Bulbasaur_001	Belirlenen bölgeye büyük bir tohum fırlatarak etki alanındaki rakip Pokémon'lara hasar verir.
 Pkm_SkillDes_7_Bulbasaur_001	Art arda saldırılarla birçok keskin yaprak fırlatarak etki alanındaki rakip Pokémon'lara hasar verir.
 Pkm_SkillDes_8_Bulbasaur_001	Güçlü bir ışık demeti göndererek etki alanındaki rakip Pokémon'lara hasar verir.

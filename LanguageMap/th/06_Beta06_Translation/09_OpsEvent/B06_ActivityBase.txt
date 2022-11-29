@@ -7,13 +7,13 @@ OpsEvents_Banner_Title_9847_001	สไตล์ขุนนาง
 Avatar_Frame_Source_Desc_Common_9848_001	รวมอยู่ในสไตล์วงดนตรี: [Name:PokemonName Idx="1" ]
 Avatar_Frame_Source_Desc_Common_9849_001	รวมอยู่ในสไตล์ร็อกแอนด์โรล: [Name:PokemonName Idx="1" ]
 BattlePass_Shop_Name_9867_001	จุดแลกเปลี่ยน
-OpsEvents_Shop_Name_9868_001	ร้านลดราคาพิเศษครบรอบ 1 ปี
+OpsEvents_Shop_Name_9868_001	ร้านลดราคาพิเศษ\nครบรอบ 1 ปี
 OpsEvents_Shop_Event_Tab_9869_001	ลด {0}%
 OpsEvents_Shop_Event_Tab_9869_002	ลด <size=110>{0}</size><size=56>%</size>
 OpsEvents_Shop_Event_Tips_9870_001	เลือกบอลลูนที่คุณชื่นชอบ แล้วรับคูปองส่วนลดกัน!
 OpsEvents_Shop_Event_Btn_9871_001	จิ้ม
 OpsEvents_Shop_Event_Tips_9872_001	เยี่ยมไปเลย ได้รับคูปองส่วนลดแล้ว!
-OpsEvents_Shop_Event_Tips_9873_001	ได้รับคูปองส่วนลดสำหรับร้านลดราคาพิเศษครบรอบ 1 ปี!
+OpsEvents_Shop_Event_Tips_9873_001	ได้รับคูปองส่วนลดร้านลดราคาครบรอบ 1 ปี!
 OpsEvents_Shop_Event_Tips_9874_001	มีแจกคูปองส่วนลดนะ เร็วเข้าทุกคน!
 OpsEvents_Shop_Event_Limit_9875_001	จำนวนที่ซื้อ: {0}/{1}
 OpsEvents_Shop_Rewards_Title_9928_001	เหรียญสนับสนุน
@@ -34,7 +34,7 @@ OpsEvents_Purchase_Tips_10043_001	ซื้อแพ็กโบนัสล็�
 OpsEvents_Banner_Tips_10044_001	ไม่แสดงอีก
 OpsEvents_Event_Rule_10045_001	・สามารถซื้อ "แพ็กโบนัสล็อกอิน {5} วัน" ได้ด้วยเพชรเอออส {4} เม็ด\nในระยะเวลาตั้งแต่วันที่ {1} เดือน {0} ถึงวันที่ {3} เดือน {2}\n\n・"แพ็กโบนัสล็อกอิน {6} วัน" จะหมดอายุการใช้งานใน {7} วัน \nนับตั้งแต่วันที่ซื้อ เมื่อล็อกอินครบ {8} วัน ในระยะเวลาจะสามารถรับ\nของรางวัลได้ทั้งหมด\n\n・เมื่อเลยวันหมดอายุการใช้งาน จะไม่สามารถรับของรางวัลได้\nโปรดอย่าลืมรับของรางวัล
 OpsEvents_Item_Name_10302_001	สติกเกอร์พิเศษ (WCS)
-OpsEvents_Item_Name_10305_001	กล่อง\nโฮโลแวร์
+OpsEvents_Item_Name_10305_001	กล่องโฮโลแวร์
 OpsEvents_Item_Desc_10306_001	เลือกโฮโลแวร์ที่ชอบ\nจากกล่องได้ {0} ใบ
 OpsEvents_Banner_Title_10314_001	เหรียญสนับสนุนมาแล้ว!
 OpsEvents_Banner_Desc_10315_001	รวบรวมเหรียญสนับสนุนกัน!
@@ -71,6 +71,7 @@ OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ]กำลั�
 OpsEvents_Event_Notice_11514_001	จะปรากฏในอีก {0} วัน
 OpsEvents_Event_Subtitle_11516_001	โปเกมอนที่จะร่วมต่อสู้\nตัวต่อไปคือ...?
 OpsEvents_Event_Tips_11577_001	โปรดอัปเดตเกมเป็นเวอร์ชันล่าสุด
+OpsEvents_Event_Tips_11577_002	จะมีวางจำหน่ายในร้านค้า หลังการอัปเดตเกมในวันนี้
 OpsEvents_Event_Title_11578_001	ของขวัญพิเศษ\nครบรอบ 1 ปี
 OpsEvents_Review_Share_Desc_11580_001	เลือกโฮโลแวร์ {1} เซ็ต จาก <color=#fff721>{0}</color> เซ็ตกัน!
 OpsEvents_Banner_Title_11583_001	ใบอนุญาตยูไนต์\nลดราคาพิเศษ

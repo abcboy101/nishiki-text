@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Abgelaufene Items
 System_Email_ItemExpired_Content_001	Die Nutzungszeit von <color=#fb7831>{0} ×{1}</color> ist abgelaufen und [Grm:Qty S="das Item wurde" P="die Items wurden" Idx="1" ] in <color=#fb7831>{2} [Grm:Qty S="Aeos-Münze" P="Aeos-Münzen" Idx="2" ]</color> umgewandelt. Sie [Grm:Qty S="wurde" P="wurden" Idx="2" ] dieser Nachricht beigefügt.
+System_Email_ItemExpired_Content_002	Die Nutzungszeit von <color=#fb7831>{0} ×{1}</color> ist abgelaufen. [Grm:Qty S="Das Item wurde" P="Die Items wurden" Idx="1" ] in <color=#fb7831>{3} ×{2}</color> umgewandelt und dieser Nachricht beigefügt.
 System_ItemExpired_Popup_001	Die Nutzungszeit dieses Items ist abgelaufen.
 OpsEvents_TaskDesc_6746_001	Füge {0} [Grm:Qty S="neuen Freund" P="neue Freunde" ] zu deiner Freundesliste hinzu.
 OpsEvents_TaskDesc_6747_001	Sieh dir {0} [Grm:Qty S="Unite-Foto" P="Unite-Fotos" ] an.

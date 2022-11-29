@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	道具過期通知
 System_Email_ItemExpired_Content_001	您的<color=#fb7831>{0}×{1}</color>超過使用期限，因此已自動轉換為<color=#fb7831>{2}</color>億奧斯幣。請從附件收下。
+System_Email_ItemExpired_Content_002	您的<color=#fb7831>{0}×{1}</color>超過使用期限，因此已自動轉換為{3}×<color=#fb7831>{2}</color>。請收下。
 System_ItemExpired_Popup_001	道具已超過使用期限。
 OpsEvents_TaskDesc_6746_001	增加{0}位好友
 OpsEvents_TaskDesc_6747_001	查看{0}位訓練家的照片

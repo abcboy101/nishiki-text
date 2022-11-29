@@ -433,6 +433,7 @@ FriendSys_SendFinish	발송 완료
 RankInfoWgt_ScoreReason2	연승 보너스({0}연승 이상): +{1}
 BattleSettings_Control_Controller_Adjust	조절
 Settlement_Time_Min	{0}분 {1}초
+Battle_Result_Time_12901_001	{0}분 {1}초
 Settings_System_001	시스템 설정
 Operation_System_Notice_001	공지
 BattlePass_SeasonHalf_Down_001	시즌 후반전
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	보상 상세
 BattlePass_RewardDetailTip	배틀 패스 기프트를 열면 일정 확률로 아래 보상을 얻을 수 있습니다.
 BattlePass_SeasonTask	시즌 미션
 BattlePass_SeasonTitle_Num_001	제{0}시즌
+BattlePass_SeasonTitle_Num_12867_001	제{0}시리즈
 BattlePass_Task	미션
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	배틀 패스 포인트 합계
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	참가자를 찾고 있습니다. 잠시 기다려 
 MatchRoom_Matching_EstimatedMathing	예상 시간: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	예상 시간: 불명
 Modify_MainOwer_Name	트레이너 이름을 <color=#ff7c00>{0}</color>[Kor:Particle char="eu_" ]로 변경하겠습니까?
+Modify_MainOwer_Name_002	트레이너 이름을 {0}[Kor:Particle char="eu_" ]로 변경하겠습니까?
 Modify_MainOwer_Name_RemainTime	{0}에 트레이너 이름을 변경했습니다.\n다시 변경할 수 있을 때까지 기다려 주십시오.\n앞으로: <color=#ff7c00>{1}</color>
 Modify_Success	변경했습니다.
 NS_Fabulous	좋아요!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0}일
 OutSideBag_AoescoinDouble_Remainingtime2	{0}시간
 System_Remainingtime_Min_3	{0}분 
 System_Remainingtime_Sec_4	{0}초
+System_Remainingtime_Sec_12891_001	{0}초
 Outsideitem_AoescoinDouble_Use1	{0}의 효과가 {1}일 증가되었습니다.
 PersonSettle_AddSpeed	에너지 부스트 중!
 PersonSettle_Energy	에오스 에너지

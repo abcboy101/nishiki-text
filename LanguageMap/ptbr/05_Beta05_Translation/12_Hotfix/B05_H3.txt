@@ -1,4 +1,24 @@
 Trainner_SuitName_9574_001	Conjunto Escavação: calçados
+System_Achievement_Task_Desc_10325_001	Lance {0} ou mais Pokémon oponentes ao mesmo tempo com Espada Sagrada ou Espada Sagrada+ (total de {1} [Grm:Qty S="vez" P="vezes" Idx="1" ])
+System_Achievement_Name_10326_001	Espada Sagrada (Novato)
+System_Achievement_Name_10327_001	Espada Sagrada (Expert)
+System_Achievement_Name_10328_001	Espada Sagrada (Mestre)
+System_Achievement_Task_Desc_10329_001	Em uma única batalha, junto de um Pokémon aliado vinculado por Travessura ou Travessura+, lance duas bolhas sombrias com Bola Sombria ou Bola Sombria+ e acerte Pokémon oponentes {0} [Grm:Qty S="vez" P="vezes" ], deixando-os incapazes de agir ({1} [Grm:Qty S="bataha" P="batalhas" Idx="1" ] no total)
+System_Achievement_Name_10330_001	[Name:PokemonName Idx="1" ]: Bola Sombria (Novato)
+System_Achievement_Name_10331_001	[Name:PokemonName Idx="1" ]: Bola Sombria (Expert)
+System_Achievement_Name_10332_001	[Name:PokemonName Idx="1" ]: Bola Sombria (Mestre)
+System_Achievement_Task_Desc_10333_001	Acerte {0} ou mais Pokémon oponentes ao mesmo tempo, sendo o ataque subsequente Martelo de Madeira ou Martelo de Madeira+, deixando-os incapazes de agir ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Name_10334_001	Martelo de Madeira (Novato)
+System_Achievement_Name_10335_001	Martelo de Madeira (Expert)
+System_Achievement_Name_10336_001	Martelo de Madeira (Mestre)
+System_Achievement_Task_Desc_10337_001	Em uma única batalha, após usar Aqua Cauda ou Aqua Cauda+, acerte Pokémon da equipe oponente com ataques potenciados à distância {0} vezes ou mais ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ])
+System_Achievement_Name_10338_001	Aqua Cauda (Novato)
+System_Achievement_Name_10339_001	Aqua Cauda (Expert)
+System_Achievement_Name_10340_001	Aqua Cauda (Mestre)
+System_Achievement_Task_Desc_10341_001	Em uma única batalha, nocauteie Pokémon oponentes com Pulso do Dragão ou Pulso do Dragão+ {0} vezes ou mais ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
+System_Achievement_Name_10342_001	Pulso do Dragão (Novato)
+System_Achievement_Name_10343_001	Pulso do Dragão (Expert)
+System_Achievement_Name_10344_001	Pulso do Dragão (Mestre)
 OpsEvents_Event_Title_10345_001	Dezenas de Vitórias
 OpsEvents_Event_Btn_10346_001	Desafio
 OpsEvents_Event_Desc_10347_001	Escolha um dos Pokémon elegíveis e <color=#fff55c>vença batalhas</color>!

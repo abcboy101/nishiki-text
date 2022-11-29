@@ -133,12 +133,17 @@ Pkm_SkillDes_10_Slowpoke_001	Faz o Pokémon oponente flutuar com poder psíquico
 Pkm_SkillDes_12_Slowpoke_001	Olha fixamente para um dos Pokémon da equipe oponente e ataca continuamente, causando dano e prendendo-o. Concede um escudo a si mesmo e o torna imune a interferências enquanto usa este movimento.
 Pkm_SkillDes_2_Gastly_001	Dispara várias chamas sinistras, causando dano aos Pokémon oponentes e incendiando-os ao atingir.
 Pkm_SkillDes_1_MrMime_001	Cada terceiro ataque vira um ataque potenciado, causando mais dano e lançando o Pokémon oponente quando acerta.
+Pkm_Skill_Desc_12521_002	Torna-se um ataque potenciado após um certo período, causando dano aumentado e lançando o Pokémon oponente atingido.
 Pkm_SkillDes_2_MrMime_001	Cria uma parede de luz na área designada que impede a passagem de Pokémon oponentes.
+Pkm_Skill_Desc_12523_002	Cria uma parede de luz na área designada que impede a passagem de Pokémon oponentes.\nSe um Pokémon oponente estiver próximo do local onde a parede foi criada, será empurrado e ficará incapaz de agir por um curto período.
 Pkm_SkillDes_3_MrMime_001	Cria uma parede translúcida no local designado que impede a passagem de Pokémon oponentes. Um máximo de dois usos pode ser mantido em reserva para este movimento.
+Pkm_Skill_Desc_12524_002	Cria uma parede sólida no local designado que impede a passagem de Pokémon oponentes.\nSe um Pokémon oponente estiver próximo do local onde a parede foi criada, será empurrado e ficará incapaz de agir por um curto período.
 Pkm_SkillDes_7_MrMime_001	Bate uma palma, empurrando o Pokémon oponente na frente dele.
 Pkm_SkillDes_8_MrMime_001	Ataca em linha reta causando dano aos Pokémon oponentes e empurrando-os. Se um Pokémon oponente empurrado por este movimento acertar um obstáculo, ele sofre mais dano com esse movimento e fica incapaz de agir por um curto período. Se o Pokémon oponente estiver com a guarda trocada, ele não será empurrado, mas receberá mais dano com esse movimento e ficará incapaz de agir por um curto período.
+Pkm_SkillDes_8_MrMime_002	Ataca em linha reta causando dano aos Pokémon oponentes e empurrando-os. Se um Pokémon oponente empurrado por este movimento acertar um obstáculo, ele sofre mais dano com esse movimento e fica incapaz de agir por um curto período. Se o Pokémon oponente estiver com a força trocada, ele não será empurrado, mas receberá mais dano com esse movimento e ficará incapaz de agir por um curto período.
 Pkm_SkillDes_10_MrMime_001	Troca os seus atributos de Defesa e Def. Esp. com os de outro Pokémon por um curto período quando acerta. Trocar com um Pokémon oponente causa dano prolongado e diminui a velocidade de movimento dele, enquanto aumenta a sua velocidade de movimento por um curto período. Trocar com um Pokémon aliado aumenta a velocidade de movimento daquele Pokémon e a sua por um curto período.
 Pkm_SkillDes_11_MrMime_001	Melhoria: também restaura continuamente os seus PS e do Pokémon aliado enquanto durar este movimento.
+Pkm_Skill_Desc_12520_002	Melhoria: aumenta ainda mais o dano causado por Pokémon um aliado e reduz ainda mais o dano causado por Pokémon oponentes.
 Pkm_SkillDes_3_Ralts_001	Depois de atingir um Pokémon oponente ou percorrer sua distância máxima, causa dano prolongado aos Pokémon oponentes na área de efeito. Um Pokémon oponente atingido, além de sofrer dano prolongado, também tem sua Def. Esp. e velocidade de movimento reduzidos por um curto período.
 Pkm_SkillDes_2_Gible_001	Pisa no chão causando dano aos Pokémon oponentes na área de efeito.
 Pkm_SkillDes_10_Froakie_002	Cria uma cortina de fumaça e rola para longe de sua localização atual. Em seguida, começa a se esgueirar e tem sua velocidade de movimento aumentada por um curto período. Isso também transforma seu próximo ataque básico em um ataque potenciado.
@@ -179,8 +184,8 @@ Pkm_SkillName_Psychic_001	Psíquico
 Pkm_SkillName_FakeOut_001	Fingimento
 Pkm_SkillName_Confusion_001	Confusão
 Pkm_SkillName_ConfusionPlus_001	Confusão+
-Pkm_SkillName_GuardSwap_001	Troca de Defesa
-Pkm_SkillName_GuardSwapPlus_001	Troca de Defesa+
+Pkm_Skill_Name_12517_002	Troca de Força
+Pkm_Skill_Name_12518_002	Troca de Força+
 Pkm_SkillDes_2_Bulbasaur_001	Lança uma semente grande na área designada, causando dano aos Pokémon oponentes na área de efeito.
 Pkm_SkillDes_7_Bulbasaur_001	Lança muitas folhas de bordas afiadas em uma rápida sucessão de ataques, causando dano aos Pokémon oponentes na área de efeito.
 Pkm_SkillDes_8_Bulbasaur_001	Emite um feixe de luz agrupado, causando dano aos Pokémon oponentes na área de efeito.

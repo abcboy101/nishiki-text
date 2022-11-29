@@ -41,7 +41,9 @@ OpsEvent_TaskDesc_5839_001	Nimm mit einem Freund an {0} [Grm:Qty S="Kampf" P="K�
 OpsEvent_TaskDesc_5840_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] während des Events „Halloween im Mare-Stadion“.
 OpsEvent_TaskDesc_5841_001	Gewinne mit einem Freund {0} [Grm:Qty S="Kampf" P="Kämpfe" ] während des Events „Halloween im Mare-Stadion“.
 OpsEvent_Guide_Tips_5842_001	Wirft einen Kürbis auf ein Pokémon, um es mit diesem zu bedecken. Von einem Kürbis bedeckte Pokémon können für eine Weile keine Attacken einsetzen.
+OpsEvent_Guide_Tips_5842_002	Der Anwender wirft einen Kürbis auf ein gegnerisches Pokémon, um seinen Kopf mit diesem zu bedecken. Von einem Kürbis bedeckte gegnerische Pokémon können für eine Weile keine eigenen Attacken einsetzen.\nGetroffenen wilden Pokémon wird Schaden zugefügt und sie werden handlungsunfähig. Außerdem wird die Aufladezeit von Kürbiswurf verkürzt.
 OpsEvent_Guide_Tips_5844_001	Der Anwender stürmt in die ausgewählte Richtung und stößt getroffene gegnerische Pokémon weg.
+OpsEvent_Guide_Tips_5844_002	Der Anwender stürmt in die ausgewählte Richtung und stößt getroffene gegnerische Pokémon weg.\nWerden Pokémon des gegnerischen Teams getroffen, wird die Dauer, für die der Kürbis den Kopf des Anwenders bedeckt, verkürzt.
 Avatar_ItemName_5845_001	Kampfprofi ([Name:PokemonName Idx="1" ])
 Avatar_ItemName_5846_Common_001	Sonnenschein ([Name:PokemonName Idx="1" ])
 Avatar_ItemName_5847_001	Tempel ([Name:PokemonName Idx="1" ])

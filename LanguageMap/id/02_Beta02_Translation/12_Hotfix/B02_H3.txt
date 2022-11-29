@@ -25,10 +25,10 @@ Pkm_SkillName_Greedent_5794_001	Kepingin
 Pkm_SkillName_Greedent_5795_001	Kepingin+
 Pkm_SkillDesc_Greedent_5785_001	Saat mengonsumsi Beri, HP akan pulih setelah efek asli Beri aktif. Pada saat yang bersamaan, Beri akan disimpan secara diam-diam ke dalam ekor. Jika menerima serangan tunggal atau serangan kombo dari lawan, Beri yang tersimpan di ekor akan terjatuh tak lama setelahnya.
 Pkm_SkillDesc_Greedent_5797_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Beri terjatuh dari ekor, dan kerusakan yang disebabkan meningkat.
-Pkm_SkillDesc_Greedent_5798_001	Menerjang dan menyerang ke arah yang ditunjuk. Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat. Tidak dapat menunjuk area terjangan, hanya dapat menyebabkan kerusakan ke Pokémon lawan yang berada di dalam jalur terjangan. Mengonsumsi semua Beri yang tersimpan di dalam ekor pada saat ini. Semakin banyak jumlah Beri yang dikonsumsi, masa tunggu jurus menjadi semakin singkat.
-Pkm_SkillDesc_Greedent_5787_001	Menyerang dengan menembakkan Beri ke arah yang ditunjuk. Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat. Semakin banyak jumlah Beri yang tersimpan, semakin besar kerusakan yang disebabkan.
+Pkm_SkillDesc_Greedent_5798_001	Menerjang dan menyerang ke arah yang ditunjuk. Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat. Tidak dapat menunjuk area terjangan, hanya dapat menyebabkan kerusakan ke Pokémon lawan yang berada di dalam jalur terjangan. Mengonsumsi semua Beri yang tersimpan di dalam ekor pada saat ini. Makin banyak jumlah Beri yang dikonsumsi, masa tunggu jurus jadi makin singkat.
+Pkm_SkillDesc_Greedent_5787_001	Menyerang dengan menembakkan Beri ke arah yang ditunjuk. Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat. Makin banyak jumlah Beri yang tersimpan, makin besar kerusakan yang disebabkan.
 Pkm_SkillDesc_Greedent_5788_001	Peningkatan: Kerusakan yang disebabkan oleh jurus ini meningkat.
-Pkm_SkillDesc_Greedent_5789_001	Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak. Mengonsumsi semua Beri yang tersimpan pada saat ini. Semakin banyak jumlah Beri yang dikonsumsi, masa tunggu jurus menjadi semakin singkat.
+Pkm_SkillDesc_Greedent_5789_001	Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak. Mengonsumsi semua Beri yang tersimpan pada saat ini. Makin banyak jumlah Beri yang dikonsumsi, masa tunggu jurus jadi makin singkat.
 Pkm_SkillDesc_Greedent_5803_001	Mendapatkan efek perisai untuk sesaat. Selain itu, Beri akan terjatuh di depan mata pada saat ini.
 Pkm_SkillDesc_Greedent_5792_001	Menjatuhkan beberapa Beri yang dapat dimakan untuk memulihkan HP. Jumlah HP pulih yang melebihi batas HP maksimum akan berubah menjadi efek perisai. Jika menemukan Beri saat menggunakan jurus, Kecepatan Gerakan meningkat untuk sesaat.
 Pkm_SkillDesc_Greedent_5793_001	Peningkatan: Jumlah Beri yang terjatuh dari ekor bertambah.
@@ -36,12 +36,14 @@ Pkm_SkillDesc_Greedent_5795_001	Peningkatan: Kerusakan yang disebabkan dan freku
 Pkm_SkillDesc_Greedent_5808_001	Memulihkan HP dengan mengonsumsi Beri. Setelah itu, menerjang ke area yang ditunjuk, menyebabkan kerusakan, dan menghempaskan Pokémon lawan di area terdampak. Kemudian, mengonsumsi Beri khusus yang dapat mereset masa tunggu semua jurus. Beri yang tersimpan di dalam ekor tidak akan berkurang untuk sesaat.
 OpsEvent_ItemDesc_5826_001	Kumpulkan labu untuk menukarkannya dengan berbagai macam hadiah selama acara berlangsung.
 OpsEvent_ItemDesc_5827_001	Sebuah kotak berisi labu. Kamu dapat memperoleh banyak labu di dalamnya jika beruntung!
-OpsEvent_TaskDesc_5838_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
-OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
-OpsEvent_TaskDesc_5840_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
-OpsEvent_TaskDesc_5841_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
-OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.
-OpsEvent_Guide_Tips_5844_001	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.
+OpsEvent_TaskDesc_5838_001	Ikut serta ke dalam {0} pertandingan Halloween di Stadium Mer
+OpsEvent_TaskDesc_5839_001	Ikut serta dalam {0} pertandingan Halloween di Stadium Mer\nbersama teman
+OpsEvent_TaskDesc_5840_001	Menangkan {0} pertandingan Halloween di Stadium Mer
+OpsEvent_TaskDesc_5841_001	Menangkan {0} pertandingan Halloween di Stadium Mer\nbersama teman
+OpsEvent_Guide_Tips_5842_001	Lempar dan tutupi kepala Pokémon dengan labu.\nPokémon yang tertutup dengan labu tidak dapat menggunakan jurusnya\ndan memerlukan sejumlah waktu untuk kembali ke keadaan semula.\n
+OpsEvent_Guide_Tips_5842_002	Melempar dan menutupi kepala Pokémon lawan dengan labu.\nPokémon yang tertutup dengan labu tidak dapat menggunakan jurusnya\ndan memerlukan sejumlah waktu untuk kembali ke keadaan semula.\nJika mengenai Pokémon liar, menyebabkan kerusakan, \nmembuat Pokémon tersebut tidak dapat berkutik,\ndan masa tunggu lemparan labu dipersingkat.
+OpsEvent_Guide_Tips_5844_001	Menubruk ke arah yang ditunjuk dengan cepat\ndan menghempaskan Pokémon yang terkena tabrakan.
+OpsEvent_Guide_Tips_5844_002	Menubruk ke arah yang ditunjuk dengan cepat dan menghempaskan Pokémon yang terkena tabrakan.\nJika mengenai Pokémon lawan, waktu tertutup oleh labu dipersingkat.
 Avatar_ItemName_5845_001	Wujud Sang Ahli: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5846_Common_001	Wujud Sunshine: [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5847_001	Wujud Panteon: [Name:PokemonName Idx="1" ]
@@ -62,7 +64,7 @@ Avatar_ItemName_5861_001	Setelan Jawara UNITE: Atasan dan Bawahan
 Avatar_ItemName_5862_001	Setelan Jawara UNITE: Sarung Tangan
 Avatar_ItemName_5863_001	Setelan Jawara UNITE: Kaus Kaki
 Avatar_ItemName_5864_001	Setelan Jawara UNITE: Sepatu
-Battle_Map_Name_5865_001	Halloween in Mer Stadium
+Battle_Map_Name_5865_001	Halloween di Stadium Mer
 OpsEvent_SkillName_5866_001	Pumpkin Toss
 OpsEvent_SkillName_5867_001	Pumpkin Tackle
 EventCenter_Exchanged_Status_001	Ditukarkan

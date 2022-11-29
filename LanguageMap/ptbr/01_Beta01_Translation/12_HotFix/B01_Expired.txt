@@ -26,146 +26,146 @@ Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> saiu do lobby.
 Combination_Purchased	Já possui
 Credit_Score_H5	Verificar detalhes de pontos de fair-play.
 CustomService	Suporte ao cliente
-DebrisShop_FindPrompt	Obtain this Pokémon’s Unite license in the <color=#fb7831>Unite Battle Committee</color>?
-DebrisShop_PreCondition	Obtain the Unite license first.
-Energy_EstimatedCost_001	Required Aeos Gems
-Energy_Lottery_NotEnoughTickets	Not enough energy. Battle to get more!
-Energy_SureBuyTips	Purchase {1} ×{0}?
-EntryCard_Main_EditCard	Edit Unite Snapshot
-Entrycard_Online2_3	Night
-EntryCard_Positive_Quit	Quit editing?
-Error_Code_14013_##	Choose your innerwear.
-Error_Code_14014_##	Choose your bottoms.
-ExitAndSave_Text_001	Save and Quit
+DebrisShop_FindPrompt	Deseja obter a licença Unite desse Pokémon no <color=#fb7831>Comitê de Batalha Unite</color>?
+DebrisShop_PreCondition	Primeiro, obtenha a licença Unite.
+Energy_EstimatedCost_001	Necessário gemas Aeos
+Energy_Lottery_NotEnoughTickets	Sem energia suficiente. Vença batalhas para obter mais!
+Energy_SureBuyTips	Deseja comprar {1} ×{0}?
+EntryCard_Main_EditCard	Editar retrato Unite
+Entrycard_Online2_3	Noite
+EntryCard_Positive_Quit	Quer cancelar a edição?
+Error_Code_14013_##	Escolha a parte superior.
+Error_Code_14014_##	Escolha a parte inferior.
+ExitAndSave_Text_001	Salvar e sair
 First_Payment_Get	Resgatar
 First_Payment_Text	Promoção
-GAME_FUNCTION_NOT_OPEN	This feature has not been unlocked.
-Global_RelateAccountPage_NoBirthdate_TipsText	Could not obtain age information from Nintendo Account.
-HEADFRAME_ACTIVITY_GIFT	Event
-HeadFrame_Empty_Tip	No portrait frames.
-HeldItem_Level_NotEnough_Tips	Trainer level not high enough.
+GAME_FUNCTION_NOT_OPEN	Esse recurso ainda não foi desbloqueado.
+Global_RelateAccountPage_NoBirthdate_TipsText	Não foi possível obter a informação de idade da conta Nintendo.
+HEADFRAME_ACTIVITY_GIFT	Evento
+HeadFrame_Empty_Tip	Sem molduras de retrato.
+HeldItem_Level_NotEnough_Tips	Nível do Treinador insuficiente.
 HeldItem_Locked	Ainda não desbloqueado
 HeldItem_Main_Button_Back_001	Ver lista
-HeldItem_Main_Tips_Repeated_001	That item is already being held by a Pokémon.
-HeldItem_Main_Tips_SlotNotEnough_001	Insufficient held item slots.
-HeldItem_RecommendEquip_Type4	Support
-HeldItem_Strong_Tips_CanNotBeLevelUp_001	That item cannot be upgraded.
-HeldItem_Strong_Tips_LevelMax_001	This cannot be upgraded any further.
-HeldItem_Update_Tips_ChgTypeInvalid_001	Cannot change to that item.
-HelpSystem_TextTitle_18_001	Season Rewards
-HeroSelection_Prepared_001	Ready!
-HeroSelectionPage_AlternativeWidget_SelectHeldItem_Tips	The menu on the right can be used to change your Pokémon’s held items.
+HeldItem_Main_Tips_Repeated_001	Esse item já está sendo utilizado por um Pokémon.
+HeldItem_Main_Tips_SlotNotEnough_001	Espaços para itens de segurar insuficientes.
+HeldItem_RecommendEquip_Type4	Apoio
+HeldItem_Strong_Tips_CanNotBeLevelUp_001	Esse item não pode ser melhorado.
+HeldItem_Strong_Tips_LevelMax_001	Não é possível melhorar mais.
+HeldItem_Update_Tips_ChgTypeInvalid_001	Não é possível mudar para esse item.
+HelpSystem_TextTitle_18_001	Recompensas de temporada
+HeroSelection_Prepared_001	Pronto!
+HeroSelectionPage_AlternativeWidget_SelectHeldItem_Tips	O menu à direita pode ser usado para mudar os itens de segurar de seu Pokémon.
 HeroSelectionPage_Tips_1	Escalação
-Hud_BufferEffectBeatBack	Shoved
-Hud_BufferEffectSilent	Move Lock
-Hud_BufferEffectSneered	Provoked
-Hud_BufferEffectStrikeFly	Thrown
-Hud_ImmuneNegative	Impervious
-InBattle_KOReviewWidget_TotalDamage_001	Total Damage
-InBattle_NSScoreboard_CloseTips	Press <Emoji=2> to close
-Item_Box_HasItem_AutoResolve	Duplicate items are converted into different items.
-ItemUse_GetAward_SelectNum	Amount Selected
+Hud_BufferEffectBeatBack	Empurrado
+Hud_BufferEffectSilent	Bloqueio de movimento
+Hud_BufferEffectSneered	Insultado
+Hud_BufferEffectStrikeFly	Lançado
+Hud_ImmuneNegative	Invulnerável
+InBattle_KOReviewWidget_TotalDamage_001	Dano total
+InBattle_NSScoreboard_CloseTips	Pressione <Emoji=2> para fechar
+Item_Box_HasItem_AutoResolve	Itens duplicados serão transformados em itens diferentes.
+ItemUse_GetAward_SelectNum	Quantidade selecionada
 Lobby_SwitchX_SystemGuide	Menu
 Login_Global_ContinueGame	Continuar
-Login_Global_CreateNewRole	Trainer Registration
-Login_textPassword	Enter Password
-MatchRoom_ErrTips_1010_001	You cannot enter multiple lobbies at the same time.
-MatchRoom_ErrTips_2147_001	Too many Trainers.
-MatchRoom_ErrTips_2148_001	Map unlocked {2}–{3} daily from {0} to {1}.
-MatchRoom_ErrTips_2149_001	The battle cannot start due to an incorrect number of Trainers.
-MatchRoom_ErrTips_30003_001	One or more Trainers on the team have not unlocked {0}.
-MatchRoom_ErrTips_MasterOperInvalid_001	The team leader cannot be changed right now.
-MatchRoom_ErrTips_MatchCancle_001	Matchmaking canceled.
-MatchRoom_ErrTips_RepeatIntoTheRoom_001	You are already in that lobby.
-MatchRoom_ErrTips_SomeonNotReady_001	One or more Trainers aren’t ready yet.
-MatchRoom_ErrTips_StartChkFail_001	The battle has already started.
-MatchRoom_ErrTips_TeamerLeave_001	A Trainer left the lobby.
-MatchRoom_ErrTips_Unconfirm_001	Confirm your participation in the battle.
-MATCHROOM_MODE_RANK	Standard Battle: Ranked Match
-MATCHROOM_ROOM_RANK_NS_VIEW_RACEHELP	Match Description
-MATCHROOM_ROOM_RANK_NS_VIEW_RANKHELP	Choose the description you would like to see.
-MATCHROOM_ROOM_RANK_RACE_SEASON_LISTINFO	Season Information
-MATCHROOM_ROOM_RANK_RACE_SEASON_TIME	Season Duration
-matchroommap_exp_not_enough	Not enough Battle Points.
-Newbie_RewardHero_NS_ConfirmHero	Você quer escolher {0}?
+Login_Global_CreateNewRole	Registro de Treinador
+Login_textPassword	Insira a senha
+MatchRoom_ErrTips_1010_001	Não é possível participar de vários lobbies ao mesmo tempo.
+MatchRoom_ErrTips_2147_001	Treinadores demais.
+MatchRoom_ErrTips_2148_001	Mapa desbloqueado de {0} a {1} todos os dias, de {2} a {3}.
+MatchRoom_ErrTips_2149_001	Não é possível iniciar a batalha devido ao número incorreto de Treinadores.
+MatchRoom_ErrTips_30003_001	Um ou mais Treinadores da equipe ainda não desbloquearam {0}.
+MatchRoom_ErrTips_MasterOperInvalid_001	O líder da equipe não pode ser alterado no momento.
+MatchRoom_ErrTips_MatchCancle_001	Pareamento cancelado.
+MatchRoom_ErrTips_RepeatIntoTheRoom_001	Você já está nesse lobby.
+MatchRoom_ErrTips_SomeonNotReady_001	Um ou mais Treinadores ainda não estão prontos.
+MatchRoom_ErrTips_StartChkFail_001	A batalha já começou.
+MatchRoom_ErrTips_TeamerLeave_001	Um Treinador deixou o lobby.
+MatchRoom_ErrTips_Unconfirm_001	Confirme sua participação na batalha.
+MATCHROOM_MODE_RANK	Batalha padrão: partida ranqueada
+MATCHROOM_ROOM_RANK_NS_VIEW_RACEHELP	Descrição da partida
+MATCHROOM_ROOM_RANK_NS_VIEW_RANKHELP	Escolha a descrição que gostaria de ver.
+MATCHROOM_ROOM_RANK_RACE_SEASON_LISTINFO	Informaçãso sobre a temporada
+MATCHROOM_ROOM_RANK_RACE_SEASON_TIME	Duração da temporada
+matchroommap_exp_not_enough	Sem Pontos de Batalha suficientes.
+Newbie_RewardHero_NS_ConfirmHero	Quer escolher {0}?
 Npc_Agao_Introduce	Ei, ei, ei! Vejo que você já tem Holowear! Depressa, bote minha obra de arte no seu Pokémon!
-NS_IsSave	Save changes?
-NS_OR	Or
-NS_PokemonInfo	Pokémon Details
-NS_SaveAndQuitTitle	Save and return to the previous screen?
-Open_Times_NotEnough_001	Insufficient number of exchanges.
+NS_IsSave	Quer salvar as alterações?
+NS_OR	ou
+NS_PokemonInfo	Detalhes do Pokémon
+NS_SaveAndQuitTitle	Deseja salvar e retornar à tela anterior?
+Open_Times_NotEnough_001	Número de trocas insuficientes.
 OutSideBag_AoescoinDouble_Remainingtime5	{0} [Grm:Qty S="batalha" P="batalhas" ]
-OutSideBag_UseTab	Use:
-OutSideItem_Base_ItemDetail3_001	Battle Pass Points
+OutSideBag_UseTab	Usar:
+OutSideItem_Base_ItemDetail3_001	Pontos do passe de batalha
 PersonSettle_Proficiency	Pontos de Batalha
-Pkm_AvatarTickets_PreCondition_001	You must first obtain the Pokémon’s Unite license in order to use this item.
-Pkm_BattleStatus_NotEnoughEnergy_001	Gauge not charged
-Pkm_SkillDes_2_Snorlax_001	Increases the user’s basic attack damage the lower the user’s HP is.
-PkmBox_SameLicence_Text_001	You already have a Unite license for that Pokémon.
-Pokemon_FashionGain_Coin	Aeos Coins +{0}
-Pokemon_FashionGain_Energy	Aeos Energy +{0}
-Pokemon_FashionGain_PlayerExp	Battle Points +{0}
-PokemonBox_Buy	Obtain
-Prize_No_Unlock_001	That reward cannot be earned yet.
-Profile_BattleCount	Total Battles:
-Profile_KillAvenge	Avg. No. of KOs
-Profile_MapTime	Battle Date/Map
-Profile_PokemonNum	No. of Licenses:
-RankInfoWgt_ScoreReason1	{0}+ Score Bonus: +{1}
-Ranking_Change	Other Rankings
-RankMatch_PointAddReason5_001	Comeback Win Bonus: +{0}
-RankMatch_PointAddReason6_002	{0}+ Goals Blocked Bonus: +{1}
-Recharge_title_tips	Purchase Aeos Gems
-REVIVE_DESC_DAMAGE	Damage
-RoleCreate_NameTitle2	Enter your <color=#FE9A2D>Trainer name</color>.
-RoomTip_MapInvalidToMorePlayer	Too many Trainers.
-Setting_Help_Title_001	Match Details
-Settings_Battle_LockTarget_001	Moves lock on to valid targets in range while the move button is held down.
-Settings_Other	Other
-Settings_SkillDetail	Show Move Details
-Settings_Switch_SaveAndUse	Save Changes
-Settings_Switch_UseSuccess	Settings successful.
-Settlement_BattleReview_MoreData	See More
-Settlement_FirstPage_NameForDead_001	Fainted
+Pkm_AvatarTickets_PreCondition_001	Para utilizar esse item, você deve primeiro obter a licença Unite do Pokémon.
+Pkm_BattleStatus_NotEnoughEnergy_001	Medidor não carregado
+Pkm_SkillDes_2_Snorlax_001	Quanto menos PS o usuário tiver, maior será o dano causado pelo ataque básico.
+PkmBox_SameLicence_Text_001	Você já tem a licença Unite desse Pokémon.
+Pokemon_FashionGain_Coin	Moedas Aeos +{0}
+Pokemon_FashionGain_Energy	Energia Aeos +{0}
+Pokemon_FashionGain_PlayerExp	Pontos de Batalha +{0}
+PokemonBox_Buy	Obter
+Prize_No_Unlock_001	A recompensa ainda não pode ser recebida.
+Profile_BattleCount	Batalhas totais:
+Profile_KillAvenge	Média de Nocautes
+Profile_MapTime	Data/mapa da batalha
+Profile_PokemonNum	Nº de licenças:
+RankInfoWgt_ScoreReason1	{0}+ Bônus de pontuação: +{1}
+Ranking_Change	Outras classificações
+RankMatch_PointAddReason5_001	Bônus de vitória de retorno: +{0}
+RankMatch_PointAddReason6_002	{0}+ Bônus de gols bloqueados: +{1}
+Recharge_title_tips	Compre gemas Aeos
+REVIVE_DESC_DAMAGE	Dano
+RoleCreate_NameTitle2	Informe o <color=#FE9A2D>nome do Treinador</color>.
+RoomTip_MapInvalidToMorePlayer	Treinadores demais.
+Setting_Help_Title_001	Detalhes da partida
+Settings_Battle_LockTarget_001	Os movimentos são travados nos alvos válidos enquanto o botão do movimento estiver apertado.
+Settings_Other	Outros
+Settings_SkillDetail	Exibir detalhes do movimento
+Settings_Switch_SaveAndUse	Salvar alterações
+Settings_Switch_UseSuccess	Configurações salvas.
+Settlement_BattleReview_MoreData	Ver mais
+Settlement_FirstPage_NameForDead_001	Desmaiado
 Settlement_MVP	MVP
 Settlement_Player_Exp	Pontos de Batalha
 Share_Page_Get_Item	Novo item!
-Share_Page_UnLock_Map	Map Unlocked
-Shop_Affairs_Description	The Unite Battle Committee issues Unite licenses.
-Shop_Coin_NoEnought_Tips	Insufficient {0}.
-Shop_HeldItemRandomBag_DetailTitle	Details
-Shop_InTryEquip	Trying On
-Shop_Shop8	Currency
-Shop_Underground_Description	Zirco Trading sells Pokémon Holowear.
-Sure_Use_Name	Make this your new Trainer name?
-Switch_Lottery_PressA_001	Push
-Switch_Parentmode_ChatTips	Players with Parental Control restrictions in place cannot use the chat function.
-Switchback2LoginText	Return to Log-In
-System_Friend_Rank_001	Friend Rankings
-SystemUnlock_Name_14_001	Replay
+Share_Page_UnLock_Map	Mapa desbloqueado
+Shop_Affairs_Description	As licenças Unite são emitidas pelo Comitê de Batalha Unite.
+Shop_Coin_NoEnought_Tips	{0} insuficientes.
+Shop_HeldItemRandomBag_DetailTitle	Detalhes
+Shop_InTryEquip	Experimentando
+Shop_Shop8	Moeda
+Shop_Underground_Description	O Bazar do Zico vende Holowear Pokémon.
+Sure_Use_Name	Quer que esse seja o nome novo do seu Treinador?
+Switch_Lottery_PressA_001	Aperte
+Switch_Parentmode_ChatTips	Os jogadores com restrições de controle parental não podem usar o bate-papo.
+Switchback2LoginText	Retornar ao início de sessão
+System_Friend_Rank_001	Classificações de amigos
+SystemUnlock_Name_14_001	Repetir
 SystemUnlock_Name_19_001	Desafio dos Novatos
 SystemUnlock_Name_22_001	Melhoria de itens de segurar
-SystemUnlock_System	{0} will be unlocked once you have earned {1} Battle Points.
-Trainer_Level_NotEnough_001	Trainer level not high enough.
-TrainerExpGift_Tips_500_001	You can raise your rank by consistently winning ranked matches. You’ll have to give it your all in battle when aiming for higher ranks!
-TrainerItem_ItemExist_Tips_001	You already have that battle item.
-TrainerItem_ItemNoExist_Tips_001	No battle items
-TrainerItem_ReachLimit_Tips_001	Maximum number of battle items reached.
-TrainerLevelUp_UnlockName_Map	A new map has been unlocked.
-TRAININGCAMP_REMIND_SELECT_POKEMON	You must first select a Pokémon.
-TrainingGM_ResetLevel	Reset Level
+SystemUnlock_System	{0} será desbloqueado quando você tiver ganhado {1} Pontos de Batalha.
+Trainer_Level_NotEnough_001	O nível do Treinador não é alto o suficiente.
+TrainerExpGift_Tips_500_001	Você pode aumentar seu ranque conforme ganha partidas ranqueadas. Dê seu melhor na batalha para chegar aos ranques mais altos!
+TrainerItem_ItemExist_Tips_001	Você já tem esse item de batalha.
+TrainerItem_ItemNoExist_Tips_001	Sem itens de batalha
+TrainerItem_ReachLimit_Tips_001	Número máximo de itens de batalha atingido.
+TrainerLevelUp_UnlockName_Map	Um novo mapa foi desbloqueado.
+TRAININGCAMP_REMIND_SELECT_POKEMON	Primeiro, você deve selecionar um Pokémon.
+TrainingGM_ResetLevel	Reiniciar nível
 TrainnerInfo_Battle_Default_001	N/D
-TrainnerInfo_Result_001	Result
-Tutorial_Dialog_NS_916_001	Press <emoji=11> to learn your <color=#ff7c00>Unite Move</color>!
+TrainnerInfo_Result_001	Resultado
+Tutorial_Dialog_NS_916_001	Pressione <emoji=11> para aprender seu <color=#ff7c00>movimento Unite</color>!
 Tutorial_Dialog_Text_419_001	Quando a área do gol do meio é destruída, os efeitos da área veloz conectada a ela também desaparecem!
-Tutorial_Dialog_Text_436_001	[Name:PokemonName Idx="1" ] defeated! Your opponents’ goal zone is now defenseless! Now’s your chance to score!
-Tutorial_Tips_21004_001	Movement Speed Increased
+Tutorial_Dialog_Text_436_001	[Name:PokemonName Idx="1" ] derrotado! A área do gol do seus oponentes está sem defesa! Aproveite para marcar gols!
+Tutorial_Tips_21004_001	Velocidade de movimento aumentada
 Tutorial_Tips_30001_001	Marque um gol.
 Tutorial_Tips_30002_001	Colete energia e marque um gol.
 Tutorial_Tips_30003_001	Está na hora de marcar um gol!
-Tutorial_Tips_40105_001	<color=#ff7c03>Destroy</color> a goal zone.
+Tutorial_Tips_40105_001	<color=#ff7c03>Destrua</color> uma área de gol.
 Tutorial_TutorialLevelName_001	Tutorial
 RechargeSucceed_tips	Você recebeu as gemas Aeos compradas.
-Item_Get_Access_001	Obtained from battles, events, and other sources.
-ItemUse_GetAward_ItemDetail	Item Details
-MATCHING_MATCHING	Matchmaking in progress...
+Item_Get_Access_001	Obtido em batalhas, eventos e outras fontes.
+ItemUse_GetAward_ItemDetail	Detalhes do item
+MATCHING_MATCHING	Pareamento em progresso...

@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Предметы с истёкшим сроком действия
 System_Email_ItemExpired_Content_001	Истёк срок действия следующих предметов: <color=#fb7831>{0} ×{1}</color>\nОни были преобразованы в <color=#fb7831>{2} [Grm:Qty_RU S="монету" P="монеты" O="монет" Idx="2" ] Эйос</color>, которые можно получить из этого сообщения.
+System_Email_ItemExpired_Content_002	Истёк срок действия следующих предметов: <color=#fb7831>{0} ×{1}</color>.\nОни были преобразованы в <color=#fb7831>{3} ×{2}</color>, которые можно получить из этого сообщения.
 System_ItemExpired_Popup_001	Срок действия этого предмета истёк.
 OpsEvents_TaskDesc_6746_001	Добавьте ещё {0}[Grm:nbsp ][Grm:Qty_RU S="игрока" P="игроков" O="игроков" ] в свой список друзей
 OpsEvents_TaskDesc_6747_001	Проверьте {0}[Grm:nbsp ]фото Unite
@@ -8,9 +9,9 @@ OpsEvents_TaskDesc_6749_001	Заработайте[Grm:nbsp ]{0} или боль
 BattlePass_Task_Title__6741_001	Еженедельные миссии
 Chat_Voice_Settlement_Tips_6742_001	Эта настройка будет действовать только в этой битве. Вы можете отключить голосовой чат в настройках главного меню.
 OpsEvents_NewVersionForecast_6964_001	День[Grm:nbsp ]{0}
-Pkm_AvatarName_7057_Common_001	Священный стиль: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7058_Common_001	Стиль хип-хоп: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7061_Common_001	Сонный стиль: [Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7057_Common_001	Величие: [Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7058_Common_001	Хип-хоп: [Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7061_Common_001	Спокойной ночи: [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Btn_7065_001	Прогуляться
 OpsEvents_Task_Tips_7066_001	Поздравляем с завершением события! \nКраморант был рад прогуляться с вами до конца!
 OpsEvents_Task_Tips_7067_001	Краморант отдыхает. Возвращайтесь для прогулки завтра!
@@ -71,13 +72,13 @@ OpsEvents_Item_Name_7334_001	Серебряный значок
 OpsEvents_Item_Desc_7334_001	Собирайте серебряные значки и обменивайте их на предметы.
 OpsEvents_Item_Name_7336_001	Золотой значок
 OpsEvents_Item_Desc_7336_001	Собирайте золотые значки и обменивайте их на предметы.
-Avatar_Frame_Source_7338_Common_001	Входит в пограничный стиль: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7339_001	Входит в модный стиль: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7340_Common_001	Входит в священный стиль: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7338_Common_001	Часть Холо-костюма Дикий Запад: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7339_001	Часть Холо-костюма Мода: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7340_Common_001	Часть Холо-костюма Величие: [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Title_7341_001	Сладкий бонус за вход
 OpsEvents_Task_Title_7342_001	Бонус за вход нового шерифа
 ActivityBase_TaskName5_002	Соберите {0}[Grm:nbsp ]Ситрус-[Grm:Qty_RU S="Ягоду" P="Ягоды" O="Ягод" ] для восстановления ОЖ
-OpsEvents_BP05_Name_001	Пограничный шериф
+OpsEvents_BP05_Name_001	Новый шериф
 OpsEvents_BP06_Name_001	UNITE в лучах софитов
 Avatar_Suit_Name_7590_001	Рейтинговый набор Unite (3-й сезон)
 Avatar_Suit_Name_7591_001	Рейтинговый набор Unite (3-й сезон): головные уборы и аксессуары
@@ -85,12 +86,12 @@ Avatar_Suit_Name_7592_001	Рейтинговый набор Unite (3-й сезо
 Avatar_Suit_Name_7593_001	Рейтинговый набор Unite (3-й сезон): перчатки
 Avatar_Suit_Name_7594_001	Рейтинговый набор Unite (3-й сезон): носки
 Avatar_Suit_Name_7595_001	Рейтинговый набор Unite (3-й сезон): обувь
-Avatar_Suit_Name_7598_001	Пограничный набор
-Avatar_Suit_Name_7599_001	Пограничный набор: головные уборы и аксессуары
-Avatar_Suit_Name_7600_001	Пограничный набор: верх и низ
-Banner_Title_6564_001	Концертный стиль
-Banner_Title_6567_001	Стиль звёздной ночи
-Banner_Title_6560_001	Бронированный стиль
+Avatar_Suit_Name_7598_001	Набор Дикий Запад
+Avatar_Suit_Name_7599_001	Набор Дикий Запад: головные уборы и аксессуары
+Avatar_Suit_Name_7600_001	Набор Дикий Запад: верх и низ
+Banner_Title_6564_001	Концерт
+Banner_Title_6567_001	Звёздная ночь
+Banner_Title_6560_001	Самурай
 OpsEvents_ItemName_8854_001	Ободок ([Name:PokemonName Idx="1" ]) (прокат на {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ])
 OpsEvents_ItemDesc_8854_001	Позволяет использовать ободок ([Name:PokemonName Idx="1" ]) в течение {0}[Grm:nbsp ][Grm:Qty_RU S="дня" P="дней" O="дней" ].
 OpsEvents_ItemName_8856_001	Коробка ограниченных лицензий на {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ] на выбор 
@@ -102,11 +103,11 @@ OpsEvents_Title_8888_001	Особый подарок
 OpsEvents_Title_8889_001	Бонус за вход
 OpsEvents_Desc_8890_001	Вход в игру: день[Grm:nbsp ]{0}
 OpsEvents_ItemName_8891_001	Модная коробка на выбор
-OpsEvents_ItemDesc_8891_001	Позволяет выбрать {0}[Grm:nbsp ][Grm:Qty_RU S="набор" P="набора" O="наборов" ] из следующих: набор [Name:PokemonName Idx="1" ], набор фокусника, набор пожарного и набор дозорного.
+OpsEvents_ItemDesc_8891_001	Позволяет выбрать {0}[Grm:nbsp ][Grm:Qty_RU S="набор" P="набора" O="наборов" ] из следующих: набор [Name:PokemonName Idx="1" ], набор Фокусник, набор Пожарный и набор Дозорный.
 OpsEvents_ItemName_8893_001	Коробка лицензий Unite на выбор
 OpsEvents_ItemDesc_8893_001	Позволяет получить из коробки {0}[Grm:nbsp ][Grm:Qty_RU S="лицензию" P="лицензии" O="лицензий" ] Unite на ваш выбор.
 OpsEvents_ItemName_8896_001	Коробка модных предметов напрокат на выбор
-OpsEvents_ItemDesc_8896_001	Позволяет выбрать {4}[Grm:nbsp ][Grm:Qty_RU S="набор" P="набора" O="наборов" Idx="4" ] из следующих: набор [Name:PokemonName Idx="1" ] (прокат на {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ]), набор фокусника (прокат на {1}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ]), набор пожарного (прокат на {2}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" Idx="2" ]) и набор дозорного (прокат на {3}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" Idx="3" ]).
+OpsEvents_ItemDesc_8896_001	Позволяет выбрать {4}[Grm:nbsp ][Grm:Qty_RU S="набор" P="набора" O="наборов" Idx="4" ] из следующих: набор [Name:PokemonName Idx="1" ] (прокат на {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ]), набор Фокусник (прокат на {1}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ]), набор Пожарный (прокат на {2}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" Idx="2" ]) и набор Дозорный (прокат на {3}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" Idx="3" ]).
 OpsEvents_ItemName_8898_001	Коробка ограниченных лицензий на выбор
 OpsEvents_ItemDesc_8899_Common_001	Позволяет выбрать 1[Grm:nbsp ]ограниченную лицензию на {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ] для Покемона с ролью [Name:PokemonName Idx="1" ].
 OpsEvents_ItemName_8905_001	Праздничный подарок
@@ -116,5 +117,5 @@ OpsEvents_Banner_Title_8913_001	Началось событие входа в и
 OpsEvents_Banner_Title_8914_001	Началось особое событие!
 OpsEvents_Banner_Title_8915_001	Началась распродажа по случаю Китайского Нового года!
 OpsEvents_Banner_Desc_8916_001	Войдите в игру, чтобы забрать награды!
-OpsEvents_Banner_Title_8917_001	Доступен Холо-костюм в стиле звёздной ночи!
+OpsEvents_Banner_Title_8917_001	Доступен Холо-костюм Звёздная ночь!
 OpsEvents_Banner_Title_8918_001	Идёт распродажа Холо-костюмов за полцены!

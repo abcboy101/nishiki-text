@@ -32,14 +32,14 @@ Pkm_Skill_Name_10170_001	Kuyruk Kırbacı
 Pkm_Skill_Name_10172_001	Buz Parçası+
 Pkm_Skill_Name_10173_001	Dondurucu Kurutma
 Pkm_Skill_Name_10174_001	Dondurucu Kurutma+
-Pkm_Skill_Desc_10176_001	Pokémon, bir engellemeye maruz kaldığında engelleme iptal edilir ve Pokémon gizliliğe girerek kısa bir süreliğine yenilmez olur.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_10176_001	Pokémon, bir engellemeye maruz kaldığında engelleme iptal edilir ve Pokémon gizliliğe girerek kısa bir süreliğine yenilmez olur.\nBu Yetenek tetiklendikten sonra dolum süresi başlar.
 Pkm_Skill_Desc_10178_001	Kullanıcının etrafında {0} yıldız yaratır. Daha sonra kısa bir süreliğine, kullanıcı rakip bir Pokémon'a temel saldırıyla her vurduğunda yıldızlardan biri (yükseltilmiş saldırıysa 2 yıldız) fırlayıp o Pokémon'a fazladan hasar verir.
 Pkm_Skill_Desc_10179_001	Geliştirme: Fırlatılan her buz kristali, isabet ettiği rakip Pokémon'lara maksimum SP'lerinin belirli bir yüzdesine eşit oranda fazladan hasar verir.
 Pkm_Skill_Desc_10180_001	Kullanıcının belirlenen yöne doğru kısa bir mesafe gitmesini ve sonraki temel saldırısının saklanan tüm buz kristallerini rakip bir Pokémon'a fırlatıp ona hasar vermesini sağlar. Kullanıcı daha sonra, fırlattığı sayıda buz kristalini geri kazanır.\nKullanıcı aynı rakip Pokémon'a {1} veya daha fazla buz kristaliyle vurursa o Pokémon'un hareket hızı kısa bir süreliğine azalır. O Pokémon'a ne kadar çok buz kristali isabet ederse bu hareket hızı azaltma etkisi o kadar güçlenir.\nBu hareket kullanıldığında kullanıcının hiç buz kristali yoksa kullanıcı {0} buz kristali kazanır.
 Pkm_Skill_Desc_10181_001	Kullanıcının rakip bir Pokémon'a kuyruğunu sallayarak hasar vermesini ve o Pokémon'un savunmasını, Öz. Sav.'ını ve hareket hızını kısa bir süreliğine azaltmasını sağlar.\nBu hareketi kullandıktan sonra kullanıcının sonraki temel saldırısı yükseltilmiş saldırıya dönüşür.
 Pkm_Skill_Desc_10182_001	Geliştirme: Ayrıca kullanıcının temel saldırı hızını hareketin etki süresi boyunca artırır.
 Pkm_Skill_Desc_10183_001	Geliştirme: Bu hareketin patlamalarının isabet ettiği her rakip Pokémon için kullanıcı {0} buz kristali kazanır.
-Pkm_Skill_Desc_10605_001	Pokémon bir engellemeye maruz kaldığında engelleme iptal edilir ve Pokémon kısa bir süreliğine yenilmez olur.\nBu yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_10605_001	Pokémon bir engellemeye maruz kaldığında engelleme iptal edilir ve Pokémon kısa bir süreliğine yenilmez olur.\nBu Yetenek tetiklendikten sonra dolum süresi başlar.
 Pkm_Skill_Desc_10608_001	Her {0} saldırıda bir yükseltilmiş saldırıya dönüşerek fazladan hasar verir ve yükseltilmiş saldırı isabet ettiğinde kullanıcıya {1} buz kristali verir.
 Pkm_Skill_Desc_10609_001	Kullanıcının sakladığı tüm buz kristallerini belirlenen rakip Pokémon'lara hızlı bir şekilde art arda fırlatmasını sağlar. Bu hareket kullanıldığında kullanıcının hiç buz kristali yoksa anında {0} buz kristali yaratılır ve fırlatılır.\nKristaller, belirlenen rakip Pokémon'lara isabet ettiğinde parçalanarak etki alanındaki rakip Pokémon'lara hasar verir. Fırlatılan buz kristalleri, bu hareketin belirlenmiş hedefi olmayan rakip Pokémon'lara da isabet edebilir. Bu durumda buz kristalleri çarptığında parçalanır ve aynı şekilde etki alanında hasar verir.\nBu hareketin fırlattığı buz kristalleri aynı rakip Pokémon'lara her isabet ettiğinde fazladan hasar verir.\nBu hareket kullanıldıktan sonra Buz Parçası ve Dondurucu Kurutma dolum süresi azalır.\n
 Pkm_Skill_Desc_10610_001	Kullanıcının hareket hızını kısa bir süreliğine artırır. Daha sonra kullanıcının temel saldırı hızı kısa bir süreliğine artar ve temel saldırıları buz parçası fırlatan saldırılara dönüşür. Bu buz parçaları, isabet ettikleri rakip Pokémon'lara hasar verir ve hareket hızlarını kısa bir süreliğine azaltır. Buz parçası her isabet ettiğinde kullanıcı {0} buz kristali kazanır.\nBu hareket, Buzul Mızrak ile buz kristali fırlatırken veya Buzlu Rüzgâr kullandıktan sonra ancak kullanıcı sonraki temel saldırısıyla tüm buz kristallerini fırlatmadan önce kullanıldıysa kullanıcı {1} buz kristali kazanır.
@@ -66,8 +66,8 @@ Pkm_Skill_Name_11595_001	Taş Kenar
 Pkm_Skill_Name_11596_001	Taş Kenar+
 Pkm_Skill_Name_11597_001	Kum Mezar
 Pkm_Skill_Name_11598_001	Kum Mezar+
-Pkm_Skill_Desc_11599_001	Pokémon belirli bir miktarda hasar aldığında saldırısı kısa bir süreliğine artar. Bu yetenek etkinleştikten sonra dolum süresi başlar.
-Pkm_Skill_Desc_11600_001	Pokémon belirli bir miktarda hasar aldığında tüm durum etkileri iptal edilir ve Pokémon kalkan kazanır. Bu yetenek etkinleştikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_11599_001	Pokémon belirli bir miktarda hasar aldığında saldırısı kısa bir süreliğine artar. Bu Yetenek tetiklendikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_11600_001	Pokémon belirli bir miktarda hasar aldığında tüm durum etkileri iptal edilir ve Pokémon kalkan kazanır. Bu Yetenek tetiklendikten sonra dolum süresi başlar.
 Pkm_Skill_Desc_11601_001	Bu hareketi kullandıktan sonra Pokémon'un etrafına kısa bir süreliğine kum fırtınası çağırır. Bu kum fırtınası Pokémon'un savunmasını ve Öz. Sav.'ını artırır ve yakındaki rakip Pokémon'lara hasar verir.
 Pkm_Skill_Desc_11602_001	Her {0} saldırıda bir yükseltilmiş saldırıya dönüşerek isabet ettiğinde fazladan hasar verir.
 Pkm_Skill_Desc_11603_001	Kullanıcının önündeki rakip Pokémon'lara hasar verir.\nRakip bir Pokémon'un SP'si belirli bir miktarın altındaysa veya bu hareket sonucunda belirli bir miktarın altına düşerse o Pokémon kısa bir süreliğine hareketsiz kalır.
@@ -82,8 +82,8 @@ Pkm_Skill_Desc_11611_001	Kullanıcının tek bir zıplayışla belirlenen yöne 
 Pkm_Skill_Desc_11612_001	Geliştirme: Toz bulutunun vuruş noktasında kaldığı süreyi uzatır.
 Pkm_Skill_Desc_11613_001	Kullanıcının öfkeyle patlamasını ve yakıp yıkmasını sağlar. Bu sırada hareket hızı kısa bir süreliğine artar. Kullanıcı bir engellemeden etkilenmiş durumdaysa normal hızına daha çabuk geri döner.\nKullanıcı yakıp yıkarken temel saldırısı değişir ve saldırıları fazladan hasar verir. Bu temel saldırılar rakip takımdan bir Pokémon'a SP'si belirli bir yüzdenin altındayken isabet ederse o Pokémon anında nakavt olur.
 Pkm_Skill_Buff_Desc_11971_001	Cesaret Etkisi: Saldırı artar.
-Pkm_Skill_Buff_Desc_11972_001	Cesaret Etkisi: Bu yeteneğin etkisi dolum süresinde tetiklenmez.
-Pkm_Skill_Buff_Desc_11973_001	Kabuk Değiştirme Etkisi: Bu yeteneğin etkisi dolum süresinde tetiklenmez.
+Pkm_Skill_Buff_Desc_11972_001	Cesaret Etkisi: Bu Yeteneğin etkisi dolum süresinde tetiklenmez.
+Pkm_Skill_Buff_Desc_11973_001	Kabuk Değiştirme Etkisi: Bu Yeteneğin etkisi dolum süresinde tetiklenmez.
 Pkm_Skill_Buff_Desc_11974_001	Kaya Cilası Etkisi: Verilen hasar artar.
 Pkm_Skill_Buff_Desc_11975_001	Antik Güç Etkisi: Verilen hasar savunmayı ve kalkan etkilerini yok sayar.
 Pkm_Skill_Buff_Desc_11976_001	Kum Mezar Etkisi: Verilen hasar savunmayı ve kalkan etkilerini yok sayar.

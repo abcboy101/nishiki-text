@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	एक्सपायर हो चुके आइटम
 System_Email_ItemExpired_Content_001	निम्नलिखित आइटम एक्सपायर हो गए हैं: <color=#fb7831>{0} ×{1}</color>\nइन आइटम्स को <color=#fb7831>{2} एऑस [Grm:Qty S="क्वाइन" P="क्वाइंस” Idx=”2" ]</color>में बदल दिया गया है”, जिनको इस मैसेज से क्लेम किया जा सकता है।
+System_Email_ItemExpired_Content_002	निम्नलिखित आइटम एक्सपायर हो गए हैं: <color=#fb7831>{0} ×{1}</color>\nइसलिए इन्हें <color=#fb7831>{2}</color>{3} में बदल दिया गया है। \nजरूर प्राप्त करें। 
 System_ItemExpired_Popup_001	यह आइटम एक्सपायर हो चुका है।
 OpsEvents_TaskDesc_6746_001	अपनी फ़्रेंड लिस्ट में {0} और [Grm:Qty S="प्लेयर" P="प्लेयर्स" ] को जोड़ें
 OpsEvents_TaskDesc_6747_001	{0} यूनाइट [Grm:Qty S="स्नैपशॉट" P="स्नैपशॉट्स देखें" ]

@@ -20,18 +20,16 @@ OpsEvent_Item_SkillName_6100_001	Gravity Smoke
 OpsEvent_Item_SkillName_6102_001	Snowball
 OpsEvent_Item_SkillName_6104_001	Returning Smoke
 OpsEvent_Item_SkillName_6106_001	Recovery Bomb
-OpsEvent_My_Info_5872_001	Lights
-OpsEvent_Name_5870_001	Challenge Missions
 OpsEvent_Progress_Tips_5903_001	The silhouette in the photo has changed?!
 OpsEvent_Redirect_Option_5819_001	Tatil eşyaları geldi!
 OpsEvent_Reward_Name_5890_001	Gift
 OpsEvent_Reward_Tips_5894_001	Please choose {0} [Grm:Qty S="gift" P="gifts" ] to claim from the following.
-OpsEvent_Rewards_Note_6115_001	Claim period: 
-OpsEvent_Rewards_Note_6116_001	Please choose {0} [Grm:Qty S="gift" P="gifts" ] to claim from the following.
+OpsEvent_Rewards_Note_6115_001	Alma dönemi: 
+OpsEvent_Rewards_Note_6116_001	Lütfen aşağıdakiler arasından {0} hediye seçin.
 OpsEvent_Share_Tips_5899_001	Bir ödül almak için paylaşın! (Yalnızca ilk seferinde)
 OpsEvent_Stage2_Tips_5902_001	You can exchange the remaining snowflakes for Aeos tickets!
 OpsEvent_Status_Tips_5820_001	Etkinlik henüz başlamadı.
-OpsEvent_SubTitle_5889_001	Special Gift
+OpsEvent_SubTitle_5889_001	Özel Hediye
 OpsEvent_TaskDesc_5678_001	{1} veya daha fazla puanla {0} maç kazanın
 OpsEvent_TaskDesc_5679_001	Farklı Pokémon'larla {0} maç kazanın
 OpsEvent_TaskDesc_5680_001	Farklı rollerdeki Pokémon'larla {0} standart maça katılın
@@ -58,13 +56,7 @@ EventCenter_Title_6037_001	Herkesle Unite!
 NewbieGift_TitleDesc_001	Ödüller her gün {0} saatinde güncellenir. Giriş yapın ve ödülleri alın!
 EventCenter_Finish_Btn_001	Meydan Okuma
 EventCenter_Event_Status_Closed_001	Kilidi henüz açılmadı
-EventCenter_EventDesc_6039_001	Collect lights to light up the tree! Lights are obtained by completing missions.\n\nSpecial rewards await if you light up the tree, so try collecting as many lights as you can!
 EventCenter_EventDesc_6040_001	A variety of gifts await you in this event! \n\nIn addition to gifts that change randomly every day, you also have the opportunity to pick special gifts you like from several choices! You have up to three chances to open special gifts, during specific periods only, so don’t let them pass you by!\n\nRemember to try to keep logging in during the event period!
-EventCenter_Task_6046_001	Participate in {0} Snowball Battle in Shivre City [Grm:Qty S="battle" P="battles" ]
-EventCenter_Task_6047_001	Turn an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6048_001	Use {0} special battle [Grm:Qty S="item" P="items" ] successfully
-EventCenter_Task_6049_001	Assist teammates in turning an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
-EventCenter_Task_6050_001	Obtain {0} [Grm:Qty S="present" P="presents" ] during battle
 Banner_Title_5667_001	Felaket Elçisi
 OpsEvents_ItemName_6255_001	Goal Zone Booster
 OpsEvents_ItemDesc_6255_001	Increases the shield and HP recovery effects of an ally goal zone for a short time when used within or near that goal zone.
@@ -161,9 +153,9 @@ OpsEvents_Task_Desc_7052_001	{0} hızlı maç kazanın
 OpsEvents_Task_Desc_7053_001	Dereceli maçlarda toplam {0} puan kazanın
 OpsEvents_Task_Desc_7054_001	Dereceli maçlarda toplam {0} asist yapın
 OpsEvents_Task_Desc_7055_001	Dereceli maçlarda rakip takımdan toplam {0} Pokémon alt edin
-Avatar_Frame_Source_7343_001	Koyu Takım Tarzı ile birlikte: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7344_001	Bayram Tarzı ile birlikte: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7345_001	Pasta Tarzı ile birlikte: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7343_001	Koyu Takım Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
+Avatar_Frame_Source_7344_001	Bayram Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
+Avatar_Frame_Source_7345_001	Pasta Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
 OpsEvents_Items_Desc_General_001	Ödül kazanmak için toplayın.
 OpsEvents_TaskName_6635_002	Commemorative Gift
 OpsEvents_TaskDesc_6635_002	Thank you for playing Pokémon[Grm:nbsp ]UNITE. Your commemorative gift is attached and ready to be claimed.

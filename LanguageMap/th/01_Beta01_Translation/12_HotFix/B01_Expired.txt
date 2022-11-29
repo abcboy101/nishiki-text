@@ -37,7 +37,7 @@ EntryCard_Positive_Quit	Quit editing?
 Error_Code_14013_##	Choose your innerwear.
 Error_Code_14014_##	Choose your bottoms.
 ExitAndSave_Text_001	Save and Quit
-First_Payment_Get	Claim
+First_Payment_Get	รับ
 First_Payment_Text	ราคาถูก
 GAME_FUNCTION_NOT_OPEN	This feature has not been unlocked.
 Global_RelateAccountPage_NoBirthdate_TipsText	Could not obtain age information from Nintendo Account.
@@ -64,15 +64,15 @@ Hud_ImmuneNegative	Impervious
 InBattle_KOReviewWidget_TotalDamage_001	Total Damage
 InBattle_NSScoreboard_CloseTips	กด [Grm:nbsp ]<Emoji=2>[Grm:nbsp ] เพื่อปิด
 Item_Box_HasItem_AutoResolve	Duplicate items are converted into different items.
-ItemUse_GetAward_SelectNum	Amount Selected
-Lobby_SwitchX_SystemGuide	Menu
+ItemUse_GetAward_SelectNum	จำนวนที่เลือก
+Lobby_SwitchX_SystemGuide	เมนู
 Login_Global_ContinueGame	ดำเนินการแข่งขันต่อ
 Login_Global_CreateNewRole	Trainer Registration
 Login_textPassword	Enter Password
 MatchRoom_ErrTips_1010_001	You cannot enter multiple lobbies at the same time.
 MatchRoom_ErrTips_2147_001	Too many Trainers.
 MatchRoom_ErrTips_2148_001	Map unlocked {2}–{3} daily from {0} to {1}.
-MatchRoom_ErrTips_2149_001	The battle cannot start due to an incorrect number of Trainers.
+MatchRoom_ErrTips_2149_001	ไม่สามารถเริ่มแบตเทิลได้\nเนื่องจากจำนวนเทรนเนอร์ไม่เพียงพอ
 MatchRoom_ErrTips_30003_001	One or more Trainers on the team have not unlocked {0}.
 MatchRoom_ErrTips_MasterOperInvalid_001	The team leader cannot be changed right now.
 MatchRoom_ErrTips_MatchCancle_001	Matchmaking canceled.

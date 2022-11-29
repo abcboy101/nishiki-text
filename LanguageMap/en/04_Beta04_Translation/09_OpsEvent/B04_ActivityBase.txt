@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Expired Items
 System_Email_ItemExpired_Content_001	The following items have expired: <color=#fb7831>{0} ×{1}</color>\nThese items have been converted into <color=#fb7831>{2} Aeos [Grm:Qty S="coin" P="coins" Idx="2" ]</color>, which can be claimed from this message.
+System_Email_ItemExpired_Content_002	The following items have expired: <color=#fb7831>{0} ×{1}</color>.\nThese items have been converted into <color=#fb7831>{3} ×{2}</color>, which can be claimed from this message.
 System_ItemExpired_Popup_001	This item has expired.
 OpsEvents_TaskDesc_6746_001	Add {0} more [Grm:Qty S="player" P="players" ] to your friend list
 OpsEvents_TaskDesc_6747_001	Check out {0} Unite [Grm:Qty S="snapshot" P="snapshots" ]

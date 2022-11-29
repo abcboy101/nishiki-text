@@ -12,6 +12,7 @@ Activity_Task_BattleVip_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ]
 Activity_Task_WinTimes_001	Gana {0} combate[Grm:Qty P="s" ]
 BattlePass_DailyTask_Login_001	Inicia sesión todos los días
 BattlePass_BuyPassDesc_001	Puedes adquirir un pase prémium o un pase prémium plus. Este último te permite comenzar desde un nivel más alto.
+System_BattlePass_Purchase_Desc_12412_002	Puedes adquirir un pase prémium o un pase prémium plus. Este último te permite comenzar desde un nivel más alto y solo está disponible durante {1} día[Grm:Qty P="s" Idx="1" ] tras el comienzo de la temporada.
 BattlePass_ConfirmTips_Senior_001	¿Quieres adquirir un pase prémium?
 BattlePass_ConfirmTips_Lux_001	¿Quieres adquirir un pase prémium plus?
 Shop_UBC_LineBreak_001	CCU

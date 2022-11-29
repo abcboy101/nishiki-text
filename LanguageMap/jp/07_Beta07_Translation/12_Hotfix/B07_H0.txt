@@ -1,0 +1,86 @@
+Pkm_Skill_Desc_12389_001	ユナイトわざによる効果：\nシールド効果を得る。少しのあいだ移動速度が上がる。
+Pkm_Skill_Desc_12390_001	ユナイトわざによる効果：\nシールド効果を得る。\n少しのあいだ移動速度が上がり、\nすべてのわざの待ち時間が短くなる。
+Pkm_Skill_Desc_12391_001	ユナイトわざによる効果：\nシールド効果を得る。\n少しのあいだ移動速度と通常攻撃の速度が上がる。
+Pkm_Skill_Desc_12392_001	ユナイトわざによる効果：\nシールド効果を得る。\n少しのあいだ移動速度と通常攻撃の速度が上がり、\nすべてのわざの待ち時間が短くなる。
+System_Achievement_Name_12509_001	「伝説の巨人」KOビギナー
+System_Achievement_Name_12510_001	「伝説の巨人」KOエキスパート
+System_Achievement_Name_12511_001	「伝説の巨人」KOマスター
+System_Achievement_Desc_12512_001	チームで伝説の巨人（[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]、[Name:PokemonName Idx="4" ]のいずれか1匹）を累計{0}回KOしよう
+System_Achievement_Name_12513_001	ビギナーフィニッシャー（[Name:PokemonName Idx="1" ]）
+System_Achievement_Name_12514_001	エキスパートフィニッシャー（[Name:PokemonName Idx="1" ]）
+System_Achievement_Name_12515_001	マスターフィニッシャー（[Name:PokemonName Idx="1" ]）
+System_Achievement_Desc_12516_001	[Name:PokemonName Idx="1" ]に、とどめとなるダメージを累計{0}回与えよう
+Battle_Flash_Chat_12528_001	積極的に戦闘するよ！
+Battle_Flash_Chat_12529_001	ゴール優先で動きます。
+Battle_Flash_Chat_12530_001	レベルアップを優先します。
+Battle_Flash_Chat_12531_001	レベルアップをサポートします。
+Battle_Flash_Chat_12532_001	ダメージは任せて！
+Battle_Flash_Chat_12533_001	妨害は任せて！
+Battle_Flash_Chat_12534_001	サポートは任せて！
+Battle_Flash_Chat_12535_Common_001	[Name:PokemonType Idx="1" ]が必要！
+System_Privacy_Notice_12540_001	『Pokémon[Grm:nbsp ]UNITE』はサービスの利用に関する動向調査、サービスの効果的な運営、Push通知などの広告・情報配信、不正行為防止等のために以下の情報を収集します。\n\n・ユーザー数、トラフィック\n・ログイン情報、プレイデータ\n・パフォーマンスに関するエラー\n\nこの情報は、プライバシーポリシーに準拠して利用いたします。\n\n上記に同意いただけない場合でも、『Pokémon[Grm:nbsp ]UNITE』は利用可能です。
+Announcement_VersionUpdate_12541_001	新しいアチーブメントミッションが更新されました。\nまた、ヨクバリス、アブソル、ゼラオラのポケモンアチーブメントミッションの難易度を下げました。
+Pkm_Skill_Name_12542_001	わざリセット
+Pkm_Skill_Desc_12543_001	すべてのわざを選択しなおすことができる。\nKOやアシスト、またはゴールを決めると\nこのわざの待ち時間が短くなる。
+System_Badge_Plan_Tips_12454_001	プランを順番通りに解放していません。
+System_Badge_Plan_Tips_12455_001	プランを開放するためのコインが足りません。
+System_Badge_Plan_Tips_12456_001	解放済みのプランです。
+OpsEvents_Banner_Title_12569_001	もうすぐで引換所が更新
+OpsEvents_Banner_Desc_12570_001	忘れずに引換よう！
+OpsEvents_Banner_Title_12571_001	引換所更新
+OpsEvents_Banner_Desc_12572_001	新しいラインナップを確認しよう！
+Announcement_Version_Update_12573_001	9月12日にホロウェアチケット引き換え、\nファッションチケット引き換えがリニューアルされます。\nラインナップが定期的に入れ替わるようになり、\n引き換えに必要なチケット数が変更されます。\n忘れずに早く引き換えよう！
+System_Mode_Guide_Tips_12563_001	[Name:ModeName Idx="1" ]をチェックしよう！
+System_Privacy_Tips_Title_12550_001	トラッキングについて
+OpsEvents_Task_Desc_12551_001	この石板のかけらの進捗は現在{0}%
+Announcement_Version_Update_12560_001	ギャラリーにコンテンツが追加され、\n漫画「まんがポケモンユナイト～おいでよエオス島～」を読むことができるようになりました。
+Pkm_Skill_Desc_12553_001	こうそくいどうによる効果：\nダッシュ状態になるまでの移動量が減少する。
+Pkm_Skill_Desc_12554_001	鳥突猛進による効果：\nダッシュ状態になるまでの移動量が減少する。
+System_Mode_Select_Tips_12555_001	[Name:ModeName Idx="1" ]のロビーに入りますか？
+Battle_Buff_Desc_12650_001	少しのあいだ、味方のポケモンの防御と特防が上がる。
+Battle_Buff_Desc_12651_001	少しのあいだ、味方のポケモンの攻撃と特攻が上がる。
+Battle_Buff_Desc_12652_001	少しのあいだ、味方のポケモンのHPが少しずつ回復する。
+Battle_Buff_Desc_12653_001	少しのあいだ、ポケモンのわざの待ち時間が短くなる。
+Battle_Lobby_Tips_12656_001	トレーナーの乱入が無くマッチングされた場合、\nマッチングの回数に応じて乱入の確率が上がっていく。
+Battle_Buff_Desc_12657_001	シールドが持続しているあいだ、\nゴール速度がアップし、ゴールを阻止されなくなる。
+Battle_Buff_Broadcast_12658_001	少しのあいだ、味方チーム全員の防御と特防がアップ！
+Battle_Buff_Broadcast_12659_001	少しのあいだ、相手チーム全員の防御と特防がアップ！
+Battle_Buff_Broadcast_12660_001	少しのあいだ、左側チーム全員の防御と特防がアップ！
+Battle_Buff_Broadcast_12661_001	少しのあいだ、右側チーム全員の防御と特防がアップ！
+Battle_Buff_Broadcast_12662_001	少しのあいだ、味方チーム全員の攻撃と特攻がアップ！
+Battle_Buff_Broadcast_12663_001	少しのあいだ、相手チーム全員の攻撃と特攻がアップ！
+Battle_Buff_Broadcast_12664_001	少しのあいだ、左側チーム全員の攻撃と特攻がアップ！
+Battle_Buff_Broadcast_12665_001	少しのあいだ、右側チーム全員の攻撃と特攻がアップ！
+Battle_Buff_Broadcast_12666_001	少しのあいだ、味方チーム全員のHPが少しずつ回復！
+Battle_Buff_Broadcast_12667_001	少しのあいだ、相手チーム全員のHPが少しずつ回復！
+Battle_Buff_Broadcast_12668_001	少しのあいだ、左側チーム全員のHPが少しずつ回復！
+Battle_Buff_Broadcast_12669_001	少しのあいだ、右側チーム全員のHPが少しずつ回復！
+Battle_Buff_Broadcast_12670_001	味方チーム全員がゴールを阻止されず、ゴール速度がアップするシールドをゲット！
+Battle_Buff_Broadcast_12671_001	相手チーム全員がゴールを阻止されず、ゴール速度がアップするシールドをゲット！
+Battle_Buff_Broadcast_12672_001	左側チーム全員がゴールを阻止されず、ゴール速度がアップするシールドをゲット！
+Battle_Buff_Broadcast_12673_001	右側チーム全員がゴールを阻止されず、ゴール速度がアップするシールドをゲット！
+Battle_Buff_Broadcast_12674_001	[Name:PokemonName Idx="1" ]が味方のゴールエリアに進撃中。
+Battle_Buff_Broadcast_12675_001	[Name:PokemonName Idx="1" ]が相手のゴールエリアに進撃中。
+Battle_Buff_Broadcast_12676_001	[Name:PokemonName Idx="1" ]が左側のゴールエリアに進撃中。
+Battle_Buff_Broadcast_12677_001	[Name:PokemonName Idx="1" ]が右側のゴールエリアに進撃中。
+Battle_Map_Guide_Tips_12698_001	[Name:PokemonName Idx="1" ]が相手のゴールエリアに到達すると、ゴールが故障します。\nゴールが故障していると、ゴールエリアでHPを回復することが出来ず、\nシールド効果も獲得できなくなります。
+Battle_Map_Guide_Tips_12699_001	[Name:PokemonName Idx="1" ]は上ルートに出現します。\nKOすると相手のゴールエリアに進撃し、ゴールエリアに到達するとゴールを故障させます。
+Battle_Map_Guide_Tips_12700_001	[Name:PokemonName Idx="1" ]をKOすると、オレンジ色のオーラを獲得できます。\nこのオーラをまとっているあいだ、移動速度を少しのあいだ下げる効果を獲得します。
+Battle_Map_Guide_Tips_12701_001	[Name:MapName Idx="1" ]の[Name:PokemonName Idx="2" ]はラストスパートタイムに現れます。\n[Name:PokemonName Idx="3" ]をKOすると、\n味方チーム全員がゴールを阻止されず、ゴール速度がアップするシールドを獲得できます。
+Battle_Map_Guide_Tips_12702_001	[Name:PokemonName Idx="1" ]をKOすると紫色のオーラを獲得できます。\nこのオーラをまとっているあいだ、わざの待ち時間が短くなります。
+Battle_Map_Guide_Tips_12703_001	下ルートには毎回ランダムに[Name:PokemonName Idx="1" ]、\n[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]のいずれかが現れます。\n[Name:PokemonName Idx="4" ]をKOすると、\n少しのあいだ、味方チーム全員のHP回復速度が上がる効果を獲得します。
+Battle_Map_Guide_Tips_12704_001	下ルートには毎回ランダムに[Name:PokemonName Idx="1" ]、\n[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]のいずれかが現れます。\n[Name:PokemonName Idx="4" ]をKOすると、\n少しのあいだ、味方チーム全員の防御と特防が上がる効果を獲得します。
+Battle_Map_Guide_Tips_12705_001	下ルートには毎回ランダムに[Name:PokemonName Idx="1" ]、\n[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]のいずれかが現れます。\n[Name:PokemonName Idx="4" ]をKOすると、\n少しのあいだ、味方チーム全員の攻撃と特攻が上がる効果を獲得します。
+Battle_Map_Guide_Tips_12706_001	[Name:PokemonName Idx="1" ]が中央エリアに現れると、\nバトルマップの固定位置に気流が形成されます。\nポケモンが気流に入ると、少しのあいだ移動速度が上がる効果を獲得します。\n出現する気流の数は、壊れているゴールエリアの数によって変わり、\nゴールエリアが存在している位置に気流は形成されません。
+Battle_Map_Guide_Help_12707_001	バトルマップ：テイア蒼空遺跡（5vs5）\nバトル時間：10分\n\nランダムマッチ、CPU戦の2つのモードで遊べます。\n\n1.ランダムマッチ：\n実力の近いプレイヤー同士をシステムがランダムにマッチングします。自分のチームにフレンドを招待することもできます。\n\n2.CPU戦：\nトレーナー5人で編成されたチームとバトルをします。自分1人でマッチングを開始するほか、ロビーでフレンドを\n招待してバトルを開始することもできます。
+Pkm_Skill_Branch_Overview_12708_001	セット3
+Pkm_Skill_Branch_Overview_12709_001	わざ選択（3）
+OpsEvents_Task_Name_11808_Common_001	レックウザ降臨
+Pkm_Growth_Branch_Title_12711_001	{0}つから{1}つ選択
+OpsEvents_Item_Name_12714_001	シール（大学祭2022）
+System_Purchase_Progress_Btn_12715_001	進捗を購入
+System_Account_Delete_Tips_12717_001	『Pokémon[Grm:nbsp ]UNITE』をプレイしていただき、ありがとうございます。\nまたお会いできることを楽しみにしています。
+Pkm_Skill_Name_12886_001	ユナイトわざ：ミスティークミラージュ
+Pkm_Skill_Name_12887_001	ユナイトわざ：グリーンスターダイブ
+Pkm_Skill_Name_12888_001	ユナイトわざ：レッドスターダイブ
+Pkm_Skill_Name_12890_001	ユナイトわざ：鳥突猛進

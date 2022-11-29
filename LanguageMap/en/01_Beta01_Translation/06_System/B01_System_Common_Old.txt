@@ -433,6 +433,7 @@ FriendSys_SendFinish	Request Sent
 RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
 BattleSettings_Control_Controller_Adjust	Adjust
 Settlement_Time_Min	{0}:{1}
+Battle_Result_Time_12901_001	{0}:{1}
 Settings_System_001	System Settings
 Operation_System_Notice_001	Notifications
 BattlePass_SeasonHalf_Down_001	Second Half
@@ -481,7 +482,7 @@ BattlePass_BuyPassElitePassTitle	Premium Pass Plus
 BattlePass_BuyPassNormalPassTitle	Premium Pass
 BattlePass_BuyPassSuccess	Exchange Successful!
 BattlePass_ChallengeTaskCnt	Season Missions Completed
-Operation_Activity_Daily_001	Daily Mission
+Operation_Activity_Daily_001	Daily Missions
 BattlePass_DailyTaskCnt	Daily Missions Completed
 BattlePass_Expired_Tips_001	Expired
 BattlePass_GetRewarded	Claimed
@@ -494,8 +495,9 @@ BattlePass_PayDescription	<color=#FFF21A><size=48>Battle Pass</size></color> Rew
 BattlePass_Reward	Rewards
 BattlePass_RewardDetail	Reward Details
 BattlePass_RewardDetailTip	Opening a battle pass prize box will provide a certain percent chance to receive the following rewards.
-BattlePass_SeasonTask	Season Mission
+BattlePass_SeasonTask	Season Missions
 BattlePass_SeasonTitle_Num_001	Season {0}
+BattlePass_SeasonTitle_Num_12867_001	Season {0}
 BattlePass_Task	Missions
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Total Battle Pass Points
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Searching for participants. Please wait.
 MatchRoom_Matching_EstimatedMathing	Estimated Wait Time: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Estimated Wait Time: Unknown
 Modify_MainOwer_Name	Do you want to change your Trainer name to <color=#ff7c00>{0}</color>?
+Modify_MainOwer_Name_002	Do you want to change your Trainer name to {0}?
 Modify_MainOwer_Name_RemainTime	Trainer name changed on {0}. You must wait to change it again.\n<color=#ff7c00>{1}</color>
 Modify_Success	Renaming complete!
 NS_Fabulous	Good job!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} [Grm:Qty S="day" P="days" ]
 OutSideBag_AoescoinDouble_Remainingtime2	{0} [Grm:Qty S="hour" P="hours" ]
 System_Remainingtime_Min_3	{0}m
 System_Remainingtime_Sec_4	{0} [Grm:Qty S="second" P="seconds" ]
+System_Remainingtime_Sec_12891_001	{0} [Grm:Qty S="second" P="seconds" ]
 Outsideitem_AoescoinDouble_Use1	{1}-day boost to {0} added.
 PersonSettle_AddSpeed	Energy Boost Active!
 PersonSettle_Energy	Aeos Energy

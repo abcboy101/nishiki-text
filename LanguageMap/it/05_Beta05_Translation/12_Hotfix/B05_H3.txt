@@ -1,4 +1,24 @@
 Trainner_SuitName_9574_001	Set minatore: scarpe
+System_Achievement_Task_Desc_10325_001	Lancia in aria allo stesso tempo almeno {0} Pokémon della squadra avversaria con Spadasolenne o Spadasolenne[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10326_001	Esordiente Spadasolenne
+System_Achievement_Name_10327_001	Specialista Spadasolenne
+System_Achievement_Name_10328_001	Master Spadasolenne
+System_Achievement_Task_Desc_10329_001	Con un alleato legato da Raggiro o Raggiro[Grm:nbsp ]+, lancia due masse di ombre con Palla Ombra o Palla Ombra[Grm:nbsp ]+ e colpisci {0} volt[Grm:Qty S="a" P="e" ] in una lotta i Pokémon della squadra avversaria, rendendoli incapaci di agire (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10330_001	Esordiente Palla Ombra ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10331_001	Specialista Palla Ombra ([Name:PokemonName Idx="1" ])
+System_Achievement_Name_10332_001	Master Palla Ombra ([Name:PokemonName Idx="1" ])
+System_Achievement_Task_Desc_10333_001	Colpisci allo stesso tempo almeno {0} Pokémon della squadra avversaria con il secondo attacco sbloccato da Mazzuolegno o Mazzuolegno[Grm:nbsp ]+, rendendoli incapaci di agire (per un totale di {1} volt[Grm:Qty S="a" P="e" ]).
+System_Achievement_Name_10334_001	Esordiente Mazzuolegno
+System_Achievement_Name_10335_001	Specialista Mazzuolegno
+System_Achievement_Name_10336_001	Master Mazzuolegno
+System_Achievement_Task_Desc_10337_001	Dopo aver usato Idrondata o Idrondata[Grm:nbsp ]+, colpisci da lontano i Pokémon della squadra avversaria con attacchi base potenziati {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10338_001	Esordiente Idrondata
+System_Achievement_Name_10339_001	Specialista Idrondata
+System_Achievement_Name_10340_001	Master Idrondata
+System_Achievement_Task_Desc_10341_001	Manda KO i Pokémon della squadra avversaria con Dragopulsar o Dragopulsar[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievement_Name_10342_001	Esordiente Dragopulsar
+System_Achievement_Name_10343_001	Specialista Dragopulsar
+System_Achievement_Name_10344_001	Master Dragopulsar
 OpsEvents_Event_Title_10345_001	Sfida a frotte per la vittoria
 OpsEvents_Event_Btn_10346_001	Sfida
 OpsEvents_Event_Desc_10347_001	Scegli tra i Pokémon indicati e <color=#fff55c>vinci le lotte</color>!
@@ -72,7 +92,7 @@ System_Subscription_Footnote_11697_001	Annulla
 HeldItem_Effect_Desc_11725_002	Quando utilizza la mossa Unite, il Pokémon e l'alleato nei dintorni con meno PS ricevono uno scudo corrispondente a una parte ({@SkillEffect1Para5%}) dei PS massimi di chi ha l'oggetto.
 System_Friends_Invite_Tips_11730_001	Non sono stati soddisfatti i requisiti.
 System_Report_Email_Subject_11733_001	Risultato segnalazione (successo)
-System_Report_Email_Content_11734_001	Abbiamo confermato che il giocatore “{1}”, che hai segnalato in una lotta ({0}), si è comportato in modo problematico.\nQuesto giocatore verrà penalizzato con una sottrazione di {2} punt[Grm:Qty S="o" P="i" Idx="2" ] fair play.\nGrazie per averci aiutato a migliorare l'esperienza delle lotte Unite.
+System_Report_Email_Content_11734_001	Abbiamo confermato che il giocatore “{1}”, che hai segnalato in una lotta ({0}), si è comportato in modo problematico.\nQuesto giocatore verrà penalizzato con una sottrazione di {2} punt[Grm:Qty S="o" P="i" Idx="2" ] fair play.\nGrazie per averci aiutato a migliorare l'esperienza delle Lotte Unite.
 System_Report_Email_Subject_11735_001	Inattività di un compagno di squadra durante la lotta.
 System_Report_Email_Content_11736_001	È stato confermato che uno o più dei tuoi compagni di squadra trovati tramite matchmaking sono stati inattivi durante una lotta che ha avuto luogo di recente ({0}).\nCome risarcimento, i tuoi punti attività sono stati aumentati di {1}. Promettiamo di aumentare ulteriormente i nostri sforzi allo scopo di offrire un ambiente di gioco migliore per tutti i giocatori rispettosi come te.\nGrazie per la collaborazione.
 System_Report_Email_Content_11737_001	È stato confermato che uno o più dei tuoi compagni di squadra trovati tramite matchmaking sono stati inattivi durante una lotta che ha avuto luogo di recente ({0}).\nCi stiamo impegnando per effettuare controlli più rigorosi contro questo genere di comportamenti.\nInoltre, abbiamo aumentato il tuo rango master di {1}.\nCi auguriamo che continuerai a divertirti con Pokémon[Grm:nbsp ]UNITE.
@@ -85,7 +105,7 @@ System_Return_Label_11752_001	Allenatore di ritorno
 System_Coin_Limit_Tips_11753_001	Questo amico ha già ricevuto il numero massimo di monete Heos oggi.
 Pkm_SkillDesc_8185_002	Potenziata: se va a segno, l'attacco base successivo o la mossa successiva del Pokémon infligge danni aggiuntivi agli avversari.
 Pkm_Skill_Desc_9630_002	Il Pokémon prende di mira un avversario e, qualche secondo più tardi, infligge danni agli avversari nell'area d'effetto attorno al Pokémon preso di mira. Mentre prende di mira il Pokémon avversario, tutte le sue mosse si concentrano quanto più possibile su quest'ultimo. Ogni volta che le mosse vanno a segno, il tempo di ricarica di Divinazione si riduce.\nSe il Pokémon avversario preso di mira va KO prima di subire danni nell'area d'effetto, Psicoshock o Veicolaforza diventano disponibili nella loro versione potenziata per un po', per un solo utilizzo. Se si usa la versione potenziata di Psicoshock, questa scaglia verso un punto designato dei raggi psichici potenziati che esplodono a loro volta, infliggendo danni ai Pokémon avversari nell'area d'effetto indicata. Se si usa la versione potenziata di Veicolaforza, viene sprigionato un numero più elevato di onde di potere psichico. Inoltre, quando queste colpiscono un avversario, il Pokémon che ha usato la mossa recupera PS.
-Pkm_SkillDes_12_Squirtle_003	Il Pokémon rotea rapidamente su se stesso, infliggendo danni continui ai Pokémon nei dintorni e modificando lo stile di attacco di Idropompa, Zampillo e degli attacchi base. Usando questa mossa, il tempo di ricarica di Idropompa e Zampillo è azzerato. Mentre la mossa è in uso, il Pokémon diventa immune agli ostacoli. Inoltre, l'attacco base successivo diventa un attacco potenziato.
+Pkm_SkillDes_12_Squirtle_003	Il Pokémon rotea rapidamente su se stesso, infliggendo danni continui ai Pokémon avversari nei dintorni e modificando lo stile di attacco di Idropompa, Zampillo e degli attacchi base. Usando questa mossa, il tempo di ricarica di Idropompa e Zampillo è azzerato. Mentre la mossa è in uso, il Pokémon diventa resistente agli ostacoli. Inoltre, l'attacco base successivo diventa un attacco potenziato.
 Pkm_SkillDes_3_Dwebble_002	Crea una spaccatura nel terreno lungo la direzione indicata, infliggendo danni ai Pokémon avversari nell'area d'effetto, diminuendo per un po' la loro velocità di movimento e creando una barriera di roccia. Utilizzando la mossa una seconda volta, la barriera viene distrutta.
 Pkm_Skill_Desc_11760_001	Potenziata: incrementa la diminuzione della velocità di movimento del Pokémon avversario.
 Battle_Map_Help_Main_SubDesc4_6_002	Il Pokémon diventa immune agli ostacoli. Diventa inoltre immune alla paralisi, al congelamento e al sonno; non può subire la riduzione della velocità di movimento né essere immobilizzato, respinto o lanciato in aria; non può subire effetti che oscurino il suo campo visivo; non gli si può impedire di agire.

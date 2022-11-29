@@ -1,7 +1,7 @@
 BattlePass_Expire_Prenotice_001	Срок действия этого боевого пропуска скоро истечёт.
 EventCenter_Event_Title_5710_001	New Season Ranked Match Missions
 EventCenter_Title_5731_001	Halloween Log-In Bonus
-EventCenter_Title_5732_001	Halloween in Mer Stadium
+EventCenter_Title_5732_001	Хэллоуин на стадионе Мер
 EventCenter_Title_5733_001	Halloween Daily Missions
 EventCenter_Title_5734_001	Pumpkin Exchange
 EventCenter_Title_5735_001	Halloween Items Available!
@@ -36,26 +36,28 @@ Pkm_SkillDesc_Greedent_5795_001	Усиление: увеличивает нан�
 Pkm_SkillDesc_Greedent_5808_001	Пользователь съедает ягоду для восстановления ОЖ, после чего прыгает в заданную область, нанося урон находящимся в зоне действия Покемонам-противникам и отбрасывая их. Затем пользователь съедает особую ягоду, в результате чего сбрасывается перезарядка всех его атак и кратковременно не уменьшается количество припрятанных на его хвосте ягод.
 OpsEvent_ItemDesc_5826_001	Собирайте тыквы во время события и обменивайте их на различные предметы.
 OpsEvent_ItemDesc_5827_001	A box with pumpkins in it. If you’re lucky, there might be lots inside!
-OpsEvent_TaskDesc_5838_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
-OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
-OpsEvent_TaskDesc_5840_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
+OpsEvent_TaskDesc_5838_001	Примите участие в {0}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" ] в событии «Хэллоуин на стадионе Мер» 
+OpsEvent_TaskDesc_5839_001	Примите участие в {0}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" ] в событии «Хэллоуин на стадионе Мер» вместе с другом
+OpsEvent_TaskDesc_5840_001	Выиграйте {0}[Grm:nbsp ][Grm:Qty_RU S="битву" P="битвы" O="битв" ] в событии «Хэллоуин на стадионе Мер»
 OpsEvent_TaskDesc_5841_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
 OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.
+OpsEvent_Guide_Tips_5842_002	Пользователь бросает тыквы на головы Покемонам-противникам. Покемоны-противники с тыквами на головах не смогут использовать свои атаки и вернутся в нормальное состояние лишь спустя какое-то время.\nПри попадании в диких Покемонов эта атака наносит им урон и лишает их способности действовать. Также сокращает перезарядку Броска Тыквы.
 OpsEvent_Guide_Tips_5844_001	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.
-Avatar_ItemName_5845_001	Стиль адепта: [Name:PokemonName Idx="1" ]
-Avatar_ItemName_5846_Common_001	Солнечный стиль: [Name:PokemonName Idx="1" ]
-Avatar_ItemName_5847_001	Храмовый стиль: [Name:PokemonName Idx="1" ]
-Avatar_ItemName_5848_001	Солнечный набор
-Avatar_ItemName_5849_001	Солнечный набор: головные уборы и аксессуары
-Avatar_ItemName_5850_001	Солнечный набор: верх и низ
-Avatar_ItemName_5851_001	Солнечный набор: обувь
-Avatar_ItemName_5852_001	Масочный набор
-Avatar_ItemName_5853_001	Масочный набор: головные уборы и аксессуары
-Avatar_ItemName_5854_001	Масочный набор: верх
-Avatar_ItemName_5855_001	Масочный набор: низ
-Avatar_ItemName_5856_001	Масочный набор: перчатки
-Avatar_ItemName_5857_001	Масочный набор: носки
-Avatar_ItemName_5858_001	Масочный набор: обувь
+OpsEvent_Guide_Tips_5844_002	Пользователь устремляется в заданном направлении, отталкивая любого Покемона-противника, попадающего под удар.\nПри попадании в Покемонов из команды противника уменьшается время, в течение которого тыква остаётся у вас на голове.
+Avatar_ItemName_5845_001	Адепт: [Name:PokemonName Idx="1" ]
+Avatar_ItemName_5846_Common_001	Солнце: [Name:PokemonName Idx="1" ]
+Avatar_ItemName_5847_001	Храм: [Name:PokemonName Idx="1" ]
+Avatar_ItemName_5848_001	Набор Солнце
+Avatar_ItemName_5849_001	Набор Солнце: головные уборы и аксессуары
+Avatar_ItemName_5850_001	Набор Солнце: верх и низ
+Avatar_ItemName_5851_001	Набор Солнце: обувь
+Avatar_ItemName_5852_001	Набор Маска
+Avatar_ItemName_5853_001	Набор Маска: головные уборы и аксессуары
+Avatar_ItemName_5854_001	Набор Маска: верх
+Avatar_ItemName_5855_001	Набор Маска: низ
+Avatar_ItemName_5856_001	Набор Маска: перчатки
+Avatar_ItemName_5857_001	Набор Маска: носки
+Avatar_ItemName_5858_001	Набор Маска: обувь
 Avatar_ItemName_5859_001	Рейтинговый набор Unite
 Avatar_ItemName_5860_001	Рейтинговый набор Unite: головные уборы и аксессуары
 Avatar_ItemName_5861_001	Рейтинговый набор Unite: верх и низ
@@ -70,7 +72,7 @@ Avatar_ItemName_6193_001	Ботинки на каблуке (коричневы�
 Avatar_ItemName_6194_001	Рабочий набор: верхняя одежда (синяя)
 EventCenter_Event_Title_5711_001	Intense Battle Training\nSupporter
 Pkm_SkillName_Unite_6317_001	Атака Unite: Прыжок в Ягоды
-Banner_Title_Small_6361_001	Стиль костюмированной вечеринки
+Banner_Title_Small_6361_001	Косплей
 OpsEvents_Task_Desc_6362_001	Заходите в игру {0}[Grm:nbsp ][Grm:Qty_RU S="день" P="дня" O="дней" ]
 EventCenter_Exchange_Question_001	Сколько нужно обменять?
 EventCenter_Exchange_Tips_001	Вы можете обменять максимум <color=#ff7a32>{0}</color>.
@@ -79,9 +81,9 @@ AvatarSuit_Name_6445_001	Набор исследователя
 AvatarSuit_Name_6446_001	Набор исследователя: верх
 AvatarSuit_Name_6447_001	Набор исследователя: низ
 AvatarSuit_Name_6448_001	Набор исследователя: обувь
-AvatarSuit_Frame_Source_6460_001	Входит в солнечный стиль: [Name:PokemonName Idx="1" ]
-AvatarSuit_Name_6461_001	Дизайнерская рубашка с коротким рукавом (солнечная)
-AvatarSuit_Name_6462_001	Дизайнерские пляжные шорты (солнечные)
+AvatarSuit_Frame_Source_6460_001	Часть Холо-костюма Солнце: [Name:PokemonName Idx="1" ]
+AvatarSuit_Name_6461_001	Дизайнерская рубашка с коротким рукавом (Солнце)
+AvatarSuit_Name_6462_001	Дизайнерские пляжные шорты (Солнце)
 AvatarSuit_Name_6463_001	Резиновые сандалии (белые)
 AvatarSuit_Name_6464_001	Солнцезащитные очки (синие)
 AvatarSuit_Name_6465_001	Топ для занятий атлетикой (чёрный)

@@ -1,3 +1,4 @@
 {
-    "IsUseHindiCorrect":true
+    "IsUseHindiCorrect":true,
+    "DontCorrectInAndroid":["System_Return_Tips_SPOnly_7056_001","System_Return_Tips_6337_001"]
 }

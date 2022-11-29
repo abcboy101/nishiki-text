@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Objetos expirados
-System_Email_ItemExpired_Content_001	Los siguientes artículos han expirado: <color=#fb7831>{0}[Grm:nbsp ]×[Grm:nbsp ]{1}</color>. Encontrarás <color=#fb7831>{2} moneda[Grm:Qty P="s" Idx="2" ] Æos</color> adjunta[Grm:Qty P="s" Idx="2" ] a este mensaje a cambio.
+System_Email_ItemExpired_Content_001	Los siguientes artículos han expirado: <color=#fb7831>{0}[Grm:nbsp ]×{1}</color>. Encontrarás <color=#fb7831>{2} moneda[Grm:Qty P="s" Idx="2" ] Æos</color> adjunta[Grm:Qty P="s" Idx="2" ] a este mensaje a cambio.
+System_Email_ItemExpired_Content_002	Los siguientes artículos han expirado: <color=#fb7831>{0}[Grm:nbsp ]×{1}</color>. A cambio, se han adjuntado a este mensaje <color=#fb7831>{2} unidad[Grm:Qty P="es" Idx="2" ] de {3}</color>.
 System_ItemExpired_Popup_001	El período de validez del objeto ha expirado.
 OpsEvents_TaskDesc_6746_001	Añade al menos a {0} amigo[Grm:Qty P="s" ]
 OpsEvents_TaskDesc_6747_001	Visualiza {0} foto[Grm:Qty P="s" ] Unite

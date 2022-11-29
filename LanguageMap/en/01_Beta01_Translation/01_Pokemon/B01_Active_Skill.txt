@@ -133,12 +133,17 @@ Pkm_SkillDes_10_Slowpoke_001	Makes opposing Pokémon float with psychic power. I
 Pkm_SkillDes_12_Slowpoke_001	Has the user stare at one of the opposing team’s Pokémon and attack continually, dealing damage and binding it. Grants the user a shield and makes the user immune to hindrances while it’s using this move.
 Pkm_SkillDes_2_Gastly_001	Shoots multiple sinister flames, dealing damage to opposing Pokémon and leaving them burned when it hits.
 Pkm_SkillDes_1_MrMime_001	Becomes a boosted attack with every third attack, dealing increased damage and throwing opposing Pokémon when it hits.
+Pkm_Skill_Desc_12521_002	Becomes a boosted attack whenever a set amount of time passes, dealing increased damage and throwing opposing Pokémon when it hits.
 Pkm_SkillDes_2_MrMime_001	Creates a wall of light in the designated area that prevents opposing Pokémon from passing.
+Pkm_Skill_Desc_12523_002	Creates a wall of light in the designated area that prevents opposing Pokémon from passing.\nIf an opposing Pokémon is near the location where the wall of light is created, that Pokémon is shoved and left unable to act for a short time.
 Pkm_SkillDes_3_MrMime_001	Creates a translucent wall in the designated location that prevents opposing Pokémon from passing. A maximum of two uses can be kept in reserve for this move.
+Pkm_Skill_Desc_12524_002	Has the user throw up a sturdy wall in the designated location that prevents opposing Pokémon from passing.\nIf an opposing Pokémon is near the location where the wall is created, that Pokémon is shoved and left unable to act for a short time.
 Pkm_SkillDes_7_MrMime_001	Has the user slap its hands together, shoving opposing Pokémon in front of it.
 Pkm_SkillDes_8_MrMime_001	Attacks straight in front of the user, dealing damage to opposing Pokémon and shoving it. If an opposing Pokémon shoved by this move hits an obstacle, it receives increased damage from this move and is left unable to act for a short time. If the opposing Pokémon is currently guard-swapped, it is not shoved but receives increased damage from this move and is left unable to act for a short time.
+Pkm_SkillDes_8_MrMime_002	Attacks straight in front of the user, dealing damage to opposing Pokémon and shoving them. If an opposing Pokémon shoved by this move hits an obstacle, it receives increased damage from this move and is left unable to act for a short time. If the opposing Pokémon is currently power-swapped, it is not shoved but receives increased damage from this move and is left unable to act for a short time.
 Pkm_SkillDes_10_MrMime_001	Swaps the user’s Defense and Sp. Def stats with those of another Pokémon for a short time when it hits. Swapping with an opposing Pokémon deals it damage over time and decreases its movement speed while increasing the user’s movement speed for a short time. Swapping with an ally Pokémon increases the movement speed of that Pokémon and the user for a short time.
 Pkm_SkillDes_11_MrMime_001	Upgrade: Also continually restores the HP of the user and the ally Pokémon while this move is in effect.
+Pkm_Skill_Desc_12520_002	Upgrade: Further increases the amount of damage dealt by ally Pokémon and further decreases the amount of damage dealt by opposing Pokémon.
 Pkm_SkillDes_3_Ralts_001	After hitting an opposing Pokémon or traveling its maximum distance, deals damage over time to opposing Pokémon in the area of effect. If this move deals damage over time due to hitting an opposing Pokémon, it also decreases the Sp. Def and movement speed of that Pokémon for a short time.
 Pkm_SkillDes_2_Gible_001	Has the user stomp down on the ground, dealing damage to opposing Pokémon in the area of effect.
 Pkm_SkillDes_10_Froakie_002	Creates a smokescreen and has the user roll away from its current location. Immediately afterward, the user enters stealth and has its movement speed increased for a short time. This also makes its next basic attack a boosted attack.
@@ -179,8 +184,8 @@ Pkm_SkillName_Psychic_001	Psychic
 Pkm_SkillName_FakeOut_001	Fake Out
 Pkm_SkillName_Confusion_001	Confusion
 Pkm_SkillName_ConfusionPlus_001	Confusion+
-Pkm_SkillName_GuardSwap_001	Guard Swap
-Pkm_SkillName_GuardSwapPlus_001	Guard Swap+
+Pkm_Skill_Name_12517_002	Power Swap
+Pkm_Skill_Name_12518_002	Power Swap+
 Pkm_SkillDes_2_Bulbasaur_001	Hurls a large seed at the designated area, dealing damage to opposing Pokémon in the area of effect.
 Pkm_SkillDes_7_Bulbasaur_001	Launches many sharp-edged leaves in a quick succession of attacks, dealing damage to opposing Pokémon in the area of effect.
 Pkm_SkillDes_8_Bulbasaur_001	Blasts a bundled beam of light, dealing damage to opposing Pokémon in the area of effect.

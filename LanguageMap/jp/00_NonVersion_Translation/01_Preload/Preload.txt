@@ -70,4 +70,8 @@ System_BackgroundDownload_Tips_9899_001	端末ストレージの空き容量が�
 System_BackgroundDownload_Tips_9900_001	不明なエラーが発生しました。データのバックグラウンド更新を中止します。
 System_Notification_Download_10416_001	バックグラウンドでダウンロード中
 System_Settings_Download_Option_10417_001	ログイン前に更新データをダウンロードする
+System_Settings_Download_Option_10417_002	バックグラウンドで更新データをダウンロードする
 System_Launch_Error_Tips_11962_001	ゲームの起動中にエラーが発生しました。\nもう一度お試しください。
+System_Preload_Notice_Test_12644_001	This application is a development version.\nLeakage of information can cause serious damage to the project.\nPlease handle information with care.\nThank you for your cooperation.
+System_Preload_Notice_Test_Title_12645_001	Caution
+Login_Global_SuppotID	Support ID:{0}

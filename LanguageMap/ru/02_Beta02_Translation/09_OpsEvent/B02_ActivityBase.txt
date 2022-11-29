@@ -20,11 +20,11 @@ OpsEvent_Task_5194_001	Победите в {0} [Grm:Qty_RU S="битве" P="б�
 OpsEvent_Task_5219_001	Выполните в общей сложности {0} [Grm:Qty_RU S="голевую передачу" P="голевые передачи" O="голевых передач" ] в рейтинговых матчах
 OpsEvent_Task_5221_001	Станьте самым ценным игроком рейтингового матча {0} [Grm:Qty_RU S="раз" P="раза" O="раз" ]
 OpsEvent_Daily_InteractionTask_Title_001	Ежедневная социальная миссия
-PkmAvatar_Prefix_5487_001	Космический стиль
-PkmAvatar_Prefix_5490_001	Сонный стиль
-PkmAvatar_Prefix_5491_001	Священный стиль
-PkmAvatar_Prefix_5492_001	Стиль пожарного
-PkmAvatar_Prefix_5493_001	Костюмный стиль
+PkmAvatar_Prefix_5487_001	Космос
+PkmAvatar_Prefix_5490_001	Спокойной ночи
+PkmAvatar_Prefix_5491_001	Величие
+PkmAvatar_Prefix_5492_001	Пожарный
+PkmAvatar_Prefix_5493_001	Костюм
 OpsEvents_Desc_5497_001	Pumpkins are everywhere as Halloween comes to Pokémon[Grm:nbsp ]UNITE! Check out the special rewards as well!
 OpsEvents_Item_Name_5499_001	Holowear Costume Party!
 OpsEvents_Item_Name_5500_001	Halloween Fashion
@@ -36,7 +36,7 @@ OpsEvent_TaskName_5575_001	Game released!
 OpsEvent_TaskName_5576_001	Seven days since release!
 OpsEvent_TaskName_5577_001	Fourteen days since release!
 OpsEvent_TaskName_5578_001	Thirty days since release!
-OpsEvent_TaskDesc_5579_001	Put a pumpkin on a Pokémon’s head {0} [Grm:Qty S="time" P="times" ]
+OpsEvent_TaskDesc_5579_001	Наденьте тыкву на голову Покемону {0}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" ]
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0} ×{1}: {2} %
 OpsEvent_Task_5033_001	Победите в {0} [Grm:Qty_RU S="битве" P="битвах" O="битвах" ] с [Name:PokemonName Idx="1" ]
 OpsEvents_Exchange_Amount_Desc_001	Возможности для обмена

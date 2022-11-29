@@ -36,12 +36,14 @@ Pkm_SkillDesc_Greedent_5795_001	Melhoria: aumenta o dano causado por este movime
 Pkm_SkillDesc_Greedent_5808_001	Come uma Fruta para recuperar PS e salta para a área designada, causando dano e lançando Pokémon oponentes na área de efeito. Então, come uma Fruta especial, permitindo-lhe armazenar uma quantidade ilimitada de Frutas em sua cauda por um curto período, redefinindo a recarga de todos os seus movimentos.
 OpsEvent_ItemDesc_5826_001	Junte abóboras durante o evento para trocá-las por vários itens.
 OpsEvent_ItemDesc_5827_001	A box with pumpkins in it. If you’re lucky, there might be lots inside!
-OpsEvent_TaskDesc_5838_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
-OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
-OpsEvent_TaskDesc_5840_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
+OpsEvent_TaskDesc_5838_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] Doces ou Travessuras no Estádio Mar
+OpsEvent_TaskDesc_5839_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] Doces ou Travessuras no Estádio Mar com um amigo
+OpsEvent_TaskDesc_5840_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] Doces ou Travessuras no Estádio Mar
 OpsEvent_TaskDesc_5841_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
 OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.
+OpsEvent_Guide_Tips_5842_002	Lança abóboras contra as cabeças dos Pokémon oponentes. Os Pokémon oponentes cujas cabeças ficarem cobertas por abóboras não poderão usar seus próprios movimentos e devem esperar um certo período de tempo para voltar ao normal.\nOs Pokémon selvagens atingidos por esse movimento receberão dano e ficarão incapacitados. Ainda, a recarga do Lança-abóboras será reduzida.
 OpsEvent_Guide_Tips_5844_001	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.
+OpsEvent_Guide_Tips_5844_002	Rola na direção designada, empurrando qualquer Pokémon oponente que atingir. Acertar Pokémon da equipe oponente reduz o tempo que a abóbora permanece em sua cabeça.
 Avatar_ItemName_5845_001	[Name:PokemonName Idx="1" ]: Estilo Perito
 Avatar_ItemName_5846_Common_001	[Name:PokemonName Idx="1" ]: Estilo Luz do sol
 Avatar_ItemName_5847_001	[Name:PokemonName Idx="1" ]: Estilo Templo
@@ -62,7 +64,7 @@ Avatar_ItemName_5861_001	Conjunto Ranqueado Unite: parte superior e inferior
 Avatar_ItemName_5862_001	Conjunto Ranqueado Unite: luvas
 Avatar_ItemName_5863_001	Conjunto Ranqueado Unite: meias
 Avatar_ItemName_5864_001	Conjunto Ranqueado Unite: calçados
-Battle_Map_Name_5865_001	Halloween in Mer Stadium
+Battle_Map_Name_5865_001	Halloween no Estádio Mar
 OpsEvent_SkillName_5866_001	Pumpkin Toss
 OpsEvent_SkillName_5867_001	Pumpkin Tackle
 EventCenter_Exchanged_Status_001	Trocado

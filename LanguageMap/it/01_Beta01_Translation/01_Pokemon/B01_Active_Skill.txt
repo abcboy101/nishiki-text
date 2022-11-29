@@ -133,12 +133,17 @@ Pkm_SkillDes_10_Slowpoke_001	Solleva un Pokémon avversario sfruttando poteri ps
 Pkm_SkillDes_12_Slowpoke_001	Il Pokémon fissa un Pokémon della squadra avversaria, infliggendogli ripetutamente danni e imprigionandolo. Inoltre, questa mossa protegge il Pokémon con uno scudo e, mentre è in uso, lo rende immune agli ostacoli.
 Pkm_SkillDes_2_Gastly_001	Attacca con fiamme sinistre che infliggono danni ai Pokémon avversari e li scottano.
 Pkm_SkillDes_1_MrMime_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni e lancia in aria il Pokémon avversario.
+Pkm_Skill_Desc_12521_002	Dopo un certo tempo, gli attacchi base diventano attacchi potenziati che infliggono più danni e lanciano in aria il Pokémon avversario.
 Pkm_SkillDes_2_MrMime_001	Crea un muro di luce nella zona indicata, impedendo il passaggio dei Pokémon avversari.
+Pkm_Skill_Desc_12523_002	Crea un muro di luce nella zona indicata, impedendo il passaggio dei Pokémon avversari.\nSe il muro di luce viene creato nelle vicinanze di Pokémon avversari, questi vengono respinti e diventano incapaci di agire per un po'.
 Pkm_SkillDes_3_MrMime_001	Crea una barriera semitrasparente nella zona indicata, impedendo ai Pokémon avversari di passare. Ha un massimo di due utilizzi.
+Pkm_Skill_Desc_12524_002	Crea una solida barriera nella zona indicata, impedendo ai Pokémon avversari di passare.\nSe un Pokémon avversario si trova nei pressi della zona in cui viene creata la barriera, viene respinto e reso incapace di agire per un po'.
 Pkm_SkillDes_7_MrMime_001	Il Pokémon batte le mani, respingendo gli avversari di fronte a sé.
 Pkm_SkillDes_8_MrMime_001	Il Pokémon attacca dritto di fronte a sé, infliggendo danni agli avversari e respingendoli. Se i Pokémon respinti colpiscono un ostacolo, subiscono più danni e vengono resi incapaci di agire per un po'. Gli avversari sotto l'effetto di Barattoscudo non vengono respinti, ma subiscono più danni e vengono resi incapaci di agire per un po'.
+Pkm_SkillDes_8_MrMime_002	Il Pokémon attacca dritto di fronte a sé, infliggendo danni agli avversari e respingendoli. Se i Pokémon respinti colpiscono un ostacolo, subiscono più danni e vengono resi incapaci di agire per un po'. Gli avversari sotto l'effetto di Barattoforza non vengono respinti, ma subiscono più danni e vengono resi incapaci di agire per un po'.
 Pkm_SkillDes_10_MrMime_001	Scambia per un po' la Difesa e la Difesa Speciale di chi la usa con quelle del Pokémon colpito. Se usata su un avversario gli infligge danni continui e per un po' ne abbassa la velocità di movimento aumentando la propria. Se usata su un alleato, invece, aumenta la velocità di movimento sia dell'alleato che di se stesso per un po'.
 Pkm_SkillDes_11_MrMime_001	Potenziata: mentre la mossa è in uso, fa recuperare PS in modo continuo a se stesso e all'alleato.
+Pkm_Skill_Desc_12520_002	Potenziata: aumenta ulteriormente i danni inflitti dagli alleati e diminuisce ulteriormente quelli inflitti dagli avversari.
 Pkm_SkillDes_3_Ralts_001	Quando colpisce un Pokémon avversario o raggiunge la fine del raggio d'azione, infligge danni continui agli avversari nell'area d'effetto e ne riduce per un po' la velocità di movimento e la Difesa.
 Pkm_SkillDes_2_Gible_001	Colpisce energicamente il suolo, infliggendo danni ai Pokémon avversari nell'area d'effetto.
 Pkm_SkillDes_10_Froakie_002	Il Pokémon crea una cortina fumogena e rotola via, per poi diventare invisibile. Questa mossa aumenta per un po' la velocità di movimento di chi la usa e trasforma il prossimo attacco base in un attacco potenziato.
@@ -179,8 +184,8 @@ Pkm_SkillName_Psychic_001	Psichico
 Pkm_SkillName_FakeOut_001	Bruciapelo
 Pkm_SkillName_Confusion_001	Confusione
 Pkm_SkillName_ConfusionPlus_001	Confusione[Grm:nbsp ]+
-Pkm_SkillName_GuardSwap_001	Barattoscudo
-Pkm_SkillName_GuardSwapPlus_001	Barattoscudo[Grm:nbsp ]+
+Pkm_Skill_Name_12517_002	Barattoforza
+Pkm_Skill_Name_12518_002	Barattoforza[Grm:nbsp ]+
 Pkm_SkillDes_2_Bulbasaur_001	Colpisce la zona indicata con un grosso seme che infligge danni ai Pokémon avversari nell'area d'effetto.
 Pkm_SkillDes_7_Bulbasaur_001	Il Pokémon attacca ripetutamente con una raffica di foglie affilate che infligge danni ai Pokémon avversari nell'area d'effetto.
 Pkm_SkillDes_8_Bulbasaur_001	Emette un potente fascio di luce che infligge danni ai Pokémon avversari nell'area d'effetto.

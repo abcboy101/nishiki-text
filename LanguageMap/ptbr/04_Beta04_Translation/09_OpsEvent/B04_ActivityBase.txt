@@ -1,5 +1,6 @@
 System_Email_ItemExpired_Subject_001	Itens expirados
 System_Email_ItemExpired_Content_001	<color=#fb7831>{1} {0}[Grm:Qty P="s" Idx="1" ]</color> [Grm:Qty S="expirou" P="expiraram" Idx="1" ]. [Grm:Qty S="O item foi convertido" P="Os itens foram convertidos" ] em <color=#fb7831>{2} [Grm:Qty S="moeda" P="moedas" Idx="2" ] Aeos</color>, que [Grm:Qty S="está anexada" P="estão anexadas" Idx="2" ] a esta mensagem.
+System_Email_ItemExpired_Content_002	Os seguintes itens expiraram: <color=#fb7831>{0} ×{1}</color>.\nEsses itens foram convertidos em <color=#fb7831>{3} ×{2}</color>, que podem ser resgatados(as) nessa mensagem.
 System_ItemExpired_Popup_001	O período de uso do item expirou.
 OpsEvents_TaskDesc_6746_001	Adicione mais {0} [Grm:Qty S="jogador" P="jogadores" ] à sua lista de amigos
 OpsEvents_TaskDesc_6747_001	Confira {0} [Grm:Qty S="retrato" P="retratos" ] Unite

@@ -106,7 +106,7 @@ Common_Replace_Pokemon_001	Changer de Pokémon
 TrainnerInfo_FriendShip_001	Avec des amis
 Chat_Page_AddFriend1	Ajouter en ami
 CommonTip_ConLost	La connexion a été interrompue.
-Energy_Lottery_AllPrizes	Voir les récompenses d'énergie
+Energy_Lottery_AllPrizes	Voir les récompenses
 FriendSys_IDSearchPlayerResults	Résultats pour l'identifiant {0}
 Settle_Accounts_SumAll_001	Total
 BattleSettings_Control_Camera_Joystick	Stick
@@ -285,7 +285,7 @@ BattleSettings_Control_AtkModeAdvance	Commandes avancées
 BattleSettings_Control_AtkMode	Commandes des attaques
 MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	Rang actuel
 Pokemon_OtherDes_Second_001	s
-Energy_Lottery_MultiDraw	Transmuter {0} fois
+Energy_Lottery_MultiDraw	Échanger {0} fois
 Shop_TimeH	{0} h 
 Profile_Time_Min	min
 Login_GameStart_Text_001	Commencer
@@ -433,6 +433,7 @@ FriendSys_SendFinish	Demande envoyée
 RankInfoWgt_ScoreReason2	Bonus de victoires consécutives ({0} ou plus)[Grm:nbsp ]: +[Grm:nbsp ]{1}
 BattleSettings_Control_Controller_Adjust	Ajuster
 Settlement_Time_Min	{0}:{1}
+Battle_Result_Time_12901_001	{0}:{1}
 Settings_System_001	Paramètres système
 Operation_System_Notice_001	Notifications
 BattlePass_SeasonHalf_Down_001	2nde moitié de saison
@@ -496,6 +497,7 @@ BattlePass_RewardDetail	Détails des récompenses
 BattlePass_RewardDetailTip	En ouvrant un cadeau de Pass de combat, vous avez un pourcentage fixe de chances d'obtenir les récompenses suivantes[Grm:nbsp ]:
 BattlePass_SeasonTask	Missions de saison
 BattlePass_SeasonTitle_Num_001	Saison {0}
+BattlePass_SeasonTitle_Num_12867_001	Saison {0}
 BattlePass_Task	Missions
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Points de Pass de combat totaux
@@ -624,7 +626,7 @@ ENM_CREDIT_DEDUCE_REASON_NOT_CONFIRM_MATCH	Abandon d'une recherche fructueuse de
 EnergyAccelerate_Energy_EnergyNameText	Boost d'énergie
 Operation_System_Using_1	Actif
 EnergyBase_Energy_CurrentEnergyText	État du réservoir d'énergie
-Energy_Center_DailyNum	Transmutations du jour[Grm:nbsp ]: {0}/{1}
+Energy_Center_DailyNum	Échanges du jour[Grm:nbsp ]: {0}/{1}
 Energy_Center_Title_001	Récompenses d'énergie
 Energy_Rule_Title	Les récompenses d'énergie
 GM_Settings_NPCInfo	Poupée Clonage
@@ -642,6 +644,7 @@ MatchRoom_Matching_BottomTip	Recherche de participants. Veuillez patienter.
 MatchRoom_Matching_EstimatedMathing	Temps d'attente estimé[Grm:nbsp ]: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Temps d'attente : inconnu
 Modify_MainOwer_Name	Voulez-vous changer votre nom de [Grm:Gen M="Dresseur" F="Dresseuse" ] en <color=#ff7c00>{0}</color>[Grm:nbsp ]?
+Modify_MainOwer_Name_002	Voulez-vous changer votre nom de [Grm:Gen M="Dresseur" F="Dresseuse" ] en {0}[Grm:nbsp ]?
 Modify_MainOwer_Name_RemainTime	Votre nom de [Grm:Gen M="Dresseur" F="Dresseuse" ] a été changé le {0}. Temps restant avant de pouvoir en changer à nouveau[Grm:nbsp ]: <color=#ff7c00>{1}</color>
 Modify_Success	Changement effectué.
 NS_Fabulous	Bravo[Grm:nbsp ]!
@@ -655,6 +658,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} jour[Grm:Qty P="s" ]
 OutSideBag_AoescoinDouble_Remainingtime2	{0} heure[Grm:Qty P="s" ] 
 System_Remainingtime_Min_3	{0} minute[Grm:Qty P="s" ] 
 System_Remainingtime_Sec_4	{0} seconde[Grm:Qty P="s" ]
+System_Remainingtime_Sec_12891_001	{0} seconde[Grm:Qty P="s" ]
 Outsideitem_AoescoinDouble_Use1	Augmente l'effet ({0}) pendant {1} jour[Grm:Qty P="s" Idx="1" ].
 PersonSettle_AddSpeed	Boost d'énergie activé[Grm:nbsp ]!
 PersonSettle_Energy	Énergie Æos

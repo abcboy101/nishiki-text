@@ -1,0 +1,26 @@
+System_Game_Mode_Tips_12205_001	[Name:ModeName Idx="1" ][Kor:Particle char="i_ga" ] 시작됐다!
+System_Game_Mode_Desc_12206_001	[Name:ModeName Idx="1" ][Kor:Particle char="eun_neun" ] 특정 기간 내에 개방됩니다.\n도전 상대는 5명의 강한 트레이너와 그 파트너 포켓몬입니다.\n배틀의 난이도는 4종류가 있으며 배틀이 끝난 뒤에는 특별한 보상과 교환할 수 있는\n트레이너 배틀 코인을 획득할 수 있습니다. 트레이너 5명의 도전을 힘내서 클리어해 봅시다!
+System_Game_Mode_Tips_12207_001	도전에는 티켓이 필요합니다.
+System_Game_Mode_Tips_12208_001	이 난이도를 개방하지 않은 팀원이 있어\n선택할 수 없습니다.
+System_Game_Mode_Tips_12209_001	오늘은 이미 보상 획득 상한에 도달했습니다. 더 이상 보상을 획득할 수 없습니다.
+System_Game_Mode_Title_12210_001	도전 상대
+System_Game_Mode_Desc_12211_001	도전 상대는 5팀의 강한 트레이너와 포켓몬입니다.\n단델과 [Name:PokemonName Idx="1" ], 금랑과 [Name:PokemonName Idx="2" ], 난천과 [Name:PokemonName Idx="3" ], 코르니와 [Name:PokemonName Idx="4" ], 블루와 [Name:PokemonName Idx="5" ]입니다.
+System_Game_Mode_Title_12212_001	난이도
+System_Game_Mode_Desc_12213_001	도전할 수 있는 난이도는 총 4개이며 낮은 난이도에 도전해서 성공하면 다음 난이도를 개방할 수 있습니다.\n도전하는 트레이너의 조합은 난이도에 따라 달라집니다.
+System_Game_Mode_Title_12214_001	도전 방법
+System_Game_Mode_Desc_12215_001	[Name:ModeName Idx="1" ]에서는 티켓을 사용해서 배틀에 도전합니다.\n이벤트 기간 중에 스탠더드 배틀에서는 참가자로서 트레이너가 난입하는 경우가 있습니다.\n도전하기 위해 소모되는 티켓은 트레이너 배틀 챌린지 티켓(무료)과\n트레이너 배틀 챌린지 티켓의 2종류가 있습니다.\n트레이너 배틀 챌린지 티켓(무료)은 하루에 1장, 로그인할 때 자동으로 아이템 박스에 전달됩니다.\n트레이너 배틀 챌린지 티켓은 에오스 마트에서 구입할 수 있습니다.
+System_Game_Mode_Title_12216_001	배틀 보상
+System_Game_Mode_Desc_12217_001	도전을 클리어하면 매번 일정 개수의 트레이너 배틀 코인을 획득할 수 있습니다.\n1일 획득 상한이 있습니다만 이벤트 미션에서 획득한 코인은 상한의 대상이 아닙니다.\n트레이너 배틀 코인은 이벤트 페이지에서 보상과 교환할 수 있습니다.
+System_Game_Mode_Name_12185_001	[Name:MapName Idx="1" ]\n([Name:ModeName Idx="2" ])
+System_Game_Mode_Option_12186_001	트레이너 난입 승인
+System_Game_Mode_Difficulty_12189_001	상급
+System_Game_Mode_Difficulty_12190_001	특급
+System_Game_Mode_Tips_12192_001	{1} [Name:ModeName Idx="1" ]에 {0}번 승리하면 {2}[Kor:Particle char="i_ga" ] 개방됩니다. (현재 승리 횟수: {3}번)
+System_Battle_Map_Name_12193_001	테이아창공유적
+System_Game_Mode_Role_12194_001	단델
+System_Game_Mode_Role_12195_001	금랑
+System_Game_Mode_Role_12196_001	블루
+System_Game_Mode_Role_12197_001	난천
+System_Game_Mode_Role_12198_001	코르니
+System_Game_Mode_Role_12199_001	엘리트 트레이너
+System_Game_Mode_Role_12200_001	엘리트 트레이너
