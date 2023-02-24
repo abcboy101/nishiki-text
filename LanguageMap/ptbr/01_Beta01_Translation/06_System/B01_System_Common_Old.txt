@@ -358,7 +358,7 @@ BattleSettings_Control_TitleSkillOp	Controles de movimento do Pokémon
 Ranking_ChangeSuccess	Mudança realizada.
 RoleCreate_RoleConfirm	Quer continuar?
 OUTSIDEBAG_NS_SELL_CONFRIM	Vender?
-PokemonBox_PutTime_Text_001	Lançado em
+PokemonBox_PutTime_Text_001	Lançamento
 FriendSys_InviteJoinMyRoom	Me convide para sua equipe!
 BattleSettings_Control_TitleSkillOp2	Posicionamento do painel (horizontal)
 Back2Login	Deseja voltar à tela de início de sessão?
@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Resgatado
 FloatWord_NotHaveTarget	Nenhum alvo
 Settings_QualityWarning	Esta configuração não é recomendada. Mudar mesmo assim?
 NS_PayMethods	Escolha o que você gostaria de trocar.
-matchroomrank_invite_division_txt	Ranques elegíveis: {0}
+matchroomrank_invite_division_txt	Ranques elegíveis:\n{0}
 URL_Jump	Toque aqui
 EnergyPrizePage_OtherReward	Outros
 FriendSys_FromBattleResult	Batalha recente
@@ -766,7 +766,7 @@ EntryCard_CurSession	Temporada atual
 EntryCard_FrequentlyPokemon_Current	Dados da temporada atual
 EntryCard_HeadFrame	Moldura
 EntryCard_HistoryRank	Ranque mais alto registrado
-EntryCard_HistoryVisitor	Visualizações anteriores:
+EntryCard_HistoryVisitor	Visualizações anteriores: 
 EntryCard_MatchNum	Nº de batalhas
 EntryCard_MyVisitor	Visualizações
 EntryCard_Online_Time	Horário ativ[Grm:Gen M="o" F="a" ]
@@ -775,7 +775,7 @@ EntryCard_SeasonRank	Ranque da temporada atual
 EntryCard_Switch_btn_check	Ver
 EntryCard_Switch_btn_turn	Virar retrato Unite
 EntryCard_Switch_btn_visit	Ver visualizações de perfil
-EntryCard_TodayVisitor	Visualizações hoje:
+EntryCard_TodayVisitor	Visualizações hoje: 
 EntryCard_Visitor	Visualizações recentes
 EntryCard_Visitor_Hour	{0} [Grm:Qty S="hora" P="horas" ] atrás
 EntryCard_Visitor_Minute	{0} [Grm:Qty S="minuto" P="minutos" ] atrás
@@ -907,8 +907,8 @@ NewLottery_PayEnergyData	Energia extra
 NewbieChallengeMainPage_NS_Rules	Regras
 NewbieChallengeMain_ChallengeWidget_Title	Missões e recompensas do dia {0}
 NewbieChallengeMain_Top_Subtitle	Um montão de recompensas para receber!
-NewbieChallengeMain_Top_Time_ChallengeOver	O desafio termina em {0} d {1} h {2} m
-NewbieChallengeMain_Top_Time_EntranceClosed	O período de resgate de prêmios termina em {0} d {1} h {2} m
+NewbieChallengeMain_Top_Time_ChallengeOver	O desafio termina em {0}d {1}h {2}m
+NewbieChallengeMain_Top_Time_EntranceClosed	O período de resgate de prêmios termina em {0}d {1}h {2}m
 NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	Ver recompensa
 NewbieChallengeTaskDetailChallengeWidget_NS_ChooseOperation	O que você gostaria de fazer?
 NewbieChallenge_Entrance_name	Desafio

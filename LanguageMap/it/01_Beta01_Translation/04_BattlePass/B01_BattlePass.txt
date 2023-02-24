@@ -12,7 +12,7 @@ Activity_Task_BattleVip_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="
 Activity_Task_WinTimes_001	Vinci {0} lott[Grm:Qty S="a" P="e" ].
 BattlePass_DailyTask_Login_001	Accedi ogni giorno.
 BattlePass_BuyPassDesc_001	È possibile ottenere un pass premium oppure un pass premium plus. Il pass premium plus permette di iniziare da un livello più alto.
-System_BattlePass_Purchase_Desc_12412_002	È possibile ottenere un pass premium oppure un pass premium plus.\nIl pass premium plus permette di iniziare da un livello più alto,\ned è disponibile solo per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ] dopo l'inizio della stagione.
+System_BattlePass_Purchase_Desc_12412_003	È possibile ottenere un pass premium oppure un pass premium plus.\nIl pass premium plus è disponibile solo per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ] a partire dall'inizio della stagione.\nSe non hai le licenze Unite per i Pokémon che possono usare gli Holowear della stagione in corso, puoi ottenerle con uno sconto in un pacchetto che include un pass premium.
 BattlePass_ConfirmTips_Senior_001	Vuoi ottenere un pass premium?
 BattlePass_ConfirmTips_Lux_001	Vuoi ottenere un pass premium plus?
 Shop_UBC_LineBreak_001	Associazione\nLotta Unite

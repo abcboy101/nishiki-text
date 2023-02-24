@@ -21,11 +21,12 @@ Guild_Activity_SelectReward_001	Seleziona la ricompensa obiettivo.
 Guild_Activity_UnopenText_001	L'evento non è ancora iniziato.
 Guild_Activity_WaitingText_001	Attendi.
 Guild_Activity_ScoreDesc_001	Ottieni Punti Cerchia completando le seguenti missioni.
-Guild_Activity_Titile_001	Evento della Cerchia Unite
+Guild_Activity_Titile_001	Evento della\nCerchia Unite
 Guild_Activity_RefreshTime_Hour_001	Aggiornamento tra {0}[Grm:nbsp ]h
 Guild_Activity_RefreshTime_Min_001	Aggiornamento tra {0}[Grm:nbsp ]m
 Guild_Activity_RoomCheck_001	Vuoi entrare in questa lobby?
 Guild_Activity_Task_6396_001	<color=#ff9914>Partecipa</color> a {0} lott[Grm:Qty S="a" P="e" ] in squadra con dei membri della tua Cerchia Unite.
+Guild_Activity_Task_6396_002	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] in squadra con dei membri della tua Cerchia Unite.
 Guild_Activity_Task_6397_001	<color=#ff9914>Vinci</color> {0} lott[Grm:Qty S="a" P="e" ] in squadra con dei membri della tua Cerchia Unite.
 Guild_Activity_Help_Title_001	Gli eventi della Cerchia Unite
 Guild_Activity_Help_Content_001	Partecipando agli eventi della Cerchia Unite e guadagnando Punti Cerchia, potrai ottenere la ricompensa obiettivo dell'evento.\n\nPer prima cosa, il leader della Cerchia selezionerà la ricompensa obiettivo. A seguire, i membri della Cerchia riceveranno diverse missioni evento a seconda dell'obiettivo scelto.\n\nCompletando queste missioni evento, i membri otterranno Punti Cerchia e, ogni volta che raggiungeranno i punti stabiliti, potranno ricevere ricompense corrispondenti al numero dei punti.\n\nLe missioni contraddistinte dalla tag "Squadra" potranno essere completate solamente assieme ad altri membri della Cerchia.\nPer quanto riguarda le missioni che possono essere completate solo una volta al giorno, sarà visualizzato il loro stato di completamento e un countdown fino all'aggiornamento successivo.\n\nNota: se il leader della Cerchia non selezionerà la ricompensa obiettivo entro il tempo stabilito, l'evento non avrà inizio.

@@ -20,6 +20,8 @@ OpsEvent_Item_SkillName_6100_001	끌어들이기스모크
 OpsEvent_Item_SkillName_6102_001	눈덩이
 OpsEvent_Item_SkillName_6104_001	리턴스모크
 OpsEvent_Item_SkillName_6106_001	회복봄
+OpsEvent_My_Info_5872_001	홀리데이 라이트
+OpsEvent_Name_5870_001	챌린지 미션
 OpsEvent_Progress_Tips_5903_001	포토 속 실루엣에 변화가 생겼다...!?
 OpsEvent_Redirect_Option_5819_001	홀리데이 아이템\n판매 중!
 OpsEvent_Reward_Name_5890_001	선물
@@ -45,6 +47,7 @@ OpsEvent_TaskDesc_5689_001	트레이너 포토를 {0}번 갱신하자
 OpsEvent_TaskDesc_5691_001	에너지 리워드에서 에너지를 {0}번 전송하자
 EventCenter_Task_6051_001	각각 다른 포지션의 포켓몬으로 배틀에 {0}번 참가하자
 OpsEvent_Item_SkillDesc_6096_001	조준한 상대 팀의 포켓몬과 위치를 바꾸고 그 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다. 또한 자신에게 잠시 동안 실드 효과를 부여한다.
+OpsEvent_Item_SkillDesc_6096_002	잠시 동안 명중한 상대편 포켓몬의 이동 속도를 떨어뜨린 뒤 자신과 위치를 바꾼다.
 OpsEvent_Item_SkillDesc_6098_001	자석을 발사한다. 맞은 상대편 포켓몬을 자신에게 끌어오며 잠시 동안 이동 속도를 떨어뜨린다.
 OpsEvent_Item_SkillDesc_6100_001	스모크 덩어리를 발사한다. 덩어리가 상대편 포켓몬에게 맞으면 스모크가 원형으로 퍼지며 범위 안에 있는 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다. 그 뒤 범위 안에 있는 상대편 포켓몬을 원 중심으로 끌어오고 잠시 동안 행동할 수 없게 만든다.
 OpsEvent_Item_SkillDesc_6102_001	커다란 눈덩이가 되어 구른다. 맞은 상대편 포켓몬에게 데미지를 주고 날려버린다.
@@ -56,7 +59,13 @@ EventCenter_Title_6037_001	다 함께 유나이트!
 NewbieGift_TitleDesc_001	매일 {0}시에 보상이 갱신됩니다. 로그인해서 수령합시다!
 EventCenter_Finish_Btn_001	챌린지
 EventCenter_Event_Status_Closed_001	미개방
+EventCenter_EventDesc_6039_001	홀리데이 라이트를 모아 트리를 라이트 업하자!\n홀리데이 라이트는 미션을 클리어하면 획득할 수 있다.\n\n트리를 라이트 업하면 특별한 보상이 기다리고 있다!\n계속 홀리데이 라이트를 모아 보자!
 EventCenter_EventDesc_6040_001	이벤트 중에서는 다양한 선물이 기다리고 있습니다!\n\n내용물이 매일 랜덤으로 바뀌는 선물 외에도\n몇가지 후보 중에서 원하는 것을 고를 수 있는\n스페셜 선물도 기대해 주세요!\n스페셜 선물을 열어볼 수 있는 기회는 최대 3번이며\n특정 기간 중에만 가능하니 놓치지 마세요!\n\n이벤트 기간 중에는 잊지 말고 로그인!
+EventCenter_Task_6046_001	"결전! 눈싸움 in 지브흐시티"의 배틀에 {0}번 참가하자
+EventCenter_Task_6047_001	상대편 포켓몬을 {0}번 눈사람으로 만들자
+EventCenter_Task_6048_001	스페셜 배틀 아이템을 실패하지 않고 {0}번 사용하자
+EventCenter_Task_6049_001	같은 편을 어시스트해서 상대편 포켓몬을 {0}번 눈사람으로 만들자
+EventCenter_Task_6050_001	배틀 중에 선물을 {0}개 획득하자
 Banner_Title_5667_001	앱솔루트 다크
 OpsEvents_ItemName_6255_001	골에리어부스터
 OpsEvents_ItemDesc_6255_001	같은 편 골 에리어 안이나 주변에서 사용하면 해당 골 에리어가 같은 편 포켓몬에게 주는 실드와 HP 회복 효과를 잠시 동안 올린다.
@@ -64,6 +73,7 @@ OpsEvents_ItemName_6257_001	유나이트볼차저
 OpsEvents_ItemDesc_6257_001	골 속도 증가가 가득 충전된다. 자신의 이동 속도가 잠시 동안 오른다.
 OpsEvents_ItemName_6259_001	순풍팬
 OpsEvents_ItemDesc_6259_001	순풍을 타고 앞으로 대시한다. 대시하는 동안에 맞은 상대편 포켓몬을 밀쳐낸다.
+OpsEvents_ItemDesc_6259_002	순풍을 타고 앞으로 대시한다. 대시하는 동안에 맞은 상대편 포켓몬을 장애물에 부딪힐 때까지 밀쳐낸다.
 OpsEvents_Item_Skill_Effect_6261_001	녹는 속도 증가
 OpsEvents_ItemName_6262_001	선물
 OpsEvents_ItemName_6263_001	큰 선물

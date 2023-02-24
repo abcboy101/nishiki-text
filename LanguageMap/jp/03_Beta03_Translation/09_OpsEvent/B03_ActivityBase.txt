@@ -20,6 +20,8 @@ OpsEvent_Item_SkillName_6100_001	ひきよせスモーク
 OpsEvent_Item_SkillName_6102_001	ゆきだま
 OpsEvent_Item_SkillName_6104_001	リターンスモーク
 OpsEvent_Item_SkillName_6106_001	かいふくボム
+OpsEvent_My_Info_5872_001	ホリデーライト
+OpsEvent_Name_5870_001	チャレンジミッション
 OpsEvent_Progress_Tips_5903_001	フォトの中のシルエットに変化が起きたぞ…!?
 OpsEvent_Redirect_Option_5819_001	ホリデーアイテム 販売中！
 OpsEvent_Reward_Name_5890_001	プレゼント
@@ -45,6 +47,7 @@ OpsEvent_TaskDesc_5689_001	トレーナーフォトを{0}回更新しよう
 OpsEvent_TaskDesc_5691_001	エナジーリワードでエナジーを {0}回転送しよう
 EventCenter_Task_6051_001	それぞれ違う型のポケモンでバトルに{0}回参加しよう
 OpsEvent_Item_SkillDesc_6096_001	狙った相手チームのポケモンと位置を入れ替え、\nそのポケモンの移動速度を少しのあいだ下げる。\nまた、自分に少しのあいだシールド効果を付与する。
+OpsEvent_Item_SkillDesc_6096_002	少しのあいだ、命中した相手のポケモンの\n移動速度を下げた後、自分と位置を入れ替える。
 OpsEvent_Item_SkillDesc_6098_001	磁石を打ち出す。\nとらえた相手のポケモンを自分のほうへひっぱり、\n少しのあいだ移動速度を下げる。
 OpsEvent_Item_SkillDesc_6100_001	スモークのかたまりを発射する。\nかたまりが相手のポケモンに当たるとスモークが円形に広がり、\n範囲内にいる相手のポケモンの移動速度を少しのあいだ下げる。\nその後、範囲内にいる相手のポケモンを円の中心へとひっぱり、\n少しのあいだ行動できなくする。
 OpsEvent_Item_SkillDesc_6102_001	大きなゆきだまになって転がる。当たった相手のポケモンにダメージを与え、ふきとばす。
@@ -56,7 +59,13 @@ EventCenter_Title_6037_001	みんなでユナイト！
 NewbieGift_TitleDesc_001	毎日{0}時に報酬が更新されます。ログインして受け取りましょう！
 EventCenter_Finish_Btn_001	チャレンジ
 EventCenter_Event_Status_Closed_001	未解放
+EventCenter_EventDesc_6039_001	ホリデーライトを集めてツリーをライトアップしよう！\nホリデーライトはミッションをクリアすると手に入るよ。\n\nツリーをライトアップしていけば、特別な報酬も待っている！\nどんどんホリデーライトを集めよう！
 EventCenter_EventDesc_6040_001	イベント中は、いろいろなプレゼントを用意してお待ちしています！\n\n中身が毎日ランダムに変わるプレゼントのほか、いくつかの候補から好きなものを選べるスペシャルプレゼントもお楽しみに。スペシャルプレゼントを開けるチャンスは最大3回、特定の期間のみなのでお見逃しなく！\n\nイベント期間中は忘れずにログインしてくださいね！
+EventCenter_Task_6046_001	「激戦！ゆきがっせん in ジーヴルシティ」のバトルに{0}回参加しよう
+EventCenter_Task_6047_001	相手のポケモンを{0}回ゆきだるまにしよう
+EventCenter_Task_6048_001	スペシャルバトルアイテムを失敗することなく{0}回使おう
+EventCenter_Task_6049_001	味方をアシストして、相手のポケモンを{0}回ゆきだるまにしよう
+EventCenter_Task_6050_001	バトル中にプレゼントを{0}個手に入れよう
 Banner_Title_5667_001	アブソルート・ダーク
 OpsEvents_ItemName_6255_001	ゴールエリアブースター
 OpsEvents_ItemDesc_6255_001	味方のゴールエリア内や周辺で使うと、そのゴールエリアが\n味方のポケモンに与えるシールドとHP回復効果を、\n少しのあいだ高めることができる。
@@ -64,6 +73,7 @@ OpsEvents_ItemName_6257_001	ユナイトボールチャージャー
 OpsEvents_ItemDesc_6257_001	ゴール速度アップのチャージが満タンになる。自分の移動速度が少しのあいだ上がる。
 OpsEvents_ItemName_6259_001	おいかぜファン
 OpsEvents_ItemDesc_6259_001	おいかぜに乗って前へダッシュする。\nダッシュしているあいだに当たった相手の\nポケモンをつきとばす。
+OpsEvents_ItemDesc_6259_002	おいかぜに乗って前へダッシュする。\nダッシュしているあいだに当たった相手の\nポケモンを障害物にぶつかるまでつきとばす。
 OpsEvents_Item_Skill_Effect_6261_001	溶ける速度アップ
 OpsEvents_ItemName_6262_001	プレゼント
 OpsEvents_ItemName_6263_001	大きなプレゼント

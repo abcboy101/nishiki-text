@@ -20,6 +20,8 @@ OpsEvent_Item_SkillName_6100_001	Gravity Smoke
 OpsEvent_Item_SkillName_6102_001	Snowball
 OpsEvent_Item_SkillName_6104_001	Returning Smoke
 OpsEvent_Item_SkillName_6106_001	Recovery Bomb
+OpsEvent_My_Info_5872_001	Festive Lights
+OpsEvent_Name_5870_001	Challenge Missions
 OpsEvent_Progress_Tips_5903_001	The silhouette in the photo has changed?!
 OpsEvent_Redirect_Option_5819_001	Holiday items now available!
 OpsEvent_Reward_Name_5890_001	Gift
@@ -45,6 +47,7 @@ OpsEvent_TaskDesc_5689_001	Update your Unite snapshot {0} [Grm:Qty S="time" P="t
 OpsEvent_TaskDesc_5691_001	Exchange energy for energy rewards {0} [Grm:Qty S="time" P="times" ]
 EventCenter_Task_6051_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with Pokémon of different roles
 OpsEvent_Item_SkillDesc_6096_001	Switches the positions of the user and a Pokémon from the opposing team targeted by the user, decreasing the opposing Pokémon’s movement speed for a short time. Also grants the user a shield for a short time.
+OpsEvent_Item_SkillDesc_6096_002	Decreases the movement speed of the opposing Pokémon it hits for a short time, and switches the positions of the user and that Pokémon.
 OpsEvent_Item_SkillDesc_6098_001	Launches a magnet that pulls an opposing Pokémon toward the user when it hits and decreases that Pokémon’s movement speed for a short time.
 OpsEvent_Item_SkillDesc_6100_001	Shoots a puff of smoke that spreads out into a circular cloud if it hits an opposing Pokémon, decreasing the movement speed of opposing Pokémon in the area of effect for a short time. The smoke then pulls all opposing Pokémon in the area of effect to the center of the cloud, leaving them unable to act for a short time.
 OpsEvent_Item_SkillDesc_6102_001	Has the user become a large snowball and roll, dealing damage to opposing Pokémon it hits and throwing them.
@@ -56,7 +59,13 @@ EventCenter_Title_6037_001	Unite with Everyone!
 NewbieGift_TitleDesc_001	Rewards are updated every day at {0}. Log in to claim them!
 EventCenter_Finish_Btn_001	Challenge
 EventCenter_Event_Status_Closed_001	Not unlocked yet
+EventCenter_EventDesc_6039_001	Complete missions to collect festive lights, then light up the tree for special rewards! Try collecting as many lights as you can!
 EventCenter_EventDesc_6040_001	A variety of gifts await you in this event! \n\nIn addition to gifts that change randomly every day, you also have the opportunity to pick special gifts you like from several choices! You have up to three chances to open special gifts, during specific periods only, so don’t let them pass you by!\n\nRemember to try to keep logging in during the event period!
+EventCenter_Task_6046_001	Participate in {0} Snowball Battle in Shivre City [Grm:Qty S="battle" P="battles" ]
+EventCenter_Task_6047_001	Turn an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
+EventCenter_Task_6048_001	Use {0} special battle [Grm:Qty S="item" P="items" ] successfully
+EventCenter_Task_6049_001	Assist allies in turning an opposing Pokémon into a snowman {0} [Grm:Qty S="time" P="times" ]
+EventCenter_Task_6050_001	Obtain {0} [Grm:Qty S="present" P="presents" ] during battle
 Banner_Title_5667_001	Agent of Disaster
 OpsEvents_ItemName_6255_001	Goal Zone Booster
 OpsEvents_ItemDesc_6255_001	Increases the shield and HP recovery effects of an ally goal zone for a short time when used within or near that goal zone.
@@ -64,6 +73,7 @@ OpsEvents_ItemName_6257_001	Unite Ball Charger
 OpsEvents_ItemDesc_6257_001	Increases the goal-scoring speed charge to its max, and increases the user’s movement speed for a short time.
 OpsEvents_ItemName_6259_001	Pokémon Propeller
 OpsEvents_ItemDesc_6259_001	Propels the user forward into a dash, shoving any opposing Pokémon it hits.
+OpsEvents_ItemDesc_6259_002	Propels the user forward into a dash, shoving any opposing Pokémon hit by the dash until they hit an obstacle.
 OpsEvents_Item_Skill_Effect_6261_001	Melting Speed Increased
 OpsEvents_ItemName_6262_001	Present
 OpsEvents_ItemName_6263_001	Big Present
@@ -98,7 +108,7 @@ AvatarSuit_Name_6500_001	Rock Set: Innerwear
 AvatarSuit_Name_6501_001	Rock Set: Bottoms
 AvatarSuit_Name_6502_001	Rock Set: Shoes
 AvatarSuit_Name_6503_001	Rock Festival Set
-AvatarSuit_Name_6504_001	Rock Festival Set: Tops and Bottoms
+AvatarSuit_Name_6504_001	Rock Festival Set: Top and Bottom
 AvatarSuit_Name_6506_001	Rock Festival Set: Socks
 AvatarSuit_Name_6507_001	Rock Festival Set: Shoes
 AvatarSuit_Name_6508_001	Dark Suit Set
@@ -113,7 +123,7 @@ AvatarSuit_Name_6518_001	Holiday Set: Socks
 AvatarSuit_Name_6519_001	Holiday Set: Shoes
 AvatarSuit_Name_6520_001	Cook Set
 AvatarSuit_Name_6521_001	Cook Set: Headwear
-AvatarSuit_Name_6522_001	Cook Set: Tops and Bottoms
+AvatarSuit_Name_6522_001	Cook Set: Top and Bottom
 AvatarSuit_Name_6523_001	Cook Set: Socks
 AvatarSuit_Name_6524_001	Cook Set: Shoes
 AvatarSuit_Name_6525_001	Knit Hoodie (Holiday)\n

@@ -26,6 +26,7 @@ Guild_Activity_RefreshTime_Hour_001	Refreshes in {0} [Grm:Qty S="hour" P="hours"
 Guild_Activity_RefreshTime_Min_001	Refreshes in {0} [Grm:Qty S="minute" P="minutes" ]
 Guild_Activity_RoomCheck_001	Enter this lobby?
 Guild_Activity_Task_6396_001	<color=#ff9914>Participate</color> in {0} [Grm:Qty S="battle" P="battles" ] on a team with members of your Unite squad
+Guild_Activity_Task_6396_002	Participate in {0} [Grm:Qty S="battle" P="battles" ] on a team with members of your Unite squad
 Guild_Activity_Task_6397_001	<color=#ff9914>Win</color> {0} [Grm:Qty S="battle" P="battles" ] on a team with members of your Unite squad
 Guild_Activity_Help_Title_001	Unite Squad Events
 Guild_Activity_Help_Content_001	By participating in Unite squad events and earning squad points, you can obtain event target rewards.\n\nFirst, the squad leader selects the target reward. Depending on their choice, various event missions will be given to the squad members.\n\nCompleting event missions will award squad points, and rewards can be earned every time a target amount of points is reached. The rewards themselves will be based on the number of points.\n\nMissions marked as team missions must be completed with a team of squad members. Missions that can only be completed once per day will display a countdown timer until they refresh, as well as their completion status. \n\nNote: The event will not begin if the squad leader does not select target rewards within the designated time.

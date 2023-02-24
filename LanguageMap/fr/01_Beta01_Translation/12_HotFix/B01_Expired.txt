@@ -72,7 +72,7 @@ Login_textPassword	Entrez votre mot de passe.
 MatchRoom_ErrTips_1010_001	Vous ne pouvez pas rejoindre plusieurs salons en même temps.
 MatchRoom_ErrTips_2147_001	Il y a trop de Dresseurs.
 MatchRoom_ErrTips_2148_001	Carte débloquée de {2} à {3} tous les jours du {0} au {1}.
-MatchRoom_ErrTips_2149_001	Le combat ne peut pas commencer car le nombre de personnes dans chaque équipe n'est pas le même.
+MatchRoom_ErrTips_2149_001	Le combat ne peut pas commencer car le nombre de participants requis n'est pas atteint.
 MatchRoom_ErrTips_30003_001	L'équipe contient une ou plusieurs personnes qui n'ont pas débloqué[Grm:nbsp ]: {0}.
 MatchRoom_ErrTips_MasterOperInvalid_001	Impossible de changer de chef d'équipe pour le moment.
 MatchRoom_ErrTips_MatchCancle_001	La recherche de joueurs a été annulée.

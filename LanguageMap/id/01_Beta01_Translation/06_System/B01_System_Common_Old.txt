@@ -584,10 +584,10 @@ AvatarTest_Backpack	Item Belakang
 AvatarTest_BodySuit	Atasan dan Bawahan
 AvatarTest_Bottom	Bawahan
 AvatarTest_HairColor	Warna Rambut
-AvatarTest_Hand	Aksesoris
-AvatarTest_Hat	Aksesoris Kepala
+AvatarTest_Hand	Aksesori
+AvatarTest_Hat	Aksesori Kepala
 AvatarTest_Head	Wajah
-AvatarTest_Headwear	Aksesoris Kepala
+AvatarTest_Headwear	Aksesori Kepala
 AvatarTest_Outerwear	Pakaian Luar
 AvatarTest_Shoes	Sepatu
 AvatarTest_Socks	Kaus Kaki
@@ -670,7 +670,7 @@ Pokemon_Get_Share_Number	{0} Lisensi UNITE didapatkan!
 Ranking_WinningCnt	Rekor Menang Beruntun
 Ranking_Winning_SelectMode	Peringkat menang beruntun pada mode pertarungan mana yang ingin kamu lihat?
 Recharge_Gem_1	Dibayar
-Recharge_Gem_2	Bonus
+Recharge_Gem_2	Gratis
 Pay_Gem_Buy_001	Beli Pertama Aeos
 Refrash_Time_Tip	Digunakan untuk mengubah nama Pelatihmu. Kamu hanya dapat menggunakan Kartu Ganti Nama satu kali setiap <color=#ff7c00>{0}</color> hari.
 Operation_System_BtnKnow_001	Tutup
@@ -798,8 +798,8 @@ HeldItem_LevelUp_MaxTips	Tidak dapat meningkatkan item tingkat MAX.
 HeldItem_LevelUp_NotEnough	Kit Penguat Item tidak cukup.
 HeldItem_LevelUp_Success	Peningkatan berhasil.
 HeldItem_Property_10	Laju Pengisian Jurus UNITE
-HeldItem_Property_14	Peluang Serangan Kritis
-HeldItem_Property_15	Tingkat Kerusakan Kritis
+HeldItem_Property_14	Rasio Kritis
+HeldItem_Property_15	Peningkatan Kerusakan Kritis
 HeldItem_Property_17	Masa Tunggu
 Tutorial_TutorialTriggerTips_Text1_20010_2	Pemulihan HP
 HeldItem_Property_7	Kecepatan Serangan Dasar

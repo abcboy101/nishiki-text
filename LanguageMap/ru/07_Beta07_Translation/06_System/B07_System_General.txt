@@ -1,7 +1,10 @@
 System_Acheivement_Desc_12031_001	В одной битве попадите в Покемонов из команды противника замедленным взрывом после атаки Огненным Залпом или Огненным Залпом+ не менее {0}[Grm:nbsp ][Grm:Qty_RU S="раза" P="раз" O="раз" ] (в общей сложности в {1}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" Idx="1" ])
 System_Acheivement_Name_12032_001	Огненный Залп – Начинающий
+System_Acheivement_Name_12032_002	Огненный Залп – Начинающий ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12033_001	Огненный Залп – Эксперт
+System_Acheivement_Name_12033_002	Огненный Залп – Эксперт ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12034_001	Огненный Залп – Мастер
+System_Acheivement_Name_12034_002	Огненный Залп – Мастер ([Name:PokemonName Idx="1" ])
 System_Acheivement_Desc_12035_001	В одной битве как минимум {0}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" ] попадите Психошоком или Психошоком+ в Покемонов из команды противника, лишив их способности действовать (в общей сложности в {1}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" Idx="1" ])
 System_Acheivement_Name_12036_001	Психошок – Начинающий ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12037_001	Психошок – Эксперт ([Name:PokemonName Idx="1" ])

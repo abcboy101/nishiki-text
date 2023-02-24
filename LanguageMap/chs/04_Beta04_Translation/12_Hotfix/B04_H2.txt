@@ -109,6 +109,7 @@ Pkm_AvatarName_8876_001	特别风格
 Battle_Mode_Name_7585_001	玛尔竞技场：全马力对战
 Battle_Mode_HeroBanned_Notice_7587_001	这只宝可梦无法在此模式中使用。
 Battle_UnlimitedMode_Help_7625_001	在全马力对战中，宝可梦的招式等待时间会大幅缩短。同时，得分速度也会变快。
+Battle_UnlimitedMode_Help_7625_002	在全马力对战中，宝可梦的招式和训练家的对战道具的等待时间会大幅缩短。此外，宝可梦的攻击速度和得分速度也会变快，还会提高会心一击增伤量。
 Battle_UnlimitedMode_Help_Title_7627_001	规则说明
 OpsEvents_EventTitle_8929_001	天天全马力对战！
 OpsEvents_TaskDesc_8930_001	参加{0}场全马力对战
@@ -134,7 +135,6 @@ System_Share_BattlePass_LevelUp_Title_8967_001	通行证等级提升！
 System_Share_BattlePass_LevelUp_Desc_8968_001	通行证等级：<color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	我总共领取了<color=#FFEA00>{0}</color>个对战通行证报酬！
 System_Share_BattlePass_LevelUp_Desc_8970_001	我总共收集了<color=#FFEA00>{0}</color>张集结参赛证！
-System_Share_SuitOwned_8973_001	我的第<color=#FFEA00>{0}</color>件时装
 System_Share_TrainnerPhoto_8974_001	比赛场数
 Pkm_SkillDesc_9166_001	劈砍前方的对方宝可梦并对其造成伤害。\n若强化普通攻击的进度条已累积一格以上，普通攻击将变为强化普通攻击，发动时会快速贯穿对方宝可梦并对其造成伤害。\n每次发动强化普通攻击时，强化普通攻击的进度条将消耗一格。
 ErroCode_Falilure_General_001	游戏发生异常。
@@ -147,8 +147,6 @@ OpsEvents_CDK_Email_Subject_7405_Single_001	发送礼物兑换码所兑换的道
 OpsEvents_CDK_Email_Content_7406_Single_001	您有通过礼物兑换码兑换的道具，请从附件中查收。
 System_Events_Exchange_Tips_9544_001	开启兑换提醒
 System_Events_Exchange_Tips_9545_001	关闭兑换提醒
-Pkm_Skill_Desc_7436_002	在短时间内原地架起巨大的盾牌。盾牌出现的同时强化普通攻击的进度条将累积一格，击退前方的对方宝可梦并使其在短时间内降低移动速度，自身获得护盾效果。\n盾牌消失时，再次向前方进行击退，若有对方宝可梦被击退，强化普通攻击的进度条将再累积一格。\n此外，通过护盾效果获得的体力在盾牌消失之前全部耗尽时，也会向前方进行击退。此时强化普通攻击的进度条将无条件地再累积一格。
 Pkm_Skill_Desc_7438_002	向指定方向冲撞，命中对方宝可梦时造成伤害。\n强化普通攻击的进度条将累积一格，随后在短时间内用特殊的盾牌保护自身。此盾牌无法防止妨碍效果，但可使伤害无效。承受攻击后盾牌将消失，强化普通攻击的进度条将累积一格，同时缩短此招式的等待时间。
 Pkm_SkillDes_10_MrMime_002	招式命中时，将命中的宝可梦与自身连接在一起，互换双方防御、特防。\n若连接的是对方宝可梦，则造成持续伤害，并在降低其移动速度的同时提高自身移动速度。\n若连接的是友方宝可梦，则在短时间内提高该宝可梦和自身的移动速度。\n只要自身未与连接的宝可梦距离过远使连接消失，或将目标转移至别的宝可梦，上述的招式效果会一直持续。
 Pkm_Skill_Desc_12519_002	招式命中时，将命中的宝可梦与自身连接在一起。在连接期间，会提高自身的移动速度并持续回复体力。\n若连接的是友方宝可梦，会提高该宝可梦的移动速度和造成的伤害，并持续回复其体力。\n若连接的是对方宝可梦，会降低该宝可梦的移动速度和造成的伤害，并对其造成持续伤害。\n与连接的宝可梦距离太远时，连接就会消失。
-Pkm_SkillDes_10_Vulpix_002	跳向指定地点，让周围产生极光，减少自身以及招式范围内的友方宝可梦受到的伤害。\n在招式范围内时还会提高自身的移动速度，并且每次普通攻击都将变为强化普通攻击。用强化普通攻击造成伤害时，会回复自身体力。

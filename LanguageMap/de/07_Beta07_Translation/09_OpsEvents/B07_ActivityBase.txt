@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	Du kannst Missionen abschließen, um Theia-Münze
 OpsEvents_Exchange_Tips_11909_001	Du kannst {1} [Grm:Qty S="Theia-Münze" P="Theia-Münzen" Idx="1" ] gegen {0} [Grm:Qty S="Kapsel" P="Kapseln" ] eintauschen.
 OpsEvents_Reward_Title_11911_001	Spezialbelohnung
 OpsEvents_Reward_Title_11912_001	Kapsel-\nbelohnungen
+OpsEvents_Purchase_Label_11913_001	Winterangebotsladen
 OpsEvents_Purchase_Label_11914_001	Sonderverkauf
 OpsEvents_Event_Title_12039_Common_001	Mews Steintafel-\nHerausforderung
 OpsEvents_Event_Title_12040_001	Mysteriöse Tafelfragmente
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	Wähle Mysteriöse Tafelfragmente aus, um sie zu 
 OpsEvents_Event_Tips_12053_001	Komplett!
 OpsEvents_Event_Desc_12054_001	1. Der Abschluss von Missionen treibt den Tafelfragment-Fortschritt voran. Sobald dieser einen Wert von {0} erreicht, kannst du {1} [Grm:Qty S="Einheit" P="Einheiten" Idx="1" ] Steintafel-Energie einsetzen, um das Fragment zu erhalten.\n\n2. Jeden Tag, wenn du dich anmeldest, kannst du Steintafel-Energie erhalten. Das Limit an Steintafel-Energie beträgt {2} [Grm:Qty S="Einheit" P="Einheiten" Idx="2" ].\n\n3. Du kannst Aeos-Juwelen eintauschen, um Steintafel-Energie zu erhalten und den Tafelfragment-Fortschritt voranzutreiben.\n\n4. Wenn du alle Mysteriösen Tafelfragmente sammelst und die Steintafel vervollständigst, kannst du die Unite-Lizenz für [Name:PokemonName Idx="1" ] erhalten.
 OpsEvents_Rewards_Email_Subject_12057_001	Boni der Geschenkkarten-Aktion von Google[Grm:nbsp ]Play
+OpsEvents_Rewards_Email_Subject_14501_001	Boni der Aktion von Google[Grm:nbsp ]Play
 OpsEvents_Rewards_Email_Content_12058_001	Vielen Dank, dass du an der Geschenkkarten-Aktion von Google[Grm:nbsp ]Play teilgenommen hast. Wir haben dieser Nachricht deine Bonus-Items beigefügt.
+OpsEvents_Rewards_Email_Content_14502_001	Vielen Dank, dass du an der Aktion von Google[Grm:nbsp ]Play teilgenommen hast. Wir haben dieser Nachricht deine Bonus-Items beigefügt.
 OpsEvents_Item_Name_12158_001	Stärkungsmedaillen-\nBox (Gold)
 OpsEvents_Item_Name_12159_001	Stärkungsmedaillen-\nBox (Silber)
-OpsEvents_Item_Desc_12160_001	Wenn du sie öffnest, erhältst du eine zufällige Gold-Stärkungsmedaille.
-OpsEvents_Item_Desc_12160_002	Wenn du sie öffnest, erhältst du aus 150 möglichen Medaillen eine zufällige Gold- oder Silber-Stärkungsmedaille.\nDie Wahrscheinlichkeit, eine Silber-Medaille zu erhalten, beträgt {0}[Grm:nbsp ]% und die, eine Gold-Medaille zu erhalten, {1}[Grm:nbsp ]%.
-OpsEvents_Item_Desc_12161_001	Wenn du sie öffnest, erhältst du entweder eine zufällige Silber-Stärkungsmedaille oder eine zufällige Gold-Stärkungsmedaille.
-OpsEvents_Item_Desc_12161_002	Wenn du sie öffnest, erhältst du aus 150 möglichen Medaillen eine zufällige Gold-Stärkungsmedaille.
+OpsEvents_Item_Desc_12160_003	Wenn du sie öffnest, erhältst du aus {0} möglichen Medaillen eine zufällige Gold- oder Silber-Stärkungsmedaille.\nDie Wahrscheinlichkeit, eine Silber-Medaille zu erhalten, beträgt {1}[Grm:nbsp ]% und die, eine Gold-Medaille zu erhalten, {2}[Grm:nbsp ]%.
+OpsEvents_Item_Desc_12161_003	Wenn du sie öffnest, erhältst du aus {0} möglichen Medaillen eine zufällige Gold-Stärkungsmedaille.
 OpsEvents_Event_Tips_12181_001	Du kannst gegen mehr Kapseln eintauschen, nachdem du deine Spezialbelohnung entgegengenommen hast.
 OpsEvents_Task_Desc_12201_001	Gewinne in „[Name:ModeName Idx="1" ]“ {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Schwierigkeitsgrad „Leicht“.
 OpsEvents_Task_Desc_12202_001	Gewinne in „[Name:ModeName Idx="1" ]“ {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Schwierigkeitsgrad „Mittel“.

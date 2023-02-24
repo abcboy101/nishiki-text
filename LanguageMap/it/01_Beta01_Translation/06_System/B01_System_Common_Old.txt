@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Ricevuta
 FloatWord_NotHaveTarget	Nessun bersaglio
 Settings_QualityWarning	Questa impostazione non è consigliata. Vuoi cambiare comunque?
 NS_PayMethods	Scegli la valuta per lo scambio.
-matchroomrank_invite_division_txt	Ranghi disponibili: {0}
+matchroomrank_invite_division_txt	Ranghi disponibili:\n{0}
 URL_Jump	Tocca qui
 EnergyPrizePage_OtherReward	Altro
 FriendSys_FromBattleResult	Lotta recente
@@ -766,7 +766,7 @@ EntryCard_CurSession	Stagione in corso
 EntryCard_FrequentlyPokemon_Current	Dati della stagione in corso
 EntryCard_HeadFrame	Cornice icona
 EntryCard_HistoryRank	Rango più alto raggiunto
-EntryCard_HistoryVisitor	Visite passate:
+EntryCard_HistoryVisitor	Visite passate: 
 EntryCard_MatchNum	Nº di lotte
 EntryCard_MyVisitor	Visite
 EntryCard_Online_Time	Fascia oraria di connessione
@@ -775,7 +775,7 @@ EntryCard_SeasonRank	Rango nella stagione in corso
 EntryCard_Switch_btn_check	Vedi
 EntryCard_Switch_btn_turn	Gira foto Unite
 EntryCard_Switch_btn_visit	Vedi le visite
-EntryCard_TodayVisitor	Visite di oggi:
+EntryCard_TodayVisitor	Visite di oggi: 
 EntryCard_Visitor	Visite recenti
 EntryCard_Visitor_Hour	{0} or[Grm:Qty S="a" P="e" ] fa
 EntryCard_Visitor_Minute	{0} minut[Grm:Qty S="o" P="i" ] fa
@@ -866,7 +866,7 @@ InBattle_Info_AllySurrenderedTips	La tua squadra si è arresa. La squadra avvers
 InBattle_Function_SurrenderPanelTitle	Vota per la resa
 InBattle_Function_NSSurrenderPanelButtonInfo	Tieni premuto <emoji=15> per votare
 DebrisShop_RoleDebrisDeficiency	Non hai abbastanza coupon moda.
-DebrisShop_PurchasePrompt	Vuoi scambiare <color=#fb7831>{0}</color> con <color=#fb7831>{1}</color>?
+DebrisShop_PurchasePrompt	Vuoi scambiare <color=#fb7831>{0}</color>\ncon <color=#fb7831>{1}</color>?
 DebrisShop_AvatarFragment	Scambio coupon moda
 Credit_Deduce_Reason_1	Inattività durante la lotta
 BattleSettings_System_CDDecimal	Mostra numeri decimali nel tempo\ndi ricarica delle mosse

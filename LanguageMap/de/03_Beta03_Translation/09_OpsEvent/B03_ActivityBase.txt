@@ -20,6 +20,8 @@ OpsEvent_Item_SkillName_6100_001	Gravitationsrauch
 OpsEvent_Item_SkillName_6102_001	Schneeball
 OpsEvent_Item_SkillName_6104_001	Rückkehrrauch
 OpsEvent_Item_SkillName_6106_001	Vitalbombe
+OpsEvent_My_Info_5872_001	Festliche Lichter
+OpsEvent_Name_5870_001	Missionen der Herausforderung
 OpsEvent_Progress_Tips_5903_001	Hat sich die Silhouette auf dem Foto verändert?
 OpsEvent_Redirect_Option_5819_001	Winterzauber-Items sind verfügbar!
 OpsEvent_Reward_Name_5890_001	Geschenke
@@ -45,6 +47,7 @@ OpsEvent_TaskDesc_5689_001	Aktualisiere {0}-mal dein Unite-Foto.
 OpsEvent_TaskDesc_5691_001	Tausche {0}-mal Aeos-Energie gegen eine Energie-Belohnung ein.
 EventCenter_Task_6051_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil, in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst.
 OpsEvent_Item_SkillDesc_6096_001	Bewirkt, dass das Pokémon den Platz mit einem getroffenen Pokémon des gegnerischen Teams tauscht. Das Bewegungstempo des getroffenen Pokémon wird für kurze Zeit verringert und dem Anwender wird für kurze Zeit ein Schild gewährt.
+OpsEvent_Item_SkillDesc_6096_002	Bewirkt, dass das Bewegungstempo des getroffenen Pokémon des gegnerischen Teams für kurze Zeit verringert wird und das Pokémon den Platz mit dem getroffenen Pokémon tauscht.
 OpsEvent_Item_SkillDesc_6098_001	Wirft einen Magneten, der ein getroffenes gegnerisches Pokémon zum Anwender zieht. Außerdem wird das Bewegungstempo des getroffenen Pokémon für kurze Zeit verringert.
 OpsEvent_Item_SkillDesc_6100_001	Wirft eine Rauchkugel, die eine Rauchwolke erzeugt, wenn sie auf ein gegnerisches Pokémon trifft. Das Bewegungstempo gegnerischer Pokémon innerhalb der Wirkungsfläche wird für kurze Zeit verringert. Anschließend werden gegnerische Pokémon innerhalb der Wirkungsfläche in die Mitte der Rauchwolke gezogen und werden für kurze Zeit handlungsunfähig.
 OpsEvent_Item_SkillDesc_6102_001	Bewirkt, dass das Pokémon rollt und zu einer großen Schneekugel wird. Getroffenen gegnerischen Pokémon wird Schaden zugefügt und sie werden hochgeschleudert.
@@ -56,7 +59,13 @@ EventCenter_Title_6037_001	Los geht’s, UNITE!
 NewbieGift_TitleDesc_001	Die Belohnungen werden täglich um {0} Uhr aktualisiert. Melde dich an, um sie zu erhalten!
 EventCenter_Finish_Btn_001	Loslegen
 EventCenter_Event_Status_Closed_001	Noch nicht freigeschaltet
+EventCenter_EventDesc_6039_001	Schließe Missionen ab, um festliche Lichter zu sammeln. Bringe damit anschließend den Baum zum Leuchten, um besondere Belohnungen zu erhalten! Versuche so viele Lichter zu sammeln, wie du kannst!
 EventCenter_EventDesc_6040_001	Während des Events kannst du jeden Tag Geschenke erhalten!\nNeben Geschenken, deren Inhalt sich täglich ändert, warten auch bis zu drei Spezialgeschenke auf dich, deren Inhalt du dir aus einer Auswahl aussuchen kannst. Lass dir diese Chance nicht entgehen, denn diese Spezialgeschenke sind nur für begrenzte Zeit verfügbar!\n\nDenk daran, dich während des Events anzumelden!
+EventCenter_Task_6046_001	Nimm {0}-mal an „Schneeballschlacht in Glacia[Grm:nbsp ]City“ teil.
+EventCenter_Task_6047_001	Verwandle {0}-mal ein gegnerisches Pokémon in einen Schneemann.
+EventCenter_Task_6048_001	Setze {0}-mal erfolgreich ein spezielles Kampf-Item ein.
+EventCenter_Task_6049_001	Beteilige dich {0}-mal daran, ein gegnerisches Pokémon in einen Schneemann zu verwandeln.
+EventCenter_Task_6050_001	Erhalte {0} [Grm:Qty S="Geschenk" P="Geschenke" ] während Kämpfen.
 Banner_Title_5667_001	Absolute Finsternis
 OpsEvents_ItemName_6255_001	Zonen-Booster
 OpsEvents_ItemDesc_6255_001	Bewirkt, dass für kurze Zeit der Schild und die KP-Wiederherstellung verbündeter Pokémon innerhalb der verbündeten Punktezone verstärkt werden, auf der oder in deren Nähe das Item eingesetzt wurde.
@@ -64,6 +73,7 @@ OpsEvents_ItemName_6257_001	Unite-Ball-Ladung
 OpsEvents_ItemDesc_6257_001	Bewirkt, dass Treffer so schnell wie möglich erzielt werden. Außerdem wird das Bewegungstempo des Pokémon wird für kurze Zeit erhöht.
 OpsEvents_ItemName_6259_001	Propeller
 OpsEvents_ItemDesc_6259_001	Bewirkt, dass das Pokémon mit Rückenwind vorwärts prescht, wodurch unterwegs getroffene gegnerische Pokémon weggestoßen werden.
+OpsEvents_ItemDesc_6259_002	Bewirkt, dass das Pokémon mit Rückenwind vorwärts prescht, wodurch unterwegs getroffene gegnerische Pokémon weggestoßen werden, bis sie auf ein Hindernis treffen.
 OpsEvents_Item_Skill_Effect_6261_001	Schmelztempo ↑
 OpsEvents_ItemName_6262_001	Geschenk
 OpsEvents_ItemName_6263_001	Großes Geschenk

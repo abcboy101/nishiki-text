@@ -1,0 +1,48 @@
+Battle_Rank_Team_Tips_12981_001	팀 내에서 랭크 차이가 있어 랭크매치 참가 조건을 충족하지 못했습니다.
+Battle_Rank_Team_Tips_12982_001	3인 이하로 랭크매치에 참가할 때는 팀 내의 랭크 차이가 1랭크 이하여야 합니다.
+Battle_Rank_Team_Tips_12983_001	4인 팀은 랭크매치에 참가할 수 없습니다.
+Battle_Rank_Team_Option_12984_001	5인
+Battle_Rank_Team_Option_12985_001	1~3인
+Battle_Rank_Team_Tips_12986_001	팀 인원수가 제한을 넘었습니다.
+Battle_Rank_Team_Tips_13083_001	팀 인원수가 5명 미만이라 배틀을 개시할 수 없습니다.
+Battle_Rank_Banpick_Tips_12969_001	상대가 교체 요청을 취소했습니다.
+Battle_Result_Data_Tab_12971_001	개인 성적
+Battle_Result_Data_Title_12972_001	개인 성적 상세
+Battle_Item_Name_12987_001	껍질몬인형
+Battle_Item_Desc_12988_001	잠시 동안 행동할 수 없게 되는 대신에\n데미지를 받지 않고 상태 이상이 되지 않는다.
+Battle_Item_Desc_12989_001	껍질몬인형 효과:\n잠시 동안 행동할 수 없게 되는\n대신에 데미지를 받지 않고\n상태 이상이 되지 않는다.
+Battle_Item_Name_12990_001	레스큐후드
+Battle_Item_Desc_12991_001	자신 이외의 같은 편 포켓몬에게 회복이나 실드 효과를 줄 때 그 효과가 상승한다.
+Battle_Item_Name_12992_001	연타스카프
+Battle_Item_Desc_12993_001	일반 공격을 3번 한 뒤, 잠시 동안 자신의 일반 공격 속도가 오른다.\n한번 이 효과가 발동되면 다음에 발동될 때까지 일정 시간이 필요하다.
+Battle_Item_Desc_12994_001	일반 공격의 속도가 오른다.
+Battle_Item_Name_12995_001	치유왕관
+Battle_Item_Desc_12996_001	공격으로 계산되는 일반 공격으로 상대편 포켓몬에게 데미지를 주었을 때\n준 데미지에 따라 자신의 HP를 회복한다.
+Battle_Item_Name_12997_001	틈새포착스푼
+Battle_Item_Desc_12998_001	특수공격으로 계산되는 공격으로 주는 데미지는, 상대편 포켓몬의 특수방어를 일부 무시한다.
+Battle_Item_Name_12999_001	저주받은뱅글
+Battle_Item_Name_13000_001	저주받은향로
+Battle_Item_Desc_13002_001	최대 HP가 증가한다.
+Battle_Item_Desc_13003_001	공격이 오른다.
+Battle_Item_Desc_13004_001	특수공격이 오른다.
+Battle_Item_Name_13106_001	순간이동버튼
+Battle_Item_Name_13107_001	일렉트릭월
+Battle_Item_Name_13108_001	프리즈볼
+Battle_Item_Desc_ 13109_001	일정 시간이 지나면 지정한 장소로 순간이동한다.
+Battle_Item_Desc_ 13110_001	지나갈 수 없는 전기 벽을 만든다.\n이 벽은 일정 시간이 지나면 사라진다.\n벽에 부딪힌 상대 팀의 포켓몬을 행동할 수 없게 만든다.
+Battle_Item_Desc_ 13120_001	냉기 공간을 만들고 상대편 포켓몬의 이동 속도를 떨어뜨린다.\n상대편 포켓몬이 일정 시간 동안 공간 안에 있으면 얼음 상태가 된다.
+Batttle_Guide_Title_13123_001	룰 개요
+Batttle_Guide_Title_13124_001	눈사람이 된다
+Batttle_Guide_Desc_13125_001	특별한 배틀 아이템을 유용하게 사용해서 승리하자!
+Batttle_Guide_Desc_13126_001	딜리버드를 KO 시키면 선물을 떨어뜨립니다.\n선물에서는 랜덤한 배틀 아이템을 획득할 수 있습니다.
+Batttle_Guide_Desc_13127_001	포켓몬이 KO 당하면 눈사람이 됩니다.\n일정 시간이 지나면 눈사람에서 원래대로 돌아옵니다.
+Battle_Result_Data_Type_13180_001	KO를 어시스트
+Battle_Result_Data_Type_13181_001	받은 데미지
+Battle_UnlimitedMode_Help_13408_001	풀 스로틀 배틀에 랜덤하게 선택된 유나이트 라이선스로 참가합니다.
+Battle_UnlimitedMode_Btn_13410_001	재추첨
+Battle_UnlimitedMode_Tips_13411_001	재추첨 횟수 상한에 도달했습니다.
+Battle_UnlimitedMode_Tips_13412_001	유나이트 라이선스가 부족하여 재추첨할 수 없습니다.
+Battle_UnlimitedMode_Help_Title_13413_001	재추첨
+Battle_Item_Desc_13626_001	상대편 포켓몬에게 공격으로 계산되는 데미지를 주었을 때\n잠시 동안 상대편 포켓몬의 HP 회복 효과를 약하게 만든다.\n공격으로 계산되는 일반 공격의 데미지를 주었을 때\nHP 회복 효과를 약하게 하는 시간이 길어진다.
+Battle_Item_Desc_13627_001	상대편 포켓몬에게 특수공격으로 계산되는 데미지를 주었을 때\n잠시 동안 상대편 포켓몬의 HP 회복 효과를 약하게 만든다.\n특수공격으로 계산되는 일반 공격의 데미지를 주었을 때\nHP 회복 효과를 약하게 하는 시간이 길어진다.
+Battle_Skill_Name_13655_001	점프

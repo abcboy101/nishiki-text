@@ -12,7 +12,7 @@ BATTLE_SETTINGWIDGET_TIPS	Leave the battle?
 BATTLE_SWITCH_KEYMAP_16	Menu Toggle
 BATTLE_SWITCH_KEYMAP_18	Respond to Quick Chat
 BATTLE_SWITCH_KEYMAP_19	Attack Wild Pokémon
-BattlePass_ArrivedCount	Completed: {0}/{1}
+BattlePass_ArrivedCount	Выполнено: {0}/{1}
 BattlePass_DeadLine	End Date
 Battlepass_Exp_001	Battle Pass Points
 BattlePass_HintConfirmBuyPass	Obtain this battle pass?
@@ -21,7 +21,7 @@ BattlePass_TaskFinishDesc	Completed
 Chat	Чат
 Chat_NewMsg	New <color=#000000>{0}</color>
 Chat_Page_Hint_Friend_Blocked	You have blocked that friend.
-Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> entered the lobby.
+Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> входит в лобби.
 Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> left the lobby.
 Combination_Purchased	Already Owned
 Credit_Score_H5	Check fair-play point details.

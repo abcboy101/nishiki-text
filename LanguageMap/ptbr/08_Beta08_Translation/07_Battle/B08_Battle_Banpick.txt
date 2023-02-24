@@ -1,0 +1,57 @@
+Battle_Rank_Banpick_Confirm_12742_001	Vote no <color=#ff7c00>{0}</color> Pokémon que deseja banir ({1}/<color=#ff7c00>{2}</color>)
+Battle_Rank_Banpick_Name_12744_001	Seleção preliminar
+Battle_Rank_Banpick_Rule_Title_12745_001	Regras da seleção preliminar
+Battle_Rank_Banpick_Rule_Desc_12747_001	1. O Pokémon com o maior número de votos em cada equipe será banido da batalha e não poderá ser usado.\n2. Se vários Pokémon obtiverem o mesmo número de votos, um desses Pokémon será escolhido aleatoriamente e banido.\n3. Ambas as equipes podem votar para banir o mesmo Pokémon.
+Battle_Rank_Banpick_Phase_12748_001	Fase de banimento
+Battle_Rank_Banpick_Phase_12749_001	Fase de seleção
+Battle_Rank_Banpick_Phase_12750_001	Fase preparatória
+Battle_Rank_Banpick_Btn_12751_001	Vote para banir
+Battle_Rank_Banpick_Btn_12753_001	Pré-escolher
+Battle_Rank_Banpick_Btn_12754_001	Solicitar banimento
+Battle_Rank_Banpick_Tips_12755_001	Quer mudar seu voto de <color=#ff7c00>{0}</color> para <color=#ff7c00>{1}</color>?
+Battle_Rank_Banpick_Quicktext_12762_001	Por favor, vamos banir {0}!
+Battle_Rank_Banpick_Title_12763_001	Votar
+Battle_Rank_Banpick_Tips_12764_001	Esses Pokémon não podem ser usados nessa batalha
+Battle_Rank_Banpick_Result_12765_001	Escolha da sua equipe
+Battle_Rank_Banpick_Result_12766_001	Escolha da equipe oponente
+Battle_Rank_Banpick_Result_12767_001	{0} [Grm:Qty S="voto" P="votos" ]
+Battle_Rank_Banpick_Status_12768_001	Escolhendo
+Battle_Rank_Banpick_Status_12769_001	Aguardando
+Battle_Rank_Banpick_Btn_12772_001	Selecionar rota
+Battle_Rank_Banpick_Stage_12777_001	A equipe oponente está escolhendo os Pokémon
+Battle_Rank_Banpick_Stage_12778_001	Sua equipe está escolhendo os Pokémon
+Battle_Rank_Banpick_Btn_12779_001	Trocar
+Battle_Rank_Banpick_Desc_12780_001	Você pode pedir a um aliado para trocar a ordem de escolha.
+Battle_Rank_Banpick_Quicktext_12781_001	Por favor, escolha {0}!
+Battle_Rank_Banpick_Btn_12782_001	Cancelar solicitação
+Battle_Rank_Banpick_Desc_12783_001	{0} solicitado
+Battle_Rank_Banpick_Stage_12784_001	Preparativos finais
+Battle_Rank_Banpick_Btn_12785_001	Cancelar voto
+Battle_Rank_Banpick_Desc_12786_001	Aguardando uma resposta sobre sua solicitação de troca de Pokémon
+Battle_Rank_Banpick_Tips_12787_001	Seu companheiro de equipe pediu para trocar Pokémon
+Battle_Rank_Banpick_Tips_12788_001	Troca aprovada
+Battle_Rank_Banpick_Tips_12789_001	Troca negada
+Battle_Rank_Banpick_Tips_12790_001	O companheiro de equipe para o qual você enviou a solicitação já trocou de Pokémon com outro companheiro de equipe
+Battle_Rank_Banpick_Des_12796_001	Seleção preliminar desbloqueada!
+Battle_Rank_Banpick_Des_12797_001	Agora está disponível a seleção preliminar, um novo tipo de batalha onde você pode criar sua equipe de maneira mais estratégica. Podem participar os Treinadores com 12 ou mais licenças Unite. Primeiro, cada equipe vota separadamente para banir um Pokémon. Então, quando os jogadores escolhem com qual Pokémon vão jogar, aqueles já escolhidos por um companheiro de equipe ou oponente não poderão mais ser escolhidos. A composição da equipe é importante.
+Battle_Rank_Banpick_Des_12798_001	O Pokémon que receber o maior número de votos em cada equipe será banido e não poderá ser usado na batalha. Se vários Pokémon obtiverem o mesmo número de votos, um desses Pokémon será escolhido aleatoriamente e será banido, então fique de olho em quem seus aliados estão votando.
+Battle_Rank_Banpick_Des_12799_001	Você pode informar seus companheiros de equipe quais Pokémon deseja banir da batalha usando a <color=#ff7c00>Solicitação de banimento</color>, e quais Pokémon deseja escolher usando a <color=#ff7c00>Pré-seleção</color>. Isso será inestimável para o planejamento pré-batalha.
+Battle_Rank_Banpick_Des_12780_001	Na seleção preliminar, os jogadores escolhem qual Pokémon desejam usar por vez. Enquanto escolhe, você pode pedir a um aliado para trocar a ordem de escolha com você. Caso haja um Pokémon que você realmente quer usar, não se esqueça de que, na Fase de preparação final, você pode pedir para trocar seu Pokémon com outro jogador.
+Battle_Rank_Banpick_Quicktext_12837_001	Por favor, escolha {0}!
+Battle_Rank_Banpick_Quicktext_12838_001	Por favor, vamos banir {0}!
+System_Tutorial_Tips_12966_001	Mapas da seleção preliminar foram adicionados às batalhas personalizadas. Junte-se a outros Treinadores e experimente-os!
+System_Tutorial_Tips_12967_001	Conferir informações sobre a seleção preliminar
+Battle_Rank_Banpick_Tips_13084_001	Você não pode mandar várias solicitações para trocar Pokémon. Aguarde um pouco antes de enviar uma nova solicitação.
+Battle_Rank_Banpick_Chat_13248_001	Valeu! Vou me esforçar ao máximo com esse Pokémon!
+Battle_Rank_Banpick_Footnote_13249_001	Escolhas da equipe
+Battle_Rank_Banpick_Rules_13516_001	O Pokémon que receber o maior número de votos em cada equipe será banido da batalha e não poderá ser usado. Se vários Pokémon obtiverem o mesmo número de votos, um deles será escolhido aleatoriamente.
+Battle_Rank_Banpick_Tips_13517_001	{0} não pode participar porque não tem {1} ou mais licenças Unite.
+Battle_Rank_Banpick_Error_Tips_13604_001	Não é possível realizar essa ação porque alguém já selecionou esse Pokémon.
+Battle_Rank_Banpick_Map_Name_13632_001	Ruínas Celestes de Theia (seleção preliminar)
+Battle_Rank_Banpick_Select_Tips_13638_001	Não pode ser usado nessa batalha.
+Battle_Rank_Banpick_Select_Tips_13643_001	O tempo de solicitação de troca esgotou.
+Battle_Rank_Banpick_Select_Tips_13644_001	Solicitação para trocar com outro jogador enviada.\nCancele sua solicitação antes de tentar novamente.
+Battle_Rank_Banpick_Select_Tips_13645_001	Não há jogadores para trocar.
+Battle_Rank_Banpick_Tips_13669_001	Esse Pokémon não pode ser usado nessa batalha.
+Battle_Rank_Banpick_Tips_13670_001	Esse Pokémon não pode ser usado.
+Battle_Map_Name_13676_001	Estádio Mar Remoto (seleção preliminar)

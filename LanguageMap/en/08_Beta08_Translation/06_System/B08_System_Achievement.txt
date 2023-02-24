@@ -1,0 +1,32 @@
+System_Achievement_Name_12595_Common_001	[Name:MapName Idx="1" ] - Beginner
+System_Achievement_Name_12596_Common_001	[Name:MapName Idx="1" ] - Expert
+System_Achievement_Name_12597_Common_001	[Name:MapName Idx="1" ] - Master
+System_Achievement_Desc_12598_Common_001	In [Name:MapName Idx="1" ], win {0} [Grm:Qty S="battle" P="battles" ]
+System_Achievement_Name_12611_Common_001	[Name:ModeName Idx="1" ] - Beginner
+System_Achievement_Name_12612_Common_001	[Name:ModeName Idx="1" ] - Expert
+System_Achievement_Name_12613_Common_001	[Name:ModeName Idx="1" ] - Master
+System_Achievement_Desc_12614_Common_001	In [Name:ModeName Idx="1" ], win {0} [Grm:Qty S="battle" P="battles" ]
+System_Achievements_Name_12841_001	Light Screen - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12842_001	Light Screen - Expert ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12843_001	Light Screen - Master ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12844_001	Hit {0} or more Pokémon from the opposing team at the same time with a single use of Electro Ball, Solar Beam, or Surf boosted by Light Screen. ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievements_Name_12845_001	Drill Peck - Beginner
+System_Achievements_Name_12846_001	Drill Peck - Expert
+System_Achievements_Name_12847_001	Drill Peck - Master
+System_Achievements_Desc_12848_001	Shove {0} or more Pokémon from the opposing team at the same time with Drill Peck or Drill Peck+ while sprinting ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievements_Name_12849_001	Double Hit - Beginner
+System_Achievements_Name_12850_001	Double Hit - Expert
+System_Achievements_Name_12851_001	Double Hit - Master
+System_Achievements_Desc_12852_001	In a single battle, knock out Pokémon from the opposing team marked with Double Hit or Double Hit+ to reset move cooldowns {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievements_Name_12853_001	Draining Kiss - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12854_001	Draining Kiss - Expert ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12855_001	Draining Kiss - Master ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12856_001	In a single battle, hit {0} Pokémon from the opposing team at the same time with Draining Kiss or Draining Kiss+ {1} [Grm:Qty S="time" P="times" Idx="1" ] ({2} [Grm:Qty S="battle" P="battles" Idx="2" ] total)
+System_Achievements_Name_12857_001	Night Slash - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12858_001	Night Slash - Expert ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12859_001	Night Slash - Master ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12860_001	Hit {0} or more Pokémon from the opposing team at the same time when slashing the ground while landing with Night Slash or Night Slash+ ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+System_Achievements_Name_12861_001	Shadow Sneak - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12862_001	Shadow Sneak - Expert ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12863_001	Shadow Sneak - Master ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12864_001	In a single battle, while in stealth after using Shadow Sneak or Shadow Sneak+, hit Pokémon from the opposing team with a boosted attack {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)

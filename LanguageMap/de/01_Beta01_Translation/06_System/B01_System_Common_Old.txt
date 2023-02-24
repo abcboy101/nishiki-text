@@ -4,7 +4,7 @@ MATCHROOM_ROOM_RANK_RACE_SEASON_OVER	Die Saison hat geendet.
 TalentGrowthPageTitle_001	Fortschritt
 MATCHROOM_MODE_RACE_MATCH_MACHINE	Normaler Kampf: CPU-Match
 Friend_AddFriend_AgreeAll_001	Alle annehmen
-NS_AdjustBranch_001	Routeneinstellungen
+NS_AdjustBranch_001	Routen-\neinstellungen
 TalentGrowthUSkillLearningPanelTitle2	Die <color=#f6f5bf>Unite-Attacke</color> kann erlernt werden.
 EnrtyCard_Empty_Battle_001	Es ist keine Kampfchronik vorhanden.
 Login_btnLogout	Abmelden
@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Bereits erhalten
 FloatWord_NotHaveTarget	Kein Ziel
 Settings_QualityWarning	Diese Einstellung wird nicht empfohlen. Möchtest du sie trotzdem übernehmen?
 NS_PayMethods	Wogegen möchtest du eintauschen?
-matchroomrank_invite_division_txt	Zulässige Ränge: {0}
+matchroomrank_invite_division_txt	Zulässige Ränge:\n{0}
 URL_Jump	Hier tippen
 EnergyPrizePage_OtherReward	Sonstiges
 FriendSys_FromBattleResult	Letzter Kampf
@@ -766,7 +766,7 @@ EntryCard_CurSession	Aktuelle Saison
 EntryCard_FrequentlyPokemon_Current	Daten der aktuellen Saison
 EntryCard_HeadFrame	Rahmen
 EntryCard_HistoryRank	Höchster erreichter Rang
-EntryCard_HistoryVisitor	Zuletzt aufgerufen von:
+EntryCard_HistoryVisitor	Zuletzt aufgerufen von: 
 EntryCard_MatchNum	Kämpfe
 EntryCard_MyVisitor	Aufrufe
 EntryCard_Online_Time	Aktive Online-Zeit
@@ -775,7 +775,7 @@ EntryCard_SeasonRank	Rang der aktuellen Saison
 EntryCard_Switch_btn_check	Ansehen
 EntryCard_Switch_btn_turn	Unite-Foto wenden
 EntryCard_Switch_btn_visit	Profilaufrufe anzeigen
-EntryCard_TodayVisitor	Heutige Aufrufe:
+EntryCard_TodayVisitor	Heutige Aufrufe: 
 EntryCard_Visitor	Kürzliche Aufrufe
 EntryCard_Visitor_Hour	Vor {0} [Grm:Qty S="Stunde" P="Stunden" ]
 EntryCard_Visitor_Minute	Vor {0} [Grm:Qty S="Minute" P="Minuten" ]

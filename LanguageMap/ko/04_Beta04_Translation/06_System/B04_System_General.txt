@@ -49,8 +49,8 @@ System_Friends_Tab_Desc_7100_001	최근에 팀을 맺은 친구가 아닌 트레
 System_Friends_Relation_Combined_7099_001	{0}의 {1}
 System_Settings_QuickChat_6993_001	기본 설정으로 되돌리겠습니까?
 System_Return_WelcomeMessage_6972_001	잘 지냈어? {0}일만에 에오스섬에 왔구나.\n오자마자 미안하지만 {1}[Kor:Particle char="gwa_wa" ] 유나이트배틀해 보지 않을래?\n계속 널 기다렸다는 것 같아. 배틀을 1번 끝내면 나도 복귀 기념 선물을 줄게.\n그래... 에오스 코인 {2}개랑 그 외에도 이것저것!
-System_Return_Rewards_Title_7407_001	[Name:PokemonName Idx="1" ]세트\n({0}일간 렌탈)
-System_Return_Rewards_Desc_7407_001	{0}일 동안 [Name:PokemonName Idx="1" ]세트를 입을 수 있다.
+System_Return_Rewards_Title_7407_Common_001	[Name:PokemonName Idx="1" ]세트\n({0}일간 렌탈)
+System_Return_Rewards_Desc_7407_Common_001	{0}일 동안 [Name:PokemonName Idx="1" ]세트를 입을 수 있다.
 System_Settings_Privacy_Option_7614_001	친구 이외의 팀 편성 초대를 거절한다
 System_Settings_Privacy_Status_7615_001	지금만 비표시(게임을 재시작하면 온라인으로 돌아갑니다)
 System_Settings_Privacy_Status_7616_001	항상 비표시(온라인으로 돌아가려면 설정을 변경해 주십시오)

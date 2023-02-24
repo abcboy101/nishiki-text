@@ -8,7 +8,7 @@ Pkm_SkillName_8164_001	헤비메탈
 Pkm_SkillName_8165_001	예민해지기
 Pkm_SkillName_8166_001	러스터캐논
 Pkm_SkillName_8167_001	용의파동
-Pkm_SkillName_8168_001	메탈크로우
+Pkm_SkillName_8168_001	메탈클로
 Pkm_SkillName_8169_001	드래곤테일
 Pkm_SkillName_8171_001	러스터캐논+
 Pkm_SkillName_8172_001	용의파동+
@@ -53,7 +53,7 @@ System_Achievement_Task_Desc_9415_001	1번의 배틀에서 {0}번 이상 "코튼
 System_Achievement_Title_9416_001	코튼가드 비기너
 System_Achievement_Title_9417_001	코튼가드 엑스퍼트
 System_Achievement_Title_9418_001	코튼가드 마스터
-System_Achievement_Task_Desc_9419_001	1번의 배틀에서 {0}번 이상 "탐내다" 혹은 "탐내다+"로 달리면서 "트림" 혹은 "트림+"를 상대 팀의 포켓몬에게 명중시키자(합계 {1}배틀)
+System_Achievement_Task_Desc_9419_001	1번의 배틀에서 {0}번 이상 "탐내기" 혹은 "탐내기+"로 달리면서 "트림" 혹은 "트림+"를 상대 팀의 포켓몬에게 명중시키자(합계 {1}배틀)
 System_Achievement_Title_9420_001	트림 비기너
 System_Achievement_Title_9421_001	트림 엑스퍼트
 System_Achievement_Title_9422_001	트림 마스터
@@ -73,13 +73,12 @@ System_Achievement_Task_Desc_9435_001	1번의 배틀에서 합계 {0}번 이상 
 System_Achievement_Title_9436_001	기가드레인 비기너
 System_Achievement_Title_9437_001	기가드레인 엑스퍼트
 System_Achievement_Title_9438_001	기가드레인 마스터
-System_Achievement_Task_Desc_9439_001	1번의 배틀에서 합계 {0}초 이상 "가드스웹" 혹은 "가드스웹+"의 연결을 유지하자(합계 {1}배틀)
-System_Achievement_Title_9440_001	가드스웹 비기너
-System_Achievement_Title_9440_002	파워스웹 비기너
-System_Achievement_Title_9441_001	가드스웹 엑스퍼트
-System_Achievement_Title_9441_002	파워스웹 엑스퍼트
-System_Achievement_Title_9442_001	가드스웹 마스터
-System_Achievement_Title_9442_002	파워스웹 마스터
+System_Achievement_Title_9440_001	가드스왑 비기너
+System_Achievement_Title_9440_002	파워스왑 비기너
+System_Achievement_Title_9441_001	가드스왑 엑스퍼트
+System_Achievement_Title_9441_002	파워스왑 엑스퍼트
+System_Achievement_Title_9442_001	가드스왑 마스터
+System_Achievement_Title_9442_002	파워스왑 마스터
 System_Achievement_Task_Desc_9443_001	"노래하기" 혹은 "노래하기+"로 상대 팀의 포켓몬을 {0}마리 이상 동시에 잠듦 상태로 만들자(합계 {1}번)
 System_Achievement_Title_9444_001	노래하기 비기너
 System_Achievement_Title_9445_001	노래하기 엑스퍼트
@@ -178,9 +177,8 @@ Pkm_SkillDesc_9596_003	범위 안에 있는 상대편 포켓몬에게 데미지�
 Pkm_SkillDesc_9595_003	뼈를 사용해 연속 공격을 한다. 상대편 포켓몬에게 데미지를 주고 밀쳐내고 신속의 대상으로 지정한다. 연속 공격이 끝날 때 뼈는 멀리까지 날아간다. 다시 기술을 사용하면 뼈가 있는 장소까지 돌격하여 주변에 있는 상대편 포켓몬에게 데미지를 준다.
 Pkm_SkillDesc_9593_003	일반 공격으로 연속 데미지를 준다.\n진화하면 일반 공격의 거리가 길어진다.\n자신의 기술에 의해 화상 상태가 된 상대편 포켓몬에게는\n일반 공격으로 추가 데미지를 준다.
 Battle_Map_Help_Desc_9660_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 마레스타디움의 위, 아래 루트에 배틀이 시작하면 {0}분 후에 나타납니다.\nKO 시키면 {1}초 후에 다시 나타나지만 [Name:PokemonName Idx="2" ] 출현 후에는 [Name:PokemonName Idx="3" ][Kor:Particle char="i_ga" ] 나타나지 않습니다.
-Pkm_Skill_Desc_7436_003	잠시 동안 그 장소에서 커다란 방패를 만들어 낸다. 방패를 만들어 내면 동시에 강화 카운터를 1개 얻으며 전방에 있는 상대편 포켓몬을 밀쳐내고 자신은 실드 효과를 얻는다.\n방패가 사라질 때 다시 전방을 밀쳐내고 이때 밀쳐내진 상대편 포켓몬이 있다면 강화 카운터를 1개 더 얻고 그 상대편 포켓몬은 잠시 동안 이동 속도가 떨어진다.\n또한 실드 효과로 얻은 만큼의 HP를 방패가 사라지기 전에 모두 잃은 경우에도 전방으로 밀쳐낸다.\n이때는 강화 카운터를 무조건 1개 더 얻는다.
 OpsEvents_CDK_Tips_7393_002	1. 기프트 코드를 입력하고 얻은 아이템은 "메일"로 발송됩니다.\n2. 메일은 최대 {0}개까지만 보관됩니다. 상한을 넘은 경우에는 오래된 메일부터 삭제됩니다. 사전에 메일 박스의 빈 공간을 확인한 뒤 기프트를 교환해 주십시오.\n3. 교환한 기프트는 되도록 빨리 수령해 주십시오. 수신 후 {1}일 이후에는 기한이 종료됩니다.\n4. 기프트 코드에도 유효 기한이 있습니다. 유효 기한이 지난 기프트 코드는 사용할 수 없으니 주의해 주십시오.\n5. 교환 성공 후에 기프트가 보내지기까지 최대 {2}시간이 소요됩니다. 고객님의 양해 부탁드리며 잠시 기다려 주십시오.
 Battle_Map_Help_Statium_Desc2_002	마레스타디움의 [Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 배틀이 시작하면 {0}분 뒤에 나타나며 KO 시키면 다시 나타나지 않습니다.
 Pkm_Skill_Name_9678_001	유나이트 기술: 두랄디재스터
 Pkm_Skill_Desc_7428_002	블레이드폼과 실드폼을 전환할 수 있다.\n베는 기술을 사용하면 블레이드폼으로 변하고 이동 속도와 공격이 오르며 일반 공격이 빨라진다. 방패를 사용하는 기술을 사용하면 실드폼으로 변하고 방어와 특수방어가 오른다.
-Pkm_SkillDesc_9167_002	전방에 있는 상대편 포켓몬을 공격하고 데미지를 준다. 강화 카운터가 1개 이상 모여 있으면 일반 공격이 강화 공격이 된다. 상대편 포켓몬에게 몸통박치기하여 데미지를 주고 잠시 동안 행동할 수 없게 만든다. 강화 공격이 명중하면 HP를 회복하고 "성스러운칼"과 "섀도크루"의 대기 시간이 짧아진다.\n강화 공격은 발동할 때마다 강화 카운터 1개를 소모한다.
+Pkm_SkillDesc_9167_002	전방에 있는 상대편 포켓몬을 공격하고 데미지를 준다. 강화 카운터가 1개 이상 모여 있으면 일반 공격이 강화 공격이 된다. 상대편 포켓몬에게 몸통박치기하여 데미지를 주고 잠시 동안 행동할 수 없게 만든다. 강화 공격이 명중하면 HP를 회복하고 "성스러운칼"과 "섀도클로"의 대기 시간이 짧아진다.\n강화 공격은 발동할 때마다 강화 카운터 1개를 소모한다.

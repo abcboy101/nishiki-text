@@ -1,1 +1,43 @@
+OpsEvents_Battle_Result_Title_12736_001	미션 진척도
+OpsEvents_Task_Progress_12737_001	달성 완료({0})
+OpsEvents_Task_Progress_12738_001	진행 중({0})
+OpsEvents_Task_Tips_12739_001	미션을 {0}개 달성했습니다!
+OpsEvents_Task_Progress_Tips_12740_001	미션 {0}개의 진척도가 진행되었습니다!
+OpsEvents_Item_Name_12794_001	팔데아지방의 교복(바이올렛)
+OpsEvents_Item_Name_12795_001	팔데아지방의 교복(스칼렛)
+OpsEvents_Event_Title_13009_001	오로라 챌린지 미션
+OpsEvents_Event_Name_13066_001	유나이트 홀리데이 이벤트
+OpsEvents_Event_Desc_13067_001	1. 이벤트 개시 후, 유나이트배틀 사무국의 주간 미션과 일일 미션을 클리어하면 미션 포인트를 획득할 수 있습니다.\n2. 미션 포인트가 지정된 수치에 도달하면 유나이트배틀 사무국의 스페셜 미션이 클리어되며 [Name:PokemonName Idx="1" ] 유나이트 라이선스를 획득할 수 있습니다.
+OpsEvents_Event_Title_13070_001	신년 운세뽑기
+OpsEvents_Event_Desc_13071_001	합계 추첨 횟수: 
+OpsEvents_Event_Tips_13074_001	지금은 추첨할 수 없습니다
+OpsEvents_Event_Btn_13075_001	{0}번 추첨한다
+OpsEvents_Event_Tips_13076_001	{0}시간 {1}분 뒤에 추첨할 수 있습니다.
+OpsEvents_Event_Tips_13404_001	{0}일 {1}시간 {2}분 뒤에 추첨할 수 있습니다.
+OpsEvents_Event_Tips_13406_001	{0}분 {1}초 뒤에 추첨할 수 있습니다.
+OpsEvents_Event_Tips_13407_001	{0}초 뒤에 추첨할 수 있습니다.
+OpsEvents_Event_Tips_13077_001	추첨 횟수
+OpsEvents_Event_Tips_13078_001	기간 내에 추첨 횟수를 소모하여 추첨하면 보상을 획득할 수 있습니다.
+OpsEvents_Event_Tips_13079_001	신년 운세뽑기에서 에오스 코인 {0}개에 당첨되었습니다!
+OpsEvents_Event_Desc_13080_001	추첨 횟수를 모으는 단계에서는 일일 미션을 클리어하면 추첨 횟수를 획득할 수 있습니다만 추첨할 수는 없습니다.\n매일 획득할 수 있는 추첨 횟수는 서서히 증가합니다.\n추첨 단계에서는 추첨할 수는 있지만 더는 추첨 횟수를 획득할 수 없습니다.\n추첨 버튼을 터치하면 추첨 횟수를 소모하여 보상을 획득할 수 있습니다.\n"{0}번 추첨한다"를 누른 경우 추첨 애니메이션은 {1}번만 재생됩니다.\n\n매일 획득할 수 있는 횟수:\n이벤트 개시 {2}일차: 매일 로그인으로 {3}번, 매일 배틀로 {4}번.\n이벤트 개시 {5}일차: 매일 로그인으로 {6}번, 매일 배틀로 {7}번.\n...\n이벤트 개시 {8}일차: 매일 최초 로그인으로 {9}번, 매일 배틀로 {10}번.\n\n보상 당첨 확률:\n1등상: 에오스 코인 {11}개...{12}%\n2등상: 에오스 코인 {13}개...{14}%\n3등상: 에오스 코인 {15}개...{16}%\n그 외의 보상: 남은 확률은 에오스 티켓 {17}장, 에오스 티켓 {18}장, 지닌물건 강화 키트 {19}개로 동일하게 나누어집니다. 합계 확률은 {20}%입니다.\n1등상, 2등상, 3등상은 각각 {21}번까지만 획득할 수 있습니다. 획득한 뒤, 획득한 만큼의 확률은 다른 보상으로 동일하게 나누어집니다.
+OpsEvents_Rewards_Desc_13008_001	[Name:MapName Idx="1" ]에서 미션을 클리어하면 포인트를 획득할 수 있습니다.\n일일 미션과 배틀 미션에서는 클리어했을 때 획득할 수 있는 포인트가 다릅니다!\n획득한 포인트에 따라 다양한 보상을 받을 수 있습니다!\n놓치지 말고 [Name:MapName Idx="2" ]에서 미션을 클리어하고 포인트를 모아 보세요!
+OpsEvents_Shop_Btn_13170_001	스페셜 오퍼를 확인한다
 OpsEvents_Event_Desc_13178_001	「포켓몬스터스칼렛・바이올렛」의 저장 데이터를 가지고 있다면 특별한 패션 아이템을 획득할 수 있습니다.
+OpsEvents_Event_Name_13300_001	발매 기념 챌린지
+OpsEvents_Banner_Title_13314_001	오로라스타일
+OpsEvents_Banner_Title_13315_001	트리스타일
+OpsEvents_Banner_Title_13316_001	따끈따끈스타일
+OpsEvents_Banner_Title_13318_001	귀족스타일
+OpsEvents_Banner_Title_13320_001	선물상자스타일
+OpsEvents_Banner_Title_13321_001	징글벨스타일
+OpsEvents_Item_Source_13324_Common_001	오로라스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
+OpsEvents_Item_Source_13325_Common_001	트리스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
+OpsEvents_Event_Title_13394_001	오로라 이벤트
+OpsEvents_Event_Title_13395_001	오로라 랭크매치 이벤트
+OpsEvents_Event_Title_13514_001	뉴 이어 기념 스페셜 선물
+OpsEvents_Item_Name_13515_001	렌탈 홀로웨어 셀렉트 박스
+OpsEvents_Item_Desc_13518_001	박스 안에서 원하는 렌탈 홀로웨어({1}일간 렌탈)를 {0}장 선택할 수 있다.
+OpsEvents_Battle_Item_Name_13667_001	재추첨 라이선스
+OpsEvents_Battle_Item_Desc_13668_001	사용 가능한 유나이트 라이선스를 재추첨할 수 있습니다.
+OpsEvents_BattlePass_Reward_Desc_13670_001	특별한 실
+OpsEvents_Event_Name_13671_001	풀 스로틀 팀 대항전 응원 챌린지

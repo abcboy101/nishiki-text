@@ -23,7 +23,7 @@ OpsEvents_Item_Name_11880_001	背景（ダンデ）
 OpsEvents_Item_Name_11881_001	ポーズ（ダンデ）
 OpsEvents_Banner_Title_11883_001	エレガントスタイル
 System_Game_Mode_Name_11887_001	乱入！トレーナーバトル
-OpsEvents_Item_Name_11888_001	トレーナーバトルチャレンジチケット（FREE）
+OpsEvents_Item_Name_11888_001	トレーナーバトル\nチャレンジチケット（FREE）
 OpsEvents_Item_Desc_11889_001	無料でもらえる[Name:ModeName Idx="1" ]に参加できる\nチャレンジチケット。
 OpsEvents_Item_Name_11890_001	トレーナーバトル\nチャレンジチケット
 OpsEvents_Item_Desc_11891_001	[Name:ModeName Idx="1" ]に参加できる\nチャレンジチケット。
@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	ミッションをクリアしてテイアの古�
 OpsEvents_Exchange_Tips_11909_001	テイアの古びたコイン{1}枚で、カプセル{0}個と引き換えられます。
 OpsEvents_Reward_Title_11911_001	特別報酬
 OpsEvents_Reward_Title_11912_001	カプセル報酬
+OpsEvents_Purchase_Label_11913_001	ウィンターセールショップ
 OpsEvents_Purchase_Label_11914_001	特別販売
 OpsEvents_Event_Title_12039_Common_001	ミュウの\n石板チャレンジ
 OpsEvents_Event_Title_12040_001	幻の石板
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	石板のかけらを選択して獲得しよう�
 OpsEvents_Event_Tips_12053_001	獲得できます
 OpsEvents_Event_Desc_12054_001	1.ミッションをクリアすると石板のかけらの進捗が進みます。\n石板のかけらの進捗が{0}に達すると、\n{1}ポイントの石板エネルギーを使うことで\n石板上で対応する位置にある石板のかけらを獲得できます。\n\n2.毎日のログインで石板エネルギーを獲得できます。\n石板エネルギーの所持上限は{2}です。\n\n3.石板のかけらの進捗と石板エネルギーは\nジェムで購入することができます。\n\n4.石板のかけらをすべて獲得し石板を完成させると\n[Name:PokemonName Idx="1" ]のユナイトライセンスを獲得できます。
 OpsEvents_Rewards_Email_Subject_12057_001	Google Playギフトカードキャンペーン特典
-OpsEvents_Rewards_Email_Content_12058_001	Google Playギフトカードキャンペーンにご参加いただき、ありがとうございます。特典のアイテムをお届けします。
+OpsEvents_Rewards_Email_Subject_14501_001	Google Playキャンペーン特典
+OpsEvents_Rewards_Email_Content_12058_001	Google[Grm:nbsp ]Playギフトカードキャンペーンにご参加いただき、ありがとうございます。特典のアイテムをお届けします。
+OpsEvents_Rewards_Email_Content_14502_001	Google[Grm:nbsp ]Playキャンペーンにご参加いただき、ありがとうございます。特典のアイテムをお届けします。
 OpsEvents_Item_Name_12158_001	ゴールドメダル\nランダムBOX
 OpsEvents_Item_Name_12159_001	シルバーメダル\nランダムBOX
-OpsEvents_Item_Desc_12160_001	開けると、No.{0}～No.{1}のゴールドの\nメダルをランダムで1つ獲得できます。
-OpsEvents_Item_Desc_12160_002	BOXを開けると、150種の中から\nランダムで、シルバーあるいは\nゴールドのメダルが1枚もらえます。\n確率はシルバーのメダルが{0}%、\nゴールドのメダルが{1}%です。
-OpsEvents_Item_Desc_12161_001	開けると、No.{0}～No.{1}の\nシルバーのメダル、\nもしくはNo.{2}～No.{3}の\nゴールドのメダルを\nランダムで1つ獲得できます。
-OpsEvents_Item_Desc_12161_002	BOXを開けると、150種の中から\nランダムで、ゴールドのメダル1枚が\nもらえます。
+OpsEvents_Item_Desc_12160_003	BOXを開けると、{0}種の中から\nランダムで、シルバーあるいは\nゴールドのメダルが1枚もらえます。\n確率はシルバーのメダルが{1}%、\nゴールドのメダルが{2}%です。
+OpsEvents_Item_Desc_12161_003	BOXを開けると、{0}種の中から\nランダムで、ゴールドのメダル1枚が\nもらえます。
 OpsEvents_Event_Tips_12181_001	特別報酬を受け取ったあとに、引き続き残りのカプセル報酬を引き換えることができます。
 OpsEvents_Task_Desc_12201_001	初級の[Name:ModeName Idx="1" ]で{0}回勝利する
 OpsEvents_Task_Desc_12202_001	中級の[Name:ModeName Idx="1" ]で{0}回勝利する

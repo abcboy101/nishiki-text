@@ -41,7 +41,7 @@ RoleCreate_Personal_Clothes_1	Mor Unite Seti
 RoleCreate_Personal_Clothes_0	Turuncu Unite Seti
 InBatlle_FinalStretchTips_001	Son Düzlük
 Mail_SendTime_Today	Bugün
-Setting_LanguageChangeTips	Seçili dile geçmek istiyor musunuz? Yeni dil: {0}. Oyun yeniden başlayacak.
+Setting_LanguageChangeTips	Seçili dile geçmek istiyor musun?\n\nYeni dil: {0}\n\nOyun yeniden başlayacak.
 TrainingGM_Monster	Vahşi Pokémon
 BattleSettings_Control_CancelMode_Basic	Simgeye kaydır (Varsayılan)
 OutSideBag_SellTip2	Eşya satılsın mı?
@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Alınmış
 FloatWord_NotHaveTarget	Hedef Yok
 Settings_QualityWarning	Bu ayar önerilmiyor. Yine de devam edilsin mi?
 NS_PayMethods	Takas etmek istediğinizi seçin.
-matchroomrank_invite_division_txt	Katılabilen rütbeler: {0}
+matchroomrank_invite_division_txt	Katılabilen rütbeler:\n{0}
 URL_Jump	Buraya Dokun
 EnergyPrizePage_OtherReward	Diğer
 FriendSys_FromBattleResult	Yakın Zamanda Maç Yapıldı
@@ -493,8 +493,8 @@ BattlePass_LevelBought	Seviyeyle Takas Et
 BattlePass_LevelBuyTip	<color=#ff9c00><size=20>{0}–{1}</size></color>. Seviye ile takas yapmak hemen şu ödülleri almanızı sağlayacak.
 BattlePass_PayDescription	<color=#FFF21A><size=48>Mücadele Bileti</size></color> Ödülleri
 BattlePass_Reward	Ödüller
-BattlePass_RewardDetail	Reward Details
-BattlePass_RewardDetailTip	Mücadele bileti ödül kutusu açarak şu ödülleri almak için şansınızı deneyebilirsiniz.
+BattlePass_RewardDetail	Ödül Ayrıntıları
+BattlePass_RewardDetailTip	Mücadele bileti ödül kutusu açmak size aşağıdaki ödülleri almak için belirli oranda şans kazandırır.
 BattlePass_SeasonTask	Sezon Görevleri
 BattlePass_SeasonTitle_Num_001	{0}. Sezon
 BattlePass_SeasonTitle_Num_12867_001	{0}. Sezon
@@ -766,7 +766,7 @@ EntryCard_CurSession	Bu Sezon
 EntryCard_FrequentlyPokemon_Current	Bu Sezonun Verileri
 EntryCard_HeadFrame	Portre Çerçevesi
 EntryCard_HistoryRank	En Yüksek Rütbeniz
-EntryCard_HistoryVisitor	Geçmiş Görüntülemeler:
+EntryCard_HistoryVisitor	Geçmiş Görüntülemeler: 
 EntryCard_MatchNum	Maç Sayısı
 EntryCard_MyVisitor	Görüntülemeler
 EntryCard_Online_Time	Çevrimiçi Olunan Zamanlar
@@ -775,7 +775,7 @@ EntryCard_SeasonRank	Bu Sezonki Rütbe
 EntryCard_Switch_btn_check	Kontrol Et
 EntryCard_Switch_btn_turn	Unite Fotoğrafını Çevir
 EntryCard_Switch_btn_visit	Profil Görüntülemelerini Göster
-EntryCard_TodayVisitor	Bugünkü Görüntülemeler:
+EntryCard_TodayVisitor	Bugünkü Görüntülemeler: 
 EntryCard_Visitor	Son Görüntülemeler
 EntryCard_Visitor_Hour	{0} saat önce
 EntryCard_Visitor_Minute	{0} dakika önce

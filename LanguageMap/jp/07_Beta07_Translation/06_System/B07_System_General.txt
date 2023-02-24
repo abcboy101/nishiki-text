@@ -1,8 +1,11 @@
 System_Acheivement_Desc_12031_001	1バトルのあいだに合計{0}回以上、「だいもんじ」または「だいもんじ+」の2段目の攻撃を相手チームのポケモンに命中させよう （累計{1}バトル）
 System_Acheivement_Name_12032_001	だいもんじ見習い
+System_Acheivement_Name_12032_002	だいもんじ見習い([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12033_001	だいもんじエキスパート
+System_Acheivement_Name_12033_002	だいもんじエキスパート([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12034_001	だいもんじマスター
-System_Acheivement_Desc_12035_001	1バトルのあいだに合計{0}回以上、「サイコショック」または「サイコショック+」を相手チームのポケモンに命中させて行動不能にしよう （累計{1}バトル）
+System_Acheivement_Name_12034_002	だいもんじマスター([Name:PokemonName Idx="1" ])
+System_Acheivement_Desc_12035_001	1バトルのあいだに合計{0}回以上、「サイコショック」または\n「サイコショック+」を相手チームのポケモンに命中させて\n行動不能にしよう （累計{1}バトル）
 System_Acheivement_Name_12036_001	サイコショック見習い（[Name:PokemonName Idx="1" ]）
 System_Acheivement_Name_12037_001	サイコショックエキスパート（[Name:PokemonName Idx="1" ]）
 System_Acheivement_Name_12038_001	サイコショックマスター（[Name:PokemonName Idx="1" ]）
@@ -30,7 +33,7 @@ System_Badge_Btn_12393_001	メダルプラン追加
 System_Badge_Tips_12395_001	エオスコインが足りないため、追加できません。
 System_Badge_Tips_12396_001	追加まであと
 System_Badge_Tips_12397_001	追加完了
-System_Medal_Type_12398_Common_001	[Name:PokemonType Idx="1" ]バッジ
+System_Medal_Type_12398_Common_001	[Name:PokemonType Idx="1" ]\nバッジ
 System_Medal_Type_Desc_12403_Common_001	バトルで優れたパフォーマンスを発揮すると、\nバトルスタイルバッジを獲得できます。\n[Name:PokemonType Idx="1" ]ポケモンのパフォーマンスが優れているほど、\nトレーナーが獲得するバッジのグレードは高くなります。
 OpsEvents_Comics_Title_11713_001	ギャラリー
 System_BattlePass_Purchase_Tips_12410_001	プレミアムパスPlus販売終了まであと：<color=#fcfb04>{0}日</color>

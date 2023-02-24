@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	Você pode completar missões para coletar moedas
 OpsEvents_Exchange_Tips_11909_001	Você pode trocar {1} [Grm:Qty S="moeda" P="moedas" Idx="1" ] Theia por {0} [Grm:Qty S="cápsula" P="cápsulas" ].
 OpsEvents_Reward_Title_11911_001	Recompensa especial
 OpsEvents_Reward_Title_11912_001	Recompensas de cápsulas
+OpsEvents_Purchase_Label_11913_001	Loja de ofertas de inverno
 OpsEvents_Purchase_Label_11914_001	Oferta especial
 OpsEvents_Event_Title_12039_Common_001	Desafio do mural de Mew
 OpsEvents_Event_Title_12040_001	Fragmentos do mural
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	Selecione os fragmentos para obtê-los!
 OpsEvents_Event_Tips_12053_001	Obter
 OpsEvents_Event_Desc_12054_001	1. Concluir as missões faz o progresso de fragmento de mural avançar e, quando esse progresso chega a {0}, você pode usar {1} ponto de energia do mural para obter tal fragmento.\n\n2. Você pode ganhar energia do mural todos os dias ao iniciar a sessão. A energia do mural está limitada a {2}.\n\n3. Você pode trocar gemas Aeos por energia do mural e para avançar no progresso do fragmento de mural.\n\n4. Você pode obter a licença Unite de [Name:PokemonName Idx="1" ] ao obter os fragmentos e concluir o mural.
 OpsEvents_Rewards_Email_Subject_12057_001	Benefícios da campanha de vale-presente da Google[Grm:nbsp ]Play
+OpsEvents_Rewards_Email_Subject_14501_001	Benefícios da campanha da Google[Grm:nbsp ]Play
 OpsEvents_Rewards_Email_Content_12058_001	Agradecemos sua participação na campanha de vale-presente da Google[Grm:nbsp ]Play. Seus itens bônus estão sendo enviados para você junto a essa mensagem.
+OpsEvents_Rewards_Email_Content_14502_001	Agradecemos sua participação na campanha da Google[Grm:nbsp ]Play. Seus itens bônus foram enviados para você junto a essa mensagem.
 OpsEvents_Item_Name_12158_001	Caixa de emblema Ouro
 OpsEvents_Item_Name_12159_001	Caixa de emblema Prata
-OpsEvents_Item_Desc_12160_001	Abra para receber um emblema ouro aleatório.
-OpsEvents_Item_Desc_12160_002	Abra a caixa para receber um emblema ouro ou prata aleatórios entre as 150 possibilidades.\nA probabilidade de receber o emblema prata é de {0}%, enquanto a do emblema ouro é de {1}%.\n
-OpsEvents_Item_Desc_12161_001	Abra para receber, aleatoriamente, um emblema prata ou emblema ouro.
-OpsEvents_Item_Desc_12161_002	Abra a caixa para receber um emblema ouro aleatório entre as 150 possibilidades.
+OpsEvents_Item_Desc_12160_003	Abra a caixa para receber um emblema ouro ou prata aleatórios entre as {0} possibilidades.\nA probabilidade de receber o emblema prata é de {1}%, enquanto a do emblema ouro é de {2}%.\n
+OpsEvents_Item_Desc_12161_003	Abra a caixa para receber um emblema ouro aleatório entre as {0} possibilidades.
 OpsEvents_Event_Tips_12181_001	Após receber sua recompensa especial, você pode trocá-la por mais cápsulas.
 OpsEvents_Task_Desc_12201_001	Vença uma batalha [Name:ModeName Idx="1" ] Casual {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvents_Task_Desc_12202_001	Vença uma batalha [Name:ModeName Idx="1" ] Intermediária {0} [Grm:Qty S="vez" P="vezes" ]

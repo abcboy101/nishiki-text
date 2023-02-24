@@ -10,7 +10,7 @@ Error_Code_6019_001	更新データがあります。\nゲームを再起動し�
 MatchRoom_ErrTips_ChgposRefuse_001	配置換えを断られました。
 Mail_Text-Mail_TextContent_2303_001	メールにエラーが発生しました。\n時間を置いてもう一度お試しください。
 Chat_Input_CoolTime_001	次の発言まで{0}秒お待ちください。
-Error_Code_22002_001	参加にはユナイトライセンスが5枚以上必要です。
+Error_Code_22002_001	参加にはユナイトライセンスが\n5枚以上必要です。
 BattlePass_RankTask_NotOpen_001	ランクマッチのシリーズがまだ始まっていません。
 Error_Code_Text_2104_001	トレーナーが退出しました。
 MatchRoom_ErrTips_SomeoneSettle_001	集計中のトレーナーがいます。
@@ -146,7 +146,7 @@ Error_Code_38005_001	デイリーミッションをクリアしていません�
 Open_Times_Today_001	今日はこれ以上転送できません。
 Login_ServerConnectFull_Tips_001	サーバーが混みあっています。時間を置いてもう一度お試しください。
 Login_ServerLimit_Tips_001	サーバーが満員です。時間を置いてもう一度お試しください。
-MatchRoom_ErrTips_30004_001	チームにこのモードを解放していないトレーナーがいます。
+MatchRoom_ErrTips_30004_001	チームにこのモードを解放していない\nトレーナーがいます。
 Login_SeverClose_Tips_001	クローズしたサーバーです。
 Login_Global_TryAndLoginError	ネットワークエラーです。時間を置いてもう一度お試しください。
 Chat_Input_Forbidden_001	チャット機能は停止されています。（{0}秒後に解除）

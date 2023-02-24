@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	Puedes completar misiones para reunir monedas de 
 OpsEvents_Exchange_Tips_11909_001	Puedes canjear {1} moneda[Grm:Qty P="s" Idx="1" ] de Tea por {0} cápsula[Grm:Qty P="s" ].
 OpsEvents_Reward_Title_11911_001	Recompensa especial
 OpsEvents_Reward_Title_11912_001	Recompensas de cápsulas
+OpsEvents_Purchase_Label_11913_001	Tienda de ofertas de invierno
 OpsEvents_Purchase_Label_11914_001	Oferta especial
 OpsEvents_Event_Title_12039_Common_001	Desafío de la losa de Mew
 OpsEvents_Event_Title_12040_001	Fragmentos de losa
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	¡Selecciona fragmentos de losa para hacerte con 
 OpsEvents_Event_Tips_12053_001	Completado
 OpsEvents_Event_Desc_12054_001	1. Completar misiones contribuye al progreso de los fragmentos de losa. Cuando un fragmento de losa llega a {0}, puedes utilizar {1} punto[Grm:Qty P="s" Idx="1" ] de energía de la losa para obtener el fragmento.\n\n2. Puedes obtener energía de la losa cada día al iniciar sesión, hasta un límite de {2}.\n\n3. Puedes progresar en los fragmentos de losa y conseguir energía de la losa utilizando gemas Æos.\n\n4. Puedes obtener la licencia Unite de [Name:PokemonName Idx="1" ] al completar la losa tras conseguir todos los fragmentos de losa.
 OpsEvents_Rewards_Email_Subject_12057_001	Recompensa de la promoción de tarjetas regalo de Google[Grm:nbsp ]Play
+OpsEvents_Rewards_Email_Subject_14501_001	Recompensa de la promoción de Google[Grm:nbsp ]Play
 OpsEvents_Rewards_Email_Content_12058_001	Gracias por participar en la promoción de tarjetas regalo de Google[Grm:nbsp ]Play. Adjuntamos las recompensas correspondientes.
+OpsEvents_Rewards_Email_Content_14502_001	Gracias por participar en la promoción de Google[Grm:nbsp ]Play. Te adjuntamos las recompensas correspondientes.
 OpsEvents_Item_Name_12158_001	Caja de medalla\npotenciadora de oro
 OpsEvents_Item_Name_12159_001	Caja de medalla potenciadora de plata
-OpsEvents_Item_Desc_12160_001	Contiene una medalla potenciadora de oro al azar.
-OpsEvents_Item_Desc_12160_002	Contiene una medalla potenciadora de oro o de plata al azar de entre 150 posibles. Hay una probabilidad del {0}[Grm:nbsp ]% de que sea de plata y del {1}[Grm:nbsp ]% de que sea de oro.
-OpsEvents_Item_Desc_12161_001	Contiene una medalla potenciadora de plata o de oro al azar.
-OpsEvents_Item_Desc_12161_002	Contiene una medalla potenciadora de oro al azar de entre 150 posibles.
+OpsEvents_Item_Desc_12160_003	Contiene una medalla potenciadora de oro o de plata al azar de entre {0} posibles. Hay una probabilidad del {1}[Grm:nbsp ]% de que sea de plata y del {2}[Grm:nbsp ]% de que sea de oro.
+OpsEvents_Item_Desc_12161_003	Contiene una medalla potenciadora de oro al azar de entre {0} posibles.
 OpsEvents_Event_Tips_12181_001	Podrás realizar más canjes por cápsulas tras recibir la recompensa especial.
 OpsEvents_Task_Desc_12201_001	Gana un [Name:ModeName Idx="1" ] en dificultad fácil {0} ve[Grm:Qty S="z" P="ces" ]
 OpsEvents_Task_Desc_12202_001	Gana un [Name:ModeName Idx="1" ] en dificultad intermedia {0} ve[Grm:Qty S="z" P="ces" ]

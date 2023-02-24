@@ -20,6 +20,8 @@ OpsEvent_Item_SkillName_6100_001	Fumo gravità
 OpsEvent_Item_SkillName_6102_001	Palla di neve
 OpsEvent_Item_SkillName_6104_001	Fumo ritorno
 OpsEvent_Item_SkillName_6106_001	Bomba recupero
+OpsEvent_My_Info_5872_001	Lucine festive
+OpsEvent_Name_5870_001	Sfide
 OpsEvent_Progress_Tips_5903_001	Sembrerebbe che qualcosa sia cambiato nelle silhouette sulla foto...!
 OpsEvent_Redirect_Option_5819_001	Articoli festivi disponibili!
 OpsEvent_Reward_Name_5890_001	Regalo
@@ -45,6 +47,7 @@ OpsEvent_TaskDesc_5689_001	Aggiorna la tua foto Unite {0} volt[Grm:Qty S="a" P="
 OpsEvent_TaskDesc_5691_001	Scambia dell'energia {0} volt[Grm:Qty S="a" P="e" ] con le ricompense energia.
 EventCenter_Task_6051_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con Pokémon di ruoli differenti.
 OpsEvent_Item_SkillDesc_6096_001	Il Pokémon cambia posto con il Pokémon della squadra avversaria preso di mira, riducendone per un po' la velocità di movimento. Inoltre, protegge per un po' chi lo usa con uno scudo.
+OpsEvent_Item_SkillDesc_6096_002	Riduce per un po' la velocità di movimento del Pokémon della squadra avversaria preso di mira e gli fa cambiare posto con il Pokémon che usa lo strumento.
 OpsEvent_Item_SkillDesc_6098_001	Il Pokémon lancia un magnete che attrae l'avversario colpito e ne riduce per un po' la velocità di movimento.
 OpsEvent_Item_SkillDesc_6100_001	Il Pokémon lancia una sfera di fumo che, se colpisce un Pokémon avversario, si espande in un cerchio di fumo che riduce per un po' la velocità di movimento degli avversari nell'area d'effetto. Subito dopo, gli avversari nell'area d'effetto vengono attirati al centro del cerchio e diventano incapaci di agire per un po'.
 OpsEvent_Item_SkillDesc_6102_001	Il Pokémon diventa una grande palla di neve e inizia a rotolare, infliggendo danni agli avversari lungo il tragitto e lanciandoli in aria.
@@ -56,7 +59,13 @@ EventCenter_Title_6037_001	Insieme, Unite!
 NewbieGift_TitleDesc_001	Le ricompense sono aggiornate ogni giorno alle ore {0}. Accedi per riceverle!
 EventCenter_Finish_Btn_001	Vai
 EventCenter_Event_Status_Closed_001	Da sbloccare
+EventCenter_EventDesc_6039_001	Completa le missioni per raccogliere le lucine festive, poi illumina l'albero per ottenere delle ricompense speciali! Prova a raccogliere più lucine festive che puoi!
 EventCenter_EventDesc_6040_001	Durante l'evento ci sono tanti regali che aspettano solamente te!\n\nOltre ai regali che cambiano contenuto ogni giorno ci sono anche regali speciali, che ti permetteranno di scegliere liberamente la ricompensa che preferisci. Potrai avere la possibilità di aprire un regalo speciale fino a un massimo di tre volte, e solo durante una specifica fascia oraria. Non farteli sfuggire!\n\nNon dimenticarti di effettuare l'accesso durante l'evento!
+EventCenter_Task_6046_001	Partecipa {0} volt[Grm:Qty S="a" P="e" ] a "Palle di neve a Cryopolis!".
+EventCenter_Task_6047_001	Trasforma i Pokémon avversari in pupazzi di neve {0} volt[Grm:Qty S="a" P="e" ].
+EventCenter_Task_6048_001	Utilizza con successo uno strumento lotta speciale {0} volt[Grm:Qty S="a" P="e" ].
+EventCenter_Task_6049_001	Effettua un assist aiutando un alleato a trasformare i Pokémon avversari in pupazzi di neve {0} volt[Grm:Qty S="a" P="e" ].
+EventCenter_Task_6050_001	Ricevi {0} regal[Grm:Qty S="o" P="i" ] durante la lotta.
 Banner_Title_5667_001	Agente oscuro
 OpsEvents_ItemName_6255_001	Rinforzo area goal
 OpsEvents_ItemDesc_6255_001	Se utilizzato all'interno o in prossimità di una delle aree goal alleate, fa sì che quell'area goal conferisca uno scudo maggiore e ripristini più PS ai Pokémon della squadra alleata per un po'.
@@ -64,6 +73,7 @@ OpsEvents_ItemName_6257_001	Ricarica Unite Ball
 OpsEvents_ItemDesc_6257_001	Riempie al massimo la barra che aumenta la velocità dei goal, e aumenta per un po' la velocità di movimento del Pokémon.
 OpsEvents_ItemName_6259_001	Ventola
 OpsEvents_ItemDesc_6259_001	Permette di sfruttare il vento a favore per effettuare uno sprint in avanti, respingendo i Pokémon avversari che colpisce lungo il tragitto.
+OpsEvents_ItemDesc_6259_002	Permette di sfruttare il vento a favore per effettuare uno sprint in avanti, respingendo i Pokémon avversari che colpisce lungo il tragitto finché non incontrano un ostacolo.
 OpsEvents_Item_Skill_Effect_6261_001	Velocità di scioglimento[Grm:nbsp ]↑
 OpsEvents_ItemName_6262_001	Regalo
 OpsEvents_ItemName_6263_001	Regalone

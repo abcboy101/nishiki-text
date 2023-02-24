@@ -49,8 +49,8 @@ System_Friends_Tab_Desc_7100_001	Entrenadores con los que has formado equipo rec
 System_Friends_Relation_Combined_7099_001	{1} de {0}
 System_Settings_QuickChat_6993_001	¿Quieres restablecer los ajustes predeterminados?
 System_Return_WelcomeMessage_6972_001	¿Qué tal estás? Llevabas {0} día[Grm:Qty P="s" ] sin pasarte por Æos. Ya que estás aquí, ¿por qué no participas en un combate[Grm:nbsp ]Unite junto a {1}? Te ha echado mucho de menos... Además, en cuanto termines el combate te obsequiaré con {2}[Grm:nbsp ]moneda[Grm:Qty P="s" Idx="2" ][Grm:nbsp ]Æos y... ¡alguna cosilla más!
-System_Return_Rewards_Title_7407_001	Conjunto [Name:PokemonName Idx="1" ]\n(Préstamo de {0} día[Grm:Qty P="s" ])
-System_Return_Rewards_Desc_7407_001	Puedes usar el conjunto [Name:PokemonName Idx="1" ] durante {0} día[Grm:Qty P="s" ].
+System_Return_Rewards_Title_7407_Common_001	Conjunto [Name:PokemonName Idx="1" ]\n(Préstamo de {0} día[Grm:Qty P="s" ])
+System_Return_Rewards_Desc_7407_Common_001	Puedes usar el conjunto [Name:PokemonName Idx="1" ] durante {0} día[Grm:Qty P="s" ].
 System_Settings_Privacy_Option_7614_001	Rechazar invitaciones a equipos de jugadores que no sean tus amigos
 System_Settings_Privacy_Status_7615_001	Invisible temporalmente (volverás a aparecer en línea al reiniciar el juego)
 System_Settings_Privacy_Status_7616_001	Invisible permanentemente (cambia los ajustes para volver a aparecer en línea)

@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	Vous pouvez terminer des missions pour obtenir de
 OpsEvents_Exchange_Tips_11909_001	Vous pouvez échanger {1} Pièce[Grm:Qty P="s" Idx="1" ] Théia contre {0} capsule[Grm:Qty P="s" ].
 OpsEvents_Reward_Title_11911_001	Récompense spéciale
 OpsEvents_Reward_Title_11912_001	Récompenses de capsules
+OpsEvents_Purchase_Label_11913_001	Boutique des offres d'hiver
 OpsEvents_Purchase_Label_11914_001	Offre spéciale
 OpsEvents_Event_Title_12039_Common_001	Défi de la fresque de Mew
 OpsEvents_Event_Title_12040_001	Fragments de fresque
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	Sélectionnez des fragments de fresque pour les o
 OpsEvents_Event_Tips_12053_001	Obtenir
 OpsEvents_Event_Desc_12054_001	1. Terminer des missions permet de faire avancer la progression des fragments de la fresque. Lorsque la progression des fragments de la fresque atteint {0}, vous pouvez utiliser {1} unité[Grm:Qty P="s" Idx="1" ] d'énergie de la fresque pour obtenir ce fragment.\n\n2. Vous pouvez obtenir de l'énergie de la fresque chaque jour en vous connectant. La limite d'énergie de la fresque que vous pouvez obtenir est de {2}.\n\n3. Vous pouvez échanger des Gemmes Æos contre de l'énergie de la fresque pour faire avancer la progression des fragments de la fresque.\n\n4. Vous pouvez obtenir le permis Unité pour [Name:PokemonName Idx="1" ] en récoltant tous les fragments de fresque et en la terminant.
 OpsEvents_Rewards_Email_Subject_12057_001	Bonus de la campagne carte cadeau Google[Grm:nbsp ]Play
+OpsEvents_Rewards_Email_Subject_14501_001	Bonus de la campagne Google[Grm:nbsp ]Play 
 OpsEvents_Rewards_Email_Content_12058_001	Merci d'avoir participé à la campagne carte cadeau Google[Grm:nbsp ]Play. Vos objets bonus vous ont été envoyés avec ce message.
+OpsEvents_Rewards_Email_Content_14502_001	Merci d'avoir participé à la campagne Google[Grm:nbsp ]Play. Vos objets bonus vous ont été envoyés avec ce message.
 OpsEvents_Item_Name_12158_001	Boîte de Médailles (or)
 OpsEvents_Item_Name_12159_001	Boîte de Médailles (argent)
-OpsEvents_Item_Desc_12160_001	Contient une Médaille en or aléatoire.
-OpsEvents_Item_Desc_12160_002	Contient une Médaille en or ou en argent au hasard parmi 150 Médailles possibles.\nLes chances de recevoir une Médaille en argent sont de {0}[Grm:nbsp ]%, et celles de recevoir une Médaille en or de {1}[Grm:nbsp ]%.
-OpsEvents_Item_Desc_12161_001	Contient une Médaille en argent ou en or aléatoire.
-OpsEvents_Item_Desc_12161_002	Contient une Médaille en or au hasard parmi 150 Médailles possibles.
+OpsEvents_Item_Desc_12160_003	Contient une Médaille en or ou en argent au hasard parmi {0} Médailles possibles.\nLes chances de recevoir une Médaille en argent sont de {1}[Grm:nbsp ]%, et celles de recevoir une Médaille en or de {2}[Grm:nbsp ]%.
+OpsEvents_Item_Desc_12161_003	Contient une Médaille en or au hasard parmi {0} Médailles possibles.
 OpsEvents_Event_Tips_12181_001	Après avoir reçu votre récompense spéciale, vous pouvez ensuite échanger davantage de capsules.
 OpsEvents_Task_Desc_12201_001	Remporter un [Name:ModeName Idx="1" ] au niveau facile {0} fois
 OpsEvents_Task_Desc_12202_001	Remporter un [Name:ModeName Idx="1" ] au niveau intermédiaire {0} fois

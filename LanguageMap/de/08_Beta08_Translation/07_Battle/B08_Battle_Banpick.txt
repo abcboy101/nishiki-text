@@ -1,0 +1,57 @@
+Battle_Rank_Banpick_Confirm_12742_001	Stimme für <color=#ff7c00>{0}</color> Pokémon, [Grm:Qty S="das" P="die" ] ausgeschlossen werden [Grm:Qty S="soll" P="sollen" ] ({1}/<color=#ff7c00>{2}</color>).
+Battle_Rank_Banpick_Name_12744_001	Veto-Modus
+Battle_Rank_Banpick_Rule_Title_12745_001	Regeln des Veto-Modus
+Battle_Rank_Banpick_Rule_Desc_12747_001	1. Das Pokémon, das innerhalb eines Teams jeweils die meisten Stimmen erhält, wird vom Kampf ausgeschlossen und kann nicht eingesetzt werden.\n2. Wenn mehrere Pokémon die gleiche Anzahl an Stimmen erhalten, erfolgt der Ausschluss eines dieser Pokémon nach dem Zufallsprinzip.\n3. Beide Teams können für den Ausschluss desselben Pokémon stimmen.
+Battle_Rank_Banpick_Phase_12748_001	Ausschluss-Phase
+Battle_Rank_Banpick_Phase_12749_001	Auswahl-Phase
+Battle_Rank_Banpick_Phase_12750_001	Vorbereitungs-Phase
+Battle_Rank_Banpick_Btn_12751_001	Über Ausschluss abstimmen
+Battle_Rank_Banpick_Btn_12753_001	Vorauswahl
+Battle_Rank_Banpick_Btn_12754_001	Ausschlussanfrage
+Battle_Rank_Banpick_Tips_12755_001	Möchtest du deine Stimme für <color=#ff7c00>{0}</color> zu <color=#ff7c00>{1}</color> ändern?
+Battle_Rank_Banpick_Quicktext_12762_001	Ich möchte um den Ausschluss von {0} bitten.
+Battle_Rank_Banpick_Title_12763_001	Abstimmen
+Battle_Rank_Banpick_Tips_12764_001	Diese Pokémon können nicht im Kampf eingesetzt werden:
+Battle_Rank_Banpick_Result_12765_001	Wahl deines Teams
+Battle_Rank_Banpick_Result_12766_001	Wahl des gegnerischen Teams
+Battle_Rank_Banpick_Result_12767_001	{0} [Grm:Qty S="Stimme" P="Stimmen" ]
+Battle_Rank_Banpick_Status_12768_001	Wählt aus
+Battle_Rank_Banpick_Status_12769_001	Wartet
+Battle_Rank_Banpick_Btn_12772_001	Route wählen
+Battle_Rank_Banpick_Stage_12777_001	Das gegnerische Team ist an der Reihe
+Battle_Rank_Banpick_Stage_12778_001	Dein Team ist an der Reihe
+Battle_Rank_Banpick_Btn_12779_001	Tausch
+Battle_Rank_Banpick_Desc_12780_001	Du kannst einen deiner Verbündeten bitten, mit dir den Platz zu tauschen, sodass die Auswahl in einer anderen Reihenfolge erfolgt.
+Battle_Rank_Banpick_Quicktext_12781_001	Ich möchte {0} wählen!
+Battle_Rank_Banpick_Btn_12782_001	Anfrage zurückziehen
+Battle_Rank_Banpick_Desc_12783_001	Angefragt: {0}
+Battle_Rank_Banpick_Stage_12784_001	Letzte Vorbereitungen
+Battle_Rank_Banpick_Btn_12785_001	Stimme zurückziehen
+Battle_Rank_Banpick_Desc_12786_001	Antwort auf deine Pokémon-Tauschanfrage noch ausstehend.
+Battle_Rank_Banpick_Tips_12787_001	Dein Team-Mitglied hat eine Anfrage zum Tausch von Pokémon gestellt.
+Battle_Rank_Banpick_Tips_12788_001	Tausch bestätigt.
+Battle_Rank_Banpick_Tips_12789_001	Tausch abgelehnt.
+Battle_Rank_Banpick_Tips_12790_001	Das Team-Mitglied, dem du eine Pokémon-Tauschanfrage geschickt hast, hat bereits mit einem anderen Trainer getauscht.
+Battle_Rank_Banpick_Des_12796_001	Veto-Modus freigeschaltet!
+Battle_Rank_Banpick_Des_12797_001	Der Veto-Modus, in dem dein Team seine Pokémon strategisch zusammen-\nstellen kann, ist da. Teilnahmeberechtigt sind Trainer mit mindestens 12 Unite-\nLizenzen. Zunächst stimmt jedes Team getrennt für den Ausschluss je eines\nPokémon ab. Legen die Trainer danach ihre Pokémon für den Kampf fest, sind\nnur die wählbar, die bisher weder von anderen Team-Mitgliedern noch von\nGegnern gewählt wurden. So ist Team-Zusammenstellung wichtiger denn je.
+Battle_Rank_Banpick_Des_12798_001	Das Pokémon, das innerhalb eines Teams jeweils die meisten Stimmen erhält, wird vom Kampf ausgeschlossen und kann nicht eingesetzt werden. Wenn mehrere Pokémon die gleiche Anzahl an Stimmen erhalten, erfolgt der Ausschluss eines dieser Pokémon nach dem Zufallsprinzip. Es ist also ratsam, die Stimmen deiner Team-Mitglieder im Auge zu behalten.
+Battle_Rank_Banpick_Des_12799_001	Du kannst deinen Team-Mitgliedern jeweils mit <color=#ff7c00>Ausschlussanfrage</color> und <color=#ff7c00>Vorauswahl</color> kennzeichnen, welches Pokémon du vom Kampf auszuschließen gedenkst und welches du im Kampf einsetzen möchtest. Dies wird als unerlässliche Hilfe bei der Planung des bevorstehenden Kampfes dienen.
+Battle_Rank_Banpick_Des_12780_001	Im Veto-Modus wählen Trainer nacheinander die Pokémon aus, die sie im Kampf einsetzen möchten. Während der Auswahl-Phase kannst du ein Team-Mitglied bitten, mit dir den Platz zu tauschen. Wenn du unbedingt ein bestimmtes Pokémon einsetzen möchtest, kannst du im Rahmen der „Letzten Vorbereitungen“ eine Pokémon-Tauschanfrage an ein Team-Mitglied schicken.
+Battle_Rank_Banpick_Quicktext_12837_001	Ich möchte {0} wählen!
+Battle_Rank_Banpick_Quicktext_12838_001	Ich möchte um den Ausschluss von {0} bitten.
+System_Tutorial_Tips_12966_001	Karten, die den Veto-Modus unterstützen, wurden Personalisierten Kämpfen hinzugefügt. Bilde ein Team mit anderen Trainern und versuche dich doch mal darin!
+System_Tutorial_Tips_12967_001	Infos zum Veto-Modus ansehen
+Battle_Rank_Banpick_Tips_13084_001	Es ist nicht möglich, mehrere Pokémon-Tauschanfragen zu stellen. Warte bitte noch, bevor du eine weitere sendest.
+Battle_Rank_Banpick_Chat_13248_001	Danke! Ich gebe mein Bestes mit diesem Pokémon!
+Battle_Rank_Banpick_Footnote_13249_001	Team-Auswahl
+Battle_Rank_Banpick_Rules_13516_001	Das Pokémon, das innerhalb eines Teams jeweils die meisten Stimmen erhält, wird vom Kampf ausgeschlossen und kann nicht eingesetzt werden. Wenn mehrere Pokémon die gleiche Anzahl an Stimmen erhalten, erfolgt der Ausschluss eines dieser Pokémon nach dem Zufallsprinzip.
+Battle_Rank_Banpick_Tips_13517_001	{0} besitzt weniger als {1} [Grm:Qty S="Unite-Lizenz" P="Unite-Lizenzen" Idx="1" ] und kann daher leider nicht teilnehmen.
+Battle_Rank_Banpick_Error_Tips_13604_001	Diese Aktion kann nicht ausgeführt werden, da dieses Pokémon von einem anderen Trainer ausgewählt wurde.
+Battle_Rank_Banpick_Map_Name_13632_001	Theia-Himmelsruinen (Veto-Modus)
+Battle_Rank_Banpick_Select_Tips_13638_001	Kann in diesem Kampf nicht eingesetzt werden.
+Battle_Rank_Banpick_Select_Tips_13643_001	Das Zeitlimit der Tauschanfrage ist abgelaufen.
+Battle_Rank_Banpick_Select_Tips_13644_001	Es wurde bereits eine Tauschanfrage an einen anderen Spieler versandt.\nZiehe diese erst zurück, bevor du es erneut versuchst.
+Battle_Rank_Banpick_Select_Tips_13645_001	Es sind keine Spieler zum Tausch verfügbar.
+Battle_Rank_Banpick_Tips_13669_001	Dieses Pokémon kann nicht im Kampf eingesetzt werden.
+Battle_Rank_Banpick_Tips_13670_001	Dieses Pokémon kann nicht eingesetzt werden.
+Battle_Map_Name_13676_001	Remota-Stadion (Veto-Modus)

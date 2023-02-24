@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Recibida
 FloatWord_NotHaveTarget	Sin objetivo
 Settings_QualityWarning	No se recomienda esta configuración.\n¿Quieres guardar los cambios igualmente?
 NS_PayMethods	¿Qué método de pago prefieres?
-matchroomrank_invite_division_txt	Rangos admitidos: {0}
+matchroomrank_invite_division_txt	Rangos admitidos:\n{0}
 URL_Jump	Toca aquí
 EnergyPrizePage_OtherReward	Otros
 FriendSys_FromBattleResult	Combate reciente
@@ -766,7 +766,7 @@ EntryCard_CurSession	Temporada actual
 EntryCard_FrequentlyPokemon_Current	Datos de la temporada actual
 EntryCard_HeadFrame	Marco
 EntryCard_HistoryRank	Mayor rango registrado
-EntryCard_HistoryVisitor	Visitas antiguas:
+EntryCard_HistoryVisitor	Visitas antiguas: 
 EntryCard_MatchNum	Combates
 EntryCard_MyVisitor	Visitas
 EntryCard_Online_Time	Me conecto
@@ -775,7 +775,7 @@ EntryCard_SeasonRank	Rango actual
 EntryCard_Switch_btn_check	Ver
 EntryCard_Switch_btn_turn	Girar la foto Unite
 EntryCard_Switch_btn_visit	Visitas del perfil
-EntryCard_TodayVisitor	Visitas de hoy:
+EntryCard_TodayVisitor	Visitas de hoy: 
 EntryCard_Visitor	Visitas recientes
 EntryCard_Visitor_Hour	Hace {0} hora[Grm:Qty P="s" ]
 EntryCard_Visitor_Minute	Hace {0} minuto[Grm:Qty P="s" ]

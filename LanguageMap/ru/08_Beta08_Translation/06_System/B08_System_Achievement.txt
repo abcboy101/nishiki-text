@@ -1,0 +1,32 @@
+System_Achievement_Name_12595_Common_001	[Name:MapName Idx="1" ] – Начинающий
+System_Achievement_Name_12596_Common_001	[Name:MapName Idx="1" ] – Эксперт
+System_Achievement_Name_12597_Common_001	[Name:MapName Idx="1" ] – Мастер
+System_Achievement_Desc_12598_Common_001	Выиграйте {0}[Grm:nbsp ][Grm:Qty_RU S="битву" P="битвы" O="битв" ] на карте [Name:MapName Idx="1" ]
+System_Achievement_Name_12611_Common_001	[Name:ModeName Idx="1" ] – Начинающий
+System_Achievement_Name_12612_Common_001	[Name:ModeName Idx="1" ] – Эксперт
+System_Achievement_Name_12613_Common_001	[Name:ModeName Idx="1" ] – Мастер
+System_Achievement_Desc_12614_Common_001	Выиграйте {0}[Grm:nbsp ][Grm:Qty_RU S="битву" P="битвы" O="битв" ] в режиме [Name:ModeName Idx="1" ]
+System_Achievements_Name_12841_001	Световой Щит – Начинающий ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12842_001	Световой Щит – Эксперт ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12843_001	Световой Щит – Мастер ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12844_001	С помощью одной атаки Электрошаром, Солнечным Лучом или Сёрфом, усиленной Световым Щитом, попадите одновременно как минимум в {0}[Grm:nbsp ][Grm:Qty_RU S="Покемона" P="Покемонов" O="Покемонов" ] из команды противника (в общей сложности {1}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" Idx="1" ])
+System_Achievements_Name_12845_001	Сверлящий Клюв – Начинающий 
+System_Achievements_Name_12846_001	Сверлящий Клюв – Эксперт
+System_Achievements_Name_12847_001	Сверлящий Клюв – Мастер
+System_Achievements_Desc_12848_001	Оттолкните одновременно не менее {0}[Grm:nbsp ][Grm:Qty_RU S="Покемона" P="Покемонов" O="Покемонов" ] из команды противника с помощью Сверлящего Клюва или Сверлящего Клюва+ во время рывка (в общей сложности {1}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" Idx="1" ])
+System_Achievements_Name_12849_001	Двойной Удар – Начинающий
+System_Achievements_Name_12850_001	Двойной Удар – Эксперт
+System_Achievements_Name_12851_001	Двойной Удар – Мастер
+System_Achievements_Desc_12852_001	В одной битве нокаутируйте Покемонов из команды противника с меткой Двойного Удара или Двойного Удара+ для сброса перезарядки атак как минимум {0}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" ] (в общей сложности в {1}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" Idx="1" ])
+System_Achievements_Name_12853_001	Поцелуй Вампира – Начинающий ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12854_001	Поцелуй Вампира – Эксперт ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12855_001	Поцелуй Вампира – Мастер ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12856_001	В одной битве попадите одновременно в {0}[Grm:nbsp ][Grm:Qty_RU S="Покемона" P="Покемонов" O="Покемонов" ] из команды противника с помощью Поцелуя Вампира или Поцелуя Вампира+ {1}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" Idx="1" ] (в общей сложности в {2}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" Idx="2" ])
+System_Achievements_Name_12857_001	Ночной Удар – Начинающий ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12858_001	Ночной Удар – Эксперт ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12859_001	Ночной Удар – Мастер ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12860_001	Попадите одновременно как минимум в {0}[Grm:nbsp ][Grm:Qty_RU S="Покемона" P="Покемонов" O="Покемонов" ] из команды противника, во время финального удара по земле при использовании Ночного Удара или Ночного Удара+ (в общей сложности {1}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" Idx="1" ])
+System_Achievements_Name_12861_001	Сумеречный Проныра – Начинающий ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12862_001	Сумеречный Проныра – Эксперт ([Name:PokemonName Idx="1" ])
+System_Achievements_Name_12863_001	Сумеречный Проныра – Мастер ([Name:PokemonName Idx="1" ])
+System_Achievements_Desc_12864_001	В одной битве, находясь в режиме маскировки после использования Сумеречного Проныры или Сумеречного Проныры+, попадите усиленной атакой в Покемонов из команды противника как минимум {0}[Grm:nbsp ][Grm:Qty_RU S="раз" P="раза" O="раз" ] (в общей сложности в {1}[Grm:nbsp ][Grm:Qty_RU S="битве" P="битвах" O="битвах" Idx="1" ])

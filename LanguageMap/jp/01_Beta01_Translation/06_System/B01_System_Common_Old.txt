@@ -610,8 +610,8 @@ BattleVoiceTips_MicClose	マイクをオフにしました。
 BattleVoiceTips_NotInRoom	チャットルームへの入室に失敗しました。
 BattleVoiceTips_OpenSpeakerBeforeMic	発言するには、受信がオンである必要があります。
 BattleVoiceTips_OpenTeamMemberChannelCondi	フレンドグループ限定チャンネルには変更できません。
-BattleVoiceTips_Speaker2TeamMember	フレンドの発言のみ受信するチャンネルに切り替えました。
-BattleVoiceTips_Speaker2TeamWhole	チーム全員の発言を受信するチャンネルに切り替えました。
+BattleVoiceTips_Speaker2TeamMember	フレンドの発言のみ受信する\nチャンネルに切り替えました。
+BattleVoiceTips_Speaker2TeamWhole	チーム全員の発言を受信する\nチャンネルに切り替えました。
 BattleVoiceTips_VoiceChatClose	ボイスチャットをオフにしました。
 BattleVoice_TeamMember	フレンドグループ
 BattleVoice_TeamWhole	チーム全員
@@ -659,7 +659,7 @@ OutSideBag_AoescoinDouble_Remainingtime2	{0}時間
 System_Remainingtime_Min_3	{0}分
 System_Remainingtime_Sec_4	{0}秒
 System_Remainingtime_Sec_12891_001	{0}秒
-Outsideitem_AoescoinDouble_Use1	{0}の効果が{1}日追加されました。
+Outsideitem_AoescoinDouble_Use1	{0}の効果が\n{1}日追加されました。
 PersonSettle_AddSpeed	エナジーブースト中！
 PersonSettle_Energy	エオスエナジー
 Item_Acquired_Access_001	イベントで獲得
@@ -895,7 +895,7 @@ Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分�
 FunctionEntryOnNS_GMEntryButton	練習オプション
 FunctionEntryOnNS_ScoreButton	スコアボード
 GeneralTimeFormatDate	{0:D4}/{1:D2}/{2:D2}
-HeldItem_RecommendEquip_Tips1	おすすめセットのもちものを所持していません。
+HeldItem_RecommendEquip_Tips1	おすすめセットのもちものを\n所持していません。
 HeldItem_RecommendEquip_Tips3	おすすめセットのうち、所持しているもちものだけ設定しました。
 HeldItem_RecommendEquip_Tips4	もちものスロットが足りません。
 HeldItem_RecommendEquip_Tips5	おすすめセットを持たせられませんでした。

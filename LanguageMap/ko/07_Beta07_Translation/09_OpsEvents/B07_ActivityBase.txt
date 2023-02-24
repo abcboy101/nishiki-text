@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	미션을 클리어하고 테이아의 낡은 코
 OpsEvents_Exchange_Tips_11909_001	테이아의 낡은 코인 {1}개로 캡슐 {0}개와 교환할 수 있습니다.
 OpsEvents_Reward_Title_11911_001	특별 보상
 OpsEvents_Reward_Title_11912_001	캡슐 보상
+OpsEvents_Purchase_Label_11913_001	겨울 세일 숍
 OpsEvents_Purchase_Label_11914_001	특별 판매
 OpsEvents_Event_Title_12039_Common_001	뮤의 석판 챌린지
 OpsEvents_Event_Title_12040_001	환상의 석판
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	석판 조각을 선택해서 획득하자!
 OpsEvents_Event_Tips_12053_001	획득할 수 있습니다
 OpsEvents_Event_Desc_12054_001	1. 미션을 클리어하면 석판 조각 진척도가 진행됩니다.\n석판 조각 진척도가 {0}에 도달하면 {1}포인트의\n석판 에너지를 사용해서 석판에 대응하는 위치에 있는\n석판 조각을 획득할 수 있습니다.\n\n2. 매일 로그인해서 석판 에너지를 획득할 수 있습니다.\n석판 에너지의 보유 상한은 {2}입니다.\n\n3. 석판 조각 진척도와 석판 에너지는 에오스 젬으로\n구입할 수 있습니다.\n\n4. 석판 조각을 모두 획득하고 석판을 완성시키면\n[Name:PokemonName Idx="1" ] 유나이트 라이선스를 획득할 수 있습니다.
 OpsEvents_Rewards_Email_Subject_12057_001	Google Play 기프트 카드 캠페인 특전
+OpsEvents_Rewards_Email_Subject_14501_001	Google Play 캠페인 특전
 OpsEvents_Rewards_Email_Content_12058_001	Google Play 기프트 카드 캠페인에 참가해 주셔서 감사합니다. 특전 아이템이 도착했습니다.
+OpsEvents_Rewards_Email_Content_14502_001	Google Play 캠페인에 참가해 주셔서 감사합니다. 특전 아이템이 도착했습니다.
 OpsEvents_Item_Name_12158_001	골드 메달 랜덤 BOX
 OpsEvents_Item_Name_12159_001	실버 메달 랜덤 BOX
-OpsEvents_Item_Desc_12160_001	열면 No.{0} ~ No.{1}의 골드 메달을 랜덤으로 1개 획득할 수 있습니다.
-OpsEvents_Item_Desc_12160_002	BOX를 열면 150종 중에서 랜덤으로 실버 혹은 골드 메달을 1개 획득할 수 있습니다. 확률은 실버 메달이 {0}%, 골드 메달이 {1}%입니다.
-OpsEvents_Item_Desc_12161_001	열면 No.{0} ~ No.{1}의 실버 메달 혹은 No.{2} ~ No.{3}의 골드 메달을 랜덤으로 1개 획득할 수 있습니다.
-OpsEvents_Item_Desc_12161_002	BOX를 열면 150종 중에서 랜덤으로\n골드 메달을 1개 획득할 수 있습니다.
+OpsEvents_Item_Desc_12160_003	BOX를 열면 {0}종 중에서 랜덤으로 실버 혹은 골드 메달을 1개 획득할 수 있습니다. 확률은 실버 메달이 {1}%, 골드 메달이 {2}%입니다.
+OpsEvents_Item_Desc_12161_003	BOX를 열면 {0}종 중에서 랜덤으로\n골드 메달을 1개 획득할 수 있습니다.
 OpsEvents_Event_Tips_12181_001	특별 보상을 받은 뒤에 계속해서 남은 캡슐 보상을 교환할 수 있습니다.
 OpsEvents_Task_Desc_12201_001	초급 [Name:ModeName Idx="1" ]에서 {0}번 승리한다
 OpsEvents_Task_Desc_12202_001	중급 [Name:ModeName Idx="1" ]에서 {0}번 승리한다

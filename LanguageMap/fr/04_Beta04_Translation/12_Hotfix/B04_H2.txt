@@ -105,10 +105,11 @@ Pkm_SkillName_7634_001	[Name:PokemonName Idx="1" ] (Hoopa Enchaîné)
 Pkm_SkillName_7635_001	[Name:PokemonName Idx="1" ] (Hoopa Déchaîné)
 Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ] (Forme Assaut)
 Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ] (Forme Parade)
-Pkm_AvatarName_8876_001	Commémoratif
+Pkm_AvatarName_8876_001	commémoratif
 Battle_Mode_Name_7585_001	Partie frénétique dans l'Arène Outremer
 Battle_Mode_HeroBanned_Notice_7587_001	Ce Pokémon ne peut pas être utilisé dans ce mode de jeu.
 Battle_UnlimitedMode_Help_7625_001	Dans les parties frénétiques, le délai de récupération des capacités de Pokémon est grandement réduit. La vitesse de panier est quant à elle augmentée.
+Battle_UnlimitedMode_Help_7625_002	Dans les parties frénétiques, le délai de récupération des capacités et des objets de combat est grandement réduit. La vitesse d'attaque, la vitesse de panier et les dégâts des coups critiques sont quant à eux augmentés.
 Battle_UnlimitedMode_Help_Title_7627_001	Détails des règles
 OpsEvents_EventTitle_8929_001	Parties frénétiques quotidiennes[Grm:nbsp ]!
 OpsEvents_TaskDesc_8930_001	Lancer {0} [Grm:Qty S="partie frénétique" P="parties frénétiques" ]
@@ -134,7 +135,6 @@ System_Share_BattlePass_LevelUp_Title_8967_001	Niveau du Pass de combat augment�
 System_Share_BattlePass_LevelUp_Desc_8968_001	Niveau du Pass de combat[Grm:nbsp ]: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	J'ai gagné <color=#FFEA00>{0}</color> récompense[Grm:Qty P="s" ] de Pass de combat, jusqu'ici[Grm:nbsp ]!
 System_Share_BattlePass_LevelUp_Desc_8970_001	J'ai <color=#FFEA00>{0}</color> permis Unité, au total[Grm:nbsp ]!
-System_Share_SuitOwned_8973_001	Article de mode nº[Grm:nbsp ]<color=#FFEA00>{0}</color>
 System_Share_TrainnerPhoto_8974_001	Nombre de combats
 Pkm_SkillDesc_9166_001	Le lanceur inflige des dégâts en tailladant les Pokémon adverses se trouvant devant lui.\nS'il dispose d'au moins une charge de renforcement, son attaque de base est renforcée. Dans ce cas-là, le lanceur inflige des dégâts en transperçant les Pokémon adverses à toute vitesse.\nÀ chaque fois qu'une attaque renforcée est utilisée, une charge de renforcement est consommée.
 ErroCode_Falilure_General_001	Une erreur s'est produite.
@@ -147,8 +147,6 @@ OpsEvents_CDK_Email_Subject_7405_Single_001	Envoi d'un objet obtenu avec un code
 OpsEvents_CDK_Email_Content_7406_Single_001	Veuillez trouver ci-joint l'objet que vous avez échangé avec un code cadeau.
 System_Events_Exchange_Tips_9544_001	Rappel d'échange activé
 System_Events_Exchange_Tips_9545_001	Rappel d'échange désactivé
-Pkm_Skill_Desc_7436_002	Le lanceur brandit un grand bouclier devant lui pendant une courte durée, et obtient ainsi une charge de renforcement. Les Pokémon adverses se trouvant devant le bouclier sont repoussés et leur vitesse de déplacement est réduite pendant une courte durée. Le lanceur bénéficie d'un effet de bouclier.\nLorsque le bouclier disparaît, il repousse à nouveau ce qui se trouve devant lui. Si un Pokémon adverse est repoussé ainsi, le lanceur obtient une autre charge de renforcement. \nPar ailleurs, si le lanceur perd tous les PV qu'il avait récupérés avec l'effet du bouclier avant que ce dernier n'ait disparu de lui-même, le bouclier repousse ce qui se trouve devant lui. Le lanceur obtient alors automatiquement une autre charge de renforcement.
 Pkm_Skill_Desc_7438_002	Le lanceur charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés.\nIl obtient une charge de renforcement, et est protégé par un bouclier spécial pendant une courte durée. Ce bouclier ne le protège pas des contrôles de foule, mais le rend insensible aux dégâts. Quand le bouclier bloque une attaque ennemie, il disparaît. Le lanceur obtient alors une charge de renforcement, et le délai de récupération de la capacité est réduit.
 Pkm_SkillDes_10_MrMime_002	Le lanceur crée un lien avec le Pokémon touché et échange sa Défense et sa Défense Spéciale avec lui.\nSi le lanceur est lié à un Pokémon adverse, il réduit la vitesse de déplacement de ce dernier tout en lui infligeant des dégâts sur la durée, et voit sa propre vitesse de déplacement augmenter.\nS'il est lié à un Pokémon allié, il augmente la vitesse de déplacement de ce dernier pendant une courte durée. Dans les deux cas, le lien perdure indéfiniment, sauf si le lanceur et le Pokémon auquel il est connecté s'éloignent trop l'un de l'autre ou si le lanceur essaie d'utiliser cette capacité sur une autre cible.
 Pkm_Skill_Desc_12519_002	Le lanceur crée un lien avec le Pokémon touché. Tant que le lien persiste, la vitesse de déplacement du lanceur augmente et ses PV sont continuellement soignés.\nSi le lanceur est lié à un Pokémon allié, la vitesse de déplacement du Pokémon allié et les dégâts qu'il inflige sont augmentés. De plus, ses PV sont continuellement soignés.\nSi le lanceur est lié à un Pokémon adverse, la vitesse de déplacement de ce Pokémon adverse et les dégâts qu'il inflige sont réduits. De plus, il subit continuellement des dégâts.\nSi le lanceur et le Pokémon auquel il est lié s'éloignent trop l'un de l'autre, le lien disparaît.
-Pkm_SkillDes_10_Vulpix_002	Le lanceur saute vers l'endroit indiqué et fait apparaître une aurore qui réduit les dégâts qu'il subit ainsi que ceux subis par ses alliés dans la zone d'effet. Sa vitesse de déplacement augmente et ses attaques de base sont renforcées tant qu'il se trouve dans la zone. Il récupère également des PV lorsqu'il inflige des dégâts avec ses attaques renforcées.

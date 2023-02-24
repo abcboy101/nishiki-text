@@ -1,1 +1,43 @@
+OpsEvents_Battle_Result_Title_12736_001	Progresso missioni
+OpsEvents_Task_Progress_12737_001	Completate ({0})
+OpsEvents_Task_Progress_12738_001	In corso ({0})
+OpsEvents_Task_Tips_12739_001	Hai completato {0} mission[Grm:Qty S="e" P="i" ]!
+OpsEvents_Task_Progress_Tips_12740_001	Hai fatto progressi in {0} [Grm:Qty S="missione" P="missioni" ]!
+OpsEvents_Item_Name_12794_001	Uniforme scolastica di Paldea (Pokémon[Grm:nbsp ]Violetto)
+OpsEvents_Item_Name_12795_001	Uniforme scolastica di Paldea (Pokémon[Grm:nbsp ]Scarlatto)
+OpsEvents_Event_Title_13009_001	Sfide aurora
+OpsEvents_Event_Name_13066_001	Evento festivo Unite
+OpsEvents_Event_Desc_13067_001	1. Una volta che l'evento sarà iniziato, potrai collezionare punti missione completando le missioni settimanali o giornaliere dell'Associazione Lotta Unite.\n2. Accumulando sufficienti punti missione, completerai l'evento delle missioni speciali Associazione Lotta Unite e potrai ritirare la licenza Unite di [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_13070_001	Ruota fortunata di capodanno
+OpsEvents_Event_Desc_13071_001	Tentativi rimasti:
+OpsEvents_Event_Tips_13074_001	Al momento non disponibile
+OpsEvents_Event_Btn_13075_001	Gira {0} volt[Grm:Qty S="a" P="e" ]
+OpsEvents_Event_Tips_13076_001	Puoi girare tra {0} h {1} m.
+OpsEvents_Event_Tips_13404_001	Puoi girare tra {0} g {1} h {2} m.
+OpsEvents_Event_Tips_13406_001	Puoi girare tra {0} m {1} s.
+OpsEvents_Event_Tips_13407_001	Puoi girare tra {0} s.
+OpsEvents_Event_Tips_13077_001	Tentativi
+OpsEvents_Event_Tips_13078_001	Sfrutta il numero di tentativi a tua disposizione nel periodo di tempo specificato per ottenere ricompense!
+OpsEvents_Event_Tips_13079_001	Hai vinto {0} monet[Grm:Qty S="a" P="e" ] Heos nella Ruota fortunata di capodanno!
+OpsEvents_Event_Desc_13080_001	Durante la fase di raccolta, puoi ottenere tentativi da usare nella ruota completando missioni giornaliere. Il numero di tentativi ottenibili aumenterà gradualmente di giorno in giorno. Tuttavia, sarà possibile utilizzare questi tentativi solamente quando la ruota diverrà disponibile. In questa fase, potrai tentare la sorte facendo girare la ruota, ma a quel punto non sarà più possibile ottenere nuovi tentativi. Utilizza il pulsante apposito per far girare la ruota e avere l'opportunità di ottenere delle ricompense. Utilizzando "Gira {0} volt[Grm:Qty S="a" P="e" ]", l'animazione verrà riprodotta solo {1} volt[Grm:Qty S="a" P="e" Idx="1" ].\n\nPuoi ottenere dei tentativi ogni giorno in diversi modi:\n{2}º giorno dell'evento: {3} tentativ[Grm:Qty S="o" P="i" Idx="3" ] accedendo, {4} tentativ[Grm:Qty S="o" P="i" Idx="4" ] lottando.\n{5}º giorno dell'evento: {6} tentativ[Grm:Qty S="o" P="i" Idx="6" ] accedendo, {7} tentativ[Grm:Qty S="o" P="i" Idx="7" ] lottando.\n.......\n{8}º giorno dell'evento: {9} tentativ[Grm:Qty S="o" P="i" Idx="9" ] accedendo, {10} tentativ[Grm:Qty S="o" P="i" Idx="10" ] lottando.\n\nProbabilità di ottenere ricompense:\nFascia 1: {11} [Grm:Qty S="moneta" P="monete" Idx="11" ] Heos ({12}%)\nFascia 2: {13} [Grm:Qty S="moneta" P="monete" Idx="13" ] Heos ({14}%)\nFascia 3: {15} [Grm:Qty S="moneta" P="monete" Idx="15" ] Heos ({16}%)\nProbabilità restanti: equamente distribuite tra {17} coupon Heos, {18} coupon Heos, {19} Potenziastrumenti. \nProbabilità totali: {20}%.\n\nÈ possibile ottenere le ricompense per le prime tre fasce un massimo di {21} volt[Grm:Qty S="a" P="e" Idx="21" ].\nUna volta ottenute le ricompense di una fascia per il numero massimo di volte, le probabilità di ricevere ricompense per quella fascia verranno divise equamente e assorbite dalle probabilità rimanenti.
+OpsEvents_Rewards_Desc_13008_001	Puoi ottenere punti missione completando missioni nella mappa "[Name:MapName Idx="1" ]". Il quantitativo di punti ricevuti varia tra missioni giornaliere e missioni lotta e, a seconda della quantità ottenuta, sarà possibile scambiarli per varie ricompense.
+OpsEvents_Shop_Btn_13170_001	Vedi le offerte speciali
 OpsEvents_Event_Desc_13178_001	Se hai dei dati di salvataggio di Pokémon[Grm:nbsp ]Scarlatto o Pokémon[Grm:nbsp ]Violetto, puoi ricevere degli speciali articoli di moda.
+OpsEvents_Event_Name_13300_001	Sfida celebrativa per l'uscita del gioco
+OpsEvents_Banner_Title_13314_001	Stile aurora
+OpsEvents_Banner_Title_13315_001	Stile albero
+OpsEvents_Banner_Title_13316_001	Stile calduccio
+OpsEvents_Banner_Title_13318_001	Stile aristocratico
+OpsEvents_Banner_Title_13320_001	Stile pacco regalo
+OpsEvents_Banner_Title_13321_001	Stile campanella
+OpsEvents_Item_Source_13324_Common_001	Inclusa con Stile aurora ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Source_13325_Common_001	Inclusa con Stile albero ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_13394_001	Evento aurora
+OpsEvents_Event_Title_13395_001	Evento lotta competitiva aurora
+OpsEvents_Event_Title_13514_001	Regalo speciale per l'anno nuovo
+OpsEvents_Item_Name_13515_001	Box assortito Holowear in prestito
+OpsEvents_Item_Desc_13518_001	Scegli {0} Holowear (in prestito per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ]) dalla scatola.
+OpsEvents_Battle_Item_Name_13667_001	Altra licenza
+OpsEvents_Battle_Item_Desc_13668_001	Ti permette di usare un'altra licenza Unite tra quelle disponibili.
+OpsEvents_BattlePass_Reward_Desc_13670_001	Adesivi speciali
+OpsEvents_Event_Name_13671_001	Scontro accelerato di squadra - Sfide di supporto

@@ -213,7 +213,7 @@ Ranking_PMRanking_WinRateTitle_001	อัตราการชนะ
 REVIVE_DESC_CAR_SCORE	คะแนนที่ยังไม่ได้ทำแต้ม
 Common_Score_1	คะแนน
 Settings_Audio_Sound_001	เอฟเฟกต์เสียง
-BattleSettings_Control_TargetSelect	ลำดับความสำคัญในการล็อคออนฝ่ายตรงข้าม
+BattleSettings_Control_TargetSelect	ลำดับความสำคัญในการเล็งเป้าฝ่ายตรงข้าม
 Ranking_Dan	กระดานการจัดอันดับ
 HeroSelection_Moveset1_Text_1	เซ็ต 1
 Profile_Defeat_Color	<color=#8250FA>LOSE</color>
@@ -445,7 +445,7 @@ Observe_VS_001	VS
 RankMatch_RankAward_Getaward_Tips_001	เงื่อนไขในการรับ:
 OutSideBag_Count_Text_001	มีแล้ว: 
 Profile_MatchDetails_001	รายละเอียด
-Settlement_ReportPage_Inputtext_Tips_001	โปรดอธิบายเหตุผลในการรายงานของคุณ (สูงสุด 140 ตัวอักษร)
+Settlement_ReportPage_Inputtext_Tips_001	โปรดอธิบายเหตุผลในการรายงานของคุณ (สูงสุด 80 ตัวอักษร)
 Settlement_ReportPage_Chose_Tips_001	เลือกเหตุผลสำหรับรายงานนี้
 Settlement_ReportPage_Result_Pending_Tips_001	ได้รับรายงานของคุณแล้ว ขอบคุณมาก
 Settlement_ReportPage_ResultText_001	ผลของการรายงาน: 
@@ -474,7 +474,7 @@ Tutorial_TutorialTriggerTips_Text1_20021_7	กระโดดไกล
 BATTLE_SWITCH_KEYMAP_8	ควิกแชท
 BattlePass_BPLevel	เลเวลบัตรผ่านแบตเทิล
 BattlePass_ButtonGetReward	รับทั้งหมด
-BattlePass_ButtonGetSpecialCard	ซื้อบัตรผ่าน\nแบตเทิล
+BattlePass_ButtonGetSpecialCard	ซื้อบัตรผ่านแบตเทิล
 BattlePass_BuyLevelTip	ซื้อ <color=#ff9c00><size=30>{0}</size></color> เลเวล
 BattlePass_BuyLevel_AddExp	เลเวลบัตรผ่านแบตเทิล +{0}
 BattlePass_BuyLevel_Success	สำเร็จแล้ว! ตอนนี้บัตรผ่านแบตเทิลของคุณถึงเลเวล {0} แล้ว!
@@ -602,7 +602,7 @@ BattleSettings_Help_AtkModeAdvance_Tips_1	[Grm:nbsp ]<emoji=1>[Grm:nbsp ] โจ
 BattleSettings_Help_ns_sdms_text3	[Grm:nbsp ]<emoji=2>[Grm:nbsp ] โจมตีโปเกมอนป่าที่อยู่ใกล้เคียง
 BattleSettings_Help_ns_sdtx_text1	สิ่งนี้จะแสดงไอคอนสำหรับโปเกมอนฝ่ายตรงข้ามที่อยู่ใกล้เคียง\nคุณสามารถโจมตีโดยการ<color=#ffed2a>เอียง</color> [Grm:nbsp ]<emoji=13>[Grm:nbsp ] เพื่อเลือกไอคอน
 BattleSettings_Help_sdms_text2	แตะเพื่อโจมตี<color=#ffed2a>โปเกมอนป่า</color>
-BattleSettings_Help_zssd_text1	<color=#ffed2a>ลากท่าไปที่ไอคอนของโปเกมอน</color>ที่คุณต้องการกำหนดเป้าหมาย
+BattleSettings_Help_zssd_text1	<color=#ffed2a>ลากท่าไปที่ไอคอนของโปเกมอน</color>ที่คุณต้องการเล็งเป้า
 Settings_UIFrame_High_001	สูง
 BattleVoiceTips_Mic2TeamMember	เปลี่ยนเป็นช่องที่จำกัดการแชทด้วยเสียงให้เฉพาะสมาชิกในทีมที่ได้รับเชิญเท่านั้น
 BattleVoiceTips_Mic2TeamWhole	เปลี่ยนเป็นช่องที่อนุญาตให้แชทด้วยเสียงให้กับทั้งทีม

@@ -73,7 +73,6 @@ System_Achievement_Task_Desc_9435_001	Tek bir maçta rakip Pokémon'lara {0} vey
 System_Achievement_Title_9436_001	Giga Emiş - Acemi
 System_Achievement_Title_9437_001	Giga Emiş - Uzman
 System_Achievement_Title_9438_001	Giga Emiş - Usta
-System_Achievement_Task_Desc_9439_001	Tek bir maçta Koruma Değişimi ya da Koruma Değişimi+ tarafından yaratılan bağlantıyı toplam {0} ya da daha fazla saniye koruyun (toplam {1} maç)
 System_Achievement_Title_9440_001	Koruma Değişimi - Acemi
 System_Achievement_Title_9440_002	Güç Değişimi - Acemi
 System_Achievement_Title_9441_001	Koruma Değişimi - Uzman
@@ -178,7 +177,6 @@ Pkm_SkillDesc_9596_003	Etki alanındaki rakip Pokémon'lara hasar verir.\nBu Uni
 Pkm_SkillDesc_9595_003	Bir kemikle saldırı kombosu yapıp rakip Pokémon'lara hasar verip onları iter ve bir Aşırı Hız işareti uygular. Kombonun son saldırısı kemiği fırlatır. Bu hareket tekrar kullanılırsa kullanıcı kemiğin konumuna atılarak yakındaki rakip Pokémon'lara hasar verir.
 Pkm_SkillDesc_9593_003	Devamlı hasar verir. Kullanıcının hareketleriyle yanan rakip Pokémon'lara fazladan hasar verir. Kullanıcı evrim geçirdiğinde menzili artar.
 Battle_Map_Help_Desc_9660_001	Mer Stadyumu'nda maç başladıktan {0} dakika sonra alt ve üst yollarda [Name:PokemonName Idx="1" ] ortaya çıkar. Biri alt edildiğinde {1} saniye sonra tekrar ortaya çıkar. [Name:PokemonName Idx="2" ] ortaya çıktıktan sonra tüm [Name:PokemonName Idx="3" ] Pokémon'ları ortadan kaybolur.
-Pkm_Skill_Desc_7436_003	Kullanıcının olduğu yerde kısa bir süre odaklanarak kendisi için büyük bir kalkan yaratmasını sağlar.\nBüyük kalkan ortaya çıktığında kullanıcı önündeki rakip Pokémon'ları iter. Aynı zamanda yükseltme sayısı bir artar ve kullanıcı bir kalkan etkisi kazanır.\nBüyük kalkan kaybolduğunda kullanıcı yeniden önündekileri iten bir hareket yapar. Herhangi bir rakip Pokémon itilirse bu rakibin hareket hızı kısa bir süreliğine düşer ve yükseltme sayısı bir artar.\nKullanıcının kalkan etkisinden kazanılan tüm SP, büyük kalkan kendi kendine yok olmadan önce tüketilirse kullanıcı önündekileri iten bir hareket yapar ama bu durumda yükseltme sayısı koşulsuz olarak bir artar.
 OpsEvents_CDK_Tips_7393_002	1. Hediye kodu girerek alınan eşyalar postanıza gönderilir.\n2. En fazla {0} posta iletisi saklanabilir. Sınır aşıldığında en eski mesajlar silinir. Lütfen hediye kodu girmeden önce posta kutunuzda yer olup olmadığını kontrol edin.\n3. Postanıza geldikten {1} gün sonra süreleri dolacağından lütfen hediyelerinizi mümkün olduğunca kısa sürede alın.\n4. Hediye kodlarının son kullanma tarihleri vardır. Lütfen son kullanma tarihi geçmiş hediye kodlarının kullanılamayacağını unutmayın.\n5. Kodu başarıyla girdikten sonra hediye edilen eşyaların alınması {2} saat kadar sürebilir.
 Battle_Map_Help_Statium_Desc2_002	Mer Stadyumu'nda maç başladıktan {0} dakika sonra [Name:PokemonName Idx="1" ] ortaya çıkar. Alt edildikten sonra yeniden ortaya çıkmaz.
 Pkm_Skill_Name_9678_001	Unite Hareketi: Yıkım Çemberi

@@ -109,6 +109,7 @@ Pkm_AvatarName_8876_001	Special Style
 Battle_Mode_Name_7585_001	Full-Fury Battle in Mer[Grm:nbsp ]Stadium
 Battle_Mode_HeroBanned_Notice_7587_001	This Pokémon cannot be used in this format.
 Battle_UnlimitedMode_Help_7625_001	In full-fury battles, Pokémon move cooldowns are greatly reduced and the goal-scoring speed is increased.
+Battle_UnlimitedMode_Help_7625_002	In full-fury battles, move cooldowns and battle item cooldowns are greatly reduced. Also, attack speed, goal-scoring speed, and critical-hit damage are increased.
 Battle_UnlimitedMode_Help_Title_7627_001	Rules
 OpsEvents_EventTitle_8929_001	Daily Full-Fury Battles!
 OpsEvents_TaskDesc_8930_001	Participate in {0} full-fury [Grm:Qty S="battle" P="battles" ]
@@ -134,7 +135,6 @@ System_Share_BattlePass_LevelUp_Title_8967_001	Battle Pass Level Up!
 System_Share_BattlePass_LevelUp_Desc_8968_001	Battle pass level: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	I’ve received <color=#FFEA00>{0}</color> battle pass [Grm:Qty S="reward" P="rewards" ] so far!
 System_Share_BattlePass_LevelUp_Desc_8970_001	I’ve obtained <color=#FFEA00>{0}</color> Unite [Grm:Qty S="license" P="licenses" ] so far!
-System_Share_SuitOwned_8973_001	Fashion item number <color=#FFEA00>{0}</color>
 System_Share_TrainnerPhoto_8974_001	No. of Battles
 Pkm_SkillDesc_9166_001	The user slashes at opposing Pokémon in front of itself, dealing damage to them. If the boost count is one or more, the user’s basic attack becomes a boosted attack. The boosted attack swiftly pierces through opposing Pokémon, dealing damage. Every boosted attack consumes one boost count.
 ErroCode_Falilure_General_001	An error occurred.
@@ -147,8 +147,6 @@ OpsEvents_CDK_Email_Subject_7405_Single_001	Gift Code Item
 OpsEvents_CDK_Email_Content_7406_Single_001	Here is the item received in exchange for the gift code.\nPlease claim the attached item.
 System_Events_Exchange_Tips_9544_001	Exchange Reminder: On
 System_Events_Exchange_Tips_9545_001	Exchange Reminder: Off
-Pkm_Skill_Desc_7436_002	Has the user focus in place for a short time to create a great shield on itself.\nWhen the great shield appears, the user shoves opposing Pokémon that are in front of it, decreasing their movement speed for a short time. At the same time, the boost count increases by one and the user receives a shield effect.\nWhen the great shield disappears, the user again performs a shoving motion in front of itself, and if any opposing Pokémon are shoved, the boost count increases by one.\nIf all of the HP that is gained from the user’s shield effect is depleted before the great shield would have disappeared on its own, the user performs a shoving motion in front of itself, but in this case, it increases the boost count by one unconditionally.
 Pkm_Skill_Desc_7438_002	Has the user barrel in the designated direction, dealing damage to any opposing Pokémon it hits.\nAlso increases the boost count by one, and the user protects itself with a special shield for a short time afterward. This shield doesn’t protect the user from hindrances, but it can nullify damage. When the shield blocks an attack, it disappears, the user’s boost count is increased by one, and this move’s cooldown is reduced.
 Pkm_SkillDes_10_MrMime_002	Creates a link between the user and the Pokémon this move hits, swapping the user’s Defense and Sp. Def stats with those of the linked Pokémon.\nIf the linked Pokémon is an opposing Pokémon, this move deals damage over time to it and decreases its movement speed while also increasing the user’s movement speed.\nIf the linked Pokémon is an ally Pokémon, this move increases the movement speed of that Pokémon and the user.\nThese effects will persist as long as the two Pokémon remain linked. The link will disappear if the user and the linked Pokémon are too far apart, if the user attempts to target another Pokémon, or by other factors.
 Pkm_Skill_Desc_12519_002	Creates a link between the user and the Pokémon this move hits. While the link holds, the user’s movement speed increases and its HP is continually restored.\nIf the linked Pokémon is an ally Pokémon, this move increases the movement speed of that Pokémon, increases the amount of damage it deals, and continually restores its HP.\nIf the linked Pokémon is an opposing Pokémon, this move decreases that Pokémon’s movement speed, decreases the amount of damage it deals, and deals damage over time to it.\nIf the user and the linked Pokémon are too far apart, the link will disappear.
-Pkm_SkillDes_10_Vulpix_002	Has the user leap to the designated location and create an aurora around itself that reduces damage received by the user and ally Pokémon in the area of effect. While the user is inside the aurora, its movement speed is increased and its basic attacks become boosted attacks. These boosted attacks restore the user’s HP when they deal damage.

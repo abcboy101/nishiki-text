@@ -6,7 +6,7 @@ OpsEvents_Task_Name_11809_001	Tantangan\nReruntuhan Langit Biru Theia
 Pkm_Suit_Name_11811_Common_001	Wujud Penjaga: [Name:PokemonName Idx="1" ]
 Pkm_Suit_Desc_11813_001	Wujud Penjaga
 Trainner_Suit_Name_11814_001	Setelan Elegan
-Trainner_Suit_Name_11815_001	Setelan Elegan: Aksesoris Kepala
+Trainner_Suit_Name_11815_001	Setelan Elegan: Aksesori Kepala
 Trainner_Suit_Name_11816_001	Setelan Elegan: Atasan dan Bawahan
 Trainner_Suit_Name_11817_001	Setelan Elegan: Sepatu
 Trainner_Suit_Name_11818_001	Kostum Pelatih (Leon)
@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	Jika menyelesaikan misi dan mengumpulkan Koin Kun
 OpsEvents_Exchange_Tips_11909_001	Dapat menukarkan {1} Koin Kuno Theia dengan {0} buah kapsul.
 OpsEvents_Reward_Title_11911_001	Hadiah Spesial
 OpsEvents_Reward_Title_11912_001	Hadiah Kapsul
+OpsEvents_Purchase_Label_11913_001	Toko Diskon Musim Dingin
 OpsEvents_Purchase_Label_11914_001	Diskon Spesial
 OpsEvents_Event_Title_12039_Common_001	Tantangan Papan Batu Mew
 OpsEvents_Event_Title_12040_001	Papan Batu Ilusi
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	Pilih dan dapatkan Fragmen Papan Batu!
 OpsEvents_Event_Tips_12053_001	Dapat diperoleh
 OpsEvents_Event_Desc_12054_001	1. Saat kamu menyelesaikan misi, progres Fragmen Papan Batu akan naik. Jika progres Fragmen Papan Batu mencapai {0}, kamu dapat menggunakan {1} poin Energi Papan Batu untuk mendapatkan Fragmen Papan Batu pada posisi yang sesuai pada Papan Batu.\n\n2. Kamu akan mendapatkan Energi Papan Batu dengan login setiap hari. Batas maksimum Energi Papan Batu yang dapat dimiliki adalah {2}.\n\n3. Progres Fragmen Papan Batu dan Energi Papan Batu dapat dibeli dengan permata Aeos.\n\n4. Kamu akan mendapatkan Lisensi UNITE [Name:PokemonName Idx="1" ] dengan mendapatkan semua Fragmen Papan Batu dan menyelesaikan Papan Batu.
 OpsEvents_Rewards_Email_Subject_12057_001	Bonus Kampanye Google Play Gift Card
-OpsEvents_Rewards_Email_Content_12058_001	Terima kasih telah ikut serta ke dalam Kampanye Google Play Gift Card. Item bonusnya kami lampirkan dalam surat ini.
+OpsEvents_Rewards_Email_Subject_14501_001	Bonus Kampanye Google Play
+OpsEvents_Rewards_Email_Content_12058_001	Terima kasih telah ikut serta ke dalam Kampanye Google[Grm:nbsp ]Play Gift Card. Item bonusnya kami lampirkan dalam surat ini.
+OpsEvents_Rewards_Email_Content_14502_001	Terima kasih telah ikut serta ke dalam Kampanye Google[Grm:nbsp ]Play. Kami kirimkan bonus item.
 OpsEvents_Item_Name_12158_001	Kotak Medali Emas Acak
 OpsEvents_Item_Name_12159_001	Kotak Medali Perak Acak
-OpsEvents_Item_Desc_12160_001	Saat dibuka, kamu dapat memperoleh satu Medali Emas dari No. {0} sampai No. {1} secara acak.
-OpsEvents_Item_Desc_12160_002	Kamu dapat memperoleh satu Medali Perak atau Medali Emas dari 150 jenis secara acak saat membuka kotak.\nPersentasenya adalah {0}% untuk Medali Perak dan {1}% untuk Medali Emas.
-OpsEvents_Item_Desc_12161_001	Saat dibuka, kamu dapat memperoleh satu Medali Perak dari No. {0} sampai No. {1} atau satu Medali Emas dari No. {2} sampai No. {3} secara acak.
-OpsEvents_Item_Desc_12161_002	Kamu dapat memperoleh satu Medali Emas dari 150 jenis secara acak saat membuka kotak.
+OpsEvents_Item_Desc_12160_003	Kamu dapat memperoleh satu Medali Perak atau Medali Emas dari {0} jenis secara acak saat membuka kotak.\nPersentasenya adalah {1}% untuk Medali Perak dan {2}% untuk Medali Emas.
+OpsEvents_Item_Desc_12161_003	Kamu dapat memperoleh satu Medali Emas dari {0} jenis secara acak saat membuka kotak.
 OpsEvents_Event_Tips_12181_001	Setelah mengambil hadiah spesial, kamu baru dapat menukarkan hadiah kapsul yang tersisa.
 OpsEvents_Task_Desc_12201_001	Menang {0} kali di [Name:ModeName Idx="1" ] level Pemula
 OpsEvents_Task_Desc_12202_001	Menang {0} kali di [Name:ModeName Idx="1" ] level Menengah
@@ -82,9 +83,9 @@ OpsEvents_Item_Name_12136_001	Stiker (Serial 6)
 OpsEvents_Item_Name_12137_001	Bingkai (Serial 6)
 OpsEvents_Item_Name_12138_001	Latar Belakang (Serial 6)
 Trainner_Suit_Name_12144_001	Setelan Jawara UNITE (Serial 6)
-Trainner_Suit_Name_12145_001	Setelan Jawara UNITE (Serial 6): Aksesoris Kepala
+Trainner_Suit_Name_12145_001	Setelan Jawara UNITE (Serial 6): Aksesori Kepala
 Trainner_Suit_Name_12146_001	Setelan Jawara UNITE (Serial 6): Atasan dan Bawahan
-Trainner_Suit_Name_12147_001	Setelan Jawara UNITE (Serial 6): Aksesoris
+Trainner_Suit_Name_12147_001	Setelan Jawara UNITE (Serial 6): Aksesori
 Trainner_Suit_Name_12148_001	Setelan Jawara UNITE (Serial 6): Kaus Kaki
 Trainner_Suit_Name_12149_001	Setelan Jawara UNITE (Serial 6): Sepatu
 OpsEvents_Item_Desc_12414_001	Kumpulkan Koin Pertarungan Pelatih dan tukarkan dengan item selama periode acara.

@@ -1,6 +1,6 @@
 System_Game_Mode_Name_10092_001	Défi des boss
 System_BossRush_Difficulty_10094_001	Facile
-System_BossRush_Difficulty_10095_001	Intermédiaire
+System_BossRush_Difficulty_10095_001	Moyen
 System_BossRush_Result_Desc_10099_001	Points obtenus[Grm:nbsp ]:
 System_BossRush_Result_Desc_10100_001	Points[Grm:nbsp ]: 
 System_BossRush_Result_Desc_10101_001	Durée[Grm:nbsp ]: 
@@ -42,7 +42,7 @@ System_BossRush_Guild_Info_10576_001	Points obtenus[Grm:nbsp ]: {0}
 System_BossRush_Guild_Tips_10599_001	Vous pouvez recevoir des récompenses en remportant {0} point[Grm:Qty P="s" ] individuels.
 System_BossRush_Guild_Tips_10600_001	Aucun club Unité trouvé dans cette zone. Veuillez réessayer plus tard.
 System_BossRush_Tips_11466_001	Récompenses de première fois
-System_BossRush_Guide_Tips_11518_001	Le défi des boss est un défi dans lequel vous tentez de vaincre trois boss Pokémon à la suite en {0} minute[Grm:Qty P="s" ].
+System_BossRush_Guide_Tips_11518_001	Le défi des boss est un défi dans lequel vous tentez de vaincre trois boss Pokémon renforcés avec de l'énergie Æos à la suite en {0} minute[Grm:Qty P="s" ].
 System_BossRush_Guide_Tips_11519_001	Dans ce défi, former une équipe avec des membres de votre club Unité vous permettra d'obtenir des points de club en fonction du nombre de dégâts infligés aux boss Pokémon.\nSi vous mettez K.O. les trois boss Pokémon avant la fin du temps imparti, le temps restant sera converti en points de club.\nFaites équipe avec les membres de votre club pour remporter la victoire[Grm:nbsp ]!
 System_BossRush_Guide_Tips_11520_001	Boss Pokémon
 System_BossRush_Guide_Tips_11521_001	Il existe trois niveaux de boss Pokémon[Grm:nbsp ]: Normaux, Super et Hyper.\nVous ne saurez pas quel Pokémon vous devrez vaincre pour chaque niveau jusqu'à ce que le combat commence[Grm:nbsp ]!\nLorsqu'un boss Pokémon est mis K.O., celui du niveau supérieur apparaît.
@@ -53,10 +53,10 @@ System_BossRush_Guide_Tips_11525_001	Bonus Pokémon
 System_BossRush_Guide_Tips_11526_001	Dans le défi des boss, tous les Pokémon participants verront leurs stats renforcées pour les préparer aux combats contre de puissants boss.\nPar exemple, les Pokémon Défenseurs seront en mesure d'attirer plus facilement l'attention des boss Pokémon, et les Pokémon Soutiens verront la puissance de leur effet de régénération augmentée.
 System_BossRush_Guide_Tips_11527_001	Utilisez divers Pokémon pour affronter les boss Pokémon[Grm:nbsp ]!
 System_BossRush_Guide_Tips_11528_001	Difficulté
-System_BossRush_Guide_Tips_11529_001	Le défi des boss a trois niveaux de difficulté[Grm:nbsp ]: facile, intermédiaire et extrême.\nPlus la difficulté est élevée, plus les boss Pokémon à affronter sont puissants, et plus les points que vous remportez augmentent.
-System_BossRush_Guide_Tips_11530_001	Les boss Pokémon des niveaux de difficulté intermédiaire et extrême ont des talents spéciaux différents.\nCes talents changent chaque semaine.
+System_BossRush_Guide_Tips_11529_001	Le défi des boss a trois niveaux de difficulté[Grm:nbsp ]: facile, moyen et extrême.\nPlus la difficulté est élevée, plus les boss Pokémon à affronter sont puissants, et plus les points que vous remportez augmentent.
+System_BossRush_Guide_Tips_11530_001	Les boss Pokémon des niveaux de difficulté moyen et extrême ont des talents spéciaux différents.\nCes talents changent chaque semaine.
 System_BossRush_Guide_Tips_11531_001	Jauge d'étourdissement
-System_BossRush_Guide_Tips_11532_001	La jauge d'étourdissement est située près du boss Pokémon.\nL'utilisation de capacités qui appliquent un effet de ligotage ou de contrôle rempliront la jauge d'étourdissement.
+System_BossRush_Guide_Tips_11532_001	La jauge d'étourdissement est située près du boss Pokémon.\nToucher un boss avec des capacités qui ont un effet de ligotage ou de contrôle de foule remplit la jauge d'étourdissement.
 System_BossRush_Guide_Tips_11533_001	Une fois la jauge d'étourdissement pleine, le boss Pokémon devient confus et incapable d'agir.\nLes attaques lui infligent alors plus de dégâts.
 System_BossRush_Buff_Desc_11559_001	La Défense du boss Pokémon a augmenté[Grm:nbsp ]!
 System_BossRush_Buff_Desc_11560_001	La Défense Spéciale du boss Pokémon a augmenté[Grm:nbsp ]!

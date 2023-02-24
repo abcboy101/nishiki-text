@@ -21,11 +21,12 @@ Guild_Activity_SelectReward_001	目指す報酬を選んでください
 Guild_Activity_UnopenText_001	イベントはまだ始まっていません
 Guild_Activity_WaitingText_001	募集中
 Guild_Activity_ScoreDesc_001	以下のミッションをクリアして\nサークルポイントを獲得しよう
-Guild_Activity_Titile_001	ユナイトサークルイベント
+Guild_Activity_Titile_001	ユナイトサークル\nイベント
 Guild_Activity_RefreshTime_Hour_001	更新まで{0}時間
 Guild_Activity_RefreshTime_Min_001	更新まで{0}分
 Guild_Activity_RoomCheck_001	このロビーに入りますか？
 Guild_Activity_Task_6396_001	ユナイトサークルのメンバーと チームを組んでバトルに {0}回<color=#ff9914>参加</color>しよう
+Guild_Activity_Task_6396_002	ユナイトサークルのメンバーと チームを組んでバトルに {0}回参加しよう
 Guild_Activity_Task_6397_001	ユナイトサークルのメンバーと チームを組んでバトルに {0}回<color=#ff9914>勝利</color>しよう
 Guild_Activity_Help_Title_001	ユナイトサークルイベントについて
 Guild_Activity_Help_Content_001	ユナイトサークルイベントに参加し、サークルポイントを\n獲得していくと、イベントの目標報酬を入手できます。\n\nまず、サークルリーダーがイベントの目標報酬を選びます。\nすると選んだ目標にあわせて、様々なイベントミッションが\nサークルメンバーに与えられます。\n\nイベントミッションをクリアすると\nサークルポイントを獲得でき、目標ポイントに到達するたび、\nポイント数に応じた報酬をもらえます。\n「チーム」のタグが付いたミッションは、サークルメンバーと\nチームを組んでクリアする必要があります。\n1日1回のみクリアできるミッションについては、\n更新までのカウントダウンとクリア状況が表示されます。\n\n※指定期間内にサークルリーダーが目標報酬を選択しなかった場合、イベントは始まりません。ご注意ください。

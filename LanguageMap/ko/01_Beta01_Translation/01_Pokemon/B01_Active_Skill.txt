@@ -7,7 +7,7 @@ Pkm_SkillDes_5_Lucario_001	힘을 모은 뒤 강력한 공격을 한다. 힘을 
 Pkm_SkillName_FireSpin_001	회오리불꽃
 Pkm_SkillName_ShadowBallPlus_001	섀도볼+
 Pkm_SkillName_BulkUp_001	벌크업
-Pkm_SkillName_BoneRush_001	본러쉬
+Pkm_SkillName_BoneRush_001	본러시
 Pkm_SkillDes_1_Machop_001	3번째 일반 공격은 강화 공격이 되며 명중했을 때의 데미지가 증가한다. 또한 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
 Pkm_OtherDes_Unable_001	미습득
 Pkm_SkillName_SeedBomb_001	씨폭탄
@@ -52,7 +52,7 @@ Pkm_SkillName_Tackle_001	몸통박치기
 Pkm_SkillName_Submission_001	지옥의바퀴
 Pkm_SkillDes_6_Pikachu_001	전기를 모아 돌진하면서 공격하여 상대편 포켓몬을 날려버린다.
 Pkm_SkillName_Smokescreen_001	연막
-Pkm_SkillName_DragonClaw_001	드래곤크루
+Pkm_SkillName_DragonClaw_001	드래곤클로
 Pkm_SkillName_Thunder_001	번개
 Pkm_SkillName_CottonSporePlus_001	목화포자+
 Pkm_SkillName_DoubleTeamPlus_001	그림자분신+
@@ -84,7 +84,7 @@ Pkm_SkillName_Bubble_001	거품
 Pkm_SkillDes_5_Gastly_001	지정한 장소로 더러운 오물을 던져 공격한다. 기술이 명중했을 때 상대편 포켓몬을 독 상태로 만든다.
 Pkm_SkillDes_2_Absol_001	전방을 날카로운 발톱으로 베어 공격한다. 기술을 사용할 때 급소율이 오른다.
 Pkm_SkillDes_9_Absol_001	업그레이드 후에는 다시 기술을 사용하면 자신의 HP를 회복한다.
-Pkm_SkillName_DragonClawPlus_001	드래곤크루+
+Pkm_SkillName_DragonClawPlus_001	드래곤클로+
 Pkm_SkillName_Electroweb_001	일렉트릭네트
 Pkm_SkillName_DoubleTeam_001	그림자분신
 Pkm_SkillDes_7_Pikachu_001	전기로 격렬하게 공격하여 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 또한 상대편 포켓몬을 행동할 수 없게 만든다.
@@ -92,7 +92,7 @@ Pkm_SkillName_RapidSpin_001	고속스핀
 Pkm_SkillDes_2_Squirtle_001	물을 뿜어내어 공격한다. 상대편 포켓몬을 밀쳐내고 이동 속도를 잠시 동안 떨어뜨린다.
 Pkm_SkillName_DreamEater_001	꿈먹기
 Pkm_SkillName_RazorLeaf_001	잎날가르기
-Pkm_SkillName_BoneRushPlus_001	본러쉬+
+Pkm_SkillName_BoneRushPlus_001	본러시+
 Pkm_SkillName_FutureSight_001	미래예지
 Pkm_SkillName_SolarBeam_001	솔라빔
 Pkm_SkillDes_1_Gossifleur_001	3번째 일반 공격은 강화 공격이 되며 솜털을 상대편 포켓몬에게 붙인다. 솜털이 붙어 있는 상대편 포켓몬에게 일반 공격을 하면 주는 데미지가 증가하며 이동 속도도 잠시 동안 떨어뜨린다.
@@ -120,7 +120,6 @@ Pkm_SkillDes_3_Vulpix_001	지정한 장소로 차가운 얼음을 뿜어내 공�
 Pkm_SkillDes_5_Vulpix_001	강력한 빛을 부채꼴로 쏘아 공격한다. 기술이 명중했을 때 상대편 포켓몬을 행동할 수 없게 만든다.
 Pkm_SkillDes_6_Vulpix_001	업그레이드 후에는 주는 데미지가 증가하며 상대편 포켓몬이 행동할 수 없는 시간이 길어진다.
 Pkm_SkillDes_8_Vulpix_001	격렬한 눈보라를 전방에 2번 내뿜어 공격한다. 1번째 눈보라로는 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 이동 속도도 잠시 동안 떨어뜨린다. 2번째 눈보라에서도 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 또한 2번째 눈보라가 장애물에 닿으면 그 장소 주변에 있는 상대편 포켓몬에게도 데미지를 준다.
-Pkm_SkillDes_10_Vulpix_001	주변에 오로라를 만들어 자신과 범위 안에 있는 같은 편 포켓몬이 받는 데미지가 감소한다. 또한 기술의 범위 안에 있는 동안 자신의 이동 속도가 오르며 일반 공격이 모두 강화 공격이 된다.
 Pkm_SkillDes_12_Vulpix_001	차가운 눈과 얼음으로 공격한다. 기술이 명중했을 때 범위 안에 있는 상대편 포켓몬에게 데미지를 준다. 상대편 포켓몬이 얼음 상태가 되어 있다면 주는 데미지가 증가한다.
 Pkm_SkillDes_3_Machop_001	지정한 방향으로 연속 펀치를 날린다. 마지막 일격은 주는 데미지가 증가한다. 기술을 사용하는 동안에도 이동할 수 있으며 방해받지 않게 된다.
 Pkm_SkillDes_5_Machop_001	전방으로 대시하며 양손으로 촙을 날린다. 이때 급소율이 오른다.
@@ -139,8 +138,8 @@ Pkm_Skill_Desc_12523_002	지정한 장소에 빛의장막을 만들어 상대편
 Pkm_SkillDes_3_MrMime_001	지정한 장소에 반투명한 벽을 만들어 상대편 포켓몬을 못 지나가게 한다. 기술은 최대 2번까지 충전할 수 있다.
 Pkm_Skill_Desc_12524_002	지정한 장소에 배리어를 만들어 상대편 포켓몬을\n못 지나가게 한다.\n배리어가 나타난 장소 가까이에 상대편 포켓몬이\n있으면 상대편 포켓몬을 밀쳐내고 잠시 동안\n행동할 수 없게 만든다.
 Pkm_SkillDes_7_MrMime_001	양손을 부딪쳐서 눈앞에 있는 상대편 포켓몬을 밀쳐낸다.
-Pkm_SkillDes_8_MrMime_001	직선으로 공격한다. 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 밀쳐낸 상대편 포켓몬이 장애물에 부딪히면 데미지가 증가하고 잠시 동안 행동할 수 없게 된다. 상대편 포켓몬이 가드스웹 상태가 되어 있다면 밀쳐내지는 않지만 주는 데미지가 증가하고 잠시 동안 행동할 수 없게 된다.
-Pkm_SkillDes_8_MrMime_002	직선으로 공격한다. 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 밀쳐낸 상대편 포켓몬이 장애물에 부딪히면 데미지가 증가하고 잠시 동안 행동할 수 없게 된다. 상대편 포켓몬이 파워스웹 상태가 되어 있다면 밀쳐내지는 않지만 주는 데미지가 증가하고 잠시 동안 행동할 수 없게 만든다.
+Pkm_SkillDes_8_MrMime_001	직선으로 공격한다. 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 밀쳐낸 상대편 포켓몬이 장애물에 부딪히면 데미지가 증가하고 잠시 동안 행동할 수 없게 된다. 상대편 포켓몬이 가드스왑 상태가 되어 있다면 밀쳐내지는 않지만 주는 데미지가 증가하고 잠시 동안 행동할 수 없게 된다.
+Pkm_SkillDes_8_MrMime_002	직선으로 공격한다. 상대편 포켓몬에게 데미지를 주고 밀쳐낸다. 밀쳐낸 상대편 포켓몬이 장애물에 부딪히면 데미지가 증가하고 잠시 동안 행동할 수 없게 된다. 상대편 포켓몬이 파워스왑 상태가 되어 있다면 밀쳐내지는 않지만 주는 데미지가 증가하고 잠시 동안 행동할 수 없게 만든다.
 Pkm_SkillDes_10_MrMime_001	기술이 명중했을 때 자신과 다른 포켓몬의 방어와 특수방어를 잠시 동안 교체한다. 상대편 포켓몬에게 명중한 경우에는 지속 데미지를 주며 잠시 동안 이동 속도를 떨어뜨리고 자신의 이동 속도를 잠시 동안 올린다. 같은 편 포켓몬에게 명중한 경우에는 잠시 동안 같은 편 포켓몬의 이동 속도를 올린다.
 Pkm_SkillDes_11_MrMime_001	업그레이드 후에는 기술을 사용하는 동안 자신과 같은 편 포켓몬의 HP를 계속 회복한다.
 Pkm_Skill_Desc_12520_002	업그레이드 후에는 같은 편 포켓몬이 주는 데미지의 증가량과 상대편 포켓몬이 주는 데미지의 감소량이 늘어난다.
@@ -163,7 +162,7 @@ Pkm_SkillName_Avalanche_001	눈사태
 Pkm_SkillName_AvalanchePlus_001	눈사태+
 Pkm_SkillName_DazzlingGleam_001	매지컬샤인
 Pkm_SkillName_DazzlingGleamPlus_001	매지컬샤인+
-Pkm_SkillName_IcyWind_001	얼다바람
+Pkm_SkillName_IcyWind_001	얼어붙은바람
 Pkm_SkillName_Blizzard_001	눈보라
 Pkm_SkillName_BlizzardPlus_001	눈보라+
 Pkm_SkillName_AuroraVeil_001	오로라베일
@@ -172,7 +171,7 @@ Pkm_SkillName_WaterGun_001	물대포
 Pkm_SkillName_Scald_001	열탕
 Pkm_SkillName_ScaldPlus_001	열탕+
 Pkm_SkillName_Surf_001	파도타기
-Pkm_SkillName_SlackOff_001	태만함
+Pkm_SkillName_SlackOff_001	게으름피우기
 Pkm_SkillName_Amnesia_001	망각술
 Pkm_SkillName_AmnesiaPlus_001	망각술+
 Pkm_SkillName_Telekinesis_001	텔레키네시스
@@ -181,11 +180,11 @@ Pkm_SkillName_LightScreen_001	빛의장막
 Pkm_SkillName_Barrier_001	배리어
 Pkm_SkillName_BarrierPlus_001	배리어+
 Pkm_SkillName_Psychic_001	사이코키네시스
-Pkm_SkillName_FakeOut_001	속이다
+Pkm_SkillName_FakeOut_001	속이기
 Pkm_SkillName_Confusion_001	염동력
 Pkm_SkillName_ConfusionPlus_001	염동력+
-Pkm_Skill_Name_12517_002	파워스웹
-Pkm_Skill_Name_12518_002	파워스웹+
+Pkm_Skill_Name_12517_002	파워스왑
+Pkm_Skill_Name_12518_002	파워스왑+
 Pkm_SkillDes_2_Bulbasaur_001	지정한 장소로 큰 씨앗을 던져 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
 Pkm_SkillDes_7_Bulbasaur_001	날카로운 잎사귀를 다수 날려 연속 공격하고 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
 Pkm_SkillDes_8_Bulbasaur_001	강력한 빛의 다발을 발사해서 공격하고 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.
@@ -225,7 +224,7 @@ Pkm_SkillName_ExtremeSpeed_001	신속
 Pkm_SkillName_PowerUp_001	그로우펀치
 Pkm_SkillName_CloseCombatPlus_001	인파이트+
 Pkm_SkillName_WaterSpoutPlus_001	해수스파우팅+
-Pkm_SkillName_SkullBash_001	로케트박치기
+Pkm_SkillName_SkullBash_001	로켓박치기
 Pkm_SkillName_KarateChop_001	태권당수
 Pkm_SkillName_CrossChopPlus_001	크로스촙+
 Pkm_SkillName_DynamicPunchPlus_001	폭발펀치+
@@ -313,8 +312,8 @@ Pkm_SkillName_XScissor_001	시저크로스
 Pkm_SkillName_Ember_001	불꽃세례
 Pkm_SkillName_PyroBallPlus_001	화염볼+
 Pkm_SkillName_PyroBall_001	화염볼
-Pkm_SkillName_BlazeKickPlus_001	브레이즈킥+
-Pkm_SkillName_BlazeKick_001	브레이즈킥
+Pkm_SkillName_BlazeKickPlus_001	블레이즈킥+
+Pkm_SkillName_BlazeKick_001	블레이즈킥
 Pkm_SkillName_LowSweep_001	로킥
 Pkm_SkillName_FeintPlus_001	페인트+
 PkmTool_SkillName_XAttack_001	플러스파워

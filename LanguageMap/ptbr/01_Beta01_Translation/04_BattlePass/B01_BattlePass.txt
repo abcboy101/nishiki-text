@@ -12,7 +12,7 @@ Activity_Task_BattleVip_001	Torne-se MVP {0} [Grm:Qty S="vez" P="vezes" ]
 Activity_Task_WinTimes_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ]
 BattlePass_DailyTask_Login_001	Entre todos os dias
 BattlePass_BuyPassDesc_001	Você pode obter um passe premium ou um passe premium plus. O passe premium plus começa em um nível superior.
-System_BattlePass_Purchase_Desc_12412_002	Você pode obter um passe premium ou um passe premium plus. \nO passe premium plus começa em um nível superior.\nO passe premium plus só está disponível por {1} [Grm:Qty S="dia" P="dias" Idx="1" ] após o início da temporada.
+System_BattlePass_Purchase_Desc_12412_003	Você pode obter um passe premium ou um passe premium plus. \nO passe premium plus só está disponível por {1} [Grm:Qty S="dia" P="dias" Idx="1" ] após o início da temporada.\nSe não tiver as licenças Unite para Pokémon que possam usar Holowear da temporada atual, você pode obter estas licenças Unite e um passe premium como parte de um pacote com desconto.
 BattlePass_ConfirmTips_Senior_001	Trocar por um passe premium?
 BattlePass_ConfirmTips_Lux_001	Trocar por um passe premium plus?
 Shop_UBC_LineBreak_001	Comitê de\nBatalha Unite

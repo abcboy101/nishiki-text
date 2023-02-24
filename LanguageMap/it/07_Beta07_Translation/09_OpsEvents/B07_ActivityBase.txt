@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	Puoi completare missioni per ottenere monete di T
 OpsEvents_Exchange_Tips_11909_001	Puoi scambiare {1} monet[Grm:Qty S="a" P="e" Idx="1" ] di Theia per {0} sfer[Grm:Qty S="a" P="e" ] sorpresa.
 OpsEvents_Reward_Title_11911_001	Ricompensa speciale
 OpsEvents_Reward_Title_11912_001	Ricompense sfere sorpresa
+OpsEvents_Purchase_Label_11913_001	Negozio offerte invernali
 OpsEvents_Purchase_Label_11914_001	Offerta speciale
 OpsEvents_Event_Title_12039_Common_001	Sfida della stele di Mew
 OpsEvents_Event_Title_12040_001	Stele misteriosa
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	Seleziona i frammenti della stele per ottenerli!
 OpsEvents_Event_Tips_12053_001	Ottieni
 OpsEvents_Event_Desc_12054_001	1. Completare missioni fa avanzare il progresso dei frammenti della stele. Quando il progresso arriva a {0} per un dato frammento, puoi usare {1} unità di energia della stele per ottenere quel frammento.\n\n2. Puoi ottenere energia della stele ogni giorno effettuando l'accesso. Il limite massimo di energia della stele è {2}.\n\n3. Puoi scambiare gemme Heos per far avanzare il progresso dei frammenti della stele e per ottenere energia della stele.\n\n4. Puoi ricevere la licenza Unite di [Name:PokemonName Idx="1" ] ottenendo tutti i frammenti e completando la stele misteriosa.
 OpsEvents_Rewards_Email_Subject_12057_001	Bonus campagna carta regalo Google[Grm:nbsp ]Play
+OpsEvents_Rewards_Email_Subject_14501_001	Bonus campagna Google[Grm:nbsp ]Play
 OpsEvents_Rewards_Email_Content_12058_001	Grazie per aver partecipato alla campagna carta regalo Google[Grm:nbsp ]Play. Puoi trovare in allegato a questo messaggio i tuoi strumenti bonus.
+OpsEvents_Rewards_Email_Content_14502_001	Grazie per aver partecipato alla campagna Google[Grm:nbsp ]Play. Puoi trovare in allegato a questo messaggio i tuoi strumenti bonus.
 OpsEvents_Item_Name_12158_001	Box medaglia d'oro
 OpsEvents_Item_Name_12159_001	Box medaglia d'argento
-OpsEvents_Item_Desc_12160_001	Aprendolo ottieni in maniera casuale una medaglia d'oro.
-OpsEvents_Item_Desc_12160_002	Aprendo il box, ottieni in maniera casuale una medaglia d'oro o d'argento tra 150 medaglie possibili.\nHai {0}% di probabilità di ricevere una medaglia d'argento e {1}% di riceverne una d'oro.
-OpsEvents_Item_Desc_12161_001	Aprendolo ottieni in maniera casuale una medaglia d'argento o una medaglia d'oro.
-OpsEvents_Item_Desc_12161_002	Aprendo il box, ottieni in maniera casuale una medaglia d'oro tra 150 medaglie possibili.
+OpsEvents_Item_Desc_12160_003	Aprendo il box, ottieni in maniera casuale una medaglia d'oro o d'argento tra {0} possibili. Hai una probabilità di ricevere una medaglia d'argento ({1}%) o d'oro ({2}%).
+OpsEvents_Item_Desc_12161_003	Aprendo il box, ottieni in maniera casuale una medaglia d'oro tra {0} medaglie possibili.
 OpsEvents_Event_Tips_12181_001	Una volta ottenuta la ricompensa speciale, puoi continuare a scambiare per ottenere altre sfere sorpresa.
 OpsEvents_Task_Desc_12201_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] al livello di difficoltà Principiante ([Name:ModeName Idx="1" ]).
 OpsEvents_Task_Desc_12202_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] al livello di difficoltà Intermedio ([Name:ModeName Idx="1" ]).

@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Получено
 FloatWord_NotHaveTarget	Без цели
 Settings_QualityWarning	Использовать эту настройку не рекомендуется. Изменить?
 NS_PayMethods	Выберите, что вы хотите обменять.
-matchroomrank_invite_division_txt	Принимаемые ранги: {0}
+matchroomrank_invite_division_txt	Принимаемые ранги:\n{0}
 URL_Jump	Коснитесь здесь
 EnergyPrizePage_OtherReward	Другие
 FriendSys_FromBattleResult	Недавняя битва
@@ -476,7 +476,7 @@ BattlePass_BPLevel	Уровень боевого пропуска
 BattlePass_ButtonGetReward	Забрать все
 BattlePass_ButtonGetSpecialCard	Боевой пропуск
 BattlePass_BuyLevelTip	Обмен на <color=#ff9c00><size=30>{0}</size></color> [Grm:Qty_RU S="уровень" P="уровня" O="уровней" ]
-BattlePass_BuyLevel_AddExp	+{0} Battle Pass Levels
+BattlePass_BuyLevel_AddExp	+{0}[Grm:nbsp ][Grm:Qty_RU S="уровень" P="уровня" O="уровней" ] боевого пропуска
 BattlePass_BuyLevel_Success	Успешно! Теперь у вас боевой пропуск {0}-го уровня!
 BattlePass_BuyPassElitePassTitle	Премиум-пропуск плюс
 BattlePass_BuyPassNormalPassTitle	Премиум-пропуск
@@ -493,7 +493,7 @@ BattlePass_LevelBought	Обмен на уровни
 BattlePass_LevelBuyTip	Обмен <color=#ff9c00><size=20>{0}–{1}</size></color> уровней позволит вам немедленно получить следующие награды.
 BattlePass_PayDescription	Награды <color=#FFF21A><size=48>боевого пропуска</size></color>
 BattlePass_Reward	Награды
-BattlePass_RewardDetail	Reward Details
+BattlePass_RewardDetail	Сведения о награде
 BattlePass_RewardDetailTip	Откройте призовую коробку боевого пропуска, и у вас будет определённый шанс на получение следующих наград.
 BattlePass_SeasonTask	Сезонные миссии
 BattlePass_SeasonTitle_Num_001	Сезон {0}

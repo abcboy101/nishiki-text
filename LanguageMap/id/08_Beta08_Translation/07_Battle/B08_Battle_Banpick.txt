@@ -1,0 +1,57 @@
+Battle_Rank_Banpick_Confirm_12742_001	Pilih <color=#ff7c00>{0}</color> Pokémon untuk dilarang ({1}/<color=#ff7c00>{2}</color>)
+Battle_Rank_Banpick_Name_12744_001	Mode Draft
+Battle_Rank_Banpick_Rule_Title_12745_001	Peraturan Mode Draft
+Battle_Rank_Banpick_Rule_Desc_12747_001	1. Pokémon dengan jumlah permintaan tertinggi akan dilarang terlebih dahulu.\n2. Pokémon dengan jumlah permintaan yang sama akan dilarang secara acak.\n3. Kedua tim dapat menunjuk Pokémon yang sama untuk dilarang.
+Battle_Rank_Banpick_Phase_12748_001	Fase Voting Pelarangan
+Battle_Rank_Banpick_Phase_12749_001	Fase Pemilihan
+Battle_Rank_Banpick_Phase_12750_001	Fase Persiapan
+Battle_Rank_Banpick_Btn_12751_001	Voting Pelarangan
+Battle_Rank_Banpick_Btn_12753_001	Prapilih
+Battle_Rank_Banpick_Btn_12754_001	Permintaan Pelarangan
+Battle_Rank_Banpick_Tips_12755_001	Ubah Voting Pelarangan dari <color=#ff7c00>{0}</color> ke <color=#ff7c00>{1}</color>?
+Battle_Rank_Banpick_Quicktext_12762_001	Permintaan Pelarangan: {0}
+Battle_Rank_Banpick_Title_12763_001	Voting
+Battle_Rank_Banpick_Tips_12764_001	Pokémon itu tidak dapat digunakan di pertarungan ini
+Battle_Rank_Banpick_Result_12765_001	Tim teman sedang memilih
+Battle_Rank_Banpick_Result_12766_001	Tim lawan sedang memilih
+Battle_Rank_Banpick_Result_12767_001	{0} voting
+Battle_Rank_Banpick_Status_12768_001	Sedang memilih
+Battle_Rank_Banpick_Status_12769_001	Belum memilih
+Battle_Rank_Banpick_Btn_12772_001	Pilih jalan
+Battle_Rank_Banpick_Stage_12777_001	Tim lawan sedang memilih Pokémon
+Battle_Rank_Banpick_Stage_12778_001	Tim teman sedang memilih Pokémon
+Battle_Rank_Banpick_Btn_12779_001	Permintaan Pemilihan
+Battle_Rank_Banpick_Desc_12780_001	Dapat meminta rekan tim untuk terlebih dahulu memilih Pokémon yang ingin kamu gunakan.
+Battle_Rank_Banpick_Quicktext_12781_001	Permintaan Pemilihan: {0}
+Battle_Rank_Banpick_Btn_12782_001	Batalkan Permintaan
+Battle_Rank_Banpick_Desc_12783_001	Meminta {0} untuk dipilih
+Battle_Rank_Banpick_Stage_12784_001	Persiapan Akhir
+Battle_Rank_Banpick_Btn_12785_001	Batalkan Voting
+Battle_Rank_Banpick_Desc_12786_001	Menunggu balasan permintaan pergantian Pokémon
+Battle_Rank_Banpick_Tips_12787_001	Rekan tim mengirimkan permintaan pergantian Pokémon
+Battle_Rank_Banpick_Tips_12788_001	Pergantian berhasil
+Battle_Rank_Banpick_Tips_12789_001	Rekan tim menolak permintaan pergantian
+Battle_Rank_Banpick_Tips_12790_001	Rekan tim yang kamu kirim permintaan pergantian sedang melakukan pergantian dengan rekan tim lainnya
+Battle_Rank_Banpick_Des_12796_001	Mode Draft telah dibuka!
+Battle_Rank_Banpick_Des_12797_001	Mode Draft, mode terbaru di mana kamu dapat membuat komposisi tim, telah dibuka.\nPelatih kuat yang mempunyai 12 Lisensi UNITE atau lebih dapat ikut serta ke dalam mode ini. Pemilihan Pokémon menjadi lebih penting dari biasanya karena kedua tim akan memilih 1 Pokémon yang dilarang untuk digunakan, atau tidak dapat memilih Pokémon yang telah dipilih oleh teman ataupun lawan.
+Battle_Rank_Banpick_Des_12798_001	Setiap pemain dapat memberikan voting ke satu Pokémon yang ingin dilarang. \nPokémon dengan voting terbanyak tidak dapat digunakan dalam pertarungan. \nJika ada Pokémon dengan jumlah voting sama maka akan dipilih\nsecara acak, jadi perhatikan juga voting anggotamu ya.
+Battle_Rank_Banpick_Des_12799_001	Dapat menyampaikan Pokémon yang ingin dilarang dan dipakai ke rekan tim dengan tombol <color=#ff7c00> "Pelarangan" </color> dan <color=#ff7c00> "Prapilih" </color>.\nGunakan dan manfaatkan tombol tersebut agar dapat menghadapi pertarungan dengan tim yang sempurna.
+Battle_Rank_Banpick_Des_12780_001	Dalam mode Draft, pemain memilih Pokémon yang ingin digunakan secara berurutan.\nGunakan "Permintaan Pemilihan" guna meminta rekan tim yang sedang memilih\nuntuk memilih Pokémon yang ingin kamu gunakan.\nKamu dapat melakukan pergantian Pokémon dengan rekan tim tersebut\npada Fase Persiapan Akhir. Jadi, manfaatkanlah tombol tersebut.
+Battle_Rank_Banpick_Quicktext_12837_001	Permintaan Pemilihan: {0}
+Battle_Rank_Banpick_Quicktext_12838_001	Permintaan Pelarangan: {0}
+System_Tutorial_Tips_12966_001	Peta yang dapat dimainkan dengan Mode Draf telah ditambahkan di Pertarungan Kustom. Ajak pelatih lain dan cobalah bersama.
+System_Tutorial_Tips_12967_001	Periksa Deskripsi Mode Draft
+Battle_Rank_Banpick_Tips_13084_001	Permintaan pergantian tidak bisa dikirim secara beruntun.\nMohon tunggu beberapa saat untuk mengirimkan permintaan lagi.
+Battle_Rank_Banpick_Chat_13248_001	Terima kasih! Aku akan berjuang dengan Pokémon ini!
+Battle_Rank_Banpick_Footnote_13249_001	Dipilih rekan tim
+Battle_Rank_Banpick_Rules_13516_001	Pokémon dengan voting terbanyak akan dipilih. Akan dipilih secara acak jika jumlah voting sama.
+Battle_Rank_Banpick_Tips_13517_001	Tidak dapat ikut serta karena Pelatih {0} tidak memiliki {1} atau lebih Lisensi UNITE.
+Battle_Rank_Banpick_Error_Tips_13604_001	Pengoperasian tidak bisa dilakukan karena pemain lain sedang memilih Pokémon.
+Battle_Rank_Banpick_Map_Name_13632_001	Reruntuhan Langit Biru Theia (Mode Draft)
+Battle_Rank_Banpick_Select_Tips_13638_001	Tidak dapat digunakan dalam pertarungan ini.
+Battle_Rank_Banpick_Select_Tips_13643_001	Durasi permintaan pergantian berakhir.
+Battle_Rank_Banpick_Select_Tips_13644_001	Sedang melakukan permintaan pergantian dengan pemain lain.\nBatalkan dan coba lagi.
+Battle_Rank_Banpick_Select_Tips_13645_001	Tidak ada teman untuk melakukan pergantian.
+Battle_Rank_Banpick_Tips_13669_001	Pokémon ini tidak dapat digunakan dalam pertarungan ini.
+Battle_Rank_Banpick_Tips_13670_001	Pokémon ini tidak dapat digunakan.
+Battle_Map_Name_13676_001	Stadium Remoat (Mode Draft)

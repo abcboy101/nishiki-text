@@ -12,7 +12,7 @@ Activity_Task_BattleVip_001	Être [Grm:Gen M="élu" F="élue" ] «[Grm:nbsp ][Gr
 Activity_Task_WinTimes_001	Remporter {0} [Grm:Qty S="partie" P="parties" ]
 BattlePass_DailyTask_Login_001	Se connecter tous les jours
 BattlePass_BuyPassDesc_001	Vous pouvez obtenir soit un Pass premium, soit un Pass premium plus. Le niveau de départ du Pass premium plus est plus élevé.
-System_BattlePass_Purchase_Desc_12412_002	Vous pouvez obtenir soit un Pass premium, soit un Pass premium plus.\nLe Pass premium plus commence à un niveau de Pass de combat plus élevé.\nLe Pass premium plus est seulement disponible pendant {1} [Grm:Qty S="jour" P="jours" Idx="1" ] à partir du début de la saison.
+System_BattlePass_Purchase_Desc_12412_003	Vous pouvez obtenir soit un Pass premium, soit un Pass premium plus. Le Pass premium plus n'est disponible que pendant {1} [Grm:Qty S="jour" P="jours" Idx="1" ] à partir du début de la saison.\nSi vous ne possédez pas les permis Unité des Pokémon qui peuvent porter les Holo-costumes de la saison en cours, vous pouvez obtenir ces permis Unité avec un Pass premium dans un lot à prix réduit.
 BattlePass_ConfirmTips_Senior_001	Échanger contre un Pass premium[Grm:nbsp ]?
 BattlePass_ConfirmTips_Lux_001	Échanger contre un Pass premium plus[Grm:nbsp ]?
 Shop_UBC_LineBreak_001	Bureau des\nCombats Unité

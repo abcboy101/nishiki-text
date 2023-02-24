@@ -12,7 +12,7 @@ BATTLE_SETTINGWIDGET_TIPS	Leave the battle?
 BATTLE_SWITCH_KEYMAP_16	Menu Toggle
 BATTLE_SWITCH_KEYMAP_18	Respond to Quick Chat
 BATTLE_SWITCH_KEYMAP_19	Attack Wild Pokémon
-BattlePass_ArrivedCount	Completed: {0}/{1}
+BattlePass_ArrivedCount	เสร็จสิ้น: {0}/{1}
 BattlePass_DeadLine	End Date
 Battlepass_Exp_001	Battle Pass Points
 BattlePass_HintConfirmBuyPass	Obtain this battle pass?
@@ -21,7 +21,7 @@ BattlePass_TaskFinishDesc	Completed
 Chat	แชท
 Chat_NewMsg	New <color=#000000>{0}</color>
 Chat_Page_Hint_Friend_Blocked	You have blocked that friend.
-Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> entered the lobby.
+Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> เข้ามาในล็อบบี้แล้ว
 Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> left the lobby.
 Combination_Purchased	Already Owned
 Credit_Score_H5	Check fair-play point details.
@@ -146,7 +146,7 @@ SystemUnlock_Name_14_001	Replay
 SystemUnlock_Name_19_001	คำท้าบีกินเนอร์
 SystemUnlock_Name_22_001	การอัปเกรดไอเท็มถือ
 SystemUnlock_System	{0} will be unlocked once you have earned {1} Battle Points.
-Trainer_Level_NotEnough_001	Trainer level not high enough.
+Trainer_Level_NotEnough_001	เทรนเนอร์เลเวลไม่สูงพอ
 TrainerExpGift_Tips_500_001	เอาชนะในการแข่งจัดอันดับ เพื่อมุ่งสู่ระดับที่สูงขึ้นกันเถอะ!
 TrainerItem_ItemExist_Tips_001	You already have that battle item.
 TrainerItem_ItemNoExist_Tips_001	No battle items

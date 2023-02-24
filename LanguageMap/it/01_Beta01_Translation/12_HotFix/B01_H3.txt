@@ -5,4 +5,6 @@ System_Email_Subject_6131_001	Scuse e risarcimento
 System_Email_Content_6131_001	Ci scusiamo per il disturbo arrecato di recente ad alcuni utenti.\nCome forma di risarcimento, vogliamo inviarti gli strumenti in allegato.\n\nCi auguriamo che continuerai a divertirti con Pokémon[Grm:nbsp ]UNITE.
 Energy_Exchange_Tips_001	Vuoi cambiare la capsula boost energia?\nNota: conserverai l'energia rimasta nella capsula attuale.
 Battle_Result_CoinReceived_Progress_001	Limite settimanale: {0}/{1}
+Battle_Result_CoinReceived_Progress_002	Limite settimanale: {0}/{1} (reset tra: {2} g {3} h {4} m)
 System_Coin_Limit_Reset_Time_001	Reset tra: {0} g {1} h {2} m
+System_Coin_Limit_Reset_Time_002	Reset tra: {0} g {1} h {2} m

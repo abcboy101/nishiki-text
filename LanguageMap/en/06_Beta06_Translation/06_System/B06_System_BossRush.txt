@@ -42,7 +42,7 @@ System_BossRush_Guild_Info_10576_001	Points you earned: {0}
 System_BossRush_Guild_Tips_10599_001	You can receive rewards once you’ve individually earned more than {0} [Grm:Qty S="point" P="points" ].
 System_BossRush_Guild_Tips_10600_001	No Unite squads found in this range. Please try again later.
 System_BossRush_Tips_11466_001	First-Time Completion Rewards
-System_BossRush_Guide_Tips_11518_001	Boss Rush is a challenge in which you try to defeat three Boss Pokémon in succession within {0} [Grm:Qty S="minute" P="minutes" ]
+System_BossRush_Guide_Tips_11518_001	Boss Rush is a challenge in which you try to defeat three Aeos energized Boss Pokémon in succession within {0} [Grm:Qty S="minute" P="minutes" ].
 System_BossRush_Guide_Tips_11519_001	Forming a team with members of your Unite squad to take on this challenge will allow you to earn squad points based on the amount of damage dealt to the Boss Pokémon.\nIf you defeat the three Boss Pokémon with time left over, any remaining time will be converted to squad points.\nWork together with your squad members to take them down!
 System_BossRush_Guide_Tips_11520_001	Boss Pokémon
 System_BossRush_Guide_Tips_11521_001	There are three Boss Pokémon ranks: Regular Boss Pokémon, Super Boss Pokémon, and Hyper Boss Pokémon.\nYou won’t know which Pokémon will appear for each rank until after the battle starts!\nWhen one Boss Pokémon is defeated, a Boss Pokémon of the next rank will appear.
@@ -56,7 +56,7 @@ System_BossRush_Guide_Tips_11528_001	Difficulty
 System_BossRush_Guide_Tips_11529_001	Boss Rush has three difficulty levels: Casual, Intermediate, and Extreme.\nAs the difficulty increases, the Boss Pokémon you face will become stronger, and the points you earn will increase.
 System_BossRush_Guide_Tips_11530_001	The Boss Pokémon you can take on at the Intermediate and Extreme difficulty levels will have different special abilities.\nThese abilities will change every week.
 System_BossRush_Guide_Tips_11531_001	Stun Gauge
-System_BossRush_Guide_Tips_11532_001	The stun gauge is displayed near the Boss Pokémon.\nUsing moves that have a hindering or binding effect on the Boss Pokémon will charge the stun gauge.
+System_BossRush_Guide_Tips_11532_001	The stun gauge is displayed near the Boss Pokémon.\nHitting the Boss Pokémon with moves that have a hindrance or binding effect will charge the stun gauge.
 System_BossRush_Guide_Tips_11533_001	Once the stun gauge is full, the Boss Pokémon will become stunned and unable to move.\nAttacks during this time will deal increased damage.
 System_BossRush_Buff_Desc_11559_001	The Boss Pokémon’s Defense has increased!
 System_BossRush_Buff_Desc_11560_001	The Boss Pokémon’s Sp. Def has increased!

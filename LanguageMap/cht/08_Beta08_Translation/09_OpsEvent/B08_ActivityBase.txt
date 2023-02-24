@@ -1,1 +1,43 @@
+OpsEvents_Battle_Result_Title_12736_001	任務進度
+OpsEvents_Task_Progress_12737_001	已完成（{0}）
+OpsEvents_Task_Progress_12738_001	進行中（{0}）
+OpsEvents_Task_Tips_12739_001	完成了{0}個任務！
+OpsEvents_Task_Progress_Tips_12740_001	{0}個任務有了進展！
+OpsEvents_Item_Name_12794_001	帕底亞地區的校服（紫）
+OpsEvents_Item_Name_12795_001	帕底亞地區的校服（朱）
+OpsEvents_Event_Title_13009_001	極光挑戰任務
+OpsEvents_Event_Name_13066_001	集結慶佳節活動
+OpsEvents_Event_Desc_13067_001	1.在活動開始後，完成集結對戰事務局的每週任務和每日任務可獲得任務點數。\n2.任務點數到達指定量時，就算完成了集結對戰事務局的特別任務，並且可獲得[Name:PokemonName Idx="1" ]的集結參賽證。
+OpsEvents_Event_Title_13070_001	新春幸運抽獎
+OpsEvents_Event_Desc_13071_001	累計抽獎次數：
+OpsEvents_Event_Tips_13074_001	現在無法抽獎
+OpsEvents_Event_Btn_13075_001	抽獎{0}次
+OpsEvents_Event_Tips_13076_001	{0}小時{1}分後可抽獎。
+OpsEvents_Event_Tips_13404_001	{0}天{1}小時{2}分後可抽獎。
+OpsEvents_Event_Tips_13406_001	{0}分{1}秒後可抽獎。
+OpsEvents_Event_Tips_13407_001	{0}秒後可抽獎。
+OpsEvents_Event_Tips_13077_001	抽獎次數
+OpsEvents_Event_Tips_13078_001	在期間內消耗抽獎次數來抽獎，即可獲得報酬。
+OpsEvents_Event_Tips_13079_001	我在新春幸運抽獎抽中了{0}億奧斯幣！
+OpsEvents_Event_Desc_13080_001	在累積抽獎次數的階段，完成每日任務可獲得抽獎次數，但無法進行抽獎。\n每天可獲得的抽獎次數會逐漸增加。\n在抽獎的階段可進行抽獎，但是無法再獲得抽獎次數。\n點擊抽獎按鍵，即可消耗抽獎次數來獲得報酬。\n即使點擊「抽獎{0}次」的按鍵，也只會播放{1}次抽獎動畫。\n\n每天可獲得的抽獎次數：\n活動開始第{2}天：每天登入遊戲可獲得{3}次，每天對戰可獲得{4}次。\n活動開始第{5}天：每天登入遊戲可獲得{6}次，每天對戰可獲得{7}次。\n……\n活動開始第{8}天：每天首次登入遊戲可獲得{9}次，每天對戰可獲得{10}次。\n\n各種報酬的中獎機率：\n一等獎：{11}億奧斯幣…{12}％\n二等獎：{13}億奧斯幣…{14}％\n三等獎：{15}億奧斯幣…{16}％\n其他報酬：剩餘機率由億奧斯券×{17}、億奧斯券×{18}、持有物強化組件×{19}均分，合計為{20}％。\n一等獎、二等獎、三等獎最多只能分別獲得{21}次。獲得之後，該報酬的機率會均分至其他報酬。
+OpsEvents_Rewards_Desc_13008_001	在[Name:MapName Idx="1" ]完成任務能獲得點數。\n完成每日任務和對戰任務時，獲得的點數量有所不同！\n根據獲得的點數量，可領取各式各樣的報酬！\n請踴躍在[Name:MapName Idx="2" ]完成任務，來獲得點數吧！
+OpsEvents_Shop_Btn_13170_001	查看特惠方案
 OpsEvents_Event_Desc_13178_001	若您擁有《寶可夢 朱／紫》的儲存資料，將能獲得特別的時裝。
+OpsEvents_Event_Name_13300_001	發售紀念挑戰
+OpsEvents_Banner_Title_13314_001	極光風格
+OpsEvents_Banner_Title_13315_001	樹塔風格
+OpsEvents_Banner_Title_13316_001	暖呼呼風格
+OpsEvents_Banner_Title_13318_001	貴族風格
+OpsEvents_Banner_Title_13320_001	禮物盒風格
+OpsEvents_Banner_Title_13321_001	響叮噹風格
+OpsEvents_Item_Source_13324_Common_001	隨極光風格[Name:PokemonName Idx="1" ]獲得
+OpsEvents_Item_Source_13325_Common_001	隨樹塔風格[Name:PokemonName Idx="1" ]獲得
+OpsEvents_Event_Title_13394_001	極光活動
+OpsEvents_Event_Title_13395_001	極光排位賽活動
+OpsEvents_Event_Title_13514_001	慶祝新年 特別禮物
+OpsEvents_Item_Name_13515_001	租用電子服自選盒
+OpsEvents_Item_Desc_13518_001	可從盒中任選{0}件喜歡的租用電子服（租用{1}天）。
+OpsEvents_Battle_Item_Name_13667_001	隨機重選參賽證
+OpsEvents_Battle_Item_Desc_13668_001	可隨機重選能使用的集結參賽證。
+OpsEvents_BattlePass_Reward_Desc_13670_001	特別的貼紙
+OpsEvents_Event_Name_13671_001	全馬力隊伍對抗戰　聲援挑戰

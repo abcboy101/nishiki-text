@@ -109,6 +109,7 @@ Pkm_AvatarName_8876_001	Wujud Istimewa
 Battle_Mode_Name_7585_001	Pertarungan Kekuatan Penuh di[Grm:nbsp ]Stadium Mer
 Battle_Mode_HeroBanned_Notice_7587_001	Pokémon ini tidak dapat digunakan pada mode ini.
 Battle_UnlimitedMode_Help_7625_001	Dalam Pertarungan Kekuatan Penuh, masa tunggu jurus Pokémon menjadi sangat singkat. Selain itu, kecepatan mencetak gol juga meningkat.
+Battle_UnlimitedMode_Help_7625_002	Dalam Pertarungan Kekuatan Penuh, masa tunggu jurus Pokémon dan Item Pertarungan Pelatih menjadi sangat singkat.\nSelain itu, kecepatan Serangan Pokémon, kecepatan mencetak gol dan jumlah Kerusakan Kritis juga meningkat.
 Battle_UnlimitedMode_Help_Title_7627_001	Penjelasan Peraturan
 OpsEvents_EventTitle_8929_001	Pertarungan Kekuatan Penuh Setiap Hari!
 OpsEvents_TaskDesc_8930_001	Ayo ikut serta Pertarungan Kekuatan Penuh {0} kali
@@ -120,9 +121,9 @@ OpsEvents_EventTitle_8935_001	Item Khusus Pokémon[Grm:nbsp ]Day
 OpsEvents_EventDesc_8937_001	Ayo rayakan Pokémon[Grm:nbsp ]Day!
 OpsEvents_EventDesc_8938_001	Kamu bisa mendapatkan Kaus Spesial dan Topi Spesial \njika login selama total 2 hari!
 Avatar_Suit_Name_7601_001	Setelan Pionir
-Avatar_Suit_Name_7602_001	Setelan Pionir: Aksesoris Kepala
+Avatar_Suit_Name_7602_001	Setelan Pionir: Aksesori Kepala
 Avatar_Suit_Name_7603_001	Setelan Pionir: Dalaman
-Avatar_Suit_Name_7604_001	Setelan Pionir: Aksesoris
+Avatar_Suit_Name_7604_001	Setelan Pionir: Aksesori
 Avatar_Suit_Name_7605_001	Setelan Pionir: Sepatu
 System_PkmPreview_Help_Content_7348_002	Tersedia beberapa Lisensi UNITE Pokémon untuk diuji coba oleh semua pelatih pada Pertarungan Standar dan Pertarungan Singkat di Komite Pertarungan UNITE. <color=#ff6e18> *Pertandingan Peringkat tidak termasuk ranah uji coba. </color>\n\nLisensi UNITE uji coba ini berubah setiap minggunya, dan akan diatur ulang pada <color=#ff6e18>{0}</color>.\n\nSaat membuka daftar Pokémon, terdapat tanda jam yang terletak di kiri atas Pokémon yang sedang diuji coba.\n*Tanda jam tidak akan ditampilkan jika sudah memiliki Lisensi UNITE untuk Pokémon tersebut.
 OpsEvents_Label_Status_8962_001	Acara Reguler
@@ -134,7 +135,6 @@ System_Share_BattlePass_LevelUp_Title_8967_001	Level Tiket Pertarungan meningkat
 System_Share_BattlePass_LevelUp_Desc_8968_001	Level Tiket Pertarungan: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	Jumlah Hadiah Tiket Pertarungan yang diterima sejauh ini: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8970_001	Total Lisensi UNITE yang terkumpul sebanyak <color=#FFEA00>{0}</color> lembar!
-System_Share_SuitOwned_8973_001	Item Busana ke-<color=#FFEA00>{0}</color>
 System_Share_TrainnerPhoto_8974_001	Jumlah Pertarungan
 Pkm_SkillDesc_9166_001	Menebas dan menyebabkan kerusakan ke Pokémon lawan yang berada di depan.\nTerjadi Peningkatan Serangan pada Serangan Dasar jika Barometer Penguat tersisa lebih dari satu.\nSerangan setelah Peningkatan Serangan terjadi akan menembus lawan dengan cepat dan menyebabkan kerusakan kepada Pokémon lawan.\nMengonsumsi satu Barometer Penguat setiap terjadi Peningkatan Serangan.
 ErroCode_Falilure_General_001	Terjadi kesalahan.
@@ -147,8 +147,6 @@ OpsEvents_CDK_Email_Subject_7405_Single_001	Hadiah dari penukaran kode hadiah.
 OpsEvents_CDK_Email_Content_7406_Single_001	Kami mengirimkan item yang telah ditukar dengan kode hadiah.\nSilakan ambil item yang terlampir.
 System_Events_Exchange_Tips_9544_001	Pengingat Penukaran Aktif
 System_Events_Exchange_Tips_9545_001	Pengingat Penukaran Nonaktif
-Pkm_Skill_Desc_7436_002	Memegang perisai besar di area tersebut untuk sesaat.\nPada saat mengeluarkan perisai, Barometer Penguat terisi satu, menghempaskan Pokémon lawan yang berada di depan, mengurangi Kecepatan Gerakan lawan untuk sesaat, serta mendapatkan efek perisai untuk diri sendiri.\nMengeluarkan hempasan ke depan sekali lagi pada saat perisai menghilang. Jika ada Pokémon lawan yang terhempas, Batang Penghitung Penguat Serangan terisi satu. \nSelain itu, tetap dapat mengeluarkan hempasan ke depan meskipun kehilangan semua HP yang didapat sebelum perisai menghilang. Pada saat ini, Barometer Penguat akan terisi satu tanpa syarat.
 Pkm_Skill_Desc_7438_002	Menyerbu ke arah yang ditunjuk, menyebabkan kerusakan kepada Pokémon lawan yang terkena jurus ini.\nBarometer Penguat terisi satu, kemudian mendapatkan perisai khusus untuk sesaat.\nPerisai ini tidak dapat membendung rintangan, tetapi dapat meniadakan kerusakan.\nPerisai akan menghilang jika terkena serangan, serta Barometer Penguat terisi satu.\nDi saat yang sama, masa tunggu jurus ini akan berkurang.
 Pkm_SkillDes_10_MrMime_002	Menciptakan ikatan yang dapat menukar statistik Pertahanan dan Pertahanan Khusus milik sendiri dengan Pokémon target ketika jurus ini mengenai target. \nJika terhubung dengan Pokémon dengan lawan akan menyebabkan kerusakan berkelanjutan dan mengurangi Kecepatan Gerakannya. Sebaliknya, Kecepatan Gerakan milik sendiri meningkat pada saat ini.\nJika terhubung dengan Pokémon teman, Kecepatan Gerakan milik sendiri dan Pokémon tersebut meningkat.\nEfek dari jurus ini adalah, ikatan dengan Pokémon yang terhubung akan terputus jika terpisah jauh. Ikatan akan terus terhubung selama tidak mengganti target.
 Pkm_Skill_Desc_12519_002	Menciptakan ikatan dengan Pokémon yang terkena jurus ini, lalu meningkatkan Kecepatan Gerakan dan memulihkan HP diri sendiri secara berkelanjutan.\nJika terhubung dengan Pokémon teman, meningkatkan Kecepatan Gerakannya dan jumlah kerusakan yang disebabkan, serta memulihkan HP Pokémon teman secara berkelanjutan.\nJika terhubung dengan Pokémon lawan, mengurangi Kecepatan Gerakannya dan jumlah kerusakan yang disebabkan, serta menyebabkan kerusakan berkelanjutan ke Pokémon lawan.\nIkatan Power Swap akan terputus jika berpisah terlalu jauh dengan Pokémon yang terhubung.
-Pkm_SkillDes_10_Vulpix_002	Melompat ke tempat yang ditunjuk dan memunculkan aurora di sekitarnya.\nMengurangi kerusakan yang diterima oleh diri sendiri dan Pokémon teman di area terdampak.\nSelama berada di area terdampak jurus, Kecepatan Gerakan milik sendiri meningkat, dan terjadi Peningkatan Serangan pada seluruh Serangan Dasar.\nHP milik sendiri akan pulih jika menyebabkan kerusakan menggunakan Serangan Dasar setelah Peningkatan Serangan terjadi

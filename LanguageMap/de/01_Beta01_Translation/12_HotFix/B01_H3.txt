@@ -5,4 +5,6 @@ System_Email_Subject_6131_001	Entschuldigung und Entschädigung
 System_Email_Content_6131_001	Wir entschuldigen uns für etwaige entstandene Unannehmlichkeiten. Als Entschädigung haben wir dieser Nachricht ein Item beigefügt.\n\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht.
 Energy_Exchange_Tips_001	Möchtest du einen neuen Energie-Booster verwenden?\nHinweis: Die übrige Energie des aktuellen Boosters bleibt erhalten.
 Battle_Result_CoinReceived_Progress_001	Wöchentliches Limit: {0}/{1}
+Battle_Result_CoinReceived_Progress_002	Wöchentliches Limit: {0}/{1} (Zurücksetzung in: {2}[Grm:nbsp ][Grm:Qty S="Tag" P="Tagen" Idx="2" ], {3}[Grm:nbsp ]Std. und {4}[Grm:nbsp ]Min.)
 System_Coin_Limit_Reset_Time_001	Zurücksetzung in: {0} [Grm:Qty S="Tag" P="Tagen" ], {1} Std. und {2} Min.
+System_Coin_Limit_Reset_Time_002	(Zurücksetzung in: {0}[Grm:nbsp ][Grm:Qty S="Tag" P="Tagen" ], {1}[Grm:nbsp ]Std. und {2}[Grm:nbsp ]Min.)

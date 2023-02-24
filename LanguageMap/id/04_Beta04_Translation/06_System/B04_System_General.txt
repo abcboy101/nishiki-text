@@ -49,8 +49,8 @@ System_Friends_Tab_Desc_7100_001	Pelatih pada tim sebelumnya yang belum menjadi 
 System_Friends_Relation_Combined_7099_001	{1} dari {0}
 System_Settings_QuickChat_6993_001	Reset semua pengaturan ke default?
 System_Return_WelcomeMessage_6972_001	Apa kabar? Sudah {0} hari tidak ke Pulau Aeos ya.\nOh iya, apa kau mau ikut Pertarungan UNITE bersama {1}?\nDia selalu menunggumu, lho.\nJika satu pertarungan sudah selesai, aku akan memberikan hadiah perayaan kepulanganmu!\nApa ya... {2} koin Aeos, terus...\nDan banyak lagi!
-System_Return_Rewards_Title_7407_001	Setelan [Name:PokemonName Idx="1" ]\nDiberikan izin sewa {0} hari
-System_Return_Rewards_Desc_7407_001	Setelan [Name:PokemonName Idx="1" ] dapat dipakai selama {0} hari
+System_Return_Rewards_Title_7407_Common_001	Setelan [Name:PokemonName Idx="1" ] (Rental {0} hari)
+System_Return_Rewards_Desc_7407_Common_001	Setelan [Name:PokemonName Idx="1" ] dapat dipakai selama {0} hari
 System_Settings_Privacy_Option_7614_001	Tolak permintaan undangan tim selain dari teman
 System_Settings_Privacy_Status_7615_001	Sembunyikan Sementara (daring kembali setelah restart game)
 System_Settings_Privacy_Status_7616_001	Sembunyikan Terus (ubah pengaturan untuk daring kembali)

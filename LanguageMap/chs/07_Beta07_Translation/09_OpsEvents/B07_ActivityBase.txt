@@ -43,6 +43,7 @@ OpsEvents_Event_Tips_11908_001	完成任务来收集媞亚古币，即可兑换�
 OpsEvents_Exchange_Tips_11909_001	使用{1}个媞亚古币，能兑换{0}个胶囊。
 OpsEvents_Reward_Title_11911_001	特别报酬
 OpsEvents_Reward_Title_11912_001	胶囊报酬
+OpsEvents_Purchase_Label_11913_001	冬季促销商店
 OpsEvents_Purchase_Label_11914_001	特别出售
 OpsEvents_Event_Title_12039_Common_001	梦幻的石板挑战
 OpsEvents_Event_Title_12040_001	幻之石板
@@ -61,13 +62,13 @@ OpsEvents_Event_Tips_12052_001	选择石板碎片来获得吧！
 OpsEvents_Event_Tips_12053_001	可获得
 OpsEvents_Event_Desc_12054_001	1.完成任务就能增加石板碎片的进度。石板碎片的进度到达{0}时，即可用{1}点石板能量获得石板上相应位置的石板碎片。\n\n2.每天登录可获得石板能量。最多可拥有{2}点石板能量。\n\n3.石板碎片的进度和石板能量可通过宝石购买。\n\n4.获得所有石板碎片并完成石板，即可获得[Name:PokemonName Idx="1" ]的集结参赛证。
 OpsEvents_Rewards_Email_Subject_12057_001	Google Play礼品卡活动特典
-OpsEvents_Rewards_Email_Content_12058_001	感谢您参加Google Play礼品卡活动，在此发放特典的道具给您。
+OpsEvents_Rewards_Email_Subject_14501_001	Google Play活动特典
+OpsEvents_Rewards_Email_Content_12058_001	感谢您参加Google[Grm:nbsp ]Play礼品卡活动，在此发放特典的道具给您。
+OpsEvents_Rewards_Email_Content_14502_001	感谢您参加Google[Grm:nbsp ]Play活动。在此为您发放特典的道具。
 OpsEvents_Item_Name_12158_001	金的徽章随机盒
 OpsEvents_Item_Name_12159_001	银的徽章随机盒
-OpsEvents_Item_Desc_12160_001	打开后，能从No.{0}～No.{1}的金的徽章中随机获得1个。
-OpsEvents_Item_Desc_12160_002	打开盒子后，可从150种徽章中随机获得1个银或金的徽章。\n获得银的徽章的概率为{0}%，获得金的徽章的概率为{1}%。
-OpsEvents_Item_Desc_12161_001	打开后，可从No.{0}～No.{1}的银的徽章或No.{2}～No.{3}的金的徽章中随机获得1个。
-OpsEvents_Item_Desc_12161_002	打开盒子后，可从150种徽章中随机获得1个金的徽章。
+OpsEvents_Item_Desc_12160_003	打开盒子后，可从{0}种徽章中随机获得1个银或金的徽章。\n获得银的徽章的概率为{1}%，获得金的徽章的概率为{2}%。
+OpsEvents_Item_Desc_12161_003	打开盒子后，可从{0}种徽章中随机获得1个金的徽章。
 OpsEvents_Event_Tips_12181_001	领取特别报酬后，可继续兑换剩余的胶囊报酬。
 OpsEvents_Task_Desc_12201_001	赢下{0}次初级的[Name:ModeName Idx="1" ]
 OpsEvents_Task_Desc_12202_001	赢下{0}次中级的[Name:ModeName Idx="1" ]

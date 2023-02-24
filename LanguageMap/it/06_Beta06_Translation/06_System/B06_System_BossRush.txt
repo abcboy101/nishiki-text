@@ -1,6 +1,6 @@
 System_Game_Mode_Name_10092_001	Tutti contro uno
-System_BossRush_Difficulty_10094_001	Principiante
-System_BossRush_Difficulty_10095_001	Intermedio
+System_BossRush_Difficulty_10094_001	Novizio
+System_BossRush_Difficulty_10095_001	Medio
 System_BossRush_Result_Desc_10099_001	Punti ottenuti: 
 System_BossRush_Result_Desc_10100_001	Punti: 
 System_BossRush_Result_Desc_10101_001	Tempo: 
@@ -42,7 +42,7 @@ System_BossRush_Guild_Info_10576_001	Punti ottenuti: {0}
 System_BossRush_Guild_Tips_10599_001	Potrai ottenere delle ricompense dopo aver ottenuto più di {0} punti individualmente.
 System_BossRush_Guild_Tips_10600_001	Non è stato possibile trovare Cerchie Unite in questo intervallo. Riprova più tardi.
 System_BossRush_Tips_11466_001	Ricompense per il primo completamento
-System_BossRush_Guide_Tips_11518_001	Tutti contro uno è una sfida il cui scopo è sconfiggere tre Pokémon boss in successione in massimo {0} minut[Grm:Qty S="o" P="i" ].
+System_BossRush_Guide_Tips_11518_001	Tutti contro uno è una sfida il cui scopo è sconfiggere in successione tre Pokémon boss potenziati dall'energia Heos in massimo {0} minut[Grm:Qty S="o" P="i" ].
 System_BossRush_Guide_Tips_11519_001	Formare una squadra con membri della tua Cerchia Unite ti permetterà di guadagnare Punti Cerchia in base al numero di danni inflitti al Pokémon boss.\nSe mandi KO i tre Pokémon boss prima dello scadere del tempo, il tempo rimasto verrà convertito in Punti Cerchia.\nFai squadra con i membri della tua Cerchia per sconfiggerli!
 System_BossRush_Guide_Tips_11520_001	I Pokémon boss
 System_BossRush_Guide_Tips_11521_001	Esistono tre ranghi di Pokémon boss: i Pokémon boss regolari, i Pokémon boss mega e i Pokémon boss ultra.\nNon saprai quale Pokémon dovrai sconfiggere per ogni rango finché non comincerà la lotta!\nQuando un Pokémon boss viene sconfitto, apparirà un Pokémon boss del rango successivo.
@@ -53,10 +53,10 @@ System_BossRush_Guide_Tips_11525_001	Gli aumenti delle statistiche dei Pokémon
 System_BossRush_Guide_Tips_11526_001	In tutti contro uno, le statistiche di tutti i Pokémon sfidanti saranno potenziate in preparazione alla lotta con i Pokémon boss.\nAd esempio, per i Pokémon Difensori sarà più facile attirare l'attenzione dei Pokémon boss, e gli effetti di recupero delle mosse dei Pokémon Supporto saranno maggiori.
 System_BossRush_Guide_Tips_11527_001	Usa vari Pokémon per affrontare i Pokémon boss!
 System_BossRush_Guide_Tips_11528_001	La difficoltà
-System_BossRush_Guide_Tips_11529_001	Tutti contro uno ha tre livelli di difficoltà: Principiante, Intermedio ed Esperto.\nCon l'aumento della difficoltà, i Pokémon boss da affrontare saranno più forti e i punti guadagnati saranno maggiori.
-System_BossRush_Guide_Tips_11530_001	I Pokémon boss che puoi sfidare ai livelli di difficoltà Intermedio ed Esperto avranno abilità speciali diverse.\nQueste abilità cambieranno ogni settimana.
+System_BossRush_Guide_Tips_11529_001	Tutti contro uno ha tre livelli di difficoltà: Novizio, Medio ed Esperto.\nCon l'aumento della difficoltà, i Pokémon boss da affrontare saranno più forti e i punti guadagnati saranno maggiori.
+System_BossRush_Guide_Tips_11530_001	I Pokémon boss che puoi sfidare ai livelli di difficoltà Medio ed Esperto avranno abilità speciali diverse.\nQueste abilità cambieranno ogni settimana.
 System_BossRush_Guide_Tips_11531_001	La barra dello stordimento
-System_BossRush_Guide_Tips_11532_001	La barra dello stordimento si trova vicino al Pokémon boss.\nUsare mosse che imprigionano o ostacolano il Pokémon boss riempirà la barra dello stordimento.
+System_BossRush_Guide_Tips_11532_001	La barra dello stordimento si trova vicino al Pokémon boss.\nColpendolo con mosse che imprigionano o ostacolano, si riempirà la barra dello stordimento.
 System_BossRush_Guide_Tips_11533_001	Una volta che la barra dello stordimento sarà completamente piena, il Pokémon boss sarà stordito e reso incapace di agire.\nGli attacchi effettuati in quel momento infliggeranno più danni.
 System_BossRush_Buff_Desc_11559_001	La Difesa del Pokémon boss è aumentata!
 System_BossRush_Buff_Desc_11560_001	La Difesa Speciale del Pokémon boss è aumentata!

@@ -1,7 +1,7 @@
 Activity_Base_Task_Desc_4840_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
 OpsEvent_Task_4995_001	New Season Support Missions
 OpsEvent_Task_4997_Common_001	Novas missões evento: parte [Name:Number Idx="1" ]
-OpsEvent_Task_5027_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a friend
+OpsEvent_Task_5027_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
 OpsEvent_Task_5028_001	Use a função de compartilhamento {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvent_Task_5029_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
 OpsEvent_Task_5031_001	Derrote um total de {0} Pokémon [Grm:Qty S="selvagem" P="selvagens" ]
@@ -36,7 +36,7 @@ OpsEvent_TaskName_5575_001	Game released!
 OpsEvent_TaskName_5576_001	Seven days since release!
 OpsEvent_TaskName_5577_001	Fourteen days since release!
 OpsEvent_TaskName_5578_001	Thirty days since release!
-OpsEvent_TaskDesc_5579_001	Coloca uma abóbora na cabeça do Pokémon {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvent_TaskDesc_5579_001	Coloque uma abóbora na cabeça de um Pokémon {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0} ×{1}: {2}%
 OpsEvent_Task_5033_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] com [Name:PokemonName Idx="1" ]
 OpsEvents_Exchange_Amount_Desc_001	Trocas possíveis

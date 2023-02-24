@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Reçu
 FloatWord_NotHaveTarget	Pas de cible
 Settings_QualityWarning	Ce paramètre n'est pas recommandé. Voulez-vous changer tout de même[Grm:nbsp ]?
 NS_PayMethods	Choisissez la devise pour cet échange.
-matchroomrank_invite_division_txt	Rangs autorisés[Grm:nbsp ]: {0}
+matchroomrank_invite_division_txt	Rangs autorisés[Grm:nbsp ]:\n{0}
 URL_Jump	Touchez ici.
 EnergyPrizePage_OtherReward	Autres
 FriendSys_FromBattleResult	Parties récentes
@@ -766,7 +766,7 @@ EntryCard_CurSession	Saison actuelle
 EntryCard_FrequentlyPokemon_Current	Données de la saison actuelle
 EntryCard_HeadFrame	Cadre d'avatar
 EntryCard_HistoryRank	Meilleur rang enregistré
-EntryCard_HistoryVisitor	Visites anciennes[Grm:nbsp ]:
+EntryCard_HistoryVisitor	Visites anciennes[Grm:nbsp ]: 
 EntryCard_MatchNum	Nombre de combats
 EntryCard_MyVisitor	Visites
 EntryCard_Online_Time	Périodes d'activité préférées
@@ -799,7 +799,7 @@ HeldItem_LevelUp_NotEnough	Vous n'avez pas assez d'Amplificateurs.
 HeldItem_LevelUp_Success	Amélioration réussie
 HeldItem_Property_10	Chargement de la jauge Unité
 HeldItem_Property_14	Taux de critiques
-HeldItem_Property_15	Augmentation des dégâts des coups critiques
+HeldItem_Property_15	Dégâts des coups critiques
 HeldItem_Property_17	Délai de récupération
 Tutorial_TutorialTriggerTips_Text1_20010_2	Régénération des PV
 HeldItem_Property_7	Vitesse d'attaque
@@ -840,7 +840,7 @@ Share_OperationFailed	Une erreur est survenue lors de l'exécution de cette acti
 Share_SaveToAlbumFail	Une erreur est survenue durant la sauvegarde.
 Share_SaveToAlbumSuccess	Sauvegardé dans votre album.
 Share_ShareSuccess	Partagé.
-Shop_Recharge_Doubled_Gift	La 1re fois[Grm:nbsp ]:\nGemmes Æos x 2[Grm:nbsp ]!
+Shop_Recharge_Doubled_Gift	La 1re fois[Grm:nbsp ]:\nGemmes Æos × 2[Grm:nbsp ]!
 Shop_Recharge_Extra_Gift	Gemmes Æos bonus
 Sure_Use_PkmTiYanCard	Voulez-vous utiliser ce permis temporaire[Grm:nbsp ]?
 Switch_Purchase_MultiConfirm	Obtenir cet article pour {0}[Grm:nbsp ]?

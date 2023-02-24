@@ -5,4 +5,6 @@ System_Email_Subject_6131_001	お詫びと補填
 System_Email_Content_6131_001	このたびは、ご迷惑をおかけした皆様へ深くお詫び申し上げます。\n添付より、補填アイテムをお受け取りください。\n\n今後とも引き続き、『Pokémon[Grm:nbsp ]UNITE』をよろしくお願いいたします。
 Energy_Exchange_Tips_001	エナジーブーストタンクを交換しますか？\n※今のタンクのエナジー残量も維持されます。
 Battle_Result_CoinReceived_Progress_001	ウィークリー上限：{0}/{1}
+Battle_Result_CoinReceived_Progress_002	ウィークリー上限：{0}/{1}（{2}日{3}時間{4}分後にリセット）
 System_Coin_Limit_Reset_Time_001	リセットまで：{0}日と{1}時間{2}分
+System_Coin_Limit_Reset_Time_002	（リセットまで：{0}日と{1}時間{2}分）

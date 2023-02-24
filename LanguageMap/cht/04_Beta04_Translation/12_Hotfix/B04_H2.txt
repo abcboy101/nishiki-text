@@ -109,6 +109,7 @@ Pkm_AvatarName_8876_001	特別風格
 Battle_Mode_Name_7585_001	瑪爾競技場：全馬力對戰
 Battle_Mode_HeroBanned_Notice_7587_001	這隻寶可夢無法在這個模式中使用。
 Battle_UnlimitedMode_Help_7625_001	在全馬力對戰中，寶可夢的招式等待時間會大幅縮短，得分速度也會變快。
+Battle_UnlimitedMode_Help_7625_002	在全馬力對戰中，寶可夢的招式和訓練家的對戰道具的等待時間會大幅縮短。\n此外，寶可夢的攻擊速度、得分速度會變快，擊中要害增傷量也會提高。
 Battle_UnlimitedMode_Help_Title_7627_001	規則說明
 OpsEvents_EventTitle_8929_001	天天全馬力對戰！
 OpsEvents_TaskDesc_8930_001	參加{0}場全馬力對戰
@@ -134,7 +135,6 @@ System_Share_BattlePass_LevelUp_Title_8967_001	通行證等級提升！
 System_Share_BattlePass_LevelUp_Desc_8968_001	通行證等級：<color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	我總共領取了<color=#FFEA00>{0}</color>個對戰通行證報酬！
 System_Share_BattlePass_LevelUp_Desc_8970_001	我總共擁有<color=#FFEA00>{0}</color>張集結參賽證！
-System_Share_SuitOwned_8973_001	我的第<color=#FFEA00>{0}</color>件時裝
 System_Share_TrainnerPhoto_8974_001	對戰場數
 Pkm_SkillDesc_9166_001	劈砍前方的對方寶可夢，對其造成傷害。\n若強化普通攻擊的進度條至少有一格，普通攻擊會變為強化普通攻擊。\n發動強化普通攻擊時會快速貫穿對方寶可夢並對其造成傷害。\n每次發動強化普通攻擊時，會消耗一格強化普通攻擊的進度條。
 ErroCode_Falilure_General_001	遊戲發生異常。
@@ -147,8 +147,6 @@ OpsEvents_CDK_Email_Subject_7405_Single_001	兌換的道具已經送達
 OpsEvents_CDK_Email_Content_7406_Single_001	隨信送上您使用兌換碼兌換的道具。\n請從附件收下。
 System_Events_Exchange_Tips_9544_001	開啟兌換提醒
 System_Events_Exchange_Tips_9545_001	關閉兌換提醒
-Pkm_Skill_Desc_7436_002	短時間內會在原地架起大盾。大盾出現的同時會使強化普通攻擊的進度條累積一格，擊退前方的對方寶可夢並使其在短時間內降低移動速度，自身獲得護盾效果。\n大盾消失時會朝前方再發動一次擊退。若有對方寶可夢因此被擊退，強化普通攻擊的進度條會再累積一格。\n此外，由護盾效果得到的HP在大盾消失前就耗盡時，也會朝前方發動擊退。這時強化普通攻擊的進度條將無條件再累積一格。
 Pkm_Skill_Desc_7438_002	朝指定方向衝撞，對命中的對方寶可夢造成傷害。\n強化普通攻擊的進度條會累積一格，隨後會在短時間內用特殊的盾保護自身。這個盾無法防止妨礙效果，但可使傷害無效。盾在承受攻擊後會消失，並使強化普通攻擊的進度條累積一格，同時縮短這個招式的等待時間。
 Pkm_SkillDes_10_MrMime_002	招式命中時，將命中的寶可夢與自身連結，互換雙方的防禦和特防。\n若連結的是對方寶可夢，會對其造成持續傷害，並在短時間內降低其移動速度。這時自身的移動速度會提高。\n若連結的是我方寶可夢，會提高該寶可夢和自身的移動速度。\n只要不和連結的寶可夢相距過遠使連接消失，或將目標轉移至其他寶可夢，上述招式效果就會一直持續。
 Pkm_Skill_Desc_12519_002	招式命中時，將命中的寶可夢與自身連結。在維持連結的期間，自身會提高移動速度並持續回復HP。\n若連結的是我方寶可夢，會提高其移動速度，增加其造成的傷害，並使其持續回復HP。\n若連結的是對方寶可夢，會降低其移動速度，減少其造成的傷害，並對其造成持續傷害。\n和連結的寶可夢相距過遠時，連結就會消失。
-Pkm_SkillDes_10_Vulpix_002	跳向指定地點，在周圍產生極光，減少自身和招式範圍內的我方寶可夢受到的傷害。\n在招式範圍內時會提高自身的移動速度，且每次普通攻擊都變為強化普通攻擊。用強化普通攻擊造成傷害時，會回復自身HP。

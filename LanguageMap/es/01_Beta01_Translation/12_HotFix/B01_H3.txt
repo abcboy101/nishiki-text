@@ -5,4 +5,6 @@ System_Email_Subject_6131_001	Disculpa y compensación
 System_Email_Content_6131_001	Pedimos disculpas por las molestias ocasionadas.\n\nEsperamos que la compensación adjuntada sea de tu agrado y que sigas disfrutando de Pokémon[Grm:nbsp ]UNITE.
 Energy_Exchange_Tips_001	¿Quieres instalar otro tanque de multienergía?\nLa energía que le quede al tanque actual se conservará.
 Battle_Result_CoinReceived_Progress_001	Límite semanal: {0}/{1}
+Battle_Result_CoinReceived_Progress_002	Límite semanal: {0}/{1} (Reinicio: {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min)
 System_Coin_Limit_Reset_Time_001	Reinicio: {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min
+System_Coin_Limit_Reset_Time_002	(Reinicio: {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min)

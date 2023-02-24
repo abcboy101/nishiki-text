@@ -1,0 +1,23 @@
+OpsEvents_Event_Name_13427_001	Enfrentamiento frenético de facciones
+OpsEvents_Event_Title_13428_001	Enfrentamiento de facciones
+OpsEvents_Event_Title_13429_001	Misiones de facción
+OpsEvents_Team_Tag_13430_001	Tu facción
+OpsEvents_Team_Tag_13431_001	Facción ganadora
+OpsEvents_Team_Tag_13432_001	Facción perdedora
+OpsEvents_Team_Tag_13433_001	Facción roja
+OpsEvents_Team_Tag_13434_001	Facción azul
+OpsEvents_Event_Title_13435_001	Recompensas
+OpsEvents_Item_Name_13436_001	Tus puntos
+OpsEvents_Battle_Result_13437_001	Enhorabuena por la victoria, facción roja.
+OpsEvents_Battle_Result_13438_001	Enhorabuena por la victoria, facción azul.
+OpsEvents_Team_Select_Confirm_13439_001	¿Quieres unirte a la facción roja? ¡No podrás cambiar de facción una vez que te hayas unido!
+OpsEvents_Team_Select_Confirm_13440_001	¿Quieres unirte a la facción azul? ¡No podrás cambiar de facción una vez que te hayas unido!
+OpsEvents_Team_Select_Tips_13441_001	¡La facción azul está buscando nuevos miembros!
+OpsEvents_Team_Select_Tips_13442_001	¡La facción roja está buscando nuevos miembros!
+OpsEvents_Event_Time_13443_001	Termina dentro de {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min
+OpsEvents_Event_Time_13444_001	La próxima tanda de combates frenéticos empieza dentro de {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min
+OpsEvents_Team_Select_Tips_13445_001	Puedes obtener un sello de la facción a la que elijas unirte.
+OpsEvents_Event_Desc_13446_001	Los combates frenéticos todavía no han comenzado. Estarán disponibles dentro de {0}[Grm:nbsp ]d {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min.
+OpsEvents_Team_Select_Btn_13447_001	Unirse a la facción azul
+OpsEvents_Team_Select_Btn_13448_001	Unirse a la facción roja
+OpsEvents_Event_Rules_13448_001	Elige una facción para el evento y participa en combates frenéticos especiales para acumular puntos. Tras la finalización del evento, recibirás recompensas según la facción a la que hayas representado.\n\n1. Hay dos facciones disponibles en el evento: la facción roja y la facción azul. Para poder participar, tendrás que unirte a una de ellas, que no podrás cambiar durante el evento.\n\n2. Una vez que formes parte de una de las dos facciones, podrás participar en combates frenéticos especiales, que te permitirán acumular puntos con los que recibir recompensas. Los combates estarán disponibles en las siguientes fechas: {2}/{1}, {4}/{3} y {6}/{5}.\n\n3. Al final del evento, la facción ganadora será la que haya obtenido la mayor cantidad de puntos en total. Independientemente de si pierden o ganan, ambas facciones recibirán recompensas, que podrán canjearse hasta {0} día[Grm:Qty P="s" ] tras el anuncio de los resultados.

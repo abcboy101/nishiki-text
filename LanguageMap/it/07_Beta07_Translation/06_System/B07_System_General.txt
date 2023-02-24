@@ -1,7 +1,10 @@
 System_Acheivement_Desc_12031_001	Colpisci almeno {0} volt[Grm:Qty S="a" P="e" ] i Pokémon della squadra avversaria con l'esplosione a scoppio ritardato di Fuocobomba o Fuocobomba[Grm:nbsp ]+ in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
 System_Acheivement_Name_12032_001	Esordiente Fuocobomba
+System_Acheivement_Name_12032_002	Esordiente Fuocobomba ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12033_001	Specialista Fuocobomba
+System_Acheivement_Name_12033_002	Specialista Fuocobomba ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12034_001	Master Fuocobomba
+System_Acheivement_Name_12034_002	Master Fuocobomba ([Name:PokemonName Idx="1" ])
 System_Acheivement_Desc_12035_001	Rendi i Pokémon della squadra avversaria incapaci di agire con Psicoshock o Psicoshock[Grm:nbsp ]+ almeno {0} volt[Grm:Qty S="a" P="e" ] in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
 System_Acheivement_Name_12036_001	Esordiente Psicoshock ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12037_001	Specialista Psicoshock ([Name:PokemonName Idx="1" ])
@@ -26,7 +29,7 @@ System_Medal_Type_12177_001	Emblema d'argento ({0})
 System_Medal_Type_12178_001	Emblema di bronzo ({0})
 System_Medal_Type_12179_001	Emblemi stile lotta
 System_Medal_Type_12180_001	Emblemi lotta
-System_Badge_Btn_12393_001	Sblocca combinazione emblemi
+System_Badge_Btn_12393_001	Sblocca combinazione medaglie
 System_Badge_Tips_12395_001	Non la puoi sbloccare perché non hai abbastanza monete Heos.
 System_Badge_Tips_12396_001	Monete Heos aggiuntive richieste: 
 System_Badge_Tips_12397_001	Sbloccata

@@ -49,8 +49,8 @@ System_Friends_Tab_Desc_7100_001	Équipiers récents (hors amis)
 System_Friends_Relation_Combined_7099_001	{0} ({1})
 System_Settings_QuickChat_6993_001	Voulez-vous rétablir les paramètres par défaut[Grm:nbsp ]?
 System_Return_WelcomeMessage_6972_001	Comment vas-tu[Grm:nbsp ]? Cela faisait un moment qu'on ne t'avait pas [Grm:Gen M="vu" F="vue" ] à Æos. {0} jours, pour être exacte.\nCela te dirait de lancer un Combat Unité avec {1}[Grm:nbsp ]? Je sais que c'est soudain, mais il a attendu ton retour avec impatience, tu sais... Après cette partie, je te donnerai des cadeaux pour te souhaiter un bon retour : {2} Pièce[Grm:Qty P="s" Idx="2" ] Æos... et d'autres surprises, mais je ne t'en dis pas plus pour le moment[Grm:nbsp ]!
-System_Return_Rewards_Title_7407_001	Tenue [Name:PokemonName Idx="1" ]\n(en location pendant {0} [Grm:Qty S="jour" P="jours" ])
-System_Return_Rewards_Desc_7407_001	Vous permet de porter la tenue [Name:PokemonName Idx="1" ] pendant {0} [Grm:Qty S="jour" P="jours" ].
+System_Return_Rewards_Title_7407_Common_001	Tenue [Name:PokemonName Idx="1" ]\n(en location pendant {0} [Grm:Qty S="jour" P="jours" ])
+System_Return_Rewards_Desc_7407_Common_001	Vous permet de porter la tenue [Name:PokemonName Idx="1" ] pendant {0} [Grm:Qty S="jour" P="jours" ].
 System_Settings_Privacy_Option_7614_001	Refuser les invitations à rejoindre une équipe hormis celles provenant d'amis
 System_Settings_Privacy_Status_7615_001	Passer «[Grm:nbsp ]invisible[Grm:nbsp ]» temporairement (vous apparaîtrez de nouveau en ligne lorsque vous relancerez le jeu)
 System_Settings_Privacy_Status_7616_001	Passer «[Grm:nbsp ]invisible[Grm:nbsp ]» en permanence (pour réapparaître en ligne, veuillez appliquer le changement dans les paramètres)
@@ -65,5 +65,5 @@ SystemHelp_MapHelp_StandardBattles_002	Carte[Grm:nbsp ]: Stade Outremer (5 contr
 SystemHelp_MapHelp_QuickBattles_002	Vous pouvez disputer des parties rapides sur trois terrains différents. Chacun possède ses propres règles, et le terrain disponible change chaque jour.\n1. L'Arène Outremer\n2. Le Jardin des Senteurs\n3. Pergéliville\n\nIl est possible de disputer des parties aléatoires, avec des amis ou contre l'ordinateur sur ces trois terrains.\n\n1. Partie aléatoire\nConnecte aléatoirement des joueurs de force similaire. Vous pouvez inviter vos amis dans votre équipe.\n\n2. Partie contre l'ordinateur\nPermet de combattre contre une équipe de Dresseurs. Vous pouvez lancer une recherche de joueurs ou inviter des amis dans un salon pour lancer le combat.
 BattlePass_HistoryTitle_002	Statistiques du Pass de combat
 System_Trainner_Avatar_Tips_7528_002	Vous avez appliqué sur votre photo Unité certains autocollants ou cadres que vous ne possédez pas.\nVoulez-vous annuler les modifications en cours et revenir à la dernière photo Unité sauvegardée[Grm:nbsp ]?
-System_Time_Duration_General_8959_001	{0}[Grm:nbsp ]j, {1}[Grm:nbsp ]h, {2}[Grm:nbsp ]min
-System_Time_Duration_General_8960_001	{0}[Grm:nbsp ]h, {1}[Grm:nbsp ]min
+System_Time_Duration_General_8959_001	{0}[Grm:nbsp ]j {1}[Grm:nbsp ]h {2}[Grm:nbsp ]min
+System_Time_Duration_General_8960_001	{0}[Grm:nbsp ]h {1}[Grm:nbsp ]min

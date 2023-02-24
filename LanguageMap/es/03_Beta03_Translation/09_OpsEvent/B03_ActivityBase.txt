@@ -20,6 +20,8 @@ OpsEvent_Item_SkillName_6100_001	Humo Centrador
 OpsEvent_Item_SkillName_6102_001	Bola de Nieve
 OpsEvent_Item_SkillName_6104_001	Humo Salida
 OpsEvent_Item_SkillName_6106_001	Bomba Curativa
+OpsEvent_My_Info_5872_001	Luces festivas
+OpsEvent_Name_5870_001	Desafíos
 OpsEvent_Progress_Tips_5903_001	¡¿Acaso la silueta de la foto ha cambiado?!
 OpsEvent_Redirect_Option_5819_001	¡Artículos festivos disponibles!
 OpsEvent_Reward_Name_5890_001	Regalo
@@ -45,6 +47,7 @@ OpsEvent_TaskDesc_5689_001	Actualiza tu foto Unite {0} ve[Grm:Qty S="z" P="ces" 
 OpsEvent_TaskDesc_5691_001	Canjea tu energía por energipremios {0} ve[Grm:Qty S="z" P="ces" ]
 EventCenter_Task_6051_001	Participa en {0} combate[Grm:Qty P="s" ] con Pokémon de roles distintos cada vez
 OpsEvent_Item_SkillDesc_6096_001	Otorga un escudo temporalmente e intercambia posiciones con el rival al que apunta, además de reducir temporalmente su velocidad de desplazamiento.
+OpsEvent_Item_SkillDesc_6096_002	Reduce temporalmente la velocidad de desplazamiento del rival al que golpea e intercambia posiciones con él.
 OpsEvent_Item_SkillDesc_6098_001	Lanza un imán para atraer hacia sí a un rival y reducir temporalmente su velocidad de desplazamiento.
 OpsEvent_Item_SkillDesc_6100_001	Lanza una bomba de humo que se expande en forma de círculo si alcanza a un rival. El humo reduce temporalmente la velocidad de desplazamiento de los rivales en el área de efecto, los atrae hacia el centro y los incapacita.
 OpsEvent_Item_SkillDesc_6102_001	Se transforma en una gran bola de nieve que, al rodar, inflige daño a los rivales en su trayectoria, además de lanzarlos por los aires.
@@ -56,7 +59,13 @@ EventCenter_Title_6037_001	Uno para todos...\n¡y todos para Unite!
 NewbieGift_TitleDesc_001	Las recompensas se actualizan cada día a la siguiente hora: {0}. ¡Inicia sesión para recibirlas!
 EventCenter_Finish_Btn_001	¡Vamos!
 EventCenter_Event_Status_Closed_001	Por desbloquear
+EventCenter_EventDesc_6039_001	¡Completa misiones para reunir luces festivas e ilumina el árbol para obtener recompensas especiales! Intenta acumular todas las luces festivas que puedas y... ¡lúcete!
 EventCenter_EventDesc_6040_001	¡Este evento te depara toda clase de regalos!\n\nLos regalos varían cada día de forma aleatoria y, además, podrás elegir uno especial entre varias opciones. Tienes un máximo de tres oportunidades para conseguir un regalo especial, y solo durante una franja horaria concreta, así que... ¡no lo dejes escapar!\n\n¡Procura iniciar sesión mientras se celebra este evento!
+EventCenter_Task_6046_001	Participa {0} [Grm:Qty S="vez" P="veces" ] en ¡Bolazos de nieve en Ciudad Álgida!
+EventCenter_Task_6047_001	Convierte a rivales en muñecos de nieve {0} [Grm:Qty S="vez" P="veces" ]
+EventCenter_Task_6048_001	Utiliza con éxito un objeto de combate especial {0} [Grm:Qty S="vez" P="veces" ]
+EventCenter_Task_6049_001	Asiste a un aliado para que convierta en muñecos de nieve a los rivales {0} [Grm:Qty S="vez" P="veces" ]
+EventCenter_Task_6050_001	Consigue {0} regalo[Grm:Qty P="s" ] en los combates
 Banner_Title_5667_001	Oscuridad absoluta
 OpsEvents_ItemName_6255_001	Potenciabases
 OpsEvents_ItemDesc_6255_001	Si se utiliza cerca o dentro de una base aliada, potencia temporalmente el escudo y el poder curativo que esa base proporciona a tu equipo.
@@ -64,6 +73,7 @@ OpsEvents_ItemName_6257_001	Cargador Unite
 OpsEvents_ItemDesc_6257_001	Aumenta al máximo la velocidad de anotación e incrementa temporalmente la velocidad de desplazamiento.
 OpsEvents_ItemName_6259_001	Turbohélice
 OpsEvents_ItemDesc_6259_001	Te lanza hacia delante gracias al viento que genera, haciendo que empujes a los rivales en tu trayectoria.
+OpsEvents_ItemDesc_6259_002	Te lanza hacia delante gracias al viento que genera, haciendo que empujes a los rivales en tu trayectoria hasta que un obstáculo los detenga.
 OpsEvents_Item_Skill_Effect_6261_001	Velocidad de derretimiento[Grm:nbsp ]↑
 OpsEvents_ItemName_6262_001	Regalo
 OpsEvents_ItemName_6263_001	Regalazo

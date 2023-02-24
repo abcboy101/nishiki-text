@@ -73,7 +73,6 @@ System_Achievement_Task_Desc_9435_001	Dalam pertarungan tunggal, buat jurus Giga
 System_Achievement_Title_9436_001	Giga Drain - Pemula
 System_Achievement_Title_9437_001	Giga Drain - Eksper
 System_Achievement_Title_9438_001	Giga Drain - Master
-System_Achievement_Task_Desc_9439_001	Dalam pertarungan tunggal, pertahankan ikatan dari jurus Guard Swap atau Guard Swap+ selama lebih dari {0} detik\n(Total {1} pertarungan)
 System_Achievement_Title_9440_001	Guard Swap - Pemula
 System_Achievement_Title_9440_002	Power Swap - Pemula
 System_Achievement_Title_9441_001	Guard Swap - Eksper
@@ -120,7 +119,7 @@ System_Achievement_Task_Desc_9479_001	Dalam pertarungan tunggal, buat serangan d
 System_Achievement_Title_9480_001	Brave Bird - Pemula
 System_Achievement_Title_9481_001	Brave Bird - Eksper
 System_Achievement_Title_9482_001	Brave Bird - Master
-System_Achievement_Task_Desc_9483_001	Dalam pertarungan tunggal, buat jurus Kecepatan Ekstrem atau Kecepatan Ekstrem+ mengenai Pokémon lawan yang menjadi target Kecepatan Ekstrem. Reset masa tunggu jurus lebih dari {0} kali (Total {0} pertarungan)
+System_Achievement_Task_Desc_9483_001	Dalam pertarungan tunggal, buat jurus Kecepatan Ekstrem atau Kecepatan Ekstrem+ mengenai Pokémon lawan yang menjadi target Kecepatan Ekstrem. Reset masa tunggu jurus lebih dari {0} kali (Total {1} pertarungan)
 System_Achievement_Title_9484_001	Kecepatan Ekstrem - Pemula
 System_Achievement_Title_9485_001	Kecepatan Ekstrem - Eksper
 System_Achievement_Title_9486_001	Kecepatan Ekstrem - Master
@@ -178,7 +177,6 @@ Pkm_SkillDesc_9596_003	Menyebabkan kerusakan ke Pokémon lawan di area terdampak
 Pkm_SkillDesc_9595_003	Melakukan serangan beruntun menggunakan tulang. Menyebabkan kerusakan, menghempaskan Pokémon lawan, dan menjadikannya target dari Kecepatan Ekstrem.\nSaat serangan beruntun selesai, tulang akan terlempar jauh. Dapat menyerbu titik tempat tulang terjatuh, dan menyebabkan kerusakan ke Pokémon lawan di area sekitar dengan menggunakan jurus ini sekali lagi.
 Pkm_SkillDesc_9593_003	Menyebabkan kerusakan beruntun dengan Serangan Dasar.\nJangkauan Serangan Dasar memanjang setelah berevolusi.\nDapat memberikan kerusakan tambahan dengan Serangan Dasar ketika Pokémon lawan dalam kondisi terbakar.
 Battle_Map_Help_Desc_9660_001	[Name:PokemonName Idx="1" ] akan muncul di jalan atas dan bawah Stadium Mer {0} menit setelah pertarungan dimulai.\nSetelah KO, akan muncul lagi {1} detik setelahnya. Tetapi, [Name:PokemonName Idx="3" ] akan menghilang setelah [Name:PokemonName Idx="2" ] muncul.
-Pkm_Skill_Desc_7436_003	Memegang perisai besar di area tersebut untuk sesaat.\nPada saat memunculkan perisai, Barometer Penguat terisi satu, menghempaskan Pokémon lawan yang berada di depan, dan mendapatkan efek perisai untuk diri sendiri.\nMengeluarkan hempasan ke depan sekali lagi pada saat perisai menghilang. Jika ada Pokémon lawan yang terhempas, Barometer Penguat terisi satu, dan Kecepatan Gerakan Pokémon lawan tersebut berkurang untuk sesaat.\nSelain itu, tetap dapat mengeluarkan hempasan ke depan meskipun kehilangan semua HP yang didapat sebelum perisai menghilang. Pada saat ini, Barometer Penguat akan terisi satu tanpa syarat.
 OpsEvents_CDK_Tips_7393_002	1. Item yang didapat dari kode hadiah akan dikirimkan melalui "Surat".\n2. Kotak surat dapat menyimpan maksimal {0} surat. Surat yang paling lama akan dihapus ketika melebihi kapasitas kotak surat. Silakan tukarkan hadiahnya setelah memastikan kapasitas kotak suratmu terlebih dahulu.\n3. Hadiah akan kedaluwarsa {1} hari setelah dikirim. Pastikan untuk segera mengambil hadiahmu.\n4. Kode hadiah juga memiliki masa berlaku.\nHarap diperhatikan bahwa kode hadiah yang telah kedaluwarsa tidak dapat digunakan lagi.\n5. Setelah penukaran berhasil, memakan waktu paling lama {2} jam sampai hadiah terkirim.\n\nKami mohon pengertiannya untuk menunggu hingga hadiah dikirimkan.
 Battle_Map_Help_Statium_Desc2_002	Di Stadium Mer, [Name:PokemonName Idx="1" ] muncul {0} detik setelah pertarungan dimulai, dan tidak akan muncul lagi setelah KO.
 Pkm_Skill_Name_9678_001	Jurus UNITE: Laser Malapetaka Dural

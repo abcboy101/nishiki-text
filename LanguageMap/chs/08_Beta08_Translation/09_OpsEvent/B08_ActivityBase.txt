@@ -1,1 +1,43 @@
+OpsEvents_Battle_Result_Title_12736_001	任务进度
+OpsEvents_Task_Progress_12737_001	已完成（{0}）
+OpsEvents_Task_Progress_12738_001	进行中（{0}）
+OpsEvents_Task_Tips_12739_001	已完成{0}个任务！
+OpsEvents_Task_Progress_Tips_12740_001	已推进{0}个任务的进度！
+OpsEvents_Item_Name_12794_001	帕底亚地区制服（紫）
+OpsEvents_Item_Name_12795_001	帕底亚地区制服（朱）
+OpsEvents_Event_Title_13009_001	极光挑战任务
+OpsEvents_Event_Name_13066_001	集结庆佳节活动
+OpsEvents_Event_Desc_13067_001	1.活动开始后，完成集结对战事务局的每周任务和每日任务，即可获得任务积分。\n2.任务积分达到指定数量后，集结对战事务局的特殊任务即为完成，并可获得[Name:PokemonName Idx="1" ]的集结参赛证。
+OpsEvents_Event_Title_13070_001	新春幸运抽奖
+OpsEvents_Event_Desc_13071_001	累计抽奖次数：
+OpsEvents_Event_Tips_13074_001	当前无法抽奖
+OpsEvents_Event_Btn_13075_001	抽奖{0}次
+OpsEvents_Event_Tips_13076_001	{0}小时{1}分钟后可进行抽奖。
+OpsEvents_Event_Tips_13404_001	{0}天{1}小时{2}分钟后可进行抽奖。
+OpsEvents_Event_Tips_13406_001	{0}分钟{1}秒后可进行抽奖。
+OpsEvents_Event_Tips_13407_001	{0}秒后可进行抽奖。
+OpsEvents_Event_Tips_13077_001	抽奖次数
+OpsEvents_Event_Tips_13078_001	在期间内消耗抽奖次数进行抽奖，即可获得报酬。
+OpsEvents_Event_Tips_13079_001	我在新春幸运抽奖抽中了{0}亿奥斯币！
+OpsEvents_Event_Desc_13080_001	在累积抽奖次数阶段，完成每日任务即可获得抽奖次数，但无法进行抽奖。每天可获得的抽奖次数会持续增加。\n在抽奖阶段可以进行抽奖，但无法再获得抽奖次数。点击抽奖按键即可消耗抽奖次数，获得报酬。\n若按下“抽奖{0}次”，则会仅播放{1}次抽奖动画。\n\n每日可获得次数：\n活动开始第{2}天：每天登录可获得{3}次，每天对战可获得{4}次。\n活动开始第{5}天：每天登录可获得{6}次，每天对战可获得{7}次。\n……\n活动开始第{8}天：每天登录可获得{9}次，每天对战可获得{10}次。\n\n报酬中奖概率：\n一等奖：亿奥斯币{11}枚…{12}%\n二等奖：亿奥斯币{13}枚…{14}%\n三等奖：亿奥斯币{15}枚…{16}%\n其他报酬：剩余概率由亿奥斯券{17}张、亿奥斯券{18}张、持有物强化组件{19}个平分，概率合计为{20}%。\n一等奖、二等奖、三等奖分别仅可获得{21}次。获得后，其所对应的概率将被平分至其他报酬。
+OpsEvents_Rewards_Desc_13008_001	在[Name:MapName Idx="1" ]中完成任务即可获得积分。\n完成每日任务和对战任务可获得的积分量不同！根据获得的积分可领取相应的报酬！\n快来[Name:MapName Idx="2" ]完成任务，获得积分吧！
+OpsEvents_Shop_Btn_13170_001	查看特别优惠
 OpsEvents_Event_Desc_13178_001	若您拥有《宝可梦 朱／紫》的保存数据，即可获得特别的时装。
+OpsEvents_Event_Name_13300_001	发售纪念挑战
+OpsEvents_Banner_Title_13314_001	极光风格
+OpsEvents_Banner_Title_13315_001	树塔风格
+OpsEvents_Banner_Title_13316_001	暖呼呼风格
+OpsEvents_Banner_Title_13318_001	贵族风格
+OpsEvents_Banner_Title_13320_001	礼盒风格
+OpsEvents_Banner_Title_13321_001	响叮铛风格
+OpsEvents_Item_Source_13324_Common_001	随极光风格[Name:PokemonName Idx="1" ]获得
+OpsEvents_Item_Source_13325_Common_001	随树塔风格[Name:PokemonName Idx="1" ]获得
+OpsEvents_Event_Title_13394_001	极光活动
+OpsEvents_Event_Title_13395_001	极光排位赛活动
+OpsEvents_Event_Title_13514_001	新年纪念特别礼物
+OpsEvents_Item_Name_13515_001	租用电子服自选盒
+OpsEvents_Item_Desc_13518_001	可从礼盒中任选{0}件喜欢的租用电子服（租用{1}天）。
+OpsEvents_Battle_Item_Name_13667_001	随机重选参赛证
+OpsEvents_Battle_Item_Desc_13668_001	能随机重选可使用的集结参赛证。
+OpsEvents_BattlePass_Reward_Desc_13670_001	特别贴纸
+OpsEvents_Event_Name_13671_001	全马力队伍对抗战 支援挑战

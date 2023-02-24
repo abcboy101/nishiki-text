@@ -5,4 +5,6 @@ System_Email_Subject_6131_001	致歉與補償通知
 System_Email_Content_6131_001	造成您的不便，我們深表歉意。\n隨信送上補償道具，請從附件收下。\n今後也請繼續支持《Pokémon[Grm:nbsp ]UNITE》。
 Energy_Exchange_Tips_001	確定要更換能量加速罐嗎？\n※剩餘的能量不會在更換後消失。
 Battle_Result_CoinReceived_Progress_001	本週上限：{0}/{1}
+Battle_Result_CoinReceived_Progress_002	本週上限：{0}/{1}（在{2}天{3}小時{4}分後重置）
 System_Coin_Limit_Reset_Time_001	距離重置還剩：{0}天{1}小時{2}分
+System_Coin_Limit_Reset_Time_002	（距離重置還剩：{0}天{1}小時{2}分）

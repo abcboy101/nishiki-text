@@ -109,6 +109,7 @@ Pkm_AvatarName_8876_001	Özel Tarz
 Battle_Mode_Name_7585_001	Mer[Grm:nbsp ]Stadyumu'nda Tam Gaz Mücadele
 Battle_Mode_HeroBanned_Notice_7587_001	Bu Pokémon bu formatta kullanılamıyor.
 Battle_UnlimitedMode_Help_7625_001	Tam Gaz Mücadelelerde Pokémon hareketlerinin dolum süreleri büyük miktarda azalır ve gol hızları artar.
+Battle_UnlimitedMode_Help_7625_002	Öfke maçlarında hareket dolum süreleri ve maç eşyası dolum süreleri büyük ölçüde azaltıldı.\nAyrıca saldırı hızı, gol atma hızı ve kritik vuruş hasarı artırıldı.
 Battle_UnlimitedMode_Help_Title_7627_001	Kurallar
 OpsEvents_EventTitle_8929_001	Her Gün Tam Gaz Mücadele!
 OpsEvents_TaskDesc_8930_001	{0} tam gaz mücadeleye katılın
@@ -134,7 +135,6 @@ System_Share_BattlePass_LevelUp_Title_8967_001	Mücadele Bileti Seviye Artışı
 System_Share_BattlePass_LevelUp_Desc_8968_001	Mücadele bileti seviyesi: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	Şimdiye kadar <color=#FFEA00>{0}</color> mücadele bileti ödülü aldım!
 System_Share_BattlePass_LevelUp_Desc_8970_001	Şimdiye kadar <color=#FFEA00>{0}</color> Unite lisansı aldım!
-System_Share_SuitOwned_8973_001	<color=#FFEA00>{0}</color> numaralı Moda eşyası
 System_Share_TrainnerPhoto_8974_001	Maç Sayısı
 Pkm_SkillDesc_9166_001	Kullanıcı önündeki rakip Pokémon'ları biçerek onlara hasar verir. Yükseltme sayısı bir ya da daha fazlaysa kullanıcının temel saldırısı yükseltilmiş saldırıya dönüşür. Yükseltilmiş saldırı rakip Pokémon'ları hızla delerek onlara hasar verir. Her yükseltilmiş saldırı bir yükseltme sayısı tüketir.
 ErroCode_Falilure_General_001	Bir hata oluştu.
@@ -147,8 +147,6 @@ OpsEvents_CDK_Email_Subject_7405_Single_001	Hediye Kodu Eşyası
 OpsEvents_CDK_Email_Content_7406_Single_001	Hediye kodu takas ederek aldığınız eşyayı burada bulabilirsiniz.\nLütfen ekteki eşyaları alın.
 System_Events_Exchange_Tips_9544_001	Takas Hatırlatıcı: Açık
 System_Events_Exchange_Tips_9545_001	Takas Hatırlatıcı: Kapalı
-Pkm_Skill_Desc_7436_002	Kullanıcının olduğu yerde kısa bir süre odaklanarak kendisi için büyük bir kalkan yaratmasını sağlar.\nBüyük kalkan ortaya çıktığında kullanıcı önündeki rakip Pokémon'ları iter ve hareket hızlarını kısa bir süreliğine düşürür. Aynı zamanda yükseltme sayısı bir artar ve kullanıcı bir kalkan etkisi kazanır.\nBüyük kalkan kaybolduğunda kullanıcı yeniden önündekileri iten bir hareket yapar, bu şekilde herhangi bir rakip Pokémon itilirse yükseltme sayısı bir artar.\nKullanıcının kalkan etkisinden kazanılan tüm SP büyük kalkan kendi kendine yok olmadan önce tüketilirse kullanıcı önündekileri iten bir hareket yapar ama bu durumda yükseltme sayısı koşulsuz olarak bir artar.
 Pkm_Skill_Desc_7438_002	Kullanıcının belirlenen yönde yuvarlanarak isabet ettiği tüm rakip Pokémon'lara hasar vermesini sağlar.\nAyrıca yükseltme sayısını bir artırır ve sonrasında kullanıcı kısa bir süreliğine özel bir kalkan kazanır. Bu kalkan kullanıcıyı engellemelerden korumaz ancak hasar engelleyebilir. Kalkan bir saldırıyı engellediğinde kaybolur, kullanıcının yükseltme sayısı bir artar ve hareketin dolum süresi kısalır.
 Pkm_SkillDes_10_MrMime_002	Kullanıcı ve isabet ettiği Pokémon arasında bir bağ oluşturarak kullanıcının savunma ve Öz. Sav. niteliklerini bağlı Pokémon'unkilerle değiştirir.\nBağlı Pokémon rakip ise hareketten süreli hasar alır ve kullanıcının hareket hızını artırırken bu rakibin hareket hızını azaltır.\nBağlı Pokémon dost ise hem Pokémon'un hem kullanıcının hareket hızı kısa bir süreliğine artar.\nBu etkiler Pokémon'lar birbirine bağlı olduğu sürece devam eder. Kullanıcı ile bağlı Pokémon'un birbirlerinden çok uzaklaşmaları, kullanıcının başka bir Pokémon'u hedef alması ve bazı diğer faktörler bağlantıyı koparır.
 Pkm_Skill_Desc_12519_002	Kullanıcı ve isabet ettiği Pokémon arasında bir bağ yaratır. Bağ geçerli olduğu sürece kullanıcının hareket hızı artar ve SP'si devamlı yenilenir.\nBağlı Pokémon dost ise bu Pokémon'un hareket hızı ile verdiği hasar artar ve SP'si devamlı yenilenir.\nBağlı Pokémon rakip ise bu Pokémon'un hareket hızı ile verdiği hasar azalır ve zamanla hasar alır.\nKullanıcı ile bağlı Pokémon'un birbirlerinden çok uzaklaşmaları bağlantıyı koparır.
-Pkm_SkillDes_10_Vulpix_002	Kullanıcının belirlenen konuma atılarak etrafında kendisinin ve etki alanındaki dost Pokémon'ların aldığı hasarı azaltan bir ışık örtüsü yaratmasını sağlar. Kullanıcı örtünün içerisindeyken hareket hızı artar ve temel saldırıları yükseltilmiş saldırıya dönüşür. Bu yükseltilmiş saldırılar hasar verdiklerinde kullanıcının SP'sini yeniler.

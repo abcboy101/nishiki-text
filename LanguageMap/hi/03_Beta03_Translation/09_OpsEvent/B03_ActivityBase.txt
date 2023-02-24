@@ -14,16 +14,18 @@ OpsEvent_EventName_5809_001	स्पेशल ईवेंट
 OpsEvent_EventName_5823_001	इल्यूमिनेशन चैलेंज
 OpsEvent_EventName_5824_001	फ़ोटो चैलेंज
 OpsEvent_Expired_Tips_5880_001	यह ईवेंट ख़त्म हो चुकी है।
-OpsEvent_Item_SkillName_6096_001	Repositioner
-OpsEvent_Item_SkillName_6098_001	Magnet Puller
-OpsEvent_Item_SkillName_6100_001	Gravity Smoke
-OpsEvent_Item_SkillName_6102_001	Snowball
-OpsEvent_Item_SkillName_6104_001	Returning Smoke
-OpsEvent_Item_SkillName_6106_001	Recovery Bomb
+OpsEvent_Item_SkillName_6096_001	अदला बदली मशीन
+OpsEvent_Item_SkillName_6098_001	चिपकू मैगनेट
+OpsEvent_Item_SkillName_6100_001	ग्रैविटी स्मोक
+OpsEvent_Item_SkillName_6102_001	स्नोबॉल
+OpsEvent_Item_SkillName_6104_001	रिटर्न स्मोक
+OpsEvent_Item_SkillName_6106_001	रिकवरी बॉम्ब
+OpsEvent_My_Info_5872_001	हॉलिडे लाइट
+OpsEvent_Name_5870_001	चैलेंज मिशन
 OpsEvent_Progress_Tips_5903_001	The silhouette in the photo has changed?!
 OpsEvent_Redirect_Option_5819_001	हॉलिडे आइटम अब उपलब्ध हैं!
-OpsEvent_Reward_Name_5890_001	Gift
-OpsEvent_Reward_Tips_5894_001	Please choose {0} [Grm:Qty S="gift" P="gifts" ] to claim from the following.
+OpsEvent_Reward_Name_5890_001	प्रेज़ेंट
+OpsEvent_Reward_Tips_5894_001	आगे आने वाले प्रेज़ेंट में से एक चुन कर प्राप्त करें।
 OpsEvent_Rewards_Note_6115_001	Claim period: 
 OpsEvent_Rewards_Note_6116_001	Please choose {0} [Grm:Qty S="gift" P="gifts" ] to claim from the following.
 OpsEvent_Share_Tips_5899_001	रिवॉर्ड पाने के लिए शेयर करें!  (केवल पहली बार) 
@@ -45,27 +47,35 @@ OpsEvent_TaskDesc_5689_001	अपने यूनाइट स्नैपशॉ
 OpsEvent_TaskDesc_5691_001	एनर्जी रिवॉर्ड्स के लिए एनर्जी एक्सचेंज करें{0} बार
 EventCenter_Task_6051_001	विभिन्न भूमिकाएँ निभाने वाले पोकेमॉन के साथ{0} बैटल में भाग लें
 OpsEvent_Item_SkillDesc_6096_001	Switches the positions of the user and a Pokémon from the opposing team targeted by the user, decreasing the opposing Pokémon’s movement speed for a short time. Also grants the user a shield for a short time.
-OpsEvent_Item_SkillDesc_6098_001	Launches a magnet that pulls an opposing Pokémon toward the user when it hits and decreases that Pokémon’s movement speed for a short time.
-OpsEvent_Item_SkillDesc_6100_001	Shoots a puff of smoke that spreads out into a circular cloud if it hits an opposing Pokémon, decreasing the movement speed of opposing Pokémon in the area of effect for a short time. The smoke then pulls all opposing Pokémon in the area of effect to the center of the cloud, leaving them unable to act for a short time.
-OpsEvent_Item_SkillDesc_6102_001	Has the user become a large snowball and roll, dealing damage to opposing Pokémon it hits and throwing them.
-OpsEvent_Item_SkillDesc_6104_001	Shoots a puff of smoke that spreads out into a cloud if it hits an opposing Pokémon, returning all Pokémon from the opposing team in the area of effect to their base.
-OpsEvent_Item_SkillDesc_6106_001	Creates a special zone centered on the user that rapidly spreads out and shoves nearby opposing Pokémon. Continually restores the HP of ally Pokémon in the area of effect and increases the melting speed of ally Pokémon in the area of effect that have been turned into snowmen.
+OpsEvent_Item_SkillDesc_6096_002	इस्तेमाल करने के बाद कुछ समय के लिए, हिट हुआ विरोधी पोकेमॉन के साथ जगह बदलकर,\nउस समय विरोधी पोकेमॉन की मूवमेंट की गति कम की जाती है।
+OpsEvent_Item_SkillDesc_6098_001	मैगनेट को फेंका जाता है।\nजिस पोकेमॉन पर वह लगता है उसे अपनी ओर खींच कर,\nकुछ समय के लिए मूवमेंट की गति घटा देता है।
+OpsEvent_Item_SkillDesc_6100_001	ढेर सारे धुएं को छोड़ता है।\nवह धुआँ अगर विरोधी पोकेमॉन को लगे तो धुआँ गोल आकार में फैलता है,\nऔर इफ़ेक्ट के एरिया में होने वाले विरोधी पोकेमॉन की मूवमेंट की गति कुछ समय के लिए कम कर देता है।\nउसके बाद इफ़ेक्ट के एरिया में होने वाले विरोधी पोकेमॉन को गोले के बीच में खींच कर,\nकुछ समय के लिए उनको हिलने-डुलने लायक नहीं छोड़ता।
+OpsEvent_Item_SkillDesc_6102_001	एक बड़े से स्नोबॉल में बदल कर लुड़काता है। जो पोकेमॉन इससे हिट होगा उसे उड़ा दिया जाएगा।
+OpsEvent_Item_SkillDesc_6104_001	ढेर सारा धुआँ छोड़ता है।\nयह धुआँ अगर विरोधी पोकेमॉन को हिट करे तो वह फैल जाता है,\nऔर इफ़ेक्ट वाले एरिया में होने वाले सारे विरोधी टीम के पोकेमॉन को स्टार्ट बेस में भेज देता।
+OpsEvent_Item_SkillDesc_6106_001	यूज़र के पोकेमॉन को बीच में रख कर एक ज़ोन बनता है जो एकदम से फैल जाता है।\nआस-पास में होने वाले विरोधी पोकेमॉन को धक्का देकर उड़ा दिया जाता है, और इफ़ेक्ट वाले एरिया में\nहोने वाले दोस्त पोकेमॉन के HP को लगातार रिस्टोर कराता है।\nसाथ में, इफ़ेक्ट वाले एरिया में होने वाले स्नोमैन बन गए दोस्त पोकेमॉन की बर्फ को जल्दी से पिघलाता है।
 EventCenter_Label_6037_001	Limited Licenses for All Pokémon
 EventCenter_Title_6036_001	पूरी ताक़त झोंक देने वाली बैटल!
 EventCenter_Title_6037_001	सबके साथ जुड़ें!
 NewbieGift_TitleDesc_001	रिवॉर्ड प्रतिदिन {0}बजे अपडेट किए जाते हैं। उन्हें क्लेम करने के लिए लॉग इन करें!
 EventCenter_Finish_Btn_001	चैलेंज
 EventCenter_Event_Status_Closed_001	अभी तक अनलॉक नहीं हुआ
+EventCenter_EventDesc_6039_001	हॉलिडे लाइट को जमा करके ट्री को चमकाएं!\nहॉलिडे लाइट मिशन क्लियर करने पर प्राप्त होती है।\n\nट्री को चमकाने जाए तो एक स्पेशल रिवॉर्ड आपका इंतज़ार करेगा।\nधीरे-धीरे चमकाते जाएं!
 EventCenter_EventDesc_6040_001	इस ईवेंट में भाँति-भाँति के उपहार आपका इंतज़ार कर रहे हैं! \n\n\n\nहर दिन रैंडम तरीके से बदलने वाले उपहारों के अलावा आपके पास अनेक विकल्पों में से अपनी पसंद के विशेष उपहार चुनने के अवसर भी मौजूद हैं! केवल विशिष्ट अवधियों के दौरान विशेष उपहार खोलने के आपके पास तीन ही अवसर हैं, इसलिए उन्हें न चूकें! \n\n\n\nईवेंट की अवधि में लॉग इन का प्रयास जारी रखना न भूलें! 
+EventCenter_Task_6046_001	शिवर सिटी की स्नोबॉल बैटल में {0} बार हिस्सा लें
+EventCenter_Task_6047_001	विरोधी पोकेमॉन को {0} बार स्नो मैन बनाएं
+EventCenter_Task_6048_001	स्पेशल बैटल आइटम को सफलता से {0} बार इस्तेमाल करें
+EventCenter_Task_6049_001	दोस्त पोकेमॉन को असिस्ट करके, विरोधी पोकेमॉन को {0} बार स्नो मैन बनाए
+EventCenter_Task_6050_001	बैटल के बीच में {0} प्रेज़ेंट प्राप्त करें
 Banner_Title_5667_001	Agent of Disaster
 OpsEvents_ItemName_6255_001	Goal Zone Booster
 OpsEvents_ItemDesc_6255_001	Increases the shield and HP recovery effects of an ally goal zone for a short time when used within or near that goal zone.
 OpsEvents_ItemName_6257_001	Unite Ball Charger
 OpsEvents_ItemDesc_6257_001	Increases the goal-scoring speed charge to its max, and increases the user’s movement speed for a short time.
-OpsEvents_ItemName_6259_001	Pokémon Propeller
+OpsEvents_ItemName_6259_001	हवाई पंखा
 OpsEvents_ItemDesc_6259_001	Propels the user forward into a dash, shoving any opposing Pokémon it hits.
-OpsEvents_Item_Skill_Effect_6261_001	Melting Speed Increased
-OpsEvents_ItemName_6262_001	Present
+OpsEvents_ItemDesc_6259_002	यूज़र को आगे बढ़ाकर उनसे डैश करवाता है।\nडैश करते हुए जो पोकेमॉन टकराते है उन्हें बाधाओ से टकराने तक धक्का देकर उड़ा देते है।
+OpsEvents_Item_Skill_Effect_6261_001	पिघलने की गति में बढ़ाव
+OpsEvents_ItemName_6262_001	प्रेज़ेंट
 OpsEvents_ItemName_6263_001	Big Present
 Banner_Title_5665_001	आर्मर स्टाइल: [Name:PokemonName Idx="1" ]
 OpsEvents_Title_6216_001	टोटल स्कोर चैलेंज
@@ -79,7 +89,7 @@ OpsEvents_ItemDesc_6222_001	Collect melodies, and exchange them for items.
 OpsEvents_Share_Slogan_6229_001	Collect snowflakes to complete the photo!
 OpsEvents_Giftbox_Tips_6237_001	Choose your gift.
 OpsEvents_ActionName_6271_001	Cheer
-OpsEvents_ActionName_6272_001	Pose
+OpsEvents_ActionName_6272_001	पोज़
 Banner_Title_6291_Common_001	Training Style: [Name:PokemonName Idx="1" ]\nTraining Style: [Name:PokemonName Idx="2" ]
 AvatarSuit_Name_6487_001	सूट सेट
 AvatarSuit_Name_6488_001	सूट सेट: हेडवेयर

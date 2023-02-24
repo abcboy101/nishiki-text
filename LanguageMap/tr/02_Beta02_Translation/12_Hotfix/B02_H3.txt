@@ -1,7 +1,7 @@
 BattlePass_Expire_Prenotice_001	Bu mücadele biletinin süresi yakında dolacak.
 EventCenter_Event_Title_5710_001	New Season Ranked Match Missions
 EventCenter_Title_5731_001	Halloween Log-In Bonus
-EventCenter_Title_5732_001	Halloween in Mer Stadium
+EventCenter_Title_5732_001	Mer Stadyumu'nda Cadılar Bayramı
 EventCenter_Title_5733_001	Halloween Daily Missions
 EventCenter_Title_5734_001	Pumpkin Exchange
 EventCenter_Title_5735_001	Halloween Items Available!
@@ -36,9 +36,9 @@ Pkm_SkillDesc_Greedent_5795_001	Geliştirme: Hareketin verdiği hasar ve Meyve d
 Pkm_SkillDesc_Greedent_5808_001	Kullanıcının SP yenilemek için bir Meyve yiyip belirlenen bölgeye atılarak etki alanındaki rakip Pokémon'lara hasar vermesini ve onları fırlatmasını sağlar. Daha sonra kullanıcı özel bir Meyve yer, bu Meyve kullanıcının tüm hareketlerinin dolum süresini sıfırlar ve kuyruğunda sakladığı Meyvelerin azalmasını kısa bir süreliğine engeller.
 OpsEvent_ItemDesc_5826_001	Etkinlik süresince balkabağı toplayıp çeşitli eşyalarla takas edin.
 OpsEvent_ItemDesc_5827_001	A box with pumpkins in it. If you’re lucky, there might be lots inside!
-OpsEvent_TaskDesc_5838_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
-OpsEvent_TaskDesc_5839_001	Participate in {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
-OpsEvent_TaskDesc_5840_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ]
+OpsEvent_TaskDesc_5838_001	Mer Stadyumu'nda {0} Cadılar Bayramı maçına katılın
+OpsEvent_TaskDesc_5839_001	Bir arkadaşınızla Mer Stadyumu'nda {0} Cadılar Bayramı maçına katılın
+OpsEvent_TaskDesc_5840_001	Mer Stadyumu'nda {0} Cadılar Bayramı maçı kazanın
 OpsEvent_TaskDesc_5841_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
 OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.
 OpsEvent_Guide_Tips_5842_002	Kullanıcının rakip Pokémon'ların kafalarına balkabağı fırlatmasını sağlar. Kafaları balkabağıyla kaplanan rakip Pokémon'lar kendi hareketlerini kullanamaz ve normale dönmek için bir süre beklemeleri gerekir.\nBu hareketle vahşi Pokémon'lara vurmak hasar verir ve onları etkisiz hale getirir. Ayrıca Balkabağı Atışı'nın dolum süresi azalır.
@@ -64,8 +64,8 @@ Avatar_ItemName_5861_001	Unite Dereceli Seti: Üst ve Alt
 Avatar_ItemName_5862_001	Unite Dereceli Seti: Eldiven
 Avatar_ItemName_5863_001	Unite Dereceli Seti: Çorap
 Avatar_ItemName_5864_001	Unite Dereceli Seti: Ayakkabı
-Battle_Map_Name_5865_001	Halloween in Mer Stadium
-OpsEvent_SkillName_5866_001	Pumpkin Toss
+Battle_Map_Name_5865_001	Mer Stadyumu'nda Cadılar Bayramı
+OpsEvent_SkillName_5866_001	Balkabağı Atışı
 OpsEvent_SkillName_5867_001	Pumpkin Tackle
 EventCenter_Exchanged_Status_001	Takas Edilmiş
 Avatar_ItemName_6193_001	Hava Yastıklı Ayakkabı (Kahverengi)

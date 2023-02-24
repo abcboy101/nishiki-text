@@ -384,7 +384,7 @@ Activity_Task_Status_GetRewardSuccess	Claimed
 FloatWord_NotHaveTarget	No Target
 Settings_QualityWarning	This setting is not recommended. Change anyway?
 NS_PayMethods	Choose what you’d like to exchange.
-matchroomrank_invite_division_txt	Eligible ranks: {0}
+matchroomrank_invite_division_txt	Eligible ranks:\n{0}
 URL_Jump	Tap Here
 EnergyPrizePage_OtherReward	Other
 FriendSys_FromBattleResult	Recent Battle
@@ -766,7 +766,7 @@ EntryCard_CurSession	Current Season
 EntryCard_FrequentlyPokemon_Current	Current Season Data
 EntryCard_HeadFrame	Portrait Frame
 EntryCard_HistoryRank	Highest Recorded Rank
-EntryCard_HistoryVisitor	Past Views:
+EntryCard_HistoryVisitor	Past Views: 
 EntryCard_MatchNum	No. of Battles
 EntryCard_MyVisitor	Views
 EntryCard_Online_Time	Active Online Times
@@ -775,7 +775,7 @@ EntryCard_SeasonRank	Current Season Rank
 EntryCard_Switch_btn_check	Check
 EntryCard_Switch_btn_turn	Flip Unite Snapshot
 EntryCard_Switch_btn_visit	See Profile Views
-EntryCard_TodayVisitor	Views Today:
+EntryCard_TodayVisitor	Views Today: 
 EntryCard_Visitor	Recent Views
 EntryCard_Visitor_Hour	{0} [Grm:Qty S="hour" P="hours" ] ago
 EntryCard_Visitor_Minute	{0} [Grm:Qty S="minute" P="minutes" ] ago

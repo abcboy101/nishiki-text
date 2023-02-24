@@ -109,6 +109,7 @@ Pkm_AvatarName_8876_001	Estilo Especial
 Battle_Mode_Name_7585_001	Batalha Furiosa no Estádio[Grm:nbsp ]Mar
 Battle_Mode_HeroBanned_Notice_7587_001	Este Pokémon não pode ser usado neste formato.
 Battle_UnlimitedMode_Help_7625_001	Nas batalhas furiosas, as recargas dos movimentos de Pokémon são bastante reduzidas e a velocidade de marcação de gol é aumentada.
+Battle_UnlimitedMode_Help_7625_002	Em batalhas Furiosas, as recargas dos movimentos e de itens de batalha são bastante reduzidas, e a velocidade de ataque, velocidade de marcação de gol e o dano de acerto crítico são aumentados.
 Battle_UnlimitedMode_Help_Title_7627_001	Regras
 OpsEvents_EventTitle_8929_001	Batalhas Furiosas diárias!
 OpsEvents_TaskDesc_8930_001	Participe de {0} [Grm:Qty S="batalha furiosa" P="batalhas furiosas" ]
@@ -134,7 +135,6 @@ System_Share_BattlePass_LevelUp_Title_8967_001	O passe de batalha subiu de níve
 System_Share_BattlePass_LevelUp_Desc_8968_001	Nível do passe de batalha: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8969_001	Eu recebi <color=#FFEA00>{0}</color> [Grm:Qty S="recompensa" P="recompensas" ] do passe de batalha até agora!
 System_Share_BattlePass_LevelUp_Desc_8970_001	Eu obtive <color=#FFEA00>{0}</color> [Grm:Qty S="licença" P="licenças" ] Unite até agora!
-System_Share_SuitOwned_8973_001	Número do item fashion <color=#FFEA00>{0}</color>
 System_Share_TrainnerPhoto_8974_001	Nº de batalhas
 Pkm_SkillDesc_9166_001	Corta os Pokémon oponentes à frente, causando dano a eles. Se o contador de potência estiver em um ou mais, o seu ataque básico torna-se um ataque potenciado. O ataque potenciado perfura rapidamente os Pokémon oponentes, causando dano. Cada ataque potenciado consome um contador de potência.
 ErroCode_Falilure_General_001	Ocorreu um erro.
@@ -147,8 +147,6 @@ OpsEvents_CDK_Email_Subject_7405_Single_001	Item de código de presente
 OpsEvents_CDK_Email_Content_7406_Single_001	Aqui está o item recebido em troca do código de presente.\nPegue o item anexado.
 System_Events_Exchange_Tips_9544_001	Lembrete de troca: ativado
 System_Events_Exchange_Tips_9545_001	Lembrete de troca: desativado
-Pkm_Skill_Desc_7436_002	Foca em um lugar por um curto período para criar um grande escudo sobre si.\nQuando o grande escudo aparece, empurra os Pokémon oponentes à frente, diminuindo a velocidade de movimento deles por um curto período, Ao mesmo tempo, o contador de potência aumenta em um e recebe um efeito de escudo.\nQuando o grande escudo desaparece, executa novamente um movimento de empurrão para frente e, se algum Pokémon oponente for empurrado, o contador de potência aumenta em um.\nSe o total de PS obtido com o efeito de escudo se esgotar antes de o grande escudo desaparecer sozinho, executa um movimento de empurrão para frente, mas, neste caso, aumenta o contador de potência em um incondicionalmente.
 Pkm_Skill_Desc_7438_002	Rola na direção designada, causando dano a qualquer Pokémon oponente que atingir.\nTambém aumenta o contador de potência em um, e fica protegido por um escudo especial por um curto período. Este escudo não protege contra interferências, mas pode anular dano. Quando o escudo bloqueia um ataque, ele desaparece, o contador de potência aumenta em um e a recarga deste movimento é reduzida.
 Pkm_SkillDes_10_MrMime_002	Cria um vínculo com o Pokémon atingido pelo movimento, trocando os valores da própria Defesa e Def. Esp. com os do Pokémon vinculado.\nSe o Pokémon vinculado for um Pokémon oponente, este movimento causará dano prolongado e diminuirá a velocidade de movimento dele, além de aumentar a velocidade de movimento deste Pokémon.\nSe o Pokémon vinculado for um Pokémon aliado, este movimento aumenta a velocidade de movimento dele e deste Pokémon.\nEsses efeitos persistirão enquanto os dois Pokémon permanecerem vinculados. O vínculo desaparecerá se o usuário e o Pokémon vinculado estiverem muito distantes, se o usuário tentar atingir outro Pokémon ou por outros fatores.
 Pkm_Skill_Desc_12519_002	Cria um vínculo com o Pokémon atingido pelo movimento. Enquanto o vínculo estiver ativo, a velocidade de movimento é aumentada e seus PS continuadamente recuperados.\nSe o Pokémon vinculado for um aliado, este movimento aumenta a velocidade de movimento dele e deste Pokémon, aumentando o dano causado e continuando a recuperar seus PS.\nSe o Pokémon vinculado for um Pokémon oponente, este movimento diminuirá a velocidade de movimento dele, reduzirá o dano causado por ele e causará dano prolongado.\nSe o usuário e o Pokémon vinculado estiverem muito distantes, o vínculo desaparecerá.
-Pkm_SkillDes_10_Vulpix_002	Salta para o local designado e cria uma aurora ao redor de si mesmo, reduzindo o dano que recebe e dos Pokémon aliados na área de efeito. Enquanto estiver dentro da aurora, sua velocidade de movimento é aumentada e seus ataques básicos tornam-se ataques potenciados. Esses ataques potenciados restauram PS de si mesmo quando causam danos.
