@@ -1,0 +1,208 @@
+OpsEvents_Challenge_Guide_Tips_14450_001	Du kannst neue Missionen freischalten!
+OpsEvents_Challenge_Guide_Desc_14451_Common_001	Du kannst zufällige Missionen der [Name:PokemonName Idx="1" ]-Herausforderung freischalten und probeweise kostenlos mit [Name:PokemonName Idx="2" ] spielen!
+OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	Du kannst jetzt probeweise kostenlos mit [Name:PokemonName Idx="1" ] spielen.
+OpsEvents_Season_Desc_14457_001	Phase {0}
+System_Background_Entrance_Name_14505_001	Anpassen
+System_Background_Type_14506_001	Hauptmenü-\nHintergrund
+System_Background_Change_Tips_14507_001	Hauptmenü-Hintergrund geändert!
+System_Background_Change_Tips_14508_001	Der Hintergrund wurde temporär geändert. Du kannst jederzeit einen anderen wählen.
+System_Background_Change_Btn_14510_001	Teilen
+System_Background_Share_Desc_14511_001	Hauptmenü-Hintergrund Nummer {0}
+System_Background_Tag_14512_001	Zeitlich begrenzt
+System_Background_FootNote_14513_001	Hauptmenü-Hintergrund ändern
+System_Settings_Option_14517_001	Anzeige der Levelaufstiegsbenachrichtigung für Pokémon
+OpsEvents_Rewards_Desc_14519_Common_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt: Karo ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_14524_Common_001	Karo ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Desc_14525_001	Hast du schon alle niedlichen Sticker gesammelt?
+Pkm_Suit_Name_14526_Common_001	Sagengestalt ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Frame_Desc_14527_Common_001	In der Sagengestalt-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+OpsEvents_Item_Name_14528_Common_001	Sticker (Sagengestalt) ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14529_Common_001	Anmut ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Desc_14530_Common_001	In der Anmuts-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Suit_Name_14531_001	Forschung ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14537_Common_001	Expedition ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14541_001	Sagengestalt
+Pkm_Suit_Name_14542_001	Anmut
+Pkm_Suit_Name_14543_001	Forschung
+Pkm_Suit_Name_14545_001	Expedition
+OpsEvents_Item_Name_14548_Common_001	Sticker (Karo) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_14561_001	Sticker (Sagengestalt)
+OpsEvents_Item_Name_14562_001	Rahmen (Sagengestalt)
+OpsEvents_Item_Name_14563_001	Hintergrund (Sagengestalt)
+Pkm_Skill_Name_14642_001	Schwebedurch
+Pkm_Skill_Name_14644_001	Nachtnebel
+Pkm_Skill_Name_14647_001	Poltergeist
+Pkm_Skill_Name_14648_001	Poltergeist+
+Pkm_Skill_Name_14649_001	Hitzekoller
+Pkm_Skill_Name_14650_001	Hitzekoller+
+Pkm_Skill_Name_14651_001	Begrenzer
+Pkm_Skill_Name_14652_001	Begrenzer+
+Pkm_Skill_Name_14653_001	Unite-Attacke: Mitternachtsflamme
+Pkm_Skill_Desc_14654_001	Fügt das Pokémon gegnerischen Pokémon Schaden zu, ignoriert sein nächster Angriff einen Teil der Spezial-Verteidigung gegnerischer Pokémon.\nDieser Effekt lässt sich bis zu {0}-mal ansammeln.
+Pkm_Skill_Desc_14655_001	Nachdem eine bestimmte Zeit vergangen ist, wird der Standardangriff des Anwenders zu einem verstärkten Angriff, der getroffenen gegnerischen Pokémon Schaden zufügt. Zudem wird ihr Bewegungstempo verringert und sie erleiden Verbrennungen.
+Pkm_Skill_Desc_14656_001	Der Anwender stößt eine kleine Flamme aus, die getroffenen gegnerischen Pokémon Schaden zufügt. Zudem wird ihr Bewegungstempo verringert und sie erleiden Verbrennungen.\nDie Attacke kann für kurze Zeit erneut eingesetzt werden.
+Pkm_Skill_Desc_14657_001	Gegnerische Pokémon innerhalb der Wirkungsfläche sehen eine Illusion, die ihnen Schaden zufügt und sie markiert.\nFügt der Anwender einem markierten gegnerischen Pokémon erneut Schaden zu, wird es für kurze Zeit handlungsunfähig.
+Pkm_Skill_Desc_14658_001	Der Anwender stößt eine mächtige Flamme in die ausgewählte Richtung aus, die getroffenen gegnerischen Pokémon Schaden zufügt. Zudem erleiden sie Verbrennungen.\nDie Spitze der Flamme explodiert und fügt zusätzlichen Schaden zu. Wenn diese Explosion ein gegnerisches Pokémon trifft, wird die Aufladezeit der Attacke verkürzt.
+Pkm_Skill_Desc_14659_001	Verbesserung: Wenn die Explosion an der Spitze der Flamme ein gegnerisches Pokémon trifft, fügt der Anwender für kurze Zeit zusätzlichen Schaden zu.
+Pkm_Skill_Desc_14660_001	Der Anwender erzeugt ein mysteriöses Kraftfeld und lässt darin Trugbilder schwebender Möbelstücke wie Tische und Stühle erscheinen.\nBefinden sich gegnerische Pokémon innerhalb der Grenze dieses Kraftfelds, wird ihr Bewegungstempo verringert.\nKommen sie darüber hinaus in Kontakt mit einem der Trugbilder, wird ihnen zudem Schaden zugefügt.
+Pkm_Skill_Desc_14661_001	Verbesserung: Das Bewegungstempo gegnerischer Pokémon, die sich innerhalb der Grenze des mysteriösen Kraftfelds befinden, wird noch weiter verringert.
+Pkm_Skill_Desc_14662_001	Der Anwender schleudert bis zu {0} aufeinanderfolgende Flammen in einem Bogen auf die ausgewählte Stelle. Getroffenen gegnerischen Pokémon wird Schaden zugefügt und sie erleiden Verbrennungen.\nTrifft eine Flamme ein gegnerisches Pokémon, erhält der Anwender eine Einheit Hitze-Energie.\nWird die Attacke erneut eingesetzt, stößt der Anwender vor sich eine explodierende Flamme aus, durch die getroffene gegnerische Pokémon Verbrennungen erleiden. Zudem wird ihnen Schaden zugefügt, der auf den angesammelten Einheiten Hitze-Energie basiert.\nNachdem dieser Folgeangriff ausgeführt wurde, kann der Anwender für kurze Zeit keine Standardangriffe ausführen.
+Pkm_Skill_Desc_14663_001	Verbesserung: Die Aufladezeit der Attacke wird verkürzt.
+Pkm_Skill_Desc_14664_001	Der Anwender erschafft vor sich einen Bereich, welcher gegnerische Pokémon, die sich beim Erschaffen bereits innerhalb der Wirkungsfläche befinden oder diese daraufhin betreten, gefangen hält und davon abhält, Attacken einzusetzen. Das erste gegnerische Pokémon, das gefangen gehalten wird, wird zudem bewegungsunfähig.
+Pkm_Skill_Desc_14665_001	Verbesserung: Alle gegnerischen Pokémon, die sich beim Erschaffen des Bereichs bereits innerhalb seiner Wirkungsfläche befinden, werden bewegungsunfähig.
+Pkm_Skill_Desc_14666_001	Der Anwender hüllt seine Umgebung in Dunkelheit, wodurch das Sichtfeld gegnerischer Pokémon für kurze Zeit eingeschränkt wird.\nBei erneutem Einsatz der Unite-Attacke stößt der Anwender einen fortwährenden Feuerstrahl in die ausgewählte Richtung aus, der getroffenen gegnerischen Pokémon Schaden zufügt.\nDie Richtung des Strahls kann während des Einsatzes gelenkt werden und am Ende der Attacke wird ein finaler Stoß erzeugt, der zusätzlichen Schaden zufügt.
+Pkm_Skill_Desc_14667_001	Schwebedurch: Das Pokémon ignoriert einen Teil der Spezial-Verteidigung gegnerischer Pokémon.
+Pkm_Skill_Name_14668_001	Eingeschränkte Sicht
+Pkm_Skill_Name_14672_001	Trugträne
+Pkm_Skill_Name_14673_001	Horrorblick
+Pkm_Skill_Name_14674_001	Horrorblick+
+Pkm_Skill_Name_14675_001	Wunschtraum
+Pkm_Skill_Name_14676_001	Wunschtraum+
+Pkm_Skill_Name_14677_001	Schmarotzer
+Pkm_Skill_Name_14678_001	Schmarotzer+
+Pkm_Skill_Name_14679_001	Standpauke
+Pkm_Skill_Name_14680_001	Standpauke+
+Pkm_Skill_Name_14681_001	Unite-Attacke: Mondlichtsprung
+Pkm_Skill_Desc_14682_001	Droht dem Pokémon, weggestoßen, hochgeschleudert oder handlungsunfähig zu werden, wendet es diesen Effekt ab.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+Pkm_Skill_Desc_14683_001	Droht dem Pokémon, weggestoßen, hochgeschleudert oder handlungsunfähig zu werden, wendet es diesen Effekt ab. Zudem wird es für kurze Zeit immun gegenüber Störungen und seine Verteidigung und Spezial-Verteidigung werden erhöht.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+Pkm_Skill_Desc_14684_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, bei dem der Anwender ein gegnerisches Pokémon anfällt und diesem Schaden zufügt. Beim Ausführen dieses verstärkten Angriffs regeneriert der Anwender außerdem KP. Je niedriger seine KP sind, desto stärker fällt die Regeneration aus.
+Pkm_Skill_Desc_14685_001	Der Anwender schießt sternförmige Strahlen, die gegnerischen Pokémon Schaden zufügen und sie markieren.\nBefindet sich der Anwender in der Nähe eines markierten gegnerischen Pokémon, wird sein Bewegungstempo erhöht.\nWenn der Anwender einem markierten gegnerischen Pokémon Schaden zufügt, wird sein nächster Standardangriff zu einem verstärkten Angriff.
+Pkm_Skill_Desc_14686_001	Der Anwender täuscht Weinen vor, wodurch gegnerischen Pokémon im Umkreis Schaden zugefügt wird und ihre Verteidigung und Spezial-Verteidigung verringert werden. Außerdem erhält der Anwender einen Schild.
+Pkm_Skill_Desc_14687_001	Der Anwender hält ein gegnerisches Pokémon mit einem bösen Blick fest, wobei das gegnerische Pokémon für kurze Zeit von einer dunklen Zone umgeben wird, die es nicht verlassen kann.\nBetritt der Anwender diese dunkle Zone, werden seine Standardangriffe für die Dauer des Aufenthalts zu verstärkten Angriffen und es fügt zusätzlichen Schaden zu.
+Pkm_Skill_Desc_14688_001	Verbesserung: Die Wirkungsdauer der dunklen Zone wird verlängert.
+Pkm_Skill_Desc_14689_001	Der Anwender bringt einen Wunsch für ein verbündetes Pokémon zum Ausdruck. Für eine bestimmte Zeit erleidet dieses verringerten Schaden. Anschließend geht der Wunsch des Anwenders in Erfüllung, wodurch bei dem verbündeten Pokémon KP wiederhergestellt werden. Wird das ausgewählte verbündete Pokémon besiegt, bevor sich der Wunsch erfüllt, wird dieser auf ein anderes verbündetes Pokémon in der Nähe übertragen.
+Pkm_Skill_Desc_14690_001	Verbesserung: Der Schaden, den das ausgewählte verbündete Pokémon erleidet, wird zusätzlich verringert und die Menge an KP, die bei ihm wiederhergestellt werden, wenn der Wunsch in Erfüllung geht, wird erhöht.
+Pkm_Skill_Desc_14691_001	Der Anwender macht einen Satz in die ausgewählte Richtung. Wird dabei ein gegnerisches Pokémon getroffen, wird diesem Schaden zugefügt und es wird für kurze Zeit handlungsunfähig. Zudem kann die Attacke bei einem Treffer erneut eingesetzt werden. Bei erneutem Einsatz schwingt der Anwender seinen Schweif vor sich und fügt getroffenen gegnerischen Pokémon damit Schaden zu. Außerdem wird ihr Bewegungstempo verringert und sie werden weggestoßen.\nBeim zweiten Einsatz dieser Attacke wird gegnerischen Pokémon zusätzlicher Schaden zugefügt. Diese Schadensmenge steht in einem proportionalen Verhältnis zu dem Angriff des gegnerischen Pokémon, das vom Anwender während des ersten Einsatzes der Attacke getroffen wurde. Je stärker der Angriff des zuerst getroffenen gegnerischen Pokémon, desto mehr Schaden wird beim zweiten Einsatz zugefügt.
+Pkm_Skill_Desc_14692_001	Verbesserung: Der nächste Standardangriff des Anwenders nach Ende der Attacke wird zu einem verstärkten Angriff.
+Pkm_Skill_Desc_14693_001	Der Anwender wäscht gegnerischen Pokémon im Umkreis mit einer brüllenden Standpauke den Kopf, wodurch ihnen Schaden zugefügt wird und ihr Angriff, Spezial-Angriff und Bewegungstempo verringert werden. Außerdem erhält der Anwender einen Schild.\nDer Anwender brüllt für eine bestimmte Zeit und stößt schließlich einen letzten Schrei aus, wodurch gegnerische Pokémon im Umkreis handlungsunfähig werden. Zudem werden ihr Angriff und Spezial-Angriff noch weiter verringert.\nDieser Effekt eines verringerten Angriffs und Spezial-Angriffs lässt sich ansammeln.
+Pkm_Skill_Desc_14694_001	Verbesserung: Beim Ausstoßen des letzten Schreis werden gegnerische Pokémon länger handlungsunfähig.
+Pkm_Skill_Desc_14695_001	Der Anwender regeneriert kontinuierlich KP, wenn er gerade nicht kämpft.\nAußerdem springt er in die Höhe und absorbiert dabei die Schilde gegnerischer Pokémon im Umkreis. Sobald er auf dem Boden aufkommt, fügt er gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu und sie werden handlungsunfähig.\nAnschließend absorbiert der Anwender für kurze Zeit einen Teil der Schilde, die gegnerische Pokémon innerhalb der Wirkungsfläche erhalten.
+Pkm_Skill_Desc_14696_001	Schmarotzer: Der beim zweiten Einsatz der Attacke zugefügte Schaden wird erhöht.
+Pkm_Skill_Desc_14697_001	Unite-Attacke: Der Anwender regeneriert kontinuierlich KP.
+OpsEvents_Banner_Title_14698_Common_001	Du kannst probeweise kostenlos mit [Name:PokemonName Idx="1" ] spielen und Missionen abschließen.
+OpsEvents_Event_Title_14699_001	Spezial-Missionen zum Pokémon[Grm:nbsp ]UNITE-Wochenende
+OpsEvents_Event_Title_14700_001	Stärkungsmedaillen-Missionen (Platin)
+OpsEvents_Event_Title_14707_Common_001	Herausforderung zum [Name:PokemonName Idx="1" ]-Festival
+OpsEvents_Event_Title_14708_Common_001	Stärkungsmedaillen-Missionen (Platin)
+Pkm_Skill_Desc_14711_001	Flammenwurf+: Der verursachte Schaden wird erhöht.
+OpsEvents_Trainner_Suit_Name_14736_001	Rangkampf-Set (Saison 12)
+OpsEvents_Trainner_Suit_Name_14737_001	Rangkampf-Kopfbedeckung (Saison 12)
+OpsEvents_Trainner_Suit_Name_14738_001	Rangkampf-Oberteil\n(Saison 12)
+OpsEvents_Trainner_Suit_Name_14739_001	Rangkampf-Beinbekleidung (Saison 12)
+OpsEvents_Trainner_Suit_Name_14740_001	Rangkampf-Handschuhe (Saison 12)
+OpsEvents_Trainner_Suit_Name_14741_001	Rangkampf-Socken\n(Saison 12)
+OpsEvents_Trainner_Suit_Name_14742_001	Rangkampf-Schuhe\n(Saison 12)
+OpsEvents_Item_Name_14743_001	Rahmen (Saison 12)
+OpsEvents_Item_Name_14744_001	Hintergrund (Saison 12)
+OpsEvents_Item_Name_14745_001	Sticker (Saison 12)
+OpsEvents_Daily_Task_Progress_Desc_14748_Common_001	Du hast mit [Name:PokemonName Idx="1" ] 1 km zurückgelegt.
+OpsEvents_Daily_Task_Btn_14749_001	Spazieren gehen
+OpsEvents_Daily_Task_Desc_14750_001	Du kannst versteckte Missionen abschließen, um Belohnungen zu erhalten.
+OpsEvents_Daily_Task_Desc_14751_001	Nimm an einem Kampf teil, in dem fünf Spieler [Name:PokemonName Idx="1" ] mit jeweils unterschiedlicher Entwicklung einsetzen.
+OpsEvents_Daily_Task_Progress_14752_001	{0} km
+Battle_Map_Name_14754_Common_001	Evolis Einklang
+Battle_Team_Status_Tips_14761_001	Treffer werden schneller erzielt!
+Battle_Team_Status_Tips_14762_001	Treffer werden deutlich schneller erzielt!
+Battle_Team_Status_Tips_14763_001	Max. Kunststück-Lv. erreicht! Punkte sofort!
+Battle_Notice_Team_Level_Up_14764_001	Der Kunststück-Level\nist gestiegen!
+Battle_Notice_Team_Level_Up_14765_001	Dein Team kann schneller Treffer erzielen!
+Battle_Notice_Team_Level_Up_14766_001	Das gegnerische Team kann schneller Treffer erzielen!
+Battle_Notice_Team_Level_Up_14767_001	Maximaler Kunststück-\nLevel erreicht!
+Battle_Notice_Team_Level_Up_14768_001	Dein Team kann sofort punkten!
+Battle_Notice_Team_Level_Up_14769_001	Das gegnerische Team kann sofort punkten!
+Battle_Notice_Team_Task_Complete_14771_001	Dein Team hat die Kunststück-Mission erfüllt!
+Battle_Notice_Team_Task_Complete_14772_001	Das gegnerische Team hat die Kunststück-Mission abgeschlossen!
+Battle_Notice_Boss_Defeated_14773_001	Dein Team hat 15 Pkt. erhalten und kann sofort punkten!
+Battle_Notice_Boss_Defeated_14774_001	Das gegnerische Team hat 15 Pkt. erhalten und kann sofort punkten!
+Battle_Notice_New_Feature_Guide_14775_001	Erhöhe den Kunststück-Lv. mit Kunststücken und durch den Abschluss von Missionen!
+Battle_Special_Skill_Name_14776_001	Kunststück
+Battle_Special_Skill_Desc_14777_001	Nach einem erfolgreich aufgeführten Kunststück erhält das verbündete Team Kunststück-Punkte.\nSelbst wenn ein Kunststück unterbrochen wird, kannst du dafür einen Teil der Kunststück-Punkte erhalten, die insgesamt verfügbar sind. Es ist also stets einen Versuch wert!
+Battle_Special_Skill_Buff_Desc_14778_001	Wird das Pokémon aus nächster Nähe von einem gegnerischen Angriff getroffen, verliebt sich das gegnerische Pokémon für kurze Zeit. Verliebte Pokémon nähern sich dem Pokémon mit dieser Fähigkeit, welche sich nach dem Auslösen wieder aufladen muss.
+Battle_Special_Skill_Buff_Desc_14779_001	Treffer können schneller erzielt werden.
+Battle_Special_Skill_Buff_Desc_14780_001	Treffer können deutlich schneller erzielt werden.
+Battle_Special_Skill_Buff_Desc_14781_001	Das Bewegungstempo des Pokémon wird für kurze Zeit erhöht und es kann sofort punkten.
+Battle_Team_Task_Status_Tips_14782_001	Kunststück-Mission abgeschlossen!
+Battle_Team_Task_Status_Tips_14783_001	Kunststück-Mission noch nicht abgeschlossen!
+Battle_Random_Task_Desc_14784_001	Besiege [Name:PokemonName Idx="1" ] {0}-mal.
+Battle_Random_Task_Desc_14785_001	Besiege {0}-mal gegnerische Pokémon.
+Battle_Random_Task_Desc_14786_Common_001	Besiege [Name:PokemonName Idx="1" ] oder\n[Name:PokemonName Idx="2" ] {0}-mal.
+Battle_Random_Task_Desc_14788_001	Lege {0} m zurück.
+Battle_Random_Task_Desc_14789_001	Führe {0}-mal [Grm:Qty S="ein Kunststück" P="Kunststücke" ] auf.
+Battle_Random_Task_Desc_14790_001	Erhalte {0} [Grm:Qty S="Einheit" P="Einheiten" ] Aeos-Energie.
+Battle_Random_Task_Desc_14791_001	Sammle {0} [Grm:Qty S="Einheit" P="Einheiten" ] Aeos-Energie auf.
+Battle_Random_Task_Desc_14792_001	Erreiche {0}-mal ein 2er-K.O.
+Battle_Random_Task_Desc_14793_001	Besiege gegnerische Pokémon {0}-mal\ninnerhalb einer bestimmten Zeit.
+Battle_Random_Task_Desc_14794_001	Füge gegnerischen Pokémon\nSchaden in Höhe von {0} zu.
+Battle_Random_Task_Desc_14795_001	Verursache {0}-mal Störungen bei gegnerischen Pokémon.
+Battle_Random_Task_Desc_14796_001	Triff gegnerische Pokémon {0}-mal\nmit einem Standardangriff.
+Battle_Random_Task_Desc_14797_001	Triff gegnerische Pokémon\n{0}-mal mit einer Attacke.
+Battle_Random_Task_Desc_14798_001	Triff gegnerische Pokémon\n{0}-mal mit einer Unite-Attacke.
+Battle_Random_Task_Desc_14799_001	Verzehre {0} [Grm:Qty S="Beere" P="Beeren" ].
+Battle_Random_Task_Desc_14800_001	Stelle {0} KP wieder her.
+Battle_Guide_Title_14801_001	Erhalt von Kunststück-Punkten
+Battle_Guide_Title_14802_001	Kunststück-Level
+Battle_Guide_Overview_14803_001	Wähle [Name:PokemonName Idx="1" ] aus und erhöhe deinen Kunststück-Level im Kampf, um schneller Treffer zu erzielen und dir den Weg zum Sieg zu bahnen!
+Battle_Guide_Content_14804_001	Nachdem du ein gegnerisches Pokémon besiegt oder dich an einem K.O. beteiligt hast, hast du für kurze Zeit die Chance, die Schaltfläche „Kunststück“ zu verwenden. Für das Aufführen von Kunststücken können Kunststück-Punkte erhalten werden.
+Battle_Guide_Content_14805_001	Darüber hinaus kannst du Kunststück-Punkte auch erhalten, wenn du die während des Kampfes erscheinenden Kunststück-Missionen abschließt. Eine enge Zusammenarbeit mit deinen Team-Mitgliedern ist also ratsam!
+Battle_Guide_Content_14806_001	Der Erhalt von Kunststück-Punkten und das Erhöhen des Kunststück-Levels bewirken, dass dein Team schneller Treffer erzielen kann. Wenn du den maximalen Kunststück-Level erreichst, wird das Bewegungstempo aller Verbündeten erhöht und sie können für kurze Zeit sofort punkten.
+Battle_Guide_Content_14807_001	Wenn Gigadynamax-[Name:PokemonName Idx="1" ] besiegt wird, steigt dein Kunststück-Level sofort auf das Maximum. Außerdem erhält dein ganzes Team Aeos-Energie und allen Team-Mitgliedern wird der Effekt der Fähigkeit Charmebolzen gewährt.
+Pkm_Skill_Buff_Desc_14809_001	Metallklaue: Standardangriffe erfolgen schneller.
+OpsEvents_Event_Title_14810_001	Sagengestalt-\nAnmeldebonus
+OpsEvents_Event_Title_14811_001	Event zur Sagengestalt-\nHerausforderung
+OpsEvents_Event_Title_14812_001	Missionen der Sagengestalt-\nHerausforderung
+OpsEvents_Event_Title_14813_001	Sagengestalt-Event
+OpsEvents_Item_Name_14819_001	Farbige Kontaktlinsen (gelb)
+OpsEvents_Item_Name_14820_001	Farbige Kontaktlinsen (türkis)
+OpsEvents_Item_Name_14821_001	Farbige Kontaktlinsen (hellbraun)
+OpsEvents_Item_Name_14822_001	Haarfarbe (rot)
+OpsEvents_Item_Name_14823_001	Haarfarbe (fliederfarben)
+Pkm_Suit_Name_14824_Common_001	Rosa Unite-Set ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14825_Common_001	Grünes Unite-Set ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_14826_001	Sagengestalt-Set (pfirsichfarben)
+Trainner_Suit_Name_14827_001	Sagengestalt-Outfit (pfirsichfarben)
+Trainner_Suit_Name_14828_001	Sagengestalt-Kopfbedeckung (pfirsichfarben)
+Trainner_Suit_Name_14829_001	Sagengestalt-Set (hellblau)
+Trainner_Suit_Name_14830_001	Sagengestalt-Outfit (hellblau)
+Trainner_Suit_Name_14831_001	Sagengestalt-Kopfbedeckung (hellblau)
+OpsEvents_Banner_Title_14855_001	Rosa Unite-Set
+OpsEvents_Banner_Title_14856_001	Grünes Unite-Set
+Pkm_Suit_Name_14857_Common_001	Anmut ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+Pkm_Suit_Desc_14858_Common_001	Du kannst dir das Holowear-Set „Anmut“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+Pkm_Suit_Name_14859_Common_001	Sagengestalt ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+Pkm_Suit_Desc_14860_Common_001	Du kannst dir das Holowear-Set „Sagengestalt“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Background_Name_14862_Common_001	Team-Hintergrund ([Name:PokemonName Idx="1" ]-Festival 2023)
+Trainner_Suit_Desc_14863_001	Sagengestalt-Set
+Trainner_Suit_Desc_14864_001	Sagengestalt-Outfit
+Trainner_Suit_Desc_14865_001	Sagengestalt-Kopfbedeckung
+OpsEvents_Item_Name_14866_001	Unite-Lizenz-Puzzleteil-Box ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Desc_14867_001	Du kannst dir Puzzleteile aus den zur Auswahl stehenden Unite-Lizenz-Puzzleteilen aussuchen.
+OpsEvents_Item_Name_14868_Common_001	Unite-Lizenz-Puzzleteil ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_15038_001	Täglicher Spaziergang mit [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_15039_001	Setz dir die Mütze ([Name:PokemonName Idx="1" ]) auf und nimm am [Name:PokemonName Idx="2" ]-Festival teil!
+OpsEvents_Event_Desc_15040_001	Wenn du {0} [Grm:Qty S="Unite-Lizenz-Puzzleteil" P="Unite-Lizenz-Puzzleteile" ] sammelst, kannst du [Grm:Qty S="es" P="sie" ] gegen die entsprechende Unite-Lizenz eintauschen, solange sich diese noch nicht in deinem Besitz befindet.
+OpsEvents_Event_Title_15041_Common_001	Anmeldebonus zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_15043_001	Kampf-Herausforderung zum [Name:PokemonName Idx="1" ]-Festival
+OpsEvents_Task_Desc_15044_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] mit [Name:PokemonName Idx="1" ].
+OpsEvent_Banner_Title_15046_001	Das [Name:PokemonName Idx="1" ]-Festival beginnt bald!
+OpsEvent_Banner_Desc_15047_001	Beginnt in {0} [Grm:Qty S="Tag" P="Tagen" ]
+OpsEvent_Banner_Share_Desc_15048_001	Wenn du das Event teilst, kannst du eine Belohnung erhalten.
+OpsEvent_Banner_Share_Desc_15049_001	Kostenlos erhältlich, wenn das Event geteilt wird: 
+OpsEvent_Event_Title_15050_001	„Evolis Einklang“-\nMissionen
+OpsEvent_Event_Title_15051_001	„Evolis Einklang“-\nHerausforderung
+OpsEvent_Event_Desc_15052_001	Wenn du im Rahmen von „Evolis Einklang“ Tages- und Kampf-Missionen abschließt, kannst du Abzeichen für dieses Event verdienen. Du kannst eine Vielzahl von Belohnungen erhalten, die auf der Anzahl deiner verdienten Abzeichen basieren. Du kannst an „Evolis Einklang“ teilnehmen und versuchen, möglichst viele Missionen abzuschließen!
+OpsEvent_Event_Task_Desc_15053_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] in „Evolis Einklang“.
+OpsEvent_Event_Task_Desc_15054_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] in „Evolis Einklang“ teil.
+OpsEvent_Event_Task_Desc_15055_001	Besiege Gigadynamax-[Name:PokemonName Idx="2" ] {0}-mal in „Evolis Einklang“.
+OpsEvent_Event_Task_Desc_15056_001	Nimm mit einem Freund an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] in „Evolis Einklang“ teil.
+OpsEvent_Event_Task_Desc_15057_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] in „Evolis Einklang“ teil und setze dabei jeweils eine andere Entwicklung von  [Name:PokemonName Idx="2" ] ein.
+OpsEvent_Item_Desc_15058_001	Du kannst Belohnungen verdienen, die auf der Anzahl deiner Abzeichen für „Evolis Einklang“ basieren!
+OpsEvent_Event_Desc_15059_001	Wenn du im Rahmen des Events eine Tages-Mission abschließt, kannst du dich mit [Name:PokemonName Idx="1" ] auf einen 1 km langen Spaziergang begeben. Du kannst täglich bis zu zwei Missionen abschließen und eine Vielzahl von Belohnungen verdienen, welche auf deiner zurückgelegten Strecke basieren!
+OpsEvent_Event_Desc_15060_001	Wenn du im Bildschirm unten rechts auf „Teilen“ tippst, wird aus vier möglichen Bildern eines zufällig angezeigt. Du kannst das angezeigte Bild teilen, um eine Belohnung zu erhalten.
+Trainner_DIY_Desc_15061_001	Team-Hintergrund:\nDas Festlegen des Team-Hintergrunds, der auf dem Kampf-Ladebildschirm angezeigt wird, kann manuell oder automatisch erfolgen.\n\nHauptmenü-Hintergrund:\nHier werden alle verfügbaren Hauptmenü-Hintergründe angezeigt.\nDu kannst deinen Hintergrund ändern, indem du aus den Hauptmenü-Hintergründen in deinem Besitz auswählst.\n\nSprechblasen für den Chat:\nHier kannst du die Sprechblasen für den Chat, die sich in deinem Besitz befinden, beliebig ändern.\n\nRahmen:\nHier kannst du dein Unite-Foto mit einem der verfügbaren Rahmen verzieren.
+Trainner_Background_Name_15063_001	Hauptmenü-Hintergrund ([Name:PokemonName Idx="1" ]-Festival 2023)
+Trainner_Background_15064_001	Hauptmenü-Hintergrund (Panorama)
+OpsEvents_Banner_Title_15066_001	Sonderverkauf zum [Name:PokemonName Idx="1" ]-Festival
+OpsEvents_Banner_Title_15068_001	Während des [Name:PokemonName Idx="1" ]-Festivals verfügbar!
+OpsEvents_Task_Complete_Desc_15071_001	Du hast die heutigen Missionen abgeschlossen.
+OpsEvents_Banner_Desc_15330_001	Eine neue Kampfpass-Saison hat begonnen! Du kannst deinen Kampfpass-Level erhöhen, um Rang-Schutz-Karten zu erhalten!
+OpsEvents_Rewards_Box_Name_15380_001	Unite-Lizenz-Puzzleteil-Box

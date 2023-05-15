@@ -1,0 +1,27 @@
+Battle_Guide_Introduction_14351_001	Покемоны-боссы, которые появляются первыми: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ]
+Battle_Guide_Introduction_14352_001	Покемоны-боссы, которые появляются вторыми: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ]
+Battle_Guide_Introduction_14353_001	Последний Покемон-босс: [Name:PokemonName Idx="1" ]
+Battle_Guide_Introduction_14354_001	Попробуйте победить Покемонов-боссов, которые появляются друг за другом.
+Battle_Guide_Introduction_Title_14355_001	Покемоны-боссы
+Battle_Guide_Status_Detals_14356_001	Под индикатором ОЖ Покемона-босса отображается индикатор оглушения.\nПри попадании в Покемона-босса атак с эффектом помехи индикатор оглушения заряжается.
+Pkm_Skill_Name_14357_001	Рука-Молот
+Pkm_Skill_Name_14358_001	Древняя Сила
+Pkm_Skill_Name_14359_001	Сила Земли
+Pkm_Skill_Name_14360_001	Каменный Взрыв
+Pkm_Skill_Name_14363_001	Морозное Дыхание
+Pkm_Skill_Name_14368_001	Магнитный Подъём
+Pkm_Skill_Name_14369_001	Стальной Каток
+Pkm_Skill_Name_14375_001	Меч Левиафана
+Pkm_Skill_Name_14377_001	Резкий Поворот
+Battle_Item_Name_14379_001	Щит Эйос
+Battle_Ingame_Broadcast_Content_14380_001	[Name:PokemonName Idx="1" ] использует Древнюю Силу! Следите за направлением движения каменных колонн и уворачивайтесь от них!
+Battle_Ingame_Broadcast_Content_14381_001	[Name:PokemonName Idx="1" ] использует Морозное Дыхание! Не поскользнитесь!
+Battle_Ingame_Broadcast_Content_14382_001	[Name:PokemonName Idx="1" ] использует Стальной Каток! Постарайтесь направить его на препятствие!
+Battle_Ingame_Broadcast_Content_14383_001	[Name:PokemonName Idx="1" ] использует Меч Левиафана! Используйте щиты Эйос на карте, чтобы защититься!
+Battle_BossRush_Guide_Tips_14444_001	Попробуйте для начала лёгкий уровень.
+Battle_Item_Name_14445_001	Ржавый меч
+Battle_Item_Desc_14446_001	Говорят, в древности один герой с помощью этого меча предотвратил ужасное бедствие. Но со временем меч заржавел и порядком износился.
+Battle_Rank_Item_Desc_14447_001	Использована карта защиты ранга.\nВы не потеряете <emoji=301>, если проиграете эту битву.
+Battle_HeldItem_Desc_14492_001	Урон от характеристики особой атаки при атаках вашего Покемона обходит {@SkillEffect1Para2%} особой защиты Покемонов-противников.
+Battle_HeldItem_Desc_14493_001	Увеличивает силу эффектов восстановления (на {@SkillEffect1Para2%}) и щита (на {@SkillEffect2Para2%}), которые получают Покемоны-союзники.
+Battle_Result_Title_14498_001	ВРЕМЯ ВЫШЛО!

@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	Set atletico Unite
 InBatlle_FinalStretchTips_001	Rush finale
 Mail_SendTime_Today	Oggi
 Setting_LanguageChangeTips	Vuoi cambiare le impostazioni della lingua?\n\nNuova lingua scelta: {0}.\n\nIl gioco sarà riavviato.
+Setting_LanguageChangeTips_Part1	Vuoi cambiare le impostazioni della lingua?
+Setting_LanguageChangeTips_Part2	Nuova lingua scelta: 
+Setting_LanguageChangeTips_Part3	Il gioco sarà riavviato.
 TrainingGM_Monster	Pokémon selvatici
 BattleSettings_Control_CancelMode_Basic	Scorri verso la croce in alto (predefinito)
 OutSideBag_SellTip2	Vuoi vendere questo strumento?
@@ -593,7 +596,7 @@ AvatarTest_Shoes	Scarpe
 AvatarTest_Socks	Calze e calzini
 AvatarTest_Top	Parte superiore
 BannedGameInfo	Hai ricevuto una sospensione temporanea dalle lotte perché hai abbandonato una ricerca completata.
-BannedGameInfoDetail	La sospensione dalla partecipazione alle lotte verrà rimossa tra: {0:D2}:{1:D2}:{2:D2}.\nSe ricevi più limitazioni nell'arco della stessa giornata, il tempo di attesa sarà maggiore.
+BannedGameInfoDetail	La sospensione dalla partecipazione alle lotte verrà rimossa tra: {0:D2} h {1:D2} min {2:D2} s.\nSe ricevi più limitazioni nell'arco della stessa giornata, il tempo di attesa sarà maggiore.
 BattleSettings_Control_SkillSensitivity	Sensibilità pannello delle mosse
 BattleSettings_Help_jtpy_text1	Telecamera fissa
 BattleSettings_Help_jtpy_text2	Muovi telecamera con le mosse
@@ -636,7 +639,7 @@ HeadFrame_Detail_Tip_Avatar	Ottenibile assieme a un Holowear.
 HeadFrame_Filter_Prompt_ShowText	Cerca per metodo di ottenimento.
 HeldItem_List_UnSelect_Text	Seleziona uno strumento da assegnare.
 ItemUse_GetAward_ConfrimTip	Va bene così?
-ItemUse_GetAward_Select_ItemNumTip	Scegli {0}/{1} strumenti.
+ItemUse_GetAward_Select_ItemNumTip	Strumenti selezionati: {0}/{1}
 LeaveFashionShop	Vuoi interrompere gli acquisti? Gli scambi non ancora conclusi verranno annullati.
 OutSideBag_Title_001	Box strumenti
 Operation_System_Shop_0	Negozi

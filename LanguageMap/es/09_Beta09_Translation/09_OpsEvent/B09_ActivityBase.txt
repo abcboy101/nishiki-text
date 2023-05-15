@@ -1,0 +1,40 @@
+OpsEvents_Event_Title_14018_Common_001	Evento conmemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_14021_001	Desafío especial Huevo
+OpsEvents_Event_Title_14022_001	Premio circense por iniciar sesión
+OpsEvents_Event_Title_14023_001	Evento de desafíos circenses
+OpsEvents_Event_Title_14024_001	Desafíos circenses
+OpsEvents_Event_Title_14025_001	Evento circense
+OpsEvents_Task_Desc_14026_001	Participa en combates usando el nuevo Pokémon disponible
+OpsEvents_Task_Desc_14027_001	Gana {0} combate[Grm:Qty P="s" ] usando el nuevo Pokémon disponible
+OpsEvents_Item_Name_14028_001	Progreso de la caja
+OpsEvents_Item_Desc_14029_001	Puedes obtener una recompensa al azar cuando el progreso de la caja llegue a {0}.
+OpsEvents_Event_Rules_14030_001	Completar misiones diarias y semanales contribuye al progreso de la caja.\nCada vez que el progreso de la caja llegue a {0}, podrás obtener {2} recompensa[Grm:Qty P="s" Idx="2" ] al azar.\n\nTasas de aparición de las recompensas:\nCupón Æos[Grm:nbsp ]×{3}: {4}[Grm:nbsp ]%\nFicha potenciadora[Grm:nbsp ]×{5}: {6}[Grm:nbsp ]%\nTarjeta PB (1 día)[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\nTarjeta Æos (1 día)[Grm:nbsp ]×{9}: {10}[Grm:nbsp ]%\nTanque de multienergía[Grm:nbsp ]×{11}: {12}[Grm:nbsp ]%\nTanque de energía extra[Grm:nbsp ]×{13}: {14}[Grm:nbsp ]%
+System_Shop_Name_14031_001	Tienda de lotes
+OpsEvents_Banner_Title_14120_001	Regalo especial {0}
+OpsEvents_Event_Title_14121_001	Bonificaciones de la membresía Unite
+OpsEvents_Event_Desc_14122_001	Puedes recibir {0} gema[Grm:Qty P="s" ] Æos cada día.
+OpsEvents_Event_Tips_14124_001	No volver a mostrar este mes
+OpsEvents_Item_Name_14319_Common_001	Moneda de aventura
+OpsEvents_Event_Title_14320_Common_001	Canje de aventura
+OpsEvents_Event_Desc_14321_Common_001	Puedes intercambiar las monedas de aventura que reúnas participando en "Zaciaventuras en el bosque" por la licencia Unite de [Name:PokemonName Idx="2" ] y otras recompensas.
+OpsEvents_Banner_Title_14448_001	Actualización de los objetos equipados
+OpsEvents_Banner_Desc_14449_001	Se han añadido nuevos objetos equipados. ¡Échales una ojeada!
+OpsEvents_Achievement_Name_14463_001	Aventurero (Principiante)
+OpsEvents_Achievement_Name_14464_001	Aventurero (Ducho)
+OpsEvents_Achievement_Name_14465_001	Aventurero (Veterano)
+OpsEvents_Achievement_Name_14466_001	Aventurero (Élite)
+OpsEvents_Achievement_Name_14467_001	Aventurero (Experto)
+OpsEvents_Achievement_Name_14468_001	Aventurero (Maestro)
+OpsEvents_Achievement_Name_14469_001	Aventurero (Afortunado)
+OpsEvents_Shop_Exchange_Tips_14470_001	No puedes canjearlo porque no tienes suficientes monedas de aventura.
+OpsEvents_Shop_Exchange_Confirm_14471_001	¿Quieres canjear {0} por {1}?
+OpsEvents_Task_Finish_Btn_14472_001	Completar
+OpsEvents_Task_Finish_Confirm_14473_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para completar la misión de aventura?
+OpsEvents_Event_Title_14477_001	Evento de combates brigada
+OpsEvents_Event_Title_14478_001	¡Nuevo jefe Pokémon en los combates brigada!
+OpsEvents_Task_Desc_14479_001	Completa un combate brigada en cualquier dificultad {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvents_Banner_Desc_14487_001	Uniforme Unite (Rojo)
+OpsEvents_Banner_Desc_14488_001	Equipación Unite (Rosa)
+OpsEvents_Banner_Desc_14489_001	Indumentaria Unite (Azul)
+OpsEvents_Banner_Desc_14490_001	Uniforme Unite (Azul)
+OpsEvents_Task_Complete_Tips_14499_001	Misión de aventura completada. Recibe tu recompensa y continúa la aventura.

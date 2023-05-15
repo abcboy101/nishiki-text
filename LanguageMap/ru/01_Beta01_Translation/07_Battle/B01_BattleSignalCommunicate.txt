@@ -19,7 +19,7 @@ BattleSignal_Female_43_Common	Атакуем [Name:PokemonName Idx="1" ]!
 BattleSignal_Female_45_Common	Защитим нашу зону гола\nот [Name:PokemonName Idx="1" ]!
 BattleSignal_Female_49	Защитим нашу зону гола!
 BattleSignal_Female_50	Атака Unite готова к применению!
-BattleSignal_Female_5	Атака Unite заряжена на {0}[Grm:nbsp ]%!
+BattleSignal_Female_5	Атака Unite заряжена на {0}%!
 BattleSignal_Female_7	Мне нужна энергия!
 BattleSignal_Female_8	В моём Unite-Болле\n{0} ед. энергии!
 BattleSignal_Female_9	Я могу забить гол стоимостью {0} [Grm:Qty_RU S="очко" P="очка" O="очков" ]!
@@ -47,7 +47,7 @@ BattleSignal_Male_43_Common	Атакуем [Name:PokemonName Idx="1" ]!
 BattleSignal_Male_45_Common	Защитим нашу зону гола\nот [Name:PokemonName Idx="1" ]!
 BattleSignal_Male_49	Защитим нашу зону гола!
 BattleSignal_Male_50	Атака Unite готова к применению!
-BattleSignal_Male_5	Атака Unite заряжена на {0}[Grm:nbsp ]%!
+BattleSignal_Male_5	Атака Unite заряжена на {0}%!
 BattleSignal_Male_7	Мне нужна энергия!
 BattleSignal_Male_8	В моём Unite-Болле\n{0} ед. энергии!
 BattleSignal_Male_9	Я могу забить гол стоимостью {0} [Grm:Qty_RU S="очко" P="очка" O="очков" ]!

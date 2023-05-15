@@ -1,0 +1,208 @@
+OpsEvents_Challenge_Guide_Tips_14450_001	Puoi sbloccare nuove missioni!
+OpsEvents_Challenge_Guide_Desc_14451_Common_001	Puoi sbloccare delle sfide di [Name:PokemonName Idx="1" ] casuali e provare [Name:PokemonName Idx="2" ] senza costo!
+OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	Ora puoi provare [Name:PokemonName Idx="1" ] senza alcun costo.
+OpsEvents_Season_Desc_14457_001	{0}ª fase
+System_Background_Entrance_Name_14505_001	Personalizza
+System_Background_Type_14506_001	Sfondo menu principale
+System_Background_Change_Tips_14507_001	Hai cambiato lo sfondo menu principale!
+System_Background_Change_Tips_14508_001	Lo sfondo è stato modificato temporaneamente. Puoi cambiarlo quando vuoi.
+System_Background_Change_Btn_14510_001	Condividi
+System_Background_Share_Desc_14511_001	Sfondo menu principale n° {0}
+System_Background_Tag_14512_001	Periodo limitato
+System_Background_FootNote_14513_001	Cambia lo sfondo menu principale
+System_Settings_Option_14517_001	Visualizza un messaggio quando i Pokémon salgono di livello
+OpsEvents_Rewards_Desc_14519_Common_001	Se possiedi Stile a quadri ([Name:PokemonName Idx="1" ]), puoi ottenere una fantastica ricompensa.
+OpsEvents_Event_Title_14524_Common_001	Stile a quadri ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Desc_14525_001	Hai collezionato tutti i graziosi adesivi?
+Pkm_Suit_Name_14526_Common_001	Stile fantasma ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Frame_Desc_14527_Common_001	Inclusa con Stile fantasma ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_14528_Common_001	Adesivo (Stile fantasma: [Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14529_Common_001	Stile aggraziato ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Desc_14530_Common_001	Inclusa con Stile aggraziato ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14531_001	Stile scienziato ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14537_Common_001	Stile esplorazione ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14541_001	Stile fantasma
+Pkm_Suit_Name_14542_001	Stile aggraziato
+Pkm_Suit_Name_14543_001	Stile scienziato
+Pkm_Suit_Name_14545_001	Stile esplorazione
+OpsEvents_Item_Name_14548_Common_001	Adesivo (Stile a quadri: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_14561_001	Adesivo (fantasma)
+OpsEvents_Item_Name_14562_001	Cornice (fantasma)
+OpsEvents_Item_Name_14563_001	Sfondo (fantasma)
+Pkm_Skill_Name_14642_001	Intrapasso
+Pkm_Skill_Name_14644_001	Ombra Notturna
+Pkm_Skill_Name_14647_001	Poltergeist
+Pkm_Skill_Name_14648_001	Poltergeist[Grm:nbsp ]+
+Pkm_Skill_Name_14649_001	Vampata
+Pkm_Skill_Name_14650_001	Vampata[Grm:nbsp ]+
+Pkm_Skill_Name_14651_001	Esclusiva
+Pkm_Skill_Name_14652_001	Esclusiva[Grm:nbsp ]+
+Pkm_Skill_Name_14653_001	Mossa Unite: Mezzanotte di Fuoco
+Pkm_Skill_Desc_14654_001	Quando il Pokémon infligge danni agli avversari, il suo attacco successivo ignora in parte la Difesa Speciale dell'avversario.\nQuesto effetto può accumularsi fino a un massimo di {0} [Grm:Qty S="volta" P="volte" ].
+Pkm_Skill_Desc_14655_001	Dopo un certo lasso di tempo diventa un attacco potenziato che infligge danni agli avversari colpiti, ne riduce la velocità di movimento e li scotta.
+Pkm_Skill_Desc_14656_001	Il Pokémon lancia una fiammella che infligge danni agli avversari colpiti, ne riduce la velocità di movimento e li scotta.\nPer un po', dopo aver utilizzato questa mossa, è possibile utilizzarla di nuovo.
+Pkm_Skill_Desc_14657_001	Fa apparire agli avversari nell'area d'effetto un orribile miraggio, che infligge danni e li segna.\nQuando il Pokémon infligge nuovamente danni a un avversario segnato, per un po' lo rende incapace di agire.
+Pkm_Skill_Desc_14658_001	Il Pokémon emette un'intensa fiammata nella direzione indicata, infliggendo danni agli avversari colpiti e scottandoli.\nLa parte finale della fiammata esplode, infliggendo più danni. Se l'esplosione colpisce un avversario, il tempo di ricarica della mossa si riduce.
+Pkm_Skill_Desc_14659_001	Potenziata: quando l'esplosione nella parte finale della fiammata colpisce un avversario, il Pokémon infligge più danni per un po'.
+Pkm_Skill_Desc_14660_001	Il Pokémon avvolge un'area con un potere misterioso, e al suo interno crea miraggi di mobili quali sedie e tavoli.\nGli avversari che entrano in contatto con un miraggio subiscono danni e una riduzione della velocità di movimento.\nAnche gli avversari che varcano il confine dell'area subiscono una riduzione della velocità di movimento.
+Pkm_Skill_Desc_14661_001	Potenziata: incrementa la diminuzione della velocità di movimento subita dai Pokémon avversari.
+Pkm_Skill_Desc_14662_001	Il Pokémon lancia fiammate consecutive in un arco diretto verso l'area indicata fino a un massimo di {0} [Grm:Qty S="volta" P="volte" ], infliggendo danni agli avversari colpiti e scottandoli.\nQuando una fiammata colpisce un avversario, il Pokémon accumula un'unità di calore.\nSe la mossa è utilizzata di nuovo, il Pokémon scaglia una fiammata esplosiva che infligge danni agli avversari colpiti in base alle unità di calore accumulate, e li scotta.\nDopo aver usato la mossa una seconda volta, il Pokémon non può usare attacchi base per un po'.
+Pkm_Skill_Desc_14663_001	Potenziata: riduce il tempo di ricarica della mossa.
+Pkm_Skill_Desc_14664_001	Il Pokémon genera una zona di fronte a sé che rende incapace di muoversi il primo avversario colto al suo interno. Inoltre, tutti gli avversari dentro la zona subiscono un effetto che gli impedisce di utilizzare le proprie mosse.
+Pkm_Skill_Desc_14665_001	Potenziata: tutti gli avversari nell'area d'effetto quando è creata saranno resi incapaci di muoversi.
+Pkm_Skill_Desc_14666_001	Il Pokémon ammanta di tenebre l'area attorno a sé, oscurando per un po' il campo visivo degli avversari.\nSe la mossa Unite è utilizzata una seconda volta, il Pokémon proietta ininterrottamente un getto di fiamme nella direzione indicata, infliggendo danni agli avversari colpiti.\nLa direzione del flusso è regolabile, e l'ultimo getto infligge danni aggiuntivi.
+Pkm_Skill_Desc_14667_001	Effetto Intrapasso: permette di infliggere danni ignorando in parte la Difesa Speciale degli avversari.
+Pkm_Skill_Name_14668_001	Oscuramento del campo visivo
+Pkm_Skill_Name_14672_001	Falselacrime
+Pkm_Skill_Name_14673_001	Malosguardo
+Pkm_Skill_Name_14674_001	Malosguardo[Grm:nbsp ]+
+Pkm_Skill_Name_14675_001	Desiderio
+Pkm_Skill_Name_14676_001	Desiderio[Grm:nbsp ]+
+Pkm_Skill_Name_14677_001	Ripicca
+Pkm_Skill_Name_14678_001	Ripicca[Grm:nbsp ]+
+Pkm_Skill_Name_14679_001	Urlorabbia
+Pkm_Skill_Name_14680_001	Urlorabbia[Grm:nbsp ]+
+Pkm_Skill_Name_14681_001	Mossa Unite: Balzoscuro Lunare
+Pkm_Skill_Desc_14682_001	Nega l'effetto delle mosse avversarie che respingerebbero, lancerebbero in aria o renderebbero il Pokémon incapace di agire. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_14683_001	Nega l'effetto delle mosse avversarie che respingerebbero, lancerebbero in aria o renderebbero il Pokémon incapace di agire. Per un po' il Pokémon diventa inoltre immune agli ostacoli e la sua Difesa e Difesa Speciale aumentano. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_14684_001	Ogni terzo attacco base diventa un attacco potenziato, con il quale il Pokémon si scaglia sull'avversario infliggendogli danni. Inoltre, l'attacco potenziato fa recuperare PS al Pokémon. Meno PS rimangono al Pokémon, più ne recupera.
+Pkm_Skill_Desc_14685_001	Il Pokémon attacca gli avversari con dei raggi di luce a forma di stella, infliggendo danni e segnandoli.\nQuando il Pokémon si trova vicino a un avversario segnato, la sua velocità di movimento aumenta e, se gli infligge danni, il suo successivo attacco base diventa un attacco potenziato.
+Pkm_Skill_Desc_14686_001	Il Pokémon inscena un pianto teatrale, infliggendo danni agli avversari nei dintorni e riducendone la Difesa e la Difesa Speciale. Viene inoltre protetto da uno scudo.
+Pkm_Skill_Desc_14687_001	Il Pokémon blocca gli avversari con uno sguardo oscuro e ammaliante, circondandoli per un po' con un'area oscura da cui non possono fuggire.\nMentre il Pokémon si trova all'interno dell'area oscura, infligge più danni e i suoi attacchi base diventano attacchi potenziati.
+Pkm_Skill_Desc_14688_001	Potenziata: aumenta la durata della zona oscura.
+Pkm_Skill_Desc_14689_001	Il Pokémon esprime un desiderio per un alleato. Inizialmente, questo subisce danni ridotti per un certo lasso di tempo; a desiderio esaudito, i suoi PS vengono poi ripristinati. Se l'alleato viene mandato KO prima che il suo desiderio sia stato esaudito, l'effetto viene trasferito su di un alleato nelle vicinanze.
+Pkm_Skill_Desc_14690_001	Potenziata: riduce ulteriormente i danni subiti dall'alleato. Inoltre, aumenta la quantità di PS recuperati una volta che il suo desiderio viene esaudito.
+Pkm_Skill_Desc_14691_001	Il Pokémon si lancia alla carica, infliggendo danni agli avversari colpiti e riducendone la velocità di movimento. Se durante la carica colpisce almeno un Pokémon, la mossa può essere utilizzata di nuovo. Se viene riutilizzata, il Pokémon spazza con la coda di fronte a sé, infliggendo danni agli avversari colpiti, riducendone la velocità di movimento e respingendoli.\nQuando usa nuovamente la mossa, il Pokémon infligge ancora più danni proporzionalmente all'Attacco dell'avversario colpito con il primo utilizzo della mossa. Maggiore è l'Attacco del primo avversario colpito, più saranno i danni inflitti col secondo utilizzo.
+Pkm_Skill_Desc_14692_001	Potenziata: il successivo attacco base del Pokémon diventa un attacco potenziato.
+Pkm_Skill_Desc_14693_001	Il Pokémon si mette a urlare per un po', infliggendo danni agli avversari nell'area d'effetto e riducendone la velocità di movimento, l'Attacco e l'Attacco Speciale. Viene inoltre protetto da uno scudo.\nIl Pokémon continua a urlare per un certo lasso di tempo, poi si lascia andare a un ultimo grido, rendendo gli avversari attorno a sé incapaci di agire e riducendone ulteriormente l'Attacco e l'Attacco Speciale.\nLa riduzione di Attacco e Attacco Speciale è cumulabile.
+Pkm_Skill_Desc_14694_001	Potenziata: gli avversari restano incapaci di agire per più tempo dopo l'ultimo grido.
+Pkm_Skill_Desc_14695_001	Il Pokémon recupera PS in modo continuo quando non sta partecipando attivamente alla lotta. Inoltre, balza in aria, assorbe gli scudi degli avversari intorno a sé e infine atterra, infliggendo danni agli avversari nell'area d'effetto e rendendoli incapaci di agire.\nDopodiché, per un breve periodo di tempo, se gli avversari nell'area d'effetto sono protetti da uno scudo, il Pokémon ne assorbe una parte e se ne appropria.
+Pkm_Skill_Desc_14696_001	Effetto Ripicca: i danni inflitti dal secondo utilizzo della mossa aumentano.
+Pkm_Skill_Desc_14697_001	Effetto mossa Unite: il Pokémon recupera PS in modo continuo.
+OpsEvents_Banner_Title_14698_Common_001	Prova [Name:PokemonName Idx="1" ] senza costo e completa le missioni.
+OpsEvents_Event_Title_14699_001	Missioni speciali del weekend Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_14700_001	Missioni della medaglia di platino
+OpsEvents_Event_Title_14707_Common_001	Sfida della Festa di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_14708_Common_001	Missioni della medaglia di platino
+Pkm_Skill_Desc_14711_001	Effetto Lanciafiamme[Grm:nbsp ]+: i danni aumentano.
+OpsEvents_Trainner_Suit_Name_14736_001	Set competitivo (stagione 12)
+OpsEvents_Trainner_Suit_Name_14737_001	Set competitivo (stagione 12): accessorio capelli
+OpsEvents_Trainner_Suit_Name_14738_001	Set competitivo (stagione 12): parte superiore
+OpsEvents_Trainner_Suit_Name_14739_001	Set competitivo (stagione 12): parte inferiore
+OpsEvents_Trainner_Suit_Name_14740_001	Set competitivo (stagione 12): guanti
+OpsEvents_Trainner_Suit_Name_14741_001	Set competitivo (stagione 12): calze
+OpsEvents_Trainner_Suit_Name_14742_001	Set competitivo (stagione 12): scarpe
+OpsEvents_Item_Name_14743_001	Cornice (stagione 12)
+OpsEvents_Item_Name_14744_001	Sfondo (stagione 12)
+OpsEvents_Item_Name_14745_001	Adesivo (stagione 12)
+OpsEvents_Daily_Task_Progress_Desc_14748_Common_001	Hai percorso 1 km con [Name:PokemonName Idx="1" ]!
+OpsEvents_Daily_Task_Btn_14749_001	Passeggia
+OpsEvents_Daily_Task_Desc_14750_001	Puoi completare missioni nascoste per ottenere delle ricompense!
+OpsEvents_Daily_Task_Desc_14751_001	Partecipa a una lotta in cui cinque giocatori hanno scelto diverse evoluzioni di [Name:PokemonName Idx="1" ].
+OpsEvents_Daily_Task_Progress_14752_001	{0} km
+Battle_Map_Name_14754_Common_001	Esibilotta di Eevee
+Battle_Team_Status_Tips_14761_001	Velocità dei goal aumentata!
+Battle_Team_Status_Tips_14762_001	Velocità dei goal aumentata di molto!
+Battle_Team_Status_Tips_14763_001	Livello esibizione al massimo! Puoi segnare istantaneamente!
+Battle_Notice_Team_Level_Up_14764_001	Il livello esibizione\nè salito!
+Battle_Notice_Team_Level_Up_14765_001	La velocità dei goal della tua squadra è aumentata!
+Battle_Notice_Team_Level_Up_14766_001	La velocità dei goal degli avversari è aumentata!
+Battle_Notice_Team_Level_Up_14767_001	Livello esibizione\nal massimo!
+Battle_Notice_Team_Level_Up_14768_001	La tua squadra può segnare istantaneamente!
+Battle_Notice_Team_Level_Up_14769_001	La squadra avversaria può segnare istantaneamente!
+Battle_Notice_Team_Task_Complete_14771_001	Avete completato la missione esibizione!
+Battle_Notice_Team_Task_Complete_14772_001	Gli avversari hanno completato la missione esibizione!
+Battle_Notice_Boss_Defeated_14773_001	Ottenete 15 punti e segnate istantaneamente!
+Battle_Notice_Boss_Defeated_14774_001	Gli avversari ottengono 15 punti e segnano istantaneamente!
+Battle_Notice_New_Feature_Guide_14775_001	Aumenta il tuo livello esibizione utilizzando "Esibizione" e completando le missioni!
+Battle_Special_Skill_Name_14776_001	Esibizione
+Battle_Special_Skill_Desc_14777_001	Se un'esibizione va a buon fine, la squadra alleata otterrà punti esibizione.\nÈ possibile ottenere una parte dei punti anche se l'esibizione dovesse essere interrotta, quindi tentar non nuoce!
+Battle_Special_Skill_Buff_Desc_14778_001	Per un po', quando il Pokémon subisce attacchi a corto raggio, gli avversari che lo hanno attaccato se ne infatuano temporaneamente e, sentendosi attratti da lui, gli si avvicinano. Tra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Battle_Special_Skill_Buff_Desc_14779_001	Velocità dei goal aumentata.
+Battle_Special_Skill_Buff_Desc_14780_001	Velocità dei goal aumentata di molto.
+Battle_Special_Skill_Buff_Desc_14781_001	Per un po', la velocità di movimento del Pokémon aumenta, e può segnare istantaneamente.
+Battle_Team_Task_Status_Tips_14782_001	Missione esibizione completata!
+Battle_Team_Task_Status_Tips_14783_001	Missione esibizione non completata!
+Battle_Random_Task_Desc_14784_001	Sconfiggi [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14785_001	Manda KO dei Pokémon avversari {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14786_Common_001	Sconfiggi [Name:PokemonName Idx="1" ] o [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14788_001	Percorri {0} metri
+Battle_Random_Task_Desc_14789_001	Usa "Esibizione" {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14790_001	Accumula una quantità di energia Heos pari a {0}
+Battle_Random_Task_Desc_14791_001	Raccogli una quantità di energia Heos pari a {0}
+Battle_Random_Task_Desc_14792_001	Effettua una combo da 2 KO {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14793_001	Manda KO dei Pokémon avversari {0} [Grm:Qty S="volta" P="volte" ] entro un certo lasso di tempo
+Battle_Random_Task_Desc_14794_001	Infliggi una quantità di danni pari a {0} ai Pokémon avversari
+Battle_Random_Task_Desc_14795_001	Ostacola dei Pokémon avversari {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14796_001	Colpisci dei Pokémon avversari con un attacco base {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14797_001	Colpisci dei Pokémon avversari con una mossa {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14798_001	Colpisci dei Pokémon avversari con una mossa Unite {0} [Grm:Qty S="volta" P="volte" ]
+Battle_Random_Task_Desc_14799_001	Mangia {0} [Grm:Qty S="bacca" P="bacche" ]
+Battle_Random_Task_Desc_14800_001	Recupera {0} PS
+Battle_Guide_Title_14801_001	Ottenere punti esibizione
+Battle_Guide_Title_14802_001	Livello esibizione
+Battle_Guide_Overview_14803_001	Seleziona [Name:PokemonName Idx="1" ], dopodiché fai salire il tuo livello esibizione durante la lotta per aumentare la velocità dei tuoi goal e vincere!
+Battle_Guide_Content_14804_001	Per un po', dopo aver messo KO un Pokémon avversario o dopo aver effettuato un assist, potrai usare "Esibizione".\nUsando "Esibizione", potrai ottenere punti esibizione.
+Battle_Guide_Content_14805_001	Puoi ottenere punti esibizione anche completando le missioni esibizione che appariranno durante la lotta, quindi collabora con i tuoi compagni di squadra per completarle!
+Battle_Guide_Content_14806_001	Ottenere punti esibizione e far salire il tuo livello esibizione farà aumentare la velocità dei goal della tua squadra.\nSe raggiungi il livello esibizione massimo, per un po' la velocità di movimento di tutti gli alleati aumenterà e potranno segnare goal istantaneamente.
+Battle_Guide_Content_14807_001	Sconfiggere [Name:PokemonName Idx="1" ] Gigamax porterà il tuo livello esibizione al massimo.\nInoltre, la tua intera squadra otterrà energia Heos e l'effetto dell'abilità Incantevole.
+Pkm_Skill_Buff_Desc_14809_001	Effetto Ferrartigli: aumenta la velocità degli attacchi base.
+OpsEvents_Event_Title_14810_001	Bonus di accesso fantasma
+OpsEvents_Event_Title_14811_001	Evento sfida fantasma
+OpsEvents_Event_Title_14812_001	Sfide fantasma
+OpsEvents_Event_Title_14813_001	Evento fantasma
+OpsEvents_Item_Name_14819_001	Lenti a contatto colorate (gialle)
+OpsEvents_Item_Name_14820_001	Lenti a contatto colorate (verde acqua)
+OpsEvents_Item_Name_14821_001	Lenti a contatto colorate (nocciola)
+OpsEvents_Item_Name_14822_001	Colore capelli (rosso)
+OpsEvents_Item_Name_14823_001	Colore capelli (viola chiaro)
+Pkm_Suit_Name_14824_Common_001	Stile Unite rosa ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14825_Common_001	Stile Unite verde ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_14826_001	Set fantasma (rosa pesca)
+Trainner_Suit_Name_14827_001	Set fantasma (rosa pesca): completo
+Trainner_Suit_Name_14828_001	Set fantasma (rosa pesca): accessorio capelli
+Trainner_Suit_Name_14829_001	Set fantasma (azzurro)
+Trainner_Suit_Name_14830_001	Set fantasma (azzurro): completo
+Trainner_Suit_Name_14831_001	Set fantasma (azzurro): accessorio capelli
+OpsEvents_Banner_Title_14855_001	Stile Unite rosa
+OpsEvents_Banner_Title_14856_001	Stile Unite verde
+Pkm_Suit_Name_14857_Common_001	Holowear in prestito per {0} giorn[Grm:Qty S="o" P="i" ]: Stile aggraziato ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Desc_14858_Common_001	Permette di ottenere l'Holowear Stile aggraziato ([Name:PokemonName Idx="1" ]) in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
+Pkm_Suit_Name_14859_Common_001	Holowear in prestito per {0} giorn[Grm:Qty S="o" P="i" ]: Stile fantasma ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Desc_14860_Common_001	Permette di ottenere l'Holowear Stile fantasma ([Name:PokemonName Idx="1" ]) in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
+OpsEvents_Background_Name_14862_Common_001	Sfondo squadra (Festa di [Name:PokemonName Idx="1" ] 2023)
+Trainner_Suit_Desc_14863_001	Set fantasma
+Trainner_Suit_Desc_14864_001	Set fantasma: completo
+Trainner_Suit_Desc_14865_001	Set fantasma: accessorio capelli
+OpsEvents_Item_Name_14866_001	Box assortito tasselli licenza Unite di [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_14867_001	Permette di ottenere dei tasselli a tua scelta tra i tasselli licenza Unite disponibili.
+OpsEvents_Item_Name_14868_Common_001	Tassello licenza Unite di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_15038_001	Passeggiate quotidiane con [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_15039_001	Indossa il cappello di [Name:PokemonName Idx="1" ] e partecipa alla Festa di [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Desc_15040_001	Se ottieni {0} tassell[Grm:Qty S="o" P="i" ] licenza Unite, potrai scambiarl[Grm:Qty S="o" P="i" ] con la licenza Unite corrispondente, a meno che tu non la possieda già.
+OpsEvents_Event_Title_15041_Common_001	Bonus di accesso per festeggiare l'arrivo di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_15043_001	Sfida lotta della Festa di [Name:PokemonName Idx="1" ]
+OpsEvents_Task_Desc_15044_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con [Name:PokemonName Idx="1" ].
+OpsEvent_Banner_Title_15046_001	Festa di [Name:PokemonName Idx="1" ] in arrivo!
+OpsEvent_Banner_Desc_15047_001	Inizia tra {0} g
+OpsEvent_Banner_Share_Desc_15048_001	Se condividi l'evento, puoi ottenere una ricompensa.
+OpsEvent_Banner_Share_Desc_15049_001	Ottenibile senza costi condividendo l'evento:
+OpsEvent_Event_Title_15050_001	Missioni "Esibilotta di Eevee"
+OpsEvent_Event_Title_15051_001	Sfida "Esibilotta di Eevee"
+OpsEvent_Event_Desc_15052_001	Puoi ottenere medaglie Esibilotta di Eevee completando le missioni giornaliere e le missioni lotta dell'Esibilotta di Eevee. Potrai ricevere diverse ricompense in base alla quantità di medaglie ottenute. Partecipa all'Esibilotta di Eevee e completa un sacco di missioni!
+OpsEvent_Event_Task_Desc_15053_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] in "Esibilotta di Eevee".
+OpsEvent_Event_Task_Desc_15054_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] in "Esibilotta di Eevee".
+OpsEvent_Event_Task_Desc_15055_001	Manda [Name:PokemonName Idx="2" ] Gigamax KO {0} volt[Grm:Qty S="a" P="e" ] in "Esibilotta di Eevee".
+OpsEvent_Event_Task_Desc_15056_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] in "Esibilotta di Eevee" insieme a uno o più amici.
+OpsEvent_Event_Task_Desc_15057_001	Partecipa all'Esibilotta di Eevee con {0} diverse evoluzioni di [Name:PokemonName Idx="2" ].
+OpsEvent_Item_Desc_15058_001	Potrai ricevere delle ricompense in base al numero di medaglie Esibilotta di Eevee che ottieni.
+OpsEvent_Event_Desc_15059_001	Quando completi una missione evento giornaliera, puoi passeggiare per 1 km con [Name:PokemonName Idx="1" ]. Puoi completare fino a due missioni al giorno e guadagnare diverse ricompense in base alla distanza percorsa.
+OpsEvent_Event_Desc_15060_001	Premendo il pulsante "Condividi" nell'angolo in basso a destra dello schermo, comparirà un'immagine casuale tra quattro opzioni disponibili. Puoi condividere l'immagine per ottenere una ricompensa.
+Trainner_DIY_Desc_15061_001	Sfondo squadra\nLo sfondo squadra visualizzato può essere scelto manualmente o automaticamente.\n\nSfondo menu principale\nQui potrai visualizzare tutti gli sfondi menu principale e cambiare il tuo sfondo menu principale selezionandone uno tra quelli che già possiedi.\n\nFumetto per la chat\nQui potrai cambiare il tuo fumetto per la chat, scegliendone uno tra quelli a tua disposizione.\n\nCornice icona\nQui potrai decorare la tua icona con le cornici a tua disposizione.
+Trainner_Background_Name_15063_001	Sfondo menu principale (Festa di [Name:PokemonName Idx="1" ] 2023)
+Trainner_Background_15064_001	Sfondo menu principale (panorama)
+OpsEvents_Banner_Title_15066_001	Offerta speciale per la Festa di [Name:PokemonName Idx="1" ]!
+OpsEvents_Banner_Title_15068_001	Disponibile durante la Festa di [Name:PokemonName Idx="1" ]!
+OpsEvents_Task_Complete_Desc_15071_001	Hai completato le missioni di oggi.
+OpsEvents_Banner_Desc_15330_001	È iniziata una nuova stagione del pass di lotta! Puoi far salire il livello del tuo pass di lotta per ottenere delle tessere protezione rango!
+OpsEvents_Rewards_Box_Name_15380_001	Box assortito tasselli licenza Unite

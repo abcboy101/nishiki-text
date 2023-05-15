@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	Oranges Unite-Set
 InBatlle_FinalStretchTips_001	Endspurt
 Mail_SendTime_Today	Heute
 Setting_LanguageChangeTips	Möchtest du zur folgenden Sprache wechseln?\n\nNeue Sprache: <color=#FA6400>{0}</color>\n\nDaraufhin wird das Spiel neu gestartet.
+Setting_LanguageChangeTips_Part1	Möchtest du zur folgenden Sprache wechseln?
+Setting_LanguageChangeTips_Part2	Neue Sprache: 
+Setting_LanguageChangeTips_Part3	Das Spiel wird daraufhin neu gestartet.
 TrainingGM_Monster	Wilde Pokémon
 BattleSettings_Control_CancelMode_Basic	Nach oben schieben (Standard)
 OutSideBag_SellTip2	Möchtest du dieses Item verkaufen?
@@ -593,7 +596,7 @@ AvatarTest_Shoes	Schuhe
 AvatarTest_Socks	Socken
 AvatarTest_Top	Oberteil
 BannedGameInfo	Du kannst vorübergehend nicht an Kämpfen teilnehmen, da du eine erfolgreiche Spielersuche verlassen hast.
-BannedGameInfoDetail	Deine Teilnahme-Sperre endet in {0:D2}:{1:D2}:{2:D2}.\nNachfolgende Sperren am selben Tag dauern zunehmend länger an.
+BannedGameInfoDetail	Deine Teilnahme-Sperre endet in {0:D2} Std., {1:D2} Min. und {2:D2} Sek.\nNachfolgende Sperren am selben Tag dauern zunehmend länger an.
 BattleSettings_Control_SkillSensitivity	Attackenfeld-Empfindlichkeit
 BattleSettings_Help_jtpy_text1	Fixiert die Kamera.
 BattleSettings_Help_jtpy_text2	Attackenverfolgung der Kamera

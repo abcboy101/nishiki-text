@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	アクティブユナイトセット
 InBatlle_FinalStretchTips_001	ラストスパート
 Mail_SendTime_Today	今日
 Setting_LanguageChangeTips	以下の言語に表示を変更しますか？\n\n変更後の言語：{0}\n\n※確定後にゲームを再起動します。
+Setting_LanguageChangeTips_Part1	以下の言語に表示を変更しますか？
+Setting_LanguageChangeTips_Part2	変更後の言語：
+Setting_LanguageChangeTips_Part3	※確定後にゲームを再起動します。
 TrainingGM_Monster	野生ポケモン
 BattleSettings_Control_CancelMode_Basic	上にスライド（デフォルト）
 OutSideBag_SellTip2	アイテムを売却しますか？
@@ -852,7 +855,7 @@ TrainerJourney_Tips_Item	この報酬を解放するには、バトルでたく�
 Use_Avatar_Tip	対応するユナイトライセンスを所持していないため、このポケモンホロウェアを使用できません。
 Use_Time_Ntf	使用時間が残り5分未満のアイテムです。
 Name_ChangeCard_001	リネームカード
-SystemUnlock_Tips	{1}は、トレーナーレベル{0}で解放されます。
+SystemUnlock_Tips	{1}は、\nトレーナーレベル{0}で解放されます。
 ui_BattleSettingsPage_CameraSkillOffset_HighText	遠い
 ui_BattleSettingsPage_CameraSkillOffset_LowText	近い
 Settings_Camera	カメラ感度

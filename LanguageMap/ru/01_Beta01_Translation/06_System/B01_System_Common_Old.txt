@@ -26,7 +26,7 @@ Pokemon_BattleStatus_Miss_001	Промах
 Settings_MainTitle_001	Настройки
 TalentGrowthSkillToggleText	Атаки
 RankMatch_RankedDivisionInfo_Title_001	О рангах
-Trainer_Avatar_Name_1	Модные
+Trainer_Avatar_Name_1	Мода
 Setting_LanguageSet	Язык
 Settings_System_Display_001	Настройки экрана
 RoleCreate_Card	Registration Complete
@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	Оранжевый набор Unite
 InBatlle_FinalStretchTips_001	Финишная прямая
 Mail_SendTime_Today	Сегодня
 Setting_LanguageChangeTips	Хотите переключиться на другой язык?\n\nНовый язык: {0}\n\nИгра будет перезапущена.
+Setting_LanguageChangeTips_Part1	Хотите переключиться на другой язык?
+Setting_LanguageChangeTips_Part2	Новый язык: 
+Setting_LanguageChangeTips_Part3	Игра будет перезапущена.
 TrainingGM_Monster	Дикие Покемоны
 BattleSettings_Control_CancelMode_Basic	Сдвиг на значок (по умолчанию)
 OutSideBag_SellTip2	Продать этот предмет?
@@ -244,7 +247,7 @@ Role_Equip_BackTips	Снарядить выбранными предметами
 Pokemon_OverView	Общая информация
 MATCHROOM_MODE_PLAYGROUND_ROOM	Быстрая битва: дружеский матч
 Settings_Control_001	Управление
-Pokemon_Avatar_Title_2	Холо-костюм
+Pokemon_Avatar_Title_2	Холо-костюмы
 Friend_AddFriend_BulkOperations_001	Групповые операции
 HeroSelection_SkillRcmd_ChooseTag	Автонабор
 BattleSettings_Control_Vibrate	Функция вибрации
@@ -304,7 +307,7 @@ HeroSelection_SavedAsUserDefined	Новый набор атак сохранён
 GMDPS_CtrlTimeLen	Продолжительность помехи: 
 LobbySearchRoom_Title	Ошибка ИД лобби
 Settlement_Treatment	Восстановл.
-NewbieChallenge_FinishBtn_Tips_001	Выполнено
+NewbieChallenge_FinishBtn_Tips_001	Завершено
 Settings_VolumeHigh	Высокая
 FriendSys_ComeFrom	Откуда:[Grm:nbsp ]
 TrainingGM_CloseAI	Атаки вкл/выкл
@@ -406,8 +409,8 @@ FriendSys_DeletaFriendTips	Удалить <color=#FF0000>{0}</color> из ваш
 Settlement_FinalPage_Button_ReturnRoom_001	Вернуться в лобби
 Mail_Type_Personal	Уведомления друзей
 Settlement_Player_Win_001	ПОБЕДА
-Settlement_Level	Уровень {0}
-TalentGrowthMutexLearningBtnText1	Ур. <size=30>{0}</size>\nУр. <size=30>{1}</size>
+Settlement_Level	{0} уровень
+TalentGrowthMutexLearningBtnText1	<size=30>{0}</size> ур.\n<size=30>{1}</size> ур.
 Chat_Covention_Agree_001	Принять
 BattleSettings_SkillMargin	Положение панели передвижения (по горизонтали)
 Mail_ConfirmDeleteMultipleMails	Удалить все прочитанные сообщения?
@@ -496,8 +499,8 @@ BattlePass_Reward	Награды
 BattlePass_RewardDetail	Сведения о награде
 BattlePass_RewardDetailTip	Откройте призовую коробку боевого пропуска, и у вас будет определённый шанс на получение следующих наград.
 BattlePass_SeasonTask	Сезонные миссии
-BattlePass_SeasonTitle_Num_001	Сезон {0}
-BattlePass_SeasonTitle_Num_12867_001	Сезон {0}
+BattlePass_SeasonTitle_Num_001	{0} сезон
+BattlePass_SeasonTitle_Num_12867_001	{0} сезон
 BattlePass_Task	Миссии
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
 BattlePass_TotalExp	Всего очков боевого пропуска
@@ -593,7 +596,7 @@ AvatarTest_Shoes	Shoes
 AvatarTest_Socks	Носки
 AvatarTest_Top	Innerwear
 BannedGameInfo	Вас временно отстранили от участия в битвах за выход из подобранной команды.
-BannedGameInfoDetail	Отстранение будет снято через {0:D2}:{1:D2}:{2:D2}.\nЕсли вас отстранят несколько раз за один день, сроки отстранения будут последовательно возрастать.
+BannedGameInfoDetail	Отстранение будет снято через {0:D2}ч {1:D2}м {2:D2}с.\nЕсли вас отстранят несколько раз за один день, сроки отстранения будут последовательно возрастать.
 BattleSettings_Control_SkillSensitivity	Чувствительность панели передвижения
 BattleSettings_Help_jtpy_text1	Фиксированная камера
 BattleSettings_Help_jtpy_text2	Камера автоматически следит за атаками
@@ -829,7 +832,7 @@ Ranking_PlayerInfo	Информация о Тренере
 Remain_TiYanTime	Срок истекает через 
 ReportPage_SucessTxt1	Благодарим вас за обращение. Пользователь <color=#ff7c00>{0}</color> получит следующее наказание:
 ReportPage_SucessTxt2	Очки за игру по правилам: −{0}
-Pokemon_Fashion_Name_001	Холо-костюм
+Pokemon_Fashion_Name_001	Холо-костюмы
 RoomTip_ErrRoomMatching	Эту операцию нельзя выполнить во время подбора соперников.
 RoomTip_MatchCancle	Подбор соперников отменён.
 Settlement_GuideLose	Попробуйте ещё раз!
@@ -916,7 +919,7 @@ NewbieChallenge_Entrance_tips	Вы можете брать миссии <color=#
 Login_Tourist_Text_001	Гостевой аккаунт
 SettleBoardInBattle_Score	+{0}
 Shop_NoItem_Sold	Предметы недоступны.
-TrainerLevelUp_UnlockName_Item	Доступны для получения.
+TrainerLevelUp_UnlockName_Item	Можно получить
 UnopenRechargeFunction	Покупка самоцветов Эйос не открыта.
 BattleSettings_Help_Confirm	Закрыть
 BattleSettings_Help_qhpg_text1	<color=#ffed2a>Отображает индикатор</color> готовности усиленной атаки.
@@ -934,7 +937,7 @@ Chat_Report_Success_Tip	Ваше обращение получено. Спаси
 RoleCreate_RealInfo	Не используйте своё настоящее имя или любую другую информацию, которая позволяет идентифицировать вашу личность.
 Settlement_Damage	Нанесено урона
 Settlement_Hurt	Получено урона
-RankMatch_SeasonAward_TitleText_001	Награды сезона {0}
+RankMatch_SeasonAward_TitleText_001	Награды {0} сезона
 Operation_System_LookUp_001	Просмотр
 Chat_Covention_Title	Условия использования чата
 Chat_Covention_Content	Используя эту игру, вы принимаете наши условия использования и правила поведения, включая перечень запрещённых действий в целях обеспечения безопасности пользователей. Контроль за соблюдением этих правил осуществляется автоматическими способами, а в некоторых случаях – вручную модераторами. Используя функции голосового и текстового чатов, вы соглашаетесь, что любая деятельность в чате может контролироваться автоматическими способами или вручную модераторами. Если вы не согласны с этими условиями, откажитесь от них ниже. Если вы откажетесь принять эти условия, функции текстового и голосового чатов будут вам недоступны. Вы также можете выключить или включить функции чата в настройках игры.

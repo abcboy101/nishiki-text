@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	Tenue Unité orange
 InBatlle_FinalStretchTips_001	Dernière ligne droite
 Mail_SendTime_Today	Aujourd'hui
 Setting_LanguageChangeTips	Changer la langue du jeu[Grm:nbsp ]?\n\nNouvelle langue[Grm:nbsp ]: <color=#FA6400>{0}</color>\n\nLe jeu devra redémarrer.
+Setting_LanguageChangeTips_Part1	Changer la langue du jeu[Grm:nbsp ]?
+Setting_LanguageChangeTips_Part2	Nouvelle langue[Grm:nbsp ]: 
+Setting_LanguageChangeTips_Part3	Cette action redémarrera le jeu.
 TrainingGM_Monster	Pokémon sauvages
 BattleSettings_Control_CancelMode_Basic	En glissant vers la croix
 OutSideBag_SellTip2	Voulez-vous vendre cet objet[Grm:nbsp ]?
@@ -593,7 +596,7 @@ AvatarTest_Shoes	Chaussures
 AvatarTest_Socks	Chaussettes
 AvatarTest_Top	Hauts
 BannedGameInfo	Vous ne pouvez temporairement pas participer à des combats car vous avez abandonné une recherche fructueuse de joueurs.
-BannedGameInfoDetail	La restriction de participation sera levée dans {0:D2}:{1:D2}:{2:D2}.\nSi votre participation devait être restreinte à nouveau ce même jour, la durée de restriction sera allongée.
+BannedGameInfoDetail	La restriction de participation sera levée dans {0:D2}[Grm:nbsp ]h {1:D2}[Grm:nbsp ]min {2:D2}[Grm:nbsp ]s.\nSi votre participation devait être restreinte à nouveau ce même jour, la durée de restriction sera allongée.
 BattleSettings_Control_SkillSensitivity	Sensibilité des boutons de capacité
 BattleSettings_Help_jtpy_text1	Rendre la caméra fixe
 BattleSettings_Help_jtpy_text2	Déplacement automatique de la caméra

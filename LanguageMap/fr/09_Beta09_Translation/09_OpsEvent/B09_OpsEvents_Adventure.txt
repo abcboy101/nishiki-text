@@ -1,0 +1,27 @@
+OpsEvents_Event_Title_13886_001	Aventure dans la forêt de Zacian
+OpsEvents_Event_Title_13887_001	Aventure dans la forêt de Zacian
+OpsEvents_Event_Title_13888_001	Succès d'aventure
+OpsEvents_Rewards_Claim_Btn_13889_001	Recevoir et commencer
+OpsEvents_Rewards_Claim_Desc_13890_001	Vous pouvez recevoir le cadeau spécial de l'aventure dans la forêt de Zacian et commencer l'aventure[Grm:nbsp ]!
+OpsEvents_Item_Name_13891_001	Dé d'aventure
+OpsEvents_Item_Desc_13892_001	Vous pouvez lancer un dé d'aventure et avancer du même nombre de cases que le nombre obtenu.
+OpsEvents_Purchase_Btn_13893_001	Obtenir le dé d'aventure
+OpsEvents_Adventure_Btn_13894_001	Missions d'aventure
+OpsEvents_Adventure_Desc_13895_001	Vous pouvez recevoir un dé d'aventure tous les jours en vous connectant[Grm:nbsp ]! Complétez les missions d'aventure de chaque case pour avancer[Grm:nbsp ]!
+OpsEvents_Adventure_Tips_13896_001	Vous ne pouvez pas utiliser ceci car vous n'avez pas assez d'objets.
+OpsEvents_Adventure_Tips_13897_001	Vous ne pouvez pas avancer à la case suivante avant d'avoir complété l'une des missions d'aventure de votre case actuelle.
+OpsEvents_Adventure_Tips_13898_001	Avancez de <color=#ffdf4c>{0}</color> [Grm:Qty S="case" P="cases" ].
+OpsEvents_Adventure_Tips_13899_001	Félicitations[Grm:nbsp ]! Vous avez complété {0} [Grm:Qty S="aventure" P="aventures" ][Grm:nbsp ]!
+OpsEvents_Adventure_Share_Desc_13900_001	Félicitations[Grm:nbsp ]! Vous avez rencontré {0} Pokémon[Grm:nbsp ]!
+OpsEvents_Adventure_Tips_13901_001	Vous avez obtenu des permis temporaires de 1 jour pour <color=#ffea21>{0}</color> et <color=#ffea21>{1}</color>[Grm:nbsp ]!
+OpsEvents_Adventure_Tips_13902_001	Vous avez obtenu un permis temporaire de {0} jour[Grm:Qty P="s" ] pour [Name:PokemonName Idx="1" ].
+OpsEvents_Adventure_Share_Desc_13903_001	{0} Pokémon [Grm:Qty S="rencontré" P="rencontrés" ] au cours de l'aventure dans la forêt de Zacian[Grm:nbsp ]!
+OpsEvents_Adventure_Task_Desc_13904_001	Remporter {1} [Grm:Qty S="partie" P="parties" Idx="1" ] avec {0}
+OpsEvents_Adventure_Task_Desc_13905_001	Rencontrer {0} Pokémon
+OpsEvents_Adventure_Task_Desc_13906_001	Rencontrer [Name:PokemonName Idx="1" ]
+OpsEvents_Adventure_Task_Desc_13907_001	Rencontrer tous les Pokémon
+OpsEvents_Adventure_Share_Desc_13908_001	{0} succès d'aventure [Grm:Qty S="reçu" P="reçus" ][Grm:nbsp ]!
+OpsEvents_Adventure_Tips_13909_001	Vous pourrez avancer vers la prochaine case après avoir complété une de ces deux missions et reçu la récompense.
+OpsEvents_Adventure_Tips_13910_001	Vous avez déjà reçu ce cadeau spécial de l'aventure dans la forêt de Zacian.
+OpsEvents_Adventure_Tips_13911_001	Vous ne pouvez plus obtenir de dés.
+OpsEvents_Adventure_Rules_13912_001	Pendant la durée de l'évènement, vous pouvez obtenir des cadeaux spéciaux lorsque vous commencez une aventure dans la forêt de Zacian.\n\n1. En vous connectant pendant l'évènement, vous pouvez obtenir jusqu'à {0} [Grm:Qty S="dé" P="dés" ] d'aventures par jour. Vous pouvez lancer un dé d'aventure et avancer du même nombre de cases que le nombre obtenu.\n\n2. Vous rencontrerez un Pokémon aléatoire dès que vous tombez sur une case. En plus de pouvoir obtenir un permis temporaire et un Holo-costume temporaire pour ce Pokémon, vous serez aussi en mesure de débloquer les missions d'aventure correspondantes. Vous ne pouvez pas lancer votre prochain dé d'aventure avant d'avoir complété l'une des missions d'aventure de votre case actuelle.\n\n3. Une fois votre première mission d'aventure complétée, vous pourrez obtenir un permis temporaire pour [Name:PokemonName Idx="1" ]. Le chemin prendra ensuite la forme d'un cercle. À chaque passage par la case Arrivée, vous obtiendrez une récompense et une nouvelle aventure pourra commencer.\n\n4. Tomber sur une case bonus vous permettra d'avancer du nombre de cases indiquées sur la case bonus.\n\n5. Vous pouvez obtenir des succès d'aventure sous certaines conditions.\n\n6. Vous pouvez obtenir un maximum de {1} [Grm:Qty S="dé" P="dés" Idx="1" ] d'aventure pendant l'évènement.

@@ -23,7 +23,7 @@ VERSION_UPDATE_START_ENTER_GAME	Выполняется вход...
 Message_Title	Уведомление
 Ui_Common_KBFormat	{0} КБ
 Ui_Common_MBFormat	{0} МБ
-Ui_Common_PercentFormat	{0} %
+Ui_Common_PercentFormat	{0}%
 Operation_Activity_Notice_001	Подтверждение
 BattleSettings_Quitgame_001	Выйти из битвы
 Operation_System_Retry_001	Повторить
@@ -54,7 +54,7 @@ Operation_System_Cancel_001	Отмена
 Login_ServerNoOpen_Tips_001	Сервер ещё не открыт. Дождитесь уведомления об открытии.
 Login_ServerNoOpen_Tips_002	Идёт техническое обслуживание сервера. Дождитесь уведомления об окончании обслуживания.
 Text_DmgNum_Split	,
-Text_Num_Split	,
+Text_Num_Split	[Grm:nbsp ]
 Common_AnyToContinue_NS_001	Press any button to continue
 System_Return_Tips_SPOnly_7056_001	Кнопка «Назад» на этом экране недоступна.
 System_Return_Tips_6337_001	Коснитесь ещё раз, чтобы выйти из игры.

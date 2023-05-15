@@ -48,7 +48,7 @@ Tutorial_Dialog_Text_60034_001	Теперь вы можете использов
 GuideDialog_Text1_932_##	<color=#160600>Забейте</color> <color=#e91919>первый гол</color>!
 Tutorial_Dialog_Text_928_001	Смотрите! Это дикий [Name:PokemonName Idx="1" ]!
 Tutorial_Dialog_Text_917_001	Отличная работа! Продолжайте <color=#ff7c00>идти дальше</color>!
-GuideDialog_Text1_451_001	<color=#160600>Помогите своим партнёрам \nпо команде победить</color> \n<color=#e91919>Покемона [Name:PokemonName Idx="1" ]</color>!
+GuideDialog_Text1_451_001	<color=#160600>Помогите партнёрам по команде победить</color> <color=#e91919>Покемона [Name:PokemonName Idx="1" ]</color>!
 GuideDialog_Text1_441_##	<color=#160600>Помогите своим Покемонам-союзникам!</color>
 GuideDialog_Text1_440_##	Тренировка завершена!
 Tutorial_Dialog_Text_60036_001	Коснитесь, чтобы проверить миссии боевого пропуска
@@ -64,7 +64,7 @@ Tutorial_Dialog_Text_425_001	[Name:PokemonName Idx="1" ] побеждён! Бл�
 GuideDialog_Text_461_001	Коснитесь и удерживайте, чтобы проверить эффекты
 GuideDialog_Text1_501_001	Используйте <color=#e91919>[Name:SkillName Idx="1" ]</color>, чтобы нокаутировать [Name:PokemonName Idx="2" ]
 Tutorial_Dialog_Text_502_001	Рассмотрим, как использовать атаки!
-GuideDialog_Text1_503_001	Нанесите [Name:PokemonName Idx="2" ] удар, используя <color=#e91919>[Name:SkillName Idx="1" ]</color>
+GuideDialog_Text1_503_001	Нанесите Покемону по имени [Name:PokemonName Idx="2" ] удар, используя <color=#e91919>[Name:SkillName Idx="1" ]</color>
 GuideDialog_Text1_504_##	<color=#e91919>Отмените атаку</color> <color=#160600>один раз</color>
 GuideDialog_Text1_505_001	<color=#ff7c00>Коснитесь</color> кнопки атаки, чтобы использовать [Name:SkillName Idx="1" ]!
 GuideDialog_Text1_506_001	<color=#ff7c00>Проведите</color> пальцем, чтобы нацелить атаку [Name:SkillName Idx="1" ]!

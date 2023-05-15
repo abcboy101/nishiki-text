@@ -1,0 +1,208 @@
+OpsEvents_Challenge_Guide_Tips_14450_001	¡Puedes desbloquear nuevas misiones!
+OpsEvents_Challenge_Guide_Desc_14451_Common_001	¡Puedes desbloquear desafíos de [Name:PokemonName Idx="1" ] al azar y probar a [Name:PokemonName Idx="2" ] sin coste!
+OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	Ahora puedes probar a [Name:PokemonName Idx="1" ] sin coste.
+OpsEvents_Season_Desc_14457_001	{0}.ª fase
+System_Background_Entrance_Name_14505_001	Personalizar
+System_Background_Type_14506_001	Fondo de\npantalla de inicio
+System_Background_Change_Tips_14507_001	Has cambiado el fondo de pantalla de inicio.
+System_Background_Change_Tips_14508_001	El fondo de pantalla se ha cambiado temporalmente. Puedes cambiarlo cuando quieras.
+System_Background_Change_Btn_14510_001	Compartir
+System_Background_Share_Desc_14511_001	¡He desbloqueado {0} fondo[Grm:Qty P="s" ] de pantalla de inicio!
+System_Background_Tag_14512_001	Por tiempo limitado
+System_Background_FootNote_14513_001	Cambiar fondo de pantalla de inicio
+System_Settings_Option_14517_001	Mostrar un mensaje cuando los Pokémon suban de nivel
+OpsEvents_Rewards_Desc_14519_Common_001	Puedes conseguir una gran recompensa si tienes a [Name:PokemonName Idx="1" ] Tartán.
+OpsEvents_Event_Title_14524_Common_001	[Name:PokemonName Idx="1" ] Tartán
+OpsEvents_Event_Desc_14525_001	¿Has conseguido todos esos sellos tan monos?
+Pkm_Suit_Name_14526_Common_001	[Name:PokemonName Idx="1" ] Espectral
+Pkm_Avatar_Frame_Desc_14527_Common_001	Incluido con [Name:PokemonName Idx="1" ] Espectral.
+OpsEvents_Item_Name_14528_Common_001	Sello [Name:PokemonName Idx="1" ] Espectral
+Pkm_Suit_Name_14529_Common_001	[Name:PokemonName Idx="1" ] Sofisticado
+Pkm_Suit_Desc_14530_Common_001	Incluido con [Name:PokemonName Idx="1" ] Sofisticado.
+Pkm_Suit_Name_14531_001	[Name:PokemonName Idx="1" ] Científico
+Pkm_Suit_Name_14537_Common_001	[Name:PokemonName Idx="1" ] Explorador
+Pkm_Suit_Name_14541_001	Espectral
+Pkm_Suit_Name_14542_001	Sofisticado
+Pkm_Suit_Name_14543_001	Científico
+Pkm_Suit_Name_14545_001	Explorador
+OpsEvents_Item_Name_14548_Common_001	Sello [Name:PokemonName Idx="1" ] Tartán
+OpsEvents_Item_Name_14561_001	Sello Espectral
+OpsEvents_Item_Name_14562_001	Borde Espectral
+OpsEvents_Item_Name_14563_001	Fondo Espectral
+Pkm_Skill_Name_14642_001	Allanamiento
+Pkm_Skill_Name_14644_001	Tinieblas
+Pkm_Skill_Name_14647_001	Poltergeist
+Pkm_Skill_Name_14648_001	Poltergeist[Grm:nbsp ]+
+Pkm_Skill_Name_14649_001	Sofoco
+Pkm_Skill_Name_14650_001	Sofoco[Grm:nbsp ]+
+Pkm_Skill_Name_14651_001	Sellar
+Pkm_Skill_Name_14652_001	Sellar[Grm:nbsp ]+
+Pkm_Skill_Name_14653_001	Movimiento Unite: Oscuridad Quemaalmas
+Pkm_Skill_Desc_14654_001	Cuando inflige daño a algún rival, su siguiente ataque ignora parte de la Defensa Especial de los rivales. Este efecto puede acumularse un máximo de {0} ve[Grm:Qty S="z" P="ces" ].
+Pkm_Skill_Desc_14655_001	Cada cierto tiempo, su ataque básico se convierte en un ataque potenciado que inflige daño a los rivales a los que golpea y reduce su velocidad de desplazamiento, además de provocarles quemaduras.
+Pkm_Skill_Desc_14656_001	Lanza una pequeña llama que inflige daño a los rivales a los que alcance y reduce su velocidad de desplazamiento, además de provocarles quemaduras. Puede volver a usar el movimiento durante cierto período de tiempo.
+Pkm_Skill_Desc_14657_001	Crea un espejismo aterrador que inflige daño y marca a los rivales en el área de efecto. Si vuelve a infligir daño a los Pokémon marcados, los incapacita temporalmente.
+Pkm_Skill_Desc_14658_001	Lanza una intensa llamarada en la dirección seleccionada que inflige daño a los rivales a los que golpea y les provoca quemaduras. El final de la llamarada explota, infligiendo daño adicional. Si la explosión alcanza a algún Pokémon rival, se reduce el tiempo de recarga del movimiento.
+Pkm_Skill_Desc_14659_001	Tras la mejora, si la explosión final alcanza a algún rival, inflige daño adicional temporalmente.
+Pkm_Skill_Desc_14660_001	Crea una zona imbuida de un poder misterioso que contiene espejismos de mesas y sillas flotantes. Si algún rival toca cualquiera de estos espejismos, recibe daño y se reduce su velocidad de desplazamiento. Los rivales que pisen el perímetro de la zona también ven reducida su velocidad de desplazamiento.
+Pkm_Skill_Desc_14661_001	Tras la mejora, reduce aún más la velocidad de desplazamiento de los rivales.
+Pkm_Skill_Desc_14662_001	Lanza a la zona seleccionada hasta {0} llamas consecutivas en una trayectoria parabólica. Cuando una llama alcanza a un rival, le inflige daño, le provoca quemaduras y, además, genera una unidad de energía incendiaria. Si se reactiva el movimiento, lanza una llama explosiva en función de la energía incendiaria acumulada que inflige daño a los rivales a los que alcanza y les provoca quemaduras. Tras usar la segunda fase del movimiento, no puede usar ataques básicos temporalmente.
+Pkm_Skill_Desc_14663_001	Tras la mejora, el tiempo de recarga de este movimiento es menor.
+Pkm_Skill_Desc_14664_001	Crea una zona hacia adelante que inmoviliza al primer rival que esté dentro. Además, sella a todos los rivales que se encuentren en la zona o que entren en ella y les impide usar movimientos.
+Pkm_Skill_Desc_14665_001	Tras la mejora, inmoviliza a todos los rivales que se encuentren en la zona en el momento de crearla.
+Pkm_Skill_Desc_14666_001	Sume todo a su alrededor en la oscuridad y reduce temporalmente el campo de visión de los rivales. Al reactivar el movimiento, proyecta una llamarada continuada en la dirección seleccionada que inflige daño a los rivales a los que golpea. La llamarada se puede redirigir mientras se está lanzando y el último impacto inflige daño adicional.
+Pkm_Skill_Desc_14667_001	Allanamiento: Ignora parte de la Defensa Especial del rival
+Pkm_Skill_Name_14668_001	Reducción del campo de visión
+Pkm_Skill_Name_14672_001	Llanto Falso
+Pkm_Skill_Name_14673_001	Mal de Ojo
+Pkm_Skill_Name_14674_001	Mal de Ojo[Grm:nbsp ]+
+Pkm_Skill_Name_14675_001	Deseo
+Pkm_Skill_Name_14676_001	Deseo[Grm:nbsp ]+
+Pkm_Skill_Name_14677_001	Juego Sucio
+Pkm_Skill_Name_14678_001	Juego Sucio[Grm:nbsp ]+
+Pkm_Skill_Name_14679_001	Alarido
+Pkm_Skill_Name_14680_001	Alarido[Grm:nbsp ]+
+Pkm_Skill_Name_14681_001	Movimiento Unite: Pirueta del Eclipse
+Pkm_Skill_Desc_14682_001	Cuando lo empujan, lo lanzan por los aires o lo incapacitan, ignora dicho efecto. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Desc_14683_001	Cuando lo empujan, lo lanzan por los aires o lo incapacitan, ignora dicho efecto. También se vuelve temporalmente imparable y aumenta su Defensa y su Defensa Especial. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Desc_14684_001	El tercer ataque básico consecutivo es un ataque potenciado con el que se abalanza hacia los rivales y les inflige daño, además de restablecer una cantidad de PS proporcional a los PS que le falten.
+Pkm_Skill_Desc_14685_001	Lanza rayos en forma de estrella que infligen daño a los rivales y los marcan. Cuando está cerca de algún rival marcado, su velocidad de desplazamiento aumenta y, si le inflige daño, su siguiente ataque básico se convierte en un ataque potenciado.
+Pkm_Skill_Desc_14686_001	Vierte lágrimas de cocodrilo, lo que inflige daño a los rivales cercanos y reduce su Defensa y Defensa Especial. Además, erige un escudo.
+Pkm_Skill_Desc_14687_001	Marca con una mirada siniestra a un Pokémon rival y lo envuelve temporalmente en una zona oscura de la que no puede salir. Mientras está en dicha zona, sus ataques básicos se convierten en ataques potenciados e inflige más daño.
+Pkm_Skill_Desc_14688_001	Tras la mejora, la zona oscura dura más.
+Pkm_Skill_Desc_14689_001	Pide un deseo para un Pokémon aliado. Durante un período de tiempo determinado, reduce el daño que recibe dicho aliado y, poco después, el deseo se cumple y le restablece PS. Si el Pokémon aliado para el que se pidió el deseo cae derrotado antes de que se cumpla, otro Pokémon aliado cercano recibe el efecto en su lugar.
+Pkm_Skill_Desc_14690_001	Tras la mejora, reduce aún más el daño que recibe el Pokémon aliado para el que se pide el deseo y aumenta la cantidad de PS que se restablecen cuando el deseo se cumple.
+Pkm_Skill_Desc_14691_001	Se abalanza hacia adelante, lo que inflige daño a los rivales a los que golpea y reduce su velocidad de desplazamiento. Si acierta a algún rival, este movimiento puede volver a activarse. Al reactivar el movimiento, hace un barrido hacia delante con la cola, lo que inflige daño a los rivales a los que golpea, además de reducir su velocidad de desplazamiento y empujarlos. Durante la segunda fase de este movimiento, el daño infligido es daño adicional que varía en función del Ataque de los rivales a los que alcance en la primera fase. Cuánto más alto sea el Ataque de dichos rivales, más daño inflige.
+Pkm_Skill_Desc_14692_001	Tras la mejora, el siguiente ataque básico es un ataque potenciado.
+Pkm_Skill_Desc_14693_001	Emite un grito que inflige daño a los rivales en el área de efecto, además de reducir su Ataque, su Ataque Especial y su velocidad de desplazamiento, y también erige un escudo. Sigue gritando durante cierto período de tiempo, tras lo cual lanza un último grito que reduce aún más el Ataque y el Ataque Especial de los rivales en el área de efecto y los incapacita. El efecto de reducción del Ataque y el Ataque Especial se puede acumular.
+Pkm_Skill_Desc_14694_001	Tras la mejora, la incapacitación que provoca el último grito dura más.
+Pkm_Skill_Desc_14695_001	Cuando no está en combate, restablece PS de forma gradual.\nSalta hacia arriba y absorbe para sí mismo los escudos de los Pokémon rivales a su alrededor. Al aterrizar, inflige daño a los Pokémon rivales en el área de efecto y los incapacita. Después, cuando algún Pokémon rival en el área de efecto obtiene un escudo, absorbe temporalmente parte de dicho escudo para sí mismo.
+Pkm_Skill_Desc_14696_001	Juego Sucio: Daño durante la segunda fase[Grm:nbsp ]↑
+Pkm_Skill_Desc_14697_001	Movimiento Unite: Recuperación PS[Grm:nbsp ]↑ gradualmente
+OpsEvents_Banner_Title_14698_Common_001	Prueba a [Name:PokemonName Idx="1" ] sin coste y completa las misiones.
+OpsEvents_Event_Title_14699_001	Misiones especiales del Finde Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_14700_001	Misiones de medallas de platino
+OpsEvents_Event_Title_14707_Common_001	Desafío del Festival de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_14708_Common_001	Misiones de medallas de platino
+Pkm_Skill_Desc_14711_001	Lanzallamas[Grm:nbsp ]+: Daño[Grm:nbsp ]↑
+OpsEvents_Trainner_Suit_Name_14736_001	Conjunto Rango Unite (12.ª temporada)
+OpsEvents_Trainner_Suit_Name_14737_001	Conjunto Rango Unite (12.ª temporada): cabeza
+OpsEvents_Trainner_Suit_Name_14738_001	Conjunto Rango Unite (12.ª temporada): parte superior
+OpsEvents_Trainner_Suit_Name_14739_001	Conjunto Rango Unite (12.ª temporada): parte inferior
+OpsEvents_Trainner_Suit_Name_14740_001	Conjunto Rango Unite (12.ª temporada): guantes
+OpsEvents_Trainner_Suit_Name_14741_001	Conjunto Rango Unite (12.ª temporada): calcetines
+OpsEvents_Trainner_Suit_Name_14742_001	Conjunto Rango Unite (12.ª temporada): calzado
+OpsEvents_Item_Name_14743_001	Borde 12.ª temporada
+OpsEvents_Item_Name_14744_001	Fondo 12.ª temporada
+OpsEvents_Item_Name_14745_001	Sello 12.ª temporada
+OpsEvents_Daily_Task_Progress_Desc_14748_Common_001	Has paseado 1 km con [Name:PokemonName Idx="1" ]
+OpsEvents_Daily_Task_Btn_14749_001	Pasear
+OpsEvents_Daily_Task_Desc_14750_001	Puedes completar misiones ocultas para conseguir recompensas.
+OpsEvents_Daily_Task_Desc_14751_001	Participa en un combate en el que cinco jugadores jueguen con diferentes evoluciones de [Name:PokemonName Idx="1" ]
+OpsEvents_Daily_Task_Progress_14752_001	{0} km
+Battle_Map_Name_14754_Common_001	Exhibición de Eevee
+Battle_Team_Status_Tips_14761_001	¡Velocidad de anotación[Grm:nbsp ]↑!
+Battle_Team_Status_Tips_14762_001	¡Velocidad de anotación[Grm:nbsp ]↑↑↑!
+Battle_Team_Status_Tips_14763_001	¡Nivel de Exhibición al máximo! ¡Puedes anotar instantáneamente!
+Battle_Notice_Team_Level_Up_14764_001	¡Nivel de Exhibición[Grm:nbsp ]↑!
+Battle_Notice_Team_Level_Up_14765_001	¡Velocidad de anotación de tu equipo[Grm:nbsp ]↑!
+Battle_Notice_Team_Level_Up_14766_001	¡Velocidad de anotación del equipo rival[Grm:nbsp ]↑!
+Battle_Notice_Team_Level_Up_14767_001	¡Nivel de Exhibición\nal máximo!
+Battle_Notice_Team_Level_Up_14768_001	¡Tu equipo puede anotar instantáneamente!
+Battle_Notice_Team_Level_Up_14769_001	¡El equipo rival puede anotar instantáneamente!
+Battle_Notice_Team_Task_Complete_14771_001	¡Tu equipo ha completado la misión de Exhibición!
+Battle_Notice_Team_Task_Complete_14772_001	¡El equipo rival ha completado la misión de Exhibición!
+Battle_Notice_Boss_Defeated_14773_001	¡Tu equipo ha obtenido 15 puntos y puede anotar instantáneamente!
+Battle_Notice_Boss_Defeated_14774_001	¡El equipo rival ha obtenido 15 puntos\ny puede anotar instantáneamente!
+Battle_Notice_New_Feature_Guide_14775_001	¡Puedes subir tu nivel de Exhibición usando\nExhibición y completando misiones de Exhibición!
+Battle_Special_Skill_Name_14776_001	Exhibición
+Battle_Special_Skill_Desc_14777_001	Después de realizar una Exhibición con éxito, el equipo aliado obtiene Puntos de Exhibición. Podrás obtener una parte de los puntos aunque la Exhibición se vea interrumpida, ¡por lo que nunca es mala idea intentarlo!
+Battle_Special_Skill_Buff_Desc_14778_001	Enamora temporalmente a los rivales que le ataquen a poca distancia, por lo que se sentirán atraídos y no podrán evitar acercarse. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Battle_Special_Skill_Buff_Desc_14779_001	Velocidad de anotación[Grm:nbsp ]↑
+Battle_Special_Skill_Buff_Desc_14780_001	Velocidad de anotación[Grm:nbsp ]↑↑↑
+Battle_Special_Skill_Buff_Desc_14781_001	Velocidad de desplazamiento[Grm:nbsp ]↑ y anotación instantánea
+Battle_Team_Task_Status_Tips_14782_001	¡Misión de Exhibición completada!
+Battle_Team_Task_Status_Tips_14783_001	¡Misión de Exhibición incompleta!
+Battle_Random_Task_Desc_14784_001	Derrota a [Name:PokemonName Idx="1" ] {0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14785_001	Derrota a Pokémon rivales {0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14786_Common_001	Derrota a [Name:PokemonName Idx="1" ] o\n[Name:PokemonName Idx="2" ] {0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14788_001	Desplázate {0} m
+Battle_Random_Task_Desc_14789_001	Usa Exhibición {0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14790_001	Acumula {0} unidad[Grm:Qty P="es" ]\nde energía Æos
+Battle_Random_Task_Desc_14791_001	Recoge {0} unidad[Grm:Qty P="es" ] de energía Æos
+Battle_Random_Task_Desc_14792_001	Consigue una racha de\n2 KO {0} [Grm:Qty S="vez" P="veces" ]
+Battle_Random_Task_Desc_14793_001	Derrota a Pokémon rivales {0} ve[Grm:Qty S="z" P="es" ]\ndurante el tiempo determinado
+Battle_Random_Task_Desc_14794_001	Inflige {0} puntos de daño\na Pokémon rivales
+Battle_Random_Task_Desc_14795_001	Provoca restricciones a\nPokémon rivales {0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14796_001	Golpea a rivales con\nataques básicos {0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14797_001	Alcanza a rivales con movimientos\n{0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14798_001	Alcanza a rivales con un movimiento Unite {0} ve[Grm:Qty S="z" P="ces" ]
+Battle_Random_Task_Desc_14799_001	Consume {0} baya[Grm:Qty P="s" ]
+Battle_Random_Task_Desc_14800_001	Recupera {0} PS
+Battle_Guide_Title_14801_001	Conseguir Puntos de Exhibición
+Battle_Guide_Title_14802_001	Nivel de Exhibición
+Battle_Guide_Overview_14803_001	¡Elige a [Name:PokemonName Idx="1" ] y sube el nivel de Exhibición durante el combate para aumentar la velocidad de anotación y ganar!
+Battle_Guide_Content_14804_001	Después de derrotar a un rival o asistir a un aliado, tienes un breve período de tiempo para usar Exhibición. Puedes usar Exhibición para ganar Puntos de Exhibición.
+Battle_Guide_Content_14805_001	También puedes conseguir Puntos de Exhibición al completar misiones de Exhibición durante el combate. ¡Demuestra que sabes trabajar en equipo!
+Battle_Guide_Content_14806_001	Puedes aumentar la velocidad de anotación de tu equipo consiguiendo Puntos de Exhibición y subiendo el nivel de Exhibición. Si consigues aumentar al máximo el nivel de Exhibición, aumentará temporalmente la velocidad de movimiento de tu equipo y podréis anotar instantáneamente durante un breve período de tiempo.
+Battle_Guide_Content_14807_001	Si derrotas a [Name:PokemonName Idx="1" ] Gigamax, tu nivel de Exhibición subirá la máximo. Además, tu equipo recibirá energía Æos y el efecto de Gran Encanto.
+Pkm_Skill_Buff_Desc_14809_001	Garra Metal: Velocidad de ataque[Grm:nbsp ]↑\n
+OpsEvents_Event_Title_14810_001	Premio espectral por iniciar sesión
+OpsEvents_Event_Title_14811_001	Evento de desafíos espectrales
+OpsEvents_Event_Title_14812_001	Desafíos espectrales
+OpsEvents_Event_Title_14813_001	Evento espectral
+OpsEvents_Item_Name_14819_001	Lentillas amarillas
+OpsEvents_Item_Name_14820_001	Lentillas turquesas
+OpsEvents_Item_Name_14821_001	Lentillas marrones
+OpsEvents_Item_Name_14822_001	Color de pelo rojo
+OpsEvents_Item_Name_14823_001	Color de pelo morado claro
+Pkm_Suit_Name_14824_Common_001	[Name:PokemonName Idx="1" ] Equipación Unite (Rosa)
+Pkm_Suit_Name_14825_Common_001	[Name:PokemonName Idx="1" ] Equipación Unite (Verde)
+Trainner_Suit_Name_14826_001	Conjunto Espectral (Rosa)
+Trainner_Suit_Name_14827_001	Conjunto Espectral (Rosa): cuerpo entero
+Trainner_Suit_Name_14828_001	Conjunto Espectral (Rosa): cabeza
+Trainner_Suit_Name_14829_001	Conjunto Espectral (Azul)
+Trainner_Suit_Name_14830_001	Conjunto Espectral (Azul): cuerpo entero
+Trainner_Suit_Name_14831_001	Conjunto Espectral (Azul): cabeza
+OpsEvents_Banner_Title_14855_001	Equipación Unite (Rosa)
+OpsEvents_Banner_Title_14856_001	Equipación Unite (Verde)
+Pkm_Suit_Name_14857_Common_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Sofisticado\n({0} día[Grm:Qty P="s" ])
+Pkm_Suit_Desc_14858_Common_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Sofisticado como préstamo durante {0} día[Grm:Qty P="s" ].
+Pkm_Suit_Name_14859_Common_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Espectral\n({0} día[Grm:Qty P="s" ])
+Pkm_Suit_Desc_14860_Common_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Espectral como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Background_Name_14862_Common_001	Fondo de equipo\nFestival de [Name:PokemonName Idx="1" ] 2023
+Trainner_Suit_Desc_14863_001	Conjunto Espectral
+Trainner_Suit_Desc_14864_001	Conjunto Espectral: cuerpo entero
+Trainner_Suit_Desc_14865_001	Conjunto Espectral: cabeza
+OpsEvents_Item_Name_14866_001	Caja de piezas de licencia Unite de [Name:PokemonName Idx="1" ] 
+OpsEvents_Item_Desc_14867_001	Te permite elegir piezas de licencia Unite de entre las que hay en la caja.
+OpsEvents_Item_Name_14868_Common_001	Pieza de licencia Unite de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Title_15038_001	¡Paseo diario con [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_15039_001	¡Ponte un gorro de [Name:PokemonName Idx="1" ] y únete al Festival de [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Desc_15040_001	Si reúnes {0} piezas de licencia Unite, podrás intercambiarla[Grm:Qty P="s" ] por la licencia Unite correspondiente (siempre y cuando no la tengas ya).
+OpsEvents_Event_Title_15041_Common_001	Premio conmemorativo de [Name:PokemonName Idx="1" ] por iniciar sesión
+OpsEvents_Event_Title_15043_001	Desafío de combate del Festival de [Name:PokemonName Idx="1" ]
+OpsEvents_Task_Desc_15044_001	Gana {0} combate[Grm:Qty P="s" ] con [Name:PokemonName Idx="1" ]
+OpsEvent_Banner_Title_15046_001	Próximamente: ¡Festival de [Name:PokemonName Idx="1" ]!
+OpsEvent_Banner_Desc_15047_001	Empieza dentro de {0}[Grm:nbsp ]día[Grm:Qty P="s" ]
+OpsEvent_Banner_Share_Desc_15048_001	Si compartes el evento, podrás recibir una recompensa.
+OpsEvent_Banner_Share_Desc_15049_001	Se obtiene sin coste como recompensa por compartir el evento.
+OpsEvent_Event_Title_15050_001	Misiones de la Exhibición de Eevee
+OpsEvent_Event_Title_15051_001	Desafío de la Exhibición de Eevee
+OpsEvent_Event_Desc_15052_001	Puedes conseguir medallas de la Exhibición de Eevee al completar misiones diarias y misiones de combate del evento. Puedes recibir diversas recompensas en función de la cantidad de medallas que hayas conseguido. ¡Participa en la Exhibición de Eevee y completa muchas misiones!
+OpsEvent_Event_Task_Desc_15053_001	Gana {0} combate[Grm:Qty P="s" ] de la Exhibición de Eevee
+OpsEvent_Event_Task_Desc_15054_001	Participa en {0} combate[Grm:Qty P="s" ] de la Exhibición de Eevee
+OpsEvent_Event_Task_Desc_15055_001	Derrota a [Name:PokemonName Idx="2" ] Gigamax {0} ve[Grm:Qty S="z" P="ces" ] en la Exhibición de Eevee
+OpsEvent_Event_Task_Desc_15056_001	Participa en {0} combate[Grm:Qty P="s" ] de la Exhibición de Eevee con algún amigo
+OpsEvent_Event_Task_Desc_15057_001	Participa en la Exhibición de Eevee con {0} evoluci[Grm:Qty S="ón" P="ones" ] de [Name:PokemonName Idx="2" ] [Grm:Qty P="distintas cada vez" ]
+OpsEvent_Item_Desc_15058_001	Puedes recibir recompensas en función de la cantidad de medallas de la Exhibición de Eevee que hayas conseguido.
+OpsEvent_Event_Desc_15059_001	Cada vez que completes una misión diaria del evento, podrás pasear 1[Grm:nbsp ]km con [Name:PokemonName Idx="1" ]. Puedes completar hasta dos misiones cada día y recibir diversas recompensas en función de la distancia que hayas paseado.
+OpsEvent_Event_Desc_15060_001	Al usar el botón Compartir que hay en la esquina inferior derecha de la pantalla, se mostrará una imagen al azar de entre cuatro diferentes. Puedes compartir dicha imagen para recibir una recompensa.
+Trainner_DIY_Desc_15061_001	Fondo de equipo:\nEl fondo de equipo que se muestra en la pantalla de carga del combate se puede activar de forma manual o automática.\n\nFondo de pantalla de inicio:\nMuestra todos los fondos de pantalla de inicio.\nPuedes cambiar el fondo de pantalla de inicio por cualquiera de los que ya tengas.\n\nBocadillos de diálogo del chat:\nPuedes cambiar los bocadillos de diálogo del chat por cualquiera de los que tengas.\n\nMarco:\nTe permite decorar tu icono con los marcos que has conseguido.
+Trainner_Background_Name_15063_001	Fondo de pantalla de inicio Festival de [Name:PokemonName Idx="1" ] 2023
+Trainner_Background_15064_001	Fondo de pantalla de inicio Mirador
+OpsEvents_Banner_Title_15066_001	Oferta especial del Festival de [Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_15068_001	¡Disponible durante el Festival de [Name:PokemonName Idx="1" ]!
+OpsEvents_Task_Complete_Desc_15071_001	Ya has completado las misiones de hoy.
+OpsEvents_Banner_Desc_15330_001	¡Ha comenzado una nueva temporada del pase de combate! ¡Puedes subir de nivel tu pase de combate para conseguir tarjetas de protección de rango!
+OpsEvents_Rewards_Box_Name_15380_001	Caja de piezas de licencia Unite

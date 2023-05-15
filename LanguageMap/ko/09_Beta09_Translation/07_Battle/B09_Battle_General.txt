@@ -1,0 +1,27 @@
+Battle_Guide_Introduction_14351_001	처음에 등장하는 보스 포켓몬: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ]
+Battle_Guide_Introduction_14352_001	중간에 등장하는 보스 포켓몬: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ]
+Battle_Guide_Introduction_14353_001	마지막에 앞을 가로막는 보스 포켓몬: [Name:PokemonName Idx="1" ]
+Battle_Guide_Introduction_14354_001	차례차례 등장하는 보스 포켓몬을 KO 시키며 클리어를 노려 보자.
+Battle_Guide_Introduction_Title_14355_001	등장하는 보스 포켓몬
+Battle_Guide_Status_Detals_14356_001	보스 포켓몬의 HP 게이지 아래에는 "풀죽음 게이지"가 표시됩니다.\n보스 포켓몬에게 행동 방해 효과가 있는 기술을 사용하면 풀죽음 게이지가 모입니다.
+Pkm_Skill_Name_14357_001	암해머
+Pkm_Skill_Name_14358_001	원시의힘
+Pkm_Skill_Name_14359_001	대지의힘
+Pkm_Skill_Name_14360_001	록블라스트
+Pkm_Skill_Name_14363_001	얼음숨결
+Pkm_Skill_Name_14368_001	전자부유
+Pkm_Skill_Name_14369_001	아이언롤러
+Pkm_Skill_Name_14375_001	거수참
+Pkm_Skill_Name_14377_001	세차게휘두르기
+Battle_Item_Name_14379_001	에오스 실드
+Battle_Ingame_Broadcast_Content_14380_001	[Name:PokemonName Idx="1" ]의 원시의힘이야! 암석 기둥이 움직이는 방향을 잘 보며 회피하자!
+Battle_Ingame_Broadcast_Content_14381_001	[Name:PokemonName Idx="1" ]의 얼음숨결이야! 미끄러지지 않게 조심해!
+Battle_Ingame_Broadcast_Content_14382_001	[Name:PokemonName Idx="1" ]의 아이언롤러다! 장애물로 잘 유인하자!
+Battle_Ingame_Broadcast_Content_14383_001	[Name:PokemonName Idx="1" ]의 거수참이다! 맵에 있는 에오스 실드를 사용해서 몸을 지키자!
+Battle_BossRush_Guide_Tips_14444_001	우선 초급부터 도전해 봅시다.
+Battle_Item_Name_14445_001	녹슨검
+Battle_Item_Desc_14446_001	먼 옛날의 영웅이 재앙을 막는 데\n사용했다고 전해지는 검이지만\n지금은 녹이 슬고 닳아 버렸다.
+Battle_Rank_Item_Desc_14447_001	랭크 보호 카드를 소모했습니다.\n이 배틀에서 패배해도 <emoji=301>가 줄지 않습니다.
+Battle_HeldItem_Desc_14492_001	특수공격으로 계산되는 공격으로 주는 데미지가 상대편 포켓몬의 특수방어를 {@SkillEffect1Para2%} 무시한다.
+Battle_HeldItem_Desc_14493_001	자신 이외의 같은 편 포켓몬에게 회복이나 실드 효과를 줄 때 회복의 효과가 {@SkillEffect1Para2%} 오르고 실드 효과가 {@SkillEffect2Para2%} 오른다.
+Battle_Result_Title_14498_001	TIME UP

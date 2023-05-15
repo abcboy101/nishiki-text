@@ -25,7 +25,7 @@ Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> lobiye girdi.
 Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> left the lobby.
 Combination_Purchased	Already Owned
 Credit_Score_H5	Check fair-play point details.
-CustomService	Customer Support
+CustomService	Müşteri Desteği
 DebrisShop_FindPrompt	Obtain this Pokémon’s Unite license in the <color=#fb7831>Unite Battle Committee</color>?
 DebrisShop_PreCondition	Obtain the Unite license first.
 Energy_EstimatedCost_001	Required Aeos Gems
@@ -153,7 +153,6 @@ TrainerItem_ItemNoExist_Tips_001	No battle items
 TrainerItem_ReachLimit_Tips_001	Maximum number of battle items reached.
 TrainerLevelUp_UnlockName_Map	A new map has been unlocked.
 TRAININGCAMP_REMIND_SELECT_POKEMON	You must first select a Pokémon.
-TrainingGM_ResetLevel	Reset Level
 TrainnerInfo_Battle_Default_001	YOK
 TrainnerInfo_Result_001	Result
 Tutorial_Dialog_NS_916_001	Press <emoji=11> to learn your <color=#ff7c00>Unite Move</color>!

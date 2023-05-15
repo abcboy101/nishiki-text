@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	Orange Unite Set
 InBatlle_FinalStretchTips_001	Final Stretch
 Mail_SendTime_Today	Today
 Setting_LanguageChangeTips	Would you like to change to the following language?\n\nNew language: {0}\n\nThis will restart the game.
+Setting_LanguageChangeTips_Part1	Would you like to change to the following language?
+Setting_LanguageChangeTips_Part2	New language: 
+Setting_LanguageChangeTips_Part3	This will restart the game.
 TrainingGM_Monster	Wild Pokémon
 BattleSettings_Control_CancelMode_Basic	Slide to icon (Default)
 OutSideBag_SellTip2	Sell this item?

@@ -15,7 +15,7 @@ Trainner_Suit_Name_13473_001	Conjunto Rango Unite (9.ª temporada)
 Trainner_Suit_Name_13474_001	Conjunto Rango Unite (9.ª temporada): cabeza
 Trainner_Suit_Name_13475_001	Conjunto Rango Unite (9.ª temporada): parte superior
 Trainner_Suit_Name_13476_001	Conjunto Rango Unite (9.ª temporada): parte inferior
-Trainner_Suit_Name_13477_001	Conjunto Rango Unite (9.ª temporada): guantes
+Trainner_Suit_Name_13477_001	Conjunto Rango Unite (9.ª temporada): mitones
 Trainner_Suit_Name_13478_001	Conjunto Rango Unite (9.ª temporada): calcetines
 Trainner_Suit_Name_13479_001	Conjunto Rango Unite (9.ª temporada): calzado
 Trainner_Suit_Name_13480_001	Conjunto Justiciero Oscuro
@@ -86,8 +86,9 @@ System_Trainner_Backgroud_Tips_14210_001	Información sobre los fondos de equipo
 System_Trainner_Backgroud_Rules_14211_001	Los fondos de equipo se pueden activar de forma manual o automática.\n\nActivación manual:\nSi obtienes un fondo de equipo y lo seleccionas en la pantalla "Información de Entrenador[Grm:Gen F="a" ]", podrás activarlo mediante el botón correspondiente en la pantalla de carga del combate.\n\nActivación automática:\nCiertos fondos de equipo con condiciones especiales de activación se mostrarán de manera automática en la pantalla de carga del combate si se cumplen dichas condiciones.\n\nPrioridad de los fondos de equipo:\n1. Si se cumplen las condiciones especiales para la activación automática de un fondo de equipo, dicho fondo tendrá prioridad y se mostrará automáticamente. En este caso, el fondo que se haya elegido para la activación manual no se usará.\n\n2. Si no se cumple ninguna condición para la activación automática, se mostrará el fondo de equipo que hubiera seleccionado de forma manual el primer Entrenador que use el botón. Solo puede mostrarse un fondo por equipo.\n\nEfectos de los fondos de equipo:\nLa forma en la que se muestren los efectos de los fondos de equipo variará en función de los ajustes de la plataforma en la que juegues, como, por ejemplo, los ajustes de calidad de imagen.
 System_Trainner_Backgroud_Desc_14212_001	Condiciones de activación: 
 System_Trainner_Backgroud_Desc_14213_001	Usa el botón correspondiente en la pantalla de carga del combate antes que nadie para activarlo.
-System_Trainner_Backgroud_Desc_14214_001	Condiciones especiales de activación:
+System_Trainner_Backgroud_Desc_14214_001	Condiciones especiales de activación: 
 System_Trainner_Backgroud_Desc_14215_001	 Se mostrará automáticamente en la pantalla de carga antes del combate si todos los Entrenadores del equipo llevan puesto alguno de estos Holoatuendos.
+System_Trainner_Backgroud_Desc_14215_002	 Se mostrará automáticamente en la pantalla de carga antes del combate si todos los Entrenadores del equipo llevan puesto alguno de estos <color=#f96726>Holoatuendos</color>.
 System_Trainner_Backgroud_Btn_14217_001	Obtener
 System_Trainner_Backgroud_Tips_14220_001	Se mostrará el fondo de equipo del primer Entrenador que use el botón de la derecha.
 System_Trainner_Backgroud_Tips_14221_001	¡Puedes activar tu fondo de equipo utilizando el botón antes que nadie!

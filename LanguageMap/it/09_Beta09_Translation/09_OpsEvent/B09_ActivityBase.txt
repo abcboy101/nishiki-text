@@ -1,0 +1,40 @@
+OpsEvents_Event_Title_14018_Common_001	Evento per festeggiare l'arrivo di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_14021_001	Sfida speciale delle uova
+OpsEvents_Event_Title_14022_001	Bonus di accesso circense
+OpsEvents_Event_Title_14023_001	Evento sfida circense
+OpsEvents_Event_Title_14024_001	Sfide circensi
+OpsEvents_Event_Title_14025_001	Evento circense
+OpsEvents_Task_Desc_14026_001	Partecipa alle lotte usando i nuovi Pokémon disponibili.
+OpsEvents_Task_Desc_14027_001	Vinci {0} [Grm:Qty S="lotta" P="lotte" ] usando i nuovi Pokémon disponibili.
+OpsEvents_Item_Name_14028_001	Progresso pacco regalo
+OpsEvents_Item_Desc_14029_001	Puoi ottenere una ricompensa casuale una volta che il tuo stato di avanzamento del pacco regalo ha raggiunto {0}.
+OpsEvents_Event_Rules_14030_001	Puoi far avanzare il tuo progresso del pacco regalo completando missioni giornaliere e settimanali.\nOgni volta che il tuo progresso del pacco regalo raggiunge {0}, puoi ottenere {2} [Grm:Qty S="ricompensa" P="ricompense" Idx="2" ] [Grm:Qty S="casuale" P="casuali" Idx="2" ] dal pacco regalo.\n\nTassi di comparsa delle ricompense:\nCoupon Heos ×{3}: {4}%\nPotenziastrumenti ×{5}: {6}%\nTessera Punti Lotta + (1 giorno) ×{7}: {8}%\nTessera monete Heos + (1 giorno) ×{9}: {10}%\nCapsula boost energia ×{11}: {12}%\nCapsula energia bonus ×{13}: {14}%
+System_Shop_Name_14031_001	Negozio set
+OpsEvents_Banner_Title_14120_001	Regalo speciale di {0}
+OpsEvents_Event_Title_14121_001	Benefit per gli abbonati al Club Unite
+OpsEvents_Event_Desc_14122_001	Puoi ricevere {0} [Grm:Qty S="gemma" P="gemme" ] Heos\nogni giorno.
+OpsEvents_Event_Tips_14124_001	Non mostrare più per il resto del mese
+OpsEvents_Item_Name_14319_Common_001	Gettone avventura
+OpsEvents_Event_Title_14320_Common_001	Scambio avventura
+OpsEvents_Event_Desc_14321_Common_001	Puoi scambiare i Gettoni avventura ricevuti partecipando all'evento "Avventura nel bosco delle rovine di Zacian" per ottenere la licenza Unite per [Name:PokemonName Idx="2" ] e altre ricompense.
+OpsEvents_Banner_Title_14448_001	Strumenti assegnabili aggiornati!
+OpsEvents_Banner_Desc_14449_001	Sono stati aggiunti nuovi strumenti assegnabili. Dagli un'occhiata!
+OpsEvents_Achievement_Name_14463_001	Amante dell'avventura (principiante)
+OpsEvents_Achievement_Name_14464_001	Amante dell'avventura (competente)
+OpsEvents_Achievement_Name_14465_001	Amante dell'avventura (abile)
+OpsEvents_Achievement_Name_14466_001	Amante dell'avventura (impareggiabile)
+OpsEvents_Achievement_Name_14467_001	Amante dell'avventura (élite)
+OpsEvents_Achievement_Name_14468_001	Amante dell'avventura (master)
+OpsEvents_Achievement_Name_14469_001	Amante dell'avventura (buona sorte)
+OpsEvents_Shop_Exchange_Tips_14470_001	Non puoi effettuare lo scambio perché non hai abbastanza Gettoni avventura.
+OpsEvents_Shop_Exchange_Confirm_14471_001	Vuoi scambiare {0} con {1}?
+OpsEvents_Task_Finish_Btn_14472_001	Completa missione
+OpsEvents_Task_Finish_Confirm_14473_001	Vuoi usare {0} [Grm:Qty S="gemma" P="gemme" ] Heos per completare la missione avventura?
+OpsEvents_Event_Title_14477_001	Evento sfida tutti contro uno
+OpsEvents_Event_Title_14478_001	Nuovi Pokémon boss disponibili in tutti contro uno!
+OpsEvents_Task_Desc_14479_001	Completa {0} [Grm:Qty S="volta" P="volte" ] tutti contro uno a qualsiasi livello di difficoltà.
+OpsEvents_Banner_Desc_14487_001	Stile sportivo Unite rosso
+OpsEvents_Banner_Desc_14488_001	Stile Unite rosa
+OpsEvents_Banner_Desc_14489_001	Stile atletico Unite blu
+OpsEvents_Banner_Desc_14490_001	Stile sportivo Unite blu
+OpsEvents_Task_Complete_Tips_14499_001	Missione avventura completata. Ricevi la tua ricompensa e continua l'avventura.

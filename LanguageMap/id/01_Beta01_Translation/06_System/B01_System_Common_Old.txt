@@ -20,7 +20,7 @@ Settings_Audio_Broadcast_001	Penyiar
 PokemonBox_Flexible	Mobilitas
 RankMatch_SeasonAward_Tips_001	Hadiah Serial
 BattleSettings_Control_SkillLock_HeadIcon	Ikon
-InBattle_Retry	Menyambungkan...
+InBattle_Retry	Menyambungkan ...
 OUTSIDEBAG_USE_SUCCESS_TIPS	Item digunakan.
 Pokemon_BattleStatus_Miss_001	Miss
 Settings_MainTitle_001	Pengaturan
@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	Setelan UNITE Oranye
 InBatlle_FinalStretchTips_001	Sesi Terakhir
 Mail_SendTime_Today	Hari Ini
 Setting_LanguageChangeTips	Yakin ingin mengganti bahasa?\n\nBahasa Baru: {0}\n\nGame akan di-restart guna penggantian bahasa.
+Setting_LanguageChangeTips_Part1	Yakin ingin mengganti bahasa?
+Setting_LanguageChangeTips_Part2	Bahasa Baru:
+Setting_LanguageChangeTips_Part3	Game akan di-restart guna penggantian bahasa.
 TrainingGM_Monster	Pokémon Liar
 BattleSettings_Control_CancelMode_Basic	Geser ke Ikon X (Default)
 OutSideBag_SellTip2	Jual item ini?
@@ -349,7 +352,7 @@ RoleCreate_NameTip1	Masukkan nama Pelatihmu.
 RoleCreate_NameTip2	Buat ini jadi nama Pelatihmu?
 Profile_Victory_Color	<color=#E68B45>MENANG</color>
 Hud_BufferEffectImprisonment	Terhenti
-BattleResync	Menyambungkan kembali...
+BattleResync	Menyambungkan kembali ...
 TalentGrowthReplaceLearningPanelTitle2	Pokémon dapat mempelajari salah satu dari dua pilihan jurus di bawah.
 NewbieGift_TitleDesc	Bonus login diperbarui setiap hari pukul 7.00 WIB. Login dan dapatkan hadiahnya!
 BattleSettings_Control_SkillLock	Pengaturan Bidikan Jurus
@@ -365,7 +368,7 @@ Back2Login	Return to the log-in screen?
 Setting_LanguageSelect	Pilih Bahasa
 Lobby_BattleExitAbnormallyTitle_GameEnd_001	Pertarungan telah berakhir.
 NewbieGift_RewarDate	Hari <color=#FFF94A>ke-{0}</color>
-MATCHROOM_ROOM_WAIT_SETTLEMENT	Menghitung...
+MATCHROOM_ROOM_WAIT_SETTLEMENT	Menghitung ...
 TalentGrowth_SkillDetails_001	Deskripsi Jurus
 Settlement_ErrorTips	Waktu habis. Kembali ke menu utama.
 FriendSys_InviteFriendDesc	Kerja bagus! Mau tidak menjadi temanku? Ayo bertarung bersama lagi!
@@ -416,7 +419,7 @@ FriendSys_DenyInvite	Sayangnya, {0} menolak undanganmu.
 Login_NS_Help_Text_001	Bantuan
 OutSideBag_ItemSell_Title	Jual Item
 Friend_SearchFriend_SearchTips_001	Masukkan ID Pelatih untuk mencari.
-InBattle_KOReviewWidget_RevivingTips_001	Bangkit kembali...
+InBattle_KOReviewWidget_RevivingTips_001	Bangkit kembali ...
 Mail_ReadAll	Sudah Dibaca
 Operation_System_LockerRoom_001	Lemari
 BattleSettings_Control_AutoAtk	Serangan Dasar Otomatis
@@ -544,7 +547,7 @@ HeroSelection_SkillUpgradeStr	Ditingkatkan ke <color=#fb7831>{1}</color> ketika 
 Languages_Change_1_001	简体中文
 Languages_Change_2_001	日本語
 Languages_Change_3_001	Bahasa Inggris
-LobbyRetryConnectToRelay	Menyambungkan kembali...
+LobbyRetryConnectToRelay	Menyambungkan kembali ...
 Lobby_Battle	Pertarungan UNITE
 LoginWakeUp_Tip	You are attempting to log in with a different account than last time. Proceed with this account?
 Login_InputUserName	Enter your ID and password.
@@ -554,7 +557,7 @@ MATCHROOM_ROOM_RANK_RACE_PLAYER1	Tentang Peringkat
 MATCHROOM_ROOM_RANK_RACE_SEASON_ENDLEVEL	Peringkat Final
 MATCHROOM_ROOM_RANK_RACE_SEASON_STARTLEVEL	Peringkat Awal
 MatchCountDown_Go	Berangkat!
-MatchCountDown_Ready	Siap...
+MatchCountDown_Ready	Siap ...
 Matching_Room_Result_Ready	{0}/{1} Siap
 Tutorial_TRAININGCAMP_SELECT_OTHER_001	Pilih
 Buttom_Report_001	Laporkan
@@ -872,7 +875,7 @@ Credit_Deduce_Reason_1	Mengabaikan Pertarungan
 BattleSettings_System_CDDecimal	Tampilkan Nilai Desimal Masa tunggu
 BattleSettings_Control_Aim_Aids_Title	Pengaturan Bantuan Membidik
 Newbie_TitleDesc1	0
-Activity_Task_Offline	Memuat acara...
+Activity_Task_Offline	Memuat acara ...
 Chat_Ask_Clear_Friend_History	Bersihkan riwayat obrolan?
 Chat_Block_Prompt_Text_001	Redamkan {0}?
 Chat_Cancel_Block_Prompt_Text	Buka Redaman {0}?

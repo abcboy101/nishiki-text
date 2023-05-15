@@ -1,0 +1,40 @@
+OpsEvents_Event_Title_14018_Common_001	Event zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_14021_001	Eier-\nSpezialherausforderung
+OpsEvents_Event_Title_14022_001	Zirkus-Anmeldebonus
+OpsEvents_Event_Title_14023_001	Event zur Zirkus-Herausforderung
+OpsEvents_Event_Title_14024_001	Missionen der Zirkus-Herausforderung
+OpsEvents_Event_Title_14025_001	Zirkus-Event
+OpsEvents_Task_Desc_14026_001	Nimm mit einem der neu verfügbaren Pokémon an Kämpfen teil.
+OpsEvents_Task_Desc_14027_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] mit einem der neu verfügbaren Pokémon.
+OpsEvents_Item_Name_14028_001	Box-Fortschritt
+OpsEvents_Item_Desc_14029_001	Du kannst eine zufällige Belohnung erhalten, wenn dein Box-Fortschritt einen Wert von {0} erreicht.
+OpsEvents_Event_Rules_14030_001	Der Abschluss von Tages- und Wochen-Missionen treibt deinen Box-Fortschritt voran. Jedes Mal, wenn dein Box-Fortschritt einen Wert von {0} erreicht, kannst du {2} zufällige [Grm:Qty S="Belohnung" P="Belohnungen" Idx="2" ] aus der Box erhalten.\n\nErscheinungsraten von Belohnungen:\nAeos-Ticket ×{3}: {4} %\nItem-Verstärker ×{5}: {6} %\nKampfpunkt-Booster (1 Tag) ×{7}: {8} %\nAeos-Münzen-Booster (1 Tag) ×{9}: {10} %\nEnergie-Booster ×{11}: {12} %\nEnergiekapsel ×{13}: {14} %
+System_Shop_Name_14031_001	Set-Laden
+OpsEvents_Banner_Title_14120_001	{0}-Spezialgeschenk
+OpsEvents_Event_Title_14121_001	Boni des Unite-Abos
+OpsEvents_Event_Desc_14122_001	Du kannst täglich {0} Aeos-[Grm:Qty S="Juwel" P="Juwelen" ] erhalten.
+OpsEvents_Event_Tips_14124_001	Diesen Monat nicht mehr anzeigen.
+OpsEvents_Item_Name_14319_Common_001	Abenteuer-Münze
+OpsEvents_Event_Title_14320_Common_001	Abenteuer-Tausch
+OpsEvents_Event_Desc_14321_Common_001	Du kannst Abenteuer-Münzen, die du im Rahmen des Events „Abenteuer in Zacians Wald“ gesammelt hast, eintauschen, um die Unite-Lizenz für [Name:PokemonName Idx="2" ] sowie andere Belohnungen zu erhalten.
+OpsEvents_Banner_Title_14448_001	Getragene Items aktualisiert!
+OpsEvents_Banner_Desc_14449_001	Neue getragene Items wurden hinzugefügt. Sieh sie dir doch mal an!
+OpsEvents_Achievement_Name_14463_001	Abenteurer (Neuling)
+OpsEvents_Achievement_Name_14464_001	Abenteurer (Routiniert)
+OpsEvents_Achievement_Name_14465_001	Abenteurer (Spezialist)
+OpsEvents_Achievement_Name_14466_001	Abenteurer (Elite)
+OpsEvents_Achievement_Name_14467_001	Abenteurer (Amateur)
+OpsEvents_Achievement_Name_14468_001	Abenteurer (Profi)
+OpsEvents_Achievement_Name_14469_001	Abenteurer (Glückspilz)
+OpsEvents_Shop_Exchange_Tips_14470_001	Du besitzt nicht genug Abenteuer-Münzen, um den Tausch abzuschließen.
+OpsEvents_Shop_Exchange_Confirm_14471_001	{0} gegen {1} eintauschen?
+OpsEvents_Task_Finish_Btn_14472_001	Abschließen
+OpsEvents_Task_Finish_Confirm_14473_001	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] verwenden, um die Abenteuer-Mission abzuschließen?
+OpsEvents_Event_Title_14477_001	Event zur „Alle gegen Einen“-Herausforderung
+OpsEvents_Event_Title_14478_001	Neue Boss-Pokémon bei „Alle gegen Einen“!
+OpsEvents_Task_Desc_14479_001	Schließe „Alle gegen Einen“ {0}-mal in einem beliebigen Schwierigkeitsgrad ab.
+OpsEvents_Banner_Desc_14487_001	Rotes Unite-Set
+OpsEvents_Banner_Desc_14488_001	Rosa Unite-Set
+OpsEvents_Banner_Desc_14489_001	Blaues Unite-Set (Aktiv)
+OpsEvents_Banner_Desc_14490_001	Blaues Unite-Set (Sportlich)
+OpsEvents_Task_Complete_Tips_14499_001	Abenteuer-Mission abgeschlossen. Nimm deine Belohnung an und setze das Abenteuer fort.

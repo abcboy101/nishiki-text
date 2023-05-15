@@ -13,7 +13,7 @@ Trainner_Suit_Name_11818_001	트레이너즈 코스튬(단델)
 Trainner_Suit_Name_11824_001	가디언상의
 Trainner_Suit_Name_11825_001	시인베레
 Trainner_Suit_Name_11826_001	시인상의
-Trainner_Suit_Name_11827_Common_001	페이스캡\n([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_11827_Common_001	페이스캡([Name:PokemonName Idx="1" ])
 Pkm_Suit_Name_11834_Common_001	엘리건트스타일:\n[Name:PokemonName Idx="1" ]
 Pkm_Suit_Desc_11852_001	엘리건트스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
 Pkm_Suit_Desc_11854_001	가디언스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
@@ -92,6 +92,6 @@ OpsEvents_Item_Desc_12414_001	이벤트 기간 중에 트레이너 배틀 코인
 OpsEvents_Item_Tag_12415_001	특가
 OpsEvents_Task_Desc_12416_Common_001	[Name:MapName Idx="1" ]에서 배틀에 {0}번 참가하자
 OpsEvents_Task_Desc_12417_Common_001	[Name:MapName Idx="1" ]에서 배틀에 {0}번 승리하자
-OpsEvents_Task_Desc_12421_Common_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="2" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="3" ][Kor:Particle char="eul_reul" ] 합계 {0}번\nKO 시키자
+OpsEvents_Task_Desc_12421_Common_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="2" ][Kor:Particle char="i_" ]나\n[Name:PokemonName Idx="3" ][Kor:Particle char="eul_reul" ] 합계 {0}번 KO 시키자
 Trainner_Suit_Name_12462_001	Balmain 패션세트
 OpsEvents_Event_Title_12463_001	Balmain 컬래버레이션 캠페인

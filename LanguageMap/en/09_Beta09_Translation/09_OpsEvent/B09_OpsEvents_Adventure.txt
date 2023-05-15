@@ -1,0 +1,27 @@
+OpsEvents_Event_Title_13886_001	Adventure in Zacian’s Weald
+OpsEvents_Event_Title_13887_001	Adventure in Zacian’s Weald
+OpsEvents_Event_Title_13888_001	Adventure Achievements
+OpsEvents_Rewards_Claim_Btn_13889_001	Claim & Start
+OpsEvents_Rewards_Claim_Desc_13890_001	You can claim the Adventure in Zacian’s Weald special gift and start your adventure!
+OpsEvents_Item_Name_13891_001	Adventure Die
+OpsEvents_Item_Desc_13892_001	You can roll an adventure die to advance as many squares as the number you roll.
+OpsEvents_Purchase_Btn_13893_001	Obtain Adventure Die
+OpsEvents_Adventure_Btn_13894_001	Adventure Missions
+OpsEvents_Adventure_Desc_13895_001	Log in every day to claim your adventure dice! Complete the adventure missions for each square to advance!
+OpsEvents_Adventure_Tips_13896_001	Cannot be used due to insufficient items.
+OpsEvents_Adventure_Tips_13897_001	You cannot advance to the next square until you have completed one of the adventure missions for the square you are currently on.
+OpsEvents_Adventure_Tips_13898_001	Advance <color=#ffdf4c>{0}</color> [Grm:Qty S="square" P="squares" ].
+OpsEvents_Adventure_Tips_13899_001	Congratulations! You have completed {0} [Grm:Qty S="adventure" P="adventures" ]!
+OpsEvents_Adventure_Share_Desc_13900_001	Congratulations! You have encountered {0} Pokémon!
+OpsEvents_Adventure_Tips_13901_001	Obtained 1-day limited licenses for <color=#ffea21>{0}</color> and <color=#ffea21>{1}</color>!
+OpsEvents_Adventure_Tips_13902_001	Obtained {0}-day limited license for [Name:PokemonName Idx="1" ].
+OpsEvents_Adventure_Share_Desc_13903_001	Encountered {0} Pokémon in Adventure in Zacian’s Weald!
+OpsEvents_Adventure_Task_Desc_13904_001	Win {1} [Grm:Qty S="battle" P="battles" Idx="1" ] as {0}.
+OpsEvents_Adventure_Task_Desc_13905_001	Encounter {0} Pokémon.
+OpsEvents_Adventure_Task_Desc_13906_001	Encounter [Name:PokemonName Idx="1" ].
+OpsEvents_Adventure_Task_Desc_13907_001	Encounter all Pokémon.
+OpsEvents_Adventure_Share_Desc_13908_001	Earned {0} adventure [Grm:Qty S="achievement" P="achievements" ]!
+OpsEvents_Adventure_Tips_13909_001	You can advance to the next square after completing one of these two missions and claiming the reward.
+OpsEvents_Adventure_Tips_13910_001	You have already claimed this Adventure in Zacian’s Weald special gift.
+OpsEvents_Adventure_Tips_13911_001	You cannot obtain any more dice.
+OpsEvents_Adventure_Rules_13912_001	During the event, you can obtain special gifts by starting an Adventure in Zacian’s Weald.\n\n1. When you log in during the event, you can obtain up to {0} adventure [Grm:Qty S="die" P="dice" ] per day. You can roll an adventure die to advance the number of squares rolled.\n\n2. When you land on a square, you’ll encounter a random Pokémon. You’ll not only be able to obtain a limited license and rental Holowear for that Pokémon, but you’ll also unlock adventure missions for that square. You cannot roll your next adventure die until you’ve completed one of the adventure missions for the square you’re on.\n\n3. When you complete your first adventure, you can obtain a limited license for [Name:PokemonName Idx="1" ]. Then the trail will change to a circle. Each time you pass the goal square, you’ll obtain a completion reward for completing that lap, and then a new adventure will start.\n\n4. Landing on a bonus square will allow you to advance further by the number of squares shown.\n\n5. You can earn adventure achievements by meeting certain conditions.\n\n6. You can obtain a maximum of {1} adventure [Grm:Qty S="die" P="dice" Idx="1" ] during the event.

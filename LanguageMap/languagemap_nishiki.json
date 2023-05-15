@@ -110,6 +110,9 @@
 					"B10_H1",
 					"B10_H2",
 					"B10_H5",
+					"B10_H6",
+					"B10_H7",
+					"B10_H8",
 					"B99"
 				]
 			},
@@ -131,6 +134,11 @@
 					"All_Locale",
 					"NotInB04"
 				]
+			},
+			{
+				"name": "TPCi_Batch",
+				"type": "String",
+				"offset": 3
 			}
 		]
 	},
@@ -699,12 +707,21 @@
 		"09_Beta09_Translation/12_Hotfix/B09_H1.mstxt",
 		"09_Beta09_Translation/12_Hotfix/B09_H2.mstxt",
 		"09_Beta09_Translation/12_Hotfix/B09_H3.mstxt",
+		"10_Beta10_Translation/01_Pokemon/B10_PokemonSkill.mstxt",
 		"10_Beta10_Translation/06_System/B10_System_Achievement.mstxt",
 		"10_Beta10_Translation/06_System/B10_System_General.mstxt",
 		"10_Beta10_Translation/07_Battle/B10_Battle_General.mstxt",
 		"10_Beta10_Translation/07_Battle/B10_Battle_Video.mstxt",
 		"10_Beta10_Translation/09_OpsEvent/B10_ActivityBase.mstxt",
+		"10_Beta10_Translation/09_OpsEvent/B10_WCS.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H0.mstxt",
 		"10_Beta10_Translation/12_Hotfix/B10_H5.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H5_OpsEvents.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H5_Pkm_Skill.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H5_System.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H5_TD.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H5_WCS.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H6.mstxt",
 		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",

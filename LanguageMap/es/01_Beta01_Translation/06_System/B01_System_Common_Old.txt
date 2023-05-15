@@ -42,6 +42,9 @@ RoleCreate_Personal_Clothes_0	Indumentaria Unite
 InBatlle_FinalStretchTips_001	Recta final
 Mail_SendTime_Today	Hoy
 Setting_LanguageChangeTips	¿Quieres confirmar el cambio de idioma?\n\nIdioma seleccionado: <color=#FA6400>{0}</color>.\n\nSi confirmas, el juego se reiniciará.
+Setting_LanguageChangeTips_Part1	¿Quieres confirmar el cambio de idioma?
+Setting_LanguageChangeTips_Part2	Idioma seleccionado: 
+Setting_LanguageChangeTips_Part3	Si confirmas, el juego se reiniciará.
 TrainingGM_Monster	Pokémon salvajes
 BattleSettings_Control_CancelMode_Basic	Deslizar hasta la X\n(por defecto)
 OutSideBag_SellTip2	¿Quieres vender este objeto?
@@ -593,7 +596,7 @@ AvatarTest_Shoes	Calzado
 AvatarTest_Socks	Calcetines
 AvatarTest_Top	Parte superior
 BannedGameInfo	Se te ha denegado el acceso a los combates temporalmente debido a un emparejamiento que no has confirmado.
-BannedGameInfoDetail	Deberás esperar {0:D2}:{1:D2}:{2:D2} para poder participar de nuevo.\nSi se te deniega el acceso varias veces en un mismo día, el tiempo de restricción irá aumentando proporcionalmente.
+BannedGameInfoDetail	Deberás esperar {0:D2} h {1:D2} min {2:D2} s para poder participar de nuevo.\nSi se te deniega el acceso varias veces en un mismo día, el tiempo de restricción irá aumentando proporcionalmente.
 BattleSettings_Control_SkillSensitivity	Sensibilidad del panel de movimientos
 BattleSettings_Help_jtpy_text1	Sin seguimiento
 BattleSettings_Help_jtpy_text2	Con seguimiento
@@ -636,7 +639,7 @@ HeadFrame_Detail_Tip_Avatar	Se consigue con un holoatuendo.
 HeadFrame_Filter_Prompt_ShowText	Selecciona una categoría de marco.
 HeldItem_List_UnSelect_Text	Selecciona un objeto equipado.
 ItemUse_GetAward_ConfrimTip	¿Seguro que quieres esto?
-ItemUse_GetAward_Select_ItemNumTip	Escoge {0}/{1} objetos.
+ItemUse_GetAward_Select_ItemNumTip	Objetos seleccionados: {0}/{1}.
 LeaveFashionShop	Si sales de esta sección, perderás los artículos que tengas en el carrito. ¿Quieres continuar?
 OutSideBag_Title_001	Baúl
 Operation_System_Shop_0	Tiendas

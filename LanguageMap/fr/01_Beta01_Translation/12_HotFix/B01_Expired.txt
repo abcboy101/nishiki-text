@@ -64,7 +64,7 @@ Hud_ImmuneNegative	Immunisé aux dégâts
 InBattle_KOReviewWidget_TotalDamage_001	Dégâts totaux
 InBattle_NSScoreboard_CloseTips	Appuyez sur <Emoji=2> pour fermer.
 Item_Box_HasItem_AutoResolve	Les objets en double seront échangés contre d'autres objets.
-ItemUse_GetAward_SelectNum	Nombre sélectionné
+ItemUse_GetAward_SelectNum	Nombre sélectionné[Grm:nbsp ]
 Lobby_SwitchX_SystemGuide	Menu
 Login_Global_ContinueGame	Continuer
 Login_Global_CreateNewRole	Inscription de [Grm:Gen M="Dresseur" F="Dresseuse" ]
@@ -153,7 +153,6 @@ TrainerItem_ItemNoExist_Tips_001	Vous n'avez pas d'objet de combat.
 TrainerItem_ReachLimit_Tips_001	Vous possédez le nombre maximal d'objets de combat.
 TrainerLevelUp_UnlockName_Map	Vous avez débloqué une nouvelle carte.
 TRAININGCAMP_REMIND_SELECT_POKEMON	Commencez par choisir un Pokémon.
-TrainingGM_ResetLevel	Réinitialiser les niveaux
 TrainnerInfo_Battle_Default_001	---
 TrainnerInfo_Result_001	Résultat
 Tutorial_Dialog_NS_916_001	Appuyez sur <emoji=11> pour apprendre la <color=#ff7c00>capacité Unité</color>[Grm:nbsp ]!

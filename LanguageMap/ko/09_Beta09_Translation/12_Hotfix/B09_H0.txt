@@ -1,1 +1,47 @@
+Shop_New_Name_14285_001	이브이 스페셜 숍
+Shop_New_Desc_14286_001	특별 개최
+System_BossRush_Guild_Tips_14287_001	"도전!! 보스러시"의 포인트나 랭킹 보상을 획득하기 위해서는 유나이트 서클에 참가할 필요가 있습니다.
+System_Championship_Start_Tips_14288_001	5명 미만인 팀이 있어\n대회 모드로 배틀을 시작할 수 없습니다.
+System_InBattle_Message_Block_Tips_14295_001	해당 트레이너의 보이스 채팅과 퀵 채팅을 차단했습니다.
+System_BossRush_Guild_Btn_14297_001	유나이트 서클 찾기
+System_BossRush_Guild_Tips_14298_001	여기서 난이도를\n조정할 수 있습니다.
+System_BossRush_Guild_Tips_14299_001	"도전!! 보스러시"를\n체험해 보자!
+System_BossRush_Guild_Desc_14300_001	"도전!! 보스러시"를 클리어하면 클리어 보상이나 유나이트 서클 포인트를 획득할 수 있어!\n유나이트 서클 포인트 보상을 획득하려면 <color=#f96604>유나이트 서클에 소속된 상태</color>여야 해.\n<color=#f96604>같은 서클의 멤버와 팀을 맺으면</color> 더 많은 서클 포인트를 획득할 수 있으니까\n서클에 꼭 참가해 봐!
+System_Settings_Camera_Option_14316_001	카메라 거리
+System_Settings_Camera_Option_14317_001	멀게
+System_Settings_Camera_Option_14318_001	기본
+System_Friend_Search_Tips_14516_001	이름이 {1}[Kor:Particle char="eu_" ]로 시작하는 {0}명의 트레이너가 표시됩니다.
+System_Friend_Search_Tips_14518_001	표시할 수 있는 검색 결과의 상한을 넘어 이름이 {1}[Kor:Particle char="eu_" ]로 시작하는 {0}명의 트레이너가 랜덤으로 표시됩니다.
+System_Badge_Color_14583_001	그레이
+Rank_Protect_Item_Name_14584_001	랭크 보호 카드
+OpsEvents_Map_Guide_14586_001	스타트 지점
+OpsEvents_Map_Guide_14587_001	골 지점
+Trainner_Photo_Edit_Item_14589_001	프레임(스페셜 2023)
+Trainner_Photo_Edit_Item_14590_001	배경(스페셜 2023)
+Pkm_Suit_Name_14592_Common_001	렌탈 홀로웨어\n퍼포머스타일: [Name:PokemonName Idx="1" ]({0}일간)
+Pkm_Suit_Desc_14593_Common_001	홀로웨어(퍼포머스타일: [Name:PokemonName Idx="1" ])를\n{0}일간 렌탈할 수 있다.
+Trainner_Sticker_Source_Desc_14596_001	프리미엄 패스 Plus 구입 후에 획득할 수 있습니다.
+Battle_Championship_Team_Name_Tips_14598_001	팀 이름을 입력해 주십시오.(전각 7자/반각 15자 이내)
+Battle_Start_Failed_Tips_14599_001	팀 내에 페어플레이 포인트 조건을 충족하지 못한 플레이어가 있어 배틀을 시작할 수 없습니다.
 System_Error_Tips_14600_001	게임을 최신 버전으로 업데이트해 주십시오. 거주 중인 지역이나 사용 환경에 따라 최신 버전 다운로드에 시간이 걸릴 수 있습니다. 양해 부탁드립니다.
+Battle_Match_Timeout_Tips_14601_001	매칭에 시간이 걸리고 있습니다.\n게임을 최신 버전으로 업데이트하면 매칭에 필요한 시간이 단축되는 경우가 있습니다.
+OpsEvents_Rewards_Desc_14606_001	이 홀로웨어를 {0}일간 사용할 수 있다.
+OpsEvents_Banner_Title_14607_001	맛보돈 스페셜 로그인 보너스
+OpsEvents_Banner_Btn_14608_001	나무열매를 던진다
+OpsEvents_Rewards_Received_Tips_14609_001	보상을 획득했습니다!
+OpsEvents_Event_Title_14610_001	맛보돈 스페셜 로그인 보너스
+OpsEvents_Event_Desc_14611_001	이벤트 개최 기간 중에 로그인하고 이벤트에 참가하면 특별한 실이나 프레임 등의 보상을 획득할 수 있습니다.
+OpsEvents_Banner_Title_14612_001	맛보돈 스페셜 로그인 보너스
+OpsEvents_Banner_Desc_14623_001	이벤트에 참가하고 획득하자!
+OpsEvents_Banner_Desc_14624_001	파스텔스타일 홀로웨어가 재등장!
+OpsEvents_Banner_Desc_14625_001	저렴한 가격으로 유나이트 라이선스와 패션 세트를 획득하자!
+Pkm_Suit_Name_14632_Common_001	렌탈 홀로웨어\n스페셜스타일: [Name:PokemonName Idx="1" ]({0}일간)
+Pkm_Suit_Desc_14633_Common_001	홀로웨어(스페셜스타일: [Name:PokemonName Idx="1" ])를 {0}일간 렌탈할 수 있다.
+Pkm_Suit_Name_14636_001	렌탈 홀로웨어\n셀렉트 박스({0}일간)
+Pkm_Suit_Desc_14637_001	박스 안에서 원하는 렌탈 홀로웨어({1}일간 렌탈)를 {0}장 선택할 수 있다.
+OpsEvents_Item_Name_14638_001	대모험 주사위(무료)
+OpsEvents_Item_Desc_14639_001	대모험 주사위를 사용하면 나온 눈과 같은 수만큼 칸을 진행할 수 있습니다.\n로그인으로 획득할 수 있는 대모험 주사위(무료)는 최대 {0}개까지이며\n이벤트 중에는 대모험 주사위(무료)가 우선적으로 소모됩니다.
+OpsEvents_Item_Desc_14640_001	무료: 
+OpsEvents_Item_Desc_14641_001	유료: 
+OpsEvents_Banner_Desc_14705_001	보스러시에 추천하는 포켓몬 5마리의 홀로웨어가 등장! 팀원끼리 맞춰 입고 "도전!! 보스러시"에 참가하자!
+OpsEvents_Banner_Ttitle_14706_001	맞춰 입을 수 있는 홀로웨어가 새로 등장!
