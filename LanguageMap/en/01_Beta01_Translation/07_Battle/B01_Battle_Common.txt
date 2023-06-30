@@ -56,3 +56,4 @@ Hint_Info_Context-1_##	{0}+ Score Bonus: +{1}
 Match_Success_Confirm_Button_002	Ready
 FriendSys_JoinRomDesc	Let’s battle together!\nAdd me to your team!
 Battle_Invite_Limit_Tips_001	You must wait at least {0} [Grm:Qty S="second" P="seconds" ] before inviting the same friend again.
+Battle_Invite_Limit_Tips_002	No response from user. Please wait at least {0} [Grm:Qty S="second" P="seconds" ] before trying again.

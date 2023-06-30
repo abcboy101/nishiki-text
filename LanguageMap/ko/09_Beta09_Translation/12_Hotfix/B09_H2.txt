@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	이벤트
 System_Background_FootNote_14513_001	홈 배경 변경하기
 System_Settings_Option_14517_001	포켓몬이 레벨업할 때 메시지 표시
 OpsEvents_Rewards_Desc_14519_Common_001	체크스타일: [Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] 가지고 있다면 보상을 획득할 수 있습니다.
-OpsEvents_Event_Title_14524_Common_001	체크스타일: [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Desc_14525_001	귀여운 실을 전부 모았니?
 Pkm_Suit_Name_14526_Common_001	괴이스타일:\n[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	괴이스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
 OpsEvents_Item_Name_14528_Common_001	실(괴이스타일: [Name:PokemonName Idx="1" ])
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	전투에서 벗어나 있는 동안 자신의 HP를 �
 Pkm_Skill_Desc_14696_001	속임수 효과:\n속임수 2단계에서 주는 데미지가 증가한다.
 Pkm_Skill_Desc_14697_001	유나이트 기술 효과:\n자신의 HP를 계속 회복한다.
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ] 무료 체험을 획득하고 미션을 클리어하자.
-OpsEvents_Event_Title_14699_001	포켓몬 유나이트 데이 스페셜 미션
-OpsEvents_Event_Title_14700_001	플래티넘 메달 미션
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ] 페스티벌 챌린지
 OpsEvents_Event_Title_14708_Common_001	플래티넘 메달 획득 미션
 Pkm_Skill_Desc_14711_001	화염방사+ 효과:\n데미지가 증가한다.
@@ -122,7 +118,8 @@ Battle_Special_Skill_Buff_Desc_14779_001	골 속도가 증가.
 Battle_Special_Skill_Buff_Desc_14780_001	골 속도가 크게 증가.
 Battle_Special_Skill_Buff_Desc_14781_001	잠시 동안 포켓몬의 이동 속도가 오르며 추가로 단숨에 골을 넣을 수 있게 된다.
 Battle_Team_Task_Status_Tips_14782_001	어필 미션 클리어!
-Battle_Team_Task_Status_Tips_14783_001	아직 어필 미션을 클리어하지 않았습니다!
+Battle_Team_Task_Status_Tips_14783_001	아직 미션을 클리어하지 않았습니다!
+Battle_Team_Task_Status_Tips_14783_002	어필 미션을 클리어하지 못했습니다.
 Battle_Random_Task_Desc_14784_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] {0}번 KO 시키자
 Battle_Random_Task_Desc_14785_001	상대편 포켓몬을 {0}번 KO 시키자
 Battle_Random_Task_Desc_14786_Common_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] {0}번 KO 시키자
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	괴이세트(분홍색):\n헤어 액세서리
 Trainner_Suit_Name_14829_001	괴이세트(옥색)
 Trainner_Suit_Name_14830_001	괴이세트(옥색):\n상의&보텀스
 Trainner_Suit_Name_14831_001	괴이세트(옥색):\n헤어 액세서리
+OpsEvents_Event_Title_14833_001	프라이즈머신
+OpsEvents_Event_Tips_14834_001	노리는 상품을 선택해 주십시오
+OpsEvents_Event_Tips_14835_001	다음 상품 갱신까지: {0}
+OpsEvents_Event_Btn_14836_001	던진다
+OpsEvents_Event_Tips_14837_001	이 아이템은 이미 보유 중이기 때문에\n노릴 수 없습니다.
+OpsEvents_Event_Tips_14838_001	상품이 갱신되었습니다.
+OpsEvents_Event_Rules_14841_002	1. 상품을 노린다:\n사용 가능한 볼이 있을 때 상품을 노리고 볼을 던집니다.\n볼은 반드시 상품에 명중하며 게이지가 일정량 증가합니다.\n또한 이미 보유 중인 일부 아이템(홀로웨어 등)은\n상품에 있어도 노릴 수 없습니다.\n\n2. 볼 획득 방법:\n볼을 던지면 그 볼은 {0}시간의 대기 시간에 들어가며\n대기 시간이 끝날 때까지는 사용할 수 없게 됩니다.\n사용 가능한 볼이 없는 경우, 에오스 젬을 소비해서\n남은 대기 시간을 단축할 수 있습니다.\n대기 시간을 단축하기 위해서는\n{1}분마다 에오스 젬 {2}개가 필요합니다.\n{3}분 미만인 경우에는 {4}분으로 계산합니다.\n에오스 젬을 사용해서 대기 시간을 단축할 수 있는\n횟수는 하루에 {5}번까지입니다.\n\n3. 상품 획득 방법:\n상품마다 게이지가 존재하며 볼을 던져 상품을 맞추면\n게이지가 최소 {6} 증가합니다.\n게이지가 MAX에 도달하면 상품을 획득할 수 있습니다.\n같은 상품은 하루에 {7}번까지 획득할 수 있습니다.\n\n4. 상품 갱신:\n상품은 매일 자동으로 갱신되며 게이지는 갱신될 때 초기화됩니다.
+OpsEvents_Event_Tips_14842_001	오늘의 상품을 모두 획득했습니다
+OpsEvents_Event_Tips_14844_001	이 상품은 이미 획득했습니다
+OpsEvents_Event_Btn_14845_001	대기 시간을 단축
+OpsEvents_Event_Tips_14846_002	오늘의 대기 시간 단축 횟수: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	다시 사용할 수 있게 되었습니다
+OpsEvents_Event_Tips_14848_001	단축했습니다
+OpsEvents_Event_Tips_14849_001	오늘의 대기 시간 단축 횟수 상한에 도달했습니다
+OpsEvents_Event_Tips_14850_001	이 볼은 이미 사용 가능합니다
+OpsEvents_Event_Unlocked_Tips_14851_001	프라이즈머신이\n개방되었습니다!\n어서 시험해 봅시다!
+OpsEvents_Event_Guide_14852_001	버튼을 눌러 볼을 던져 봅시다
 OpsEvents_Banner_Title_14855_001	유나이트스타일(핑크)
 OpsEvents_Banner_Title_14856_001	유나이트스타일(그린)
 Pkm_Suit_Name_14857_Common_001	렌탈 홀로웨어\n우아스타일: [Name:PokemonName Idx="1" ]({0}일간)
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	오른쪽 아래에 있는 공유 버튼을 누르
 Trainner_DIY_Desc_15061_001	팀 어필:\n수동 혹은 자동 2가지 방법으로\n배틀 로딩 화면에 표시됩니다.\n\n홈 배경:\n모든 홈 배경을 확인할 수 있습니다.\n이미 획득한 홈 배경을 사용하여\n홈 화면의 배경을 변경할 수 있습니다.\n\n채팅 말풍선:\n가지고 있는 채팅 말풍선으로\n채팅 중 자신의 말풍선을 꾸밀 수 있습니다.\n\n아이콘 프레임:\n가지고 있는 아이콘 프레임으로\n자신의 아이콘을 꾸밀 수 있습니다.
 Trainner_Background_Name_15063_001	홈 배경([Name:PokemonName Idx="1" ] 페스티벌 2023)
 Trainner_Background_15064_001	홈 배경(전망대)
+OpsEvents_Error_Tips_15065_001	상품이 갱신되어 볼을 던질 수 없습니다.
 OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ] 페스티벌 기간 스페셜 세일!
 OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ] 페스티벌 기간 특별 판매!
 OpsEvents_Task_Complete_Desc_15071_001	오늘 미션은 이미 클리어했습니다
+OpsEvents_Event_Time_Remain_15072_001	이번 상품 라인업 기간이 종료되기까지 남은 시간: {0}
 OpsEvents_Banner_Desc_15330_001	배틀 패스의 새 시즌이 시작! 배틀 패스 레벨을 올리고 랭크 보호 카드를 획득하자!
 OpsEvents_Rewards_Box_Name_15380_001	유나이트 라이선스 조각 셀렉트 박스

@@ -1,10 +1,10 @@
 BattlePass_Expire_Prenotice_001	Este passe de batalha vai expirar em breve.
-EventCenter_Event_Title_5710_001	New Season Ranked Match Missions
-EventCenter_Title_5731_001	Halloween Log-In Bonus
+EventCenter_Event_Title_5710_001	Novas missões de partida ranqueada da temporada
+EventCenter_Title_5731_001	Bônus de login do Doces ou Travessuras
 EventCenter_Title_5732_001	Halloween no Estádio Mar
-EventCenter_Title_5733_001	Halloween Daily Missions
-EventCenter_Title_5734_001	Pumpkin Exchange
-EventCenter_Title_5735_001	Halloween Items Available!
+EventCenter_Title_5733_001	Missões diárias do Doces ou Travessuras
+EventCenter_Title_5734_001	Troca de Abóboras
+EventCenter_Title_5735_001	Itens de Doces ou Travessuras disponíveis!
 Pkm_SkillName_RazorLeaf_PLus_001	Folha Navalha+
 Pkm_SkillName_Decidueye_5740_001	Manilha Sombria
 Pkm_SkillName_Decidueye_5741_001	Manilha Sombria+
@@ -13,7 +13,7 @@ Pkm_SkillName_Decidueye_5743_001	Tempestade de Folhas+
 Pkm_SkillName_Decidueye_5744_001	Furtividade nas Sombras
 Pkm_SkillName_Decidueye_5745_001	Furtividade nas Sombras+
 OpsEvents_ItemName_5746_001	Abóbora
-OpsEvents_ItemName_5747_001	Pumpkin Box
+OpsEvents_ItemName_5747_001	Caixa de Abóboras
 Pkm_SkillName_Greedent_5785_001	Bochechões
 Pkm_SkillName_Greedent_5787_001	Projétil de Semente
 Pkm_SkillName_Greedent_5788_001	Projétil de Semente+
@@ -35,14 +35,14 @@ Pkm_SkillDesc_Greedent_5793_001	Melhoria: aumenta o número de Frutas que deixa 
 Pkm_SkillDesc_Greedent_5795_001	Melhoria: aumenta o dano causado por este movimento e a frequência com que as Frutas caem.
 Pkm_SkillDesc_Greedent_5808_001	Come uma Fruta para recuperar PS e salta para a área designada, causando dano e lançando Pokémon oponentes na área de efeito. Então, come uma Fruta especial, permitindo-lhe armazenar uma quantidade ilimitada de Frutas em sua cauda por um curto período, redefinindo a recarga de todos os seus movimentos.
 OpsEvent_ItemDesc_5826_001	Junte abóboras durante o evento para trocá-las por vários itens.
-OpsEvent_ItemDesc_5827_001	A box with pumpkins in it. If you’re lucky, there might be lots inside!
+OpsEvent_ItemDesc_5827_001	Uma caixa com abóboras dentro. Se tiver sorte, serão muitas delas!
 OpsEvent_TaskDesc_5838_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] de Halloween no Estádio Mar
 OpsEvent_TaskDesc_5839_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] de Halloween no Estádio Mar com um amigo
 OpsEvent_TaskDesc_5840_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] de Halloween no Estádio Mar
-OpsEvent_TaskDesc_5841_001	Win {0} Halloween in Mer Stadium [Grm:Qty S="battle" P="battles" ] with a friend
-OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon whose heads are covered by pumpkins will not be able to use their own moves and must wait a certain amount of time to return to normal.
+OpsEvent_TaskDesc_5841_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] do Doces ou Travessuras no Estádio Mar com um amigo
+OpsEvent_Guide_Tips_5842_001	Lance abóboras nas cabeças dos Pokémon. Os Pokémon que ficarem com a cabeça coberta pelas abóboras não poderão usar seus próprios movimentos e terão de aguardar por um certo período para voltarem ao normal.
 OpsEvent_Guide_Tips_5842_002	Lança abóboras contra as cabeças dos Pokémon oponentes. Os Pokémon oponentes cujas cabeças ficarem cobertas por abóboras não poderão usar seus próprios movimentos e devem esperar um certo período de tempo para voltar ao normal.\nOs Pokémon selvagens atingidos por esse movimento receberão dano e ficarão incapacitados. Ainda, a recarga do Lança-abóboras será reduzida.
-OpsEvent_Guide_Tips_5844_001	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.
+OpsEvent_Guide_Tips_5844_001	Faz o usuário avançar com força total na direção designada, empurrando longe qualquer Pokémon oponente que acertar.
 OpsEvent_Guide_Tips_5844_002	Rola na direção designada, empurrando qualquer Pokémon oponente que atingir. Acertar Pokémon da equipe oponente reduz o tempo que a abóbora permanece em sua cabeça.
 Avatar_ItemName_5845_001	[Name:PokemonName Idx="1" ]: Estilo Perito
 Avatar_ItemName_5846_Common_001	[Name:PokemonName Idx="1" ]: Estilo Luz do sol
@@ -66,11 +66,11 @@ Avatar_ItemName_5863_001	Conjunto Ranqueado Unite: meias
 Avatar_ItemName_5864_001	Conjunto Ranqueado Unite: calçados
 Battle_Map_Name_5865_001	Halloween no Estádio Mar
 OpsEvent_SkillName_5866_001	Arremesso de Abóbora
-OpsEvent_SkillName_5867_001	Pumpkin Tackle
+OpsEvent_SkillName_5867_001	Entrada de Abóbora
 EventCenter_Exchanged_Status_001	Trocado
 Avatar_ItemName_6193_001	Sapatos com almofada de ar (marrons)
 Avatar_ItemName_6194_001	Conjunto Trabalho: casaco (azul)
-EventCenter_Event_Title_5711_001	Intense Battle Training\nSupporter
+EventCenter_Event_Title_5711_001	Treinamento de batalha intensivo\nSuporte
 Pkm_SkillName_Unite_6317_001	Movimento Unite: Barrigada Frutífera
 Banner_Title_Small_6361_001	Estilo Festa à Fantasia
 OpsEvents_Task_Desc_6362_001	Inicie sessão um total de {0} [Grm:Qty S="dia" P="dias" ]
@@ -94,8 +94,8 @@ OpsEvents_Trainner_Item_Desc_6638_001	Pode usar no seu retrato Unite.
 System_Friends_Team_Invite_001	Solicitação de equipe enviada.
 System_Friends_Team_Apply_001	Solicitação de equipe enviada.
 BattlePass_Season_Name_6113_001	Sol, Sol, Luz do Sol
-OpsEvents_SkillName_6659_001	Pumpkin Push
-OpsEvents_SkillDesc_6659_001	Has the user powerfully push a pumpkin away. While in motion after being pushed, the pumpkin will throw any opposing Pokémon it hits as well as change direction if it hits an obstacle.
+OpsEvents_SkillName_6659_001	Empurrão de Abóbora
+OpsEvents_SkillDesc_6659_001	Faz o usuário empurrar uma abóbora para longe com força. Enquanto estiver em movimento após ser empurrada, a abóbora vai lançar longe qualquer Pokémon oponente que acertar, bem como mudar de direção se acertar um obstáculo.
 BattleNotify_ZapdosKOByAlly_002	<color=#f9f22a>+15</color> pontos para a sua equipe! As áreas do gol do seu oponente estão indefesas!
 BattleNotify_ZapdosKOByEnemy_002	 <color=#f9f22a>+15</color> pontos para a equipe oponente! Suas áreas do gol estão indefesas!
 System_Friends_Find_Tips_6995_001	Procure pelo nome ou ID de Treinador.

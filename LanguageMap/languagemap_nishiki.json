@@ -113,6 +113,10 @@
 					"B10_H6",
 					"B10_H7",
 					"B10_H8",
+					"B12",
+					"B12_H0",
+					"B12_H1",
+					"B12_H2",
 					"B99"
 				]
 			},
@@ -399,6 +403,15 @@
 				},
 				{
 					"name": "ModeName",
+					"parameters": [
+						{
+							"name": "Idx",
+							"type": "Int32"
+						}
+					]
+				},
+				{
+					"name": "PkmSuitName",
 					"parameters": [
 						{
 							"name": "Idx",
@@ -722,6 +735,14 @@
 		"10_Beta10_Translation/12_Hotfix/B10_H5_TD.mstxt",
 		"10_Beta10_Translation/12_Hotfix/B10_H5_WCS.mstxt",
 		"10_Beta10_Translation/12_Hotfix/B10_H6.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H7.mstxt",
+		"10_Beta10_Translation/12_Hotfix/B10_H8.mstxt",
+		"12_Beta12_Translation/06_System/B12_System_General.mstxt",
+		"12_Beta12_Translation/07_Battle/B12_Battle_General.mstxt",
+		"12_Beta12_Translation/09_OpsEvent/B12_ActivityBase.mstxt",
+		"12_Beta12_Translation/12_Hotfix/B12_H0.mstxt",
+		"12_Beta12_Translation/12_Hotfix/B12_H1.mstxt",
+		"12_Beta12_Translation/12_Hotfix/B12_H2.mstxt",
 		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",

@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	Por tempo limitado
 System_Background_FootNote_14513_001	Alterar o plano de fundo do menu principal
 System_Settings_Option_14517_001	Exibir mensagem quando o Pokémon subir de nível
 OpsEvents_Rewards_Desc_14519_Common_001	Você pode receber uma recompensa fabulosa se tiver [Name:PokemonName Idx="1" ]: Estilo Xadrez.
-OpsEvents_Event_Title_14524_Common_001	[Name:PokemonName Idx="1" ]: Estilo Xadrez
-OpsEvents_Event_Desc_14525_001	Você coletou todos os adesivos fofos?
 Pkm_Suit_Name_14526_Common_001	[Name:PokemonName Idx="1" ]: Estilo Fantasma
 Pkm_Avatar_Frame_Desc_14527_Common_001	Incluído com [Name:PokemonName Idx="1" ]: Estilo Fantasma
 OpsEvents_Item_Name_14528_Common_001	Adesivo ([Name:PokemonName Idx="1" ]: Estilo Fantasma)
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	O usuário recupera PS continuamente quando não estive
 Pkm_Skill_Desc_14696_001	Efeito Jogo Sujo: aumento no dano causado pelo segundo estágio de Jogo Sujo.
 Pkm_Skill_Desc_14697_001	Efeito do Movimento Unite: recupera continuamente PS do usuário.
 OpsEvents_Banner_Title_14698_Common_001	Experimente [Name:PokemonName Idx="1" ] sem nenhum custo e conclua as missões.
-OpsEvents_Event_Title_14699_001	Missões especiais do Fim de semana do Pokémon[Grm:nbsp ]UNITE
-OpsEvents_Event_Title_14700_001	Missões de emblema platina
 OpsEvents_Event_Title_14707_Common_001	Desafio do Festival de [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Missões de emblema platina
 Pkm_Skill_Desc_14711_001	Efeito Lança-chamas+: aumenta o dano.
@@ -117,12 +113,13 @@ Battle_Notice_Boss_Defeated_14774_001	A equipe oponente ganhou 15 pontos e pode 
 Battle_Notice_New_Feature_Guide_14775_001	Use Encanto e conclua missões de encanto para elevar seu nível de encanto!
 Battle_Special_Skill_Name_14776_001	Encanto
 Battle_Special_Skill_Desc_14777_001	Após um encanto bem-sucedido, a equipe aliada recebe pontos de encanto.\nVocê ainda pode receber uma porção dos pontos de encanto se este for interrompido, por isso sempre vale a pena tentar!
-Battle_Special_Skill_Buff_Desc_14778_001	Quando o Pokémon do usuário é atingido pelo ataque de um Pokémon oponente à curta distância, faz com que tal Pokémon oponente fique fascinado por um curto período. Ele então fica encantado pelo Pokémon causando o fascínio e aproxima-se dele contra a própria vontade. Essa Habilidade entra em recarga após ser ativada.
+Battle_Special_Skill_Buff_Desc_14778_001	Por um curto período, quando o Pokémon é atingido pelo ataque de um Pokémon oponente a curta distância, faz com que esse Pokémon oponente sinta Atração. Este Pokémon torna-se, então, fascinado pelo Pokémon atraente e o aborda contra a própria vontade. Essa Habilidade entra em recarga após ser ativada.
 Battle_Special_Skill_Buff_Desc_14779_001	A velocidade de marcação de gols aumentou.
 Battle_Special_Skill_Buff_Desc_14780_001	A velocidade de marcação de gols aumentou consideravelmente.
 Battle_Special_Skill_Buff_Desc_14781_001	Por um curto período, a velocidade de movimento aumenta, além de poder marcar gols instantaneamente.
 Battle_Team_Task_Status_Tips_14782_001	Missão de encanto concluída!
 Battle_Team_Task_Status_Tips_14783_001	Missão de Encanto não concluída!
+Battle_Team_Task_Status_Tips_14783_002	Missão de Encanto não concluída!
 Battle_Random_Task_Desc_14784_001	Derrote [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ]
 Battle_Random_Task_Desc_14785_001	Nocauteie Pokémon oponentes {0} [Grm:Qty S="vez" P="vezes" ]
 Battle_Random_Task_Desc_14786_Common_001	Derrote [Name:PokemonName Idx="1" ] ou [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="vezes" ]
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	Conjunto Fantasma (rosa-pêssego): cabeça
 Trainner_Suit_Name_14829_001	Conjunto Fantasma (azul-claro)
 Trainner_Suit_Name_14830_001	Conjunto Fantasma (azul-claro): parte superior e inferior
 Trainner_Suit_Name_14831_001	Conjunto Fantasma (azul-claro): cabeça
+OpsEvents_Event_Title_14833_001	Máquina de prêmios
+OpsEvents_Event_Tips_14834_001	Selecione um prêmio como meta
+OpsEvents_Event_Tips_14835_001	Próxima atualização de prêmio em {0}
+OpsEvents_Event_Btn_14836_001	Lançar
+OpsEvents_Event_Tips_14837_001	Você não pode tentar obter este item porque já o possui.
+OpsEvents_Event_Tips_14838_001	Os prêmios foram atualizados.
+OpsEvents_Event_Rules_14841_002	1. Prêmios como metas\nSe você tiver disponíveis quaisquer Poké Bolas, pode lançá-las nos prêmios. As Poké Bolas sempre acertam o alvo e o medidor do prêmio dele aumenta até uma certa quantidade.\nNo entanto, você não pode conseguir itens que já possui (Holowear etc.).\n\n2. Lançamento de Poké Bolas\nQuando você lançar uma Poké Bola, esta vai entrar em recarga por {0} [Grm:Qty S="hora" P="horas" ] e não pode ser usada até a recarga terminar.\nQuando não tiver nenhuma Poké Bola disponível, você pode abreviar a duração da recarga com gemas Aeos. São necessárias {2} [Grm:Qty S="gema" P="gemas" Idx="2" ] Aeos para encurtar a recarga em {1} [Grm:Qty S="minuto" P="minutos" Idx="1" ]. Qualquer prazo abaixo de {3} [Grm:Qty S="minuto" P="minutos" Idx="3" ] é calculado como {4} [Grm:Qty S="minuto" P="minutos" Idx="4" ].\nVocê pode abreviar as recargas das Poké Bolas com gemas Aeos até {5} [Grm:Qty S="vez" P="vezes" Idx="5" ] por dia.\n\n3. Para receber os prêmios\nCada prêmio tem um medidor, que vai aumentar em pelo menos {6} se você o acertar com uma Poké Bola. Assim que o medidor chegar ao MÁX, você recebe o prêmio correspondente. É possível receber o mesmo prêmio até {7} [Grm:Qty S="vez" P="vezes" Idx="7" ] por dia.\n\n4. Atualização dos prêmios\nOs prêmios mudam automaticamente todos os dias. Os medidores dos prêmios são zerados a cada mudança.
+OpsEvents_Event_Tips_14842_001	Você conseguiu todos os prêmios de hoje.
+OpsEvents_Event_Tips_14844_001	Você já conseguiu este prêmio.
+OpsEvents_Event_Btn_14845_001	Reduzir recarga
+OpsEvents_Event_Tips_14846_002	Número de vezes em que houve redução de recarga hoje: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	Pronta para ser lançada outra vez
+OpsEvents_Event_Tips_14848_001	Recarga reduzida
+OpsEvents_Event_Tips_14849_001	Alcançou o número máximo de vezes em que a redução de recarga é possível hoje.
+OpsEvents_Event_Tips_14850_001	Você já pode lançar esta Poké Bola.
+OpsEvents_Event_Unlocked_Tips_14851_001	A Máquina de prêmios já está desbloqueada! Experimente agora mesmo!
+OpsEvents_Event_Guide_14852_001	Pressione o botão para lançar uma Poké Bola
 OpsEvents_Banner_Title_14855_001	Estilo Unite rosa
 OpsEvents_Banner_Title_14856_001	Estilo Unite verde
 Pkm_Suit_Name_14857_Common_001	[Name:PokemonName Idx="1" ]: Estilo Gracioso (aluguel de Holowear por {0} [Grm:Qty S="dia" P="dias" ])
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	Ao pressionar o botão de compartilhar, na parte i
 Trainner_DIY_Desc_15061_001	Plano de fundo pré-batalha:\nO plano de fundo pré-batalha exibido na tela de carregamento da batalha é escolhido manual ou automaticamente.\n\nPlano de fundo do menu principal:\nExibe todos os planos de fundo do menu principal. \nOs jogadores podem alterar o plano de fundo do menu principal deles ao selecionarem um que já possuam.\n\nBalão de diálogo para bate-papo:\nOs jogadores podem alterar o balão de diálogo para bate-papo deles para qualquer um que já possuam.\n\nMoldura do retrato:\nOs jogadores podem usar molduras para decorar seus retratos.
 Trainner_Background_Name_15063_001	Plano de fundo do menu principal (Festival de [Name:PokemonName Idx="1" ] 2023)
 Trainner_Background_15064_001	Plano de fundo do menu principal (Panorama)
+OpsEvents_Error_Tips_15065_001	Você não conseguiu lançar a Poké Bola porque os prêmios foram atualizados.
 OpsEvents_Banner_Title_15066_001	Promoção especial do Festival de [Name:PokemonName Idx="1" ]!
 OpsEvents_Banner_Title_15068_001	Disponível durante o Festival de [Name:PokemonName Idx="1" ]!
 OpsEvents_Task_Complete_Desc_15071_001	Você concluiu as missões de hoje.
+OpsEvents_Event_Time_Remain_15072_001	Lista atual de prêmios disponível por {0}
 OpsEvents_Banner_Desc_15330_001	Começou uma nova temporada do passe de batalha! Você pode elevar seu nível do passe de batalha para obter cartões de proteção de ranque!
 OpsEvents_Rewards_Box_Name_15380_001	Caixa de seleção de peça de quebra-cabeça da licença Unite

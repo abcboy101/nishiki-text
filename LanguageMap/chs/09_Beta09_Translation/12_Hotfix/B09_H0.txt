@@ -1,5 +1,4 @@
 Shop_New_Name_14285_001	伊布特别商店
-Shop_New_Desc_14286_001	特别开放
 System_BossRush_Guild_Tips_14287_001	需要加入集结社团才能获得“头目大挑战”的点数和排名报酬。
 System_Championship_Start_Tips_14288_001	由于有队伍未满5人，因此无法在赛事模式开始对战。
 System_InBattle_Message_Block_Tips_14295_001	已屏蔽该训练家的语音聊天和快捷发言。
@@ -25,6 +24,9 @@ Battle_Championship_Team_Name_Tips_14598_001	请输入队伍名称。（全角7�
 Battle_Start_Failed_Tips_14599_001	队伍内有公平竞赛分未满足条件的玩家，因此无法开始对战。
 System_Error_Tips_14600_001	请将游戏更新到最新版本。根据您所在的地区和使用环境，下载最新版可能会花费一段时间，敬请谅解。
 Battle_Match_Timeout_Tips_14601_001	当前匹配花费时间较长。\n将游戏更新到最新版本，可能会缩短匹配所需的时间。
+Shop_Purchase_Desc_14603_001	若包含已拥有的道具，则会从组合价格中扣除所有已拥有道具的价格。
+Shop_Purchase_Title_14604_001	关于组合价格的注意事项
+Shop_Purchase_Desc_14605_001	若包含已拥有的道具，则会从组合价格中扣除所有已拥有道具的常规价格。\n此外，组合价格一定为1个宝石以上。
 OpsEvents_Rewards_Desc_14606_001	可使用此电子服{0}天。
 OpsEvents_Banner_Title_14607_001	爱吃豚的特别登录奖励
 OpsEvents_Banner_Btn_14608_001	投掷树果
@@ -35,6 +37,8 @@ OpsEvents_Banner_Title_14612_001	爱吃豚的特别登录奖励
 OpsEvents_Banner_Desc_14623_001	参加活动来获得吧！
 OpsEvents_Banner_Desc_14624_001	粉彩风格的电子服再次登场！
 OpsEvents_Banner_Desc_14625_001	以优惠价格获得集结参赛证和时装的组合吧！
+OpsEvents_Banner_Title_14629_001	对战道具更新
+OpsEvents_Banner_Desc_14630_001	追加了新的对战道具。\n现在马上去看看吧！
 Pkm_Suit_Name_14632_Common_001	租用电子服“特别风格[Name:PokemonName Idx="1" ]（{0}天）”
 Pkm_Suit_Desc_14633_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（特别风格）{0}天。
 Pkm_Suit_Name_14636_001	租用电子服自选盒（{0}天）

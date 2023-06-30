@@ -14,7 +14,7 @@ BATTLE_SWITCH_KEYMAP_18	Respond to Quick Chat
 BATTLE_SWITCH_KEYMAP_19	Attack Wild Pokémon
 BattlePass_ArrivedCount	Завершено: {0}/{1}
 BattlePass_DeadLine	End Date
-Battlepass_Exp_001	Battle Pass Points
+Battlepass_Exp_001	очки боевого пропуска
 BattlePass_HintConfirmBuyPass	Obtain this battle pass?
 BattlePass_NotEnoughCoins	Insufficient Aeos gems to exchange for this battle pass.
 BattlePass_TaskFinishDesc	Completed 
@@ -96,7 +96,7 @@ NS_SaveAndQuitTitle	Save and return to the previous screen?
 Open_Times_NotEnough_001	Insufficient number of exchanges.
 OutSideBag_AoescoinDouble_Remainingtime5	{0}[Grm:nbsp ][Grm:Qty_RU S="битва" P="битвы" O="битв" ]
 OutSideBag_UseTab	Use:
-OutSideItem_Base_ItemDetail3_001	Battle Pass Points
+OutSideItem_Base_ItemDetail3_001	очки боевого пропуска
 PersonSettle_Proficiency	Боевые Очки
 Pkm_AvatarTickets_PreCondition_001	You must first obtain the Pokémon’s Unite license in order to use this item.
 Pkm_BattleStatus_NotEnoughEnergy_001	Gauge not charged
@@ -153,6 +153,7 @@ TrainerItem_ItemNoExist_Tips_001	No battle items
 TrainerItem_ReachLimit_Tips_001	Maximum number of battle items reached.
 TrainerLevelUp_UnlockName_Map	A new map has been unlocked.
 TRAININGCAMP_REMIND_SELECT_POKEMON	You must first select a Pokémon.
+TrainingGM_ResetLevel	Сбросить уровень
 TrainnerInfo_Battle_Default_001	Н/Д
 TrainnerInfo_Result_001	Result
 Tutorial_Dialog_NS_916_001	Press <emoji=11> to learn your <color=#ff7c00>Unite Move</color>!

@@ -1,19 +1,19 @@
 Activity_Base_Task_Desc_4840_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
-OpsEvent_Task_4995_001	New Season Support Missions
+OpsEvent_Task_4995_001	Novas missões de apoio da temporada
 OpsEvent_Task_4997_Common_001	Novas missões evento: parte [Name:Number Idx="1" ]
 OpsEvent_Task_5027_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
 OpsEvent_Task_5028_001	Use a função de compartilhamento {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvent_Task_5029_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
 OpsEvent_Task_5031_001	Derrote um total de {0} Pokémon [Grm:Qty S="selvagem" P="selvagens" ]
-OpsEvents_Preorder_Gift_Title_001	Pokémon UNITE Mobile Version Preregistration Campaign
-OpsEvents_Preorder_Gift_Content_001	Thank you for playing the mobile version of Pokémon[Grm:nbsp ]UNITE. The following items are your preregistration campaign gifts:\n1. Unite License: [Name:PokemonName Idx="1" ]\n2. Special Holowear - Festival Style: [Name:PokemonName Idx="2" ]
+OpsEvents_Preorder_Gift_Title_001	Campanha de pré-registro da versão para dispositivos móveis de Pokémon UNITE 
+OpsEvents_Preorder_Gift_Content_001	Agradecemos por jogar a versão para dispositivos móveis de Pokémon[Grm:nbsp ]UNITE. Os itens a seguir são seus presentes da campanha de pré-registro:\n1. Licença Unite: [Name:PokemonName Idx="1" ]\n2. Holowear Especial - Estilo Festival: [Name:PokemonName Idx="2" ]
 OpsEvents_Zeraora_Task_Title1_001	Missões de [Name:PokemonName Idx="1" ]
-OpsEvents_Zeraora_TaskTips_001	Dive in and participate in lots of Unite Battles, and you can get the Unite license for [Name:PokemonName Idx="1" ]!
-OpsEvent_Preorder_Desc1_001	Over one million preregistrations reached!
-OpsEvent_Preorder_Desc2_001	Over two and a half million preregistrations reached!
-OpsEvent_Preorder_Desc3_001	Over five million preregistrations reached!
-OpsEvent_Preorder_Desc_6590_001	Over seven and a half million preregistrations reached!
-OpsEvent_Preorder_Title_001	Preregistration Campaign
+OpsEvents_Zeraora_TaskTips_001	Entre de cabeça e participe de muitasd Batalhas Unite, você pode receber a licença Unite para o [Name:PokemonName Idx="1" ]!
+OpsEvent_Preorder_Desc1_001	Mais de um milhão de pré-registros alcançados!
+OpsEvent_Preorder_Desc2_001	Mais de dois milhões e meio de pré-registros alcançados!
+OpsEvent_Preorder_Desc3_001	Mais de cinco milhões de pré-registros alcançados!
+OpsEvent_Preorder_Desc_6590_001	Mais de sete milhões e meio de pré-registros alcançados!
+OpsEvent_Preorder_Title_001	Campanha de Pré-registro
 OpsEvent_Task_5190_001	Participe de {0} [Grm:Qty S="partida ranqueada" P="partidas ranqueadas" ] com um amigo
 OpsEvent_Task_5191_001	Vença {0} [Grm:Qty S="partida ranqueada" P="partidas ranqueadas" ] com um amigo
 OpsEvent_Task_5194_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] e obtenha a licença Unite de [Name:PokemonName Idx="1" ]
@@ -25,17 +25,17 @@ PkmAvatar_Prefix_5490_001	Estilo Soneca
 PkmAvatar_Prefix_5491_001	Estilo Sagrado
 PkmAvatar_Prefix_5492_001	Estilo Bombeiro
 PkmAvatar_Prefix_5493_001	Estilo Formal
-OpsEvents_Desc_5497_001	Pumpkins are everywhere as Halloween comes to Pokémon[Grm:nbsp ]UNITE! Check out the special rewards as well!
-OpsEvents_Item_Name_5499_001	Holowear Costume Party!
-OpsEvents_Item_Name_5500_001	Halloween Fashion
-OpsEvents_Title_5501_001	Trick or UNITE!
-PkmAvatar_Type_5502_001	Stakeout Style
+OpsEvents_Desc_5497_001	Tem abóboras para todo lado - o Doces ou Travessuras chegou a Pokémon[Grm:nbsp ]UNITE! Confira também as recompensas especiais!
+OpsEvents_Item_Name_5499_001	Festa à Fantasia de Holowear!
+OpsEvents_Item_Name_5500_001	Moda Doces ou Travessuras
+OpsEvents_Title_5501_001	UNITE ou Travessuras!
+PkmAvatar_Type_5502_001	Estilo Vigilante
 OpsEvents_TaskDesc_5321_001	Use a mensagem "Juntem-se aqui!" do bate-papo rápido {0} [Grm:Qty S="vez" P="vezes" ]
-OpsEvent_Title_5574_001	Commemorative Mobile Version Release Gift
-OpsEvent_TaskName_5575_001	Game released!
-OpsEvent_TaskName_5576_001	Seven days since release!
-OpsEvent_TaskName_5577_001	Fourteen days since release!
-OpsEvent_TaskName_5578_001	Thirty days since release!
+OpsEvent_Title_5574_001	Presente comemorativo do lançamento da versão para dispositivos móveis
+OpsEvent_TaskName_5575_001	Jogo lançado!
+OpsEvent_TaskName_5576_001	Sete dias desde o lançamento!
+OpsEvent_TaskName_5577_001	Quatorze dias desde o lançamento!
+OpsEvent_TaskName_5578_001	Trinta dias desde o lançamento!
 OpsEvent_TaskDesc_5579_001	Coloque uma abóbora na cabeça de um Pokémon {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvent_ItemDesc_5827_Paremeters_001	\n{0} ×{1}: {2}%
 OpsEvent_Task_5033_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] com [Name:PokemonName Idx="1" ]

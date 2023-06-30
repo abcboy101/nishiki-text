@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	Sınırlı Süreli
 System_Background_FootNote_14513_001	Ana menü arka planını değiştir
 System_Settings_Option_14517_001	Pokémon'lar seviye atladığında mesaj göster
 OpsEvents_Rewards_Desc_14519_Common_001	Ekose Tarzı: [Name:PokemonName Idx="1" ] öğesine sahipseniz harika bir ödül kazanabilirsiniz.
-OpsEvents_Event_Title_14524_Common_001	Ekose Tarzı: [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Desc_14525_001	Sevimli çıkartmaların hepsini topladınız mı?
 Pkm_Suit_Name_14526_Common_001	Hayalet Tarzı: [Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	Hayalet Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
 OpsEvents_Item_Name_14528_Common_001	Çıkartma (Hayalet Tarzı: [Name:PokemonName Idx="1" ])
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	Kullanıcının savaşta değilken devamlı olarak SP's
 Pkm_Skill_Desc_14696_001	Hileli Oyun Etkisi: Hileli Oyunun ikinci aşaması ile verilen hasar artırılır.
 Pkm_Skill_Desc_14697_001	Unite Hareketi Etkisi: Devamlı olarak kullanıcının SP'sini yeniler.
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ] adlı Pokémon'u ücretsiz deneyin ve görevleri tamamlayın.
-OpsEvents_Event_Title_14699_001	Pokémon[Grm:nbsp ]UNITE Hafta Sonu Özel Görevleri
-OpsEvents_Event_Title_14700_001	Platin Amblem Görevleri
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ] Festivali Mücadelesi
 OpsEvents_Event_Title_14708_Common_001	Platin Amblem Görevleri
 Pkm_Skill_Desc_14711_001	Alev Püskürtücü+ Etkisi: Hasar artırılır.
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	Gol atma hızı büyük miktarda artır
 Battle_Special_Skill_Buff_Desc_14781_001	Kısa bir süreliğine Pokémon'un hareket hızı artırıldı ve anında gol atabilir.
 Battle_Team_Task_Status_Tips_14782_001	İlgi çekme görevi tamamlandı!
 Battle_Team_Task_Status_Tips_14783_001	İlgi çekme görevi tamamlanmadı!
+Battle_Team_Task_Status_Tips_14783_002	İlgi çekme görevi tamamlanmadı!
 Battle_Random_Task_Desc_14784_001	{0} kez  [Name:PokemonName Idx="1" ] alt edin
 Battle_Random_Task_Desc_14785_001	Rakip Pokémon'ları {0} kez nakavt edin
 Battle_Random_Task_Desc_14786_Common_001	{0} kez [Name:PokemonName Idx="1" ] veya [Name:PokemonName Idx="2" ] alt edin
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	Hayalet Seti (Şeftali Pembesi): Başlık
 Trainner_Suit_Name_14829_001	Hayalet Seti (Açık Mavi)
 Trainner_Suit_Name_14830_001	Hayalet Seti (Açık Mavi): Üst ve Alt
 Trainner_Suit_Name_14831_001	Hayalet Seti (Açık Mavi): Başlık
+OpsEvents_Event_Title_14833_001	Ödül Makinesi
+OpsEvents_Event_Tips_14834_001	Lütfen hedeflemek için bir ödül seçin
+OpsEvents_Event_Tips_14835_001	Sonraki ödül güncellemesine {0} kaldı
+OpsEvents_Event_Btn_14836_001	Fırlat
+OpsEvents_Event_Tips_14837_001	Zaten sahip olduğunuz için bu eşyayı hedefleyemezsiniz.
+OpsEvents_Event_Tips_14838_001	Ödüller güncellendi.
+OpsEvents_Event_Rules_14841_002	1. Ödülleri Hedeflemek\nMevcut Poké Toplarınız varsa onları ödüllerin üzerine atabilirsiniz. Poké Topları her zaman hedeflerine isabet eder ve hedeflerinin ödül göstergesini belirli bir miktar artırır.\nAncak zaten sahip olduğunuz bazı eşyalar hedeflenemez (Hologiysiler vb.).\n\n2. Poké Topları Atmak\nBir Poké Topu attığınızda {0} saatlik dolum süresi başlar ve top dolum süresi sona erene kadar kullanılamaz.\nHiç Poké Topunuz yoksa dolum sürelerini Aeos cevherleriyle kısaltabilirsiniz. Bir dolum süresini {1} dakika kısaltmak için {2} Aeos cevherine ihtiyacınız vardır. {3} dakikadan az olan süreler {4} dakika olarak hesaplanır.\nPoké Topu dolum sürelerini Aeos cevherleriyle günde en fazla kez {5} kez kısaltabilirsiniz.\n\n3. Ödülleri Almak\nHer ödülün, ödüle bir Poké Topu isabet ettirirseniz en az {6} artan bir göstergesi vardır. Bir gösterge MAKSİMUM seviyeye ulaştığında karşılık gelen ödülü alabilirsiniz. Aynı ödülü günde en fazla {7} kez alabilirsiniz.\n\n4. Ödül Güncellemesi\nÖdüller her gün otomatik olarak değişir. Her değişiklikle birlikte ödül göstergeleri sıfırlanır.
+OpsEvents_Event_Tips_14842_001	Bugünkü tüm ödülleri aldınız.
+OpsEvents_Event_Tips_14844_001	Bu ödülü zaten aldınız.
+OpsEvents_Event_Btn_14845_001	Dolum Süresini Kısalt
+OpsEvents_Event_Tips_14846_002	Dolum süresi bugün <color=#FF6205>{0}</color> kez kısaltılabilir
+OpsEvents_Event_Tips_14847_001	Tekrar fırlatılmaya hazır
+OpsEvents_Event_Tips_14848_001	Dolum süresi kısaltıldı
+OpsEvents_Event_Tips_14849_001	Bugün dolum süresinin kısaltılabileceği maksimum sayıya ulaşıldı.
+OpsEvents_Event_Tips_14850_001	Bu Poké Topunu zaten fırlatabilirsiniz.
+OpsEvents_Event_Unlocked_Tips_14851_001	Ödül Makinesinin kilidi açıldı! Hemen deneyebilirsiniz!
+OpsEvents_Event_Guide_14852_001	Bir Poké Topu fırlatmak için düğmeye basın
 OpsEvents_Banner_Title_14855_001	Pembe Unite Tarzı
 OpsEvents_Banner_Title_14856_001	Yeşil Unite Tarzı
 Pkm_Suit_Name_14857_Common_001	Zarif Tarz: [Name:PokemonName Idx="1" ] ({0} Günlük Kiralık Hologiysi)
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	Ekranın sağ altında yer alan paylaş düğmesin
 Trainner_DIY_Desc_15061_001	Maç Öncesi Arka Planı:\nMaç yükleme ekranında görüntülenen maç öncesi arka planı manuel veya otomatik olarak seçilir.\n\nAna Menü Arka Planı:\nTüm ana menü arka planlarını görüntüler.\nOyuncular sahip oldukları bir arka planı seçerek ana menü arka planlarını değiştirebilir.\n\nSohbet Konuşma Baloncuğu:\nOyuncular sohbet konuşma baloncuklarını sahip oldukları diğer baloncuklarla değiştirebilir.\n\nPortre Çerçevesi:\nOyuncular portrelerini süslemek için portre çerçevelerini kullanabilirler.
 Trainner_Background_Name_15063_001	Ana Menü Arka Planı ([Name:PokemonName Idx="1" ] Festivali 2023)
 Trainner_Background_15064_001	Ana Menü Arka Planı (Panorama)
+OpsEvents_Error_Tips_15065_001	Ödüller güncellendiği için Poké Topunu fırlatamadınız.
 OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ] Festivali Özel İndirimi!
 OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ] Festivali boyunca kullanılabilir!
 OpsEvents_Task_Complete_Desc_15071_001	Bugünün görevlerini tamamladınız.
+OpsEvents_Event_Time_Remain_15072_001	Mevcut ödül listesi {0} boyunca kullanılabilir
 OpsEvents_Banner_Desc_15330_001	Yeni bir mücadele bileti sezonu başladı! Rütbe koruma kartları kazanmak için mücadele bileti seviyenizi yükseltebilirsiniz!
 OpsEvents_Rewards_Box_Name_15380_001	Unite Lisansı Yapboz Parçası Seçim Kutusu

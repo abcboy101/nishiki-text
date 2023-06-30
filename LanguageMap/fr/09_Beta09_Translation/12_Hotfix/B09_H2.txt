@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	Durée limitée
 System_Background_FootNote_14513_001	Changer l'arrière-plan du menu principal
 System_Settings_Option_14517_001	Afficher un message quand des Pokémon montent de niveau
 OpsEvents_Rewards_Desc_14519_Common_001	Vous pouvez obtenir une incroyable récompense si vous possédez [Name:PokemonName Idx="1" ] à carreaux.
-OpsEvents_Event_Title_14524_Common_001	[Name:PokemonName Idx="1" ] à carreaux
-OpsEvents_Event_Desc_14525_001	Avez-vous récupéré tous les adorables autocollants[Grm:nbsp ]?
 Pkm_Suit_Name_14526_Common_001	[Name:PokemonName Idx="1" ] fantomatique
 Pkm_Avatar_Frame_Desc_14527_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] fantomatique.
 OpsEvents_Item_Name_14528_Common_001	Autocollant ([Name:PokemonName Idx="1" ] fantomatique)
@@ -67,21 +65,19 @@ Pkm_Skill_Desc_14682_001	Lorsque ce Pokémon aurait dû être repoussé, projet�
 Pkm_Skill_Desc_14683_001	Lorsque ce Pokémon aurait dû être repoussé, projeté dans les airs ou rendu incapable d'agir, cet effet est annulé. De plus, il devient insensible aux contrôles de foule et sa Défense et Déf. Spé. sont augmentées pendant une courte durée.\nUne fois activé, ce talent passe en récupération.
 Pkm_Skill_Desc_14684_001	La troisième attaque de base est renforcée et fait bondir le lanceur vers un Pokémon adverse pour lui infliger des dégâts. De plus, cette attaque renforcée soigne les PV du lanceur. Plus les PV restants du lanceur sont bas, plus le soin est important.
 Pkm_Skill_Desc_14685_001	Le lanceur attaque avec des rayons en forme d'étoiles, ce qui inflige des dégâts aux Pokémon adverses et leur applique une marque.\nLa vitesse de déplacement du lanceur est augmentée quand il se trouve près de Pokémon adverses marqués.\nLorsque le lanceur inflige des dégâts à des Pokémon adverses marqués, sa prochaine attaque de base est renforcée.
-Pkm_Skill_Desc_14686_001	Le lanceur fait semblant de pleurer, ce qui inflige des dégâts aux Pokémon adverses proches et réduit leur Défense et Déf. Spé. De plus, le lanceur gagne un bouclier.
+Pkm_Skill_Desc_14686_001	Le lanceur fait semblant de pleurer, ce qui inflige des dégâts aux Pokémon adverses proches et réduit leur Défense et Déf. Spé. De plus, le lanceur obtient un bouclier.
 Pkm_Skill_Desc_14687_001	Le lanceur cloue un Pokémon adverse sur place d'un regard sombre et saisissant. Pendant une courte durée, ce Pokémon adverse est entouré d'une zone obscure dont il ne peut pas s'échapper.\nQuand le lanceur est dans cette zone obscure, ses attaques de base sont renforcées et il inflige davantage de dégâts.
 Pkm_Skill_Desc_14688_001	Amélioration[Grm:nbsp ]: augmente la durée de la zone obscure.
 Pkm_Skill_Desc_14689_001	Le lanceur fait un vœu pour un Pokémon allié. Ce Pokémon allié subit moins de dégâts pendant une certaine durée, puis le vœu se réalise et soigne ses PV. Si le Pokémon allié visé est mis K.O. avant que le vœu ne se réalise, il s'exauce pour un autre Pokémon allié proche.
 Pkm_Skill_Desc_14690_001	Amélioration[Grm:nbsp ]: réduit encore plus les dégâts subis par le Pokémon allié visé et augmente la quantité de PV soignés quand le vœu se réalise.
 Pkm_Skill_Desc_14691_001	Le lanceur charge, ce qui inflige des dégâts aux Pokémon adverses qu'il touche et réduit leur vitesse de déplacement. Si la charge touche un Pokémon adverse, cette capacité peut de nouveau être utilisée. Si elle est utilisée de nouveau, le lanceur balaie la zone devant lui avec sa queue, ce qui inflige des dégâts aux Pokémon adverses touchés, réduit leur vitesse de déplacement et les repousse.\nLa deuxième phase de cette capacité inflige davantage de dégâts en fonction de l'Attaque du Pokémon adverse touché en première phase. Plus son Attaque est haute, plus les dégâts infligés seront élevés.
 Pkm_Skill_Desc_14692_001	Amélioration[Grm:nbsp ]: la prochaine attaque de base du lanceur après avoir utilisé cette capacité est renforcée.
-Pkm_Skill_Desc_14693_001	Le lanceur crie comme s'il se plaignait de quelque chose, ce qui inflige des dégâts aux Pokémon adverses dans la zone autour de lui et réduit leur Attaque, Atq. Spé. et vitesse de déplacement. De plus, le lanceur gagne un bouclier.\nLe lanceur continue de crier pendant une certaine durée, puis lance un dernier cri, ce qui rend les Pokémon adverses dans la zone incapables d'agir et réduit davantage leur Attaque et Atq. Spé.\nLa réduction de l'Attaque et de l'Atq. Spé. peut être accumulée.
+Pkm_Skill_Desc_14693_001	Le lanceur crie comme s'il se plaignait de quelque chose, ce qui inflige des dégâts aux Pokémon adverses dans la zone autour de lui et réduit leur Attaque, Atq. Spé. et vitesse de déplacement. De plus, le lanceur obtient un bouclier.\nLe lanceur continue de crier pendant une certaine durée, puis lance un dernier cri, ce qui rend les Pokémon adverses dans la zone incapables d'agir et réduit davantage leur Attaque et Atq. Spé.\nLa réduction de l'Attaque et de l'Atq. Spé. peut être accumulée.
 Pkm_Skill_Desc_14694_001	Amélioration[Grm:nbsp ]: augmente la durée pendant laquelle le dernier cri rend les Pokémon adverses incapables d'agir.
-Pkm_Skill_Desc_14695_001	Quand le lanceur n'est pas en combat, ses PV sont continuellement soignés.\nLe lanceur saute également dans les airs et absorbe les boucliers des Pokémon adverses autour de lui et se les applique à lui-même. Le lanceur atterrit ensuite et inflige des dégâts aux Pokémon adverses dans la zone d'effet et les rend incapables d'agir.\nPuis, pendant une courte durée, quand un Pokémon adverse dans la zone d'effet gagne un bouclier, le lanceur en absorbe une partie et se l'applique à lui-même.
+Pkm_Skill_Desc_14695_001	Quand le lanceur n'est pas en combat, ses PV sont continuellement soignés.\nLe lanceur saute également dans les airs et absorbe les boucliers des Pokémon adverses autour de lui et se les applique à lui-même. Le lanceur atterrit ensuite et inflige des dégâts aux Pokémon adverses dans la zone d'effet et les rend incapables d'agir.\nPuis, pendant une courte durée, quand un Pokémon adverse dans la zone d'effet obtient un bouclier, le lanceur en absorbe une partie et se l'applique à lui-même.
 Pkm_Skill_Desc_14696_001	Tricherie[Grm:nbsp ]: les dégâts infligés pendant la deuxième phase de Tricherie sont augmentés.
 Pkm_Skill_Desc_14697_001	Effet capacité Unité[Grm:nbsp ]: les PV du lanceur se régénèrent graduellement.
 OpsEvents_Banner_Title_14698_Common_001	N'hésitez pas à essayer [Name:PokemonName Idx="1" ] sans frais et à terminer les missions.
-OpsEvents_Event_Title_14699_001	Missions spéciales du Week-end Pokémon[Grm:nbsp ]UNITE
-OpsEvents_Event_Title_14700_001	Missions de Médailles en platine
 OpsEvents_Event_Title_14707_Common_001	Défi du festival d'[Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Missions de Médailles en platine
 Pkm_Skill_Desc_14711_001	Lance-Flammes[Grm:nbsp ]+[Grm:nbsp ]:\naugmente les dégâts infligés.
@@ -98,7 +94,7 @@ OpsEvents_Item_Name_14745_001	Autocollant (saison 12)
 OpsEvents_Daily_Task_Progress_Desc_14748_Common_001	Vous avez fait une balade d'1[Grm:nbsp ]km avec [Name:PokemonName Idx="1" ].
 OpsEvents_Daily_Task_Btn_14749_001	Se balader
 OpsEvents_Daily_Task_Desc_14750_001	Vous pouvez remplir des missions cachées pour obtenir des récompenses[Grm:nbsp ]!
-OpsEvents_Daily_Task_Desc_14751_001	Lancer une partie dans laquelle cinq joueurs sont sélectionnés pour incarner différentes évolutions d'[Name:PokemonName Idx="1" ].
+OpsEvents_Daily_Task_Desc_14751_001	Lancez une partie dans laquelle cinq joueurs sont sélectionnés pour incarner différentes évolutions d'[Name:PokemonName Idx="1" ].
 OpsEvents_Daily_Task_Progress_14752_001	{0}[Grm:nbsp ]km
 Battle_Map_Name_14754_Common_001	Évoli en folie
 Battle_Team_Status_Tips_14761_001	Vitesse de panier augmentée[Grm:nbsp ]!
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	Vitesse de panier fortement augmentée.
 Battle_Special_Skill_Buff_Desc_14781_001	Pendant une courte durée, la vitesse de déplacement du Pokémon est augmentée et il peut marquer des paniers instantanément.
 Battle_Team_Task_Status_Tips_14782_001	Mission «[Grm:nbsp ]Démonstration[Grm:nbsp ]» terminée[Grm:nbsp ]!
 Battle_Team_Task_Status_Tips_14783_001	Mission «[Grm:nbsp ]Démonstration[Grm:nbsp ]» non terminée[Grm:nbsp ]!
+Battle_Team_Task_Status_Tips_14783_002	Mission «[Grm:nbsp ]Démonstration[Grm:nbsp ]» non terminée[Grm:nbsp ]!
 Battle_Random_Task_Desc_14784_001	Vaincre [Name:PokemonName Idx="1" ] {0} fois
 Battle_Random_Task_Desc_14785_001	Mettre des Pokémon adverses K.O. {0} fois
 Battle_Random_Task_Desc_14786_Common_001	Vaincre [Name:PokemonName Idx="1" ] ou [Name:PokemonName Idx="2" ] {0} fois
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	Tenue fantomatique (rose pêche)[Grm:nbsp ]: access
 Trainner_Suit_Name_14829_001	Tenue fantomatique (bleu clair)
 Trainner_Suit_Name_14830_001	Tenue fantomatique (bleu clair)[Grm:nbsp ]: haut et bas
 Trainner_Suit_Name_14831_001	Tenue fantomatique (bleu clair)[Grm:nbsp ]: accessoire (tête)\n
+OpsEvents_Event_Title_14833_001	Distributeur de cadeaux
+OpsEvents_Event_Tips_14834_001	Veuillez choisir un cadeau à viser.
+OpsEvents_Event_Tips_14835_001	Prochaine mise à jour des cadeaux dans {0}.
+OpsEvents_Event_Btn_14836_001	Lancer
+OpsEvents_Event_Tips_14837_001	Vous ne pouvez pas viser cet objet car vous le possédez déjà.
+OpsEvents_Event_Tips_14838_001	Les cadeaux ont été mis à jour.
+OpsEvents_Event_Rules_14841_002	1. Viser les cadeaux\nSi vous avez des Poké Balls disponibles, vous pouvez les lancer sur des cadeaux. Les Poké Balls touchent toujours leur cible et augmentent la jauge du cadeau visé d'un certain montant.\nCependant, vous ne pourrez pas viser certains objets, comme des Holo-costumes, si vous les possédez déjà.\n\n2. Lancer des Poké Balls\nAprès avoir lancé une Poké Ball, elle passe en récupération pendant {0} [Grm:Qty S="heure" P="heures" ] et ne peut être utilisée à nouveau qu'à la fin du délai de récupération.\nQuand vous n'avez aucune Poké Ball disponible, vous pouvez réduire le délai de récupération avec des Gemmes Æos. Vous aurez besoin de {2} [Grm:Qty S="Gemme" P="Gemmes" Idx="2" ] Æos pour réduire un délai de récupération de {1} [Grm:Qty S="minute" P="minutes" ]. Tout délai de récupération inférieur à {3} [Grm:Qty S="minute" P="minutes" Idx="3" ] sera calculé comme {4} [Grm:Qty S="minute" P="minutes" Idx="4" ].\nLe nombre de fois où vous pouvez raccourcir le délai de récupération d'une Poké Ball avec des Gemmes Æos est limité à {5} fois par jour.\n\n3. Recevoir des récompenses\nChaque cadeau a une jauge qui augmente d'au moins {6} [Grm:Qty S="niveau" P="niveaux" Idx="6" ] si vous parvenez à toucher le cadeau avec une Poké Ball. Une fois que la jauge a atteint son niveau maximum, vous pouvez récupérer le cadeau visé. Vous pouvez obtenir le même cadeau un maximum de {7} fois par jour.\n\n4. Mise à jour des cadeaux\nLes cadeaux sont mis à jour quotidiennement. Les jauges de cadeaux se réinitialisent avec chaque mise à jour.
+OpsEvents_Event_Tips_14842_001	Cadeaux dispo. aujourd'hui obtenus !
+OpsEvents_Event_Tips_14844_001	Vous avez déjà obtenu ce cadeau.
+OpsEvents_Event_Btn_14845_001	Réduire le délai de récup.
+OpsEvents_Event_Tips_14846_002	Nombre de fois que le délai de récupération peut être réduit aujourd'hui[Grm:nbsp ]: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	Nouveau lancer disponible
+OpsEvents_Event_Tips_14848_001	Délai de récupération réduit
+OpsEvents_Event_Tips_14849_001	Vous avez atteint la limite journalière de réduction du délai de récupération.
+OpsEvents_Event_Tips_14850_001	Vous pouvez déjà lancer cette Poké Ball.
+OpsEvents_Event_Unlocked_Tips_14851_001	Le distributeur de cadeaux est disponible[Grm:nbsp ]! Vous pouvez l'essayer[Grm:nbsp ]!
+OpsEvents_Event_Guide_14852_001	Appuyez sur le bouton pour lancer une Poké Ball.
 OpsEvents_Banner_Title_14855_001	Style Unité rose
 OpsEvents_Banner_Title_14856_001	Style Unité vert
 Pkm_Suit_Name_14857_Common_001	Holo-costume temporaire[Grm:nbsp ]: [Name:PokemonName Idx="1" ] gracieux ({0} [Grm:Qty S="jour" P="jours" ])
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	Quand vous appuyez sur le bouton «[Grm:nbsp ]Part
 Trainner_DIY_Desc_15061_001	Arrière-plan d'équipe[Grm:nbsp ]:\nL'arrière-plan d'équipe affiché sur l'écran de chargement de combat peut être choisi manuellement ou automatiquement.\n\nArrière-plan du menu principal[Grm:nbsp ]:\nAffiche tous les arrière-plans du menu principal.\nPermet aux joueurs de changer l'arrière-plan du menu principal en sélectionnant un arrière-plan parmi ceux qu'ils possèdent.\n\nBulles pour le chat[Grm:nbsp ]:\nPermet aux joueurs de choisir une bulle pour le chat parmi celles qu'ils possèdent.\n\nCadre d'avatar[Grm:nbsp ]:\nPermet aux joueurs de décorer l'icône de leur avatar grâce à des cadres d'avatar.
 Trainner_Background_Name_15063_001	Arrière-plan du menu principal (festival d'[Name:PokemonName Idx="1" ] 2023)
 Trainner_Background_15064_001	Arrière-plan du menu principal (panorama)
+OpsEvents_Error_Tips_15065_001	Vous n'avez pas pu lancer la Poké Ball car les cadeaux ont été mis à jour.
 OpsEvents_Banner_Title_15066_001	Offre spéciale festival d'[Name:PokemonName Idx="1" ][Grm:nbsp ]!
 OpsEvents_Banner_Title_15068_001	Disponible pendant le festival d'[Name:PokemonName Idx="1" ][Grm:nbsp ]!
 OpsEvents_Task_Complete_Desc_15071_001	Vous avez terminé les missions d'aujourd'hui.
+OpsEvents_Event_Time_Remain_15072_001	Les cadeaux seront disponibles pendant {0}.
 OpsEvents_Banner_Desc_15330_001	Une nouvelle saison de Pass de combat a commencé[Grm:nbsp ]! Vous pouvez augmenter votre niveau de Pass de combat et obtenir des cartes de protection de rang[Grm:nbsp ]!
 OpsEvents_Rewards_Box_Name_15380_001	Boîte de pièces de puzzle de permis Unité

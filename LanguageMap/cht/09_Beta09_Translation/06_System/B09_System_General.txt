@@ -7,6 +7,7 @@ System_Purchase_Tips_13827_001	您沒有已完成連動的帳號，因此在刪�
 System_Purchase_Option_13828_001	不連動
 System_Guide_Footnote_13982_001	<emoji=101>繼續　<emoji=109>分享
 System_Share_Desc_13983_001	我得到了第<color=#fff500><size=60>{0}</size></color>個金的寶可夢支援徽章。
+System_Share_Desc_13983_002	我得到了第<color=#fff500><size=44>{0}</size></color>個金的寶可夢支援徽章！
 System_Energy_Confirm_Desc_14010_001	請選擇要使用的確定券：
 System_Energy_Confirm_Title_14011_001	選擇確定券
 System_Energy_Item_Desc_14012_001	可在能量獎勵使用。\n使用後，可隨機獲得1個銀或金的徽章。\n獲得銀的徽章的機率為{0}％，獲得金的徽章的機率為{1}％。
@@ -36,3 +37,4 @@ Battle_Ranke_Item_Desc_14421_001	這個道具會在排位賽敗北時自動被�
 Battle_Ranke_Item_Desc_14421_002	這個道具會在排位賽敗北時自動被消耗，並且以該場對戰為限不會失去<emoji=301>。\n\n這個道具僅限在本賽季期間有效，期間結束後將自動轉換為億奧斯券。\n但是，若偵測到放置對戰之行為，便不會自動消耗。
 System_Badge_Desc_14462_001	在單次攻擊中受到的傷害減輕{1@SkillEffect1Para1%}。
 System_Badge_Share_Content_14475_001	我得到了第<color=#fff500><size=60>{0}</size></color>個白金的寶可夢支援徽章！
+System_Badge_Share_Content_14475_002	我得到了第<color=#fff500><size=44>{0}</size></color>個白金的寶可夢支援徽章！

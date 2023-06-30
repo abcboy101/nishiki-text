@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	イベント
 System_Background_FootNote_14513_001	ホーム背景を変更する
 System_Settings_Option_14517_001	ポケモンがレベルアップするときの\nメッセージの表示
 OpsEvents_Rewards_Desc_14519_Common_001	チェックスタイル[Name:PokemonName Idx="1" ]を所持していると、報酬を獲得できます。
-OpsEvents_Event_Title_14524_Common_001	チェックスタイル[Name:PokemonName Idx="1" ]
-OpsEvents_Event_Desc_14525_001	かわいいシールを全部集められたかな？
 Pkm_Suit_Name_14526_Common_001	あやかしスタイル\n[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	あやかしスタイル[Name:PokemonName Idx="1" ]に\n含まれます
 OpsEvents_Item_Name_14528_Common_001	シール（あやかしスタイル\n[Name:PokemonName Idx="1" ]）
@@ -77,11 +75,9 @@ Pkm_Skill_Desc_14692_001	アップグレード後は、わざを使ったあと�
 Pkm_Skill_Desc_14693_001	まくしたてるようにどなりつけて、\n周囲にいる相手のポケモンにダメージを与え、\n攻撃と特攻と移動速度を下げる。\n同時に自分はシールド効果を得る。\n一定時間どなり続けたあとには最後の一声を発し、\n周囲にいる相手のポケモンを行動不能にして、\n攻撃と特攻をさらに下げる。\n攻撃と特攻を下げる効果は重ねがけが可能。
 Pkm_Skill_Desc_14694_001	アップグレード後は、最後の一声で\n相手のポケモンを行動不能にする時間が長くなる。
 Pkm_Skill_Desc_14695_001	戦闘から離れているあいだ、自分のHPが継続的に回復するようになる。\nわざを使用すると、飛び上がって、周囲にいる相手のポケモンのシールド効果を吸収して自分のものにしたあと、\n着地の瞬間に範囲内の相手のポケモンにダメージを与えて行動不能にする。\nその後少しのあいだ、範囲内にいる相手のポケモンがシールド効果を得たときに、\n効果の一部を吸収して自分のものにできる。
-Pkm_Skill_Desc_14696_001	イカサマによる効果：\nイカサマの2段目で与えるダメージが増加する。
+Pkm_Skill_Desc_14696_001	イカサマによる効果：\nイカサマの2段目で与える\nダメージが増加する。
 Pkm_Skill_Desc_14697_001	ユナイトわざによる効果：\n自分のHPが回復し続ける。
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ]の無料体験を獲得し、ミッションをクリアしましょう。
-OpsEvents_Event_Title_14699_001	ポケモンユナイトの日スペシャルミッション
-OpsEvents_Event_Title_14700_001	プラチナメダルミッション
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]フェスティバルチャレンジ
 OpsEvents_Event_Title_14708_Common_001	プラチナメダル 獲得ミッション
 Pkm_Skill_Desc_14711_001	かえんほうしゃ+による効果：\nダメージが増加する。
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	ゴール速度が大幅アップ。
 Battle_Special_Skill_Buff_Desc_14781_001	少しのあいだ、ポケモンの移動速度が上がり、さらに一瞬でゴールできるようになる。
 Battle_Team_Task_Status_Tips_14782_001	アピールミッションクリア！
 Battle_Team_Task_Status_Tips_14783_001	まだアピールミッションをクリアしていません！
+Battle_Team_Task_Status_Tips_14783_002	アピールミッションをクリアできませんでした。
 Battle_Random_Task_Desc_14784_001	[Name:PokemonName Idx="1" ]を{0}回KOしよう
 Battle_Random_Task_Desc_14785_001	相手のポケモンを{0}回KOしよう
 Battle_Random_Task_Desc_14786_Common_001	[Name:PokemonName Idx="1" ]か[Name:PokemonName Idx="2" ]を{0}回KOしよう
@@ -164,13 +161,30 @@ Trainner_Suit_Name_14828_001	あやかしセット（桃色）：\nヘアアク�
 Trainner_Suit_Name_14829_001	あやかしセット（水色）
 Trainner_Suit_Name_14830_001	あやかしセット（水色）：\n上下
 Trainner_Suit_Name_14831_001	あやかしセット（水色）：\nヘアアクセサリー
+OpsEvents_Event_Title_14833_001	プライズマシーン
+OpsEvents_Event_Tips_14834_001	狙う賞品を選んでください
+OpsEvents_Event_Tips_14835_001	次回の賞品更新まで：{0}
+OpsEvents_Event_Btn_14836_001	投げる
+OpsEvents_Event_Tips_14837_001	このアイテムはすでに所持しているため、\n狙うことができません。
+OpsEvents_Event_Tips_14838_001	賞品が更新されました。
+OpsEvents_Event_Rules_14841_002	1.賞品を狙う：\n使用可能なボールがある状態で、賞品を狙って\nボールを投げます。ボールは必ず賞品にヒットして、\nゲージがいくつか増えます。\nなお、すでに所持している一部のアイテム\n（ホロウェアなど）は賞品であっても狙うことができません。\n\n2.ボールの獲得方法：\nボールを投げると、そのボールは{0}時間の待ち時間に入り、\n待ち時間が終わるまでは使用できなくなります。\n使用可能なボールがない場合、ジェムを消費して\n残りの待ち時間を短縮することができます。\n待ち時間を短縮するには、\n{1}分ごとに{2}ジェムが必要です。\n{3}分未満の場合は{4}分として計算されます。\nジェムを使って待ち時間を短縮できるのは\n一日{5}回までです。\n\n3.賞品の獲得方法：\n賞品ごとにゲージがあり、ボールを投げて\n賞品にヒットするとゲージが最低{6}増えます。\nゲージがMAXに達すると、賞品を獲得できます。\n同じ賞品は一日{7}回まで獲得できます。\n\n4.賞品の更新：\n賞品は毎日自動で入れ替わり、\nゲージは賞品の入れ替え時にリセットされます。
+OpsEvents_Event_Tips_14842_001	本日の賞品をすべて獲得しました
+OpsEvents_Event_Tips_14844_001	この賞品はすでに獲得しています
+OpsEvents_Event_Btn_14845_001	待ち時間を短縮
+OpsEvents_Event_Tips_14846_002	本日の待ち時間の短縮回数：<color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	再び使用可能になりました
+OpsEvents_Event_Tips_14848_001	短縮しました
+OpsEvents_Event_Tips_14849_001	本日の待ち時間の短縮回数が上限に達しました
+OpsEvents_Event_Tips_14850_001	このボールはすでに使用可能です
+OpsEvents_Event_Unlocked_Tips_14851_001	プライズマシーンが\n解放されました！\nさっそく試してみましょう！
+OpsEvents_Event_Guide_14852_001	ボタンを押して、ボールを投げてみましょう
 OpsEvents_Banner_Title_14855_001	ユナイトスタイル（ピンク）
 OpsEvents_Banner_Title_14856_001	ユナイトスタイル（グリーン）
 Pkm_Suit_Name_14857_Common_001	レンタルホロウェア\nみやびスタイル[Name:PokemonName Idx="1" ]（{0}日間）
 Pkm_Suit_Desc_14858_Common_001	みやびスタイル[Name:PokemonName Idx="1" ]のホロウェアを{0}日間レンタルすることができる。
 Pkm_Suit_Name_14859_Common_001	レンタルホロウェア\nあやかしスタイル[Name:PokemonName Idx="1" ]（{0}日間）
 Pkm_Suit_Desc_14860_Common_001	あやかしスタイル[Name:PokemonName Idx="1" ]のホロウェアを{0}日間レンタルすることができる。
-OpsEvents_Background_Name_14862_Common_001	チームアピール（[Name:PokemonName Idx="1" ]フェスティバル2023）
+OpsEvents_Background_Name_14862_Common_001	チームアピール（[Name:PokemonName Idx="1" ]\nフェスティバル2023）
 Trainner_Suit_Desc_14863_001	あやかしセット
 Trainner_Suit_Desc_14864_001	あやかしセット：\n上下
 Trainner_Suit_Desc_14865_001	あやかしセット：\nヘアアクセサリー
@@ -196,13 +210,15 @@ OpsEvent_Event_Task_Desc_15055_001	エブリバディブイブイフェスでキ
 OpsEvent_Event_Task_Desc_15056_001	フレンドと一緒にエブリバディブイブイフェスのバトルに{0}回参加しよう
 OpsEvent_Event_Task_Desc_15057_001	進化先が異なる[Name:PokemonName Idx="2" ]を{0}回使って、エブリバディブイブイフェスに参加しよう
 OpsEvent_Item_Desc_15058_001	獲得したエブリバディブイブイフェスメダルの枚数に応じた報酬を受け取れます。
-OpsEvent_Event_Desc_15059_001	毎日のイベントミッションをクリアすると、[Name:PokemonName Idx="1" ]と一緒に1㎞おさんぽができます。クリアできるミッションは毎日2個までで、おさんぽした距離に応じてさまざまな報酬を獲得できます。
+OpsEvent_Event_Desc_15059_001	毎日のイベントミッションをクリアすると、\n[Name:PokemonName Idx="1" ]と一緒に1㎞おさんぽができます。\nクリアできるミッションは毎日2個までで、\nおさんぽした距離に応じてさまざまな報酬を獲得できます。
 OpsEvent_Event_Desc_15060_001	右下のシェアボタンを押すと、4種類の素敵なイベントシェア画像がランダムで生成されます。イベントシェア画像をシェアすると報酬が受け取り可能になります。
 Trainner_DIY_Desc_15061_001	チームアピール：\n手動もしくは自動の2つの方法で\nバトルローディング画面に表示されます。\n\nホーム背景：\nすべてのホーム背景を確認できます。\n獲得済みのホーム背景を使って、\nホーム画面の背景を変更できます。\n\nチャット用吹き出し：\n所有しているチャット用吹き出しを使って、\nチャットの自分の吹き出しを変更できます。\n\nアイコンフレーム：\n所有しているアイコンフレームを使って、\n自分のアイコンの枠を変更できます。
 Trainner_Background_Name_15063_001	ホーム背景（[Name:PokemonName Idx="1" ]フェスティバル2023）
 Trainner_Background_15064_001	ホーム背景（展望台）
+OpsEvents_Error_Tips_15065_001	賞品が更新されたため、\nボールを投げられませんでした。
 OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ]フェスティバル期間スペシャルセール！
 OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ]フェスティバル期間特別販売！
 OpsEvents_Task_Complete_Desc_15071_001	本日のミッションはクリア済みです
+OpsEvents_Event_Time_Remain_15072_001	この賞品ラインナップの期間が終了するまで残り：{0}
 OpsEvents_Banner_Desc_15330_001	新シーズンのバトルパスがスタート！バトルパスレベルを上げてランク保護カードをゲットしよう！ 
 OpsEvents_Rewards_Box_Name_15380_001	ユナイトライセンスの\n欠片セレクトボックス

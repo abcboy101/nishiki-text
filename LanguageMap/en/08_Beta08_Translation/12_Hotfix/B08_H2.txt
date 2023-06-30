@@ -67,7 +67,8 @@ Pkm_Skill_Desc_13853_001	Has the user launch two Dreepy, and each deals damage t
 Pkm_Skill_Desc_13854_001	Quick Attack Effect: Basic attack speed increased.
 Pkm_Skill_Desc_13856_001	Phantom Force Effect: Basic attack speed increased.
 Pkm_Skill_Desc_13857_001	Phantom Force Effect: Attack increased.
-OpsEvents_Item_Name_13858_Common_001	Yellow Unite Style: [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_001	Yellow Unite Style (Sporty): [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_002	Yellow Unite Style: [Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_13922_001	Sticker (Event 003)
 OpsEvents_Item_Name_13923_001	Sticker (Event 004)
 OpsEvents_Item_Name_13924_Common_001	Pokémon Face Backpack ([Name:PokemonName Idx="1" ]) ({0} [Grm:Qty S="day" P="days" ])
@@ -121,6 +122,6 @@ OpsEvents_Item_Name_14312_001	Pre-Battle Background (Snowman)
 OpsEvents_Banner_Title_14313_001	New Feature
 OpsEvents_Event_Title_14314_001	Pre-Battle Backgrounds Now Available!
 OpsEvents_Banner_Desc_14315_001	You can use them to display special effects on the battle loading screen.
-OpsEvents_Banner_Desc_14476_001	Yellow Unite Style
+OpsEvents_Banner_Desc_14476_001	Yellow Unite Style (Sporty)
 OpsEvents_Event_Desc_14503_001	You can obtain special rewards once you scratch a total of {0} [Grm:Qty S="card" P="cards" ].
 OpsEvents_Event_Rewards_Desc_14504_001	If you obtain a pre-battle background you already own, it will be converted into {0} [Grm:Qty S="point" P="points" ].

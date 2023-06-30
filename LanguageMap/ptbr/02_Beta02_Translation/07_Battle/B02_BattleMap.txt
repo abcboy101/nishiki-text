@@ -65,14 +65,14 @@ Battle_Map_Help_Title_001	Guia de batalha
 Battle_Map_Help_Title_NS_001	Ajuda do mapa
 Map_Close_Countdown_DH_001	Mapa disponível por {0} d {1}h
 Map_Close_Countdown_DH_002	Mapa disponível por <color=#e6b643>{0} d {1}h</color>
-Map_Close_Countdown_HM_001	Map available for {0}h {1}m
+Map_Close_Countdown_HM_001	Mapa disponível por {0}h {1}min.
 Map_Close_Countdown_HM_002	Mapa disponível por <color=#e6b643>{0}h {1}m</color>
-Map_Close_Countdown_MS_001	Map available for {0}m {1}s
+Map_Close_Countdown_MS_001	Mapa disponível por {0}min. {1}seg.
 Map_Close_Countdown_MS_002	Mapa disponível por <color=#e6b643>{0}m {1}s</color>
-Map_Open_Countdown_DH_001	Map available in {0}d {1}h
+Map_Open_Countdown_DH_001	Mapa disponível em {0}d {1}h
 Map_Open_Countdown_DH_002	Mapa disponível em <color=#e6b643>{0} d {1}h</color>
-Map_Open_Countdown_HM_001	Map available in {0}h {1}m
+Map_Open_Countdown_HM_001	Mapa disponível em {0}h {1}min.
 Map_Open_Countdown_HM_002	Mapa disponível em <color=#e6b643>{0}h {1}m</color>
-Map_Open_Countdown_MS_001	Map available in {0}m {1}s
+Map_Open_Countdown_MS_001	Mapa disponível em {0}min. {1}seg.
 Map_Open_Countdown_MS_002	Mapa disponível em <color=#e6b643>{0}m {1}s</color>
 Battle_Map_Help_Statium_5228_001	O Pokémon começa cada batalha na base da sua equipe. Na base, seu Pokémon recupera PS quase instantaneamente e reaparece aqui após ser nocauteado.

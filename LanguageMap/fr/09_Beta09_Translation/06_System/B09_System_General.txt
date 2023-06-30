@@ -7,6 +7,7 @@ System_Purchase_Tips_13827_001	Si vous désinstallez le jeu ou rencontrez une er
 System_Purchase_Option_13828_001	Ne pas associer
 System_Guide_Footnote_13982_001	<emoji=101> Suivant <emoji=109> Partager
 System_Share_Desc_13983_001	J'ai <color=#fff500><size=60>{0}</size></color> Médaille[Grm:Qty P="s" ] de renfort Pokémon en or.
+System_Share_Desc_13983_002	J'ai <color=#fff500><size=44>{0}</size></color> Médaille[Grm:Qty P="s" ] de renfort Pokémon en or.
 System_Energy_Confirm_Desc_14010_001	Choisissez un Ticket garanti[Grm:nbsp ]:
 System_Energy_Confirm_Title_14011_001	Sélection de Tickets garantis
 System_Energy_Item_Desc_14012_001	Peut être utilisé via l'écran «[Grm:nbsp ]Récompenses d'énergie[Grm:nbsp ]».\nVous pouvez recevoir une Médaille en or ou en argent aléatoire.\nLa probabilité de recevoir une Médaille en or est de {1}[Grm:nbsp ]% et la probabilité de recevoir une Médaille en argent est de {0}[Grm:nbsp ]%.
@@ -25,7 +26,7 @@ System_Month_Common_14148_001	septembre
 System_Month_Common_14149_001	octobre
 System_Month_Common_14150_001	novembre
 System_Month_Common_14151_001	décembre
-OpsEvents_Rewards_Claim_Tips_14296_001	Veuillez d'abord récupérer toutes les récompenses de missions d'aventure.
+OpsEvents_Rewards_Claim_Tips_14296_001	Veuillez d'abord récupérer toutes les récompenses de missions de case.
 System_Exchange_Item_Type_14322_001	Pièce de puzzle
 System_Exchange_Btn_14323_001	Échanger
 System_Exchange_Amount_14324_001	Obtenir[Grm:nbsp ]:
@@ -36,3 +37,4 @@ Battle_Ranke_Item_Desc_14421_001	Si vous possédez cette carte et que vous perde
 Battle_Ranke_Item_Desc_14421_002	Si vous possédez cette carte et que vous perdez une partie classée, elle est automatiquement utilisée et vos <emoji=301> ne sont pas réduits pour ce combat. Cependant, si une inactivité est détectée, la carte n'est pas utilisée.\n\nValide uniquement pour la saison en cours. Après la fin de la saison, la carte est automatiquement convertie en Tickets Æos.
 System_Badge_Desc_14462_001	-{1@SkillEffect1Para1%} dégâts subis
 System_Badge_Share_Content_14475_001	J'ai <color=#fff500><size=60>{0}</size></color> Médaille[Grm:Qty P="s" ] de renfort Pokémon en platine.
+System_Badge_Share_Content_14475_002	J'ai <color=#fff500><size=44>{0}</size></color> Médaille[Grm:Qty P="s" ] de renfort Pokémon en platine.

@@ -1,5 +1,4 @@
 Shop_New_Name_14285_001	伊布特別商店
-Shop_New_Desc_14286_001	特別開放
 System_BossRush_Guild_Tips_14287_001	若要獲得「頭目大挑戰」的點數報酬和排名報酬，必須先加入集結社團。
 System_Championship_Start_Tips_14288_001	有隊伍未滿5人，所以無法開始賽事模式的對戰。
 System_InBattle_Message_Block_Tips_14295_001	已封鎖該訓練家的語音聊天和快捷發言。
@@ -25,6 +24,9 @@ Battle_Championship_Team_Name_Tips_14598_001	請輸入隊伍名稱。（全形7�
 Battle_Start_Failed_Tips_14599_001	由於隊伍內有玩家的公平競賽分不符合條件，無法開始對戰。
 System_Error_Tips_14600_001	請將遊戲更新至最新版本。依您所居住的地區及所處的環境不同，下載最新版可能需要較長時間，敬請見諒。
 Battle_Match_Timeout_Tips_14601_001	配對所需的時間較長。\n將遊戲更新至最新版本，有可能會縮短配對所需的時間。
+Shop_Purchase_Desc_14603_001	若套組內包含您已擁有的道具，將從套組價格中扣除您已擁有的所有道具的價格。
+Shop_Purchase_Title_14604_001	關於套組價格之注意事項
+Shop_Purchase_Desc_14605_001	若套組內包含您已擁有的道具，將從套組價格中扣除您已擁有的所有道具在平時的價格。\n此外，套組價格必定會在1個寶石以上。
 OpsEvents_Rewards_Desc_14606_001	可使用這件電子服{0}天。
 OpsEvents_Banner_Title_14607_001	愛吃豚的特別登入獎勵
 OpsEvents_Banner_Btn_14608_001	投擲樹果
@@ -35,6 +37,8 @@ OpsEvents_Banner_Title_14612_001	愛吃豚的特別登入獎勵
 OpsEvents_Banner_Desc_14623_001	參加活動來獲得吧！
 OpsEvents_Banner_Desc_14624_001	粉彩風格電子服再次登場！
 OpsEvents_Banner_Desc_14625_001	以優惠價格購買集結參賽證和時裝的套組吧！
+OpsEvents_Banner_Title_14629_001	對戰道具更新
+OpsEvents_Banner_Desc_14630_001	新的對戰道具已登場。\n現在就去看看吧！
 Pkm_Suit_Name_14632_Common_001	租用電子服「特別風格[Name:PokemonName Idx="1" ]（{0}天）」
 Pkm_Suit_Desc_14633_Common_001	可租用[Name:PokemonName Idx="1" ]的電子服（特別風格）{0}天。
 Pkm_Suit_Name_14636_001	租用電子服自選盒（{0}天）

@@ -5,7 +5,7 @@ BattleSettings_Control_HoldScore	Управление забиванием го�
 BattleSettings_Control_MapPosition	Положение мини-карты
 BattleSettings_Control_SkillLearnMode	Управление изучением атак
 BattleSettings_HoldScoreOn	Удержание кнопки
-BattleSettings_QuitObserve	Прекратить присутствие зрителем
+BattleSettings_QuitObserve	Прекратить просмотр
 BattleSettings_SingleKeyLearnSkill	Одна кнопка
 BattleSettings_System_OutlineInCameraBoundary	Выделять контуры Покемонов-противников по краям экрана
 Battle_ManagedAI	Подтвердить
@@ -56,3 +56,4 @@ Hint_Info_Context-1_##	{0}+ бонус за очки: +{1}
 Match_Success_Confirm_Button_002	Готово
 FriendSys_JoinRomDesc	Давайте сражаться вместе!\nПримите меня в свою команду!
 Battle_Invite_Limit_Tips_001	Прежде чем снова приглашать того же друга, подождите как минимум {0} [Grm:Qty_RU S="секунду" P="секунды" O="секунд" ].
+Battle_Invite_Limit_Tips_002	Пользователь не отвечает. Прежде чем повторить попытку, подождите как минимум {0}[Grm:nbsp ][Grm:Qty_RU S="секунду" P="секунды" O="секунд" ].

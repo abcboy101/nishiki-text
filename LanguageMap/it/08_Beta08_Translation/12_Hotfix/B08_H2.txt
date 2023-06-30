@@ -68,6 +68,7 @@ Pkm_Skill_Desc_13854_001	Effetto Attacco Rapido: aumenta la velocità degli atta
 Pkm_Skill_Desc_13856_001	Effetto Spettrotuffo: aumenta la velocità degli attacchi base.
 Pkm_Skill_Desc_13857_001	Effetto Spettrotuffo: aumenta l'Attacco.
 OpsEvents_Item_Name_13858_Common_001	Stile sportivo Unite giallo ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_13858_Common_002	Stile Unite giallo ([Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_13922_001	Adesivo (Evento 003)
 OpsEvents_Item_Name_13923_001	Adesivo (Evento 004)
 OpsEvents_Item_Name_13924_Common_001	Zaino Pokémon ([Name:PokemonName Idx="1" ]) ({0} giorn[Grm:Qty S="o" P="i" ])
@@ -81,7 +82,7 @@ OpsEvents_Event_Desc_14205_001	L'ACL2023 è ora in corso
 OpsEvents_Event_Desc_14206_001	Set moda torneo (ACL2023) ora disponibile!
 System_Trainner_Backgroud_Title_14207_001	Sfondo squadra
 System_Trainner_Backgroud_Desc_14208_001	Anteprima sfondo squadra
-System_Trainner_Backgroud_Btn_14209_001	Info
+System_Trainner_Backgroud_Btn_14209_001	Dettagli
 System_Trainner_Backgroud_Tips_14210_001	Info sfondo squadra
 System_Trainner_Backgroud_Rules_14211_001	È possibile visualizzare gli sfondi squadra nella modalità manuale o automatica.\n\nVisualizzazione manuale:\nDopo aver ottenuto uno sfondo squadra e averlo impostato nella schermata info [Grm:Gen M="Allenatore" F="Allenatrice" ], puoi visualizzarlo premendo il pulsante che compare nella schermata di caricamento della lotta.\n\nVisualizzazione automatica:\nAlcuni sfondi squadra verranno visualizzati automaticamente nella schermata di caricamento della lotta se si verificano certe condizioni speciali.\n\nPriorità di visualizzazione:\n1. Se si verificano le condizioni per la visualizzazione automatica, questa modalità ha priorità e lo sfondo squadra verrà visualizzato automaticamente. Quando questo accade, lo sfondo selezionato in precedenza nella modalità manuale non verrà usato.\n\n2. Se non si verificano le condizioni per la visualizzazione automatica, verrà visualizzato lo sfondo squadra della persona che preme per prima il pulsante apposito. È possibile visualizzare un solo sfondo squadra alla volta.\n\nEffetti di visualizzazione:\nGli effetti visualizzati negli sfondi squadra variano in base al dispositivo utilizzato e alle impostazioni di qualità grafica.
 System_Trainner_Backgroud_Desc_14212_001	Condizioni di visualizzazione: 

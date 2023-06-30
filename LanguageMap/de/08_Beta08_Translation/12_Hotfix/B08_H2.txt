@@ -67,7 +67,8 @@ Pkm_Skill_Desc_13853_001	Der Anwender setzt zwei Grolldra frei und schleudert di
 Pkm_Skill_Desc_13854_001	Ruckzuckhieb: Standardangriffe erfolgen schneller.
 Pkm_Skill_Desc_13856_001	Phantomkraft: Standardangriffe erfolgen schneller.
 Pkm_Skill_Desc_13857_001	Phantomkraft: Der Angriff wird erhöht.
-OpsEvents_Item_Name_13858_Common_001	Gelbes Unite-Set ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_13858_Common_001	Gelbes Unite-Set (Sportlich) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_13858_Common_002	Gelbes Unite-Set ([Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_13922_001	Sticker (Event 003)
 OpsEvents_Item_Name_13923_001	Sticker (Event 004)
 OpsEvents_Item_Name_13924_Common_001	Rucksack ([Name:PokemonName Idx="1" ]) ({0} [Grm:Qty S="Tag" P="Tage" ])
@@ -121,6 +122,6 @@ OpsEvents_Item_Name_14312_001	Team-Hintergrund (Schneemann)
 OpsEvents_Banner_Title_14313_001	Neue Funktion
 OpsEvents_Event_Title_14314_001	Team-Hintergründe sind verfügbar!
 OpsEvents_Banner_Desc_14315_001	Du kannst sie verwenden, um den Kampf-Ladebildschirm mit besonderen Effekten zu versehen.
-OpsEvents_Banner_Desc_14476_001	Gelbes Unite-Set
+OpsEvents_Banner_Desc_14476_001	Gelbes Unite-Set (Sportlich)
 OpsEvents_Event_Desc_14503_001	Du kannst besondere Belohnungen erhalten, wenn du insgesamt {0} [Grm:Qty S="Karte" P="Karten" ] freigerubbelt hast.
 OpsEvents_Event_Rewards_Desc_14504_001	Falls du einen Team-Hintergrund erhältst, den du bereits besitzt, wird dieser stattdessen in {0} [Grm:Qty S="Punkt" P="Punkte" ] umgewandelt.

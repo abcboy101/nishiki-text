@@ -7,6 +7,7 @@ System_Purchase_Tips_13827_001	If the game is uninstalled or an unexpected error
 System_Purchase_Option_13828_001	Don’t Link
 System_Guide_Footnote_13982_001	<emoji=101> Next <emoji=109> Share
 System_Share_Desc_13983_001	I’ve obtained <color=#fff500><size=60>{0}</size></color> gold Pokémon boost [Grm:Qty S="emblem" P="emblems" ].
+System_Share_Desc_13983_002	I’ve obtained <color=#fff500><size=44>{0}</size></color> gold Pokémon boost [Grm:Qty S="emblem" P="emblems" ].
 System_Energy_Confirm_Desc_14010_001	Select a Guaranteed Ticket: 
 System_Energy_Confirm_Title_14011_001	Guaranteed Ticket Selection
 System_Energy_Item_Desc_14012_001	Can be used in Energy Rewards.\nAllows you to obtain a random gold emblem or silver emblem.\nThe probability of obtaining a gold emblem is {1}%, and the probability of obtaining a silver emblem is {0}%.
@@ -25,7 +26,7 @@ System_Month_Common_14148_001	September
 System_Month_Common_14149_001	October
 System_Month_Common_14150_001	November
 System_Month_Common_14151_001	December
-OpsEvents_Rewards_Claim_Tips_14296_001	Please claim all adventure mission rewards first.\n
+OpsEvents_Rewards_Claim_Tips_14296_001	Please claim all tile mission rewards first.\n
 System_Exchange_Item_Type_14322_001	Puzzle Piece
 System_Exchange_Btn_14323_001	Exchange
 System_Exchange_Amount_14324_001	Obtain: 
@@ -36,3 +37,4 @@ Battle_Ranke_Item_Desc_14421_001	If you have this card when you lose a ranked ma
 Battle_Ranke_Item_Desc_14421_002	If you have this card when you lose a ranked match, it will be consumed automatically and your <emoji=301> will not decrease for that battle. However, if idling is detected, then the card will not be consumed.\n\nOnly valid for the current season. Once the season ends, it will be automatically converted into Aeos tickets.\n
 System_Badge_Desc_14462_001	−{1@SkillEffect1Para1%} received damage
 System_Badge_Share_Content_14475_001	I’ve obtained <color=#fff500><size=60>{0}</size></color> platinum Pokémon boost [Grm:Qty S="emblem" P="emblems" ].
+System_Badge_Share_Content_14475_002	I’ve obtained <color=#fff500><size=44>{0}</size></color> platinum Pokémon boost [Grm:Qty S="emblem" P="emblems" ].

@@ -1,7 +1,12 @@
 OpsEvents_Event_Title_14437_001	[Name:PokemonName Idx="1" ]慶典
 OpsEvents_Event_Title_14438_001	[Name:PokemonName Idx="1" ]特別商店
-OpsEvents_Item_Name_14553_Common_001	貼紙（[Name:PokemonName Idx="1" ]）
+OpsEvents_Rewards_Overview_Btn_15331_001	查看機率
+OpsEvents_Rewards_Overview_Title_15332_001	關於這個獎品的機率
+OpsEvents_Rewards_Overview_Desc_15333_001	若要獲得這個獎品，就必須使計量槽全滿。\n這個獎品的計量槽進度：
+OpsEvents_Rewards_Overview_Desc_15334_001	進度+{0}: {1:N4}％
+OpsEvents_Play_Guide_15335_001	按A鍵投球
 Battle_Task_Countdown_Tips_15358_001	任務更新中
+OpsEvents_Event_Rule_Title_15362_001	關於獎品機
 Shop_Purchase_Item_Desc_15359_001	使用這個道具後，可以將眼睛的顏色變更為特定顏色。
 Trainner_Apperance_Item_Desc_14817_001	使用染髮劑後，就會開放新的髮色。若要變更髮色，還需使用億奧斯券。
 Trainner_Apperance_Item_Desc_14818_001	使用有色隱形眼鏡後，就會開放新的瞳孔顏色。若要變更瞳孔顏色，還需使用億奧斯券。
@@ -9,11 +14,15 @@ OpsEvents_Event_Title_15336_Common_001	[Name:PokemonName Idx="1" ]慶典電子�
 OpsEvents_Banner_Desc_15423_001	去[Name:PokemonName Idx="1" ]特別商店看看優惠商品和特別的商品吧！
 OpsEvents_Banner_Desc_15424_001	同時購買電子服和貼紙可享優惠！
 OpsEvents_Banner_Title_15428_001	特別的商品登場！
+OpsEvents_Banner_Desc_15429_001	在獎品機的報酬登場！
 System_Badge_Footnote_15430_001	<emoji=101>繼續　<emoji=109>儲存
 OpsEvents_Event_Desc_15431_001	在活動期間，若擁有和伊布慶典相關的特定電子服，便能在活動畫面領取以該電子服為主題的貼紙。
 OpsEvents_Event_Desc_15432_001	1.在活動期間內，每週會開放1個新的標籤頁。標籤頁內將有新的任務可以挑戰。\n2.選擇新的標籤頁，並點擊畫面中央，即可隨機獲得免費體驗1隻已登場的伊布的機會。免費體驗會持續到活動結束為止。\n3.完成各個標籤頁內的任務，將能獲得報酬。
 OpsEvents_Task_Desc_Common_15441_001	用[Name:PokemonName Idx="1" ]贏得{0}場對戰
 OpsEvents_Banner_Title_15453_001	[Name:PokemonName Idx="1" ]特別商店營業中
+OpsEvents_Banner_Title_15454_001	獎品機登場！
+OpsEvents_Rewards_Introduction_Title_15457_001	獎品計量槽的長度
+OpsEvents_Rewards_Introduction_Desc_15458_001	獎品的計量槽根據長度分為S、A、B、C四種。
 OpsEvents_Banner_Title_15819_001	預定於今天在商店登場！
 Pkm_Suit_Name_16212_Common_001	租用電子服「格子風格[Name:PokemonName Idx="1" ]（{0}天）」
 Pkm_Suit_Desc_16213_Common_001	可租用[Name:PokemonName Idx="1" ]的電子服（格子風格）{0}天。

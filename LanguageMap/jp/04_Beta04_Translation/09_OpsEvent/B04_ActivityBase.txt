@@ -1,6 +1,6 @@
 System_Email_ItemExpired_Subject_001	期限切れのアイテムについて
 System_Email_ItemExpired_Content_001	<color=#fb7831>{0}×{1}</color>の使用期限が切れたため、<color=#fb7831>エオスコイン×{2}</color>に変換されました。このメールの添付からお受け取りください。
-System_Email_ItemExpired_Content_002	<color=#fb7831>{0}×{1}</color>の使用期限が切れたため、\n<color=#fb7831>{2}</color>{3}に変換されました。\nどうぞお受け取りください。
+System_Email_ItemExpired_Content_002	<color=#fb7831>{0}×{1}</color>の\n使用期限が切れたため、\n<color=#fb7831>{2}</color>{3}に変換されました。\nどうぞお受け取りください。
 System_ItemExpired_Popup_001	アイテムの使用期限が切れました。
 OpsEvents_TaskDesc_6746_001	フレンドを{0}人増やそう
 OpsEvents_TaskDesc_6747_001	トレーナーフォトを{0}人分見よう

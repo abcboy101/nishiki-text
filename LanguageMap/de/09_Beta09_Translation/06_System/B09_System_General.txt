@@ -6,7 +6,8 @@ System_Battle_Pkm_Recent_13867_001	Häufig gewählt
 System_Purchase_Tips_13827_001	Wenn das Spiel deinstalliert wird oder ein unerwarteter Fehler auftritt, wird deine Kaufchronik für Aeos-Juwelen unwiderruflich gelöscht, da kein Konto verknüpft wurde.\nMöchtest du dein Konto verknüpfen?
 System_Purchase_Option_13828_001	Nicht verknüpfen
 System_Guide_Footnote_13982_001	Drücke <emoji=101>, um fortzufahren, und <emoji=109> zum Teilen.
-System_Share_Desc_13983_001	Ich habe meine <color=#fff500><size=60>{0}.</size></color> Gold-Stärkunsmedaille erhalten.
+System_Share_Desc_13983_001	Ich habe meine <color=#fff500><size=60>{0}.</size></color> Gold-Stärkungsmedaille erhalten.
+System_Share_Desc_13983_002	Ich habe meine <color=#fff500><size=44>{0}.</size></color> Gold-Stärkungsmedaille erhalten.
 System_Energy_Confirm_Desc_14010_001	Wähle ein Garantie-Ticket aus: 
 System_Energy_Confirm_Title_14011_001	Garantie-Ticket-Auswahl
 System_Energy_Item_Desc_14012_001	Kann für Energie-Belohnungen verwendet werden.\nDamit kannst du eine zufällige Gold- oder Silber-Stärkungsmedaille erhalten.\nDie Wahrscheinlichkeit, eine Gold-Medaille zu erhalten, beträgt {1} % und die, eine Silber-Medaille zu erhalten, {0} %.
@@ -25,7 +26,7 @@ System_Month_Common_14148_001	September
 System_Month_Common_14149_001	Oktober
 System_Month_Common_14150_001	November
 System_Month_Common_14151_001	Dezember
-OpsEvents_Rewards_Claim_Tips_14296_001	Bitte nimm zunächst alle Belohnungen der Abenteuer-Missionen an.
+OpsEvents_Rewards_Claim_Tips_14296_001	Bitte nimm zunächst alle Belohnungen der Spielbrett-Missionen an.
 System_Exchange_Item_Type_14322_001	Puzzlestück
 System_Exchange_Btn_14323_001	Tausch
 System_Exchange_Amount_14324_001	Erhältlich:
@@ -36,3 +37,4 @@ Battle_Ranke_Item_Desc_14421_001	Wenn du diese Karte besitzt, wird sie bei einer
 Battle_Ranke_Item_Desc_14421_002	Wenn du diese Karte besitzt, wird sie bei einer Niederlage in einem Rangkampf automatisch verbraucht und du verlierst keine <emoji=301> für diesen Kampf. Wird jedoch Untätigkeit im Kampf festgestellt, wird die Karte nicht verbraucht.\n\nDie Karte ist nur während der aktuellen Saison gültig und wird nach dem Ende der Saison automatisch in Aoes-Tickets umgewandelt.
 System_Badge_Desc_14462_001	-{1@SkillEffect1Para1%} erlittener Schaden
 System_Badge_Share_Content_14475_001	Ich habe meine <color=#fff500><size=60>{0}.</size></color> Platin-Stärkungsmedaille erhalten.
+System_Badge_Share_Content_14475_002	Ich habe meine <color=#fff500><size=44>{0}.</size></color> Platin-Stärkungsmedaille erhalten.

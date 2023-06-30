@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	Zeitlich begrenzt
 System_Background_FootNote_14513_001	Hauptmenü-Hintergrund ändern
 System_Settings_Option_14517_001	Anzeige der Levelaufstiegsbenachrichtigung für Pokémon
 OpsEvents_Rewards_Desc_14519_Common_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt: Karo ([Name:PokemonName Idx="1" ])
-OpsEvents_Event_Title_14524_Common_001	Karo ([Name:PokemonName Idx="1" ])
-OpsEvents_Event_Desc_14525_001	Hast du schon alle niedlichen Sticker gesammelt?
 Pkm_Suit_Name_14526_Common_001	Sagengestalt ([Name:PokemonName Idx="1" ])
 Pkm_Avatar_Frame_Desc_14527_Common_001	In der Sagengestalt-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
 OpsEvents_Item_Name_14528_Common_001	Sticker (Sagengestalt) ([Name:PokemonName Idx="1" ])
@@ -68,11 +66,11 @@ Pkm_Skill_Desc_14683_001	Droht dem Pokémon, weggestoßen, hochgeschleudert oder
 Pkm_Skill_Desc_14684_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, bei dem der Anwender ein gegnerisches Pokémon anfällt und diesem Schaden zufügt. Beim Ausführen dieses verstärkten Angriffs regeneriert der Anwender außerdem KP. Je niedriger seine KP sind, desto stärker fällt die Regeneration aus.
 Pkm_Skill_Desc_14685_001	Der Anwender schießt sternförmige Strahlen, die gegnerischen Pokémon Schaden zufügen und sie markieren.\nBefindet sich der Anwender in der Nähe eines markierten gegnerischen Pokémon, wird sein Bewegungstempo erhöht.\nWenn der Anwender einem markierten gegnerischen Pokémon Schaden zufügt, wird sein nächster Standardangriff zu einem verstärkten Angriff.
 Pkm_Skill_Desc_14686_001	Der Anwender täuscht Weinen vor, wodurch gegnerischen Pokémon im Umkreis Schaden zugefügt wird und ihre Verteidigung und Spezial-Verteidigung verringert werden. Außerdem erhält der Anwender einen Schild.
-Pkm_Skill_Desc_14687_001	Der Anwender hält ein gegnerisches Pokémon mit einem bösen Blick fest, wobei das gegnerische Pokémon für kurze Zeit von einer dunklen Zone umgeben wird, die es nicht verlassen kann.\nBetritt der Anwender diese dunkle Zone, werden seine Standardangriffe für die Dauer des Aufenthalts zu verstärkten Angriffen und es fügt zusätzlichen Schaden zu.
+Pkm_Skill_Desc_14687_001	Der Anwender hält ein gegnerisches Pokémon mit einem bösen Blick fest, wobei das gegnerische Pokémon für kurze Zeit von einer dunklen Zone umgeben wird, die es nicht verlassen kann.\nBetritt der Anwender diese dunkle Zone, werden seine Standardangriffe für die Dauer des Aufenthalts zu verstärkten Angriffen und er fügt zusätzlichen Schaden zu.
 Pkm_Skill_Desc_14688_001	Verbesserung: Die Wirkungsdauer der dunklen Zone wird verlängert.
 Pkm_Skill_Desc_14689_001	Der Anwender bringt einen Wunsch für ein verbündetes Pokémon zum Ausdruck. Für eine bestimmte Zeit erleidet dieses verringerten Schaden. Anschließend geht der Wunsch des Anwenders in Erfüllung, wodurch bei dem verbündeten Pokémon KP wiederhergestellt werden. Wird das ausgewählte verbündete Pokémon besiegt, bevor sich der Wunsch erfüllt, wird dieser auf ein anderes verbündetes Pokémon in der Nähe übertragen.
 Pkm_Skill_Desc_14690_001	Verbesserung: Der Schaden, den das ausgewählte verbündete Pokémon erleidet, wird zusätzlich verringert und die Menge an KP, die bei ihm wiederhergestellt werden, wenn der Wunsch in Erfüllung geht, wird erhöht.
-Pkm_Skill_Desc_14691_001	Der Anwender macht einen Satz in die ausgewählte Richtung. Wird dabei ein gegnerisches Pokémon getroffen, wird diesem Schaden zugefügt und es wird für kurze Zeit handlungsunfähig. Zudem kann die Attacke bei einem Treffer erneut eingesetzt werden. Bei erneutem Einsatz schwingt der Anwender seinen Schweif vor sich und fügt getroffenen gegnerischen Pokémon damit Schaden zu. Außerdem wird ihr Bewegungstempo verringert und sie werden weggestoßen.\nBeim zweiten Einsatz dieser Attacke wird gegnerischen Pokémon zusätzlicher Schaden zugefügt. Diese Schadensmenge steht in einem proportionalen Verhältnis zu dem Angriff des gegnerischen Pokémon, das vom Anwender während des ersten Einsatzes der Attacke getroffen wurde. Je stärker der Angriff des zuerst getroffenen gegnerischen Pokémon, desto mehr Schaden wird beim zweiten Einsatz zugefügt.
+Pkm_Skill_Desc_14691_001	Der Anwender macht einen Satz in die ausgewählte Richtung. Wird dabei ein gegnerisches Pokémon getroffen, wird diesem Schaden zugefügt und sein Bewegungstempo wird verringert. Zudem kann die Attacke bei einem Treffer erneut eingesetzt werden. Bei erneutem Einsatz schwingt der Anwender seinen Schweif vor sich und fügt getroffenen gegnerischen Pokémon damit Schaden zu. Außerdem wird ihr Bewegungstempo verringert und sie werden weggestoßen.\nBeim zweiten Einsatz dieser Attacke wird gegnerischen Pokémon zusätzlicher Schaden zugefügt. Diese Schadensmenge steht in einem proportionalen Verhältnis zu dem Angriff des gegnerischen Pokémon, das vom Anwender während des ersten Einsatzes der Attacke getroffen wurde. Je stärker der Angriff des zuerst getroffenen gegnerischen Pokémon, desto mehr Schaden wird beim zweiten Einsatz zugefügt.
 Pkm_Skill_Desc_14692_001	Verbesserung: Der nächste Standardangriff des Anwenders nach Ende der Attacke wird zu einem verstärkten Angriff.
 Pkm_Skill_Desc_14693_001	Der Anwender wäscht gegnerischen Pokémon im Umkreis mit einer brüllenden Standpauke den Kopf, wodurch ihnen Schaden zugefügt wird und ihr Angriff, Spezial-Angriff und Bewegungstempo verringert werden. Außerdem erhält der Anwender einen Schild.\nDer Anwender brüllt für eine bestimmte Zeit und stößt schließlich einen letzten Schrei aus, wodurch gegnerische Pokémon im Umkreis handlungsunfähig werden. Zudem werden ihr Angriff und Spezial-Angriff noch weiter verringert.\nDieser Effekt eines verringerten Angriffs und Spezial-Angriffs lässt sich ansammeln.
 Pkm_Skill_Desc_14694_001	Verbesserung: Beim Ausstoßen des letzten Schreis werden gegnerische Pokémon länger handlungsunfähig.
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	Der Anwender regeneriert kontinuierlich KP, wenn er ger
 Pkm_Skill_Desc_14696_001	Schmarotzer: Der beim zweiten Einsatz der Attacke zugefügte Schaden wird erhöht.
 Pkm_Skill_Desc_14697_001	Unite-Attacke: Der Anwender regeneriert kontinuierlich KP.
 OpsEvents_Banner_Title_14698_Common_001	Du kannst probeweise kostenlos mit [Name:PokemonName Idx="1" ] spielen und Missionen abschließen.
-OpsEvents_Event_Title_14699_001	Spezial-Missionen zum Pokémon[Grm:nbsp ]UNITE-Wochenende
-OpsEvents_Event_Title_14700_001	Stärkungsmedaillen-Missionen (Platin)
 OpsEvents_Event_Title_14707_Common_001	Herausforderung zum [Name:PokemonName Idx="1" ]-Festival
 OpsEvents_Event_Title_14708_Common_001	Stärkungsmedaillen-Missionen (Platin)
 Pkm_Skill_Desc_14711_001	Flammenwurf+: Der verursachte Schaden wird erhöht.
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	Treffer können deutlich schneller erzi
 Battle_Special_Skill_Buff_Desc_14781_001	Das Bewegungstempo des Pokémon wird für kurze Zeit erhöht und es kann sofort punkten.
 Battle_Team_Task_Status_Tips_14782_001	Kunststück-Mission abgeschlossen!
 Battle_Team_Task_Status_Tips_14783_001	Kunststück-Mission noch nicht abgeschlossen!
+Battle_Team_Task_Status_Tips_14783_002	Kunststück-Mission noch nicht abgeschlossen!
 Battle_Random_Task_Desc_14784_001	Besiege [Name:PokemonName Idx="1" ] {0}-mal.
 Battle_Random_Task_Desc_14785_001	Besiege {0}-mal gegnerische Pokémon.
 Battle_Random_Task_Desc_14786_Common_001	Besiege [Name:PokemonName Idx="1" ] oder\n[Name:PokemonName Idx="2" ] {0}-mal.
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	Sagengestalt-Kopfbedeckung (pfirsichfarben)
 Trainner_Suit_Name_14829_001	Sagengestalt-Set (hellblau)
 Trainner_Suit_Name_14830_001	Sagengestalt-Outfit (hellblau)
 Trainner_Suit_Name_14831_001	Sagengestalt-Kopfbedeckung (hellblau)
+OpsEvents_Event_Title_14833_001	Preiswerfen
+OpsEvents_Event_Tips_14834_001	Wähle einen Preis als Wurfziel aus.
+OpsEvents_Event_Tips_14835_001	Nächste Preisaktualisierung in: {0}
+OpsEvents_Event_Btn_14836_001	Werfen
+OpsEvents_Event_Tips_14837_001	Du kannst nicht auf Items zielen, die du bereits besitzt.
+OpsEvents_Event_Tips_14838_001	Die Preise wurden aktualisiert.
+OpsEvents_Event_Rules_14841_002	1. Auf Preise zielen\nWenn du Pokébälle zur Verfügung hast, kannst du auf Preise zielen und diese werfen. Pokébälle treffen stets ihr Ziel und füllen so die entsprechende Preisleiste um eine bestimmte Menge.\nJedoch ist zu beachten, dass du nicht auf Preise (wie Holowear usw.) zielen kannst, die du bereits besitzt.\n\n2. Pokébälle werfen\nNachdem du einen Pokéball wirfst, muss dieser sich für eine Dauer von {0} [Grm:Qty S="Stunde" P="Stunden" ] wieder aufladen und kann vor Ende dieser Wartezeit nicht erneut verwendet werden.\nWenn du keine Pokébälle mehr zur Verfügung hast, kannst du die Wartezeit mithilfe von Aeos-Juwelen verkürzen. Es [Grm:Qty S="wird" P="werden" Idx="2" ] {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] benötigt, um die Wartezeit um {1} [Grm:Qty S="Minute" P="Minuten" Idx="1" ] zu verkürzen. [Grm:Qty S="Verbleibt" P="Verbleiben" Idx="3" ] weniger als {3} [Grm:Qty S="Minute" P="Minuten" Idx="3" ] bis zur nächsten Aufladung, wird diese Zeit als eine Dauer von {4} [Grm:Qty S="Minute" P="Minuten" Idx="4" ] berechnet.\nMithilfe von Aeos-Juwelen ist es möglich, täglich bis zu {5} [Grm:Qty S="Wartezeit-Verkürzung" P="Wartezeit-Verkürzungen" Idx="5" ] für Pokébälle vorzunehmen.\n\n3. Erhalt von Preisen\nJeder Preis besitzt eine Preisleiste, die um mindestens {6} [Grm:Qty S="Einheit" P="Einheiten" Idx="6" ] gefüllt wird, wenn du den zugehörigen Preis mit einem Pokéball triffst. Sobald die Preisleiste vollständig gefüllt ist, kannst du den entsprechenden Preis erhalten. Du kannst täglich bis zu {7} [Grm:Qty S="Exemplar" P="Exemplare" Idx="7" ] desselben Preises erhalten.\n\n4. Aktualisierung der Preise\nDie Preise wechseln jeden Tag automatisch und die Preisleisten werden im Rahmen dieser Aktualisierung zurückgesetzt.
+OpsEvents_Event_Tips_14842_001	Du hast alle Preise für heute erhalten.
+OpsEvents_Event_Tips_14844_001	Du hast diesen Preis bereits erhalten.
+OpsEvents_Event_Btn_14845_001	Wartezeit verkürzen
+OpsEvents_Event_Tips_14846_002	Anzahl der heute verfügbaren Verkürzungen der Wartezeit: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	Neuer Wurf verfügbar
+OpsEvents_Event_Tips_14848_001	Wartezeit verkürzt
+OpsEvents_Event_Tips_14849_001	Du hast das Limit an möglichen Verkürzungen der Wartezeit für heute erreicht.
+OpsEvents_Event_Tips_14850_001	Dieser Pokéball kann bereits geworfen werden.
+OpsEvents_Event_Unlocked_Tips_14851_001	Preiswerfen wurde freigeschaltet! Du kannst es gleich einmal ausprobieren!
+OpsEvents_Event_Guide_14852_001	Drücke die Taste, um einen Pokéball zu werfen.
 OpsEvents_Banner_Title_14855_001	Rosa Unite-Set
 OpsEvents_Banner_Title_14856_001	Grünes Unite-Set
 Pkm_Suit_Name_14857_Common_001	Anmut ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	Wenn du im Bildschirm unten rechts auf „Teilen�
 Trainner_DIY_Desc_15061_001	Team-Hintergrund:\nDas Festlegen des Team-Hintergrunds, der auf dem Kampf-Ladebildschirm angezeigt wird, kann manuell oder automatisch erfolgen.\n\nHauptmenü-Hintergrund:\nHier werden alle verfügbaren Hauptmenü-Hintergründe angezeigt.\nDu kannst deinen Hintergrund ändern, indem du aus den Hauptmenü-Hintergründen in deinem Besitz auswählst.\n\nSprechblasen für den Chat:\nHier kannst du die Sprechblasen für den Chat, die sich in deinem Besitz befinden, beliebig ändern.\n\nRahmen:\nHier kannst du dein Unite-Foto mit einem der verfügbaren Rahmen verzieren.
 Trainner_Background_Name_15063_001	Hauptmenü-Hintergrund ([Name:PokemonName Idx="1" ]-Festival 2023)
 Trainner_Background_15064_001	Hauptmenü-Hintergrund (Panorama)
+OpsEvents_Error_Tips_15065_001	Der Pokéball konnte nicht geworfen werden, da die Preise aktualisiert wurden.
 OpsEvents_Banner_Title_15066_001	Sonderverkauf zum [Name:PokemonName Idx="1" ]-Festival
 OpsEvents_Banner_Title_15068_001	Während des [Name:PokemonName Idx="1" ]-Festivals verfügbar!
 OpsEvents_Task_Complete_Desc_15071_001	Du hast die heutigen Missionen abgeschlossen.
+OpsEvents_Event_Time_Remain_15072_001	Aktuelle Preise verfügbar für: {0}
 OpsEvents_Banner_Desc_15330_001	Eine neue Kampfpass-Saison hat begonnen! Du kannst deinen Kampfpass-Level erhöhen, um Rang-Schutz-Karten zu erhalten!
 OpsEvents_Rewards_Box_Name_15380_001	Unite-Lizenz-Puzzleteil-Box

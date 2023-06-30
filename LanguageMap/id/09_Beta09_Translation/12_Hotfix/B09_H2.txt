@@ -1,6 +1,6 @@
 OpsEvents_Challenge_Guide_Tips_14450_001	Buka Misi!
-OpsEvents_Challenge_Guide_Desc_14451_Common_001	Buka tantangan misi [Name:PokemonName Idx="1" ] secara acak dan dapatkan Uji Coba Gratis Lisensi [Name:PokemonName Idx="2" ]!
-OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	Kini dapat melakukan uji coba gratis untuk Lisensi UNITE [Name:PokemonName Idx="1" ].
+OpsEvents_Challenge_Guide_Desc_14451_Common_001	Buka tantangan misi [Name:PokemonName Idx="1" ] dan dapatkan Uji Coba Gratis Lisensi [Name:PokemonName Idx="2" ] secara acak!
+OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	Dapat mencoba Lisensi UNITE [Name:PokemonName Idx="1" ] gratis.
 OpsEvents_Season_Desc_14457_001	Periode ke-{0}
 System_Background_Entrance_Name_14505_001	Kustomisasi
 System_Background_Type_14506_001	Latar Belakang Utama
@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	Acara
 System_Background_FootNote_14513_001	Ganti latar belakang utama
 System_Settings_Option_14517_001	Tampilkan pesan ketika level Pokémon naik
 OpsEvents_Rewards_Desc_14519_Common_001	Dapat memperoleh hadiah jika memiliki Wujud Kotak-Kotak: [Name:PokemonName Idx="1" ].
-OpsEvents_Event_Title_14524_Common_001	Wujud Kotak-Kotak: [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Desc_14525_001	Apakah kamu sudah mengumpulkan semua stiker lucu itu?
 Pkm_Suit_Name_14526_Common_001	Wujud Hantu: [Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	Disertai dengan Wujud Hantu: [Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_14528_Common_001	Stiker (Wujud Hantu: [Name:PokemonName Idx="1" ])
@@ -63,8 +61,8 @@ Pkm_Skill_Name_14678_001	Main Curang+
 Pkm_Skill_Name_14679_001	Menggeram
 Pkm_Skill_Name_14680_001	Menggeram+
 Pkm_Skill_Name_14681_001	Jurus UNITE: Tembang Rembulan
-Pkm_Skill_Desc_14682_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terhempas, atau terdorong. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
-Pkm_Skill_Desc_14683_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terhempas, atau terdorong. Di saat bersamaan, Pertahanan dan Pertahanan Khusus naik serta menjadi kebal rintangan untuk sesaat. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_14682_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terpental, atau terhempas. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_14683_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terpental, atau terhempas. Di saat bersamaan, Pertahanan dan Pertahanan Khusus naik serta menjadi kebal rintangan untuk sesaat. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
 Pkm_Skill_Desc_14684_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menerjang Pokémon lawan dan menyebabkan kerusakan, lalu di saat bersamaan memulihkan HP diri sendiri. Makin sedikit sisa HP diri sendiri, makin banyak jumlah HP yang dipulihkan.
 Pkm_Skill_Desc_14685_001	Menembakkan cahaya berbentuk bintang, menyebabkan kerusakan, dan memberikan tanda ke Pokémon lawan. Kecepatan Gerakan diri sendiri naik saat berada di dekat Pokémon yang ditandai. Terjadi Peningkatan Serangan pada Serangan Dasar berikutnya jika menyebabkan kerusakan kepada Pokémon yang ditandai.
 Pkm_Skill_Desc_14686_001	Menyebabkan kerusakan kepada Pokémon lawan di sekitar dengan berpura-pura menangis, serta menurunkan Pertahanan dan Pertahanan Khususnya. Di saat bersamaan, Pokémon ini mendapatkan efek perisai.
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	Memulihkan HP diri sendiri secara berkelanjutan ketika 
 Pkm_Skill_Desc_14696_001	Efek Main Curang: Meningkatkan kerusakan yang disebabkan pada tahap ke-2 jurus Main Curang.
 Pkm_Skill_Desc_14697_001	Efek Jurus UNITE: Memulihkan HP diri sendiri secara terus menerus.
 OpsEvents_Banner_Title_14698_Common_001	Dapatkan uji coba gratis [Name:PokemonName Idx="1" ] dan selesaikan misinya.
-OpsEvents_Event_Title_14699_001	Misi Spesial Hari Pokémon UNITE
-OpsEvents_Event_Title_14700_001	Misi Medali Platinum
 OpsEvents_Event_Title_14707_Common_001	Tantangan Festival [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Tantangan Perolehan Medali Platinum
 Pkm_Skill_Desc_14711_001	Efek Semburan Api+: Kerusakan meningkat.
@@ -105,15 +101,15 @@ Battle_Team_Status_Tips_14761_001	Kecepatan mencetak gol meningkat!
 Battle_Team_Status_Tips_14762_001	Kecepatan mencetak gol meningkat pesat!
 Battle_Team_Status_Tips_14763_001	Level Daya Pikat MAX! Dapat mencetak gol dalam sekejap!
 Battle_Notice_Team_Level_Up_14764_001	Level Daya Pikat meningkat!
-Battle_Notice_Team_Level_Up_14765_001	Kecepatan mencetak gol seluruh rekan tim teman meningkat!
-Battle_Notice_Team_Level_Up_14766_001	Kecepatan mencetak gol seluruh rekan tim lawan meningkat!
+Battle_Notice_Team_Level_Up_14765_001	Kecepatan mencetak gol semua Pokémon teman meningkat!
+Battle_Notice_Team_Level_Up_14766_001	Kecepatan mencetak gol seluruh Pokémon lawan meningkat!
 Battle_Notice_Team_Level_Up_14767_001	Level Daya Pikat MAX!
-Battle_Notice_Team_Level_Up_14768_001	Seluruh rekan tim teman dapat mencetak gol dalam sekejap!
-Battle_Notice_Team_Level_Up_14769_001	Seluruh rekan tim lawan dapat mencetak gol dalam sekejap!
+Battle_Notice_Team_Level_Up_14768_001	Semua Pokémon teman dapat mencetak gol dalam sekejap!
+Battle_Notice_Team_Level_Up_14769_001	Seluruh Pokémon lawan dapat mencetak gol dalam sekejap!
 Battle_Notice_Team_Task_Complete_14771_001	Tim teman menyelesaikan Misi Daya Pikat!
 Battle_Notice_Team_Task_Complete_14772_001	Tim lawan menyelesaikan Misi Daya Pikat!
-Battle_Notice_Boss_Defeated_14773_001	Tim teman +15 poin! Seluruh rekan tim teman dapat mencetak gol dalam sekejap!
-Battle_Notice_Boss_Defeated_14774_001	Tim lawan +15 poin! Seluruh rekan tim lawan dapat mencetak gol dalam sekejap!
+Battle_Notice_Boss_Defeated_14773_001	Timmu +15 poin! Semua Pokémon teman dapat mencetak gol dalam sekejap!
+Battle_Notice_Boss_Defeated_14774_001	Tim lawan +15 poin! Seluruh Pokémon lawan dapat mencetak gol dalam sekejap!
 Battle_Notice_New_Feature_Guide_14775_001	Naikkan level Daya Pikat dengan berhasil memikat perhatian atau menyelesaikan misi Daya Pikat!
 Battle_Special_Skill_Name_14776_001	Memikat
 Battle_Special_Skill_Desc_14777_001	Jika berhasil memikat perhatian, tim teman akan mendapatkan poin Daya Pikat.\nMeskipun pikatan terhenti, timmu tetap mendapatkan sebagian poin Daya Pikat.\nJadi, ayo "Memikat" secara aktif!
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	Kecepatan mencetak gol meningkat pesat.
 Battle_Special_Skill_Buff_Desc_14781_001	Untuk sesaat, Kecepatan Gerakan Pokémon meningkat dan dapat mencetak gol dalam sekejap.
 Battle_Team_Task_Status_Tips_14782_001	Misi Daya Pikat selesai!
 Battle_Team_Task_Status_Tips_14783_001	Misi Daya Pikat masih belum selesai!
+Battle_Team_Task_Status_Tips_14783_002	Misi Daya Pikat tidak bisa diselesaikan.
 Battle_Random_Task_Desc_14784_001	Buat KO [Name:PokemonName Idx="1" ] {0} kali
 Battle_Random_Task_Desc_14785_001	Buat KO Pokémon lawan {0} kali
 Battle_Random_Task_Desc_14786_Common_001	Buat KO [Name:PokemonName Idx="1" ] atau [Name:PokemonName Idx="2" ] {0} kali
@@ -144,8 +141,8 @@ Battle_Guide_Title_14802_001	Level Daya Pikat
 Battle_Guide_Overview_14803_001	Pilih [Name:PokemonName Idx="1" ], naikkan level Daya Pikat dan kecepatan mencetak gol selama pertarungan, lalu raih kemenanganmu!
 Battle_Guide_Content_14804_001	Kesempatan Memikat akan muncul untuk sesaat dengan membuat Pokémon lawan KO atau membantu teman. Jika berhasil Memikat, kamu bisa mendapatkan poin Daya Pikat.
 Battle_Guide_Content_14805_001	Kamu juga bisa mendapatkan poin Daya Pikat dengan menyelesaikan misi Daya Pikat yang muncul selama pertarungan. Jadi, selesaikan misinya dengan bekerja sama dengan timmu!
-Battle_Guide_Content_14806_001	Kecepatan mencetak gol rekan tim teman akan meningkat jika Level Daya Pikat meningkat dengan mendapatkan poin Daya Pikat. \nJika level Daya Pikat menjadi MAX, Kecepatan Gerakan seluruh rekan tim teman meningkat dan dapat mencetak gol dalam sekejap.
-Battle_Guide_Content_14807_001	Level Daya Pikat menjadi MAX dengan membuat KO [Name:PokemonName Idx="1" ] Gigantamax.\nSelain itu, seluruh rekan tim teman bisa mendapatkan Energi Aeos dan efek Tubuh Mempesona.
+Battle_Guide_Content_14806_001	Kecepatan mencetak gol Pokémon teman akan meningkat jika Level Daya Pikat meningkat dengan mendapatkan poin Daya Pikat.\nJika level Daya Pikat menjadi MAX, Kecepatan Gerakan seluruh Pokémon teman meningkat dan dapat mencetak gol dalam sekejap.
+Battle_Guide_Content_14807_001	Level Daya Pikat menjadi MAX dengan membuat KO [Name:PokemonName Idx="1" ] Gigantamax.\nSelain itu, semua Pokémon teman bisa mendapatkan Energi Aeos dan efek Tubuh Mempesona.
 Pkm_Skill_Buff_Desc_14809_001	Efek Metal Claw: Meningkatkan kecepatan Serangan Dasar.
 OpsEvents_Event_Title_14810_001	Bonus Login Berhantu
 OpsEvents_Event_Title_14811_001	Acara Tantangan Berhantu
@@ -164,11 +161,28 @@ Trainner_Suit_Name_14828_001	Setelan Hantu (Merah Persik): Aksesori Kepala
 Trainner_Suit_Name_14829_001	Setelan Hantu (Biru Muda)
 Trainner_Suit_Name_14830_001	Setelan Hantu (Biru Muda): Atasan dan Bawahan
 Trainner_Suit_Name_14831_001	Setelan Hantu (Biru Muda): Aksesori Kepala
+OpsEvents_Event_Title_14833_001	Mesin Hadiah
+OpsEvents_Event_Tips_14834_001	Pilih hadiah incaranmu
+OpsEvents_Event_Tips_14835_001	Hadiah selanjutnya dalam: {0}
+OpsEvents_Event_Btn_14836_001	Lempar
+OpsEvents_Event_Tips_14837_001	Tidak dapat memilih item incaran ini karena sudah dimiliki.
+OpsEvents_Event_Tips_14838_001	Hadiah telah diperbarui.
+OpsEvents_Event_Rules_14841_002	1. Mengincar Hadiah\nKamu dapat melempar bola ke hadiah incaran jika kamu memiliki bola yang siap dipakai. Bola yang dilempar akan selalu mengenai target dan barometer akan naik. Akan tetapi, kamu tidak dapat mengincar item (Holowear, dsb.) yang sudah dimiliki.\n\n2. Cara Mendapatkan Bola\nSetelah dilempar, bola akan memasuki masa tunggu selama {0} jam dan tidak dapat dipakai selama periode tersebut. Jika bola yang siap dipakai tidak tersedia, kamu dapat mempersingkat durasi masa tunggunya dengan menggunakan Permata Aeos. Dibutuhkan {2} Permata Aeos untuk setiap {1} menit. Jika durasi masa tunggu kurang dari {3} menit akan dihitung sebagai {4} menit. Mempersingkat durasi masa tunggu dengan Permata Aeos dapat dilkakukan sampai {5} kali sehari.\n\n3. Cara Mendapatkan Hadiah\nTerdapat barometer untuk setiap hadiah. Dengan melempar bola dan mengenai hadiah incaran, barometer akan naik minimal {6}. Kamu bisa mendapatkan hadiahnya jika barometer mencapai MAX. Hadiah yang sama dapat diperoleh sampai {7} kali sehari.\n\n4.  Pembaruan Hadiah\nHadiah akan berganti setiap hari secara otomatis dan barometer hadiah akan direset saat pergantian dilakukan.
+OpsEvents_Event_Tips_14842_001	Semua hadiah hari ini telah diterima.
+OpsEvents_Event_Tips_14844_001	Hadiah ini telah diperoleh
+OpsEvents_Event_Btn_14845_001	Persingkat masa tunggu
+OpsEvents_Event_Tips_14846_002	Jumlah frekuensi penyingkatan masa tunggu hari ini: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	Dapat digunakan lagi
+OpsEvents_Event_Tips_14848_001	Dipersingkat
+OpsEvents_Event_Tips_14849_001	Jumlah frekuensi masa tunggu yang dapat dipersingkat hari ini telah mencapai batas maksimal.
+OpsEvents_Event_Tips_14850_001	Bola ini siap digunakan
+OpsEvents_Event_Unlocked_Tips_14851_001	Mesin Hadiah telah dibuka! Ayo dicoba!
+OpsEvents_Event_Guide_14852_001	Tekan tombol untuk melempar bola
 OpsEvents_Banner_Title_14855_001	Wujud UNITE Pink
 OpsEvents_Banner_Title_14856_001	Wujud UNITE Hijau
-Pkm_Suit_Name_14857_Common_001	Holowear Rental (Wujud Anggun: [Name:PokemonName Idx="1" ]) ({0} hari)
+Pkm_Suit_Name_14857_Common_001	Holowear Rental\nWujud Anggun: [Name:PokemonName Idx="1" ] ({0} hari)
 Pkm_Suit_Desc_14858_Common_001	Holowear Wujud Anggun: [Name:PokemonName Idx="1" ] dapat direntalkan selama {0} hari.
-Pkm_Suit_Name_14859_Common_001	Holowear Rental (Wujud Hantu: [Name:PokemonName Idx="1" ]) ({0} hari)
+Pkm_Suit_Name_14859_Common_001	Holowear Rental\nWujud Hantu: [Name:PokemonName Idx="1" ] ({0} hari)
 Pkm_Suit_Desc_14860_Common_001	Holowear Wujud Hantu: [Name:PokemonName Idx="1" ] dapat direntalkan selama {0} hari.
 OpsEvents_Background_Name_14862_Common_001	Latar Belakang Tim (Festival [Name:PokemonName Idx="1" ] 2023)
 Trainner_Suit_Desc_14863_001	Setelan Hantu
@@ -176,7 +190,7 @@ Trainner_Suit_Desc_14864_001	Setelan Hantu: Atasan dan Bawahan
 Trainner_Suit_Desc_14865_001	Setelan Hantu: Aksesori Kepala
 OpsEvents_Item_Name_14866_001	Kotak Pilihan Fragmen Lisensi UNITE [Name:PokemonName Idx="1" ]
 OpsEvents_Item_Desc_14867_001	Kamu dapat memilih 1 pecahan Lisensi UNITE kesukaanmu dari pecahan Lisensi UNITE yang telah ditentukan.
-OpsEvents_Item_Name_14868_Common_001	Pecahan Lisensi UNITE [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_14868_Common_001	Fragmen Lisensi UNITE [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_15038_001	Jalan-jalan [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_15039_001	Pakai topi [Name:PokemonName Idx="1" ] dan ikut meriahkan Festival [Name:PokemonName Idx="2" ]!
 OpsEvents_Event_Desc_15040_001	Jika kamu mengumpulkan {0} pecahan Lisensi UNITE, kamu bisa menukarkannya dengan Lisensi UNITE yang terkait. Kamu tidak dapat menukarkan pecahan tersebut jika sudah memiliki Lisensi UNITE yang terkait. 
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	Ketika kamu menekan tombol Bagikan yang ada di kan
 Trainner_DIY_Desc_15061_001	Latar Belakang Tim:\nLatar belakang tim akan ditampilkan pada layar pemuatan pertarungan secara manual atau otomatis.\n\nLatar Belakang Utama:\nSemua latar belakang utama dapat ditampilkan.\nPemain dapat mengganti latar belakang utama dengan memilih latar belakang yang sudah dimiliki.\n\nBalon Obrolan:\nPemain dapat mengganti balon obrolan dengan memilih balon obrolan yang sudah dimiliki.\n\nBingkai Foto:\nPemain dapat mengganti bingkai foto dengan memilih bingkai foto yang sudah dimiliki.
 Trainner_Background_Name_15063_001	Latar Belakang Utama (Festival [Name:PokemonName Idx="1" ] 2023)
 Trainner_Background_15064_001	Latar Belakang Utama (Panorama)
+OpsEvents_Error_Tips_15065_001	Kamu tidak dapat melempar bola karena hadiah telah diperbarui.
 OpsEvents_Banner_Title_15066_001	Obralan Spesial Festival [Name:PokemonName Idx="1" ]!
 OpsEvents_Banner_Title_15068_001	Dijual khusus selama periode Festival [Name:PokemonName Idx="1" ]!
 OpsEvents_Task_Complete_Desc_15071_001	Kamu telah menyelesaikan misi hari ini.
+OpsEvents_Event_Time_Remain_15072_001	Periode jajaran hadiah ini berakhir dalam: {0}
 OpsEvents_Banner_Desc_15330_001	Tiket pertarungan musim baru telah dimulai! Kamu dapat menaikkan level tiket pertarunganmu untuk mendapatkan Kartu Proteksi Peringkat!
 OpsEvents_Rewards_Box_Name_15380_001	Kotak Pilihan Fragmen Lisensi UNITE

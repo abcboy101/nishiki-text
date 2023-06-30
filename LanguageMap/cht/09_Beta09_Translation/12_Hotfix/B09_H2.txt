@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	活動
 System_Background_FootNote_14513_001	變更主畫面背景
 System_Settings_Option_14517_001	在寶可夢提升等級時顯示訊息
 OpsEvents_Rewards_Desc_14519_Common_001	若擁有格子風格[Name:PokemonName Idx="1" ]，就能獲得報酬。
-OpsEvents_Event_Title_14524_Common_001	格子風格[Name:PokemonName Idx="1" ]
-OpsEvents_Event_Desc_14525_001	可愛的貼紙都收集齊全了嗎？
 Pkm_Suit_Name_14526_Common_001	妖異風格[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	隨妖異風格[Name:PokemonName Idx="1" ]獲得
 OpsEvents_Item_Name_14528_Common_001	貼紙（妖異風格[Name:PokemonName Idx="1" ]）
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	脫離戰鬥的期間，變得會持續回復自身的H
 Pkm_Skill_Desc_14696_001	欺詐產生的效果：\n增加欺詐的第2階段攻擊造成的傷害。
 Pkm_Skill_Desc_14697_001	集結招式產生的效果：\n持續回復自身HP。
 OpsEvents_Banner_Title_14698_Common_001	獲得免費體驗[Name:PokemonName Idx="1" ]的機會，並完成任務吧。
-OpsEvents_Event_Title_14699_001	Pokémon[Grm:nbsp ]UNITE Day特別任務
-OpsEvents_Event_Title_14700_001	白金徽章任務
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]慶典挑戰
 OpsEvents_Event_Title_14708_Common_001	白金徽章獲得任務
 Pkm_Skill_Desc_14711_001	噴射火焰+產生的效果：\n增加傷害。
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	得分速度大幅提升。
 Battle_Special_Skill_Buff_Desc_14781_001	在短時間內，寶可夢的移動速度會提高，且得分能立刻完成。
 Battle_Team_Task_Status_Tips_14782_001	魅力任務完成！
 Battle_Team_Task_Status_Tips_14783_001	魅力任務尚未完成！
+Battle_Team_Task_Status_Tips_14783_002	未能完成魅力任務。
 Battle_Random_Task_Desc_14784_001	打倒{0}次[Name:PokemonName Idx="1" ]
 Battle_Random_Task_Desc_14785_001	打倒{0}次對方寶可夢
 Battle_Random_Task_Desc_14786_Common_001	打倒{0}次[Name:PokemonName Idx="1" ]或[Name:PokemonName Idx="2" ]
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	妖異套裝（桃紅色）：髮飾
 Trainner_Suit_Name_14829_001	妖異套裝（水藍色）
 Trainner_Suit_Name_14830_001	妖異套裝（水藍色）：上下組合
 Trainner_Suit_Name_14831_001	妖異套裝（水藍色）：髮飾
+OpsEvents_Event_Title_14833_001	獎品機
+OpsEvents_Event_Tips_14834_001	請選擇目標獎品
+OpsEvents_Event_Tips_14835_001	距離下次更新獎品還剩：{0}
+OpsEvents_Event_Btn_14836_001	投球
+OpsEvents_Event_Tips_14837_001	您已擁有這個道具，所以無法設定為目標。
+OpsEvents_Event_Tips_14838_001	獎品已更新。
+OpsEvents_Event_Rules_14841_002	1.選擇目標獎品：\n在有球能使用時，可選擇目標獎品對其投球。球必定會命中獎品，並使計量槽增加。\n不過，有些道具（例如電子服）若已經擁有，即使出現在獎品之中也不能選為目標。\n\n2.獲得球的方法：\n投出球後，該顆球會進入{0}小時的等待時間，在等待時間結束前都無法使用。\n在沒有球能使用的情況下，可用寶石來縮短剩餘的等待時間。\n每縮短{1}分鐘，需要消費{2}個寶石。\n若未滿{3}分鐘，則以{4}分鐘計算。\n每天最多可用寶石來縮短等待時間{5}次。\n\n3.獲得獎品的方法：\n每個獎品有各自的計量槽。投球命中獎品後，該獎品的計量槽至少會增加{6}。計量槽全滿時，即可獲得該獎品。\n一天最多可獲得相同的獎品{7}次。\n\n4.獎品更新：\n獎品會每天自動更新。計量槽會在更新時重置。
+OpsEvents_Event_Tips_14842_001	今天的獎品都已獲得
+OpsEvents_Event_Tips_14844_001	您已獲得過這個獎品
+OpsEvents_Event_Btn_14845_001	縮短等待時間
+OpsEvents_Event_Tips_14846_002	今天可用寶石縮短等待時間的剩餘次數：<color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	已可再次使用
+OpsEvents_Event_Tips_14848_001	已縮短
+OpsEvents_Event_Tips_14849_001	今天可用寶石縮短等待時間的次數已到達上限。
+OpsEvents_Event_Tips_14850_001	這個球已可使用
+OpsEvents_Event_Unlocked_Tips_14851_001	獎品機已開放！趕快試試看吧！
+OpsEvents_Event_Guide_14852_001	按下按鈕來投球吧
 OpsEvents_Banner_Title_14855_001	集結風格（粉紅色）
 OpsEvents_Banner_Title_14856_001	集結風格（綠色）
 Pkm_Suit_Name_14857_Common_001	租用電子服「風雅風格[Name:PokemonName Idx="1" ]（{0}天）」
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	按下右下角的分享鍵，就會隨機產生4�
 Trainner_DIY_Desc_15061_001	隊伍展示幕：\n會以自動或手動2種方式\n在對戰讀取畫面顯示。\n\n主畫面背景：\n能確認全部的主畫面背景。\n可用已獲得的主畫面背景\n變更主畫面的背景。\n\n對話框：\n可用擁有的對話框\n變更自己的聊天用對話框。\n\n頭像框：\n可用擁有的頭像框\n變更個人頭像。
 Trainner_Background_Name_15063_001	主畫面背景（[Name:PokemonName Idx="1" ]慶典2023）
 Trainner_Background_15064_001	主畫面背景（展望台）
+OpsEvents_Error_Tips_15065_001	獎品已更新，所以無法投球。
 OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ]慶典期間特別促銷！
 OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ]慶典期間特別販售！
 OpsEvents_Task_Complete_Desc_15071_001	今天的任務已完成。
+OpsEvents_Event_Time_Remain_15072_001	此獎品陣容的期間還剩：{0}
 OpsEvents_Banner_Desc_15330_001	新一季的對戰通行證開始！提升通行證等級來獲得段位保護卡吧！
 OpsEvents_Rewards_Box_Name_15380_001	集結參賽證碎片自選盒

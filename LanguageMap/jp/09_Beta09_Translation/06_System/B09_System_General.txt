@@ -1,5 +1,5 @@
 System_HeldItem_Tips_13862_001	おすすめのもちものを持たせました。
-System_HeldItem_Tips_13863_001	所持しているもちものの中から、おすすめのもちものを持たせました。
+System_HeldItem_Tips_13863_001	所持しているもちものの中から、\nおすすめのもちものを持たせました。
 System_HeldItem_Tips_13865_001	このもちものは変更できません。
 System_Account_Delete_Tips_13866_001	あなたはサークル{0}のサークルリーダーです。\nアカウントを削除してしまうと、あなたのサークルは正常に機能できなくなります。\nご注意ください。
 System_Battle_Pkm_Recent_13867_001	よく使う
@@ -7,6 +7,7 @@ System_Purchase_Tips_13827_001	連携済みのアカウントが無いため、�
 System_Purchase_Option_13828_001	連携しない
 System_Guide_Footnote_13982_001	<emoji=101>次へ　<emoji=109>シェアする
 System_Share_Desc_13983_001	<color=#fff500><size=60>{0}</size></color>枚目のゴールドのポケモンサポートメダルをゲットしたよ！
+System_Share_Desc_13983_002	<color=#fff500><size=44>{0}</size></color>枚目のゴールドのポケモンサポートメダルをゲットしたよ！
 System_Energy_Confirm_Desc_14010_001	使用したい確定チケットを選択してください：
 System_Energy_Confirm_Title_14011_001	確定チケット選択
 System_Energy_Item_Desc_14012_001	エナジーリワードで使用できます｡\n使用すると、ランダムで、シルバーあるいは\nゴールドのメダルが1枚もらえます。\n確率はシルバーのメダルが{0}%、\nゴールドのメダルが{1}%です。
@@ -36,3 +37,4 @@ Battle_Ranke_Item_Desc_14421_001	所持していると、ランクマッチ敗�
 Battle_Ranke_Item_Desc_14421_002	所持していると、ランクマッチ敗北時に\n自動的に消費され、そのバトルでのみ\n<emoji=301>が減らなくなる。\n\n本シリーズの期間のみ有効で、\n期間を過ぎると自動で\nエオスチケットに変換されます。\nただし、バトルの放棄行為が検知された\n場合は自動で消費されません。
 System_Badge_Desc_14462_001	1回の攻撃で受けるダメージを{1@SkillEffect1Para1%}軽減する。
 System_Badge_Share_Content_14475_001	<color=#fff500><size=60>{0}</size></color>枚目のプラチナのポケモンサポートメダルをゲットしたよ！
+System_Badge_Share_Content_14475_002	<color=#fff500><size=44>{0}</size></color>枚目のプラチナのポケモンサポートメダルをゲットしたよ！

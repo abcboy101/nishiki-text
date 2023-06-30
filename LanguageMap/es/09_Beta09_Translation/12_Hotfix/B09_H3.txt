@@ -1,7 +1,12 @@
 OpsEvents_Event_Title_14437_001	Festival de [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14438_001	Tienda especial de [Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_14553_Common_001	Sello [Name:PokemonName Idx="1" ]
+OpsEvents_Rewards_Overview_Btn_15331_001	Ver tasa
+OpsEvents_Rewards_Overview_Title_15332_001	Tasa de obtención del artículo
+OpsEvents_Rewards_Overview_Desc_15333_001	Para conseguir este premio, su medidor tiene que estar al máximo.\n\nProgreso actual: 
+OpsEvents_Rewards_Overview_Desc_15334_001	Progreso +{0}: {1:N4}[Grm:nbsp ]%
+OpsEvents_Play_Guide_15335_001	Pulsa A para lanzar una Poké Ball.
 Battle_Task_Countdown_Tips_15358_001	Misión pendiente
+OpsEvents_Event_Rule_Title_15362_001	Detalles del tiro al premio
 Shop_Purchase_Item_Desc_15359_001	Permiten desbloquear un color de ojos especial.
 Trainner_Apperance_Item_Desc_14817_001	Permite desbloquear el color de pelo correspondiente. Puedes cambiarte el color de pelo canjeando cupones Æos.
 Trainner_Apperance_Item_Desc_14818_001	Permiten desbloquear el color de ojos correspondiente. Puedes cambiarte el color de ojos canjeando cupones Æos.
@@ -9,11 +14,15 @@ OpsEvents_Event_Title_15336_Common_001	Sello del Festival de [Name:PokemonName I
 OpsEvents_Banner_Desc_15423_001	¡Puedes echar un vistazo a los descuentos y a los artículos especiales en la tienda especial de [Name:PokemonName Idx="1" ]!
 OpsEvents_Banner_Desc_15424_001	¡Puedes obtener holoatuendos y sellos en oferta!
 OpsEvents_Banner_Title_15428_001	¡Artículos especiales disponibles!
+OpsEvents_Banner_Desc_15429_001	¡Ya en el tiro al premio!
 System_Badge_Footnote_15430_001	<emoji=101> Siguiente <emoji=109> Guardar
 OpsEvents_Event_Desc_15431_001	Si tienes en tu posesión alguno de los holoatuendos protagonistas del Festival de Eevee durante el evento, en la pantalla del evento podrás recibir un sello de cada atuendo que tengas.
 OpsEvents_Event_Desc_15432_001	1. Cada semana mientras dure este evento, se habilitará una nueva pestaña y podrás afrontar las misiones que esta contenga.\n\n2. Al abrir una pestaña nueva y seleccionar el centro de la pantalla, recibirás sin coste una licencia Unite de prueba de una de las evoluciones de Eevee al azar, que podrás utilizar hasta que termine el evento.\n\n3. También podrás recibir recompensas por completar las misiones de cada pestaña.
 OpsEvents_Task_Desc_Common_15441_001	Gana {0} combate[Grm:Qty P="s" ] con [Name:PokemonName Idx="1" ]
 OpsEvents_Banner_Title_15453_001	¡Tienda especial de [Name:PokemonName Idx="1" ] ya disponible!
+OpsEvents_Banner_Title_15454_001	¡Tiro al premio ya disponible!
+OpsEvents_Rewards_Introduction_Title_15457_001	Tamaño del medidor del premio
+OpsEvents_Rewards_Introduction_Desc_15458_001	Los premios se dividen en distintos grados de rareza (S, A, B o C) según el tamaño de su medidor.
 OpsEvents_Banner_Title_15819_001	¡Hoy llegará a la tienda!
 Pkm_Suit_Name_16212_Common_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Tartán\n({0} día[Grm:Qty P="s" ])
 Pkm_Suit_Desc_16213_Common_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Tartán como préstamo durante {0} día[Grm:Qty P="s" ].

@@ -1,5 +1,4 @@
 Shop_New_Name_14285_001	이브이 스페셜 숍
-Shop_New_Desc_14286_001	특별 개최
 System_BossRush_Guild_Tips_14287_001	"도전!! 보스러시"의 포인트나 랭킹 보상을 획득하기 위해서는 유나이트 서클에 참가할 필요가 있습니다.
 System_Championship_Start_Tips_14288_001	5명 미만인 팀이 있어\n대회 모드로 배틀을 시작할 수 없습니다.
 System_InBattle_Message_Block_Tips_14295_001	해당 트레이너의 보이스 채팅과 퀵 채팅을 차단했습니다.
@@ -25,6 +24,9 @@ Battle_Championship_Team_Name_Tips_14598_001	팀 이름을 입력해 주십시�
 Battle_Start_Failed_Tips_14599_001	팀 내에 페어플레이 포인트 조건을 충족하지 못한 플레이어가 있어 배틀을 시작할 수 없습니다.
 System_Error_Tips_14600_001	게임을 최신 버전으로 업데이트해 주십시오. 거주 중인 지역이나 사용 환경에 따라 최신 버전 다운로드에 시간이 걸릴 수 있습니다. 양해 부탁드립니다.
 Battle_Match_Timeout_Tips_14601_001	매칭에 시간이 걸리고 있습니다.\n게임을 최신 버전으로 업데이트하면 매칭에 필요한 시간이 단축되는 경우가 있습니다.
+Shop_Purchase_Desc_14603_001	보유 중인 아이템이 포함된 경우에는 세트 가격에서 보유 중인 모든 아이템의 가격이 제외됩니다.
+Shop_Purchase_Title_14604_001	세트 가격에 관한 주의 사항
+Shop_Purchase_Desc_14605_001	보유 중인 아이템이 포함된 경우에는 세트 가격에서 보유 중인 모든 아이템의 가격(할인 전)이 제외됩니다.\n또한 세트 가격은 반드시 에오스 젬 1개 이상이 됩니다.
 OpsEvents_Rewards_Desc_14606_001	이 홀로웨어를 {0}일간 사용할 수 있다.
 OpsEvents_Banner_Title_14607_001	맛보돈 스페셜 로그인 보너스
 OpsEvents_Banner_Btn_14608_001	나무열매를 던진다
@@ -35,6 +37,8 @@ OpsEvents_Banner_Title_14612_001	맛보돈 스페셜 로그인 보너스
 OpsEvents_Banner_Desc_14623_001	이벤트에 참가하고 획득하자!
 OpsEvents_Banner_Desc_14624_001	파스텔스타일 홀로웨어가 재등장!
 OpsEvents_Banner_Desc_14625_001	저렴한 가격으로 유나이트 라이선스와 패션 세트를 획득하자!
+OpsEvents_Banner_Title_14629_001	배틀 아이템 갱신
+OpsEvents_Banner_Desc_14630_001	새로운 배틀 아이템이 추가되었습니다.\n지금 바로 확인해 보세요!
 Pkm_Suit_Name_14632_Common_001	렌탈 홀로웨어\n스페셜스타일: [Name:PokemonName Idx="1" ]({0}일간)
 Pkm_Suit_Desc_14633_Common_001	홀로웨어(스페셜스타일: [Name:PokemonName Idx="1" ])를 {0}일간 렌탈할 수 있다.
 Pkm_Suit_Name_14636_001	렌탈 홀로웨어\n셀렉트 박스({0}일간)

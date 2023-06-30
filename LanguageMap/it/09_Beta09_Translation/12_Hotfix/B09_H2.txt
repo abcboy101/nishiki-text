@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	Periodo limitato
 System_Background_FootNote_14513_001	Cambia lo sfondo menu principale
 System_Settings_Option_14517_001	Visualizza un messaggio quando i Pokémon salgono di livello
 OpsEvents_Rewards_Desc_14519_Common_001	Se possiedi Stile a quadri ([Name:PokemonName Idx="1" ]), puoi ottenere una fantastica ricompensa.
-OpsEvents_Event_Title_14524_Common_001	Stile a quadri ([Name:PokemonName Idx="1" ])
-OpsEvents_Event_Desc_14525_001	Hai collezionato tutti i graziosi adesivi?
 Pkm_Suit_Name_14526_Common_001	Stile fantasma ([Name:PokemonName Idx="1" ])
 Pkm_Avatar_Frame_Desc_14527_Common_001	Inclusa con Stile fantasma ([Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_14528_Common_001	Adesivo (Stile fantasma: [Name:PokemonName Idx="1" ])
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	Il Pokémon recupera PS in modo continuo quando non sta
 Pkm_Skill_Desc_14696_001	Effetto Ripicca: i danni inflitti dal secondo utilizzo della mossa aumentano.
 Pkm_Skill_Desc_14697_001	Effetto mossa Unite: il Pokémon recupera PS in modo continuo.
 OpsEvents_Banner_Title_14698_Common_001	Prova [Name:PokemonName Idx="1" ] senza costo e completa le missioni.
-OpsEvents_Event_Title_14699_001	Missioni speciali del weekend Pokémon[Grm:nbsp ]UNITE
-OpsEvents_Event_Title_14700_001	Missioni della medaglia di platino
 OpsEvents_Event_Title_14707_Common_001	Sfida della Festa di [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Missioni della medaglia di platino
 Pkm_Skill_Desc_14711_001	Effetto Lanciafiamme[Grm:nbsp ]+: i danni aumentano.
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	Velocità dei goal aumentata di molto.
 Battle_Special_Skill_Buff_Desc_14781_001	Per un po', la velocità di movimento del Pokémon aumenta, e può segnare istantaneamente.
 Battle_Team_Task_Status_Tips_14782_001	Missione esibizione completata!
 Battle_Team_Task_Status_Tips_14783_001	Missione esibizione non completata!
+Battle_Team_Task_Status_Tips_14783_002	Missione esibizione non completata!
 Battle_Random_Task_Desc_14784_001	Sconfiggi [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="volta" P="volte" ]
 Battle_Random_Task_Desc_14785_001	Manda KO dei Pokémon avversari {0} [Grm:Qty S="volta" P="volte" ]
 Battle_Random_Task_Desc_14786_Common_001	Sconfiggi [Name:PokemonName Idx="1" ] o [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="volta" P="volte" ]
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	Set fantasma (rosa pesca): accessorio capelli
 Trainner_Suit_Name_14829_001	Set fantasma (azzurro)
 Trainner_Suit_Name_14830_001	Set fantasma (azzurro): completo
 Trainner_Suit_Name_14831_001	Set fantasma (azzurro): accessorio capelli
+OpsEvents_Event_Title_14833_001	Tiro a segno
+OpsEvents_Event_Tips_14834_001	Scegli un premio al quale puntare.
+OpsEvents_Event_Tips_14835_001	Prossimo aggiornamento premi tra: {0}
+OpsEvents_Event_Btn_14836_001	Tira
+OpsEvents_Event_Tips_14837_001	Non puoi puntare a questo strumento perché lo possiedi già.
+OpsEvents_Event_Tips_14838_001	I premi sono stati aggiornati.
+OpsEvents_Event_Rules_14841_002	1. Puntare a un premio\nSe hai a disposizione delle Poké Ball, puoi tirarle verso un premio. Le Poké Ball colpiranno sempre il bersaglio e riempiranno la barra del premio corrispondente di una certa quantità.\nTuttavia, non ti sarà possibile puntare a determinati strumenti se sono già in tuo possesso (Holowear ecc.).\n\n2. Tirare le Poké Ball\nQuando tiri una Poké Ball, il tempo di attesa per poterla riutilizzare è di {0} [Grm:Qty S="ora" P="ore" ] e non può essere riutilizzata finché non è trascorso questo lasso di tempo.\nSe non hai Poké Ball disponibili, puoi accorciare i tempi di attesa utilizzando gemme Heos. Ti [Grm:Qty S="servirà" P="serviranno" Idx="2" ] {2} [Grm:Qty S="gemma" P="gemme" Idx="2" ] Heos per accorciare un tempo di attesa di {1} [Grm:Qty S="minuto" P="minuti" Idx="1" ]. Qualsiasi lasso di tempo inferiore a {3} [Grm:Qty S="minuto" P="minuti" Idx="3" ] verrà calcolato come {4} [Grm:Qty S="minuto" P="minuti" Idx="4" ].\nPuoi accorciare il tempo d'attesa delle Poké Ball utilizzando gemme Heos un massimo di {5} [Grm:Qty S="volta" P="volte" Idx="5" ] al giorno.\n\n3. Ottenere i premi\nOgni premio è associato a una barra che aumenta di almeno {6} quando lo colpisci con una Poké Ball. Quando la barra si riempie al massimo, puoi ottenere il premio corrispondente. Puoi ottenere lo stesso premio fino a {7} [Grm:Qty S="volta" P="volte" Idx="7" ] al giorno.\n\n4. Aggiornamento dei premi\nI premi cambiano automaticamente ogni giorno. Le barre dei premi si azzerano con ogni cambiamento.
+OpsEvents_Event_Tips_14842_001	Hai ottenuto tutti i premi disponibili oggi.
+OpsEvents_Event_Tips_14844_001	Hai già ottenuto questo premio.
+OpsEvents_Event_Btn_14845_001	Accorcia attesa
+OpsEvents_Event_Tips_14846_002	Numero di volte in cui puoi accorciare l'attesa oggi: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	Nuovo tiro disponibile
+OpsEvents_Event_Tips_14848_001	Attesa accorciata
+OpsEvents_Event_Tips_14849_001	Hai raggiunto il limite giornaliero di volte in cui puoi accorciare l'attesa.
+OpsEvents_Event_Tips_14850_001	Puoi già tirare questa Poké Ball.
+OpsEvents_Event_Unlocked_Tips_14851_001	È disponibile il tiro a segno! Puoi provarlo ora!
+OpsEvents_Event_Guide_14852_001	Premi il pulsante per tirare una Poké Ball.
 OpsEvents_Banner_Title_14855_001	Stile Unite rosa
 OpsEvents_Banner_Title_14856_001	Stile Unite verde
 Pkm_Suit_Name_14857_Common_001	Holowear in prestito per {0} giorn[Grm:Qty S="o" P="i" ]: Stile aggraziato ([Name:PokemonName Idx="1" ])
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	Premendo il pulsante "Condividi" nell'angolo in ba
 Trainner_DIY_Desc_15061_001	Sfondo squadra\nLo sfondo squadra visualizzato può essere scelto manualmente o automaticamente.\n\nSfondo menu principale\nQui potrai visualizzare tutti gli sfondi menu principale e cambiare il tuo sfondo menu principale selezionandone uno tra quelli che già possiedi.\n\nFumetto per la chat\nQui potrai cambiare il tuo fumetto per la chat, scegliendone uno tra quelli a tua disposizione.\n\nCornice icona\nQui potrai decorare la tua icona con le cornici a tua disposizione.
 Trainner_Background_Name_15063_001	Sfondo menu principale (Festa di [Name:PokemonName Idx="1" ] 2023)
 Trainner_Background_15064_001	Sfondo menu principale (panorama)
+OpsEvents_Error_Tips_15065_001	Non hai potuto tirare la Poké Ball perché i premi sono stati aggiornati.
 OpsEvents_Banner_Title_15066_001	Offerta speciale per la Festa di [Name:PokemonName Idx="1" ]!
 OpsEvents_Banner_Title_15068_001	Disponibile durante la Festa di [Name:PokemonName Idx="1" ]!
 OpsEvents_Task_Complete_Desc_15071_001	Hai completato le missioni di oggi.
+OpsEvents_Event_Time_Remain_15072_001	Premi visualizzati disponibili per: {0}
 OpsEvents_Banner_Desc_15330_001	È iniziata una nuova stagione del pass di lotta! Puoi far salire il livello del tuo pass di lotta per ottenere delle tessere protezione rango!
 OpsEvents_Rewards_Box_Name_15380_001	Box assortito tasselli licenza Unite

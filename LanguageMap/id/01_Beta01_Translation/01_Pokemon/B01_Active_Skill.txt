@@ -89,7 +89,7 @@ Pkm_SkillName_Electroweb_001	Jaring Elektro
 Pkm_SkillName_DoubleTeam_001	Bayangan Mengganda
 Pkm_SkillDes_7_Pikachu_001	Menyebabkan kerusakan pada Pokémon lawan di area terdampak dengan serangan ledakan listrik yang sangat kuat. Selain itu, membuat Pokémon lawan tidak dapat bergerak untuk sesaat.
 Pkm_SkillName_RapidSpin_001	Putaran Cepat
-Pkm_SkillDes_2_Squirtle_001	Menyerang dengan tembakan air. Menghempaskan dan mengurangi Kecepatan Gerakan Pokémon lawan.
+Pkm_SkillDes_2_Squirtle_001	Menyerang dengan tembakan air. Mementalkan dan mengurangi Kecepatan Gerakan Pokémon lawan.
 Pkm_SkillName_DreamEater_001	Pemakan Mimpi
 Pkm_SkillName_RazorLeaf_001	Daun Pemotong
 Pkm_SkillName_BoneRushPlus_001	Bone Rush+
@@ -102,7 +102,7 @@ Pkm_SkillName_SludgeBomb_001	Bom Limbah
 Pkm_SkillDes_9_Ralts_001	Peningkatan: Meningkatkan jumlah kerusakan setiap kali serangan mengenai lawan.
 Pkm_SkillName_ShadowBall_001	Shadow Ball
 Pkm_SkillName_Bulldoze_001	Meratakan
-Pkm_SkillDes_5_Charmander_001	Menyerang dengan tinju berapi. Menyebabkan kerusakan, menghempaskan, dan membakar Pokémon lawan saat terkena jurus ini.
+Pkm_SkillDes_5_Charmander_001	Menyerang dengan tinju berapi. Menyebabkan kerusakan, mementalkan, dan membakar Pokémon lawan saat terkena jurus ini.
 Pkm_SkillDes_1_Fletchling_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menciptakan angin puyuh api yang menyebabkan kerusakan pada Pokémon lawan di area terdampak. Setelah menggunakan Serangan Dasar sebanyak dua kali, kondisi persiapan Peningkatan Serangan tidak akan hilang walaupun tidak bertarung dengan lawan untuk waktu yang lama.
 Pkm_SkillDes_2_Fletchling_001	Terbang ke arah Pokémon lawan yang diincar dan menyerangnya tiga kali.
 Pkm_SkillDes_8_Fletchling_001	Peningkatan: Setelah jurus ini berhasil mengenai Pokémon lawan, jurus dan Serangan Dasar dapat menghancurkan Pertahanan Pokémon lawan, serta menyebabkan kerusakan kepadanya.
@@ -134,12 +134,12 @@ Pkm_SkillDes_2_Gastly_001	Menyerang dengan menembakkan api jahat. Menyebabkan ke
 Pkm_SkillDes_1_MrMime_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menghempaskan dan meningkatkan kerusakan yang disebabkan saat berhasil mengenai Pokémon lawan.
 Pkm_Skill_Desc_12521_002	Terjadi Peningkatan Serangan pada Serangan Dasar setelah beberapa saat. Menghempaskan dan meningkatkan kerusakan yang disebabkan saat berhasil mengenai Pokémon lawan.
 Pkm_SkillDes_2_MrMime_001	Menciptakan dinding cahaya ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya.
-Pkm_Skill_Desc_12523_002	Menciptakan Dinding Cahaya ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika Dinding Cahaya muncul, Pokémon lawan akan dihempaskan dan dibuat tidak dapat berkutik untuk sesaat.
+Pkm_Skill_Desc_12523_002	Menciptakan Dinding Cahaya ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika Dinding Cahaya muncul, Pokémon lawan akan terpental dan dibuat tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_3_MrMime_001	Menghalangi jalan Pokémon lawan dengan menciptakan dinding transparan pada area yang ditunjuk. Maksimum dua kali penggunaan dapat disimpan untuk jurus ini.
-Pkm_Skill_Desc_12524_002	Menciptakan penghalang ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika penghalang muncul, Pokémon lawan akan dihempaskan dan dibuat tidak dapat berkutik untuk sesaat.
+Pkm_Skill_Desc_12524_002	Menciptakan penghalang ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika penghalang muncul, Pokémon lawan akan terpental dan dibuat tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_7_MrMime_001	Menghempaskan Pokémon lawan yang ada di depan dengan menepuk kedua tangan.
-Pkm_SkillDes_8_MrMime_001	Menyerang lurus ke depan. Menyebabkan kerusakan dan menghempaskan Pokémon lawan. Jika Pokémon lawan yang terhempas terkena penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Guard Swap tidak akan terhempas, tapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
-Pkm_SkillDes_8_MrMime_002	Menyerang lurus ke depan. Menyebabkan kerusakan dan menghempaskan Pokémon lawan. Jika Pokémon lawan yang terhempas terkena penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Power Swap tidak akan terhempas, tapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
+Pkm_SkillDes_8_MrMime_001	Menyerang lurus ke depan. Menyebabkan kerusakan dan mementalkan Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Guard Swap tidak akan terpental, tetapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
+Pkm_SkillDes_8_MrMime_002	Menyerang lurus ke depan. Menyebabkan kerusakan dan mementalkan Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Power Swap tidak akan terpental, tetapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_10_MrMime_001	Menukar statistik Pertahanan dan Pertahanan Khusus milik sendiri dengan Pokémon lain ketika jurus ini berhasil mengenai target. Menyebabkan kerusakan dan menurunkan Kecepatan Gerakan Pokémon lawan, serta meningkatkan Kecepatan Gerakan diri sendiri untuk sesaat. Jika mengenai Pokémon teman, Kecepatan Gerakan Pokémon tersebut dan diri sendiri meningkat sesaat.
 Pkm_SkillDes_11_MrMime_001	Peningkatan: HP diri sendiri dan Pokémon teman akan terus pulih selama jurus ini aktif.
 Pkm_Skill_Desc_12520_002	Peningkatan: Jumlah kerusakan yang disebabkan oleh Pokémon teman makin meningkat.\nJumlah kerusakan yang disebabkan oleh Pokémon lawan makin menurun.
@@ -194,7 +194,7 @@ Pkm_SkillDes_4_Pikachu_002	Menyebabkan kerusakan dan melumpuhkan Pokémon lawan 
 Pkm_SkillDes_5_Pikachu_001	Menjatuhkan petir yang menggelegar dan menyebabkan kerusakan kepada Pokémon lawan di area terdampak.
 Pkm_SkillDes_7_Lucario_001	Menembakkan pukulan layaknya komet secara berulang-ulang. Menyebabkan kerusakan dan menghempaskan Pokémon lawan.
 Pkm_SkillDes_6_Squirtle_001	Menyerang menggunakan semburan air yang sangat deras. Menyebabkan kerusakan dan menghempaskan Pokémon lawan yang terkena jurus ini.
-Pkm_SkillDes_10_Squirtle_001	Menyerang dengan menyerbu sambil mengendarai gelombang. Menghempaskan dan membuat Pokémon lawan yang terkena jurus ini tidak dapat berkutik. Menjadi kebal terhadap rintangan selama penggunaan jurus ini. Selain itu, dapat meloncat ke area yang ditunjuk saat jurus ini selesai digunakan.
+Pkm_SkillDes_10_Squirtle_001	Menyerang dengan menyerbu sambil mengendarai gelombang. Mementalkan dan membuat Pokémon lawan yang terkena jurus ini tidak dapat berkutik. Menjadi kebal terhadap rintangan selama penggunaan jurus ini. Selain itu, dapat meloncat ke area yang ditunjuk saat jurus ini selesai digunakan.
 Pkm_SkillDes_12_Machop_001	Meningkatkan Kecepatan Gerakan, Serangan, Pertahanan, dan Pertahanan Khusus untuk sesaat. Melepaskan serangan kombinasi yang dapat mendorong dan menyebabkan kerusakan ke Pokémon lawan di area terdampak jika menggunakannya lagi. Pukulan akhir memberikan kerusakan yang sangat besar.
 Pkm_SkillDes_7_Gastly_001	Menyerang dan menarik Pokémon lawan ke arah diri sendiri menggunakan lidah.
 Pkm_SkillDes_8_Ralts_002	Menyerang ke lokasi yang ditunjuk sebanyak tiga kali. Masa tunggu jurus ini berkurang setiap kali jurus ini berhasil mengenai Pokémon lawan.
@@ -203,7 +203,7 @@ Pkm_SkillDes_2_Froakie_001	Menyerang dengan semprotan gelembung. Mengurangi Kece
 Pkm_SkillDes_7_Froakie_001	Meninggalkan Boneka Substitusi sambil bergerak ke depan.
 Pkm_SkillDes_12_Froakie_001	Melempar syuriken air besar ke area yang ditargetkan. Menyebabkan kerusakan pada Pokémon lawan di area terdampak dan mengurangi Kecepatan Gerakannya untuk sesaat ketika terkena Jurus UNITE ini. Syuriken air kemudian meledak, sekali lagi menyebabkan kerusakan, lalu menghempaskan Pokémon lawan di area terdampak. Setelah Jurus UNITE ini berakhir, dapat melompat ke arah yang ditargetkan.
 Pkm_SkillDes_10_Gossifleur_002	Mengumpulkan spora di sekitar area. Menyebabkan kerusakan dan menghempaskan Pokémon lawan yang berada di area terdampak saat spora tersebut meledak. Kecepatan Gerakan Pokémon lawan berkurang untuk sesaat di saat yang sama, sebaliknya Kecepatan Gerakan diri sendiri meningkat untuk sesaat selama jurus aktif.
-Pkm_SkillDes_12_Gossifleur_001	Melayang di udara dan menjadi kebal. Menyerang lawan dengan menjatuhkan tubuhnya dari udara jika digunakan sekali lagi. Menghempaskan Pokémon lawan yang berada di area terdampak, serta memulihkan HP Pokémon teman.
+Pkm_SkillDes_12_Gossifleur_001	Melayang di udara dan menjadi kebal. Menyerang lawan dengan menjatuhkan tubuhnya dari udara jika digunakan sekali lagi. Mementalkan Pokémon lawan yang berada di area terdampak, serta memulihkan HP Pokémon teman.
 Pkm_SkillName_GigaDrainPlus_001	Giga Drain+
 Pkm_SkillName_GigaDrain_001	Giga Drain
 Pkm_SkillName_SolarBeamPlus_001	Solar Beam+
@@ -419,7 +419,7 @@ Pkm_SkillDesc2_Plus_Zeraora_001	Peningkatan: Kerusakan yang disebabkan jurus ini
 Pkm_SkillDesc3_Plus_Zeraora_001	Peningkatan: HP akan pulih jika menggunakan Serangan Dasar sebelum mencapai Pokémon lawan yang diincar.
 Pkm_SkillDesc4_Zeraora_001	Menerkam Pokémon lawan dan menyerangnya dengan cakar yang tajam. Menghempaskan Pokémon lawan dengan serangan akhir jurus ini.
 Pkm_SkillDesc5_Zeraora_001	Menyebabkan kerusakan kepada Pokémon di sekitar dengan melepaskan serangan muatan listrik. Mendapatkan efek perisai saat jurus ini mengenai lawan. Jika Pokémon lawan dalam kondisi lumpuh, dapat menarik lawan tersebut ke arah diri sendiri saat penggunaan jurus berakhir, kemudian dapat menyebabkan kerusakan sekali lagi dan membuatnya tidak dapat bergerak.
-Pkm_SkillDesc6_Zeraora_001	Menyerbu ke arah yang ditunjuk. Zeraora mengeluarkan serangan kombo saat jurus ini mengenai Pokémon lawan, tetapi ia juga menerima beberapa kerusakan di saat yang sama. Jika Zeraora menggunakan Volt Change, Spark, atau terjadi Peningkatan Serangannya sebelum jurus ini digunakan, jumlah serangan kombo yang dikeluarkan akan bertambah. 
+Pkm_SkillDesc6_Zeraora_001	Menyerbu ke arah yang ditunjuk. Zeraora mengeluarkan serangan kombo saat jurus mengenai Pokémon lawan, tetapi ia juga menerima beberapa kerusakan di saat yang sama. Jika Zeraora menggunakan Volt Change, Spark, atau terjadi Peningkatan Serangannya sebelum jurus ini digunakan, jumlah serangan kombo yang dikeluarkan akan bertambah. 
 Pkm_SkillDesc6_PLus_Zeraora_001	Peningkatan: Jurus ini juga menyebabkan kerusakan ke Pokémon lawan terdekat saat berhasil mengenai target.
 Pkm_SkillDesc7_Unite_Zeraora_001	Melepaskan ledakan petir, menyebabkan kerusakan ke Pokémon lawan di area terdampak, kemudian menghempaskannya. Menciptakan zona plasma dan melumpuhkan Pokémon lawan yang terperangkap di dalamnya pada waktu yang sama. Saat Zeraora berada di dalam zona tersebut, jangkauan Serangan Dasar dan kerusakan yang disebabkan meningkat.
 Pkm_SkillDesc8_Zeraora_001	Menyimpan kerusakan yang diterima, kemudian mengubah sebagian menjadi Serangan tambahan.

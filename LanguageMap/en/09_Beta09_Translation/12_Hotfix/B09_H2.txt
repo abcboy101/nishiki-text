@@ -12,8 +12,6 @@ System_Background_Tag_14512_001	Limited-Time
 System_Background_FootNote_14513_001	Change main menu background
 System_Settings_Option_14517_001	Display message when Pokémon level up
 OpsEvents_Rewards_Desc_14519_Common_001	You can earn a fabulous reward if you own Checkered Style: [Name:PokemonName Idx="1" ].
-OpsEvents_Event_Title_14524_Common_001	Checkered Style: [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Desc_14525_001	Have you collected all the cute stickers?
 Pkm_Suit_Name_14526_Common_001	Ghost Style: [Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	Included with Ghost Style: [Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_14528_Common_001	Sticker (Ghost Style: [Name:PokemonName Idx="1" ])
@@ -80,8 +78,6 @@ Pkm_Skill_Desc_14695_001	Has the user continually recover HP when it is not in c
 Pkm_Skill_Desc_14696_001	Foul Play Effect: Damage dealt by the second stage of Foul Play increased.
 Pkm_Skill_Desc_14697_001	Unite Move Effect: Continually restoring the user’s HP.
 OpsEvents_Banner_Title_14698_Common_001	Try out [Name:PokemonName Idx="1" ] at no cost and complete the missions.
-OpsEvents_Event_Title_14699_001	Pokémon[Grm:nbsp ]UNITE Weekend Special Missions
-OpsEvents_Event_Title_14700_001	Platinum Emblem Missions
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ] Festival Challenge
 OpsEvents_Event_Title_14708_Common_001	Platinum Emblem Missions
 Pkm_Skill_Desc_14711_001	Flamethrower+ Effect: Damage increased.
@@ -123,6 +119,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	Goal-scoring speed greatly increased.
 Battle_Special_Skill_Buff_Desc_14781_001	For a short time, the Pokémon’s movement speed is increased, and it can instantly score goals.
 Battle_Team_Task_Status_Tips_14782_001	Appeal mission complete!
 Battle_Team_Task_Status_Tips_14783_001	Appeal mission incomplete!
+Battle_Team_Task_Status_Tips_14783_002	Appeal mission incomplete!
 Battle_Random_Task_Desc_14784_001	Defeat [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="time" P="times" ]
 Battle_Random_Task_Desc_14785_001	Knock out opposing Pokémon {0} [Grm:Qty S="time" P="times" ]
 Battle_Random_Task_Desc_14786_Common_001	Defeat [Name:PokemonName Idx="1" ] or [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="time" P="times" ]
@@ -164,6 +161,23 @@ Trainner_Suit_Name_14828_001	Ghost Set (Peach Pink): Headwear
 Trainner_Suit_Name_14829_001	Ghost Set (Light Blue)
 Trainner_Suit_Name_14830_001	Ghost Set (Light Blue): Top and Bottom
 Trainner_Suit_Name_14831_001	Ghost Set (Light Blue): Headwear
+OpsEvents_Event_Title_14833_001	Prize Machine
+OpsEvents_Event_Tips_14834_001	Please select a prize to aim for
+OpsEvents_Event_Tips_14835_001	Next prize update in {0}
+OpsEvents_Event_Btn_14836_001	Throw
+OpsEvents_Event_Tips_14837_001	You cannot aim for this item because you already own it.
+OpsEvents_Event_Tips_14838_001	Prizes have been updated.
+OpsEvents_Event_Rules_14841_002	1. Aiming for Prizes\nIf you have any Poké Balls available, you can throw them at prizes. Poké Balls always hit their target and increase their target’s prize gauge by a certain amount.\nHowever, some items cannot be aimed for if you already own them (Holowear, etc.).\n\n2. Throwing Poké Balls\nWhen you throw a Poké Ball, it goes on cooldown for {0} [Grm:Qty S="hour" P="hours" ] and cannot be used until the cooldown ends.\nWhen you have no Poké Balls available, you can shorten cooldowns with Aeos gems. You will need {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ] to shorten a cooldown by {1} [Grm:Qty S="minute" P="minutes" Idx="1" ]. Anything less than {3} [Grm:Qty S="minute is" P="minutes are" Idx="3" ] calculated as {4} [Grm:Qty S="minute" P="minutes" Idx="4" ].\nYou can use Aeos gems to shorten Poké Ball cooldowns up to {5} [Grm:Qty S="time" P="times" Idx="5" ] per day.\n\n3. Obtaining Prizes\nEvery prize has a gauge that will increase by at least {6} if you hit the prize with a Poké Ball. Once a gauge reaches MAX, you can obtain the corresponding prize. You can obtain the same prize up to {7} [Grm:Qty S="time" P="times" Idx="7" ] per day.\n\n4. Prize Update\nPrizes change automatically every day. Prize gauges reset with every change.
+OpsEvents_Event_Tips_14842_001	You have obtained all of today’s prizes.
+OpsEvents_Event_Tips_14844_001	You have already obtained this prize.
+OpsEvents_Event_Btn_14845_001	Reduce Cooldown
+OpsEvents_Event_Tips_14846_002	Number of times cooldown can be reduced today: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14847_001	Ready to be thrown again
+OpsEvents_Event_Tips_14848_001	Cooldown reduced
+OpsEvents_Event_Tips_14849_001	Maximum number of times cooldown can be reduced today reached.
+OpsEvents_Event_Tips_14850_001	You can already throw this Poké Ball.
+OpsEvents_Event_Unlocked_Tips_14851_001	The Prize Machine has been unlocked! You can try it out now!
+OpsEvents_Event_Guide_14852_001	Press the button to throw a Poké Ball
 OpsEvents_Banner_Title_14855_001	Pink Unite Style
 OpsEvents_Banner_Title_14856_001	Green Unite Style
 Pkm_Suit_Name_14857_Common_001	Graceful Style: [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
@@ -201,8 +215,10 @@ OpsEvent_Event_Desc_15060_001	When you press the share button on the bottom righ
 Trainner_DIY_Desc_15061_001	Pre-Battle Background:\nThe pre-battle background shown on the battle loading screen is chosen either manually or automatically.\n\nMain Menu Background:\nDisplays all main menu backgrounds. \nPlayers can change their main menu background by selecting one they already own.\n\nChat Speech Bubble:\nPlayers can change their chat speech bubble to any that they own.\n\nPortrait Frame:\nPlayers can use portrait frames to decorate their portraits.
 Trainner_Background_Name_15063_001	Main Menu Background ([Name:PokemonName Idx="1" ] Festival 2023)
 Trainner_Background_15064_001	Main Menu Background (Panorama)
+OpsEvents_Error_Tips_15065_001	You could not throw the Poké Ball because the prizes have been updated.
 OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ] Festival Special Sale!
 OpsEvents_Banner_Title_15068_001	Available during the [Name:PokemonName Idx="1" ] Festival!
 OpsEvents_Task_Complete_Desc_15071_001	You have completed today’s missions.
+OpsEvents_Event_Time_Remain_15072_001	Current prize lineup available for {0}
 OpsEvents_Banner_Desc_15330_001	A new battle pass season has started! You can raise your battle pass level to obtain rank protection cards!
 OpsEvents_Rewards_Box_Name_15380_001	Unite License Puzzle Piece Selection Box

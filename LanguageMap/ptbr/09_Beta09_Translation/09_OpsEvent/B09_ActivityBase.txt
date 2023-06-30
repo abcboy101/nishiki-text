@@ -10,7 +10,7 @@ OpsEvents_Item_Name_14028_001	Progresso da caixa
 OpsEvents_Item_Desc_14029_001	Você pode obter uma recompensa aleatória assim que o seu progresso da caixa alcançar {0}.
 OpsEvents_Event_Rules_14030_001	Você pode obter seu progresso da caixa ao concluir missões diárias e semanais.\nToda vez que o seu progresso da caixa alcançar {0}, você pode obter, aleatoriamente, {2} [Grm:Qty S="recompensa" P="recompensas" Idx="2" ] da caixa.\n\nFrequência de oferta das recompensas:\nCupom Aeos ×{3}: {4}%\nMelhorador de Item ×{5}: {6}%\nCartão de Pontos de Batalha + de 1 Dia ×{7}: {8}%\nCartão de moeda Aeos + de 1 Dia ×{9}: {10}%\nCápsula de energia + ×{11}: {12}%\nCápsula de energia extra ×{13}: {14}%
 System_Shop_Name_14031_001	Loja de conjuntos
-OpsEvents_Banner_Title_14120_001	Presente Especial de {0}
+OpsEvents_Banner_Title_14120_001	Presente especial de {0}
 OpsEvents_Event_Title_14121_001	Benefícios da Assinatura do Clube UNITE
 OpsEvents_Event_Desc_14122_001	Você pode receber {0} [Grm:Qty S="gema" P="gemas" ] Aeos todos os dias.
 OpsEvents_Event_Tips_14124_001	Não mostrar de novo este mês
@@ -19,7 +19,7 @@ OpsEvents_Event_Title_14320_Common_001	Troca aventureira
 OpsEvents_Event_Desc_14321_Common_001	Você pode trocar as moedas aventureiras coletadas durante o evento Aventura no Arvoredo de Zacian e obter a licença Unite de [Name:PokemonName Idx="2" ] e outras recompensas.\n
 OpsEvents_Banner_Title_14448_001	Itens de segurar atualizados!
 OpsEvents_Banner_Desc_14449_001	Adicionamos novos itens de segurar. Dê uma olhada neles!
-OpsEvents_Achievement_Name_14463_001	Aventureiro - Novato
+OpsEvents_Achievement_Name_14463_001	Aventureiro (Novato)
 OpsEvents_Achievement_Name_14464_001	Aventureiro - Experiente
 OpsEvents_Achievement_Name_14465_001	Aventureiro - Veterano
 OpsEvents_Achievement_Name_14466_001	Aventureiro - Elite

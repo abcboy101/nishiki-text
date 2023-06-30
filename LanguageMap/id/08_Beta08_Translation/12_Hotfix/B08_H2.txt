@@ -68,6 +68,7 @@ Pkm_Skill_Desc_13854_001	Efek Serangan Cepat: Kecepatan Serangan Dasar meningkat
 Pkm_Skill_Desc_13856_001	Efek Ghost Dive: Kecepatan Serangan Dasar meningkat.
 Pkm_Skill_Desc_13857_001	Efek Ghost Dive: Serangan meningkat.
 OpsEvents_Item_Name_13858_Common_001	Wujud UNITE Kuning (Sport): [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_002	Wujud UNITE Kuning: [Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_13922_001	Stiker (Acara 003)
 OpsEvents_Item_Name_13923_001	Stiker (Acara 002)
 OpsEvents_Item_Name_13924_Common_001	Ransel Wajah ([Name:PokemonName Idx="1" ]) ({0} hari)
@@ -86,7 +87,7 @@ System_Trainner_Backgroud_Tips_14210_001	Detail Latar Belakang Tim
 System_Trainner_Backgroud_Rules_14211_001	Cara menampilkan "Latar Belakang Tim":\nLatar belakang tim dapat ditampilkan secara manual atau otomatis.\n\n1. Secara Manual:\nSetelah mendapatkan latar belakang tim dan menyetelnya pada layar Info Pelatih, kamu dapat menampilkannya dengan menekan tombol yang ada pada layar pemuatan pertarungan.\n\n2. Secara Otomatis:\nJika syarat khusus terpenuhi, sebagian latar belakang tim akan ditampilkan secara otomatis pada layar pemuatan pertarungan.\n\nPrioritas Tampilan:\n1. Jika tampilan otomatis untuk latar belakang tim yang mempunyai syarat khusus terpenuhi, pengenalan tersebut akan selalu diprioritaskan dan ditampilkan secara otomatis. Jika itu terjadi, penyetelan latar belakang tim yang dilakukan secara manual tidak akan ditampilkan.\n\n2. Jika syarat untuk tampilan otomatis tidak terpenuhi, akan menampilkan latar belakang tim yang disetel sebelumnya dari Pelatih tercepat yang menekan tombol di layar pemuatan pertarungan. Hanya bisa menampilkan 1 latar belakang tim dari setiap tim di saat yang sama.\n\nEfek Tampilan Latar Belakang Tim:\nEfek tampilan latar belakang tim akan berubah tergantung dari jenis perangkat yang digunakan. Efek tampilan dipengaruhi dari pengaturan kualitas grafis.
 System_Trainner_Backgroud_Desc_14212_001	Syarat Tampilan: 
 System_Trainner_Backgroud_Desc_14213_001	Tampilkan dengan menekan tombol pada layar pemuatan pertarungan secara cepat
-System_Trainner_Backgroud_Desc_14214_001	Syarat tampilan khusus:
+System_Trainner_Backgroud_Desc_14214_001	Syarat tampilan khusus: 
 System_Trainner_Backgroud_Desc_14215_001	Jika semua rekan tim menggunakan Holowear berikut,\nakan ditampilkan secara otomatis pada layar pemuatan pertarungan.
 System_Trainner_Backgroud_Desc_14215_002	Jika semua rekan tim menggunakan <color=#f96726>Holowear</color> berikut,\nakan ditampilkan secara otomatis pada layar pemuatan pertarungan.
 System_Trainner_Backgroud_Btn_14217_001	Dapatkan

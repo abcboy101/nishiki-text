@@ -37,7 +37,7 @@ MATCHROOM_ROOM_RANK_RACE_Tips2	Impossible de lancer la recherche de joueurs avec
 Settlement_AllExp	Total
 Settlement_BattleReview_CheckScorePoint_Close	Fermer
 Settlement_BattleReview_CheckScorePoint_Member	Détails du score
-Settlement_BattleReview_DoublePointTips	Temps de dernière ligne droite
+Settlement_BattleReview_DoublePointTips	Dernière ligne droite
 BattleSettings_Help_jtpy_text3	La caméra suit automatiquement la capacité\npour élargir le champ de vision dans sa direction.
 BattleSettings_Help_sdtx_text1	Affiche les icônes des Pokémon adverses proches.\n<color=#ffed2a>Touchez</color> une icône pour attaquer ce Pokémon.
 InBattle_WildPokemon_Plural	Pokémon sauvages
@@ -56,3 +56,4 @@ Hint_Info_Context-1_##	Bonus de score supérieur à {0}[Grm:nbsp ]: +[Grm:nbsp ]
 Match_Success_Confirm_Button_002	Prêt
 FriendSys_JoinRomDesc	J'aimerais jouer avec toi[Grm:nbsp ]!\nAjoute-moi à ton équipe[Grm:nbsp ]!
 Battle_Invite_Limit_Tips_001	Veuillez attendre {0} [Grm:Qty S="seconde" P="secondes" ] avant d'inviter la même personne à nouveau.
+Battle_Invite_Limit_Tips_002	L'utilisateur ne répond pas. Veuillez attendre au moins {0} [Grm:Qty S="seconde" P="secondes" ] avant de réessayer.

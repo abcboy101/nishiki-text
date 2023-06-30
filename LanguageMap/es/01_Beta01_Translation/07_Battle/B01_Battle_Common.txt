@@ -56,3 +56,4 @@ Hint_Info_Context-1_##	Más de {0} puntos: +{1}
 Match_Success_Confirm_Button_002	Listo
 FriendSys_JoinRomDesc	¡Quiero combatir contigo!\n¡Añádeme a tu equipo!
 Battle_Invite_Limit_Tips_001	Debes esperar al menos {0} segundo[Grm:Qty P="s" ] si quieres invitar a la misma persona.
+Battle_Invite_Limit_Tips_002	Esta persona no ha respondido a la invitación. Espera al menos {0} segundo[Grm:Qty P="s" ] si quieres volver a intentarlo.

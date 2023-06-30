@@ -56,3 +56,4 @@ Hint_Info_Context-1_##	{0}+ Bônus de pontuação: +{1}
 Match_Success_Confirm_Button_002	Pronto
 FriendSys_JoinRomDesc	Vamos batalhar juntos!\nMe coloque na sua equipe!
 Battle_Invite_Limit_Tips_001	Você precisa esperar pelo menos {0} [Grm:Qty S="segundo" P="segundos" ] antes de convidar o mesmo Treinador de novo.
+Battle_Invite_Limit_Tips_002	Sem resposta do usuário. Aguarde pelo menos {0} [Grm:Qty S="segundo" P="segundos" ] antes de tentar outra vez.

@@ -67,7 +67,8 @@ Pkm_Skill_Desc_13853_001	Lança dois Dreepy e cada um causa dano a um Pokémon o
 Pkm_Skill_Desc_13854_001	Efeito de Ataque Rápido: velocidade de ataque básico aumentada.
 Pkm_Skill_Desc_13856_001	Efeito de Golpe Fantasma: velocidade de ataque básico aumentada.
 Pkm_Skill_Desc_13857_001	Efeito de Golpe Fantasma: Ataque aumentado.
-OpsEvents_Item_Name_13858_Common_001	[Name:PokemonName Idx="1" ]: Estilo Unite Amarelo
+OpsEvents_Item_Name_13858_Common_001	[Name:PokemonName Idx="1" ]: Estilo Unite Amarelo (Esportivo)
+OpsEvents_Item_Name_13858_Common_002	[Name:PokemonName Idx="1" ]: Estilo Unite Amarelo
 OpsEvents_Item_Name_13922_001	Adesivo (Evento 003)
 OpsEvents_Item_Name_13923_001	Adesivo (Evento 004)
 OpsEvents_Item_Name_13924_Common_001	Mochila ([Name:PokemonName Idx="1" ]) ({0} [Grm:Qty S="dia" P="dias" ])
@@ -85,7 +86,7 @@ System_Trainner_Backgroud_Btn_14209_001	Informações
 System_Trainner_Backgroud_Tips_14210_001	Informações do plano de fundo pré-batalha
 System_Trainner_Backgroud_Rules_14211_001	Os planos de fundo pré-batalha podem ser exibidos de duas maneiras.\n\nManual:\nApós obter um plano de fundo pré-batalha e selecioná-lo na tela de Informações do Treinador, você pode pressionar um botão na tela de carregamento da batalha para exibir o fundo.\n\nAutomático:\nSe determinadas condições forem atendidas, o plano de fundo pré-batalha será exibido automaticamente na tela de carregamento da batalha.\n\nPrioridade de exibição:\n1. Se as condições para a exibição automática do plano de fundo pré-batalha são atendidas, o plano de fundo ganha prioridade e é mostrado automaticamente. Quando isso ocorre, os planos de fundo definidos para o modo manual não são usados.\n\n2. Se as condições para a exibição automática não são atendidas, o primeiro Treinador a apertar o botão para exibir terá o plano de fundo dele do modo manual exibido para sua equipe. É possível exibir apenas um plano de fundo por vez para cada equipe.\n\nEfeitos na exibição do plano de fundo:\nOs efeitos na exibição dos planos de fundo pré-batalha serão diferentes de acordo com as configurações da plataforma em que estiver jogando. A exibição pode ser afetada pelas configurações de qualidade da imagem.
 System_Trainner_Backgroud_Desc_14212_001	Condições para exibição: 
-System_Trainner_Backgroud_Desc_14213_001	Aperte o botão na tela de carregamento da batalha em primeiro lugar para exibir
+System_Trainner_Backgroud_Desc_14213_001	Aperte o botão na tela de carregamento da batalha em primeiro lugar para exibir.
 System_Trainner_Backgroud_Desc_14214_001	Condições especiais de exibição: 
 System_Trainner_Backgroud_Desc_14215_001	Exibido automaticamente na tela de carregamento da batalha quando todos os Treinadores de uma equipe estiverem usando o mesmo conjunto de qualquer um dos Holowear a seguir:
 System_Trainner_Backgroud_Desc_14215_002	Exibido automaticamente na tela de carregamento da batalha quando todos os Treinadores de uma equipe estiverem usando o mesmo conjunto de qualquer um dos  <color=#f96726>Holowear</color> a seguir:
@@ -121,6 +122,6 @@ OpsEvents_Item_Name_14312_001	Plano de fundo pré-batalha (Boneco de Neve)
 OpsEvents_Banner_Title_14313_001	Novo recurso
 OpsEvents_Event_Title_14314_001	Chegaram os planos de fundo pré-batalha!
 OpsEvents_Banner_Desc_14315_001	Use-os para exibir efeitos especiais na tela de carregamento da batalha.
-OpsEvents_Banner_Desc_14476_001	Estilo Unite Amarelo
+OpsEvents_Banner_Desc_14476_001	Estilo Unite Amarelo (Esportivo)
 OpsEvents_Event_Desc_14503_001	Você pode obter recompensas especiais quando tiver raspado ao todo {0} [Grm:Qty S="raspadinha" P="raspadinhas" ].
 OpsEvents_Event_Rewards_Desc_14504_001	Se você obter um plano de fundo pré-batalha que já possui, ele será convertido em {0} [Grm:Qty S="ponto" P="pontos" ].

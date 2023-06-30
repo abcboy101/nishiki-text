@@ -58,16 +58,17 @@ Pkm_Skill_Desc_13844_001	Le lanceur avance rapidement dans la direction indiqué
 Pkm_Skill_Desc_13845_001	Le lanceur attaque dans la direction indiquée avec un souffle puissant, ce qui inflige des dégâts aux Pokémon adverses dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée. Le souffle fait brûler le sol pendant une certaine durée, ce qui inflige des dégâts sur la durée aux Pokémon adverses dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée.\nSi cette capacité est utilisée pendant que le lanceur vole avec Danse Draco, le souffle suit la trajectoire de Danse Draco, ce qui inflige des dégâts aux Pokémon adverses dans la zone d'effet et réduit leur vitesse de déplacement pendant une courte durée.
 Pkm_Skill_Desc_13846_001	Amélioration[Grm:nbsp ]: augmente les dégâts infligés aux Pokémon adverses et réduit encore plus leur vitesse de déplacement.
 Pkm_Skill_Desc_13847_001	Le lanceur vole en cercle dans la direction indiquée. Pendant qu'il vole, il inflige des dégâts continus aux Pokémon adverses proches avec des attaques de base infligeant moins de dégâts, mais avec une vitesse d'attaque augmentée.\nSi cette attaque est utilisée de nouveau pendant que le lanceur vole, il arrête de voler et se déplace sur une courte distance dans la direction indiquée.\nSi le lanceur met un Pokémon de l'équipe adverse K.O., le délai de récupération de cette capacité est réinitialisé. S'il participe à mettre un Pokémon de l'équipe adverse K.O., le délai de récupération de cette capacité est réduit.\nQuand cette capacité est utilisée, le délai de récupération de Draco-Souffle est réinitialisé.
-Pkm_Skill_Desc_13848_001	Amélioration[Grm:nbsp ]: quand le lanceur vole, ses PV sont soignés quand ses attaques de bases touchent un adversaire.
+Pkm_Skill_Desc_13848_001	Amélioration[Grm:nbsp ]: quand le lanceur vole, ses PV sont soignés quand ses attaques de base touchent un adversaire.
 Pkm_Skill_Desc_13849_001	Le lanceur projette une masse d'ombre dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et leur applique une marque.\nSi le lanceur attaque des Pokémon adverses marqués, il leur inflige des dégâts supplémentaires.\nLa quatrième fois que le lanceur inflige des dégâts à un Pokémon adverse marqué, la marque disparaît, mais les dégâts infligés sont augmentés encore plus et les PV du lanceur sont soignés.\nAprès avoir utilisé cette capacité, le lanceur se déplace sur une courte distance dans la direction indiquée.
 Pkm_Skill_Desc_13850_001	Amélioration[Grm:nbsp ]: augmente le total des dégâts de base et des dégâts supplémentaires infligés.
 Pkm_Skill_Desc_13851_001	Pendant une courte durée, la vitesse de déplacement du lanceur est augmentée et il devient invisible.\nPendant qu'il est invisible, sa jauge d'attaque renforcée se remplit.\nUne fois qu'il n'est plus invisible, la vitesse d'attaque du lanceur est augmentée pendant une courte durée.\nAprès avoir appris cette capacité, si le lanceur met un Pokémon de l'équipe adverse K.O., le délai de récupération de la capacité est réinitialisé, et l'Attaque du lanceur est augmentée jusqu'à la fin du combat. L'effet d'augmentation d'Attaque peut être cumulé.
 Pkm_Skill_Desc_13852_001	Amélioration[Grm:nbsp ]: réduit également le délai de récupération de la capacité quand le lanceur inflige des dégâts à un Pokémon adverse avec une attaque de base.
-Pkm_Skill_Desc_13853_001	Le lanceur projette deux Fantyrm, chacun infligeant des dégâts à un Pokémon adverse différent dans la zone d'effet. Moins les Pokémon adverses ont de PV, plus le Fantyrm leur inflige de dégâts.\nS'il n'y a qu'un seul Pokémon adverse dans la zone d'effet, les deux Fantyrm ciblent ce Pokémon et lui infligent des dégâts.\nLa capacité a un maximum de {0} utilisation[Grm:Qty P="s" ].
+Pkm_Skill_Desc_13853_001	Le lanceur projette deux Fantyrm, chacun infligeant des dégâts à un Pokémon adverse différent dans la zone d'effet. Moins les Pokémon adverses ont de PV, plus le Fantyrm leur inflige de dégâts.\nS'il n'y a qu'un seul Pokémon adverse dans la zone d'effet, les deux Fantyrm ciblent ce Pokémon et lui infligent des dégâts.\nCette capacité a un maximum de {0} utilisation[Grm:Qty P="s" ].
 Pkm_Skill_Desc_13854_001	Vive-Attaque[Grm:nbsp ]: augmente la vitesse d'attaque de base.
 Pkm_Skill_Desc_13856_001	Hantise[Grm:nbsp ]: augmente la vitesse d'attaque.
 Pkm_Skill_Desc_13857_001	Hantise[Grm:nbsp ]: augmente l'Attaque.
-OpsEvents_Item_Name_13858_Common_001	[Name:PokemonName Idx="1" ] en tenue Unité jaune
+OpsEvents_Item_Name_13858_Common_001	[Name:PokemonName Idx="1" ] en tenue Unité jaune (sportif)
+OpsEvents_Item_Name_13858_Common_002	[Name:PokemonName Idx="1" ] en tenue Unité jaune
 OpsEvents_Item_Name_13922_001	Autocollant (Évènement 003)
 OpsEvents_Item_Name_13923_001	Autocollant (Évènement 004)
 OpsEvents_Item_Name_13924_Common_001	Sac ([Name:PokemonName Idx="1" ]) ({0} jour[Grm:Qty P="s" ])
@@ -121,6 +122,6 @@ OpsEvents_Item_Name_14312_001	Arrière-plan d'équipe (Bonhomme de neige)
 OpsEvents_Banner_Title_14313_001	Nouvelle fonctionnalité
 OpsEvents_Event_Title_14314_001	Les arrière-plans d'équipe sont disponibles[Grm:nbsp ]!
 OpsEvents_Banner_Desc_14315_001	Vous pouvez les utiliser pour afficher des effets spéciaux dans l'écran de chargement de combat.
-OpsEvents_Banner_Desc_14476_001	Style Unité jaune
+OpsEvents_Banner_Desc_14476_001	Style Unité jaune (sportif)
 OpsEvents_Event_Desc_14503_001	Vous pourrez obtenir des récompenses spéciales en grattant un total de {0} carte[Grm:Qty P="s" ] à gratter.
 OpsEvents_Event_Rewards_Desc_14504_001	Si vous obtenez un arrière-plan d'équipe en double, il sera échangé contre {0} [Grm:Qty S="point" P="points" ].

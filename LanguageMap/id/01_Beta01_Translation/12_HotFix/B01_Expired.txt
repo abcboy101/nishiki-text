@@ -56,10 +56,10 @@ HelpSystem_TextTitle_18_001	Season Rewards
 HeroSelection_Prepared_001	Ready!
 HeroSelectionPage_AlternativeWidget_SelectHeldItem_Tips	The menu on the right can be used to change your Pokémon’s held items.
 HeroSelectionPage_Tips_1	Rekomendasi
-Hud_BufferEffectBeatBack	Shoved
+Hud_BufferEffectBeatBack	Terpental
 Hud_BufferEffectSilent	Move Lock
 Hud_BufferEffectSneered	Provoked
-Hud_BufferEffectStrikeFly	Thrown
+Hud_BufferEffectStrikeFly	Terhempas
 Hud_ImmuneNegative	Impervious
 InBattle_KOReviewWidget_TotalDamage_001	Total Damage
 InBattle_NSScoreboard_CloseTips	Press <Emoji=2> to close
@@ -153,6 +153,7 @@ TrainerItem_ItemNoExist_Tips_001	No battle items
 TrainerItem_ReachLimit_Tips_001	Maximum number of battle items reached.
 TrainerLevelUp_UnlockName_Map	A new map has been unlocked.
 TRAININGCAMP_REMIND_SELECT_POKEMON	You must first select a Pokémon.
+TrainingGM_ResetLevel	Reset Level
 TrainnerInfo_Battle_Default_001	Tidak ada
 TrainnerInfo_Result_001	Result
 Tutorial_Dialog_NS_916_001	Press <emoji=11> to learn your <color=#ff7c00>Unite Move</color>!

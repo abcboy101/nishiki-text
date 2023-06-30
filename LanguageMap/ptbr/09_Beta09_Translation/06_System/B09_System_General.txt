@@ -7,24 +7,25 @@ System_Purchase_Tips_13827_001	Se o jogo for desinstalado ou ocorrer um erro ine
 System_Purchase_Option_13828_001	Não vincular
 System_Guide_Footnote_13982_001	<emoji=101> Seguinte <emoji=109> Compartilhar
 System_Share_Desc_13983_001	Eu obtive <color=#fff500><size=60>{0}</size></color> [Grm:Qty S="emblema" P="emblemas" ] de Pokémon+ ouro.
+System_Share_Desc_13983_002	Eu obtive <color=#fff500><size=44>{0}</size></color> [Grm:Qty S="emblema" P="emblemas" ] de Pokémon+ ouro.
 System_Energy_Confirm_Desc_14010_001	Selecione um Cupom Garantido:
 System_Energy_Confirm_Title_14011_001	Seleção de Cupom Garantido
 System_Energy_Item_Desc_14012_001	É possível usar em recompensas de energia.\nPermite a você obter um emblema ouro ou emblema prata.\nA probabilidade de obter um emblema ouro é de {1}% e de obter um emblema prata é de {0}%.
 System_Energy_Item_Desc_14013_001	É possível usar em recompensas de energia.\nPermite a você obter um emblema ouro aleatório.
 System_Settings_Battle_Desc_14078_001	Travar
 System_Settings_Battle_Desc_14079_001	Movimentos travam nos alvos quando entram na área de alcance.\nOs movimentos vão travar nos alvos válidos que já estejam na área de alcance, não importando as configurações.
-System_Month_Common_14140_001	Janeiro
-System_Month_Common_14141_001	Fevereiro
-System_Month_Common_14142_001	Março
-System_Month_Common_14143_001	Abril
-System_Month_Common_14144_001	Maio
-System_Month_Common_14145_001	Junho
-System_Month_Common_14146_001	Julho
-System_Month_Common_14147_001	Agosto
-System_Month_Common_14148_001	Setembro
-System_Month_Common_14149_001	Outubro
-System_Month_Common_14150_001	Novembro
-System_Month_Common_14151_001	Dezembro
+System_Month_Common_14140_001	janeiro
+System_Month_Common_14141_001	fevereiro
+System_Month_Common_14142_001	março
+System_Month_Common_14143_001	abril
+System_Month_Common_14144_001	maio
+System_Month_Common_14145_001	junho
+System_Month_Common_14146_001	julho
+System_Month_Common_14147_001	agosto
+System_Month_Common_14148_001	setembro
+System_Month_Common_14149_001	outubro
+System_Month_Common_14150_001	novembro
+System_Month_Common_14151_001	dezembro
 OpsEvents_Rewards_Claim_Tips_14296_001	Resgate todas as recompensas de missões aventureiras primeiro.
 System_Exchange_Item_Type_14322_001	Peça de quebra-cabeça
 System_Exchange_Btn_14323_001	Trocar
@@ -36,3 +37,4 @@ Battle_Ranke_Item_Desc_14421_001	Se você tiver este cartão quando perder uma p
 Battle_Ranke_Item_Desc_14421_002	Se você tiver este cartão quando perder uma partida ranqueada, ele será consumido automaticamente e seu <emoji=301> não será reduzido naquela batalha. No entanto, o cartão não será utilizado se for detectada inatividade.\n\nVálido somente na temporada atual. Assim que a temporada terminar, ele será convertido automaticamente em cupons Aeos.
 System_Badge_Desc_14462_001	−{1@SkillEffect1Para1%} de dano recebido
 System_Badge_Share_Content_14475_001	Eu obtive <color=#fff500><size=60>{0}</size></color> [Grm:Qty S="emblema" P="emblemas" ] de Pokémon+ platina.
+System_Badge_Share_Content_14475_002	Eu obtive <color=#fff500><size=44>{0}</size></color> [Grm:Qty S="emblema" P="emblemas" ] de Pokémon+ platina.

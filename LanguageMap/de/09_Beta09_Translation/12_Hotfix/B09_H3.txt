@@ -1,7 +1,12 @@
 OpsEvents_Event_Title_14437_001	[Name:PokemonName Idx="1" ]-Festival
 OpsEvents_Event_Title_14438_001	[Name:PokemonName Idx="1" ]-Spezialladen
-OpsEvents_Item_Name_14553_Common_001	Sticker ([Name:PokemonName Idx="1" ])
+OpsEvents_Rewards_Overview_Btn_15331_001	Info zur Erscheinungsrate
+OpsEvents_Rewards_Overview_Title_15332_001	Erscheinungsrate dieses Items
+OpsEvents_Rewards_Overview_Desc_15333_001	Um diesen Preis zu erhalten, musst du dessen Preisleiste komplett auffüllen.\n\nPreisleisten-Fortschritt:\n
+OpsEvents_Rewards_Overview_Desc_15334_001	Fortschritt +{0}: {1:N4} %
+OpsEvents_Play_Guide_15335_001	Drücke den A-Knopf, um einen Pokéball zu werfen.
 Battle_Task_Countdown_Tips_15358_001	Ausstehende Mission
+OpsEvents_Event_Rule_Title_15362_001	Preiswerfen-Details
 Shop_Purchase_Item_Desc_15359_001	Dient zur Freischaltung einer besonderen Augenfarbe.
 Trainner_Apperance_Item_Desc_14817_001	Dient zur Freischaltung einer neuen Haarfarbe. (Du kannst deine Haarfarbe mithilfe von Aeos-Tickets ändern.)
 Trainner_Apperance_Item_Desc_14818_001	Dient zur Freischaltung einer neuen Augenfarbe. (Du kannst deine Augenfarbe mithilfe von Aeos-Tickets ändern.)
@@ -9,11 +14,15 @@ OpsEvents_Event_Title_15336_Common_001	Holowear-Bonus: [Name:PokemonName Idx="1"
 OpsEvents_Banner_Desc_15423_001	Du kannst dir die Angebote und besonderen Items im [Name:PokemonName Idx="1" ]-Spezialladen ansehen!
 OpsEvents_Banner_Desc_15424_001	Du kannst Holowear und Sticker zum ermäßigten Preis erhalten!
 OpsEvents_Banner_Title_15428_001	Besondere Items sind verfügbar!
+OpsEvents_Banner_Desc_15429_001	Beim Preiswerfen erhältlich!
 System_Badge_Footnote_15430_001	Drücke <emoji=101>, um fortzufahren, und <emoji=109> zum Speichern.
 OpsEvents_Event_Desc_15431_001	Wenn du eine dem Evoli-Festival zugehörige Holowear besitzt, während besagtes Event stattfindet, kannst du im Event-Bildschirm pro Holowear jeweils einen Sticker mit entsprechendem Design erhalten.
 OpsEvents_Event_Desc_15432_001	1. Während des Events wird jede Woche ein neues Fenster freigeschaltet, welches dir neue Missionen bietet, an denen du dich versuchen kannst.\n\n2. Wenn du ein neues Fenster auswählst und auf die Mitte des Bildschirms tippst, kannst du aus den verfügbaren Entwicklungen von Evoli eine zufällige erhalten und probeweise kostenlos mit ihr spielen. Diese kostenlose Probezeit kann bis zum Ende des Events beansprucht werden.\n\n3. Du kannst Belohnungen erhalten, indem du die Missionen der einzelnen Fenster abschließt.
 OpsEvents_Task_Desc_Common_15441_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] mit [Name:PokemonName Idx="1" ].
 OpsEvents_Banner_Title_15453_001	Der [Name:PokemonName Idx="1" ]-Spezialladen ist jetzt verfügbar!
+OpsEvents_Banner_Title_15454_001	Preiswerfen ist verfügbar!
+OpsEvents_Rewards_Introduction_Title_15457_001	Länge der Preisleiste
+OpsEvents_Rewards_Introduction_Desc_15458_001	Preise sind entsprechend der Länge ihrer Preisleiste in unterschiedliche Seltenheitsstufen (S, A, B, C) unterteilt.
 OpsEvents_Banner_Title_15819_001	Ab heute im Shop!
 Pkm_Suit_Name_16212_Common_001	Karo ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
 Pkm_Suit_Desc_16213_Common_001	Du kannst dir das Holowear-Set „Karo“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.

@@ -13,7 +13,7 @@ System_Shop_Name_14031_001	Boutique de lots
 OpsEvents_Banner_Title_14120_001	Cadeau spécial {0}
 OpsEvents_Event_Title_14121_001	Bonus de l'abonnement Unité
 OpsEvents_Event_Desc_14122_001	Vous pouvez recevoir {0} Gemme[Grm:Qty P="s" ] Æos chaque jour.
-OpsEvents_Event_Tips_14124_001	Ne plus afficher ce message ce mois-ci
+OpsEvents_Event_Tips_14124_001	Ne plus afficher ce \nmessage ce mois-ci
 OpsEvents_Item_Name_14319_Common_001	Pièces d'aventure
 OpsEvents_Event_Title_14320_Common_001	Échange d'aventure
 OpsEvents_Event_Desc_14321_Common_001	Vous pouvez échanger des pièces d'aventure collectées pendant l'évènement «[Grm:nbsp ]Aventure dans la forêt de Zacian[Grm:nbsp ]» pour obtenir le permis Unité pour [Name:PokemonName Idx="2" ] et d'autres récompenses.
@@ -29,7 +29,7 @@ OpsEvents_Achievement_Name_14469_001	Aventurier (Chanceux)
 OpsEvents_Shop_Exchange_Tips_14470_001	Pièces d'aventure insuffisantes. Échange impossible.
 OpsEvents_Shop_Exchange_Confirm_14471_001	Voulez-vous échanger {0} contre {1}[Grm:nbsp ]?
 OpsEvents_Task_Finish_Btn_14472_001	Terminer
-OpsEvents_Task_Finish_Confirm_14473_001	Voulez-vous utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour terminer la mission d'aventure[Grm:nbsp ]?
+OpsEvents_Task_Finish_Confirm_14473_001	Voulez-vous utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour terminer la mission de case[Grm:nbsp ]?
 OpsEvents_Event_Title_14477_001	Évènement défi des boss
 OpsEvents_Event_Title_14478_001	Nouveau boss Pokémon dans le défi des boss[Grm:nbsp ]!
 OpsEvents_Task_Desc_14479_001	Terminer le défi des boss avec n'importe quelle difficulté {0} fois
@@ -37,4 +37,4 @@ OpsEvents_Banner_Desc_14487_001	Style Unité rouge
 OpsEvents_Banner_Desc_14488_001	Style Unité rose
 OpsEvents_Banner_Desc_14489_001	Style Unité bleu (actif)
 OpsEvents_Banner_Desc_14490_001	Style Unité bleu (sportif)
-OpsEvents_Task_Complete_Tips_14499_001	Mission d'aventure terminée. Récupérez votre récompense et continuez l'aventure.
+OpsEvents_Task_Complete_Tips_14499_001	Mission de case terminée. Récupérez votre récompense et continuez l'aventure.

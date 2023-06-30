@@ -1,5 +1,4 @@
 Shop_New_Name_14285_001	Boutique spéciale d'Évoli
-Shop_New_Desc_14286_001	Boutique spéciale disponible
 System_BossRush_Guild_Tips_14287_001	Vous devez faire partie d'un club Unité pour pouvoir obtenir des points de défi des boss ainsi que des récompenses de classement.
 System_Championship_Start_Tips_14288_001	Le tournoi ne peut pas commencer car au moins une équipe possède moins de cinq joueurs.
 System_InBattle_Message_Block_Tips_14295_001	Le chat vocal et le chat rapide de ce Dresseur ont été bloqués.
@@ -25,6 +24,9 @@ Battle_Championship_Team_Name_Tips_14598_001	Entrez le nom de l'équipe (15 cara
 Battle_Start_Failed_Tips_14599_001	Un ou plusieurs joueurs de votre équipe ne remplissent pas les conditions de points d'esprit sportif. Le combat ne peut pas démarrer.
 System_Error_Tips_14600_001	Veuillez mettre le jeu à jour vers la dernière version. Le temps de téléchargement peut varier selon votre région et votre environnement.
 Battle_Match_Timeout_Tips_14601_001	La recherche de joueurs est lente.\nMettre le jeu à jour jusqu'à sa version la plus récente pourrait accélérer la recherche de joueurs.
+Shop_Purchase_Desc_14603_001	Si vous obtenez un objet en double, le prix de l'objet déjà en votre possession sera déduit du total.
+Shop_Purchase_Title_14604_001	Informations sur le prix des lots
+Shop_Purchase_Desc_14605_001	Si vous obtenez un objet en double, le prix (normal) de l'objet déjà en votre possession sera déduit du total.\nCependant, les lots coûteront toujours au moins 1 Gemme Æos.
 OpsEvents_Rewards_Desc_14606_001	Vous pouvez utiliser cet Holo-costume pendant {0} [Grm:Qty S="jour" P="jours" ].
 OpsEvents_Banner_Title_14607_001	Bonus de connexion spécial de Gourmelet
 OpsEvents_Banner_Btn_14608_001	Donner
@@ -35,6 +37,8 @@ OpsEvents_Banner_Title_14612_001	Bonus de connexion spécial de Gourmelet
 OpsEvents_Banner_Desc_14623_001	Vous pouvez participer à l'évènement pour les obtenir[Grm:nbsp ]!
 OpsEvents_Banner_Desc_14624_001	Holo-costume pastel de nouveau disponible[Grm:nbsp ]!
 OpsEvents_Banner_Desc_14625_001	Vous pouvez obtenir des réductions sur les lots d'articles de mode et permis Unité[Grm:nbsp ]!
+OpsEvents_Banner_Title_14629_001	Mise à jour des objets de combat[Grm:nbsp ]!
+OpsEvents_Banner_Desc_14630_001	De nouveaux objets de combat ont été ajoutés[Grm:nbsp ]!
 Pkm_Suit_Name_14632_Common_001	Holo-costume temporaire[Grm:nbsp ]: [Name:PokemonName Idx="1" ] commémoratif ({0} jour[Grm:Qty P="s" ])
 Pkm_Suit_Desc_14633_Common_001	Vous permet d'utiliser l'Holo-costume temporaire [Name:PokemonName Idx="1" ] commémoratif pendant {0} jour[Grm:Qty P="s" ].
 Pkm_Suit_Name_14636_001	Boîte d'Holo-costumes temporaires ({0} [Grm:Qty S="jour" P="jours" ])
