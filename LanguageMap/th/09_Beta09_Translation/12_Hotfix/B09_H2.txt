@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	ปรับแต่ง
 System_Background_Type_14506_001	พื้นหลังหน้าหลัก
 System_Background_Change_Tips_14507_001	เปลี่ยนพื้นหลังหน้าหลักแล้ว!
 System_Background_Change_Tips_14508_001	เปลี่ยนพื้นหลังหน้าหลักเป็นพื้นหลังปัจจุบันชั่วคราวแล้ว คุณสามารถเปลี่ยนเป็นพื้นหลังอื่นได้ตามต้องการ
+System_Background_Change_Tips_14509_001	ไม่สามารถรับพื้นหลังหน้าหลักนี้ได้ในตอนนี้
 System_Background_Change_Btn_14510_001	แชร์
 System_Background_Share_Desc_14511_001	พื้นหลังหน้าหลักลายที่ {0}
 System_Background_Tag_14512_001	อีเวนต์
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	เมื่อไม่ได้ต่อสู้อ�
 Pkm_Skill_Desc_14696_001	เอฟเฟกต์หลอกลวง:\nเมื่อใช้หลอกลวงขั้นที่สอง แดเมจที่สร้างจะเพิ่มขึ้น
 Pkm_Skill_Desc_14697_001	เอฟเฟกต์ท่ายูไนต์:\nฟื้นฟู HP ของผู้ใช้อย่างต่อเนื่อง
 OpsEvents_Banner_Title_14698_Common_001	ทดลองใช้[Name:PokemonName Idx="1" ]ฟรี และทำภารกิจให้เสร็จสิ้นกัน!
+OpsEvents_Event_Title_14699_001	ภารกิจพิเศษวันโปเกมอนยูไนต์
+OpsEvents_Event_Title_14700_001	ภารกิจเหรียญสีแพลทินัม 
 OpsEvents_Event_Title_14707_Common_001	คำท้า[Name:PokemonName Idx="1" ]เฟสติวัล
 OpsEvents_Event_Title_14708_Common_001	ภารกิจรับเหรียญสีแพลทินัม
 Pkm_Skill_Desc_14711_001	เอฟเฟกต์พ่นไฟ+: \nแดเมจที่สร้างเพิ่มขึ้น

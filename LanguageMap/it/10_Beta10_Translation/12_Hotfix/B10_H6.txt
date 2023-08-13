@@ -1,0 +1,55 @@
+Battle_TD_Shop_Buff_Label_16236_001	L. {0}
+OpsEvents_Banner_Title_16246_001	Stile smoking verde acqua
+OpsEvents_Banner_Title_16247_001	Stile speciale blu scuro
+OpsEvents_Event_Progress_16357_001	Dadi rimasti tra quelli ottenuti effettuando l'accesso oggi: {0}/{1}
+Battle_TD_Loading_Tips_16356_001	Tinkaton ha provocato un gran numero di Pokémon potenziati dall'energia Heos, che ora lo stanno attaccando! Collabora con i tuoi compagni di squadra per proteggere Tinkaton!
+OpsEvents_Item_Name_17013_001	Sfondo menu principale (Festa per il secondo anniversario)
+OpsEvents_Item_Desc_17014_001	Se possiedi Stile arti marziali X ([Name:PokemonName Idx="1" ]), puoi ottenere una fantastica ricompensa.
+OpsEvents_Event_Shop_Btn_17015_001	Negozio
+Pkm_Suit_Name_17017_001	Stile arti marziali X ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_17018_001	Stile arti marziali Y ([Name:PokemonName Idx="1" ])
+OpsEvents_Banner_Title_17019_001	Stile arti marziali X
+OpsEvents_Banner_Title_17020_001	Stile arti marziali Y
+OpsEvents_Event_Desc_17021_001	Puoi accumulare Gettoni grotta Y partecipando alla Sfida della grotta cristallina di [Name:PokemonName Idx="1" ] e scambiarli con la licenza Unite Y di [Name:PokemonName Idx="3" ] e altre ricompense.
+OpsEvents_Event_Help_Desc_17022_001	Esplora la grotta cristallina nel corso dell'evento e segui le tracce di [Name:PokemonName Idx="1" ].\n\n1. Effettuando l'accesso durante il periodo dell'evento, potrai ottenere {0} dad[Grm:Qty S="o" P="i" ] al giorno. Puoi lanciare un dado per avanzare di un numero di caselle pari al numero uscito.\nPuoi possedere soltanto un dado ottenuto tramite l'accesso per volta.\n\n2. Se non ti soddisfa il numero uscito, puoi tirare di nuovo il dado usando delle monete Heos. Se lo farai, il risultato sarà un numero maggiore del precedente.\nPuoi lanciare nuovamente ciascun dado un massimo di {1} volt[Grm:Qty S="a" P="e" Idx="1" ].\n\n3. Ogni volta che raggiungerai una casella, sbloccherai missioni casella la cui difficoltà dipenderà dal numero di stelle della casella stessa. Potrai lanciare un altro dado solo una volta completata una delle missioni della suddetta casella.\n\n4. Puoi completare immediatamente una missione usando {2} gemm[Grm:Qty S="a" P="e" Idx="2" ] Heos.\nCompletare una missione usando gemme Heos aumenta di {3} il numero di Gettoni grotta Y che puoi ottenere.\n\n5. Se raggiungi un punto della mappa in cui il percorso si biforca, puoi scegliere in che direzione andare, e c'è una certa probabilità di ottenere più ricompense se scegli il percorso con le missioni casella che hanno livelli di difficoltà più alti:\n{4} Getton[Grm:Qty S="e" P="i" Idx="4" ] grotta Y: {5}%\n{6} Getton[Grm:Qty S="e" P="i" Idx="6" ] grotta Y: {7}%\n\n6. Se raggiungi una casella bonus, potrai avanzare ulteriormente di un numero di caselle casuale compreso tra {8} e {9}.\n\n7. Puoi continuare a usare i dadi che hai ottenuto scambiando punti evento in "[Name:MapName Idx="2" ]".\n\n8. Se hai più di un dado, lancerai per primo quello ottenuto effettuando l'accesso.
+TrainingGM_OpenAI_002	Attacchi
+TrainingGM_CloseAI_002	Attacchi
+OpsEvents_Item_Name_17199_001	Gettone grotta Y
+Pkm_Suit_Name_17200_Common_001	Holowear in prestito per {0} giorn[Grm:Qty S="o" P="i" ]: Stile marino ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_17201_Common_001	Permette di ottenere l'Holowear Stile marino ([Name:PokemonName Idx="1" ]) in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
+OpsEvents_Shop_Name_17202_001	Negozio delle occasioni per il secondo anniversario
+OpsEvents_Event_Title_17203_001	Ricevere Holowear ([Name:PokemonName Idx="1" ]) senza costo
+OpsEvents_Event_Desc_17204_001	Se mentre l'evento è in corso possiedi un certo Holowear specifico per [Name:PokemonName Idx="1" ], puoi ricevere l'Holowear visualizzato senza costo.
+OpsEvents_Banner_Title_17205_001	Solo chi ha ottenuto l'Holowear specifico per Mewtwo può ricevere questo Holowear senza costo.
+Trainner_Suit_Name_17242_001	Set teatro
+Trainner_Suit_Name_17243_001	Set teatro: accessorio capelli
+Trainner_Suit_Name_17244_001	Set teatro: completo
+Avatar_Frame_Source_17245_Common_001	Inclusa con Stile teatro ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_17357_001	Gettoni grotta X
+Trainner_Suit_Name_17380_001	Set pirata 2
+Trainner_Suit_Name_17381_001	Set pirata 2: accessorio capelli
+Trainner_Suit_Name_17382_001	Set pirata 2: completo
+Trainner_Suit_Name_17383_001	Set pirata 2 (verde)
+Trainner_Suit_Name_17384_001	Set pirata 2 (verde): accessorio capelli
+Trainner_Suit_Name_17385_001	Set pirata 2 (verde): completo
+Trainner_Suit_Name_17386_001	Set pirata 2 (lilla)
+Trainner_Suit_Name_17387_001	Set pirata 2 (lilla): accessorio capelli
+Trainner_Suit_Name_17388_001	Set pirata 2 (lilla): completo
+System_Return_Benefits_Result_Desc_17480_001	Bonus lotta Allenatori di ritorno: +{0}
+System_Achievement_Name_Common_17481_001	Esordiente cambio stile di lotta
+System_Achievement_Name_Common_17481_002	Esordiente Psicobrucia Globale
+System_Achievement_Name_Common_17482_001	Specialista cambio stile di lotta
+System_Achievement_Name_Common_17482_002	Specialista Psicobrucia Globale
+System_Achievement_Name_Common_17483_001	Master cambio stile di lotta
+System_Achievement_Name_Common_17483_002	Master Psicobrucia Globale
+OpsEvents_Item_Name_17494_Common_001	Holowear in prestito per {0} giorn[Grm:Qty S="o" P="i" ]: [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])
+OpsEvents_Item_Desc_17495_Common_001	Permette di ottenere l'Holowear [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ]) in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
+Shop_Purchase_UniteLicense_Reminder_17554_001	Questa licenza Unite è attualmente disponibile anche in offerta in un pacchetto con un pass premium. Puoi visualizzare l'offerta, oppure puoi procedere e ottenere questa licenza al prezzo normale di {0} <emoji=501> selezionando "Ottieni".
+Shop_Purchase_UniteLicense_Reminder_17555_001	Questa licenza Unite è attualmente disponibile anche in offerta in un pacchetto con un pass premium. Puoi visualizzare l'offerta, oppure puoi procedere e ottenere questa licenza al prezzo normale di {0} <emoji=502> selezionando "Ottieni".
+OpsEvents_Banner_Title_17566_001	Negozio delle occasioni per il secondo anniversario ora disponibile!
+OpsEvents_Banner_Title_17567_001	Puoi dare un'occhiata agli articoli scontati nel negozio delle occasioni per il secondo anniversario!
+OpsEvents_Item_Name_17837_001	Dado
+OpsEvents_Item_Desc_17838_001	Lanciando il dado, avanzerai di un numero di caselle pari al numero uscito.
+OpsEvents_Shop_Exchange_Tips_17839_001	Non puoi effettuare lo scambio perché non hai abbastanza Gettoni grotta.
+System_Test_18078_Common_001	[Name:ItemName Idx="1" ]
+System_Test_18127_Common_001	[Name:MapName Idx="1" ]1

@@ -480,7 +480,7 @@ BattlePass_ButtonGetReward	一括受け取り
 BattlePass_ButtonGetSpecialCard	バトルパス購入
 BattlePass_BuyLevelTip	<color=#ff9c00><size=30>{0}</size></color>レベル購入する
 BattlePass_BuyLevel_AddExp	バトルパスレベル+{0}
-BattlePass_BuyLevel_Success	購入完了！バトルパスレベルが{0}になりました！
+BattlePass_BuyLevel_Success	購入完了！\nバトルパスレベルが{0}になりました！
 BattlePass_BuyPassElitePassTitle	プレミアムパスPlus
 BattlePass_BuyPassNormalPassTitle	プレミアムパス
 BattlePass_BuyPassSuccess	購入しました！
@@ -664,7 +664,7 @@ System_Remainingtime_Sec_4	{0}秒
 System_Remainingtime_Sec_12891_001	{0}秒
 Outsideitem_AoescoinDouble_Use1	{0}の効果が\n{1}日追加されました。
 PersonSettle_AddSpeed	エナジーブースト中！
-PersonSettle_Energy	エオスエナジー
+PersonSettle_Energy	エオス\nエナジー
 Item_Acquired_Access_001	イベントで獲得
 PokemonBox_Assist	補佐能力
 PokemonBox_Survival	耐久能力
@@ -852,7 +852,7 @@ TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	バトルアイテム選択
 TrainerItem_Skill_CD	待ち時間：{0}秒
 TrainerJourney_Tips_Item	この報酬を解放するには、バトルでたくさんのバトルポイントを獲得する必要があります。
-Use_Avatar_Tip	対応するユナイトライセンスを所持していないため、このポケモンホロウェアを使用できません。
+Use_Avatar_Tip	対応するユナイトライセンスを\n所持していないため、\nこのポケモンホロウェアを使用できません。
 Use_Time_Ntf	使用時間が残り5分未満のアイテムです。
 Name_ChangeCard_001	リネームカード
 SystemUnlock_Tips	{1}は、\nトレーナーレベル{0}で解放されます。

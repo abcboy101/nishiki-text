@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Customize
 System_Background_Type_14506_001	Main Menu Background
 System_Background_Change_Tips_14507_001	Main menu background changed!
 System_Background_Change_Tips_14508_001	The background has been temporarily changed. You can change to another background of your choice anytime.
+System_Background_Change_Tips_14509_001	This background is not currently available.
 System_Background_Change_Btn_14510_001	Share
 System_Background_Share_Desc_14511_001	Main menu backgrounds unlocked: {0}
 System_Background_Tag_14512_001	Limited-Time
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Has the user continually recover HP when it is not in c
 Pkm_Skill_Desc_14696_001	Foul Play Effect: Damage dealt by the second stage of Foul Play increased.
 Pkm_Skill_Desc_14697_001	Unite Move Effect: Continually restoring the user’s HP.
 OpsEvents_Banner_Title_14698_Common_001	Try out [Name:PokemonName Idx="1" ] at no cost and complete the missions.
+OpsEvents_Event_Title_14699_001	Pokémon[Grm:nbsp ]UNITE Weekend Special Missions
+OpsEvents_Event_Title_14700_001	Platinum Emblem Missions
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ] Festival Challenge
 OpsEvents_Event_Title_14708_Common_001	Platinum Emblem Missions
 Pkm_Skill_Desc_14711_001	Flamethrower+ Effect: Damage increased.

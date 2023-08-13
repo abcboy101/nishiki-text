@@ -48,7 +48,7 @@ OpsEvents_Item_Name_13512_001	フレーム（おちゃかいスタイル）
 OpsEvents_Event_Title_13751_001	スイートログインボーナス
 OpsEvents_Event_Title_13752_001	スイートチャレンジ\nミッション
 OpsEvents_Event_Title_13753_001	スイートイベント
-Pkm_Skill_Name_13807_001	ドラグーンショット
+Pkm_Skill_Name_13807_001	ユナイトわざ：ドラグーンショット
 Pkm_Skill_Name_13829_001	クリアボディ
 Pkm_Skill_Name_13833_001	りゅうのいぶき+
 Pkm_Skill_Desc_13841_001	能力低下を受けたとき、その効果の持続時間を短くする。
@@ -72,7 +72,7 @@ OpsEvents_Item_Name_13858_Common_002	ユナイトスタイル（イエロー）\
 OpsEvents_Item_Name_13922_001	シール（WT2023）
 OpsEvents_Item_Name_13923_001	シール（チャレンジデイ）
 OpsEvents_Item_Name_13924_Common_001	フェイスリュック\n（[Name:PokemonName Idx="1" ]）（{0}日間）
-OpsEvents_Item_Desc_13925_Common_001	フェイスリュック（[Name:PokemonName Idx="1" ]）を{0}日間無料体験できます。
+OpsEvents_Item_Desc_13925_Common_001	フェイスリュック（[Name:PokemonName Idx="1" ]）を\n{0}日間無料体験できます。
 OpsEvents_Rewards_Desc_13926_001	ギフト獲得数：<color=#ff6c13>{0}</color>/<color=#ff6c13>{1}</color>\nミュウのメダル獲得数：<color=#ff6c13>{2}</color>/<color=#ff6c13>{3}</color>
 OpsEvents_Friends_Invite_Rules_13927_001	1.トレーナーレベルが{0}に達すると、招待コードが有効になります。招待コードはトレーナーごとの専用コードです。各トレーナーは好きなだけ招待コードでトレーナーを招待できます。\n2.招待コードを連携できるトレーナーは、『Pokémon[Grm:nbsp ]UNITE』に登録して{1}日以内、かつトレーナーレベル{2}以下のトレーナーのみです。各トレーナーが連携できる招待コードは{3}つまでです。連携後の変更はできません。\n3.招待されたトレーナーが連携を完了すると、招待したトレーナーはギフトを1個、最大{4}個まで獲得できます。招待されたトレーナーが活躍ミッションをクリアすると、招待したトレーナーはブロンズのミュウのメダルを1つ、最大{5}つ獲得できます。\n4.ゲストアカウントのトレーナーでも招待コードを連携できますが、ともだち招待ミッションの進捗にはカウントされません。
 OpsEvents_Item_Name_13928_001	ともだち招待ギフト

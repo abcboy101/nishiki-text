@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	커스터마이즈
 System_Background_Type_14506_001	홈 배경
 System_Background_Change_Tips_14507_001	홈 배경을 변경했습니다!
 System_Background_Change_Tips_14508_001	일시적으로 현재 홈 배경으로 변경되었습니다. 다른 배경으로 자유롭게 변경할 수 있습니다.
+System_Background_Change_Tips_14509_001	현재는 이 홈 배경을 획득할 수 없습니다.
 System_Background_Change_Btn_14510_001	공유
 System_Background_Share_Desc_14511_001	{0}개째 홈 배경
 System_Background_Tag_14512_001	이벤트
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	전투에서 벗어나 있는 동안 자신의 HP를 �
 Pkm_Skill_Desc_14696_001	속임수 효과:\n속임수 2단계에서 주는 데미지가 증가한다.
 Pkm_Skill_Desc_14697_001	유나이트 기술 효과:\n자신의 HP를 계속 회복한다.
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ] 무료 체험을 획득하고 미션을 클리어하자.
+OpsEvents_Event_Title_14699_001	포켓몬 유나이트 데이 스페셜 미션
+OpsEvents_Event_Title_14700_001	플래티넘 메달 미션
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ] 페스티벌 챌린지
 OpsEvents_Event_Title_14708_Common_001	플래티넘 메달 획득 미션
 Pkm_Skill_Desc_14711_001	화염방사+ 효과:\n데미지가 증가한다.

@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	自定义
 System_Background_Type_14506_001	主页面背景
 System_Background_Change_Tips_14507_001	已变更主页面背景！
 System_Background_Change_Tips_14508_001	已暂时变更为当前的主页面背景。可自由变更为其他背景。
+System_Background_Change_Tips_14509_001	当前无法获得此主页面背景。
 System_Background_Change_Btn_14510_001	分享
 System_Background_Share_Desc_14511_001	第{0}个主页背景
 System_Background_Tag_14512_001	活动
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	在脱离战斗期间会持续回复自身体力。\n�
 Pkm_Skill_Desc_14696_001	移花接木引发的效果：\n增加移花接木的第2段攻击造成的伤害。
 Pkm_Skill_Desc_14697_001	集结招式引发的效果：\n持续回复自身体力。
 OpsEvents_Banner_Title_14698_Common_001	获得[Name:PokemonName Idx="1" ]的免费体验并完成任务吧。
+OpsEvents_Event_Title_14699_001	宝可梦集结日特别任务
+OpsEvents_Event_Title_14700_001	白金徽章任务
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]庆典挑战
 OpsEvents_Event_Title_14708_Common_001	白金徽章获得任务
 Pkm_Skill_Desc_14711_001	喷射火焰+引发的效果：\n增加伤害。

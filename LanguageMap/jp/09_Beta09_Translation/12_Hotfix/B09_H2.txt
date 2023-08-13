@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	カスタマイズ
 System_Background_Type_14506_001	ホーム背景
 System_Background_Change_Tips_14507_001	ホーム背景を変更しました！
 System_Background_Change_Tips_14508_001	一時的に現在のホーム背景に変更されました。他の背景に自由に変更できます。
+System_Background_Change_Tips_14509_001	現在はこのホーム背景を獲得できません。
 System_Background_Change_Btn_14510_001	シェア
 System_Background_Share_Desc_14511_001	{0}個目のホーム背景
 System_Background_Tag_14512_001	イベント
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	戦闘から離れているあいだ、自分のHPが�
 Pkm_Skill_Desc_14696_001	イカサマによる効果：\nイカサマの2段目で与える\nダメージが増加する。
 Pkm_Skill_Desc_14697_001	ユナイトわざによる効果：\n自分のHPが回復し続ける。
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ]の無料体験を獲得し、ミッションをクリアしましょう。
+OpsEvents_Event_Title_14699_001	ポケモンユナイトの日スペシャルミッション
+OpsEvents_Event_Title_14700_001	プラチナメダルミッション
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]フェスティバルチャレンジ
 OpsEvents_Event_Title_14708_Common_001	プラチナメダル 獲得ミッション
 Pkm_Skill_Desc_14711_001	かえんほうしゃ+による効果：\nダメージが増加する。
@@ -119,7 +122,7 @@ Battle_Special_Skill_Buff_Desc_14780_001	ゴール速度が大幅アップ。
 Battle_Special_Skill_Buff_Desc_14781_001	少しのあいだ、ポケモンの移動速度が上がり、さらに一瞬でゴールできるようになる。
 Battle_Team_Task_Status_Tips_14782_001	アピールミッションクリア！
 Battle_Team_Task_Status_Tips_14783_001	まだアピールミッションをクリアしていません！
-Battle_Team_Task_Status_Tips_14783_002	アピールミッションをクリアできませんでした。
+Battle_Team_Task_Status_Tips_14783_002	アピールミッションを\nクリアできませんでした。
 Battle_Random_Task_Desc_14784_001	[Name:PokemonName Idx="1" ]を{0}回KOしよう
 Battle_Random_Task_Desc_14785_001	相手のポケモンを{0}回KOしよう
 Battle_Random_Task_Desc_14786_Common_001	[Name:PokemonName Idx="1" ]か[Name:PokemonName Idx="2" ]を{0}回KOしよう
@@ -220,5 +223,5 @@ OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ]フェスティバ�
 OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ]フェスティバル期間特別販売！
 OpsEvents_Task_Complete_Desc_15071_001	本日のミッションはクリア済みです
 OpsEvents_Event_Time_Remain_15072_001	この賞品ラインナップの期間が終了するまで残り：{0}
-OpsEvents_Banner_Desc_15330_001	新シーズンのバトルパスがスタート！バトルパスレベルを上げてランク保護カードをゲットしよう！ 
+OpsEvents_Banner_Desc_15330_001	新シーズンのバトルパスが\nスタート！\nバトルパスレベルを上げて\nランク保護カードをゲットしよう！ 
 OpsEvents_Rewards_Box_Name_15380_001	ユナイトライセンスの\n欠片セレクトボックス

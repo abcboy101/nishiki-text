@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Apparence
 System_Background_Type_14506_001	Arrière-plan du menu principal
 System_Background_Change_Tips_14507_001	Arrière-plan du menu principal modifié[Grm:nbsp ]!
 System_Background_Change_Tips_14508_001	L'arrière-plan a été temporairement modifié. Vous pouvez le changer quand vous voulez.
+System_Background_Change_Tips_14509_001	Cet arrière-plan n'est pas disponible pour le moment.
 System_Background_Change_Btn_14510_001	Partager
 System_Background_Share_Desc_14511_001	Arrière-plans du menu principal débloqués[Grm:nbsp ]: {0}
 System_Background_Tag_14512_001	Durée limitée
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Quand le lanceur n'est pas en combat, ses PV sont conti
 Pkm_Skill_Desc_14696_001	Tricherie[Grm:nbsp ]: les dégâts infligés pendant la deuxième phase de Tricherie sont augmentés.
 Pkm_Skill_Desc_14697_001	Effet capacité Unité[Grm:nbsp ]: les PV du lanceur se régénèrent graduellement.
 OpsEvents_Banner_Title_14698_Common_001	N'hésitez pas à essayer [Name:PokemonName Idx="1" ] sans frais et à terminer les missions.
+OpsEvents_Event_Title_14699_001	Missions spéciales du Week-end Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_14700_001	Missions de Médailles en platine
 OpsEvents_Event_Title_14707_Common_001	Défi du festival d'[Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Missions de Médailles en platine
 Pkm_Skill_Desc_14711_001	Lance-Flammes[Grm:nbsp ]+[Grm:nbsp ]:\naugmente les dégâts infligés.

@@ -6,19 +6,20 @@ System_Background_Entrance_Name_14505_001	Kustomisasi
 System_Background_Type_14506_001	Latar Belakang Utama
 System_Background_Change_Tips_14507_001	Latar belakang utama diganti!
 System_Background_Change_Tips_14508_001	Diganti menjadi latar belakang utama ini untuk sementara. Dapat diganti ke latar belakang lainnya.
+System_Background_Change_Tips_14509_001	Latar belakang utama ini tidak dapat diperoleh untuk saat ini.
 System_Background_Change_Btn_14510_001	Bagikan
 System_Background_Share_Desc_14511_001	Latar Belakang Utama {0}
 System_Background_Tag_14512_001	Acara
 System_Background_FootNote_14513_001	Ganti latar belakang utama
 System_Settings_Option_14517_001	Tampilkan pesan ketika level Pokémon naik
 OpsEvents_Rewards_Desc_14519_Common_001	Dapat memperoleh hadiah jika memiliki Wujud Kotak-Kotak: [Name:PokemonName Idx="1" ].
-Pkm_Suit_Name_14526_Common_001	Wujud Hantu: [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14526_Common_001	Wujud Hantu:\n[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	Disertai dengan Wujud Hantu: [Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_14528_Common_001	Stiker (Wujud Hantu: [Name:PokemonName Idx="1" ])
-Pkm_Suit_Name_14529_Common_001	Wujud Anggun: [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14529_Common_001	Wujud Anggun:\n[Name:PokemonName Idx="1" ]
 Pkm_Suit_Desc_14530_Common_001	Disertai dengan Wujud Anggun: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14531_001	Wujud Ilmuwan: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14537_Common_001	Wujud Penjelajah: [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14531_001	Wujud Ilmuwan:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14537_Common_001	Wujud Penjelajah:\n[Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_14541_001	Wujud Hantu
 Pkm_Suit_Name_14542_001	Wujud Anggun
 Pkm_Suit_Name_14543_001	Wujud Ilmuwan
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Memulihkan HP diri sendiri secara berkelanjutan ketika 
 Pkm_Skill_Desc_14696_001	Efek Main Curang: Meningkatkan kerusakan yang disebabkan pada tahap ke-2 jurus Main Curang.
 Pkm_Skill_Desc_14697_001	Efek Jurus UNITE: Memulihkan HP diri sendiri secara terus menerus.
 OpsEvents_Banner_Title_14698_Common_001	Dapatkan uji coba gratis [Name:PokemonName Idx="1" ] dan selesaikan misinya.
+OpsEvents_Event_Title_14699_001	Misi Spesial Hari Pokémon UNITE
+OpsEvents_Event_Title_14700_001	Misi Medali Platinum
 OpsEvents_Event_Title_14707_Common_001	Tantangan Festival [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Tantangan Perolehan Medali Platinum
 Pkm_Skill_Desc_14711_001	Efek Semburan Api+: Kerusakan meningkat.
@@ -153,8 +156,8 @@ OpsEvents_Item_Name_14820_001	Lensa Kontak Berwarna (Hijau Pucat)
 OpsEvents_Item_Name_14821_001	Lensa Kontak Berwarna (Coklat Muda)
 OpsEvents_Item_Name_14822_001	Pewarna Rambut (Merah)
 OpsEvents_Item_Name_14823_001	Pewarna Rambut (Ungu Muda)
-Pkm_Suit_Name_14824_Common_001	Wujud UNITE Pink: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14825_Common_001	Wujud UNITE Hijau: [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14824_Common_001	Wujud UNITE Pink:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14825_Common_001	Wujud UNITE Hijau:\n[Name:PokemonName Idx="1" ]
 Trainner_Suit_Name_14826_001	Setelan Hantu (Merah Persik)
 Trainner_Suit_Name_14827_001	Setelan Hantu (Merah Persik): Atasan dan Bawahan
 Trainner_Suit_Name_14828_001	Setelan Hantu (Merah Persik): Aksesori Kepala

@@ -288,7 +288,7 @@ BattleSettings_Control_AtkModeAdvance	Commandes avancées
 BattleSettings_Control_AtkMode	Commandes des attaques
 MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	Rang actuel
 Pokemon_OtherDes_Second_001	s
-Energy_Lottery_MultiDraw	Échanger {0} fois
+Energy_Lottery_MultiDraw	Échanger\n{0} fois
 Shop_TimeH	{0} h 
 Profile_Time_Min	min
 Login_GameStart_Text_001	Commencer
@@ -323,7 +323,7 @@ FriendSys_SelfTeam	Équipe alliée
 Shop_Price	Prix
 Tutorial_Newbie_RewardHero_Congrats_001	Reçu[Grm:nbsp ]!
 FriendSys_InBatting	En combat
-Training_GM_Invincible_001	Invulnérable
+Training_GM_Invincible_001	Invulnérabilité
 PokemonBox_Follow_Text_001	Favori
 PokemoBox_SetFollowSucess	Vous avez choisi votre Pokémon favori.
 Setting_LanguageChange	Changer

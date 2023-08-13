@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Anpassen
 System_Background_Type_14506_001	Hauptmenü-\nHintergrund
 System_Background_Change_Tips_14507_001	Hauptmenü-Hintergrund geändert!
 System_Background_Change_Tips_14508_001	Der Hintergrund wurde temporär geändert. Du kannst jederzeit einen anderen wählen.
+System_Background_Change_Tips_14509_001	Dieser Hintergrund ist derzeit nicht erhältlich.
 System_Background_Change_Btn_14510_001	Teilen
 System_Background_Share_Desc_14511_001	Hauptmenü-Hintergrund Nummer {0}
 System_Background_Tag_14512_001	Zeitlich begrenzt
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Der Anwender regeneriert kontinuierlich KP, wenn er ger
 Pkm_Skill_Desc_14696_001	Schmarotzer: Der beim zweiten Einsatz der Attacke zugefügte Schaden wird erhöht.
 Pkm_Skill_Desc_14697_001	Unite-Attacke: Der Anwender regeneriert kontinuierlich KP.
 OpsEvents_Banner_Title_14698_Common_001	Du kannst probeweise kostenlos mit [Name:PokemonName Idx="1" ] spielen und Missionen abschließen.
+OpsEvents_Event_Title_14699_001	Spezial-Missionen zum Pokémon[Grm:nbsp ]UNITE-Wochenende
+OpsEvents_Event_Title_14700_001	Stärkungsmedaillen-\nMissionen (Platin)
 OpsEvents_Event_Title_14707_Common_001	Herausforderung zum [Name:PokemonName Idx="1" ]-Festival
 OpsEvents_Event_Title_14708_Common_001	Stärkungsmedaillen-Missionen (Platin)
 Pkm_Skill_Desc_14711_001	Flammenwurf+: Der verursachte Schaden wird erhöht.

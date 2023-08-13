@@ -1,0 +1,71 @@
+OpsEvents_Event_Title_15824_001	2e anniversaire
+OpsEvents_Event_Desc_15825_001	Créez votre récapitulatif de 2e année
+OpsEvents_Review_Data_Count_15827_001	{0}
+OpsEvents_Event_Title_15844_001	Cadeau du 2e anniversaire
+OpsEvents_Review_Entrance_15845_001	Pokémon[Grm:nbsp ]UNITE[Grm:nbsp ]: 2e année
+OpsEvents_Event_Title_15846_001	Évènement distributeur de cadeaux du 2e anniversaire
+OpsEvents_Event_Rewards_Tips_15847_001	Vous pouvez obtenir {0} Anniversaire [Grm:Qty S="Ball" P="Balls" ] aujourd'hui.
+OpsEvents_Event_Rewards_Tips_15848_001	Les Anniversaire Balls sont réinitialisées\nle lendemain de leur obtention.
+OpsEvents_Event_Desc_15849_001	Pendant la durée de l'évènement, vous pouvez obtenir {0} Anniversaire [Grm:Qty S="Ball" P="Balls" ] sans frais tous les jours, jusqu'à un maximum de {1}. Vous ne pouvez les utiliser que le jour de leur obtention, car elles se réinitialisent le lendemain.
+OpsEvents_Event_Rewards_Tips_15850_001	Nombre d'Anniversaire Balls obtenues[Grm:nbsp ]: <color=#ff5215>{0}</color>/{1}
+OpsEvents_Event_Desc_15851_001	Vous avez obtenu des Anniversaire Balls ! Vous ne pouvez les utiliser\nque le jour de leur obtention, car elles seront réinitialisées le lendemain.\nVeuillez les lancer dans le distributeur de cadeaux dès que possible.
+OpsEvents_Play_Btn_15852_001	Viser un cadeau
+OpsEvents_Event_Rewards_Tips_15853_001	Veuillez attendre que les cadeaux soient mis à jour.
+OpsEvents_Event_Title_15899_001	Vous pouvez lancer des Anniversaire Balls pour obtenir des cadeaux[Grm:nbsp ]!
+OpsEvents_Event_Desc_15900_001	La collection du 2e anniversaire est disponible[Grm:nbsp ]! Vous pouvez obtenir de beaux cadeaux[Grm:nbsp ]!
+OpsEvents_Data_Review_Btn_15975_001	Créer le récapitulatif
+OpsEvents_Event_Title_16014_Common_001	Collection [Name:PokemonName Idx="1" ] groupe de musique
+OpsEvents_Event_Title_16015_001	Collection du 2e anniversaire
+OpsEvents_Banner_Title_16062_001	Style illusionniste
+OpsEvents_Banner_Title_16063_001	Style fanfare
+Pkm_UniteLicense_Name_15873_001	Permis Unité X[Grm:nbsp ]: [Name:PokemonName Idx="1" ]
+Pkm_UniteLicense_Desc_15874_001	Permet d'utiliser [Name:PokemonName Idx="1" ] en combat.
+Chat_Flash_Pkm_15875_001	Je choisis [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+Pkm_UniteLicense_Name_15876_001	Permis temporaire X pour [Name:PokemonName Idx="1" ] ({0} [Grm:Qty S="jour" P="jours" ])\n
+Pkm_UniteLicense_Desc_15877_001	Permet d'utiliser [Name:PokemonName Idx="1" ] en combat pendant {0} [Grm:Qty S="jour" P="jours" ].
+Pkm_UniteLicense_Name_15878_001	Permis Unité Y[Grm:nbsp ]: [Name:PokemonName Idx="1" ]
+Pkm_UniteLicense_Desc_15879_001	Permet d'utiliser [Name:PokemonName Idx="1" ] en combat.
+Chat_Flash_Pkm_15880_001	Je choisis [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+Pkm_UniteLicense_Name_15881_001	Permis temporaire Y pour [Name:PokemonName Idx="1" ] ({0} [Grm:Qty S="jour" P="jours" ])
+Pkm_UniteLicense_Desc_15882_001	Permet d'utiliser [Name:PokemonName Idx="1" ] en combat pendant {0} [Grm:Qty S="jour" P="jours" ].
+Shop_Item_Type_15969_001	Boîte d'effets spéciaux pour capacités
+Pkm_Skill_Effect_Option_15970_001	Paramètres des effets spéciaux des capacités
+Pkm_Skill_Effect_Desc_15971_001	En équipant une boîte d'effets spéciaux pour capacités, vous pouvez changer certains effets de capacités d'Holo-costumes en effets spéciaux.
+Pkm_Skill_Effect_Name_15972_Common_001	Effet standard\n[Name:PokemonName Idx="1" ] groupe de musique - capacité {0}
+Pkm_Skill_Effect_Name_15973_Common_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] groupe de musique - capacité {0}
+Pkm_Skill_Effect_Option_15974_001	Capacité {0}
+Pkm_Skill_Effect_Source_Desc_16011_001	À obtenir avec le distributeur de cadeaux
+Trainner_Suit_Name_16021_001	Tenue de pirate (vert)
+Trainner_Suit_Name_16022_001	Tenue de pirate (vert)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_16023_001	Tenue de pirate (vert)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_16027_001	Uniforme (CMP 2023)
+Pkm_Suit_Name_16035_Common_001	[Name:PokemonName Idx="1" ] fanfare
+Trainner_AvatarFrame_Desc_16071_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] chanteuse.
+OpsEvents_Task_Desc_16107_Common_001	Participer à {0} [Grm:Qty S="combat" P="combats" ] incluant [Name:PokemonName Idx="1" ] dans l'une des deux équipes.
+OpsEvents_Task_Desc_16107_Common_002	Participer à {0} [Grm:Qty S="combat" P="combats" ] où l'une des deux équipes inclut un [Name:PokemonName Idx="1" ] pouvant méga-évoluer en Méga-Mewtwo Y.
+Trainner_Suit_Name_16158_001	Tenue de compétition (saison 13)
+Trainner_Suit_Name_16159_001	Tenue de compétition (saison 13)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_16160_001	Tenue de compétition (saison 13)[Grm:nbsp ]: haut
+Trainner_Suit_Name_16161_001	Tenue de compétition (saison 13)[Grm:nbsp ]: bas
+Trainner_Suit_Name_16162_001	Tenue de compétition (saison 13)[Grm:nbsp ]: gants
+Trainner_Suit_Name_16163_001	Tenue de compétition (saison 13)[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_16164_001	Tenue de compétition (saison 13)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_16171_001	Tenue de pirate (violet clair)
+Trainner_Suit_Name_16172_001	Tenue de pirate (violet clair)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_16173_001	Tenue de pirate (violet clair)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_16174_001	Uniforme (CMP 2023)
+Trainner_Item_Name_16175_001	Couleur de cheveux (vert)
+Trainner_Item_Name_16176_001	Lentilles de couleur (bleu)
+Trainner_Item_Name_16177_001	Lentilles de couleur (rose brillant)
+OpsEvents_Event_Guide_Tips_16179_001	Vous pouvez obtenir des récompenses en explorant la caverne de cristal[Grm:nbsp ]!
+OpsEvents_Play_Btn_16180_001	Relancer le dé ({0}/{1})
+OpsEvents_Play_Tips_16181_001	Si vous utilisez des Pièces Æos pour relancer le dé, le chiffre obtenu sera plus élevé que le précédent.
+OpsEvents_Play_Confirm_Tips_16182_001	Utiliser {0} [Grm:Qty S="Pièce" P="Pièces" ] Æos pour relancer le dé[Grm:nbsp ]? Si vous relancez le dé, le chiffre obtenu sera plus élevé que le précédent. Vous pouvez relancer chaque dé un maximum de {1} fois. ({2}/{3})
+OpsEvents_Play_Btn_16183_001	Relancer le dé
+OpsEvents_Event_Rules_Desc_16184_001	Explorez la caverne de cristal pendant l'évènement et suivez les traces de [Name:PokemonName Idx="1" ].\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} [Grm:Qty S="dé" P="dés" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez le relancer en utilisant des Pièces Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case de différents niveaux de difficulté, en fonction du nombre d'étoiles de la case. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément compléter une mission en utilisant {2} [Grm:Qty S="Gemme Æos" P="Gemmes Æos" Idx="2" ].\n\n4. Quand vous atteignez une partie de la carte où les voies divergent, vous pouvez choisir quelle direction suivre. Si vous choisissez la voie avec le plus haut niveau de difficulté de missions de case, il y a un certain pourcentage de chance d'obtenir de meilleures récompenses[Grm:nbsp ]:\n{3} [Grm:Qty S="pièce" P="pièces" Idx="3" ] de la caverne X[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} [Grm:Qty S="pièce" P="pièces" Idx="5" ] de la caverne X[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Vous pouvez obtenir des dés en vous connectant tous les jours et en échangeant les points d'évènement obtenus dans [Name:MapName Idx="2" ] contre {9} [Grm:Qty S="dé" P="dés" Idx="9" ].\n\n7. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.
+OpsEvents_Event_Desc_16187_001	Vous pouvez rassembler des pièces de la caverne en prenant part au défi de la caverne de cristal de [Name:PokemonName Idx="1" ]. Vous pourrez les échanger contre un permis Unité X[Grm:nbsp ]: [Name:PokemonName Idx="3" ] et d'autres récompenses.
+Pkm_Suit_Name_16206_Common_001	[Name:PokemonName Idx="1" ] en smoking (vert d'eau)
+Pkm_Suit_Name_16207_Common_001	[Name:PokemonName Idx="1" ] commémoratif (marine)
+OpsEvents_Banner_Title_16208_Common_001	Protégez [Name:PokemonName Idx="1" ] des attaques de Pokémon sauvages[Grm:nbsp ]!
+OpsEvents_Event_Title_16210_001	De nouveaux Pokémon de Pokémon[Grm:nbsp ]Écarlate et Pokémon[Grm:nbsp ]Violet débarquent[Grm:nbsp ]!
+OpsEvents_Item_Name_17311_001	Autocollant (Évènement 005)

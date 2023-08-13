@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Personalizar
 System_Background_Type_14506_001	Plano de fundo do menu principal
 System_Background_Change_Tips_14507_001	Plano de fundo do menu principal alterado!
 System_Background_Change_Tips_14508_001	O plano de fundo foi alterado temporariamente. Você pode alterar para outro plano de fundo da sua escolha quando quiser.
+System_Background_Change_Tips_14509_001	Este plano de fundo não está disponível no momento.
 System_Background_Change_Btn_14510_001	Compartilhar
 System_Background_Share_Desc_14511_001	Planos de fundo do menu principal desbloqueados: {0}
 System_Background_Tag_14512_001	Por tempo limitado
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	O usuário recupera PS continuamente quando não estive
 Pkm_Skill_Desc_14696_001	Efeito Jogo Sujo: aumento no dano causado pelo segundo estágio de Jogo Sujo.
 Pkm_Skill_Desc_14697_001	Efeito do Movimento Unite: recupera continuamente PS do usuário.
 OpsEvents_Banner_Title_14698_Common_001	Experimente [Name:PokemonName Idx="1" ] sem nenhum custo e conclua as missões.
+OpsEvents_Event_Title_14699_001	Missões especiais do Fim de semana do Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_14700_001	Missões de emblema platina
 OpsEvents_Event_Title_14707_Common_001	Desafio do Festival de [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Missões de emblema platina
 Pkm_Skill_Desc_14711_001	Efeito Lança-chamas+: aumenta o dano.

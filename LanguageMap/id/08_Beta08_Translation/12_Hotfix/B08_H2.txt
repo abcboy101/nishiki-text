@@ -1,8 +1,8 @@
-Pkm_Suit_Name_13450_Common_001	Wujud Hero Kegelapan: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13451_Common_001	Wujud Hero: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13452_Common_001	Wujud Pengendara: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13456_Common_001	Wujud Tahun Baru: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13454_Common_001	Wujud Acara Minum Teh: [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13450_Common_001	Wujud Hero Kegelapan:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13451_Common_001	Wujud Hero:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13452_Common_001	Wujud Pengendara:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13456_Common_001	Wujud Tahun Baru:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13454_Common_001	Wujud Acara Minum Teh:\n[Name:PokemonName Idx="1" ]
 Pkm_Suit_Desc_13460_Common_001	Disertai dengan Wujud Hero Kegelapan: [Name:PokemonName Idx="1" ]
 Pkm_Suit_Desc_13461_Common_001	Disertai dengan Wujud Hero: [Name:PokemonName Idx="1" ]
 Pkm_Suit_Banner_13462_001	Wujud Hero Kegelapan
@@ -48,7 +48,7 @@ OpsEvents_Item_Name_13512_001	Bingkai (Wujud Acara Minum Teh)
 OpsEvents_Event_Title_13751_001	Bonus Login Manisan
 OpsEvents_Event_Title_13752_001	Misi Tantangan Manisan
 OpsEvents_Event_Title_13753_001	Acara Manisan
-Pkm_Skill_Name_13807_001	Tembakan Senapan Naga
+Pkm_Skill_Name_13807_001	Jurus UNITE: Tembakan Senapan Naga
 Pkm_Skill_Name_13829_001	Tubuh Jernih
 Pkm_Skill_Name_13833_001	Napas Naga+
 Pkm_Skill_Desc_13841_001	Saat menerima debuff, durasi efek tersebut akan dipersingkat.
@@ -67,8 +67,8 @@ Pkm_Skill_Desc_13853_001	Menerbangkan 2 Dreepy dan menyebabkan kerusakan ke 2 Po
 Pkm_Skill_Desc_13854_001	Efek Serangan Cepat: Kecepatan Serangan Dasar meningkat.
 Pkm_Skill_Desc_13856_001	Efek Ghost Dive: Kecepatan Serangan Dasar meningkat.
 Pkm_Skill_Desc_13857_001	Efek Ghost Dive: Serangan meningkat.
-OpsEvents_Item_Name_13858_Common_001	Wujud UNITE Kuning (Sport): [Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_13858_Common_002	Wujud UNITE Kuning: [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_001	Wujud UNITE Kuning (Sport):\n[Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_002	Wujud UNITE Kuning:\n[Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_13922_001	Stiker (Acara 003)
 OpsEvents_Item_Name_13923_001	Stiker (Acara 002)
 OpsEvents_Item_Name_13924_Common_001	Ransel Wajah ([Name:PokemonName Idx="1" ]) ({0} hari)
@@ -97,7 +97,7 @@ System_Trainner_Backgroud_Tips_14222_001	Kerja sama tim yang bagus! Latar belaka
 Battle_Guide_Tips_14227_001	Kompetisi tim Pertarungan Kekuatan Penuh telah ditambahkan. Ayo dicoba karena kali ini tersedia aturan yang berbeda seperti Pokémon yang dipakai akan dipilih secara acak, lho!
 Battle_Guide_Tips_14228_001	Panduan Pertarungan
 OpsEvents_Item_Desc_13759_001	Disertai dengan Wujud Liburan (Biru):  [Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_13760_001	Wujud Liburan (Biru): [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13760_001	Wujud Liburan (Biru):\n[Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_14197_001	Stiker (Tim Merah)
 OpsEvents_Item_Name_14198_001	Bingkai (Juara Kompetisi Tim Kekuatan Penuh)
 OpsEvents_Item_Name_14199_001	Latar Belakang (Juara Kompetisi Tim Kekuatan Penuh)

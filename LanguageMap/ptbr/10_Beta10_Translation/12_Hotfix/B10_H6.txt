@@ -1,0 +1,55 @@
+Battle_TD_Shop_Buff_Label_16236_001	Nv. {0}
+OpsEvents_Banner_Title_16246_001	Estilo Smoking (azul-esverdeado)
+OpsEvents_Banner_Title_16247_001	Estilo Especial (azul-marinho)
+OpsEvents_Event_Progress_16357_001	Dados obtidos ao fazer login hoje: {0}/{1} restantes
+Battle_TD_Loading_Tips_16356_001	Tinkaton provocou os Pokémon energizados com Aeos e eles estão atacando em grandes bandos!\nJunte forças com seus companheiros de equipe para proteger Tinkaton!
+OpsEvents_Item_Name_17013_001	Plano de fundo do menu principal (Comemoração do 2º Aniversário)
+OpsEvents_Item_Desc_17014_001	Você pode ganhar uma recompensa fabulosa se tiver [Name:PokemonName Idx="1" ]: Estilo Artes Marciais (X).
+OpsEvents_Event_Shop_Btn_17015_001	Para a Loja
+Pkm_Suit_Name_17017_001	[Name:PokemonName Idx="1" ]: Estilo Artes Marciais (X)
+Pkm_Suit_Name_17018_001	[Name:PokemonName Idx="1" ]: Estilo Artes Marciais (Y)
+OpsEvents_Banner_Title_17019_001	Estilo Artes Marciais (X)
+OpsEvents_Banner_Title_17020_001	Estilo Artes Marciais (Y)
+OpsEvents_Event_Desc_17021_001	Você pode coletar moedas de caverna Y ao participar do Desafio Caverna de cristal de [Name:PokemonName Idx="1" ] e depois trocá-las pela licença Unite Y: [Name:PokemonName Idx="3" ] e outras recompensas.
+OpsEvents_Event_Help_Desc_17022_001	Explore a Caverna de cristal durante o evento e procure os rastros de [Name:PokemonName Idx="1" ].\n\n1. Quando iniciar sessão durante o evento, você pode obter até {0} [Grm:Qty S="dado" P="dados" ] por dia. Você pode rolar um dado para avançar o número de quadrados que tirar.\nÉ possível obter somente um dado por vez que iniciar sessão.\n\n2. Se não estiver contente com o número que tirou, você pode rolar o dado de novo usando moedas Aeos. Se rolar o dado de novo, vai tirar um número maior que o anterior.\nVocê pode rolar cada dado no máximo {1} [Grm:Qty S="vez" P="vezes" Idx="1" ].\n\n3. Quando parar em um quadrado, você vai desbloquear missões com diferentes níveis de dificuldade com base no número de estrelas do quadrado. Você não pode rolar seu próximo dado até ter concluído uma das missões do quadrado onde estiver.\n\n4. Você pode concluir imediatamente uma missão usando {2} [Grm:Qty S="gema" P="gemas" Idx="2" ] Aeos. Concluir uma missão usando gemas Aeos aumenta a quantidade de moedas de caverna Y que você pode obter em {3}.\n\n5. Quando chegar a um ponto do mapa onde o caminho se ramifica, você pode escolher por onde continuar e terá uma chance concreta de obter mais recompensas se escolher o caminho com missões que tenham níveis de dificuldade mais altos:\n{4} [Grm:Qty S="moeda" P="moedas" Idx="4" ] da caverna Y: {5}%\n{6} [Grm:Qty S="moeda" P="moedas" Idx="6" ] da caverna Y: {7}%\n\n6. Parar em um quadrado da sorte vai permitir ir mais longe ao avançar {8}–{9} quadrados aleatoriamente.\n\n7. Você pode continuar usando os dados pelos quais trocou pontos de evento em [Name:MapName Idx="2" ].\n\n8. Se você tiver mais de um dado, o dado que tiver recebido ao iniciar sessão vai rolar primeiro.
+TrainingGM_OpenAI_002	Ataque
+TrainingGM_CloseAI_002	Ataque
+OpsEvents_Item_Name_17199_001	Moeda de caverna Y
+Pkm_Suit_Name_17200_Common_001	[Name:PokemonName Idx="1" ]: Estilo Marinho (aluguel de Holowear por {0} [Grm:Qty S="dia" P="dias" ])
+Pkm_Suit_Name_17201_Common_001	Você pode obter [Name:PokemonName Idx="1" ]: Estilo Marinho como Holowear de aluguel por {0} [Grm:Qty S="dia" P="dias" ].
+OpsEvents_Shop_Name_17202_001	Loja de ofertas de 2º aniversário
+OpsEvents_Event_Title_17203_001	Resgate Holowear de [Name:PokemonName Idx="1" ] sem custo
+OpsEvents_Event_Desc_17204_001	Se você possui o Holowear designado para [Name:PokemonName Idx="1" ] enquanto o evento estiver em andamento, você pode resgatar o Holowear exibido sem nenhum custo.
+OpsEvents_Banner_Title_17205_001	Apenas jogadores que tenham obtido o Holowear de Mewtwo podem resgatar este Holowear sem nenhum custo. 
+Trainner_Suit_Name_17242_001	Conjunto Teatral
+Trainner_Suit_Name_17243_001	Conjunto Teatral: cabeça
+Trainner_Suit_Name_17244_001	Conjunto Teatral: parte superior e inferior
+Avatar_Frame_Source_17245_Common_001	Incluído com [Name:PokemonName Idx="1" ]: Conjunto Teatral
+OpsEvents_Item_Name_17357_001	Moedas de caverna X
+Trainner_Suit_Name_17380_001	Conjunto Capitão 2
+Trainner_Suit_Name_17381_001	Conjunto Capitão 2: cabeça
+Trainner_Suit_Name_17382_001	Conjunto Capitão 2: parte superior e inferior
+Trainner_Suit_Name_17383_001	Conjunto Capitão 2 (verde)
+Trainner_Suit_Name_17384_001	Conjunto Capitão 2 (verde): cabeça
+Trainner_Suit_Name_17385_001	Conjunto Capitão 2 (verde): parte superior e inferior
+Trainner_Suit_Name_17386_001	Conjunto Capitão 2 (roxo claro)
+Trainner_Suit_Name_17387_001	Conjunto Capitão 2 (roxo claro): cabeça
+Trainner_Suit_Name_17388_001	Conjunto Capitão 2 (roxo claro): parte superior e inferior
+System_Return_Benefits_Result_Desc_17480_001	Bônus de Batalha de Treinador Retornado: +{0}
+System_Achievement_Name_Common_17481_001	Mudança no estilo de batalha (Novato)
+System_Achievement_Name_Common_17481_002	Queimadura Psíquica Infinita (Novato)
+System_Achievement_Name_Common_17482_001	Mudança no estilo de batalha (Expert)
+System_Achievement_Name_Common_17482_002	Queimadura Psíquica Infinita (Expert)
+System_Achievement_Name_Common_17483_001	Mudança no estilo de batalha (Mestre)
+System_Achievement_Name_Common_17483_002	Queimadura Psíquica Infinita (Mestre)
+OpsEvents_Item_Name_17494_Common_001	[Name:PokemonName Idx="2" ]: [Name:PkmSuitName Idx="1" ] (aluguel de Holowear por {0} [Grm:Qty S="dia" P="dias" ])
+OpsEvents_Item_Desc_17495_Common_001	Você pode obter [Name:PokemonName Idx="2" ]: [Name:PkmSuitName Idx="1" ] como aluguel de Holowear por {0} [Grm:Qty S="dia" P="dias" ].
+Shop_Purchase_UniteLicense_Reminder_17554_001	Esta licença Unite já está disponível com desconto como parte de um pacote de passe premium. Você pode ver o desconto ou prosseguir para adquirir esta licença pelo preço normal de <emoji=501>{0} ao selecionar Obter.
+Shop_Purchase_UniteLicense_Reminder_17555_001	Esta licença Unite já está disponível com desconto como parte de um pacote de passe premium. Você pode ver o desconto ou prosseguir para adquirir esta licença pelo preço normal de <emoji=502>{0} ao selecionar Obter.
+OpsEvents_Banner_Title_17566_001	A Loja de ofertas de 2º aniversário já está disponível!
+OpsEvents_Banner_Title_17567_001	Você pode conferir os itens com desconto na Loja de ofertas de 2º aniversário!
+OpsEvents_Item_Name_17837_001	Dado
+OpsEvents_Item_Desc_17838_001	Você pode rolar um dado para avançar o mesmo número de quadrados que o número tirado.
+OpsEvents_Shop_Exchange_Tips_17839_001	Moedas de caverna insuficientes. Não é possível trocar.
+System_Test_18078_Common_001	[Name:ItemName Idx="1" ]
+System_Test_18127_Common_001	[Name:MapName Idx="1" ]1

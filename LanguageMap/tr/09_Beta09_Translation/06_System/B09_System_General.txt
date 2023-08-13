@@ -1,5 +1,5 @@
 System_HeldItem_Tips_13862_001	Önerilen eldeki eşyalar Pokémon'a verildi.
-System_HeldItem_Tips_13863_001	Önerilen eldeki sahip olunan eşyalar Pokémon'a verildi.
+System_HeldItem_Tips_13863_001	Sahip olunan eldeki eşyalardan önerilenler Pokémon'a verildi.
 System_HeldItem_Tips_13865_001	Bu eldeki eşya değiştirilemez.
 System_Account_Delete_Tips_13866_001	{0} ekibinin liderisiniz.\nHesabınızı silerseniz ekibinizin düzgün işleyemeyeceğini lütfen unutmayın.
 System_Battle_Pkm_Recent_13867_001	Sık kullanılan
@@ -26,7 +26,7 @@ System_Month_Common_14148_001	Eylül
 System_Month_Common_14149_001	Ekim
 System_Month_Common_14150_001	Kasım
 System_Month_Common_14151_001	Aralık
-OpsEvents_Rewards_Claim_Tips_14296_001	Lütfen önce tüm macera görevi ödüllerini alın.
+OpsEvents_Rewards_Claim_Tips_14296_001	Lütfen önce tüm kutucuk görevi ödüllerini alın.
 System_Exchange_Item_Type_14322_001	Yapboz Parçası
 System_Exchange_Btn_14323_001	Takas
 System_Exchange_Amount_14324_001	Al: 
@@ -35,6 +35,7 @@ System_Exchange_Tips_14326_001	Bu eşyaya zaten sahip olduğunuz için tekrar al
 Battle_Ranke_Item_Name_14420_001	Rütbe Koruma Kartı ×{0} Etkin
 Battle_Ranke_Item_Desc_14421_001	Bir dereceli maçı kaybettiğinizde bu karta sahipseniz kart otomatik olarak kullanılır ve ♦ düşmez. Ancak hareketsiz kalma tespit edilirse kart kullanılmaz.\n\nYalnızca mevcut sezonda geçerlidir. Sezon sona erdiğinde otomatik olarak Aeos biletine dönüşür.
 Battle_Ranke_Item_Desc_14421_002	Bir dereceli maçı kaybettiğinizde bu karta sahipseniz kart otomatik olarak kullanılır ve bu maçta <emoji=301> düşmez. Ancak hareketsiz kalma tespit edilirse kart kullanılmaz.\n\nYalnızca mevcut sezonda geçerlidir. Sezon sona erdiğinde otomatik olarak Aeos biletine dönüşür.
+Battle_Ranke_Item_Desc_14421_003	Bir dereceli maçı kaybettiğinizde bu karta sahipseniz kart otomatik olarak kullanılır ve bu maçta ♦ düşmez. Ancak hareketsiz kalma tespit edilirse kart kullanılmaz.\n\nYalnızca mevcut sezonda geçerlidir. Sezon sona erdiğinde otomatik olarak Aeos biletine dönüşür.
 System_Badge_Desc_14462_001	−{1@SkillEffect1Para1%} alınan hasar
 System_Badge_Share_Content_14475_001	<color=#fff500><size=60>{0}</size></color> platin Pokémon güçlendirme amblemi aldım.
 System_Badge_Share_Content_14475_002	<color=#fff500><size=44>{0}</size></color> platin Pokémon güçlendirme amblemi aldım.

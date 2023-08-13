@@ -42,24 +42,3 @@ Pkm_Skill_Desc_15265_001	Kullanıcının devamlı olarak iki elinden su mermiler
 Pkm_Skill_Desc_15266_001	Geliştirme: Fırlatılan su mermilerinin sayısını artırır.
 Pkm_Skill_Desc_15267_001	Kısa süreliğine kullanıcının gizlilikte veya uzun çimlerde saklanmış olan yakındaki Pokémon'ları görmesini sağlar.\nAyrıca kullanıcının kritik vuruş oranını iki katına çıkarır ve kullanıcı belirli bir süre geçtiğinde bir kritik sayaç kazanır.
 Pkm_Skill_Desc_15268_001	Keskin Nişancı Etkisi: Rakiplerin Pokémon'u görmesi zorlaşır ama Pokémon'un hareket hızı azalır.
-Pkm_Skill_Name_15275_001	Odak Darbesi+
-Pkm_Skill_Desc_15280_001	Unite Hareketi: Dönen Ateş Tekmesi
-Pkm_Skill_Desc_15281_001	Unite Hareketi: Dönen Ateş Yumruğu
-Pkm_Skill_Desc_15282_001	Pokémon rakip bir Pokémon'a temel saldırı veya hareket isabet ettirdiğinde rakip Pokémon bir ateş parçası alır.\nAteş parçasına sahip olan rakip bir Pokémon'a {0} kez temel saldırı veya hareket isabet ettirmek fazladan hasar verir ve kullanıcının SP'sini yeniler.\nBu Yeteneğe sahip Pokémon'un SP'si yarıya veya altına düşerse daha fazla SP yenilenir.
-Pkm_Skill_Desc_15283_001	Yakındaki rakip Pokémon'lara hasar verir.
-Pkm_Skill_Desc_15284_001	Kullanıcının belirlenen yöne doğru atılıp önüne kesik atarak isabet ettiği rakip Pokémon'lara hasar vermesini sağlar.\nKullanıcı bu hareketi rakip bir Pokémon'a isabet ettirirse kısa bir süreliğine bu hareket yeniden yalnızca bir kez daha kullanılabilir.
-Pkm_Skill_Desc_15285_001	Kullanıcının belirlenen yöne doğru küçük bir ateş topu göndererek isabet ettiği rakip Pokémon'lara hasar vermesini ve hareket hızlarını düşürmesini sağlar.
-Pkm_Skill_Desc_15286_001	Kullanıcının belirlenen yönde iki yanan yumruk atarak isabet ettiği rakip Pokémon'lara hasar vermesini sağlar.\nBelirlenen yön hareket sırasında değiştirilebilir.\nKullanıcı, rakip bir Pokémon'a bu hareket ile isabet ederse kısa bir süreliğine bu hareket yalnızca bir kez tekrar kullanılabilir.
-Pkm_Skill_Desc_15287_001	Geliştirme: Rakip Pokémon'lara verilen hasarı artırır.
-Pkm_Skill_Desc_15288_001	Kullanıcının belirlenen yöne doğru bir odaklanmış enerji topu fırlatmasını sağlar.\nOdaklanmış enerji topu rakip bir Pokémon'a isabet ettiğinde veya belirli bir mesafe gittikten sonra patlar, patlamanın etki alanındaki rakip Pokémon'lara hasar verir ve hareket hızlarını düşürür.
-Pkm_Skill_Desc_15289_001	Geliştirme: Hareket hızı düşüşünü güçlendirir.
-Pkm_Skill_Desc_15290_001	Kullanıcının olduğu yerde güç toplamaya başlamasını sağlar. Bu hareket kullanıcı güç toplamaya başladıktan sonra tekrar kullanılırsa kullanıcı belirlenen yöne doğru yanan bir tekme atarak isabet ettiği rakip Pokémon'lara hasar verir.\nNe kadar uzun süre güç toplanırsa bu hareket o kadar fazla hasar verir. Kullanıcı belirli bir miktar veya üstü güç toplarsa bu hareket aynı zamanda isabet ettiği rakip Pokémon'ları iter.
-Pkm_Skill_Desc_15291_001	Geliştirme: Rakip Pokémon'lara verilen hasarı artırır.
-Pkm_Skill_Desc_15292_001	Kullanıcının belirlenen yöne doğru sıçrarken bir tekme atarak isabet ettiği rakip Pokémon'lara hasar vermesini ve onları itmesini sağlar. İtilen rakip Pokémon'ların hareket hızları kısa süreliğine azalır.\nİtilen rakip Pokémon'lar bir duvara temas ederlerse hareket hızlarının azalması yerine eylemsiz bırakılırlar.
-Pkm_Skill_Desc_15293_001	Geliştirme: Bu hareketin hareket hızı azaltma etkisini güçlendirir ve rakip Pokémon'ların eylemsiz bırakılma süresini artırır.
-Pkm_Skill_Desc_15294_001	Kullanıcının kendi etrafına yanan bir tekme atarak isabet ettiği yakındaki rakip Pokémon'lara hasar vermesini sağlar ve kullanıcının Saldırısını kısa bir süreliğine artırır.\nKullanıcı bu hareketi kullandıktan sonra tekme tarzını değiştirir.
-Pkm_Skill_Desc_15295_001	Kullanıcının kendi etrafına yanan bir yumruk atarak isabet ettiği yakındaki rakip Pokémon'lara hasar vermesini sağlar ve kullanıcının hareket hızını kısa bir süreliğine artırır.\nKullanıcı bu hareketi kullandıktan sonra yumruk tarzını değiştirir.
-Pkm_Skill_Desc_15296_001	Unite Hareketi Etkisi: Saldırı artırıldı.
-Pkm_Skill_Desc_15297_001	Unite Hareketi Etkisi: Hareket hızı artırıldı.
-Pkm_Skill_Desc_16155_001	Pokémon rakip bir Pokémon'a temel saldırı veya hareket isabet ettirdiğinde bu rakip Pokémon'un üstüne bir köz yerleştirilir. Köz yerleştirilmiş bir rakip Pokémon'a {5} kez temel saldırı veya hareket isabet ettirilirse rakip Pokémon'a fazladan hasar verilir ve kullanıcının SP'si yenilenir.\nBu Yeteneğe sahip Pokémon'un SP'si yarıya düştüğünde SP yenileme etkisi güçlenir.\nBu Pokémon Blaziken'e evrimleştikten sonra tekme tarzı ve yumruk tarzı arasında geçiş yapabilir.\nKullanabileceği temel saldırılar ve hareketler tarzına bağlı olarak değişir.
-Pkm_Skill_Desc_16156_001	Yakındaki rakip Pokémon'lara hasar verir. Kullanıcı tekme tarzındaysa temel saldırılarının etki alanı artar. Kullanıcı yumruk tarzındaysa temel saldırı hızı artar.

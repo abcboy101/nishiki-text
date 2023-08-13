@@ -1,0 +1,55 @@
+Battle_TD_Shop_Buff_Label_16236_001	Niveau {0}
+OpsEvents_Banner_Title_16246_001	Style smoking (vert d'eau)
+OpsEvents_Banner_Title_16247_001	Style commémoratif (marine)
+OpsEvents_Event_Progress_16357_001	Dé obtenu en se connectant aujourd'hui[Grm:nbsp ]: {0}/{1} restant.
+Battle_TD_Loading_Tips_16356_001	Forgelina a provoqué des Pokémon renforcés avec de l'énergie Æos, et ils sont nombreux à attaquer[Grm:nbsp ]! Joignez vos forces à celles de vos coéquipiers pour protéger Forgelina[Grm:nbsp ]!
+OpsEvents_Item_Name_17013_001	Arrière-plan du menu principal (Festival du 2e anniversaire)
+OpsEvents_Item_Desc_17014_001	Vous pouvez obtenir une incroyable récompense si vous possédez [Name:PokemonName Idx="1" ] fan d'arts martiaux (X).
+OpsEvents_Event_Shop_Btn_17015_001	Boutique
+Pkm_Suit_Name_17017_001	[Name:PokemonName Idx="1" ] fan d'arts martiaux (X)
+Pkm_Suit_Name_17018_001	[Name:PokemonName Idx="1" ] fan d'arts martiaux (Y)
+OpsEvents_Banner_Title_17019_001	Style fan d'arts martiaux (X)
+OpsEvents_Banner_Title_17020_001	Style fan d'arts martiaux (Y)
+OpsEvents_Event_Desc_17021_001	Vous pouvez rassembler des pièces de la caverne Y en prenant part au défi de la caverne de cristal de [Name:PokemonName Idx="1" ]. Vous pourrez les échanger contre un permis Unité Y[Grm:nbsp ]: [Name:PokemonName Idx="3" ] et d'autres récompenses.
+OpsEvents_Event_Help_Desc_17022_001	Explorez la caverne de cristal pendant l'évènement et suivez les traces de [Name:PokemonName Idx="1" ].\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} [Grm:Qty S="dé" P="dés" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez le relancer en utilisant des Pièces Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case de différents niveaux de difficulté, en fonction du nombre d'étoiles de la case. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel.\n\n4. Vous pouvez instantanément compléter une mission en utilisant {2} [Grm:Qty S="Gemme Æos" P="Gemmes Æos" Idx="2" ]. Compléter une mission en utilisant des Gemmes Æos augmente de {3} le nombre de pièces de la caverne Y que vous pouvez obtenir.\n\n5. Quand vous atteignez une partie de la carte où les voies divergent, vous pouvez choisir quelle direction suivre. Si vous choisissez la voie avec le plus haut niveau de difficulté de missions de case, il y a un certain pourcentage de chance d'obtenir de meilleures récompenses[Grm:nbsp ]:\n{4} [Grm:Qty S="pièce" P="pièces" Idx="4" ] de la caverne Y[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6} [Grm:Qty S="pièce" P="pièces" Idx="6" ] de la caverne Y[Grm:nbsp ]: {7}[Grm:nbsp ]%\n\n6. Si vous atterrissez sur une case bonus, vous pouvez avancer de {8} à {9} cases de façon aléatoire.\n\n7. Vous pouvez aussi utiliser les dés reçus en échange de points d'évènement dans [Name:MapName Idx="2" ].\n\n8. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.
+TrainingGM_OpenAI_002	Attaques
+TrainingGM_CloseAI_002	Attaques
+OpsEvents_Item_Name_17199_001	Pièce de la caverne Y
+Pkm_Suit_Name_17200_Common_001	Holo-costume temporaire[Grm:nbsp ]: [Name:PokemonName Idx="1" ] matelot ({0} [Grm:Qty S="jour" P="jours" ])
+Pkm_Suit_Name_17201_Common_001	Vous permet d'utiliser l'Holo-costume temporaire [Name:PokemonName Idx="1" ] matelot pendant {0} jour[Grm:Qty P="s" ].
+OpsEvents_Shop_Name_17202_001	Boutique bonnes affaires du 2e anniversaire
+OpsEvents_Event_Title_17203_001	Recevoir un Holo-costume pour [Name:PokemonName Idx="1" ] sans frais
+OpsEvents_Event_Desc_17204_001	Si vous possédez l'Holo-costume spécifique pour [Name:PokemonName Idx="1" ] pendant que l'évènement est en cours, vous pourrez obtenir l'Holo-costume affiché sans frais.
+OpsEvents_Banner_Title_17205_001	Seuls les joueurs qui possèdent l'Holo-costume pour Mewtwo peuvent recevoir l'Holo-costume supplémentaire sans frais.
+Trainner_Suit_Name_17242_001	Tenue sur scène
+Trainner_Suit_Name_17243_001	Tenue sur scène[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_17244_001	Tenue sur scène[Grm:nbsp ]: haut et bas
+Avatar_Frame_Source_17245_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] sur scène.
+OpsEvents_Item_Name_17357_001	Pièces de la caverne X
+Trainner_Suit_Name_17380_001	Tenue de pirate 2
+Trainner_Suit_Name_17381_001	Tenue de pirate 2[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_17382_001	Tenue de pirate 2[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_17383_001	Tenue de pirate 2 (vert)
+Trainner_Suit_Name_17384_001	Tenue de pirate 2 (vert)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_17385_001	Tenue de pirate 2 (vert)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_17386_001	Tenue de pirate 2 (violet clair)
+Trainner_Suit_Name_17387_001	Tenue de pirate 2 (violet clair)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_17388_001	Tenue de pirate 2 (violet clair)[Grm:nbsp ]: haut et bas
+System_Return_Benefits_Result_Desc_17480_001	Bonus de retour de combat[Grm:nbsp ]: +[Grm:nbsp ]{0}
+System_Achievement_Name_Common_17481_001	Changement de style de combat (Débutant)
+System_Achievement_Name_Common_17481_002	Brûlure Psy Infinie (Débutant)
+System_Achievement_Name_Common_17482_001	Changement de style de combat (Intermédiaire)
+System_Achievement_Name_Common_17482_002	Brûlure Psy Infinie (Intermédiaire)
+System_Achievement_Name_Common_17483_001	Changement de style de combat (Avancé)
+System_Achievement_Name_Common_17483_002	Brûlure Psy Infinie (Avancé)
+OpsEvents_Item_Name_17494_Common_001	Holo-costume temporaire[Grm:nbsp ]: [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ] ({0} [Grm:Qty S="jour" P="jours" ])
+OpsEvents_Item_Desc_17495_Common_001	Vous permet d'utiliser l'Holo-costume temporaire [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ] pendant {0} [Grm:Qty S="jour" P="jours" ].
+Shop_Purchase_UniteLicense_Reminder_17554_001	Ce permis Unité est actuellement aussi en vente en réduction avec un lot du Pass premium. Vous pouvez consulter cette offre ou vous pouvez poursuivre avec l'achat de ce permis à son prix normal de {0}[Grm:nbsp ]<emoji=501> en sélectionnant «[Grm:nbsp ]Obtenir[Grm:nbsp ]».
+Shop_Purchase_UniteLicense_Reminder_17555_001	Ce permis Unité est actuellement aussi en vente en réduction avec un lot du Pass premium. Vous pouvez consulter cette offre ou vous pouvez poursuivre avec l'achat de ce permis à son prix normal de {0}[Grm:nbsp ]<emoji=502> en sélectionnant «[Grm:nbsp ]Obtenir[Grm:nbsp ]».
+OpsEvents_Banner_Title_17566_001	La boutique bonnes affaires du 2e anniversaire est disponible[Grm:nbsp ]!
+OpsEvents_Banner_Title_17567_001	Vous pouvez consulter les articles en réduction dans la boutique bonnes affaires du 2e anniversaire[Grm:nbsp ]!
+OpsEvents_Item_Name_17837_001	Dé
+OpsEvents_Item_Desc_17838_001	Vous pouvez lancer un dé et avancer du même nombre de cases que le nombre obtenu.
+OpsEvents_Shop_Exchange_Tips_17839_001	Pièces de la caverne insuffisantes. Échange impossible.
+System_Test_18078_Common_001	[Name:ItemName Idx="1" ]
+System_Test_18127_Common_001	[Name:MapName Idx="1" ]1

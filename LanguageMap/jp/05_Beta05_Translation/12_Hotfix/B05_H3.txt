@@ -101,7 +101,7 @@ System_Report_Email_Subject_11735_001	チームメイトのバトル放棄に対
 System_Report_Email_Content_11736_001	{0}のバトルにおいて、マッチングであなたのチームメイトとなったプレイヤーに、バトルの放棄行為が確認されました。\nせめてもの補償としてアクティブポイントを{1}追加させていただくとともに、あなたのような健全なプレイヤーの皆様にとってより良い環境作りができるよう、一層の努力を重ねていくことをお約束申し上げます。\n引き続きご協力のほど、何卒よろしくお願いいたします。
 System_Report_Email_Content_11737_001	{0}のバトルにおいて、マッチングであなたのチームメイトとなったプレイヤーに、バトルの放棄行為が確認されました。\n今後このような行為は一層厳しく取り締まってまいります。\nまた、ささやかではありますが、補償としてあなたのマスターランクレートを{1}アップさせていただきました。\n今後とも引き続き、『Pokémon[Grm:nbsp ]UNITE』をよろしくお願いいたします。
 OpsEvents_Item_Desc_11726_001	[Name:PokemonName Idx="1" ]セット、スーツセット、たんれんセット、パンクセットから{0}セット選んで{1}日間レンタルできる。
-OpsEvents_Item_Desc_11727_Common_001	以下から好きなポケモンのレンタルライセンス（{1}日間）を{0}枚選べる。\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Desc_11727_Common_001	以下から好きなポケモンの\nレンタルライセンス（{1}日間）を{0}枚選べる。\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Event_Title_11747	ビクトリーチャレンジ
 System_Return_Task_Desc_11750_001	復帰アイコンが付いたトレーナーとチームを編成して、\nバトルに参加しよう
 System_Return_Event_Title_11751_001	復帰トレーナー協力イベント

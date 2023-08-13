@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	個人化
 System_Background_Type_14506_001	主畫面背景
 System_Background_Change_Tips_14507_001	已變更主畫面背景！
 System_Background_Change_Tips_14508_001	已暫時變更主畫面背景。您可自行變更為其他背景。
+System_Background_Change_Tips_14509_001	目前無法獲得這個主畫面背景。
 System_Background_Change_Btn_14510_001	分享
 System_Background_Share_Desc_14511_001	第{0}個主畫面背景
 System_Background_Tag_14512_001	活動
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	脫離戰鬥的期間，變得會持續回復自身的H
 Pkm_Skill_Desc_14696_001	欺詐產生的效果：\n增加欺詐的第2階段攻擊造成的傷害。
 Pkm_Skill_Desc_14697_001	集結招式產生的效果：\n持續回復自身HP。
 OpsEvents_Banner_Title_14698_Common_001	獲得免費體驗[Name:PokemonName Idx="1" ]的機會，並完成任務吧。
+OpsEvents_Event_Title_14699_001	Pokémon[Grm:nbsp ]UNITE Day特別任務
+OpsEvents_Event_Title_14700_001	白金徽章任務
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]慶典挑戰
 OpsEvents_Event_Title_14708_Common_001	白金徽章獲得任務
 Pkm_Skill_Desc_14711_001	噴射火焰+產生的效果：\n增加傷害。

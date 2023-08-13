@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Personalizza
 System_Background_Type_14506_001	Sfondo menu principale
 System_Background_Change_Tips_14507_001	Hai cambiato lo sfondo menu principale!
 System_Background_Change_Tips_14508_001	Lo sfondo è stato modificato temporaneamente. Puoi cambiarlo quando vuoi.
+System_Background_Change_Tips_14509_001	Questo sfondo menu principale non è al momento disponibile.
 System_Background_Change_Btn_14510_001	Condividi
 System_Background_Share_Desc_14511_001	Sfondo menu principale n° {0}
 System_Background_Tag_14512_001	Periodo limitato
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Il Pokémon recupera PS in modo continuo quando non sta
 Pkm_Skill_Desc_14696_001	Effetto Ripicca: i danni inflitti dal secondo utilizzo della mossa aumentano.
 Pkm_Skill_Desc_14697_001	Effetto mossa Unite: il Pokémon recupera PS in modo continuo.
 OpsEvents_Banner_Title_14698_Common_001	Prova [Name:PokemonName Idx="1" ] senza costo e completa le missioni.
+OpsEvents_Event_Title_14699_001	Missioni speciali del weekend Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_14700_001	Missioni della medaglia di platino
 OpsEvents_Event_Title_14707_Common_001	Sfida della Festa di [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Missioni della medaglia di platino
 Pkm_Skill_Desc_14711_001	Effetto Lanciafiamme[Grm:nbsp ]+: i danni aumentano.

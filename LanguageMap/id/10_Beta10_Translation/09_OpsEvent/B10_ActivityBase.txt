@@ -2,8 +2,8 @@ Shop_Purchase_UniteLicense_Reminder_14704_001	Lisensi UNITE ini sedang didiskon 
 Shop_Purchase_UniteLicense_Reminder_14704_002	Lisensi UNITE ini sedang didiskon di luar Komite Pertarungan UNITE. Jika memilih "Periksa Diskon" maka akan pindah ke layar obral, dan jika memilih "Beli" maka akan membeli dengan harga awal.
 Shop_Purchase_Combine_Package_Name_15136_001	Set 6 in 1: [Name:PokemonName Idx="1" ]
 Shop_Purchase_Combine_Package_Name_15137_001	Set {0} in 1
-Pkm_Suit_Name_15153_001	Wujud Teater (Biru): [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_15154_001	Wujud Teater (Merah): [Name:PokemonName Idx="1" ] 
+Pkm_Suit_Name_15153_001	Wujud Teater (Biru):\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_15154_001	Wujud Teater (Merah):\n[Name:PokemonName Idx="1" ] 
 OpsEvents_Banner_Title_15161_001	Wujud Teater (Biru)
 OpsEvents_Banner_Title_15162_001	Wujud Teater (Merah)
 Trainner_Suit_Name_15171_001	Setelan Kesatria
@@ -29,7 +29,7 @@ OpsEvents_Event_Title_15466_001	Dapatkan kesempatan memperoleh\nHolowear Premium
 Pkm_Suit_Name_15381_Common_001	Wujud Raja: [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_15382_Common_001	Wujud Turis: [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_15383_Common_001	Wujud Pedagang: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_15384_Common_001	Wujud Pantai (Biru): [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_15384_Common_001	Wujud Pantai (Biru):\n[Name:PokemonName Idx="1" ]
 OpsEvents_Banner_Title_15385_001	Wujud Raja
 OpsEvents_Banner_Title_15386_001	Wujud Turis
 OpsEvents_Banner_Title_15387_001	Wujud Pedagang

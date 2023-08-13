@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Kişiselleştir
 System_Background_Type_14506_001	Ana Menü Arka Planı
 System_Background_Change_Tips_14507_001	Ana menü arka planı değiştirildi!
 System_Background_Change_Tips_14508_001	Arka plan geçici olarak değiştirildi. İstediğiniz zaman başka bir arka plan seçebilirsiniz.
+System_Background_Change_Tips_14509_001	Bu arka plan şu anda kullanılamıyor.
 System_Background_Change_Btn_14510_001	Paylaş
 System_Background_Share_Desc_14511_001	Kilidi açılan ana menü arka planları: {0}
 System_Background_Tag_14512_001	Sınırlı Süreli
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Kullanıcının savaşta değilken devamlı olarak SP's
 Pkm_Skill_Desc_14696_001	Hileli Oyun Etkisi: Hileli Oyunun ikinci aşaması ile verilen hasar artırılır.
 Pkm_Skill_Desc_14697_001	Unite Hareketi Etkisi: Devamlı olarak kullanıcının SP'sini yeniler.
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ] adlı Pokémon'u ücretsiz deneyin ve görevleri tamamlayın.
+OpsEvents_Event_Title_14699_001	Pokémon[Grm:nbsp ]UNITE Hafta Sonu Özel Görevleri
+OpsEvents_Event_Title_14700_001	Platin Amblem Görevleri
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ] Festivali Mücadelesi
 OpsEvents_Event_Title_14708_Common_001	Platin Amblem Görevleri
 Pkm_Skill_Desc_14711_001	Alev Püskürtücü+ Etkisi: Hasar artırılır.

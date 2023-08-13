@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Personalizar
 System_Background_Type_14506_001	Fondo de\npantalla de inicio
 System_Background_Change_Tips_14507_001	Has cambiado el fondo de pantalla de inicio.
 System_Background_Change_Tips_14508_001	El fondo de pantalla se ha cambiado temporalmente. Puedes cambiarlo cuando quieras.
+System_Background_Change_Tips_14509_001	Este fondo no está disponible ahora mismo.
 System_Background_Change_Btn_14510_001	Compartir
 System_Background_Share_Desc_14511_001	¡He desbloqueado {0} fondo[Grm:Qty P="s" ] de pantalla de inicio!
 System_Background_Tag_14512_001	Por tiempo limitado
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Cuando no está en combate, restablece PS de forma grad
 Pkm_Skill_Desc_14696_001	Juego Sucio: Daño durante la segunda fase[Grm:nbsp ]↑
 Pkm_Skill_Desc_14697_001	Movimiento Unite: Recuperación PS[Grm:nbsp ]↑ gradualmente
 OpsEvents_Banner_Title_14698_Common_001	Prueba a [Name:PokemonName Idx="1" ] sin coste y completa las misiones.
+OpsEvents_Event_Title_14699_001	Misiones especiales del Finde Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_14700_001	Misiones de medallas de platino
 OpsEvents_Event_Title_14707_Common_001	Desafío del Festival de [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Misiones de medallas de platino
 Pkm_Skill_Desc_14711_001	Lanzallamas[Grm:nbsp ]+: Daño[Grm:nbsp ]↑

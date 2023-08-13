@@ -1,0 +1,55 @@
+Battle_TD_Shop_Buff_Label_16236_001	Lv. {0}
+OpsEvents_Banner_Title_16246_001	Tuxedo Style (Blue-Green)
+OpsEvents_Banner_Title_16247_001	Special Style (Navy)
+OpsEvents_Event_Progress_16357_001	Dice obtained by logging in today: {0}/{1} remaining
+Battle_TD_Loading_Tips_16356_001	Tinkaton has provoked Aeos-energized Pokémon, and they are attacking in great numbers!\nWork together with your teammates to protect Tinkaton!
+OpsEvents_Item_Name_17013_001	Main Menu Background (2nd Anniversary Celebration)
+OpsEvents_Item_Desc_17014_001	You can earn a fabulous reward if you own Martial Arts Style (X): [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Shop_Btn_17015_001	To Shop
+Pkm_Suit_Name_17017_001	Martial Arts Style (X): [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17018_001	Martial Arts Style (Y): [Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_17019_001	Martial Arts Style (X)
+OpsEvents_Banner_Title_17020_001	Martial Arts Style (Y)
+OpsEvents_Event_Desc_17021_001	You can collect Y cave coins by participating in [Name:PokemonName Idx="1" ]’s Crystal Cave Challenge and exchange them for Unite License Y: [Name:PokemonName Idx="3" ] and other rewards.
+OpsEvents_Event_Help_Desc_17022_001	Explore the Crystal Cave during the event, and look for traces of [Name:PokemonName Idx="1" ].\n\n1. When you log in during the event, you can obtain up to {0} [Grm:Qty S="die" P="dice" ] per day. You can roll a die to advance the number of squares rolled.\nYou can only own one die obtained by logging in at a time.\n\n2. If you’re not happy with the number you rolled, you can reroll the die using Aeos coins. If you roll again, you will get a higher number than your previous roll.\nYou can reroll each die a maximum of {1} [Grm:Qty S="time" P="times" Idx="1" ].\n\n3. When you land on a square, you will unlock tile missions with different difficulty levels based on the square’s number of stars. You cannot roll your next die until you’ve completed one of the tile missions of the square you are currently on.\n\n4. You can immediately complete a mission by using {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ]. Completing a mission using Aeos gems increases the amount of Y cave coins you can obtain by {3}.\n\n5. When you reach a point on the map where the path branches, you can choose which way to go, and there is a set chance you can obtain more rewards if you choose the path with tile missions that have higher difficulty levels:\n{4} Y cave [Grm:Qty S="coin" P="coins" Idx="4" ]: {5}%\n{6} Y cave [Grm:Qty S="coin" P="coins" Idx="6" ]: {7}%\n\n6. Landing on a lucky square will allow you to advance further by {8}–{9} squares randomly.\n\n7. You can continue to use the dice that you exchanged event points for on [Name:MapName Idx="2" ].\n\n8. If you have more than one die, you will roll the die obtained by logging in first.
+TrainingGM_OpenAI_002	Attack
+TrainingGM_CloseAI_002	Attack
+OpsEvents_Item_Name_17199_001	Y Cave Coin
+Pkm_Suit_Name_17200_Common_001	Marine Style: [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+Pkm_Suit_Name_17201_Common_001	You can obtain Marine Style: [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+OpsEvents_Shop_Name_17202_001	2nd Anniversary Bargain Shop
+OpsEvents_Event_Title_17203_001	Claim No-Cost [Name:PokemonName Idx="1" ] Holowear
+OpsEvents_Event_Desc_17204_001	If you own the designated Holowear for [Name:PokemonName Idx="1" ] while the event is under way, you can claim the Holowear shown at no cost.
+OpsEvents_Banner_Title_17205_001	Only players that have obtained Mewtwo’s Holowear can claim this Holowear at no cost.
+Trainner_Suit_Name_17242_001	Theater Set
+Trainner_Suit_Name_17243_001	Theater Set: Headwear
+Trainner_Suit_Name_17244_001	Theater Set: Top and Bottom
+Avatar_Frame_Source_17245_Common_001	Included with Theater Style: [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_17357_001	X Cave Coins
+Trainner_Suit_Name_17380_001	Captain Set 2
+Trainner_Suit_Name_17381_001	Captain Set 2: Headwear
+Trainner_Suit_Name_17382_001	Captain Set 2: Top and Bottom
+Trainner_Suit_Name_17383_001	Captain Set 2 (Green)
+Trainner_Suit_Name_17384_001	Captain Set 2 (Green): Headwear
+Trainner_Suit_Name_17385_001	Captain Set 2 (Green): Top and Bottom
+Trainner_Suit_Name_17386_001	Captain Set 2 (Light Purple)
+Trainner_Suit_Name_17387_001	Captain Set 2 (Light Purple): Headwear
+Trainner_Suit_Name_17388_001	Captain Set 2 (Light Purple): Top and Bottom
+System_Return_Benefits_Result_Desc_17480_001	Returning Trainer Battle Bonus: +{0}
+System_Achievement_Name_Common_17481_001	Battle Style Change - Beginner
+System_Achievement_Name_Common_17481_002	Infinite Psyburn - Beginner
+System_Achievement_Name_Common_17482_001	Battle Style Change - Expert
+System_Achievement_Name_Common_17482_002	Infinite Psyburn - Expert
+System_Achievement_Name_Common_17483_001	Battle Style Change - Master
+System_Achievement_Name_Common_17483_002	Infinite Psyburn - Master
+OpsEvents_Item_Name_17494_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Desc_17495_Common_001	You can obtain [Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] as a {0}-day Holowear rental.
+Shop_Purchase_UniteLicense_Reminder_17554_001	This Unite license is now also available at a discount as part of a premium pass bundle. You can view the discount, or you can proceed with obtaining this license at the normal price of <emoji=501>{0} by selecting Obtain.
+Shop_Purchase_UniteLicense_Reminder_17555_001	This Unite license is now also available at a discount as part of a premium pass bundle. You can view the discount, or you can proceed with obtaining this license at the normal price of <emoji=502>{0} by selecting Obtain.
+OpsEvents_Banner_Title_17566_001	2nd Anniversary Bargain Shop Now Available!
+OpsEvents_Banner_Title_17567_001	You can check out the discounted items at the 2nd Anniversary Bargain Shop!
+OpsEvents_Item_Name_17837_001	Die
+OpsEvents_Item_Desc_17838_001	You can roll a die to advance as many squares as the number you roll.
+OpsEvents_Shop_Exchange_Tips_17839_001	Insufficient cave coins. Cannot exchange.
+System_Test_18078_Common_001	[Name:ItemName Idx="1" ]
+System_Test_18127_Common_001	[Name:MapName Idx="1" ]1

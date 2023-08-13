@@ -1,0 +1,98 @@
+OpsEvents_Event_Title_14982_001	Evento pronostici WCS
+OpsEvents_Event_Title_14984_001	Ricompense per\ni pronostici
+OpsEvents_Event_Title_14985_001	Pronostici
+OpsEvents_Event_Desc_14986_001	Se fai abbastanza pronostici corretti, puoi ottenere una fantastica ricompensa!\n
+OpsEvents_Event_Desc_14988_001	Tempo rimasto per i pronostici: 
+OpsEvents_Event_Btn_14989_001	Pronostici
+OpsEvents_Event_Desc_14990_001	Annuncio dei risultati tra: 
+OpsEvents_Event_Btn_14991_001	Verifica pronostici
+OpsEvents_Event_Rule_Btn_14992_001	Regole
+OpsEvents_Event_Rule_Btn_14993_001	Squadre
+OpsEvents_Event_Title_14994_001	Pronostici per il podio
+OpsEvents_Event_Title_14995_001	I miei pronostici
+OpsEvents_Event_Desc_14996_001	Al termine dei Campionati Mondiali, otterrai dei punti in base al numero di pronostici corretti.
+OpsEvents_Event_Title_14997_001	Risultati
+OpsEvents_Event_Tips_14998_001	Congratulazioni! Hai ottenuto risultati migliori della seguente percentuale di Allenatori: <color=#fdff41>{0}%</color>.
+OpsEvents_Event_Result_Title_14999_001	Podio indovinato
+OpsEvents_Event_Result_Title_15000_001	Piazzamento indovinato
+OpsEvents_Event_Result_Title_15001_001	Pronostico sbagliato
+OpsEvents_Event_Rewards_Desc_15003_001	Puoi ritirare le ricompense qui sotto in base ai punti ottenuti con i tuoi pronostici.
+OpsEvents_Event_Score_Desc_15004_001	{0} [Grm:Qty S="punto" P="punti" ]
+OpsEvents_Event_Title_15005_001	Info squadra
+OpsEvents_Event_Rules_Title_15006_001	Presenza sul podio indovinata: <color=#fffa6b>+{0}</color> [Grm:Qty S="punto" P="punti" ]
+OpsEvents_Event_Rules_Desc_15007_001	Puoi ottenere {0} [Grm:Qty S="punto" P="punti" ] per ogni squadra che indovini tra le prime tre.
+OpsEvents_Event_Rules_Desc_15008_001	Puoi ottenere {0} [Grm:Qty S="punto" P="punti" ] se indovini tutte e tre le squadre sul podio.
+OpsEvents_Event_Rules_Title_15009_001	Piazzamento indovinato: <color=#fffa6b>+{0}</color> [Grm:Qty S="punto" P="punti" ]
+OpsEvents_Event_Rules_Desc_15010_001	Puoi ottenere {0} [Grm:Qty S="punto" P="punti" ] per ogni squadra di cui indovini il piazzamento sul podio.
+OpsEvents_Event_Rules_Desc_15011_001	Puoi ottenere {0} [Grm:Qty S="punto" P="punti" ] se indovini il piazzamento di tutte e tre le squadre.
+OpsEvents_Event_Rules_Desc_15012_001	Puoi ottenere {0} [Grm:Qty S="punto" P="punti" ] se indovini sia la presenza che il piazzamento di tutte e tre le squadre sul podio.
+OpsEvents_Event_Rewards_Title_15013_001	Ricompensa ottenuta
+OpsEvents_Event_Result_Btn_15014_001	Risultati
+OpsEvents_Event_Title_15016_001	Seleziona squadre
+OpsEvents_Event_Tips_15017_001	La fase dei pronostici è terminata. Attendi i risultati.
+OpsEvents_Event_Error_Tips_15020_001	La fase dei pronostici è terminata.
+OpsEvents_Event_Error_Tips_15021_001	Questo ID squadra non esiste.
+OpsEvents_Event_Error_Tips_15022_001	Non puoi ancora ritirare la ricompensa.
+OpsEvents_Event_Error_Tips_15023_001	Hai già ricevuto la ricompensa.
+OpsEvents_Event_Error_Tips_15024_001	Impossibile caricare la lista dei membri della squadra.
+OpsEvents_Event_Region_15026_001	Giappone
+OpsEvents_Event_Region_15027_001	Corea del Sud
+OpsEvents_Event_Region_15028_001	Asia Pacifica - Est
+OpsEvents_Event_Region_15029_001	Asia Pacifica - Ovest
+OpsEvents_Event_Region_15030_001	India
+OpsEvents_Event_Region_15031_001	Brasile
+OpsEvents_Event_Region_15032_001	Europa
+OpsEvents_Event_Region_15033_001	America Latina - Nord
+OpsEvents_Event_Region_15034_001	America Latina - Sud
+OpsEvents_Event_Region_15035_001	America del Nord
+OpsEvents_Event_Region_15036_001	Oceania
+OpsEvents_WCS_Team_Label_15513_001	Nessuna selezione
+OpsEvents_Event_Title_15521_001	Evento pirata
+OpsEvents_Event_Title_15522_001	Bonus di accesso pirata
+OpsEvents_Event_Title_15523_001	Sfide pirata
+OpsEvents_Event_Title_15524_001	Evento sfida pirata
+Pkm_Suit_Name_15525_Common_001	Holowear in prestito per {0} giorn[Grm:Qty S="o" P="i" ]: Stile pirata ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Desc_15526_Common_001	Permette di ottenere l'Holowear Stile pirata ([Name:PokemonName Idx="1" ]) in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
+OpsEvents_Rewards_Claim_Reminder_15530_001	Crea e salva il tuo riepilogo per i due anni di Pokémon[Grm:nbsp ]UNITE per ottenere la ricompensa.
+OpsEvents_Rewards_Claim_Reminder_15531_001	Crea e condividi il tuo riepilogo per i due anni di Pokémon[Grm:nbsp ]UNITE per ottenere la ricompensa.
+OpsEvents_Rewards_Claim_Reminder_15532_001	Salva il tuo riepilogo per i due anni di Pokémon[Grm:nbsp ]UNITE per ottenere la ricompensa.
+OpsEvents_Data_Review_Badge_15806_001	Medaglie rinforzo raccolte
+Pkm_Evolve_Change_Btn_15533_001	Megaevoluzione
+Pkm_Evolve_Desc_15534_001	Se la sua barra Mega è piena, [Name:PokemonName Idx="1" ] si megaevolverà e rimarrà megaevoluto per un certo lasso di tempo.
+Pkm_Name_15543_001	Mega[Name:PokemonName Idx="1" ] X
+Pkm_Name_15544_001	Mega[Name:PokemonName Idx="1" ] Y
+Pkm_Skill_Desc_15593_001	Quando il Pokémon si megaevolve, i suoi attacchi base vengono potenziati.
+System_Return_Rewards_Label_15807_001	Bonus gemme Heos
+System_Return_Rewards_Label_15808_001	Sconto speciale gemme Heos
+System_Return_Rewards_Btn_15809_001	Vedi
+System_Return_Rewards_Title_15810_001	Bonus gemme Heos
+System_Return_Shop_Btn_15811_001	Acquista gemme Heos
+System_Return_Rewards_Desc_15812_001	Puoi ricevere ricompense bonus se spendi {0} o più per acquistare gemme Heos!\n
+System_Return_Shop_Item_Label_15813_001	Offerta di bentornato
+System_Return_Lobby_Reminder_15814_001	Offerta speciale in corso
+OpsEvents_Event_Name_15397_001	Offerta di benvenuto (speciale)
+OpsEvents_Event_Title_15398_001	Offerta di benvenuto (articoli di moda)
+OpsEvents_Event_Title_15399_001	Offerta di benvenuto (licenze Unite)
+OpsEvents_Event_Title_15400_001	Offerta di benvenuto (Holowear)
+OpsEvents_Event_Desc_15401_001	Scegli una tra cinque licenze Unite
+OpsEvents_Event_Desc_15402_001	Licenze Unite che si possono ottenere per 60 gemme Heos (rimanenti: {0}/{1})
+OpsEvents_Shop_Purchase_Reminder_15403_001	{0} attualmente in offerta. Vuoi dare un'occhiata?
+OpsEvents_Shop_Purchase_Btn_15405_001	Visualizza l'offerta
+OpsEvents_Event_Desc_15406_001	È in corso un'offerta speciale di benvenuto per gli Allenatori principianti che hanno appena creato il proprio account.\nDurante l'offerta, alcuni articoli di moda saranno scontati.\nL'offerta non sarà più valida dopo 14 giorni dalla creazione dell'account.
+OpsEvents_Event_Desc_15407_001	È in corso un'offerta speciale di benvenuto per gli Allenatori principianti che hanno appena creato il proprio account.\nDurante l'offerta, in cambio di 60 gemme Heos potrai ottenere una licenza Unite a scelta tra cinque.\nL'offerta non sarà più valida dopo 14 giorni dalla creazione dell'account.
+OpsEvents_Event_Desc_15408_001	È in corso un'offerta speciale di benvenuto per gli Allenatori principianti che hanno appena creato il proprio account.\nDurante l'offerta, alcuni Holowear per il Pokémon scelto per primo dagli Allenatori saranno scontati.\nL'offerta non sarà più valida dopo 14 giorni dalla creazione dell'account.
+OpsEvents_Event_Title_15409_001	Evento per festeggiare l'arrivo di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_15410_001	Sfida della grotta cristallina di Mewtwo
+OpsEvents_Shop_Title_15411_001	Scambio grotta cristallina
+OpsEvents_Item_Name_15412_001	Gettone grotta X
+OpsEvents_Task_Btn_15413_001	Completa mappa
+OpsEvents_Task_Desc_15414_001	Vuoi completare la mappa per ottenere la seguente ricompensa?
+OpsEvents_Task_Confirm_15415_001	Vuoi completare la mappa usando {0} [Grm:Qty S="gemma" P="gemme" ] Heos?
+OpsEvents_Task_Routine_15416_001	Percorso uno
+OpsEvents_Task_Routine_15417_001	Percorso due
+OpsEvents_Task_Rewards_Desc_15418_001	Puoi ottenere delle ricompense arrivando alla fine della mappa.
+OpsEvents_Task_Rewards_Desc_15419_001	Puoi ottenere delle ricompense casuali arrivando alla fine della mappa.
+OpsEvents_Task_Complete_Tips_15420_001	Hai completato la mappa! Andiamo alla successiva.
+Pkm_Name_15864_001	[Name:PokemonName Idx="1" ]
+Pkm_Name_15865_001	[Name:PokemonName Idx="1" ]
+System_Return_Benefits_Desc_16154_001	Durante la campagna bonus per gli Allenatori di ritorno, potrai provare senza costo alcune licenze Unite e alcuni Holowear.

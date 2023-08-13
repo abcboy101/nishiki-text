@@ -6,6 +6,7 @@ System_Background_Entrance_Name_14505_001	Настроить
 System_Background_Type_14506_001	Фон главного меню
 System_Background_Change_Tips_14507_001	Фон главного меню был изменён!
 System_Background_Change_Tips_14508_001	Фон был временно изменён. Вы можете в любое время выбрать другой фон.
+System_Background_Change_Tips_14509_001	Этот фон сейчас недоступен.
 System_Background_Change_Btn_14510_001	Поделиться
 System_Background_Share_Desc_14511_001	Открыты фоны главного меню: {0}
 System_Background_Tag_14512_001	Ограничено по времени
@@ -78,6 +79,8 @@ Pkm_Skill_Desc_14695_001	Пока пользователь не участвуе
 Pkm_Skill_Desc_14696_001	Эффект Нечестной Игры: увеличивается урон, наносимый во второй части Нечестной Игры.
 Pkm_Skill_Desc_14697_001	Эффект атаки Unite: ОЖ пользователя непрерывно восстанавливаются.
 OpsEvents_Banner_Title_14698_Common_001	Попробуйте бесплатно сыграть за Покемона [Name:PokemonName Idx="1" ] и выполнить миссии.
+OpsEvents_Event_Title_14699_001	Особые миссии выходного дня Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_14700_001	Миссии платиновых медалей
 OpsEvents_Event_Title_14707_Common_001	Испытание Фестиваль [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Миссии платиновых медалей
 Pkm_Skill_Desc_14711_001	Эффект Огнемёта+: увеличивается урон.

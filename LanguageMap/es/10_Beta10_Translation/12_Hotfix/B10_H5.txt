@@ -1,0 +1,98 @@
+OpsEvents_Event_Title_14982_001	Predicciones del Mundial
+OpsEvents_Event_Title_14984_001	Recompensas
+OpsEvents_Event_Title_14985_001	Predicciones
+OpsEvents_Event_Desc_14986_001	¡Si aciertas suficientes predicciones, podrás conseguir una gran recompensa!
+OpsEvents_Event_Desc_14988_001	Tiempo restante para hacer predicciones: 
+OpsEvents_Event_Btn_14989_001	Hacer predicción
+OpsEvents_Event_Desc_14990_001	Los resultados se anunciarán dentro de: 
+OpsEvents_Event_Btn_14991_001	Comprobar predicciones
+OpsEvents_Event_Rule_Btn_14992_001	Reglas
+OpsEvents_Event_Rule_Btn_14993_001	Equipos
+OpsEvents_Event_Title_14994_001	Predice los tres mejores equipos
+OpsEvents_Event_Title_14995_001	Mis predicciones
+OpsEvents_Event_Desc_14996_001	Cuando termine el Mundial, conseguirás puntos según el número de predicciones correctas que hagas.
+OpsEvents_Event_Title_14997_001	Resultados
+OpsEvents_Event_Tips_14998_001	¡Enhorabuena! ¡Lo has hecho mejor que el <color=#fdff41>{0}[Grm:nbsp ]%</color> de los Entrenadores!
+OpsEvents_Event_Result_Title_14999_001	Has acertado en tu predicción de los tres mejores equipos.
+OpsEvents_Event_Result_Title_15000_001	Has acertado en tu predicción de las posiciones.
+OpsEvents_Event_Result_Title_15001_001	No has acertado en tu predicción.
+OpsEvents_Event_Rewards_Desc_15003_001	Por los puntos conseguidos con tus predicciones, puedes recibir estas recompensas.
+OpsEvents_Event_Score_Desc_15004_001	{0} [Grm:Qty S="punto" P="puntos" ]
+OpsEvents_Event_Title_15005_001	Detalles del equipo
+OpsEvents_Event_Rules_Title_15006_001	Acertar los tres mejores equipos: <color=#fffa6b>+{0}</color> [Grm:Qty S="punto" P="puntos" ]
+OpsEvents_Event_Rules_Desc_15007_001	Puedes conseguir {0} [Grm:Qty S="punto" P="puntos" ] por cada equipo que aciertes en tu\npredicción de los tres mejores equipos.
+OpsEvents_Event_Rules_Desc_15008_001	Puedes conseguir {0} [Grm:Qty S="punto" P="puntos" ] si aciertas qué equipos serán los tres mejores.
+OpsEvents_Event_Rules_Title_15009_001	Acertar las posiciones: <color=#fffa6b>+{0}</color> [Grm:Qty S="punto" P="puntos" ]
+OpsEvents_Event_Rules_Desc_15010_001	Puedes conseguir {0} [Grm:Qty S="punto" P="puntos" ] por cada equipo cuya posición aciertes en tu predicción.
+OpsEvents_Event_Rules_Desc_15011_001	Puedes conseguir {0} [Grm:Qty S="punto" P="puntos" ] si aciertas el posicionamiento de todos los equipos en tu predicción.
+OpsEvents_Event_Rules_Desc_15012_001	Puedes conseguir {0} [Grm:Qty S="punto" P="puntos" ] si aciertas qué equipos serán los tres mejores y sus posiciones.
+OpsEvents_Event_Rewards_Title_15013_001	Recompensa recibida
+OpsEvents_Event_Result_Btn_15014_001	Resultados
+OpsEvents_Event_Title_15016_001	Seleccionar equipos
+OpsEvents_Event_Tips_15017_001	La fase de predicción ha terminado. Espera a los resultados.
+OpsEvents_Event_Error_Tips_15020_001	La fase de predicción ha terminado.
+OpsEvents_Event_Error_Tips_15021_001	Este ID de equipo no existe.
+OpsEvents_Event_Error_Tips_15022_001	Aún no puedes recibir la recompensa.
+OpsEvents_Event_Error_Tips_15023_001	Ya has recibido la recompensa.
+OpsEvents_Event_Error_Tips_15024_001	No se ha podido cargar la lista de miembros del equipo.
+OpsEvents_Event_Region_15026_001	Japón
+OpsEvents_Event_Region_15027_001	Corea
+OpsEvents_Event_Region_15028_001	Asia-Pacífico (este)
+OpsEvents_Event_Region_15029_001	Asia-Pacífico (oeste)
+OpsEvents_Event_Region_15030_001	India
+OpsEvents_Event_Region_15031_001	Brasil
+OpsEvents_Event_Region_15032_001	Europa
+OpsEvents_Event_Region_15033_001	Latinoamérica (norte)
+OpsEvents_Event_Region_15034_001	Latinoamérica (sur)
+OpsEvents_Event_Region_15035_001	Norteamérica
+OpsEvents_Event_Region_15036_001	Oceanía
+OpsEvents_WCS_Team_Label_15513_001	No seleccionados
+OpsEvents_Event_Title_15521_001	Evento corsario
+OpsEvents_Event_Title_15522_001	Premio corsario por iniciar sesión
+OpsEvents_Event_Title_15523_001	Desafíos corsarios
+OpsEvents_Event_Title_15524_001	Evento de desafíos corsarios
+Pkm_Suit_Name_15525_Common_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Capitán ({0} día[Grm:Qty P="s" ])
+Pkm_Suit_Desc_15526_Common_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Capitán como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Rewards_Claim_Reminder_15530_001	Crea tu resumen del segundo aniversario de Pokémon[Grm:nbsp ]UNITE y guárdalo para recibir tu recompensa.
+OpsEvents_Rewards_Claim_Reminder_15531_001	Crea tu resumen del segundo aniversario\nde Pokémon[Grm:nbsp ]UNITE y compártelo\npara recibir tu recompensa.
+OpsEvents_Rewards_Claim_Reminder_15532_001	Guarda tu resumen del segundo aniversario de Pokémon[Grm:nbsp ]UNITE para recibir tu recompensa.
+OpsEvents_Data_Review_Badge_15806_001	Medallas potenciadoras conseguidas
+Pkm_Evolve_Change_Btn_15533_001	Megaevolución
+Pkm_Evolve_Desc_15534_001	Cuando el Megamedidor esté lleno, [Name:PokemonName Idx="1" ] megaevolucionará temporalmente.
+Pkm_Name_15543_001	Mega-[Name:PokemonName Idx="1" ] X
+Pkm_Name_15544_001	Mega-[Name:PokemonName Idx="1" ] Y
+Pkm_Skill_Desc_15593_001	Al megaevolucionar, sus ataques básicos se potencian.
+System_Return_Rewards_Label_15807_001	Bonificación gemas Æos
+System_Return_Rewards_Label_15808_001	Descuento especial en gemas Æos
+System_Return_Rewards_Btn_15809_001	Ver
+System_Return_Rewards_Title_15810_001	Bonificación gemas Æos
+System_Return_Shop_Btn_15811_001	Comprar gemas Æos
+System_Return_Rewards_Desc_15812_001	¡Puedes recibir recompensas de bonificación si gastas {0} o más en gemas Æos!
+System_Return_Shop_Item_Label_15813_001	Oferta de reincorporación
+System_Return_Lobby_Reminder_15814_001	Oferta especial en curso
+OpsEvents_Event_Name_15397_001	Oferta especial para principiantes
+OpsEvents_Event_Title_15398_001	Oferta para principiantes: moda
+OpsEvents_Event_Title_15399_001	Oferta para principiantes: licencia Unite
+OpsEvents_Event_Title_15400_001	Oferta para principiantes:\nholoatuendo
+OpsEvents_Event_Desc_15401_001	Elige una de entre cinco licencias Unite
+OpsEvents_Event_Desc_15402_001	Licencias Unite que se pueden adquirir por 60 gemas Æos ({0}/{1} restante[Grm:Qty P="s" ])
+OpsEvents_Shop_Purchase_Reminder_15403_001	Actualmente, el siguiente artículo está de oferta: {0}. ¿Quieres ir a verlo?
+OpsEvents_Shop_Purchase_Btn_15405_001	Ver la oferta
+OpsEvents_Event_Desc_15406_001	Hay en curso una oferta especial para principiantes, disponible para Entrenadores que acaben de crear su cuenta. En ella, puedes adquirir determinados artículos de moda con un descuento.\n\nEsta oferta dejará de estar disponible para las cuentas que tengan más de 14 días de antigüedad.
+OpsEvents_Event_Desc_15407_001	Hay en curso una oferta especial para principiantes, disponible para Entrenadores que acaben de crear su cuenta. En ella, puedes adquirir una de las cinco licencias Unite destacadas por 60 gemas Æos.\n\nEsta oferta dejará de estar disponible para las cuentas que tengan más de 14 días de antigüedad.
+OpsEvents_Event_Desc_15408_001	Hay en curso una oferta especial para principiantes, disponible para Entrenadores que acaben de crear su cuenta. En ella, puedes adquirir con un descuento un holoatuendo para el primer Pokémon que hayas elegido.\n\nEsta oferta dejará de estar disponible para las cuentas que tengan más de 14 días de antigüedad.
+OpsEvents_Event_Title_15409_001	Evento conmemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_15410_001	Desafío cueva cristalina de Mewtwo
+OpsEvents_Shop_Title_15411_001	Canje cueva cristalina
+OpsEvents_Item_Name_15412_001	Moneda cueva cristalina X
+OpsEvents_Task_Btn_15413_001	Completar mapa
+OpsEvents_Task_Desc_15414_001	¿Quieres completar el mapa ahora mismo para conseguir esta recompensa?
+OpsEvents_Task_Confirm_15415_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para completar el mapa?
+OpsEvents_Task_Routine_15416_001	Ruta 1
+OpsEvents_Task_Routine_15417_001	Ruta 2
+OpsEvents_Task_Rewards_Desc_15418_001	Puedes conseguir recompensas si llegas al final del mapa.
+OpsEvents_Task_Rewards_Desc_15419_001	Puedes conseguir recompensas al azar si llegas al final del mapa.
+OpsEvents_Task_Complete_Tips_15420_001	¡Has completado este mapa! Vas a pasar al siguiente.
+Pkm_Name_15864_001	[Name:PokemonName Idx="1" ]
+Pkm_Name_15865_001	[Name:PokemonName Idx="1" ]
+System_Return_Benefits_Desc_16154_001	Mientras dure la promoción de bonificación para Entrenadores reincorporados, puedes probar sin coste algunas licencias Unite y holoatuendos.
