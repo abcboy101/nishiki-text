@@ -1,0 +1,99 @@
+Pkm_Skill_Name_17220_001	畫皮
+Pkm_Skill_Name_17221_001	影子偷襲
+Pkm_Skill_Name_17222_001	影子偷襲+
+Pkm_Skill_Name_17223_001	戲法空間
+Pkm_Skill_Name_17224_001	戲法空間+
+Pkm_Skill_Name_17225_001	集結招式：來・玩・吧
+Pkm_Skill_Desc_17226_001	在「化形的樣子」狀態下受到來自對手的傷害時，減少相當於HP上限的一定比例的HP，在一段時間內使傷害無效，並變成「現形的樣子」。\n同時賦予對自身造成傷害的對手寶可夢「復仇標記」。\n自身朝賦予了「復仇標記」的對手寶可夢移動時的速度以及對其造成的傷害會增加。\n在「現形的樣子」狀態下經過一段時間後，會變回「化形的樣子」。\n打倒對方寶可夢時，變回「化形的樣子」所需的時間會縮短。
+Pkm_Skill_Desc_17227_001	第三次普通攻擊為強化普通攻擊，攻擊範圍擴大且會攻擊2次。\n使用招式後的下一次普通攻擊將變為強化普通攻擊。
+Pkm_Skill_Desc_17228_001	出其不意地驚嚇對手，對對方寶可夢造成傷害。
+Pkm_Skill_Desc_17229_001	朝指定方向衝撞，對接觸到的對方寶可夢造成傷害，並在短時間內降低其移動速度。\n衝撞後，若在短時間內再次使用這個招式，則會朝前方發動攻擊，對對方寶可夢造成傷害。\n此時將會根據減少的HP百分比造成追加傷害。
+Pkm_Skill_Desc_17230_001	朝前方跳躍，接觸到對方寶可夢時移動至其背後，造成多次傷害並在短時間內降低其移動速度。\n攻擊結束後會朝指定方向跳躍。
+Pkm_Skill_Desc_17231_001	強化內容：在短時間內提高攻擊結束後的移動速度。
+Pkm_Skill_Desc_17232_001	伸長影子，接觸到對方寶可夢時，在短時間內將其設定為「影子目標」。\n影子伸長時若是經過草叢或牆壁，將可以伸長到更遠的位置。\n對設定為「影子目標」的對方寶可夢造成傷害時，將根據減少的HP百分比造成追加傷害。\n若再次使用這個招式，會移動到設定為「影子目標」的對方寶可夢附近，對其造成傷害並延長設定為目標的時間。\n打倒設定為「影子目標」的寶可夢時，會使這個招式的等待時間歸零，並回復自身的HP。
+Pkm_Skill_Desc_17233_001	強化內容：縮短這個招式的等待時間。
+Pkm_Skill_Desc_17234_001	用爪子向前方切斬，對對方寶可夢造成傷害並降低其移動速度，同時回復自身的HP。\n每次普通攻擊命中時，招式的等待時間會縮短，且下一次使用招式時攻擊次數會增加。（最多{0}次）\n這個招式造成的減速效果可疊加。
+Pkm_Skill_Desc_17235_001	強化內容：攻擊的最後，根據減少的HP百分比造成追加傷害。
+Pkm_Skill_Desc_17236_001	在自身的周圍生成不可思議的空間，自身在空間範圍內的期間，被賦予的減速效果會轉換為提高自身移動速度的效果，且來自空間範圍外的寶可夢的傷害會減少。\n此外，自身在空間範圍內的期間可無限次使用招式的第二階段攻擊，且會向前方移動一定距離。
+Pkm_Skill_Desc_17237_001	強化內容：縮短這個招式的等待時間。
+Pkm_Skill_Desc_17238_001	撲向對方寶可夢，將其關進布中並造成持續傷害，且自身會獲得護盾效果。\n關進布中的對手寶可夢不會受到自身以外寶可夢的招式影響。\n護盾效果消失或經過一段時間後，會停止攻擊並朝指定方向跳躍。
+Pkm_Skill_Desc_17239_001	暗影爪產生的效果：\n攻擊次數增加。
+Pkm_Skill_Desc_17240_001	畫皮產生的效果：\n在一段時間內使傷害無效。
+Pkm_Skill_Name_17493_001	抓
+Pkm_Suit_Name_17701_Common_001	怪盜風格[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17702_Common_001	偵探風格[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17703_Common_001	大小姐風格[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17707_Common_001	調查風格[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17710_Common_001	水手風格[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17711_Common_001	惡客西裝風格（酒紅色）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17712_Common_001	地下鐵風格（紅色）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17713_Common_001	音樂會風格（粉紅色）[Name:PokemonName Idx="1" ]
+Trainner_Suit_Name_17714_001	排位好手套裝（第15賽季）
+Trainner_Suit_Name_18894_001	排位好手套裝（第16賽季）
+Trainner_Suit_Name_17715_001	排位好手套裝（第15賽季）：髮飾
+Trainner_Suit_Name_18895_001	排位好手套裝（第16賽季）：髮飾
+Trainner_Suit_Name_17716_001	排位好手套裝（第15賽季）：上裝
+Trainner_Suit_Name_18896_001	排位好手套裝（第16賽季）：上裝
+Trainner_Suit_Name_17717_001	排位好手套裝（第15賽季）：下身
+Trainner_Suit_Name_18897_001	排位好手套裝（第16賽季）：下身
+Trainner_Suit_Name_17718_001	排位好手套裝（第15賽季）：飾品
+Trainner_Suit_Name_18898_001	排位好手套裝（第16賽季）：飾品
+Trainner_Suit_Name_17719_001	排位好手套裝（第15賽季）：襪子
+Trainner_Suit_Name_18899_001	排位好手套裝（第16賽季）：襪子
+Trainner_Suit_Name_17720_001	排位好手套裝（第15賽季）：鞋子
+Trainner_Suit_Name_18900_001	排位好手套裝（第16賽季）：鞋子
+Trainner_Suit_Name_17721_001	怪盜套裝
+Trainner_Suit_Name_17722_001	怪盜套裝：髮飾
+Trainner_Suit_Name_17723_001	怪盜套裝：上下組合
+Trainner_Suit_Name_17724_001	怪盜套裝：鞋子
+Trainner_Suit_Name_17725_001	怪盜套裝：襪子
+Trainner_Suit_Name_17726_001	怪盜套裝（綠色）
+Trainner_Suit_Name_17727_001	怪盜套裝（綠色）：髮飾
+Trainner_Suit_Name_17728_001	怪盜套裝（綠色）：上下組合
+Trainner_Suit_Name_17729_001	怪盜套裝（綠色）：鞋子
+Trainner_Suit_Name_17730_001	怪盜套裝（綠色）：襪子
+Trainner_Suit_Name_17731_001	怪盜套裝（紅色）
+Trainner_Suit_Name_17732_001	怪盜套裝（紅色）：髮飾
+Trainner_Suit_Name_17733_001	怪盜套裝（紅色）：上下組合
+Trainner_Suit_Name_17734_001	怪盜套裝（紅色）：鞋子
+Trainner_Suit_Name_17735_001	怪盜套裝（紅色）：襪子
+OpsEvents_Item_Name_17736_001	染髮劑（水藍色）
+OpsEvents_Item_Name_17737_001	有色隱形眼鏡（淺紫色）
+Trainner_AvatarFrame_Desc_17738_Common_001	隨怪盜風格[Name:PokemonName Idx="1" ]獲得
+Trainner_AvatarFrame_Desc_17739_Common_001	隨偵探風格[Name:PokemonName Idx="1" ]獲得
+Trainner_AvatarFrame_Desc_17740_Common_001	隨大小姐風格[Name:PokemonName Idx="1" ]獲得
+OpsEvents_Banner_Title_17745_001	怪盜風格
+OpsEvents_Banner_Title_17746_001	偵探風格
+OpsEvents_Banner_Title_17747_001	大小姐風格
+OpsEvents_Banner_Title_17750_001	調查風格
+OpsEvents_Banner_Title_17752_001	水手風格
+OpsEvents_Banner_Title_17753_001	惡客西裝風格（酒紅色）
+OpsEvents_Banner_Title_17754_001	地下鐵風格（紅色）
+OpsEvents_Banner_Title_17755_001	音樂會風格（粉紅色）
+Trainner_Suit_Name_17756_001	邊框（第15賽季）
+OpsEvents_Item_Name_18901_001	邊框（第16賽季）
+Trainner_Suit_Name_17757_001	背景（第15賽季）
+OpsEvents_Item_Name_18902_001	背景（第16賽季）
+Trainner_Suit_Name_17758_001	貼紙（第15賽季）
+OpsEvents_Item_Name_18903_001	貼紙（第16賽季）
+OpsEvents_Task_Desc_17759_Common_001	和好友一起在[Name:MapName Idx="1" ]參加{0}場對戰
+OpsEvents_Event_Title_17760_001	怪盜活動
+System_Achievements_Desc_18321_001	打倒設定為「影子目標」的對方隊伍的寶可夢（累計{0}次）
+System_Achievements_Desc_18322_001	影子偷襲見習生
+System_Achievements_Desc_18323_001	影子偷襲專家
+System_Achievements_Desc_18324_001	影子偷襲大師
+System_Friend_Invite_Tips_18586_001	好友正在觀看對戰或觀賞回顧影片，\n因此無法邀請好友參加對戰。
+OpsEvents_Event_Title_18587_001	黑色星期五活動
+OpsEvents_Event_Desc_18588_001	黑色星期五特別商店
+OpsEvents_Event_Tips_18640_001	現正特惠中！
+OpsEvents_Event_Shop_Title_18641_001	黑色星期五特惠2023
+OpsEvents_Event_Tab_Title_18642_001	現正特惠中
+OpsEvents_Event_Title_18643_001	特惠活動舉辦中！\n快來享受優惠價格吧！
+OpsEvents_Event_Desc_17065_001	累計兌換{0}個膠囊，\n即可獲得特別的報酬！
+OpsEvents_Banner_Title_18645_001	「Pokémon[Grm:nbsp ]UNITE Day」特別組合登場！
+OpsEvents_Banner_Title_18646_001	隨「Pokémon[Grm:nbsp ]UNITE Day」特別組合登場
+OpsEvents_Banner_Title_18647_001	「Pokémon[Grm:nbsp ]UNITE Day」特別組合登場！
+OpsEvents_Banner_Title_18664_001	寶石特惠舉辦預告
+OpsEvents_Banner_Title_18665_001	將從<color=#ff8415>{0}</color>開始舉辦寶石特惠！\n每天最多可以優惠購買寶石<color=#ff8415>{1}</color>次，千萬別錯過囉！
+Pkm_Skill_Routine_Desc_18681_001	到達<color=red>等級{0}</color>時，可學習<color=red>火焰踢</color>。\n使用集結招式後會切換為<color=red>真氣彈</color>。
+Pkm_Skill_Routine_Desc_18682_001	到達<color=red>等級{0}</color>時，可學習<color=red>過熱</color>。\n使用集結招式後會切換為<color=red>火焰拳</color>。

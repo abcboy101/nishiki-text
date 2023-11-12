@@ -110,10 +110,11 @@ Pkm_AvatarName_8876_001	スペシャルスタイル
 Battle_Mode_Name_7585_001	フルスロットルバトル in[Grm:nbsp ]マールスタジアム
 Battle_Mode_HeroBanned_Notice_7587_001	このポケモンは、このモードでは使用できません。
 Battle_UnlimitedMode_Help_7625_001	フルスロットルバトルでは、ポケモンのわざの待ち時間が大幅に短くなります。\nまた、ゴール速度も速くなります。
-Battle_UnlimitedMode_Help_7625_002	フルスロットルバトルでは、ポケモンのわざとトレーナーのバトルアイテムの待ち時間が大幅に短くなります。\nまた、ポケモンの攻撃速度、ゴール速度も速くなり、急所ダメージの増加量も上がります。
+Battle_UnlimitedMode_Help_7625_002	フルスロットルバトルでは、ポケモンのわざとトレーナーのバトルアイテムの\n待ち時間が大幅に短くなります。\nまた、ポケモンの攻撃速度、ゴール速度も速くなり、\n急所ダメージの増加量も上がります。
 Battle_UnlimitedMode_Help_Title_7627_001	ルール説明
 OpsEvents_EventTitle_8929_001	まいにち\nフルスロットルバトル！
 OpsEvents_TaskDesc_8930_001	フルスロットルバトルに{0}回参加しよう
+OpsEvents_TaskDesc_8930_Common_002	[Name:MapName Idx="1" ]に{0}回参加しよう
 OpsEvents_TaskDesc_8931_001	フルスロットルバトルに{0}回勝利しよう
 OpsEvents_Banner_Title_8932_001	クイックバトルに\n新モード登場
 OpsEvents_Banner_Desc_8933_001	フルスロットルバトルが開放！

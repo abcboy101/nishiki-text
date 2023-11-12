@@ -12,7 +12,7 @@ OpsEvents_Event_Title_14994_001	Yuk prediksi TOP 3!
 OpsEvents_Event_Title_14995_001	Prediksimu
 OpsEvents_Event_Desc_14996_001	Skor hasil prediksi akan didapatkan sesuai jumlah prediksi yang tepat sasaran setelah Kejuaraan Dunia selesai.
 OpsEvents_Event_Title_14997_001	Pengumuman Hasil
-OpsEvents_Event_Tips_14998_001	Selamat! Kamu telah melampaui lebih dari <color=#fdff41>{0}%</color> Pelatih!
+OpsEvents_Event_Tips_14998_001	Selamat! Kamu telah melampaui <color=#fdff41>{0}%</color> atau lebih Pelatih!
 OpsEvents_Event_Result_Title_14999_001	Prediksi TOP 3 Tepat!
 OpsEvents_Event_Result_Title_15000_001	Prediksi Peringkat Tepat!
 OpsEvents_Event_Result_Title_15001_001	Prediksi Meleset
@@ -62,12 +62,17 @@ Pkm_Evolve_Desc_15534_001	Ketika barometer Mega terisi penuh, [Name:PokemonName 
 Pkm_Name_15543_001	Mega [Name:PokemonName Idx="1" ] X
 Pkm_Name_15544_001	Mega [Name:PokemonName Idx="1" ] Y
 Pkm_Skill_Desc_15593_001	Jika Pokémon ini menjadi wujud Evolusi Mega, kekuatan Serangan Dasarnya meningkat.
+Pkm_Skill_Routine_Desc_15535_001	Dapat mempelajari jurus ini ketika mencapai <color=red>Lv. {0}</color>. Jika Jurus UNITE digunakan, jurus ini akan berubah menjadi jurus lain.
+Pkm_Skill_Routine_Desc_15538_001	Dapat mempelajari jurus ini ketika mencapai <color=red>Lv. {0}</color>. Jika Jurus UNITE digunakan, jurus dasar Pokémon ini akan berubah.
+Pkm_Skill_Guide_Desc_15539_001	Dapat mempelajari jurus Blaze Kick. Jika Jurus UNITE digunakan, jurus ini akan berubah menjadi jurus lain.
+Pkm_Skill_Guide_Desc_15540_001	Dapat mempelajari jurus Overheat. Jika Jurus UNITE digunakan, jurus ini akan berubah menjadi jurus lain.
+Pkm_Skill_Guide_Desc_15541_001	Dapat mempelajari Jurus UNITE. Jika Jurus UNITE digunakan, jurus dasar Pokémon ini akan berubah.
 System_Return_Rewards_Label_15807_001	Bonus Permata Aeos
 System_Return_Rewards_Label_15808_001	Diskon Spesial Permata Aeos
 System_Return_Rewards_Btn_15809_001	Periksa
 System_Return_Rewards_Title_15810_001	Bonus Permata Aeos
 System_Return_Shop_Btn_15811_001	Beli Permata Aeos
-System_Return_Rewards_Desc_15812_001	Kamu bisa mendapatkan bonus permata Aeos dengan membeli lebih dari {0} permata!
+System_Return_Rewards_Desc_15812_001	Kamu bisa mendapatkan bonus Permata Aeos dengan membeli {0} atau lebih!
 System_Return_Shop_Item_Label_15813_001	Obralan Selamat Datang Kembali
 System_Return_Lobby_Reminder_15814_001	Penjualan Khusus Sedang Berlangsung
 OpsEvents_Event_Name_15397_001	Obralan Spesial Pemula
@@ -75,11 +80,11 @@ OpsEvents_Event_Title_15398_001	Obralan Busana Pemula
 OpsEvents_Event_Title_15399_001	Obralan Lisensi UNITE Pemula
 OpsEvents_Event_Title_15400_001	Obralan Holowear Pemula
 OpsEvents_Event_Desc_15401_001	Pilih 1 dari 5 Lisensi UNITE
-OpsEvents_Event_Desc_15402_001	Lisensi UNITE yang dapat dibeli dengan 60 permata Aeos (sisa {0}/{1})
+OpsEvents_Event_Desc_15402_001	Lisensi UNITE yang dapat dibeli dengan 60 Permata Aeos (sisa {0}/{1})
 OpsEvents_Shop_Purchase_Reminder_15403_001	{0} sedang didiskon. Periksa sekarang?
 OpsEvents_Shop_Purchase_Btn_15405_001	Periksa Obralan
 OpsEvents_Event_Desc_15406_001	Sedang diselenggarakan Obralan Spesial Pemula bagi Pelatih pemula yang baru membuat akun.\nSelama periode obral, busana tertentu akan didiskon.\nMasa obral akan berakhir 14 hari setelah akun dibuat.
-OpsEvents_Event_Desc_15407_001	Sedang diselenggarakan Obralan Spesial Pemula bagi Pelatih pemula yang baru membuat akun.\nSelama periode obral, 1 dari 5 Lisensi UNITE tertentu dapat dibeli dengan 60 permata Aeos.\nMasa obral akan berakhir 14 hari setelah akun dibuat.
+OpsEvents_Event_Desc_15407_001	Sedang diselenggarakan Obralan Spesial Pemula bagi Pelatih pemula yang baru membuat akun.\nSelama periode obral, 1 dari 5 Lisensi UNITE tertentu dapat dibeli dengan 60 Permata Aeos.\nMasa obral akan berakhir 14 hari setelah akun dibuat.
 OpsEvents_Event_Desc_15408_001	Sedang diselenggarakan Obralan Spesial Pemula bagi Pelatih pemula yang baru membuat akun.\nSelama periode obral, Holowear tertentu milik Pokémon yang dipilih Pelatih di awal akan didiskon.\nMasa obral akan berakhir 14 hari setelah akun dibuat.
 OpsEvents_Event_Title_15409_001	Perayaan Kehadiran [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Desc_15410_001	Tantangan Gua Kristal Mewtwo
@@ -87,7 +92,7 @@ OpsEvents_Shop_Title_15411_001	Tempat Penukaran Gua Kristal
 OpsEvents_Item_Name_15412_001	Koin Gua Kristal X
 OpsEvents_Task_Btn_15413_001	Selesaikan Peta
 OpsEvents_Task_Desc_15414_001	Segera selesaikan petanya dan dapatkan hadiah di bawah?
-OpsEvents_Task_Confirm_15415_001	Gunakan {0} permata Aeos dan selesaikan petanya?
+OpsEvents_Task_Confirm_15415_001	Gunakan {0} Permata Aeos dan selesaikan petanya?
 OpsEvents_Task_Routine_15416_001	Rute 1
 OpsEvents_Task_Routine_15417_001	Rute 2
 OpsEvents_Task_Rewards_Desc_15418_001	Kamu bisa mendapatkan hadiahnya dengan mencapai finis.

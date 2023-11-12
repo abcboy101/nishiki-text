@@ -114,6 +114,7 @@ Battle_UnlimitedMode_Help_7625_002	In full-fury battles, move cooldowns and batt
 Battle_UnlimitedMode_Help_Title_7627_001	Rules
 OpsEvents_EventTitle_8929_001	Daily Full-Fury Battles!
 OpsEvents_TaskDesc_8930_001	Participate in {0} full-fury [Grm:Qty S="battle" P="battles" ]
+OpsEvents_TaskDesc_8930_Common_002	Participate in [Name:MapName Idx="1" ] {0} [Grm:Qty S="time" P="times" ]
 OpsEvents_TaskDesc_8931_001	Win {0} full-fury [Grm:Qty S="battle" P="battles" ]
 OpsEvents_Banner_Title_8932_001	New Type of Quick Battle Available!
 OpsEvents_Banner_Desc_8933_001	Full-fury battles unlocked!

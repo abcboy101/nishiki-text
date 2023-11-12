@@ -62,6 +62,11 @@ Pkm_Evolve_Desc_15534_001	[Name:PokemonName Idx="1" ]의 메가게이지가 가�
 Pkm_Name_15543_001	메가[Name:PokemonName Idx="1" ]X
 Pkm_Name_15544_001	메가[Name:PokemonName Idx="1" ]Y
 Pkm_Skill_Desc_15593_001	메가진화한 모습이 되면 일반 공격의 성능이 강화됩니다.
+Pkm_Skill_Routine_Desc_15535_001	<color=red>레벨 {0}</color>[Kor:Particle char="i_ga" ] 되면 이 기술을 배울 수 있습니다. 유나이트 기술을 사용하면 다른 기술로 변경됩니다.
+Pkm_Skill_Routine_Desc_15538_001	<color=red>레벨 {0}</color>[Kor:Particle char="i_ga" ] 되면 유나이트 기술을 배울 수 있습니다.\n유나이트 기술을 사용하면 기본 기술이 변경됩니다.
+Pkm_Skill_Guide_Desc_15539_001	블레이즈킥을 배울 수 있습니다.\n유나이트 기술을 사용하면 다른 기술로 변경됩니다.
+Pkm_Skill_Guide_Desc_15540_001	오버히트를 배울 수 있습니다. 유나이트 기술을 사용하면 다른 기술로 변경됩니다.
+Pkm_Skill_Guide_Desc_15541_001	유나이트 기술을 배울 수 있습니다.\n유나이트 기술을 사용하면 기본 기술이 변경됩니다.
 System_Return_Rewards_Label_15807_001	에오스 젬 구입 특전
 System_Return_Rewards_Label_15808_001	특별한 에오스 젬 할인
 System_Return_Rewards_Btn_15809_001	확인하기

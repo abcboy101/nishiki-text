@@ -62,6 +62,11 @@ Pkm_Evolve_Desc_15534_001	Once the Mega gauge is full, [Name:PokemonName Idx="1"
 Pkm_Name_15543_001	Mega [Name:PokemonName Idx="1" ] X
 Pkm_Name_15544_001	Mega [Name:PokemonName Idx="1" ] Y
 Pkm_Skill_Desc_15593_001	When the Pokémon Mega Evolves, its basic attack power is boosted.
+Pkm_Skill_Routine_Desc_15535_001	A move can be learned upon reaching <color=red>Lv. {0}</color>. When the Unite Move is used, this move changes to another move.
+Pkm_Skill_Routine_Desc_15538_001	A Unite Move can be learned upon reaching <color=red>Lv. {0}</color>. When the Unite Move is used, the Pokémon’s base moves change.
+Pkm_Skill_Guide_Desc_15539_001	Blaze Kick can be learned. When the Unite Move is used, this move changes to another move.
+Pkm_Skill_Guide_Desc_15540_001	Overheat can be learned. When the Unite Move is used, this move changes to another move.
+Pkm_Skill_Guide_Desc_15541_001	A Unite Move can be learned. When the Unite Move is used, the Pokémon’s base moves change.
 System_Return_Rewards_Label_15807_001	Aeos Gems Bonus
 System_Return_Rewards_Label_15808_001	Special Aeos Gem Discount
 System_Return_Rewards_Btn_15809_001	Check

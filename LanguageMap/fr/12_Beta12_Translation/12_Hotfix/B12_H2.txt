@@ -1,0 +1,99 @@
+Pkm_Skill_Name_17220_001	Fantômasque
+Pkm_Skill_Name_17221_001	Ombre Portée
+Pkm_Skill_Name_17222_001	Ombre Portée[Grm:nbsp ]+
+Pkm_Skill_Name_17223_001	Distorsion
+Pkm_Skill_Name_17224_001	Distorsion[Grm:nbsp ]+
+Pkm_Skill_Name_17225_001	Capacité Unité[Grm:nbsp ]: Jeu Dangereux
+Pkm_Skill_Desc_17226_001	Lorsqu'un Pokémon adverse inflige des dégâts au Pokémon en Forme Déguisée, les PV du Pokémon possédant ce talent sont réduits d'un certain pourcentage de ses PV restants. De plus, les dégâts sont annulés pendant une certaine durée, et il prend la Forme Démasquée.\nEn même temps, une marque de vengeance se pose sur le Pokémon adverse ayant infligé les dégâts.\nLa vitesse de déplacement du Pokémon possédant ce talent est augmentée lorsqu'il s'approche du Pokémon adversaire avec la marque de vengeance, et il lui inflige davantage de dégâts.\nSi le Pokémon reste en Forme Démasquée pendant une certaine durée, il reprend la Forme Déguisée.\nSi le Pokémon met un Pokémon adverse K.O., la durée avant de reprendre la Forme Déguisée est réduite.
+Pkm_Skill_Desc_17227_001	La troisième attaque de base est renforcée. Elle frappe deux fois et la zone d'attaque est agrandie.\nAprès l'utilisation d'une capacité, la prochaine attaque de base du lanceur devient une attaque renforcée.
+Pkm_Skill_Desc_17228_001	Le lanceur surprend les Pokémon adverses en criant, ce qui leur inflige des dégâts.
+Pkm_Skill_Desc_17229_001	Le lanceur charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et réduit leur vitesse de déplacement pendant une courte durée.\nPendant une courte durée après avoir chargé, si cette capacité est de nouveau utilisée, le lanceur attaque devant lui, ce qui inflige des dégâts aux Pokémon adverses touchés. À ce moment-là, des dégâts supplémentaires sont infligés en fonction du pourcentage de PV perdus par les Pokémon adverses.
+Pkm_Skill_Desc_17230_001	Le lanceur saute vers l'avant, puis se déplace autour des Pokémon adverses touchés, ce qui leur inflige des dégâts plusieurs fois et réduit leur vitesse de déplacement pendant une courte durée.\nÀ la fin de l'attaque, le lanceur saute dans la direction indiquée.
+Pkm_Skill_Desc_17231_001	Amélioration[Grm:nbsp ]: augmente la vitesse de déplacement du lanceur pendant une courte durée après la fin de l'attaque.
+Pkm_Skill_Desc_17232_001	Le lanceur étend son ombre, ce qui marque un Pokémon adverse touché par l'ombre pendant une courte durée.\nSi l'ombre passe à travers un mur ou de hautes herbes, elle s'étend davantage.\nSi le lanceur inflige des dégâts au Pokémon adverse marqué par l'ombre, il inflige des dégâts supplémentaires en fonction du pourcentage de PV perdus par le Pokémon adverse.\nSi cette capacité est utilisée de nouveau, le lanceur se déplace près du Pokémon adverse marqué par l'ombre, lui inflige des dégâts et rallonge la durée de la marque sur le Pokémon.\nSi le lanceur met le Pokémon marqué par l'ombre K.O., le délai de récupération de cette capacité est réinitialisé et le lanceur récupère des PV.
+Pkm_Skill_Desc_17233_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de cette capacité.
+Pkm_Skill_Desc_17234_001	Le lanceur taillade devant lui avec ses griffes acérées, ce qui inflige des dégâts aux Pokémon adverses touchés et réduit leur vitesse de déplacement. De plus, le lanceur récupère des PV.\nQuand le lanceur touche un Pokémon adverse avec une attaque de base, le délai de récupération de cette capacité est réduit, et le nombre de fois où le lanceur attaque lors de la prochaine utilisation de cette capacité augmente ({0} fois maximum).\nLa réduction de la vitesse de déplacement causée par cette capacité peut être accumulée.
+Pkm_Skill_Desc_17235_001	Amélioration[Grm:nbsp ]: à la fin de l'attaque, inflige des dégâts supplémentaires en fonction du pourcentage de PV perdus par le Pokémon adverse.
+Pkm_Skill_Desc_17236_001	Le lanceur crée une zone étrange autour de lui. Si le lanceur subit un effet de réduction de vitesse de déplacement lorsqu'il se trouve dans cette zone, cet effet est converti en une augmentation de sa vitesse de déplacement. De plus, les Pokémon hors de la zone lui infligent moins de dégâts.\nDe plus, une fois dans la zone, le lanceur peut utiliser la capacité une seconde fois pour se déplacer d'une certaine distance vers l'avant, autant de fois qu'il le désire.
+Pkm_Skill_Desc_17237_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de cette capacité.
+Pkm_Skill_Desc_17238_001	Le lanceur saute vers un Pokémon adverse et le piège dans son déguisement, ce qui lui inflige des dégâts sur la durée. De plus, le lanceur obtient un bouclier.\nLe Pokémon adverse piégé est uniquement affecté par les capacités du lanceur.\nAu bout d'une certaine durée ou si le lanceur perd son bouclier, il arrête d'attaquer et saute dans la direction indiquée.
+Pkm_Skill_Desc_17239_001	Griffe Ombre[Grm:nbsp ]: augmente le nombre d'attaques.
+Pkm_Skill_Desc_17240_001	Fantômasque[Grm:nbsp ]: annule les dégâts pendant une certaine durée.
+Pkm_Skill_Name_17493_001	Griffe
+Pkm_Suit_Name_17701_Common_001	[Name:PokemonName Idx="1" ] gentleman cambrioleur
+Pkm_Suit_Name_17702_Common_001	[Name:PokemonName Idx="1" ] détective
+Pkm_Suit_Name_17703_Common_001	[Name:PokemonName Idx="1" ] délicat
+Pkm_Suit_Name_17707_Common_001	[Name:PokemonName Idx="1" ] chercheur
+Pkm_Suit_Name_17710_Common_001	[Name:PokemonName Idx="1" ] marine
+Pkm_Suit_Name_17711_Common_001	[Name:PokemonName Idx="1" ] ténébreux (bordeaux)
+Pkm_Suit_Name_17712_Common_001	[Name:PokemonName Idx="1" ] du métro (rouge)
+Pkm_Suit_Name_17713_Common_001	[Name:PokemonName Idx="1" ] musical (rose)
+Trainner_Suit_Name_17714_001	Tenue de compétition (saison 15)
+Trainner_Suit_Name_18894_001	Tenue de compétition (saison 16)
+Trainner_Suit_Name_17715_001	Tenue de compétition (saison 15)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_18895_001	Tenue de compétition (saison 16)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_17716_001	Tenue de compétition (saison 15)[Grm:nbsp ]: haut
+Trainner_Suit_Name_18896_001	Tenue de compétition (saison 16)[Grm:nbsp ]: haut
+Trainner_Suit_Name_17717_001	Tenue de compétition (saison 15)[Grm:nbsp ]: bas
+Trainner_Suit_Name_18897_001	Tenue de compétition (saison 16)[Grm:nbsp ]: bas
+Trainner_Suit_Name_17718_001	Tenue de compétition (saison 15)[Grm:nbsp ]: gants
+Trainner_Suit_Name_18898_001	Tenue de compétition (saison 16)[Grm:nbsp ]: gants
+Trainner_Suit_Name_17719_001	Tenue de compétition (saison 15)[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_18899_001	Tenue de compétition (saison 16)[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_17720_001	Tenue de compétition (saison 15)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_18900_001	Tenue de compétition (saison 16)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_17721_001	Tenue de gentleman cambrioleur
+Trainner_Suit_Name_17722_001	Tenue de gentleman cambrioleur[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_17723_001	Tenue de gentleman cambrioleur[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_17724_001	Tenue de gentleman cambrioleur[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_17725_001	Tenue de gentleman cambrioleur[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_17726_001	Tenue de gentleman cambrioleur (vert)
+Trainner_Suit_Name_17727_001	Tenue de gentleman cambrioleur (vert)[Grm:nbsp ]: acc. (tête)
+Trainner_Suit_Name_17728_001	Tenue de gentleman cambrioleur (vert)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_17729_001	Tenue de gentleman cambrioleur (vert)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_17730_001	Tenue de gentleman cambrioleur (vert)[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_17731_001	Tenue de gentleman cambrioleur (rouge)
+Trainner_Suit_Name_17732_001	Tenue de gentleman cambrioleur (rouge)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_17733_001	Tenue de gentleman cambrioleur (rouge)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_17734_001	Tenue de gentleman cambrioleur (rouge)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_17735_001	Tenue de gentleman cambrioleur (rouge)[Grm:nbsp ]: chaussettes
+OpsEvents_Item_Name_17736_001	Couleur de cheveux (bleu clair)
+OpsEvents_Item_Name_17737_001	Lentilles de couleur (violet clair)
+Trainner_AvatarFrame_Desc_17738_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] gentleman cambrioleur.
+Trainner_AvatarFrame_Desc_17739_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] détective.
+Trainner_AvatarFrame_Desc_17740_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] délicat.
+OpsEvents_Banner_Title_17745_001	Style gentleman cambrioleur
+OpsEvents_Banner_Title_17746_001	Style détective
+OpsEvents_Banner_Title_17747_001	Style délicat
+OpsEvents_Banner_Title_17750_001	Style chercheur
+OpsEvents_Banner_Title_17752_001	Style marine
+OpsEvents_Banner_Title_17753_001	Style ténébreux (bordeaux)
+OpsEvents_Banner_Title_17754_001	Style du métro (rouge)
+OpsEvents_Banner_Title_17755_001	Style musical (rose)
+Trainner_Suit_Name_17756_001	Cadre (saison 15)
+OpsEvents_Item_Name_18901_001	Cadre (saison 16)
+Trainner_Suit_Name_17757_001	Arrière-plan (saison 15)
+OpsEvents_Item_Name_18902_001	Arrière-plan (saison 16)
+Trainner_Suit_Name_17758_001	Autocollant (saison 15)
+OpsEvents_Item_Name_18903_001	Autocollant (saison 16)
+OpsEvents_Task_Desc_17759_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un ami ([Name:MapName Idx="1" ])
+OpsEvents_Event_Title_17760_001	Évènement de gentleman cambrioleur
+System_Achievements_Desc_18321_001	Mettre K.O. des Pokémon de l'équipe adverse marqués par l'ombre un total de {0} fois
+System_Achievements_Desc_18322_001	Ombre Portée (Débutant)
+System_Achievements_Desc_18323_001	Ombre Portée (Intermédiaire)
+System_Achievements_Desc_18324_001	Ombre Portée (Avancé)
+System_Friend_Invite_Tips_18586_001	Impossible d'inviter cet ami à rejoindre le combat car il est en train de regarder une partie ou une rediffusion.
+OpsEvents_Event_Title_18587_001	Évènement du Black Friday
+OpsEvents_Event_Desc_18588_001	Boutique spéciale du Black Friday
+OpsEvents_Event_Tips_18640_001	Offre spéciale[Grm:nbsp ]!
+OpsEvents_Event_Shop_Title_18641_001	Offre du Black Friday 2023
+OpsEvents_Event_Tab_Title_18642_001	Offre spéciale
+OpsEvents_Event_Title_18643_001	Offre spéciale en cours[Grm:nbsp ]!\nVous pouvez obtenir des articles en réduction[Grm:nbsp ]!
+OpsEvents_Event_Desc_17065_001	Vous pouvez obtenir une récompense spéciale en échangeant un total de {0} capsules[Grm:nbsp ]!
+OpsEvents_Banner_Title_18645_001	Le lot spécial du Week-end Pokémon[Grm:nbsp ]UNITE est disponible[Grm:nbsp ]!
+OpsEvents_Banner_Title_18646_001	Fait partie du lot spécial du Week-end Pokémon[Grm:nbsp ]UNITE.
+OpsEvents_Banner_Title_18647_001	Disponible : lot spécial du Week-end Pokémon[Grm:nbsp ]UNITE [Grm:nbsp ]!
+OpsEvents_Banner_Title_18664_001	Gemmes Æos bientôt en solde[Grm:nbsp ]!
+OpsEvents_Banner_Title_18665_001	Les Gemmes Æos seront en solde à partir du <color=#ff8415>{0}</color>[Grm:nbsp ]!\nVous pouvez obtenir des Gemmes Æos à prix réduit jusqu'à <color=#ff8415>{1}</color> fois par jour[Grm:nbsp ]!
+Pkm_Skill_Routine_Desc_18681_001	<color=red>Pied Brûleur</color> peut être appris en atteignant le <color=red>niveau {0}</color>. Quand la capacité Unité est utilisée, cette capacité se change en <color=red>Exploforce</color>.
+Pkm_Skill_Routine_Desc_18682_001	<color=red>Surchauffe</color> peut être appris en atteignant le <color=red>niveau {0}</color>. Quand la capacité Unité est utilisée, cette capacité se change en <color=red>Poing Feu</color>.

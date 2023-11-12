@@ -107,17 +107,18 @@ Pkm_SkillName_7635_001	[Name:PokemonName Idx="1" ] - Serbest Hoopa
 Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ] - Kılıç Formu
 Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ] - Kalkan Formu
 Pkm_AvatarName_8876_001	Özel Tarz
-Battle_Mode_Name_7585_001	Mer[Grm:nbsp ]Stadyumu'nda Tam Gaz Mücadele
+Battle_Mode_Name_7585_001	Mer[Grm:nbsp ]Stadyumu'nda Öfke Maçı
 Battle_Mode_HeroBanned_Notice_7587_001	Bu Pokémon bu formatta kullanılamıyor.
-Battle_UnlimitedMode_Help_7625_001	Tam Gaz Mücadelelerde Pokémon hareketlerinin dolum süreleri büyük miktarda azalır ve gol hızları artar.
+Battle_UnlimitedMode_Help_7625_001	Öfke maçlarında Pokémon hareketlerinin dolum süreleri büyük miktarda azalır ve gol hızları artar.
 Battle_UnlimitedMode_Help_7625_002	Öfke maçlarında hareket dolum süreleri ve maç eşyası dolum süreleri büyük ölçüde azaltıldı.\nAyrıca saldırı hızı, gol atma hızı ve kritik vuruş hasarı artırıldı.
 Battle_UnlimitedMode_Help_Title_7627_001	Kurallar
-OpsEvents_EventTitle_8929_001	Her Gün Tam Gaz Mücadele!
-OpsEvents_TaskDesc_8930_001	{0} tam gaz mücadeleye katılın
-OpsEvents_TaskDesc_8931_001	{0} tam gaz mücadele kazanın
+OpsEvents_EventTitle_8929_001	Her Gün Öfke Maçı!
+OpsEvents_TaskDesc_8930_001	{0} öfke maçına katılın
+OpsEvents_TaskDesc_8930_Common_002	{0} kere [Name:MapName Idx="1" ] haritasına katılın
+OpsEvents_TaskDesc_8931_001	{0} öfke maçı kazanın
 OpsEvents_Banner_Title_8932_001	Yeni Hızlı Maç Türü Mevcut!
 OpsEvents_Banner_Desc_8933_001	Öfke maçlarının kilidi açıldı!
-OpsEvents_EventTitle_8934_001	Tam Gaz Görevler
+OpsEvents_EventTitle_8934_001	Öfke Maçı Görevleri
 OpsEvents_EventTitle_8935_001	Özel Pokémon[Grm:nbsp ]Günü Eşyaları
 OpsEvents_EventDesc_8937_001	Hadi Pokémon[Grm:nbsp ]Gününü kutlayalım!
 OpsEvents_EventDesc_8938_001	Toplam iki gün giriş yaparsanız özel bir Tişört ve şapka kazanabilirsiniz!

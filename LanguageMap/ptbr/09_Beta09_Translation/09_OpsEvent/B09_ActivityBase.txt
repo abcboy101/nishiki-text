@@ -5,7 +5,7 @@ OpsEvents_Event_Title_14023_001	Evento Desafio Circense
 OpsEvents_Event_Title_14024_001	Missões do Desafio Circense
 OpsEvents_Event_Title_14025_001	Evento Circense
 OpsEvents_Task_Desc_14026_001	Participe das batalhas como o novo Pokémon disponível
-OpsEvents_Task_Desc_14027_001	Vença {0}  [Grm:Qty S="batalha" P="batalhas" ] como o novo Pokémon disponível
+OpsEvents_Task_Desc_14027_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] como o novo Pokémon disponível
 OpsEvents_Item_Name_14028_001	Progresso da caixa
 OpsEvents_Item_Desc_14029_001	Você pode obter uma recompensa aleatória assim que o seu progresso da caixa alcançar {0}.
 OpsEvents_Event_Rules_14030_001	Você pode obter seu progresso da caixa ao concluir missões diárias e semanais.\nToda vez que o seu progresso da caixa alcançar {0}, você pode obter, aleatoriamente, {2} [Grm:Qty S="recompensa" P="recompensas" Idx="2" ] da caixa.\n\nFrequência de oferta das recompensas:\nCupom Aeos ×{3}: {4}%\nMelhorador de Item ×{5}: {6}%\nCartão de Pontos de Batalha + de 1 Dia ×{7}: {8}%\nCartão de moeda Aeos + de 1 Dia ×{9}: {10}%\nCápsula de energia + ×{11}: {12}%\nCápsula de energia extra ×{13}: {14}%

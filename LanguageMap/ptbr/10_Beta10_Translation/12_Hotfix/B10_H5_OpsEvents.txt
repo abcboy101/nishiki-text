@@ -18,15 +18,15 @@ OpsEvents_Event_Title_16014_Common_001	Prêmios temáticos de [Name:PokemonName 
 OpsEvents_Event_Title_16015_001	Coleção de 2º aniversário
 OpsEvents_Banner_Title_16062_001	Estilo Mágico
 OpsEvents_Banner_Title_16063_001	Estilo Fanfarra
-Pkm_UniteLicense_Name_15873_001	Licença Unite: [Name:PokemonName Idx="1" ] X
+Pkm_UniteLicense_Name_15873_001	Licença Unite Y de [Name:PokemonName Idx="1" ]
 Pkm_UniteLicense_Desc_15874_001	Dá permissão para colocar [Name:PokemonName Idx="1" ] na batalha.
 Chat_Flash_Pkm_15875_001	Eu escolho [Name:PokemonName Idx="1" ]!
-Pkm_UniteLicense_Name_15876_001	Licença temporária de {0} [Grm:Qty S="dia" P="dias" ]: [Name:PokemonName Idx="1" ] X
+Pkm_UniteLicense_Name_15876_001	Licença temporária X de {0} [Grm:Qty S="dia" P="dias" ] de [Name:PokemonName Idx="1" ]
 Pkm_UniteLicense_Desc_15877_001	Dá permissão para colocar [Name:PokemonName Idx="1" ] na batalha por {0} [Grm:Qty S="dia" P="dias" ].
-Pkm_UniteLicense_Name_15878_001	Licença Unite: [Name:PokemonName Idx="1" ] Y
+Pkm_UniteLicense_Name_15878_001	Licença Unite Y de [Name:PokemonName Idx="1" ]
 Pkm_UniteLicense_Desc_15879_001	Dá permissão para colocar [Name:PokemonName Idx="1" ] na batalha.
 Chat_Flash_Pkm_15880_001	Eu escolho [Name:PokemonName Idx="1" ] !
-Pkm_UniteLicense_Name_15881_001	Licença temporária de {0} [Grm:Qty S="dia" P="dias" ]: [Name:PokemonName Idx="1" ] Y
+Pkm_UniteLicense_Name_15881_001	Licença temporária Y de {0} [Grm:Qty S="dia" P="dias" ] de [Name:PokemonName Idx="1" ]
 Pkm_UniteLicense_Desc_15882_001	Dá permissão para colocar [Name:PokemonName Idx="1" ] na batalha por {0} [Grm:Qty S="dia" P="dias" ].
 Shop_Item_Type_15969_001	Pacote de aprimoramento do efeito de movimento
 Pkm_Skill_Effect_Option_15970_001	Configurações do efeito de movimento
@@ -50,9 +50,9 @@ Trainner_Suit_Name_16161_001	Conjunto Ranqueado Unite (Temporada 13): parte infe
 Trainner_Suit_Name_16162_001	Conjunto Ranqueado Unite (Temporada 13): luvas
 Trainner_Suit_Name_16163_001	Conjunto Ranqueado Unite (Temporada 13): meias
 Trainner_Suit_Name_16164_001	Conjunto Ranqueado Unite (Temporada 13): calçados
-Trainner_Suit_Name_16171_001	Conjunto Capitão (roxo claro)
-Trainner_Suit_Name_16172_001	Conjunto Capitão (roxo claro): cabeça
-Trainner_Suit_Name_16173_001	Conjunto Capitão (roxo claro): parte superior e inferior
+Trainner_Suit_Name_16171_001	Conjunto Capitão (roxo-claro)
+Trainner_Suit_Name_16172_001	Conjunto Capitão (roxo-claro): cabeça
+Trainner_Suit_Name_16173_001	Conjunto Capitão (roxo-claro): parte superior e inferior
 Trainner_Suit_Name_16174_001	Uniforme (CM 2023)
 Trainner_Item_Name_16175_001	Cor de cabelo (verde)
 Trainner_Item_Name_16176_001	Lentes de contato coloridas (azul)

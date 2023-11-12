@@ -1,0 +1,99 @@
+Pkm_Skill_Name_17220_001	Disfarce
+Pkm_Skill_Name_17221_001	Furtividade nas Sombras
+Pkm_Skill_Name_17222_001	Furtividade nas Sombras+
+Pkm_Skill_Name_17223_001	Truque de Agilidade
+Pkm_Skill_Name_17224_001	Truque de Agilidade+
+Pkm_Skill_Name_17225_001	Movimento Unite: Brinca Comigo...
+Pkm_Skill_Desc_17226_001	Quando o Pokémon está na Forma Disfarçada e sofre dano causado por Pokémon oponentes, o Pokémon com esta Habilidade tem seus PS reduzidos em uma porcentagem definida dos seus PS máximos, anula o dano por um certo período e muda para a Forma Descoberta.\nAo mesmo tempo, uma marca de revanche é aplicada ao Pokémon oponente que causou o dano.\nO Pokémon com esta Habilidade aumenta sua velocidade de movimento ao se aproximar de um Pokémon oponente com a marca de revanche e causa mais dano nele.\nSe o Pokémon permanecer na Forma Descoberta por um certo período, ele retorna à Forma Disfarçada.\nSe o Pokémon nocautear um Pokémon oponente, o tempo que leva para retornar à Forma Disfarçada é reduzido.
+Pkm_Skill_Desc_17227_001	Torna-se um ataque potenciado a cada terceiro ataque, golpeando duas vezes em uma área de ataque maior.\nO ataque básico seguinte após usar um movimento torna-se um ataque potenciado.
+Pkm_Skill_Desc_17228_001	O usuário pega os Pokémon oponentes de surpresa com um grito e causa dano a eles.
+Pkm_Skill_Desc_17229_001	O usuário ataca na direção designada e causa dano aos Pokémon oponentes que acertar, além de reduzir a velocidade de movimento deles por um curto período.\nPor um curto período após o ataque do usuário, se este movimento for usado de novo, o usuário ataca à frente dele, causando dano aos Pokémon oponentes que acertar. Nesse momento, causa dano adicional com base na porcentagem de PS que o Pokémon oponente tiver perdido.
+Pkm_Skill_Desc_17230_001	O usuário salta para a frente, depois se move ao redor do Pokémon oponente que acertar, causando dano múltiplas vezes e reduzindo a velocidade de movimento dele por um curto período.\nApós o ataque terminar, o usuário salta na direção designada.
+Pkm_Skill_Desc_17231_001	Melhoria: aumenta a velocidade de movimento do usuário por um curto período após o ataque terminar.
+Pkm_Skill_Desc_17232_001	O usuário estende sua sombra, marcando um Pokémon oponente que acertar como alvo da sombra por um curto período.\nSe a sombra passar por grama alta ou um muro, ela estende-se ainda mais longe.\nSe o usuário causar dano ao Pokémon oponente marcado como alvo da sombra, causa dano adicional com base na porcentagem de PS que o Pokémon oponente tiver perdido.\nSe este movimento for usado de novo, o usuário move-se até o Pokémon oponente marcado como alvo da sombra, causa dano a ele e estende a duração da marca de sombra.\nSe o usuário nocautear o Pokémon marcado como alvo da sombra, a recarga desse movimento é zerada e o usuário recupera PS.
+Pkm_Skill_Desc_17233_001	Melhoria: reduz a recarga deste movimento.
+Pkm_Skill_Desc_17234_001	O usuário rasga à sua frente com garras afiadas, causando dano aos Pokémon oponentes que acertar e reduzindo a velocidade de movimento deles, além de recuperar PS do usuário.\nSempre que o usuário acertar Pokémon oponentes com um ataque básico, a recarga desse movimento é reduzida e o número de vezes que o usuário ataca quando este movimento for usado depois aumenta (até o máximo de {0} [Grm:Qty S="vez" P="vezes" ]).\nAs reduções na velocidade de movimento causadas por este movimento podem acumular.
+Pkm_Skill_Desc_17235_001	Melhoria: ao final do ataque, causa dano adicional com base na porcentagem de PS que o Pokémon oponente tiver perdido.
+Pkm_Skill_Desc_17236_001	O usuário cria uma área bizarra ao seu redor. Se for aplicada no usuário uma redução na velocidade de movimento enquanto ele estiver dentro dessa área, tal efeito é revertido em aumento na velocidade de movimento e o usuário sofre menos dano de Pokémon que estejam fora da área em questão.\nAlém disso, enquanto estiver dentro dessa área, o usuário pode usar esse movimento outra vez para se mover uma determinada distância à frente, quantas vezes desejar.
+Pkm_Skill_Desc_17237_001	Melhoria: reduz a recarga desse movimento.
+Pkm_Skill_Desc_17238_001	O usuário salta sobre um Pokémon oponente e o aprisiona dentro do seu tecido, causando dano ao longo do tempo e dando um escudo ao usuário.\nO Pokémon oponente aprisionado não é afetado por nenhum dos movimentos de Pokémon exceto os do usuário.\nSe o usuário perder o escudo, ou se passar um determinado tempo, o usuário para de atacar e salta na direção designada.
+Pkm_Skill_Desc_17239_001	Efeito Garra Sombria: aumenta o número de ataques.
+Pkm_Skill_Desc_17240_001	Efeito Disfarce: anulação de dano por um determinado período.
+Pkm_Skill_Name_17493_001	Arranhão
+Pkm_Suit_Name_17701_Common_001	[Name:PokemonName Idx="1" ]: Estilo Ladrão Fantasma
+Pkm_Suit_Name_17702_Common_001	[Name:PokemonName Idx="1" ]: Estilo Detetive
+Pkm_Suit_Name_17703_Common_001	[Name:PokemonName Idx="1" ]: Estilo Dama
+Pkm_Suit_Name_17707_Common_001	[Name:PokemonName Idx="1" ]: Estilo Pesquisador
+Pkm_Suit_Name_17710_Common_001	[Name:PokemonName Idx="1" ]: Estilo Marinheiro
+Pkm_Suit_Name_17711_Common_001	[Name:PokemonName Idx="1" ]: Estilo Formal Escuro (Bordô)
+Pkm_Suit_Name_17712_Common_001	[Name:PokemonName Idx="1" ]: Estilo Metrô (vermelho)
+Pkm_Suit_Name_17713_Common_001	[Name:PokemonName Idx="1" ]: Estilo Concerto (rosa)
+Trainner_Suit_Name_17714_001	Conjunto Ranqueado Unite (Temporada 15)
+Trainner_Suit_Name_18894_001	Conjunto Ranqueado Unite (Temporada 16)
+Trainner_Suit_Name_17715_001	Conjunto Ranqueado Unite (Temporada 15): cabeça
+Trainner_Suit_Name_18895_001	Conjunto Ranqueado Unite (Temporada 16): cabeça
+Trainner_Suit_Name_17716_001	Conjunto Ranqueado Unite (Temporada 15): parte superior
+Trainner_Suit_Name_18896_001	Conjunto Ranqueado Unite (Temporada 16): parte superior
+Trainner_Suit_Name_17717_001	Conjunto Ranqueado Unite (Temporada 15): parte inferior
+Trainner_Suit_Name_18897_001	Conjunto Ranqueado Unite (Temporada 16): parte inferior
+Trainner_Suit_Name_17718_001	Conjunto Ranqueado Unite (Temporada 15): luvas
+Trainner_Suit_Name_18898_001	Conjunto Ranqueado Unite (Temporada 16): luvas
+Trainner_Suit_Name_17719_001	Conjunto Ranqueado Unite (Temporada 15): meias
+Trainner_Suit_Name_18899_001	Conjunto Ranqueado Unite (Temporada 16): meias
+Trainner_Suit_Name_17720_001	Conjunto Ranqueado Unite (Temporada 15): calçados
+Trainner_Suit_Name_18900_001	Conjunto Ranqueado Unite (Temporada 16): calçados
+Trainner_Suit_Name_17721_001	Conjunto Ladrão Fantasma
+Trainner_Suit_Name_17722_001	Conjunto Ladrão Fantasma: cabeça
+Trainner_Suit_Name_17723_001	Conjunto Ladrão Fantasma: parte superior e inferior
+Trainner_Suit_Name_17724_001	Conjunto Ladrão Fantasma: calçados
+Trainner_Suit_Name_17725_001	Conjunto Ladrão Fantasma: meias
+Trainner_Suit_Name_17726_001	Conjunto Ladrão Fantasma (verde)
+Trainner_Suit_Name_17727_001	Conjunto Ladrão Fantasma (verde): cabeça
+Trainner_Suit_Name_17728_001	Conjunto Ladrão Fantasma (verde): parte superior e inferior
+Trainner_Suit_Name_17729_001	Conjunto Ladrão Fantasma (verde): calçados
+Trainner_Suit_Name_17730_001	Conjunto Ladrão Fantasma (verde): meias
+Trainner_Suit_Name_17731_001	Conjunto Ladrão Fantasma (vermelho)
+Trainner_Suit_Name_17732_001	Conjunto Ladrão Fantasma (vermelho): cabeça
+Trainner_Suit_Name_17733_001	Conjunto Ladrão Fantasma (vermelho): parte superior e inferior
+Trainner_Suit_Name_17734_001	Conjunto Ladrão Fantasma (vermelho): calçados
+Trainner_Suit_Name_17735_001	Conjunto Ladrão Fantasma (vermelho): meias
+OpsEvents_Item_Name_17736_001	Cor de cabelo (azul-claro)
+OpsEvents_Item_Name_17737_001	Lentes de contato coloridas (roxo-claro)
+Trainner_AvatarFrame_Desc_17738_Common_001	Incluído com [Name:PokemonName Idx="1" ]: Estilo Ladrão Fantasma
+Trainner_AvatarFrame_Desc_17739_Common_001	Incluído com [Name:PokemonName Idx="1" ]: Estilo Detetive
+Trainner_AvatarFrame_Desc_17740_Common_001	Incluído com [Name:PokemonName Idx="1" ]: Estilo Dama
+OpsEvents_Banner_Title_17745_001	Estilo Ladrão Fantasma
+OpsEvents_Banner_Title_17746_001	Estilo Detetive
+OpsEvents_Banner_Title_17747_001	Estilo Dama
+OpsEvents_Banner_Title_17750_001	Estilo Pesquisador
+OpsEvents_Banner_Title_17752_001	Estilo Marinheiro
+OpsEvents_Banner_Title_17753_001	Estilo Formal Escuro (Bordô)
+OpsEvents_Banner_Title_17754_001	Estilo Metrô (vermelho)
+OpsEvents_Banner_Title_17755_001	Estilo Concerto (rosa)
+Trainner_Suit_Name_17756_001	Moldura (Temporada 15)
+OpsEvents_Item_Name_18901_001	Moldura (Temporada 16)
+Trainner_Suit_Name_17757_001	Plano de fundo (Temporada 15)
+OpsEvents_Item_Name_18902_001	Plano de fundo (Temporada 16)
+Trainner_Suit_Name_17758_001	Adesivo (Temporada 15)
+OpsEvents_Item_Name_18903_001	Adesivo (Temporada 16)
+OpsEvents_Task_Desc_17759_Common_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo ([Name:MapName Idx="1" ])
+OpsEvents_Event_Title_17760_001	Evento Ladrão Fantasma
+System_Achievements_Desc_18321_001	Nocauteie Pokémon da equipe oponente marcados como alvos sombra ({0} [Grm:Qty S="vez" P="vezes" ] no total)
+System_Achievements_Desc_18322_001	Furtividade nas Sombras (Novato)
+System_Achievements_Desc_18323_001	Furtividade nas Sombras (Expert)
+System_Achievements_Desc_18324_001	Furtividade nas Sombras (Mestre)
+System_Friend_Invite_Tips_18586_001	Não foi possível convidar este amigo para a batalha porque ele já está assistindo a uma batalha ou vendo um replay.
+OpsEvents_Event_Title_18587_001	Evento de Black Friday
+OpsEvents_Event_Desc_18588_001	Loja Especial de Black Friday
+OpsEvents_Event_Tips_18640_001	Promoção Especial!
+OpsEvents_Event_Shop_Title_18641_001	Promoção de Black Friday 2023
+OpsEvents_Event_Tab_Title_18642_001	Promoção Especial
+OpsEvents_Event_Title_18643_001	A promoção especial já está acontecendo!\nVocê pode conseguir itens com desconto!
+OpsEvents_Event_Desc_17065_001	Você pode obter uma recompensa especial quando conseguir trocar um total de {0} cápsulas!
+OpsEvents_Banner_Title_18645_001	Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ] UNITE já disponível!
+OpsEvents_Banner_Title_18646_001	Incluído no Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ] UNITE
+OpsEvents_Banner_Title_18647_001	Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ] UNITE já disponível!
+OpsEvents_Banner_Title_18664_001	Promoção de gemas Aeos em breve
+OpsEvents_Banner_Title_18665_001	Gemas Aeos em promoção a partir de <color=#ff8415>{0}</color>!\nVocê pode obtê-las com desconto até <color=#ff8415>{1}</color> [Grm:Qty S="vez" P="vezes" Idx="2" ] por dia!
+Pkm_Skill_Routine_Desc_18681_001	É possível aprender o <color=red>Chute Labareda</color> ao alcançar o <color=red>Nv. {0}</color>. Quando o Movimento Unite é usado, este movimento muda para <color=red>Explosão Focalizada</color>.
+Pkm_Skill_Routine_Desc_18682_001	É possível aprender o <color=red>Superaquecimento</color> ao alcançar o <color=red>Nv. {0}</color>. Quando o Movimento Unite é usado, este movimento muda para <color=red>Soco de Fogo</color>.

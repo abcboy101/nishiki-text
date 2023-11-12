@@ -1,6 +1,6 @@
 OpsEvents_Challenge_Guide_Tips_14450_001	ミッションを解放しましょう！
-OpsEvents_Challenge_Guide_Desc_14451_Common_001	ランダムで[Name:PokemonName Idx="1" ]チャレンジミッションを解放して、[Name:PokemonName Idx="2" ]の無料体験を獲得しましょう！
-OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	[Name:PokemonName Idx="1" ]が無料で体験できるようになりました。
+OpsEvents_Challenge_Guide_Desc_14451_Common_001	ランダムで[Name:PokemonName Idx="1" ]チャレンジミッションを解放して、\n[Name:PokemonName Idx="2" ]の無料体験を獲得しましょう！
+OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	[Name:PokemonName Idx="1" ]が\n無料で体験できるようになりました。
 OpsEvents_Season_Desc_14457_001	第{0}期
 System_Background_Entrance_Name_14505_001	カスタマイズ
 System_Background_Type_14506_001	ホーム背景
@@ -12,7 +12,7 @@ System_Background_Share_Desc_14511_001	{0}個目のホーム背景
 System_Background_Tag_14512_001	イベント
 System_Background_FootNote_14513_001	ホーム背景を変更する
 System_Settings_Option_14517_001	ポケモンがレベルアップするときの\nメッセージの表示
-OpsEvents_Rewards_Desc_14519_Common_001	チェックスタイル[Name:PokemonName Idx="1" ]を所持していると、報酬を獲得できます。
+OpsEvents_Rewards_Desc_14519_Common_001	チェックスタイル[Name:PokemonName Idx="1" ]を\n所持していると、\n報酬を獲得できます。
 Pkm_Suit_Name_14526_Common_001	あやかしスタイル\n[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	あやかしスタイル[Name:PokemonName Idx="1" ]に\n含まれます
 OpsEvents_Item_Name_14528_Common_001	シール（あやかしスタイル\n[Name:PokemonName Idx="1" ]）
@@ -81,7 +81,7 @@ Pkm_Skill_Desc_14697_001	ユナイトわざによる効果：\n自分のHPが回
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ]の無料体験を獲得し、ミッションをクリアしましょう。
 OpsEvents_Event_Title_14699_001	ポケモンユナイトの日スペシャルミッション
 OpsEvents_Event_Title_14700_001	プラチナメダルミッション
-OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]フェスティバルチャレンジ
+OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]フェスティバル\nチャレンジ
 OpsEvents_Event_Title_14708_Common_001	プラチナメダル 獲得ミッション
 Pkm_Skill_Desc_14711_001	かえんほうしゃ+による効果：\nダメージが増加する。
 OpsEvents_Trainner_Suit_Name_14736_001	ユナイトランカーセット\n（シリーズ12）
@@ -111,8 +111,8 @@ Battle_Notice_Team_Level_Up_14768_001	味方チーム全員が一瞬でゴール
 Battle_Notice_Team_Level_Up_14769_001	相手チーム全員が一瞬でゴールできるようになりました。
 Battle_Notice_Team_Task_Complete_14771_001	味方チームがアピールミッションをクリア！
 Battle_Notice_Team_Task_Complete_14772_001	相手チームがアピールミッションをクリア！
-Battle_Notice_Boss_Defeated_14773_001	味方チーム得点+15！さらに味方チーム全員が一瞬でゴールできるようになった！
-Battle_Notice_Boss_Defeated_14774_001	相手チーム得点+15！さらに相手チーム全員が一瞬でゴールできるようになってしまった！
+Battle_Notice_Boss_Defeated_14773_001	味方チーム得点+15！\nさらに味方チーム全員が一瞬でゴールできるようになった！
+Battle_Notice_Boss_Defeated_14774_001	相手チーム得点+15！\nさらに相手チーム全員が一瞬でゴールできるようになってしまった！
 Battle_Notice_New_Feature_Guide_14775_001	アピールを成功させたり、アピールミッションをクリアしたりして、アピールレベルを上げよう！
 Battle_Special_Skill_Name_14776_001	アピール
 Battle_Special_Skill_Desc_14777_001	アピールを成功させると、味方チームがアピールポイントを獲得できます。\nアピールが中断されても、一部のアピールポイントは獲得できるので、積極的にアピールしましょう！
@@ -125,7 +125,7 @@ Battle_Team_Task_Status_Tips_14783_001	まだアピールミッションをク�
 Battle_Team_Task_Status_Tips_14783_002	アピールミッションを\nクリアできませんでした。
 Battle_Random_Task_Desc_14784_001	[Name:PokemonName Idx="1" ]を{0}回KOしよう
 Battle_Random_Task_Desc_14785_001	相手のポケモンを{0}回KOしよう
-Battle_Random_Task_Desc_14786_Common_001	[Name:PokemonName Idx="1" ]か[Name:PokemonName Idx="2" ]を{0}回KOしよう
+Battle_Random_Task_Desc_14786_Common_001	[Name:PokemonName Idx="1" ]か\n[Name:PokemonName Idx="2" ]を{0}回KOしよう
 Battle_Random_Task_Desc_14788_001	{0}m移動しよう
 Battle_Random_Task_Desc_14789_001	{0}回アピールしよう
 Battle_Random_Task_Desc_14790_001	エオスエナジーを{0}集めよう
@@ -134,15 +134,15 @@ Battle_Random_Task_Desc_14792_001	2連続KOを{0}回決めよう
 Battle_Random_Task_Desc_14793_001	一定時間内に相手のポケモンを{0}回KOしよう
 Battle_Random_Task_Desc_14794_001	相手のポケモンに{0}ダメージを与えよう
 Battle_Random_Task_Desc_14795_001	相手のポケモンに妨害効果を{0}回与えよう
-Battle_Random_Task_Desc_14796_001	相手のポケモンに通常攻撃を{0}回命中させよう
+Battle_Random_Task_Desc_14796_001	相手のポケモンに通常攻撃を\n{0}回命中させよう
 Battle_Random_Task_Desc_14797_001	相手のポケモンにわざを{0}回命中させよう
-Battle_Random_Task_Desc_14798_001	相手のポケモンにユナイトわざを{0}回命中させよう
+Battle_Random_Task_Desc_14798_001	相手のポケモンにユナイトわざを\n{0}回命中させよう
 Battle_Random_Task_Desc_14799_001	きのみを{0}個食べよう
 Battle_Random_Task_Desc_14800_001	HPを{0}回復しよう
-Battle_Guide_Title_14801_001	アピールポイントの獲得方法
+Battle_Guide_Title_14801_001	アピールポイントの\n獲得方法
 Battle_Guide_Title_14802_001	アピールレベル
 Battle_Guide_Overview_14803_001	[Name:PokemonName Idx="1" ]を選び、バトル中にアピールレベルを上げてゴール速度をアップして、バトルに勝利しよう！
-Battle_Guide_Content_14804_001	相手のポケモンをKOしたり、味方をアシストしたりすると、少しのあいだアピールチャンスが生まれます。アピールに成功するとアピールポイントを獲得することができます。
+Battle_Guide_Content_14804_001	相手のポケモンをKOしたり、味方をアシストしたりすると、\n少しのあいだアピールチャンスが生まれます。\nアピールに成功するとアピールポイントを獲得することができます。
 Battle_Guide_Content_14805_001	バトル中に出現するアピールミッションをクリアすることでも、アピールポイントを獲得できるので、味方と協力してどんどんミッションをクリアしよう。
 Battle_Guide_Content_14806_001	アピールポイントを獲得して、アピールレベルが上がると、味方チームのゴール速度がアップします。\nアピールレベルをMAXまであげると、少しのあいだ、味方チーム全員が一瞬でゴールできるようになり、移動速度も上がります。
 Battle_Guide_Content_14807_001	キョダイマックス[Name:PokemonName Idx="1" ]をKOすると、アピールレベルがMAXになります。\nまた、味方チーム全員がエオスエナジーとメロメロボディの効果を獲得できます。
@@ -171,6 +171,7 @@ OpsEvents_Event_Btn_14836_001	投げる
 OpsEvents_Event_Tips_14837_001	このアイテムはすでに所持しているため、\n狙うことができません。
 OpsEvents_Event_Tips_14838_001	賞品が更新されました。
 OpsEvents_Event_Rules_14841_002	1.賞品を狙う：\n使用可能なボールがある状態で、賞品を狙って\nボールを投げます。ボールは必ず賞品にヒットして、\nゲージがいくつか増えます。\nなお、すでに所持している一部のアイテム\n（ホロウェアなど）は賞品であっても狙うことができません。\n\n2.ボールの獲得方法：\nボールを投げると、そのボールは{0}時間の待ち時間に入り、\n待ち時間が終わるまでは使用できなくなります。\n使用可能なボールがない場合、ジェムを消費して\n残りの待ち時間を短縮することができます。\n待ち時間を短縮するには、\n{1}分ごとに{2}ジェムが必要です。\n{3}分未満の場合は{4}分として計算されます。\nジェムを使って待ち時間を短縮できるのは\n一日{5}回までです。\n\n3.賞品の獲得方法：\n賞品ごとにゲージがあり、ボールを投げて\n賞品にヒットするとゲージが最低{6}増えます。\nゲージがMAXに達すると、賞品を獲得できます。\n同じ賞品は一日{7}回まで獲得できます。\n\n4.賞品の更新：\n賞品は毎日自動で入れ替わり、\nゲージは賞品の入れ替え時にリセットされます。
+OpsEvents_Event_Rules_14841_003	1.賞品を狙う：\n使用可能なボールがある状態で、賞品を狙って\nボールを投げます。ボールは必ず賞品にヒットして、\nゲージがいくつか増えます。\nなお、すでに所持している一部のアイテム\n（ホロウェアなど）は賞品であっても狙うことができません。\n\n2.ボールの獲得方法：\nボールを投げると、そのボールは{0}時間の待ち時間に入り、\n待ち時間が終わるまでは使用できなくなります。\n使用可能なボールがない場合、ジェムを消費して\n残りの待ち時間を短縮することができます。\n待ち時間を短縮するには、\n{1}分ごとに{2}ジェムが必要です。\n{3}分未満の場合は{4}分として計算されます。\nジェムを使って待ち時間を短縮できるのは\n一日{5}回までです。\n\n3.賞品の獲得方法：\n賞品ごとにゲージがあり、ボールを投げて\n賞品にヒットするとゲージが最低{6}増えます。\nゲージがMAXに達すると、賞品を獲得できます。\n同じ賞品は一日{7}回まで獲得できます。\n\n4.賞品の更新：\n賞品更新は毎日行われ、\nゲージは賞品更新時にリセットされます。
 OpsEvents_Event_Tips_14842_001	本日の賞品をすべて獲得しました
 OpsEvents_Event_Tips_14844_001	この賞品はすでに獲得しています
 OpsEvents_Event_Btn_14845_001	待ち時間を短縮
@@ -191,27 +192,27 @@ OpsEvents_Background_Name_14862_Common_001	チームアピール（[Name:Pokemon
 Trainner_Suit_Desc_14863_001	あやかしセット
 Trainner_Suit_Desc_14864_001	あやかしセット：\n上下
 Trainner_Suit_Desc_14865_001	あやかしセット：\nヘアアクセサリー
-OpsEvents_Item_Name_14866_001	[Name:PokemonName Idx="1" ]ユナイトライセンスの欠片セレクトボックス
-OpsEvents_Item_Desc_14867_001	指定されたユナイトライセンスの欠片の中から好きなユナイトライセンスの欠片を1種類選べる。
+OpsEvents_Item_Name_14866_001	[Name:PokemonName Idx="1" ]ユナイトライセンスの欠片\nセレクトボックス
+OpsEvents_Item_Desc_14867_001	指定されたユナイトライセンスの欠片の中から\n好きなユナイトライセンスの欠片を1種類選べる。
 OpsEvents_Item_Name_14868_Common_001	[Name:PokemonName Idx="1" ]ユナイトライセンスの欠片
 OpsEvents_Event_Title_15038_001	[Name:PokemonName Idx="1" ]とおさんぽ！
-OpsEvents_Event_Title_15039_001	[Name:PokemonName Idx="1" ]の帽子を被って、[Name:PokemonName Idx="2" ]フェスティバルに参加しよう！
+OpsEvents_Event_Title_15039_001	[Name:PokemonName Idx="1" ]の帽子を被って、\n[Name:PokemonName Idx="2" ]フェスティバルに参加しよう！
 OpsEvents_Event_Desc_15040_001	ユナイトライセンスの欠片を\n{0}個集めると、該当する\nユナイトライセンスと交換できます。\nすでに該当のユナイトライセンスを\n所持している場合は交換できません。
-OpsEvents_Event_Title_15041_Common_001	[Name:PokemonName Idx="1" ]登場記念ログインボーナス
+OpsEvents_Event_Title_15041_Common_001	[Name:PokemonName Idx="1" ]登場記念\nログインボーナス
 OpsEvents_Event_Title_15043_001	[Name:PokemonName Idx="1" ]フェスティバルバトルチャレンジ
 OpsEvents_Task_Desc_15044_001	[Name:PokemonName Idx="1" ]で任意のバトルに{0}回勝利
 OpsEvent_Banner_Title_15046_001	[Name:PokemonName Idx="1" ]フェスティバルまもなく開催！
 OpsEvent_Banner_Desc_15047_001	開催まで：{0}日
 OpsEvent_Banner_Share_Desc_15048_001	イベントをシェアすると、報酬を獲得できます。
 OpsEvent_Banner_Share_Desc_15049_001	ゲーム内のイベントをシェアして無料で獲得：
-OpsEvent_Event_Title_15050_001	エブリバディブイブイフェスミッション
-OpsEvent_Event_Title_15051_001	エブリバディブイブイフェスチャレンジ
-OpsEvent_Event_Desc_15052_001	エブリバディブイブイフェスのデイリーミッションとバトルミッションをクリアすると、エブリバディブイブイフェスメダルを獲得できます。獲得したメダルの枚数に応じてさまざまな報酬を受け取れます。エブリバディブイブイフェスにたくさん参加して、ミッションをクリアしましょう！
+OpsEvent_Event_Title_15050_001	エブリバディブイブイ\nフェスミッション
+OpsEvent_Event_Title_15051_001	エブリバディブイブイ\nフェスチャレンジ
+OpsEvent_Event_Desc_15052_001	エブリバディブイブイフェスのデイリーミッションと\nバトルミッションをクリアすると、\nエブリバディブイブイフェスメダルを獲得できます。\n獲得したメダルの枚数に応じて\nさまざまな報酬を受け取れます。\nエブリバディブイブイフェスにたくさん参加して、\nミッションをクリアしましょう！
 OpsEvent_Event_Task_Desc_15053_001	エブリバディブイブイフェスのバトルで{0}回勝利しよう
 OpsEvent_Event_Task_Desc_15054_001	エブリバディブイブイフェスのバトルに{0}回参加しよう
-OpsEvent_Event_Task_Desc_15055_001	エブリバディブイブイフェスでキョダイマックス[Name:PokemonName Idx="2" ]を{0}回KOしよう
+OpsEvent_Event_Task_Desc_15055_001	エブリバディブイブイフェスで\nキョダイマックス[Name:PokemonName Idx="2" ]を{0}回KOしよう
 OpsEvent_Event_Task_Desc_15056_001	フレンドと一緒にエブリバディブイブイフェスのバトルに{0}回参加しよう
-OpsEvent_Event_Task_Desc_15057_001	進化先が異なる[Name:PokemonName Idx="2" ]を{0}回使って、エブリバディブイブイフェスに参加しよう
+OpsEvent_Event_Task_Desc_15057_001	進化先が異なる[Name:PokemonName Idx="2" ]を{0}回使って、\nエブリバディブイブイフェスに参加しよう
 OpsEvent_Item_Desc_15058_001	獲得したエブリバディブイブイフェスメダルの枚数に応じた報酬を受け取れます。
 OpsEvent_Event_Desc_15059_001	毎日のイベントミッションをクリアすると、\n[Name:PokemonName Idx="1" ]と一緒に1㎞おさんぽができます。\nクリアできるミッションは毎日2個までで、\nおさんぽした距離に応じてさまざまな報酬を獲得できます。
 OpsEvent_Event_Desc_15060_001	右下のシェアボタンを押すと、4種類の素敵なイベントシェア画像がランダムで生成されます。イベントシェア画像をシェアすると報酬が受け取り可能になります。
@@ -219,8 +220,8 @@ Trainner_DIY_Desc_15061_001	チームアピール：\n手動もしくは自動�
 Trainner_Background_Name_15063_001	ホーム背景（[Name:PokemonName Idx="1" ]フェスティバル2023）
 Trainner_Background_15064_001	ホーム背景（展望台）
 OpsEvents_Error_Tips_15065_001	賞品が更新されたため、\nボールを投げられませんでした。
-OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ]フェスティバル期間スペシャルセール！
-OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ]フェスティバル期間特別販売！
+OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ]フェスティバル期間\nスペシャルセール！
+OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ]フェスティバル期間\n特別販売！
 OpsEvents_Task_Complete_Desc_15071_001	本日のミッションはクリア済みです
 OpsEvents_Event_Time_Remain_15072_001	この賞品ラインナップの期間が終了するまで残り：{0}
 OpsEvents_Banner_Desc_15330_001	新シーズンのバトルパスが\nスタート！\nバトルパスレベルを上げて\nランク保護カードをゲットしよう！ 

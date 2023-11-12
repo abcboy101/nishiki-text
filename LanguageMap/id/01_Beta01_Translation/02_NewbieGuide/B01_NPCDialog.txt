@@ -30,7 +30,7 @@ Tutorial_NPCDialog_12013_1_001	Jika kamu <color=#ff7c00>bergerak saat mencetak g
 NPCDialog_Text_20002-1_##	Selamat datang! Di sini kamu dapat mengunjungi <color=#ff7c00>Komite Pertarungan UNITE</color>, <color=#ff7c00>Toserba Aeos</color>, dan <color=#ff7c00>Zirco Trading</color> untuk berbelanja.
 Tutorial_NPCDialog_20002_2_001	Di Toserba Aeos, kamu bisa mendapatkan <color=#ff7c00>berbagai macam item</color>, termasuk <color=#ff7c00>item busana</color>.\nDi Zirco Trading...yah, anggap saja kamu bisa mendapatkan beberapa <color=#ff7c00>item yang benar-benar unik</color> di sana. Pergi dan lihatlah sendiri!
 NPCDialog_Text_20003-1_##	Selamat datang! Untuk ikut serta ke dalam Pertarungan UNITE, kamu memerlukan <color=#ff7c00>Lisensi UNITE</color> untuk setiap Pokémon yang ingin kamu gunakan. Kamu tidak bisa bertarung dengan Pokémon yang lisensinya belum kamu miliki. Untungnya, kami menerbitkan dan menjual lisensi tersebut di sini!
-NPCDialog_Text_20003-2_##	Kamu dapat membeli <color=#ff7c00>Lisensi UNITE</color> Pokémon dengan menukarkan permata Aeos atau koin Aeos. Jika kamu melihat Pokémon yang kamu suka, cobalah untuk membeli Lisensi UNITE-nya!
+NPCDialog_Text_20003-2_##	Kamu dapat membeli <color=#ff7c00>Lisensi UNITE</color> Pokémon dengan menukarkan Permata Aeos atau Koin Aeos. Jika kamu melihat Pokémon yang kamu suka, cobalah untuk membeli Lisensi UNITE-nya!
 Tutorial_NPCDialog_20004_1_001	Bagus! Kamu mendapatkan <color=#ff7c00>Lisensi UNITE baru</color>!\nDengan memiliki Lisensi UNITE, kamu dapat membawa Pokémon tersebut ke dalam <color=#ff7c00>Pertarungan UNITE</color>.
 Tutorial_NPCDialog_20006_1_001	Kerja bagus sejauh ini!\nOmong-omong, aku ingin menunjukkanmu penemuan terbaru dari lembaga penelitian kami. Ini adalah sistem yang menghasilkan sesuatu yang kami sebut sebagai <color=#ff7c00>hadiah energi</color>. Dengan ini, kamu dapat mengubah energi yang kamu terima dari Pertarungan UNITE menjadi hadiah!
 Tutorial_NPCDialog_20006_2_001	Coba kita lihat berapa banyak energi yang kamu miliki saat ini...\nSepertinya kamu punya cukup energi untuk <color=#ff7c00>menukarkan</color> <color=#ff7c00>satu hadiah energi</color>. Langsung saja kita coba menukarnya!
@@ -70,8 +70,8 @@ NPCDialog_Text_13003-2_001	Arahkan [Name:SkillName Idx="1" ], dan buat <color=#f
 Tutorial_NPCDialog_13004_1_001	Kamu dapat membatalkan jurus dengan menggeser jarimu ke <color=#ff7c00>ikon batal (X)</color> di sisi kanan atas.
 Tutorial_NPCDialog_13004_2_001	Cobalah untuk <color=#ff7c00>membatalkan</color> [Name:SkillName Idx="1" ]!
 Tutorial_NPCDialog_20021_3_001	Pertama-tama, ayo kunjungi <color=#ff7c00>Komite Pertarungan UNITE</color>!
-NPCDialog_Text_20022-2_##	Kamu dapat memperoleh <color=#ff7c00>Lisensi UNITE</color> Pokémon dengan menukarkan permata Aeos atau koin Aeos.
-NPCDialog_Text_20024-1_##	Kamu dapat memperoleh <color=#ff7c00>Lisensi UNITE</color> di sini dengan menukarkan <color=#ff7c00>koin Aeos</color> atau <color=#ff7c00>permata Aeos</color>.
+NPCDialog_Text_20022-2_##	Kamu dapat memperoleh <color=#ff7c00>Lisensi UNITE</color> Pokémon dengan menukarkan Permata Aeos atau Koin Aeos.
+NPCDialog_Text_20024-1_##	Kamu dapat memperoleh <color=#ff7c00>Lisensi UNITE</color> di sini dengan menukarkan <color=#ff7c00>Koin Aeos</color> atau <color=#ff7c00>Permata Aeos</color>.
 Tutorial_NPCDialog_20025_1_001	Untuk merayakan Pertarungan UNITE pertamamu, aku akan memberimu <color=#ff7c00>Lisensi UNITE Pokémon</color> sebagai hadiah!\nPilih <color=#ff7c00>satu</color> Lisensi UNITE yang kamu suka!
 Tutorial_NPCDialog_20026_1_001	Tampaknya <color=#ff7c00>Level Pelatih</color>mu meningkat setelah pertarungan terakhirmu. Kamu dapat menerima hadiah perayaan dari Komite Pertarungan UNITE setiap Level Pelatihmu meningkat.
 NPCDialog_Text_20028-1_001	[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], atau [Name:PokemonName Idx="3" ] yang KO akan menguntungkan pertarungan timmu. Tiap Pokémon akan memberikan keuntungan yang berbeda. Cobalah untuk mengalahkan mereka sekarang!
@@ -80,8 +80,8 @@ NPCDialog_Text_20030-1_001	[Name:PokemonName Idx="1" ] yang KO akan memberikan <
 NPCDialog_Text_20031-1_001	[Name:PokemonName Idx="1" ] yang KO akan memberikan Pokémonmu <color=#ff7c00>efek perisai</color>. Efek perisai ini akan meniadakan sebagian kerusakan yang diterima Pokémonmu!
 NPCDialog_Text_20032-1_001	Jika [Name:PokemonName Idx="1" ] yang KO tiba di zona gol lawan, <color=#ff7c00>timmu mendapatkan 20 poin</color>!\nLalu, <color=#ff7c00>zona gol tersebut akan minim pertahanan untuk sesaat</color>. Pada saat itu,<color=#ff7c00>Kecepatan mencetak gol timmu meningkat pesat</color>!
 Tutorial_NPCDialog_20033_1_001	Ketika zona gol hancur, <color=#ff7c00>efek zona fluks kecepatan</color> yang terhubung dengan zona gol tersebut<color=#ff7c00> juga akan menghilang</color>!
-NPCDialog_Text_20020-1_002	Kamu dapat menukarkan <color=#ff7c00>permata Aeos</color> yang kamu miliki dengan <color=#ff7c00>Lisensi UNITE</color>! Periksa <color=#ff7c00>Komite Pertarungan UNITE</color>!
-NPCDialog_Text_20001-1_002	Kamu dapat menukarkan <color=#ff7c00>koin Aeos</color> yang kamu miliki dengan <color=#ff7c00>Lisensi UNITE</color>! Periksa <color=#ff7c00>Komite Pertarungan UNITE</color>!
+NPCDialog_Text_20020-1_002	Kamu dapat menukarkan <color=#ff7c00>Permata Aeos</color> yang kamu miliki dengan <color=#ff7c00>Lisensi UNITE</color>! Periksa <color=#ff7c00>Komite Pertarungan UNITE</color>!
+NPCDialog_Text_20001-1_002	Kamu dapat menukarkan <color=#ff7c00>Koin Aeos</color> yang kamu miliki dengan <color=#ff7c00>Lisensi UNITE</color>! Periksa <color=#ff7c00>Komite Pertarungan UNITE</color>!
 Tutorial_NPCDialog_11001_3_001	Kemenangan akan diberikan kepada tim yang mencetak skor terbanyak ke zona gol tim lawan sebelum waktu habis.
 Tutorial_Dialog_Text_503_001	Hit [Name:PokemonName Idx="1" ] with <color=#d24b1c>Pyro Ball</color>
 Tutorial_Dialog_Text_501_001	Knock out [Name:PokemonName Idx="1" ] with <color=#d24b1c>Pyro Ball</color>

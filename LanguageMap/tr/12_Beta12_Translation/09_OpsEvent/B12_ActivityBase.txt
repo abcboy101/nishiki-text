@@ -1,3 +1,39 @@
+OpsEvents_Task_Desc_17033_001	Hesap bağlayın
+OpsEvents_Task_Desc_17034_001	Görünümünüzü değiştirin
+OpsEvents_Task_Tips_17035_001	Aşağıdaki tüm mücadele görevlerini tamamlayarak bir ödül kazanabilirsiniz. ({0}/{1})
+OpsEvents_Task_Tips_17052_001	Acemi Mücadelesi tamamlanarak elde edilebilir.
+OpsEvents_Event_Title_17058_001	Cadılar Bayramı Unite Mücadelesi
+OpsEvents_Event_Title_17059_001	Cadılar Bayramı Görevleri
+OpsEvents_Event_Title_17060_001	Cadılar Bayramı Mücadelesi
+OpsEvents_Event_Title_17061_001	Cadılar Bayramı Kapsül Dağıtıcısı
+OpsEvents_Item_Name_17062_001	Cadılar Bayramı Parası
+OpsEvents_Item_Desc_17063_001	Cadılar Bayramı paralarını kapsül dağıtıcıyı etkinleştirmek için kullanabilirsiniz.
+OpsEvents_Rewards_Progress_17064_001	<color=#ffc445>{0}</color>/{1}
+OpsEvents_Event_Slogan_17066_001	Şeker mi Şaka mı?
+OpsEvents_Event_Rules_17067_001	Etkinlik süresince {0} Cadılar Bayramı parasını takas ederek bir kapsül alabilirsiniz.\nToplam {1} kapsül aldığınızda özel bir ödül elde edebilirsiniz.\nÖdüller sınırlıdır ancak toplam {2} kapsül alırsanız tüm ödülleri elde edebilirsiniz.
+OpsEvents_Event_Title_17073_001	Pokébuki Giriş Bonusu
+OpsEvents_Event_Title_17074_001	Pokébuki Mücadele Görevleri
+OpsEvents_Event_Title_17075_001	Pokébuki Skor Mücadelesi
+OpsEvents_Event_Title_17076_001	Cadılar Bayramı Etkinliği
+OpsEvents_Event_Title_17077_001	Pokébuki Etkinliği
+OpsEvents_Shop_Title_17079_001	Efsane Cuma İndirimi
+OpsEvents_Shop_DiscountRate_17080_001	%{0}
+OpsEvents_Shop_Discount_Desc_17081_001	Kalan indirimler: {0}/{1}
+OpsEvents_Event_Title_17082_001	Efsane Cuma Zafer Mücadelesi
+Pkm_Suit_Name_17083_Common_001	Smokin Tarzı: [Name:PokemonName Idx="1" ] ({0} Günlük Kiralık Hologiysi)
+Pkm_Suit_Desc_17084_Common_001	{0} günlük kiralık Hologiysi olarak Smokin Tarzı: [Name:PokemonName Idx="1" ] alabilirsiniz.
+OpsEvents_Event_Title_17085_001	Hayalet Hırsız Bonusu
+OpsEvents_Event_Title_17086_001	Hayalet Hırsız Mücadele Görevleri
+OpsEvents_Event_Title_17087_001	Hayalet Hırsız Skor Mücadelesi
+Pkm_Suit_Name_17128_Common_001	Pokébuki Tarzı (X): [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17136_Common_001	Panço Tarzı (Açık Yeşil): [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17137_Common_001	Soylu Tarzı (Yeşil): [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17138_Common_001	Kostüm Partisi Tarzı (Yeşil): [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_17141_001	Renkli Kontakt Lens (Çimen Yeşili)
+OpsEvents_Item_Name_17142_001	Saç Rengi (Sarı)
+OpsEvents_Banner_Title_17143_001	Panço Tarzı (Açık Yeşil)
+OpsEvents_Banner_Title_17144_001	Soylu Tarzı (Yeşil)
+OpsEvents_Banner_Title_17145_001	Kostüm Partisi Tarzı (Yeşil)
 OpsEvents_Item_Name_17149_001	Çerçeve (14. Sezon)
 OpsEvents_Item_Name_17150_001	Arka Plan (14. Sezon)
 OpsEvents_Item_Name_17151_001	Çıkartma (14. Sezon)
@@ -8,3 +44,23 @@ Trainner_Suit_Name_17155_001	Unite Dereceli Seti (14. Sezon): Alt
 Trainner_Suit_Name_17156_001	Unite Dereceli Seti (14. Sezon): Eldiven
 Trainner_Suit_Name_17157_001	Unite Dereceli Seti (14. Sezon): Çorap
 Trainner_Suit_Name_17158_001	Unite Dereceli Seti (14. Sezon): Ayakkabı
+Trainner_Suit_Name_17159_001	Pokébuki Seti 2
+Trainner_Suit_Name_17160_001	Pokébuki Seti 2: Başlık
+Trainner_Suit_Name_17161_001	Pokébuki Seti 2: Üst ve Alt
+Trainner_Suit_Name_17162_001	Pokébuki Seti 2: Ayakkabı
+Trainner_Suit_Name_17163_001	Pokébuki Seti 2 (Yeşil)
+Trainner_Suit_Name_17164_001	Pokébuki Seti 2 (Yeşil): Başlık
+Trainner_Suit_Name_17165_001	Pokébuki Seti 2 (Yeşil): Üst ve Alt
+Trainner_Suit_Name_17166_001	Pokébuki Seti 2 (Yeşil): Ayakkabı
+Trainner_Suit_Name_17167_001	Pokébuki Seti 2 (Kırmızı)
+Trainner_Suit_Name_17168_001	Pokébuki Seti 2 (Kırmızı): Başlık
+Trainner_Suit_Name_17169_001	Pokébuki Seti 2 (Kırmızı): Üst ve Alt
+Trainner_Suit_Name_17170_001	Pokébuki Seti 2 (Kırmızı): Ayakkabı
+Pkm_Suit_Name_17171_Common_001	Pokébuki Tarzı (Y): [Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_17172_001	Pokébuki Tarzı (Y)
+OpsEvents_Banner_Title_17173_001	Pokébuki Tarzı (X)
+OpsEvents_Event_Title_18074_001	Acemiler Bunu Mutlaka Görmeli!
+OpsEvents_Event_Tips_18077_001	Bugün hedefleyebileceğiniz başka ödül yok.
+OpsEvents_Event_Tab_Title_18079_001	Arkadaşlarınızla Etkileşime Geçin!
+OpsEvents_Event_Title_18080_001	Oyun hakkında daha fazla bilgi edinmek için resmi Pokémon[Grm:nbsp ]UNITE forumlarına göz atın!
+OpsEvents_Event_Btn_18126_001	Forumları Görüntüle

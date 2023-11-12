@@ -16,7 +16,7 @@ Pkm_Skill_Desc_7454_001	Menyerang lawan secara kuat dengan memunculkan lengan pa
 Pkm_Skill_Desc_7455_001	Menyerang dengan menembakkan sinar secara horizontal.\nMenyebabkan kerusakan kepada Pokémon lawan yang terkena jurus ini.\nMenjadi kebal terhadap rintangan saat menggunakan jurus ini.
 Pkm_Skill_Desc_7456_001	Efek Lubang Hiperdimensi:\nTidak dapat Teleportasi selama masa tunggu
 System_Achievements_Desc_8071_001	KO beruntun {0} Pokémon lawan dalam {1} kali
-System_Achievements_Desc_8072_001	Buat {1} Pokémon lawan KO saat sisa HP kurang dari {0}%
+System_Achievements_Desc_8072_001	Buat {1} Pokémon lawan KO saat sisa HP diri sendiri {0}% atau kurang
 System_Achievements_Desc_8073_001	Cetak skor {0} poin atau lebih dalam pertarungan tunggal
 System_Achievements_Desc_8074_001	Halangi sebanyak {0} gol
 System_Achievements_Desc_8075_001	Berikan total {0} kali kerusakan terakhir ke [Name:PokemonName Idx="1" ]
@@ -114,6 +114,7 @@ Battle_UnlimitedMode_Help_7625_002	Dalam Pertarungan Kekuatan Penuh, masa tunggu
 Battle_UnlimitedMode_Help_Title_7627_001	Penjelasan Peraturan
 OpsEvents_EventTitle_8929_001	Pertarungan Kekuatan Penuh Setiap Hari!
 OpsEvents_TaskDesc_8930_001	Ayo ikut serta Pertarungan Kekuatan Penuh {0} kali
+OpsEvents_TaskDesc_8930_Common_002	Ayo ikut serta dalam [Name:MapName Idx="1" ] {0} kali
 OpsEvents_TaskDesc_8931_001	Menangkan Pertarungan Kekuatan Penuh {0} kali
 OpsEvents_Banner_Title_8932_001	Mode Baru Pertarungan Singkat Telah Rilis
 OpsEvents_Banner_Desc_8933_001	Pertarungan Kekuatan Penuh telah dibuka!
@@ -137,7 +138,7 @@ System_Share_BattlePass_LevelUp_Desc_8968_001	Level Tiket Pertarungan: <color=#F
 System_Share_BattlePass_LevelUp_Desc_8969_001	Jumlah Hadiah Tiket Pertarungan yang diterima sejauh ini: <color=#FFEA00>{0}</color>
 System_Share_BattlePass_LevelUp_Desc_8970_001	Total Lisensi UNITE yang terkumpul sebanyak <color=#FFEA00>{0}</color> lembar!
 System_Share_TrainnerPhoto_8974_001	Jumlah Pertarungan
-Pkm_SkillDesc_9166_001	Menebas dan menyebabkan kerusakan ke Pokémon lawan yang berada di depan.\nTerjadi Peningkatan Serangan pada Serangan Dasar jika Barometer Penguat tersisa lebih dari satu.\nSerangan setelah Peningkatan Serangan terjadi akan menembus lawan dengan cepat dan menyebabkan kerusakan kepada Pokémon lawan.\nMengonsumsi satu Barometer Penguat setiap terjadi Peningkatan Serangan.
+Pkm_SkillDesc_9166_001	Menebas dan menyebabkan kerusakan ke Pokémon lawan yang berada di depan.\nTerjadi Peningkatan Serangan pada Serangan Dasar jika Barometer Penguat terisi 1 atau lebih.\nSerangan setelah Peningkatan Serangan terjadi akan menembus lawan dengan cepat dan menyebabkan kerusakan kepada Pokémon lawan.\nMengonsumsi 1 Barometer Penguat setiap terjadi Peningkatan Serangan.
 ErroCode_Falilure_General_001	Terjadi kesalahan.
 System_Help_Desc_34_002	Pada layar Info Pelatih, pemain dapat mengedit potret UNITE, melihat rekor pertarungan, dan lain sebagainya.\n\nProfil:\nPemain dapat melihat dan mengedit potret UNITE mereka.\nDi bagian depan potret UNITE, pemain dapat mengganti ekspresi dan pose Pelatih, memilih bingkai dan stiker, serta masih banyak lagi untuk membuat potret UNITE unik milik mereka sendiri.\nDi bagian belakang, pemain dapat mengatur area favorit dan jumlah waktu daring aktif mereka.\nSerta, pemain yang melihat potret UNITE-mu akan ditampilkan di Pengunjung Terbaru.\n\nBingkai Foto:\nPemain dapat menggunakan bingkai foto untuk menghiasi potret mereka.\n\nRekor Pertarungan:\nMenampilkan data dari pertarungan yang pernah diikuti pemain.\n(Tidak menampilkan hasil Pertandingan CPU dan Pertarungan Kustom.)\n\nPoin Sportivitas:\nMenampilkan poin sportivitas pemain. Pemain dengan poin sportivitas yang tinggi dapat menerima hadiah di sini.\n\nPokémon Favorit:\nMenampilkan Pokémon yang paling sering digunakan oleh pemain.\n(Tidak menampilkan hasil Pertandingan CPU dan Pertarungan Kustom.)
 Pkm_SkillName_9355_001	Jurus UNITE: Ring Cahaya Kebebasan

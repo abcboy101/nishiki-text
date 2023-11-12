@@ -62,6 +62,11 @@ Pkm_Evolve_Desc_15534_001	[Name:PokemonName Idx="1" ]的超级计量槽全满时
 Pkm_Name_15543_001	超级[Name:PokemonName Idx="1" ]X
 Pkm_Name_15544_001	超级[Name:PokemonName Idx="1" ]Y
 Pkm_Skill_Desc_15593_001	变为超级进化的样子时会强化普通攻击的效果。
+Pkm_Skill_Routine_Desc_15535_001	到达<color=red>等级{0}</color>时可学习此招式。使用集结招式后会切换为另一个招式。
+Pkm_Skill_Routine_Desc_15538_001	到达<color=red>等级{0}</color>时可学习集结招式。使用集结招式后会切换基础招式。
+Pkm_Skill_Guide_Desc_15539_001	可学习火焰踢。使用集结招式后会切换为另一个招式。
+Pkm_Skill_Guide_Desc_15540_001	可学习过热。使用集结招式后会切换为另一个招式。
+Pkm_Skill_Guide_Desc_15541_001	可学习集结招式。使用集结招式后会切换基础招式。
 System_Return_Rewards_Label_15807_001	宝石购买特典
 System_Return_Rewards_Label_15808_001	特别的宝石折扣
 System_Return_Rewards_Btn_15809_001	查看

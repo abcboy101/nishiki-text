@@ -1,7 +1,7 @@
 OpsEvents_Challenge_Guide_Tips_14450_001	Vous pouvez débloquer de nouvelles missions[Grm:nbsp ]!
 OpsEvents_Challenge_Guide_Desc_14451_Common_001	Vous pouvez débloquer des défis [Name:PokemonName Idx="1" ] aléatoires et essayer [Name:PokemonName Idx="2" ] sans frais[Grm:nbsp ]!
 OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	Vous pouvez désormais essayer [Name:PokemonName Idx="1" ] sans frais.
-OpsEvents_Season_Desc_14457_001	Terrain {0}
+OpsEvents_Season_Desc_14457_001	Phase {0}
 System_Background_Entrance_Name_14505_001	Apparence
 System_Background_Type_14506_001	Arrière-plan du menu principal
 System_Background_Change_Tips_14507_001	Arrière-plan du menu principal modifié[Grm:nbsp ]!
@@ -133,7 +133,7 @@ Battle_Random_Task_Desc_14791_001	Ramasser de l'énergie Æos équivalente à {0
 Battle_Random_Task_Desc_14792_001	Mettre 2 Pokémon adverses K.O. d'affilée {0} fois
 Battle_Random_Task_Desc_14793_001	Mettre des Pokémon adverses K.O. {0} fois pendant une certaine durée
 Battle_Random_Task_Desc_14794_001	Infliger des dégâts à hauteur de {0} aux Pokémon adverses
-Battle_Random_Task_Desc_14795_001	Appliquer des contrôle de foule à des Pokémon adverses {0} fois
+Battle_Random_Task_Desc_14795_001	Appliquer des contrôles de foule à des Pokémon adverses {0} fois
 Battle_Random_Task_Desc_14796_001	Toucher des Pokémon adverses avec une attaque de base {0} fois
 Battle_Random_Task_Desc_14797_001	Toucher des Pokémon adverses avec une capacité {0} fois
 Battle_Random_Task_Desc_14798_001	Toucher des Pokémon adverses avec une capacité Unité {0} fois
@@ -166,11 +166,12 @@ Trainner_Suit_Name_14830_001	Tenue fantomatique (bleu clair)[Grm:nbsp ]: haut et
 Trainner_Suit_Name_14831_001	Tenue fantomatique (bleu clair)[Grm:nbsp ]: accessoire (tête)\n
 OpsEvents_Event_Title_14833_001	Distributeur de cadeaux
 OpsEvents_Event_Tips_14834_001	Veuillez choisir un cadeau à viser.
-OpsEvents_Event_Tips_14835_001	Prochaine mise à jour des cadeaux dans {0}.
+OpsEvents_Event_Tips_14835_001	Mise à jour des cadeaux dans {0}.
 OpsEvents_Event_Btn_14836_001	Lancer
 OpsEvents_Event_Tips_14837_001	Vous ne pouvez pas viser cet objet car vous le possédez déjà.
 OpsEvents_Event_Tips_14838_001	Les cadeaux ont été mis à jour.
 OpsEvents_Event_Rules_14841_002	1. Viser les cadeaux\nSi vous avez des Poké Balls disponibles, vous pouvez les lancer sur des cadeaux. Les Poké Balls touchent toujours leur cible et augmentent la jauge du cadeau visé d'un certain montant.\nCependant, vous ne pourrez pas viser certains objets, comme des Holo-costumes, si vous les possédez déjà.\n\n2. Lancer des Poké Balls\nAprès avoir lancé une Poké Ball, elle passe en récupération pendant {0} [Grm:Qty S="heure" P="heures" ] et ne peut être utilisée à nouveau qu'à la fin du délai de récupération.\nQuand vous n'avez aucune Poké Ball disponible, vous pouvez réduire le délai de récupération avec des Gemmes Æos. Vous aurez besoin de {2} [Grm:Qty S="Gemme" P="Gemmes" Idx="2" ] Æos pour réduire un délai de récupération de {1} [Grm:Qty S="minute" P="minutes" ]. Tout délai de récupération inférieur à {3} [Grm:Qty S="minute" P="minutes" Idx="3" ] sera calculé comme {4} [Grm:Qty S="minute" P="minutes" Idx="4" ].\nLe nombre de fois où vous pouvez raccourcir le délai de récupération d'une Poké Ball avec des Gemmes Æos est limité à {5} fois par jour.\n\n3. Recevoir des récompenses\nChaque cadeau a une jauge qui augmente d'au moins {6} [Grm:Qty S="niveau" P="niveaux" Idx="6" ] si vous parvenez à toucher le cadeau avec une Poké Ball. Une fois que la jauge a atteint son niveau maximum, vous pouvez récupérer le cadeau visé. Vous pouvez obtenir le même cadeau un maximum de {7} fois par jour.\n\n4. Mise à jour des cadeaux\nLes cadeaux sont mis à jour quotidiennement. Les jauges de cadeaux se réinitialisent avec chaque mise à jour.
+OpsEvents_Event_Rules_14841_003	1. Viser les cadeaux\nSi vous avez des Poké Balls disponibles, vous pouvez les lancer sur des cadeaux. Les Poké Balls touchent toujours leur cible et augmentent la jauge du cadeau visé d'un certain montant.\nCependant, vous ne pourrez pas viser certains objets, comme des Holo-costumes, si vous les possédez déjà.\n\n2. Lancer des Poké Balls\nAprès avoir lancé une Poké Ball, elle passe en récupération pendant {0} [Grm:Qty S="heure" P="heures" ] et ne peut être utilisée à nouveau qu'à la fin du délai de récupération.\nQuand vous n'avez aucune Poké Ball disponible, vous pouvez réduire le délai de récupération avec des Gemmes Æos. Vous aurez besoin de {2} [Grm:Qty S="Gemme" P="Gemmes" Idx="2" ] Æos pour réduire un délai de récupération de {1} [Grm:Qty S="minute" P="minutes" ]. Tout délai de récupération inférieur à {3} [Grm:Qty S="minute" P="minutes" Idx="3" ] sera calculé comme {4} [Grm:Qty S="minute" P="minutes" Idx="4" ].\nLe nombre de fois où vous pouvez raccourcir le délai de récupération d'une Poké Ball avec des Gemmes Æos est limité à {5} fois par jour.\n\n3. Recevoir des récompenses\nChaque cadeau a une jauge qui augmente d'au moins {6} [Grm:Qty S="niveau" P="niveaux" Idx="6" ] si vous parvenez à toucher le cadeau avec une Poké Ball. Une fois que la jauge a atteint son niveau maximum, vous pouvez récupérer le cadeau visé. Vous pouvez obtenir le même cadeau un maximum de {7} fois par jour.\n\n4. Mise à jour des cadeaux\nLes cadeaux sont mis à jour quotidiennement. Les jauges de cadeaux se réinitialisent avec chaque mise à jour.
 OpsEvents_Event_Tips_14842_001	Cadeaux dispo. aujourd'hui obtenus !
 OpsEvents_Event_Tips_14844_001	Vous avez déjà obtenu ce cadeau.
 OpsEvents_Event_Btn_14845_001	Réduire le délai de récup.

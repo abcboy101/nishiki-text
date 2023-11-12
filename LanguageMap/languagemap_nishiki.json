@@ -117,6 +117,14 @@
 					"B12_H0",
 					"B12_H1",
 					"B12_H2",
+					"B13",
+					"B13_H0",
+					"B13_H1",
+					"B13_H2",
+					"B14",
+					"B14_H0",
+					"B14_H1",
+					"B14_H2",
 					"B99"
 				]
 			},
@@ -528,6 +536,13 @@
 				"lineNumber": 99,
 				"fontIndex": 4,
 				"baseColorIndex": -1
+			},
+			{
+				"name": "EventCenter_Tab",
+				"regionWidth": 98,
+				"lineNumber": 3,
+				"fontIndex": 5,
+				"baseColorIndex": -1
 			}
 		]
 	},
@@ -743,6 +758,15 @@
 		"12_Beta12_Translation/12_Hotfix/B12_H0.mstxt",
 		"12_Beta12_Translation/12_Hotfix/B12_H1.mstxt",
 		"12_Beta12_Translation/12_Hotfix/B12_H2.mstxt",
+		"13_Beta13_Translation/01_Pokemon/B13_PokemonSkill.mstxt",
+		"13_Beta13_Translation/06_System/B13_System_General.mstxt",
+		"13_Beta13_Translation/07_Battle/B13_Battle_General.mstxt",
+		"13_Beta13_Translation/09_OpsEvent/B13_ActivityBase.mstxt",
+		"13_Beta13_Translation/12_Hotfix/B13_H0.mstxt",
+		"13_Beta13_Translation/12_Hotfix/B13_H1.mstxt",
+		"13_Beta13_Translation/12_Hotfix/B13_H2.mstxt",
+		"14_Beta14_Translation/01_Pokemon/B14_PokemonSkill.mstxt",
+		"14_Beta14_Translation/09_OpsEvent/B14_ActivityBase.mstxt",
 		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",

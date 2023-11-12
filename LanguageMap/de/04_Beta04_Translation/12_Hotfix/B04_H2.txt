@@ -114,6 +114,7 @@ Battle_UnlimitedMode_Help_7625_002	In Beschleunigten Kämpfen wird die Aufladeze
 Battle_UnlimitedMode_Help_Title_7627_001	Regeln
 OpsEvents_EventTitle_8929_001	Tägliche Beschleunigte Kämpfe!
 OpsEvents_TaskDesc_8930_001	Nimm an {0} Beschleunigten [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvents_TaskDesc_8930_Common_002	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] auf dieser Karte teil: [Name:MapName Idx="1" ].
 OpsEvents_TaskDesc_8931_001	Gewinne {0} [Grm:Qty S="Beschleunigten Kampf" P="Beschleunigte Kämpfe" ].
 OpsEvents_Banner_Title_8932_001	Ein neuer Modus für Schnelle Kämpfe
 OpsEvents_Banner_Desc_8933_001	Beschleunigte Kämpfe verfügbar!

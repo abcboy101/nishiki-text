@@ -1,0 +1,99 @@
+Pkm_Skill_Name_17220_001	ばけのかわ
+Pkm_Skill_Name_17221_001	かげうち
+Pkm_Skill_Name_17222_001	かげうち+
+Pkm_Skill_Name_17223_001	トリックルーム
+Pkm_Skill_Name_17224_001	トリックルーム+
+Pkm_Skill_Name_17225_001	ユナイトわざ：いっしょにあそぼ
+Pkm_Skill_Desc_17226_001	「ばけたすがた」の状態で相手のポケモンからダメージを受けたとき、\n残りのHPの一定の割合のHPを減少させて、\n一定時間ダメージを無効化し、「ばれたすがた」になる。\n同時にダメージを与えてきた相手のポケモンに「ふくしゅうマーク」を付与する。\n「ふくしゅうマーク」を付与した相手のポケモンに向かうときの\n移動速度と与えるダメージが増加する。\n「ばれたすがた」の状態で一定時間が経つと「ばけたすがた」に戻る。\n相手のポケモンをKOすると「ばけたすがた」に戻るまでの時間が短くなる。
+Pkm_Skill_Desc_17227_001	3回目の通常攻撃は強化攻撃となり、攻撃範囲が広くなり2回攻撃する。\nわざを使用したあとの通常攻撃は強化攻撃になる。
+Pkm_Skill_Desc_17228_001	ふいにおどろかして、相手のポケモンにダメージを与える。
+Pkm_Skill_Desc_17229_001	指定した方向へ突進して、\n当たった相手のポケモンにダメージを与え、少しのあいだ移動速度を下げる。\n突進後、短いあいだにこのわざを再度使用すると\n前方を攻撃して、相手のポケモンにダメージを与える。\nこのとき、減少したHPの割合に応じた追加ダメージを与える。
+Pkm_Skill_Desc_17230_001	前方へジャンプして、当たった相手のポケモンの\n背後に移動し複数回ダメージを与え、\n少しのあいだ移動速度を下げる。\n攻撃終了後、指定した方向へジャンプする。
+Pkm_Skill_Desc_17231_001	アップグレード後は、\n少しのあいだ攻撃終了後の移動速度が上がる。
+Pkm_Skill_Desc_17232_001	影をのばして、当たった相手のポケモンを\n少しのあいだ「かげターゲット」に設定する。\n影は草むらや壁を通過すると、\nより遠くまでのばされる。\n「かげターゲット」に設定した\n相手のポケモンにダメージを与えると、\n減少したHPの割合に応じた追加ダメージを与える。\nこのわざを再度使用すると、「かげターゲット」に\n設定した相手のポケモン近くに移動して\nダメージを与え、ターゲットの時間を延長する。\n「かげターゲット」に設定したポケモンを\nKOすると、このわざの待ち時間をなくし、\n自分のHPを回復する。
+Pkm_Skill_Desc_17233_001	アップグレード後は、\nこのわざの待ち時間が短くなる。
+Pkm_Skill_Desc_17234_001	前方を爪で切りつけて、相手のポケモンに\nダメージを与えて移動速度を下げ、\n自分のHPを回復する。\n通常攻撃を命中させるたびに、\nこのわざの待ち時間が短くなり、\n次にわざを使用したときの\n攻撃回数が増える。(最大{0}回)\nこのわざで与える減速効果は重ねがけが可能。
+Pkm_Skill_Desc_17235_001	アップグレード後は、\n攻撃の最後に、減少したHPの割合に\n応じた追加ダメージを与える。
+Pkm_Skill_Desc_17236_001	自分の周囲に不思議な空間を生み出す。\n自分が空間の範囲内にいるあいだ、\n減速効果を受けると、\n移動速度が上がる効果に変換され、\n空間の範囲外にいるポケモンから\n受けるダメージを軽減する。\nまた、空間の範囲内にいるあいだ、\nわざの2段目を何度も使用できるようになり、\n前方へ一定の距離を移動する。
+Pkm_Skill_Desc_17237_001	アップグレード後は、\nこのわざの待ち時間が短くなる。
+Pkm_Skill_Desc_17238_001	相手のポケモンへ飛びかかり、布の中に閉じ込めて\n継続ダメージを与え、自分はシールド効果を得る。\n閉じ込めた相手のポケモンは、\n自分以外のポケモンのわざの影響を受けなくなる。\nシールド効果が無くなるか、一定時間が経つと、\n攻撃を止めて指定した方向へジャンプする。
+Pkm_Skill_Desc_17239_001	シャドークローによる効果：\n攻撃回数が増える。
+Pkm_Skill_Desc_17240_001	ばけのかわによる効果：\n一定時間ダメージを無効化する。
+Pkm_Skill_Name_17493_001	ひっかく
+Pkm_Suit_Name_17701_Common_001	かいとうスタイル\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17702_Common_001	たんていスタイル\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17703_Common_001	おじょうさまスタイル\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17707_Common_001	リサーチスタイル\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17710_Common_001	ふなのりスタイル\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17711_Common_001	ダークスーツスタイル（ボルドー）\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17712_Common_001	サブウェイスタイル（赤）\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_17713_Common_001	コンサートスタイル（ピンク）\n[Name:PokemonName Idx="1" ]
+Trainner_Suit_Name_17714_001	ユナイトランカーセット\n（シリーズ15）
+Trainner_Suit_Name_18894_001	ユナイトランカーセット\n（シリーズ16）
+Trainner_Suit_Name_17715_001	ユナイトランカーセット\n（シリーズ15）：ヘアアクセサリー
+Trainner_Suit_Name_18895_001	ユナイトランカーセット\n（シリーズ16）：ヘアアクセサリー
+Trainner_Suit_Name_17716_001	ユナイトランカーセット\n（シリーズ15）：トップス
+Trainner_Suit_Name_18896_001	ユナイトランカーセット\n（シリーズ16）：トップス
+Trainner_Suit_Name_17717_001	ユナイトランカーセット\n（シリーズ15）：ボトムス
+Trainner_Suit_Name_18897_001	ユナイトランカーセット\n（シリーズ16）：ボトムス
+Trainner_Suit_Name_17718_001	ユナイトランカーセット\n（シリーズ15）：アクセサリー
+Trainner_Suit_Name_18898_001	ユナイトランカーセット\n（シリーズ16）：アクセサリー
+Trainner_Suit_Name_17719_001	ユナイトランカーセット\n（シリーズ15）：レッグウェア
+Trainner_Suit_Name_18899_001	ユナイトランカーセット\n（シリーズ16）：レッグウェア
+Trainner_Suit_Name_17720_001	ユナイトランカーセット\n（シリーズ15）：シューズ
+Trainner_Suit_Name_18900_001	ユナイトランカーセット\n（シリーズ16）：シューズ
+Trainner_Suit_Name_17721_001	かいとうセット
+Trainner_Suit_Name_17722_001	かいとうセット：\nヘアアクセサリー
+Trainner_Suit_Name_17723_001	かいとうセット：\n上下
+Trainner_Suit_Name_17724_001	かいとうセット：\nシューズ
+Trainner_Suit_Name_17725_001	かいとうセット：\nレッグウェア
+Trainner_Suit_Name_17726_001	かいとうセット（緑）
+Trainner_Suit_Name_17727_001	かいとうセット（緑）：\nヘアアクセサリー
+Trainner_Suit_Name_17728_001	かいとうセット（緑）：\n上下
+Trainner_Suit_Name_17729_001	かいとうセット（緑）：\nシューズ
+Trainner_Suit_Name_17730_001	かいとうセット（緑）：\nレッグウェア
+Trainner_Suit_Name_17731_001	かいとうセット（赤）
+Trainner_Suit_Name_17732_001	かいとうセット（赤）：\nヘアアクセサリー
+Trainner_Suit_Name_17733_001	かいとうセット（赤）：\n上下
+Trainner_Suit_Name_17734_001	かいとうセット（赤）：\nシューズ
+Trainner_Suit_Name_17735_001	かいとうセット（赤）：\nレッグウェア
+OpsEvents_Item_Name_17736_001	ヘアカラー\n（水色）
+OpsEvents_Item_Name_17737_001	カラーコンタクト\n（薄紫）
+Trainner_AvatarFrame_Desc_17738_Common_001	かいとうスタイル[Name:PokemonName Idx="1" ]に\n含まれます
+Trainner_AvatarFrame_Desc_17739_Common_001	たんていスタイル[Name:PokemonName Idx="1" ]に\n含まれます
+Trainner_AvatarFrame_Desc_17740_Common_001	おじょうさまスタイル[Name:PokemonName Idx="1" ]に\n含まれます
+OpsEvents_Banner_Title_17745_001	かいとうスタイル
+OpsEvents_Banner_Title_17746_001	たんていスタイル
+OpsEvents_Banner_Title_17747_001	おじょうさまスタイル
+OpsEvents_Banner_Title_17750_001	リサーチスタイル
+OpsEvents_Banner_Title_17752_001	ふなのりスタイル
+OpsEvents_Banner_Title_17753_001	ダークスーツスタイル（ボルドー）
+OpsEvents_Banner_Title_17754_001	サブウェイスタイル（赤）
+OpsEvents_Banner_Title_17755_001	コンサートスタイル（ピンク）
+Trainner_Suit_Name_17756_001	フレーム（シリーズ15）
+OpsEvents_Item_Name_18901_001	フレーム（シリーズ16）
+Trainner_Suit_Name_17757_001	背景（シリーズ15）
+OpsEvents_Item_Name_18902_001	背景（シリーズ16）
+Trainner_Suit_Name_17758_001	シール（シリーズ15）
+OpsEvents_Item_Name_18903_001	シール（シリーズ16）
+OpsEvents_Task_Desc_17759_Common_001	フレンドと一緒に[Name:MapName Idx="1" ]のバトルに\n{0}回参加しよう
+OpsEvents_Event_Title_17760_001	かいとうイベント
+System_Achievements_Desc_18321_001	「かげターゲット」に設定した相手チームのポケモンをKOしよう（累計{0}回）
+System_Achievements_Desc_18322_001	かげうち見習い
+System_Achievements_Desc_18323_001	かげうちエキスパート
+System_Achievements_Desc_18324_001	かげうちマスター
+System_Friend_Invite_Tips_18586_001	フレンドがバトルを観戦、またはリプレイ動画を視聴しているため、\nバトルに招待できませんでした。
+OpsEvents_Event_Title_18587_001	ブラックフライデーイベント
+OpsEvents_Event_Desc_18588_001	ブラックフライデー特別ショップ
+OpsEvents_Event_Tips_18640_001	特別セール中！
+OpsEvents_Event_Shop_Title_18641_001	ブラックフライデーセール2023
+OpsEvents_Event_Tab_Title_18642_001	特別セール中
+OpsEvents_Event_Title_18643_001	特別セール開催中！\nお得なセールを楽しみましょう！
+OpsEvents_Event_Desc_17065_001	カプセルを累計{0}個引き換えると、\n特別な報酬を獲得できます！
+OpsEvents_Banner_Title_18645_001	「ポケモンユナイトの日」\n特別セットが登場！
+OpsEvents_Banner_Title_18646_001	「ポケモンユナイトの日」特別セットに含まれます
+OpsEvents_Banner_Title_18647_001	「ポケモンユナイトの日」\n特別セットが登場！
+OpsEvents_Banner_Title_18664_001	ジェムセール開催予告
+OpsEvents_Banner_Title_18665_001	<color=#ff8415>{0}</color>からジェムセール開催！\n1日<color=#ff8415>{1}</color>回までお得に購入できますのでお見逃しなく！
+Pkm_Skill_Routine_Desc_18681_001	<color=red>レベル{0}</color>になると、<color=red>ブレイズキック</color>を覚えられます。\nユナイトわざを使用すると、<color=red>きあいだま</color>に切り替わります。
+Pkm_Skill_Routine_Desc_18682_001	<color=red>レベル{0}</color>になると、<color=red>オーバーヒート</color>を覚えられます。\nユナイトわざを使用すると、<color=red>ほのおのパンチ</color>に切り替わります。

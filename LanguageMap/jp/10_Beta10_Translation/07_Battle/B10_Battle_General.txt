@@ -2,15 +2,13 @@ Battle_Result_Data_View_Desc_15077_001	「バトルリプレイ」を確認す�
 Battle_Result_Data_View_Desc_15077_002	「スコアグラフ」を確認する
 Battle_Result_Data_View_Desc_15078_001	「バトルリプレイ」を閉じる
 Battle_Result_Data_View_Desc_15078_002	「スコアグラフ」を閉じる
-Battle_Quick_Chat_Text_15104_001	ユナイトわざ待ち時間残り{0}秒！
-Battle_Quick_Chat_Text_15105_001	ユナイトわざ待ち時間残り{0}秒！
-Battle_Skill_Buff_Desc_15106_Common_001	とっておきのきずなで、[Name:PokemonName Idx="1" ]が特攻で相手のポケモンにダメージを与えた時、HPが回復！
-Battle_Skill_Buff_Desc_15107_Common_001	とっておきのきずなで、[Name:PokemonName Idx="1" ]の特攻が上がった！
-Battle_Skill_Buff_Desc_15108_Common_001	とっておきのきずなで、[Name:PokemonName Idx="1" ]の通常攻撃の攻撃速度が上がった！
-Battle_Skill_Buff_Desc_15109_Common_001	とっておきのきずなで、[Name:PokemonName Idx="1" ]の最大HPが増加した！
-Battle_Skill_Buff_Desc_15110_Common_001	とっておきのきずなで、[Name:PokemonName Idx="1" ]の攻撃が上がった！
+Battle_Skill_Buff_Desc_15106_Common_001	とっておきのきずなで、\n[Name:PokemonName Idx="1" ]が特攻で\n相手のポケモンにダメージを\n与えた時、HPが回復！
+Battle_Skill_Buff_Desc_15107_Common_001	とっておきのきずなで、\n[Name:PokemonName Idx="1" ]の特攻が上がった！
+Battle_Skill_Buff_Desc_15108_Common_001	とっておきのきずなで、\n[Name:PokemonName Idx="1" ]の通常攻撃の\n攻撃速度が上がった！
+Battle_Skill_Buff_Desc_15109_Common_001	とっておきのきずなで、\n[Name:PokemonName Idx="1" ]の最大HPが\n増加した！
+Battle_Skill_Buff_Desc_15110_Common_001	とっておきのきずなで、\n[Name:PokemonName Idx="1" ]の攻撃が上がった！
 Battle_AFK_Vote_Content_15111_001	バトルに参加できなかったチームメイトが確認されました。バトルを終了しますか？
-Battle_AFK_Vote_End_Tips_15112_001	バトルに参加できなかったチームメイトがいたためバトルが中止になりました。\n参加できなかったチームメイトとチームを組んでいたプレイヤーは敗北となります。
+Battle_AFK_Vote_End_Tips_15112_001	バトルに参加できなかったチームメイトが\nいたためバトルが中止になりました。\n参加できなかったチームメイトとチームを\n組んでいたプレイヤーは敗北となります。
 Battle_AFK_Vote_End_Tips_15113_001	バトルに参加できなかったトレーナーが\nいたためバトルが無効になりました。
 Battle_Watch_Score_Notice_15132_001	左側のチームがリードしてるぞ！
 Battle_Watch_Score_Notice_15133_001	左側のチームが大差でリード！

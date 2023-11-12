@@ -21,21 +21,21 @@ OpsEvents_Shop_Event_Limit_9875_001	Jumlah pembelian: {0}/{1}
 OpsEvents_Shop_Rewards_Title_9928_001	Medali Peningkat
 OpsEvents_Shop_Rewards_Title_9929_001	Item Busana
 OpsEvents_Task_Title_9930_001	Bentuk Tim & Tingkatkan Peringkat
-OpsEvents_Task_Desc_9931_001	Ayo bentuk tim dan ikut serta ke dalam [Name:ModeName Idx="1" ]!\nSebagai bonus peringkat bentuk tim, dapat memperoleh tambahan poin kinerja, lho.
+OpsEvents_Task_Desc_9931_001	Ayo bentuk tim dan ikut serta ke dalam [Name:ModeName Idx="1" ]! Sebagai bonus peringkat bentuk tim, dapat memperoleh tambahan poin kinerja, lho.
 OpsEvents_Task_Bonus_Desc_9932_001	Bonus Peringkat Bentuk Tim:\nDapat diperoleh {0}/{1} kali lagi
 OpsEvents_Task_Bonus_Desc_9933_001	Bonus Peringkat Bentuk Tim:\nDapat diperoleh {0}/{1} kali lagi hari ini
 OpsEvents_Task_Bonus_Desc_9934_001	Bonus Peringkat Bentuk Tim: +{0}
-OpsEvents_Task_Rule_9935_001	Selama periode acara, jika lebih dari 2 pelatih masuk ke lobi yang sama dengan [Name:ModeName Idx="1" ], dapat memperoleh poin kinerja tambahan sebagai "Bonus Peringkat Bentuk Tim" setelah pertarungan.\n\nBonus Peringkat Bentuk Tim yang dapat diperoleh akan berbeda berdasarkan peringkat Pelatih. Tetapi, bonus tidak dapat diperoleh jika dianggap telah mengabaikan pertarungan. Dan setiap Pelatih hanya dapat memperoleh bonus hingga {0} kali dalam sehari.
+OpsEvents_Task_Rule_9935_001	Selama periode acara, jika 2 Pelatih atau lebih masuk ke lobi yang sama dengan [Name:ModeName Idx="1" ], dapat memperoleh poin kinerja tambahan sebagai "Bonus Peringkat Bentuk Tim" setelah pertarungan.\n\nBonus Peringkat Bentuk Tim yang dapat diperoleh akan berbeda berdasarkan peringkat Pelatih. Tetapi, bonus tidak dapat diperoleh jika dianggap telah mengabaikan pertarungan. Dan setiap Pelatih hanya dapat memperoleh bonus hingga {0} kali dalam sehari.
 OpsEvents_Task_Bonus_Tips_9945_001	Acara ini merupakan acara untuk mendukung para Pelatih di bawah peringkat Master untuk mendapatkan poin kinerja.\nPara pelatih yang sudah mencapai peringkat Master menunggu di lobi dan ingin bergabung bersamamu, lho! Ayo langsung segera menuju pertarungan! 
 OpsEvents_Task_Title_9947_001	Bonus Peringkat Bentuk Tim
 OpsEvents_Task_Bonus_Tips_9957_001	Jumlah Bonus Peringkat Bentuk Tim yang diperoleh hari ini telah mencapai batas maksimum.
 OpsEvents_Task_Title_10040_001	Paket Bonus Login 7 Hari
 OpsEvents_Task_Title_10040_002	Paket Bonus Login 7 Hari
-OpsEvents_Task_Subtitle_10041_001	Beli Paket Bonus Login {1} hari dengan {0} permata Aeos,
+OpsEvents_Task_Subtitle_10041_001	Beli Paket Bonus Login {1} hari dengan {0} Permata Aeos,
 OpsEvents_Task_Subtitle_10042_001	 dan selesaikan target total login harian dalam {0} hari. Cobalah untuk mendapatkan semua hadiah!
 OpsEvents_Purchase_Tips_10043_001	Beli Paket Bonus Login?
 OpsEvents_Banner_Tips_10044_001	Jangan tampilkan lagi.
-OpsEvents_Event_Rule_10045_001	• Paket Bonus Login {5} Hari dapat dibeli dengan {4} permata Aeos dari tanggal {1} bulan {0} hingga tanggal {3} bulan {2}.\n\n• Paket Bonus Login {6} Hari berlaku selama {7} hari dari tanggal pembelian. Semua bonus dapat diambil jika mencapai total login harian sebanyak {8} hari selama periode berlangsung.\n\n• Paket Bonus tidak dapat diambil jika telah kedaluwarsa.\nHarap berhati-hati agar tidak lupa untuk mengambilnya.
+OpsEvents_Event_Rule_10045_001	• Paket Bonus Login {5} Hari dapat dibeli dengan {4} Permata Aeos dari tanggal {1} bulan {0} hingga tanggal {3} bulan {2}.\n\n• Paket Bonus Login {6} Hari berlaku selama {7} hari dari tanggal pembelian. Semua bonus dapat diambil jika mencapai total login harian sebanyak {8} hari selama periode berlangsung.\n\n• Paket Bonus tidak dapat diambil jika telah kedaluwarsa.\nHarap berhati-hati agar tidak lupa untuk mengambilnya.
 OpsEvents_Item_Name_10302_001	Stiker Spesial (WCS)
 OpsEvents_Item_Name_10305_001	Kotak Pilihan Holowear
 OpsEvents_Item_Desc_10306_001	Dapat memilih {0} Holowear yang kamu suka dari dalam kotak.\n

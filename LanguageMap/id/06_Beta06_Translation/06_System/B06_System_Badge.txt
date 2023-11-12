@@ -62,7 +62,7 @@ System_Badge_Effect_Desc_10035_002	Durasi hingga Barometer Jurus UNITE penuh: {1
 System_Badge_Effect_Desc_10036_001	Masa tunggu jurus menurun sebesar {1@SkillEffect1Para2%}
 System_Badge_Merge_Tips_10037_001	Kombinasikan {0} keping Medali Peningkat Perak menjadi 1 keping Medali Peningkat Emas?
 System_Help_Title_10389_001	Buku Gambar Medali
-System_Help_Desc_10390_001	Dapat membuat daftar Medali Peningkat Pokémon yang telah dikumpulkan.\nMedali Peningkat Pokémon yang sama akan disimpan bersamaan terlepas dari rarity-nya.\n\n1. Dapat menemukan Medali Peningkat yang ingin dilihat dengan cepat jika menggunakan filter berdasarkan rarity, warna atau efek.\n\n2. Jika memiliki beberapa Medali Peningkat Pokémon yang sama, dapat mengombinasikan medali dari Perunggu ke Perak atau dari Perak ke Emas. Memerlukan koin Aeos untuk melakukan kombinasi medali.\n\n3. Kombinasi tidak akan selalu berhasil. Jika gagal, Medali Peningkat Pokémon yang digunakan sebagai bahan akan dikembalikan, tapi koin Aeos tidak akan dikembalikan.
+System_Help_Desc_10390_001	Dapat membuat daftar Medali Peningkat Pokémon yang telah dikumpulkan.\nMedali Peningkat Pokémon yang sama akan disimpan bersamaan terlepas dari rarity-nya.\n\n1. Dapat menemukan Medali Peningkat yang ingin dilihat dengan cepat jika menggunakan filter berdasarkan rarity, warna atau efek.\n\n2. Jika memiliki beberapa Medali Peningkat Pokémon yang sama, dapat mengombinasikan medali dari Perunggu ke Perak atau dari Perak ke Emas. Memerlukan Koin Aeos untuk melakukan kombinasi medali.\n\n3. Kombinasi tidak akan selalu berhasil. Jika gagal, Medali Peningkat Pokémon yang digunakan sebagai bahan akan dikembalikan, tapi Koin Aeos tidak akan dikembalikan.
 System_Help_Title_10391_001	Pemasangan Medali Peningkat Pokémon
 System_Help_Desc_10392_001	Efek Medali Peningkat\n\n1. Medali Peningkat Pokémon memiliki warna dan efek yang berbeda. Jika mengombinasi warna yang sama, efek akan menjadi lebih kuat.\nNamun, meskipun memasang Medali Peningkat Pokémon yang sama, tidak dianggap sebagai kombinasi dua warna.\n\n2. Medali Peningkat Pokémon hanya dapat dipasang maksimum hingga 10 keping, dan efeknya akan berbeda tergantung dengan kombinasi warna.\n\n3. Efek dari setiap warna Medali Peningkat Pokémon juga dapat dilihat dari layar ini.\n\nRencana Rekomendasi\n\n1. Dapat menemukan dengan cepat kombinasi yang ingin dipakai dari Rencana Rekomendasi.\n\n2. Rekomendasi dikategorikan berdasarkan warna dan efek, lalu disarankan berdasarkan dari Medali Peningkat Pokémon yang kamu miliki sekarang.
 System_Help_Title_10393_001	Deskripsi Warna
@@ -86,7 +86,7 @@ System_Badge_Merge_Tips_11767_001	Koin Aeos tidak cukup.
 System_Badge_Merge_Tips_11768_001	Kombinasi gagal.
 System_Badge_Merge_Tips_11769_001	Belum dibuka
 System_Badge_Pkm_Select_Tips_11770_001	Mode ini tidak mendukung Medali Peningkat.
-System_Badge_Merge_Tips_11773_001	Jika kombinasi gagal, hanya koin Aeos yang dikonsumsi (Medali Peningkat tidak akan dikonsumsi).
+System_Badge_Merge_Tips_11773_001	Jika kombinasi gagal, hanya Koin Aeos yang dikonsumsi (Medali Peningkat tidak akan dikonsumsi).
 System_Badge_Merge_Tips_11774_001	Peluang Keberhasilan
 System_Badge_Plan_Tips_11922_001	Nama rencana terlalu panjang.
 System_Badge_Filter_Type_11932_001	Rarity

@@ -2,13 +2,13 @@ Item_EosTicket_Name_001	Tiket Aeos
 OutSideItem_Base_ItemDetail1_001	Didapat sebagai hadiah serial Pertandingan Peringkat, serta dari acara dan sumber lainnya.
 PkmTicket_Common_Desc_001	Memberikan izin untuk membawa [Name:PokemonName Idx="1" ] ke dalam pertarungan.
 PkmTicket_TypeName_Common_001	Lisensi UNITE: [Name:PokemonName Idx="1" ]
-OutSideItem_Detail_1000000003_##	Dapat diperoleh melalui menu pembelian permata Aeos.
+OutSideItem_Detail_1000000003_##	Dapat diperoleh melalui menu pembelian Permata Aeos.
 Item_EosCoin_Name_001	Koin Aeos
 Pay_Gem_Name_9	Permata Aeos
 PkmAvatar_ExchangeItem_Desc_002	Dapat ditukarkan dengan Holowear Pokémon tertentu di Zirco Trading.
 TrainerAvatar_ExchangeItem_Desc_002	Dapat ditukarkan dengan item busana Pelatih tertentu di Toserba Aeos.
 OutSideItem_Detail_1002000045_##	Jumlah Penawaran:\nTiket Aeos ×[Name:Number Idx="2" ]: [Name:Number Idx="1" ]%\nTiket Fashion ×[Name:Number Idx="4" ]: [Name:Number Idx="3" ]%\nTiket Holowear ×[Name:Number Idx="6" ]: [Name:Number Idx="5" ]%
-Item_DoubleCoin_Desc_001	Melipatgandakan jumlah koin Aeos yang diterima setelah pertarungan sebesar {1} untuk {0} hari.\n\nMohon untuk diingat, efek item ini tidak aktif jika jumlah koin Aeos yang diterima sudah mencapai batas maksimum mingguan.
+Item_DoubleCoin_Desc_001	Melipatgandakan jumlah Koin Aeos yang diterima setelah pertarungan sebesar {1} untuk {0} hari.\n\nMohon untuk diingat, efek item ini tidak aktif jika jumlah Koin Aeos yang diterima sudah mencapai batas maksimum mingguan.
 Name_Change_CoolTime_001	Dapat digunakan untuk mengubah nama Pelatihmu. Nama Pelatihmu tidak dapat diubah lagi selama tiga hari.
 Energy_Accelerated_Desc_001	Sebuah tangki yang memiliki efek peningkat energi dan berisi {0} energi Aeos. Dapat memperoleh energi ekstra {1}x lipat lebih banyak dari jumlah normalnya setelah pertarungan.
 Energe_Item_Supply_001	Menyediakan {0} energi ekstra ke tangki energi utama.
@@ -52,5 +52,5 @@ Common_Level_Grade_1	Tingkat
 Energy_Open_One_001	Tukarkan
 Energy_Open_Five_001	Tukarkan\n{0} kali
 Energy_Lottery_NewEuipItem_001	Tangki Energi
-Item_EosCoin_UsageDesc_001	Kamu dapat menukarkan koin Aeos dengan Lisensi UNITE di Komite Pertarungan UNITE dan berbagai macam item di Toserba Aeos.
+Item_EosCoin_UsageDesc_001	Kamu dapat menukarkan Koin Aeos dengan Lisensi UNITE di Komite Pertarungan UNITE dan berbagai macam item di Toserba Aeos.
 Energy_Item_Used_Tips_001	Berapa banyak yang ingin kamu gunakan?

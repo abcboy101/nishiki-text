@@ -1,11 +1,11 @@
-System_Acheivement_Desc_12031_001	Dalam pertarungan tunggal, buat serangan kedua dari jurus Ledakan Api Besar atau Ledakan Api Besar+ mengenai Pokémon lawan dengan total lebih dari {0} kali (Total {1} pertarungan)
+System_Acheivement_Desc_12031_001	Dalam pertarungan tunggal, buat serangan kedua dari jurus Ledakan Api Besar atau Ledakan Api Besar+ mengenai Pokémon lawan dengan total {0} kali atau lebih (Total {1} pertarungan)
 System_Acheivement_Name_12032_001	Ledakan Api Besar - Pemula
 System_Acheivement_Name_12032_002	Ledakan Api Besar - Pemula ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12033_001	Ledakan Api Besar - Eksper
 System_Acheivement_Name_12033_002	Ledakan Api Besar - Eksper ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12034_001	Ledakan Api Besar - Master
 System_Acheivement_Name_12034_002	Ledakan Api Besar - Master ([Name:PokemonName Idx="1" ])
-System_Acheivement_Desc_12035_001	Dalam pertarungan tunggal, buat jurus Psyshock atau Psyshock+ mengenai Pokémon lawan dan buat mereka tidak dapat berkutik dengan total lebih dari {0} kali (Total {1} pertarungan)
+System_Acheivement_Desc_12035_001	Dalam pertarungan tunggal, buat jurus Psyshock atau Psyshock+ mengenai Pokémon lawan dan buat mereka tidak dapat berkutik dengan total {0} kali atau lebih (Total {1} pertarungan)
 System_Acheivement_Name_12036_001	Psyshock - Pemula ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12037_001	Psyshock - Eksper ([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12038_001	Psyshock - Master ([Name:PokemonName Idx="1" ])
@@ -30,7 +30,7 @@ System_Medal_Type_12178_001	Lencana Perunggu {0}
 System_Medal_Type_12179_001	Lencana Gaya Bertarung
 System_Medal_Type_12180_001	Lencana Pertarungan
 System_Badge_Btn_12393_001	Tambahkan
-System_Badge_Tips_12395_001	Tidak dapat menambahkan karena koin Aeos tidak cukup.
+System_Badge_Tips_12395_001	Tidak dapat menambahkan karena Koin Aeos tidak cukup.
 System_Badge_Tips_12396_001	Dibutuhkan:
 System_Badge_Tips_12397_001	Penambahan Berhasil
 System_Medal_Type_12398_Common_001	Lencana [Name:PokemonType Idx="1" ]
