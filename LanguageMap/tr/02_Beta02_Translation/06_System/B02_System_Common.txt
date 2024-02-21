@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} M
 System_Download_Resource_Tips_6176_001	İndirme tamamlandı. Oyun zamanı!
 System_Download_Resource_Tips_6177_001	İndirme iptal edilsin mi?
 System_Download_Resource_Type_6178_001	Yüksek Görüntü Kalitesi Verileri
+System_Download_Resource_Type_6178_002	Görüntü Verileri
 System_Download_Resource_Tips_6179_001	(Duraklatılan indirmeleri ayarlar menüsünden devam ettirebilirsiniz.)
 System_Download_Resource_Tips_6180_001	Bildirim
 System_Download_Resource_Tips_6181_001	Cihazınızda yeterli boş alan yok. {0} indirme işlemini başlatmadan önce lütfen cihazınızda biraz depolama alanı açın.
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	Kaydetmeden Çık
 System_Common_Btn_Continue_001	Düzenlemeye Devam Et
 System_Download_Status_Finished_001	İndirme Tamamlandı
 System_Download_Option_6326_001	Ek İndirmelere İzin Ver
+System_Download_Option_6326_002	Ana Menü İndirme Simgesini Görüntüle
 System_Download_Tips_6327_001	Yüksek Görüntü Kalitesi Verilerini Otomatik Güncelle
+System_Download_Tips_6327_002	Görüntü Verilerini Otomatik İndir
 System_Download_Tips_6329_001	Oyunu yüksek görüntü kalitesinde oynayabilmek için önce sistem verilerini indirmelisiniz, ardından ayarlar menüsünde yüksek görüntü kalitesi verilerini indirmeyi seçmelisiniz.
 System_Download_Reconnect_Btn_001	Hemen Yeniden Bağlan
 System_Download_Later_Btn_001	Daha Sonra Dene

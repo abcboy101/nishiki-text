@@ -149,8 +149,8 @@ Login_ServerLimit_Tips_001	Server penuh. Coba lagi nanti.
 MatchRoom_ErrTips_30004_001	Satu atau beberapa Pelatih dalam timmu belum membuka mode itu.
 Login_SeverClose_Tips_001	Server yang ditutup.
 Login_Global_TryAndLoginError	Kesalahan jaringan. Coba lagi nanti.
-Chat_Input_Forbidden_001	Fitur obrolan diblokir. (Tersedia lagi dalam {0} dtk)
-Lobby_NetworkError_ReConnect	Kesalahan Jaringan. Mencoba lagi ... ({0})
+Chat_Input_Forbidden_001	Fitur obrolan diblokir. (Tersedia lagi dalam {0}d)
+Lobby_NetworkError_ReConnect	Kesalahan Jaringan. Mencoba lagi .... ({0})
 Lobby_NetworkError_ReConnect_OverForGoSplash	Kesalahan jaringan. Silakan login lagi.
 Observe_Error_Ended_001	Pertarungan ini telah berakhir. Kamu dapat menonton pertarungan lainnya.
 Observe_Error_Full_001	Batas jumlah penonton terlampaui.

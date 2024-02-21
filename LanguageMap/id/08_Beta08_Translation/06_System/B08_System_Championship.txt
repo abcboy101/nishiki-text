@@ -15,9 +15,9 @@ System_Championship_Desc_13143_001	Poin
 System_Championship_Btn_13144_001	Masuk lobi turnamen
 System_Championship_Btn_13145_001	Gabung
 System_Championship_Title_13146_001	Rekan Tim
-System_Championship_Time_13147_001	Periode Turnamen:
-System_Championship_Time_13148_001	Periode Pendaftaran:
-System_Championship_Region_13149_001	Lokasi Penyelenggara:
+System_Championship_Time_13147_001	Turnamen:
+System_Championship_Time_13148_001	Pendaftaran:
+System_Championship_Region_13149_001	Lokasi:
 System_Championship_Option_13150_001	Undang Tim
 System_Championship_Btn_13152_001	Bubarkan
 System_Championship_Btn_13153_001	Tinggalkan Tim
@@ -42,5 +42,5 @@ System_Championship_Team_Create_Btn_13652_001	Buat Tim
 System_Championship_Team_Confirm_13653_001	Daftarkan tim <color=#f96604>"{0}"</color> sebagai <color=#f96604>"{1}"</color>?
 System_Championship_Team_Btn_13656_001	Keluarkan dari Tim
 System_Championship_Notice_13658_001	Turnamen ini akan diselenggarakan di {0}.\nPemain di region lain mungkin akan mengalami koneksi internet yang tidak stabil.
-System_Championship_Tips_13661_001	Tim hanya dapat mendaftar 1 kompetisi.
+System_Championship_Tips_13661_001	Tim hanya dapat mendaftar 1 turnamen.
 System_Championship_Tips_13662_001	Hanya pemimpin tim yang\nbisa mendaftar.

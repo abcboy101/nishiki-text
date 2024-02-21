@@ -78,7 +78,7 @@ Trainner_Suit_Name_17758_001	Adesivo (Temporada 15)
 OpsEvents_Item_Name_18903_001	Adesivo (Temporada 16)
 OpsEvents_Task_Desc_17759_Common_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo ([Name:MapName Idx="1" ])
 OpsEvents_Event_Title_17760_001	Evento Ladrão Fantasma
-System_Achievements_Desc_18321_001	Nocauteie Pokémon da equipe oponente marcados como alvos sombra ({0} [Grm:Qty S="vez" P="vezes" ] no total)
+System_Achievements_Desc_18321_001	Nocauteie Pokémon da equipe oponente marcados como alvos sombra ({0} vez[Grm:Qty P="es" ] no total)
 System_Achievements_Desc_18322_001	Furtividade nas Sombras (Novato)
 System_Achievements_Desc_18323_001	Furtividade nas Sombras (Expert)
 System_Achievements_Desc_18324_001	Furtividade nas Sombras (Mestre)
@@ -90,10 +90,10 @@ OpsEvents_Event_Shop_Title_18641_001	Promoção de Black Friday 2023
 OpsEvents_Event_Tab_Title_18642_001	Promoção Especial
 OpsEvents_Event_Title_18643_001	A promoção especial já está acontecendo!\nVocê pode conseguir itens com desconto!
 OpsEvents_Event_Desc_17065_001	Você pode obter uma recompensa especial quando conseguir trocar um total de {0} cápsulas!
-OpsEvents_Banner_Title_18645_001	Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ] UNITE já disponível!
-OpsEvents_Banner_Title_18646_001	Incluído no Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ] UNITE
-OpsEvents_Banner_Title_18647_001	Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ] UNITE já disponível!
+OpsEvents_Banner_Title_18645_001	Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ]UNITE já disponível!
+OpsEvents_Banner_Title_18646_001	Incluído no Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Banner_Title_18647_001	Conjunto Especial de Fim de Semana do Pokémon[Grm:nbsp ]UNITE já disponível!
 OpsEvents_Banner_Title_18664_001	Promoção de gemas Aeos em breve
-OpsEvents_Banner_Title_18665_001	Gemas Aeos em promoção a partir de <color=#ff8415>{0}</color>!\nVocê pode obtê-las com desconto até <color=#ff8415>{1}</color> [Grm:Qty S="vez" P="vezes" Idx="2" ] por dia!
+OpsEvents_Banner_Title_18665_001	Gemas Aeos em promoção a partir de <color=#ff8415>{0}</color>!\nVocê pode obtê-las com desconto até <color=#ff8415>{1}</color> [Grm:Qty S="vez" P="vezes" Idx="1" ] por dia!
 Pkm_Skill_Routine_Desc_18681_001	É possível aprender o <color=red>Chute Labareda</color> ao alcançar o <color=red>Nv. {0}</color>. Quando o Movimento Unite é usado, este movimento muda para <color=red>Explosão Focalizada</color>.
 Pkm_Skill_Routine_Desc_18682_001	É possível aprender o <color=red>Superaquecimento</color> ao alcançar o <color=red>Nv. {0}</color>. Quando o Movimento Unite é usado, este movimento muda para <color=red>Soco de Fogo</color>.

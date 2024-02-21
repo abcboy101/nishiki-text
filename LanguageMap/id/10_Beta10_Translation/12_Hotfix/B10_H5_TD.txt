@@ -1,4 +1,4 @@
-Battle_TD_Buff_Name_15545_001	Peningkatan Serangan Lv.{0}
+Battle_TD_Buff_Name_15545_001	Peningkatan Serangan Lv. {0}
 Battle_TD_Buff_Desc_15546_001	Serangan Pokémon naik sedikit.
 Battle_TD_Buff_Desc_15547_001	Serangan Pokémon naik.
 Battle_TD_Buff_Desc_15548_001	Serangan Pokémon naik banyak.
@@ -40,14 +40,14 @@ Battle_TD_Buff_Desc_15583_001	HP Pokémon naik.
 Battle_TD_Buff_Desc_15584_001	HP Pokémon naik banyak.
 Battle_TD_Buff_Desc_15585_001	HP Pokémon naik pesat.
 Battle_TD_Buff_Desc_15586_001	HP Pokémon naik drastis.
-Battle_TD_Buff_Name_15587_001	Peningkatan Kecepatan Gerakan Lv.{0}
+Battle_TD_Buff_Name_15587_001	Peningkatan Kecepatan Gerakan Lv. {0}
 Battle_TD_Buff_Desc_15588_001	Kecepatan Gerakan Pokémon naik sedikit.
 Battle_TD_Buff_Desc_15589_001	Kecepatan Gerakan Pokémon naik.
 Battle_TD_Buff_Desc_15590_001	Kecepatan Gerakan Pokémon naik banyak.
 Battle_TD_Buff_Desc_15591_001	Kecepatan Gerakan Pokémon naik pesat.
 Battle_TD_Buff_Desc_15592_001	Kecepatan Gerakan Pokémon naik drastis.
 Battle_TD_Help_Desc_15480_001	Periode keseluruhan acara:\n{2}-{1}-{0} s.d. {5}-{4}-{3}\n\nPeriode waktu peta Siaga! Gelombang Pokémon dibuka:\n{7}-{6}-2023 s.d. {9}-{8}-2023\n{11}-{10}-2023 s.d. {13}-{12}-2023\n{15}-{14}-2023 s.d. {17}-{16}-2023\n{19}-{18}-2023 s.d. {21}-{20}-2023\n\nDengan berpartisipasi dalam Siaga! Gelombang Pokémon, kamu bisa mendapatkan Poin Acara sesuai dengan hasil pertandingan. Kamu bisa menggunakan Poin Acara untuk mendapatkan hadiah atau item penguat Penembak Aeos. Selain itu, Pelatih dengan skor peringkat atas dapat masuk peringkat Siaga! Gelombang Pokémon.\n\nPoin Acara, item penguat, dan peringkat selama periode acara tidak akan direset meskipun periode Siaga! Gelombang Pokémon selesai.
-Battle_TD_Open_Notice_15481_001	"Misi U: Siaga! Gelombang Pokémon" dimulai sekarang! Lindungi [Name:PokemonName Idx="1" ] dari serangan Pokémon liar!
+Battle_TD_Open_Notice_15481_001	Misi U: Siaga! Gelombang Pokémon dimulai sekarang! Lindungi [Name:PokemonName Idx="1" ] dari serangan Pokémon liar!
 Battle_TD_Currency_Name_15482_001	Poin Acara
 Battle_TD_Currency_Desc_15483_001	Bisa didapatkan dengan menyelesaikan Siaga! Gelombang Pokémon. Kamu bisa mendapatkan hadiah dan item penguat Penembak Aeos di dalam layar Toko Poin Acara Siaga! Gelombang Pokémon.
 Battle_TD_Shop_Name_15484_001	Toko Poin Acara
@@ -66,7 +66,7 @@ Battle_TD_Result_Data_15502_001	Waktu Penyelesaian:
 Battle_TD_Result_Data_15503_001	Hasil Terbaik: Gelombang {0}
 Battle_TD_Result_Data_15504_001	Perolehan Poin Acara:
 Battle_TD_Data_Invalid_Erase_Notice_15505_001	Kamu telah dihapus dari peringkat karena terdapat anomali pada skor Siaga! Gelombang Pokémon. Kamu dapat memasuki peringkat mulai dari tantangan berikutnya.
-Battle_TD_Data_Invalid_Erase_Notice_15506_001	Kamu telah dihapus dari peringkat karena terdapat anomali pada skor Siaga! Gelombang Pokémon. Kamu tidak dapat memasuki peringkat selama {0} hari {1} menit. 
+Battle_TD_Data_Invalid_Erase_Notice_15506_001	Kamu telah dihapus dari peringkat karena terdapat anomali pada skor Siaga! Gelombang Pokémon. Kamu tidak dapat memasuki peringkat selama {0}h {1}m.
 Battle_TD_Data_Unlocked_Notice_15507_001	Pembatasan peringkatmu dalam Siaga! Gelombang Pokémon telah dicabut. Kamu dapat memasuki peringkat mulai dari tantangan berikutnya.
 Battle_TD_Item_Help_Desc_15508_001	Kamu dapat memeriksa efek penguat dari Penembak Aeos.\nItem Penguat bisa didapatkan dalam Toko Poin Acara menggunakan Poin Acara.\nJika kamu memiliki item penguat yang sama tetapi berbeda levelnya, hanya level tertinggi yang dapat mengaktifkan efeknya. Efek penguat hanya aktif dalam Siaga! Gelombang Pokémon.
 Battle_TD_Item_Help_Desc_15509_001	Periode Toko Poin Acara:\n{2}-{1}-{0} s.d. {5}-{4}-{3}\n\nKamu bisa mendapatkan Poin Acara dengan berpartisipasi dalam Siaga! Gelombang Pokémon.\nMakin besar skormu dalam Siaga! Gelombang Pokémon, makin banyak Poin Acara yang bisa didapatkan.\n\nDengan menukarkan Poin Acara di Toko Poin Acara, kamu bisa mendapatkan hadiah dan item penguat Penembak Aeos. (Terdapat sebagian item yang dapat dibuka dan diperoleh dengan menyelesaikan tingkatan tertentu sebagai persyaratan membukanya).\n\nSelama periode acara, Poin Acara, item penguat, dan peringkat tidak akan direset meskipun periode Siaga! Gelombang Pokémon selesai.\n\nPerolehan Hadiah:\nKamu bisa mendapatkan hadiah dengan menggunakan Poin Acara. Terdapat batas jumlah perolehan untuk masing-masing hadiah.\n\nPerolehan Item Penguat:\nKamu bisa mendapatkan item penguat dengan menggunakan Poin Acara. Item penguat dengan level tinggi bisa dibuka dengan mendapatkan item penguat level rendah terlebih dahulu. Jika kamu mendapatkan item penguat yang sama tetapi berbeda levelnya, hanya level tertinggi yang dapat mengaktifkan efeknya. Efek penguat hanya aktif dalam Siaga! Gelombang Pokémon.

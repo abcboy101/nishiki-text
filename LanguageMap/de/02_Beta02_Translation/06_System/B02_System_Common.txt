@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} M
 System_Download_Resource_Tips_6176_001	Der Download wurde abgeschlossen. Die Kämpfe können beginnen!
 System_Download_Resource_Tips_6177_001	Möchtest du den Download dieser Daten abbrechen?
 System_Download_Resource_Type_6178_001	Daten für hohe Grafikqualität
+System_Download_Resource_Type_6178_002	Grafikdaten
 System_Download_Resource_Tips_6179_001	(Pausierte Downloads können in den Einstellungen fortgesetzt werden.)
 System_Download_Resource_Tips_6180_001	Mitteilung
 System_Download_Resource_Tips_6181_001	Dein Gerät verfügt nicht über ausreichend freien Speicherplatz. Bitte schaffe Platz auf deinem Gerät, bevor du den Download von {0} durchführst.
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	Ohne Speichern beenden
 System_Common_Btn_Continue_001	Weiterbearbeiten
 System_Download_Status_Finished_001	Download abgeschlossen
 System_Download_Option_6326_001	Download von zusätzlichen Daten erlauben
+System_Download_Option_6326_002	Anzeige des Download-Icons im Hauptmenü
 System_Download_Tips_6327_001	Automatische Aktualisierung der Daten für hohe Grafikqualität
+System_Download_Tips_6327_002	Automatischer Download von Grafikdaten
 System_Download_Tips_6329_001	Um mit hoher Grafikqualität spielen zu können, musst du den Download der Systemdaten abschließen und danach in den Einstellungen die Daten für hohe Grafikqualität herunterladen.
 System_Download_Reconnect_Btn_001	Jetzt erneut verbinden
 System_Download_Later_Btn_001	Später versuchen

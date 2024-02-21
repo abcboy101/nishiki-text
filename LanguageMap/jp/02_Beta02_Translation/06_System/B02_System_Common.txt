@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0}MB</color>/<color=#666586>{1}MB<
 System_Download_Resource_Tips_6176_001	ダウンロードが完了しました。ゲームを始めましょう！
 System_Download_Resource_Tips_6177_001	このデータのダウンロードを中止しますか？
 System_Download_Resource_Type_6178_001	高画質データ
+System_Download_Resource_Type_6178_002	グラフィックデータ
 System_Download_Resource_Tips_6179_001	（ダウンロードを中止しても、設定画面からダウンロードを再開できます。）
 System_Download_Resource_Tips_6180_001	お知らせ
 System_Download_Resource_Tips_6181_001	端末ストレージの空き容量が足りません。{0}のダウンロード前に、データを整理してください。
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	保存しないでやめる
 System_Common_Btn_Continue_001	編集を続ける
 System_Download_Status_Finished_001	ダウンロード済み
 System_Download_Option_6326_001	追加データのダウンロードを許可
+System_Download_Option_6326_002	ホーム画面のダウンロードアイコンの表示
 System_Download_Tips_6327_001	高画質データの自動更新
+System_Download_Tips_6327_002	グラフィックデータの自動ダウンロード
 System_Download_Tips_6329_001	高画質でゲームをする場合、まずはシステムデータのダウンロードを終えてから、\n設定画面より高画質データをダウンロードしてください。
 System_Download_Reconnect_Btn_001	すぐに再接続
 System_Download_Later_Btn_001	あとで試す

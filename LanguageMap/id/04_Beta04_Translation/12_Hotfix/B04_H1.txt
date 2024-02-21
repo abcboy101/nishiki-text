@@ -6,7 +6,7 @@ Pkm_Skill_Name_7424_001	Pertahanan Besi
 Pkm_Skill_Name_7425_001	Wide Guard
 Pkm_Skill_Name_7426_001	Iron Head
 Pkm_Skill_Desc_7427_001	Kerusakan yang diterima dan disebabkan meningkat.
-Pkm_Skill_Desc_7428_001	Dapat berubah bentuk menjadi pedang dan perisai. Saat menggunakan jurus tebasan, berubah menjadi pedang dengan meningkatnya Kecepatan Gerakan, Serangan, dan kecepatan Serangan Dasar. Saat menggunakan jurus perisai, berubah menjadi perisai dengan meningkatnya Pertahanan dan Pertahanan Khusus. Kecepatan Gerakan dan kecepatan Serangan Dasar meningkat untuk sesaat setelah perubahaan bentuk perisai menjadi pedang.
+Pkm_Skill_Desc_7428_001	Dapat berubah bentuk menjadi pedang dan perisai. Saat menggunakan jurus tebasan, berubah menjadi pedang dengan meningkatnya Kecepatan Gerakan, Serangan, dan Kecepatan Serangan Dasar. Saat menggunakan jurus perisai, berubah menjadi perisai dengan meningkatnya Pertahanan dan Pertahanan Khusus. Kecepatan Gerakan dan Kecepatan Serangan Dasar meningkat untuk sesaat setelah perubahaan bentuk perisai menjadi pedang.
 Pkm_Skill_Desc_7429_001	Menebas dan menyebabkan kerusakan kepada Pokémon lawan yang berada di depan.\nSaat Barometer Penguat terisi 1 atau lebih, terjadi Peningkatan Serangan pada Serangan Dasar.\nTerjadi perubahan seperti berikut:\nSaat berwujud pedang, menyebabkan kerusakan dengan menembus Pokémon lawan dengan cepat.\nSaat berwujud perisai, menyebabkan kerusakan dan membuat Pokémon lawan tidak dapat berkutik untuk sesaat dengan cara menabrak lawan. Jika serangan ini mengenai lawan, HP akan pulih, masa tunggu dari Pedang Suci dan Shadow Claw akan berkurang.\nMengonsumsi 1 Barometer Penguat setiap Peningkatan Serangan terjadi.
 Pkm_Skill_Desc_7430_001	Menyerang dan menyebabkan kerusakan kepada Pokémon lawan dengan melepaskan serangan bayangan ke arah yang ditunjuk.\nAkan berpindah ke titik tertentu dan menyebabkan kerusakan kepada Pokémon lawan yang berada di sekitarnya, saat bayangan mengenai Pokémon lawan atau saat telah terbang sampai jarak maksimum. Barometer Penguat juga terisi pada saat ini.
 Pkm_Skill_Desc_7431_001	Menciptakan zona segitiga dengan menancapkan pedang ke tanah.\nZona segitiga akan meledakkan kekuatan tersembunyi, menyebabkan kerusakan kepada Pokémon lawan yang berada di area terdampak, dan menghempaskan mereka. Barometer Penguat terisi saat ini.\nBarometer Penguat akan makin banyak terisi jika makin banyak Pokémon lawan yang terkena kerusakan. Jumlah pengisian dibatasi maksimum dua saat menyerang Pokémon liar, tidak ada batasan jumlah pengisian saat menyerang Pokémon tim lawan.\nMenebas ke depan bersamaan dengan ledakan, kemudian menyebabkan kerusakan kepada Pokémon lawan yang terkena serangan.\nJika tebasan mengenai lawan, dapat menerobos sebagian Pertahanan, serta dapat menyebabkan kerusakan kepada semua Pokémon lawan, termasuk Pokémon yang ditargetkan.
@@ -17,7 +17,7 @@ Pkm_Skill_Desc_7435_001	Menciptakan pelindung kepada diri sendiri untuk sesaat.\
 Pkm_Skill_Desc_7437_001	Peningkatan: Masa tunggu jurus ini berkurang.
 Pkm_Skill_Desc_7439_001	Peningkatan: Kekuatan Serangan akan meningkat untuk sesaat jika menerima serangan lawan menggunakan perisai khusus.
 Pkm_Skill_Desc_7440_001	Menyebabkan kerusakan ke Pokémon lawan dengan tebasan yang kekuatannya dapat membelah tanah ke arah yang ditunjuk. Kerusakan yang dapat disebabkan akan makin besar jika sisa HP Pokémon lawan makin kecil .\nBarometer Penguat akan terisi jika Pokémon lawan KO terkena Jurus UNITE ini.
-Pkm_Skill_Desc_7457_001	Efek Pergantian Posisi: \nKecepatan Serangan, Kecepatan Gerakan, dan kecepatan Serangan Dasar meningkat saat berwujud pedang.
+Pkm_Skill_Desc_7457_001	Efek Pergantian Posisi: \nKecepatan Serangan, Kecepatan Gerakan, dan Kecepatan Serangan Dasar meningkat saat berwujud pedang.
 Pkm_Skill_Desc_7458_001	Efek Pergantian Posisi :\nPertahanan dan Pertahanan Khusus meningkat saat berwujud perisai.
 Pkm_Skill_Desc_7459_001	Efek Iron Head:\nTidak menerima kerusakan sampai perisai khusus menghilang.
 Pkm_Skill_Desc_7460_001	Efek Pedang Suci:\nMenghancurkan sebagian Pertahanan Pokémon lawan dan menyebabkan kerusakan kepadanya.
@@ -53,11 +53,11 @@ OpsEvents_Item_Desc_7370_001	Ayo kirimkan Beri ke Greedent dan dapatkan hadiahny
 System_Trainner_Rewards_Email_Subject_7372_001	Notifikasi hadiah tambahan level pelatih
 System_Trainner_Rewards_Email_Content_7373_001	Hadiah ketika level Pelatih naik telah diperbarui.\nKami akan mengirimkan hadiah tambahan yang dapat \nkamu terima pada level Pelatih saat ini sesuai dengan \nkonten setelah pembaruan.
 OpsEvents_Task_Desc_7374_001	Ayo ikut serta {0} pertarungan di Stadium Mer
-OpsEvents_Task_Desc_7375_001	Ayo ikut serta {0} pertarungan di Stadium Mer
+OpsEvents_Task_Desc_7375_001	Ikut serta {0} pertarungan di Stadium Mer
 OpsEvents_Task_Desc_7376_001	Ayo ikut serta {0} pertarungan di Taman Auroma
-OpsEvents_Task_Desc_7377_001	Ayo ikut serta {0} pertarungan di Taman Auroma
+OpsEvents_Task_Desc_7377_001	Ikut serta {0} pertarungan di Taman Auroma
 OpsEvents_Task_Desc_7378_001	Ayo ikut serta {0} pertarungan di Kota Shivre
-OpsEvents_Task_Desc_7379_001	Ayo ikut serta {0} pertarungan di Kota Shivre
+OpsEvents_Task_Desc_7379_001	Ikut serta {0} pertarungan di Kota Shivre
 OpsEvents_Task_Desc_7380_001	Ikut serta ke dalam pertarungan bersama Pokémon dengan peran yang berbeda {0} kali
 OpsEvents_Task_Desc_7381_001	Ayo kumpulkan Beri dan dapatkan hadiahnya!
 OpsEvents_Task_Desc_7382_001	Mengumpulkan Beri Greedent
@@ -90,7 +90,7 @@ System_BattlePass_Rewards_Desc_8923_001	Kamu dapat mengambil hadiah setelah menc
 System_BattlePass_Rewards_Desc_8924_001	Dapat diambil setelah mencapai target
 System_BattlePass_Rewards_Email_Subject_8925_001	Hadiah serial ke-{0} yang belum diambil
 System_BattlePass_Rewards_Email_Content_8926_001	Kamu memiliki hadiah yang belum diambil dari Pertandingan Peringkat Serial ke-{0}.\nSilakan ambil hadiah yang terlampir di surat.
-Battle_Match_Countdown_8953_001	Turnamen berakhir dalam: {0} hari {1} jam {2} menit
+Battle_Match_Countdown_8953_001	Turnamen berakhir dalam: {0}h {1}j {2}m
 Battle_Match_Notice_8954_001	Turnamen telah berakhir.
 Battle_Match_Notice_8955_001	Turnamen
 OpsEvents_EventTitle_8939_001	Misi Manisan

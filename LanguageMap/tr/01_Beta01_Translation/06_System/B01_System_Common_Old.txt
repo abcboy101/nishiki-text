@@ -76,7 +76,7 @@ PokemonBox_FollowBtn	Favori Yap
 MATCHROOM_CHANGE_MAP	Haritayı Değiştir
 Ranking_Winning	Galibiyet Serisi Sıralamaları
 FriendSys_GameFiend	Oyunda
-Operation_System_Buy_001	Al
+Operation_System_Buy_001	Edin
 Hud_BufferEffectSuppressive	Bağlı
 GMDPS_PhyDmg	Temel saldırı hasarı:
 Growth_Path_Evolution_001	Evrim
@@ -424,7 +424,7 @@ Mail_ReadAll	Tümünü Okundu Olarak İşaretle
 Operation_System_LockerRoom_001	Kıyafet Dolabı
 BattleSettings_Control_AutoAtk	Otomatik Temel Saldırı
 MATCHING_ExitTip	Eşleştirme durdurulsun mu?
-HeadFrame_Goto_Acquired_001	Al
+HeadFrame_Goto_Acquired_001	Edin
 BattleSettings_Control_Camera_Slow	Düşük
 TrainnerInfo_RandomMatch_001	Rastgele Maç
 Lobby_BattleExitAbnormallyContent_GameEnd	Eğitmen Bilgisi ekranında Maç Geçmişini inceleyerek maçın sonuçlarını görebilirsiniz. Maç düzgün bir biçimde sona ermediğinden kayıt düzgün gösterilemeyebilir.
@@ -847,7 +847,7 @@ Shop_Recharge_Doubled_Gift	İlk Sefer:\nAeos Cevheri ×2!
 Shop_Recharge_Extra_Gift	Bonus Aeos Cevheri
 Sure_Use_PkmTiYanCard	Sınırlı lisans kullanılsın mı?
 Switch_Purchase_MultiConfirm	{0}, seçilen eşya ile takas edilsin mi?
-Switch_Purchase_SingleConfirm	Obtain {1} of this item by exchanging {0}?
+Switch_Purchase_SingleConfirm	{0} takas edilerek bu eşyadan {1} adet alınsın mı?
 TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Maç Eşyası Seçin
 TrainerItem_Skill_CD	Dolum Süresi: {0} sn

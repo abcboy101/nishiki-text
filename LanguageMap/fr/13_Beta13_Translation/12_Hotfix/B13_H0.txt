@@ -1,0 +1,72 @@
+System_Shop_Purchase_Tips_19229_001	Choisir un bon
+OpsEvents_Task_Desc_19230_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec [Name:PokemonName Idx="2" ] (X) ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19231_Common_001	Mettre K.O. {0} Pokémon adverse[Grm:Qty P="s" ] en ayant 10[Grm:nbsp ]% de PV restants ou moins ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7706_Common_002	Marquer {0} [Grm:Qty S="point" P="points" ] ou plus au cours d'une partie ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19233_Common_001	Utiliser une capacité Unité {0} fois au cours d'une partie ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19235_Common_001	Mettre K.O. [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ] ou [Name:PokemonName Idx="4" ] {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7800_Common_002	Mettre K.O. [Name:PokemonName Idx="2" ] {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8467_Common_002	Mettre K.O. {0} Pokémon de l'équipe adverse ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8723_Common_002	Mettre K.O. {0} Pokémon [Grm:Qty S="sauvage" P="sauvages" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7702_002	Être [Grm:Gen M="élu" F="élue" ] «[Grm:nbsp ][Grm:Gen M="meilleur coéquipier" F="meilleure coéquipière" ][Grm:nbsp ]» {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19241_Common_001	Ramasser {0} [Grm:Qty S="Baie" P="Baies" ] Sailak ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8733_Common_002	Ramasser {0} [Grm:Qty S="Baie" P="Baies" ] Sitrus ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8596_Common_002	Utiliser le tremplin de super saut {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7674_Common_002	Utiliser une capacité Unité {0} fois ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8486_Common_002	Marquer {0} [Grm:Qty S="panier" P="paniers" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8455_Common_002	Réaliser {0} [Grm:Qty S="assistance" P="assistances" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19247_Common_001	Infliger des dégâts à hauteur de {0} ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19248_Common_001	Régénérer {0} PV ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19249_Common_001	Mettre {0} Pokémon adverses K.O. d'affilée {1} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7709_Common_002	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un écart d'au moins {1} [Grm:Qty S="point" P="points" Idx="1" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19251_Common_001	Remporter {0} partie[Grm:Qty P="s" ] avec [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19252_Common_001	Réaliser {0} assistance[Grm:Qty P="s" ] avec [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19253_Common_001	Mettre K.O. {0} Pokémon adverse[Grm:Qty P="s" ] avec [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8683_Common_002	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8704_Common_002	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19260_Common_001	Marquer {0} [Grm:Qty S="point" P="points" ] ou plus au cours d'une partie avec [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19272_Common_001	Mettre K.O. {0} Pokémon adverses avec une capacité Unité ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19273_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] en ayant un objet tenu ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8700_Common_002	Utiliser un objet de combat plus d'une fois au cours d'une partie ([Name:ModeName Idx="1" ])
+OpsEvents_Event_Tips_19275_001	Pass de combat saison 12[Grm:nbsp ]: récompenses spéciales[Grm:nbsp ]!
+OpsEvents_Event_Tips_19276_001	Pass de combat saison 10[Grm:nbsp ]: récompenses spéciales[Grm:nbsp ]!
+OpsEvents_Task_Desc_19277_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] en ayant un objet de combat ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_13683_Common_002	Mettre K.O. [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], ou [Name:PokemonName Idx="4" ] un total de {0} fois
+Battle_Item_Desc_19282_001	Les déplacements et attaques de base permettent de charger de l'énergie.\nAttaquer les Pokémon adverses alors que l'énergie est au maximum leur infligera davantage de dégâts.
+Battle_Item_Desc_19283_001	Après avoir infligé des dégâts à des Pokémon adverses, octroie un bouclier au lanceur ainsi qu'aux Pokémon alliés proches de lui. Une fois activé, cet effet passe en récupération.
+System_Item_Tips_19284_001	Peut être utilisé lors d'un échange de plus de {0} Gemmes Æos.
+System_Item_Tips_19285_001	Bons sélectionnés[Grm:nbsp ]: {0}
+System_Item_Reminder_Tips_19286_001	Un ou plusieurs bons sont prêts à être utilisés[Grm:nbsp ]!
+System_Lobby_ModeChange_Tips_19287_001	Ce mode est jouable\nuniquement en solo.
+OpsEvents_Banner_Title_19288_001	Style cape étoilée
+OpsEvents_Banner_Title_19292_001	Vous pouvez obtenir des réductions sur les Holo-costumes et les articles de mode[Grm:nbsp ]!
+OpsEvents_Banner_Title_19293_001	La boutique des offres d'hiver est disponible[Grm:nbsp ]!
+OpsEvents_Item_Name_19294_001	Arrière-plan (palais)
+OpsEvents_Item_Name_19295_001	Arrière-plan (boule à neige)
+OpsEvents_Token_Desc_19296_001	×[Grm:nbsp ]{0}
+OpsEvents_Event_Title_19297_001	Bonus de Gemmes Æos festif
+OpsEvents_Event_Title_19298_001	Pendant la durée de l'évènement, vous pouvez obtenir des récompenses bonus en achetant des Gemme Æos[Grm:nbsp ]!
+OpsEvents_Event_Task_19299_001	Acheter n'importe quel montant de Gemmes Æos {0} fois
+Pkm_Skill_Desc_12249_002	Amélioration[Grm:nbsp ]: réduit le délai de récupération de la capacité de 0,5 secondes par Pokémon adverse touché.
+OpsEvents_Banner_Title_18863_001	Inclus[Grm:nbsp ]: <color=#fe7d15>858[Grm:nbsp ]%</color> de Gemmes Æos bonus[Grm:nbsp ]! En vente pendant deux jours seulement[Grm:nbsp ]!
+OpsEvents_Event_Title_19305_001	Évènement du nouvel an lunaire
+OpsEvents_Event_Title_19306_001	Défi sucré
+OpsEvents_Item_Name_19307_001	Points sucrés
+OpsEvents_Item_Desc_19308_001	Vous pourrez obtenir des récompenses d'évènement après avoir accumulé un certain nombre de points sucrés.
+OpsEvents_Event_Rule_19309_001	1. Pendant la durée de l'évènement, vous pouvez obtenir des points sucrés en terminant des missions. Vous pouvez obtenir jusqu'à un maximum de {0} points sucrés.\n\n2. Vous pouvez recevoir des récompenses en fonction du nombre de points sucrés obtenus.\n\n3. Les points sucrés ne sont valides que pendant une certaine durée. Une fois expirés, ils disparaîtront.
+OpsEvents_Event_Title_19310_001	Évènement de l'opéra
+OpsEvents_Event_Title_19311_001	Bonus de connexion de l'opéra
+OpsEvents_Event_Title_19312_001	Défis de l'opéra
+OpsEvents_Event_Title_19313_001	Défi de score de l'opéra
+Lobby_Battle_19317_001	Combat Unité
+OpsEvents_Banner_Title_19318_001	Pendant la durée de l'évènement, vous pouvez obtenir des récompenses en achetant des Gemmes Æos[Grm:nbsp ]!
+System_Shop_Purchase_Tips_19319_001	(En réduction)
+OpsEvents_Event_Tab_Name_19320_001	Évènement sucré
+System_Shop_Item_Tips_18806_001	<color=#ff6c12>{0}</color> [Grm:Qty S="bon" P="bons" ] utilisable[Grm:Qty P="s" ]
+System_Shop_Item_Tips_18807_001	<color=#ff6c12>{0}</color> [Grm:Qty S="bon" P="bons" ] non-utilisable[Grm:Qty P="s" ]
+Pkm_Skill_Desc_16126_002	Le lanceur attire le Pokémon adverse indiqué vers lui et le vise.\nLa vitesse de déplacement du Pokémon adverse visé est réduite, et il subit plus de dégâts.\nAprès une certaine durée, cette capacité inflige des dégâts au Pokémon adverse visé en fonction de la quantité de dégâts subis par ce Pokémon pendant qu'il était visé.
+OpsEvents_Event_Rule_Desc_18846_001	Règles[Grm:nbsp ]:\n1. Vous pouvez obtenir des jetons du défi en solo en terminant des missions d'évènement du défi en solo.\nVous pouvez obtenir des récompenses en rassemblant des jetons du défi en solo. (Vous pouvez consulter toutes les récompenses depuis l'écran de l'évènement.)\nAprès avoir obtenu toutes les récompenses, vous ne pourrez plus recevoir de jetons du défi en solo.\n\n2. Vous pouvez terminer des missions d'évènement du défi en solo uniquement en [Name:ModeName Idx="1" ]. Vous ne pouvez pas terminer les missions en jouant à un autre mode.\n\n3. Les missions sont divisées en missions quotidiennes et défis. Certaines missions quotidiennes peuvent être terminées autant de fois que voulu, tandis que d'autres ne peuvent être terminées qu'un maximum de {0} fois par jour. Les missions quotidiennes changent chaque jour.\nTerminer un défi permet de débloquer le prochain. Si vous terminez tous les défis, une mission bonus sera débloquée le lendemain.\nFaites de votre mieux pour terminer tous les défis[Grm:nbsp ]!
+Pkm_Skill_Desc_16140_002	Le lanceur repousse le Pokémon adverse indiqué et le vise.\nLa vitesse de déplacement du Pokémon adverse visé est réduite, et il subit plus de dégâts.\nAprès une certaine durée, cette capacité inflige des dégâts au Pokémon adverse visé en fonction de la quantité de dégâts subis par ce Pokémon pendant qu'il était visé.
+OpsEvents_Guide_Btn_7122_002	X
+Battle_TD_Help_Desc_15480_002	En participant à Défense drastique, vous pouvez recevoir des points d'évènement en fonction des résultats des combats. Vous pouvez utiliser les points d'évènement pour obtenir des récompenses et des boosts du transmetteur Æos.\nDe plus, les Dresseurs ayant obtenu les meilleurs scores pourront obtenir une place dans le classement de Défense drastique[Grm:nbsp ]!\n\nVos points d'évènement, boosts et classements ne seront pas réinitialisés, même après la fin de la période de Défense drastique.
+Battle_TD_Item_Help_Desc_15509_002	Vous pouvez gagner des points d'évènement en participant à Défense drastique.\nPlus votre score dans Défense drastique est élevé, plus vous pouvez gagner de points.\nVous pouvez utiliser les points d'évènement dans la boutique de points d'évènement pour obtenir des récompenses et des boosts du transmetteur Æos. (Vous devrez compléter certains niveaux de difficulté pour débloquer certains objets.)\nVos points d'évènement, boosts et classements ne seront pas réinitialisés, même après la fin de la période de Défense drastique.\n\nObtenir des récompenses[Grm:nbsp ]:\nVous pouvez obtenir des récompenses en utilisant des points d'évènement.\nChaque récompense peut être obtenue un nombre de fois limité.\n\nObtenir des boosts[Grm:nbsp ]:\nVous pouvez obtenir des boosts en utilisant des points d'évènement.\nSi vous obtenez plusieurs boosts du même type, seul le boost avec le niveau le plus élevé sera appliqué.\nLes effets des boosts ne seront activés que pendant Défense drastique.
+OpsEvents_Event_Title_18699_002	Défi des pétales de [Name:PokemonName Idx="1" ]

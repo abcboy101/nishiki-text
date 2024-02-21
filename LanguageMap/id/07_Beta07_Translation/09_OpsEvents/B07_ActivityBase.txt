@@ -70,10 +70,10 @@ OpsEvents_Item_Name_12159_001	Kotak Medali Perak Acak
 OpsEvents_Item_Desc_12160_003	Kamu dapat memperoleh satu Medali Perak atau Medali Emas dari {0} jenis secara acak saat membuka kotak.\nPersentasenya adalah {1}% untuk Medali Perak dan {2}% untuk Medali Emas.
 OpsEvents_Item_Desc_12161_003	Kamu dapat memperoleh satu Medali Emas dari {0} jenis secara acak saat membuka kotak.
 OpsEvents_Event_Tips_12181_001	Setelah mengambil hadiah spesial, kamu baru dapat menukarkan hadiah kapsul yang tersisa.
-OpsEvents_Task_Desc_12201_001	Menang {0} kali di [Name:ModeName Idx="1" ] level Pemula
-OpsEvents_Task_Desc_12202_001	Menang {0} kali di [Name:ModeName Idx="1" ] level Menengah
-OpsEvents_Task_Desc_12203_001	Menang {0} kali di [Name:ModeName Idx="1" ] level Ahli
-OpsEvents_Task_Desc_12204_001	Menang {0} kali di [Name:ModeName Idx="1" ] level Ekstrem
+OpsEvents_Task_Desc_12201_001	Menang {0} kali pada [Name:ModeName Idx="1" ] level Pemula
+OpsEvents_Task_Desc_12202_001	Menang {0} kali pada [Name:ModeName Idx="1" ] level Menengah
+OpsEvents_Task_Desc_12203_001	Menang {0} kali pada [Name:ModeName Idx="1" ] level Ahli
+OpsEvents_Task_Desc_12204_001	Menang {0} kali padai [Name:ModeName Idx="1" ] level Ekstrem
 OpsEvents_Item_Name_12218_001	Stiker (Wujud Elegan)
 OpsEvents_Item_Name_12219_001	Bingkai (Wujud Elegan)
 OpsEvents_Item_Name_12220_001	Latar Belakang (Wujud Elegan)

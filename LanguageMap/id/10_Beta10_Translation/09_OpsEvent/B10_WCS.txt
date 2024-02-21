@@ -1,7 +1,7 @@
 OpsEvents_WCS_Title_15299_001	Kampanye Nobar WCS
 OpsEvents_WCS_Banner_Desc_15300_001	Kesempatan mendapatkan item!
-OpsEvents_WCS_Banner_Desc_15301_001	Hadiah partisipasi
-OpsEvents_WCS_Banner_Desc_15302_001	Kejuaraan Dunia sedang diselenggarakan!
+OpsEvents_WCS_Banner_Desc_15301_001	Hadiah Partisipasi
+OpsEvents_WCS_Banner_Desc_15302_001	Kejuaraan Dunia sedang berlangsung!
 OpsEvents_WCS_Banner_Btn_15303_001	Tonton
 OpsEvents_WCS_Event_Title_15304_001	Kejuaraan Dunia
 OpsEvents_WCS_Rewards_Desc_15305_001	Setelah babak final Kejuaraan Dunia berakhir, kami akan mengumumkan nomor undian yang lolos dalam siaran resmi. Pengumuman di layar acara dalam game akan diumumkan setelah pengumuman di dalam siaran resmi.
@@ -20,5 +20,5 @@ OpsEvents_WCS_Email_Content_15318_001	Terima kasih atas partisipasinya dalam Kam
 OpsEvents_WCS_Rules_15320_001	1. Setelah babak final Kejuaraan Dunia berakhir, kami akan mengumumkan nomor undian berdigit {0} yang lolos dalam siaran resmi. Pengumuman di layar acara dalam game akan diumumkan setelah pengumuman di dalam siaran resmi. Silakan merujuk ke layar acara untuk jadwal pengumumannya.\n\n2. Jika {1} digit terakhir Tiket Keberuntungan yang dipegang Pelatih sama dengan nomor yang diumumkan, mereka akan mendapatkan Hadiah Utama. Hadiah Kedua jika {2} digit terakhir tiketnya sama dengan {3} digit terakhir nomor yang diumumkan. Hadiah Ketiga jika {4} digit terakhir tiketnya sama dengan {5} digit terakhir nomor yang diumumkan. Hadiah Partisipasi bagi nomor yang tidak lolos. Hanya hadiah tertinggi yang bisa didapatkan dari Tiket Keberuntungan yang lolos.\n\nContoh: Jika nomor Tiket Keberuntunganmu 12345678 dan nomor yang lolos adalah 95678, maka kamu akan mendapatkan Hadiah Kedua karena {6} digit terakhir tiket sama dengan nomor yang lolos. Dalam hal ini, kamu tidak bisa mendapatkan Hadiah Ketiga atau hadiah yang lebih rendah dari itu.\n\n3. Jika {8} atau lebih Tiket Keberuntunganmu lolos untuk hadiah yang sama, hadiah yang didapatkan akan bertambah banyak sesuai dengan jumlah tiket yang lolos.\nContoh: Jika {9} Tiket Keberuntungan yang dimiliki Pelatih lolos untuk Hadiah Kedua, jumlah hadiah yang didapatkan akan menjadi ×{10}.\n\n4. Setelah nomor yang lolos diumumkan, kamu tidak bisa mendapatkan Tiket Keberuntungan lagi. Jadi selesaikan misi dan dapatkan Tiket Keberuntungannya selama acara berlangsung!\n\nPerlu diingat bahwa misi Tonton hanya dapat diselesaikan selama Kejuaraan Dunia berlangsung. Periksa jadwal Kejuaraan Dunia di layar acara untuk memeriksa kapan misi tersebut bisa diselesaikan.
 OpsEvents_WCS_Rewards_Name_15321_001	Kotak Pilihan Holowear Premium
 OpsEvents_WCS_Rewards_Name_15322_001	Kotak Pilihan Holowear Spesial
-OpsEvents_WCS_Schedule_15323_001	11-08-2023 jam 08.00–17.00 (WIB)
-OpsEvents_WCS_Schedule_15324_001	12-08-2023 jam 08.00–17.00 (WIB)
+OpsEvents_WCS_Schedule_15323_001	11-08-2023 pukul 08.00–17.00 (WIB)
+OpsEvents_WCS_Schedule_15324_001	12-08-2023 pukul 08.00–17.00 (WIB)

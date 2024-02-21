@@ -174,7 +174,7 @@ Operation_System_NextStep_001	Selanjutnya
 FriendSys_EnemyTeam	Tim Lawan
 MATCHROOM_CHANGE_POS_REQ	{0} ingin berganti posisi. 
 MATCHROOM_ROOM_STARTGAME_CONFRIM	Mulai pertarungan?
-NewbieChallenge_MainMission_NotFinish_Tips_001	Berjalan
+NewbieChallenge_MainMission_NotFinish_Tips_001	Berlangsung
 FriendSys_Offline7DayAgo	Daring 7 hari yang lalu
 NewbieRewardHero_SkillDesc	Deskripsi Jurus
 HeroSelection_HeroEmptyTips	Pilih Pokémon untuk ikut serta ke dalam pertarungan.
@@ -287,12 +287,12 @@ Shop_Shop6	Item
 BattleSettings_Control_AtkModeAdvance	Kontrol Lanjutan
 BattleSettings_Control_AtkMode	Kontrol Serangan
 MATCHROOM_ROOM_RANK_RACE_RANK_LEVEL	Peringkat Saat Ini
-Pokemon_OtherDes_Second_001	dtk
+Pokemon_OtherDes_Second_001	d
 Energy_Lottery_MultiDraw	Tukarkan\n{0} kali
-Shop_TimeH	{0} jam
+Shop_TimeH	{0}j
 Profile_Time_Min	m
 Login_GameStart_Text_001	Mulai
-Shop_TimeD	{0} hari
+Shop_TimeD	{0}h
 OUTSIDEBAG_SELL_SUCCESS_TIPS	Item Terjual
 MATCHROOM_ROOM_RANK_RACE_AWARD_TOPRANK_DES	Peringkat tertinggi serial ini:
 Friend_HaveNoFriend_001	Tidak ada teman untuk ditampilkan.
@@ -659,7 +659,7 @@ NewbieGift_Title	Hadiah Menyambut Pemula 14 Hari
 NewbieRewardHero_Description	Pilih <color=#ff7c00>Lisensi UNITE</color>!
 OutSideBag_AoescoinDouble_Remainingtime1	{0} hari
 OutSideBag_AoescoinDouble_Remainingtime2	{0} jam
-System_Remainingtime_Min_3	{0} menit
+System_Remainingtime_Min_3	{0}m
 System_Remainingtime_Sec_4	{0} detik
 System_Remainingtime_Sec_12891_001	{0} detik
 Outsideitem_AoescoinDouble_Use1	Efek pengingkatan {0} ditambahkan {1} hari.
@@ -850,7 +850,7 @@ Switch_Purchase_MultiConfirm	Tukarkan {0} dengan item yang dipilih?
 Switch_Purchase_SingleConfirm	Beli {1} buah dengan {0}?
 TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Pilih Item Pertarungan
-TrainerItem_Skill_CD	Masa Tunggu: {0} dtk
+TrainerItem_Skill_CD	Masa Tunggu: {0}d
 TrainerJourney_Tips_Item	Dapatkan lebih banyak Poin Pertarungan dari pertarungan untuk membuka hadiah ini.
 Use_Avatar_Tip	You do not own the Unite license necessary to use that Pokémon Holowear.
 Use_Time_Ntf	Item yang sisa durasi penggunaannya kurang dari 5 menit.

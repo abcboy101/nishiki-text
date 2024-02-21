@@ -1,0 +1,96 @@
+Pkm_Skill_Name_18707_001	Supercrescimento
+Pkm_Skill_Name_18708_001	Ataque básico
+Pkm_Skill_Name_18709_001	Folhagem
+Pkm_Skill_Name_18710_001	Garras Afiadas
+Pkm_Skill_Name_18711_001	Truque Floral
+Pkm_Skill_Name_18712_001	Truque Floral+
+Pkm_Skill_Name_18713_001	Time Duplo
+Pkm_Skill_Name_18714_001	Time Duplo+
+Pkm_Skill_Name_18715_001	Talho Noturno
+Pkm_Skill_Name_18716_001	Talho Noturno+
+Pkm_Skill_Name_18717_001	Desbravar
+Pkm_Skill_Name_18718_001	Desbravar+
+Pkm_Skill_Name_18719_001	Movimento Unite: Florescimento Floral
+Pkm_Skill_Desc_18720_001	Após o Pokémon sofrer dano que reduz os PS máximos dele à metade ou menos, ele desaparece em meio às folhas por um curto período.\nTambém por um curto período após isso, a velocidade de movimento e o dano causado pelo Pokémon aumentam. Além disso, cada vez que o Pokémon causa dano a Pokémon oponentes ele recupera PS.\nEsta habilidade entra em recarga após a ativação.
+Pkm_Skill_Desc_18721_001	Sempre que passar um determinado tempo, o próximo ataque básico torna-se um ataque potenciado.\nOs ataques potenciados fazem o usuário saltar nos Pokémon oponentes e causar dano adicional.
+Pkm_Skill_Desc_18722_001	O usuário dispara folhas que causam dano aos Pokémon oponentes que acertar e reduz a velocidade de movimento deles.
+Pkm_Skill_Desc_18723_001	O usuário afia as garras enquanto se move, aumentando a velocidade e o dano dos seus próximos três ataques básicos.
+Pkm_Skill_Desc_18724_001	O usuário prende uma bomba de flor a um Pokémon oponente. A bomba de flor pode ser detonada quando desejar se o movimento for usado outra vez e, quando ela explode, causa dano com base na porcentagem de PS que o Pokémon oponente tiver perdido.\nSe o usuário causar dano a um Pokémon oponente que tiver uma bomba de flor presa a ele, a área de efeito e o dano da explosão aumentam.\nSe o usuário nocautear um Pokémon oponente com este movimento a recarga dele é redefinida. 
+Pkm_Skill_Desc_18725_001	Melhoria: aumenta a área de efeito da explosão e a velocidade de movimento após este movimento ser usado.
+Pkm_Skill_Desc_18726_001	O usuário cria uma cópia ilusória de si mesmo enquanto sai em disparada, para confundir os Pokémon oponentes.\nSe este movimento for usado outra vez, o usuário troca de lugar com a cópia. Quando essa troca acontecer, ou quando a cópia ilusória tiver 0 PS, pétalas de flores se espalham, causando dano aos Pokémon oponentes e os deixando incapazes de agir por um curto período.
+Pkm_Skill_Desc_18727_001	Melhoria: aumenta o tempo de duração da cópia ilusória antes de desaparecer e reduz o dano que a cópia sofre.
+Pkm_Skill_Desc_18728_001	O usuário lança ondas cortantes com as garras, causando dano e aplicando uma marca aos Pokémon oponentes afetados.\nOs ataques básicos do usuário têm aumento da taxa crítica nos Pokémon oponentes marcados. Quando o usuário causa dano com ataques básicos aos Pokémon oponentes marcados, a recarga deste movimento é reduzida e o usuário recupera PS.
+Pkm_Skill_Desc_18729_001	Melhoria: aumenta a taxa crítica e a recuperação de PS.
+Pkm_Skill_Desc_18730_001	O usuário salta para o local designado, causando dano aos Pokémon oponentes que acertar e os deixando paralisados.\nSe o usuário acertar Pokémon oponentes com este movimento, o ataque básico e a velocidade de movimento dele aumentam por um curto período.\nQuando o usuário estiver na grama alta, o alcance deste movimento aumenta.\nSe o usuário nocautear um Pokémon oponente ou fizer uma assistência, a recarga desse movimento é zerada.
+Pkm_Skill_Desc_18731_001	Melhoria: dá ao usuário um escudo quando este movimento é usado.
+Pkm_Skill_Desc_18732_001	O usuário se move instantaneamente para o local designado, criando um turbilhão de flores ao seu redor que causa dano aos Pokémon oponentes de modo contínuo.\nEnquanto usar este movimento, o usuário não pode usar outros ataques. O movimento pode ser cancelado se for usado outra vez.
+Pkm_Skill_Buff_Desc_18733_001	Efeito Supercrescimento: aumento na velocidade de movimento e no dano causado. O Pokémon recupera PS quando causa dano.
+Pkm_Skill_Buff_Desc_18735_001	Efeito Desbravar: aumento na velocidade de ataque básico e na velocidade de movimento.
+Pkm_Skill_Name_18736_001	Medroso
+Pkm_Skill_Name_18737_001	Destemido
+Pkm_Skill_Name_18738_001	Ataque básico
+Pkm_Skill_Name_18739_001	Mangual
+Pkm_Skill_Name_18740_001	Borrifada
+Pkm_Skill_Name_18741_001	Sopro do Dragão
+Pkm_Skill_Name_18742_001	Sopro do Dragão+
+Pkm_Skill_Name_18743_001	Aqua Cauda
+Pkm_Skill_Name_18744_001	Aqua Cauda+
+Pkm_Skill_Name_18745_001	Cachoeira
+Pkm_Skill_Name_18746_001	Cachoeira+
+Pkm_Skill_Name_18747_001	Ricochete
+Pkm_Skill_Name_18748_001	Ricochete+
+Pkm_Skill_Name_18749_001	Movimento Unite: Corrente do Dragão
+Pkm_Skill_Desc_18750_001	Quando o Pokémon sofre dano causado por um Pokémon oponente, a velocidade de movimento dele aumenta por um curto período.\nEsse efeito pode acumular até {0} [Grm:Qty S="vez" P="vezes" ].\nCada vez que o Pokémon com esta habilidade nocauteia um Pokémon oponente, marca um gol ou faz qualquer outra contribuição na batalha, o medidor de esforço dele aumenta.\nQuando o medidor de esforço estiver cheio, o Pokémon evolui para Gyarados.
+Pkm_Skill_Desc_18751_001	Quando o Pokémon nocauteia um Pokémon oponente ou faz uma assistência, todas as recargas dos movimentos dele são reduzidas.
+Pkm_Skill_Desc_18752_001	Torna-se um ataque potenciado a cada terceiro ataque básico, causando dano aumentado.
+Pkm_Skill_Desc_18753_001	O usuário debate-se, causando dano aos Pokémon oponentes próximos. Quanto menos PS restantes o usuário tiver, mais dano esse movimento causa.
+Pkm_Skill_Desc_18754_001	O usuário salta até o local designado. Este movimento pode manter em reserva no máximo {0} [Grm:Qty S="uso" P="usos" ].
+Pkm_Skill_Desc_18755_001	O usuário exala um sopro poderoso, causando dano aos Pokémon oponentes e os deixando paralisados.\nSe o usuário acertar um Pokémon oponente com este movimento, os ataques básicos do usuário são potenciados por um curto período, causando mais dano com uma velocidade de ataque básico maior.\nQuantos mais Pokémon oponentes forem acertados por este movimento (até o máximo de {0}), maior o aumento na velocidade de ataque básico.
+Pkm_Skill_Desc_18756_001	Melhoria: aumenta o dano causado por este movimento e pelos ataques básicos.
+Pkm_Skill_Desc_18757_001	O usuário sacode a cauda continuamente por um determinado período.\nSe este movimento acertar Pokémon oponentes três vezes, esse movimento pode ser usado outra vez.\nEsta segunda etapa do movimento faz o usuário carregar energia, depois sacudir a cauda para atacar em uma área mais ampla.\nSe o usuário carregar energia por um determinado período ou mais antes de atacar, a área de efeito do movimento aumenta e ele causa mais dano.
+Pkm_Skill_Desc_18758_001	Melhoria: a segunda etapa do movimento causa dano adicional com base na porcentagem de PS que o Pokémon oponente tiver perdido.
+Pkm_Skill_Desc_18759_001	O usuário ataca três vezes seguidas com uma velocidade incrível, causando dano aos Pokémon oponentes que acertar.\nO usuário pode mudar de direção entre ataques.\nSe o segundo ataque acertar um Pokémon oponente, o usuário recebe um escudo. Se o terceiro ataque acertar um Pokémon oponente, este é lançado longe.
+Pkm_Skill_Desc_18760_001	Melhoria: reduz a recarga do movimento.
+Pkm_Skill_Desc_18761_001	O usuário carrega energia, depois quica até o local designado e ataca.\nQuanto mais tempo a energia carregar, mais longe o usuário alcança.\nSe a carga de energia durar um certo período ou mais, o usuário vai receber um escudo ao quicar e ainda aplica redução da velocidade de movimento aos Pokémon oponentes que acertar ao pousar.
+Pkm_Skill_Desc_18762_001	Melhoria: fortalece o efeito do escudo que este movimento concede.
+Pkm_Skill_Desc_18763_001	O usuário mergulha embaixo d'água, onde ele não pode atacar e não pode ser alvo dos Pokémon oponentes.\nQuando esse movimento é usado de novo, o usuário salta com intensidade e ataca.\nSe o usuário permanecer submerso por um determinado período, cria um redemoinho por onde ele emerge, aplicando um efeito de lentidão contínuo nos Pokémon oponentes que acertar.\nSe o usuário permanecer submerso por um período ainda mais longo, cria um jato aquático do qual ele emerge e lança longe os Pokémon oponentes que acertar.
+Pkm_Skill_Buff_Desc_18764_001	Efeito Medroso: aumento na velocidade de movimento quando sofrer dano.
+Pkm_Skill_Buff_Desc_18765_001	Efeito Sopro do Dragão: os ataques básicos são potenciados.
+Pkm_Skill_Name_18768_001	Corpo Puro
+Pkm_Skill_Name_18769_001	Ataque básico
+Pkm_Skill_Name_18770_001	Defesa de Ferro
+Pkm_Skill_Name_18771_001	Investida
+Pkm_Skill_Name_18772_001	Meteoro Esmagador
+Pkm_Skill_Name_18773_001	Meteoro Esmagador+
+Pkm_Skill_Name_18774_001	Cabeçada Zen
+Pkm_Skill_Name_18775_001	Cabeçada Zen+
+Pkm_Skill_Name_18776_001	Girobola
+Pkm_Skill_Name_18777_001	Girobola+
+Pkm_Skill_Name_18778_001	Levitação Magnética
+Pkm_Skill_Name_18779_001	Levitação Magnética+
+Pkm_Skill_Name_18780_001	Movimento Unite: Calcular e Esmagar
+Pkm_Skill_Desc_18781_001	Reduz a duração dos efeitos de interferência no Pokémon quando Pokémon da equipe oponente estiverem próximos.\nQuanto mais Pokémon da equipe oponente estiverem próximos, mais é reduzida a duração dos efeitos de interferência.
+Pkm_Skill_Desc_18782_001	Torna-se um ataque potenciado a cada terceiro ataque, golpeando em uma área de ataque maior.\nQuando o Pokémon acerta um Pokémon oponente com um ataque potenciado, há redução na recarga de Defesa de Ferro, Meteoro Esmagador, ou Girobola.\nQuando o usuário acerta dois ou mais Pokémon oponentes com este ataque potenciado, as recargas dos movimentos vão ser reduzidas ainda mais.
+Pkm_Skill_Desc_18783_001	O usuário recebe um escudo e o próximo ataque básico dele torna-se um ataque potenciado.
+Pkm_Skill_Desc_18784_001	O usuário faz uma varredura para saber se há um Pokémon oponente à frente dele. Se houver, o usuário avança e ataca o Pokémon oponente que encontrar, causando dano a ele.
+Pkm_Skill_Desc_18785_001	O usuário carrega energia no punho, causando dano aos Pokémon oponentes em uma área de efeito e dando a si mesmo um escudo.\nQuanto mais Pokémon oponentes este movimento acerta, mais reforçado fica o efeito do escudo e mais dano o usuário causa com seu próximo ataque básico.\nEsse próximo ataque básico age como um soco pesado com potência de meteoro, causando dano aos Pokémon oponentes em uma área de efeito.
+Pkm_Skill_Desc_18786_001	Melhoria: recupera PS do usuário quando o soco acerta um Pokémon oponente.
+Pkm_Skill_Desc_18787_001	O usuário dispara uma onda psíquica em uma direção à frente. Se esse movimento acertar um Pokémon oponente, o usuário avança na direção do Pokémon que acertou, causando dano e lançando-o longe.
+Pkm_Skill_Desc_18788_001	Melhoria: reduz o dano sofrido com o ataque de Pokémon oponentes por um curto período após o usuário causar dano.
+Pkm_Skill_Desc_18789_001	O usuário gira rapidamente, causando dano aos Pokémon oponentes próximos.\nQuando a borda exterior do giro acertar um Pokémon oponente, o usuário recebe um escudo.\nO efeito de escudo fica mais forte se este movimento acertar vários Pokémon oponentes ou selvagens.
+Pkm_Skill_Desc_18790_001	Melhoria: se o efeito de escudo permanecer por um determinado período, o usuário recupera a mesma quantidade de PS que o efeito de escudo restante.
+Pkm_Skill_Desc_18791_001	O usuário levita usando um campo eletromagnético por um determinado período, o que aumenta a velocidade de movimento dele.\nSe o usuário fizer um ataque básico enquanto levita, ele cai no chão com força e causa dano aos Pokémon oponentes próximos, além de os lançar longe.
+Pkm_Skill_Desc_18792_001	Melhoria: enquanto estiver levitando, o usuário sofre menos dano de Pokémon oponentes.
+Pkm_Skill_Desc_18793_001	O usuário analisa rapidamente a posição dos Pokémon oponentes próximos, o que dá a ele um efeito de escudo baseado no número de Pokémon oponentes analisados.\nQuando {0} ou menos Pokémon oponentes são analisados, o usuário se lança na direção do Pokémon oponente que tiver menos PS e causa dano a ele.\nSe um Pokémon oponente for nocauteado com este movimento, o usuário recupera uma parte do seu medidor de Movimento Unite.\nQuando {1} ou mais Pokémon oponentes são analisados, o usuário se lança na direção do Pokémon oponente que tiver menos PS e causa dano aos Pokémon oponentes próximos, além de criar uma barreira ao seu redor.
+Pkm_Skill_Buff_Desc_18794_001	Efeito Corpo Puro: reduz a duração dos efeitos de interferência sofridos.
+Pkm_Skill_Buff_Desc_18795_001	Efeito Meteoro Esmagador: é aplicado ao próximo ataque básico do usuário quando este receber um escudo por usar este movimento. Quanto mais Pokémon oponentes este movimento acertar, mais o efeito de escudo se fortalece e mais dano o usuário causa com o próximo ataque básico dele.
+Pkm_Skill_Buff_Desc_18796_001	Efeito Levitação Magnética: aumento na velocidade de movimento por um curto período e o próximo ataque básico lança os Pokémon oponentes. 
+Pkm_Skill_Buff_Desc_18797_001	Efeito do Movimento Unite: quantos mais Pokémon da equipe oponente houver na área em torno do usuário, mais forte torna-se o efeito do escudo.
+Pkm_Skill_Guide_Desc_18868_001	Medidor de esforço cheio
+Pkm_Skill_Guide_Desc_18869_001	Evolui assim que o medidor de esforço estiver cheio
+Pkm_Skill_Guide_Desc_18878_001	Ao evoluir
+Pkm_Skill_Guide_Desc_19094_001	Ao alcançar o Nv. <size=29>8</size>\n(após evoluir)
+Pkm_Skill_Guide_Desc_19095_001	Ao <color=red>evoluir,</color> pode escolher um entre dois movimentos:
+Pkm_Skill_Desc_19110_001	O usuário ataca um Pokémon oponente próximo, causando dano.\n
+Pkm_Skill_Desc_15257_002	Reduz o Ataque e o Atq. Esp. do Pokémon oponente designado e aumenta a velocidade de movimento do usuário por um curto período.\nQuando este movimento é usado, o usuário ganha {0} [Grm:Qty S="contador" P="contadores" ] de crítico.
+Pkm_Skill_Desc_15263_002	O usuário paira na direção designada e, se acertar um Pokémon oponente ou uma parede, pode outra vez pairar em uma direção designada.\nToda vez que o usuário paira, ganha {0} [Grm:Qty S="contador" P="contadores" ] de crítico.\nSe o usuário acertar um Pokémon oponente enquanto paira, causa dano ao mesmo e reduz a velocidade de movimento dele.\nUsar esse movimento vai reduzir a recarga do Aquaríete.\nEsse movimento pode ainda ser usado ao atacar com Aquaríete.

@@ -55,7 +55,7 @@ OpsEvent_Item_SkillDesc_6104_001	Menembakkan gumpalan asap yang akan menyebar me
 OpsEvent_Item_SkillDesc_6106_001	Menciptakan zona khusus yang melebar ke sekeliling dan berpusat pada diri sendiri. Mementalkan Pokémon lawan dan memulihkan secara bertahap Pokémon teman yang berada di area terdampak. Di saat bersamaan, mempercepat pencairan es Pokémon teman yang menjadi boneka salju di area terdampak.
 EventCenter_Title_6036_001	Pertarungan Habis-habisan!
 EventCenter_Title_6037_001	UNITE bersama!
-NewbieGift_TitleDesc_001	Hadiah diperbarui setiap hari jam {0}. Login untuk mengambil hadiah!
+NewbieGift_TitleDesc_001	Hadiah diperbarui setiap hari pukul {0}. Login untuk mengambil hadiah!
 EventCenter_Finish_Btn_001	Tantangan
 EventCenter_Event_Status_Closed_001	Belum dibuka
 EventCenter_EventDesc_6039_001	Nyalakan pohon dengan mengumpulkan Lampu Hias!\nLampu Hias bisa didapatkan dengan menyelesaikan misi, lho.\n\nNyalakan pohon dan dapatkan hadiah spesialnya!\nAyo kumpulkan terus Lampu Hiasnya!
@@ -72,7 +72,7 @@ OpsEvents_ItemName_6257_001	Unite Ball Charger
 OpsEvents_ItemDesc_6257_001	Increases the goal-scoring speed charge to its max, and increases the user’s movement speed for a short time.
 OpsEvents_ItemName_6259_001	Kipas Angin Buritan
 OpsEvents_ItemDesc_6259_001	Propels the user forward into a dash, shoving any opposing Pokémon it hits.
-OpsEvents_ItemDesc_6259_002	Berpacu ke depan dengan menaiki Angin Buritan.\nMenghempaskan Pokémon yang terkena saat sedang berpacu sampai menabrak penghalang.
+OpsEvents_ItemDesc_6259_002	Berpacu ke depan dengan menaiki Angin Buritan.\nMendorong Pokémon yang terkena saat sedang berpacu sampai menabrak penghalang.
 OpsEvents_Item_Skill_Effect_6261_001	Kecepatan Pencairan Meningkat
 OpsEvents_ItemName_6262_001	Hadiah
 OpsEvents_ItemName_6263_001	Hadiah Besar

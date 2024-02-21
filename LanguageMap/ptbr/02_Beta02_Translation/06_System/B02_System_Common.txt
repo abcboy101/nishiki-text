@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} M
 System_Download_Resource_Tips_6176_001	Download concluído. Hora de começar a jogar!
 System_Download_Resource_Tips_6177_001	Cancelar o download?
 System_Download_Resource_Type_6178_001	Dados de gráficos de alta qualidade
+System_Download_Resource_Type_6178_002	Dados de gráficos
 System_Download_Resource_Tips_6179_001	(Os downloads pausados podem ser retomados no menu de configurações.)
 System_Download_Resource_Tips_6180_001	Notificação
 System_Download_Resource_Tips_6181_001	Espaço de armazenamento insuficiente no seu dispositivo. Libere espaço no seu dispositivo antes de fazer o download de {0}.
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	Sair sem salvar
 System_Common_Btn_Continue_001	Continue editando
 System_Download_Status_Finished_001	Download concluído
 System_Download_Option_6326_001	Permitir downloads de dados adicionais
+System_Download_Option_6326_002	Exibir ícone de download do menu principal
 System_Download_Tips_6327_001	Atualização automática de dados de gráficos de alta qualidade
+System_Download_Tips_6327_002	Download automático de dados de gráficos
 System_Download_Tips_6329_001	Para jogar com gráficos de alta qualidade, primeiro você deve concluir o download dos dados do sistema e, em seguida, escolher baixar os dados de gráficos de alta qualidade no menu de configurações.
 System_Download_Reconnect_Btn_001	Reconectar agora
 System_Download_Later_Btn_001	Tentar depois

@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} M
 System_Download_Resource_Tips_6176_001	Unduhan selesai. Saatnya bermain!
 System_Download_Resource_Tips_6177_001	Batalkan unduhan data ini?
 System_Download_Resource_Type_6178_001	Data Grafis Berkualitas Tinggi
+System_Download_Resource_Type_6178_002	Data Grafis
 System_Download_Resource_Tips_6179_001	(Unduhan yang dijeda dapat dilanjutkan melalui menu pengaturan.)
 System_Download_Resource_Tips_6180_001	Notifikasi
 System_Download_Resource_Tips_6181_001	Kapasitas memori di perangkatmu tidak cukup. Kosongkan sebagian ruang dalam memori di perangkatmu sebelum mengunduh {0}.
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	Keluar tanpa Menyimpan
 System_Common_Btn_Continue_001	Lanjutkan Mengedit
 System_Download_Status_Finished_001	Selesai Mengunduh
 System_Download_Option_6326_001	Izinkan Unduhan Data Tambahan
+System_Download_Option_6326_002	Tampilkan Ikon Unduh Layar Utama
 System_Download_Tips_6327_001	Perbarui Otomatis Data Grafis Berkualitas Tinggi
+System_Download_Tips_6327_002	Unduh Otomatis Data Grafis
 System_Download_Tips_6329_001	Untuk memainkan game dengan grafis berkualitas tinggi, kamu harus terlebih dahulu menyelesaikan pengunduhan data sistem lalu memilih untuk mengunduh Data Grafis Berkualitas Tinggi dari menu pengaturan.
 System_Download_Reconnect_Btn_001	Sambungkan Kembali Sekarang
 System_Download_Later_Btn_001	Coba Nanti
@@ -84,7 +87,7 @@ System_Chat_Tips_6340_001	Kamu dapat mengobrol dengan pemain lain.
 System_Trainner_Info_Empty_Tips_001	Tidak Ada Pengunjung
 System_Battle_Prep_Tips_6342_001	Jalan tidak dipilih.
 System_Battle_Prep_Tips_6343_001	Tidak ada Pokémon yang ditemukan.
-System_Permission_Access_Tips_6345_001	Memerlukan izin akses gambar, video, dan file perangkat untuk menggunakan fitur Bagikan dalam Pokémon[Grm:nbsp ]UNITE.
+System_Permission_Access_Tips_6345_001	Izin akses gambar, video, dan file perangkat diperlukan untuk menggunakan fitur Bagikan dalam Pokémon[Grm:nbsp ]UNITE.
 System_Permission_Access_Tips_6346_001	Fitur Bagikan tidak dapat digunakan jika menolak izin akses gambar, video, dan file perangkat. Jika ingin menggunakan fungsi 'Bagikan' setelah menolak izin akses, mohon untuk memberikan izin akses terlebih dahulu melalui pengaturan perangkat.
 System_Permission_Access_Tips_6347_001	Berikan izin akses ke Pokémon[Grm:nbsp ]UNITE melalui pengaturan perangkatmu.
 Trainner_Profile_Male_001	Info Pelatih

@@ -18,7 +18,7 @@ Pkm_SkillDes_14_Squirtle_001	Menghentikan Putaran Cepat.
 Pkm_SkillName_SmokescreenPlus_001	Tirai Asap+
 Pkm_SkillName_FlamethrowerPlus_001	Semburan Api+
 Pkm_SkillName_FirePunchPlus_001	Pukulan Api+
-Pkm_SkillDes_7_Squirtle_001	Menyerang dengan menyemburkan air secara deras sambil berputar. Menyebabkan kerusakan dan menghempaskan Pokémon lawan saat jurus ini berhasil mengenai lawan.
+Pkm_SkillDes_7_Squirtle_001	Menyerang dengan menyemburkan air secara deras sambil berputar. Menyebabkan kerusakan dan mendorong Pokémon lawan saat jurus ini berhasil mengenai lawan.
 Pkm_SkillName_CloseCombat_001	Infight
 Pkm_SkillName_WaterShuriken_001	Syuriken Air
 Pkm_SkillDes_7_Absol_001	Berlari membentuk kurva, kemudian menyerang Pokémon lawan yang bersentuhan. Jurus ini menghancurkan statistik Pertahanan dan efek perisai dari Pokémon lawan.
@@ -102,7 +102,7 @@ Pkm_SkillName_SludgeBomb_001	Bom Limbah
 Pkm_SkillDes_9_Ralts_001	Peningkatan: Meningkatkan jumlah kerusakan setiap kali serangan mengenai lawan.
 Pkm_SkillName_ShadowBall_001	Shadow Ball
 Pkm_SkillName_Bulldoze_001	Meratakan
-Pkm_SkillDes_5_Charmander_001	Menyerang dengan tinju berapi. Menyebabkan kerusakan, mementalkan, dan membakar Pokémon lawan saat terkena jurus ini.
+Pkm_SkillDes_5_Charmander_001	Menyerang dengan tinju berapi. Menyebabkan kerusakan, mendorong, dan membakar Pokémon lawan saat terkena jurus ini.
 Pkm_SkillDes_1_Fletchling_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menciptakan angin puyuh api yang menyebabkan kerusakan pada Pokémon lawan di area terdampak. Setelah menggunakan Serangan Dasar sebanyak dua kali, kondisi persiapan Peningkatan Serangan tidak akan hilang walaupun tidak bertarung dengan lawan untuk waktu yang lama.
 Pkm_SkillDes_2_Fletchling_001	Terbang ke arah Pokémon lawan yang diincar dan menyerangnya tiga kali.
 Pkm_SkillDes_8_Fletchling_001	Peningkatan: Setelah jurus ini berhasil mengenai Pokémon lawan, jurus dan Serangan Dasar dapat menghancurkan Pertahanan Pokémon lawan, serta menyebabkan kerusakan kepadanya.
@@ -110,7 +110,7 @@ Pkm_SkillDes_3_Fletchling_001	Terbang menuju area yang ditunjuk dan melakukan se
 Pkm_SkillDes_10_Fletchling_001	Peningkatan: Menghempaskan Pokémon lawan yang terkena jurus ini
 Pkm_SkillDes_7_Fletchling_001	Menyebabkan kerusakan pada Pokémon lawan pada area terdampak saat meluncur ke area yang ditunjuk dengan tubuh berselimutkan api. Mendapat sejumlah kerusakan juga saat jurus ini berhasil mengenai lawan, tetapi jika Peningkatan Serangan terjadi dalam jangka waktu tertentu, masa tunggu dari Muatan Api atau Serangan Balik Walet langsung direset.
 Pkm_SkillDes_11_Fletchling_001	Peningkatan: Mengurangi kerusakan yang diterima saat jurus ini berhasil mengenai lawan.
-Pkm_SkillDes_12_Fletchling_001	Melakukan jungkir balik di udara sebelum menyerang ke depan. Menyebabkan kerusakan dan menghempaskan Pokémon lawan yang berada di dalam jalur.
+Pkm_SkillDes_12_Fletchling_001	Melakukan jungkir balik di udara sebelum menyerang ke depan. Menyebabkan kerusakan dan mendorong Pokémon lawan yang berada di dalam jalur.
 Pkm_SkillDes_12_Pikachu_001	Menyerang Pokémon tim lawan terdekat dengan sambaran petir yang dahsyat.
 Pkm_SkillDes_9_Squirtle_001	Menabrak Pokémon lawan dengan ganas dan membuatnya tidak dapat berkutik.
 Pkm_SkillDes_15_Squirtle_001	Menyerang dengan menyemburkan air sambil berputar, dapat menghempaskan Pokémon lawan dalam jangkauan area yang luas. Mendapatkan efek perisai pada saat ini.
@@ -119,11 +119,11 @@ Pkm_SkillDes_2_Vulpix_001	Menyerang dengan embusan napas salju yang dingin. Kece
 Pkm_SkillDes_3_Vulpix_001	Menyerang dengan mengembuskan bubuk salju yang dingin ke arah yang ditunjuk. Bubuk salju berubah menjadi dinding yang tidak dapat dilewati di darat. Tak lama kemudian, dinding akan meleleh lalu runtuh, dan menyebabkan kerusakan ke Pokémon lawan di area terdampak.
 Pkm_SkillDes_5_Vulpix_001	Menyerang dengan cahaya berbentuk kerucut yang membutakan. Pokémon lawan yang terkena jurus ini tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_6_Vulpix_001	Peningkatan: Kerusakan yang disebabkan meningkat, durasi Pokémon lawan tidak dapat berkutik diperpanjang.
-Pkm_SkillDes_8_Vulpix_001	Menyerang mengembuskan dua badai salju kencang ke arah depan. Pada badai salju pertama, dapat menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak. Pada badai salju kedua, selain menyebabkan kerusakan, juga dapat menghempaskan Pokémon lawan. Jika badai salju kedua mengenai penghalang, dapat menyebabkan kerusakan ke seluruh Pokémon lawan yang berada pada titik itu 
+Pkm_SkillDes_8_Vulpix_001	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan. Pada badai salju pertama, dapat menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak. Pada badai salju kedua, selain menyebabkan kerusakan, juga dapat mendorong Pokémon lawan. Jika badai salju kedua mengenai penghalang, dapat menyebabkan kerusakan ke seluruh Pokémon lawan yang berada pada titik itu 
 Pkm_SkillDes_12_Vulpix_001	Menyerang dengan es dan salju yang dingin. Menyebabkan kerusakan ke Pokémon lawan di area terdampak ketika terkena jurus ini. Kerusakan yang disebabkan meningkat jika Pokémon lawan membeku.
 Pkm_SkillDes_3_Machop_001	Melepaskan serangkaian pukulan ke arah yang ditunjuk. Kerusakan yang disebabkan meningkat pada pukulan terakhir. Tetap dapat bergerak dan menjadi kebal terhadap rintangan selama penggunaan jurus ini.
 Pkm_SkillDes_5_Machop_001	Menghantam lawan dengan tebasan ganda sambil berlari ke depan. Rasio Kritis meningkat pada saat ini.
-Pkm_SkillDes_7_Machop_001	Menjadi kebal terhadap rintangan untuk sesaat, Kecepatan Gerakan, Serangan, dan kecepatan Serangan Dasar meningkat setelah menggunakan jurus ini. Selain itu, terjadi Peningkatan Serangan pada Serangan Dasar selanjutnya.
+Pkm_SkillDes_7_Machop_001	Menjadi kebal terhadap rintangan untuk sesaat, Kecepatan Gerakan, Serangan, dan Kecepatan Serangan Dasar meningkat setelah menggunakan jurus ini. Selain itu, terjadi Peningkatan Serangan pada Serangan Dasar selanjutnya.
 Pkm_SkillDes_8_Machop_001	Melompat ke lokasi yang ditunjuk. Menyebabkan kerusakan dan membuat Pokémon lawan di area terdampak tidak dapat berkutik. Menjadi kebal terhadap rintangan untuk sesaat, serta Kecepatan Gerakan dan Serangan meningkat setelah menggunakan jurus ini. Selain itu, terjadi Peningkatan Serangan pada Serangan Dasar berikutnya.
 Pkm_SkillDes_1_Ralts_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menyebabkan kerusakan dan menurunkan Pertahanan Khusus Pokémon lawan untuk sesaat.
 Pkm_SkillDes_2_Slowpoke_001	Menyemburkan air dengan sangat kuat. Menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan yang terkena jurus ini. Kerusakan yang disebabkan meningkat dan dapat memperluas area terdampak jurus dengan menahan tombol jurus ini.
@@ -137,9 +137,9 @@ Pkm_SkillDes_2_MrMime_001	Menciptakan dinding cahaya ke lokasi yang ditunjuk dan
 Pkm_Skill_Desc_12523_002	Menciptakan Dinding Cahaya ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika Dinding Cahaya muncul, Pokémon lawan akan terpental dan dibuat tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_3_MrMime_001	Menghalangi jalan Pokémon lawan dengan menciptakan dinding transparan pada area yang ditunjuk. Maksimum dua kali penggunaan dapat disimpan untuk jurus ini.
 Pkm_Skill_Desc_12524_002	Menciptakan penghalang ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika penghalang muncul, Pokémon lawan akan terpental dan dibuat tidak dapat berkutik untuk sesaat.
-Pkm_SkillDes_7_MrMime_001	Menghempaskan Pokémon lawan yang ada di depan dengan menepuk kedua tangan.
-Pkm_SkillDes_8_MrMime_001	Menyerang lurus ke depan. Menyebabkan kerusakan dan mementalkan Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Guard Swap tidak akan terpental, tetapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
-Pkm_SkillDes_8_MrMime_002	Menyerang lurus ke depan. Menyebabkan kerusakan dan mementalkan Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Power Swap tidak akan terpental, tetapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
+Pkm_SkillDes_7_MrMime_001	Mendorong Pokémon lawan yang ada di depan dengan menepuk kedua tangan.
+Pkm_SkillDes_8_MrMime_001	Menyerang lurus ke depan. Menyebabkan kerusakan dan mendorong Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Guard Swap tidak akan terpental, tetapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
+Pkm_SkillDes_8_MrMime_002	Menyerang lurus ke depan. Menyebabkan kerusakan dan mendorong Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan bertambah dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Power Swap tidak akan terpental, tetapi kerusakan yang diterima bertambah dan tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_10_MrMime_001	Menukar statistik Pertahanan dan Pertahanan Khusus milik sendiri dengan Pokémon lain ketika jurus ini berhasil mengenai target. Menyebabkan kerusakan dan menurunkan Kecepatan Gerakan Pokémon lawan, serta meningkatkan Kecepatan Gerakan diri sendiri untuk sesaat. Jika mengenai Pokémon teman, Kecepatan Gerakan Pokémon tersebut dan diri sendiri meningkat sesaat.
 Pkm_SkillDes_11_MrMime_001	Peningkatan: HP diri sendiri dan Pokémon teman akan terus pulih selama jurus ini aktif.
 Pkm_Skill_Desc_12520_002	Peningkatan: Jumlah kerusakan yang disebabkan oleh Pokémon teman makin meningkat.\nJumlah kerusakan yang disebabkan oleh Pokémon lawan makin menurun.
@@ -192,13 +192,13 @@ Pkm_SkillDes_3_Charmander_001	Menyerang dengan semburan api yang sangat panas da
 Pkm_SkillDes_7_Charmander_001	Mengepung Pokémon lawan di area terdampak dengan pusaran api. Jurus ini menyebabkan kerusakan yang berkelanjutan dan mengurangi Kecepatan Gerakan Pokémon lawan untuk sesaat ketika terkena serangan ini.
 Pkm_SkillDes_4_Pikachu_002	Menyebabkan kerusakan dan melumpuhkan Pokémon lawan di area terdampak untuk sesaat dengan melemparkan bola elektrik. Makin sedikit sisa HP Pokémon lawan, makin besar kerusakan yang disebabkan oleh jurus ini.
 Pkm_SkillDes_5_Pikachu_001	Menjatuhkan petir yang menggelegar dan menyebabkan kerusakan kepada Pokémon lawan di area terdampak.
-Pkm_SkillDes_7_Lucario_001	Menembakkan pukulan layaknya komet secara berulang-ulang. Menyebabkan kerusakan dan menghempaskan Pokémon lawan.
-Pkm_SkillDes_6_Squirtle_001	Menyerang menggunakan semburan air yang sangat deras. Menyebabkan kerusakan dan menghempaskan Pokémon lawan yang terkena jurus ini.
+Pkm_SkillDes_7_Lucario_001	Menembakkan pukulan layaknya komet secara berulang-ulang. Menyebabkan kerusakan dan mendorong Pokémon lawan.
+Pkm_SkillDes_6_Squirtle_001	Menyerang menggunakan semburan air yang sangat deras. Menyebabkan kerusakan dan mendorong Pokémon lawan yang terkena jurus ini.
 Pkm_SkillDes_10_Squirtle_001	Menyerang dengan menyerbu sambil mengendarai gelombang. Mementalkan dan membuat Pokémon lawan yang terkena jurus ini tidak dapat berkutik. Menjadi kebal terhadap rintangan selama penggunaan jurus ini. Selain itu, dapat meloncat ke area yang ditunjuk saat jurus ini selesai digunakan.
 Pkm_SkillDes_12_Machop_001	Meningkatkan Kecepatan Gerakan, Serangan, Pertahanan, dan Pertahanan Khusus untuk sesaat. Melepaskan serangan kombinasi yang dapat mendorong dan menyebabkan kerusakan ke Pokémon lawan di area terdampak jika menggunakannya lagi. Pukulan akhir memberikan kerusakan yang sangat besar.
 Pkm_SkillDes_7_Gastly_001	Menyerang dan menarik Pokémon lawan ke arah diri sendiri menggunakan lidah.
 Pkm_SkillDes_8_Ralts_002	Menyerang ke lokasi yang ditunjuk sebanyak tiga kali. Masa tunggu jurus ini berkurang setiap kali jurus ini berhasil mengenai Pokémon lawan.
-Pkm_SkillDes_12_Absol_001	Melepaskan rentetan tebasan ke arah depan. Jurus ini berakhir dengan melepaskan pedang energi yang sangat kuat, yang dapat menyebabkan lebih besar kerusakan dan menghempaskan Pokémon lawan.
+Pkm_SkillDes_12_Absol_001	Melepaskan rentetan tebasan ke arah depan. Jurus ini berakhir dengan melepaskan pedang energi yang sangat kuat, yang dapat menyebabkan lebih besar kerusakan dan mendorong Pokémon lawan.
 Pkm_SkillDes_2_Froakie_001	Menyerang dengan semprotan gelembung. Mengurangi Kecepatan Gerakan Pokémon lawan yang terkena jurus ini untuk sesaat.
 Pkm_SkillDes_7_Froakie_001	Meninggalkan Boneka Substitusi sambil bergerak ke depan.
 Pkm_SkillDes_12_Froakie_001	Melempar syuriken air besar ke area yang ditargetkan. Menyebabkan kerusakan pada Pokémon lawan di area terdampak dan mengurangi Kecepatan Gerakannya untuk sesaat ketika terkena Jurus UNITE ini. Syuriken air kemudian meledak, sekali lagi menyebabkan kerusakan, lalu menghempaskan Pokémon lawan di area terdampak. Setelah Jurus UNITE ini berakhir, dapat melompat ke arah yang ditargetkan.
@@ -261,9 +261,9 @@ Pkm_SkillDes_8_Gastly_001	Melempar gumpalan bayangan hitam ke target. Mengurangi
 Pkm_SkillDes_10_Gastly_001	Bergerak sambil menyembunyikan wujudnya menuju lokasi yang ditunjuk, kemudian menyebabkan kerusakan pada Pokémon lawan di area terdampak begitu memunculkan wujudnya. Ketika serangannya berhasil mengenai Pokémon lawan yang berada dalam kondisi abnormal, jumlah kerusakan yang disebabkan meningkat dan masa tunggu jurus berkurang. Terjadi Peningkatan Serangan pada Serangan Dasar berikutnya jika menggunakan jurus ini.
 Pkm_SkillDes_12_Gastly_001	Melompat ke lokasi yang ditunjuk dan menjadi tersembunyi dengan\nKecepatan Gerakan yang meningkat. Jika menggunakan Jurus UNITE sekali lagi, \nakan menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan\ndi area terdampak untuk sesaat. 
 Pkm_SkillDes_5_Ralts_001	Menyerang sambil bergerak mundur untuk mengambil jarak. Menyebabkan kerusakan pada Pokémon yang berada di area terdampak berbentuk kerucut, serta membuat Pokémon lawan terdekat tidak dapat bergerak saat terkena serangan ini.
-Pkm_SkillDes_11_Absol_001	Peningkatan: Meningkatkan kecepatan Serangan Dasar untuk sesaat ketika jurus ini berhasil mengenai lawan
-Pkm_SkillDes_1_Gible_001	Terjadi Peningkatan Serangan setiap Serangan Dasar kelima. Kerusakan yang disebabkan meningkat, dan HP akan pulih. Sesaat setelah Peningkatan Serangan terjadi, kecepatan Serangan Dasar akan meningkat setiap kali Serangan Dasar atau jurus berhasil mengenai Pokémon lawan.
-Pkm_SkillDes_7_Gible_001	Menyerang dengan menyemprotkan pasir. Kecepatan Gerakan dan jarak pandang Pokémon lawan yang terkena jurus ini berkurang. Sebaliknya, Kecepatan Gerakan dan kecepatan Serangan Dasar diri sendiri meningkat.
+Pkm_SkillDes_11_Absol_001	Peningkatan: Meningkatkan Kecepatan Serangan Dasar untuk sesaat ketika jurus ini berhasil mengenai lawan
+Pkm_SkillDes_1_Gible_001	Terjadi Peningkatan Serangan setiap Serangan Dasar kelima. Kerusakan yang disebabkan meningkat, dan HP akan pulih. Sesaat setelah Peningkatan Serangan terjadi, Kecepatan Serangan Dasar akan meningkat setiap kali Serangan Dasar atau jurus berhasil mengenai Pokémon lawan.
+Pkm_SkillDes_7_Gible_001	Menyerang dengan menyemprotkan pasir. Kecepatan Gerakan dan jarak pandang Pokémon lawan yang terkena jurus ini berkurang. Sebaliknya, Kecepatan Gerakan dan Kecepatan Serangan Dasar diri sendiri meningkat.
 Pkm_SkillDes_12_Gible_001	Melepaskan serangan berantai yang sangat kuat sambil berlari maju ke depan. Serangan akhir akan menghempaskan Pokémon lawan, tetapi menjadi tidak berkutik untuk sesaat setelah beberapa saat.
 Pkm_SkillDes_4_Gossifleur_001	Peningkatan: Jika Bola Serbuk Sari menempel ke Pokémon lawan, Bola itu menyebabkan kerusakan berkelanjutan. Jika Bola Serbuk Sari menempel ke Pokémon teman, Bola itu memulihkan HP dan mengurangi kerusakan yang diterima.
 Pkm_SkillDes_3_Gossifleur_001	Melempar Bola Serbuk Sari. Bola Serbuk Sari akan menyebabkan kerusakan jika menempel ke Pokémon lawan, dan sebaliknya, Bola Serbuk Sari akan memulihkan HP jika menempel ke Pokémon teman.
@@ -281,7 +281,7 @@ Pkm_SkillDes_5_Dwebble_001	Menghancurkan cangkang, lalu menukar sejumlah perband
 Pkm_SkillDes_7_Dwebble_001	Menyebabkan kerusakan dengan menyayat Pokémon lawan menggunakan cakarnya. Kerusakan meningkat jika serangannya berhasil mengenai Pokémon lawan yang sama secara beruntun.
 Pkm_SkillDes_9_Dwebble_001	Peningkatan: Meningkatkan durasi efek jurus ini. Mengurangi Kecepatan Gerakan Pokémon lawan yang terkena jurus ini untuk sesaat.
 Pkm_SkillDes_8_Dwebble_001	Melemparkan banyak bebatuan kecil. Jika bebatuan kecil berhasil mengenai lawan, atau jika telah terbang mencapai jarak maksimum, akan tercipta sebuah zona batu. Seluruh Pokémon lawan yang berada di dalam area tersebut akan mendapatkan kerusakan secara berkelanjutan
-Pkm_SkillDes_10_Dwebble_001	Berlari maju sambil menyilangkan cakar. Menyebabkan kerusakan secara berkelanjutan dan menghempaskan Pokémon lawan. Pokémon lawan yang terhempas tidak dapat berkutik jika bertabrakan dengan penghalang.
+Pkm_SkillDes_10_Dwebble_001	Berlari maju sambil menyilangkan cakar. Menyebabkan kerusakan secara berkelanjutan dan mendorong Pokémon lawan. Pokémon lawan yang terdorong tidak dapat berkutik jika bertabrakan dengan penghalang.
 Pkm_SkillDes_12_Dwebble_001	Mendapatkan efek perisai untuk sesaat. Menyebabkan kerusakan yang berkelanjutan dan membuat Pokémon lawan terdekat tidak dapat berkutik untuk sesaat. Selain itu, jika menerima kerusakan saat menggunakan jurus ini, kerusakan yang disebabkan kepada Pokémon lawan makin meningkat.
 Pkm_SkillDes_1_Scorbunny_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Meningkatkan kerusakan yang disebabkan setiap kali berhasil mengenai Pokémon lawan.
 Pkm_SkillDes_2_Scorbunny_001	Menyerang dengan menembakkan api kecil. Menyebabkan kerusakan dan membuat lawan yang terkena jurus ini terbakar untuk sesaat.
@@ -324,20 +324,20 @@ PkmTool_SkillName_XSpeed_001	X Speed
 Pkm_SkillName_Flail_001	Berontak
 Pkm_SkillDes_1_Bulbasaur_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Jumlah kerusakan yang disebabkan meningkat, selain itu, dapat menarik paksa Pokémon lawan ke tengah rambatannya. 
 Pkm_SkillDes_1_Lucario_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Melakukan serangan kombo menggunakan tulangnya. Menyebabkan kerusakan dan menghempaskan Pokémon lawan di area terdampak.
-Pkm_SkillDes_3_Snorlax_001	Menyerang menggunakan perutnya terlebih dahulu. Menyebabkan kerusakan dan menghempas Pokémon lawan yang paling pertama terkena jurus ini. Terjadi Peningkatan Serangan pada Serangan Dasar selanjutnya setelah jurus ini digunakan.
+Pkm_SkillDes_3_Snorlax_001	Menyerang menggunakan perutnya terlebih dahulu. Menyebabkan kerusakan dan mendorong Pokémon lawan yang paling pertama terkena jurus ini. Terjadi Peningkatan Serangan pada Serangan Dasar selanjutnya setelah jurus ini digunakan.
 Pkm_SkillDes_5_Snorlax_001	Menyerang dengan menerjunkan tubuhnya yang berat. Menyebabkan kerusakan dan menghempaskan Pokémon lawan di area terdampak. 
 Pkm_SkillDes_6_Snorlax_001	Meningkatkan Kecepatan Gerakan untuk sesaat dengan memberontak. Makin sedikit sisa HP yang dimiliki, makin besar kerusakan yang disebabkan oleh Serangan Dasar. Kecepatan Gerakan Pokémon lawan berkurang untuk sesaat jika Serangan Dasar berhasil mengenai lawan.
 Pkm_SkillDes_4_Snorlax_001	Memulihkan HP dengan tidur di tempat tersebut. Menghalangi pergerakan Pokémon selain Pokémon teman selama jurus ini aktif.
 Pkm_SkillDes_7_Snorlax_001	Mendapatkan efek perisai dengan cara merentangkan tangannya untuk menciptakan dinding. Mencegah Pokémon lawan untuk melewati dinding dan menghempaskan mereka saat menabrak dinding tersebut.
 Pkm_SkillDes_8_Snorlax_001	Membuat Pokémon lawan mengantuk dengan menguap besar. Pokémon lawan yang terkena jurus ini akan tertidur.
-Pkm_SkillDes_10_Machop_001	Kecepatan Gerakan meningkat dan menjadi kebal terhadap rintangan. Ketika Serangan Dasar berikutnya berhasil mengenai lawan, kerusakan yang disebabkan meningkat, menghempaskan Pokémon lawan ke tanah, dan membuatnya tidak dapat berkutik. Rasio Kritis dan kecepatan Serangan Dasar meningkat untuk sesaat ketika jurus ini selesai digunakan.
+Pkm_SkillDes_10_Machop_001	Kecepatan Gerakan meningkat dan menjadi kebal terhadap rintangan. Ketika Serangan Dasar berikutnya berhasil mengenai lawan, kerusakan yang disebabkan meningkat, menghempaskan Pokémon lawan ke tanah, dan membuatnya tidak dapat berkutik. Rasio Kritis dan Kecepatan Serangan Dasar meningkat untuk sesaat ketika jurus ini selesai digunakan.
 Pkm_SkillDes_3_Absol_001	Menyerang menggunakan pedang yang dibentuk oleh kekuatan psikokinesis. Kecepatan Gerakan Pokémon lawan yang terkena jurus ini berkurang untuk sesaat. Selain itu, kerusakan yang disebabkan oleh Serangan Dasar ke Pokémon lawan meningkat (maksimal tiga kali).
 Pkm_SkillDes_1_Froakie_001	Mengurangi masa tunggu Gelembung, Syuriken Air, atau Berselancar saat Serangan Dasar berhasil mengenai Pokémon lawan dari jauh. Makin sedikit sisa HP Pokémon lawan, kerusakan yang disebabkan meningkat jika Serangan Dasar berhasil mengenai lawan. Akan terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Kerusakan yang disebabkan meningkat dan Kecepatan Gerakan Pokémon lawan menurun untuk sesaat jika serangan setelah Peningkatan Serangan terjadi berhasil mengenai lawan dari jauh, serta kerusakan yang disebabkan meningkat jika serangan setelah Peningkatan Serangan terjadi berhasil mengenai Pokémon lawan dari dekat.
 Pkm_SkillDes_1_Cramorant_001	Terjadi Peningkatan Serangan setiap Serangan Dasar keempat. Setelah Peningkatan Serangan, Cramorant menyerang Pokémon lawan dengan mengeluarkan Arrokuda atau Pokémon lainnya. Pokémon lawan di dekat target akan menerima kerusakan juga jika serangan ini berhasil mengenai target.
 Pkm_SkillDes_2_Cramorant_001	Menyebabkan kerusakan kepada Pokémon lawan yang berada di area terdampak dengan menciptakan pusaran air. Area terdampak jurus ini perlahan menyusut, tetapi kerusakan yang disebabkan perlahan meningkat. Saat area terdampak jurus menjadi sangat kecil, Kecepatan Gerakan Pokémon lawan yang berada di area tersebut berkurang. Selain itu, dapat menangkap Arrokuda atau Pokémon lainnya jika masuk ke area tersebut.
 Pkm_SkillDes_4_Cramorant_001	Peningkatan: Ombak pertama juga dapat mengurangi Kecepatan Gerakan Pokémon lawan untuk sesaat jika berhasil mengenai lawan.
 Pkm_SkillDes_3_Cramorant_001	Menyerang dengan ombak yang menyebabkan kerusakan ke Pokémon lawan. Ombak akan bergerak kembali jika telah mencapai jarak maksimumnya, serta dapat menyebabkan kerusakan sekali lagi dan menyeret Pokémon lawan. Selain itu, dapat menangkap Arrokuda dan Pokémon lainnya jika masuk ke dalam area ombak.
-Pkm_SkillDes_5_Cramorant_001	Menyerang dengan mengubah area yang ditunjuk menjadi genangan air dan menyelam ke area itu. Menyebabkan kerusakan dan menghempaskan Pokémon lawan yang terkena jurus ini. Menangkap Arrokuda saat naik dari genangan air. Maksimum tiga kali penggunaan dapat disimpan untuk jurus ini.
+Pkm_SkillDes_5_Cramorant_001	Menyerang dengan mengubah area yang ditunjuk menjadi genangan air dan menyelam ke area itu. Menyebabkan kerusakan dan mendorong Pokémon lawan yang terkena jurus ini. Menangkap Arrokuda saat naik dari genangan air. Maksimum tiga kali penggunaan dapat disimpan untuk jurus ini.
 Pkm_SkillDes_7_Cramorant_001	Mengurangi Serangan dan Kecepatan Gerakan Pokémon lawan untuk sesaat.
 Pkm_SkillDes_9_Cramorant_001	Peningkatan: Kecepatan Gerakan meningkat untuk sesaat.
 Pkm_SkillDes_8_Cramorant_001	Menyerang dengan menciptakan badai. Menyebabkan kerusakan dan menghempaskan Pokémon lawan yang terjebak di dalamnya.
@@ -357,7 +357,7 @@ Pkm_SkillName_AirSlash_001	Sayatan Udara
 PkmTool_SkillDes_1_ganrao_001	Menggandakan kecepatan mencetak gol untuk sesaat.
 PkmTool_SkillName_ganrao_001	Pencetak Gol
 Pkm_SkillDes_1_Squirtle_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menyebabkan kerusakan yang berkelanjutan dan mengurangi Kecepatan Gerakan Pokémon lawan saat serangan berhasil mengenai target. Setelah Peningkatan Serangan selesai, masa tunggu jurus lainnya berkurang.
-Pkm_SkillDes_10_Absol_001	Mencari celah untuk menyerang Pokémon lawan. Kecepatan Gerakan diri sendiri dan Pokémon lawan berkurang, kemudian menyerbu dan menyerang Pokémon lawan. Tetapi, akan langsung menyerbu dan menghempaskan Pokémon lawan jika menerima kerusakan atau diserang oleh Pokémon lawan terlebih dahulu.
+Pkm_SkillDes_10_Absol_001	Mencari celah untuk menyerang Pokémon lawan. Kecepatan Gerakan diri sendiri dan Pokémon lawan berkurang, kemudian menyerbu dan menyerang Pokémon lawan. Namun, akan langsung menyerbu dan mendorong Pokémon lawan jika menerima kerusakan atau diserang oleh Pokémon lawan terlebih dahulu.
 Pkm_SkillName_Pound_001	Tumbuk
 Pkm_SkillName_DoubleSlapPlus_001	Tamparan Ganda+
 Pkm_SkillName_DoubleSlap_001	Tamparan Ganda
@@ -385,8 +385,8 @@ Pkm_SkillDes_2_Chansey_001	Menyerang dengan memukul ke arah yang ditunjuk. Menye
 Pkm_SkillDes_4_Chansey_001	Peningkatan: Mengurangi Kecepatan Gerakan Pokémon lawan yang terhempas oleh jurus ini untuk sesaat.
 Pkm_SkillDes_3_Chansey_001	Melemparkan telur ke arah yang ditunjuk. Telur tersebut kemudian meledak, menghempaskan dan menyebabkan kerusakan ke Pokémon lawan di area terdampak.
 Pkm_SkillDes_6_Chansey_001	Peningkatan: Meningkatkan kerusakan Serangan Dasar selama efek jurus ini berlanjut.
-Pkm_SkillDes_5_Chansey_001	Kecepatan Gerakan dan kecepatan Serangan Dasar diri sendiri dan Pokémon teman meningkat drastis untuk sesaat. Terjadi Peningkatan Serangan pada Serangan Dasar selama efek jurus aktif.
-Pkm_SkillDes_7_Chansey_001	Memulihkan HP sendiri dan Pokémon teman yang ditunjuk secara terus menerus untuk sesaat.
+Pkm_SkillDes_5_Chansey_001	Kecepatan Gerakan dan Kecepatan Serangan Dasar diri sendiri dan Pokémon teman meningkat drastis untuk sesaat. Terjadi Peningkatan Serangan pada Serangan Dasar selama efek jurus aktif.
+Pkm_SkillDes_7_Chansey_001	Memulihkan HP sendiri dan Pokémon teman yang ditunjuk secara terus-menerus untuk sesaat.
 Pkm_SkillDes_9_Chansey_001	Peningkatan: Meningkatkan jumlah maksimum penggunaan yang dapat disimpan untuk jurus ini.
 Pkm_SkillDes_8_Chansey_001	Memulihkan HP sendiri dan Pokémon teman dengan melempar telur ke Pokémon teman. Maksimum tiga kali penggunaan dapat disimpan untuk jurus ini.
 Pkm_SkillDes_11_Chansey_001	Peningkatan: Meningkatkan jumlah kerusakan yang ditiadakan oleh efek perisai.
@@ -415,7 +415,7 @@ Pkm_SkillName6_Zeraora_001	Wild Volt
 Pkm_SkillName6_PLus_Zeraora_001	Wild Volt+
 Pkm_SkillDesc1_Zeraora_001	Berlari dengan sangan cepat. Kecepatan Serangan Dasar meningkat untuk sesaat setelahnya.
 Pkm_SkillDesc2_Zeraora_001	Berlari dengan kecepatan tinggi, menyebabkan kerusakan kepada Pokémon lawan yang bertabrakan dengannya. Kecepatan Serangan Dasar meningkat untuk sesaat pada saat ini. Dapat segera kembali ke posisi awal jika menggunakan jurus ini sekali lagi dalam jangka waktu tertentu.
-Pkm_SkillDesc2_Plus_Zeraora_001	Peningkatan: Kerusakan yang disebabkan jurus ini meningkat dan kecepatan Serangan Dasar makin meningkat.
+Pkm_SkillDesc2_Plus_Zeraora_001	Peningkatan: Kerusakan yang disebabkan jurus ini meningkat dan Kecepatan Serangan Dasar makin meningkat.
 Pkm_SkillDesc3_Plus_Zeraora_001	Peningkatan: HP akan pulih jika menggunakan Serangan Dasar sebelum mencapai Pokémon lawan yang diincar.
 Pkm_SkillDesc4_Zeraora_001	Menerkam Pokémon lawan dan menyerangnya dengan cakar yang tajam. Menghempaskan Pokémon lawan dengan serangan akhir jurus ini.
 Pkm_SkillDesc5_Zeraora_001	Menyebabkan kerusakan kepada Pokémon di sekitar dengan melepaskan serangan muatan listrik. Mendapatkan efek perisai saat jurus ini mengenai lawan. Jika Pokémon lawan dalam kondisi lumpuh, dapat menarik lawan tersebut ke arah diri sendiri saat penggunaan jurus berakhir, kemudian dapat menyebabkan kerusakan sekali lagi dan membuatnya tidak dapat bergerak.

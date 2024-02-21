@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0}MB</color>/<color=#666586>{1}MB<
 System_Download_Resource_Tips_6176_001	下載完畢。請開始遊戲。
 System_Download_Resource_Tips_6177_001	確定要暫停下載這個資料嗎？
 System_Download_Resource_Type_6178_001	高畫質資料
+System_Download_Resource_Type_6178_002	圖像資料
 System_Download_Resource_Tips_6179_001	（暫停下載後，可在設定畫面重新下載）
 System_Download_Resource_Tips_6180_001	通知
 System_Download_Resource_Tips_6181_001	裝置的儲存空間不足。請清理出空間以下載{0}。
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	不儲存直接退出
 System_Common_Btn_Continue_001	繼續編輯
 System_Download_Status_Finished_001	已下載
 System_Download_Option_6326_001	允許下載追加資料
+System_Download_Option_6326_002	在主畫面顯示下載圖示
 System_Download_Tips_6327_001	自動更新高畫質資料
+System_Download_Tips_6327_002	圖像資料自動下載
 System_Download_Tips_6329_001	若要使用高畫質進行遊戲，請在下載完系統資料後，從設定畫面下載高畫質資料。
 System_Download_Reconnect_Btn_001	重新連線
 System_Download_Later_Btn_001	稍後再試

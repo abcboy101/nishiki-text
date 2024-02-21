@@ -1,0 +1,72 @@
+System_Shop_Purchase_Tips_19229_001	Selecciona un cupón
+OpsEvents_Task_Desc_19230_Common_001	Participa {0} [Grm:Qty S="vez" P="veces" ] en [Name:ModeName Idx="1" ] con [Name:PokemonName Idx="2" ] (X)
+OpsEvents_Task_Desc_19231_Common_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] cuando te quede un 10[Grm:nbsp ]% de los PS o menos ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7706_Common_002	Anota {0} punto[Grm:Qty P="s" ] o más en un solo combate ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19233_Common_001	Usa un movimiento Unite {0} ve[Grm:Qty S="z" P="ces" ] en un solo combate ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19235_Common_001	Derrota a [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], o [Name:PokemonName Idx="4" ] {0} ve[Grm:Qty S="z" P="ces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7800_Common_002	Derrota a [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8467_Common_002	Derrota a {0} Pokémon del equipo rival ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8723_Common_002	Derrota a {0} Pokémon salvaje[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7702_002	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19241_Common_001	Consume {0} Baya[Grm:Qty P="s" ] Aslac ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8733_Common_002	Consume {0} Baya[Grm:Qty P="s" ] Zidra ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8596_Common_002	Usa el trampolín de supersalto {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7674_Common_002	Usa un movimiento Unite {0} [Grm:Qty S="vez" P="veces" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8486_Common_002	Marca {0} tanto[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8455_Common_002	Consigue {0} asistencia[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19247_Common_001	Inflige {0} puntos de daño ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19248_Common_001	Recupera {0} PS ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19249_Common_001	Consigue una racha de {0} KO a Pokémon rivales {1} [Grm:Qty S="vez" P="veces" Idx="1" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7709_Common_002	Gana {0} combate[Grm:Qty P="s" ] con un margen de {1} punto[Grm:Qty P="s" Idx="1" ] o más ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19251_Common_001	Gana usando a [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19252_Common_001	Consigue {0} asistencia[Grm:Qty P="s" ] con [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19253_Common_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] con [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8683_Common_002	Participa en {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8704_Common_002	Gana {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19260_Common_001	Anota {0} punto[Grm:Qty P="s" ] o más con [Name:PokemonName Idx="2" ] en un solo combate ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19272_Common_001	Derrota a {0} Pokémon rival[Grm:Qty P="es" ] con un movimiento Unite ([Name:ModeName Idx="1" ])\n
+OpsEvents_Task_Desc_19273_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con objetos equipados ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8700_Common_002	Usa un objeto de combate más de una vez en un solo combate ([Name:ModeName Idx="1" ])
+OpsEvents_Event_Tips_19275_001	¡Recompensas especiales de la 12.ª temporada del pase de combate!\n
+OpsEvents_Event_Tips_19276_001	¡Recompensas especiales de la 10.ª temporada del pase de combate!
+OpsEvents_Task_Desc_19277_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con un objeto de combate ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_13683_Common_002	Derrota a [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ] o [Name:PokemonName Idx="4" ] {0} [Grm:Qty S="vez" P="veces" ]
+Battle_Item_Desc_19282_001	Se va llenando de energía al usar movimientos o ataques básicos. Cuando se carga del todo e inflige daño a los Pokémon rivales, también inflige daño adicional.
+Battle_Item_Desc_19283_001	Otorga un escudo tanto al Pokémon como a los aliados cercanos al infligir daño a Pokémon rivales. Este efecto no volverá a activarse hasta que transcurra cierto tiempo.
+System_Item_Tips_19284_001	Puede usarse en canjes de {0} gemas Æos o más
+System_Item_Tips_19285_001	Cupón seleccionado: {0}
+System_Item_Reminder_Tips_19286_001	¡Tienes uno o más cupones que puedes usar!
+System_Lobby_ModeChange_Tips_19287_001	Este modo es para un solo jugador.
+OpsEvents_Banner_Title_19288_001	Estelar
+OpsEvents_Banner_Title_19292_001	¡Puedes obtener holoatuendos y artículos de moda en oferta!
+OpsEvents_Banner_Title_19293_001	¡Tienda de ofertas de invierno ya disponible!
+OpsEvents_Item_Name_19294_001	Fondo Palacio
+OpsEvents_Item_Name_19295_001	Fondo Globo de nieve
+OpsEvents_Token_Desc_19296_001	×{0}
+OpsEvents_Event_Title_19297_001	Bonificación gemas Æos festiva
+OpsEvents_Event_Title_19298_001	¡Puedes comprar gemas Æos durante el evento para recibir recompensas de bonificación!
+OpsEvents_Event_Task_19299_001	Compra cualquier cantidad de gemas Æos {0} [Grm:Qty S="vez" P="veces" ]
+Pkm_Skill_Desc_12249_002	Tras la mejora, el tiempo de recarga de este movimiento se reduce en 0,5 segundos por cada rival golpeado con este movimiento.
+OpsEvents_Banner_Title_18863_001	¡Incluye un <color=#fe7d15>858[Grm:nbsp ]%</color> de gemas Æos extra! ¡En oferta solo durante dos días!
+OpsEvents_Event_Title_19305_001	Evento del año nuevo lunar
+OpsEvents_Event_Title_19306_001	Desafío dulce
+OpsEvents_Item_Name_19307_001	Dulcipuntos
+OpsEvents_Item_Desc_19308_001	Puedes obtener recompensas de evento al acumular cierta cantidad de dulcipuntos.
+OpsEvents_Event_Rule_19309_001	1. Puedes conseguir dulcipuntos completando misiones durante el evento. Puedes obtener hasta {0} dulcipuntos.\n\n2. Puedes recibir recompensas en función de cuántos dulcipuntos obtengas.\n\n3. Los dulcipuntos solo son válidos durante cierto tiempo. Una vez que caduquen, desaparecerán automáticamente.
+OpsEvents_Event_Title_19310_001	Evento dramático
+OpsEvents_Event_Title_19311_001	Premio dramático por iniciar sesión
+OpsEvents_Event_Title_19312_001	Desafíos dramáticos
+OpsEvents_Event_Title_19313_001	Desafío de puntuación dramático
+Lobby_Battle_19317_001	Combate\nUnite
+OpsEvents_Banner_Title_19318_001	¡Puedes comprar gemas Æos durante el evento para recibir recompensas!
+System_Shop_Purchase_Tips_19319_001	(Precio con descuento)
+OpsEvents_Event_Tab_Name_19320_001	Evento dulce
+System_Shop_Item_Tips_18806_001	<color=#ff6c12>{0}</color> [Grm:Qty S="cupón disponible" P="cupones disponibles" ]
+System_Shop_Item_Tips_18807_001	<color=#ff6c12>{0}</color> [Grm:Qty S="cupón" P="cupones" ] no disponibles
+Pkm_Skill_Desc_16126_002	Atrae al rival seleccionado hacia sí y lo fija como blanco, lo que reduce su velocidad de desplazamiento, aumenta el daño que recibe y, transcurrido un tiempo, le inflige una cantidad de daño proporcional al daño que le hayan infligido los rivales mientras era el blanco.
+OpsEvents_Event_Rule_Desc_18846_001	Reglas:\n\n1. Puedes conseguir fichas de desafío en solitario al completar misiones de evento del desafío en solitario. Si reúnes fichas de desafío en solitario, podrás conseguir recompensas, que se pueden ver en la pantalla del evento. Cuando hayas recibido todas las recompensas, no podrás conseguir más fichas de desafío en solitario.\n\n2. Solo podrás completar las misiones de evento del desafío en solitario en [Name:ModeName Idx="1" ], no en otros modos de juego.\n\n3. Las misiones se dividen en misiones diarias y desafíos. Algunas misiones diarias se pueden completar todas las veces que se quiera, mientras que otras solo se pueden completar un máximo de {0} [Grm:Qty S="vez" P="veces" ] al día. Las misiones diarias se actualizan cada día. Por otra parte, al completar un desafío, se desbloqueará el siguiente, y, si los completas todos, al día siguiente se desbloqueará una misión extra.\n\n¡Intenta completar todos los desafíos!
+Pkm_Skill_Desc_16140_002	Empuja al rival seleccionado y lo fija como blanco, lo que reduce su velocidad de desplazamiento, aumenta el daño que recibe y, transcurrido un tiempo, le inflige una cantidad de daño proporcional al daño que le hayan infligido los rivales mientras era el blanco.
+OpsEvents_Guide_Btn_7122_002	X
+Battle_TD_Help_Desc_15480_002	Al participar en combates custodia, puedes acumular puntos de evento, que podrás canjear por recompensas en la tienda de puntos de evento, así como por mejoras Æos. ¡Además, quienes alcancen las puntuaciones más altas podrán ganarse un hueco en la clasificación de los combates custodia!\n\nTus puntos de evento, tus mejoras Æos y tu puesto en la clasificación no se reiniciarán cuando concluya el evento de combates custodia.
+Battle_TD_Item_Help_Desc_15509_002	Al participar en combates custodia, puedes acumular puntos de evento según la puntuación que alcances. Podrás canjearlos por recompensas en la tienda de puntos de evento, así como por mejoras Æos. Ten en cuenta que, para poder desbloquear algunas de las recompensas, tendrás que haber completado una dificultad determinada.\n\nTus puntos de evento, tus mejoras Æos y tu puesto en la clasificación no se reiniciarán cuando concluya el evento de combates custodia.\n\nCómo conseguir recompensas:\nPuedes conseguir recompensas canjeando puntos de evento. Cada recompensa se puede recibir un número limitado de veces.\n\nCómo conseguir mejoras Æos:\nPuedes conseguir mejoras Æos canjeando puntos de evento. Solamente se activan en los combates custodia y, si consigues más de una mejora del mismo tipo, solo se aplicará la de mayor nivel.
+OpsEvents_Event_Title_18699_002	Desafío de pétalos de [Name:PokemonName Idx="1" ]

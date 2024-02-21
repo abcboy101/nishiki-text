@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} M
 System_Download_Resource_Tips_6176_001	ดาวน์โหลดเสร็จสิ้น ถึงเวลาเริ่มเล่นแล้ว!
 System_Download_Resource_Tips_6177_001	ยกเลิกการดาวน์โหลดข้อมูลหรือไม่?
 System_Download_Resource_Type_6178_001	ข้อมูลกราฟิกคุณภาพสูง
+System_Download_Resource_Type_6178_002	ข้อมูลกราฟิก
 System_Download_Resource_Tips_6179_001	(การดาวน์โหลดที่หยุดชั่วคราวสามารถดำเนินการต่อได้ผ่านเมนูการตั้งค่า)
 System_Download_Resource_Tips_6180_001	การแจ้งเตือน
 System_Download_Resource_Tips_6181_001	พื้นที่จัดเก็บไม่เพียงพอในพื้นที่เก็บข้อมูลอุปกรณ์ของคุณ โปรดเคลียร์พื้นที่จัดเก็บบนอุปกรณ์ของคุณก่อนที่จะดาวน์โหลด {0}
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	ออกโดยไม่บันทึก
 System_Common_Btn_Continue_001	แก้ไขต่อ
 System_Download_Status_Finished_001	ดาวน์โหลดเสร็จสิ้น
 System_Download_Option_6326_001	อนุญาตให้ดาวน์โหลดข้อมูลเพิ่มเติม
+System_Download_Option_6326_002	แสดงไอคอนดาวน์โหลดที่หน้าหลัก
 System_Download_Tips_6327_001	อัปเดตข้อมูลกราฟิกคุณภาพสูงโดยอัตโนมัติ
+System_Download_Tips_6327_002	ดาวน์โหลดข้อมูลกราฟิกโดยอัตโนมัติ
 System_Download_Tips_6329_001	เพื่อจะเล่นเกมที่มีกราฟิกคุณภาพสูง ก่อนอื่นคุณต้องดาวน์โหลดข้อมูลระบบ แล้วเลือกดาวน์โหลดข้อมูลกราฟิกคุณภาพสูงจากเมนูการตั้งค่า
 System_Download_Reconnect_Btn_001	เชื่อมต่อใหม่ตอนนี้
 System_Download_Later_Btn_001	ลองในภายหลัง

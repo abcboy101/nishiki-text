@@ -95,7 +95,7 @@ Banner_Title_6560_001	Estilo Armadura
 OpsEvents_ItemName_8854_001	Faixa de cabeça de ([Name:PokemonName Idx="1" ]) (Aluguel de {0} [Grm:Qty S="dia" P="dias" ])
 OpsEvents_ItemDesc_8854_001	Permite equipar a Faixa de cabeça de ([Name:PokemonName Idx="1" ]) por {0} [Grm:Qty S="dia" P="dias" ].
 OpsEvents_ItemName_8856_001	Caixa de seleção de Licença temporária de {0} [Grm:Qty S="dia" P="dias" ] 
-OpsEvents_ItemDesc_8856_001	Concede {0} [Grm:Qty S="Licença temporária" P="Licenças temporárias" ] de {1} [Grm:Qty S="dia" P="dias" ] a sua escolha.
+OpsEvents_ItemDesc_8856_001	Concede {0} [Grm:Qty S="Licença temporária" P="Licenças temporárias" ] de {1} [Grm:Qty S="dia" P="dias" Idx="1" ] a sua escolha.
 OpsEvents_Title_8885_001	Eventos em destaque
 OpsEvents_Title_8886_001	Eventos diários
 OpsEvents_Title_8887_001	Evento do Ano-novo Lunar

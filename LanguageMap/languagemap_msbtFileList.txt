@@ -9,6 +9,7 @@ B10_WCS.msbt
 B02_BattlePass.msbt
 B08_Battle_Banpick.msbt
 06_OpsEvents.msbt
+B01_System_Common_Old.msbt
 B04_H3.msbt
 B10_H5_OpsEvents.msbt
 B08_ItemNames.msbt
@@ -22,6 +23,7 @@ B04_H1.msbt
 B03_PokemonAvatar.msbt
 B07_H5.msbt
 B10_H5.msbt
+03_Trial_Server.msbt
 B07_H1.msbt
 B01_H2.msbt
 B02_PokemonSkill.msbt
@@ -33,6 +35,7 @@ B01_H4.msbt
 B09_ActivityBase.msbt
 B01_OutSideItem_Base.msbt
 B01_Login_NationSelectInformation.msbt
+B13_System_General.msbt
 B01_ToB02.msbt
 02_ThaiDictionary.msbt
 B07_ActivityBase.msbt
@@ -44,6 +47,7 @@ B01_TrainerExpGift.msbt
 B05_H3.msbt
 B08_ActivityBase.msbt
 B07_System_Game_Mode.msbt
+B13_ActivityBase.msbt
 B03_Battle_General.msbt
 B10_H5_System.msbt
 B08_UnlimitedBattle.msbt
@@ -54,7 +58,7 @@ B09_Items.msbt
 B08_System_Championship.msbt
 B08_H3.msbt
 Preload.msbt
-B01_System_Common_Old.msbt
+B13_Battle_General.msbt
 B01_H1.msbt
 B01_Battle_Common.msbt
 B01_H0.msbt
@@ -79,7 +83,7 @@ B06_H3.msbt
 B02_Account.msbt
 B02_TrainerBase.msbt
 B10_PokemonSkill.msbt
-B01_System_Account.msbt
+B09_Battle_General.msbt
 B01_Hint_Info.msbt
 B01_System_Help.msbt
 B08_Gifts.msbt
@@ -90,8 +94,8 @@ B03_H1.msbt
 B02_NS_Only.msbt
 B04_H4.msbt
 B07_System_Achievement.msbt
+B01_H3.msbt
 B09_BossRush.msbt
-B06_System_General.msbt
 B01_Expired.msbt
 B05_Items.msbt
 B04_BattleSignalCommunicate.msbt
@@ -129,6 +133,7 @@ B01_System_Common.msbt
 B06_H2.msbt
 B04_HeldItem.msbt
 B09_H1.msbt
+B13_H0.msbt
 B08_Battle_General.msbt
 B06_System_BossRush.msbt
 B08_H0.msbt
@@ -137,7 +142,7 @@ B09_H3.msbt
 B08_System_General.msbt
 B06_Battle_General.msbt
 B02_JP_Only.msbt
-B01_H3.msbt
+B01_System_Account.msbt
 B06_System_Account_Delete.msbt
 B07_H4.msbt
 B04_Tutorial.msbt
@@ -166,8 +171,8 @@ B02_ActivityBase.msbt
 B04_System_General.msbt
 MSTag_PokemonName.msbt
 B01_HeldItem_Base.msbt
-03_Trial_Server.msbt
-B09_Battle_General.msbt
+B13_PokemonSkill.msbt
+B06_System_General.msbt
 B05_System_General.msbt
 B10_H5_WCS.msbt
 B02_Newbie_Base.msbt

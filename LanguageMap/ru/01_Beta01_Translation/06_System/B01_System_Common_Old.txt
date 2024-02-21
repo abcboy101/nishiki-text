@@ -847,7 +847,7 @@ Shop_Recharge_Doubled_Gift	Первый раз:\nСамоцветы Эйос ×2
 Shop_Recharge_Extra_Gift	Бонусные самоцветы Эйос
 Sure_Use_PkmTiYanCard	Использовать эту ограниченную лицензию?
 Switch_Purchase_MultiConfirm	Обменять {0} на выбранный предмет?
-Switch_Purchase_SingleConfirm	Obtain {1} of this item by exchanging {0}?
+Switch_Purchase_SingleConfirm	Хотите получить {1}[Grm:nbsp ][Grm:Qty_RU S="предмет" P="предмета" O="предметов" Idx="1" ], обменяв {0}?
 TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Выберите боевой предмет
 TrainerItem_Skill_CD	Перезарядка: {0} с

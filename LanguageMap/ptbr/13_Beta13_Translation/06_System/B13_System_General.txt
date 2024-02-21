@@ -1,0 +1,74 @@
+Pkm_Suit_Source_Desc_18668_001	Obter na Loja de Conjuntos
+Pkm_Skill_Effect_Name_18672_Common_001	Efeito do Movimento\n[Name:PokemonName Idx="1" ]: Estilo Banda - Movimento {0}
+Pkm_Skill_Effect_Name_18673_Common_001	Efeito do Movimento\n[Name:PokemonName Idx="1" ]: Estilo Aurora - Movimento {0}
+Pkm_Skill_Effect_Name_18674_Common_001	Efeito Padrão\n[Name:PokemonName Idx="1" ]: Estilo Aurora - Movimento {0}
+Tutorial_NPCDialog_18811_001	Participe de uma Batalha Unite outra vez e alcance o <color=red>nível 3 de Treinador[Grm:Gen F="a" ]</color> para receber a licença Unite de <color=red>[Name:PokemonName Idx="1" ]</color>! Muito bem, vamos lá participar de uma Batalha Unite!
+Tutorial_NPCDialog_18812_Common_001	Você obteve a licença Unite de <color=red>[Name:PokemonName Idx="1" ]</color>. Muito bem, é hora de participar de uma Batalha Unite e experimentar sua nova licença!
+Tutorial_NPCDialog_18813_001	Continue participando de Batalhas Unite e alcance o <color=red>nível 4 de Treinador[Grm:Gen F="a" ]</color> para resgatar o item de batalha <color=red>Poção</color> e ainda <color=red>2.000 moedas Aeos</color>! Continue assim!
+System_Championship_Mail_Content_18814_001	Agradecemos por participar do torneio no jogo.\nEnviamos seu prêmio pela participação junto com esta mensagem. Contamos com você para participar do próximo torneio.
+System_Championship_Mail_Content_18815_001	Aceite sua recompensa pela sua posição no ranque do torneio no jogo.\nParabéns!
+System_Championship_Reward_Title_18821_001	Prêmio de participação
+System_Championship_Title_18823_001	[Sudeste Asiático] 4ª Copa Rayquaza
+System_Championship_Title_18824_001	[Índia] 4ª Copa Rayquaza
+System_Championship_Title_18825_001	[América Latina] 4ª Copa Rayquaza
+System_Championship_Title_18826_001	[América do Norte] 4ª Copa Rayquaza
+System_Championship_Title_18827_001	[Europa] 4ª Copa Rayquaza
+System_Championship_Title_18828_001	[Sudeste Asiático] 5ª Copa Rayquaza
+System_Championship_Title_18829_001	[Índia] 5ª Copa Rayquaza
+System_Championship_Title_18830_001	[América Latina] 5ª Copa Rayquaza
+System_Championship_Title_18831_001	[América do Norte] 5ª Copa Rayquaza
+System_Championship_Title_18832_001	[Europa] 5ª Copa Rayquaza
+System_Championship_Title_18833_001	[Sudeste Asiático] 6ª Copa Rayquaza
+System_Championship_Title_18834_001	[Índia] 6ª Copa Rayquaza
+System_Championship_Title_18835_001	[América Latina] 6ª Copa Rayquaza
+System_Championship_Title_18836_001	[América do Norte] 6ª Copa Rayquaza
+System_Championship_Title_18837_001	[Europa] 6ª Copa Rayquaza
+System_Item_Name_18798_001	Cupom de {0}% de Desconto\nem Gemas Aeos
+System_Item_Desc_18799_001	Você pode ter um desconto de {0}% ao trocar gemas Aeos por um item fashion no Empório Aeos.\nÉ possível usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós {1}, você não vai mais poder usar esse cupom e ele será convertido em {2} [Grm:Qty S="cupom" P="cupons" Idx="2" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_18800_Common_001	Você pode ter um desconto de {0}% ao trocar gemas Aeos pela licença Unite: [Name:PokemonName Idx="1" ] no Comitê de Batalha Unite.\nÉ possível usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós {1}, você não vai mais poder usar esse cupom e ele será convertido em {2} [Grm:Qty S="cupom" P="cupons" Idx="2" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_18801_Common_001	Você pode ter um desconto de {0}% ao trocar gemas Aeos por [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ]) no Bazar do Zirco.\nÉ possível usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós {1}, você não vai mais poder usar esse cupom e ele será convertido em {2} [Grm:Qty S="cupom" P="cupons" Idx="2" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Tips_18802_001	Expira em {0}
+System_Item_Tab_18803_001	{0}% de desconto
+System_Item_Tab_18804_001	-{0}
+System_Shop_Item_Btn_18805_001	Verificar cupons
+System_Shop_Item_Tips_18808_001	Cupons restantes: {0}
+System_Shop_Item_Btn_18809_001	Verificar cupons
+System_Shop_Purchase_Tips_18810_001	Trocar por {0}<emoji=502>?\n(Ao usar um Cupom de {1}% de Desconto em Gemas Aeos, {2}<emoji=502> teve um desconto)
+System_Item_Name_18816_001	-{0} Cupom de Desconto em Gemas Aeos
+System_Item_Desc_18817_001	Você pode obter um desconto em {0} [Grm:Qty S="gema" P="gemas" ] Aeos ao trocar gemas Aeos por um item fashion no Empório Aeos.\nÉ possível usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós {1}, você não vai mais poder usar esse cupom e ele será convertido em {2} [Grm:Qty S="cupom" P="cupons" Idx="2" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_Common_18818_001	Você pode obter um desconto em {0} [Grm:Qty S="gema" P="gemas" ] Aeos ao trocar gemas Aeos por uma licença Unite: [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])  no Comitê de Batalha Unite.\nÉ possível usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós {1}, você não vai mais poder usar esse cupom e ele será convertido em {2} [Grm:Qty S="cupom" P="cupons" Idx="2" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_Common_18819_001	Você pode obter um desconto em {0} [Grm:Qty S="gema" P="gemas" ] Aeos ao trocar gemas Aeos por [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ]) no Bazar do Zirco.\nÉ possível usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós {1}, você não vai mais poder usar esse cupom e ele será convertido em {2} [Grm:Qty S="cupom" P="cupons" Idx="2" ] Aeos, os quais serão enviados para o seu correio.
+System_Shop_Purchase_Tips_18820_001	Trocar por {0}<emoji=502>?\n(Ao usar um Cupom de Desconto em -{1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, {2}<emoji=502> teve um desconto)
+System_Lobby_Background_Name_18856_001	Plano de fundo do menu principal (Estilo Campeão)
+System_Lobby_Background_Source_18857_001	Pode ser obtido na Máquina de Prêmios
+System_Achievement_Desc_18870_001	Acerte {0} ou mais Pokémon da equipe oponente ao mesmo tempo com a borda externa do giro de Girobola ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Name_18871_001	Girobola (Novato)
+System_Achievement_Name_18872_001	Girobola (Expert)
+System_Achievement_Name_18873_001	Girobola (Mestre)
+System_Achievement_Desc_18874_001	Nocauteie o Pokémon de equipe oponente com o dano explosivo de Truque Floral ou de Truque Floral+ ({0} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievement_Name_18875_001	Travessura Floral (Novato)
+System_Achievement_Name_18876_001	Travessura Floral (Expert)
+System_Achievement_Name_18877_001	Travessura Floral (Mestre)
+System_Item_Name_18923_Common_001	Cupom de Desconto -{0} em Gemas Aeos por [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])
+System_Item_Name_18924_Common_001	Cupom de Desconto de {0}% em Gemas Aeos por [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])
+System_Item_Name_18925_Common_001	Cupom de Desconto -{0} em Gemas Aeos por licença Unite: [Name:PokemonName Idx="1" ] 
+System_Item_Name_18926_Common_001	Cupom de Desconto de {0}% em Gemas Aeos por licença Unite: [Name:PokemonName Idx="1" ] 
+System_Item_Desc_19096_001	Ao trocar gemas Aeos por uma licença Unite que custa mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0}%.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_19097_001	Ao trocar gemas Aeos por um Holowear que custa mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0}%.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_19098_001	Ao trocar gemas Aeos por uma licença Unite que custa mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0} [Grm:Qty S="gema" P="gemas" ] Aeos.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_19099_001	Ao trocar gemas Aeos por Holowear que custa mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0} [Grm:Qty S="gema" P="gemas" ] Aeos.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_19100_001	Ao trocar gemas Aeos por um item fashion que custa mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0} [Grm:Qty S="gema" P="gemas" ] Aeos.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_19101_001	Ao trocar gemas Aeos por um item fashion que custa mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0}%.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_19104_001	Ao trocar gemas Aeos por itens fashion, uma licença Unite ou um Holowear que custam mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0} [Grm:Qty S="gema" P="gemas" ] Aeos.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Item_Desc_19105_001	Ao trocar gemas Aeos por itens fashion, uma licença Unite ou um Holowear que custam mais de {1} [Grm:Qty S="gema" P="gemas" Idx="1" ] Aeos, você pode ter um desconto de {0}%.\nVocê pode usar apenas um cupom por item.\nEste cupom não pode ser usado com outros descontos.\nApós expirar, em {2}, você não vai mais poder usar este cupom e ele será convertido em {3} [Grm:Qty S="cupom" P="cupons" Idx="3" ] Aeos, os quais serão enviados para o seu correio.
+System_Return_Benefit_Tips_19107_001	A Licença Limitada expira em {0}
+System_Return_Benefit_Tips_19108_001	O aluguel de Holowear expira em {0}
+System_Championship_Rule_19109_001	Você vai receber prêmios com base na sua classificação quando o torneio terminar.
+System_Achievement_Desc_15098_002	Use um Movimento Unite totalmente carregado ({0} [Grm:Qty S="vez" P="vezes" ] no total)
+System_Shop_Purchase_Tips_19210_001	Você está prestes a usar um cupom de desconto para obter este item gastando menos, o que vai consumir o cupom em seguida.\nNão é possível combinar os cupons de desconto com outros descontos.\nConfirme antes de prosseguir com essa transação.
+System_Championship_Title_19211_001	[Leste da Ásia] {0}ª Copa Rayquaza
+System_Championship_Title_19212_001	[Índia] {0}ª Copa Rayquaza
+System_Championship_Title_19213_001	[América Latina] {0}ª Copa Rayquaza
+System_Championship_Title_19214_001	[América do Norte] {0}ª Copa Rayquaza
+System_Championship_Title_19215_001	[Europa] {0}ª Copa Rayquaza
+System_Item_Desc_19217_001	Ao trocar gemas Aeos por um item fashion, uma licença Unite ou um Holowear, {0}% do custo em gemas Aeos será descontado do valor total. Você pode usar apenas um cupom por item.\nAo expirar, o cupom é automaticamente convertido em cupons Aeos que são então enviados para o seu correio.

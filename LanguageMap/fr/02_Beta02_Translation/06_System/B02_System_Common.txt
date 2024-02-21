@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} Mo</color>[Grm:nbsp ]/[Grm:nbsp
 System_Download_Resource_Tips_6176_001	Téléchargement terminé. Vous pouvez commencer à jouer[Grm:nbsp ]!
 System_Download_Resource_Tips_6177_001	Voulez-vous interrompre ce téléchargement[Grm:nbsp ]?
 System_Download_Resource_Type_6178_001	Données graphiques (qualité élevée)
+System_Download_Resource_Type_6178_002	Données graphiques
 System_Download_Resource_Tips_6179_001	(Si vous interrompez le téléchargement, vous pourrez le reprendre dans les paramètres du jeu.)
 System_Download_Resource_Tips_6180_001	Notification
 System_Download_Resource_Tips_6181_001	Espace insuffisant sur votre appareil. Veuillez libérer de l'espace avant de lancer le téléchargement des données «[Grm:nbsp ]{0}[Grm:nbsp ]».
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	Quitter sans sauvegarder
 System_Common_Btn_Continue_001	Poursuivre les modifications
 System_Download_Status_Finished_001	Téléchargement terminé
 System_Download_Option_6326_001	Autoriser le téléchargement de données supplémentaires
+System_Download_Option_6326_002	Afficher l'icône de téléchargement dans le menu principal
 System_Download_Tips_6327_001	Mise à jour automatique des données graphiques (qualité élevée)
+System_Download_Tips_6327_002	Téléchargement automatique des données graphiques
 System_Download_Tips_6329_001	Pour jouer avec les graphismes de qualité élevée, veuillez tout d'abord finir le téléchargement des données systèmes, puis téléchargez les données graphiques de qualité élevée dans les paramètres du jeu.
 System_Download_Reconnect_Btn_001	Reconnexion immédiate
 System_Download_Later_Btn_001	Essayer plus tard

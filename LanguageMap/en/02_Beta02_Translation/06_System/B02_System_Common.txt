@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} MB</color>/<color=#666586>{1} M
 System_Download_Resource_Tips_6176_001	Download complete. It’s time to start playing!
 System_Download_Resource_Tips_6177_001	Cancel this data download?
 System_Download_Resource_Type_6178_001	High-Quality Graphics Data
+System_Download_Resource_Type_6178_002	Graphics Data
 System_Download_Resource_Tips_6179_001	(Paused downloads can be resumed via the settings menu.)
 System_Download_Resource_Tips_6180_001	Notification
 System_Download_Resource_Tips_6181_001	Insufficient free space in your device’s storage. Please free up some storage space on your device before downloading {0}.
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	Quit without Saving
 System_Common_Btn_Continue_001	Continue Editing
 System_Download_Status_Finished_001	Download Complete
 System_Download_Option_6326_001	Allow Additional Data Downloads
+System_Download_Option_6326_002	Display Main Menu Download Icon
 System_Download_Tips_6327_001	Auto-Update High-Quality Graphics Data
+System_Download_Tips_6327_002	Auto-Download Graphics Data
 System_Download_Tips_6329_001	In order to play the game with high-quality graphics, you must first complete the system data download and then choose to download high-quality graphics data from the settings menu.
 System_Download_Reconnect_Btn_001	Reconnect Now
 System_Download_Later_Btn_001	Try Later

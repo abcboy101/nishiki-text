@@ -49,7 +49,7 @@ Pkm_Skill_Desc_14662_001	Melakukan lemparan api berbentuk parabola ke area yang 
 Pkm_Skill_Desc_14663_001	Peningkatan: Masa tunggu jurus ini dipersingkat.
 Pkm_Skill_Desc_14664_001	Menciptakan zona di depan yang dapat menyegel jurus Pokémon lawan dan membuat Pokémon lawan pertama yang terjebak di zona tersebut menjadi tidak dapat bergerak. Semua Pokémon lawan yang berada di dalam zona tersebut terkena kondisi segel sehingga tidak dapat menggunakan jurus.
 Pkm_Skill_Desc_14665_001	Peningkatan: Membuat semua Pokémon lawan yang terjebak menjadi tidak dapat bergerak saat menciptakan zona.
-Pkm_Skill_Desc_14666_001	Merampas penglihatan Pokémon lawan untuk sesaat dengan menutup area sekitar dengan kegelapan. Jika menggunakan Jurus UNITE sekali lagi setelah Jurus UNITE digunakan, menembakkan sinar api secara terus menerus ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan. Arah sinar api dapat disesuaikan selama ditembakkan. Tembakkan terakhir sinar api menyebabkan kerusakan yang lebih besar.
+Pkm_Skill_Desc_14666_001	Merampas penglihatan Pokémon lawan untuk sesaat dengan menutup area sekitar dengan kegelapan. Jika menggunakan Jurus UNITE sekali lagi setelah Jurus UNITE digunakan, menembakkan sinar api secara terus-menerus ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan. Arah sinar api dapat disesuaikan selama ditembakkan. Tembakkan terakhir sinar api menyebabkan kerusakan yang lebih besar.
 Pkm_Skill_Desc_14667_001	Efek Tembus: Mengabaikan sebagian Pertahanan Khusus lawan ketika menyebabkan kerusakan.
 Pkm_Skill_Name_14668_001	Gelap
 Pkm_Skill_Name_14672_001	Tangisan Palsu
@@ -73,11 +73,11 @@ Pkm_Skill_Desc_14689_001	Membuat harapan untuk Pokémon teman, memulihkan HP Pok
 Pkm_Skill_Desc_14690_001	Peningkatan: Kerusakan yang diterima sampai harapan terkabul makin dikurangi. HP yang dipulihkan ketika harapan terkabul meningkat.
 Pkm_Skill_Desc_14691_001	Menerjang dan menyebabkan kerusakan ke Pokémon lawan yang tertabrak serta menurunkan Kecepatan Gerakan Pokémon tersebut. Dapat menggunakan jurus ini sekali lagi jika terjangan mengenai Pokémon lawan. Jika menggunakan jurus ini sekali lagi, menyebabkan kerusakan dan menurunkan Kecepatan Gerakan Pokémon lawan yang terkena dengan mengibaskan ekor secara horizontal, serta membuatnya terdorong. Makin besar Serangan Pokémon lawan yang menerima kerusakan tahap pertama jurus ini, makin besar kerusakan yang disebabkan kepada Pokémon tersebut pada tahap kedua jurus ini.
 Pkm_Skill_Desc_14692_001	Peningkatan: Terjadi Peningkatan Serangan pada Serangan Dasar setelah menggunakan jurus.
-Pkm_Skill_Desc_14693_001	Menyebabkan kerusakan ke Pokémon lawan di sekitar dengan berteriak seolah-olah sedang mengomel, lalu menurunkan Serangan, Serangan Khusus, dan Kecepatan Gerakan lawan. Di saat bersamaan, Pokémon ini mendapatkan efek perisai. Setelah berteriak terus menerus dalam jangka waktu tertentu, teriakan terakhirnya menyebabkan Pokémon lawan di sekitar tidak berkutik, Serangan dan Serangan Khusus makin diturunkan. Efek penurunan Serangan dan Serangan Khusus dapat ditumpuk.
+Pkm_Skill_Desc_14693_001	Menyebabkan kerusakan ke Pokémon lawan di sekitar dengan berteriak seolah-olah sedang mengomel, lalu menurunkan Serangan, Serangan Khusus, dan Kecepatan Gerakan lawan. Di saat bersamaan, Pokémon ini mendapatkan efek perisai. Setelah berteriak secara terus-menerus dalam jangka waktu tertentu, teriakan terakhirnya menyebabkan Pokémon lawan di sekitar tidak berkutik, Serangan dan Serangan Khusus makin diturunkan. Efek penurunan Serangan dan Serangan Khusus dapat ditumpuk.
 Pkm_Skill_Desc_14694_001	Peningkatan: Durasi Pokémon lawan tidak berkutik akibat teriakan terakhir diperpanjang.
 Pkm_Skill_Desc_14695_001	Memulihkan HP diri sendiri secara berkelanjutan ketika sedang tidak bertarung. Jika jurus digunakan, Pokémon ini melompat ke atas, menyerap efek perisai dari Pokémon lawan di sekitar, dan menjadikannya milik sendiri. Setelah itu, menyebabkan kerusakan dan membuat Pokémon lawan di sekitar tidak berkutik sesaat setelah mendarat. Setelah itu untuk sesaat, ketika Pokémon lawan yang berada di area terdampak mendapatkan efek perisai, dapat menyerap sebagian efek perisai tersebut dan menjadikannya milik sendiri.
 Pkm_Skill_Desc_14696_001	Efek Main Curang: Meningkatkan kerusakan yang disebabkan pada tahap ke-2 jurus Main Curang.
-Pkm_Skill_Desc_14697_001	Efek Jurus UNITE: Memulihkan HP diri sendiri secara terus menerus.
+Pkm_Skill_Desc_14697_001	Efek Jurus UNITE: Memulihkan HP diri sendiri secara terus-menerus.
 OpsEvents_Banner_Title_14698_Common_001	Dapatkan uji coba gratis [Name:PokemonName Idx="1" ] dan selesaikan misinya.
 OpsEvents_Event_Title_14699_001	Misi Spesial Hari Pokémon UNITE
 OpsEvents_Event_Title_14700_001	Misi Medali Platinum
@@ -146,7 +146,7 @@ Battle_Guide_Content_14804_001	Kesempatan Memikat akan muncul untuk sesaat denga
 Battle_Guide_Content_14805_001	Kamu juga bisa mendapatkan poin Daya Pikat dengan menyelesaikan misi Daya Pikat yang muncul selama pertarungan. Jadi, selesaikan misinya dengan bekerja sama dengan timmu!
 Battle_Guide_Content_14806_001	Kecepatan mencetak gol Pokémon teman akan meningkat jika Level Daya Pikat meningkat dengan mendapatkan poin Daya Pikat.\nJika level Daya Pikat menjadi MAX, Kecepatan Gerakan seluruh Pokémon teman meningkat dan dapat mencetak gol dalam sekejap.
 Battle_Guide_Content_14807_001	Level Daya Pikat menjadi MAX dengan membuat KO [Name:PokemonName Idx="1" ] Gigantamax.\nSelain itu, semua Pokémon teman bisa mendapatkan Energi Aeos dan efek Tubuh Mempesona.
-Pkm_Skill_Buff_Desc_14809_001	Efek Metal Claw: Meningkatkan kecepatan Serangan Dasar.
+Pkm_Skill_Buff_Desc_14809_001	Efek Metal Claw: Meningkatkan Kecepatan Serangan Dasar.
 OpsEvents_Event_Title_14810_001	Bonus Login Berhantu
 OpsEvents_Event_Title_14811_001	Acara Tantangan Berhantu
 OpsEvents_Event_Title_14812_001	Misi Tantangan Berhantu

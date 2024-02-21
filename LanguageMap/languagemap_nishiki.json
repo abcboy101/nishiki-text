@@ -125,6 +125,7 @@
 					"B14_H0",
 					"B14_H1",
 					"B14_H2",
+					"B14_H3",
 					"B99"
 				]
 			},
@@ -520,7 +521,7 @@
 				"name": "EventCenter_Type_5",
 				"regionWidth": 680,
 				"lineNumber": 99,
-				"fontIndex": 5,
+				"fontIndex": 6,
 				"baseColorIndex": -1
 			},
 			{
@@ -539,8 +540,36 @@
 			},
 			{
 				"name": "EventCenter_Tab",
-				"regionWidth": 98,
+				"regionWidth": 72,
 				"lineNumber": 3,
+				"fontIndex": 6,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "NewsBanner_Title_Picture",
+				"regionWidth": 315,
+				"lineNumber": 1,
+				"fontIndex": 5,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "NewsBanner_Desc_Picture",
+				"regionWidth": 299,
+				"lineNumber": 1,
+				"fontIndex": 4,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "NewsBanner_Title_Content",
+				"regionWidth": 252,
+				"lineNumber": 3,
+				"fontIndex": 5,
+				"baseColorIndex": -1
+			},
+			{
+				"name": "NewsBanner_Desc_Content",
+				"regionWidth": 294,
+				"lineNumber": 1,
 				"fontIndex": 5,
 				"baseColorIndex": -1
 			}
@@ -766,7 +795,13 @@
 		"13_Beta13_Translation/12_Hotfix/B13_H1.mstxt",
 		"13_Beta13_Translation/12_Hotfix/B13_H2.mstxt",
 		"14_Beta14_Translation/01_Pokemon/B14_PokemonSkill.mstxt",
+		"14_Beta14_Translation/06_System/B14_System_General.mstxt",
+		"14_Beta14_Translation/07_Battle/B14_Battle_General.mstxt",
 		"14_Beta14_Translation/09_OpsEvent/B14_ActivityBase.mstxt",
+		"14_Beta14_Translation/12_Hotfix/B14_H0.mstxt",
+		"14_Beta14_Translation/12_Hotfix/B14_H1.mstxt",
+		"14_Beta14_Translation/12_Hotfix/B14_H2.mstxt",
+		"14_Beta14_Translation/12_Hotfix/B14_H3.mstxt",
 		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",

@@ -49,6 +49,7 @@ System_Download_Size_6161_001	<color=#666586>{0} МБ</color>/<color=#666586>{1}
 System_Download_Resource_Tips_6176_001	Скачивание завершено. Пора начинать игру!
 System_Download_Resource_Tips_6177_001	Отменить скачивание этих данных?
 System_Download_Resource_Type_6178_001	Данные высококачественной графики
+System_Download_Resource_Type_6178_002	Данные графики
 System_Download_Resource_Tips_6179_001	(Приостановленные операции скачивания можно возобновить в меню настроек.)
 System_Download_Resource_Tips_6180_001	Уведомление
 System_Download_Resource_Tips_6181_001	Недостаточно места на устройстве. Прежде чем скачивать {0}, освободите место на устройстве.
@@ -71,7 +72,9 @@ System_Common_Btn_Ignore_Quit_001	Выйти без сохранения
 System_Common_Btn_Continue_001	Продолжить изменение
 System_Download_Status_Finished_001	Скачивание завершено
 System_Download_Option_6326_001	Разрешить скачивание дополнительных данных
+System_Download_Option_6326_002	Показывать значок скачивания в главном меню
 System_Download_Tips_6327_001	Автоматически обновлять данные высококачественной графики
+System_Download_Tips_6327_002	Автоматически скачивать данные графики
 System_Download_Tips_6329_001	Чтобы играть с высоким качеством графики, необходимо сначала скачать системные данные, а затем выбрать скачивание данных высококачественной графики в меню настроек.
 System_Download_Reconnect_Btn_001	Переподключиться сейчас
 System_Download_Later_Btn_001	Попробовать позже

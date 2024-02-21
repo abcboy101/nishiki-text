@@ -1,16 +1,16 @@
 ConnGame_Content	<color=#141e26>Pertarungan telah berakhir.</color>
 Payfailed_Title_001	Kesalahan
-LobbyReconnecting	Menyambungkan ke server ...
+LobbyReconnecting	Menyambungkan ke server ....
 ServerupdateErrorTips_content	Gagal memperbarui game. Harap restart aplikasi dan coba lagi.
 ConnectRelayFailed_Context	Kesalahan jaringan. Koneksi ke server terputus.
 ConnectRelayFailed_Retry	Menyambungkan kembali
 ConnectRelayFailed_Title	Kesalahan Jaringan
-VERSION_UPDATE_CHECK_RES_MAP	Memeriksa data ...
-VERSION_UPDATE_CHECK_RES_VER	Memeriksa versi game ...
-VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Mengunduh paket penginstalan ... Ukuran: {0}/{1} MB, Kecepatan: {2}/dtk
-VERSION_UPDATE_DOWNLOAD_MERGE	Memeriksa paket penginstalan ...
-VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Mengunduh paket pembaruan ... Ukuran: {0} MB, Kecepatan: {1}/dtk
-VERSION_UPDATE_DO_EXTRACTION	Persiapan memulai game ...
+VERSION_UPDATE_CHECK_RES_MAP	Memeriksa data ....
+VERSION_UPDATE_CHECK_RES_VER	Memeriksa versi game ....
+VERSION_UPDATE_DOWNLOAD_APK_FORMAT	Mengunduh paket penginstalan .... Ukuran: {0}/{1} MB, Kecepatan: {2}/dtk
+VERSION_UPDATE_DOWNLOAD_MERGE	Memeriksa paket penginstalan ....
+VERSION_UPDATE_DOWNLOAD_RES_FORMAT	Mengunduh paket pembaruan .... Ukuran: {0} MB, Kecepatan: {1}/dtk
+VERSION_UPDATE_DO_EXTRACTION	Persiapan memulai game ....
 VERSION_UPDATE_ERROR_MSG_NET_ISSUE	Kesalahan jaringan. Harap periksa koneksi internetmu dan coba lagi.
 VERSION_UPDATE_NOTICE_REWARD_TIPS	
 Login_Skip_Text_001	Lewati
@@ -18,8 +18,8 @@ VERSION_UPDATE_NOTICE_SURE_UPDATE	Pembaruan tersedia.
 Version_Update_Button_001	Perbarui
 VERSION_UPDATE_NOTICE_TITLE	Notifikasi Pembaruan
 VERSION_UPDATE_NOTICE_WIFI_TIPS	Disarankan untuk menggunakan Wi-Fi guna memperbarui.
-VERSION_UPDATE_START_CHECK_RES_UPDATE	Memeriksa data pembaruan...
-VERSION_UPDATE_START_ENTER_GAME	Log in...
+VERSION_UPDATE_START_CHECK_RES_UPDATE	Memeriksa data pembaruan ....
+VERSION_UPDATE_START_ENTER_GAME	Log in ....
 Message_Title	Notifikasi
 Ui_Common_KBFormat	{0} KB
 Ui_Common_MBFormat	{0} MB
@@ -35,7 +35,7 @@ Login_BtnReplay_001	Putar ulang
 Login_Global_Nologin_Text_001	Jangan Login Sekarang
 CG_Skip_Tip_NS_001	Tekan tombol apa saja untuk melewati.
 CG_Skip_Tip_001	Ketuk layar untuk melewati.
-Text_Num_Dot	.
+Text_Num_Dot	,
 System_Loading_Error_4962_001	Paket penginstalan tidak lengkap. Harap hapus aplikasi, lalu unduh lagi dari Google Play Store.
 System_Tips_MicroAccess_001	Berikan akses ke mikrofon perangkatmu untuk menggunakan obrolan suara.
 System_Tips_PhotoAccess_001	Berikan izin untuk mengakses foto perangkatmu.
@@ -53,8 +53,8 @@ System_Download_Tips_5187_001	Diperlukan unduhan pembaruan {0} MB. Unduh sekaran
 Operation_System_Cancel_001	Batal
 Login_ServerNoOpen_Tips_001	Server belum dibuka. Mohon tunggu notifikasi pembukaan.
 Login_ServerNoOpen_Tips_002	Server sedang dalam perbaikan. Mohon tunggu notifikasi pembukaan.
-Text_DmgNum_Split	,
-Text_Num_Split	,
+Text_DmgNum_Split	.
+Text_Num_Split	.
 Common_AnyToContinue_NS_001	Tekan tombol apa saja untuk melanjutkan
 System_Return_Tips_SPOnly_7056_001	Tombol Kembali tidak dapat digunakan pada layar ini.
 System_Return_Tips_6337_001	Ketuk sekali lagi untuk keluar dari game.
