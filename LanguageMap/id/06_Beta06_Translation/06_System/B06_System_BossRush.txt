@@ -28,13 +28,13 @@ System_BossRush_Task_Desc_10124_001	Ikut serta ke dalam "Tantangan!! Terjangan B
 System_BossRush_Task_Desc_10125_001	Dapatkan total {0} poin pada "Tantangan!! Terjangan Bos"
 System_Rank_Desc_Common_10307_001	Peringkat ke-{0}
 System_BossRush_Guild_Rank_Desc_10308_001	Acara baru melawan para Pokémon berkekuatan hebat yang dibanggakan telah tiba!\nDapatkan banyak hadiah dengan poin yang kamu peroleh dari acara ini!
-System_BossRush_Lobby_Tips_10309_001	Jika membentuk tim bersama anggota pasukan UNITE, kamu akan mendapatkan tambahan poin maksimum sebesar {0}%, lho!
+System_BossRush_Lobby_Tips_10309_001	Jika membentuk tim bersama anggota Pasukan UNITE, kamu akan mendapatkan tambahan poin maksimum sebesar {0}%, lho!
 System_BossRush_Lobby_Tips_10310_001	Kamu akan mendapatkan tambahan poin sebesar {0}%. Tambahan menjadi sebesar {2}% dengan {1} orang lagi!
 System_BossRush_Lobby_Tips_10311_001	Anggota pasukan sudah terkumpul 5 orang! Kamu akan mendapatkan tambahan poin sebesar {0}%!
 System_BossRush_Result_Tips_10312_001	Bonus tim dengan {0} anggota pasukan! Poin +{1}%
 System_BossRush_Result_Tips_10313_001	Selanjutnya bentuk tim dengan anggota pasukan dan dapatkan poin plus!
 System_BossRush_Result_Rank_Tips_10363_001	Peringkat
-System_BossRush_Result_Rank_Tips_10364_001	Peringkat Pasukan UNITE:\n\n1. Pasukan UNITE dengan poin lebih dari {0} dapat masuk ke dalam peringkat.\n\n2. Poin dari setiap anggota pasukan akan ditambahkan ke total poin pasukan.\n\n3. Hadiah peringkat akan dikirimkan sesuai dengan peringkat terakhir pasukan pada hari Jumat berikutnya setelah acara berakhir. Hadiah peringkat dapat dilihat melalui layar utama acara.\n\n\nPeringkat Berdasarkan Anggota Pasukan:\n\n1. Selama tergabung dengan pasukan UNITE yang sama, semua poin yang diperoleh akan dihitung sebagai poin individual.\n\n2. Jika keluar dari pasukan UNITE, poin individual menjadi 0. Tetapi, total poin pasukan UNITE akan tetap sama.\n\n\nTindakan Kecurangan:\n\n1. Akun Pelatih yang melakukan kecurangan akan diblokir. Mohon bermainlah dengan sportif.\n\n2. Pasukan UNITE dari pelatih yang melakukan kecurangan akan dibubarkan sebelum hadiah peringkat ditetapkan, dan akan dikeluarkan dari peringkat.
+System_BossRush_Result_Rank_Tips_10364_001	Peringkat Pasukan UNITE:\n\n1. Pasukan UNITE dengan poin lebih dari {0} dapat masuk ke dalam peringkat.\n\n2. Poin dari setiap anggota pasukan akan ditambahkan ke total poin pasukan.\n\n3. Hadiah peringkat akan dikirimkan sesuai dengan peringkat terakhir pasukan pada hari Jumat berikutnya setelah acara berakhir. Hadiah peringkat dapat dilihat melalui layar utama acara.\n\n\nPeringkat Berdasarkan Anggota Pasukan:\n\n1. Selama tergabung dengan pasukan UNITE yang sama, semua poin yang diperoleh akan dihitung sebagai poin individual.\n\n2. Jika keluar dari pasukan UNITE, poin individual menjadi 0. Namun, total poin pasukan UNITE akan tetap sama.\n\n\nTindakan Kecurangan:\n\n1. Akun Pelatih yang melakukan kecurangan akan diblokir. Mohon bermainlah dengan sportif.\n\n2. Pasukan UNITE dari Pelatih yang melakukan kecurangan akan dibubarkan sebelum hadiah peringkat ditetapkan, dan akan dikeluarkan dari peringkat.
 System_BossRush_Result_Tips_10573_001	Waktu tersisa:
 System_BossRush_Share_Tips_10574_001	Pembaruan rekor ke-{0} kali!
 System_BossRush_Share_Tips_10575_001	Tantangan!! Terjangan Bos ({0})
@@ -42,7 +42,7 @@ System_BossRush_Guild_Info_10576_001	Poin yang telah kamu peroleh: {0}
 System_BossRush_Guild_Tips_10599_001	Hadiah dapat diambil jika poin individual yang diperoleh lebih dari {0}.
 System_BossRush_Guild_Tips_10600_001	Tidak ada pasukan UNITE yang memenuhi syarat.\nSilakan coba lagi nanti.
 System_BossRush_Tips_11466_001	Hadiah penyelesaian tantangan untuk pertama kali
-System_BossRush_Guide_Tips_11518_001	Tantangan!! Terjangan Bos adalah tantangan untuk membuat KO 3 Bos Pokémon yang menjadi tangguh karena kekuatan energi Aeos, dan muncul terus-menerus dalam batas waktu {0} menit.
+System_BossRush_Guide_Tips_11518_001	Tantangan!! Terjangan Bos adalah tantangan untuk membuat KO 3 Bos Pokémon yang menjadi tangguh karena kekuatan Energi Aeos, dan muncul terus-menerus dalam batas waktu {0} menit.
 System_BossRush_Guide_Tips_11519_001	Jika menghadapi Bos Pokémon bersama anggota pasukan UNITE, akan mendapatkan poin pasukan yang sesuai dengan kerusakan yang disebabkan.\nJika masih ada waktu yang tersisa setelah berhasil membuat 3 Bos Pokémon KO, waktu yang tersisa akan ditukarkan dan ditambahkan menjadi poin pasukan.\nAjak anggota pasukanmu dan coba tantangannya!
 System_BossRush_Guide_Tips_11520_001	Bos Pokémon
 System_BossRush_Guide_Tips_11521_001	Ada 3 peringkat Bos Pokémon, yaitu Bos Pokémon Reguler, Bos Pokémon Super, dan Bos Pokémon Hiper. \nNantikan Pokémon mana yang akan muncul dari setiap peringkat setelah pertarungan dimulai!\nBos Pokémon dari peringkat berikutnya akan muncul jika berhasil membuat KO Bos Pokémon sebelumnya.
@@ -53,17 +53,17 @@ System_BossRush_Guide_Tips_11525_001	Buff Pokémon
 System_BossRush_Guide_Tips_11526_001	Untuk mempersiapkan pertarungan dengan Bos Pokémon yang kuat, semua statistik Pokémon dari sisi penantang akan meningkat di "Tantangan!! Terjangan Bos".\nMisalnya, Pokémon Defender lebih mudah menarik perhatian Bos Pokémon, atau efek pemulihan dari jurus Pokémon Suporter meningkat.
 System_BossRush_Guide_Tips_11527_001	Ayo tantang Bos Pokémon dengan berbagai Pokémon!
 System_BossRush_Guide_Tips_11528_001	Tingkat Kesulitan
-System_BossRush_Guide_Tips_11529_001	Terdapat 3 tingkat kesulitan dalam "Tantangan!! Terjangan Bos", yaitu Pemula, Menengah, dan Ekstrem.\nMakin tinggi tingkat kesulitannya, makin kuat Bos Pokémon dan poin yang dapat diperoleh jadi makin banyak.
+System_BossRush_Guide_Tips_11529_001	Terdapat 3 tingkat kesulitan dalam Tantangan!! Terjangan Bos, yaitu Pemula, Menengah, dan Ekstrem.\nMakin tinggi tingkat kesulitannya, makin kuat Bos Pokémon dan poin yang dapat diperoleh jadi makin banyak.
 System_BossRush_Guide_Tips_11530_001	Bos Pokémon yang muncul di level Menengah dan Ekstrem memiliki kekuatan khusus yang berbeda-beda.\nKekuatan tersebut akan diperbarui setiap minggu.
 System_BossRush_Guide_Tips_11531_001	Barometer Tegun
 System_BossRush_Guide_Tips_11532_001	"Barometer Tegun" akan ditampilkan di bawah Barometer HP Bos Pokémon.\nBarometer Tegun akan terisi jika menggunakan jurus yang memiliki efek rintangan ke Bos Pokémon.
-System_BossRush_Guide_Tips_11533_001	Saat Barometer Tegun menjadi penuh, Bos Pokémon akan tertegun dan tidak dapat berkutik.\nKerusakan akan meningkat jika menyerang pada saat ini.
-System_BossRush_Buff_Desc_11559_001	Pertahanan Bos Pokémon meningkat!
-System_BossRush_Buff_Desc_11560_001	Pertahanan Khusus Bos Pokémon meningkat!
-System_BossRush_Buff_Desc_11561_001	Serangan Bos Pokémon meningkat!
-System_BossRush_Buff_Desc_11562_001	Serangan Khusus Bos Pokémon meningkat!
-System_BossRush_Buff_Desc_11563_001	HP maksimum Bos Pokémon meningkat!
-System_BossRush_Buff_Desc_11564_001	Kecepatan Serangan Bos Pokémon meningkat!
+System_BossRush_Guide_Tips_11533_001	Saat Barometer Tegun menjadi penuh, Bos Pokémon akan tertegun dan tidak dapat berkutik.\nKerusakan akan naik jika menyerang pada saat ini.
+System_BossRush_Buff_Desc_11559_001	Pertahanan Bos Pokémon naik!
+System_BossRush_Buff_Desc_11560_001	Pertahanan Khusus Bos Pokémon naik!
+System_BossRush_Buff_Desc_11561_001	Serangan Bos Pokémon naik!
+System_BossRush_Buff_Desc_11562_001	Serangan Khusus Bos Pokémon naik!
+System_BossRush_Buff_Desc_11563_001	HP maksimum Bos Pokémon naik!
+System_BossRush_Buff_Desc_11564_001	Kecepatan Serangan Bos Pokémon naik!
 System_BossRush_Buff_Desc_11565_001	Masa tunggu jurus Bos Pokémon dipersingkat!
 System_BossRush_Boss_Notice_11566_001	[Name:PokemonName Idx="1" ] menggunakan Badai Salju!\nDapat menghindari jurus ini jika berputar ke belakang tumpukan salju!
 System_BossRush_Boss_Notice_11567_001	[Name:PokemonName Idx="1" ] menggunakan Gelombang Serangan Listrik!\nJaga jarak dengan Pokémon teman yang tersengat listrik!

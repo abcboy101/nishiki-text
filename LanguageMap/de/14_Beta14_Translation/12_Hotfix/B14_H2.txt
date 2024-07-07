@@ -1,0 +1,90 @@
+OpsEvents_Event_Tab_19751_001	[Name:PokemonName Idx="1" ]-\nEvent-Pass
+OpsEvents_Event_Tab_19752_001	[Name:PokemonName Idx="1" ]-Event-Pass
+OpsEvents_Event_Title_19753_001	[Name:PokemonName Idx="1" ]-\nEvent-Pass
+OpsEvents_Event_Tab_19754_001	[Name:PokemonName Idx="1" ]-Event-Pass
+OpsEvents_Event_Desc_19798_001	Wenn du auf „Speichern“ drückst, wird ein Bild im „Drachenrummel“-Stil angezeigt. Du kannst das angezeigte Bild speichern, um eine Belohnung zu erhalten.\n
+Pkm_Suit_Name_19879_Common_001	Finsternis ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_19883_Common_001	Rennsport ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_19887_Common_001	Spürnase (hellblau) ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_19888_Common_001	Kimono (korallenrot) ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_19889_Common_001	Winterwärme (blau) ([Name:PokemonName Idx="1" ])
+OpsEvents_Banner_Title_19891_001	Finsternis
+OpsEvents_Banner_Title_19894_001	Rennsport
+OpsEvents_Banner_Title_19898_001	Spürnase (hellblau)
+OpsEvents_Banner_Title_19899_001	Kimono (korallenrot)
+OpsEvents_Banner_Title_19900_001	Winterwärme (blau)
+Trainner_Avatar_Frame_Source_19902_Common_001	In der Finsternis-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+OpsEvents_Item_Name_19904_001	Farbige Kontaktlinsen (blassgelb)
+OpsEvents_Item_Name_19905_001	Haarfarbe (orange)
+OpsEvents_Item_Name_19906_001	Farbige Kontaktlinsen (Drachenrummel)
+Trainner_Suit_Name_19907_001	Anmut-Set
+Trainner_Suit_Name_19908_001	Anmut-Kopfbedeckung
+Trainner_Suit_Name_19909_001	Anmut-Outfit
+Trainner_Suit_Name_19910_001	Anmut-Set (blau)
+Trainner_Suit_Name_19911_001	Anmut-Kopfbedeckung (blau)
+Trainner_Suit_Name_19912_001	Anmut-Outfit (blau)
+Trainner_Suit_Name_19913_001	Anmut-Set (lila)
+Trainner_Suit_Name_19914_001	Anmut-Kopfbedeckung (lila)
+Trainner_Suit_Name_19915_001	Anmut-Outfit (lila)
+Trainner_Suit_Name_19916_001	Trainer-Outfit (Roy)
+OpsEvents_Item_Name_19917_001	Hintergrund (Anmut)
+OpsEvents_Item_Name_19918_001	Hintergrund (Aufregung)
+OpsEvents_Event_Tab_19922_001	Anmut-Event
+OpsEvents_Event_Tab_19923_001	Anmut-Anmeldebonus
+OpsEvents_Event_Tab_19924_001	Missionen der Anmut-Herausforderung
+OpsEvents_Event_Tab_19925_001	Anmut-Punkte-\nHerausforderung
+System_Championship_Title_19926_001	[Ostasien] {0}. Zapdos-Cup
+System_Championship_Title_19927_001	[Indien] {0}. Zapdos-Cup
+System_Championship_Title_19928_001	[Lateinamerika] {0}. Zapdos-Cup
+System_Championship_Title_19929_001	[Nordamerika] {0}. Zapdos-Cup
+System_Championship_Title_19930_001	[Europa] {0}. Zapdos-Cup
+OpsEvents_Event_Tab_19931_001	Abwehrgerangel
+OpsEvents_Event_Tab_19932_001	Geschenktausch
+OpsEvents_Event_Tips_19933_001	{0} Drachen-Herausforderungs-Münze[Grm:Qty P="n" ] gegen {1} eintauschen? Du kannst maximal {2} eintauschen.
+Pkm_Skill_Desc_18761_002	Der Anwender lädt seine Kraft auf, springt dann zur ausgewählten Stelle und greift an.\nJe länger er seine Kraft auflädt, desto weiter kann er springen.\nWenn der Anwender seine Kraft für eine bestimmte Zeit oder länger auflädt, wird ihm bei seinem Sprung ein Schild gewährt. Zudem werden gegnerische Pokémon, welche der Anwender bei der Landung trifft, hochgeschleudert.
+OpsEvents_Item_Name_19935_001	Rahmen (Saison 20)
+OpsEvents_Item_Name_19936_001	Hintergrund (Saison 20)
+OpsEvents_Item_Name_19937_001	Sticker (Saison 20)
+OpsEvents_Events_Tips_19989_001	Bitte versuche dich zuerst an der vorherigen Herausforderung.
+System_Achievement_Desc_19657_002	Schwäche mithilfe von Hadronen-Motor insgesamt {0}-mal die Abwehr einer gegnerischen Punktezone.
+Pkm_Skill_Desc_19369_002	Wenn das Pokémon mit dieser Fähigkeit ein Pokémon des gegnerischen Teams mit einer Attacke trifft, erzeugt es ein Elektrofeld.\nDas Pokémon kann einen Teil seiner gesammelten Aeos-Energie verbrauchen, um die Wirkungsfläche des erzeugten Elektrofelds zu vergrößern.\nBefinden sich das Pokémon mit dieser Fähigkeit oder verbündete Pokémon innerhalb dieses Elektrofelds, fügen ihre Attacken zusätzlichen Schaden zu und sie können nicht in Schlaf versetzt werden.\nDas Elektrofeld verstärkt zudem die in gegnerischen Punktezonen erzielten Treffer des verbündeten Teams und schwächt die Treffer des gegnerischen Teams.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+GameMode_Arena2_001	Zwangloser Kampf
+Tutorial_NPCDialog_20011_1_002	Willkommen bei den <color=#ff7c00>Schnellen Kämpfen</color>! Diese unterscheiden sich im Vergleich zu Zwanglosen Kämpfen hinsichtlich des Veranstaltungsorts, der Kampfdauer und der Regeln. Der <color=#ff7c00>Veranstaltungsort wechselt übrigens täglich</color>, also mach dich besser im Vorfeld über die Regeln jeder Karte schlau!
+ActivityBase_Standard_Battle_002	Nimm an {0} Zwanglosen [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+Report_Feedback_Tips_002	Konten mit weniger als 80 Fairplay-Punkten können nicht mehr an Rangkämpfen teilnehmen. Mit weniger als 60 Fairplay-Punkten ist die Teilnahme an Zwanglosen Kämpfen im Kampfmodus „Zufälliges Match“ nicht mehr möglich. Denk daran, dich in Unite-Kämpfen deinen Mitspielern gegenüber stets fair zu verhalten.
+Credit_LevelLabel4_002	Keine Teilnahme an Zwanglosen Kämpfen im Kampfmodus „Zufälliges Match“
+Match_Sccessee_NoSure_PromptBox_Tips_002	Fairplay-Punkte können je nach Kampfmodus verdient werden, wenn du dich besonders fair verhältst:\n\nZwangloser Kampf – Zufälliges Match: +2 Pkt.\nZwangloser Kampf – CPU-Match: +1 Pkt.\nRangkampf: +2 Pkt.\n\nDu kannst jeden Tag bis zu 5 Fairplay-Punkte verdienen.
+HelpSystem_TextContent_28_002	Es gibt fünf Arten von Ranglisten:\n\n1. Spieler-Rangliste:\nHier werden Spieler basierend auf dem Rang aufgelistet, den sie in Rangkämpfen erreicht haben. Bei Spielern mit demselben Rang entscheidet die Anzahl ihrer ♦ darüber, wie weit oben sie auf der Rangliste stehen.\n\n2. Pokémon-Rangliste:\nHier werden Spieler basierend auf ihrer Siegesrate mit bestimmten Pokémon aufgelistet. Bei gleicher Siegesrate entscheidet die Gesamtzahl der Siege über die Platzierung.\n\n3. „Sehr gut“-Rangliste:\nHier werden Spieler basierend auf der Anzahl von „Sehr gut!“ aufgelistet, die sie in Kämpfen erhalten haben.\n\n4. Punkte-Rangliste:\nHier werden Spieler basierend auf der höchsten Gesamtpunktzahl aufgelistet, die sie in einem einzelnen Rangkampf erreicht haben. Die Gesamtpunktzahl aus anderen Kampfmodi zählt nicht.\n\n5. Siegesserien-Rangliste:\nHier werden Spieler basierend auf ihrer längsten erreichten Siegesserie aufgelistet. Die Siegesserien werden nach Zwanglosen Kämpfen, Rangkämpfen und Schnellen Kämpfen getrennt aufgeschlüsselt.
+SystemHelp_MapHelpTitle_3_002	Zwanglose Kämpfe
+Mail_TextContent_11_002	In deinem Kampf am {0} wurde der Verstoß „{1}“ nachgewiesen. Dafür erhält dieses Konto einen Fairplay-Punktabzug.\nAbgezogene Fairplay-Punkte: {2}\nVerbleibende Fairplay-Punkte: {3}\n\nKonten mit weniger als 80 Fairplay-Punkten können nicht mehr an Rangkämpfen teilnehmen. Mit weniger als 60 Fairplay-Punkten ist die Teilnahme an Zwanglosen Kämpfen im Kampfmodus „Zufälliges Match“ nicht mehr möglich. Denk daran, dich in Unite-Kämpfen deinen Mitspielern gegenüber stets fair zu verhalten.
+Mail_TextContent_12_002	In deinem Kampf am {0} wurde der Verstoß „{1}“ festgestellt. Dafür erhält dieses Konto einen Fairplay-Punktabzug.\nAbgezogene Fairplay-Punkte: {2}\nVerbleibende Fairplay-Punkte: {3}\n\nKonten mit weniger als 80 Fairplay-Punkten können nicht mehr an Rangkämpfen teilnehmen. Mit weniger als 60 Fairplay-Punkten ist die Teilnahme an Zwanglosen Kämpfen im Kampfmodus „Zufälliges Match“ nicht mehr möglich. Denk daran, dich in Unite-Kämpfen deinen Mitspielern gegenüber stets fair zu verhalten.
+System_Behaviour_Notice_Email_12029_003	In deinem Kampf am {0} wurde der Verstoß „{1}“ festgestellt. Dafür erhält dieses Konto einen Fairplay-Punktabzug.\nAbgezogene Fairplay-Punkte: {2}\nVerbleibende Fairplay-Punkte: {3}\nDurch diesen Kampf erhaltene Belohnungen wurden um {4} % verringert.\n\nKonten mit weniger als 80 Fairplay-Punkten können nicht mehr an Rangkämpfen teilnehmen. Mit weniger als 60 Fairplay-Punkten ist die Teilnahme an Zwanglosen Kämpfen im Kampfmodus „Zufälliges Match“ nicht mehr möglich. Denk daran, dich in Unite-Kämpfen deinen Mitspielern gegenüber stets fair zu verhalten.
+System_Behaviour_Notice_Email_12030_003	In deinem Kampf am {0} wurde der Verstoß „{1}“ festgestellt. Dafür erhält dieses Konto einen Fairplay-Punktabzug.\nAbgezogene Fairplay-Punkte: {2}\nVerbleibende Fairplay-Punkte: {3}\nDurch diesen Kampf erhaltene Belohnungen wurden um {4} % verringert.\nAuch wenn du diesen Kampf gewonnen hast, wurde dein Rang nicht erhöht.\n\nKonten mit weniger als 80 Fairplay-Punkten können nicht mehr an Rangkämpfen teilnehmen. Mit weniger als 60 Fairplay-Punkten ist die Teilnahme an Zwanglosen Kämpfen im Kampfmodus „Zufälliges Match“ nicht mehr möglich. Denk daran, dich in Unite-Kämpfen deinen Mitspielern gegenüber stets fair zu verhalten.
+Lobby_Arena_Short_003	Zwangloser Kampf
+Lobby_Arena_Short_004	Zwangloser Kampf
+System_Help_Desc_32_003	1. Zu Beginn verfügen Spieler über {0} Fairplay-Punkte, die zwischen {1} und {2} fluktuieren können.\n\n2. Fairplay-Punkte werden für die nachfolgenden Verstöße abgezogen:\nVerlassen einer erfolgreichen Spielersuche: −{3} Pkt.\nKurzzeitige Untätigkeit im Kampf: −{4} Pkt.\nLangfristige Untätigkeit im Kampf: −{5} Pkt.\nBöswillige Untätigkeit im Kampf: −{6} Pkt.\n\n3. Fairplay-Punkte können je nach Kampfmodus verdient werden, wenn du dich besonders fair verhältst:\nZwangloser Kampf – Zufälliges Match: +{7} Pkt.\nZwangloser Kampf – CPU-Match: +{8} Pkt.\nRangkampf: +{9} Pkt.\n\n4. Du kannst jeden Tag bis zu {10} [Grm:Qty S="Fairplay-Punkt" P="Fairplay-Punkte" Idx="10" ] verdienen.
+Guild_Label_5265_002	Zwanglose Kämpfe
+System_PkmPreview_Help_Content_7348_003	Das Unite-Kampfbüro stellt für einige Pokémon kostenlose Unite-Lizenzen für Zwanglose und Schnelle Kämpfe bereit.\n<color=#ff6e18>Hinweis: Diese können nicht in Rangkämpfen verwendet werden.</color>\n\nDiese Auswahl an kostenlos verfügbaren Unite-Lizenzen ändert sich jeden Montag um 01:00 Uhr MEZ.\n\nWelche Pokémon gerade kostenlos zur Verfügung stehen, erkennst du daran, dass sie in der Übersicht mit einem Uhr-Symbol versehen sind.\nHinweis: Bei Pokémon, deren Unite-Lizenzen du bereits besitzt, wird dieses Symbol nicht angezeigt.
+OpsEvent_Event_Title_5910_004	Sämtliche Unite-Lizenzen sind in Zwanglosen und Schnellen Kämpfen verfügbar!
+OpsEvent_TaskDesc_5680_002	Gewinne {0} [Grm:Qty S="Zwanglosen Kampf" P="Zwanglose Kämpfe" ], in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst.
+EventCenter_EventDesc_6041_002	Wenn du an Unite-Kämpfen teilnimmst und Schneeflocken einsammelst, kannst du die Teile des Fotos, die von den Silhouetten verdeckt werden, aufdecken. Gib dein Bestes und erhalte Belohnungen, indem du viele Schneeflocken einsammelst und das Foto vervollständigst!\n\nDie Anzahl der erhältlichen Schneeflocken unterscheidet sich je nach Karte und Kampfmodus:\n・Schneeballschlacht in Glacia[Grm:nbsp ]City: {0}\n・Glacia[Grm:nbsp ]City, Mare-Stadion, Aura-Park: {1}\n・Zwanglose Kämpfe: {2}\n・Rangkämpfe: {3}\n\nPro Tag kannst du bis zu {4} [Grm:Qty S="Schneeflocke" P="Schneeflocken" Idx="4" ] erhalten.
+OpsEvents_Desc_8069_002	Wenn du während dieses Events die erforderliche Gesamtpunktzahl eines Tages erreichst, kannst du die Belohnungen für diesen Tag erhalten. Du kannst Punkte in Rangkämpfen, Zwanglosen Kämpfen und Schnellen Kämpfen sammeln (CPU-Matches sind ausgeschlossen).
+System_PkmPreview_Help_Content_7348_004	Das Unite-Kampfbüro stellt allen Trainern für einige Pokémon kostenlose Unite-Lizenzen für Zwanglose und Schnelle Kämpfe bereit.\n<color=#ff6e18>Hinweis: Diese können nicht in Rangkämpfen verwendet werden.</color>\n\nDiese Auswahl an kostenlos verfügbaren Unite-Lizenzen ändert sich wöchentlich zum folgenden Zeitpunkt: <color=#ff6e18>{0} Uhr</color>.\n\nWelche Pokémon gerade kostenlos zur Verfügung stehen, erkennst du daran, dass sie in der Übersicht links oben mit einem Uhr-Symbol versehen sind.\nHinweis: Bei Pokémon, deren Unite-Lizenzen du bereits besitzt, wird dieses Symbol nicht angezeigt. Dies gilt auch für jene Wochen, in denen die entsprechenden Unite-Lizenzen kostenlos verfügbar sind.
+System_Achievement_Help_Desc_9909_003	1. Fortschritt in Erfolgsmissionen kann nur durch Zwanglose Kämpfe, Rangkämpfe und Schnelle Kämpfe erzielt werden.\n2. Die Anzahl an Missionen wird sich in Zukunft erhöhen. Der Missionsfortschritt zählt erst ab dem Zeitpunkt, an dem eine Mission verfügbar ist.\n(CPU-Matches werden dem Fortschritt in Erfolgsmissionen nicht angerechnet.)
+System_Game_Mode_Desc_12215_002	Im Modus „[Name:ModeName Idx="1" ]“ kannst du Tickets verwenden, um dich Herausforderungen zu stellen.\nWährend des Events können berühmte Trainer als Gegner in Kämpfen erscheinen.\nEs gibt zwei Arten von Tickets, die verwendet werden können: Trainerkampf-Tickets und Trainerkampf-Tickets (kostenlos).\nJeweils ein Trainerkampf-Ticket (kostenlos) wird jeden Tag beim Anmelden automatisch an deine Itembox geschickt.\nTrainerkampf-Tickets können im Aeos-Supermarkt erhalten werden.
+Pkm_Skill_Desc_18783_002	Dem Anwender wird ein Schild gewährt und sein nächster Standardangriff wird zu einem verstärkten Angriff, der zudem zusätzlichen Schaden zufügt.
+OpsEvents_Mail_Title_20156_001	Anmeldebonus für 6 Monate in Folge
+OpsEvents_Mail_Content_20157_001	Vielen Dank, dass du dich 6 Monate in Folge angemeldet hast!\nDu hast einen Trainer-Sticker mit einem Stern erhalten, der nur an Trainer vergeben wird, die Pokémon[Grm:nbsp ]UNITE 6 Monate lang regelmäßig gespielt haben.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Title_20158_001	Anmeldebonus für 12 Monate in Folge
+OpsEvents_Mail_Content_20159_001	Vielen Dank, dass du dich 12 Monate in Folge angemeldet hast!\nDu hast einen Trainer-Sticker mit zwei Sternen erhalten, der nur an Trainer vergeben wird, die Pokémon[Grm:nbsp ]UNITE ein Jahr lang regelmäßig gespielt haben.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Title_20160_001	Anmeldebonus für 24 Monate in Folge
+OpsEvents_Mail_Content_20161_001	Vielen Dank, dass du dich 24 Monate in Folge angemeldet hast!\nDu hast einen Trainer-Sticker mit drei Sternen erhalten, der nur an Trainer vergeben wird, die Pokémon[Grm:nbsp ]UNITE zwei Jahre lang regelmäßig gespielt haben.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Title_20162_001	Anmeldebonus für Langzeitnutzer (Aeos-Münzen)
+OpsEvents_Mail_Content_20163_001	Vielen Dank, dass du dich über einen langen Zeitraum regelmäßig angemeldet hast!\nDu hast 2.000 Aeos-Münzen als Anmeldebonus für deine kontinuierliche Nutzung geschenkt bekommen.\nAnmeldeboni für Langzeitnutzer werden monatlich an Trainer vergeben, die sich über einen Zeitraum von mehr als 6 Monaten jeden Monat anmelden.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Title_20164_001	Anmeldebonus für Langzeitnutzer (Angebotscoupon)
+OpsEvents_Mail_Content_20165_001	Vielen Dank, dass du dich über einen langen Zeitraum regelmäßig angemeldet hast!\nDu hast einen Angebotscoupon für Holowear als Anmeldebonus für deine kontinuierliche Nutzung geschenkt bekommen.\nAnmeldeboni für Langzeitnutzer werden monatlich an Trainer vergeben, die sich über einen Zeitraum von mehr als 6 Monaten jeden Monat anmelden.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Title_20166_001	Anmeldebonus für Langzeitnutzer (Items)
+OpsEvents_Mail_Content_20167_001	Vielen Dank, dass du dich über einen langen Zeitraum regelmäßig angemeldet hast!\nDu hast diese Items als Anmeldebonus für deine kontinuierliche Nutzung geschenkt bekommen.\nAnmeldeboni für Langzeitnutzer werden monatlich an Trainer vergeben, die sich über einen Zeitraum von mehr als 6 Monaten jeden Monat anmelden.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Content_20174_001	Vielen Dank, dass du dich über einen langen Zeitraum regelmäßig angemeldet hast!\nDu hast Aeos-Münzen als Anmeldebonus für deine kontinuierliche Nutzung geschenkt bekommen.\nAnmeldeboni für Langzeitnutzer werden monatlich an Trainer vergeben, die sich über einen Zeitraum von mehr als 6 Monaten jeden Monat anmelden.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Event_Tips_20187_001	Verwende {0}-mal ein Holowear-Effektspray.
+OpsEvents_Task_Desc_19607_002	Besiege {0}-mal 1 Pokémon des Gegner-Teams mit einem verstärkten Angriff von [Name:PokemonName Idx="1" ].

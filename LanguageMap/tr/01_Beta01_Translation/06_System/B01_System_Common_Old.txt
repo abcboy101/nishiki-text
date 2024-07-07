@@ -356,7 +356,7 @@ BattleResync	Yeniden bağlanılıyor...
 TalentGrowthReplaceLearningPanelTitle2	Pokémon aşağıdaki iki hareketten seçtiğiniz birini öğrenebilir.
 NewbieGift_TitleDesc	Giriş bonusları her gün TSİ[Grm:nbsp ]03:00'te güncellenir. Giriş yaparak ödüllerinizi alın!
 BattleSettings_Control_SkillLock	Hareket Nişan Alma Ayarları
-Switch_UseItemNum_Confirm	{name1}? How many would you like to use?
+Switch_UseItemNum_Confirm	Kaç tane {name1} kullanmak istersiniz?
 BattleSettings_Control_TitleSkillOp	Pokémon Hareket Kontrolleri
 Ranking_ChangeSuccess	Değişiklik başarılı.
 RoleCreate_RoleConfirm	Bu ayrıntılarla onaylansın mı?
@@ -432,7 +432,7 @@ Mail_ConfirmDeleteSingleMail	Mesaj silinsin mi?
 InBattle_RetryReCon	Yeniden bağlanılamadı.
 BattleSettings_Control_CancelMode_CancelSkill	İptal
 RoleCreate_NameLabel	Trainer: 
-FriendSys_SendFinish	Request Sent
+FriendSys_SendFinish	İstek gönderildi
 RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
 BattleSettings_Control_Controller_Adjust	Ayarla
 Settlement_Time_Min	{0}.{1}
@@ -852,7 +852,7 @@ TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Maç Eşyası Seçin
 TrainerItem_Skill_CD	Dolum Süresi: {0} sn
 TrainerJourney_Tips_Item	Bu ödülün kilidini açmak için maçlardan daha fazla Maç Puanı kazanın.
-Use_Avatar_Tip	You do not own the Unite license necessary to use that Pokémon Holowear.
+Use_Avatar_Tip	Bu Pokémon Hologiysisini kullanabilmek için gereken Unite lisansına sahip değilsiniz.
 Use_Time_Ntf	Eşyanın beş dakikadan az süresi kaldı.
 Name_ChangeCard_001	İsim Değiştirme Kartı
 SystemUnlock_Tips	{1}, {0}. Eğitmen seviyesinde açılır.

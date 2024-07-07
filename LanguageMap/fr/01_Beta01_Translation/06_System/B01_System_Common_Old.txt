@@ -576,9 +576,9 @@ BattleSettings_SetDefault_NS	Paramètres par défaut
 BattleSettings_System_Name	Afficher les noms de Dresseurs
 BattleSettings_System_Outline	Contours
 BattleSettings_Voice	Paramètres du chat vocal
-BattleSettings_Voice_Headset	On vous appelle...
-BattleSettings_Voice_HeadsetRange	Entrée audio
-BattleSettings_Voice_Micro	Appel en cours...
+BattleSettings_Voice_Headset	Réception
+BattleSettings_Voice_HeadsetRange	Filtre audio
+BattleSettings_Voice_Micro	Émission
 BattleSettings_Voice_MicroRange	Sortie audio
 BattleSettings_Voice_Title	Chat vocal
 System_Activity_Title_001	Évènements
@@ -638,7 +638,7 @@ HeadFrame_Detail_Empty_Tip	Choisissez un cadre à gauche pour voir les détails.
 HeadFrame_Detail_Tip_Avatar	À obtenir avec un Holo-costume
 HeadFrame_Filter_Prompt_ShowText	Recherche par méthode d'obtention
 HeldItem_List_UnSelect_Text	Veuillez choisir un objet.
-ItemUse_GetAward_ConfrimTip	Voulez-vous ces objets[Grm:nbsp ]?
+ItemUse_GetAward_ConfrimTip	Est-ce que cela vous convient[Grm:nbsp ]?
 ItemUse_GetAward_Select_ItemNumTip	Choisissez des objets ({0}/{1}).
 LeaveFashionShop	Voulez-vous arrêter de faire les boutiques[Grm:nbsp ]? Tous les échanges inachevés seront annulés.
 OutSideBag_Title_001	Inventaire

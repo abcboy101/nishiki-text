@@ -33,7 +33,7 @@ System_Item_Tab_18804_001	-{0}
 System_Shop_Item_Btn_18805_001	Ver cupones
 System_Shop_Item_Tips_18808_001	Cupones restantes: {0}
 System_Shop_Item_Btn_18809_001	Ver cupones
-System_Shop_Purchase_Tips_18810_001	¿Quieres adquirir este artículo con {0}[Grm:nbsp ]<emoji=502>?\n\n(Se han descontado {2}[Grm:nbsp ]<emoji=502> por usar un cupón de descuento del {1}[Grm:nbsp ]% en gemas Æos).
+System_Shop_Purchase_Tips_18810_001	¿Quieres adquirir este artículo con {0}[Grm:nbsp ]<emoji=502>?\n(Se han descontado {2}[Grm:nbsp ]<emoji=502> por usar un cupón de descuento del {1}[Grm:nbsp ]% en gemas Æos).
 System_Item_Name_18816_001	Cupón de descuento de {0} gemas Æos
 System_Item_Desc_18817_001	Permite aplicar un descuento de {0} gema[Grm:Qty P="s" ] Æos al utilizarlas para adquirir un artículo de moda en el Bazar Æos. Solo se puede usar un cupón por artículo y no se puede combinar con otros descuentos.\n\nCaduca el {1}, cuando se convertirá en {2} [Grm:Qty S="cupón" P="cupones" Idx="2" ] Æos que se te enviará[Grm:Qty P="n" Idx="2" ] en un mensaje.
 System_Item_Desc_Common_18818_001	Permite aplicar un descuento de {0} gema[Grm:Qty P="s" ] Æos al utilizarlas para adquirir la licencia Unite de [Name:PokemonName Idx="1" ] en el CCU. Solo se puede usar un cupón por artículo y no se puede combinar con otros descuentos.\n\nCaduca el {1}, cuando se convertirá en {2} [Grm:Qty S="cupón" P="cupones" Idx="2" ] Æos que se te enviará[Grm:Qty P="n" Idx="2" ] en un mensaje.

@@ -1,5 +1,5 @@
-Trainner_Avatar_Desc_12096_Common_001	Disertai dengan Wujud Kapten: [Name:PokemonName Idx="1" ]
-Trainner_Avatar_Desc_12097_001	Disertai dengan Wujud Pesta Kostum: [Name:PokemonName Idx="1" ]
+Trainner_Avatar_Desc_12096_Common_001	Disertai dengan Wujud Kapten [Name:PokemonName Idx="1" ]
+Trainner_Avatar_Desc_12097_001	Disertai dengan Wujud Pesta Kostum [Name:PokemonName Idx="1" ]
 System_Version_Update_Tips_12866_001	Perbarui game ke versi terbaru untuk ikut serta ke dalam acara ini.
 OpsEvents_Event_Name_12872_001	Bonus Login Halloween
 OpsEvents_Event_Name_12873_Common_001	Hadiah Tantangan [Name:MapName Idx="1" ]
@@ -8,17 +8,17 @@ OpsEvents_Event_Name_12876_001	Banyak barang yang tersedia dengan harga diskon!\
 OpsEvents_Task_Desc_12884_001	Kenakan Tekel Labu sebanyak {0} kali setelah lawan memakai labu
 OpsEvents_Event_Desc_13098_001	Terdapat acara yang tidak dapat ditampilkan dikarenakan versi game yang lama.\nSilakan lakukan pembaruan game ke versi terbaru.
 Pkm_Skill_Name_13252_001	Ilusi
-Pkm_Skill_Name_13254_001	Cakaran Tidak Teratur
+Pkm_Skill_Name_13254_001	Cakaran Kacau
 Pkm_Skill_Name_13257_001	Potongan Iai
 Pkm_Skill_Name_13258_001	Potongan Iai+
 Pkm_Skill_Desc_13263_001	Berubah wujud secara acak menjadi Pokémon lawan atau Pokémon liar.\nKembali ke wujud semula ketika menerima kerusakan, melakukan Serangan Dasar, atau menggunakan jurus.
-Pkm_Skill_Desc_13264_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Jumlah kerusakan yang disebabkan meningkat.
+Pkm_Skill_Desc_13264_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Jumlah kerusakan yang disebabkan naik.
 Pkm_Skill_Desc_13265_001	Berpacu ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan.
 Pkm_Skill_Desc_13266_001	Berpacu ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan.\nJika mengenai Pokémon lawan, dapat menggunakan jurus ini sekali lagi untuk sesaat.
 Pkm_Skill_Desc_13267_001	Berpacu ke arah yang ditunjuk, menyebabkan kerusakan dan membuat Pokémon lawan tidak dapat berkutik untuk sesaat.\nJika jurus mengenai Pokémon lawan di sekitar titik akhir pacuan, tidak membuat Pokémon tersebut tidak dapat berkutik, melainkan menghempaskan Pokémon tersebut.
 Pkm_Skill_Desc_13268_001	Peningkatan: Durasi hempasan diperpanjang.
 Pkm_Skill_Desc_13269_001	Berpacu ke arah yang ditunjuk, menyebabkan kerusakan ke Pokémon lawan, dan memulihkan HP sendiri.
-Pkm_Skill_Desc_13270_001	Peningkatan: Meningkatkan jumlah HP yang dipulihkan oleh jurus.
+Pkm_Skill_Desc_13270_001	Peningkatan: Menaikkan jumlah HP yang dipulihkan oleh jurus.
 Pkm_Skill_Desc_13271_001	Jika menggunakan jurus, pergerakan berubah menjadi serangan berpacu untuk sesaat.\nSetelah serangan berpacu, terjadi Peningkatan Serangan khusus pada Serangan Dasar berikutnya.\nJika jurus lain atau Peningkatan Serangan khusus mengenai Pokémon lawan selama masa efek jurus, durasi efek jurus akan diperpanjang dan dapat menggunakan jurus Main Tebas sekali lagi.\nJika bergerak saat jurus Main Tebas tidak bisa digunakan, masa efek jurus akan berakhir.\nJika jurus atau Peningkatan Serangan khusus mengenai Pokémon lawan sebanyak total enam kali selama masa efek jurus, melompat ke atas dan menyebabkan kerusakan dengan menebas area tertentu saat mendarat.\nHP akan pulih jika serangan saat mendarat mengenai Pokémon lawan.\nSaat melompat ke atas, dapat menggunakan jurus Shadow Claw dan Potongan Iai, serta dapat bergerak pada jarak tertentu.
 Pkm_Skill_Desc_13272_001	Peningkatan: Masa tunggu jurus dipersingkat.
 Pkm_Skill_Desc_13273_001	Menyebabkan kerusakan dengan berpacu ke arah yang ditunjuk dan mempersingkat masa tunggu semua jurus.\nJika jurus ini mengenai Pokémon lawan, menandai titik awal berpacu untuk sesaat, lalu dapat menggunakan jurus ini sekali lagi.\nJika menggunakan jurus ini sekali lagi, berpacu lagi ke titik yang ditandai, memberikan kerusakan ke Pokémon lawan yang tertabrak di jalur pacuan, dan menandai titik awal berpacu yang baru.\nJika menggunakan jurus lain saat tanda sedang aktif, tanda akan berpindah ke titik jurus digunakan.\nJika Serangan Tipuan atau jurus lainnya mengenai Pokémon lawan sebanyak empat kali tanpa memutuskan tanda, pola Serangan Tipuan berikutnya akan berubah.\nJika menggunakan Serangan Tipuan yang telah berubah pola, menerjang dan menyebabkan kerusakan ke Pokémon lawan yang ditunjuk, kemudian mendarat ke arah yang ditunjuk.

@@ -12,19 +12,19 @@ System_Background_Share_Desc_14511_001	Latar Belakang Utama {0}
 System_Background_Tag_14512_001	Acara
 System_Background_FootNote_14513_001	Ganti latar belakang utama
 System_Settings_Option_14517_001	Tampilkan pesan ketika level Pokémon naik
-OpsEvents_Rewards_Desc_14519_Common_001	Dapat memperoleh hadiah jika memiliki Wujud Kotak-Kotak: [Name:PokemonName Idx="1" ].
-Pkm_Suit_Name_14526_Common_001	Wujud Hantu:\n[Name:PokemonName Idx="1" ]
-Pkm_Avatar_Frame_Desc_14527_Common_001	Disertai dengan Wujud Hantu: [Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_14528_Common_001	Stiker (Wujud Hantu: [Name:PokemonName Idx="1" ])
-Pkm_Suit_Name_14529_Common_001	Wujud Anggun:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Desc_14530_Common_001	Disertai dengan Wujud Anggun: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14531_001	Wujud Ilmuwan:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14537_Common_001	Wujud Penjelajah:\n[Name:PokemonName Idx="1" ]
+OpsEvents_Rewards_Desc_14519_Common_001	Dapat memperoleh hadiah jika memiliki Wujud Kotak-Kotak [Name:PokemonName Idx="1" ].
+Pkm_Suit_Name_14526_Common_001	Wujud Hantu\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Frame_Desc_14527_Common_001	Disertai dengan Wujud Hantu [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_14528_Common_001	Stiker (Wujud Hantu [Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_14529_Common_001	Wujud Anggun\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Desc_14530_Common_001	Disertai dengan Wujud Anggun [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14531_001	Wujud Ilmuwan\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14537_Common_001	Wujud Penjelajah\n[Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_14541_001	Wujud Hantu
 Pkm_Suit_Name_14542_001	Wujud Anggun
 Pkm_Suit_Name_14543_001	Wujud Ilmuwan
 Pkm_Suit_Name_14545_001	Wujud Penjelajah
-OpsEvents_Item_Name_14548_Common_001	Stiker (Wujud Kotak-Kotak: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_14548_Common_001	Stiker (Wujud Kotak-Kotak [Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_14561_001	Stiker (Hantu)
 OpsEvents_Item_Name_14562_001	Bingkai (Hantu)
 OpsEvents_Item_Name_14563_001	Latar Belakang (Hantu)
@@ -42,7 +42,7 @@ Pkm_Skill_Desc_14655_001	Terjadi Peningkatan Serangan pada Serangan Dasar setiap
 Pkm_Skill_Desc_14656_001	Meluncurkan bola api kecil, menyebabkan kerusakan, menurunkan Kecepatan Gerakan, dan menyebabkan kondisi terbakar ke Pokémon lawan yang terkena. Dapat menggunakan jurus ini sekali lagi sesaat setelah jurus digunakan.
 Pkm_Skill_Desc_14657_001	Memperlihatkan ilusi ke Pokémon lawan di dalam area terdampak, menyebabkan kerusakan, dan memberikan tanda ke Pokémon tersebut. Jika menyebabkan kerusakan sekali lagi ke Pokémon lawan yang memiliki tanda, Pokémon tersebut akan menjadi tidak berkutik untuk sesaat.
 Pkm_Skill_Desc_14658_001	Menyemburkan api ke arah yang ditunjuk, menyebabkan kerusakan dan kondisi terbakar ke Pokémon lawan. Semburan api meledak di ujungnya, menyebabkan kerusakan yang lebih besar. Jika ledakan tersebut mengenai Pokémon lawan, masa tunggu jurus ini akan dipersingkat.
-Pkm_Skill_Desc_14659_001	Peningkatan: Pada saat ledakan ujung api mengenai Pokémon lawan, kerusakan yang disebabkan Pokémon ini meningkat untuk sesaat.
+Pkm_Skill_Desc_14659_001	Peningkatan: Pada saat ledakan ujung api mengenai Pokémon lawan, kerusakan yang disebabkan Pokémon ini naik untuk sesaat.
 Pkm_Skill_Desc_14660_001	Menciptakan zona yang dikelilingi oleh kekuatan misterius, membuat ilusi meja dan kursi di dalamnya. Pokémon lawan yang menyentuh ilusi akan menerima kerusakan dan Kecepatan Gerakannya menurun. Kecepatan Gerakan Pokémon lawan yang menginjak batas zona juga menurun.
 Pkm_Skill_Desc_14661_001	Peningkatan: Efek penurunan Kecepatan Gerakan yang dikenakan ke Pokémon lawan meningkat.
 Pkm_Skill_Desc_14662_001	Melakukan lemparan api berbentuk parabola ke area yang ditunjuk secara beruntun, menyebabkan kerusakan dan kondisi terbakar (Maks. {0} kali).\nMendapatkan 1 energi panas jika membuat api mengenai Pokémon lawan. Jika menggunakan jurus sekali lagi setelah jurus digunakan, meluncurkan api yang akan meledak, menyebabkan kerusakan sesuai dengan jumlah energi panas yang dimiliki, dan menyebabkan kondisi terbakar. Serangan Dasar tidak dapat digunakan untuk sesaat setelah serangan tahap kedua.
@@ -67,23 +67,23 @@ Pkm_Skill_Desc_14683_001	Menetralkan efek saat menerima efek yang membuat Pokém
 Pkm_Skill_Desc_14684_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menerjang Pokémon lawan dan menyebabkan kerusakan, lalu di saat bersamaan memulihkan HP diri sendiri. Makin sedikit sisa HP diri sendiri, makin banyak jumlah HP yang dipulihkan.
 Pkm_Skill_Desc_14685_001	Menembakkan cahaya berbentuk bintang, menyebabkan kerusakan, dan memberikan tanda ke Pokémon lawan. Kecepatan Gerakan diri sendiri naik saat berada di dekat Pokémon yang ditandai. Terjadi Peningkatan Serangan pada Serangan Dasar berikutnya jika menyebabkan kerusakan kepada Pokémon yang ditandai.
 Pkm_Skill_Desc_14686_001	Menyebabkan kerusakan kepada Pokémon lawan di sekitar dengan berpura-pura menangis, serta menurunkan Pertahanan dan Pertahanan Khususnya. Di saat bersamaan, Pokémon ini mendapatkan efek perisai.
-Pkm_Skill_Desc_14687_001	Menatap Pokémon lawan dengan tatapan jahatnya yang membuat terpaku dan menciptakan zona hitam di sekeliling Pokémon tersebut untuk sesaat. Pokémon lawan yang tertatap tidak dapat melarikan diri dari zona hitam. Terjadi Peningkatan Serangan pada Serangan Dasar ketika Pokémon ini berada di dalam zona hitam dan kerusakan yang disebabkan meningkat.
+Pkm_Skill_Desc_14687_001	Menatap Pokémon lawan dengan tatapan jahatnya yang membuat terpaku dan menciptakan zona hitam di sekeliling Pokémon tersebut untuk sesaat. Pokémon lawan yang tertatap tidak dapat melarikan diri dari zona hitam. Terjadi Peningkatan Serangan pada Serangan Dasar ketika Pokémon ini berada di dalam zona hitam dan kerusakan yang disebabkan naik.
 Pkm_Skill_Desc_14688_001	Peningkatan: Durasi zona hitam aktif diperpanjang.
 Pkm_Skill_Desc_14689_001	Membuat harapan untuk Pokémon teman, memulihkan HP Pokémon tersebut jika harapan terkabul. Memerlukan sejumlah waktu sampai harapan itu terkabul, tetapi kerusakan yang diterima oleh Pokémon teman yang diberikan harapan dikurangi. Jika Pokémon tersebut KO sebelum harapannya terkabul, harapan itu akan diwariskan ke Pokémon teman terdekat.
-Pkm_Skill_Desc_14690_001	Peningkatan: Kerusakan yang diterima sampai harapan terkabul makin dikurangi. HP yang dipulihkan ketika harapan terkabul meningkat.
+Pkm_Skill_Desc_14690_001	Peningkatan: Kerusakan yang diterima sampai harapan terkabul makin diturunkan. HP yang dipulihkan ketika harapan terkabul naik.
 Pkm_Skill_Desc_14691_001	Menerjang dan menyebabkan kerusakan ke Pokémon lawan yang tertabrak serta menurunkan Kecepatan Gerakan Pokémon tersebut. Dapat menggunakan jurus ini sekali lagi jika terjangan mengenai Pokémon lawan. Jika menggunakan jurus ini sekali lagi, menyebabkan kerusakan dan menurunkan Kecepatan Gerakan Pokémon lawan yang terkena dengan mengibaskan ekor secara horizontal, serta membuatnya terdorong. Makin besar Serangan Pokémon lawan yang menerima kerusakan tahap pertama jurus ini, makin besar kerusakan yang disebabkan kepada Pokémon tersebut pada tahap kedua jurus ini.
 Pkm_Skill_Desc_14692_001	Peningkatan: Terjadi Peningkatan Serangan pada Serangan Dasar setelah menggunakan jurus.
 Pkm_Skill_Desc_14693_001	Menyebabkan kerusakan ke Pokémon lawan di sekitar dengan berteriak seolah-olah sedang mengomel, lalu menurunkan Serangan, Serangan Khusus, dan Kecepatan Gerakan lawan. Di saat bersamaan, Pokémon ini mendapatkan efek perisai. Setelah berteriak secara terus-menerus dalam jangka waktu tertentu, teriakan terakhirnya menyebabkan Pokémon lawan di sekitar tidak berkutik, Serangan dan Serangan Khusus makin diturunkan. Efek penurunan Serangan dan Serangan Khusus dapat ditumpuk.
 Pkm_Skill_Desc_14694_001	Peningkatan: Durasi Pokémon lawan tidak berkutik akibat teriakan terakhir diperpanjang.
 Pkm_Skill_Desc_14695_001	Memulihkan HP diri sendiri secara berkelanjutan ketika sedang tidak bertarung. Jika jurus digunakan, Pokémon ini melompat ke atas, menyerap efek perisai dari Pokémon lawan di sekitar, dan menjadikannya milik sendiri. Setelah itu, menyebabkan kerusakan dan membuat Pokémon lawan di sekitar tidak berkutik sesaat setelah mendarat. Setelah itu untuk sesaat, ketika Pokémon lawan yang berada di area terdampak mendapatkan efek perisai, dapat menyerap sebagian efek perisai tersebut dan menjadikannya milik sendiri.
-Pkm_Skill_Desc_14696_001	Efek Main Curang: Meningkatkan kerusakan yang disebabkan pada tahap ke-2 jurus Main Curang.
+Pkm_Skill_Desc_14696_001	Efek Main Curang: menaikkan kerusakan yang disebabkan pada tahap ke-2 jurus Main Curang.
 Pkm_Skill_Desc_14697_001	Efek Jurus UNITE: Memulihkan HP diri sendiri secara terus-menerus.
 OpsEvents_Banner_Title_14698_Common_001	Dapatkan uji coba gratis [Name:PokemonName Idx="1" ] dan selesaikan misinya.
 OpsEvents_Event_Title_14699_001	Misi Spesial Hari Pokémon UNITE
 OpsEvents_Event_Title_14700_001	Misi Medali Platinum
 OpsEvents_Event_Title_14707_Common_001	Tantangan Festival [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_14708_Common_001	Tantangan Perolehan Medali Platinum
-Pkm_Skill_Desc_14711_001	Efek Semburan Api+: Kerusakan meningkat.
+Pkm_Skill_Desc_14711_001	Efek Semburan Api+: Kerusakan naik.
 OpsEvents_Trainner_Suit_Name_14736_001	Setelan Jawara UNITE (Serial 12)
 OpsEvents_Trainner_Suit_Name_14737_001	Setelan Jawara UNITE (Serial 12): Aksesori Kepala
 OpsEvents_Trainner_Suit_Name_14738_001	Setelan Jawara UNITE (Serial 12): Atasan
@@ -100,12 +100,12 @@ OpsEvents_Daily_Task_Desc_14750_001	Selesaikan misi tersembunyi dan dapatkan had
 OpsEvents_Daily_Task_Desc_14751_001	Ikut serta dalam pertandingan 1 kali dengan 5 [Name:PokemonName Idx="1" ] yang berbeda evolusinya
 OpsEvents_Daily_Task_Progress_14752_001	{0} km
 Battle_Map_Name_14754_Common_001	Festival VeeVee
-Battle_Team_Status_Tips_14761_001	Kecepatan mencetak gol meningkat!
-Battle_Team_Status_Tips_14762_001	Kecepatan mencetak gol meningkat pesat!
+Battle_Team_Status_Tips_14761_001	Kecepatan mencetak gol naik!
+Battle_Team_Status_Tips_14762_001	Kecepatan mencetak gol naik pesat!
 Battle_Team_Status_Tips_14763_001	Level Daya Pikat MAX! Dapat mencetak gol dalam sekejap!
-Battle_Notice_Team_Level_Up_14764_001	Level Daya Pikat meningkat!
-Battle_Notice_Team_Level_Up_14765_001	Kecepatan mencetak gol semua Pokémon teman meningkat!
-Battle_Notice_Team_Level_Up_14766_001	Kecepatan mencetak gol seluruh Pokémon lawan meningkat!
+Battle_Notice_Team_Level_Up_14764_001	Level Daya Pikat naik!
+Battle_Notice_Team_Level_Up_14765_001	Kecepatan mencetak gol semua Pokémon teman naik!
+Battle_Notice_Team_Level_Up_14766_001	Kecepatan mencetak gol seluruh Pokémon lawan naik!
 Battle_Notice_Team_Level_Up_14767_001	Level Daya Pikat MAX!
 Battle_Notice_Team_Level_Up_14768_001	Semua Pokémon teman dapat mencetak gol dalam sekejap!
 Battle_Notice_Team_Level_Up_14769_001	Seluruh Pokémon lawan dapat mencetak gol dalam sekejap!
@@ -117,9 +117,9 @@ Battle_Notice_New_Feature_Guide_14775_001	Naikkan level Daya Pikat dengan berhas
 Battle_Special_Skill_Name_14776_001	Memikat
 Battle_Special_Skill_Desc_14777_001	Jika berhasil memikat perhatian, tim teman akan mendapatkan poin Daya Pikat.\nMeskipun pikatan terhenti, timmu tetap mendapatkan sebagian poin Daya Pikat.\nJadi, ayo "Memikat" secara aktif!
 Battle_Special_Skill_Buff_Desc_14778_001	Ketika terkena serangan Pokémon lawan dari jarak dekat, Pokémon tersebut akan terpesona untuk sesaat. Pokémon lawan yang terpesona akan datang mendekat dengan sendirinya. Efek ini memerlukan sejumlah masa tunggu untuk diaktifkan lagi.
-Battle_Special_Skill_Buff_Desc_14779_001	Kecepatan mencetak gol meningkat.
-Battle_Special_Skill_Buff_Desc_14780_001	Kecepatan mencetak gol meningkat pesat.
-Battle_Special_Skill_Buff_Desc_14781_001	Untuk sesaat, Kecepatan Gerakan Pokémon meningkat dan dapat mencetak gol dalam sekejap.
+Battle_Special_Skill_Buff_Desc_14779_001	Kecepatan mencetak gol naik.
+Battle_Special_Skill_Buff_Desc_14780_001	Kecepatan mencetak gol naik pesat.
+Battle_Special_Skill_Buff_Desc_14781_001	Untuk sesaat, Kecepatan Gerakan Pokémon naik dan dapat mencetak gol dalam sekejap.
 Battle_Team_Task_Status_Tips_14782_001	Misi Daya Pikat selesai!
 Battle_Team_Task_Status_Tips_14783_001	Misi Daya Pikat masih belum selesai!
 Battle_Team_Task_Status_Tips_14783_002	Misi Daya Pikat tidak bisa diselesaikan.
@@ -144,9 +144,9 @@ Battle_Guide_Title_14802_001	Level Daya Pikat
 Battle_Guide_Overview_14803_001	Pilih [Name:PokemonName Idx="1" ], naikkan level Daya Pikat dan kecepatan mencetak gol selama pertarungan, lalu raih kemenanganmu!
 Battle_Guide_Content_14804_001	Kesempatan Memikat akan muncul untuk sesaat dengan membuat Pokémon lawan KO atau membantu teman. Jika berhasil Memikat, kamu bisa mendapatkan poin Daya Pikat.
 Battle_Guide_Content_14805_001	Kamu juga bisa mendapatkan poin Daya Pikat dengan menyelesaikan misi Daya Pikat yang muncul selama pertarungan. Jadi, selesaikan misinya dengan bekerja sama dengan timmu!
-Battle_Guide_Content_14806_001	Kecepatan mencetak gol Pokémon teman akan meningkat jika Level Daya Pikat meningkat dengan mendapatkan poin Daya Pikat.\nJika level Daya Pikat menjadi MAX, Kecepatan Gerakan seluruh Pokémon teman meningkat dan dapat mencetak gol dalam sekejap.
-Battle_Guide_Content_14807_001	Level Daya Pikat menjadi MAX dengan membuat KO [Name:PokemonName Idx="1" ] Gigantamax.\nSelain itu, semua Pokémon teman bisa mendapatkan Energi Aeos dan efek Tubuh Mempesona.
-Pkm_Skill_Buff_Desc_14809_001	Efek Metal Claw: Meningkatkan Kecepatan Serangan Dasar.
+Battle_Guide_Content_14806_001	Kecepatan mencetak gol Pokémon teman akan naik jika Level Daya Pikat naik dengan mendapatkan poin Daya Pikat.\nJika level Daya Pikat menjadi MAX, Kecepatan Gerakan seluruh Pokémon teman naik dan dapat mencetak gol dalam sekejap.
+Battle_Guide_Content_14807_001	Level Daya Pikat menjadi MAX dengan membuat KO [Name:PokemonName Idx="1" ] Gigantamax.\nSelain itu, semua Pokémon teman bisa mendapatkan Energi Aeos dan efek Tubuh Memesona.
+Pkm_Skill_Buff_Desc_14809_001	Efek Metal Claw: Menaikkan Kecepatan Serangan Dasar.
 OpsEvents_Event_Title_14810_001	Bonus Login Berhantu
 OpsEvents_Event_Title_14811_001	Acara Tantangan Berhantu
 OpsEvents_Event_Title_14812_001	Misi Tantangan Berhantu
@@ -154,10 +154,10 @@ OpsEvents_Event_Title_14813_001	Acara Berhantu
 OpsEvents_Item_Name_14819_001	Lensa Kontak Berwarna (Kuning)
 OpsEvents_Item_Name_14820_001	Lensa Kontak Berwarna (Hijau Pucat)
 OpsEvents_Item_Name_14821_001	Lensa Kontak Berwarna (Coklat Muda)
-OpsEvents_Item_Name_14822_001	Pewarna Rambut (Merah)
-OpsEvents_Item_Name_14823_001	Pewarna Rambut (Ungu Muda)
-Pkm_Suit_Name_14824_Common_001	Wujud UNITE Pink:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14825_Common_001	Wujud UNITE Hijau:\n[Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_14822_001	Warna Rambut (Merah)
+OpsEvents_Item_Name_14823_001	Warna Rambut (Ungu Muda)
+Pkm_Suit_Name_14824_Common_001	Wujud UNITE Pink\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14825_Common_001	Wujud UNITE Hijau\n[Name:PokemonName Idx="1" ]
 Trainner_Suit_Name_14826_001	Setelan Hantu (Merah Persik)
 Trainner_Suit_Name_14827_001	Setelan Hantu (Merah Persik): Atasan dan Bawahan
 Trainner_Suit_Name_14828_001	Setelan Hantu (Merah Persik): Aksesori Kepala
@@ -184,10 +184,10 @@ OpsEvents_Event_Unlocked_Tips_14851_001	Mesin Hadiah telah dibuka! Ayo dicoba!
 OpsEvents_Event_Guide_14852_001	Tekan tombol untuk melempar bola
 OpsEvents_Banner_Title_14855_001	Wujud UNITE Pink
 OpsEvents_Banner_Title_14856_001	Wujud UNITE Hijau
-Pkm_Suit_Name_14857_Common_001	Holowear Rental\nWujud Anggun: [Name:PokemonName Idx="1" ] ({0} hari)
-Pkm_Suit_Desc_14858_Common_001	Holowear Wujud Anggun: [Name:PokemonName Idx="1" ] dapat direntalkan selama {0} hari.
-Pkm_Suit_Name_14859_Common_001	Holowear Rental\nWujud Hantu: [Name:PokemonName Idx="1" ] ({0} hari)
-Pkm_Suit_Desc_14860_Common_001	Holowear Wujud Hantu: [Name:PokemonName Idx="1" ] dapat direntalkan selama {0} hari.
+Pkm_Suit_Name_14857_Common_001	Holowear Rental\nWujud Anggun [Name:PokemonName Idx="1" ] ({0} hari)
+Pkm_Suit_Desc_14858_Common_001	Holowear Wujud Anggun [Name:PokemonName Idx="1" ] dapat direntalkan selama {0} hari.
+Pkm_Suit_Name_14859_Common_001	Holowear Rental\nWujud Hantu [Name:PokemonName Idx="1" ] ({0} hari)
+Pkm_Suit_Desc_14860_Common_001	Holowear Wujud Hantu [Name:PokemonName Idx="1" ] dapat direntalkan selama {0} hari.
 OpsEvents_Background_Name_14862_Common_001	Latar Belakang Tim (Festival [Name:PokemonName Idx="1" ] 2023)
 Trainner_Suit_Desc_14863_001	Setelan Hantu
 Trainner_Suit_Desc_14864_001	Setelan Hantu: Atasan dan Bawahan
@@ -198,7 +198,7 @@ OpsEvents_Item_Name_14868_Common_001	Fragmen Lisensi UNITE [Name:PokemonName Idx
 OpsEvents_Event_Title_15038_001	Jalan-jalan [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_15039_001	Pakai topi [Name:PokemonName Idx="1" ] dan ikut meriahkan Festival [Name:PokemonName Idx="2" ]!
 OpsEvents_Event_Desc_15040_001	Jika kamu mengumpulkan {0} pecahan Lisensi UNITE, kamu bisa menukarkannya dengan Lisensi UNITE yang terkait. Kamu tidak dapat menukarkan pecahan tersebut jika sudah memiliki Lisensi UNITE yang terkait. 
-OpsEvents_Event_Title_15041_Common_001	Bonus Login Perayaan Kedatangan [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_15041_Common_001	Bonus Login Perayaan Kehadiran [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_15043_001	Tantangan Pertarungan Festival [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Desc_15044_001	Menangkan {0} pertarungan apa pun dengan [Name:PokemonName Idx="1" ]
 OpsEvent_Banner_Title_15046_001	Nantikan Festival [Name:PokemonName Idx="1" ]!

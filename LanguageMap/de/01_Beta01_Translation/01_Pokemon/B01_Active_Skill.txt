@@ -129,7 +129,7 @@ Pkm_SkillDes_1_Ralts_001	Jeder dritte Standardangriff wird zu einem verstärkten
 Pkm_SkillDes_2_Slowpoke_001	Der Anwender greift an, indem er mit voller Kraft Wasser verspritzt. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt und ihr Bewegungstempo wird für kurze Zeit verringert. Durch das Gedrückthalten der Attacke vergrößert sich ihre Wirkungsfläche und sie fügt zusätzlichen Schaden zu.
 Pkm_SkillDes_5_Slowpoke_001	Der Anwender prescht auf Wellen reitend vorwärts. Die erste Welle fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu und sie werden hochgeschleudert. Daraufhin folgen ihm zwei weitere Wellen, die gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügen und für kurze Zeit ihr Bewegungstempo verringern.
 Pkm_SkillDes_10_Slowpoke_001	Der Anwender bringt ein gegnerisches Pokémon durch Psycho-Kräfte zum Schweben. Durch den erneuten Einsatz der Attacke wird dieses zum Anwender gezogen.
-Pkm_SkillDes_12_Slowpoke_001	Der Anwender starrt ein Pokémon, das dem gegnerischen Team angehört, an, wodurch diesem Schaden zugefügt und es festgehalten wird. Außerdem erhält der Anwender einen Schild und ist während der Wirkungsdauer dieser Attacke immun gegenüber Störungen.
+Pkm_SkillDes_12_Slowpoke_001	Der Anwender starrt ein Pokémon des gegnerischen Teams an, wodurch diesem Schaden zugefügt und es festgehalten wird. Außerdem erhält der Anwender einen Schild und ist während der Wirkungsdauer dieser Attacke immun gegenüber Störungen.
 Pkm_SkillDes_2_Gastly_001	Der Anwender greift mit mehreren unheimlichen Flammen an. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt und sie erleiden Verbrennungen.
 Pkm_SkillDes_1_MrMime_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der getroffenen gegnerischen Pokémon zusätzlichen Schaden zufügt und sie hochschleudert.
 Pkm_Skill_Desc_12521_002	Nachdem eine bestimmte Zeit vergangen ist, wird der Standardangriff des Anwenders zu einem verstärkten Angriff, der getroffenen gegnerischen Pokémon zusätzlichen Schaden zufügt und sie hochschleudert.
@@ -366,7 +366,7 @@ Pkm_SkillName_RolloutPlus_001	Walzer+
 Pkm_SkillName_Rollout_001	Walzer
 Pkm_SkillName_SingPlus_001	Gesang+
 Pkm_SkillName_Sing_001	Gesang
-Pkm_SkillDes_8_Jigglypuff_002	Der Anwender erhält einen Schild und rollt vorwärts. Wenn er dabei gegnerische Pokémon trifft, fügt er ihnen Schaden zu und sie werden weggestoßen. Trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung und die derzeitige Aufladezeit von Klaps, Duplexhieb oder Zauberschein fällt weg.
+Pkm_SkillDes_8_Jigglypuff_002	Der Anwender erhält einen Schild und rollt vorwärts. Wenn er dabei gegnerische Pokémon trifft, fügt er ihnen Schaden zu und sie werden hochgeschleudert. Trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung und die derzeitige Aufladezeit von Klaps, Duplexhieb oder Zauberschein fällt weg.
 Pkm_SkillDes_10_Snorlax_001	Verbesserung: Der Schaden, den diese Attacke verursacht, wird erhöht. Wenn der Anwender während der Wirkungsdauer dieser Attacke über wenige KP verfügt und ein gegnerisches Pokémon mit einem Standardangriff trifft, regeneriert er KP.
 PkmTool_SkillName_Gear_001	Trägheitsrauch
 PkmTool_SkillName_Tail_001	Eneco-Rute

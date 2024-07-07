@@ -35,7 +35,7 @@ Activity_Base_BGTitle7_001	クイックバトルチャレンジ！\nマールス
 OpsEvent_Activity_Title_64_##	バトルのとっくん
 OpsEvent_Activity_Title_64_Common_002	イベントミッション\n第[Name:Number Idx="1" ]弾
 OpsEvent_Activity_Title_67_001	[Name:PokemonName Idx="1" ]的幸运任务
-OpsEvent_Activity_Title_68_##	ランクマッチミッション
+OpsEvent_Activity_Title_68_##	ランクマッチ\nミッション
 OpsEvent_TaskDesc_281_##	エオスコインブーストカードを{0}枚使おう
 OpsEvent_TaskDesc_282_##	バトルポイントブーストカードを{0}枚使おう
 OpsEvent_TaskDesc_285_##	スタンダードバトルに{0}回勝利しよう
@@ -87,7 +87,7 @@ OpsEvent_Task_5165_001	スタンダードバトルで[Name:PokemonName Idx="1" ]
 OpsEvent_Task_5166_001	ランクマッチで[Name:PokemonName Idx="1" ]を累計{0}回KOしよう
 OpsEvent_Task_5167_001	マールスタジアムで[Name:PokemonName Idx="1" ]を累計{0}回KOしよう
 OpsEvent_Task_5171_001	「集合！」のクイックチャットを{0}回使おう
-Banner_Title_5203_001	新シーズンスタート
+Banner_Title_5203_001	新シリーズスタート
 OpsEvent_Task_5204_001	バトルアイテムを使ってバトルに{0}回参加しよう
 OpsEvent_Task_5205_001	もちものを使ってバトルに{0}回参加しよう
 OpsEvent_Task_5206_Common_001	[Name:PokemonName Idx="1" ]で{0}回バトルに 参加しよう

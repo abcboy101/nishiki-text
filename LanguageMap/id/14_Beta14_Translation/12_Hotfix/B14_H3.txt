@@ -1,0 +1,107 @@
+OpsEvents_Task_Desc_19746_001	Beli {0} kali Kit Penguat Item di Toserba Aeos
+OpsEvents_Task_Desc_19747_001	Gunakan Kit Penguat Item dan tingkatkan item pegangan sampai {0} level
+Pkm_Skill_Name_19759_001	Tubuh Api
+Pkm_Skill_Name_19760_001	Zirah Lemah
+Pkm_Skill_Name_19761_001	Asap Vulkanik
+Pkm_Skill_Name_19762_001	Menerjang
+Pkm_Skill_Name_19763_001	Bilah Penyesalan
+Pkm_Skill_Name_19764_001	Bilah Penyesalan+
+Pkm_Skill_Name_19765_001	Ghost Dive
+Pkm_Skill_Name_19766_001	Ghost Dive+
+Pkm_Skill_Name_19767_001	Psikokinesis Pemotong
+Pkm_Skill_Name_19768_001	Psikokinesis Pemotong+
+Pkm_Skill_Name_19769_001	Muatan Api
+Pkm_Skill_Name_19770_001	Muatan Api+
+Pkm_Skill_Name_19771_001	Jurus UNITE: Tebasan Kekejaman
+Pkm_Skill_Desc_19772_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Kerusakan yang disebabkan naik.
+Pkm_Skill_Desc_19773_001	Ketika mengenakan Serangan Dasar ke Pokémon lawan, menyebabkan kerusakan di sekeliling diri sendiri dengan api. Begitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_19774_001	Ketika menerima kerusakan bertipe Serangan, Kecepatan Gerakan naik untuk sesaat. Efek ini dapat ditumpuk sampai {0} kali. Jika menyebabkan kerusakan dengan Serangan Dasar atau jurus ke Pokémon lawan, Pokémon itu akan menanggung luka yang mengeluarkan energi kehidupan. Pokémon lawan yang menanggung luka tersebut akan menerima kerusakan berkelanjutan. Efek ini dapat ditumpuk sampai {1} kali. Kerusakan yang disebabkan kepada Pokémon lawan yang tertumpuk efek tersebut sampai {2} kali akan naik.
+Pkm_Skill_Desc_19775_001	Menyebabkan kerusakan ke Pokémon sekitar diri sendiri dengan api berwarna merah pekat. Kerusakan dari Serangan Dasar berikutnya naik.
+Pkm_Skill_Desc_19776_001	Menerjang ke arah yang ditunjuk dengan intens, menyebabkan kerusakan ke Pokémon lawan yang terkena. Kecepatan Serangan akan naik untuk sesaat.
+Pkm_Skill_Desc_19777_001	Pokémon ini memusatkan penyesalan terhadap dunia ini ke ujung pedangnya lalu melepaskan tebasan. Memulihkan HP diri sendiri sesuai dengan kerusakan yang disebabkan. Jumlah HP yang pulih melebihi HP maks. akan didapatkan sebagai efek perisai.
+Pkm_Skill_Desc_19778_001	Peningkatan: Menaikkan jumlah HP yang dipulihkan.
+Pkm_Skill_Desc_19779_001	Berpacu sambil menghilang dalam kegelapan, lalu menyembunyikan dirinya untuk sesaat. Saat bersembunyi, ia tidak dapat bergerak. Jika menggunakan jurus ini lagi, Pokémon ini muncul dan bergerak ke arah yang ditunjuk sambil menebas sekelilingnya, menyebabkan efek penurunan Kecepatan Gerakan serta kerusakan yang mengabaikan Pertahanan atau perisai Pokémon lawan. Jika jurus ini mengenai target, durasi masa tunggu jurus ini dipersingkat.
+Pkm_Skill_Desc_19780_001	Peningkatan: Masa tunggu jurus ini dipersingkat.
+Pkm_Skill_Desc_19781_001	Menembakkan pedang atas perwujudan batin ke arah yang ditunjuk, menyebabkan efek penurunan Kecepatan Gerakan dan kerusakan. Menurunkan Pertahanan Pokémon lawan yang terkena jurus untuk sesaat. Jika Serangan Dasar mengenai Pokémon lawan, durasi masa tunggu jurus ini dipersingkat.
+Pkm_Skill_Desc_19782_001	Peningkatan: Makin menurunkan Pertahanan Pokémon lawan yang terkena jurus ini.
+Pkm_Skill_Desc_19783_001	Membalut diri sendiri dengan api dan menerjang ke arah yang ditunjuk, menyebabkan kerusakan ke Pokémon lawan yang terkena. Setelah menggunakan jurus ini, menaikkan Kecepatan Serangan untuk sesaat. Maksimum {0} kali penggunaan dapat disimpan untuk jurus ini.
+Pkm_Skill_Desc_19784_001	Peningkatan: Durasi kenaikan Kecepatan Serangan diperpanjang.
+Pkm_Skill_Desc_19785_001	Mempersiapkan kedua tangan pedangnya, melantas, dan menebas dengan kecepatan tak kasat mata ke arah yang ditunjuk. Membuat Pokémon lawan yang terkena tidak dapat berkutik, lalu melancarkan 3 serangan tebasan.
+Pkm_Skill_Desc_19787_001	Efek Zirah Lemah: Kecepatan Gerakan naik.
+Pkm_Skill_Desc_19788_001	Efek Menerjang: Kecepatan Serangan naik.
+Pkm_Skill_Desc_19789_001	Efek Serangan Dasar Ceruledge: Menerima kerusakan berkelanjutan.\nJika ditumpuk sampai maksimal, kerusakan dari Ceruledge naik.
+Pkm_Skill_Desc_19790_001	Efek Muatan Api: Kecepatan Serangan naik.
+Pkm_Skill_Desc_19792_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-{0}, menyebabkan kerusakan sebanyak dua kali. Terjadi Peningkatan Serangan terhadap Serangan Dasar setelah menggunakan jurus.
+OpsEvents_Event_Tab_19799_001	Tiket Acara Perayaan Kehadiran [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_19800_001	Tiket Acara Perayaan Kehadiran [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_19801_001	Tiket Acara Perayaan Kehadiran [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_19803_001	Tantangan Spesial Perayaan Kehadiran [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_19804_001	Tantangan Spesial Perayaan Kehadiran [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_19805_001	Tantangan Spesial Perayaan Kehadiran [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Rule_19806_001	1. Dapatkan Koin Perayaan Kehadiran [Name:PokemonName Idx="1" ] dengan menyelesaikan misi.\n\n2. Dengan mengumpulkan Koin Perayaan Kehadiran [Name:PokemonName Idx="1" ], kamu bisa mendapatkan hadiah sesuai dengan koin yang dikumpulkan.
+OpsEvents_Item_Name_19807_001	Koin Perayaan Kehadiran [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_19808_001	Dengan mengumpulkan Koin Perayaan Kehadiran [Name:PokemonName Idx="1" ], kamu bisa mendapatkan hadiah sesuai dengan koin yang dikumpulkan.
+System_Championship_Tips_19809_001	Kini Entri Turnamen Dibuka
+System_Championship_Tips_19810_001	Turnamen Berlangsung
+OpsEvents_Item_Name_19811_001	Bingkai Foto (Ceruledge)
+OpsEvents_Item_Desc_19812_001	Diperoleh via acara
+System_Spray_Tips_19813_001	Segera coba Semprotan Efek Holowear ini di Area Latihan?
+System_Spray_Btn_19814_001	Coba
+Trainner_Avatar_Frame_Source_19831_Common_001	Disertai dengan Wujud Bangsawan [Name:PokemonName Idx="1" ]
+Trainner_Suit_Name_19833_001	Setelan Juara 2
+Trainner_Suit_Name_19834_001	Setelan Juara 2: Aksesori Kepala
+Trainner_Suit_Name_19835_001	Setelan Juara 2: Atasan dan Bawahan
+Trainner_Suit_Name_19836_001	Setelan Juara 2: Aksesori
+Trainner_Suit_Name_19838_001	Setelan Juara 2: Sepatu
+Trainner_Suit_Name_19839_001	Setelan Juara 2 (Oranye)
+Trainner_Suit_Name_19840_001	Setelan Juara 2 (Oranye): Aksesori Kepala
+Trainner_Suit_Name_19841_001	Setelan Juara 2 (Oranye): Atasan dan Bawahan
+Trainner_Suit_Name_19842_001	Setelan Juara 2 (Oranye): Aksesori
+Trainner_Suit_Name_19844_001	Setelan Juara 2 (Oranye): Sepatu
+Trainner_Suit_Name_19845_001	Setelan Juara 2 (Biru Terang)
+Trainner_Suit_Name_19846_001	Setelan Juara 2 (Biru Terang): Aksesori Kepala
+Trainner_Suit_Name_19847_001	Setelan Juara 2 (Biru Terang): Atasan dan Bawahan
+Trainner_Suit_Name_19848_001	Setelan Juara 2 (Biru Terang): Aksesori
+Trainner_Suit_Name_19850_001	Setelan Juara 2 (Biru Terang): Sepatu
+OpsEvents_Item_Name_19981_001	Lensa Kontak Berwarna (Emas Muda)
+OpsEvents_Item_Name_19982_001	Warna Rambut (Biru dan Pink Muda)
+Pkm_Suit_Name_19983_Common_001	Wujud Seni Bela Diri (Putih)\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19984_Common_001	Wujud Pantai (Pink)\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19985_Common_001	Wujud Modis (Hitam)\n[Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_19986_001	Wujud Seni Bela Diri (Putih)
+OpsEvents_Banner_Title_19987_001	Wujud Pantai (Pink)
+OpsEvents_Banner_Title_19988_001	Wujud Modis (Hitam)
+Pkm_Skill_Desc_10179_002	Peningkatan: Menyebabkan kerusakan tambahan ke Pokémon lawan yang terkena kristal dengan sejumlah persentase tertentu dari HP tersisa untuk setiap 1 kristal.
+Trainner_AvatarFrame_Desc_20094_Common_001	Disertai dengan Wujud Bangsawan [Name:PokemonName Idx="1" ]
+OpsEvents_Events_Title_20137_001	Acara Juara
+OpsEvents_Events_Title_20138_001	Bonus Login Juara
+OpsEvents_Events_Title_20139_001	Misi Tantangan Juara
+OpsEvents_Events_Title_20140_001	Tantangan Skor Juara
+OpsEvents_Event_Title_20142_Common_001	Koleksi Wujud\nSheriff [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_20143_Common_001	Hadir Wujud Sheriff [Name:PokemonName Idx="1" ]! Dapatkan hadiah mewahnya!
+OpsEvents_BP_Rewards_Desc_20144_001	Hadiah Spesial Tiket Pertarungan Musim 5
+OpsEvents_Events_Title_20148_001	Obral Holowear Pikachu!
+Battle_Map_Guide_Help_12707_005	Durasi Pertarungan Kasual: 10 Menit\nMode: Pertandingan Acak atau Pertandingan CPU\n\n1. Pertandingan Acak\nDapat mengundang dan membentuk tim dengan temanmu untuk bertarung. (Anggota tim maks 5 orang)\nSistem ini secara acak mengatur pencocokan dengan rekan tim dan lawan yang keterampilannya sebanding.\n\n2. Pertandingan CPU\nDapat mengundang teman dan membentuk tim dengan bebas, dan dapat bertarung dengan lima Pelatih Aeos dari Komite Pertarungan UNITE. (Anggota tim maks 5 orang)
+MATCHROOM_MODE_RACE_MATCH_002	Pertarungan Kasual: Pertandingan Acak
+MATCHROOM_MODE_RACE_MATCH_MACHINE_002	Pertarungan Kasual: Pertandingan CPU
+OpsEvents_Events_Title_20152_001	Obral Holowear Pikachu!
+OpsEvents_Mail_Title_20168_001	6 Bulan Lagi sampai Bonus Login Konsekutif Jangka Panjang
+OpsEvents_Mail_Content_20169_001	Terima kasih untuk selalu bermain Pokémon[Grm:nbsp ]UNITE!\nKamu bisa mendapatkan bonus login konsekutif jangka panjang dengan login beruntun untuk 6 bulan lagi! Bonus login konsekutif jangka panjang memberikan hadiah bulanan untuk Pelatih yang login setiap bulan selama 6 bulan atau lebih.\nKami harap kamu dapat terus menikmati Pokémon[Grm:nbsp ]UNITE!\n
+OpsEvents_Mail_Title_20170_001	3 Bulan Lagi sampai Bonus Login Konsekutif Jangka Panjang
+OpsEvents_Mail_Content_20171_001	Terima kasih untuk selalu bermain Pokémon[Grm:nbsp ]UNITE!\nKamu bisa mendapatkan bonus login konsekutif jangka panjang dengan login beruntun untuk 3 bulan lagi! Bonus login konsekutif jangka panjang memberikan hadiah bulanan untuk Pelatih yang login setiap bulan selama 6 bulan atau lebih.\nKami harap kamu dapat terus menikmati Pokémon[Grm:nbsp ]UNITE!\n
+OpsEvents_Mail_Title_20172_001	1 Bulan Lagi sampai Bonus Login Konsekutif Jangka Panjang
+OpsEvents_Mail_Content_20173_001	Terima kasih untuk selalu bermain Pokémon[Grm:nbsp ]UNITE!\nKamu bisa mendapatkan bonus login konsekutif jangka panjang dengan login beruntun untuk 1 bulan lagi! Bonus login konsekutif jangka panjang memberikan hadiah bulanan untuk Pelatih yang login setiap bulan selama 6 bulan atau lebih.\nKami harap kamu dapat terus menikmati Pokémon[Grm:nbsp ]UNITE!\n
+System_Achievement_Desc_20198_001	Kenakan Tebasan Kekejaman 1 kali ke {0} Pokémon lawan sekaligus (Total {1} kali) 
+System_Achievement_Title_20199_001	Tebasan Kekejaman - Pemula
+System_Achievement_Title_20200_001	Tebasan Kekejaman - Eksper
+System_Achievement_Title_20201_001	Tebasan Kekejaman - Master
+OpsEvents_Event_Title_20209_001	About cancellation
+OpsEvents_Event_Desc_20210_001	※You can apply for cancellation or withdrawal within 7 days of purchasing the product/service, but if the product/service has been provided or used, the application for cancellation or withdrawal is limited.\n※Payments by minors without the consent of a legal representative may be canceled or withdrawn.
+OpsEvents_Item_Name_20217_001	Latar Belakang (Juara)
+OpsEvents_Item_Name_20218_001	Latar Belakang (Musim Panas)
+System_Championship_Decs_Common_20219_001	Peta: [Name:MapName Idx="1" ]\nServer: AS09\nKetentuan: Hanya tim beranggotakan 5 orang\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 30, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Championship_Decs_Common_20220_001	Peta: [Name:MapName Idx="1" ]\nServer: AS12\nKetentuan: Hanya tim beranggotakan 5 orang\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 30, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Championship_Decs_Common_20221_001	Peta: [Name:MapName Idx="1" ]\nServer: SA04\nKetentuan: Hanya tim beranggotakan 5 orang\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 30, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Championship_Decs_Common_20222_001	Peta: [Name:MapName Idx="1" ]\nServer: NA02\nKetentuan: Hanya tim beranggotakan 5 orang\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 30, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Championship_Decs_Common_20223_001	Peta: [Name:MapName Idx="1" ]\nServer: EU01\nKetentuan: Hanya tim beranggotakan 5 orang\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 30, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+Pkm_Skill_Desc_10161_002	Peningkatan: Masa tunggu jurus ini langsung direset jika Barometer Otot terisi sampai batas maksimum.

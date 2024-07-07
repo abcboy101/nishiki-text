@@ -1,7 +1,7 @@
 HeldItems_UpgradeFailed_Tips_001	Недостаточно улучшителей предметов для усиления. Хотите обменять на улучшители предметов?
 HeldItem_Display_Message_ToGet_002	Получить {0}?
-Switch_UseItemNum_Confirm_002	Сколько {0} вы хотите использовать?
-Switch_SellItemNum_Confirm_002	Сколько {0} вы хотите продать?
+Switch_UseItemNum_Confirm_002	{0}: выберите, сколько вы хотите использовать.
+Switch_SellItemNum_Confirm_002	{0}: выберите, сколько вы хотите продать.
 Item_Name_6364_001	Пробная карта максимального уровня на {1} [Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ]
 Item_Name_6364_LineBreak_001	Пробная карта максимального\nуровня на {1} [Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ]
 HeldItem_Desc_6364_001	Даёт выбранному держимому предмету {0} уровень на {1} [Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ].

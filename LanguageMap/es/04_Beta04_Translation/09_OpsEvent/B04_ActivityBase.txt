@@ -95,7 +95,7 @@ Banner_Title_6560_001	Samurái
 OpsEvents_ItemName_8854_001	Diadema [Name:PokemonName Idx="1" ] (Préstamo de {0} día[Grm:Qty P="s" ])
 OpsEvents_ItemDesc_8854_001	Permite usar la Diadema [Name:PokemonName Idx="1" ] durante {0} día[Grm:Qty P="s" ].
 OpsEvents_ItemName_8856_001	Caja de licencias temporales ({0} día[Grm:Qty P="s" ])
-OpsEvents_ItemDesc_8856_001	Puedes elegir {0} [Grm:Qty S="licencia temporal" P="licencias temporales" ] ({1} día[Grm:Qty P="s" ]).
+OpsEvents_ItemDesc_8856_001	Puedes elegir {0} [Grm:Qty S="licencia temporal" P="licencias temporales" ] ({1} día[Grm:Qty P="s" Idx="1" ]).
 OpsEvents_Title_8885_001	Eventos destacados
 OpsEvents_Title_8886_001	Eventos diarios
 OpsEvents_Title_8887_001	Evento del año nuevo lunar

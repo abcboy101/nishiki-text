@@ -1,7 +1,7 @@
 Pkm_Suit_Source_Desc_18668_001	Diperoleh di Setelan
-Pkm_Skill_Effect_Name_18672_Common_001	Tampilan Jurus\nWujud Band: [Name:PokemonName Idx="1" ] - Jurus {0}
-Pkm_Skill_Effect_Name_18673_Common_001	Tampilan Jurus\nWujud Aurora: [Name:PokemonName Idx="1" ] - Jurus {0}
-Pkm_Skill_Effect_Name_18674_Common_001	Tampilan Dasar\nWujud Aurora: [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_Name_18672_Common_001	Tampilan Jurus\nWujud Band [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_Name_18673_Common_001	Tampilan Jurus\nWujud Aurora [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_Name_18674_Common_001	Tampilan Dasar\nWujud Aurora [Name:PokemonName Idx="1" ] - Jurus {0}
 Tutorial_NPCDialog_18811_001	Ikut serta ke dalam Pertarungan UNITE sekali lagi dan capai <color=red>Pelatih level 3</color> untuk mendapatkan <color=red>[Name:PokemonName Idx="1" ]</color>! Yuk, langsung saja ikut serta dalam Pertarungan UNITE!
 Tutorial_NPCDialog_18812_Common_001	Kamu telah mendapatkan Lisensi UNITE <color=red>[Name:PokemonName Idx="1" ]</color>. Nah, saatnya ikut serta ke dalam Pertarungan UNITE dan coba Lisensi UNITE barumu!
 Tutorial_NPCDialog_18813_001	Terus ikut serta ke dalam Pertarungan UNITE untuk mencapai <color=red>Pelatih level 4</color> dan dapatkan item pertarungan <color=red>Obat Luka</color> dan <color=red>2000 Koin Aeos</color>! Lanjutkan usahamu!
@@ -24,9 +24,9 @@ System_Championship_Title_18835_001	[Amerika Latin] Piala Rayquaza #6
 System_Championship_Title_18836_001	[Amerika Utara] Piala Rayquaza #6
 System_Championship_Title_18837_001	[Eropa] Piala Rayquaza #6
 System_Item_Name_18798_001	Kupon Diskon Permata ({0}%)
-System_Item_Desc_18799_001	Ketika membeli item busana di Toserba Aeos dengan Permata Aeos, kamu bisa membeli dengan harga diskon {0}%.\nHanya dapat menggunakan 1 kupon untuk 1 produk. Tidak dapat digunakan dengan diskon lainnya.\nTidak dapat digunakan setelah {1} dan akan dikonversikan menjadi {2} Tiket Aeos yang dikirim melalui surat.
-System_Item_Desc_18800_Common_001	Ketika membeli Lisensi UNITE [Name:PokemonName Idx="1" ] di Komite Pertarungan UNITE dengan Permata Aeos, kamu bisa membeli dengan harga diskon {0}%.\nHanya dapat menggunakan 1 kupon untuk 1 produk. Tidak dapat digunakan dengan diskon lainnya.\nTidak dapat digunakan setelah {1} dan akan dikonversikan menjadi {2} Tiket Aeos yang dikirim melalui surat.
-System_Item_Desc_18801_Common_001	Ketika membeli [Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] di Zirco Trading dengan Permata Aeos, kamu bisa membeli dengan harga diskon {0}%.\nHanya dapat menggunakan 1 kupon untuk 1 produk. Tidak dapat digunakan dengan diskon lainnya.\nTidak dapat digunakan setelah {1} dan akan dikonversikan menjadi {2} Tiket Aeos yang dikirim melalui surat.
+System_Item_Desc_18799_001	Ketika membeli item busana di Toserba Aeos dengan Permata Aeos, kamu bisa membeli dengan harga yang didiskon {0}%.\nHanya dapat menggunakan 1 kupon untuk 1 produk. Tidak dapat digunakan dengan diskon lainnya.\nTidak dapat digunakan setelah {1} dan akan dikonversikan menjadi {2} Tiket Aeos yang dikirim melalui surat.
+System_Item_Desc_18800_Common_001	Ketika membeli Lisensi UNITE [Name:PokemonName Idx="1" ] di Komite Pertarungan UNITE dengan Permata Aeos, kamu bisa membeli dengan harga yang didiskon {0}%.\nHanya dapat menggunakan 1 kupon untuk 1 produk. Tidak dapat digunakan dengan diskon lainnya.\nTidak dapat digunakan setelah {1} dan akan dikonversikan menjadi {2} Tiket Aeos yang dikirim melalui surat.
+System_Item_Desc_18801_Common_001	Ketika membeli [Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] di Zirco Trading dengan Permata Aeos, kamu bisa membeli dengan harga yang didiskon {0}%.\nHanya dapat menggunakan 1 kupon untuk 1 produk. Tidak dapat digunakan dengan diskon lainnya.\nTidak dapat digunakan setelah {1} dan akan dikonversikan menjadi {2} Tiket Aeos yang dikirim melalui surat.
 System_Item_Tips_18802_001	Kedaluwarsa dalam: {0}
 System_Item_Tab_18803_001	-{0}%
 System_Item_Tab_18804_001	-{0}
@@ -41,7 +41,7 @@ System_Item_Desc_Common_18819_001	Ketika membeli [Name:ItemName Idx="1" ]: [Name
 System_Shop_Purchase_Tips_18820_001	Beli dengan {0}<emoji=502>?\n(Dengan Kupon Diskon Permata ({1})}, harga telah didiskon {2}<emoji=502>)
 System_Lobby_Background_Name_18856_001	Latar Belakang Utama (Wujud Juara)
 System_Lobby_Background_Source_18857_001	Dapat diperoleh dari Mesin Hadiah
-System_Achievement_Desc_18870_001	Buat bagian luar putaran jurus Gyro Ball mengenai {0} atau lebih Pokémon lawan secara bersamaan (Total {1} kali)
+System_Achievement_Desc_18870_001	Kenakan bagian luar putaran jurus Gyro Ball ke {0} atau lebih Pokémon lawan secara bersamaan (Total {1} kali)
 System_Achievement_Name_18871_001	Gyro Ball - Pemula
 System_Achievement_Name_18872_001	Gyro Ball - Eksper
 System_Achievement_Name_18873_001	Gyro Ball - Master
@@ -71,4 +71,4 @@ System_Championship_Title_19212_001	[India] Piala Rayquaza #{0}
 System_Championship_Title_19213_001	[Amerika Latin] Piala Rayquaza #{0}
 System_Championship_Title_19214_001	[Amerika Utara] Piala Rayquaza #{0}
 System_Championship_Title_19215_001	[Eropa] Piala Rayquaza #{0}
-System_Item_Desc_19217_001	Ketika membeli item busana, Lisensi UNITE, atau Holowear menggunakan Permata Aeos, harga Permata Aeos menjadi diskon {0}%.\nHanya dapat menggunakan 1 kupon untuk tiap produk.\nJika melewati masa periode, item ini dikonversikan ke {1} Tiket Aeos secara otomatis dan dkirim melalui surat.
+System_Item_Desc_19217_001	Ketika membeli item busana, Lisensi UNITE, atau Holowear menggunakan Permata Aeos, harga Permata Aeos menjadi diskon {0}%.\nHanya dapat menggunakan 1 kupon untuk tiap produk.\nJika melewati masa periode, item ini dikonversikan ke {1} Tiket Aeos secara otomatis dan dikirim melalui surat.

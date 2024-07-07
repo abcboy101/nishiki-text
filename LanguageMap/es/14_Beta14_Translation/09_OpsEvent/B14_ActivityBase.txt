@@ -1,0 +1,174 @@
+OpsEvents_Task_Title_19390_001	Pase de evento primaveral
+OpsEvents_Event_Btn_19391_001	Obtener
+OpsEvents_Item_Name_19392_001	Pase de evento primaveral
+OpsEvents_Item_Name_19393_001	Pase de evento sin coste
+OpsEvents_Item_Name_19394_001	Pase de evento prémium
+OpsEvents_Event_Btn_19395_001	Recibir todo
+OpsEvents_Event_Btn_19396_001	Obtener
+OpsEvents_Event_Tips_19397_001	Al adquirir un pase de evento prémium, puedes recibir las siguientes recompensas adicionales.
+OpsEvents_Event_Title_19398_001	Pase de evento primaveral
+OpsEvents_Event_Tab_19399_001	Pase de\nevento mini
+OpsEvents_Item_Name_19400_001	Puntos del pase de evento
+OpsEvents_Task_Title_19401_001	Misiones
+OpsEvents_Task_Title_19402_001	Misiones diarias
+OpsEvents_Task_Title_19403_001	Desafíos
+OpsEvents_Event_Tips_19404_001	Al reunir <color=#ff4e25>{0}</color> puntos del pase de evento, puedes recibir las siguientes recompensas.
+OpsEvents_Purchase_Title_19410_001	Canjear
+OpsEvents_Purchase_Tips_19411_001	Canjear por <color=#ff4e25>{0}</color> puntos del pase de evento.
+OpsEvents_Events_Tips_19412_001	Las recompensas se desbloquean el {0}.
+OpsEvents_Event_Rule_19413_001	1. Durante el evento, puedes completar misiones diarias y desafíos para reunir puntos del pase de evento.\n\n2. Una vez que hayas acumulado cierta cantidad de puntos del pase de evento, puedes recibir recompensas en función de los puntos que hayas obtenido. Las recompensas se dividen en recompensas estándar y recompensas prémium. Estas últimas pueden obtenerse tras adquirir un pase de evento prémium con gemas Æos.\n\n3. Puedes canjear gemas Æos por puntos del pase de evento.\n\n4. Los puntos del pase de evento solo son válidos durante el evento y no se guardarán para el siguiente pase de evento mini.
+Pkm_Suit_Name_19425_Common_001	[Name:PokemonName Idx="1" ] Celeste (Rosa)
+Pkm_Suit_Name_19426_Common_001	[Name:PokemonName Idx="1" ] Abrigado (Azul medianoche)
+Pkm_Suit_Name_19427_Common_001	[Name:PokemonName Idx="1" ] Científico (Azul medianoche)
+OpsEvents_Banner_Title_19428_001	Danzante
+OpsEvents_Banner_Title_19435_001	Celeste (Rosa)
+OpsEvents_Banner_Title_19436_001	Abrigado (Azul medianoche)
+OpsEvents_Banner_Title_19437_001	Científico (Azul medianoche)
+Trainner_Avatar_Frame_Source_19438_Common_001	Incluido con [Name:PokemonName Idx="1" ] Danzante.
+OpsEvents_Item_Name_19441_001	Lentillas fucsia
+OpsEvents_Item_Name_19442_001	Color de pelo violeta
+OpsEvents_Item_Name_19443_001	Lentillas violeta brillante
+Trainner_Suit_Name_19444_001	Conjunto Danzante
+Trainner_Suit_Name_19445_001	Conjunto Danzante: cuerpo entero
+Trainner_Suit_Name_19446_001	Conjunto Danzante (Azul acero)
+Trainner_Suit_Name_19447_001	Conjunto Danzante (Azul acero): cuerpo entero
+Trainner_Suit_Name_19448_001	Conjunto Danzante (Naranja)
+Trainner_Suit_Name_19449_001	Conjunto Danzante (Naranja): cuerpo entero
+Trainner_Suit_Name_19450_001	Conjunto Rango Unite (19.ª temporada)
+Trainner_Suit_Name_19451_001	Conjunto Rango Unite (19.ª temporada): cabeza
+Trainner_Suit_Name_19452_001	Conjunto Rango Unite (19.ª temporada): cuerpo entero
+Trainner_Suit_Name_19453_001	Conjunto Rango Unite (19.ª temporada): calcetines
+Trainner_Suit_Name_19454_001	Conjunto Rango Unite (20.ª temporada)
+Trainner_Suit_Name_19455_001	Conjunto Rango Unite (20.ª temporada): cabeza
+Trainner_Suit_Name_19456_001	Conjunto Rango Unite (20.ª temporada): cuerpo entero
+Trainner_Suit_Name_19457_001	Conjunto Rango Unite (20.ª temporada): calcetines
+OpsEvents_Event_Tab_19471_001	Evento\ndanzante
+OpsEvents_Event_Tab_19472_001	Premio danzante por iniciar sesión
+OpsEvents_Event_Tab_19473_001	Desafíos danzantes
+OpsEvents_Event_Tab_19474_001	Desafío de puntuación danzante
+OpsEvents_Event_Tab_19475_001	Evento conmemorativo del Día de Pokémon
+OpsEvents_Event_Tab_19476_001	Desafío de bocadillos de Miraidon
+OpsEvents_Item_Name_19477_001	Bocadillo Æos
+OpsEvents_Event_Title_19478_001	Canje de bocadillos
+OpsEvents_Event_Rule_19479_001	Durante el evento, ¡avanza por el mapa y reúne Bocadillos Æos!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando monedas Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta" Idx="1" ] {1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos. Tras completar una, recibirás 10 Bocadillos Æos.\n\n4. La cantidad de Bocadillos Æos que puedes recibir al llegar al final del mapa es aleatoria:\n{3} Bocadillo[Grm:Qty P="s" Idx="3" ] Æos: {4}[Grm:nbsp ]%\n{5} Bocadillo[Grm:Qty P="s" Idx="5" ] Æos: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Puedes obtener dados tanto iniciando sesión como canjeando los puntos de evento que hayas conseguido en los combates custodia por {9} dado[Grm:Qty P="s" Idx="9" ].\n\n7. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n8. Puedes obtener {10} dado[Grm:Qty P="s" Idx="10" ] adicional[Grm:Qty P="es" Idx="10" ] con el premio danzante por iniciar sesión.
+OpsEvents_Event_Tips_19480_001	Las recompensas se desbloquean a las {0}.
+OpsEvents_Event_Title_19481_001	¡Puedes tirar dados para avanzar por el mapa y recibir recompensas!
+OpsEvents_Event_Rule_19482_001	1. Al participar en el desafío de bocadillos de Miraidon, puedes obtener Bocadillos Æos, que se pueden canjear por recompensas en el canje de bocadillos.\n\n2. Los Bocadillos Æos solo son válidos durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Tips_19483_001	No puedes canjearlo porque no tienes suficientes Bocadillos Æos.
+OpsEvents_Event_Tips_19484_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para completar la misión de la casilla?
+OpsEvents_Event_Tips_19485_001	Al completar una de las misiones siguientes, puedes recibir su recompensa y avanzar a la siguiente casilla.
+OpsEvents_Task_Desc_19486_001	Participa en {0} combate[Grm:Qty P="s" ] en [Grm:Qty S="el" P="los" ] que cualquiera de los equipos use a [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_19487_001	Se puede conseguir al avanzar en el desafío de bocadillos de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje de bocadillos.
+OpsEvents_Event_Tab_19489_001	Desafío Dragón de Roy
+OpsEvents_Event_Title_19490_001	Desafío Dragón de Roy
+OpsEvents_Event_Tips_19491_001	¡Elige tus Pokémon Dragón para el desafío! ({0}/{1})
+OpsEvents_Event_Btn_19492_001	Comenzar
+OpsEvents_Event_Btn_19493_001	Recompensas de desafíos
+OpsEvents_Event_Tab_19494_001	1.ª fase
+OpsEvents_Event_Tab_19495_001	2.ª fase
+OpsEvents_Event_Tab_19496_001	3.ª fase
+OpsEvents_Event_Tips_19497_001	¿Quieres adquirir este artículo con <color=#ff4e25>{0}</color> gema[Grm:Qty P="s" ] Æos?
+OpsEvents_Event_Rule_19498_001	1. En la pantalla del evento, escoge a tus {0} Pokémon de tipo Dragón favoritos y da comienzo al desafío.\n\n2. Puedes obtener monedas del desafío Dragón completando misiones.\n\n3. Puedes canjear monedas del desafío Dragón por recompensas en el canje del desafío Dragón.
+OpsEvents_Event_Title_19499_001	Canje del desafío Dragón
+OpsEvents_Item_Name_19500_001	Moneda del desafío Dragón
+OpsEvents_Item_Desc_19501_001	Se puede conseguir al completar misiones del desafío Dragón de Roy y puede canjearse por recompensas en el canje del desafío Dragón.
+OpsEvents_Event_Tips_19502_001	No puedes canjearlo porque no tienes suficientes monedas del desafío Dragón.
+OpsEvents_Event_Rule_19503_001	1. Puedes canjear las monedas del desafío Dragón que acumules al completar misiones del desafío Dragón de Roy por recompensas.\n\n2. Ciertas recompensas se desbloquearán pasado cierto tiempo. Solo podrás canjear estas recompensas cuando estén disponibles.
+OpsEvents_Event_Title_19504_001	Tienda especial Dragón
+OpsEvents_Event_Title_19505_001	¡Tienda especial Dragón ya disponible!
+OpsEvents_Event_Tab_19506_001	Promoción primaveral de cupón de descuento
+OpsEvents_Event_Tab_19507_001	Regalo conmemorativo del Día de Pokémon: Cupón de descuento
+OpsEvents_Event_Title_19508_001	¡Conmemoramos el Día de Pokémon! ¡Puedes usar cupones para obtener artículos en oferta!
+OpsEvents_Event_Tab_19512_001	Bonificaciones de las licencias del Fiestón Dragón
+OpsEvents_Event_Title_19514_001	Próximamente: ¡Fiestón Dragón!
+OpsEvents_Event_Rule_19515_001	Al usar el botón Compartir que hay en la esquina inferior derecha de la pantalla, se mostrará una imagen con temática del Fiestón Dragón. Puedes compartir dicha imagen para recibir una recompensa.
+OpsEvents_Event_Rule_19516_001	1. Durante el evento, puedes recibir recompensas al hacerte con ciertas licencias Unite.\n\n2. Licencias Unite que forman parte del evento:\n[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ], [Name:PokemonName Idx="5" ], [Name:PokemonName Idx="6" ].
+OpsEvents_Task_Desc_19517_001	¡Puedes hacerte con ciertas licencias Unite!
+OpsEvents_Mail_Title_19518_001	Regalo conmemorativo por participar en el torneo
+OpsEvents_Mail_Content_19519_001	Gracias por participar en el torneo de Pokémon[Grm:nbsp ]UNITE.\n\nAdjuntamos tu regalo conmemorativo en este mensaje.
+OpsEvents_Mail_Title_19520_001	Recompensa por clasificarte en el torneo
+OpsEvents_Mail_Content_19521_001	¡Enhorabuena por hacerte un hueco en la clasificación del torneo de Pokémon[Grm:nbsp ]UNITE!\n\nTe adjuntamos la recompensa por haberte clasificado en el torneo.
+OpsEvents_Event_Tab_19522_001	Misiones del pase de evento
+OpsEvents_Event_Tab_19523_001	Canje del desafío Dragón
+OpsEvents_Event_Tab_19524_001	Canje de bocadillos
+OpsEvents_Event_Btn_19525_001	Comprar gemas Æos
+System_Privacy_Tips_19526_001	Debes permitir el acceso a las fotos, los vídeos y los archivos de tu dispositivo si deseas guardar o compartir publicaciones de Pokémon[Grm:nbsp ]UNITE.
+System_Privacy_Tips_19527_001	Si quieres usar el chat de voz, tendrás que permitir el acceso al micrófono desde el menú de ajustes de tu dispositivo.
+System_Privacy_Tips_19528_001	Debes permitir el acceso a la cámara de tu dispositivo si quieres usar el escáner de códigos 2D de Pokémon[Grm:nbsp ]UNITE.
+System_Privacy_Tips_19529_001	Debes activar las notificaciones para recibir avisos sobre los nuevos Pokémon que se unen a los combates, las actualizaciones de pases de combate, los eventos y muchas otras cosas que tienen lugar en Pokémon[Grm:nbsp ]UNITE.
+OpsEvents_Event_Tips_19530_001	Fiestón Dragón empieza dentro de {0}[Grm:nbsp ]día[Grm:Qty P="s" ]
+System_Spray_Btn_19532_001	Espray efecto del holoatuendo
+System_Spray_Title_19533_001	Espray efecto del holoatuendo\n
+System_Spray_Tips_19535_001	Efecto activo durante {0}
+System_Spray_Name_19537_Common_001	Espray efecto del holoatuendo ([Name:ItemName Idx="1" ]) ({0} día[Grm:Qty P="s" ])
+System_Spray_Effect_Name_19538_001	Brillibrilli
+System_Spray_Tips_19539_001	Duración: {0}[Grm:nbsp ]día[Grm:Qty P="s" ]
+OpsEvents_Event_Tab_19548_001	Desafío de combate desenfrenado: Disputa Dragón
+OpsEvents_Event_Task_19549_001	Derrota a [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="veces" ] (combate desenfrenado: Disputa Dragón)
+OpsEvents_Event_Task_19551_001	Gana un combate desenfrenado: Disputa Dragón {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvents_Event_Task_19552_001	Participa en {0} combate[Grm:Qty P="s" ] con algún amigo (combate desenfrenado: Disputa Dragón)
+OpsEvents_Event_Task_19553_001	Gana un combate desenfrenado: Disputa Dragón {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvents_Event_Task_19554_001	Gana {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ]
+OpsEvents_Event_Task_19555_001	Participa en {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ]
+OpsEvents_Event_Task_19556_001	Participa en {0} combate[Grm:Qty P="s" ] casual[Grm:Qty P="es" ]
+OpsEvents_Event_Task_19557_001	Participa {0} [Grm:Qty S="vez" P="veces" ] en un combate rápido que no sea un combate desenfrenado: Disputa Dragón
+OpsEvents_Event_Tab_19579_001	Misiones de combate desenfrenado: Disputa Dragón
+OpsEvents_Task_Desc_19606_001	Derrota a un Pokémon del equipo rival mientras [Name:PokemonName Idx="1" ] se encuentre bajo los efectos de Enfado ({0} ve[Grm:Qty S="z" P="ces" ])
+OpsEvents_Task_Desc_19607_001	Derrota a dos Pokémon del equipo rival utilizando los ataques potenciados de [Name:PokemonName Idx="1" ] ({0} ve[Grm:Qty S="z" P="ces" ])
+OpsEvents_Task_Desc_19608_001	Derrota a un Pokémon del equipo rival utilizando Pulso Dragón de [Name:PokemonName Idx="1" ] ({0} ve[Grm:Qty S="z" P="ces" ])
+OpsEvents_Task_Desc_19609_001	Derrota a un Pokémon del equipo rival mientras usas Danza Dragón de [Name:PokemonName Idx="1" ] para eliminar el tiempo de recarga del movimiento ({0} ve[Grm:Qty S="z" P="ces" ])
+OpsEvents_Task_Desc_19610_001	Atrae hacia ti a más de dos Pokémon del equipo rival utilizando Latigazo de [Name:PokemonName Idx="1" ] ({0} ve[Grm:Qty S="z" P="ces" ])
+OpsEvents_Task_Desc_19612_001	Derrota a {0} Pokémon del equipo rival con [Name:PokemonName Idx="1" ]
+System_RankMatch_Tips_19624_001	No puedes utilizar una tarjeta de protección de rango porque no puedes bajar de tu rango actual.
+OpsEvents_Event_Tips_19630_001	Duración del evento: {0}
+OpsEvents_Event_Tab_19631_001	Fiestón Dragón
+OpsEvents_Item_Name_19634_001	Fondo de pantalla de inicio Halloween 2021
+OpsEvents_Event_Title_19635_001	Colección [Name:PokemonName Idx="1" ] Tropical
+OpsEvents_Event_Title_19636_001	¡Colección [Name:PokemonName Idx="1" ] Tropical ya disponible! ¡Puedes conseguir grandes premios!
+OpsEvents_Event_Tips_19637_001	¡Recompensas especiales de la 3.ª temporada del pase de combate!
+OpsEvents_Event_Title_19638_001	Colección [Name:PokemonName Idx="1" ] Espectral
+OpsEvents_Event_Title_19639_001	¡Colección [Name:PokemonName Idx="1" ] Espectral ya disponible! ¡Puedes conseguir grandes premios!
+OpsEvents_Event_Tips_19640_001	¡Recompensas especiales de la 15.ª temporada del pase de combate!
+OpsEvents_Event_Title_19641_001	Colección [Name:PokemonName Idx="1" ] Boxeador
+OpsEvents_Event_Title_19642_001	¡Colección [Name:PokemonName Idx="1" ] Boxeador ya disponible! ¡Puedes conseguir grandes premios!
+OpsEvents_Event_Tips_19643_001	¡Recompensas especiales de la 8.ª temporada del pase de combate!
+OpsEvents_Event_Title_19644_001	Tiro al premio conmemorativo del Día de Pokémon
+OpsEvents_Event_Rule_19645_001	Durante el evento, puedes recibir {0} Cumple Ball[Grm:Qty P="s" ] sin coste cada día, hasta un máximo de {1}. Solo podrás utilizar las Cumple Balls en determinadas colecciones y el mismo día que las hayas conseguido, ya que se reinician al día siguiente de recibirlas.
+OpsEvents_Event_Tips_19646_001	Cumple Balls en posesión: <color=#ff5215>{0}</color>/{1}
+OpsEvents_Event_Tips_19647_001	Has conseguido Cumple Balls. Solo podrás utilizar las Cumple Balls el mismo día que las hayas conseguido, ya que se reinician al día siguiente de recibirlas. Úsalas en el tiro al premio en cuanto tengas ocasión.
+OpsEvents_Event_Tips_19648_001	Hoy puedes conseguir {0} Cumple Ball[Grm:Qty P="s" ]
+OpsEvents_Event_Tips_19649_001	Las Cumple Balls se reinician al día siguiente de recibirlas.
+OpsEvents_Event_Rule_19651_001	Puedes obtener puntos del combate desenfrenado completando desafíos de combate desenfrenado: Disputa Dragón. Una vez que hayas acumulado cierta cantidad de puntos del combate desenfrenado, ¡puedes obtener diversas recompensas!
+OpsEvents_Event_Title_19652_001	Bonificación gemas Æos Fiestón Dragón
+OpsEvents_Task_Desc_19667_Common_001	Participa en {0} combate[Grm:Qty P="s" ] en [Grm:Qty S="el" P="los" ] que cualquiera de los equipos use a [Name:PokemonName Idx="1" ]
+OpsEvents_Task_Desc_19668_Common_001	Participa en {0} combate[Grm:Qty P="s" ] en [Grm:Qty S="el" P="los" ] que cualquiera de los equipos use a [Name:PokemonName Idx="1" ]
+OpsEvents_Mail_Title_19677_001	Recompensas pendientes del pase de evento mini
+OpsEvents_Mail_Content_19678_001	¡Gracias por participar en el pase de evento mini!\n\nTe adjuntamos las recompensas pendientes del evento.
+OpsEvents_Event_Tips_19681_001	No puedes obtenerlo porque has alcanzado el nivel máximo del pase de evento. 
+Trainner_Suit_Name_19682_001	Conjunto Playero
+Trainner_Suit_Name_19683_001	Conjunto Playero: parte superior
+Trainner_Suit_Name_19684_001	Conjunto Playero: parte inferior
+Trainner_Suit_Name_19685_001	Conjunto Playero: calzado
+System_Spray_Btn_19687_001	Quitar
+System_Spray_Btn_19688_001	Aplicar
+System_Spray_Btn_19689_001	Prolongar
+System_Spray_Btn_19690_001	Espray efecto del holoatuendo
+System_Spray_Desc_19691_001	{0} aplicado
+OpsEvents_Purchase_Desc_19692_001	-{0}
+OpsEvents_Purchase_Desc_19693_001	+{0}
+System_Spray_Tips_19694_001	No tienes suficientes objetos. ¿Quieres conseguir más?
+OpsEvents_Event_Tips_19700_001	¿Quieres canjear {0} Bocadillo[Grm:Qty P="s" ] Æos por {1}?
+OpsEvents_Event_Tips_19701_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] del desafío Dragón por {1}?
+OpsEvents_Event_Rule_19702_001	Puedes reunir puntos del pase de evento para desbloquear recompensas completando misiones del pase de evento.
+System_Error_Tips_19703_001	Se ha producido un error al recibir las recompensas. Inténtalo de nuevo.
+System_Spray_Tips_19706_001	El efecto del espray efecto del holoatuendo solo se mostrará en el holoatuendo en el que se haya aplicado.
+System_Spray_Tips_19707_001	No hay ningún espray efecto del holoatuendo disponible
+OpsEvent_Event_Title_19709_001	¡Fiestón Dragón en curso!\n\n¡Puedes conseguir un montón de recompensas!
+OpsEvent_Event_Tab_19710_001	¡Fiestón Dragón en curso!
+OpsEvent_Event_Tab_19712_001	Evento primaveral
+OpsEvent_Event_Tab_19713_001	Premio primaveral por iniciar sesión
+OpsEvent_Event_Title_19714_001	Premio primaveral por iniciar sesión
+OpsEvents_Event_Tab_19726_001	Regalo de espray efecto del holoatuendo de prueba
+OpsEvents_Event_Title_19727_001	¡Puedes usar el espray efecto del holoatuendo ([Name:ItemName Idx="1" ]) para deslumbrar con los holoatuendos de tus Pokémon favoritos!
+OpsEvents_Purchase_Tips_19729_001	Actualmente, este holoatuendo está en oferta fuera de Zargun[Grm:nbsp ]S.[Grm:nbsp ]A. Puedes ir a echar un vistazo al descuento o usar el botón "Conseguir" para continuar y adquirir este holoatuendo a precio completo.
+OpsEvents_Purchase_Tips_19730_001	Actualmente, este holoatuendo está en oferta fuera de Zargun[Grm:nbsp ]S.[Grm:nbsp ]A. Puedes ir a echar un vistazo a los detalles o usar el botón "Conseguir" para continuar y adquirir este holoatuendo a precio completo: {0}[Grm:nbsp ]<emoji=502>.

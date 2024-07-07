@@ -5,8 +5,8 @@ OpsEvents_SpecialEvent_Rules_9291_001	Ayo login setiap hari, siram pohonnya, dan
 OpsEvents_SpecialEvent_Title_9292_001	Misi Harian\n-Hikayat Pertempuran Aeos-
 OpsEvents_SpecialEvent_Desc_9294_001	Hadiah yang dapat diambil:
 OpsEvents_SpecialEvent_Desc_9295_001	Hari Holowear Rental Berakhir: {0}
-OpsEvents_SpecialEvent_Rules_9296_001	Ayo selesaikan misi harian selama periode acara dan kumpulkan Koin Bunga!\nJika ikut serta ke dalam acara, akan menerima {0} hari Lisensi Rental: [Name:PokemonName Idx="1" ] dan dapat menggunakan Holowear Rental (Wujud Happi: [Name:PokemonName Idx="2" ]) hingga acara berakhir.
-OpsEvents_SpecialEvent_Rules_9297_001	Ayo selesaikan misi harian selama periode acara dan kumpulkan Koin Bunga!\nJika ikut serta ke dalam acara, akan menerima {0} hari Lisensi Rental: [Name:PokemonName Idx="1" ]. dan dapat menggunakan Holowear Rental (Wujud Takhta Aeos: [Name:PokemonName Idx="2" ]) hingga acara berakhir.
+OpsEvents_SpecialEvent_Rules_9296_001	Ayo selesaikan misi harian selama periode acara dan kumpulkan Koin Bunga!\nJika ikut serta ke dalam acara, akan menerima {0} hari Lisensi Rental: [Name:PokemonName Idx="1" ] dan dapat menggunakan Holowear Rental (Wujud Happi [Name:PokemonName Idx="2" ]) hingga acara berakhir.
+OpsEvents_SpecialEvent_Rules_9297_001	Ayo selesaikan misi harian selama periode acara dan kumpulkan Koin Bunga!\nJika ikut serta ke dalam acara, akan menerima {0} hari Lisensi Rental: [Name:PokemonName Idx="1" ]. dan dapat menggunakan Holowear Rental (Wujud Takhta Aeos [Name:PokemonName Idx="2" ]) hingga acara berakhir.
 OpsEvents_SpecialEvent_Title_9298_001	Hadiah Mingguan
 OpsEvents_SpecialEvent_Title_9299_001	Hadiah Harian
 OpsEvents_SpecialEvent_Rules_9300_001	Setiap harinya, dapat memperoleh {1} Koin Bunga dengan {0} kali pertarungan.
@@ -20,10 +20,10 @@ OpsEvents_SpecialEvent_Desc_9307_001	Dalam persiapan ...
 OpsEvents_SpecialEvent_Desc_9308_001	Dibuka dalam: {0}
 OpsEvents_SpecialEvent_Banner_Desc_9309_001	Siram pohonnya setiap hari dan dapatkan hadiahnya!
 OpsEvents_SpecialEvent_Banner_Desc_9310_001	Selesaikan misi dan dapatkan Koin Bunga!
-OpsEvents_SpecialEvent_Banner_Desc_9311_001	Wujud Takhta Aeos: [Name:PokemonName Idx="1" ] tersedia di Tempat Penukaran!
+OpsEvents_SpecialEvent_Banner_Desc_9311_001	Wujud Takhta Aeos [Name:PokemonName Idx="1" ] tersedia di Tempat Penukaran!
 OpsEvents_SpecialEvent_Banner_Desc_9312_001	Ikut serta dalam pertandingan dan kumpulkan Koin Bunga!
 OpsEvents_SpecialEvent_ItemName_9313_001	Koin Bunga
 OpsEvents_SpecialEvent_ItemDesc_9314_001	Jika mengumpulkan Koin Bunga,\ndapat ditukarkan dengan Item.
-OpsEvents_Task_Desc_9876_Common_001	Holowear Rental\n(Wujud Happi: [Name:PokemonName Idx="1" ])
+OpsEvents_Task_Desc_9876_Common_001	Holowear Rental\n(Wujud Happi [Name:PokemonName Idx="1" ])
 OpsEvents_Theme_Title_9914_001	Hari Pokémon UNITE
 OpsEvents_Theme_Desc_9915_001	Kampanye peningkatan Koin Aeos dibuka!

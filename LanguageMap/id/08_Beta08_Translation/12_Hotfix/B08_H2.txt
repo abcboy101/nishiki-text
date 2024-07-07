@@ -1,10 +1,10 @@
-Pkm_Suit_Name_13450_Common_001	Wujud Hero Kegelapan:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13451_Common_001	Wujud Hero:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13452_Common_001	Wujud Pengendara:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13456_Common_001	Wujud Tahun Baru:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_13454_Common_001	Wujud Acara Minum Teh:\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Desc_13460_Common_001	Disertai dengan Wujud Hero Kegelapan: [Name:PokemonName Idx="1" ]
-Pkm_Suit_Desc_13461_Common_001	Disertai dengan Wujud Hero: [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13450_Common_001	Wujud Hero Kegelapan\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13451_Common_001	Wujud Hero\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13452_Common_001	Wujud Pengendara\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13456_Common_001	Wujud Tahun Baru\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_13454_Common_001	Wujud Acara Minum Teh\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Desc_13460_Common_001	Disertai dengan Wujud Hero Kegelapan [Name:PokemonName Idx="1" ]
+Pkm_Suit_Desc_13461_Common_001	Disertai dengan Wujud Hero [Name:PokemonName Idx="1" ]
 Pkm_Suit_Banner_13462_001	Wujud Hero Kegelapan
 Pkm_Suit_Banner_13463_001	Wujud Hero
 Pkm_Suit_Banner_13464_001	Wujud Pengendara
@@ -39,7 +39,7 @@ Trainner_Suit_Name_13497_001	Setelan Busana Turnamen\n(ACL2023)
 OpsEvents_Item_Name_13504_001	Bingkai (Serial 9)
 OpsEvents_Item_Name_13505_001	Latar Belakang (Serial 9)
 OpsEvents_Item_Name_13506_001	Stiker (Serial 9)
-OpsEvents_Item_Name_13507_001	Stiker (Wujud Hero Kegelepan: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_13507_001	Stiker (Wujud Hero Kegelepan [Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_13508_001	Stiker (Wujud Hero Kegelapan)
 OpsEvents_Item_Name_13509_001	Bingkai (Wujud Hero Kegelapan)
 OpsEvents_Item_Name_13510_001	Latar Belakang (Wujud Hero Kegelapan)
@@ -52,23 +52,23 @@ Pkm_Skill_Name_13807_001	Jurus UNITE: Tembakan Senapan Naga
 Pkm_Skill_Name_13829_001	Tubuh Jernih
 Pkm_Skill_Name_13833_001	Napas Naga+
 Pkm_Skill_Desc_13841_001	Saat menerima debuff, durasi efek tersebut akan dipersingkat.
-Pkm_Skill_Desc_13842_001	Setiap kali menyebabkan kerusakan ke Pokémon lawan, Barometer Peningkatan Serangan terisi dan akan terjadi Peningkatan Serangan pada Serangan Dasar jika Barometer tersebut terisi penuh.\nPeningkatan Serangan meningkatkan kerusakan yang disebabkan ke Pokémon lawan dan akan membuat Pokémon lawan yang terkena serangan menjadi pusat area serangan.\nBarometer Peningkatan Serangan akan berkurang jika tidak menyebabkan kerusakan ke Pokémon lawan dalam jangka waktu tertentu.
+Pkm_Skill_Desc_13842_001	Setiap kali menyebabkan kerusakan ke Pokémon lawan, Barometer Peningkatan Serangan terisi dan akan terjadi Peningkatan Serangan pada Serangan Dasar jika Barometer tersebut terisi penuh.\nPeningkatan Serangan menaikkan kerusakan yang disebabkan ke Pokémon lawan dan akan membuat Pokémon lawan yang terkena serangan menjadi pusat area serangan.\nBarometer Peningkatan Serangan akan berkurang jika tidak menyebabkan kerusakan ke Pokémon lawan dalam jangka waktu tertentu.
 Pkm_Skill_Desc_13843_001	Melepaskan gelombang suara ke depan.\nGelombang suara akan meledak, menyebabkan kerusakan ke Pokémon lawan\nyang berada di area terdampak, dan menurunkan Kecepatan Gerakannya untuk sesaat\njika mengenai Pokémon lawan atau setelah terbang menempuh jarak tertentu.
 Pkm_Skill_Desc_13844_001	Bergerak dengan sangat cepat ke arah yang ditunjuk dan Kecepatan Serangan meningkat untuk sesaat.
 Pkm_Skill_Desc_13845_001	Menyerang Pokémon lawan dengan mengembuskan napas kencang.\nMenyebabkan kerusakan ke Pokémon lawan yang berada di area terdampak\ndan menurunkan Kecepatan Gerakannya untuk sesaat.\nSelain itu, napas yang diembuskan akan terus membakar tanah dalam jangka waktu tertentu,\nmenyebabkan kerusakan berkelanjutan ke Pokémon lawan yang berada di area terdampak,\ndan menurunkan Kecepatan Gerakannya untuk sesaat.\nJika menggunakan jurus ketika terbang dengan Tarian Naga,\nmengembuskan napas sesuai dengan arah terbang Tarian Naga,\nmenyebabkan kerusakan ke Pokémon lawan yang berada di area terdampak,\ndan menurunkan Kecepatan Gerakannya untuk sesaat.
-Pkm_Skill_Desc_13846_001	Peningkatan: Meningkatkan kerusakan yang disebabkan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan.
-Pkm_Skill_Desc_13847_001	Terbang seperti menggambar lingkaran ke arah yang ditunjuk. Menyebabkan kerusakan secara terus-menerus ke Pokémon lawan\ndi area sekitar dengan Serangan Dasar selama terbang.\nKecepatan Serangan dari Serangan Dasar selama terbang meningkat, tapi kerusakan yang disebabkan setiap 1 kali serangan akan menurun.\nJika menggunakan jurus sekali lagi selama terbang, akan berhenti terbang dan bergerak sedikit ke arah yang ditunjuk.\nMasa tunggu jurus ini langsung direset jika berhasil meng-KO Pokémon lawan dengan jurus ini.\nMasa tunggu jurus ini akan dipersingkat jika membantu meng-KO Pokémon lawan.\nSaat menggunakan jurus ini, masa tunggu jurus Napas Naga langsung direset.
+Pkm_Skill_Desc_13846_001	Peningkatan: Menaikkan kerusakan yang disebabkan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan.
+Pkm_Skill_Desc_13847_001	Terbang seperti menggambar lingkaran ke arah yang ditunjuk. Menyebabkan kerusakan secara terus-menerus ke Pokémon lawan di area sekitar dengan Serangan Dasar selama terbang.\nKecepatan Serangan dari Serangan Dasar selama terbang naik, tetapi kerusakan yang disebabkan setiap 1 kali serangan akan menurun.\nJika menggunakan jurus sekali lagi selama terbang, akan berhenti terbang dan bergerak sedikit ke arah yang ditunjuk.\nMasa tunggu jurus ini langsung direset jika berhasil meng-KO Pokémon lawan dengan jurus ini.\nMasa tunggu jurus ini akan dipersingkat jika membantu meng-KO Pokémon lawan.\nSaat menggunakan jurus ini, masa tunggu jurus Napas Naga langsung direset.
 Pkm_Skill_Desc_13848_001	Peningkatan: Memulihkan HP ketika Serangan Dasar mengenai lawan selama terbang.
-Pkm_Skill_Desc_13849_001	Menembakkan gumpalan bayangan hitam ke arah yang ditunjuk, menyebabkan kerusakan dan menandai Pokémon lawan yang terkena. Menyebabkan kerusakan tambahan jika menyerang Pokémon lawan yang ditandai.\nTanda akan menghilang jika menyebabkan kerusakan sebanyak 4 kali ke Pokémon lawan yang ditandai,\ntetapi, kerusakan yang disebabkan makin meningkat dan HP sendiri akan pulih.\nSetelah menggunakan jurus, bergerak sedikit ke arah yang ditunjuk.
+Pkm_Skill_Desc_13849_001	Menembakkan gumpalan bayangan hitam ke arah yang ditunjuk, menyebabkan kerusakan, dan menandai Pokémon lawan yang terkena. Menyebabkan kerusakan tambahan jika menyerang Pokémon lawan yang ditandai.\nTanda akan menghilang jika menyebabkan kerusakan sebanyak 4 kali ke Pokémon lawan yang ditandai, tetapi, kerusakan yang disebabkan makin naik dan HP sendiri akan pulih.\nSetelah menggunakan jurus, bergerak sedikit ke arah yang ditunjuk.
 Pkm_Skill_Desc_13850_001	Peningkatan: Meningkatkan jumlah kerusakan yang disebabkan dan memperbesar jumlah peningkatan kerusakan.
-Pkm_Skill_Desc_13851_001	Menjadi tersembunyi dan Kecepatan Gerakan meningkat untuk sesaat.\nBarometer Peningkatan Serangan akan terisi selama tersembunyi.\nJika kondisi tersembunyi berakhir, Kecepatan Serangan akan meningkat untuk sesaat.\nMasa tunggu jurus ini akan segera direset\ndan kekuatan Serangan pada pertarungan ini akan meningkat jika berhasil membuat KO Pokémon lawan dengan jurus ini.\nEfek peningkatan kekuatan Serangan ini dapat ditumpuk.
+Pkm_Skill_Desc_13851_001	Menjadi tersembunyi dan Kecepatan Gerakan naik untuk sesaat.\nBarometer Peningkatan Serangan akan terisi selama tersembunyi.\nJika kondisi tersembunyi berakhir, Kecepatan Serangan akan naik untuk sesaat.\nMasa tunggu jurus ini akan segera direset\ndan kekuatan Serangan pada pertarungan ini akan naik jika berhasil meng-KO Pokémon lawan dengan jurus ini.\nEfek kenaikan kekuatan Serangan ini dapat ditumpuk.
 Pkm_Skill_Desc_13852_001	Peningkatan: Masa tunggu jurus ini dipersingkat jika menyebabkan kerusakan ke Pokémon lawan dengan Serangan Dasar.
 Pkm_Skill_Desc_13853_001	Menerbangkan 2 Dreepy dan menyebabkan kerusakan ke 2 Pokémon lawan yang berada di jangkauan area terdampak.\nMakin sedikit sisa HP Pokémon lawan, kerusakan yang disebabkan juga akan makin meningkat.\nJika hanya ada 1 Pokémon lawan yang berada di jangkauan area terdampak,\nmenerbangkan 2 Dreepy ke Pokémon tersebut dan menyebabkan kerusakan.\nMaksimum {0} kali penggunaan dapat disimpan untuk jurus ini.
-Pkm_Skill_Desc_13854_001	Efek Serangan Cepat: Kecepatan Serangan Dasar meningkat.
-Pkm_Skill_Desc_13856_001	Efek Ghost Dive: Kecepatan Serangan Dasar meningkat.
-Pkm_Skill_Desc_13857_001	Efek Ghost Dive: Serangan meningkat.
-OpsEvents_Item_Name_13858_Common_001	Wujud UNITE Kuning (Sport):\n[Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_13858_Common_002	Wujud UNITE Kuning:\n[Name:PokemonName Idx="1" ]
+Pkm_Skill_Desc_13854_001	Efek Serangan Cepat: Kecepatan Serangan Dasar naik.
+Pkm_Skill_Desc_13856_001	Efek Ghost Dive: Kecepatan Serangan Dasar naik.
+Pkm_Skill_Desc_13857_001	Efek Ghost Dive: Serangan naik.
+OpsEvents_Item_Name_13858_Common_001	Wujud UNITE Kuning (Sport)\n[Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_002	Wujud UNITE Kuning\n[Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_13922_001	Stiker (Acara 003)
 OpsEvents_Item_Name_13923_001	Stiker (Acara 002)
 OpsEvents_Item_Name_13924_Common_001	Ransel Wajah ([Name:PokemonName Idx="1" ]) ({0} hari)
@@ -96,8 +96,8 @@ System_Trainner_Backgroud_Tips_14221_001	Tampilkan latar belakang timmu dengan m
 System_Trainner_Backgroud_Tips_14222_001	Kerja sama tim yang bagus! Latar belakang tim sedang ditampilkan secara otomatis.
 Battle_Guide_Tips_14227_001	Kompetisi tim Pertarungan Kekuatan Penuh telah ditambahkan. Ayo dicoba karena kali ini tersedia aturan yang berbeda seperti Pokémon yang dipakai akan dipilih secara acak, lho!
 Battle_Guide_Tips_14228_001	Panduan Pertarungan
-OpsEvents_Item_Desc_13759_001	Disertai dengan Wujud Liburan (Biru):  [Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_13760_001	Wujud Liburan (Biru):\n[Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_13759_001	Disertai dengan Wujud Liburan (Biru) [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13760_001	Wujud Liburan (Biru)\n[Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_14197_001	Stiker (Tim Merah)
 OpsEvents_Item_Name_14198_001	Bingkai (Juara Kompetisi Tim Kekuatan Penuh)
 OpsEvents_Item_Name_14199_001	Latar Belakang (Juara Kompetisi Tim Kekuatan Penuh)

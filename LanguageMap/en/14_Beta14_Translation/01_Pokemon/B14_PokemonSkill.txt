@@ -1,0 +1,55 @@
+Pkm_Skill_Name_19327_001	Battle Armor
+Pkm_Skill_Name_19328_001	Basic Attack
+Pkm_Skill_Name_19329_001	Tackle
+Pkm_Skill_Name_19330_001	Bulk Up
+Pkm_Skill_Name_19331_001	Megahorn
+Pkm_Skill_Name_19332_001	Megahorn+
+Pkm_Skill_Name_19333_001	No Retreat
+Pkm_Skill_Name_19334_001	No Retreat+
+Pkm_Skill_Name_19335_001	Iron Head
+Pkm_Skill_Name_19336_001	Iron Head+
+Pkm_Skill_Name_19337_001	Beat Up
+Pkm_Skill_Name_19338_001	Beat Up+
+Pkm_Skill_Name_19339_001	Unite Move: Dust Devil Formation
+Pkm_Skill_Desc_19340_001	When the Pokémon takes critical-hit damage, a set percentage of the damage is reduced.\nFalinks is a group comprised of the brass and five troopers, and they utilize three formations: Column formation, No Retreat formation, and Dispatch formation.\nWhen a move is used in No Retreat or Dispatch formation, the effect of the move changes.\nThis Pokémon can hold a little more Aeos Energy than other Pokémon.
+Pkm_Skill_Desc_19341_001	Becomes a boosted attack with every third attack, or after the user uses Tackle, Megahorn, or Iron Head. Boosted attacks also apply a slowing effect to opposing Pokémon they hit.\nWhen a boosted attack hits, the cooldown of Tackle, Megahorn, or Iron Head is reduced.
+Pkm_Skill_Desc_19342_001	Has the user charge in the designated direction, dealing damage to opposing Pokémon and shoving them.\nThe user’s next basic attack becomes a boosted attack.
+Pkm_Skill_Desc_19343_001	Increases the user’s Attack, Defense, and basic attack speed for a short time.
+Pkm_Skill_Desc_19344_001	Has the user charge with its horns, dealing damage to opposing Pokémon it hits and shoving them.\nImmediately afterward, the user charges with its horns again and gains a shield.\nWhen the user is in No Retreat formation, it charges power before charging forward with its horns, dealing additional damage to opposing Pokémon it hits based on their max HP.\nWhen the user is in Dispatch formation, the troopers who are away from the column will also charge with their horns, along with the brass.
+Pkm_Skill_Desc_19345_001	Upgrade: Strengthens the effect of the shield granted by this move.
+Pkm_Skill_Desc_19346_001	Has the user switch to No Retreat formation while shoving opposing Pokémon in front of it.\nWhile in No Retreat formation, the user cannot change the direction it’s facing and its movement speed when moving backward is decreased, but its Attack is increased and damage it takes from the front is reduced.\nIf this move is used while the user is in No Retreat formation, the user will switch to Column formation.
+Pkm_Skill_Desc_19347_001	Upgrade: Further increases the user’s Attack and further reduces the damage it takes from the front.
+Pkm_Skill_Desc_19348_001	Has the user attack the designated area with its steel-hard heads, dealing damage and applying a slowing effect to opposing Pokémon it hits, as well as granting itself a shield.\nWhen the user is in No Retreat formation, the move’s range is shortened, but its area of attack is widened. The user’s next {0} basic attacks can be used while it’s moving.\nWhen the user is in Dispatch formation, dispatched troopers return to the column when the user attacks with this move. The returning troopers shove and deal damage to opposing Pokémon they hit on their way back to the column.
+Pkm_Skill_Desc_19349_001	Upgrade: Troopers’ attacks also deal additional damage to opposing Pokémon based on the opposing Pokémon’s max HP.
+Pkm_Skill_Desc_19350_001	Has the user charge in the designated direction, dealing damage to opposing Pokémon it hits.\nThe user switches to Dispatch formation, sending out two troopers toward opposing Pokémon it hit.\nThe dispatched troopers will continue to attack the opposing Pokémon for a while, but they will return to the brass after they take a set amount of damage or become separated from the brass by a set distance or greater.\nA maximum of {0} [Grm:Qty S="use" P="uses" ] can be kept in reserve for this move.
+Pkm_Skill_Desc_19351_001	Upgrade: Also restores some of the user’s HP when this move hits.
+Pkm_Skill_Desc_19352_001	Has the five troopers run continuously around the brass at great speed, dealing damage and applying a slowing effect to opposing Pokémon they hit.\nWhile this move is being used, damage taken by the troopers is reduced.
+Pkm_Skill_Desc_19353_001	Bulk Up Effect: Attack, Defense, and basic attack speed increased for a short time.
+Pkm_Skill_Desc_19354_001	No Retreat Effect: Attack increased and damage taken from the front reduced. Movement speed decreased when moving backward.
+Pkm_Skill_Name_19356_001	Hadron Engine
+Pkm_Skill_Name_19357_001	Basic Attack
+Pkm_Skill_Name_19358_001	Thunder Shock
+Pkm_Skill_Name_19359_001	Thunder Wave
+Pkm_Skill_Name_19360_001	Charge Beam
+Pkm_Skill_Name_19361_001	Charge Beam+
+Pkm_Skill_Name_19362_001	Thunder
+Pkm_Skill_Name_19363_001	Thunder+
+Pkm_Skill_Name_19364_001	Electro Drift
+Pkm_Skill_Name_19365_001	Electro Drift+
+Pkm_Skill_Name_19366_001	Parabolic Charge
+Pkm_Skill_Name_19367_001	Parabolic Charge+
+Pkm_Skill_Name_19368_001	Unite Move: Bright Future Meteor Storm
+Pkm_Skill_Desc_19369_001	When the Pokémon with this Ability hits a Pokémon from the opposing team with a move, it creates Electric Terrain.\nThe Pokémon can consume a portion of its collected Aeos energy to expand the area of the Electric Terrain it creates.\nIf the Pokémon with this Ability or its allies are within the Electric Terrain, their attacks deal additional damage and they cannot be put to sleep.\nElectric Terrain strengthens ally team goals and weakens opposing team goals.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_19370_001	Deals damage to opposing Pokémon.
+Pkm_Skill_Desc_19371_001	Has the user send a jolt of electricity in the designated direction, dealing damage to opposing Pokémon it hits.
+Pkm_Skill_Desc_19372_001	Has the user discharge electricity at the designated opposing Pokémon, dealing damage and leaving them paralyzed.
+Pkm_Skill_Desc_19373_001	Has the user charge power before firing an electric beam in the designated direction. If this move hits opposing Pokémon, the user’s Sp. Atk is increased for a short time, and the user stores electric power.\nIf the user stores electric power twice within a short time, it can use a boosted version of Charge Beam. The boosted version has the user continuously fire an electric beam in the designated direction, dealing damage to opposing Pokémon in the area of effect.\nA maximum of {0} [Grm:Qty S="use" P="uses" ] can be kept in reserve for this move.
+Pkm_Skill_Desc_19374_001	Upgrade: Decreases the time it takes to store a use of this move.
+Pkm_Skill_Desc_19375_001	Has the user summon a cloud in the skies above that drops wicked thunderbolts.\nThe summoned cloud moves slowly toward the nearest opposing Pokémon, dropping thunderbolts whenever a set amount of time passes. The thunderbolts deal damage and apply a slowing effect to opposing Pokémon they hit.
+Pkm_Skill_Desc_19376_001	Upgrade: Strengthens the slowing effect applied to opposing Pokémon when they are hit by lightning.
+Pkm_Skill_Desc_19377_001	Has the user race forward in the designated direction while spinning, dealing damage to opposing Pokémon in its path. The user also stores electric power.\nIf the user stores electric power twice within a short time, it can use a boosted version of Electro Drift. The boosted version has the user do a spinning attack aimed at the designated opposing Pokémon, dealing damage to any opposing Pokémon it hits. This move deals increased damage if the opposing Pokémon’s remaining HP is low.\nA maximum of {0} [Grm:Qty S="use" P="uses" ] can be kept in reserve for this move.
+Pkm_Skill_Desc_19378_001	Upgrade: Decreases the time it takes to store a use of this move.
+Pkm_Skill_Desc_19379_001	Has the user flood the area around it with electricity, dealing damage and applying a slowing effect to opposing Pokémon it hits.\nIf this move hits opposing Pokémon, the user recovers HP and also recovers {0} stored [Grm:Qty S="use" P="uses" ] of either Charge Beam or Electro Drift. The more opposing Pokémon the move hits, the more HP the user recovers.
+Pkm_Skill_Desc_19380_001	Upgrade: Grants the user a shield when this move is used.
+Pkm_Skill_Desc_19381_001	Has the user call down {0} meteorites in a row, dealing damage to opposing Pokémon they hit.\nIf a meteorite hits an opposing Pokémon, the next meteorite to fall will deal increased damage.\nThe final meteorite deals higher damage in a wider area of effect and throws opponents.
+Pkm_Skill_Buff_Desc_16150_003	Future Sight Effect: Taking increased damage. Will take additional damage after a set amount of time.

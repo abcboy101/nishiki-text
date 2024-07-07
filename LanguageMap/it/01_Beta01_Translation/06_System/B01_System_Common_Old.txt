@@ -577,7 +577,7 @@ BattleSettings_System_Name	Visualizza nomi Allenatori
 BattleSettings_System_Outline	Silhouette
 BattleSettings_Voice	Impostazioni chat vocale
 BattleSettings_Voice_Headset	Entrata
-BattleSettings_Voice_HeadsetRange	Raggio in entrata
+BattleSettings_Voice_HeadsetRange	Filtro audio in entrata
 BattleSettings_Voice_Micro	Uscita
 BattleSettings_Voice_MicroRange	Raggio in uscita
 BattleSettings_Voice_Title	Chat vocale
@@ -824,7 +824,7 @@ NewbieChallengeMain_Top_Title	Sfida primi passi
 Npc_Agao	Zirco
 Npc_Ago_OtherIntroduce	Tieni questo coupon prestito Holowear! Se ti convince, torna pure a trovarmi!
 OutsideBag_ItemNum_001	{0}
-Outside_Setting_AvatarPreview	Vedi articoli di moda in movimento
+Outside_Setting_AvatarPreview	Mostra anche le animazioni quando controlli l'anteprima degli articoli di moda
 PokemonBox_Exchange	Scambia
 PokemonBox_ObtainWay_Other	Non ottenibile tramite scambio
 PokemonBox_Obtain_None	Non disponibile ora.

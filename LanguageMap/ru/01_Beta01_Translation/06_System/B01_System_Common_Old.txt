@@ -21,7 +21,7 @@ PokemonBox_Flexible	Мобильность
 RankMatch_SeasonAward_Tips_001	Награды сезона
 BattleSettings_Control_SkillLock_HeadIcon	Значок
 InBattle_Retry	Подключение...
-OUTSIDEBAG_USE_SUCCESS_TIPS	Используемые предметы.
+OUTSIDEBAG_USE_SUCCESS_TIPS	Предметы были использованы.
 Pokemon_BattleStatus_Miss_001	Промах
 Settings_MainTitle_001	Настройки
 TalentGrowthSkillToggleText	Атаки
@@ -32,10 +32,10 @@ Settings_System_Display_001	Настройки экрана
 RoleCreate_Card	Registration Complete
 OutSideBag_SellTab	Продать:
 SeverupdateTips_txt	Сервер обновлён. Перезапустите игру.
-matchroomrank_MasterScoreRankTxt	Мировой рейтинг: {0}
+matchroomrank_MasterScoreRankTxt	Мировой рейтинг: {0}[Grm:nbsp ]место
 BattleSettings_Control_Camera_Touch	Сдвиг
 Operation_Pkm_LookUp_001	Информация о Покемонах
-Friend_InviteToRoom_Invite_001	Приглашение
+Friend_InviteToRoom_Invite_001	Пригласить
 Mail_PleaseSelectMail	Выберите в списке сообщение для просмотра.
 RoleCreate_Personal_Clothes_1	Фиолетовый набор Unite
 RoleCreate_Personal_Clothes_0	Оранжевый набор Unite
@@ -356,7 +356,7 @@ BattleResync	Переподключение...
 TalentGrowthReplaceLearningPanelTitle2	Покемон может по вашему выбору изучить одну из двух приведённых ниже атак.
 NewbieGift_TitleDesc	Бонусы за вход обновляются ежедневно в 0:00 (UTC). Для получения войдите в игру!
 BattleSettings_Control_SkillLock	Настройки нацеливания атак
-Switch_UseItemNum_Confirm	{name1}? How many would you like to use?
+Switch_UseItemNum_Confirm	{name1}: выберите, сколько вы хотите использовать.
 BattleSettings_Control_TitleSkillOp	Управление атаками Покемонов
 Ranking_ChangeSuccess	Успешно изменено.
 RoleCreate_RoleConfirm	Подтвердить выбор?
@@ -432,7 +432,7 @@ Mail_ConfirmDeleteSingleMail	Удалить это сообщение?
 InBattle_RetryReCon	Не удалось переподключиться.
 BattleSettings_Control_CancelMode_CancelSkill	Отмена
 RoleCreate_NameLabel	Trainer: 
-FriendSys_SendFinish	Request Sent
+FriendSys_SendFinish	Запрос отправлен
 RankInfoWgt_ScoreReason2	Win Streak Bonus ({0}+ Wins): +{1}
 BattleSettings_Control_Controller_Adjust	Корректировать
 Settlement_Time_Min	{0}:{1}
@@ -446,7 +446,7 @@ Operation_System_Change_001	Изменить
 Common_PMChose_Title_001	Выбор Покемона
 Observe_VS_001	ПРОТИВ
 RankMatch_RankAward_Getaward_Tips_001	Требования для получения:
-OutSideBag_Count_Text_001	Есть у вас:
+OutSideBag_Count_Text_001	Есть у вас: 
 Profile_MatchDetails_001	Подробные сведения
 Settlement_ReportPage_Inputtext_Tips_001	Укажите причину обращения (не более 140 символов)
 Settlement_ReportPage_Chose_Tips_001	Выберите причину для этого обращения.
@@ -526,7 +526,7 @@ BattleSettings_Control_Camera_Minimap_Zoom_In	Мини-карта скрыта
 BattleSettings_Control_Camera_Minimap_Zoom_Out	Мини-карта отображается
 BattleSettings_Control_Pursuit	Дистанция погони в движении
 BattleSettings_Control_Pursuit_Normal	Стандартная
-Beauty_Design_Change	Подтвердить
+Beauty_Design_Change	ОК
 Beauty_Design_Change_Success	Внешний вид изменён!
 CDN_DOWNLOAD_ERROR	Ошибка подключения. Повторите попытку позже.
 ClothesBuyTips_NotSelect	Выберите предмет для обмена.
@@ -852,7 +852,7 @@ TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Выберите боевой предмет
 TrainerItem_Skill_CD	Перезарядка: {0} с
 TrainerJourney_Tips_Item	Чтобы открыть эту награду, заработайте больше Боевых Очков в битвах.
-Use_Avatar_Tip	You do not own the Unite license necessary to use that Pokémon Holowear.
+Use_Avatar_Tip	У вас нет лицензии Unite, необходимой для использования этого Холо-костюма Покемона.
 Use_Time_Ntf	Предмет будет действовать ещё менее пяти минут.
 Name_ChangeCard_001	Карта смены имени
 SystemUnlock_Tips	{1} откроется на {0} уровне Тренера.
@@ -897,7 +897,7 @@ Chat_Picture_001	Наклейка
 Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分のチャット記録が資料としてアップロードされます。
 FunctionEntryOnNS_GMEntryButton	Параметры тренировок
 FunctionEntryOnNS_ScoreButton	Табло
-GeneralTimeFormatDate	{2:D2}.{1:D2}.{0:D4}\n
+GeneralTimeFormatDate	{2:D2}.{1:D2}.{0:D4}
 HeldItem_RecommendEquip_Tips1	У вас нет держимых предметов для этого образца набора.
 HeldItem_RecommendEquip_Tips3	Покемону были переданы только те держимые предметы из этого образца набора, которые есть у вас.
 HeldItem_RecommendEquip_Tips4	Недостаточно ячеек для держимых предметов.

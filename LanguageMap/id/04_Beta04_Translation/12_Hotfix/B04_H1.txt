@@ -6,7 +6,7 @@ Pkm_Skill_Name_7424_001	Pertahanan Besi
 Pkm_Skill_Name_7425_001	Wide Guard
 Pkm_Skill_Name_7426_001	Iron Head
 Pkm_Skill_Desc_7427_001	Kerusakan yang diterima dan disebabkan meningkat.
-Pkm_Skill_Desc_7428_001	Dapat berubah bentuk menjadi pedang dan perisai. Saat menggunakan jurus tebasan, berubah menjadi pedang dengan meningkatnya Kecepatan Gerakan, Serangan, dan Kecepatan Serangan Dasar. Saat menggunakan jurus perisai, berubah menjadi perisai dengan meningkatnya Pertahanan dan Pertahanan Khusus. Kecepatan Gerakan dan Kecepatan Serangan Dasar meningkat untuk sesaat setelah perubahaan bentuk perisai menjadi pedang.
+Pkm_Skill_Desc_7428_001	Dapat berubah bentuk menjadi pedang dan perisai. Saat menggunakan jurus tebasan, berubah menjadi pedang dengan kenaikan Kecepatan Gerakan, Serangan, dan Kecepatan Serangan Dasar. Saat menggunakan jurus perisai, berubah menjadi perisai dengan kenaikan Pertahanan dan Pertahanan Khusus. Kecepatan Gerakan dan Kecepatan Serangan Dasar naik untuk sesaat setelah perubahaan bentuk perisai menjadi pedang.
 Pkm_Skill_Desc_7429_001	Menebas dan menyebabkan kerusakan kepada Pokémon lawan yang berada di depan.\nSaat Barometer Penguat terisi 1 atau lebih, terjadi Peningkatan Serangan pada Serangan Dasar.\nTerjadi perubahan seperti berikut:\nSaat berwujud pedang, menyebabkan kerusakan dengan menembus Pokémon lawan dengan cepat.\nSaat berwujud perisai, menyebabkan kerusakan dan membuat Pokémon lawan tidak dapat berkutik untuk sesaat dengan cara menabrak lawan. Jika serangan ini mengenai lawan, HP akan pulih, masa tunggu dari Pedang Suci dan Shadow Claw akan berkurang.\nMengonsumsi 1 Barometer Penguat setiap Peningkatan Serangan terjadi.
 Pkm_Skill_Desc_7430_001	Menyerang dan menyebabkan kerusakan kepada Pokémon lawan dengan melepaskan serangan bayangan ke arah yang ditunjuk.\nAkan berpindah ke titik tertentu dan menyebabkan kerusakan kepada Pokémon lawan yang berada di sekitarnya, saat bayangan mengenai Pokémon lawan atau saat telah terbang sampai jarak maksimum. Barometer Penguat juga terisi pada saat ini.
 Pkm_Skill_Desc_7431_001	Menciptakan zona segitiga dengan menancapkan pedang ke tanah.\nZona segitiga akan meledakkan kekuatan tersembunyi, menyebabkan kerusakan kepada Pokémon lawan yang berada di area terdampak, dan menghempaskan mereka. Barometer Penguat terisi saat ini.\nBarometer Penguat akan makin banyak terisi jika makin banyak Pokémon lawan yang terkena kerusakan. Jumlah pengisian dibatasi maksimum dua saat menyerang Pokémon liar, tidak ada batasan jumlah pengisian saat menyerang Pokémon tim lawan.\nMenebas ke depan bersamaan dengan ledakan, kemudian menyebabkan kerusakan kepada Pokémon lawan yang terkena serangan.\nJika tebasan mengenai lawan, dapat menerobos sebagian Pertahanan, serta dapat menyebabkan kerusakan kepada semua Pokémon lawan, termasuk Pokémon yang ditargetkan.
@@ -14,14 +14,14 @@ Pkm_Skill_Desc_7432_001	Peningkatan: Kekuatan Serangan meningkat untuk sesaat ji
 Pkm_Skill_Desc_7433_001	Menebas dua kali berturut-turut ke arah yang ditunjuk, menyebabkan kerusakan pada Pokémon lawan yang terkena jurus ini.\nKemudian, menebas pedang dari bawah ke atas, menyebabkan kerusakan, dan menghempaskan Pokémon lawan yang terkena jurus ini.\nJika satu di antara tiga serangan berhasil mengenai lawan, Barometer Penguat terisi satu.
 Pkm_Skill_Desc_7434_001	Peningkatan: Jika serangan akhir mengenai lawan, Rasio Kritis dari Serangan Dasar, Peningkatan Serangan, dan jurus selain Jurus UNITE akan meningkat untuk sesaat.
 Pkm_Skill_Desc_7435_001	Menciptakan pelindung kepada diri sendiri untuk sesaat.\nPelindung akan hilang dan Barometer Penguat terisi satu di saat yang bersamaan ketika menerima satu kali serangan lawan.
-Pkm_Skill_Desc_7437_001	Peningkatan: Masa tunggu jurus ini berkurang.
-Pkm_Skill_Desc_7439_001	Peningkatan: Kekuatan Serangan akan meningkat untuk sesaat jika menerima serangan lawan menggunakan perisai khusus.
+Pkm_Skill_Desc_7437_001	Peningkatan: Masa tunggu jurus ini dipersingkat.
+Pkm_Skill_Desc_7439_001	Peningkatan: Kekuatan Serangan akan naik untuk sesaat jika menerima serangan lawan menggunakan perisai khusus.
 Pkm_Skill_Desc_7440_001	Menyebabkan kerusakan ke Pokémon lawan dengan tebasan yang kekuatannya dapat membelah tanah ke arah yang ditunjuk. Kerusakan yang dapat disebabkan akan makin besar jika sisa HP Pokémon lawan makin kecil .\nBarometer Penguat akan terisi jika Pokémon lawan KO terkena Jurus UNITE ini.
-Pkm_Skill_Desc_7457_001	Efek Pergantian Posisi: \nKecepatan Serangan, Kecepatan Gerakan, dan Kecepatan Serangan Dasar meningkat saat berwujud pedang.
-Pkm_Skill_Desc_7458_001	Efek Pergantian Posisi :\nPertahanan dan Pertahanan Khusus meningkat saat berwujud perisai.
+Pkm_Skill_Desc_7457_001	Efek Pergantian Posisi: \nKecepatan Serangan, Kecepatan Gerakan, dan Kecepatan Serangan Dasar naik saat berwujud pedang.
+Pkm_Skill_Desc_7458_001	Efek Pergantian Posisi :\nPertahanan dan Pertahanan Khusus naik saat berwujud perisai.
 Pkm_Skill_Desc_7459_001	Efek Iron Head:\nTidak menerima kerusakan sampai perisai khusus menghilang.
 Pkm_Skill_Desc_7460_001	Efek Pedang Suci:\nMenghancurkan sebagian Pertahanan Pokémon lawan dan menyebabkan kerusakan kepadanya.
-Pkm_Skill_Desc_7461_001	Efek dari Shadow Claw: Rasio Kritis meningkat.
+Pkm_Skill_Desc_7461_001	Efek dari Shadow Claw: Rasio Kritis naik.
 Pkm_Skill_Name_7462_001	Pedang Suci+
 Pkm_Skill_Name_7463_001	Shadow Claw+
 Pkm_Skill_Name_7464_001	Wide guard+
@@ -50,7 +50,7 @@ OpsEvents_CDK_Email_Subject_7405_001	Pengiriman item yang telah ditukar dengan k
 OpsEvents_CDK_Email_Content_7406_001	Mengirimkan item yang telah ditukar dengan kode hadiah.\nSilakan ambil item yang terlampir.
 OpsEvents_Item_Name_7370_001	Beri
 OpsEvents_Item_Desc_7370_001	Ayo kirimkan Beri ke Greedent dan dapatkan hadiahnya!
-System_Trainner_Rewards_Email_Subject_7372_001	Notifikasi hadiah tambahan level pelatih
+System_Trainner_Rewards_Email_Subject_7372_001	Notifikasi Hadiah Tambahan Level Pelatih
 System_Trainner_Rewards_Email_Content_7373_001	Hadiah ketika level Pelatih naik telah diperbarui.\nKami akan mengirimkan hadiah tambahan yang dapat \nkamu terima pada level Pelatih saat ini sesuai dengan \nkonten setelah pembaruan.
 OpsEvents_Task_Desc_7374_001	Ayo ikut serta {0} pertarungan di Stadium Mer
 OpsEvents_Task_Desc_7375_001	Ikut serta {0} pertarungan di Stadium Mer
@@ -67,10 +67,10 @@ Battle_Signal_Text_7474_Female_001	Ayo hentikan lawan!
 Battle_Signal_Text_7474_Male_001	Ayo hentikan lawan!
 Battle_Signal_Text_7475_Female_001	Hindari tim lawan sampai level naik!
 Battle_Signal_Text_7475_Male_001	Hindari tim lawan sampai level naik!
-Battle_Signal_Text_7476_Female_001	Utamakan mencetak gol daripada\nbertarung dengan tim lawan
-Battle_Signal_Text_7476_Male_001	Utamakan mencetak gol daripada\nbertarung dengan tim lawan
+Battle_Signal_Text_7476_Female_001	Utamakan mencetak gol daripada bertarung dengan tim lawan
+Battle_Signal_Text_7476_Male_001	Utamakan mencetak gol daripada bertarung dengan tim lawan
 OpsEvents_Banner_Title_7617_001	Kampanye Energy UP dimulai!
-OpsEvents_Banner_Content_7618_001	Jumlah energi yang dapat diperoleh dari pertarungan meningkat!
+OpsEvents_Banner_Content_7618_001	Jumlah energi yang dapat diperoleh dari pertarungan naik!
 OpsEvents_Banner_Content_7619_001	Setelan [Name:PokemonName Idx="1" ]\nSetelan [Name:PokemonName Idx="2" ]\nSetelan Pemadam Kebakaran
 System_Share_Rewards_Desc_8062_001	Bagikan untuk mendapat hadiah! (hanya untuk pertama kalinya setiap minggu)
 Battle_Result_Winner_Desc_8063_001	{0} kali MVP!
@@ -83,7 +83,7 @@ System_Settings_Signal_8757_001	Tampilan informasi keterlambatan jaringan
 Pkm_SkillName_8861_001	Jurus UNITE: Tebasan Maut Final
 Battle_Help_Title_8859_001	Pertarungan Kustom
 Battle_Help_Desc_8860_001	Pada Pertarungan Kustom, kamu dapat mengundang teman untuk bertarung.\nSelain itu, kamu dapat menonton pertarungan secara langsung jika menjadi kameramen.\n(Kamu tidak dapat menyelesaikan misi acara, tiket pertarungan, dan misi lainnya dengan Pertarungan Kustom.)
-Pkm_SkillDesc_8948_002	Terbang ke arah yang ditunjuk dengan tubuh berselimutkan api dan menyebabkan kerusakan kepada Pokémon lawan yang berada di dalam jalur.\nKecepatan Gerakan meningkat untuk sesaat jika jurus ini mengenai Pokémon lawan.
+Pkm_SkillDesc_8948_002	Terbang ke arah yang ditunjuk dengan tubuh berselimutkan api dan menyebabkan kerusakan kepada Pokémon lawan yang berada di dalam jalur.\nKecepatan Gerakan naik untuk sesaat jika jurus ini mengenai Pokémon lawan.
 System_BattlePass_Rewards_Desc_8921_001	Dapatkan lebih banyak Hadiah Spesial Musim ini dengan mencapai tujuan
 System_BattlePass_Rewards_Desc_8922_001	Item Spesial Peringkat Master
 System_BattlePass_Rewards_Desc_8923_001	Kamu dapat mengambil hadiah setelah mencapai target berikut

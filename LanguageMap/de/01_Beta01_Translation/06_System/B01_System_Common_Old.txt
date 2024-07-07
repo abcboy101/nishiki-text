@@ -103,7 +103,7 @@ BattleSettings_HandleMargin	Steuerungsfeld-Position (horizontal)
 HeadFrame_Type_All0	Alle
 Operation_System_EstimatedGet_001	Gesamtverkaufssumme
 TalentGrowthMutexLearningPanelTitle2	Die zwei unten stehenden Attacken können in beliebiger Reihenfolge erlernt werden.
-TalentGrowthMutexLearningPanelTitle1	Lv. <size=48>{0}</size>, Lv. <size=48>{1}</size>
+TalentGrowthMutexLearningPanelTitle1	Lv. <size=48>{0}</size>/Lv. <size=48>{1}</size>
 FriendSys_GameStartXXTimeAgo	Der Kampf hat vor {0} Min. begonnen.
 Common_Replace_Pokemon_001	Pokémon wechseln
 TrainnerInfo_FriendShip_001	Zwangloses Match
@@ -122,7 +122,7 @@ Login_Fail	Die Anmeldung ist fehlgeschlagen. Bitte überprüfe deine Internetver
 OutSideBag_UseTip	Dieses Item kann nicht eingesetzt werden.
 Trainner_Profile_001	Trainer-Info
 TrainnerInfo_FrequentlyPokemon_001	Meistgewähltes Pokémon
-Operation_System_Details_001	Auswählen
+Operation_System_Details_001	Info
 BattleSettings_Control_Camera_Fast	Hoch
 TrainnerInfo_ManMachine_001	CPU-Match
 Friend_Status_Online_001	Online
@@ -214,7 +214,7 @@ Settings_Audio_001	Audio
 HeroSelection_SkillRcmd_ReplaceLevel	Wenn du <color=red>Level {0}</color> erreichst, kannst du <color=red>eine</color> der folgenden zwei Attacken auswählen:
 Ranking_PMRanking_WinRateTitle_001	Siegesrate
 REVIVE_DESC_CAR_SCORE	Nicht erzielte Pkt.
-Common_Score_1	Treffer erzielen
+Common_Score_1	Punkte
 Settings_Audio_Sound_001	Soundeffekte
 BattleSettings_Control_TargetSelect	Priorität der Zielerfassung
 Ranking_Dan	Spieler-Rangliste
@@ -446,7 +446,7 @@ Operation_System_Change_001	Austauschen
 Common_PMChose_Title_001	Pokémon auswählen
 Observe_VS_001	VS.
 RankMatch_RankAward_Getaward_Tips_001	Voraussetzungen:
-OutSideBag_Count_Text_001	Im Besitz:
+OutSideBag_Count_Text_001	Im Besitz: 
 Profile_MatchDetails_001	Details
 Settlement_ReportPage_Inputtext_Tips_001	Bitte nenne den Grund für diese Meldung (maximal 140 Zeichen).
 Settlement_ReportPage_Chose_Tips_001	Bitte wähle die Gründe für diese Meldung aus.

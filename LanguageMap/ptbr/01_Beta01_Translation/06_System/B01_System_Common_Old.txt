@@ -356,7 +356,7 @@ BattleResync	Reconectando...
 TalentGrowthReplaceLearningPanelTitle2	O Pokémon pode aprender um dos dois movimentos abaixo à sua escolha.
 NewbieGift_TitleDesc	Os bônus de início de sessão são atualizados todos os dias à 0h UTC. Receba essas recompensas iniciando uma sessão!
 BattleSettings_Control_SkillLock	Configurações de movimento de mira
-Switch_UseItemNum_Confirm	{name1}? Quantas unidades você gostaria de usar?
+Switch_UseItemNum_Confirm	{name1}? Qual quantidade você gostaria de usar?
 BattleSettings_Control_TitleSkillOp	Controles de movimento do Pokémon
 Ranking_ChangeSuccess	Mudança realizada.
 RoleCreate_RoleConfirm	Quer continuar?
@@ -432,7 +432,7 @@ Mail_ConfirmDeleteSingleMail	Excluir esta mensagem?
 InBattle_RetryReCon	Falha ao reconectar.
 BattleSettings_Control_CancelMode_CancelSkill	Cancelar
 RoleCreate_NameLabel	Treinador:
-FriendSys_SendFinish	Solicitação enviada
+FriendSys_SendFinish	Pedido enviado
 RankInfoWgt_ScoreReason2	Bônus de sequência de vitórias ({0}+ vitórias): +{1}
 BattleSettings_Control_Controller_Adjust	Ajustar
 Settlement_Time_Min	{0}:{1}
@@ -852,7 +852,7 @@ TalentGrowthOccupationType	<color=#000000>{0}</color>
 TrainerItemSelectPage_Title	Selecionar item de batalha
 TrainerItem_Skill_CD	Recarga: {0} s
 TrainerJourney_Tips_Item	Ganhe mais Pontos de Batalha em batalhas para desbloquear esta recompensa.
-Use_Avatar_Tip	Você não tem a licença Unite necessária para usar este Holowear Pokémon.
+Use_Avatar_Tip	Você não tem a licença Unite necessária para usar o Holowear deste Pokémon.
 Use_Time_Ntf	Menos de cinco minutos restantes de duração do item.
 Name_ChangeCard_001	Cartão troca-nome
 SystemUnlock_Tips	{1} desbloqueia no nível de Treinador[Grm:Gen F="a" ] {0}.

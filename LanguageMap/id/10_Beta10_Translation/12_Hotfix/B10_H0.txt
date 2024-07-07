@@ -17,10 +17,10 @@ Battle_Item_Debuff_Desc_15911_001	Efek Dupa Kutukan: Efek Pemulihan HP yang dite
 Battle_Item_Debuff_Desc_15912_001	Efek Gelang Kutukan: Efek Pemulihan HP yang diterima menurun.
 OpsEvents_UniteLicense_Discount_Tips_15958_001	Kamu telah mencapai batas maksimum pembelian Lisensi UNITE dengan diskon Obral Lisensi UNITE Pemula. Silakan periksa Lisensi UNITE lainnya di Toko.
 Pkm_Skill_Buff_Desc_15959_001	Efek Jurus UNITE: Rasio Kritis menjadi 2 kali lipat untuk sesaat dan Penghitung Kritis akan bertambah setiap jangka waktu tertentu.
-Pkm_Suit_Name_15960_Common_001	Holowear Rental\nWujud Baju Zirah: [Name:PokemonName Idx="1" ] ({0} hari)
-Pkm_Suit_Desc_15961_Common_001	Holowear Wujud Baju Zirah: [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
-Pkm_Suit_Name_15962_Common_001	Holowear Rental\nWujud Ranger: [Name:PokemonName Idx="1" ] ({0} hari)
-Pkm_Suit_Desc_15963_Common_001	Holowear Wujud Ranger: [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+Pkm_Suit_Name_15960_Common_001	Holowear Rental\nWujud Baju Zirah [Name:PokemonName Idx="1" ] ({0} hari)
+Pkm_Suit_Desc_15961_Common_001	Holowear Wujud Baju Zirah [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+Pkm_Suit_Name_15962_Common_001	Holowear Rental\nWujud Ranger [Name:PokemonName Idx="1" ] ({0} hari)
+Pkm_Suit_Desc_15963_Common_001	Holowear Wujud Ranger [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
 OpsEvents_Banner_Title_15964_001	Latar Belakang Tim Baru Bertema Festival Eevee Hadir!
 OpsEvents_Banner_Title_15966_Common_001	Festival [Name:PokemonName Idx="1" ] Akan Berakhir!
 OpsEvents_Event_Tips_16075_001	Barometer akan direset saat hadiah berganti.
@@ -28,6 +28,6 @@ OpsEvents_Event_Tips_16075_002	Barometer akan direset saat pembaruan hadiah.
 OpsEvents_Item_Name_16358_001	Stiker (Kamera)
 OpsEvents_Item_Name_16359_001	Latar Belakang (Kamera)
 System_Battle_History_Play_Tips_16395_001	Tidak bisa memutar Video Replay di perangkat ini.
-OpsEvents_Item_Name_16984_Common_001	Holowear Rental\nWujud Takhta Aeos: [Name:PokemonName Idx="1" ]（{0} hari）
-OpsEvents_Item_Desc_16985_Common_001	Holowear Wujud Takhta Aeos: [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+OpsEvents_Item_Name_16984_Common_001	Holowear Rental\nWujud Takhta Aeos [Name:PokemonName Idx="1" ]（{0} hari）
+OpsEvents_Item_Desc_16985_Common_001	Holowear Wujud Takhta Aeos [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
 Shop_Puchase_Bundle_Btn_17030_001	Periksa Diskon

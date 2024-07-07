@@ -1,6 +1,6 @@
-System_Email_ItemExpired_Subject_001	Tentang Item kedaluwarsa
-System_Email_ItemExpired_Content_001	Karena masa berlaku item <color=#fb7831>{0}×{1}</color> telah kedaluwarsa, item telah ditukar menjadi <color=#fb7831> Koin Aeos ×{2} </color>.\nSilakan ambil dari surat ini.
-System_Email_ItemExpired_Content_002	Karena masa berlaku item <color=#fb7831>{0}×{1}</color> telah kedaluwarsa, item telah ditukar menjadi <color=#fb7831>{2}</color>{3}.\nSilakan diambil.
+System_Email_ItemExpired_Subject_001	Tentang Item Kedaluwarsa
+System_Email_ItemExpired_Content_001	Karena masa berlaku item <color=#fb7831>{0} ×{1}</color> telah kedaluwarsa, item telah ditukar menjadi <color=#fb7831>Koin Aeos ×{2} </color>.\nSilakan ambil dari surat ini.
+System_Email_ItemExpired_Content_002	Karena masa berlaku item <color=#fb7831>{0} ×{1}</color> telah kedaluwarsa, item telah ditukar menjadi <color=#fb7831>{2}</color> {3}.\nSilakan diambil.
 System_ItemExpired_Popup_001	Masa berlaku item telah kedaluwarsa.
 OpsEvents_TaskDesc_6746_001	Tambahkan {0} teman lagi di daftar temanmu
 OpsEvents_TaskDesc_6747_001	Ayo melihat {0} potret UNITE
@@ -9,9 +9,9 @@ OpsEvents_TaskDesc_6749_001	Cetak skor dengan {0} poin atau lebih di zona gol ak
 BattlePass_Task_Title__6741_001	Misi Mingguan
 Chat_Voice_Settlement_Tips_6742_001	Pengaturan ini hanya berlaku untuk pertarungan ini.\nNonaktifkan fitur obrolan suara di pengaturan menu utama. 
 OpsEvents_NewVersionForecast_6964_001	Hari {0}
-Pkm_AvatarName_7057_Common_001	Wujud Suci:\n[Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7058_Common_001	Wujud Hip-Hop:\n[Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7061_Common_001	Wujud Piama:\n[Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7057_Common_001	Wujud Suci\n[Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7058_Common_001	Wujud Hip-Hop\n[Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7061_Common_001	Wujud Piama\n[Name:PokemonName Idx="1" ]
 OpsEvents_Task_Btn_7065_001	Jalan-jalan
 OpsEvents_Task_Tips_7066_001	Acara selesai! Selamat!\nCramorant sangat senang bisa berjalan-jalan bersama sampai akhir!
 OpsEvents_Task_Tips_7067_001	Cramorant sedang beristirahat.\nJalan-jalannya besok lagi, ya! 
@@ -72,9 +72,9 @@ OpsEvents_Item_Name_7334_001	Lencana Silver
 OpsEvents_Item_Desc_7334_001	Kumpulkan dan tukarkan lencana silvermu dengan item.
 OpsEvents_Item_Name_7336_001	Lencana Emas
 OpsEvents_Item_Desc_7336_001	Kumpulkan dan tukarkan lencana emasmu dengan item.
-Avatar_Frame_Source_7338_Common_001	Disertai dengan Wujud Sheriff: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7339_001	Disertai dengan Wujud Modis: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7340_Common_001	Disertai dengan Wujud Suci: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7338_Common_001	Disertai dengan Wujud Sheriff [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7339_001	Disertai dengan Wujud Modis [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7340_Common_001	Disertai dengan Wujud Suci [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Title_7341_001	Bonus Login Manisan
 OpsEvents_Task_Title_7342_001	Bonus Login Sheriff ☆
 ActivityBase_TaskName5_002	Ambil {0} buah Beri Sitrus dan pulihkan HP

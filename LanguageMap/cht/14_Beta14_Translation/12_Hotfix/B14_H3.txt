@@ -1,0 +1,107 @@
+OpsEvents_Task_Desc_19746_001	在億奧斯商店購買{0}次持有物強化組件
+OpsEvents_Task_Desc_19747_001	使用持有物強化組件，將持有物強化{0}級
+Pkm_Skill_Name_19759_001	火焰之軀
+Pkm_Skill_Name_19760_001	碎裂鎧甲
+Pkm_Skill_Name_19761_001	噴煙
+Pkm_Skill_Name_19762_001	猛撞
+Pkm_Skill_Name_19763_001	悔念劍
+Pkm_Skill_Name_19764_001	悔念劍+
+Pkm_Skill_Name_19765_001	潛靈奇襲
+Pkm_Skill_Name_19766_001	潛靈奇襲+
+Pkm_Skill_Name_19767_001	精神利刃
+Pkm_Skill_Name_19768_001	精神利刃+
+Pkm_Skill_Name_19769_001	蓄能焰襲
+Pkm_Skill_Name_19770_001	蓄能焰襲+
+Pkm_Skill_Name_19771_001	集結招式：剎那魂靈殘影劍
+Pkm_Skill_Desc_19772_001	第3次普通攻擊為強化普通攻擊，造成的傷害增加。
+Pkm_Skill_Desc_19773_001	普通攻擊命中時，會用火焰對自身的周圍造成傷害。\n每次發動這個特性時，需要一定的間隔時間。
+Pkm_Skill_Desc_19774_001	受到攻擊系的傷害時，移動速度在短時間內會提高。\n這個效果最多可疊加{0}次。\n用普通攻擊或招式對對方寶可夢造成傷害時，讓對方寶可夢負傷並流失生命能量。\n負傷的對方寶可夢會受到持續傷害。\n這個效果最多可疊加{1}次，對效果疊加達{2}次的對方寶可夢造成的傷害會增加。\n
+Pkm_Skill_Desc_19775_001	用熾紅的火焰對自身的周圍造成傷害。\n下一次普通攻擊造成的傷害會增加。
+Pkm_Skill_Desc_19776_001	朝指定方向猛力突擊，對對方寶可夢造成傷害。\n攻擊速度在短時間內會提高。
+Pkm_Skill_Desc_19777_001	將對這個世界的牽掛注入劍尖進行切斬。\n會根據造成的傷害回復HP。\n超過HP上限的回復量會以護盾效果的形式獲得。
+Pkm_Skill_Desc_19778_001	強化內容：會回復更多的HP。
+Pkm_Skill_Desc_19779_001	一邊衝鋒一邊消失於黑暗中，在短時間內隱藏身形。\n在隱身期間內無法移動。\n再次使用這個招式時，會一邊朝指定方向現身並向周圍切斬，對對方寶可夢造成不受防禦和護盾影響的傷害，並賦予減速效果。\n用這個招式命中時，這個招式的等待時間會縮短。
+Pkm_Skill_Desc_19780_001	強化內容：這個招式的等待時間縮短。
+Pkm_Skill_Desc_19781_001	朝指定方向射出實體化的心之利刃，對對方寶可夢造成傷害並賦予減速效果。\n讓招式命中的對方寶可夢的防禦在短時間內降低。\n用普通攻擊命中對方寶可夢時，這個招式的等待時間會縮短。
+Pkm_Skill_Desc_19782_001	強化內容：進一步降低招式命中的對方寶可夢的防禦。
+Pkm_Skill_Desc_19783_001	讓火焰圍繞全身後朝指定方向猛衝，對對方寶可夢造成傷害。\n使用這個招式後，攻擊速度在短時間內會提高。\n招式最多保存{0}次。
+Pkm_Skill_Desc_19784_001	強化內容：攻擊速度提高的時間延長。
+Pkm_Skill_Desc_19785_001	舉起兩手的劍，以肉眼追不上的速度朝指定方向切斬。\n讓命中的對方寶可夢無法動彈後，使出3次斬擊。
+Pkm_Skill_Desc_19787_001	碎裂鎧甲產生的效果：\n移動速度提高。
+Pkm_Skill_Desc_19788_001	猛撞產生的效果：\n攻擊速度提高。
+Pkm_Skill_Desc_19789_001	蒼炎刃鬼的普通攻擊產生的效果：\n受到持續傷害。傷害累積至最大值時，來自蒼炎刃鬼的傷害會增加。
+Pkm_Skill_Desc_19790_001	蓄能焰襲產生的效果：\n攻擊速度提高。
+Pkm_Skill_Desc_19792_001	第{0}次普通攻擊為強化普通攻擊，命中時造成2次傷害。\n使用招式後的下一次普通攻擊將變為強化普通攻擊。
+OpsEvents_Event_Tab_19799_001	[Name:PokemonName Idx="1" ]登場紀念活動通行證
+OpsEvents_Event_Tab_19800_001	[Name:PokemonName Idx="1" ]登場紀念活動通行證
+OpsEvents_Event_Title_19801_001	[Name:PokemonName Idx="1" ]登場紀念活動通行證
+OpsEvents_Event_Tab_19803_001	[Name:PokemonName Idx="1" ]登場紀念特別挑戰
+OpsEvents_Event_Tab_19804_001	[Name:PokemonName Idx="1" ]登場紀念特別挑戰
+OpsEvents_Event_Title_19805_001	[Name:PokemonName Idx="1" ]登場紀念特別挑戰
+OpsEvents_Event_Rule_19806_001	1.完成任務，就能獲得[Name:PokemonName Idx="1" ]登場紀念幣。\n\n2.收集[Name:PokemonName Idx="1" ]登場紀念幣，即可根據收集的紀念幣獲得相應的報酬。
+OpsEvents_Item_Name_19807_001	[Name:PokemonName Idx="1" ]登場紀念幣
+OpsEvents_Item_Desc_19808_001	收集[Name:PokemonName Idx="1" ]登場紀念幣，即可根據收集的紀念幣獲得相應的報酬。
+System_Championship_Tips_19809_001	賽事報名開放中
+System_Championship_Tips_19810_001	賽事舉辦中
+OpsEvents_Item_Name_19811_001	頭像框（蒼炎刃鬼）
+OpsEvents_Item_Desc_19812_001	透過活動獲得
+System_Spray_Tips_19813_001	要立即前往練習場試用這個電子服特效噴霧嗎？
+System_Spray_Btn_19814_001	試用
+Trainner_Avatar_Frame_Source_19831_Common_001	隨伯爵風格[Name:PokemonName Idx="1" ]獲得
+Trainner_Suit_Name_19833_001	冠軍套裝2
+Trainner_Suit_Name_19834_001	冠軍套裝2：髮飾
+Trainner_Suit_Name_19835_001	冠軍套裝2：上下組合
+Trainner_Suit_Name_19836_001	冠軍套裝2：飾品
+Trainner_Suit_Name_19838_001	冠軍套裝2：鞋子
+Trainner_Suit_Name_19839_001	冠軍套裝2（橘色）
+Trainner_Suit_Name_19840_001	冠軍套裝2（橘色）：髮飾
+Trainner_Suit_Name_19841_001	冠軍套裝2（橘色）：上下組合
+Trainner_Suit_Name_19842_001	冠軍套裝2（橘色）：飾品
+Trainner_Suit_Name_19844_001	冠軍套裝2（橘色）：鞋子
+Trainner_Suit_Name_19845_001	冠軍套裝2（淺藍色）
+Trainner_Suit_Name_19846_001	冠軍套裝2（淺藍色）：髮飾
+Trainner_Suit_Name_19847_001	冠軍套裝2（淺藍色）：上下組合
+Trainner_Suit_Name_19848_001	冠軍套裝2（淺藍色）：飾品
+Trainner_Suit_Name_19850_001	冠軍套裝2（淺藍色）：鞋子
+OpsEvents_Item_Name_19981_001	有色隱形眼鏡（淺金色）
+OpsEvents_Item_Name_19982_001	染髮劑（水藍色+粉紅色）
+Pkm_Suit_Name_19983_Common_001	武術風格（白色）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19984_Common_001	海灘風格（粉紅色）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19985_Common_001	裝扮風格（黑色）[Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_19986_001	武術風格（白色）
+OpsEvents_Banner_Title_19987_001	海灘風格（粉紅色）
+OpsEvents_Banner_Title_19988_001	裝扮風格（黑色）
+Pkm_Skill_Desc_10179_002	強化內容：每一個結晶會對結晶命中的對方寶可夢造成相當於其剩餘HP之一定比例的追加傷害。
+Trainner_AvatarFrame_Desc_20094_Common_001	隨伯爵風格[Name:PokemonName Idx="1" ]獲得
+OpsEvents_Events_Title_20137_001	冠軍活動
+OpsEvents_Events_Title_20138_001	冠軍登入獎勵
+OpsEvents_Events_Title_20139_001	冠軍挑戰任務
+OpsEvents_Events_Title_20140_001	冠軍得分挑戰
+OpsEvents_Event_Title_20142_Common_001	拓荒風格[Name:PokemonName Idx="1" ]珍藏
+OpsEvents_Event_Title_20143_Common_001	拓荒風格[Name:PokemonName Idx="1" ]登場！\n快來獲得豪華獎品吧！
+OpsEvents_BP_Rewards_Desc_20144_001	對戰通行證第5季的特別報酬！
+OpsEvents_Events_Title_20148_001	皮卡丘電子服特惠中！
+Battle_Map_Guide_Help_12707_005	休閒對戰比賽時間：10分鐘\n在休閒對戰能遊玩「隨機配對」和「人機對戰」這2種模式。\n\n1.隨機配對：\n可邀請好友組隊進行對戰。（隊伍人數上限為5人）\n系統會隨機配對實力相近的隊友和對手。\n\n2.人機對戰：\n可邀請好友組成任意人數的隊伍，和5位來自集結對戰事務局的億奧斯訓練家對戰。（隊伍人數上限為5人）
+MATCHROOM_MODE_RACE_MATCH_002	休閒對戰：隨機配對
+MATCHROOM_MODE_RACE_MATCH_MACHINE_002	休閒對戰：人機對戰
+OpsEvents_Events_Title_20152_001	皮卡丘電子服特惠中！
+OpsEvents_Mail_Title_20168_001	距離獲得長期連續登入獎勵還有6個月！
+OpsEvents_Mail_Content_20169_001	感謝您遊玩《Pokémon[Grm:nbsp ]UNITE》！\n只要再連續登入遊戲6個月，即可獲得長期連續登入獎勵！\n只要連續6個月以上每月登入遊戲，即可每月獲得長期連續登入獎勵。\n今後也請您繼續支持《Pokémon[Grm:nbsp ]UNITE》！
+OpsEvents_Mail_Title_20170_001	距離獲得長期連續登入獎勵還有3個月！
+OpsEvents_Mail_Content_20171_001	感謝您遊玩《Pokémon[Grm:nbsp ]UNITE》！\n只要再連續登入遊戲3個月，即可獲得長期連續登入獎勵！\n只要連續6個月以上每月登入遊戲，即可每月獲得長期連續登入獎勵。\n今後也請您繼續支持《Pokémon[Grm:nbsp ]UNITE》！
+OpsEvents_Mail_Title_20172_001	距離獲得長期連續登入獎勵還有1個月！
+OpsEvents_Mail_Content_20173_001	感謝您遊玩《Pokémon[Grm:nbsp ]UNITE》！\n只要再連續登入遊戲1個月，即可獲得長期連續登入獎勵！\n只要連續6個月以上每月登入遊戲，即可每月獲得長期連續登入獎勵。\n今後也請您繼續支持《Pokémon[Grm:nbsp ]UNITE》！
+System_Achievement_Desc_20198_001	用1次「剎那魂靈殘影劍」的攻擊命中{0}隻對方隊伍的寶可夢（累計{1}次）
+System_Achievement_Title_20199_001	剎那魂靈殘影劍見習生
+System_Achievement_Title_20200_001	剎那魂靈殘影劍專家
+System_Achievement_Title_20201_001	剎那魂靈殘影劍大師
+OpsEvents_Event_Title_20209_001	关于请求撤销
+OpsEvents_Event_Desc_20210_001	※在购买商品后7天内可以撤回申请，但一旦商品开始提供服务或被使用之后，申请撤回将受到限制。\n※未经法定代理人同意的未成年人的申请购买可以被取消。
+OpsEvents_Item_Name_20217_001	背景（冠軍）
+OpsEvents_Item_Name_20218_001	背景（夏日）
+System_Championship_Decs_Common_20219_001	地圖：[Name:MapName Idx="1" ]\n使用伺服器：AS09伺服器\n參賽限制：僅限5人隊伍參賽\n其他：選秀模式、持有物固定為30級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Championship_Decs_Common_20220_001	地圖：[Name:MapName Idx="1" ]\n使用伺服器：AS12伺服器\n參賽限制：僅限5人隊伍參賽\n其他：選秀模式、持有物固定為30級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Championship_Decs_Common_20221_001	地圖：[Name:MapName Idx="1" ]\n使用伺服器：SA04伺服器\n參賽限制：僅限5人隊伍參賽\n其他：選秀模式、持有物固定為30級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Championship_Decs_Common_20222_001	地圖：[Name:MapName Idx="1" ]\n使用伺服器：NA02伺服器\n參賽限制：僅限5人隊伍參賽\n其他：選秀模式、持有物固定為30級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Championship_Decs_Common_20223_001	地圖：[Name:MapName Idx="1" ]\n使用伺服器：EU01伺服器\n參賽限制：僅限5人隊伍參賽\n其他：選秀模式、持有物固定為30級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+Pkm_Skill_Desc_10161_002	強化內容：肌肉計量槽達到上限時，這個招式的等待時間縮短。

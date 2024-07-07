@@ -43,7 +43,7 @@ OpsEvent_TaskDesc_288_##	Gewinne {0} [Grm:Qty S="Rangkampf" P="Rangkämpfe" ].
 OpsEvent_TaskDesc_301_##	Nimm mit einem Kampf-Item an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
 OpsEvent_TaskDesc_302_##	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil, während dein Pokémon ein Item trägt.
 OpsEvent_TaskDesc_303_##	Beteilige dich insgesamt {0}-mal an einem K.O.
-OpsEvent_TaskDesc_318_001	Nimm mit einem [Name:PokemonName Idx="1" ]-Pokémon an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvent_TaskDesc_318_001	Nimm mit einem [Name:PokemonName Idx="1" ]-Pokémon\nan {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
 OpsEvent_TaskDesc_307_##	Werde {0}-mal MVP.
 OpsEvent_TaskDesc_309_##	Erziele mindestens {0} [Grm:Qty S="Punkt" P="Punkte" ] in einem einzigen Kampf.
 OpsEvent_TaskDesc_320_001	Nimm mit [Name:PokemonName Idx="1" ] an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.

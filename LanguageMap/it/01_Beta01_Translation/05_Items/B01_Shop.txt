@@ -10,7 +10,7 @@ OutSideItemDetail_1002001010_001	Protegge il Pokémon con uno scudo mentre segna
 OutSideItemDetail_1002001008_001	Aumenta la velocità di movimento quando il Pokémon non sta partecipando attivamente alla lotta.
 Shop-Shop-ShopDesc-10201-2_001	Aumenta l'Attacco quando il Pokémon segna un goal.
 Shop-Shop-ShopDesc-10203-2_001	Aumenta i PS massimi quando il Pokémon segna un goal.
-OutSideItemDetail_1002001009_001	Protegge con uno scudo sia il Pokémon a cui è assegnata che il Pokémon alleato nei dintorni con meno PS quando il Pokémon utilizza la mossa Unite.
+OutSideItemDetail_1002001009_001	Quando il Pokémon utilizza la mossa Unite protegge con uno scudo se stesso e il Pokémon alleato nei dintorni con meno PS.
 OutSideItemDetail_1002001006_001	Per un po' di tempo fa recuperare gradualmente PS al Pokémon quando gliene restano pochi.
 Shop_Discount_Time	Termine offerta tra: 
 Shop_Recharge_Age_Limit	Hai raggiunto il limite mensile per l'acquisto di gemme Heos.
@@ -19,7 +19,7 @@ OutSideBag_GotoHeldItem	Assegna
 Shop_Item_Removed	Non disponibile al momento.
 Item_DoubleExp_Desc_001	Permette di raddoppiare i Punti Lotta ottenuti dopo le lotte. Dura {0} giorn[Grm:Qty S="o" P="i" ].
 Shop-Shop-ShopName-10045-2_001	Barriera SOS
-Item_ExpDouble_Time_001	Tessera Punti Lotta +\n({0} giorn[Grm:Qty S="o" P="i" ])
+Item_ExpDouble_Time_001	Tessera Punti Lotta + ({0} giorn[Grm:Qty S="o" P="i" ])
 Item_ExpDouble_Time_LineBreak_001	Tessera Punti Lotta +\n({0} giorn[Grm:Qty S="o" P="i" ])
 Operation_System_Goto_001	Procedi
 AvatarSuit_1004310000_001	Set contrasto

@@ -14,7 +14,7 @@ BATTLE_SWITCH_KEYMAP_18	Respond to Quick Chat
 BATTLE_SWITCH_KEYMAP_19	Attack Wild Pokémon
 BattlePass_ArrivedCount	Завершено: {0}/{1}
 BattlePass_DeadLine	End Date
-Battlepass_Exp_001	очки боевого пропуска
+Battlepass_Exp_001	Очки боевого пропуска
 BattlePass_HintConfirmBuyPass	Obtain this battle pass?
 BattlePass_NotEnoughCoins	Insufficient Aeos gems to exchange for this battle pass.
 BattlePass_TaskFinishDesc	Completed 
@@ -22,7 +22,7 @@ Chat	Чат
 Chat_NewMsg	New <color=#000000>{0}</color>
 Chat_Page_Hint_Friend_Blocked	You have blocked that friend.
 Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> входит в лобби.
-Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> left the lobby.
+Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> покидает лобби.
 Combination_Purchased	Already Owned
 Credit_Score_H5	Check fair-play point details.
 CustomService	Служба поддержки
@@ -36,7 +36,7 @@ Entrycard_Online2_3	Night
 EntryCard_Positive_Quit	Quit editing?
 Error_Code_14013_##	Choose your innerwear.
 Error_Code_14014_##	Choose your bottoms.
-ExitAndSave_Text_001	Save and Quit
+ExitAndSave_Text_001	Сохранить и выйти
 First_Payment_Get	Забрать
 First_Payment_Text	Выгодно
 GAME_FUNCTION_NOT_OPEN	This feature has not been unlocked.
@@ -96,7 +96,7 @@ NS_SaveAndQuitTitle	Save and return to the previous screen?
 Open_Times_NotEnough_001	Insufficient number of exchanges.
 OutSideBag_AoescoinDouble_Remainingtime5	{0}[Grm:nbsp ][Grm:Qty_RU S="битва" P="битвы" O="битв" ]
 OutSideBag_UseTab	Use:
-OutSideItem_Base_ItemDetail3_001	очки боевого пропуска
+OutSideItem_Base_ItemDetail3_001	Очки боевого пропуска
 PersonSettle_Proficiency	Боевые Очки
 Pkm_AvatarTickets_PreCondition_001	You must first obtain the Pokémon’s Unite license in order to use this item.
 Pkm_BattleStatus_NotEnoughEnergy_001	Gauge not charged
@@ -167,5 +167,5 @@ Tutorial_Tips_40105_001	<color=#ff7c03>Destroy</color> a goal zone.
 Tutorial_TutorialLevelName_001	Обучение
 RechargeSucceed_tips	Вы успешно забрали купленные самоцветы Эйос.
 Item_Get_Access_001	Obtained from battles, events, and other sources.
-ItemUse_GetAward_ItemDetail	Item Details
+ItemUse_GetAward_ItemDetail	Сведения о предмете
 MATCHING_MATCHING	Matchmaking in progress...

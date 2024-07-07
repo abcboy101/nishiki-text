@@ -22,7 +22,7 @@ Chat	Sohbet
 Chat_NewMsg	New <color=#000000>{0}</color>
 Chat_Page_Hint_Friend_Blocked	You have blocked that friend.
 Chat_Sys_EnterRoom	<color=#ff7a32>{0}</color> lobiye girdi.
-Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> left the lobby.
+Chat_Sys_QuitRoom	<color=#ff7a32>{0}</color> lobiden ayrıldı.
 Combination_Purchased	Already Owned
 Credit_Score_H5	Check fair-play point details.
 CustomService	Müşteri Desteği
@@ -36,7 +36,7 @@ Entrycard_Online2_3	Night
 EntryCard_Positive_Quit	Quit editing?
 Error_Code_14013_##	Choose your innerwear.
 Error_Code_14014_##	Choose your bottoms.
-ExitAndSave_Text_001	Save and Quit
+ExitAndSave_Text_001	Kaydet ve Çık
 First_Payment_Get	Al
 First_Payment_Text	Özel Fırsat
 GAME_FUNCTION_NOT_OPEN	This feature has not been unlocked.
@@ -167,5 +167,5 @@ Tutorial_Tips_40105_001	<color=#ff7c03>Destroy</color> a goal zone.
 Tutorial_TutorialLevelName_001	Eğitim
 RechargeSucceed_tips	Ödeme yaptığınız Aeos cevherleri başarıyla alındı.
 Item_Get_Access_001	Obtained from battles, events, and other sources.
-ItemUse_GetAward_ItemDetail	Item Details
+ItemUse_GetAward_ItemDetail	Eşya Ayrıntıları
 MATCHING_MATCHING	Matchmaking in progress...

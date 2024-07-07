@@ -1,11 +1,11 @@
-BattlePass_Name_9778_001	Tiket Pertarungan Musim 9: (Wujud Band: [Name:PokemonName Idx="1" ])
+BattlePass_Name_9778_001	Tiket Pertarungan Musim 9: (Wujud Band [Name:PokemonName Idx="1" ])
 OpsEvents_Banner_Title_9840_001	Wujud Band
 OpsEvents_Banner_Title_9841_001	Wujud Rock & Roll
 OpsEvents_Banner_Title_9843_001	Wujud Kimono
 OpsEvents_Banner_Title_9844_001	Wujud Diva
 OpsEvents_Banner_Title_9847_001	Wujud Bangsawan
-Avatar_Frame_Source_Desc_Common_9848_001	Disertai dengan Wujud Band: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_Desc_Common_9849_001	Disertai dengan Wujud Rock & Roll: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_Desc_Common_9848_001	Disertai dengan Wujud Band [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_Desc_Common_9849_001	Disertai dengan Wujud Rock & Roll [Name:PokemonName Idx="1" ]
 BattlePass_Shop_Name_9867_001	Tempat Penukaran
 OpsEvents_Shop_Name_9868_001	Toko Diskon Spesial Ultah ke-1
 OpsEvents_Shop_Event_Tab_9869_001	Diskon {0}%
@@ -25,8 +25,8 @@ OpsEvents_Task_Desc_9931_001	Ayo bentuk tim dan ikut serta ke dalam [Name:ModeNa
 OpsEvents_Task_Bonus_Desc_9932_001	Bonus Peringkat Bentuk Tim:\nDapat diperoleh {0}/{1} kali lagi
 OpsEvents_Task_Bonus_Desc_9933_001	Bonus Peringkat Bentuk Tim:\nDapat diperoleh {0}/{1} kali lagi hari ini
 OpsEvents_Task_Bonus_Desc_9934_001	Bonus Peringkat Bentuk Tim: +{0}
-OpsEvents_Task_Rule_9935_001	Selama periode acara, jika 2 Pelatih atau lebih masuk ke lobi yang sama dengan [Name:ModeName Idx="1" ], dapat memperoleh poin kinerja tambahan sebagai "Bonus Peringkat Bentuk Tim" setelah pertarungan.\n\nBonus Peringkat Bentuk Tim yang dapat diperoleh akan berbeda berdasarkan peringkat Pelatih. Tetapi, bonus tidak dapat diperoleh jika dianggap telah mengabaikan pertarungan. Dan setiap Pelatih hanya dapat memperoleh bonus hingga {0} kali dalam sehari.
-OpsEvents_Task_Bonus_Tips_9945_001	Acara ini merupakan acara untuk mendukung para Pelatih di bawah peringkat Master untuk mendapatkan poin kinerja.\nPara pelatih yang sudah mencapai peringkat Master menunggu di lobi dan ingin bergabung bersamamu, lho! Ayo langsung segera menuju pertarungan! 
+OpsEvents_Task_Rule_9935_001	Selama periode acara, jika 2 Pelatih atau lebih masuk ke lobi yang sama dengan [Name:ModeName Idx="1" ], dapat memperoleh poin kinerja tambahan sebagai Bonus Peringkat Bentuk Tim setelah pertarungan.\n\nBonus Peringkat Bentuk Tim yang dapat diperoleh akan berbeda berdasarkan peringkat Pelatih. Namun, bonus tidak dapat diperoleh jika dianggap telah mengabaikan pertarungan. Dan setiap Pelatih hanya dapat memperoleh bonus hingga {0} kali dalam sehari.
+OpsEvents_Task_Bonus_Tips_9945_001	Acara ini merupakan acara untuk mendukung para Pelatih di bawah peringkat Master untuk mendapatkan poin kinerja.\nPara Pelatih yang sudah mencapai peringkat Master menunggu di lobi dan ingin bergabung bersamamu, lho! Ayo langsung segera menuju pertarungan! 
 OpsEvents_Task_Title_9947_001	Bonus Peringkat Bentuk Tim
 OpsEvents_Task_Bonus_Tips_9957_001	Jumlah Bonus Peringkat Bentuk Tim yang diperoleh hari ini telah mencapai batas maksimum.
 OpsEvents_Task_Title_10040_001	Paket Bonus Login 7 Hari

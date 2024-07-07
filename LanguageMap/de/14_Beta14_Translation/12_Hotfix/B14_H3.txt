@@ -1,0 +1,107 @@
+OpsEvents_Task_Desc_19746_001	Erhalte {0} Item-Verstärker über den Aeos-Supermarkt.
+OpsEvents_Task_Desc_19747_001	Nutze Item-Verstärker, um ein getragenes Item um {0} [Grm:Qty S="Stufe" P="Stufen" ] zu verstärken.
+Pkm_Skill_Name_19759_001	Flammkörper
+Pkm_Skill_Name_19760_001	Bruchrüstung
+Pkm_Skill_Name_19761_001	Flammensturm
+Pkm_Skill_Name_19762_001	Bodycheck
+Pkm_Skill_Name_19763_001	Reueschwert
+Pkm_Skill_Name_19764_001	Reueschwert+
+Pkm_Skill_Name_19765_001	Phantomkraft
+Pkm_Skill_Name_19766_001	Phantomkraft+
+Pkm_Skill_Name_19767_001	Psychoklinge
+Pkm_Skill_Name_19768_001	Psychoklinge+
+Pkm_Skill_Name_19769_001	Nitroladung
+Pkm_Skill_Name_19770_001	Nitroladung+
+Pkm_Skill_Name_19771_001	Unite-Attacke: Schemenschnitt
+Pkm_Skill_Desc_19772_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt.
+Pkm_Skill_Desc_19773_001	Wenn das Pokémon mit dieser Fähigkeit ein gegnerisches Pokémon mit einem Standardangriff trifft, fügen Flammen gegnerischen Pokémon im Umkreis Schaden zu.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+Pkm_Skill_Desc_19774_001	Wird dem Pokémon angriffsbasierter Schaden zugefügt, wird sein Bewegungstempo für kurze Zeit erhöht. Dieser Effekt lässt sich bis zu {0}-mal ansammeln.\nWenn das Pokémon mit dieser Fähigkeit einem gegnerischen Pokémon durch seinen Standardangriff oder seine Attacken Schaden zufügt, wird das getroffene Pokémon verwundet, wodurch es Schaden über Zeit erleidet. Dieser Effekt lässt sich bis zu {1}-mal ansammeln. Wird der Effekt {2}-mal auf demselben gegnerischen Pokémon angesammelt, wird diesem durch das Pokémon mit dieser Fähigkeit zusätzlicher Schaden zugefügt.
+Pkm_Skill_Desc_19775_001	Der Anwender entfacht um sich herum ein Inferno aus tiefroten Flammen, das getroffenen gegnerischen Pokémon Schaden zufügt.\nZudem fügt sein nächster Standardangriff zusätzlichen Schaden zu.
+Pkm_Skill_Desc_19776_001	Der Anwender prescht rücksichtslos in die ausgewählte Richtung, wobei getroffenen gegnerischen Pokémon Schaden zugefügt wird.\nZudem wird das Standardangriffstempo des Anwenders für kurze Zeit erhöht.
+Pkm_Skill_Desc_19777_001	Der Anwender tränkt seine Klinge in Bedauern und Reue und greift damit an. Zudem regeneriert er KP. Die Menge an KP, die regeneriert wird, basiert auf dem durch diese Attacke verursachten Schaden. Falls bei der KP-Wiederherstellung der maximale KP-Wert des Anwenders überschritten wird, wird ihm ein Schild in Höhe dieses Überschusses gewährt.
+Pkm_Skill_Desc_19778_001	Verbesserung: Die Menge an KP, die diese Attacke regeneriert, wird erhöht.
+Pkm_Skill_Desc_19779_001	Der Anwender prescht vorwärts, hüllt sich dabei in Dunkelheit und verschwindet für kurze Zeit. Während er in Dunkelheit gehüllt ist, kann er sich nicht bewegen.\nWird diese Attacke erneut eingesetzt, erscheint der Anwender in der ausgewählten Richtung und schlitzt im Kreis um sich, wodurch getroffenen gegnerischen Pokémon Schaden zufügt wird. Der zugefügte Schaden ignoriert sowohl die Verteidigung als auch die Schilde dieser Pokémon. Zudem wird ein verlangsamender Effekt auf sie angewandt.\nWenn die Attacke gegnerische Pokémon trifft, wird ihre Aufladezeit verkürzt.
+Pkm_Skill_Desc_19780_001	Verbesserung: Die Aufladezeit der Attacke wird verkürzt.
+Pkm_Skill_Desc_19781_001	Der Anwender attackiert mit Klingen, die aus Psycho-Energie bestehen, in die ausgewählte Richtung. Diese Klingen fügen getroffenen gegnerischen Pokémon Schaden zu und es wird ein verlangsamender Effekt auf sie angewandt. Zudem wird ihre Verteidigung für kurze Zeit verringert.\nTrifft der Anwender gegnerische Pokémon mit einem Standardangriff, wird die Aufladezeit dieser Attacke verkürzt.
+Pkm_Skill_Desc_19782_001	Verbesserung: Die Verteidigung gegnerischer Pokémon, die von dieser Attacke getroffen werden, wird noch weiter verringert.
+Pkm_Skill_Desc_19783_001	Der Anwender hüllt sich in Flammen und stürmt in die ausgewählte Richtung, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird. Nach Einsatz der Attacke erfolgen die Standardangriffe des Anwenders für kurze Zeit schneller.\nDiese Attacke verfügt über {0} [Grm:Qty S="Aufladung" P="Aufladungen" ].
+Pkm_Skill_Desc_19784_001	Verbesserung: Das Standardangriffstempo des Anwenders wird länger erhöht.
+Pkm_Skill_Desc_19785_001	Der Anwender erhebt beide Armklingen, bevor er sich mit einer schlitzenden Bewegung blitzschnell zur ausgewählten Stelle begibt. Dabei macht er getroffene gegnerische Pokémon handlungsunfähig, bevor er drei schlitzende Hiebe austeilt.
+Pkm_Skill_Desc_19787_001	Bruchrüstung: Das Bewegungstempo wird erhöht.
+Pkm_Skill_Desc_19788_001	Bodycheck: Standardangriffe erfolgen schneller.
+Pkm_Skill_Desc_19789_001	Azugladis Standardangriff: Erleidet Schaden über Zeit.\nWird der Effekt bis zum Maximum angesammelt, erleidet das Pokémon durch Azugladis erhöhten Schaden.
+Pkm_Skill_Desc_19790_001	Nitroladung: Standardangriffe erfolgen schneller.
+Pkm_Skill_Desc_19792_001	Jeder {0}. Standardangriff wird zu einem verstärkten Angriff, der zweimal Schaden zufügt.\nZudem wird auch der nächste Standardangriff nach Einsatz einer Attacke zu einem verstärkten Angriff.
+OpsEvents_Event_Tab_19799_001	Event-Pass zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_19800_001	Event-Pass zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_19801_001	Event-Pass zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_19803_001	Spezial-\nHerausforderung zur\nFeier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_19804_001	Spezial-Herausforderung zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_19805_001	Spezial-Herausforderung zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Rule_19806_001	1. Du kannst Missionen abschließen, um Feierliche Münzen ([Name:PokemonName Idx="1" ]) zu sammeln.\n\n2. Du kannst Feierliche Münzen ([Name:PokemonName Idx="1" ]) sammeln, um Belohnungen zu erhalten, die auf der Anzahl deiner erhaltenen Münzen basieren.
+OpsEvents_Item_Name_19807_001	Feierliche Münze ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Desc_19808_001	Du kannst Feierliche Münzen ([Name:PokemonName Idx="1" ]) sammeln, um Belohnungen zu erhalten, die auf der Anzahl deiner erhaltenen Münzen basieren.
+System_Championship_Tips_19809_001	Turnierregistrierung geöffnet
+System_Championship_Tips_19810_001	Turnier läuft
+OpsEvents_Item_Name_19811_001	Rahmen (Azugladis)
+OpsEvents_Item_Desc_19812_001	Durch ein Event erhalten
+System_Spray_Tips_19813_001	Möchtest du dich zum Übungsgelände begeben, um dieses Holowear-Effektspray auszuprobieren?
+System_Spray_Btn_19814_001	Probieren
+Trainner_Avatar_Frame_Source_19831_Common_001	In der Adel-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Trainner_Suit_Name_19833_001	Champion-Set 2
+Trainner_Suit_Name_19834_001	Champion-Kopfbed. 2
+Trainner_Suit_Name_19835_001	Champion-Outfit 2
+Trainner_Suit_Name_19836_001	Champion-Handschuhe 2
+Trainner_Suit_Name_19838_001	Champion-Schuhe 2
+Trainner_Suit_Name_19839_001	Champion-Set 2 (orange)
+Trainner_Suit_Name_19840_001	Champion-Kopfbed. 2\n(orange)
+Trainner_Suit_Name_19841_001	Champion-Outfit 2 (orange)
+Trainner_Suit_Name_19842_001	Champion-Handschuhe 2 (orange)
+Trainner_Suit_Name_19844_001	Champion-Schuhe 2 (orange)
+Trainner_Suit_Name_19845_001	Champion-Set 2 (hellblau)
+Trainner_Suit_Name_19846_001	Champion-Kopfbed. 2\n(hellblau)
+Trainner_Suit_Name_19847_001	Champion-Outfit 2 (hellblau)
+Trainner_Suit_Name_19848_001	Champion-Handschuhe 2 (hellblau)
+Trainner_Suit_Name_19850_001	Champion-Schuhe 2 (hellblau)
+OpsEvents_Item_Name_19981_001	Farbige Kontaktlinsen (hellgold)
+OpsEvents_Item_Name_19982_001	Haarfarbe (hellblau & rosa)
+Pkm_Suit_Name_19983_Common_001	Kampfkunst (weiß) ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_19984_Common_001	Strand (rosa) ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_19985_Common_001	Eleganz (schwarz) ([Name:PokemonName Idx="1" ])
+OpsEvents_Banner_Title_19986_001	Kampfkunst (weiß)
+OpsEvents_Banner_Title_19987_001	Strand (rosa)
+OpsEvents_Banner_Title_19988_001	Eleganz (schwarz)
+Pkm_Skill_Desc_10179_002	Verbesserung: Jeder geschleuderte Eiskristall fügt getroffenen gegnerischen Pokémon zusätzlichen Schaden in Höhe eines bestimmten Anteils ihrer verbleibenden KP zu.
+Trainner_AvatarFrame_Desc_20094_Common_001	In der Adel-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+OpsEvents_Events_Title_20137_001	Champion-Event
+OpsEvents_Events_Title_20138_001	Champion-\nAnmeldebonus
+OpsEvents_Events_Title_20139_001	Missionen der\nChampion-\nHerausforderung
+OpsEvents_Events_Title_20140_001	Champion-Punkte-\nHerausforderung
+OpsEvents_Event_Title_20142_Common_001	Showdown-Kollektion ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_20143_Common_001	Showdown-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_BP_Rewards_Desc_20144_001	Kampfpass Saison 5: Spezialbelohnungen!
+OpsEvents_Events_Title_20148_001	Holowear für Pikachu im Angebot!
+Battle_Map_Guide_Help_12707_005	Dauer: 10 Minuten\nKampfmodi: Zufälliges Match, CPU-Match\n\n1. Zufälliges Match:\nEs werden zufällige Teams aus ähnlich starken Spielern zusammengestellt.\nDu kannst Freunde einladen und mit ihnen ein Team aus bis zu fünf Mitgliedern bilden, um an Kämpfen teilzunehmen.\n\n2. CPU-Match:\nDu kannst Freunde einladen und mit ihnen ein Team aus bis zu fünf Mitgliedern bilden, um gegen ein Team aus fünf Aeos-Trainern vom Unite-Kampfbüro zu kämpfen.
+MATCHROOM_MODE_RACE_MATCH_002	Zwangloser Kampf:\nZufälliges Match
+MATCHROOM_MODE_RACE_MATCH_MACHINE_002	Zwangloser Kampf:\nCPU-Match
+OpsEvents_Events_Title_20152_001	Holowear für Pikachu im Angebot!
+OpsEvents_Mail_Title_20168_001	6 Monate bis zum Anmeldebonus für regelmäßiges Spielen!
+OpsEvents_Mail_Content_20169_001	Vielen Dank, dass du Pokémon[Grm:nbsp ]UNITE weiterhin spielst!\nMelde dich für 6 weitere Monate in Folge an, um einen Anmeldebonus zu erhalten!\nTrainer, die sich über einen Zeitraum von mehr als 6 Monaten jeden Monat anmelden, können im Rahmen der Anmeldeboni für Langzeitnutzer ein monatliches Geschenk erhalten.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Title_20170_001	3 Monate bis zum Anmeldebonus für regelmäßiges Spielen!
+OpsEvents_Mail_Content_20171_001	Vielen Dank, dass du Pokémon[Grm:nbsp ]UNITE weiterhin spielst!\nMelde dich für 3 weitere Monate in Folge an, um einen Anmeldebonus zu erhalten!\nTrainer, die sich über einen Zeitraum von mehr als 6 Monaten jeden Monat anmelden, können im Rahmen der Anmeldeboni für Langzeitnutzer ein monatliches Geschenk erhalten.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+OpsEvents_Mail_Title_20172_001	1 Monat bis zum Anmeldebonus für regelmäßiges Spielen!
+OpsEvents_Mail_Content_20173_001	Vielen Dank, dass du Pokémon[Grm:nbsp ]UNITE weiterhin spielst!\nMelde dich auch nächsten Monat an, um einen Anmeldebonus zu erhalten!\nTrainer, die sich über einen Zeitraum von mehr als 6 Monaten jeden Monat anmelden, können im Rahmen der Anmeldeboni für Langzeitnutzer ein monatliches Geschenk erhalten.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht!
+System_Achievement_Desc_20198_001	Triff {1}-mal mindestens {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon durch den Einsatz von Schemenschnitt.
+System_Achievement_Title_20199_001	Schemenschnitt (Neuling)
+System_Achievement_Title_20200_001	Schemenschnitt (Amateur)
+System_Achievement_Title_20201_001	Schemenschnitt (Profi)
+OpsEvents_Event_Title_20209_001	关于请求撤销
+OpsEvents_Event_Desc_20210_001	※在购买商品后7天内可以撤回申请，但一旦商品开始提供服务或被使用之后，申请撤回将受到限制。\n※未经法定代理人同意的未成年人的申请购买可以被取消。
+OpsEvents_Item_Name_20217_001	Hintergrund (Champion)
+OpsEvents_Item_Name_20218_001	Hintergrund (Sommer)
+System_Championship_Decs_Common_20219_001	Karte: [Name:MapName Idx="1" ]\nServer: AS09\nTeilnahmevoraussetzungen: Nur 5-Spieler-Teams sind teilnahmeberechtigt\nWeitere Informationen: Veto-Modus, getragene Items auf Level 30 festgelegt, kostenlose Unite-Lizenzen für alle Pokémon verfügbar, keine Pokémon-Stärkungsmedaillen
+System_Championship_Decs_Common_20220_001	Karte: [Name:MapName Idx="1" ]\nServer: AS12\nTeilnahmevoraussetzungen: Nur 5-Spieler-Teams sind teilnahmeberechtigt\nWeitere Informationen: Veto-Modus, getragene Items auf Level 30 festgelegt, kostenlose Unite-Lizenzen für alle Pokémon verfügbar, keine Pokémon-Stärkungsmedaillen
+System_Championship_Decs_Common_20221_001	Karte: [Name:MapName Idx="1" ]\nServer: SA04\nTeilnahmevoraussetzungen: Nur 5-Spieler-Teams sind teilnahmeberechtigt\nWeitere Informationen: Veto-Modus, getragene Items auf Level 30 festgelegt, kostenlose Unite-Lizenzen für alle Pokémon verfügbar, keine Pokémon-Stärkungsmedaillen
+System_Championship_Decs_Common_20222_001	Karte: [Name:MapName Idx="1" ]\nServer: NA02\nTeilnahmevoraussetzungen: Nur 5-Spieler-Teams sind teilnahmeberechtigt\nWeitere Informationen: Veto-Modus, getragene Items auf Level 30 festgelegt, kostenlose Unite-Lizenzen für alle Pokémon verfügbar, keine Pokémon-Stärkungsmedaillen
+System_Championship_Decs_Common_20223_001	Karte: [Name:MapName Idx="1" ]\nServer: EU01\nTeilnahmevoraussetzungen: Nur 5-Spieler-Teams sind teilnahmeberechtigt\nWeitere Informationen: Veto-Modus, getragene Items auf Level 30 festgelegt, kostenlose Unite-Lizenzen für alle Pokémon verfügbar, keine Pokémon-Stärkungsmedaillen
+Pkm_Skill_Desc_10161_002	Verbesserung: Wenn die Kraftleiste des Anwenders vollständig gefüllt ist, wird die Aufladezeit dieser Attacke verkürzt.

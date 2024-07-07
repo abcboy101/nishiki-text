@@ -8,7 +8,7 @@ OpsEvents_Event_Desc_13720_001	Tahap Undian
 OpsEvents_Event_Desc_13733_001	Tahap Perolehan Sejumlah Undian
 Battle_InGame_UI_13734_001	HIT
 Battle_InGame_UI_13734_002	HIT
-Pkm_Skill_Desc_13735_001	Efek Gravitasi: Jumlah kerusakan Serangan Dasar yang disebabkan ke Pokémon lawan di sekitar meningkat.
+Pkm_Skill_Desc_13735_001	Efek Gravitasi: Jumlah kerusakan Serangan Dasar yang disebabkan ke Pokémon lawan di sekitar naik.
 Battle_Room_Dismissed_Tips_13736_001	Lobi dibubarkan karena host meninggalkan lobi.
 Battle_Room_Rule_13737_001	Tidak dapat melalukan pergantian host antara Pemain Umum dengan Pemain berkeunggulan admin.
 OpsEvents_Banner_Title_13745_001	Pembaruan Item Pertarungan & Item Pegangan!
@@ -42,7 +42,7 @@ System_Championship_Team_Tips_13826_001	Pemain tersebut bukan rekan timmu.
 Pkm_Skill_Name_13916_001	Kekuatan Mental
 Pkm_Skill_Desc_13917_001	Saat menerima rintangan, durasi efek tersebut akan dipersingkat.
 OpsEvents_Item_Name_14223_001	Kotak Pilihan Holowear (Liburan)
-OpsEvents_Item_Desc_14224_Common_001	Dapat memilih satu untuk item berikut:\nWujud Liburan: [Name:PokemonName Idx="1" ]\nWujud Liburan: [Name:PokemonName Idx="2" ]\nWujud Liburan: [Name:PokemonName Idx="3" ]\nWujud Liburan: [Name:PokemonName Idx="4" ]\nWujud Liburan: [Name:PokemonName Idx="5" ]\nTiket Holowear x10
+OpsEvents_Item_Desc_14224_Common_001	Dapat memilih satu untuk item berikut:\nWujud Liburan [Name:PokemonName Idx="1" ]\nWujud Liburan [Name:PokemonName Idx="2" ]\nWujud Liburan [Name:PokemonName Idx="3" ]\nWujud Liburan [Name:PokemonName Idx="4" ]\nWujud Liburan [Name:PokemonName Idx="5" ]\nTiket Holowear ×10
 OpsEvents_Event_Title_14225_001	Hadiah Login Liburan
 OpsEvents_Event_Title_14226_001	Hadiah Login Liburan
 Shop_Item_Label_14422_001	Return
