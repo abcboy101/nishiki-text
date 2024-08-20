@@ -134,6 +134,12 @@
 					"B15_H1",
 					"B15_H2",
 					"B16",
+					"B16_H0",
+					"B16_H1",
+					"B16_H2",
+					"B16_H3",
+					"B16_H4",
+					"B17",
 					"B99"
 				]
 			},
@@ -822,6 +828,10 @@
 		"16_Beta16_Translation/01_Pokemon/B16_PokemonSkill.mstxt",
 		"16_Beta16_Translation/06_System/B16_System_General.mstxt",
 		"16_Beta16_Translation/09_OpsEvent/B16_ActivityBase.mstxt",
+		"16_Beta16_Translation/12_Hotfix/B16_H0.mstxt",
+		"16_Beta16_Translation/12_Hotfix/B16_H1.mstxt",
+		"16_Beta16_Translation/12_Hotfix/B16_H2.mstxt",
+		"17_Beta17_Translation/09_OpsEvent/B17_ActivityBase.mstxt",
 		"99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",

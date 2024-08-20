@@ -1,0 +1,150 @@
+OpsEvents_Item_Name_19993_001	Herzchen
+OpsEvents_Item_Name_19994_Common_001	Holowear-Effektspray ([Name:ItemName Idx="1" ]) ({0} [Grm:Qty S="Tag" P="Tage" ])
+OpsEvents_Banner_Title_19995_Common_001	Holowear-Effektspray ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_19996_001	Sonderangebotsladen zum 3. Jubiläum
+OpsEvents_Event_Tips_19997_001	Der Sonderangebotsladen zum dreijährigen Jubiläum ist jetzt verfügbar!
+OpsEvents_Event_Title_20000_001	Sonderangebotsladen zum dreijährigen Jubiläum
+OpsEvents_Event_Title_20001_Common_001	Event zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_20002_Common_001	[Name:PokemonName Idx="1" ]s Wunderwald-\nHerausforderung
+OpsEvents_Event_Title_20003_Common_001	[Name:PokemonName Idx="1" ]s Wunderwald-Herausforderung
+OpsEvents_Item_Name_20004_Common_001	Wunderwald-Münze
+OpsEvents_Event_Title_20005_Common_001	Wunderwald-Tausch
+OpsEvents_Event_Title_20006_Common_001	Wunderwald-Tausch
+OpsEvents_Event_Rules_Desc_20007_Common_001	Spiele dich während des Events durch die Karten, um Wunderwald-Münzen zu sammeln!\n\n1. Wenn du dich während des Events anmeldest, kannst du täglich bis zu {0} Würfel erhalten. Du kannst einen Würfel werfen und darfst um so viele Felder vorrücken, wie der Würfel Augen zeigt.\nEs kann sich jeweils nur ein Würfel, den du beim Anmelden erhalten hast, in deinem Besitz befinden.\n\n2. Wenn du mit deiner gewürfelten Augenzahl nicht zufrieden bist, kannst du Aeos-Münzen einsetzen, um erneut zu würfeln. Wenn du erneut würfelst, wird die Augenzahl höher sein als bei deinem letzten Wurf.\nDu kannst jeden Würfel bis zu {1}-mal erneut werfen.\n\n3. Sobald du auf einem Feld landest, werden Spielbrett-Missionen freigeschaltet. Du kannst den nächsten Würfel erst werfen, nachdem du eine der Spielbrett-Missionen des Felds abgeschlossen hast, auf dem du dich gerade befindest. Zudem kannst du eine Mission sofort abschließen, indem du {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzt. Wenn du eine Spielbrett-Mission abgeschlossen hast, erhältst du 10 Wunderwald-Münzen.\n\n4. Die Anzahl an Wunderwald-Münzen, die du jeweils beim Abschluss einer Karte erhalten kannst, wird zufällig festgelegt:\n{3} Wunderwald-[Grm:Qty S="Münze" P="Münzen" Idx="3" ]: {4} %\n{5} Wunderwald-[Grm:Qty S="Münze" P="Münzen" Idx="5" ]: {6} %\n\n5. Wenn du auf einem Bonusfeld landest, darfst du zwischen {7} und {8} Felder vorrücken. Die Anzahl an Feldern, um die du vorrücken darfst, wird nach dem Zufallsprinzip festgelegt.\n\n6. Du kannst Würfel erhalten, indem du dich täglich anmeldest oder Event-Punkte, die du in „Abwehrgerangel“ verdient hast, gegen {9} Würfel eintauschst.\n\n7. Wenn du mehrere Würfel besitzt, wird der Würfel, den du beim Anmelden erhalten hast, zuerst aufgebraucht.
+OpsEvents_Event_Tips_20010_Common_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Wunderwald-Herausforderung kannst du Wunderwald-Münzen erhalten, welche im Wunderwald-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. Wunderwald-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit werden sie automatisch in Aeos-Tickets umgewandelt.
+OpsEvents_Event_Tips_20011_Common_001	Du besitzt nicht genug Wunderwald-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Rules_20014_Common_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil, in [Grm:Qty S="dem" P="denen" ] [Name:PokemonName Idx="1" ] Teil eines Teams ist.
+OpsEvents_Item_Desc_20015_Common_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Wunderwald-Herausforderung erhalten und im Wunderwald-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Tips_20020_Common_001	{0} Wunderwald-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Tips_20021_Common_001	Du kannst an [Name:PokemonName Idx="1" ]s Wunderwald-Herausforderung teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="2" ] und andere Belohnungen zu erhalten!
+OpsEvents_Event_Title_20022_001	Lordschaft-Event
+OpsEvents_Event_Title_20023_001	Missionen der\nLordschaft-\nHerausforderung
+OpsEvents_Event_Title_20024_001	Missionen der Lordschaft-Herausforderung
+OpsEvents_Event_Title_20025_001	Lordschaft-\nHerausforderungs-\nTausch
+OpsEvents_Event_Title_20026_001	Lordschaft-Herausforderungs-Tausch
+OpsEvents_Item_Name_20027_001	Lordschaft-Münze
+OpsEvents_Item_Desc_20028_001	Kann durch den Abschluss von Missionen in der Lordschaft-Herausforderung erhalten und im Lordschaft-Herausforderungs-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Rules_20029_001	1. Während des Events kannst du Lordschaft-Münzen erhalten, indem du die Missionen der Lordschaft-Herausforderung abschließt.\n\n2. Lordschaft-Münzen können im Lordschaft-Herausforderungs-Tausch gegen Belohnungen eingetauscht werden.\n\n3. Lordschaft-Münzen sind nur für eine bestimmte Zeit gültig. Wenn ihre Gültigkeit abgelaufen ist, verschwinden sie automatisch.
+OpsEvents_Event_Title_20059_Common_001	Piraten-Kollektion ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_20060_Common_001	Piraten-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_BP_Rewards_Desc_20061_001	Kampfpass Saison 17: Spezialbelohnungen!
+OpsEvents_Event_Title_20062_Common_001	Erhabenheits-Kollektion ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_20063_Common_001	Erhabenheits-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_BP_Rewards_Desc_20064_001	Kampfpass Saison 11: Spezialbelohnungen!
+OpsEvents_Events_Tips_20066_001	Du besitzt nicht genug Lordschaft-Münzen, um den Tausch abzuschließen.
+OpsEvents_Events_Tips_20067_001	{0} Lordschaft-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Events_Title_20068_001	Spezialgeschenk: Angebotscoupon zum dreijährigen Jubiläum
+OpsEvents_Events_Title_20069_001	Du kannst einen Coupon einsetzen, um Items zum ermäßigten Preis zu erhalten!
+OpsEvents_Events_Tips_20070_001	Du hast diesen Event-Pass bereits erhalten. Bitte achte darauf, ihn nicht versehentlich ein zweites Mal im Tausch zu erlangen.
+OpsEvents_Events_Tips_20071_001	Dreijähriges Jubiläum
+OpsEvents_Events_Title_200728_001	Geschenk zum dreijährigen Jubiläum
+OpsEvents_Events_Title_20073_001	Wochen-Missionen
+Pkm_Suit_Name_19202_Common_001	Lordschaft ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_20081_Common_001	Zirco ([Name:PokemonName Idx="1" ])
+Pkm_AvatarName_8999_Common_001	Ninja ([Name:PokemonName Idx="1" ])
+OpsEvents_Banner_Title_20084_001	Lordschaft
+OpsEvents_Banner_Title_20085_001	Zierlichkeit
+OpsEvents_Banner_Title_20086_001	Gangster
+OpsEvents_Banner_Title_20087_001	Weltraum
+OpsEvents_Banner_Title_20088_001	Dunkelmagie
+OpsEvents_Banner_Title_20089_001	Zirco
+OpsEvents_Banner_Title_20090_001	Ninja
+Trainner_Suit_Name_20095_001	Lordschaft-Set 2
+Trainner_Suit_Name_20096_001	Lordschaft-\nKopfbedeckung 2
+Trainner_Suit_Name_20097_001	Lordschaft-Outfit 2
+Trainner_Suit_Name_20098_001	Lordschaft-Set 2 (weiß)
+Trainner_Suit_Name_20099_001	Lordschaft-\nKopfbedeckung 2 (weiß)
+Trainner_Suit_Name_20100_001	Lordschaft-Outfit 2 (weiß)
+Trainner_Suit_Name_20101_001	Lordschaft-Set 2 (lila)
+Trainner_Suit_Name_20102_001	Lordschaft-\nKopfbedeckung 2 (lila)
+Trainner_Suit_Name_20103_001	Lordschaft-Outfit 2 (lila)
+Trainner_Suit_Name_20104_001	Rangkampf-Set (Saison 21)
+Trainner_Suit_Name_20105_001	Rangkampf-Kopfbedeckung (Saison 21)
+Trainner_Suit_Name_20106_001	Rangkampf-Outfit (Saison 21)
+Trainner_Suit_Name_20107_001	Rangkampf-Socken (Saison 21)
+OpsEvents_Item_Name_20108_001	Rahmen (Saison 21)
+OpsEvents_Item_Name_20109_001	Hintergrund (Saison 21)
+OpsEvents_Item_Name_20110_001	Sticker (Saison 21)
+Trainner_Suit_Name_20111_001	Rangkampf-Set (Saison 22)
+Trainner_Suit_Name_20112_001	Rangkampf-Kopfbedeckung (Saison 22)
+Trainner_Suit_Name_20113_001	Rangkampf-Outfit (Saison 22)
+Trainner_Suit_Name_20114_001	Rangkampf-Socken (Saison 22)
+OpsEvents_Item_Name_20115_001	Rahmen (Saison 22)
+OpsEvents_Item_Name_20116_001	Hintergrund (Saison 22)
+OpsEvents_Item_Name_20117_001	Sticker (Saison 22)
+Trainner_Suit_Name_20118_001	Uniform (WCS 2024)
+Trainner_Suit_Name_20119_001	Uniform (WCS 2024) SP
+Trainner_Suit_Name_20120_001	Uniform (WCS 2024) 1
+Trainner_Suit_Name_20121_001	Uniform (WCS 2024) 2
+Trainner_Suit_Name_20122_001	Uniform (WCS 2024) 3
+Trainner_Suit_Name_20123_001	Uniform (WCS 2024) 4
+Trainner_Suit_Name_20124_001	Uniform (WCS 2024) 5
+Trainner_Suit_Name_20125_001	Uniform (WCS 2024) 6
+Trainner_Suit_Name_20126_001	Uniform (WCS 2024) 7
+Trainner_Suit_Name_20127_001	Uniform (WCS 2024) 8
+Trainner_Suit_Name_20128_001	Uniform (WCS 2024) 9
+Trainner_Suit_Name_20129_001	Uniform (WCS 2024) 10
+Trainner_Suit_Name_20130_001	Uniform (WCS 2024) 11
+Trainner_Suit_Name_20131_001	Uniform (WCS 2024) 12
+OpsEvents_Event_Button_20180_001	Zuschauen
+OpsEvents_Event_Tips_20181_001	Erreiche {0}-mal ein 2er-K.O.
+OpsEvents_Event_Tips_20182_001	Event-Pass zur WCS 2024
+OpsEvents_Event_Tips_20183_001	Event-Pass zur WCS 2024
+OpsEvents_Event_Tips_20184_001	Event-Pass zur WCS 2024
+OpsEvents_Event_Tips_20185_001	Event-Pass-Missionen
+OpsEvents_Event_Tips_20186_001	Schaue {0}-mal bei der WCS 2024 zu!
+OpsEvents_Item_Decs_20204_001	Du kannst {0} [Grm:Qty S="Leihlizenz" P="Leihlizenzen" ] ({1} [Grm:Qty S="Tag" P="Tage" Idx="1" ]) für Pokémon deiner Wahl aus der folgenden Liste erhalten:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Decs_20206_001	Du kannst dir {0} Holowear-Artikel aus der folgenden Liste aussuchen und für {1} [Grm:Qty S="Tag" P="Tage" Idx="1" ] leihen:\n[Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])\n[Name:ItemName Idx="3" ] ([Name:PokemonName Idx="4" ])\n[Name:ItemName Idx="5" ] ([Name:PokemonName Idx="6" ])\n[Name:ItemName Idx="7" ] ([Name:PokemonName Idx="8" ])\n[Name:ItemName Idx="9" ] ([Name:PokemonName Idx="10" ])
+OpsEvents_Events_Tips_20207_001	(Premium-Event-Pass)
+OpsEvents_Events_Tips_20208_001	(Event-Pass-Punkte)
+OpsEvents_Item_Name_20226_001	Hintergrund (Weltraum)
+OpsEvents_Item_Name_20227_001	Farbige Kontaktlinsen (himmelblau)
+OpsEvents_Item_Name_20228_001	Haarfarbe (knallrosa)
+OpsEvents_Item_Name_20229_001	Farbige Kontaktlinsen (rosa Flamme)
+OpsEvents_Item_Decs_20232_001	Beim Tausch von Aeos-Juwelen gegen Holowear, welche mit einem grünen oder blauen Etikett versehen ist und mehr als {1} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="1" ] kostet, kannst du eine Ermäßigung von {0} Aeos-[Grm:Qty S="Juwel" P="Juwelen" ] erhalten.\nDu kannst nur einen Coupon pro Item verwenden.\nDieser Coupon kann nicht in Kombination mit anderen Ermäßigungen eingesetzt werden.\nNach dem Ende seiner Gültigkeit am {2} ist dieser Coupon nicht länger verwendbar und wird in {3} Aeos-[Grm:Qty S="Ticket" P="Tickets" Idx="3" ] umgewandelt, [Grm:Qty S="welches" P="welche" Idx="3" ] dir im Anschluss unter „Nachrichten“ zugesandt [Grm:Qty S="wird" P="werden" Idx="3" ].
+OpsEvents_Item_Decs_20233_001	Beim Tausch von Aeos-Juwelen gegen Holowear, welche mit einem grünen oder blauen Etikett versehen ist und mehr als {1} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="1" ] kostet, kannst du eine Ermäßigung von {0} % erhalten.\nDu kannst nur einen Coupon pro Item verwenden.\nDieser Coupon kann nicht in Kombination mit anderen Ermäßigungen eingesetzt werden.\nNach dem Ende seiner Gültigkeit am {2} ist dieser Coupon nicht länger verwendbar und wird in {3} Aeos-[Grm:Qty S="Ticket" P="Tickets" Idx="3" ] umgewandelt, [Grm:Qty S="welches" P="welche" Idx="3" ] dir im Anschluss unter „Nachrichten“ zugesandt [Grm:Qty S="wird" P="werden" Idx="3" ].
+OpsEvents_Item_Decs_20236_001	Beim Tausch von Aeos-Juwelen gegen Holowear, welche mit einem blauen oder lilafarbenen Etikett versehen ist und mehr als {1} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="1" ] kostet, kannst du eine Ermäßigung von {0} Aeos-[Grm:Qty S="Juwel" P="Juwelen" ] erhalten.\nDu kannst nur einen Coupon pro Item verwenden.\nDieser Coupon kann nicht in Kombination mit anderen Ermäßigungen eingesetzt werden.\nNach dem Ende seiner Gültigkeit am {2} ist dieser Coupon nicht länger verwendbar und wird in {3} Aeos-[Grm:Qty S="Ticket" P="Tickets" Idx="3" ] umgewandelt, [Grm:Qty S="welches" P="welche" Idx="3" ] dir im Anschluss unter „Nachrichten“ zugesandt [Grm:Qty S="wird" P="werden" Idx="3" ].
+OpsEvents_Item_Decs_20237_001	Beim Tausch von Aeos-Juwelen gegen Holowear, welche mit einem blauen oder lilafarbenen Etikett versehen ist und mehr als {1} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="1" ] kostet, kannst du eine Ermäßigung von {0} % erhalten.\nDu kannst nur einen Coupon pro Item verwenden.\nDieser Coupon kann nicht in Kombination mit anderen Ermäßigungen eingesetzt werden.\nNach dem Ende seiner Gültigkeit am {2} ist dieser Coupon nicht länger verwendbar und wird in {3} Aeos-[Grm:Qty S="Ticket" P="Tickets" Idx="3" ] umgewandelt, [Grm:Qty S="welches" P="welche" Idx="3" ] dir im Anschluss unter „Nachrichten“ zugesandt [Grm:Qty S="wird" P="werden" Idx="3" ].
+OpsEvents_Event_Tab_20256_001	Spezial-Coupon zum Pokémon[Grm:nbsp ]UNITE-\nWochenende
+OpsEvents_Event_Title_20257_001	Spezial-Coupon zum Pokémon[Grm:nbsp ]UNITE-Wochenende
+System_Subscription_Outlook_Desc_20324_001	Eine neue Saison hat begonnen!
+System_Subscription_Outlook_Desc_20325_001	Anmeldebonus verfügbar!
+System_Subscription_Outlook_Desc_20326_001	Event zur Herausforderung läuft!
+System_Subscription_Outlook_Desc_20327_001	Neues Sortiment jetzt verfügbar!
+Pkm_Skill_Effect_Name_20331_Common_001	Attacken-Effekt\nLordschaft ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_Name_20332_Common_001	Standardeffekt\nLordschaft ([Name:PokemonName Idx="1" ]): Attacke {0}
+OpsEvents_Banner_Title_20333_001	Vom 03.08.2024 bis zum 04.08.2024 findet das Pokémon[Grm:nbsp ]UNITE-\nWochenende statt!
+OpsEvents_Banner_Title_20334_001	Vom 07.09.2024 bis zum 08.09.2024 findet das Pokémon[Grm:nbsp ]UNITE-\nWochenende statt!
+OpsEvents_Banner_Title_20335_001	Du kannst einen Coupon einsetzen, um Items zum ermäßigten Preis zu erhalten!
+OpsEvents_Banner_Title_20336_001	Der Sonderangebotsladen zum Jubiläum ist jetzt verfügbar!
+OpsEvents_Banner_Title_20337_001	Sonderverkauf zum Jubiläum läuft!
+OpsEvents_Banner_Title_20338_001	Neuer Kampfpass bald verfügbar!
+OpsEvents_Banner_Title_20339_001	Neues Sortiment bald verfügbar!
+OpsEvents_Banner_Title_20340_001	Wir hoffen, du freust dich schon darauf!
+OpsEvents_Mail_Title_20343_001	Benachrichtigung zu deinem Turnier-Team
+OpsEvents_Mail_Decs_20344_001	Du hast die Leitung des Turnier-Teams übernommen.
+OpsEvents_Mail_Title_20345_001	Mitglied hat Team verlassen
+OpsEvents_Mail_Decs_20346_001	Ein Mitglied hat dein Turnier-Team verlassen.
+Shop_Button_Name_20347_001	Angebot ansehen
+OpsEvents_Event_Rules_20348_001	Erziele insgesamt {1} [Grm:Qty S="K.O.-Serie" P="K.O.-Serien" Idx="1" ], indem du jeweils {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon besiegst.
+OpsEvents_Event_Tips_20349_001	Die maximale Anzahl an Zurücksetzungen für heute wurde erreicht.
+Trainner_Suit_Name_20350_001	Lordschaft-Socken 2
+Trainner_Suit_Name_20351_001	Lordschaft-Schuhe 2
+Trainner_Suit_Name_20352_001	Lordschaft-Socken 2 (weiß)
+Trainner_Suit_Name_20353_001	Lordschaft-Schuhe 2 (weiß)
+Trainner_Suit_Name_20354_001	Lordschaft-Socken 2 (lila)
+Trainner_Suit_Name_20355_001	Lordschaft-Schuhe 2 (lila)
+OpsEvents_Event_Title_20342_Common_001	[Name:PokemonName Idx="1" ] jetzt verfügbar
+OpsEvents_Event_Name_20359_001	Pokémon[Grm:nbsp ]UNITE: Jahr[Grm:nbsp ]3
+OpsEvents_Event_Decs_20360_001	Dreijähriges Jubiläum
+OpsEvents_Event_Decs_20361_001	Rückblick erstellen
+OpsEvents_Event_Decs_20362_001	Erstelle und teile deinen Rückblick für Pokémon[Grm:nbsp ]UNITE: Jahr[Grm:nbsp ]3, um deine Belohnung zu erhalten.
+OpsEvents_Event_Tips_20363_001	Speichere deinen Rückblick für Pokémon[Grm:nbsp ]UNITE: Jahr[Grm:nbsp ]3, um deine Belohnung zu erhalten.
+OpsEvents_Event_Name_20364_001	Dreijähriges Jubiläum: Spezialgeschenk
+OpsEvents_Event_Titles_20365_001	Dreijähriges Jubiläum: Spezialgeschenk
+OpsEvents_Event_Name_20366_001	Spezialbox zum dreijährigen Jubiläum
+OpsEvents_Event_Decs_20367_001	Du kannst eine Belohnung aus der Box auswählen.
+OpsEvents_Item_Name_20368_001	WCS-Mode-Box
+OpsEvents_Item_Decs_20369_001	Du kannst {0} Modeartikel, [Grm:Qty S="den" P="die" ] du noch nicht besitzt, aus der Box auswählen.
+OpsEvents_Event_Tips_20370_001	WCS-Turnierevent
+OpsEvents_Event_Tips_20372_001	Belohnungen noch nicht freigeschaltet

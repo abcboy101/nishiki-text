@@ -1,0 +1,150 @@
+OpsEvents_Item_Name_19993_001	Corazones
+OpsEvents_Item_Name_19994_Common_001	Espray efecto del holoatuendo ([Name:ItemName Idx="1" ]) ({0} día[Grm:Qty P="s" ])
+OpsEvents_Banner_Title_19995_Common_001	Espray efecto del holoatuendo\n([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_19996_001	Tienda de ofertas del tercer aniversario
+OpsEvents_Event_Tips_19997_001	¡Tienda de ofertas del tercer aniversario ya disponible!
+OpsEvents_Event_Title_20000_001	Tienda de ofertas del tercer aniversario
+OpsEvents_Event_Title_20001_Common_001	Evento conmemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_20002_Common_001	Desafío bosque místico de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_20003_Common_001	Desafío bosque místico de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_20004_Common_001	Moneda bosque místico
+OpsEvents_Event_Title_20005_Common_001	Canje bosque místico
+OpsEvents_Event_Title_20006_Common_001	Canje bosque místico
+OpsEvents_Event_Rules_Desc_20007_Common_001	Durante el evento, ¡avanza por el mapa y reúne monedas bosque místico!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando monedas Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta" Idx="1" ] {1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos. Tras completar una, recibirás 10 monedas bosque místico.\n\n4. La cantidad de monedas bosque místico que puedes recibir al llegar al final del mapa es aleatoria:\n{3} moneda[Grm:Qty P="s" Idx="3" ] bosque místico: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] bosque místico: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Puedes obtener dados tanto iniciando sesión como canjeando los puntos de evento que hayas conseguido en los combates custodia por {9} dado[Grm:Qty P="s" Idx="9" ].\n\n7. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.
+OpsEvents_Event_Tips_20010_Common_001	1. Al participar en el desafío bosque místico de [Name:PokemonName Idx="1" ], puedes obtener monedas bosque místico, que se pueden canjear por recompensas en el canje bosque místico.\n\n2. Las monedas bosque místico solo son válidas durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Tips_20011_Common_001	No puedes canjearlo porque no tienes suficientes monedas bosque místico.
+OpsEvents_Event_Rules_20014_Common_001	Participa en {0} combate[Grm:Qty P="s" ] en [Grm:Qty S="el" P="los" ] que cualquiera de los equipos use a [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_20015_Common_001	Se puede conseguir al avanzar en el desafío bosque místico de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje bosque místico.
+OpsEvents_Event_Tips_20020_Common_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] bosque místico por {1}?
+OpsEvents_Event_Tips_20021_Common_001	¡Puedes participar en el desafío bosque místico de [Name:PokemonName Idx="1" ] para obtener la licencia Unite de [Name:PokemonName Idx="2" ] y otras recompensas!
+OpsEvents_Event_Title_20022_001	Evento sombrío
+OpsEvents_Event_Title_20023_001	Desafíos sombríos
+OpsEvents_Event_Title_20024_001	Desafíos sombríos
+OpsEvents_Event_Title_20025_001	Canje sombrío
+OpsEvents_Event_Title_20026_001	Canje sombrío
+OpsEvents_Item_Name_20027_001	Moneda sombría
+OpsEvents_Item_Desc_20028_001	Se puede conseguir al completar desafíos sombríos y puede canjearse por recompensas en el canje sombrío.
+OpsEvents_Event_Rules_20029_001	1. Durante el evento, puedes completar desafíos sombríos para reunir monedas sombrías.\n\n2. Puedes canjear las monedas sombrías por recompensas en el canje sombrío.\n\n3. Las monedas sombrías solo son válidas durante cierto tiempo. Una vez que caduquen, desaparecerán automáticamente.
+OpsEvents_Event_Title_20059_Common_001	Colección [Name:PokemonName Idx="1" ] Capitán
+OpsEvents_Event_Title_20060_Common_001	¡Colección [Name:PokemonName Idx="1" ] Capitán ya disponible! ¡Puedes conseguir grandes premios!
+OpsEvents_BP_Rewards_Desc_20061_001	¡Recompensas especiales de la 17.ª temporada del pase de combate!
+OpsEvents_Event_Title_20062_Common_001	Colección [Name:PokemonName Idx="1" ] Divino
+OpsEvents_Event_Title_20063_Common_001	¡Colección [Name:PokemonName Idx="1" ] Divino ya disponible! ¡Puedes conseguir grandes premios!
+OpsEvents_BP_Rewards_Desc_20064_001	¡Recompensas especiales de la 11.ª temporada del pase de combate!
+OpsEvents_Events_Tips_20066_001	No puedes canjearlo porque no tienes suficientes monedas sombrías.
+OpsEvents_Events_Tips_20067_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] sombría[Grm:Qty P="s" ] por {1}?
+OpsEvents_Events_Title_20068_001	Regalo especial: Cupón de descuento del tercer aniversario
+OpsEvents_Events_Title_20069_001	¡Puedes usar un cupón para obtener artículos en oferta!
+OpsEvents_Events_Tips_20070_001	Ya has adquirido este pase de evento. Ten cuidado de no volver a adquirirlo por error.
+OpsEvents_Events_Tips_20071_001	Tercer aniversario
+OpsEvents_Events_Title_200728_001	Regalo del tercer aniversario
+OpsEvents_Events_Title_20073_001	Misiones semanales
+Pkm_Suit_Name_19202_Common_001	[Name:PokemonName Idx="1" ] Jerarca de las Sombras
+Pkm_Suit_Name_20081_Common_001	[Name:PokemonName Idx="1" ] Zargun[Grm:nbsp ]S.[Grm:nbsp ]A.
+Pkm_AvatarName_8999_Common_001	[Name:PokemonName Idx="1" ] Ninja
+OpsEvents_Banner_Title_20084_001	Jerarca de las Sombras
+OpsEvents_Banner_Title_20085_001	Primoroso
+OpsEvents_Banner_Title_20086_001	Magnate
+OpsEvents_Banner_Title_20087_001	Cosmos
+OpsEvents_Banner_Title_20088_001	Ilusionista de las Tinieblas
+OpsEvents_Banner_Title_20089_001	Zargun[Grm:nbsp ]S.[Grm:nbsp ]A.
+OpsEvents_Banner_Title_20090_001	Ninja
+Trainner_Suit_Name_20095_001	Conjunto Jerarca de las Sombras 2
+Trainner_Suit_Name_20096_001	Conjunto Jerarca de las Sombras 2: cabeza
+Trainner_Suit_Name_20097_001	Conjunto Jerarca de las Sombras 2: cuerpo entero
+Trainner_Suit_Name_20098_001	Conjunto Jerarca de las Sombras 2 (Blanco)
+Trainner_Suit_Name_20099_001	Conjunto Jerarca de las Sombras 2 (Blanco): cabeza
+Trainner_Suit_Name_20100_001	Conjunto Jerarca de las Sombras 2 (Blan.): cuer. ent.
+Trainner_Suit_Name_20101_001	Conjunto Jerarca de las Sombras 2 (Morado)
+Trainner_Suit_Name_20102_001	Conjunto Jerarca de las Sombras 2 (Morado): cabeza
+Trainner_Suit_Name_20103_001	Conjunto Jerarca de las Sombras 2 (Mor.): cuer. ent.
+Trainner_Suit_Name_20104_001	Conjunto Rango Unite (21.ª temporada)
+Trainner_Suit_Name_20105_001	Conjunto Rango Unite (21.ª temporada): cabeza
+Trainner_Suit_Name_20106_001	Conjunto Rango Unite (21.ª temporada): cuerpo entero
+Trainner_Suit_Name_20107_001	Conjunto Rango Unite (21.ª temporada): calcetines
+OpsEvents_Item_Name_20108_001	Borde 21.ª temporada
+OpsEvents_Item_Name_20109_001	Fondo 21.ª temporada
+OpsEvents_Item_Name_20110_001	Sello 21.ª temporada
+Trainner_Suit_Name_20111_001	Conjunto Rango Unite (22.ª temporada)
+Trainner_Suit_Name_20112_001	Conjunto Rango Unite (22.ª temporada): cabeza
+Trainner_Suit_Name_20113_001	Conjunto Rango Unite (22.ª temporada): cuerpo entero
+Trainner_Suit_Name_20114_001	Conjunto Rango Unite (22.ª temporada): calcetines
+OpsEvents_Item_Name_20115_001	Borde 22.ª temporada
+OpsEvents_Item_Name_20116_001	Fondo 22.ª temporada
+OpsEvents_Item_Name_20117_001	Sello 22.ª temporada
+Trainner_Suit_Name_20118_001	Uniforme (Mundial 2024)
+Trainner_Suit_Name_20119_001	Uniforme (Mundial 2024) SP
+Trainner_Suit_Name_20120_001	Uniforme (Mundial 2024) 1
+Trainner_Suit_Name_20121_001	Uniforme (Mundial 2024) 2
+Trainner_Suit_Name_20122_001	Uniforme (Mundial 2024) 3
+Trainner_Suit_Name_20123_001	Uniforme (Mundial 2024) 4
+Trainner_Suit_Name_20124_001	Uniforme (Mundial 2024) 5
+Trainner_Suit_Name_20125_001	Uniforme (Mundial 2024) 6
+Trainner_Suit_Name_20126_001	Uniforme (Mundial 2024) 7
+Trainner_Suit_Name_20127_001	Uniforme (Mundial 2024) 8
+Trainner_Suit_Name_20128_001	Uniforme (Mundial 2024) 9
+Trainner_Suit_Name_20129_001	Uniforme (Mundial 2024) 10
+Trainner_Suit_Name_20130_001	Uniforme (Mundial 2024) 11
+Trainner_Suit_Name_20131_001	Uniforme (Mundial 2024) 12
+OpsEvents_Event_Button_20180_001	Ver el combate
+OpsEvents_Event_Tips_20181_001	Consigue una racha de 2[Grm:nbsp ]KO {0}[Grm:nbsp ][Grm:Qty S="vez" P="veces" ]
+OpsEvents_Event_Tips_20182_001	Pase de evento del Campeonato Mundial 2024
+OpsEvents_Event_Tips_20183_001	Pase de evento del Campeonato Mundial 2024
+OpsEvents_Event_Tips_20184_001	Pase de evento del Campeonato Mundial 2024
+OpsEvents_Event_Tips_20185_001	Misiones del pase de evento
+OpsEvents_Event_Tips_20186_001	Ve el Campeonato Mundial 2024 {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvents_Item_Decs_20204_001	Puedes elegir {0} [Grm:Qty S="licencia temporal" P="licencias temporales" ] ({1} día[Grm:Qty P="s" Idx="1" ]) de entre las siguientes:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Decs_20206_001	Puedes elegir {0} [Grm:Qty S="holoatuendo" P="holoatuendos" ] de préstamo ({1} día[Grm:Qty P="s" Idx="1" ]) de entre los siguientes:\n[Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]\n[Name:PokemonName Idx="4" ] [Name:ItemName Idx="3" ]\n[Name:PokemonName Idx="6" ] [Name:ItemName Idx="5" ]\n[Name:PokemonName Idx="8" ] [Name:ItemName Idx="7" ]\n[Name:PokemonName Idx="10" ] [Name:ItemName Idx="9" ]
+OpsEvents_Events_Tips_20207_001	(Pase de evento prémium)
+OpsEvents_Events_Tips_20208_001	(Puntos del pase de evento)
+OpsEvents_Item_Name_20226_001	Fondo Cosmos
+OpsEvents_Item_Name_20227_001	Lentillas azul cerúleo
+OpsEvents_Item_Name_20228_001	Color de pelo rosa brillante
+OpsEvents_Item_Name_20229_001	Lentillas rosa llameante
+OpsEvents_Item_Decs_20232_001	Permite aplicar un descuento de {0} gema[Grm:Qty P="s" ] Æos al utilizarlas para adquirir un holoatuendo con distintivo verde o azul y cuyo coste sea mayor que {1} gema[Grm:Qty P="s" Idx="1" ] Æos. Solo se puede usar un cupón por artículo y no se puede combinar con otros descuentos.\n\nCaduca el {2}, cuando se convertirá en {3} [Grm:Qty S="cupón" P="cupones" Idx="3" ] Æos que se te enviará[Grm:Qty P="n" Idx="3" ] en un mensaje.
+OpsEvents_Item_Decs_20233_001	Permite aplicar un descuento del {0}[Grm:nbsp ]% al adquirir con gemas Æos un holoatuendo con distintivo verde o azul y cuyo coste sea mayor que {1} gema[Grm:Qty P="s" Idx="1" ] Æos. Solo se puede usar un cupón por artículo y no se puede combinar con otros descuentos.\n\nCaduca el {2}, cuando se convertirá en {3} [Grm:Qty S="cupón" P="cupones" Idx="3" ] Æos que se te enviará[Grm:Qty P="n" Idx="3" ] en un mensaje.
+OpsEvents_Item_Decs_20236_001	Permite aplicar un descuento de {0} gema[Grm:Qty P="s" ] Æos al utilizarlas para adquirir un holoatuendo con distintivo azul o morado y cuyo coste sea mayor que {1} gema[Grm:Qty P="s" Idx="1" ] Æos. Solo se puede usar un cupón por artículo y no se puede combinar con otros descuentos.\n\nCaduca el {2}, cuando se convertirá en {3} [Grm:Qty S="cupón" P="cupones" Idx="3" ] Æos que se te enviará[Grm:Qty P="n" Idx="3" ] en un mensaje.
+OpsEvents_Item_Decs_20237_001	Permite aplicar un descuento del {0}[Grm:nbsp ]% al adquirir con gemas Æos un holoatuendo con distintivo azul o morado y cuyo coste sea mayor que {1} gema[Grm:Qty P="s" Idx="1" ] Æos. Solo se puede usar un cupón por artículo y no se puede combinar con otros descuentos.\n\nCaduca el {2}, cuando se convertirá en {3} [Grm:Qty S="cupón" P="cupones" Idx="3" ] Æos que se te enviará[Grm:Qty P="n" Idx="3" ] en un mensaje.
+OpsEvents_Event_Tab_20256_001	Cupón especial del Finde Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_20257_001	Cupón especial del Finde Pokémon[Grm:nbsp ]UNITE
+System_Subscription_Outlook_Desc_20324_001	Inicio de la nueva temporada
+System_Subscription_Outlook_Desc_20325_001	Premio por iniciar sesión en curso
+System_Subscription_Outlook_Desc_20326_001	Evento de desafíos en curso
+System_Subscription_Outlook_Desc_20327_001	Novedades ya disponibles
+Pkm_Skill_Effect_Name_20331_Common_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras: Movimiento {0}
+Pkm_Skill_Effect_Name_20332_Common_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras: Movimiento {0}
+OpsEvents_Banner_Title_20333_001	¡El Finde Pokémon[Grm:nbsp ]UNITE se celebrará del día 03/08/2024 al 04/08/2024!
+OpsEvents_Banner_Title_20334_001	¡El Finde Pokémon[Grm:nbsp ]UNITE se celebrará del día 07/09/2024 al 08/09/2024!
+OpsEvents_Banner_Title_20335_001	¡Puedes usar un cupón para obtener artículos en oferta!
+OpsEvents_Banner_Title_20336_001	¡Tienda de ofertas del aniversario ya disponible!
+OpsEvents_Banner_Title_20337_001	¡Ofertas especiales del aniversario ya disponibles!
+OpsEvents_Banner_Title_20338_001	Próximamente: ¡Nuevo pase de combate!
+OpsEvents_Banner_Title_20339_001	Próximamente: ¡Novedades!
+OpsEvents_Banner_Title_20340_001	¡Ya queda poco!
+OpsEvents_Mail_Title_20343_001	Notificación sobre tu equipo para el torneo
+OpsEvents_Mail_Decs_20344_001	Te has convertido en [Grm:Gen M="el" F="la" ] líder de tu equipo para el torneo.
+OpsEvents_Mail_Title_20345_001	Notificación de abandono de un miembro del equipo
+OpsEvents_Mail_Decs_20346_001	Alguien ha abandonado tu equipo para el torneo.
+Shop_Button_Name_20347_001	Ver descuento
+OpsEvents_Event_Rules_20348_001	Derrota consecutivamente a {0} rivales {1} [Grm:Qty S="vez" P="veces" Idx="1" ].
+OpsEvents_Event_Tips_20349_001	Has alcanzado el límite diario de reinicios.
+Trainner_Suit_Name_20350_001	Conjunto Jerarca de las Sombras 2: calcetines
+Trainner_Suit_Name_20351_001	Conjunto Jerarca de las Sombras 2: calzado
+Trainner_Suit_Name_20352_001	Conjunto Jerarca de las Sombras 2 (Blanco): calcetines
+Trainner_Suit_Name_20353_001	Conjunto Jerarca de las Sombras 2 (Blanco): calzado
+Trainner_Suit_Name_20354_001	Conjunto Jerarca de las Sombras 2 (Morado): calcetines
+Trainner_Suit_Name_20355_001	Conjunto Jerarca de las Sombras 2 (Morado): calzado
+OpsEvents_Event_Title_20342_Common_001	¡[Name:PokemonName Idx="1" ] ya disponible!
+OpsEvents_Event_Name_20359_001	Tres años de Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Decs_20360_001	Tercer aniversario
+OpsEvents_Event_Decs_20361_001	Crea tu resumen
+OpsEvents_Event_Decs_20362_001	Crea tu resumen del tercer aniversario de Pokémon[Grm:nbsp ]UNITE y compártelo para recibir tu recompensa.
+OpsEvents_Event_Tips_20363_001	Guarda tu resumen del tercer aniversario de Pokémon[Grm:nbsp ]UNITE para recibir tu recompensa.
+OpsEvents_Event_Name_20364_001	Regalo especial por el tercer aniversario
+OpsEvents_Event_Titles_20365_001	Regalo especial por el tercer aniversario
+OpsEvents_Event_Name_20366_001	Caja especial por el tercer aniversario
+OpsEvents_Event_Decs_20367_001	Te permite elegir una recompensa de las que hay en la caja.
+OpsEvents_Item_Name_20368_001	Caja de artículos de moda del Campeonato Mundial
+OpsEvents_Item_Decs_20369_001	Te permite elegir {0} artículo[Grm:Qty P="s" ] de moda que no tengas ya de los que hay en la caja.
+OpsEvents_Event_Tips_20370_001	Evento del Campeonato Mundial
+OpsEvents_Event_Tips_20372_001	Recompensas por desbloquear

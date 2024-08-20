@@ -1,0 +1,150 @@
+OpsEvents_Item_Name_19993_001	Cœur
+OpsEvents_Item_Name_19994_Common_001	Spray à effets Holo-costumes ([Name:ItemName Idx="1" ]) ({0} jour[Grm:Qty P="s" ])
+OpsEvents_Banner_Title_19995_Common_001	Spray à effets Holo-costumes ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_19996_001	Boutique bonnes affaires du 3e anniversaire
+OpsEvents_Event_Tips_19997_001	La boutique bonnes affaires du 3e anniversaire est disponible[Grm:nbsp ]!
+OpsEvents_Event_Title_20000_001	Boutique bonnes affaires du 3e anniversaire
+OpsEvents_Event_Title_20001_Common_001	Évènement de célébration pour [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_20002_Common_001	Défi de la forêt divine de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_20003_Common_001	Défi de la forêt divine de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_20004_Common_001	Pièce de la forêt divine
+OpsEvents_Event_Title_20005_Common_001	Échange de la forêt divine
+OpsEvents_Event_Title_20006_Common_001	Échange de la forêt divine
+OpsEvents_Event_Rules_Desc_20007_Common_001	Avancez sur les cartes pendant l'évènement et récupérez des pièces de la forêt divine[Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} [Grm:Qty S="dé" P="dés" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez le relancer en utilisant des Pièces Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément compléter une mission en utilisant {2} [Grm:Qty S="Gemme Æos" P="Gemmes Æos" Idx="2" ].\nAprès avoir terminé une mission, vous obtiendrez 10 pièces de la forêt divine.\n\n4. Le nombre de pièces de la forêt divine que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} [Grm:Qty S="pièce" P="pièces" Idx="3" ] de la forêt divine[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} [Grm:Qty S="pièce" P="pièces" Idx="5" ] de la forêt divine[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Vous pouvez obtenir des dés en vous connectant tous les jours et en échangeant les points d'évènement obtenus dans Défense drastique contre {9} [Grm:Qty S="dé" P="dés" Idx="9" ].\n\n7. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.
+OpsEvents_Event_Tips_20010_Common_001	1. En participant au défi de la forêt divine de [Name:PokemonName Idx="1" ], vous pouvez obtenir des pièces de la forêt divine à échanger contre des récompenses dans l'échange de la forêt divine.\n\n2. Les pièces de la forêt divine ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
+OpsEvents_Event_Tips_20011_Common_001	Pièces de la forêt divine insuffisantes. Échange impossible.
+OpsEvents_Event_Rules_20014_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] incluant [Name:PokemonName Idx="1" ] dans l'une des deux équipes
+OpsEvents_Item_Desc_20015_Common_001	À obtenir en avançant dans le défi de la forêt divine de [Name:PokemonName Idx="1" ]. Peut être échangée contre des récompenses dans l'échange de la forêt divine.
+OpsEvents_Event_Tips_20020_Common_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] de la forêt divine contre {1}[Grm:nbsp ]?
+OpsEvents_Event_Tips_20021_Common_001	Vous pouvez participer au défi de la forêt divine de [Name:PokemonName Idx="1" ] afin d'obtenir le permis Unité pour [Name:PokemonName Idx="2" ] et d'autres récompenses[Grm:nbsp ]!
+OpsEvents_Event_Title_20022_001	Évènement du seigneur ténébreux
+OpsEvents_Event_Title_20023_001	Défis du seigneur ténébreux
+OpsEvents_Event_Title_20024_001	Défis du seigneur ténébreux
+OpsEvents_Event_Title_20025_001	Échange du seigneur ténébreux
+OpsEvents_Event_Title_20026_001	Échange du seigneur ténébreux
+OpsEvents_Item_Name_20027_001	Pièce du seigneur ténébreux
+OpsEvents_Item_Desc_20028_001	À obtenir en terminant des missions du défi du seigneur ténébreux et peut être échangée contre des récompenses dans l'échange du seigneur ténébreux.
+OpsEvents_Event_Rules_20029_001	1. Durant l'évènement, vous pouvez obtenir des pièces du seigneur ténébreux en terminant des défis du seigneur ténébreux.\n\n2. Les pièces du seigneur ténébreux peuvent être échangées contre des récompenses dans l'échange du seigneur ténébreux.\n\n3. Les pièces du seigneur ténébreux ne sont valides que pendant une certaine durée. Une fois expirées, elles disparaîtront automatiquement.
+OpsEvents_Event_Title_20059_Common_001	Collection [Name:PokemonName Idx="1" ] pirate
+OpsEvents_Event_Title_20060_Common_001	La collection [Name:PokemonName Idx="1" ] pirate est disponible[Grm:nbsp ]! Vous pouvez obtenir de beaux cadeaux[Grm:nbsp ]!
+OpsEvents_BP_Rewards_Desc_20061_001	Pass de combat saison 17[Grm:nbsp ]: récompenses spéciales[Grm:nbsp ]!
+OpsEvents_Event_Title_20062_Common_001	Collection [Name:PokemonName Idx="1" ] auguste
+OpsEvents_Event_Title_20063_Common_001	La collection [Name:PokemonName Idx="1" ] auguste est disponible[Grm:nbsp ]! Vous pouvez obtenir de beaux cadeaux[Grm:nbsp ]!
+OpsEvents_BP_Rewards_Desc_20064_001	Pass de combat saison 11[Grm:nbsp ]: récompenses spéciales[Grm:nbsp ]!
+OpsEvents_Events_Tips_20066_001	Pièces du seigneur ténébreux insuffisantes. Échange impossible.
+OpsEvents_Events_Tips_20067_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] du seigneur ténébreux contre {1}[Grm:nbsp ]?
+OpsEvents_Events_Title_20068_001	Cadeau spécial[Grm:nbsp ]: bon de réduction du 3e anniversaire
+OpsEvents_Events_Title_20069_001	Vous pouvez utiliser un bon pour obtenir des objets en réduction[Grm:nbsp ]!
+OpsEvents_Events_Tips_20070_001	Vous avez déjà obtenu ce Pass d'évènement, veuillez faire attention à ne pas l'échanger une nouvelle fois.
+OpsEvents_Events_Tips_20071_001	3e anniversaire
+OpsEvents_Events_Title_200728_001	Cadeau du 3e anniversaire
+OpsEvents_Events_Title_20073_001	Missions hebdomadaires
+Pkm_Suit_Name_19202_Common_001	[Name:PokemonName Idx="1" ] seigneur ténébreux
+Pkm_Suit_Name_20081_Common_001	[Name:PokemonName Idx="1" ] Zirco & Co
+Pkm_AvatarName_8999_Common_001	[Name:PokemonName Idx="1" ] ninja
+OpsEvents_Banner_Title_20084_001	Style seigneur ténébreux
+OpsEvents_Banner_Title_20085_001	Style délicat
+OpsEvents_Banner_Title_20086_001	Style ténébreux
+OpsEvents_Banner_Title_20087_001	Style dans les étoiles
+OpsEvents_Banner_Title_20088_001	Style illusionniste ténébreux
+OpsEvents_Banner_Title_20089_001	Style Zirco & Co
+OpsEvents_Banner_Title_20090_001	Style ninja
+Trainner_Suit_Name_20095_001	Tenue de seigneur ténébreux 2
+Trainner_Suit_Name_20096_001	Tenue de seigneur ténébreux 2[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_20097_001	Tenue de seigneur ténébreux 2[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_20098_001	Tenue de seigneur ténébreux 2 (blanc)
+Trainner_Suit_Name_20099_001	Tenue de seigneur ténébreux 2 (blanc)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_20100_001	Tenue de seigneur ténébreux 2 (blanc)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_20101_001	Tenue de seigneur ténébreux 2 (violet)
+Trainner_Suit_Name_20102_001	Tenue de seigneur ténébreux 2 (violet)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_20103_001	Tenue de seigneur ténébreux 2 (violet)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_20104_001	Tenue de compétition (saison 21)
+Trainner_Suit_Name_20105_001	Tenue de compétition (saison 21)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_20106_001	Tenue de compétition (saison 21)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_20107_001	Tenue de compétition (saison 21)[Grm:nbsp ]: chaussettes
+OpsEvents_Item_Name_20108_001	Cadre (saison 21)
+OpsEvents_Item_Name_20109_001	Arrière-plan (saison 21)
+OpsEvents_Item_Name_20110_001	Autocollant (saison 21)
+Trainner_Suit_Name_20111_001	Tenue de compétition (saison 22)
+Trainner_Suit_Name_20112_001	Tenue de compétition (saison 22)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_20113_001	Tenue de compétition (saison 22)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_20114_001	Tenue de compétition (saison 22)[Grm:nbsp ]: chaussettes
+OpsEvents_Item_Name_20115_001	Cadre (saison 22)
+OpsEvents_Item_Name_20116_001	Arrière-plan (saison 22)
+OpsEvents_Item_Name_20117_001	Autocollant (saison 22)
+Trainner_Suit_Name_20118_001	Uniforme (CMP 2024)
+Trainner_Suit_Name_20119_001	Uniforme (CMP 2024) SP
+Trainner_Suit_Name_20120_001	Uniforme (CMP 2024) 1
+Trainner_Suit_Name_20121_001	Uniforme (CMP 2024) 2
+Trainner_Suit_Name_20122_001	Uniforme (CMP 2024) 3
+Trainner_Suit_Name_20123_001	Uniforme (CMP 2024) 4
+Trainner_Suit_Name_20124_001	Uniforme (CMP 2024) 5
+Trainner_Suit_Name_20125_001	Uniforme (CMP 2024) 6
+Trainner_Suit_Name_20126_001	Uniforme (CMP 2024) 7
+Trainner_Suit_Name_20127_001	Uniforme (CMP 2024) 8
+Trainner_Suit_Name_20128_001	Uniforme (CMP 2024) 9
+Trainner_Suit_Name_20129_001	Uniforme (CMP 2024) 10
+Trainner_Suit_Name_20130_001	Uniforme (CMP 2024) 11
+Trainner_Suit_Name_20131_001	Uniforme (CMP 2024) 12
+OpsEvents_Event_Button_20180_001	Regarder une partie
+OpsEvents_Event_Tips_20181_001	Mettre 2 Pokémon adverses K.O. d'affilée {0} fois
+OpsEvents_Event_Tips_20182_001	Pass d'évènement CMP 2024
+OpsEvents_Event_Tips_20183_001	Pass d'évènement CMP 2024
+OpsEvents_Event_Tips_20184_001	Pass d'évènement CMP 2024
+OpsEvents_Event_Tips_20185_001	Missions du Pass d'évènement
+OpsEvents_Event_Tips_20186_001	Regarder les CMP 2024 {0} fois
+OpsEvents_Item_Decs_20204_001	Vous pouvez choisir {0} permis temporaire[Grm:Qty P="s" ] de {1} jour[Grm:Qty P="s" Idx="1" ] pour le Pokémon de votre choix parmi les suivants[Grm:nbsp ]:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Decs_20206_001	Vous pouvez choisir {0} Holo-costume[Grm:Qty P="s" ] temporaire[Grm:Qty P="s" ] de {1} jour[Grm:Qty P="s" Idx="1" ] au choix parmi les suivants[Grm:nbsp ]:\n[Name:ItemName Idx="1" ][Grm:nbsp ]: [Name:PokemonName Idx="2" ]\n[Name:ItemName Idx="3" ][Grm:nbsp ]: [Name:PokemonName Idx="4" ]\n[Name:ItemName Idx="5" ][Grm:nbsp ]: [Name:PokemonName Idx="6" ]\n[Name:ItemName Idx="7" ][Grm:nbsp ]: [Name:PokemonName Idx="8" ]\n[Name:ItemName Idx="9" ][Grm:nbsp ]: [Name:PokemonName Idx="10" ]
+OpsEvents_Events_Tips_20207_001	(Pass d'évènement premium)
+OpsEvents_Events_Tips_20208_001	(points de Pass d'évènement)
+OpsEvents_Item_Name_20226_001	Arrière-plan (dans les étoiles)
+OpsEvents_Item_Name_20227_001	Lentilles de couleur (bleu céruléen)
+OpsEvents_Item_Name_20228_001	Couleur de cheveux (rose vif)
+OpsEvents_Item_Name_20229_001	Lentilles de couleur (rose foncé flamboyant)
+OpsEvents_Item_Decs_20232_001	Lorsque vous échangez des Gemmes Æos contre un Holo-costume avec une étiquette verte ou une étiquette bleue coûtant plus de {1} [Grm:Qty S="Gemme" P="Gemmes" Idx="1" ] Æos, vous pouvez obtenir une réduction de {0} [Grm:Qty S="Gemme" P="Gemmes" ] Æos.\nVous ne pouvez utiliser qu'un bon par article.\nCe bon ne peut pas être utilisé avec d'autres réductions.\nCe bon expirera le {2}, et vous ne pourrez plus l'utiliser. Il sera converti en {3} Ticket[Grm:Qty P="s" Idx="3" ] Æos, qui vous [Grm:Qty S="sera" P="seront" Idx="3" ] envoyé[Grm:Qty P="s" Idx="3" ] via le menu «[Grm:nbsp ]Messages[Grm:nbsp ]».
+OpsEvents_Item_Decs_20233_001	Lorsque vous échangez des Gemmes Æos contre un Holo-costume avec une étiquette verte ou une étiquette bleue coûtant plus de {1} [Grm:Qty S="Gemme" P="Gemmes" Idx="1" ] Æos, vous pouvez obtenir une réduction de {0}[Grm:nbsp ]%.\nVous ne pouvez utiliser qu'un bon par article.\nCe bon ne peut pas être utilisé avec d'autres réductions.\nCe bon expirera le {2}, et vous ne pourrez plus l'utiliser. Il sera converti en {3} Ticket[Grm:Qty P="s" Idx="3" ] Æos, qui vous [Grm:Qty S="sera" P="seront" Idx="3" ] envoyé[Grm:Qty P="s" Idx="3" ] via le menu «[Grm:nbsp ]Messages[Grm:nbsp ]».
+OpsEvents_Item_Decs_20236_001	Lorsque vous échangez des Gemmes Æos contre un Holo-costume avec une étiquette bleue ou une étiquette violette coûtant plus de {1} [Grm:Qty S="Gemme" P="Gemmes" Idx="1" ] Æos, vous pouvez obtenir une réduction de {0} [Grm:Qty S="Gemme" P="Gemmes" ] Æos.\nVous ne pouvez utiliser qu'un bon par article.\nCe bon ne peut pas être utilisé avec d'autres réductions.\nCe bon expirera le {2}, et vous ne pourrez plus l'utiliser. Il sera converti en {3} Ticket[Grm:Qty P="s" Idx="3" ] Æos, qui vous [Grm:Qty S="sera" P="seront" Idx="3" ] envoyé[Grm:Qty P="s" Idx="3" ] via le menu «[Grm:nbsp ]Messages[Grm:nbsp ]».
+OpsEvents_Item_Decs_20237_001	Lorsque vous échangez des Gemmes Æos contre un Holo-costume avec une étiquette bleue ou une étiquette violette coûtant plus de {1} [Grm:Qty S="Gemme" P="Gemmes" Idx="1" ] Æos, vous pouvez obtenir une réduction de {0}[Grm:nbsp ]%.\nVous ne pouvez utiliser qu'un bon par article.\nCe bon ne peut pas être utilisé avec d'autres réductions.\nCe bon expirera le {2}, et vous ne pourrez plus l'utiliser. Il sera converti en {3} Ticket[Grm:Qty P="s" Idx="3" ] Æos, qui vous [Grm:Qty S="sera" P="seront" Idx="3" ] envoyé[Grm:Qty P="s" Idx="3" ] via le menu «[Grm:nbsp ]Messages[Grm:nbsp ]».
+OpsEvents_Event_Tab_20256_001	Bon spécial du Week-end Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_20257_001	Bon spécial du Week-end Pokémon[Grm:nbsp ]UNITE
+System_Subscription_Outlook_Desc_20324_001	Début d'une nouvelle saison
+System_Subscription_Outlook_Desc_20325_001	Bonus de connexion en cours
+System_Subscription_Outlook_Desc_20326_001	Évènement défi en cours
+System_Subscription_Outlook_Desc_20327_001	Nouvel arrivage maintenant disponible
+Pkm_Skill_Effect_Name_20331_Common_001	Effet spécial\n[Name:PokemonName Idx="1" ] seigneur ténébreux - capacité {0}
+Pkm_Skill_Effect_Name_20332_Common_001	Effet standard\n[Name:PokemonName Idx="1" ] seigneur ténébreux - capacité {0}
+OpsEvents_Banner_Title_20333_001	Le Week-end Pokémon[Grm:nbsp ]UNITE aura lieu du 03/08/2024 au 04/08/2024[Grm:nbsp ]!
+OpsEvents_Banner_Title_20334_001	Le Week-end Pokémon[Grm:nbsp ]UNITE aura lieu du 07/09/2024 au 08/09/2024[Grm:nbsp ]!
+OpsEvents_Banner_Title_20335_001	Vous pouvez utiliser un bon pour obtenir des objets en réduction[Grm:nbsp ]!
+OpsEvents_Banner_Title_20336_001	La boutique bonnes affaires de l'anniversaire est disponible[Grm:nbsp ]!
+OpsEvents_Banner_Title_20337_001	Offre spéciale anniversaire en cours[Grm:nbsp ]!
+OpsEvents_Banner_Title_20338_001	Nouveau Pass de combat bientôt disponible[Grm:nbsp ]!
+OpsEvents_Banner_Title_20339_001	Nouvel arrivage bientôt disponible[Grm:nbsp ]!
+OpsEvents_Banner_Title_20340_001	Nous espérons que cela vous plaira[Grm:nbsp ]!
+OpsEvents_Mail_Title_20343_001	Notification à propos de votre équipe de tournoi
+OpsEvents_Mail_Decs_20344_001	Vous êtes désormais chef de votre équipe de tournoi.
+OpsEvents_Mail_Title_20345_001	Départ d'un coéquipier
+OpsEvents_Mail_Decs_20346_001	Un coéquipier a quitté votre équipe de tournoi.
+Shop_Button_Name_20347_001	Voir l'offre
+OpsEvents_Event_Rules_20348_001	Mettre K.O. {0} Pokémon adverses d'affilée {1} fois au total
+OpsEvents_Event_Tips_20349_001	Vous avez atteint la limite journalière de réinitialisations.
+Trainner_Suit_Name_20350_001	Tenue de seigneur ténébreux 2[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_20351_001	Tenue de seigneur ténébreux 2[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_20352_001	Tenue de seigneur ténébreux 2 (blanc)[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_20353_001	Tenue de seigneur ténébreux 2 (blanc)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_20354_001	Tenue de seigneur ténébreux 2 (violet)[Grm:nbsp ]: chaussettes
+Trainner_Suit_Name_20355_001	Tenue de seigneur ténébreux 2 (violet)[Grm:nbsp ]: chaussures
+OpsEvents_Event_Title_20342_Common_001	[Name:PokemonName Idx="1" ] est disponible[Grm:nbsp ]!
+OpsEvents_Event_Name_20359_001	Pokémon[Grm:nbsp ]UNITE[Grm:nbsp ]: 3e année
+OpsEvents_Event_Decs_20360_001	3e anniversaire
+OpsEvents_Event_Decs_20361_001	Créer le récapitulatif
+OpsEvents_Event_Decs_20362_001	Créez et partagez votre récapitulatif\nPokémon[Grm:nbsp ]UNITE[Grm:nbsp ]: 3e année pour obtenir votre récompense.
+OpsEvents_Event_Tips_20363_001	Sauvegardez votre récapitulatif Pokémon[Grm:nbsp ]UNITE[Grm:nbsp ]: 3e année\npour obtenir votre récompense.
+OpsEvents_Event_Name_20364_001	Cadeau spécial pour le 3e anniversaire
+OpsEvents_Event_Titles_20365_001	Cadeau spécial pour le 3e anniversaire
+OpsEvents_Event_Name_20366_001	Boîte spéciale pour le 3e anniversaire
+OpsEvents_Event_Decs_20367_001	Vous permet d'obtenir une récompense au choix dans cette boîte.
+OpsEvents_Item_Name_20368_001	Boîte d'articles de mode des CMP
+OpsEvents_Item_Decs_20369_001	Vous permet d'obtenir {0} article[Grm:Qty P="s" ] de mode que vous ne possédez pas au choix dans cette boîte.
+OpsEvents_Event_Tips_20370_001	Évènement CMP
+OpsEvents_Event_Tips_20372_001	Récompenses non débloquées

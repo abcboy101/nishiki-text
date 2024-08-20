@@ -26,7 +26,7 @@ System_Championship_Title_18837_001	[유럽] 레쿠쟈 배 #6
 System_Item_Name_18798_001	-{0}% 에오스 젬 할인 쿠폰
 System_Item_Desc_18799_001	에오스 마트에서 에오스 젬을 사용하여 패션 아이템을 구입할 때 {0}% 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
 System_Item_Desc_18800_Common_001	유나이트배틀 사무국에서 에오스 젬을 사용하여 [Name:PokemonName Idx="1" ] 유나이트 라이선스를 구입할 때 {0}% 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
-System_Item_Desc_18801_Common_001	지르코 트레이더스에서 에오스 젬을 사용하여 [Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 구입할 때 {0}% 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
+System_Item_Desc_18801_Common_001	지르코 트레이더스에서 에오스 젬을 사용하여 [Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 구입할 때 {0}% 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
 System_Item_Tips_18802_001	유효 기한까지: {0}
 System_Item_Tab_18803_001	-{0}%
 System_Item_Tab_18804_001	-{0}
@@ -37,7 +37,7 @@ System_Shop_Purchase_Tips_18810_001	{0}<emoji=502>[Kor:Particle char="eu_" ]로 
 System_Item_Name_18816_001	-{0} 에오스 젬 할인 쿠폰
 System_Item_Desc_18817_001	에오스 마트에서 에오스 젬을 사용하여 패션 아이템을 구입할 때 에오스 젬 {0}개가 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
 System_Item_Desc_Common_18818_001	유나이트배틀 사무국에서 에오스 젬을 사용하여 [Name:PokemonName Idx="1" ] 유나이트 라이선스를 구입할 때 에오스 젬 {0}개가 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
-System_Item_Desc_Common_18819_001	지르코 트레이더스에서 에오스 젬을 사용하여 [Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 구입할 때 에오스 젬 {0}개가 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
+System_Item_Desc_Common_18819_001	지르코 트레이더스에서 에오스 젬을 사용하여 [Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 구입할 때 에오스 젬 {0}개가 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{1}일 뒤에 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
 System_Shop_Purchase_Tips_18820_001	{0}<emoji=502>[Kor:Particle char="eu_" ]로 구입하겠습니까?\n(-{1} 에오스 젬 할인 쿠폰을 이용해서 {2}<emoji=502> 할인되었습니다)
 System_Lobby_Background_Name_18856_001	홈 배경(챔피언스타일)
 System_Lobby_Background_Source_18857_001	프라이즈머신에서 획득할 수 있습니다
@@ -49,8 +49,8 @@ System_Achievement_Desc_18874_001	"트릭플라워" 혹은 "트릭플라워+"의
 System_Achievement_Name_18875_001	트릭플라워 비기너
 System_Achievement_Name_18876_001	트릭플라워 엑스퍼트
 System_Achievement_Name_18877_001	트릭플라워 마스터
-System_Item_Name_18923_Common_001	[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ] - {0} 에오스 젬 할인 쿠폰
-System_Item_Name_18924_Common_001	[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ] - {0}% 에오스 젬 할인 쿠폰
+System_Item_Name_18923_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] - {0} 에오스 젬 할인 쿠폰
+System_Item_Name_18924_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] - {0}% 에오스 젬 할인 쿠폰
 System_Item_Name_18925_Common_001	유나이트 라이선스: [Name:PokemonName Idx="1" ] - {0} 에오스 젬 할인 쿠폰
 System_Item_Name_18926_Common_001	유나이트 라이선스: [Name:PokemonName Idx="1" ] - {0}% 에오스 젬 할인 쿠폰
 System_Item_Desc_19096_001	에오스 젬을 사용하여 가격이 에오스 젬 {1}개 이상인 유나이트 라이선스를 구입할 때, {0}% 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n다른 할인과 중복하여 사용할 수는 없습니다.\n{2} 뒤에 사용할 수 없게 되며 에오스 티켓 {3}장으로 교환되어 메일로 전달됩니다.
