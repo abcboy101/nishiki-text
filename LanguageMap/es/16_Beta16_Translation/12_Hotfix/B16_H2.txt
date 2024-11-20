@@ -1,0 +1,110 @@
+OpsEvents_Event_Decs_21017_Common_001	Durante el evento, ¡avanza por el mapa y reúne monedas confines de pesadilla!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando monedas Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta" Idx="1" ] {1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4.  La cantidad de monedas confines de pesadilla que consigas al final de cada mapa es aleatoria:\n{3} moneda[Grm:Qty P="s" Idx="3" ] confines de pesadilla: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] confines de pesadilla: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta 10 dados adicionales en el premio de apoyo por iniciar sesión: confines de pesadilla y en el desafío confines de pesadilla: Evento de apoyo.\n
+OpsEvents_Event_Tips_21025_001	¡Puedes tirar dados para avanzar por el mapa y recibir recompensas!
+OpsEvents_Event_Decs_21026_Common_001	1. Al participar en el desafío confines de pesadilla de [Name:PokemonName Idx="1" ], puedes obtener monedas confines de pesadilla, que se pueden canjear por recompensas en el canje confines de pesadilla.\n\n2. Las monedas confines de pesadilla solo son válidas durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Tips_21029_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para completar la misión de la casilla?
+OpsEvents_Event_Tips_21030_001	Al completar una de las misiones siguientes, puedes recibir su recompensa y avanzar a la siguiente casilla.
+OpsEvents_Event_Title_21033_001	Evento de Black Friday
+OpsEvents_Event_Title_21034_001	Tienda especial de Black Friday
+OpsEvents_Event_Tips_21035_001	¡Oferta especial!
+OpsEvents_Event_Name_21036_001	Oferta del Black Friday 2024
+OpsEvents_Event_Title_21038_001	¡Oferta especial ya disponible! ¡Puedes adquirir artículos en oferta!
+OpsEvents_Event_Title_21041_Common_001	¡Puedes participar en el evento para obtener la licencia Unite de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_21054_Common_001	Desafío conmemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21055_Common_001	Desafío conmemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21059_001	¡El Finde Pokémon[Grm:nbsp ]UNITE se celebrará del día 02/11/2024 al 03/11/2024!
+OpsEvents_Event_Desc_15432_002	1. Cada semana mientras dure este evento, se habilitará una nueva pestaña y podrás afrontar las misiones que esta contenga.\n\n2. Al abrir una pestaña nueva y seleccionar el centro de la pantalla, recibirás sin coste una licencia Unite de prueba de una de las evoluciones de Eevee al azar, que podrás utilizar hasta que termine el evento.\n\n3. También podrás recibir recompensas por completar las misiones de cada pestaña.
+Pkm_Suit_Name_21067_Common_001	[Name:PokemonName Idx="1" ] Vanguardista
+Banner_PkmStyle_21071_001	Cosplay
+Banner_PkmStyle_21072_001	Boxeador
+Banner_PkmStyle_21073_001	Vanguardista
+Banner_PkmStyle_21074_001	Playero
+Trainner_Suit_Decs_21076_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_21077_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ]: cabeza
+Trainner_Suit_Decs_21078_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainner_Suit_Decs_21079_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ]: calzado
+Trainner_Suit_Decs_21080_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Rojo)
+Trainner_Suit_Decs_21081_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Rojo): cabeza
+Trainner_Suit_Decs_21082_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Rojo): cuerpo entero
+Trainner_Suit_Decs_21083_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Rojo): calzado
+Trainner_Suit_Decs_21084_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Lavanda)
+Trainner_Suit_Decs_21085_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Lavanda): cabeza
+Trainner_Suit_Decs_21086_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Lavanda): cuerpo entero
+Trainner_Suit_Decs_21087_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ] (Lavanda): calzado
+Trainner_Suit_Name_21088_001	Conjunto Rango Unite (24.ª temporada)
+Trainner_Suit_Name_21089_001	Conjunto Rango Unite (24.ª temporada): cabeza
+Trainner_Suit_Name_21090_001	Conjunto Rango Unite (24.ª temporada): cuerpo entero
+Trainner_Suit_Name_21091_001	Conjunto Rango Unite (24.ª temporada): calcetines
+OpsEvents_Item_Name_21092_001	Borde 24.ª temporada
+OpsEvents_Item_Name_21093_001	Fondo 24.ª temporada
+OpsEvents_Item_Name_21094_001	Sello 24.ª temporada
+OpsEvents_Item_Name_21095_001	Lentillas florales
+OpsEvents_Item_Name_21096_001	Color de pelo verde menta
+Trainner_AvatarFrame_Desc_21098_Common_001	Incluido con [Name:PokemonName Idx="1" ] Vanguardista.
+OpsEvents_Item_Name_21099_001	Lentillas de Halloween
+OpsEvents_Item_Name_21100_001	Lentillas florales
+OpsEvents_Event_Decs_21101_Common_001	1. Durante el evento, puedes completar misiones para reunir monedas de [Name:ItemName Idx="1" ].\n\n2. Puedes canjear las monedas de [Name:ItemName Idx="2" ] por recompensas en el canje de [Name:ItemName Idx="2" ].\n\n3. Las monedas de [Name:ItemName Idx="3" ] solo son válidas durante cierto tiempo. Una vez que caduquen, desaparecerán automáticamente.
+OpsEvents_Event_Name_21102_001	Palacio
+OpsEvents_Event_Tab_21103_Common_001	Evento de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21104_Commo_001	Desafíos de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21106_Commo_001	Canje de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21107_Commo_001	Canje de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21108_Commo_001	Moneda de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21109_Commo_001	Se puede conseguir al completar desafíos de [Name:ItemName Idx="1" ] y puede canjearse por recompensas en el canje de [Name:ItemName Idx="1" ].\n
+OpsEvents_Event_Tab_21110_Commo_001	No puedes canjearlo porque no tienes suficientes monedas de [Name:ItemName Idx="1" ].
+OpsEvents_Event_Tab_21111_Commo_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] de [Name:ItemName Idx="1" ] por {1}?
+OpsEvents_Event_Title_21112_001	Bonificación por acumulación de gemas Æos
+OpsEvents_Event_Title_21113_001	Bonificación por acumulación de gemas Æos
+OpsEvents_Event_Title_21114_001	¡Puedes recibir recompensas en función de cuántas gemas Æos compres!
+OpsEvents_Event_Title_21116_001	Total de gemas Æos compradas
+OpsEvents_Button_Name_21117_001	Comprar gemas Æos
+OpsEvents_Rule_Decs_21118_001	Disponible
+OpsEvents_Rule_Decs_21119_001	Durante el evento, podrás obtener recompensas al comprar gemas Æos.
+OpsEvents_Event_Title_21120_001	Durante el evento, podrás obtener estas recompensas al comprar gemas Æos.
+OpsEvents_Event_Decs_21121_001	Día 1
+OpsEvents_Event_Decs_21122_001	Día 2
+OpsEvents_Event_Decs_21123_001	Día 3
+OpsEvents_Button_Name_21124_001	Comprar gemas Æos
+OpsEvents_Event_Decs_21125_001	Solo contarán las gemas Æos que hayan sido compradas a través del menú de compras.
+OpsEvents_Rule_Decs_21126_001	Durante el evento, podrás obtener recompensas al comprar gemas Æos. (No contarán las gemas Æos recibidas como recompensa)
+OpsEvents_Item_Name_21127_Common_001	Moneda especial por la primera recarga\n
+OpsEvents_Item_Name_21128_001	Moneda misteriosa
+OpsEvents_Event_Decs_21129_Common_001	¡Comienza el evento de polos de la suerte!\nDurante el evento, puedes completar las misiones indicadas para recibir una cantidad determinada de polos de la suerte y conseguir recompensas aleatorias al comerlos. También habrá recompensas adicionales disponibles en función del número de recompensas que hayas conseguido.\n\nTasas de aparición de las recompensas:\nConjunto [Name:PokemonName Idx="1" ] 2[Grm:nbsp ]×{0}: {1}[Grm:nbsp ]%\nGorro [Name:PokemonName Idx="1" ][Grm:nbsp ]×{2}: {3}[Grm:nbsp ]%\nMonedas Æos[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\nFicha potenciadora[Grm:nbsp ]×{6}: {7}[Grm:nbsp ]%\nCupón Æos[Grm:nbsp ]×{8}: {9}[Grm:nbsp ]%\nFicha potenciadora[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\nCupón Æos[Grm:nbsp ]×{12}: {13}[Grm:nbsp ]%\nCaja de medalla potenciadora de plata[Grm:nbsp ]×{14}: {15}[Grm:nbsp ]%
+OpsEvents_Rule_Decs_21140_Common_001	¡Desafío de cofres del tesoro en curso!\n\n¡Puedes abrir los cofres del tesoro que hayas conseguido para conseguir recompensas al azar! ¡Puedes canjear los cupones de cofre del tesoro, que se obtienen abriendo cofres del tesoro, por otros objetos!\n\nCómo conseguir cofres del tesoro\nPuedes conseguir {0} cofre[Grm:Qty P="s" ] del tesoro cada día al iniciar sesión. Puedes conseguir {2} cofre[Grm:Qty P="s" Idx="2" ] del tesoro al participar en {1} combate[Grm:Qty P="s" Idx="1" ]. Puedes tener un máximo de {3} cofre[Grm:Qty P="s" Idx="3" ] del tesoro a la vez.\n\nTasas de obtención de cofres del tesoro\nLa probabilidad de aparición de cada tipo de cofre del tesoro es diferente. Cuando obtengas un cofre del tesoro, será de uno de los cuatro tipos siguientes:\nCofre del tesoro (Nv.[Grm:nbsp ]4): {4}[Grm:nbsp ]%\nCofre del tesoro (Nv.[Grm:nbsp ]3): {5}[Grm:nbsp ]% \nCofre del tesoro (Nv.[Grm:nbsp ]2): {6}[Grm:nbsp ]% \nCofre del tesoro (Nv.[Grm:nbsp ]1): {7}[Grm:nbsp ]%\n\nCómo mejorar cofres del tesoro\nPuedes utilizar tarjetas de mejora para mejorar cofres del tesoro. Los cofres del tesoro mejorados subirán un nivel.\n\nCómo desbloquear cofres del tesoro\nLos cofres del tesoro se desbloquearán automáticamente pasado un tiempo. Solo se puede desbloquear un cofre del tesoro a la vez y el tiempo necesario para desbloquearlos varía dependiendo de su nivel. Además, los cofres del tesoro solo pueden desbloquearse en un orden concreto. Puedes utilizar gemas Æos para reducir el tiempo requerido para desbloquear un cofre del tesoro. El tiempo necesario para desbloquear cada tipo de cofre del tesoro es el siguiente:\nCofre del tesoro (Nv.[Grm:nbsp ]4): {11}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="11" ]\nCofre del tesoro (Nv.[Grm:nbsp ]3): {10}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="10" ]\nCofre del tesoro (Nv.[Grm:nbsp ]2): {9}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="9" ]\nCofre del tesoro (Nv.[Grm:nbsp ]1): {8}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="8" ]\n\nRecompensas de los cofres del tesoro\nCofre del tesoro (Nv.[Grm:nbsp ]4)\nRecompensas garantizadas: {12}[Grm:nbsp ]×{13}\n{14}[Grm:nbsp ]×{15}: {16}[Grm:nbsp ]%\n{17}[Grm:nbsp ]×{18}: {19}[Grm:nbsp ]%\n{20}[Grm:nbsp ]×{21}: {22}[Grm:nbsp ]%\n{23}[Grm:nbsp ]×{24}: {25}[Grm:nbsp ]%\n{26}[Grm:nbsp ]×{27}: {28}[Grm:nbsp ]%\n{29}[Grm:nbsp ]×{30}: {31}[Grm:nbsp ]%\n{32}[Grm:nbsp ]×{33}: {34}[Grm:nbsp ]%\n{35}[Grm:nbsp ]×{36}: {37}[Grm:nbsp ]%\n{38}[Grm:nbsp ]×{39}: {40}[Grm:nbsp ]%\n\nCofre del tesoro (Nv.[Grm:nbsp ]3)\nRecompensas garantizadas: {41}[Grm:nbsp ]×{42}\n{43}[Grm:nbsp ]×{44}: {45}[Grm:nbsp ]%\n{46}[Grm:nbsp ]×{47}: {48}[Grm:nbsp ]%\n{49}[Grm:nbsp ]×{50}: {51}[Grm:nbsp ]%\n{52}[Grm:nbsp ]×{53}: {54}[Grm:nbsp ]%\n{55}[Grm:nbsp ]×{56}: {57}[Grm:nbsp ]%\n{58}[Grm:nbsp ]×{59}: {60}[Grm:nbsp ]%\n\nCofre del tesoro (Nv.[Grm:nbsp ]2)\nRecompensas garantizadas: {61}[Grm:nbsp ]×{62}\n{63}[Grm:nbsp ]×{64}: {65}[Grm:nbsp ]%\n{66}[Grm:nbsp ]×{67}: {68}[Grm:nbsp ]%\n{69}[Grm:nbsp ]×{70}: {71}[Grm:nbsp ]%\n{72}[Grm:nbsp ]×{73}: {74}[Grm:nbsp ]%\n\nCofre del tesoro (Nv.[Grm:nbsp ]1)\nRecompensas garantizadas: {75}[Grm:nbsp ]×{76}\n{77}[Grm:nbsp ]×{78}: {79}[Grm:nbsp ]%\n{80}[Grm:nbsp ]×{81}: {82}[Grm:nbsp ]%\n{83}[Grm:nbsp ]×{84}: {85}[Grm:nbsp ]%
+OpsEvents_Event_Title_21145_Common_001	Premio de apoyo por iniciar sesión: confines de pesadilla
+OpsEvents_Event_Title_21146_Common_001	Premio de apoyo por iniciar sesión: confines de pesadilla
+OpsEvents_Event_Title_21147_Common_001	Desafío de recolección de monedas confines de pesadilla
+OpsEvents_Event_Title_21148_Common_001	¡Intenta reunir monedas confines de pesadilla!
+OpsEvents_Event_Title_21149_Common_001	Obtén {0} moneda[Grm:Qty P="s" ] confines de pesadilla
+OpsEvents_Event_Decs_21161_Common_001	Canje de monedas especiales por la primera recarga
+OpsEvents_Event_Decs_21162_001	Canje de monedas misteriosas
+Trainner_Suit_Decs_21276_001	Conjunto Refinado 3
+Trainner_Suit_Decs_21277_001	Conjunto Refinado 3: cabeza
+Trainner_Suit_Decs_21278_001	Conjunto Refinado 3: accesorio
+Trainner_Suit_Decs_21279_001	Conjunto Refinado 3: cuerpo entero
+Trainner_Suit_Decs_21280_001	Conjunto Refinado 3: calcetines
+Trainner_Suit_Decs_21281_001	Conjunto Refinado 3: calzado
+Trainner_AvatarFrame_Desc_21075_Common_001	Conjunto Palaciego [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_21064_Common_001	[Name:PokemonName Idx="1" ] Palaciego
+Pkm_Suit_Banner_21309_001	Palaciego
+OpsEvents_Event_Title_21018_Common_001	Evento conmemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21019_Common_001	Desafío confines de pesadilla de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21020_Common_001	Desafío confines de pesadilla de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_21021_Common_001	Moneda confines de pesadilla
+OpsEvents_Event_Title_21022_Common_001	Canje confines de pesadilla
+OpsEvents_Event_Title_21023_Common_001	Canje confines de pesadilla
+OpsEvents_Event_Title_21357_Common_001	¡Puedes participar en el evento para obtener la licencia Unite de [Name:PokemonName Idx="1" ], así como un holoatuendo!
+OpsEvents_Event_Tips_21027_Common_001	No puedes canjearlo porque no tienes suficientes monedas confines de pesadilla.
+OpsEvents_Event_Tips_21028_Common_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] confines de pesadilla por {1}?
+OpsEvents_Item_Desc_21032_Common_001	Se puede conseguir al avanzar en el desafío confines de pesadilla de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje confines de pesadilla.
+OpsEvents_Event_Decs_21358_001	Puedes recibir las siguientes recompensas con una probabilidad fija.\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21359_001	Puedes recibir las siguientes recompensas con una probabilidad fija.\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×{13}: {14}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21360_001	Puedes recibir las siguientes recompensas con una probabilidad fija.\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×{13}: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×{16}: {17}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21361_001	Puedes recibir las siguientes recompensas con una probabilidad fija.\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×{13}: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×{16}: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×{19}: {20}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21362_001	Puedes recibir las siguientes recompensas con una probabilidad fija.\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×{13}: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×{16}: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×{19}: {20}[Grm:nbsp ]%\n{21}[Grm:nbsp ]×{22}: {23}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21363_001	Puedes recibir las siguientes recompensas con una probabilidad fija.\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×{13}: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×{16}: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×{19}: {20}[Grm:nbsp ]%\n{21}[Grm:nbsp ]×{22}: {23}[Grm:nbsp ]%\n{24}[Grm:nbsp ]×{25}: {26}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21364_001	Puedes recibir las siguientes recompensas con una probabilidad fija.\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×{7}: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×{13}: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×{16}: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×{19}: {20}[Grm:nbsp ]%\n{21}[Grm:nbsp ]×{22}: {23}[Grm:nbsp ]%\n{24}[Grm:nbsp ]×{25}: {26}[Grm:nbsp ]%\n{27}[Grm:nbsp ]×{28}: {29}[Grm:nbsp ]%
+Pkm_Skill_Desc_20486_001	Ataca con un poder oscuro que inflige daño al rival seleccionado y a los rivales que haya a su alrededor y les aplica una marca. Si vuelve a infligir daño a algún Pokémon marcado, la marca desaparece y dicho rival se queda dormido.
+Pkm_Skill_Desc_20490_001	Recibe {0} contador[Grm:Qty P="es" ] de Maquinación mientras se desplaza en la dirección seleccionada, hasta un máximo de {1} contador[Grm:Qty P="es" Idx="1" ]. Cuando usa un ataque básico o un ataque potenciado, consume todos los contadores de Maquinación e inflige daño adicional en función del número de contadores consumidos. Este movimiento puede acumular un máximo de {2} uso[Grm:Qty P="s" Idx="3" ].
+Pkm_Skill_Desc_20492_001	Tras la mejora, acumula {0} uso[Grm:Qty P="s" ] del movimiento cuando un Pokémon rival se queda dormido.
+HeldItem_ScoreController_002	Controlabases
+BattleItem_Item_Name_20532_002	Controlabases

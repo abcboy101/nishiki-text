@@ -15,7 +15,7 @@ OpsEvents_Task_Title_19403_001	Mücadele Görevleri
 OpsEvents_Event_Tips_19404_001	<color=#ff4e25>{0}</color> etkinlik bileti puanlarını aldıktan sonra aşağıdaki ödülleri edinebilirsiniz.
 OpsEvents_Purchase_Title_19410_001	Takas
 OpsEvents_Purchase_Tips_19411_001	<color=#ff4e25>{0}</color> etkinlik bileti puanı ile takas edin.
-OpsEvents_Events_Tips_19412_001	Ödüllerin kilidi şu saatte açılacak: {0}
+OpsEvents_Events_Tips_19412_001	Ödüllerin kilidinin açılış saati: {0}
 OpsEvents_Event_Rule_19413_001	1. Etkinlik süresince etkinlik bileti puanları almak için günlük görevleri ve mücadele görevlerini tamamlayabilirsiniz.\n\n2. Belirli bir miktar etkinlik bileti puanı aldığınızda kazandığınız puan sayısına göre ödül edinebilirsiniz. Ödüller normal ödüller ve premium ödüller olmak üzere ikiye ayrılır. Premium ödüller Aeos cevherleri premium etkinlik bileti ile takas edildikten sonra alınabilir.\n\n3. Aeos cevherlerini etkinlik bileti puanları ile takas edebilirsiniz.\n\n4. Etkinlik bileti puanları yalnızca bu etkinlik dönemi süresince geçerlidir. Puanlar sonraki mini etkinlik bileti dönemine taşınamaz.
 Pkm_Suit_Name_19425_Common_001	Yıldızlı Gece Tarzı (Pembe): [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_19426_Common_001	Şenlik Ateşi Tarzı (Gece Mavisi): [Name:PokemonName Idx="1" ]
@@ -51,7 +51,7 @@ OpsEvents_Event_Tab_19476_001	Miraidon’ın Sandviç Mücadelesi
 OpsEvents_Item_Name_19477_001	Aeos Sandviçi
 OpsEvents_Event_Title_19478_001	Sandviç Takası
 OpsEvents_Event_Rule_19479_001	Etkinlik süresince haritalarda ilerleyin ve Aeos sandviçlerini toplayın!\n\n1. Etkinlik sırasında giriş yaptığınızda her gün {0} adede kadar zar edinebilirsiniz. Bir zar atarak attığınız sayı kadar kare ilerleyebilirsiniz.\nGiriş yaparak edinilen zarlardan elinizde tek seferde sadece bir tane olabilir.\n\n2. Attığınız sayıyı beğenmezseniz Aeos parası kullanarak yeniden zar atabilirsiniz. Yeniden zar atarsanız önceki atışınızdan daha yüksek bir sayı alırsınız.\nHer zarı en fazla {1} kez yeniden atabilirsiniz.\n\n3. Bir karede durduğunuzda kutucuk görevlerinin kilidini açarsınız. Üzerinde bulunduğunuz karedenin kutucuk görevlerinden birini tamamlayana dek tekrar zar atamazsınız. Kutucuk görevlerini {2} Aeos cevheri kullanarak da tamamlayabilirsiniz. Bir kutucuk görevini tamamladığınızda 10 Aeos sandviçi edinirsiniz.\n\n4. Haritanın sonuna geldiğinizde edinebileceğiniz Aeos sandviçlerinin sayısı rastgeledir:\n{3} Aeos sandviçi: %{4}\n{5} Aeos sandviçi: %{6}\n\n5. Şanslı bir karede durursanız rastgele olarak {7}-{8} kare ilerleyebilirsiniz.\n\n6. Her gün giriş yaparak zar edinmenin yanı sıra Panik Geçidi'nde elde edilen etkinlik puanlarını {9} zar ile takas edebilirsiniz.\n\n7. Birden fazla zarınız varsa öncelikle giriş yapılarak elde edilen zarı atarsınız.\n\n8. Dansçı Giriş Bonusundan ek {10} zar alabilirsiniz!
-OpsEvents_Event_Tips_19480_001	Ödüllerin kilidi {0} tarihinde açılacak.
+OpsEvents_Event_Tips_19480_001	Ödüllerin kilidinin açılış saati: {0}
 OpsEvents_Event_Title_19481_001	Haritada ilerlemek ve ödüller kazanmak için zar atabilirsiniz!
 OpsEvents_Event_Rule_19482_001	1. Miraidon'un Sandviç Mücadelesi'ne katılarak Sandviç Takası'nda ödüllerle takas edilebilen Aeos sandviçlerini alabilirsiniz.\n\n2. Aeos sandviçleri yalnızca belirli bir süre geçerlidir. Süreleri dolduğunda otomatik olarak Aeos biletlerine dönüşürler.
 OpsEvents_Event_Tips_19483_001	Aeos sandviçleri yetersiz. Takas yapılamıyor.

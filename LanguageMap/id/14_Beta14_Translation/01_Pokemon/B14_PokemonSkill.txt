@@ -17,7 +17,7 @@ Pkm_Skill_Desc_19342_001	Menyerbu ke arah yang ditunjuk, menyebabkan kerusakan k
 Pkm_Skill_Desc_19343_001	Serangan, Pertahanan, dan Kecepatan Serangan Dasar naik untuk sesaat.
 Pkm_Skill_Desc_19344_001	Menyerbu dengan tanduk, menyebabkan kerusakan ke Pokémon lawan, dan mendorongnya. Setelah itu langsung menyerbu lagi dengan tanduk, lalu mendapatkan efek perisai.\nKetika dalam formasi Tiada Jalan Mundur, seluruh anggota barisan menyerbu ke depan dengan tanduk, lalu menyebabkan kerusakan tambahan sesuai dengan HP maks. Pokémon lawan.\nKetika dalam formasi bertugas, tidak hanya kapten, anggota tentara yang terpisah dari barisan juga menyerbu dengan tanduk.
 Pkm_Skill_Desc_19345_001	Peningkatan: Meningkatkan efek perisai yang didapatkan melalui jurus ini.
-Pkm_Skill_Desc_19346_001	Mengganti formasi ke Tiada Jalan Mundur sambil mendorong Pokémon lawan yang ada di depan. Ketika dalam formasi Tiada Jalan Mundur, Pokémon ini tidak dapat mengganti arah hadapannya, tetapi Serangan dan Kecepatan Gerakannya naik ketika bergerak mundur, serta mengurangi kerusakan yang diterima dari depan. Jika menggunakan jurus ini ketika dalam formasi Tiada Jalan Mundur, berganti ke formasi lurus.
+Pkm_Skill_Desc_19346_001	Mengganti formasi ke Tiada Jalan Mundur sambil mendorong Pokémon lawan yang ada di depan. Ketika dalam formasi Tiada Jalan Mundur, Pokémon ini tidak dapat mengganti arah hadapannya, Kecepatan Gerakannya turun tetapi Serangannya naik, serta mengurangi kerusakan yang diterima dari depan. Jika menggunakan jurus ini ketika dalam formasi Tiada Jalan Mundur, berganti ke formasi lurus.
 Pkm_Skill_Desc_19347_001	Peningkatan: Jumlah peningkatan Serangan naik dan pengurangan kerusakan yang diterima dari depan meningkat.
 Pkm_Skill_Desc_19348_001	Menyerang ke area yang ditunjuk dengan kepala yang keras, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan, serta diri sendiri mendapatkan efek perisai.\nKetika dalam formasi Tiada Jalan Mundur, jarak jangkauan jurus menjadi pendek, tetapi area serangan menjadi luas. {0} Serangan Dasar berikutnya menjadi bisa digunakan sambil berpindah.\nKetika dalam formasi bertugas, tentara yang ada di posisi terpisah berkumpul sewaktu menyerang dengan jurus ini. Menyebabkan kerusakan ke Pokémon lawan yang ditabrak sewaktu berkumpul dan mendorongnya.
 Pkm_Skill_Desc_19349_001	Peningkatan: Serangan dari tentara menyebabkan kerusakan tambahan sesuai dengan HP maks. Pokémon lawan.
@@ -25,7 +25,7 @@ Pkm_Skill_Desc_19350_001	Menyerbu ke arah yang ditunjuk dan menyebabkan kerusaka
 Pkm_Skill_Desc_19351_001	Peningkatan: Memulihkan HP diri sendiri ketika jurus ini mengenai sasaran.
 Pkm_Skill_Desc_19352_001	Sebanyak 5 tentara berlari mengitari kapten dengan kecepatan tinggi, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan yang terkena. Kerusakan yang diterima kapten berkurang ketika sedang menggunakan jurus ini.
 Pkm_Skill_Desc_19353_001	Efek Build Up: Serangan, Pertahanan, dan Kecepatan Serangan naik untuk sesaat.
-Pkm_Skill_Desc_19354_001	Efek Tiada Jalan Mundur: Serangan naik, dan kerusakan yang diterima dari depan berkurang. Kecepatan Gerakan ketika berjalan mundur menurun.
+Pkm_Skill_Desc_19354_001	Efek Tiada Jalan Mundur: Serangan naik, dan kerusakan yang diterima dari depan berkurang. Kecepatan Gerakan turun.
 Pkm_Skill_Name_19356_001	Mesin Hadron
 Pkm_Skill_Name_19357_001	Serangan Dasar
 Pkm_Skill_Name_19358_001	Sengatan Listrik

@@ -14,10 +14,10 @@ System_Background_FootNote_14513_001	ホーム背景を変更する
 System_Settings_Option_14517_001	ポケモンがレベルアップするときの\nメッセージの表示
 OpsEvents_Rewards_Desc_14519_Common_001	チェックスタイル[Name:PokemonName Idx="1" ]を\n所持していると、\n報酬を獲得できます。
 Pkm_Suit_Name_14526_Common_001	あやかしスタイル\n[Name:PokemonName Idx="1" ]
-Pkm_Avatar_Frame_Desc_14527_Common_001	あやかしスタイル[Name:PokemonName Idx="1" ]に\n含まれます
+Pkm_Avatar_Frame_Desc_14527_Common_001	あやかしスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
 OpsEvents_Item_Name_14528_Common_001	シール（あやかしスタイル\n[Name:PokemonName Idx="1" ]）
 Pkm_Suit_Name_14529_Common_001	みやびスタイル\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Desc_14530_Common_001	みやびスタイル[Name:PokemonName Idx="1" ]に\n含まれます
+Pkm_Suit_Desc_14530_Common_001	みやびスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
 Pkm_Suit_Name_14531_001	サイエンティストスタイル\n[Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_14537_Common_001	たんけんスタイル\n[Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_14541_001	あやかしスタイル
@@ -199,7 +199,7 @@ OpsEvents_Event_Title_15038_001	[Name:PokemonName Idx="1" ]とおさんぽ！
 OpsEvents_Event_Title_15039_001	[Name:PokemonName Idx="1" ]の帽子を被って、\n[Name:PokemonName Idx="2" ]フェスティバルに参加しよう！
 OpsEvents_Event_Desc_15040_001	ユナイトライセンスの欠片を\n{0}個集めると、該当する\nユナイトライセンスと交換できます。\nすでに該当のユナイトライセンスを\n所持している場合は交換できません。
 OpsEvents_Event_Title_15041_Common_001	[Name:PokemonName Idx="1" ]登場記念\nログインボーナス
-OpsEvents_Event_Title_15043_001	[Name:PokemonName Idx="1" ]フェスティバルバトルチャレンジ
+OpsEvents_Event_Title_15043_001	[Name:PokemonName Idx="1" ]フェスティバル\nバトルチャレンジ
 OpsEvents_Task_Desc_15044_001	[Name:PokemonName Idx="1" ]で任意のバトルに{0}回勝利
 OpsEvent_Banner_Title_15046_001	[Name:PokemonName Idx="1" ]フェスティバルまもなく開催！
 OpsEvent_Banner_Desc_15047_001	開催まで：{0}日

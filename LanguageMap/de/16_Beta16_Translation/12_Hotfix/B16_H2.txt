@@ -1,0 +1,110 @@
+OpsEvents_Event_Decs_21017_Common_001	Spiele dich während des Events durch die Karten, um Alptraumzirkel-Münzen zu sammeln!\n\n1. Wenn du dich während des Events anmeldest, kannst du täglich bis zu {0} Würfel erhalten. Du kannst einen Würfel werfen und darfst um so viele Felder vorrücken, wie der Würfel Augen zeigt.\nEs kann sich jeweils nur ein Würfel, den du beim Anmelden erhalten hast, in deinem Besitz befinden.\n\n2. Wenn du mit deiner gewürfelten Augenzahl nicht zufrieden bist, kannst du Aeos-Münzen einsetzen, um erneut zu würfeln. Wenn du erneut würfelst, wird die Augenzahl höher sein als bei deinem letzten Wurf.\nDu kannst jeden Würfel bis zu {1}-mal erneut werfen.\n\n3. Sobald du auf einem Feld landest, werden Spielbrett-Missionen freigeschaltet. Du kannst den nächsten Würfel erst werfen, nachdem du eine der Spielbrett-Missionen des Felds abgeschlossen hast, auf dem du dich gerade befindest. Zudem kannst du eine Mission sofort abschließen, indem du {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzt.\n\n4. Die Anzahl an Alptraumzirkel-Münzen, die du jeweils beim Abschluss einer Karte erhalten kannst, wird zufällig festgelegt:\n{3} Alptraumzirkel-[Grm:Qty S="Münze" P="Münzen" Idx="3" ]: {4} %\n{5} Alptraumzirkel-[Grm:Qty S="Münze" P="Münzen" Idx="5" ]: {6} %\n\n5. Wenn du auf einem Bonusfeld landest, darfst du zwischen {7} und {8} Felder vorrücken. Die Anzahl an Feldern, um die du vorrücken darfst, wird nach dem Zufallsprinzip festgelegt.\n\n6. Wenn du mehrere Würfel besitzt, wird der Würfel, den du beim Anmelden erhalten hast, zuerst aufgebraucht.\n\n7. Neben dem täglichen Anmelden ist es dir außerdem möglich, bis zu 10 zusätzliche Würfel im Rahmen des Alptraumzirkel-Unterstützungs-Anmeldebonus und des Unterstützungs-Events zur Alptraumzirkel-Herausforderung zu erhalten!
+OpsEvents_Event_Tips_21025_001	Du kannst Würfel werfen, um auf dem Spielbrett vorzurücken und Belohnungen zu erhalten!
+OpsEvents_Event_Decs_21026_Common_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Alptraumzirkel-Herausforderung kannst du Alptraumzirkel-Münzen erhalten, welche im Alptraumzirkel-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. Alptraumzirkel-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit werden sie automatisch in Aeos-Tickets umgewandelt.
+OpsEvents_Event_Tips_21029_001	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] verwenden, um die Spielbrett-Mission abzuschließen?
+OpsEvents_Event_Tips_21030_001	Wenn du eine der unten aufgeführten Missionen abschließt, kannst du eine Belohnung erhalten und zum nächsten Feld vorrücken.
+OpsEvents_Event_Title_21033_001	Event zum Black Friday
+OpsEvents_Event_Title_21034_001	Spezialladen zum Black Friday
+OpsEvents_Event_Tips_21035_001	Sonderverkauf!
+OpsEvents_Event_Name_21036_001	Angebot zum Black Friday 2024
+OpsEvents_Event_Title_21038_001	Sonderverkauf verfügbar!\nDu kannst Items zum ermäßigten Preis erhalten!
+OpsEvents_Event_Title_21041_Common_001	Du kannst am Event teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="1" ] zu erhalten!
+OpsEvents_Event_Title_21054_Common_001	Herausforderungs-Event zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21055_Common_001	Herausforderungs-Event zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21059_001	Vom 02.11.2024 bis zum 03.11.2024 findet das Pokémon[Grm:nbsp ]UNITE-\nWochenende statt!
+OpsEvents_Event_Desc_15432_002	1. Während des Events wird jede Woche ein neues Fenster freigeschaltet, welches dir neue Missionen bietet, an denen du dich versuchen kannst.\n\n2. Wenn du ein neues Fenster auswählst und auf die Mitte des Bildschirms tippst, kannst du aus den verfügbaren Entwicklungen von Evoli eine zufällige erhalten und probeweise kostenlos mit ihr spielen. Diese kostenlose Probezeit kann bis zum Ende des Events beansprucht werden.\n\n3. Du kannst Belohnungen erhalten, indem du die Missionen der einzelnen Fenster abschließt.
+Pkm_Suit_Name_21067_Common_001	Streetwear ([Name:PokemonName Idx="1" ])
+Banner_PkmStyle_21071_001	Kostümparty
+Banner_PkmStyle_21072_001	Champion
+Banner_PkmStyle_21073_001	Streetwear
+Banner_PkmStyle_21074_001	Strand
+Trainner_Suit_Decs_21076_Common_001	Palast-Set ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21077_Common_001	Palast-Kopfbedeckung ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21078_Common_001	Palast-Outfit ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21079_Common_001	Palast-Schuhe ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21080_Common_001	Palast-Set (rot) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21081_Common_001	Palast-Kopfbedeckung (rot) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21082_Common_001	Palast-Outfit (rot) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21083_Common_001	Palast-Schuhe (rot) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21084_Common_001	Palast-Set (veilchenblau) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21085_Common_001	Palast-Kopfbedeckung (veilchenblau) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21086_Common_001	Palast-Outfit (veilchenblau) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21087_Common_001	Palast-Schuhe (veilchenblau) ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_21088_001	Rangkampf-Set (Saison 24)
+Trainner_Suit_Name_21089_001	Rangkampf-Kopfbedeckung (Saison 24)
+Trainner_Suit_Name_21090_001	Rangkampf-Outfit (Saison 24)
+Trainner_Suit_Name_21091_001	Rangkampf-Socken (Saison 24)
+OpsEvents_Item_Name_21092_001	Rahmen (Saison 24)
+OpsEvents_Item_Name_21093_001	Hintergrund (Saison 24)
+OpsEvents_Item_Name_21094_001	Sticker (Saison 24)
+OpsEvents_Item_Name_21095_001	Farbige Kontaktlinsen (floral)
+OpsEvents_Item_Name_21096_001	Haarfarbe (minzgrün)
+Trainner_AvatarFrame_Desc_21098_Common_001	In der Streetwear-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+OpsEvents_Item_Name_21099_001	Farbige Kontaktlinsen (Halloween)
+OpsEvents_Item_Name_21100_001	Farbige Kontaktlinsen (floral)
+OpsEvents_Event_Decs_21101_Common_001	1. Während des Events kannst du [Name:ItemName Idx="1" ]-Münzen erhalten, indem du Missionen abschließt.\n\n2. [Name:ItemName Idx="2" ]-Münzen können im [Name:ItemName Idx="2" ]-Herausforderungs-Tausch gegen Belohnungen eingetauscht werden.\n\n3. [Name:ItemName Idx="3" ]-Münzen sind nur für eine bestimmte Zeit gültig. Wenn ihre Gültigkeit abgelaufen ist, verschwinden sie automatisch.
+OpsEvents_Event_Name_21102_001	Palast
+OpsEvents_Event_Tab_21103_Common_001	[Name:ItemName Idx="1" ]-Event
+OpsEvents_Event_Tab_21104_Commo_001	Missionen der [Name:ItemName Idx="1" ]-Herausforderung
+OpsEvents_Event_Tab_21106_Commo_001	[Name:ItemName Idx="1" ]-Herausforderungs-Tausch
+OpsEvents_Event_Tab_21107_Commo_001	[Name:ItemName Idx="1" ]-Herausforderungs-Tausch
+OpsEvents_Event_Tab_21108_Commo_001	[Name:ItemName Idx="1" ]-Münze
+OpsEvents_Event_Tab_21109_Commo_001	Kann durch den Abschluss von Missionen in der [Name:ItemName Idx="1" ]-Herausforderung erhalten und im [Name:ItemName Idx="1" ]-Herausforderungs-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Tab_21110_Commo_001	Du besitzt nicht genug [Name:ItemName Idx="1" ]-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Tab_21111_Commo_001	{0} [Name:ItemName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Title_21112_001	Aeos-Juwelen-\nAnhäufungsbonus
+OpsEvents_Event_Title_21113_001	Aeos-Juwelen-Anhäufungsbonus
+OpsEvents_Event_Title_21114_001	Du kannst Belohnungen erhalten, die auf der Gesamtzahl aller gekauften Aeos-Juwelen basieren!
+OpsEvents_Event_Title_21116_001	Gesamtzahl gekaufter Aeos-Juwelen
+OpsEvents_Button_Name_21117_001	Aeos-Juwelen kaufen
+OpsEvents_Rule_Decs_21118_001	Erhältlich
+OpsEvents_Rule_Decs_21119_001	Während des Events kannst du eine beliebige Anzahl an Aeos-Juwelen kaufen, um Belohnungen zu erhalten.
+OpsEvents_Event_Title_21120_001	Während des Events kannst du eine beliebige Anzahl an Aeos-Juwelen kaufen, um die folgenden Belohnungen zu erhalten.
+OpsEvents_Event_Decs_21121_001	Tag 1
+OpsEvents_Event_Decs_21122_001	Tag 2
+OpsEvents_Event_Decs_21123_001	Tag 3
+OpsEvents_Button_Name_21124_001	Aeos-Juwelen kaufen
+OpsEvents_Event_Decs_21125_001	Es werden nur jene Aeos-Juwelen angerechnet, die über das Menü zum Kauf von Aeos-Juwelen erhalten wurden.
+OpsEvents_Rule_Decs_21126_001	Während des Events kannst du eine beliebige Anzahl an Aeos-Juwelen kaufen, um Belohnungen zu erhalten.\n(Als Boni erhaltene Aeos-Juwelen werden nicht angerechnet.)
+OpsEvents_Item_Name_21127_Common_001	Erstaufladung-Spezialmünze
+OpsEvents_Item_Name_21128_001	Mysterium-Münze
+OpsEvents_Event_Decs_21129_Common_001	Das Preis-Eis-Event beginnt!\nWährend des Events kannst du Missionen abschließen, um eine bestimmte Anzahl an Preis-Eis zu erhalten. Du kannst Preis-Eis verzehren, um zufällige Belohnungen zu erhalten. Außerdem werden zusätzliche Belohnungen verfügbar sein, die auf der Anzahl der bereits erhaltenen Belohnungen basieren.\n\nErscheinungsraten von Belohnungen:\n[Name:PokemonName Idx="1" ]-Set 2 ×{0}: {1} %\nMütze ([Name:PokemonName Idx="1" ]) ×{2}: {3} %\nAeos-Münze ×{4}: {5} %\nItem-Verstärker ×{6}: {7} %\nAeos-Ticket ×{8}: {9} %\nItem-Verstärker ×{10}: {11} %\nAeos-Ticket ×{12}: {13} %\nStärkungsmedaillen-Box (Silber) ×{14}: {15} %
+OpsEvents_Rule_Decs_21140_Common_001	Die Schatztruhen-Herausforderung läuft!\nDu kannst die von dir gesammelten Schatztruhen öffnen, um zufällige Belohnungen zu erhalten! Außerdem kannst du Schatz-Tausch-Coupons, welche du durch das Öffnen von Schatztruhen erhalten kannst, gegen besondere Items eintauschen!\n\nErhalt von Schatztruhen\nDu kannst {0} [Grm:Qty S="Schatztruhe" P="Schatztruhen" ] erhalten, indem du dich täglich anmeldest. Zudem kannst du {2} [Grm:Qty S="Schatztruhe" P="Schatztruhen" Idx="2" ] erhalten, indem du an {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] teilnimmst. Insgesamt können sich bis zu {3} Schatztruhen gleichzeitig in deinem Besitz befinden.\n\nErscheinungsraten für den Erhalt von Schatztruhen\nDie Wahrscheinlichkeitswerte für den Erhalt der verschiedenen Arten von Schatztruhen variieren je nach Stufe. Du kannst eine der folgenden vier Arten von Truhen erhalten.\nSchatztruhe (Stufe 4): {4} %\nSchatztruhe (Stufe 3): {5} %\nSchatztruhe (Stufe 2): {6} %\nSchatztruhe (Stufe 1): {7} %\n\nHochstufen von Schatztruhen\nDu kannst Verbesserungs-Karten nutzen, um Schatztruhen zu verbessern. Wenn du eine Schatztruhe verbesserst, erreicht diese die nächsthöhere Stufe.\n\nÖffnen von Schatztruhen\nSchatztruhen öffnen sich automatisch, sobald eine bestimmte Zeitspanne verstrichen ist. Dabei ist zu beachten, dass sich immer nur eine Schatztruhe zu einem Zeitpunkt im Öffnungsprozess befinden kann. Die Zeitspanne, die verstreichen muss, bevor sich eine Schatztruhe öffnet, variiert je nach Stufe. Schatztruhen können nur in ihrer vorgegebenen Reihenfolge geöffnet werden.\nDu kannst Aeos-Juwelen verwenden, um die jeweilige Zeitspanne, die zum Öffnen einer Schatztruhe verstreichen muss, zu verkürzen.\nBenötigte Zeit zum Öffnen der jeweiligen Schatztruhen-Stufen:\nSchatztruhe (Stufe 4): {11} [Grm:Qty S="Stunde" P="Stunden" Idx="11" ]\nSchatztruhe (Stufe 3): {10} [Grm:Qty S="Stunde" P="Stunden" Idx="10" ]\nSchatztruhe (Stufe 2): {9} [Grm:Qty S="Stunde" P="Stunden" Idx="9" ]\nSchatztruhe (Stufe 1): {8} [Grm:Qty S="Stunde" P="Stunden" Idx="8" ]\n\nSchatztruhen-Belohnungen\nSchatztruhe (Stufe 4)\nGarantierte Belohnung: {12} ×{13}\n{14} ×{15}: {16} %\n{17} ×{18}: {19} %\n{20} ×{21}: {22} %\n{23} ×{24}: {25} %\n{26} ×{27}: {28} %\n{29} ×{30}: {31} %\n{32} ×{33}: {34} %\n{35} ×{36}: {37} %\n{38} ×{39}: {40} %\n\nSchatztruhe (Stufe 3)\nGarantierte Belohnung: {41} ×{42}\n{43} ×{44}: {45} %\n{46} ×{47}: {48} %\n{49} ×{50}: {51} %\n{52} ×{53}: {54} %\n{55} ×{56}: {57} %\n{58} ×{59}: {60} %\n\nSchatztruhe (Stufe 2)\nGarantierte Belohnung: {61} ×{62}\n{63} ×{64}: {65} %\n{66} ×{67}: {68} %\n{69} ×{70}: {71} %\n{72} ×{73}: {74} %\n\nSchatztruhe (Stufe 1)\nGarantierte Belohnung: {75} ×{76}\n{77} ×{78}: {79} %\n{80} ×{81}: {82} %\n{83} ×{84}: {85} %
+OpsEvents_Event_Title_21145_Common_001	Alptraumzirkel-\nUnterstützungs-\nAnmeldebonus
+OpsEvents_Event_Title_21146_Common_001	Alptraumzirkel-\nUnterstützungs-\nAnmeldebonus
+OpsEvents_Event_Title_21147_Common_001	Herausforderung zum Sammeln von Alptraumzirkel-Münzen
+OpsEvents_Event_Title_21148_Common_001	Versuche, Alptraumzirkel-Münzen zu sammeln!
+OpsEvents_Event_Title_21149_Common_001	Erhalte {0} Alptraumzirkel-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Decs_21161_Common_001	Erstaufladung-\nSpezialmünztausch
+OpsEvents_Event_Decs_21162_001	Mysterium-Münztausch
+Trainner_Suit_Decs_21276_001	Barde-Set 3
+Trainner_Suit_Decs_21277_001	Barde-Hut 3
+Trainner_Suit_Decs_21278_001	Barde-Schmuck 3
+Trainner_Suit_Decs_21279_001	Barde-Outfit 3
+Trainner_Suit_Decs_21280_001	Barde-Socken 3
+Trainner_Suit_Decs_21281_001	Barde-Schuhe 3
+Trainner_AvatarFrame_Desc_21075_Common_001	Palast-Set ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_21064_Common_001	Palast ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Banner_21309_001	Palast
+OpsEvents_Event_Title_21018_Common_001	Event zur Feier von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21019_Common_001	[Name:PokemonName Idx="1" ]s Alptraumzirkel-\nHerausforderung
+OpsEvents_Event_Title_21020_Common_001	[Name:PokemonName Idx="1" ]s Alptraumzirkel-Herausforderung
+OpsEvents_Item_Name_21021_Common_001	Alptraumzirkel-Münze
+OpsEvents_Event_Title_21022_Common_001	Alptraumzirkel-Tausch
+OpsEvents_Event_Title_21023_Common_001	Alptraumzirkel-Tausch
+OpsEvents_Event_Title_21357_Common_001	Du kannst am Event teilnehmen, um Holowear und die Unite-Lizenz für [Name:PokemonName Idx="1" ] zu erhalten!
+OpsEvents_Event_Tips_21027_Common_001	Du besitzt nicht genug Alptraumzirkel-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Tips_21028_Common_001	{0} Alptraumzirkel-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Item_Desc_21032_Common_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Alptraumzirkel-Herausforderung erhalten und im Alptraumzirkel-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Decs_21358_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0} ×{1}: {2} %\n{3} ×{4}: {5} %\n{6} ×{7}: {8} %\n{9} ×{10}: {11} %
+OpsEvents_Event_Decs_21359_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0} ×{1}: {2} %\n{3} ×{4}: {5} %\n{6} ×{7}: {8} %\n{9} ×{10}: {11} %\n{12} ×{13}: {14} %
+OpsEvents_Event_Decs_21360_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0} ×{1}: {2} %\n{3} ×{4}: {5} %\n{6} ×{7}: {8} %\n{9} ×{10}: {11} %\n{12} ×{13}: {14} %\n{15} ×{16}: {17} %
+OpsEvents_Event_Decs_21361_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0} ×{1}: {2} %\n{3} ×{4}: {5} %\n{6} ×{7}: {8} %\n{9} ×{10}: {11} %\n{12} ×{13}: {14} %\n{15} ×{16}: {17} %\n{18} ×{19}: {20} %
+OpsEvents_Event_Decs_21362_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0} ×{1}: {2} %\n{3} ×{4}: {5} %\n{6} ×{7}: {8} %\n{9} ×{10}: {11} %\n{12} ×{13}: {14} %\n{15} ×{16}: {17} %\n{18} ×{19}: {20} %\n{21} ×{22}: {23} %
+OpsEvents_Event_Decs_21363_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0}×{1}: {2} %\n{3}×{4}: {5} %\n{6}×{7}: {8} %\n{9}×{10}: {11} %\n{12}×{13}: {14} %\n{15}×{16}: {17} %\n{18}×{19}: {20} %\n{21}×{22}: {23} %\n{24}×{25}: {26} %
+OpsEvents_Event_Decs_21364_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0}×{1}: {2} %\n{3}×{4}: {5} %\n{6}×{7}: {8} %\n{9}×{10}: {11} %\n{12}×{13}: {14} %\n{15}×{16}: {17} %\n{18}×{19}: {20} %\n{21}×{22}: {23} %\n{24}×{25}: {26} %\n{27}×{28}: {29} %
+Pkm_Skill_Desc_20486_001	Der Anwender fügt dem ausgewählten gegnerischen Pokémon sowie Pokémon in dessen Umkreis mit einer finsteren Kraft Schaden zu und markiert sie.\nFügt der Anwender markierten gegnerischen Pokémon Schaden zu, wird die Markierung entfernt und sie werden in Schlaf versetzt.
+Pkm_Skill_Desc_20490_001	Der Anwender erhält {0} Ränkeschmied-[Grm:Qty S="Ladung" P="Ladungen" ], während er sich in die ausgewählte Richtung bewegt.\nDer Anwender kann bis zu {1} Ränkeschmied-[Grm:Qty S="Ladung" P="Ladungen" Idx="1" ] speichern.\nDas nächste Ausführen eines Standardangriffs oder eines verstärkten Angriffs durch den Anwender verbraucht alle Ränkeschmied-Ladungen und fügt zusätzlichen Schaden zu. Die Höhe des zusätzlich zugefügten Schadens basiert auf der Anzahl der konsumierten Ladungen.\nDiese Attacke verfügt über {2} [Grm:Qty S="Aufladung" P="Aufladungen" Idx="2" ].
+Pkm_Skill_Desc_20492_001	Verbesserung: Es [Grm:Qty S="wird" P="werden" ] {0} [Grm:Qty S="Aufladung" P="Aufladungen" ] dieser Attacke gespeichert, wenn ein gegnerisches Pokémon in Schlaf versetzt wird.
+HeldItem_ScoreController_002	Zonenregler
+BattleItem_Item_Name_20532_002	Zonenregler

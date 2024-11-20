@@ -1,0 +1,184 @@
+OpsEvents_Event_Decs_20446_001	Bonificación de espray efecto del holoatuendo: +{0}
+OpsEvents_Event_Tips_20462_001	Pase prémium de torneo
+OpsEvents_Event_Tips_20463_001	Recompensas prémium
+OpsEvents_Event_Tips_20464_001	Recompensas prémium
+OpsEvents_Event_Tips_20465_001	Pase de evento mini
+OpsEvents_Event_Tips_20466_001	Gana {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvents_Event_Tips_20471_001	Pase de evento sin coste
+OpsEvents_Event_Tips_20472_001	Pase de evento prémium
+OpsEvents_Event_Tips_20473_001	1. Puedes recibir recompensas en función del número de combates que ganes a lo largo del evento (un máximo de {0} combate[Grm:Qty P="s" ]).\n\n2. Las recompensas de evento se dividen en recompensas de pase de evento sin coste y recompensas de pase de evento prémium. Las recompensas del pase de evento sin coste pueden conseguirse al alcanzar el objetivo de victorias, y las recompensas de pase de evento prémium, al canjear gemas Æos por un pase de evento prémium.\n\n3. Tras la finalización del evento, el número de victorias se reiniciará.
+OpsEvents_Event_Title_20567_001	Evento vanguardista
+OpsEvents_Event_Title_20568_001	Desafíos vanguardistas
+OpsEvents_Event_Title_20569_001	Desafíos vanguardistas
+OpsEvents_Event_Title_20570_001	Canje vanguardista
+OpsEvents_Event_Title_20571_001	Canje vanguardista
+OpsEvents_Item_Name_20572_001	Moneda vanguardista
+OpsEvents_Item_Decs_20573_001	Se puede conseguir al completar desafíos vanguardistas y puede canjearse por recompensas en el canje vanguardista.
+OpsEvents_Event_Tips_20574_001	No puedes canjearlo porque no tienes suficientes monedas vanguardistas.
+OpsEvents_Event_Tips_20575_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] vanguardista[Grm:Qty P="s" ] por {1}?
+OpsEvents_Item_Name_20576_001	Obscuridad
+OpsEvents_Item_Name_20577_Common_001	Espray efecto del holoatuendo ([Name:ItemName Idx="1" ]) ({0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Name_20578_Common_001	Espray efecto del holoatuendo ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_20587_001	¡Puedes iniciar sesión todas las semanas para recibir una bonificación a las monedas Aeos!
+OpsEvents_Event_Title_20588_001	Puedes recibir hasta {0}[Grm:nbsp ]<emoji=501> cada semana si inicias sesión durante un máximo de 12 semanas consecutivas.
+OpsEvents_Event_Tips_20589_001	Cantidad total adquirida
+OpsEvents_Event_Tips_20590_001	{0}.ª semana
+OpsEvents_Event_Tips_20591_001	Inicios de sesión semanales consecutivos
+OpsEvents_Event_Tips_20592_001	Se puede obtener en {0} [Grm:Qty S="día" P="días" ]
+OpsEvents_Event_Title_20593_001	Historial de recompensas
+OpsEvents_Event_Tips_20594_001	No has obtenido recompensas
+OpsEvents_Event_Name_20595_001	Premio semanal por iniciar sesión
+Battle_Point_Tips_20598_001	Bonificación de espray efecto del holoatuendo
+OpsEvents_Event_Tips_20601_001	Personalizar
+OpsEvents_Event_Tips_20602_001	Personalizar
+OpsEvents_Event_Tips_20603_001	Restablecer
+OpsEvents_Event_Tips_20604_001	Personalizar
+OpsEvents_Event_Tips_20605_001	Seleccionar Pokémon
+OpsEvents_Event_Tips_20606_001	Siguiente
+OpsEvents_Event_Tips_20607_001	Seleccionar holoatuendo
+OpsEvents_Event_Tips_20608_001	Aceptar
+OpsEvents_Event_Tips_20609_001	¿Quieres restablecer la personalización predeterminada?
+OpsEvents_Event_Tips_20610_001	El paquete de personalización de botones para este holoatuendo aún está en proceso de desarrollo. Mientras tanto, ¡puedes echarle un vistazo a otros holoatuendos que ya cuentan con un <color=#fffb79>paquete de personalización de botones</color>!
+OpsEvents_Event_Tips_20611_001	Vista previa
+OpsEvents_Item_Name_20612_001	Cofre del tesoro (Nv.[Grm:nbsp ]1)
+OpsEvents_Item_Name_20613_001	Cofre del tesoro (Nv.[Grm:nbsp ]2)
+OpsEvents_Item_Name_20614_001	Cofre del tesoro (Nv.[Grm:nbsp ]3)
+OpsEvents_Item_Name_20615_001	Cofre del tesoro (Nv.[Grm:nbsp ]4)
+OpsEvents_Event_Tips_20616_001	Recompensas garantizadas
+OpsEvents_Event_Tips_20617_001	Ej. de recompensas obtenibles\ncon una probabilidad fija
+OpsEvents_Event_Tips_20618_001	Puedes participar en combates para conseguir cofres del tesoro al azar.
+OpsEvents_Event_Button_20619_001	Canje del desafío de cofres del tesoro
+OpsEvents_Event_Button_20620_001	Abrir ya
+OpsEvents_Event_Button_20621_001	Vista previa
+OpsEvents_Event_Tips_20622_001	En proceso
+OpsEvents_Event_Tips_20623_001	Siguiente por desbloquear
+OpsEvents_Event_Tips_20624_001	Mejorar
+OpsEvents_Event_Tips_20625_001	En posesión
+OpsEvents_Event_Tips_20629_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para abrir este cofre del tesoro y recibir las recompensas ahora mismo?
+OpsEvents_Event_Tips_20630_001	¿Quieres recibir esta recompensa a cambio?
+OpsEvents_Event_Tips_20631_001	Vale
+OpsEvents_Event_Button_20632_001	Abrir
+OpsEvents_Event_Tips_20633_001	Recompensas posibles
+OpsEvents_Event_Tips_20634_001	¡Puedes participar en el desafío de cofres del tesoro para obtener recompensas!
+OpsEvents_Event_Tips_20636_001	Puedes participar en <color=#f0ff00>combates</color> para conseguir cofres del tesoro de un nivel al azar.
+OpsEvents_Event_Button_20637_001	¡Vamos!
+OpsEvents_Event_Button_20638_001	Abrir el cofre
+OpsEvents_Event_Tips_20639_001	Recibir recompensas
+OpsEvents_Event_Button_20640_001	Desafío de cofres del tesoro
+OpsEvents_Event_Button_20641_001	Cancelar
+OpsEvents_Event_Tips_20642_001	No tienes suficientes cupones de cofre del tesoro. Hay una probabilidad fija de que los consigas al abrir cofres del tesoro.
+OpsEvents_Event_Tips_20643_001	El evento ha finalizado.
+OpsEvents_Event_Tips_20644_001	No se han usado gemas Æos porque ya se ha desbloqueado este cofre del tesoro.
+OpsEvents_Event_Tips_20645_001	Puedes obtener recompensas al abrir cofres del tesoro durante el desafío de cofres del tesoro.
+OpsEvents_Event_Title_20646_001	Reglas
+OpsEvents_Event_Tips_20647_001	¿Quieres desbloquear el artículo {1} por {0}?
+OpsEvents_Event_Tips_20648_001	Detalles de las recompensas
+OpsEvents_Event_Tips_20649_001	Elige lo que quieras comprobar
+OpsEvents_Item_Name_20650_001	Cupón de cofre del tesoro
+OpsEvents_Item_Time_20651_001	{2}/{1}/{0}
+OpsEvents_Event_Tips_20653_001	No tienes suficientes polos de la suerte. Puedes completar misiones para conseguir más.
+OpsEvents_Event_Tips_20654_001	Toca para continuar.
+OpsEvents_Event_Tips_20655_001	Si te comes <color=#ffdc64>{1}</color> [Grm:Qty S="polo" P="polos" Idx="1" ], recibirás recompensas. ({0}/{1})
+OpsEvents_Event_Tips_20656_001	A quien madruga, los Pokémon le ayudan.
+OpsEvents_Event_Tips_20657_001	A quien madruga, los Pokémon le ayudan.
+OpsEvents_Event_Tips_20658_001	¡Puedes comer polos de la suerte y recibir recompensas!
+OpsEvents_Event_Tips_20659_001	Ya has completado las misiones de hoy.
+OpsEvents_Event_Tips_20660_001	Caja de icono especial de prueba
+OpsEvents_Event_Tips_20667_001	Se pueden conseguir en el evento de polos de la suerte. Puedes recibir recompensas al azar al comer polos de la suerte.
+OpsEvents_Event_Tips_20668_001	Se puede canjear por recompensas en el canje del desafío de cofres del tesoro.
+OpsEvents_Event_Tips_20669_001	¡Vamos!
+OpsEvents_Event_Tips_20670_001	Tienes: {0}
+OpsEvents_Event_Tips_20671_001	1. Durante el evento, puedes completar las misiones indicadas para recibir polos de la suerte.\n\n2. Al comer polos de la suerte, puedes recibir recompensas especiales con una probabilidad fija de aparición.\n\n3. Una vez que te hayas comido una cantidad determinada de polos de la suerte, podrás recibir una recompensa adicional.\n\n4. Los polos de la suerte no se reiniciarán cuando concluya el evento y podrán usarse durante el próximo evento.
+OpsEvents_Event_Tips_20672_001	Polos de la suerte
+OpsEvents_Event_Tips_20673_001	Comerte un polo de la suerte
+OpsEvents_Event_Tips_20674_001	A quien madruga, los Pokémon le ayudan.
+OpsEvents_Event_Tips_20675_001	A quien madruga, los Pokémon le ayudan.
+OpsEvents_Event_Tips_20676_001	A quien madruga, los Pokémon le ayudan.
+OpsEvents_Event_Tips_20677_001	A quien madruga, los Pokémon le ayudan.
+OpsEvents_Event_Tips_20678_001	No hay mal que por bien no venga.
+OpsEvents_Event_Tips_20679_001	No hay mal que por bien no venga.
+OpsEvents_Event_Tips_20680_001	No hay mal que por bien no venga.
+OpsEvents_Event_Tips_20681_001	No hay mal que por bien no venga.
+OpsEvents_Event_Tips_20682_001	Una imagen vale más que mil palabras.
+OpsEvents_Event_Tips_20683_001	Una imagen vale más que mil palabras.
+OpsEvents_Event_Tips_20684_001	Una imagen vale más que mil palabras.
+OpsEvents_Event_Tips_20685_001	Una imagen vale más que mil palabras.
+OpsEvents_Item_Name_20686_001	Tarjeta de mejora
+OpsEvents_Event_Tips_20687_001	Comer {0} [Grm:Qty S="polo" P="polos" ] de la suerte
+OpsEvents_Event_Tips_20688_001	Consigue polos de la suerte
+OpsEvents_Event_Tips_20689_001	Omitir animación
+OpsEvents_Event_Tips_20690_001	Polos de la suerte comidos: {0}
+OpsEvents_Event_Tips_20691_001	{0} [Grm:Qty S="vez" P="veces" ]
+OpsEvents_Event_Tips_20692_001	No omitir animación
+OpsEvents_Event_Tips_20693_001	¡Puedes completar las misiones para recibir polos de la suerte!
+OpsEvents_Event_Tips_20694_001	Polos de la suerte que tienes: {0}
+OpsEvents_Event_Title_20694_001	Recompensas pendientes del pase prémium de torneo
+OpsEvents_Event_Decs_20694_001	Te adjuntamos las recompensas pendientes del pase prémium de torneo.
+OpsEvents_Event_Tips_20705_001	Desliza hacia arriba para comerte un polo de la suerte.
+OpsEvents_Event_Tips_20706_001	Se ha detectado un error en los datos del evento.
+OpsEvents_Event_Tips_20707_001	Recompensas por desbloquear
+OpsEvents_Event_Tips_20708_001	Recompensas ya recibidas
+OpsEvents_Event_Title_20709_001	Recompensas pendientes del premio por iniciar sesión
+OpsEvents_Event_Decs_20710_001	Te adjuntamos las recompensas pendientes del premio semanal por iniciar sesión.
+OpsEvents_Event_Title_20711_001	Desafío de cofres del tesoro
+OpsEvents_Event_Decs_20712_001	Se puede canjear por recompensas en el canje del desafío de cofres del tesoro.
+Pkm_Suit_Name_20713_Common_001	[Name:PokemonName Idx="1" ] Vanguardista
+Pkm_Suit_Name_20714_Common_001	[Name:PokemonName Idx="1" ] Drama
+Pkm_Suit_Name_20716_Common_001	[Name:PokemonName Idx="1" ] Noble
+Pkm_Suit_Name_20718_Common_001	[Name:PokemonName Idx="1" ] Vigilante Vanguardista
+Banner_PkmStyle_20721_001	Vanguardista
+Banner_PkmStyle_20722_001	Noble
+Banner_PkmStyle_20723_001	Drama
+Banner_PkmStyle_20724_001	Refinado
+Trainner_AvatarFrame_Desc_20725_Common_001	Incluido con [Name:PokemonName Idx="1" ] Vanguardista.
+Trainner_AvatarFrame_Desc_20726_Common_001	Incluido con [Name:PokemonName Idx="1" ] Drama.
+Trainner_Suit_Decs_20728_001	Conjunto Vanguardista
+Trainner_Suit_Decs_20729_001	Conjunto Vanguardista: cabeza
+Trainner_Suit_Decs_20730_001	Conjunto Vanguardista: parte superior
+Trainner_Suit_Decs_20731_001	Conjunto Vanguardista: parte inferior
+Trainner_Suit_Decs_20732_001	Conjunto Vanguardista: accesorio
+Trainner_Suit_Decs_20733_001	Conjunto Vanguardista: calcetines
+Trainner_Suit_Decs_20734_001	Conjunto Vanguardista: calzado
+Trainner_Suit_Decs_20735_001	Conjunto Vanguardista (Lila)
+Trainner_Suit_Decs_20736_001	Conjunto Vanguardista (Lila): cabeza
+Trainner_Suit_Decs_20737_001	Conjunto Vanguardista (Lila): parte superior
+Trainner_Suit_Decs_20738_001	Conjunto Vanguardista (Lila): parte inferior
+Trainner_Suit_Decs_20739_001	Conjunto Vanguardista (Lila): accesorio
+Trainner_Suit_Decs_20740_001	Conjunto Vanguardista (Lila): calcetines
+Trainner_Suit_Decs_20741_001	Conjunto Vanguardista (Lila): calzado
+Trainner_Suit_Decs_20742_001	Conjunto Vanguardista (Crema)
+Trainner_Suit_Decs_20743_001	Conjunto Vanguardista (Crema): cabeza
+Trainner_Suit_Decs_20744_001	Conjunto Vanguardista (Crema): parte superior
+Trainner_Suit_Decs_20745_001	Conjunto Vanguardista (Crema): parte inferior
+Trainner_Suit_Decs_20746_001	Conjunto Vanguardista (Crema): accesorio
+Trainner_Suit_Decs_20747_001	Conjunto Vanguardista (Crema): calcetines
+Trainner_Suit_Decs_20748_001	Conjunto Vanguardista (Crema): calzado
+Trainner_Suit_Decs_20749_001	Conjunto Rango Unite (23.ª temporada)
+Trainner_Suit_Decs_20750_001	Conjunto Rango Unite (23.ª temporada): cabeza
+Trainner_Suit_Decs_20751_001	Conjunto Rango Unite (23.ª temporada): cuerpo entero
+Trainner_Suit_Decs_20752_001	Conjunto Rango Unite (23.ª temporada): calcetines
+OpsEvents_Item_Name_20753_001	Borde 23.ª temporada
+OpsEvents_Item_Name_20754_001	Fondo 23.ª temporada
+OpsEvents_Item_Name_20755_001	Sello 23.ª temporada
+OpsEvents_Item_Name_20771_001	Lentillas verde neón
+OpsEvents_Item_Name_20772_001	Color de pelo aguamarina
+OpsEvents_Item_Name_20773_001	Lentillas rosa llameante
+Trainner_Suit_Decs_20774_001	Conjunto Mítico
+Trainner_Suit_Decs_20775_001	Conjunto Mítico: lentillas de colores
+Trainner_Suit_Decs_20777_001	Conjunto Mítico: cabeza
+Trainner_Suit_Decs_20778_001	Conjunto Mítico: cuerpo entero
+Trainner_Suit_Decs_20779_001	Conjunto Mítico: accesorio
+Trainner_Suit_Decs_20780_001	Conjunto Mítico: calzado
+Trainner_Suit_Decs_20781_001	Conjunto Refinado 2
+Trainner_Suit_Decs_20782_001	Conjunto Refinado 2: lentillas de colores
+Trainner_Suit_Decs_20784_001	Conjunto Refinado 2: cabeza
+Trainner_Suit_Decs_20785_001	Conjunto Refinado 2: cuerpo entero
+Trainner_Suit_Decs_20786_001	Conjunto Refinado 2: accesorio
+Trainner_Suit_Decs_20787_001	Conjunto Refinado 2: calcetines
+Trainner_Suit_Decs_20788_001	Conjunto Refinado 2: calzado
+Trainner_Suit_Decs_20789_Common_001	Conjunto Donaire [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_20790_Common_001	Conjunto Donaire [Name:PokemonName Idx="1" ]: cabeza
+Trainner_Suit_Decs_20791_Common_001	Conjunto Donaire [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainner_Suit_Decs_20792_Common_001	Conjunto Donaire [Name:PokemonName Idx="1" ]: accesorio
+Trainner_Suit_Decs_20793_Common_001	Conjunto Donaire [Name:PokemonName Idx="1" ]: calzado
+Trainner_Suit_Decs_20796_Common_001	Conjunto Donaire [Name:PokemonName Idx="1" ]: bolsa

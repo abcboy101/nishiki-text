@@ -1,0 +1,110 @@
+OpsEvents_Event_Decs_21017_Common_001	Avancez sur les cartes pendant l'évènement et récupérez des pièces confins du cauchemar[Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} [Grm:Qty S="dé" P="dés" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez le relancer en utilisant des Pièces Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément compléter une mission en utilisant {2} [Grm:Qty S="Gemme Æos" P="Gemmes Æos" Idx="2" ].\n\n4. Le nombre de pièces confins du cauchemar que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} pièces confins du cauchemar[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} pièces confins du cauchemar[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.\n\n7. Vous pouvez obtenir un maximum de 10 dés en vous connectant tous les jours, mais également grâce au bonus de connexion de soutien[Grm:nbsp ]: confins du cauchemar et depuis l'évènement de soutien[Grm:nbsp ]: défi confins du cauchemar[Grm:nbsp ]!
+OpsEvents_Event_Tips_21025_001	Vous pouvez lancer des dés pour avancer sur la carte et obtenir des récompenses[Grm:nbsp ]!
+OpsEvents_Event_Decs_21026_Common_001	1. En participant au défi confins du cauchemar de [Name:PokemonName Idx="1" ], vous pouvez obtenir des pièces confins du cauchemar à échanger contre des récompenses dans l'échange confins du cauchemar.\n\n2. Les pièces confins du cauchemar ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
+OpsEvents_Event_Tips_21029_001	Voulez-vous utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour terminer la mission de case[Grm:nbsp ]?
+OpsEvents_Event_Tips_21030_001	En accomplissant une des missions ci-dessous, vous pourrez obtenir une récompense et avancer jusqu'à la prochaine case.
+OpsEvents_Event_Title_21033_001	Évènement du Black Friday
+OpsEvents_Event_Title_21034_001	Boutique spéciale du Black Friday
+OpsEvents_Event_Tips_21035_001	Offre spéciale[Grm:nbsp ]!
+OpsEvents_Event_Name_21036_001	Offre du Black Friday 2024
+OpsEvents_Event_Title_21038_001	Offre spéciale en cours[Grm:nbsp ]!\nVous pouvez obtenir des articles en réduction[Grm:nbsp ]!
+OpsEvents_Event_Title_21041_Common_001	Vous pouvez participer à l'évènement afin d'obtenir le permis Unité pour [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+OpsEvents_Event_Title_21054_Common_001	Évènement défi célébration pour [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21055_Common_001	Évènement défi célébration pour [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21059_001	Le Week-end Pokémon[Grm:nbsp ]UNITE aura lieu du 02/11/2024 au 03/11/2024[Grm:nbsp ]!
+OpsEvents_Event_Desc_15432_002	1. Un nouvel onglet se débloque chaque semaine pendant la durée de l'évènement. Vous pourrez essayer de nouvelles missions depuis ces onglets.\n\n2. Vous pouvez recevoir un essai gratuit pour une des évolutions d'Évoli disponibles (aléatoire) en sélectionnant un des nouveaux onglets et en touchant le milieu de l'écran. L'essai gratuit est valable jusqu'à la fin de l'évènement.\n\n3. Vous pouvez obtenir des récompenses en terminant les missions de chaque onglet.
+Pkm_Suit_Name_21067_Common_001	[Name:PokemonName Idx="1" ] néo-urbain
+Banner_PkmStyle_21071_001	Style soirée déguisée
+Banner_PkmStyle_21072_001	Style boxeur
+Banner_PkmStyle_21073_001	Style néo-urbain
+Banner_PkmStyle_21074_001	Style de plage
+Trainner_Suit_Decs_21076_Common_001	Tenue palais ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21077_Common_001	Tenue palais ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Decs_21078_Common_001	Tenue palais ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: haut et bas
+Trainner_Suit_Decs_21079_Common_001	Tenue palais ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: chaussures
+Trainner_Suit_Decs_21080_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (rouge)
+Trainner_Suit_Decs_21081_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (rouge)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Decs_21082_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (rouge)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Decs_21083_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (rouge)[Grm:nbsp ]: chaussures
+Trainner_Suit_Decs_21084_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (bleu-mauve)
+Trainner_Suit_Decs_21085_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (bleu-mauve)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Decs_21086_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (bleu-mauve)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Decs_21087_Common_001	Tenue palais ([Name:PokemonName Idx="1" ]) (bleu-mauve)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_21088_001	Tenue de compétition (saison 24)
+Trainner_Suit_Name_21089_001	Tenue de compétition (saison 24)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Name_21090_001	Tenue de compétition (saison 24)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Name_21091_001	Tenue de compétition (saison 24)[Grm:nbsp ]: chaussettes
+OpsEvents_Item_Name_21092_001	Cadre (saison 24)
+OpsEvents_Item_Name_21093_001	Arrière-plan (saison 24)
+OpsEvents_Item_Name_21094_001	Autocollant (saison 24)
+OpsEvents_Item_Name_21095_001	Lentilles de couleur (floral)
+OpsEvents_Item_Name_21096_001	Couleur de cheveux (menthe)
+Trainner_AvatarFrame_Desc_21098_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] néo-urbain.
+OpsEvents_Item_Name_21099_001	Lentilles de couleur (Halloween)
+OpsEvents_Item_Name_21100_001	Lentilles de couleur (floral)
+OpsEvents_Event_Decs_21101_Common_001	1. Durant l'évènement, vous pouvez obtenir des pièces [Name:ItemName Idx="1" ] en terminant des défis.\n\n2. Les pièces [Name:ItemName Idx="2" ] peuvent être échangées contre des récompenses dans l'échange [Name:ItemName Idx="2" ].\n\n3. Les pièces [Name:ItemName Idx="2" ] ne sont valides que pendant une certaine durée. Une fois expirées, elles disparaîtront automatiquement.
+OpsEvents_Event_Name_21102_001	Palais
+OpsEvents_Event_Tab_21103_Common_001	Évènement pour [Name:ItemName Idx="1" ] 
+OpsEvents_Event_Tab_21104_Commo_001	Défis [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21106_Commo_001	Échange [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21107_Commo_001	Échange [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21108_Commo_001	Pièce [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21109_Commo_001	À obtenir en terminant des défis [Name:ItemName Idx="1" ] et peut être échangée contre des récompenses dans l'échange [Name:ItemName Idx="1" ].
+OpsEvents_Event_Tab_21110_Commo_001	Pièces [Name:ItemName Idx="1" ] insuffisantes. Échange impossible.
+OpsEvents_Event_Tab_21111_Commo_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] [Name:ItemName Idx="1" ] contre {1}[Grm:nbsp ]?
+OpsEvents_Event_Title_21112_001	Bonus d'accumulation de Gemmes Æos
+OpsEvents_Event_Title_21113_001	Bonus d'accumulation de Gemmes Æos
+OpsEvents_Event_Title_21114_001	Vous pouvez recevoir des récompenses en fonction du nombre total de Gemmes Æos achetées[Grm:nbsp ]!
+OpsEvents_Event_Title_21116_001	Total de Gemmes Æos achetées
+OpsEvents_Button_Name_21117_001	Acheter des Gemmes Æos
+OpsEvents_Rule_Decs_21118_001	Disponible(s)
+OpsEvents_Rule_Decs_21119_001	Pendant la durée de l'évènement, vous pouvez obtenir des récompenses en achetant n'importe quelle quantité de Gemmes Æos.
+OpsEvents_Event_Title_21120_001	Pendant la durée de l'évènement, vous pouvez obtenir des récompenses en achetant n'importe quelle quantité de Gemmes Æos.
+OpsEvents_Event_Decs_21121_001	Jour 1
+OpsEvents_Event_Decs_21122_001	Jour 2
+OpsEvents_Event_Decs_21123_001	Jour 3
+OpsEvents_Button_Name_21124_001	Acheter des Gemmes Æos
+OpsEvents_Event_Decs_21125_001	Seules les Gemmes Æos obtenues via le menu d'achat de Gemmes Æos seront prises en compte.
+OpsEvents_Rule_Decs_21126_001	Pendant la durée de l'évènement, vous pouvez obtenir des récompenses en achetant n'importe quelle quantité de Gemmes Æos (les Gemmes Æos obtenues grâce à des bonus ne seront pas prises en compte).
+OpsEvents_Item_Name_21127_Common_001	Pièce spéciale de la première recharge
+OpsEvents_Item_Name_21128_001	Pièce mystérieuse
+OpsEvents_Event_Decs_21129_Common_001	Début de l'évènement des sorbets chance[Grm:nbsp ]!\nVous pouvez remplir les missions indiquées durant l'évènement pour obtenir un certain nombre de sorbets chance. Vous pouvez manger des sorbets chance pour obtenir des récompenses aléatoires. Des récompenses supplémentaires seront disponibles en fonction du nombre de récompenses déjà obtenues.\n\nChances d'obtention des récompenses[Grm:nbsp ]:\nTenue [Name:PokemonName Idx="1" ] 2 x[Grm:nbsp ]{0}[Grm:nbsp ]: {1}[Grm:nbsp ]%\nBonnet ([Name:PokemonName Idx="1" ]) x[Grm:nbsp ]{2}[Grm:nbsp ]: {3[Grm:nbsp ]}%\nPièce Æos ×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\nAmplificateur ×[Grm:nbsp ]{6}[Grm:nbsp ]: {7}[Grm:nbsp ]%\nTicket Æos ×[Grm:nbsp ]{8}[Grm:nbsp ]: {9}[Grm:nbsp ]%\nAmplificateur ×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%\nTicket Æos ×[Grm:nbsp ]{12}[Grm:nbsp ]: {13}[Grm:nbsp ]%\nBoîte de Médailles (argent) ×[Grm:nbsp ]{14}[Grm:nbsp ]: {15}[Grm:nbsp ]%
+OpsEvents_Rule_Decs_21140_Common_001	Le défi coffre au trésor est en cours[Grm:nbsp ]!\nVous pouvez ouvrir les coffres au trésor que vous avez obtenus pour recevoir des récompenses aléatoires[Grm:nbsp ]! Vous pouvez échanger des bons d'échange de trésor, qui peuvent être obtenus en ouvrant des coffres au trésor, contre divers objets[Grm:nbsp ]!\n\nObtenir des coffres au trésor\nVous pouvez obtenir {0} coffre[Grm:Qty P="s" ] au trésor en vous connectant tous les jours. Vous pouvez obtenir {2} coffre[Grm:Qty P="s" Idx="2" ] au trésor en participant à {1} combat[Grm:Qty P="s" Idx="1" ]. Vous pouvez avoir un maximum de {3} coffre[Grm:Qty P="s" Idx="3" ] au trésor en votre possession à la fois.\n\nTaux d'obtention pour les coffres au trésor\nLa probabilité de recevoir un coffre au trésor dépend de son grade. Le coffre au trésor que vous recevrez correspondra à l'un des quatre grades suivants[Grm:nbsp ]:\nCoffre au trésor (grade 4)[Grm:nbsp ]: {4}[Grm:nbsp ]%\nCoffre au trésor (grade 3)[Grm:nbsp ]: {5}[Grm:nbsp ]%\nCoffre au trésor (grade 2)[Grm:nbsp ]: {6}[Grm:nbsp ]%\nCoffre au trésor (grade 1)[Grm:nbsp ]: {7}[Grm:nbsp ]%\n\nAméliorer des coffres au trésor\nVous pouvez utiliser des cartes d'amélioration pour améliorer vos coffres au trésor. Les coffres au trésor améliorés augmenteront d'un grade.\n\nDéverrouiller des coffres au trésor\nLes coffres au trésor se déverrouillent automatiquement après un certain temps. Seul un coffre au trésor peut être en train de se déverrouiller à la fois. Le temps qu'un coffre au trésor prend à se déverrouiller dépend de son grade. Les coffres au trésor doivent être déverrouillés dans l'ordre.\nVous pouvez utiliser des Gemmes Æos pour raccourcir le temps requis pour déverrouiller un coffre au trésor.\nTemps requis pour déverrouiller chaque type de coffre au trésor[Grm:nbsp ]:\nCoffre au trésor (grade 4)[Grm:nbsp ]: {11} [Grm:Qty S="heure" P="heures" Idx="11" ]\nCoffre au trésor (grade 3)[Grm:nbsp ]: {10} [Grm:Qty S="heure" P="heures" Idx="10" ]\nCoffre au trésor (grade 2)[Grm:nbsp ]: {9} [Grm:Qty S="heure" P="heures" Idx="9" ]\nCoffre au trésor (grade 1)[Grm:nbsp ]: {8} [Grm:Qty S="heure" P="heures" Idx="8" ]\n\nRécompenses des coffres au trésor\nCoffre au trésor (grade 4)\nRécompenses garanties[Grm:nbsp ]: {12}[Grm:nbsp ]×[Grm:nbsp ]{13}\n{14}[Grm:nbsp ]×[Grm:nbsp ]{15}[Grm:nbsp ]: {16}[Grm:nbsp ]%\n{17}[Grm:nbsp ]×[Grm:nbsp ]{18}[Grm:nbsp ]: {19}[Grm:nbsp ]%\n{20}[Grm:nbsp ]×[Grm:nbsp ]{21}[Grm:nbsp ]: {22}[Grm:nbsp ]%\n{23}[Grm:nbsp ]×[Grm:nbsp ]{24}[Grm:nbsp ]: {25}[Grm:nbsp ]%\n{26}[Grm:nbsp ]×[Grm:nbsp ]{27}[Grm:nbsp ]: {28}[Grm:nbsp ]%\n{29}[Grm:nbsp ]×[Grm:nbsp ]{30}[Grm:nbsp ]: {31}[Grm:nbsp ]%\n{32}[Grm:nbsp ]×[Grm:nbsp ]{33}[Grm:nbsp ]: {34}[Grm:nbsp ]%\n{35}[Grm:nbsp ]×[Grm:nbsp ]{36}[Grm:nbsp ]: {37}[Grm:nbsp ]%\n{38}[Grm:nbsp ]×[Grm:nbsp ]{39}[Grm:nbsp ]: {40}[Grm:nbsp ]%\n\nCoffre au trésor (grade 3)\nRécompenses garanties[Grm:nbsp ]: {41}[Grm:nbsp ]×[Grm:nbsp ]{42}\n{43}[Grm:nbsp ]×[Grm:nbsp ]{44}[Grm:nbsp ]: {45}[Grm:nbsp ]%\n{46}[Grm:nbsp ]×[Grm:nbsp ]{47}[Grm:nbsp ]: {48}[Grm:nbsp ]%\n{49}[Grm:nbsp ]×[Grm:nbsp ]{50}[Grm:nbsp ]: {51}[Grm:nbsp ]%\n{52}[Grm:nbsp ]×[Grm:nbsp ]{53}[Grm:nbsp ]: {54}[Grm:nbsp ]%\n{55}[Grm:nbsp ]×[Grm:nbsp ]{56}[Grm:nbsp ]: {57}[Grm:nbsp ]%\n{58}[Grm:nbsp ]×[Grm:nbsp ]{59}[Grm:nbsp ]: {60}[Grm:nbsp ]%\n\nCoffre au trésor (grade 2)\nRécompenses garanties[Grm:nbsp ]: {61}[Grm:nbsp ]×[Grm:nbsp ]{62}\n{63}[Grm:nbsp ]×[Grm:nbsp ]{64}[Grm:nbsp ]: {65}[Grm:nbsp ]%\n{66}[Grm:nbsp ]×[Grm:nbsp ]{67}[Grm:nbsp ]: {68}[Grm:nbsp ]%\n{69}[Grm:nbsp ]×[Grm:nbsp ]{70}[Grm:nbsp ]: {71}[Grm:nbsp ]%\n{72}[Grm:nbsp ]×[Grm:nbsp ]{73}[Grm:nbsp ]: {74}[Grm:nbsp ]%\n\nCoffre au trésor (grade 1)\nRécompenses garanties[Grm:nbsp ]: {75}[Grm:nbsp ]×[Grm:nbsp ]{76}\n{77}[Grm:nbsp ]×[Grm:nbsp ]{78}[Grm:nbsp ]: {79}[Grm:nbsp ]%\n{80}[Grm:nbsp ]×[Grm:nbsp ]{81}[Grm:nbsp ]: {82}[Grm:nbsp ]%\n{83}[Grm:nbsp ]×[Grm:nbsp ]{84}[Grm:nbsp ]: {85}[Grm:nbsp ]%
+OpsEvents_Event_Title_21145_Common_001	Bonus de connexion de soutien[Grm:nbsp ]: confins du cauchemar
+OpsEvents_Event_Title_21146_Common_001	Bonus de connexion de soutien[Grm:nbsp ]: confins du cauchemar
+OpsEvents_Event_Title_21147_Common_001	Défi récolte de pièces confins du cauchemar
+OpsEvents_Event_Title_21148_Common_001	Essayez de récolter des pièces confins du cauchemar[Grm:nbsp ]!
+OpsEvents_Event_Title_21149_Common_001	Obtenir {0} pièce[Grm:Qty P="s" ] confins du cauchemar
+OpsEvents_Event_Decs_21161_Common_001	Échange de la pièce spéciale de la première recharge
+OpsEvents_Event_Decs_21162_001	Échange de pièces mystérieuses
+Trainner_Suit_Decs_21276_001	Tenue raffinée 3
+Trainner_Suit_Decs_21277_001	Tenue raffinée 3[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Decs_21278_001	Tenue raffinée 3[Grm:nbsp ]: accessoire (divers)
+Trainner_Suit_Decs_21279_001	Tenue raffinée 3[Grm:nbsp ]: haut et bas
+Trainner_Suit_Decs_21280_001	Tenue raffinée 3[Grm:nbsp ]: chaussettes
+Trainner_Suit_Decs_21281_001	Tenue raffinée 3[Grm:nbsp ]: chaussures
+Trainner_AvatarFrame_Desc_21075_Common_001	Tenue palais ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_21064_Common_001	[Name:PokemonName Idx="1" ] palais
+Pkm_Suit_Banner_21309_001	Style palais
+OpsEvents_Event_Title_21018_Common_001	Évènement de célébration pour [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21019_Common_001	Défi confins du cauchemar de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21020_Common_001	Défi confins du cauchemar de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_21021_Common_001	Pièce confins du cauchemar
+OpsEvents_Event_Title_21022_Common_001	Échange confins du cauchemar
+OpsEvents_Event_Title_21023_Common_001	Échange confins du cauchemar
+OpsEvents_Event_Title_21357_Common_001	Vous pouvez participer à l'évènement afin d'obtenir le permis Unité ainsi que l'Holo-costume pour [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+OpsEvents_Event_Tips_21027_Common_001	Pièces confins du cauchemar insuffisantes. Échange impossible.
+OpsEvents_Event_Tips_21028_Common_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] confins du cauchemar contre {1}[Grm:nbsp ]?
+OpsEvents_Item_Desc_21032_Common_001	À obtenir en avançant dans le défi confins du cauchemar de [Name:PokemonName Idx="1" ]. Peut être échangé contre des récompenses dans l'échange confins du cauchemar.
+OpsEvents_Event_Decs_21358_001	Vous avez une certaine probabilité d'obtenir les récompenses suivantes.\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×[Grm:nbsp ]{7}[Grm:nbsp ]: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21359_001	Vous avez une certaine probabilité d'obtenir les récompenses suivantes.\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×[Grm:nbsp ]{7}[Grm:nbsp ]: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×[Grm:nbsp ]{13}[Grm:nbsp ]: {14}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21360_001	Vous avez une certaine probabilité d'obtenir les récompenses suivantes.\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×[Grm:nbsp ]{7}[Grm:nbsp ]: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×[Grm:nbsp ]{13}[Grm:nbsp ]: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×[Grm:nbsp ]{16}[Grm:nbsp ]: {17}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21361_001	Vous avez une certaine probabilité d'obtenir les récompenses suivantes.\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×[Grm:nbsp ]{7}[Grm:nbsp ]: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×[Grm:nbsp ]{13}[Grm:nbsp ]: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×[Grm:nbsp ]{16}[Grm:nbsp ]: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×[Grm:nbsp ]{19}[Grm:nbsp ]: {20}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21362_001	Vous avez une certaine probabilité d'obtenir les récompenses suivantes.\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×[Grm:nbsp ]{7}[Grm:nbsp ]: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×[Grm:nbsp ]{13}[Grm:nbsp ]: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×[Grm:nbsp ]{16}[Grm:nbsp ]: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×[Grm:nbsp ]{19}[Grm:nbsp ]: {20}[Grm:nbsp ]%\n{21}[Grm:nbsp ]×[Grm:nbsp ]{22}[Grm:nbsp ]: {23}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21363_001	Vous avez une certaine probabilité d'obtenir les récompenses suivantes.\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×[Grm:nbsp ]{7}[Grm:nbsp ]: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×[Grm:nbsp ]{13}[Grm:nbsp ]: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×[Grm:nbsp ]{16}[Grm:nbsp ]: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×[Grm:nbsp ]{19}[Grm:nbsp ]: {20}[Grm:nbsp ]%\n{21}[Grm:nbsp ]×[Grm:nbsp ]{22}[Grm:nbsp ]: {23}[Grm:nbsp ]%\n{24}[Grm:nbsp ]×[Grm:nbsp ]{25}[Grm:nbsp ]: {26}[Grm:nbsp ]%
+OpsEvents_Event_Decs_21364_001	Vous avez une certaine probabilité d'obtenir les récompenses suivantes.\n{0}[Grm:nbsp ]×[Grm:nbsp ]{1}[Grm:nbsp ]: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×[Grm:nbsp ]{4}[Grm:nbsp ]: {5}[Grm:nbsp ]%\n{6}[Grm:nbsp ]×[Grm:nbsp ]{7}[Grm:nbsp ]: {8}[Grm:nbsp ]%\n{9}[Grm:nbsp ]×[Grm:nbsp ]{10}[Grm:nbsp ]: {11}[Grm:nbsp ]%\n{12}[Grm:nbsp ]×[Grm:nbsp ]{13}[Grm:nbsp ]: {14}[Grm:nbsp ]%\n{15}[Grm:nbsp ]×[Grm:nbsp ]{16}[Grm:nbsp ]: {17}[Grm:nbsp ]%\n{18}[Grm:nbsp ]×[Grm:nbsp ]{19}[Grm:nbsp ]: {20}[Grm:nbsp ]%\n{21}[Grm:nbsp ]×[Grm:nbsp ]{22}[Grm:nbsp ]: {23}[Grm:nbsp ]%\n{24}[Grm:nbsp ]×[Grm:nbsp ]{25}[Grm:nbsp ]: {26}[Grm:nbsp ]%\n{27}[Grm:nbsp ]×[Grm:nbsp ]{28}[Grm:nbsp ]: {29}[Grm:nbsp ]%
+Pkm_Skill_Desc_20486_001	Le lanceur inflige des dégâts aux Pokémon adverses indiqués et aux Pokémon proches à l'aide d'un pouvoir obscur et les marque.\nLorsque le lanceur inflige des dégâts à des Pokémon adverses marqués, la marque disparaît et les Pokémon adverses s'endorment.
+Pkm_Skill_Desc_20490_001	Le lanceur gagne {0} charge[Grm:Qty P="s" ] de Machination tout en avançant dans la direction indiquée.\nUn maximum de {1} charge[Grm:Qty P="s" Idx="1" ] de Machination peut être accumulé.\nLa prochaine attaque de base ou attaque renforcée du lanceur consomme toutes les charges de Machination et inflige des dégâts supplémentaires en fonction du nombre de charges utilisées.\nCette capacité a un maximum de {2} utilisation[Grm:Qty P="s" Idx="2" ].
+Pkm_Skill_Desc_20492_001	Amélioration[Grm:nbsp ]: ajoute {0} utilisation[Grm:Qty P="s" ] de la capacité lorsqu'un Pokémon adverse s'endort.
+HeldItem_ScoreController_002	Contrôle-Zone
+BattleItem_Item_Name_20532_002	Contrôle-Zone

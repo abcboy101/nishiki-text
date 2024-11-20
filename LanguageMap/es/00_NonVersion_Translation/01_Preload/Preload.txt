@@ -75,3 +75,6 @@ System_Launch_Error_Tips_11962_001	Se ha producido un error al iniciar el juego.
 System_Preload_Notice_Test_12644_001	This application is a development version.\nLeakage of information can cause serious damage to the project.\nPlease handle information with care.\nThank you for your cooperation.
 System_Preload_Notice_Test_Title_12645_001	Caution
 Login_Global_SuppotID	ID de consulta: {0}
+System_CDKEY_Error_Input_00001	网络异常，请检查网络稍后重试。错误码:{0}
+VERSION_UPDATE_PREDOWNLOAD_DLC	正在解压预下载资源中，此过程请勿退出游戏......
+VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流量

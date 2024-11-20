@@ -17,6 +17,7 @@ B08_ItemNames.msbt
 B06_H1.msbt
 B04_NX_Only.msbt
 B01_System_Error_Code.msbt
+B01_ActivityBase.msbt
 B10_Battle_Video.msbt
 B10_ActivityBase.msbt
 B10_H7.msbt
@@ -60,6 +61,7 @@ B10_H5_System.msbt
 B08_UnlimitedBattle.msbt
 Protofix.msbt
 B06_AvatarItem.msbt
+B16_H4.msbt
 B05_H1.msbt
 B09_Items.msbt
 B08_System_Championship.msbt
@@ -71,6 +73,7 @@ B14_H0.msbt
 B01_Battle_Common.msbt
 B01_H0.msbt
 MSTag_ModeName.msbt
+B16_H3.msbt
 B10_System_Achievement.msbt
 B03_Tutorial.msbt
 B01_Pokemon_Talent.msbt
@@ -93,7 +96,7 @@ B06_H3.msbt
 B02_Account.msbt
 B01_System_Login.msbt
 B02_TrainerBase.msbt
-B10_PokemonSkill.msbt
+B16_System_General.msbt
 B09_Battle_General.msbt
 B01_Hint_Info.msbt
 B01_System_Help.msbt
@@ -105,6 +108,7 @@ B03_H1.msbt
 B02_NS_Only.msbt
 B04_H4.msbt
 B07_System_Achievement.msbt
+B09_Guild.msbt
 B01_H3.msbt
 B09_BossRush.msbt
 B01_Expired.msbt
@@ -147,6 +151,7 @@ B01_System_Common.msbt
 B06_H2.msbt
 B04_HeldItem.msbt
 B09_H1.msbt
+B10_PokemonSkill.msbt
 B13_H0.msbt
 B08_Battle_General.msbt
 B06_System_BossRush.msbt
@@ -157,9 +162,11 @@ B08_System_General.msbt
 B06_Battle_General.msbt
 B15_PokemonSkill.msbt
 B01_System_Account.msbt
+B16_ActivityBase.msbt
 B06_System_Account_Delete.msbt
 B07_H4.msbt
 B04_Tutorial.msbt
+B16_PokemonSkill.msbt
 B01_System_Friends.msbt
 B02_PokemonSkill.msbt
 B06_ActivityBase.msbt
@@ -174,7 +181,7 @@ B07_H0.msbt
 B02_AvatarItem.msbt
 MSTag_Number.msbt
 B04_AvatarItem.msbt
-B09_Guild.msbt
+B16_H2.msbt
 B02_H2.msbt
 B05_Tutorial.msbt
 B03_System_Common.msbt
@@ -182,7 +189,7 @@ B04_Battle_General.msbt
 B01_Active_Skill.msbt
 B08_System_Achievement.msbt
 B01_NS_Only.msbt
-B01_ActivityBase.msbt
+B01_OridinaryTask.msbt
 B02_ActivityBase.msbt
 B04_System_General.msbt
 MSTag_PokemonName.msbt
@@ -214,9 +221,10 @@ B03_SP_Only.msbt
 B02_BattleNotify.msbt
 B02_Login.msbt
 B10_System_General.msbt
-B01_OridinaryTask.msbt
+B16_H1.msbt
 B09_H2.msbt
 B07_H2.msbt
 B04_PokemonSkill.msbt
+B16_H0.msbt
 B10_H5_TD.msbt
 NISHIKI_ingame_broadcast_20210205_Voice_script.msbt

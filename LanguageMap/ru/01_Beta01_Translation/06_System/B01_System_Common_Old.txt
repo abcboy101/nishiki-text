@@ -643,7 +643,7 @@ ItemUse_GetAward_Select_ItemNumTip	Выберите предметы: {0}/{1}
 LeaveFashionShop	Уже уходите из магазина? Все незавершённые операции обмена будут отменены.
 OutSideBag_Title_001	Коробка для предметов
 Operation_System_Shop_0	Магазины
-MatchRoom_Matching_BottomTip	Идет поиск участников. Подождите.
+MatchRoom_Matching_BottomTip	Идёт поиск участников. Подождите.
 MatchRoom_Matching_EstimatedMathing	Примерное время ожидания: {0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	Примерное время ожидания: неизвестно
 Modify_MainOwer_Name	Вы хотите изменить имя Тренера на <color=#ff7c00>{0}</color>?
@@ -674,7 +674,7 @@ Ranking_WinningCnt	Статистика победных серий
 Ranking_Winning_SelectMode	Для какого режима битвы вы хотите просмотреть рейтинги по победным сериям?
 Recharge_Gem_1	Платные
 Recharge_Gem_2	Бесплатные
-Pay_Gem_Buy_001	Покупка самоцветов Эйос
+Pay_Gem_Buy_001	Купить самоцветы Эйос
 Refrash_Time_Tip	Имя вашего Тренера будет изменено. Карту смены имени можно использовать не чаще, чем раз в <color=#ff7c00>{0}</color> [Grm:Qty_RU S="день" P="дня" O="дней" ].
 Operation_System_BtnKnow_001	Закрыть
 Report_Feedback_Tips	Аккаунты, на счету которых менее 80 очков за игру по правилам, теряют право участвовать в рейтинговых матчах. Если очков меньше 60, аккаунт не может участвовать в стандартных битвах в случайных матчах. Не забывайте соблюдать правила во время битв Unite.
@@ -895,7 +895,7 @@ Chat_Page_Player_Leave_Room	[System] {0} left the chat.
 Chat_Page_With_Friend	Чат: <color=#ffc850>{0}</color>
 Chat_Picture_001	Наклейка
 Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分のチャット記録が資料としてアップロードされます。
-FunctionEntryOnNS_GMEntryButton	Параметры тренировок
+FunctionEntryOnNS_GMEntryButton	Параметры тренировки
 FunctionEntryOnNS_ScoreButton	Табло
 GeneralTimeFormatDate	{2:D2}.{1:D2}.{0:D4}
 HeldItem_RecommendEquip_Tips1	У вас нет держимых предметов для этого образца набора.
@@ -910,8 +910,8 @@ NewLottery_PayEnergyData	Бонусная энергия
 NewbieChallengeMainPage_NS_Rules	Rules
 NewbieChallengeMain_ChallengeWidget_Title	Day {0} Missions and Rewards
 NewbieChallengeMain_Top_Subtitle	Tons of rewards to be earned!
-NewbieChallengeMain_Top_Time_ChallengeOver	Испытание закончится через {0}[Grm:nbsp ]д {1}[Grm:nbsp ]ч {2}[Grm:nbsp ]м
-NewbieChallengeMain_Top_Time_EntranceClosed	Срок получения награды закончится через {0} д {1} ч {2} м
+NewbieChallengeMain_Top_Time_ChallengeOver	Испытание закончится через {0}д {1}ч {2}м
+NewbieChallengeMain_Top_Time_EntranceClosed	Срок получения награды закончится через {0}д {1}ч {2}м
 NewbieChallengeTaskDetailChallengeWidget_NS_CheckReward	Проверить награду
 NewbieChallengeTaskDetailChallengeWidget_NS_ChooseOperation	Что вы хотите сделать?
 NewbieChallenge_Entrance_name	Испытание

@@ -1,0 +1,184 @@
+OpsEvents_Event_Decs_20446_001	โบนัสสเปรย์เอฟเฟกต์โฮโลแวร์: +{0}
+OpsEvents_Event_Tips_20462_001	บัตรผ่านพรีเมียม\nการแข่งขัน
+OpsEvents_Event_Tips_20463_001	รางวัลพรีเมียม
+OpsEvents_Event_Tips_20464_001	รางวัลพรีเมียม
+OpsEvents_Event_Tips_20465_001	บัตรผ่าน\nมินิอีเวนต์
+OpsEvents_Event_Tips_20466_001	ชนะ {0} ครั้ง
+OpsEvents_Event_Tips_20471_001	บัตรผ่านอีเวนต์ฟรี
+OpsEvents_Event_Tips_20472_001	บัตรผ่านอีเวนต์พรีเมียม
+OpsEvents_Event_Tips_20473_001	1. ในช่วงอีเวนต์ จะได้รับรางวัลตามจำนวนครั้งที่ชนะ\n(สูงสุด {0} ครั้ง)\n\n2. รางวัลอีเวนต์จะแบ่งออกเป็นรางวัลบัตรผ่านอีเวนต์ฟรี\nและรางวัลบัตรผ่านอีเวนต์พรีเมียม\nรางวัลบัตรผ่านอีเวนต์ฟรีจะสามารถรับได้เมื่อจำนวนครั้ง\nที่ชนะถึงเป้าหมายที่กำหนด\nรางวัลบัตรผ่านอีเวนต์พรีเมียมจะสามารถรับได้เมื่อใช้\nเพชรเอออสซื้อบัตรผ่านอีเวนต์พรีเมียม\n\n3. หลังสิ้นสุดอีเวนต์ จำนวนครั้งที่ชนะจะถูกรีเซ็ต
+OpsEvents_Event_Title_20567_001	อีเวนต์นีโอสตรีท
+OpsEvents_Event_Title_20568_001	ภารกิจคำท้านีโอสตรีท
+OpsEvents_Event_Title_20569_001	ภารกิจคำท้านีโอสตรีท
+OpsEvents_Event_Title_20570_001	จุดแลกเปลี่ยนนีโอสตรีท
+OpsEvents_Event_Title_20571_001	จุดแลกเปลี่ยนนีโอสตรีท
+OpsEvents_Item_Name_20572_001	เหรียญนีโอสตรีท
+OpsEvents_Item_Decs_20573_001	จะได้รับเมื่อทำภารกิจคำท้านีโอสตรีทเสร็จสิ้น\nและสามารถนำไปแลกรางวัลได้ที่จุดแลกเปลี่ยน\nนีโอสตรีท
+OpsEvents_Event_Tips_20574_001	ไม่สามารถแลกเปลี่ยนได้ เนื่องจากมีเหรียญนีโอสตรีทไม่เพียงพอ
+OpsEvents_Event_Tips_20575_001	ใช้เหรียญนีโอสตรีท {0} เหรียญ แลกกับ{1}หรือไม่?
+OpsEvents_Item_Name_20576_001	ดาร์ก
+OpsEvents_Item_Name_20577_Common_001	สเปรย์เอฟเฟกต์โฮโลแวร์ ([Name:ItemName Idx="1" ]) {0} วัน
+OpsEvents_Item_Name_20578_Common_001	สเปรย์เอฟเฟกต์โฮโลแวร์ ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_20587_001	เมื่อล็อกอินทุกสัปดาห์ จำนวนเหรียญเอออสที่ได้รับจะเพิ่มขึ้น!
+OpsEvents_Event_Title_20588_001	ล็อกอินต่อเนื่องสูงสุด 12 สัปดาห์เพื่อรับ [Grm:nbsp ]<emoji=501>[Grm:nbsp ]{0} ทุกสัปดาห์
+OpsEvents_Event_Tips_20589_001	จำนวนทั้งหมดที่ได้รับ
+OpsEvents_Event_Tips_20590_001	สัปดาห์ที่ {0}
+OpsEvents_Event_Tips_20591_001	จำนวนสัปดาห์ที่ล็อกอินต่อเนื่อง
+OpsEvents_Event_Tips_20592_001	รับได้ในอีก {0} วัน
+OpsEvents_Event_Title_20593_001	ประวัติการรับ
+OpsEvents_Event_Tips_20594_001	ไม่มีประวัติการรับ
+OpsEvents_Event_Name_20595_001	เพิ่มโบนัสล็อกอินรายสัปดาห์
+Battle_Point_Tips_20598_001	โบนัสสเปรย์เอฟเฟกต์โฮโลแวร์
+OpsEvents_Event_Tips_20601_001	ปรับแต่ง
+OpsEvents_Event_Tips_20602_001	ปรับแต่ง
+OpsEvents_Event_Tips_20603_001	รีเซ็ต
+OpsEvents_Event_Tips_20604_001	ปรับแต่ง
+OpsEvents_Event_Tips_20605_001	เลือกโปเกมอน
+OpsEvents_Event_Tips_20606_001	ต่อไป
+OpsEvents_Event_Tips_20607_001	เลือกโฮโลแวร์
+OpsEvents_Event_Tips_20608_001	ยืนยัน
+OpsEvents_Event_Tips_20609_001	รีเซ็ตการปรับแต่งนี้เป็นค่าเริ่มต้นหรือไม่?
+OpsEvents_Event_Tips_20610_001	แพ็กตกแต่งปุ่มสำหรับโฮโลแวร์นี้\nกำลังอยู่ในขั้นตอนการผลิต\nสามารถตรวจสอบโฮโลแวร์ที่มี\n<color=#fffb79>แพ็กตกแต่งปุ่ม</color>ได้!
+OpsEvents_Event_Tips_20611_001	ดูตัวอย่าง
+OpsEvents_Item_Name_20612_001	กล่องสมบัติ (เกรด 1)
+OpsEvents_Item_Name_20613_001	กล่องสมบัติ (เกรด 2)
+OpsEvents_Item_Name_20614_001	กล่องสมบัติ (เกรด 3)
+OpsEvents_Item_Name_20615_001	กล่องสมบัติ (เกรด 4)
+OpsEvents_Event_Tips_20616_001	รางวัลที่จะได้รับ\nแน่นอน
+OpsEvents_Event_Tips_20617_001	ตัวอย่างรางวัลที่มีโอกาสได้รับ
+OpsEvents_Event_Tips_20618_001	เมื่อเข้าร่วมแบตเทิล จะสามารถรับกล่องสมบัติแบบสุ่มเกรดได้
+OpsEvents_Event_Button_20619_001	จุดแลกเปลี่ยนคำท้ากล่องสมบัติ
+OpsEvents_Event_Button_20620_001	เปิดทันที
+OpsEvents_Event_Button_20621_001	ดูตัวอย่าง
+OpsEvents_Event_Tips_20622_001	ปลดล็อกอยู่
+OpsEvents_Event_Tips_20623_001	ปลดล็อกเป็นลำดับต่อไป
+OpsEvents_Event_Tips_20624_001	อัปเกรด
+OpsEvents_Event_Tips_20625_001	มีแล้ว 
+OpsEvents_Event_Tips_20629_001	ใช้เพชรเอออส {0} เม็ด เพื่อเปิดกล่องสมบัติและรับรางวัลทันทีหรือไม่?
+OpsEvents_Event_Tips_20630_001	ต้องการแลกเปลี่ยนกับรางวัลนี้หรือไม่?
+OpsEvents_Event_Tips_20631_001	ตกลง
+OpsEvents_Event_Button_20632_001	เปิด
+OpsEvents_Event_Tips_20633_001	รางวัลเด่นในครั้งนี้
+OpsEvents_Event_Tips_20634_001	เข้าร่วมคำท้ากล่องสมบัติเพื่อรับรางวัลกัน!
+OpsEvents_Event_Tips_20636_001	เมื่อเข้าร่วม<color=#f0ff00>แบตเทิล</color> จะสามารถรับกล่องสมบัติแบบสุ่มเกรดได้
+OpsEvents_Event_Button_20637_001	ท้าทาย
+OpsEvents_Event_Button_20638_001	เปิดกล่องสมบัติ
+OpsEvents_Event_Tips_20639_001	รับรางวัล
+OpsEvents_Event_Button_20640_001	ไปยังคำท้ากล่องสมบัติ
+OpsEvents_Event_Button_20641_001	ยกเลิก
+OpsEvents_Event_Tips_20642_001	คูปองแลกสมบัติไม่เพียงพอ มีโอกาสได้รับคูปองแลกสมบัติจากการเปิดกล่องสมบัติ
+OpsEvents_Event_Tips_20643_001	อีเวนต์สิ้นสุดลงแล้ว
+OpsEvents_Event_Tips_20644_001	เพชรเอออสไม่ถูกใช้ เนื่องจากปลดล็อกอยู่แล้ว
+OpsEvents_Event_Tips_20645_001	สามารถรับรางวัลได้เมื่อเปิดในช่วงคำท้ากล่องสมบัติ
+OpsEvents_Event_Title_20646_001	คำอธิบายกฎ
+OpsEvents_Event_Tips_20647_001	ใช้{0}เพื่อปลดล็อก{1}หรือไม่?
+OpsEvents_Event_Tips_20648_001	รายละเอียดรางวัล
+OpsEvents_Event_Tips_20649_001	เลือกสิ่งที่ต้องการทราบรายละเอียด
+OpsEvents_Item_Name_20650_001	คูปองแลกสมบัติ
+OpsEvents_Item_Time_20651_001	{2}/{1}/{0}
+OpsEvents_Event_Tips_20653_001	ไอศกรีมลุ้นโชคไม่เพียงพอ\nทำภารกิจให้เสร็จสิ้นเพื่อรับไอศกรีมลุ้นโชค
+OpsEvents_Event_Tips_20654_001	แตะหน้าจอเพื่อดำเนินการต่อ
+OpsEvents_Event_Tips_20655_001	สามารถรับรางวัลได้ เมื่อกินไอศกรีม <color=#ffdc64>{1}</color> แท่ง ({0}/{1})
+OpsEvents_Event_Tips_20656_001	นกที่ตื่นเช้าจะได้กินหนอน
+OpsEvents_Event_Tips_20657_001	นกที่ตื่นเช้าจะได้กินหนอน
+OpsEvents_Event_Tips_20658_001	กินไอศกรีมลุ้นโชคเพื่อรับรางวัลกัน!
+OpsEvents_Event_Tips_20659_001	คุณทำภารกิจของวันนี้เสร็จสิ้นแล้ว
+OpsEvents_Event_Tips_20660_001	กล่องทดลองไอคอนพิเศษ
+OpsEvents_Event_Tips_20667_001	สามารถรับได้ที่อีเวนต์ไอศกรีมลุ้นโชค เมื่อกินไอศกรีม จะได้รับรางวัลแบบสุ่ม
+OpsEvents_Event_Tips_20668_001	สามารถนำไปแลกรางวัลได้ที่จุดแลกเปลี่ยนคำท้ากล่องสมบัติ
+OpsEvents_Event_Tips_20669_001	ท้าทาย
+OpsEvents_Event_Tips_20670_001	มี{0}แล้ว
+OpsEvents_Event_Tips_20671_001	1. เมื่อทำภารกิจที่กำหนดเสร็จสิ้นในช่วงอีเวนต์ จะได้รับ\nไอศกรีมลุ้นโชค\n\n2. เมื่อกินไอศกรีมลุ้นโชค จะมีโอกาสได้รับรางวัลหายาก\n\n3. เมื่อกินไอศกรีมลุ้นโชคถึงจำนวนที่กำหนด จะสามารถ\nรับรางวัลตามจำนวนรวมที่กินได้\n\n4. ไอศกรีมลุ้นโชคจะไม่ถูกรีเซ็ตหลังสิ้นสุดอีเวนต์\nและสามารถนำไปใช้ในอีเวนต์ต่อไปได้
+OpsEvents_Event_Tips_20672_001	ไอศกรีมลุ้นโชค
+OpsEvents_Event_Tips_20673_001	กินไอศกรีมลุ้นโชค
+OpsEvents_Event_Tips_20674_001	นกที่ตื่นเช้าจะได้กินหนอน
+OpsEvents_Event_Tips_20675_001	นกที่ตื่นเช้าจะได้กินหนอน
+OpsEvents_Event_Tips_20676_001	นกที่ตื่นเช้าจะได้กินหนอน
+OpsEvents_Event_Tips_20677_001	นกที่ตื่นเช้าจะได้กินหนอน
+OpsEvents_Event_Tips_20678_001	ความล้มเหลวเป็นบ่อเกิด\nแห่งความสำเร็จ
+OpsEvents_Event_Tips_20679_001	ความล้มเหลวเป็นบ่อเกิด\nแห่งความสำเร็จ
+OpsEvents_Event_Tips_20680_001	ความล้มเหลวเป็นบ่อเกิด\nแห่งความสำเร็จ
+OpsEvents_Event_Tips_20681_001	ความล้มเหลวเป็นบ่อเกิด\nแห่งความสำเร็จ
+OpsEvents_Event_Tips_20682_001	สิบปากว่าไม่เท่าตาเห็น
+OpsEvents_Event_Tips_20683_001	สิบปากว่าไม่เท่าตาเห็น
+OpsEvents_Event_Tips_20684_001	สิบปากว่าไม่เท่าตาเห็น
+OpsEvents_Event_Tips_20685_001	สิบปากว่าไม่เท่าตาเห็น
+OpsEvents_Item_Name_20686_001	การ์ดอัปเกรด
+OpsEvents_Event_Tips_20687_001	กิน {0} แท่ง
+OpsEvents_Event_Tips_20688_001	รับไอศกรีมลุ้นโชค
+OpsEvents_Event_Tips_20689_001	ข้ามแอนิเมชัน
+OpsEvents_Event_Tips_20690_001	จำนวนครั้งที่กิน\nไอศกรีมลุ้นโชค: {0}
+OpsEvents_Event_Tips_20691_001	{0} ครั้ง
+OpsEvents_Event_Tips_20692_001	ไม่ข้ามแอนิเมชัน
+OpsEvents_Event_Tips_20693_001	ทำภารกิจให้เสร็จสิ้นเพื่อรับไอศกรีมกัน!
+OpsEvents_Event_Tips_20694_001	ไอศกรีมลุ้นโชคที่มี: {0}
+OpsEvents_Event_Title_20694_001	รางวัลบัตรผ่านพรีเมียมการแข่งขันที่ยังไม่ได้รับ
+OpsEvents_Event_Decs_20694_001	มีรางวัลจาก "บัตรผ่านพรีเมียม\nการแข่งขัน" ที่ยังไม่ได้รับ\nโปรดรับรางวัลที่แนบมาด้วย
+OpsEvents_Event_Tips_20705_001	ปัดขึ้นเพื่อกินไอศกรีม
+OpsEvents_Event_Tips_20706_001	พบข้อมูลอีเวนต์ผิดปกติ
+OpsEvents_Event_Tips_20707_001	ยังไม่ปลดล็อกรางวัล
+OpsEvents_Event_Tips_20708_001	รับรางวัลแล้ว
+OpsEvents_Event_Title_20709_001	รางวัลโบนัสล็อกอินที่ยังไม่ได้รับ
+OpsEvents_Event_Decs_20710_001	มีรางวัลที่ยังไม่ได้รับใน\n"เพิ่มโบนัสล็อกอินรายสัปดาห์"\nโปรดรับรางวัลที่แนบมาด้วย
+OpsEvents_Event_Title_20711_001	คำท้ากล่องสมบัติ
+OpsEvents_Event_Decs_20712_001	สามารถนำไปแลกรางวัลได้ที่\nจุดแลกเปลี่ยนคำท้ากล่องสมบัติ
+Pkm_Suit_Name_20713_Common_001	สไตล์นีโอสตรีท:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_20714_Common_001	สไตล์ละครโบราณ:\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_20716_Common_001	สไตล์ขุนนาง: \n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_20718_Common_001	สไตล์นีโอการ์เดียน:\n[Name:PokemonName Idx="1" ]
+Banner_PkmStyle_20721_001	สไตล์นีโอสตรีท
+Banner_PkmStyle_20722_001	สไตล์ขุนนาง
+Banner_PkmStyle_20723_001	สไตล์ละครโบราณ
+Banner_PkmStyle_20724_001	สไตล์หรูหรา
+Trainner_AvatarFrame_Desc_20725_Common_001	รวมอยู่ในสไตล์นีโอสตรีท: [Name:PokemonName Idx="1" ]
+Trainner_AvatarFrame_Desc_20726_Common_001	รวมอยู่ในสไตล์ละครโบราณ: [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_20728_001	เซ็ตนีโอสตรีท
+Trainner_Suit_Decs_20729_001	เซ็ตนีโอสตรีท:\nเครื่องประดับผม
+Trainner_Suit_Decs_20730_001	เซ็ตนีโอสตรีท:\nท่อนบน
+Trainner_Suit_Decs_20731_001	เซ็ตนีโอสตรีท:\nท่อนล่าง
+Trainner_Suit_Decs_20732_001	เซ็ตนีโอสตรีท:\nเครื่องประดับ
+Trainner_Suit_Decs_20733_001	เซ็ตนีโอสตรีท:\nถุงเท้า
+Trainner_Suit_Decs_20734_001	เซ็ตนีโอสตรีท:\nรองเท้า
+Trainner_Suit_Decs_20735_001	เซ็ตนีโอสตรีท (สีน้ำเงินเข้ม)
+Trainner_Suit_Decs_20736_001	เซ็ตนีโอสตรีท (สีน้ำเงินเข้ม):\nเครื่องประดับผม
+Trainner_Suit_Decs_20737_001	เซ็ตนีโอสตรีท (สีน้ำเงินเข้ม):\nท่อนบน
+Trainner_Suit_Decs_20738_001	เซ็ตนีโอสตรีท (สีน้ำเงินเข้ม):\nท่อนล่าง
+Trainner_Suit_Decs_20739_001	เซ็ตนีโอสตรีท (สีน้ำเงินเข้ม):\nเครื่องประดับ
+Trainner_Suit_Decs_20740_001	เซ็ตนีโอสตรีท (สีน้ำเงินเข้ม):\nถุงเท้า
+Trainner_Suit_Decs_20741_001	เซ็ตนีโอสตรีท (สีน้ำเงินเข้ม):\nรองเท้า
+Trainner_Suit_Decs_20742_001	เซ็ตนีโอสตรีท (สีครีม)
+Trainner_Suit_Decs_20743_001	เซ็ตนีโอสตรีท (สีครีม):\nเครื่องประดับผม
+Trainner_Suit_Decs_20744_001	เซ็ตนีโอสตรีท (สีครีม):\nท่อนบน
+Trainner_Suit_Decs_20745_001	เซ็ตนีโอสตรีท (สีครีม):\nท่อนล่าง
+Trainner_Suit_Decs_20746_001	เซ็ตนีโอสตรีท (สีครีม):\nเครื่องประดับ
+Trainner_Suit_Decs_20747_001	เซ็ตนีโอสตรีท (สีครีม):\nถุงเท้า
+Trainner_Suit_Decs_20748_001	เซ็ตนีโอสตรีท (สีครีม):\nรองเท้า
+Trainner_Suit_Decs_20749_001	เซ็ตติดอันดับยูไนต์ (ฤดูกาลที่ 23)
+Trainner_Suit_Decs_20750_001	เซ็ตติดอันดับยูไนต์ (ฤดูกาลที่ 23):\nเครื่องประดับผม
+Trainner_Suit_Decs_20751_001	เซ็ตติดอันดับยูไนต์ (ฤดูกาลที่ 23):\nท่อนบนและล่าง
+Trainner_Suit_Decs_20752_001	เซ็ตติดอันดับยูไนต์ (ฤดูกาลที่ 23):\nถุงเท้า
+OpsEvents_Item_Name_20753_001	กรอบ (ฤดูกาลที่ 23)
+OpsEvents_Item_Name_20754_001	พื้นหลัง (ฤดูกาลที่ 23)
+OpsEvents_Item_Name_20755_001	สติกเกอร์ (ฤดูกาลที่ 23)
+OpsEvents_Item_Name_20771_001	คอนแท็กต์เลนส์สี\n(สีเขียวนีออน)
+OpsEvents_Item_Name_20772_001	ยาย้อมผม\n(สีมีเดียมเทอร์คอยส์)
+OpsEvents_Item_Name_20773_001	คอนแท็กต์เลนส์สี\n(สีเพลิงชมพูเข้ม)
+Trainner_Suit_Decs_20774_001	เซ็ตผ้าคลุมชาวสวรรค์
+Trainner_Suit_Decs_20775_001	เซ็ตผ้าคลุมชาวสวรรค์:\nคอนแท็กต์เลนส์สี
+Trainner_Suit_Decs_20777_001	เซ็ตผ้าคลุมชาวสวรรค์:\nเครื่องประดับผม
+Trainner_Suit_Decs_20778_001	เซ็ตผ้าคลุมชาวสวรรค์:\nท่อนบนและล่าง
+Trainner_Suit_Decs_20779_001	เซ็ตผ้าคลุมชาวสวรรค์:\nเครื่องประดับ
+Trainner_Suit_Decs_20780_001	เซ็ตผ้าคลุมชาวสวรรค์:\nรองเท้า
+Trainner_Suit_Decs_20781_001	เซ็ตหรูหรา 2
+Trainner_Suit_Decs_20782_001	เซ็ตหรูหรา 2:\nคอนแท็กต์เลนส์สี
+Trainner_Suit_Decs_20784_001	เซ็ตหรูหรา 2:\nเครื่องประดับผม
+Trainner_Suit_Decs_20785_001	เซ็ตหรูหรา 2:\nท่อนบนและล่าง
+Trainner_Suit_Decs_20786_001	เซ็ตหรูหรา 2:\nเครื่องประดับ
+Trainner_Suit_Decs_20787_001	เซ็ตหรูหรา 2:\nถุงเท้า
+Trainner_Suit_Decs_20788_001	เซ็ตหรูหรา 2:\nรองเท้า
+Trainner_Suit_Decs_20789_Common_001	เซ็ตเสื้อคอตั้ง ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_20790_Common_001	เซ็ตเสื้อคอตั้ง ([Name:PokemonName Idx="1" ]):\nเครื่องประดับผม
+Trainner_Suit_Decs_20791_Common_001	เซ็ตเสื้อคอตั้ง ([Name:PokemonName Idx="1" ]):\nท่อนบนและล่าง
+Trainner_Suit_Decs_20792_Common_001	เซ็ตเสื้อคอตั้ง ([Name:PokemonName Idx="1" ]):\nเครื่องประดับ
+Trainner_Suit_Decs_20793_Common_001	เซ็ตเสื้อคอตั้ง ([Name:PokemonName Idx="1" ]):\nรองเท้า
+Trainner_Suit_Decs_20796_Common_001	เซ็ต[Name:PokemonName Idx="1" ]:\nกระเป๋า

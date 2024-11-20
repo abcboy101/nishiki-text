@@ -1,0 +1,110 @@
+OpsEvents_Event_Decs_21017_Common_001	During the event, progress through the maps and collect nightmare periphery coins!\n\n1. When you log in during the event, you can obtain up to {0} [Grm:Qty S="die" P="dice" ] per day. You can roll a die to advance the number of squares rolled.\nYou can only own one die obtained by logging in at a time.\n\n2. If you are not happy with the number you rolled, you can reroll the die by using Aeos coins. If you roll again, you will get a number higher than the previous one.\nYou can reroll each die a maximum of {1} [Grm:Qty S="time" P="times" Idx="1" ].\n\n3. When you land on a square, you will unlock tile missions. You cannot roll the die again until you have completed one of the tile missions of the square you are currently on. You can also complete tile missions by using {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ].\n\n4. The number of nightmare periphery coins you can obtain from reaching the end of each map is random:\n{3} nightmare periphery [Grm:Qty S="coin" P="coins" Idx="3" ]: {4}%\n{5} nightmare periphery [Grm:Qty S="coin" P="coins" Idx="5" ]: {6}%\n\n5. Landing on a lucky square will allow you to advance {7}–{8} squares randomly.\n\n6. If you have more than one die, you will roll the die obtained by logging in first.\n\n7. Other than logging in every day, you can obtain a maximum of 10 additional dice from the Nightmare Periphery — Support Log-In Bonus and Nightmare Periphery Challenge — Support Event!
+OpsEvents_Event_Tips_21025_001	You can roll dice to advance through the map and obtain rewards!
+OpsEvents_Event_Decs_21026_Common_001	1. By participating in [Name:PokemonName Idx="1" ]’s Nightmare Periphery, you can obtain nightmare periphery coins, which can be exchanged for rewards at the Nightmare Periphery Exchange.\n\n2. Nightmare periphery coins are only valid for a certain time. Once they have expired, they will be automatically converted into Aeos tickets.
+OpsEvents_Event_Tips_21029_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to complete tile mission?
+OpsEvents_Event_Tips_21030_001	By completing one of the missions below, you will be able to claim a reward and advance to the next square.
+OpsEvents_Event_Title_21033_001	Black Friday Event
+OpsEvents_Event_Title_21034_001	Black Friday Special Shop
+OpsEvents_Event_Tips_21035_001	Special Sale!
+OpsEvents_Event_Name_21036_001	Black Friday Sale 2024
+OpsEvents_Event_Title_21038_001	Special sale now under way!\nYou can obtain discounted items!
+OpsEvents_Event_Title_21041_Common_001	You can participate in the event to obtain the Unite license for [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_21054_Common_001	[Name:PokemonName Idx="1" ] Commemorative Challenge Event
+OpsEvents_Event_Title_21055_Common_001	[Name:PokemonName Idx="1" ] Commemorative Challenge Event
+OpsEvents_Event_Title_21059_001	2024-11-02 to 2024-11-03 is Pokémon[Grm:nbsp ]UNITE Weekend!
+OpsEvents_Event_Desc_15432_002	1. Every week during the event, a new tab will be unlocked, and you will be able to try the new missions on that tab.\n\n2. By selecting a new tab and tapping the middle of the screen, you can obtain a random free trial for one of the Eevee Evolutions that is available. You can use the free trial up until the end of the event.\n\n3. You can obtain rewards by completing the missions on each tab.
+Pkm_Suit_Name_21067_Common_001	Neo Street Style: [Name:PokemonName Idx="1" ]
+Banner_PkmStyle_21071_001	Costume Party Style
+Banner_PkmStyle_21072_001	Champion Style
+Banner_PkmStyle_21073_001	Neo Street Style
+Banner_PkmStyle_21074_001	Beach Style
+Trainner_Suit_Decs_21076_Common_001	Palace Set ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21077_Common_001	Palace Set ([Name:PokemonName Idx="1" ]): Headwear
+Trainner_Suit_Decs_21078_Common_001	Palace Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+Trainner_Suit_Decs_21079_Common_001	Palace Set ([Name:PokemonName Idx="1" ]): Shoes
+Trainner_Suit_Decs_21080_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Red)
+Trainner_Suit_Decs_21081_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Red): Headwear
+Trainner_Suit_Decs_21082_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Red): Top and Bottom
+Trainner_Suit_Decs_21083_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Red): Shoes
+Trainner_Suit_Decs_21084_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Violet Blue)
+Trainner_Suit_Decs_21085_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Violet Blue): Headwear
+Trainner_Suit_Decs_21086_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Violet Blue): Top and Bottom
+Trainner_Suit_Decs_21087_Common_001	Palace Set ([Name:PokemonName Idx="1" ], Violet Blue): Shoes
+Trainner_Suit_Name_21088_001	Unite Ranked Set (Season 24)
+Trainner_Suit_Name_21089_001	Unite Ranked Set (Season 24): Headwear
+Trainner_Suit_Name_21090_001	Unite Ranked Set (Season 24): Top and Bottom
+Trainner_Suit_Name_21091_001	Unite Ranked Set (Season 24): Socks
+OpsEvents_Item_Name_21092_001	Frame (Season 24)
+OpsEvents_Item_Name_21093_001	Background (Season 24)
+OpsEvents_Item_Name_21094_001	Sticker (Season 24)
+OpsEvents_Item_Name_21095_001	Colored Contact Lenses (Floral)
+OpsEvents_Item_Name_21096_001	Hair Color (Mint Green)
+Trainner_AvatarFrame_Desc_21098_Common_001	Included with Neo Street Style: [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_21099_001	Colored Contact Lenses (Halloween)
+OpsEvents_Item_Name_21100_001	Colored Contact Lenses (Floral)
+OpsEvents_Event_Decs_21101_Common_001	1. During the event, you can complete missions to obtain [Name:ItemName Idx="1" ] coins.\n\n2. [Name:ItemName Idx="2" ] coins can be exchanged for rewards at the [Name:ItemName Idx="2" ] Exchange.\n\n3. [Name:ItemName Idx="3" ] coins are only valid for a certain time. Once they have expired, they automatically disappear.
+OpsEvents_Event_Name_21102_001	Palace
+OpsEvents_Event_Tab_21103_Common_001	[Name:ItemName Idx="1" ] Event
+OpsEvents_Event_Tab_21104_Commo_001	[Name:ItemName Idx="1" ] Challenge Missions
+OpsEvents_Event_Tab_21106_Commo_001	[Name:ItemName Idx="1" ] Exchange
+OpsEvents_Event_Tab_21107_Commo_001	[Name:ItemName Idx="1" ] Exchange
+OpsEvents_Event_Tab_21108_Commo_001	[Name:ItemName Idx="1" ] Coin
+OpsEvents_Event_Tab_21109_Commo_001	Can be obtained by completing [Name:ItemName Idx="1" ] challenge missions, and can be exchanged for rewards at the [Name:ItemName Idx="1" ] Exchange.
+OpsEvents_Event_Tab_21110_Commo_001	Insufficient [Name:ItemName Idx="1" ] coins. Cannot exchange.
+OpsEvents_Event_Tab_21111_Commo_001	Exchange {0} [Name:ItemName Idx="1" ] [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Title_21112_001	Cumulative Aeos Gems Bonus
+OpsEvents_Event_Title_21113_001	Cumulative Aeos Gems Bonus
+OpsEvents_Event_Title_21114_001	You can obtain rewards based on the total number of Aeos gems purchased!
+OpsEvents_Event_Title_21116_001	Total Aeos gems purchased
+OpsEvents_Button_Name_21117_001	Purchase Aeos Gems
+OpsEvents_Rule_Decs_21118_001	Can be obtained
+OpsEvents_Rule_Decs_21119_001	During the event, you can purchase any number of Aeos gems to obtain rewards.
+OpsEvents_Event_Title_21120_001	During the event, you can purchase any number of Aeos gems to obtain the following rewards.
+OpsEvents_Event_Decs_21121_001	Day 1
+OpsEvents_Event_Decs_21122_001	Day 2
+OpsEvents_Event_Decs_21123_001	Day 3
+OpsEvents_Button_Name_21124_001	Purchase Aeos Gems
+OpsEvents_Event_Decs_21125_001	Only Aeos gems obtained via the Aeos gem purchase menu will be counted.
+OpsEvents_Rule_Decs_21126_001	During the event, you can purchase any number of Aeos gems to obtain rewards.\n(Aeos gems obtained via bonuses will not be counted)
+OpsEvents_Item_Name_21127_Common_001	First Recharge Special Coin
+OpsEvents_Item_Name_21128_001	Mysterious Coin
+OpsEvents_Event_Decs_21129_Common_001	The lucky ice pop event begins!\nComplete specified missions during the event to obtain a set number of lucky ice pops. You can eat lucky ice pops to obtain random rewards. Additional rewards will be available based on the number of rewards already obtained.\n\nReward Offering Rates:\n[Name:PokemonName Idx="1" ] Set 2 ×{0}: {1}%\nPokémon Face Hat ([Name:PokemonName Idx="1" ]) ×{2}: {3}%\nAeos Coin ×{4}: {5}%\nItem Enhancer ×{6}: {7}%\nAeos Ticket ×{8}: {9}%\nItem Enhancer ×{10}: {11}%\nAeos Ticket ×{12}: {13}%\nSilver Emblem Box ×{14}: {15}%
+OpsEvents_Rule_Decs_21140_Common_001	Treasure Chest Challenge Underway!\nYou can open treasure chests you have obtained to receive random rewards! You can exchange for certain items with treasure exchange coupons, which can be obtained by opening treasure chests!\n\nObtaining Treasure Chests\nYou can obtain {0} treasure [Grm:Qty S="chest" P="chests" ] by logging in every day. You can obtain {2} treasure [Grm:Qty S="chest" P="chests" Idx="2" ] by participating in {1} [Grm:Qty S="battle" P="battles" Idx="1" ]. You can possess a total of {3} treasure [Grm:Qty S="chest" P="chests" Idx="3" ] at once.\n\nRates of Obtaining Treasure Chests\nThe probability of obtaining each type of treasure chest differs. When obtaining a treasure chest, you will obtain one of the following four types.\nTreasure Chest (Grade 4): {4}%\nTreasure Chest (Grade 3): {5}%\nTreasure Chest (Grade 2): {6}%\nTreasure Chest (Grade 1): {7}%\n\nUpgrading Treasure Chests\nYou can use upgrade cards to upgrade treasure chests. Treasure chests that are upgraded will become one grade higher.\n\nUnlocking Treasure Chests\nTreasure chests will automatically unlock once a certain amount of time has passed. Only one treasure chest can be in the process of unlocking at a time. The amount of time needed to unlock a treasure chest will differ based on its grade. Treasure chests can only be unlocked in order.\nYou can use Aeos gems to shorten the amount of time required to unlock a treasure chest.\nThe amount of time needed to unlock each type of treasure chest:\nTreasure Chest (Grade 4): {11} [Grm:Qty S="hour" P="hours" Idx="11" ]\nTreasure Chest (Grade 3): {10} [Grm:Qty S="hour" P="hours" Idx="10" ]\nTreasure Chest (Grade 2): {9} [Grm:Qty S="hour" P="hours" Idx="9" ]\nTreasure Chest (Grade 1): {8} [Grm:Qty S="hour" P="hours" Idx="8" ]\n\nTreasure Chest Rewards\nTreasure Chest (Grade 4)\nGuaranteed Reward: {12} ×{13}\n{14} ×{15}: {16}%\n{17} ×{18}: {19}%\n{20} ×{21}: {22}%\n{23} ×{24}: {25}%\n{26} ×{27}: {28}%\n{29} ×{30}: {31}%\n{32} ×{33}: {34}%\n{35} ×{36}: {37}%\n{38} ×{39}: {40}%\n\nTreasure Chest (Grade 3)\nGuaranteed Reward: {41} ×{42}\n{43} ×{44}: {45}%\n{46} ×{47}: {48}%\n{49} ×{50}: {51}%\n{52} ×{53}: {54}%\n{55} ×{56}: {57}%\n{58} ×{59}: {60}%\n\nTreasure Chest (Grade 2):\nGuaranteed Reward: {61} ×{62}\n{63} ×{64}: {65}%\n{66} ×{67}: {68}%\n{69} ×{70}: {71}%\n{72} ×{73}: {74}%\n\nTreasure Chest (Grade 1)\nGuaranteed Reward: {75} ×{76}\n{77} ×{78}: {79}%\n{80} ×{81}: {82}%\n{83} ×{84}: {85}%
+OpsEvents_Event_Title_21145_Common_001	Nightmare Periphery — Support Log-In Bonus
+OpsEvents_Event_Title_21146_Common_001	Nightmare Periphery — Support Log-In Bonus
+OpsEvents_Event_Title_21147_Common_001	Nightmare Periphery Coin Collection Challenge
+OpsEvents_Event_Title_21148_Common_001	Try to collect nightmare periphery coins!
+OpsEvents_Event_Title_21149_Common_001	Obtain {0} nightmare periphery [Grm:Qty S="coin" P="coins" ]
+OpsEvents_Event_Decs_21161_Common_001	First Recharge Special Coin Exchange
+OpsEvents_Event_Decs_21162_001	Mysterious Coin Exchange
+Trainner_Suit_Decs_21276_001	Elegant Set 3
+Trainner_Suit_Decs_21277_001	Elegant Set 3: Headwear
+Trainner_Suit_Decs_21278_001	Elegant Set 3: Accessory
+Trainner_Suit_Decs_21279_001	Elegant Set 3: Top and Bottom
+Trainner_Suit_Decs_21280_001	Elegant Set 3: Socks
+Trainner_Suit_Decs_21281_001	Elegant Set 3: Shoes
+Trainner_AvatarFrame_Desc_21075_Common_001	Palace Set ([Name:PokemonName Idx="1" ])
+Pkm_Suit_Name_21064_Common_001	Palace Style: [Name:PokemonName Idx="1" ]
+Pkm_Suit_Banner_21309_001	Palace Style
+OpsEvents_Event_Title_21018_Common_001	[Name:PokemonName Idx="1" ] Commemorative Event
+OpsEvents_Event_Title_21019_Common_001	[Name:PokemonName Idx="1" ]’s Nightmare Periphery Challenge
+OpsEvents_Event_Title_21020_Common_001	[Name:PokemonName Idx="1" ]’s Nightmare Periphery Challenge
+OpsEvents_Item_Name_21021_Common_001	Nightmare Periphery Coin
+OpsEvents_Event_Title_21022_Common_001	Nightmare Periphery Exchange
+OpsEvents_Event_Title_21023_Common_001	Nightmare Periphery Exchange
+OpsEvents_Event_Title_21357_Common_001	You can participate in the event to obtain the Unite license and Holowear for [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Tips_21027_Common_001	Insufficient nightmare periphery coins. Cannot exchange.
+OpsEvents_Event_Tips_21028_Common_001	Exchange {0} nightmare periphery [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Item_Desc_21032_Common_001	Can be obtained by progressing through [Name:PokemonName Idx="1" ]’s Nightmare Periphery Challenge, and can be exchanged for rewards at the Nightmare Periphery Exchange.
+OpsEvents_Event_Decs_21358_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%
+OpsEvents_Event_Decs_21359_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%
+OpsEvents_Event_Decs_21360_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%
+OpsEvents_Event_Decs_21361_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%
+OpsEvents_Event_Decs_21362_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%\n{21} ×{22}: {23}%
+OpsEvents_Event_Decs_21363_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%\n{21} ×{22}: {23}%\n{24} ×{25}: {26}%
+OpsEvents_Event_Decs_21364_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%\n{21} ×{22}: {23}%\n{24} ×{25}: {26}%\n{27} ×{28}: {29}%
+Pkm_Skill_Desc_20486_001	Has the user deal damage with a dark power to the designated opposing Pokémon and Pokémon near it and mark them.\nWhen the user deals damage to marked opposing Pokémon, the marks are removed and the opposing Pokémon fall asleep.
+Pkm_Skill_Desc_20490_001	Has the user gain {0} Nasty Plot [Grm:Qty S="counter" P="counters" ] while moving in the designated direction.\nA maximum of {1} Nasty Plot [Grm:Qty S="counter" P="counters" Idx="1" ] can be stored.\nWhen the user uses its next basic attack or boosted attack, the user consumes all Nasty Plot counters and deals additional damage based on the number of counters consumed.\nA maximum of {2} [Grm:Qty S="use" P="uses" Idx="2" ] can be kept in reserve for this move.
+Pkm_Skill_Desc_20492_001	Upgrade: Stores {0} [Grm:Qty S="use" P="uses" ] of this move when an opposing Pokémon falls asleep.
+HeldItem_ScoreController_002	Goal Hacker
+BattleItem_Item_Name_20532_002	Goal Hacker

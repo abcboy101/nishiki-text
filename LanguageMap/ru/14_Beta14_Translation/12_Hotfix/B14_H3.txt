@@ -38,9 +38,9 @@ OpsEvents_Event_Title_19801_001	Пропуск на памятное событ�
 OpsEvents_Event_Tab_19803_001	Особое памятное испытание [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Tab_19804_001	Особое памятное испытание [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_19805_001	Особое памятное испытание [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Rule_19806_001	1. Вы можете выполнять миссии и собирать памятные монеты Серуледжа.\n\n2. Вы можете получить награды в зависимости от количества собранных памятных монет Серуледжа.
-OpsEvents_Item_Name_19807_001	Памятная монета Серуледжа
-OpsEvents_Item_Desc_19808_001	Вы можете получить награды в зависимости от количества собранных памятных монет Серуледжа.
+OpsEvents_Event_Rule_19806_001	1. Вы можете выполнять миссии и собирать памятные монеты [Name:PokemonName Idx="1" ].\n\n2. Вы можете получить награды в зависимости от количества собранных памятных монет [Name:PokemonName Idx="1" ].
+OpsEvents_Item_Name_19807_001	Памятная монета [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_19808_001	Вы можете получить награды в зависимости от количества собранных памятных монет [Name:PokemonName Idx="1" ].
 System_Championship_Tips_19809_001	Начат приём заявок
 System_Championship_Tips_19810_001	Идёт турнир
 OpsEvents_Item_Name_19811_001	Рамка аватара (Серуледж)

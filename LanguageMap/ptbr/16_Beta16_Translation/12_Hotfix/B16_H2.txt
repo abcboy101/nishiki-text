@@ -1,0 +1,110 @@
+OpsEvents_Event_Decs_21017_Common_001	Durante o evento, avance pelos mapas e colete moedas de Às Margens do Pesadelo!\n\n1. Quando iniciar uma sessão durante o evento, você poderá obter até {0} [Grm:Qty S="dado" P="dados" ] por dia. Você pode rolar um dado para avançar o número de quadrados que tirar.\nVocê pode ter somente um dado obtido por início de sessão a cada vez.\n\n2. Se não estiver contente com o número que tirou, pode rolar o dado de novo usando moedas Aeos. Se fizer isso, você vai tirar um número maior que o anterior.\nVocê pode rolar cada dado de novo até o máximo de {1} [Grm:Qty S="vez" P="vezes" Idx="1" ].\n\n3. Quando parar em um quadrado, você pode desbloquear as missões contidas nele. Você não pode rolar o dado de novo até ter concluído uma das missões do quadrado onde estiver. Também é possível concluir as missões usando {2} [Grm:Qty S="gema" P="gemas" Idx="2" ] Aeos.\n\n4. O número de moedas de Às Margens do Pesadelo que você pode conseguir até chegar ao fim de cada mapa é aleatório:\n{3} [Grm:Qty S="moeda" P="moedas" Idx="3" ] de Às Margens do Pesadelo: {4}%\n{5} [Grm:Qty S="moeda" P="moedas" Idx="5" ] de Às Margens do Pesadelo: {6}%\n\n5. Parar em um quadrado da sorte vai permitir a você avançar ainda mais {7}–{8} quadrados aleatoriamente.\n\n6. Se tiver mais de um dado, você vai rolar primeiro o que tiver recebido ao iniciar uma sessão.\n\n7. Além de iniciar uma sessão todos os dias, você pode obter no máximo 10 dados adicionais em Às Margens do Pesadelo - Bônus de Início de Sessão de Suporte e em Desafio Às Margens do Pesadelo— Evento de Suporte!
+OpsEvents_Event_Tips_21025_001	Você pode rolar dados para avançar pelo mapa e obter recompensas!
+OpsEvents_Event_Decs_21026_Common_001	1. Ao participar de Às Margens do Pesadelo de [Name:PokemonName Idx="1" ], você poderá obter moedas de Às Margens do Pesadelo, que podem ser trocadas por recompensas na Troca de Às Margens do Pesadelo.\n\n2. As moedas de Às Margens do Pesadelo são válidas por um determinado período. Assim que expirarem, serão convertidas automaticamente em cupons Aeos.
+OpsEvents_Event_Tips_21029_001	Usar {0} [Grm:Qty S="gema" P="gemas" ] Aeos para completar a missão aventureira?
+OpsEvents_Event_Tips_21030_001	Ao completar uma das missões abaixo, você poderá resgatar uma recompensa e avançar para o próximo quadrado.
+OpsEvents_Event_Title_21033_001	Evento de Black Friday
+OpsEvents_Event_Title_21034_001	Loja Especial de Black Friday
+OpsEvents_Event_Tips_21035_001	Oferta Especial!
+OpsEvents_Event_Name_21036_001	Promoção de Black Friday 2024
+OpsEvents_Event_Title_21038_001	Oferta especial a todo vapor!\nVocê pode obter itens com desconto!
+OpsEvents_Event_Title_21041_Common_001	Você pode participar do evento para obter a licença Unite de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_21054_Common_001	Evento Desafio Comemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21055_Common_001	Evento Desafio Comemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21059_001	O Fim de Semana do Pokémon[Grm:nbsp ]UNITE é de 02/11/2024 a 03/11/2024!
+OpsEvents_Event_Desc_15432_002	1. Toda semana, durante o evento, uma nova aba será desbloqueada e você vai poder tentar as novas missões que constarem nela.\n\n2. Ao selecionar uma nova aba e tocar no meio da tela, você pode fazer um teste grátis aleatório de uma das evoluções de Eevee disponíveis. Você pode usar o teste grátis até o final do evento.\n\n3. Você pode obter recompensas ao concluir missões em cada aba.
+Pkm_Suit_Name_21067_Common_001	[Name:PokemonName Idx="1" ]: Estilo Neo-Street
+Banner_PkmStyle_21071_001	Estilo Festa à Fantasia
+Banner_PkmStyle_21072_001	Estilo Campeão
+Banner_PkmStyle_21073_001	Estilo Neo-Street
+Banner_PkmStyle_21074_001	Estilo Praia
+Trainner_Suit_Decs_21076_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_21077_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ]: cabeça
+Trainner_Suit_Decs_21078_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ]: parte superior e inferior
+Trainner_Suit_Decs_21079_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ]: calçados
+Trainner_Suit_Decs_21080_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (vermelho)
+Trainner_Suit_Decs_21081_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (vermelho): cabeça
+Trainner_Suit_Decs_21082_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (vermelho): parte superior e inferior
+Trainner_Suit_Decs_21083_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (vermelho): calçados
+Trainner_Suit_Decs_21084_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (azul-violeta)
+Trainner_Suit_Decs_21085_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (azul-violeta): cabeça
+Trainner_Suit_Decs_21086_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (azul-violeta): parte superior e inferior
+Trainner_Suit_Decs_21087_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ] (azul-violeta): calçados
+Trainner_Suit_Name_21088_001	Conjunto Ranqueado Unite (Temporada 24)
+Trainner_Suit_Name_21089_001	Conjunto Ranqueado Unite (Temporada 24): cabeça
+Trainner_Suit_Name_21090_001	Conjunto Ranqueado Unite (Temporada 24): parte superior e inferior
+Trainner_Suit_Name_21091_001	Conjunto Ranqueado Unite (Temporada 24): meias
+OpsEvents_Item_Name_21092_001	Moldura (Temporada 24)
+OpsEvents_Item_Name_21093_001	Plano de fundo (Temporada 24)
+OpsEvents_Item_Name_21094_001	Adesivo (Temporada 24)
+OpsEvents_Item_Name_21095_001	Lentes de contato coloridas (floral)
+OpsEvents_Item_Name_21096_001	Cor de cabelo (verde-hortelã)
+Trainner_AvatarFrame_Desc_21098_Common_001	Incluído com [Name:PokemonName Idx="1" ]: Estilo Neo-Street
+OpsEvents_Item_Name_21099_001	Lentes de contato coloridas (Halloween)
+OpsEvents_Item_Name_21100_001	Lentes de contato coloridas (floral)
+OpsEvents_Event_Decs_21101_Common_001	1. Durante o evento, você pode concluir missões para obter moedas de [Name:ItemName Idx="1" ].\n\n2. É possível trocar as moedas de [Name:ItemName Idx="2" ] por recompensas na Troca de [Name:ItemName Idx="2" ].\n\n3. As moedas de [Name:ItemName Idx="3" ] são válidas apenas por um determinado período e desaparecem automaticamente assim que expiram.
+OpsEvents_Event_Name_21102_001	Palácio
+OpsEvents_Event_Tab_21103_Common_001	Evento [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21104_Commo_001	Missões de Desafio [Name:ItemName Idx="1" ] 
+OpsEvents_Event_Tab_21106_Commo_001	Troca de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21107_Commo_001	Troca de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21108_Commo_001	Moeda de [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21109_Commo_001	É possível obter ao concluir Missões de Desafio [Name:ItemName Idx="1" ] e trocar por recompensas na Troca de [Name:ItemName Idx="1" ].
+OpsEvents_Event_Tab_21110_Commo_001	Moedas de [Name:ItemName Idx="1" ] insuficientes. Não é possível trocar.
+OpsEvents_Event_Tab_21111_Commo_001	Trocar {0} [Grm:Qty S="moeda" P="moedas" ] de [Name:ItemName Idx="1" ] por {1}?
+OpsEvents_Event_Title_21112_001	Bônus de gemas Aeos cumulativas
+OpsEvents_Event_Title_21113_001	Bônus de gemas Aeos cumulativas
+OpsEvents_Event_Title_21114_001	Você pode obter recompensas com base no total de gemas Aeos que comprar!
+OpsEvents_Event_Title_21116_001	Total de gemas Aeos compradas
+OpsEvents_Button_Name_21117_001	Comprar gemas Aeos
+OpsEvents_Rule_Decs_21118_001	É possível obter
+OpsEvents_Rule_Decs_21119_001	Durante o evento, você pode comprar qualquer quantidade de gemas Aeos para obter recompensas.
+OpsEvents_Event_Title_21120_001	Durante o evento, você pode comprar qualquer quantidade de gemas Aeos para obter as seguintes recompensas.
+OpsEvents_Event_Decs_21121_001	Dia 1
+OpsEvents_Event_Decs_21122_001	Dia 2
+OpsEvents_Event_Decs_21123_001	Dia 3
+OpsEvents_Button_Name_21124_001	Comprar gemas Aeos
+OpsEvents_Event_Decs_21125_001	Apenas gemas Aeos obtidas no menu de compra de gemas Aeos contam.
+OpsEvents_Rule_Decs_21126_001	Durante o evento, você pode comprar qualquer quantidade de gemas Aeos para obter recompensas.\n(Gemas Aeos obtidas em bônus não contam)
+OpsEvents_Item_Name_21127_Common_001	Moeda especial da primeira recarga
+OpsEvents_Item_Name_21128_001	Moeda Misteriosa
+OpsEvents_Event_Decs_21129_Common_001	Começou o Evento Picolé da Sorte!\nConclua missões específicas durante o evento para obter um determinado número de Picolés da Sorte. Você pode comer os Picolés da Sorte para obter recompensas aleatórias. Recompensas adicionais estarão disponíveis com base no número de recompensas já obtidas.\n\nTaxa de oferta das recompensas:\nConjunto [Name:PokemonName Idx="1" ] 2 ×{0}: {1}%\nMáscara ([Name:PokemonName Idx="1" ]) ×{2}: {3}%\nMoeda Aeos ×{4}: {5}%\nMelhorador de Item ×{6}: {7}%\nCupom Aeos ×{8}: {9}%\nMelhorador de Item ×{10}: {11}%\nCupom Aeos ×{12}: {13}%\nCaixa de emblema prata ×{14}: {15}%
+OpsEvents_Rule_Decs_21140_Common_001	Já começou o Desafio Baú de Tesouro!\nVocê pode abrir seus baús de tesouro para receber recompensas aleatórias! É possível fazer a troca por determinados itens com Cupons de Troca de Tesouro, disponíveis ao abrir baús de tesouro!\n\nComo conseguir baús de tesouro\nÉ possível conseguir {0} [Grm:Qty S="baú" P="baús" ] de tesouro ao iniciar uma sessão todos os dias e {2} [Grm:Qty S="baú" P="baús" Idx="2" ] de tesouro ao participar de {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ]. Você pode ter um total de {3} [Grm:Qty S="baú" P="baús" Idx="3" ] de tesouro.\n\nTaxas de obtenção de baús de tesouro\nA probabilidade de obter cada tipo de baú de tesouro é diferente.\nBaú de tesouro (Grau 4): {4}%\nBaú de tesouro (Grau 3): {5}%\nBaú de tesouro (Grau 2): {6}%\nBaú de tesouro (Grau 1): {7}%\n\nMelhoria dos baús de tesouro\nPara melhorar os baús de tesouro, você pode usar cartas de melhoria. Baús de tesouro melhorados ficarão com um grau mais alto.\n\nDesbloqueio dos baús de tesouro\nOs baús de tesouro serão desbloqueados automaticamente após um determinado período. É possível desbloquear apenas um baú por vez. O tempo necessário para desbloquear um baú de tesouro varia de acordo com o grau. Os baús de tesouro só podem ser desbloqueados em ordem.\nVocê pode usar gemas Aeos para reduzir o tempo necessário para desbloquear um baú de tesouro.\nO tempo necessário para desbloquear cada tipo de baú é:\nBaú de tesouro (Grau 4): {11} [Grm:Qty S="hora" P="horas" Idx="11" ]\nBaú de tesouro (Grau 3): {10} [Grm:Qty S="hora" P="horas" Idx="10" ]\nBaú de tesouro (Grau 2): {9} [Grm:Qty S="hora" P="horas" Idx="9" ]\nBaú de tesouro (Grau 1): {8} [Grm:Qty S="hora" P="horas" Idx="8" ]\n\nRecompensas dos baús de tesouro\nBaú de tesouro (Grau 4)\nRecompensa garantida: {12} ×{13}\n{14} ×{15}: {16}%\n{17} ×{18}: {19}%\n{20} ×{21}: {22}%\n{23} ×{24}: {25}%\n{26} ×{27}: {28}%\n{29} ×{30}: {31}%\n{32} ×{33}: {34}%\n{35} ×{36}: {37}%\n{38} ×{39}: {40}%\n\nBaú de tesouro (Grau 3)\nRecompensa garantida: {41} ×{42}\n{43} ×{44}: {45}%\n{46} ×{47}: {48}%\n{49} ×{50}: {51}%\n{52} ×{53}: {54}%\n{55} ×{56}: {57}%\n{58} ×{59}: {60}%\n\nBaú de tesouro (Grau 2)\nRecompensa garantida: {61} ×{62}\n{63} ×{64}: {65}%\n{66} ×{67}: {68}%\n{69} ×{70}: {71}%\n{72} ×{73}: {74}%\n\nBaú de tesouro (Grau 1)\nRecompensa garantida: {75} ×{76}\n{77} ×{78}: {79}%\n{80} ×{81}: {82}%\n{83} ×{84}: {85}%
+OpsEvents_Event_Title_21145_Common_001	Às Margens do Pesadelo - Bônus de Início de Sessão de Suporte
+OpsEvents_Event_Title_21146_Common_001	Às Margens do Pesadelo - Bônus de Início de Sessão de Suporte
+OpsEvents_Event_Title_21147_Common_001	Desafio Coleta de Moedas de Às Margens do Pesadelo
+OpsEvents_Event_Title_21148_Common_001	Tente coletar moedas de Às Margens do Pesadelo!
+OpsEvents_Event_Title_21149_Common_001	Obtenha {0} [Grm:Qty S="moeda" P="moedas" ] de Às Margens do Pesadelo
+OpsEvents_Event_Decs_21161_Common_001	Troca de moedas especiais da primeira recarga
+OpsEvents_Event_Decs_21162_001	Troca de Moeda Misteriosa
+Trainner_Suit_Decs_21276_001	Conjunto Elegante 3
+Trainner_Suit_Decs_21277_001	Conjunto Elegante 3: cabeça
+Trainner_Suit_Decs_21278_001	Conjunto Elegante 3: acessórios
+Trainner_Suit_Decs_21279_001	Conjunto Elegante 3: parte superior e inferior
+Trainner_Suit_Decs_21280_001	Conjunto Elegante 3: meias
+Trainner_Suit_Decs_21281_001	Conjunto Elegante 3: calçados
+Trainner_AvatarFrame_Desc_21075_Common_001	Conjunto Palácio de [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_21064_Common_001	[Name:PokemonName Idx="1" ]: Estilo Palácio
+Pkm_Suit_Banner_21309_001	Estilo Palácio
+OpsEvents_Event_Title_21018_Common_001	Evento Comemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21019_Common_001	Desafio Às Margens do Pesadelo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21020_Common_001	Desafio Às Margens do Pesadelo de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_21021_Common_001	Moeda de Às Margens do Pesadelo
+OpsEvents_Event_Title_21022_Common_001	Troca de Às Margens do Pesadelo
+OpsEvents_Event_Title_21023_Common_001	Troca de Às Margens do Pesadelo
+OpsEvents_Event_Title_21357_Common_001	Você pode participar do evento para obter a licença Unite e Holowear de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Tips_21027_Common_001	Moedas de Às Margens do Pesadelo insuficientes. Não é possível trocar.
+OpsEvents_Event_Tips_21028_Common_001	Trocar {0} [Grm:Qty S="moeda" P="moedas" ] de Às Margens do Pesadelo por {1}?
+OpsEvents_Item_Desc_21032_Common_001	É possível obter ao progredir no Desafio Às Margens do Pesadelo de [Name:PokemonName Idx="1" ] e trocar por recompensas na Troca de Às Margens do Pesadelo.
+OpsEvents_Event_Decs_21358_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%
+OpsEvents_Event_Decs_21359_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%
+OpsEvents_Event_Decs_21360_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%
+OpsEvents_Event_Decs_21361_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%
+OpsEvents_Event_Decs_21362_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%\n{21} ×{22}: {23}%
+OpsEvents_Event_Decs_21363_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%\n{21} ×{22}: {23}%\n{24} ×{25}: {26}%
+OpsEvents_Event_Decs_21364_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%\n{21} ×{22}: {23}%\n{24} ×{25}: {26}%\n{27} ×{28}: {29}%
+Pkm_Skill_Desc_20486_001	O usuário causa dano com um poder sombrio aos Pokémon oponentes designados e aos Pokémon próximos, deixando uma marca neles.\nQuando o usuário causar dano aos Pokémon oponentes marcados, as marcas são removidas e os Pokémon oponentes adormecem.
+Pkm_Skill_Desc_20490_001	O usuário ganha {0} [Grm:Qty S="contador" P="contadores" ] de Trama Maldosa enquanto se movimenta na direção designada.\nÉ possível armazenar no máximo {1} [Grm:Qty S="contador" P="contadores" Idx="1" ] de Trama Maldosa.\nNo próximo ataque básico ou ataque potenciado, o usuário consome todos os contadores de Trama Maldosa e causa dano adicional com base no número de contadores consumidos.\nÉ possível reservar até {2} [Grm:Qty S="uso" P="usos" Idx="2" ] deste movimento.
+Pkm_Skill_Desc_20492_001	Melhoria: reserva {0} [Grm:Qty S="uso" P="usos" ] deste movimento quando um Pokémon oponente adormecer.
+HeldItem_ScoreController_002	Controle de Gol
+BattleItem_Item_Name_20532_002	Controle de Gol

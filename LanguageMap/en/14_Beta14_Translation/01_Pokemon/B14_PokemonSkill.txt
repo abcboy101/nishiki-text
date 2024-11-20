@@ -17,7 +17,7 @@ Pkm_Skill_Desc_19342_001	Has the user charge in the designated direction, dealin
 Pkm_Skill_Desc_19343_001	Increases the user’s Attack, Defense, and basic attack speed for a short time.
 Pkm_Skill_Desc_19344_001	Has the user charge with its horns, dealing damage to opposing Pokémon it hits and shoving them.\nImmediately afterward, the user charges with its horns again and gains a shield.\nWhen the user is in No Retreat formation, it charges power before charging forward with its horns, dealing additional damage to opposing Pokémon it hits based on their max HP.\nWhen the user is in Dispatch formation, the troopers who are away from the column will also charge with their horns, along with the brass.
 Pkm_Skill_Desc_19345_001	Upgrade: Strengthens the effect of the shield granted by this move.
-Pkm_Skill_Desc_19346_001	Has the user switch to No Retreat formation while shoving opposing Pokémon in front of it.\nWhile in No Retreat formation, the user cannot change the direction it’s facing and its movement speed when moving backward is decreased, but its Attack is increased and damage it takes from the front is reduced.\nIf this move is used while the user is in No Retreat formation, the user will switch to Column formation.
+Pkm_Skill_Desc_19346_001	Has the user switch to No Retreat formation while shoving opposing Pokémon in front of it.\nWhile in No Retreat formation, the user cannot change the direction it’s facing and its movement speed is decreased, but its Attack is increased and damage it takes from the front is reduced.\nIf this move is used while the user is in No Retreat formation, the user will switch to Column formation.
 Pkm_Skill_Desc_19347_001	Upgrade: Further increases the user’s Attack and further reduces the damage it takes from the front.
 Pkm_Skill_Desc_19348_001	Has the user attack the designated area with its steel-hard heads, dealing damage and applying a slowing effect to opposing Pokémon it hits, as well as granting itself a shield.\nWhen the user is in No Retreat formation, the move’s range is shortened, but its area of attack is widened. The user’s next {0} basic attacks can be used while it’s moving.\nWhen the user is in Dispatch formation, dispatched troopers return to the column when the user attacks with this move. The returning troopers shove and deal damage to opposing Pokémon they hit on their way back to the column.
 Pkm_Skill_Desc_19349_001	Upgrade: Troopers’ attacks also deal additional damage to opposing Pokémon based on the opposing Pokémon’s max HP.
@@ -25,7 +25,7 @@ Pkm_Skill_Desc_19350_001	Has the user charge in the designated direction, dealin
 Pkm_Skill_Desc_19351_001	Upgrade: Also restores some of the user’s HP when this move hits.
 Pkm_Skill_Desc_19352_001	Has the five troopers run continuously around the brass at great speed, dealing damage and applying a slowing effect to opposing Pokémon they hit.\nWhile this move is being used, damage taken by the troopers is reduced.
 Pkm_Skill_Desc_19353_001	Bulk Up Effect: Attack, Defense, and basic attack speed increased for a short time.
-Pkm_Skill_Desc_19354_001	No Retreat Effect: Attack increased and damage taken from the front reduced. Movement speed decreased when moving backward.
+Pkm_Skill_Desc_19354_001	No Retreat Effect: Attack increased, damage taken from the front reduced, and movement speed decreased.
 Pkm_Skill_Name_19356_001	Hadron Engine
 Pkm_Skill_Name_19357_001	Basic Attack
 Pkm_Skill_Name_19358_001	Thunder Shock
