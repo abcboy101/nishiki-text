@@ -6,6 +6,7 @@ B12_H0.msbt
 B09_System_General.msbt
 B09_System_Achievement.msbt
 B01_SkillEffect.msbt
+B17_System_General.msbt
 B10_WCS.msbt
 B15_H1.msbt
 B08_Battle_Banpick.msbt
@@ -19,6 +20,7 @@ B04_NX_Only.msbt
 B01_System_Error_Code.msbt
 B01_ActivityBase.msbt
 B10_Battle_Video.msbt
+B02_ChinaOnly.msbt
 B10_ActivityBase.msbt
 B10_H7.msbt
 B04_H1.msbt
@@ -33,7 +35,7 @@ B01_H2.msbt
 B14_H6.msbt
 B06_PokemonSkill.msbt
 B05_Battle_General.msbt
-B03_NS_Only.msbt
+B13_H2.msbt
 B02_H3.msbt
 B01_H4.msbt
 B09_ActivityBase.msbt
@@ -49,6 +51,7 @@ B01_System_WatchBattle.msbt
 B01_NPCDialog.msbt
 B06_System_Badge.msbt
 B12_System_General.msbt
+Announcement_FromTIMI.msbt
 B01_TrainerExpGift.msbt
 B05_H3.msbt
 B14_H2.msbt
@@ -56,6 +59,7 @@ B08_ActivityBase.msbt
 B07_System_Game_Mode.msbt
 B13_ActivityBase.msbt
 B02_BattlePass.msbt
+B04_Tobeconfirmed.msbt
 B03_Battle_General.msbt
 B10_H5_System.msbt
 B08_UnlimitedBattle.msbt
@@ -80,6 +84,7 @@ B01_Pokemon_Talent.msbt
 B01_AvatarItem.msbt
 MSTag_ItemName.msbt
 B02_System_Help.msbt
+B17_ActivityBase.msbt
 B01_Passive_Skill.msbt
 B01_System_Settings.msbt
 MSTag_SkillName_temp.msbt
@@ -96,6 +101,7 @@ B06_H3.msbt
 B02_Account.msbt
 B01_System_Login.msbt
 B02_TrainerBase.msbt
+B17_PokemonSkill.msbt
 B16_System_General.msbt
 B09_Battle_General.msbt
 B01_Hint_Info.msbt
@@ -119,6 +125,7 @@ B09_PokemonSkill.msbt
 B01_FashChatText.msbt
 B01_BattleSignalCommunicate.msbt
 B12_H2.msbt
+ChinaOnly.msbt
 B01_AvatarSuit.msbt
 B08_H1.msbt
 MSTag_MapName.msbt
@@ -134,6 +141,7 @@ B05_Guild.msbt
 B01_System_Mail_Text.msbt
 B01_GuideDialog.msbt
 B06_Tutorial.msbt
+B17_H0.msbt
 B14_H4.msbt
 B10_H5_Pkm_Skill.msbt
 B01_BattleNotify.msbt
@@ -141,12 +149,15 @@ B15_ActivityBase.msbt
 B02_Guild.msbt
 B01_Pokemon_Base.msbt
 B10_H6.msbt
+B13_H1.msbt
 B01_SystemUnlock.msbt
 B05_H2.msbt
+B99_Medal.msbt
 B01_System_ReportText.msbt
 B01_Scene_Map.msbt
 B06_Dday0_Hotfix.msbt
 ProgramCodeOnly.msbt
+GM_Command_NotVisibletoPlayer.msbt
 B01_System_Common.msbt
 B06_H2.msbt
 B04_HeldItem.msbt
@@ -171,6 +182,7 @@ B01_System_Friends.msbt
 B02_PokemonSkill.msbt
 B06_ActivityBase.msbt
 B08_PokemonSkill.msbt
+Announcement_Not_Template.msbt
 B03_AvatarItem.msbt
 B08_Guild.msbt
 B01_AiInfoConf.msbt
@@ -217,10 +229,12 @@ B01_Shop.msbt
 B07_System_General.msbt
 B12_H1.msbt
 B02_Battle_General.msbt
+B99_ToBeConfirmed.msbt
 B03_SP_Only.msbt
 B02_BattleNotify.msbt
 B02_Login.msbt
 B10_System_General.msbt
+B03_NS_Only.msbt
 B16_H1.msbt
 B09_H2.msbt
 B07_H2.msbt

@@ -62,7 +62,14 @@ Common_AnyToClose_001	画面をタップして閉じる。
 Settlement_Common_Button_Continue_001	次へ
 System_Update_Failure_Tips_9169_001	データのエラーが検出されました。\nもう一度お試しください。
 System_Update_Failure_Tips_9772_001	データに異常があります。\n詳細はカスタマーサポートにお問い合わせください。
+Login_tips3	根据国家新闻出版署《关于防止未成年人沉迷网络游戏工作的通知》要求，所有网络游戏用户均需使用有效身份信息完成游戏账号的实名注册，未成年玩家将受到防沉迷功能限制。
 Exception_MessageTitle	重大错误
+System_Login_Terms_Title_9747_001	同意用户参与保密协议
+System_Login_Terms_Desc_9748_001	若要游玩《宝可梦大集结》，请先同意用户参与保密协议。
+System_Login_Terms_Text_9749_001	用户参与保密协议
+System_Login_Terms_Tips_9750_001	已同意用户参与保密协议
+System_Login_Terms_Tips_9751_001	请先阅读用户参与保密协议。
+System_Login_Terms_Content_9760_001	本人应腾讯科技（上海）有限公司（以下简称腾讯）邀请，参与本次“产品用户体验测试”，并自愿签署《用户参与保密协议》。\n\n协议涉及的责任与义务如下： \n1、本人在产品体验测试过程中获得的任何资料、数据、图片和信息等必须绝对保密（秘密信息）。未经腾讯书面同意，不得向第三人纰漏、泄露或授权他人使用秘密信息。非因用户参与产品体验及测试目的，亦不得使用秘密信息。 \n2、不得出现针对本次测试的任何评论外发（先游APP和网页端的评论除外），包括但不限于在各类游戏论坛、百度贴吧，在QQ群泄露测试信息，在游戏媒体投稿相关文章等，一经出现立刻取消本次体验测试资格。 \n3、不得出现产品体验测试内容（包括官方Q群号）的任何形式泄露，包括视频直播、截图外发、其他社区发帖等，一经出现取消本次测试资格，情节严重者取消后续一切合作。 \n4、本人保证只可在“必须知晓“的情况下，得知秘密信息，并确保参与体验测试之前，阅读和严格遵守本保密协议。 \n5、本人保护腾讯的资料如同保护自己专有的和敏感性的机密一样。程序如下： \na）在严格“必须知晓”的情况下，限制所有关于腾讯的资料的传递散布。 \nb）文件分类：根据腾讯的通知，所有被腾讯界定为保密和有限制的资料，需要交回腾讯保管或者销毁。 \nc）资料的公开：所有为腾讯研究或者开发的资料，不能泄露给任何个人或者组织。 \n6、如有违反或者可能违反本协议的情况发生，本人应立即通知腾讯。 \n7、若本人有违反本协议规定之情况，即视为违约行为，本人赔偿腾讯因此所受之损害及所失之利益。
 System_BackgroundDownload_Tips_9896_001	Wi-Fi接続中は、ゲームが全画面表示されていなくても、データのダウンロードを続行します。
 System_BackgroundDownload_Tips_9897_001	ダウンロードが完了しました。\n引き続き『Pokémon[Grm:nbsp ]UNITE』をお楽しみください。
 System_BackgroundDownload_Tips_9898_001	Wi-Fiに接続されていないため、バックグラウンドでダウンロードできませんでした。
@@ -75,6 +82,3 @@ System_Launch_Error_Tips_11962_001	ゲームの起動中にエラーが発生し
 System_Preload_Notice_Test_12644_001	This application is a development version.\nLeakage of information can cause serious damage to the project.\nPlease handle information with care.\nThank you for your cooperation.
 System_Preload_Notice_Test_Title_12645_001	Caution
 Login_Global_SuppotID	Support ID:{0}
-System_CDKEY_Error_Input_00001	网络异常，请检查网络稍后重试。错误码:{0}
-VERSION_UPDATE_PREDOWNLOAD_DLC	正在解压预下载资源中，此过程请勿退出游戏......
-VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流量
