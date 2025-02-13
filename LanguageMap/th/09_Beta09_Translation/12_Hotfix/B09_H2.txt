@@ -79,7 +79,7 @@ Pkm_Skill_Desc_14695_001	เมื่อไม่ได้ต่อสู้อ�
 Pkm_Skill_Desc_14696_001	เอฟเฟกต์หลอกลวง:\nเมื่อใช้หลอกลวงขั้นที่สอง แดเมจที่สร้างจะเพิ่มขึ้น
 Pkm_Skill_Desc_14697_001	เอฟเฟกต์ท่ายูไนต์:\nฟื้นฟู HP ของผู้ใช้อย่างต่อเนื่อง
 OpsEvents_Banner_Title_14698_Common_001	ทดลองใช้[Name:PokemonName Idx="1" ]ฟรี และทำภารกิจให้เสร็จสิ้นกัน!
-OpsEvents_Event_Title_14699_001	ภารกิจพิเศษวันโปเกมอนยูไนต์
+OpsEvents_Event_Title_14699_001	ภารกิจพิเศษ\nวันโปเกมอนยูไนต์
 OpsEvents_Event_Title_14700_001	ภารกิจเหรียญสีแพลทินัม 
 OpsEvents_Event_Title_14707_Common_001	คำท้า[Name:PokemonName Idx="1" ]เฟสติวัล
 OpsEvents_Event_Title_14708_Common_001	ภารกิจรับเหรียญสีแพลทินัม
@@ -199,7 +199,7 @@ OpsEvents_Event_Title_15038_001	เดินเล่นกับ[Name:PokemonNa
 OpsEvents_Event_Title_15039_001	สวมหมวก[Name:PokemonName Idx="1" ] แล้วไปเข้าร่วม[Name:PokemonName Idx="2" ]เฟสติวัลกัน!
 OpsEvents_Event_Desc_15040_001	เมื่อรวบรวมชิ้นส่วนใบอนุญาตยูไนต์ได้ {0} ชิ้น\nจะสามารถนำไปแลกใบอนุญาตยูไนต์ใบดังกล่าวได้\nหากมีใบอนุญาตยูไนต์ใบดังกล่าวแล้ว\nจะไม่สามารถแลกได้
 OpsEvents_Event_Title_15041_Common_001	โบนัสล็อกอินที่ระลึก เปิดตัว[Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_15043_001	คำท้าแบตเทิล[Name:PokemonName Idx="1" ]เฟสติวัล
+OpsEvents_Event_Title_15043_001	คำท้าแบตเทิล\n[Name:PokemonName Idx="1" ]เฟสติวัล
 OpsEvents_Task_Desc_15044_001	ชนะแบตเทิลใดก็ได้ {0} ครั้ง ด้วย[Name:PokemonName Idx="1" ]
 OpsEvent_Banner_Title_15046_001	[Name:PokemonName Idx="1" ]เฟสติวัลจะเริ่มขึ้นในไม่ช้า!
 OpsEvent_Banner_Desc_15047_001	เริ่มในอีก: {0} วัน

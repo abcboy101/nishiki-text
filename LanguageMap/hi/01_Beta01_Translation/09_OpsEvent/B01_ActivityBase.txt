@@ -51,8 +51,8 @@ ActivityBase_Fast_Battle_001	{0} क्विक बैटल में भा�
 Banner_Title_Large_2_001	बैटल पास उपलब्ध है!
 Banner_Title_Large_4_002	नया स्टॉक!
 Banner_Title_Large_6_002	नया एनर्जी रिवॉर्ड!
-Banner_Title_2_001	हिप-हॉप स्टाइल: [Name:PokemonName Idx="1" ]प्राप्त हुआ\n
-AvatarSuit_1002000138_Common_001	बेरी स्टाइल: [Name:PokemonName Idx="1" ]
+Banner_Title_2_001	हिप-हॉप स्टाइल [Name:PokemonName Idx="1" ]प्राप्त हुआ\n
+AvatarSuit_1002000138_Common_001	बेरी स्टाइल [Name:PokemonName Idx="1" ]
 Total_Score_Acquired_001	कुल {0} पॉइंट स्कोर करें
 NewbieChallenge_FifthDay_Tips_002	दिन 5 का रिवॉर्ड [Name:PokemonName Idx="1" ] सेट है: एक्सेसरी!
 NewbieChallenge_FourthDay_Tips_002	दिन 4 का रिवॉर्ड [Name:PokemonName Idx="1" ] सेट है: बैग आइटम!
@@ -65,7 +65,7 @@ Banner_PkmStyle_5114_001	हिप-हॉप स्टाइल
 Banner_PkmStyle_5115_001	कैप्टन स्टाइल
 Banner_PkmStyle_5116_001	हीरो स्टाइल
 Banner_PkmStyle_5117_001	पायलट स्टाइल
-Banner_PkmStyle_5118_001	बेरी स्टाइल:
+Banner_PkmStyle_5118_001	बेरी स्टाइल
 Banner_Title_5199_001	बैटल पास उपलब्ध है!
 OpsEvent_Task_5149_Common_001	शिवर सिटी में [Name:PokemonName Idx="1" ] को कुल {0}बार हराएँ 
 OpsEvent_Task_5150_001	शिवर सिटी में गति बदलाव ज़ोन के कुल {0} दुश्मनों को KO करें

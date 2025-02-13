@@ -84,11 +84,11 @@ OpsEvents_Event_Tips_20657_001	早起きは三文の得
 OpsEvents_Event_Tips_20658_001	ラッキーアイス食べて、\n報酬を獲得しよう！
 OpsEvents_Event_Tips_20659_001	本日のミッションはクリア済みです
 OpsEvents_Event_Tips_20660_001	特別アイコン体験ボックス
-OpsEvents_Event_Tips_20667_001	当たりつきラッキーアイスイベントで獲得できます。\n食べるとランダムな報酬がもらえます。
+OpsEvents_Event_Tips_20667_001	当たりつきラッキーアイスイベントで獲得できます。食べるとランダムな報酬がもらえます。
 OpsEvents_Event_Tips_20668_001	宝箱チャレンジ引換所で報酬と引き換えられます。
 OpsEvents_Event_Tips_20669_001	挑戦する
 OpsEvents_Event_Tips_20670_001	{0}を所有
-OpsEvents_Event_Tips_20671_001	1.イベント期間中に指定のミッションをクリアするとラッキーアイスを獲得できます。\n\n2.ラッキーアイスを食べると一定の確率でレア報酬を獲得できます。\n\n3.ラッキーアイスを一定回数食べると累計報酬を獲得できます。\n\n4.ラッキーアイスはイベント終了後もリセットされません。次のイベントで使用できます。
+OpsEvents_Event_Tips_20671_001	1.イベント期間中に指定のミッションをクリアするとラッキーアイスを獲得できます。\n\n2.ラッキーアイスを食べると一定の確率でレア報酬を\n獲得できます。\n\n3.ラッキーアイスを一定回数食べると累計報酬を\n獲得できます。\n\n4.ラッキーアイスはイベント終了後もリセットされません。\n次のイベントで使用できます。
 OpsEvents_Event_Tips_20672_001	当たりつきラッキーアイス
 OpsEvents_Event_Tips_20673_001	ラッキーアイスを食べる
 OpsEvents_Event_Tips_20674_001	早起きは三文の得
@@ -131,7 +131,7 @@ Banner_PkmStyle_20722_001	はくしゃくスタイル
 Banner_PkmStyle_20723_001	しばいスタイル
 Banner_PkmStyle_20724_001	エレガントスタイル
 Trainner_AvatarFrame_Desc_20725_Common_001	ネオストリートスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
-Trainner_AvatarFrame_Desc_20726_Common_001	しばいスタイル[Name:PokemonName Idx="1" ]に\n含まれます
+Trainner_AvatarFrame_Desc_20726_Common_001	しばいスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
 Trainner_Suit_Decs_20728_001	ネオストリートセット
 Trainner_Suit_Decs_20729_001	ネオストリートセット：\nヘアアクセサリー
 Trainner_Suit_Decs_20730_001	ネオストリートセット：\nトップス

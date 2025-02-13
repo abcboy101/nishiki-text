@@ -3,8 +3,8 @@ Pkm_Suit_Name_13451_Common_001	हीरो स्टाइल [Name:PokemonName
 Pkm_Suit_Name_13452_Common_001	राइडर स्टाइल [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_13456_Common_001	नया साल स्टाइल [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_13454_Common_001	टी टाइम स्टाइल\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Desc_13460_Common_001	डार्क हीरो स्टाइल -[Name:PokemonName Idx="1" ] में\nशामिल
-Pkm_Suit_Desc_13461_Common_001	हीरो स्टाइल- [Name:PokemonName Idx="1" ] में \nशामिल
+Pkm_Suit_Desc_13460_Common_001	डार्क हीरो स्टाइल[Name:PokemonName Idx="1" ] में शामिल
+Pkm_Suit_Desc_13461_Common_001	हीरो स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 Pkm_Suit_Banner_13462_001	डार्क हीरो स्टाइल
 Pkm_Suit_Banner_13463_001	हीरो स्टाइल
 Pkm_Suit_Banner_13464_001	राइडर स्टाइल
@@ -67,8 +67,8 @@ Pkm_Skill_Desc_13853_001	2 ड्रैरू को फेंक कर, \nइ�
 Pkm_Skill_Desc_13854_001	क्विक अटैक का इफ़ेक्ट :\nबेसिक अटैक की गति बढ़ जाती है।
 Pkm_Skill_Desc_13856_001	फ़ैंटम फ़ोर्स का इफ़ेक्ट :\nबेसिक अटैक की गति बढ़ जाती है।
 Pkm_Skill_Desc_13857_001	फ़ैंटम फ़ोर्स का इफ़ेक्ट :\nअटैक बढ़ जाता है।
-OpsEvents_Item_Name_13858_Common_001	स्पोर्ट्स यूनाइट स्टाइल ( येलो )\n [Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_13858_Common_002	स्पोर्ट्स यूनाइट स्टाइल ( येलो )\n [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_001	स्पोर्ट्स यूनाइट स्टाइल ( येलो ) [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_13858_Common_002	स्पोर्ट्स यूनाइट स्टाइल ( येलो ) [Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_13922_001	स्टिकर (इवेंट 003)
 OpsEvents_Item_Name_13923_001	स्टिकर (इवेंट 004)
 OpsEvents_Item_Name_13924_Common_001	फ़ेस बैकपैक \n（[Name:PokemonName Idx="1" ]）（{0} दिन）
@@ -97,7 +97,7 @@ System_Trainner_Backgroud_Tips_14222_001	बढ़िया टीमवर्क !
 Battle_Guide_Tips_14227_001	टीम मैच में फ़ुल-फ़्यूरी बैटल अब उपलब्ध है। इस बार के बैटल में इस्तेमाल किए जाने वाले पोकेमॉन को रैंडम में सिलेक्ट करने का नियम लगाया है, इसलिए ज़रूर आजमा कर देखें।
 Battle_Guide_Tips_14228_001	बैटल गाइड
 OpsEvents_Item_Desc_13759_001	हॉलिडे स्टाइल (ब्लू) में शामिल : [Name:PokemonName Idx="1" ]\n
-OpsEvents_Item_Name_13760_001	हॉलिडे स्टाइल (ब्लू)\n [Name:PokemonName Idx="1" ]\n
+OpsEvents_Item_Name_13760_001	हॉलिडे स्टाइल (ब्लू) [Name:PokemonName Idx="1" ]\n
 OpsEvents_Item_Name_14197_001	स्टिकर (रेड टीम)
 OpsEvents_Item_Name_14198_001	फ़्रेम (फ़ुल फ़्यूरी टीम मैच विजेता)
 OpsEvents_Item_Name_14199_001	बैकग्राउंड (फ़ुल फ़्यूरी टीम मैच विजेता)

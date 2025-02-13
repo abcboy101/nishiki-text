@@ -1,0 +1,35 @@
+OpsEvents_Event_Tab_21524_001	Invernal
+OpsEvents_Event_Title_21544_Common_001	Colección [Name:PokemonName Idx="1" ] Jerarca\nde las Sombras (X)
+OpsEvents_Event_Title_21545_Common_001	¡Colección [Name:PokemonName Idx="1" ] Jerarca de las Sombras (X) ya disponible! ¡Puedes conseguir grandes premios en el tiro al premio!
+OpsEvents_BP_Rewards_Desc_21546_001	¡Recompensas especiales de la 20.ª temporada del pase de combate!
+OpsEvents_BP_Rewards_Desc_21549_001	¡Recompensas especiales de la 18.ª temporada del pase de combate!
+OpsEvents_Event_Decs_21550_001	Puedes adquirir una cantidad determinada de gemas Æos desde el menú de compra de gemas Æos para recibir monedas misteriosas en función de cuántas gemas Æos adquieras. Las monedas misteriosas se pueden canjear por recompensas en el canje de monedas misteriosas.
+OpsEvents_Event_Decs_21552_001	No puedes tirar tantas veces seguidas porque no tienes suficientes tiradas.
+Pkm_Skill_Desc_21553_001	Paz Mental: Ataque Especial, Defensa Especial y velocidad de desplazamiento[Grm:nbsp ]↑.
+Pkm_Skill_Desc_21554_001	Maquinación: El siguiente ataque básico inflige daño adicional.
+OpsEvents_Event_Name_21555_Common_001	[Name:ItemName Idx="1" ] (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_Event_Decs_21556_Common_001	Te permite usar [Name:ItemName Idx="1" ] como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Event_Title_21557_Common_001	Pase de evento festivo
+OpsEvents_Event_Title_21558_Common_001	Pase de evento festivo
+OpsEvents_Event_Title_21559_Common_001	Pase de evento festivo
+OpsEvents_Event_Title_21560_Common_001	Misiones
+OpsEvents_Event_Title_21562_Common_001	Colección [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_21563_Common_001	¡Colección [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ] ya disponible! ¡Puedes conseguir grandes premios en el tiro al premio!
+OpsEvents_BP_Rewards_Desc_21564_001	¡Recompensas especiales de la 13.ª temporada del pase de combate!
+OpsEvents_Event_Title_21567_Common_001	Pase de evento de [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_21568_Common_001	Pase de evento de [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_21569_Common_001	Misiones del pase de evento
+OpsEvents_Event_Title_21570_Common_001	Pase de evento de [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_21571_Common_001	¡Puedes recibir a [Name:PokemonName Idx="1" ] Jerarca de las Sombras (Y) sin coste!
+OpsEvents_Event_Decs_21577_Common_001	Puedes conseguir una gran recompensa si tienes a [Name:PokemonName Idx="1" ] Jerarca de las Sombras (X).
+OpsEvents_Event_Title_21548_Common_001	¡Colección [Name:PokemonName Idx="1" ] Teatro Æos ya disponible! ¡Puedes conseguir grandes premios en el tiro al premio!
+OpsEvents_BPTitle_Name_21587_001	Pase sin coste
+OpsEvents_BPTab_Name_21588_001	Recompensas
+OpsEvents_Rule_Decs_21589_001	Con el pase de combate puedes completar misiones de pase de combate a lo largo de la temporada para, así, subir su nivel y recibir las recompensas correspondientes.\n\n1) Misiones:\nMisiones diarias:\nSe reinician cada día a las {0} y las del día anterior dejan de estar disponibles.\n\nMisiones semanales: \nSe reinician cada {1} a las {2}. Cada semana se desbloquearán misiones adicionales a lo largo de la temporada.\n\nMisiones de temporada:\nSe reinician cada temporada. Una vez que acabe la temporada, no podrás recibir las recompensas de las misiones completadas, así que no te olvides de recogerlas.\n\n2) Obtención de pases de combate:\nLos pases prémium y los pases prémium plus pueden adquirirse con gemas Æos. Si no tienes determinadas licencias Unite para la temporada actual, puedes adquirirlas con un descuento como parte del paquete del pase prémium o el paquete del pase prémium plus. Con un pase prémium o un pase prémium plus, al aumentar tu nivel de pase de combate recibirás aún más recompensas, y tendrás la opción de aumentar tu nivel de pase de combate con gemas Æos. Además, si adquieres un pase prémium plus, podrás conseguir niveles extra para tu pase de combate y otras bonificaciones.\n\nCon el pase de combate, tendrás acceso a misiones prémium y recompensas. Las misiones prémium se pueden cambiar actualizándolas, por lo que podrás elegir las misiones que quieras completar.\n\nTen en cuenta que el pase prémium y el pase prémium plus expiran al concluir la temporada, por lo que es necesario obtener uno nuevo al comienzo de la siguiente.
+OpsEvents_Rule_Decs_21591_001	¡Comienza el evento de polos de la suerte!\nDurante el evento, puedes completar las misiones indicadas para recibir una cantidad determinada de polos de la suerte y conseguir recompensas aleatorias al comerlos. También habrá recompensas adicionales disponibles en función del número de recompensas que hayas conseguido. Los polos de la suerte no se reiniciarán cuando concluya este evento y podrán usarse durante el próximo evento.\n\nTasas de aparición de las recompensas:\nConjunto Invernal[Grm:nbsp ]×{0}: {1}[Grm:nbsp ]%\nMonedas Æos[Grm:nbsp ]×{2}: {3}[Grm:nbsp ]%\nFicha potenciadora[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\nCupón Æos[Grm:nbsp ]×{6}: {7}[Grm:nbsp ]%\nFicha potenciadora[Grm:nbsp ]×{8}: {9}[Grm:nbsp ]%\nCupón Æos[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\nCaja de medalla potenciadora de plata[Grm:nbsp ]×{12}: {13}[Grm:nbsp ]%
+System_Bluetooth_Access_Tips_21710_001	Permite que Pokémon[Grm:nbsp ]UNITE acceda a los dispositivos Bluetooth cercanos para poder usarlos en el chat de voz del juego.
+Pkm_Skill_Desc_21216_001	Acumula energía y lanza una piedra de un martillazo a la ubicación seleccionada que inflige daño a los rivales en el lugar del impacto y les aplica un efecto de reducción de la velocidad de desplazamiento. Cuanta más energía acumule y cuanta más potencia tenga el martillo, más lejos podrá lanzar la piedra.
+Pkm_Skill_Desc_21206_001	Al evolucionar, el tamaño de su martillo y el alcance de su ataque básico aumentan. Cada cierto tiempo, su siguiente ataque básico se convierte en un ataque potenciado que inflige daño adicional y recupera PS. Si algún rival lo golpea con un ataque básico, el tiempo de recarga de este ataque potenciado se reduce.
+Trainner_Suit_Decs_21399_Common_002	Conjunto Chubasquero [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainner_Suit_Decs_21404_Common_002	Conjunto Chubasquero [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_22066_001	Regalo especial festivo

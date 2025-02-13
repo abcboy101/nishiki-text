@@ -1,0 +1,35 @@
+OpsEvents_Event_Tab_21524_001	Hangat
+OpsEvents_Event_Title_21544_Common_001	Koleksi Wujud Tuan Kegelapan (X) [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21545_Common_001	Koleksi Wujud Tuan Kegelapan (X) [Name:PokemonName Idx="1" ] hadir!\nAyo dapatkan hadiah mewah ini sekarang juga di Mesin Hadiah!
+OpsEvents_BP_Rewards_Desc_21546_001	Hadiah Spesial Tiket Pertarungan Musim 20!
+OpsEvents_BP_Rewards_Desc_21549_001	Hadiah Spesial Tiket Pertarungan Musim 18!
+OpsEvents_Event_Decs_21550_001	Setelah membeli Permata Aeos seharga yang ditentukan (tidak termasuk pembelian di luar layar pembelian Permata Aeos dalam game), kamu bisa mendapatkan Koin Misterius sesuai dengan total Permata Aeos. Kamu dapat menukarkan Koin Misterius yang didapatkan di Penukaran dengan hadiah.
+OpsEvents_Event_Decs_21552_001	Tidak dapat melakukan undian beruntun karena jumlah undian tidak mencukupi.
+Pkm_Skill_Desc_21553_001	Efek Meditasi: Serangan Khusus, Pertahanan Khusus, dan Kecepatan Gerakan naik.
+Pkm_Skill_Desc_21554_001	Efek Rencana Jahat: Serangan Dasar berikutnya menyebabkan kerusakan tambahan.
+OpsEvents_Event_Name_21555_Common_001	Busana Rental [Name:ItemName Idx="1" ] ({0} hari)
+OpsEvents_Event_Decs_21556_Common_001	[Name:ItemName Idx="1" ] dapat dirental selama {0} hari.
+OpsEvents_Event_Title_21557_Common_001	Tiket Acara Liburan
+OpsEvents_Event_Title_21558_Common_001	Tiket Acara Liburan
+OpsEvents_Event_Title_21559_Common_001	Tiket Acara Liburan
+OpsEvents_Event_Title_21560_Common_001	Misi
+OpsEvents_Event_Title_21562_Common_001	Koleksi [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]
+OpsEvents_Event_Title_21563_Common_001	Koleksi [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ] hadir!\nAyo dapatkan hadiah mewah ini sekarang juga di Mesin Hadiah!
+OpsEvents_BP_Rewards_Desc_21564_001	Hadiah Spesial Tiket Pertarungan Musim 13!
+OpsEvents_Event_Title_21567_Common_001	Tiket Acara [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]
+OpsEvents_Event_Title_21568_Common_001	Tiket Acara [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]
+OpsEvents_Event_Title_21569_Common_001	Misi Tiket Acara
+OpsEvents_Event_Title_21570_Common_001	Tiket Acara [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]
+OpsEvents_Event_Title_21571_Common_001	Dapatkan Wujud Tuan Kegelapan (Y) [Name:PokemonName Idx="1" ] gratis!
+OpsEvents_Event_Decs_21577_Common_001	Jika kamu memiliki Wujud Tuan Kegelapan (X) [Name:PokemonName Idx="1" ], kamu bisa mendapatkan hadiah.
+OpsEvents_Event_Title_21548_Common_001	Koleksi Wujud Takhta Aeos [Name:PokemonName Idx="1" ] hadir!\nAyo dapatkan hadiah mewah ini sekarang juga!
+OpsEvents_BPTitle_Name_21587_001	Tiket Gratis
+OpsEvents_BPTab_Name_21588_001	Hadiah
+OpsEvents_Rule_Decs_21589_001	Dalam Tiket Pertarungan, jika menyelesaikan misi dan meningkatkan level Tiket Pertarungan selama periode musim, kamu dapat menerima hadiah berdasarkan level tersebut.\n\n1. Misi\n\nMisi Harian:\nReset misi dilakukan setiap hari pukul {0}, dan misi hari sebelumnya akan berakhir pada saat itu juga.\n\nMisi Mingguan:\nReset misi dilakukan setiap hari {1} pukul {2}. Selama periode musim, misi tambahan akan dibuka setiap minggunya.\n\nMisi Musiman:\nReset misi dilakukan setiap musim. Jika musim selesai, kamu tidak akan dapat mengambil hadiah dari misi yang sudah selesai, jadi jangan lupa untuk diambil.\n\n2. Pembelian Tiket Pertarungan\n\nTiket Premium atau Tiket Premium Plus dapat dibeli dengan Permata Aeos.\n\nJika belum memiliki Lisensi UNITE tertentu dari musim ini, Lisensi UNITE yang terkait dapat dibeli dengan harga diskon secara set dengan Tiket Premium atau Tiket Premium Plus.\n\nJika memiliki Tiket Premium atau Tiket Premium Plus, kamu dapat menerima lebih banyak hadiah seiring dengan meningkatnya level Tiket Pertarunganmu, serta kamu juga dapat meningkatkan level Tiket Pertarunganmu dengan Permata Aeos.\nKetika membeli Tiket Premium Plus, kamu juga akan mendapatkan bonus level Tiket Pertarungan dan keuntungan lainnya.\n\nTerdapat juga Misi dan Hadiah Premium untuk pemilik Tiket Pertarungan.\nIsi dari Misi Premium dapat diubah dengan kontrol Perbarui. Pilih dan tantanglah misi yang ingin dicoba.\n\n(Tiket Premium dan Tiket Premium Plus menjadi tidak berlaku setelah musim Tiket Pertarungan berakhir dan harus membeli tiket baru setelah musim baru dimulai.)
+OpsEvents_Rule_Decs_21591_001	Acara Es Mujur Berhadiah Diselenggarakan!\nSelama periode acara, kamu bisa mendapatkan sejumlah Es dengan menyelesaikan misi yang ditentukan. Jika Es digunakan, kamu bisa mendapatkan hadiah secara acak dan bisa mendapatkan hadiah tambahan sesuai jumlah hadiah yang didapat.\n(Es Mujur tidak akan direset setelah acara selesai. Es Mujur bisa digunakan di acara selanjutnya.)\n\nPersentase hadiah yang disediakan:\nSetelan Hangat ×{0}: {1}%\nKoin Aeos ×{2}: {3}%\nKit Penguat Item ×{4}: {5}%\nTiket Aeos ×{6}: {7}%\nKit Penguat Item ×{8}: {9}%\nTiket Aeos ×{10}: {11}%\nKotak Medali Perak Acak ×{12}: {13}%
+System_Bluetooth_Access_Tips_21710_001	Mengizinkan Pokémon[Grm:nbsp ]UNITE untuk mengakses perangkat Bluetooth di sekitar. Dengan ini, fitur obrolan suara di dalam game bisa digunakan dengan perangkat Bluetooth.
+Pkm_Skill_Desc_21216_001	Menerbangkan batu dengan palu ke lokasi yang ditunjuk setelah menghimpun tenaga. Menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan yang ada di tempat batu tersebut jatuh. Makin lama durasi menghimpun tenaganya, makin jauh jarak batu yang dapat diterbangkan. Ketika palu menguat, makin jauh jarak batu yang dapat diterbangkan.
+Pkm_Skill_Desc_21206_001	Palunya membesar saat Pokémon ini berevolusi, lalu jangkauan Serangan Dasarnya akan meningkat. Setiap jangka waktu tertentu, terjadi Peningkatan Serangan, kerusakan akan naik, serta HP dipulihkan. Ketika menerima Serangan Dasar dari Pokémon lawan, masa tunggu jurus ini akan dipersingkat.
+Trainner_Suit_Decs_21399_Common_002	Setelan Jas Hujan [Name:PokemonName Idx="1" ]: Atasan dan Bawahan
+Trainner_Suit_Decs_21404_Common_002	Setelan Jas Hujan [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_22066_001	Hadiah Spesial Liburan

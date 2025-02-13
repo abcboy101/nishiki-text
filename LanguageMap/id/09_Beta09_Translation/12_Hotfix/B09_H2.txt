@@ -174,7 +174,7 @@ OpsEvents_Event_Rules_14841_002	1. Mengincar Hadiah\nKamu dapat melempar bola ke
 OpsEvents_Event_Rules_14841_003	1. Mengincar Hadiah\nKamu dapat melempar bola ke hadiah incaran jika kamu memiliki bola yang siap dipakai. Bola yang dilempar akan selalu mengenai target dan barometer akan naik. Akan tetapi, kamu tidak dapat mengincar item (Holowear, dsb.) yang sudah dimiliki.\n\n2. Cara Mendapatkan Bola\nSetelah dilempar, bola akan memasuki masa tunggu selama {0} jam dan tidak dapat dipakai selama periode tersebut. Jika bola yang siap dipakai tidak tersedia, kamu dapat mempersingkat durasi masa tunggunya dengan menggunakan Permata Aeos. Dibutuhkan {2} Permata Aeos untuk setiap {1} menit. Jika durasi masa tunggu kurang dari {3} menit akan dihitung sebagai {4} menit. Mempersingkat durasi masa tunggu dengan Permata Aeos dapat dilkakukan sampai {5} kali sehari.\n\n3. Cara Mendapatkan Hadiah\nTerdapat barometer untuk setiap hadiah. Dengan melempar bola dan mengenai hadiah incaran, barometer akan naik minimal {6}. Kamu bisa mendapatkan hadiahnya jika barometer mencapai MAX. Hadiah yang sama dapat diperoleh sampai {7} kali sehari.\n\n4.  Pembaruan Hadiah\nPembaruan hadiah akan dilakukan setiap hari dan barometer hadiah akan direset saat pembaruan hadiah.
 OpsEvents_Event_Tips_14842_001	Semua hadiah hari ini telah diterima.
 OpsEvents_Event_Tips_14844_001	Hadiah ini telah diperoleh
-OpsEvents_Event_Btn_14845_001	Persingkat masa tunggu
+OpsEvents_Event_Btn_14845_001	Persingkat Masa Tunggu
 OpsEvents_Event_Tips_14846_002	Jumlah frekuensi penyingkatan masa tunggu hari ini: <color=#FF6205>{0}</color>
 OpsEvents_Event_Tips_14847_001	Dapat digunakan lagi
 OpsEvents_Event_Tips_14848_001	Dipersingkat

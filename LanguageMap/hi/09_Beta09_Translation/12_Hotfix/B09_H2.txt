@@ -14,17 +14,17 @@ System_Background_FootNote_14513_001	होम स्क्रीन बैक�
 System_Settings_Option_14517_001	पोकेमॉन जब लेवल बढ़ाए तब का मैसेज
 OpsEvents_Rewards_Desc_14519_Common_001	चेक स्टाइल [Name:PokemonName Idx="1" ] आपके पास हो तो, रिवॉर्ड प्राप्त किए जा सकते है।
 Pkm_Suit_Name_14526_Common_001	डीमन स्टाइल\n[Name:PokemonName Idx="1" ]
-Pkm_Avatar_Frame_Desc_14527_Common_001	डीमन स्टाइल - [Name:PokemonName Idx="1" ] में शामिल
+Pkm_Avatar_Frame_Desc_14527_Common_001	डीमन स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 OpsEvents_Item_Name_14528_Common_001	स्टिकर (डीमन स्टाइल\n[Name:PokemonName Idx="1" ])
 Pkm_Suit_Name_14529_Common_001	ग्रेस स्टाइल\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Desc_14530_Common_001	ग्रेस स्टाइल - [Name:PokemonName Idx="1" ] में शामिल
-Pkm_Suit_Name_14531_001	वैज्ञानिक स्टाइल\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14537_Common_001	जाबाज़ स्टाइल \n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Desc_14530_Common_001	ग्रेस स्टाइल [Name:PokemonName Idx="1" ] में शामिल
+Pkm_Suit_Name_14531_001	वैज्ञानिक स्टाइल [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14537_Common_001	जाबाज़ स्टाइल [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_14541_001	डीमन स्टाइल
 Pkm_Suit_Name_14542_001	ग्रेस स्टाइल
 Pkm_Suit_Name_14543_001	वैज्ञानिक स्टाइल
 Pkm_Suit_Name_14545_001	जाबाज़ स्टाइल
-OpsEvents_Item_Name_14548_Common_001	स्टिकर (चेक स्टाइल\n[Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_14548_Common_001	स्टिकर (चेक स्टाइल [Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_14561_001	स्टिकर (डीमन)
 OpsEvents_Item_Name_14562_001	फ़्रेम (डीमन)
 OpsEvents_Item_Name_14563_001	बैकग्राउंड (डीमन)
@@ -79,7 +79,7 @@ Pkm_Skill_Desc_14695_001	कॉम्बैट में न होने पर
 Pkm_Skill_Desc_14696_001	फ़ाउल प्ले के इफ़ेक्ट :\nफ़ाउल प्ले में दूसरी बार किए जाने नुकसान को बढ़ाया जाता है।
 Pkm_Skill_Desc_14697_001	यूनाइट मूव के इफ़ेक्ट :\nखुद के HP रिकवर करते जाता है।
 OpsEvents_Banner_Title_14698_Common_001	[Name:PokemonName Idx="1" ] के फ़्री ट्रायल को प्राप्त करके, मिशन को पूरा करें।
-OpsEvents_Event_Title_14699_001	पोकेमॉन यूनाइट के दिन का स्पेशल मिशन
+OpsEvents_Event_Title_14699_001	पोकेमॉन यूनाइट वीकेंड का स्पेशल मिशन
 OpsEvents_Event_Title_14700_001	प्लैटिनम मेडल मिशन
 OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ] फ़ेस्टिवल चैलेंज
 OpsEvents_Event_Title_14708_Common_001	प्लैटिनम मेडल प्राप्त मिशन
@@ -156,8 +156,8 @@ OpsEvents_Item_Name_14820_001	कलर कॉन्टैक्ट लेंस
 OpsEvents_Item_Name_14821_001	कलर कॉन्टैक्ट लेंस\n(शाइन ब्राउन)
 OpsEvents_Item_Name_14822_001	हेयर कलर\n(रेड)
 OpsEvents_Item_Name_14823_001	हेयर कलर\n(लाइट पर्पल)
-Pkm_Suit_Name_14824_Common_001	यूनाइट स्टाइल (पिंक)\n[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14825_Common_001	यूनाइट स्टाइल (ग्रीन)\n[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14824_Common_001	यूनाइट स्टाइल (पिंक) [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14825_Common_001	यूनाइट स्टाइल (ग्रीन) [Name:PokemonName Idx="1" ]
 Trainner_Suit_Name_14826_001	डीमन सेट (पीच पिंक)
 Trainner_Suit_Name_14827_001	डीमन सेट (पीच पिंक) :\nटॉप और बॉटम
 Trainner_Suit_Name_14828_001	डीमन सेट (पीच पिंक) :\nहेडवेयर

@@ -9,9 +9,9 @@ OpsEvents_TaskDesc_6749_001	किसी बेस गोल ज़ोन में
 BattlePass_Task_Title__6741_001	सप्ताहिक मिशन
 Chat_Voice_Settlement_Tips_6742_001	यह सेटिंग केवल इसी बैटल पर लागू होगी। आप मेन मेन्यू पर सेटिंग्स में वॉइस चैट को बंद कर सकते हैं।
 OpsEvents_NewVersionForecast_6964_001	दिन {0}
-Pkm_AvatarName_7057_Common_001	सेक्रेड स्टाइल: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7058_Common_001	हिप-हॉप स्टाइल: [Name:PokemonName Idx="1" ]
-Pkm_AvatarName_7061_Common_001	बेडटाइम स्टाइल: [Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7057_Common_001	सेक्रेड स्टाइल [Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7058_Common_001	हिप-हॉप स्टाइल [Name:PokemonName Idx="1" ]
+Pkm_AvatarName_7061_Common_001	बेडटाइम स्टाइल [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Btn_7065_001	टहलने जाइए
 OpsEvents_Task_Tips_7066_001	ईवेंट पूरा करने के लिए आपको बधाई! लीलकाक ख़ुश लग रहा है कि उसे आख़िर तक आपके साथ टहलने का मौका मिला!
 OpsEvents_Task_Tips_7067_001	लीलकाक आराम कर रहा है। फिर से टहलने के लिए कल भी आइए!
@@ -72,9 +72,9 @@ OpsEvents_Item_Name_7334_001	सिल्वर बैज
 OpsEvents_Item_Desc_7334_001	सिल्वर बैज जमा करें और आइटम्स के साथ उनको एक्सचेंज करें।
 OpsEvents_Item_Name_7336_001	गोल्ड बैज
 OpsEvents_Item_Desc_7336_001	गोल्ड बैज जमा करें  और आइटम्स के साथ उनको एक्सचेंज करें।
-Avatar_Frame_Source_7338_Common_001	फ़्रंटियर स्टाइल के साथ शामिल: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7339_001	फ़ैशनेबल स्टाइल के साथ शामिल: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7340_Common_001	सेक्रेड स्टाइल के साथ शामिल: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7338_Common_001	फ़्रंटियर स्टाइल [Name:PokemonName Idx="1" ] में शामिल
+Avatar_Frame_Source_7339_001	फ़ैशनेबल स्टाइल [Name:PokemonName Idx="1" ] में शामिल
+Avatar_Frame_Source_7340_Common_001	सेक्रेड स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 OpsEvents_Task_Title_7341_001	स्वीट लॉग-इन बोनस
 OpsEvents_Task_Title_7342_001	न्यू शेरिफ़ लॉग-इन बोनस
 ActivityBase_TaskName5_002	HP रिकवर करने के लिए कुल {0} सिट्रस [Grm:Qty S="बेरी" P="बेरीज़" ] चुनें 

@@ -6,6 +6,7 @@ B12_H0.msbt
 B09_System_General.msbt
 B09_System_Achievement.msbt
 B01_SkillEffect.msbt
+B17_System_General.msbt
 B10_WCS.msbt
 B15_H1.msbt
 B08_Battle_Banpick.msbt
@@ -17,6 +18,7 @@ B08_ItemNames.msbt
 B06_H1.msbt
 B04_NX_Only.msbt
 B01_System_Error_Code.msbt
+B02_HF2_Skill.msbt
 B01_ActivityBase.msbt
 B10_Battle_Video.msbt
 B10_ActivityBase.msbt
@@ -54,8 +56,10 @@ B05_H3.msbt
 B14_H2.msbt
 B08_ActivityBase.msbt
 B07_System_Game_Mode.msbt
+B06_System_BossRush.msbt
 B13_ActivityBase.msbt
 B02_BattlePass.msbt
+B13_H0.msbt
 B03_Battle_General.msbt
 B10_H5_System.msbt
 B08_UnlimitedBattle.msbt
@@ -80,12 +84,14 @@ B01_Pokemon_Talent.msbt
 B01_AvatarItem.msbt
 MSTag_ItemName.msbt
 B02_System_Help.msbt
-B01_Passive_Skill.msbt
+B17_ActivityBase.msbt
+B06_Battle_General.msbt
 B01_System_Settings.msbt
 MSTag_SkillName_temp.msbt
 B15_System_General.msbt
 B02_PokemonAvatar.msbt
 B02_Pokemon_Base.msbt
+B17_H3.msbt
 B10_Battle_General.msbt
 B10_H0.msbt
 B02_System_Common.msbt
@@ -96,6 +102,7 @@ B06_H3.msbt
 B02_Account.msbt
 B01_System_Login.msbt
 B02_TrainerBase.msbt
+B17_PokemonSkill.msbt
 B16_System_General.msbt
 B09_Battle_General.msbt
 B01_Hint_Info.msbt
@@ -107,6 +114,7 @@ B09_H0.msbt
 B03_H1.msbt
 B02_NS_Only.msbt
 B04_H4.msbt
+B16_ActivityBase.msbt
 B07_System_Achievement.msbt
 B09_Guild.msbt
 B01_H3.msbt
@@ -117,6 +125,7 @@ B04_BattleSignalCommunicate.msbt
 B07_H3.msbt
 B09_PokemonSkill.msbt
 B01_FashChatText.msbt
+B01_Passive_Skill.msbt
 B01_BattleSignalCommunicate.msbt
 B12_H2.msbt
 B01_AvatarSuit.msbt
@@ -134,6 +143,7 @@ B05_Guild.msbt
 B01_System_Mail_Text.msbt
 B01_GuideDialog.msbt
 B06_Tutorial.msbt
+B17_H0.msbt
 B14_H4.msbt
 B10_H5_Pkm_Skill.msbt
 B01_BattleNotify.msbt
@@ -152,17 +162,17 @@ B06_H2.msbt
 B04_HeldItem.msbt
 B09_H1.msbt
 B10_PokemonSkill.msbt
-B13_H0.msbt
+B17_H4.msbt
 B08_Battle_General.msbt
-B06_System_BossRush.msbt
+B17_H2.msbt
 B08_H0.msbt
 B01_RankedMatch.msbt
 B09_H3.msbt
 B08_System_General.msbt
-B06_Battle_General.msbt
+B17_H1.msbt
 B15_PokemonSkill.msbt
 B01_System_Account.msbt
-B16_ActivityBase.msbt
+B02_HF2_Battle.msbt
 B06_System_Account_Delete.msbt
 B07_H4.msbt
 B04_Tutorial.msbt
@@ -189,8 +199,9 @@ B04_Battle_General.msbt
 B01_Active_Skill.msbt
 B08_System_Achievement.msbt
 B01_NS_Only.msbt
-B01_OridinaryTask.msbt
+B02_HF2_System.msbt
 B02_ActivityBase.msbt
+B01_OridinaryTask.msbt
 B04_System_General.msbt
 MSTag_PokemonName.msbt
 B01_HeldItem_Base.msbt

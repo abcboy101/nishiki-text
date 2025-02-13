@@ -67,7 +67,7 @@ OpsEvents_Banner_Title_19044_001	स्टार कोट स्टाइल (�
 OpsEvents_Banner_Title_19045_001	स्टारी नाइट स्टाइल (पर्पल):
 Trainner_AvatarFrame_Desc_19046_Common_001	अंधेरे का शहंशाह स्टाइल (X) :\n[Name:PokemonName Idx="1" ] में शामिल है\n
 Trainner_AvatarFrame_Desc_19047_Common_001	अंधेरे का शहंशाह स्टाइल (Y) :\n[Name:PokemonName Idx="1" ] में शामिल है\n
-Trainner_AvatarFrame_Desc_19048_Common_001	डार्क मैजिक स्टाइल - [Name:PokemonName Idx="1" ] में शामिल
+Trainner_AvatarFrame_Desc_19048_Common_001	डार्क मैजिक स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 OpsEvents_Item_Name_19050_001	बालों का रंग \n(मैजेंटा)
 OpsEvents_Item_Name_19051_001	कलर कॉन्टैक्ट लेंस\n(हल्का ग्रे)
 Trainner_Suit_Name_19052_001	अंधेरे का शहंशाह सेट
@@ -108,11 +108,11 @@ Pkm_Skill_Effect_Tag_18330_001	मूव इफ़ेक्ट
 OpsEvents_Event_Desc_15402_002	60 एऑस जेम से खरीदे जा सकने वाले यूनाइट लाइसेंस <color=#fcff00>(बाकी {0}/{1})</color>
 OpsEvent_Banner_Title_19114_001	एऑस जेम स्पेशल सेल
 OpsEvents_Item_Name_19115_001	कलर कॉन्टैक्ट लेंस\n(शाइनी ब्लू)
-OpsEvents_Event_Title_19136_Common_001	एलिगेंट स्टाइल : [Name:PokemonName Idx="1" ] कलेक्शन
+OpsEvents_Event_Title_19136_Common_001	एलिगेंट स्टाइल [Name:PokemonName Idx="1" ] कलेक्शन
 OpsEvents_Event_Tab_19137_001	प्रीमियम होलोवेयर प्राप्त करने का मौका!
-OpsEvents_Event_Title_19138_Common_001	एलिगेंट स्टाइल : [Name:PokemonName Idx="1" ] कलेक्शन का आगमन!\nशानदार प्राइज़ लेना न भूलें!\n
-Pkm_Suit_Name_19142_Common_001	ओपेरा [Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19147_Common_001	पोर्सिलेन स्टाइल : [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_19138_Common_001	एलिगेंट स्टाइल [Name:PokemonName Idx="1" ] कलेक्शन का आगमन!\nशानदार प्राइज़ लेना न भूलें!\n
+Pkm_Suit_Name_19142_Common_001	ओपेरा स्टाइल [Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19147_Common_001	पोर्सिलेन स्टाइल [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_19152_Common_001	फ़ैशनेबल स्टाइल (मजेंटा) : [Name:PokemonName Idx="1" ]\n
 Pkm_Suit_Name_19153_Common_001	मार्शल आर्ट्स स्टाइल (ग्रीन) : [Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_19154_Common_001	फ़ैशनेबल स्टाइल (डार्क ब्लू) : [Name:PokemonName Idx="1" ]
@@ -121,7 +121,7 @@ OpsEvents_Banner_Title_19159_001	पोर्सिलेन स्टाइल
 OpsEvents_Banner_Title_19163_001	फ़ैशनेबल स्टाइल (मैजेंटा)
 OpsEvents_Banner_Title_19164_001	मार्शल आर्ट्स स्टाइल (ग्रीन)
 OpsEvents_Banner_Title_19165_001	फ़ैशनेबल स्टाइल (डार्क ब्लू)
-Pkm_Avatar_Frame_Desc_19166_Common_001	ओपेरा स्टाइल - [Name:PokemonName Idx="1" ] में शामिल।
+Pkm_Avatar_Frame_Desc_19166_Common_001	ओपेरा स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 OpsEvents_Item_Name_19169_001	हेयर कलर (आसमानी रंग)
 OpsEvents_Item_Name_19170_001	कलर कॉन्टैक्ट लेंस\n(लाइट ब्लू)
 OpsEvents_Item_Name_19171_001	हेयर कलर (पेस्टल ग्रीन)
@@ -135,9 +135,9 @@ Trainner_Suit_Name_19178_001	ओपेरा सेट (ब्लू) : टॉ�
 Trainner_Suit_Name_19179_001	ओपेरा सेट (पीच पिंक)
 Trainner_Suit_Name_19180_001	ओपेरा सेट (पीच पिंक) : हेडवेयर
 Trainner_Suit_Name_19181_001	ओपेरा सेट (पीच पिंक) : टॉप और बॉटम
-OpsEvents_Event_Title_19182_Common_001	ऑरोरा स्टाइल : [Name:PokemonName Idx="1" ] कलेक्शन
+OpsEvents_Event_Title_19182_Common_001	ऑरोरा स्टाइल [Name:PokemonName Idx="1" ] कलेक्शन
 OpsEvents_Event_Tab_19183_001	प्रीमियम होलोवेयर प्राप्त करने का मौका!
-OpsEvents_Event_Title_19184_Common_001	ऑरोरा स्टाइल : [Name:PokemonName Idx="1" ] कलेक्शन अब उपलब्ध!\nशानदार प्राइज़ लेना न भूलें!\n
+OpsEvents_Event_Title_19184_Common_001	ऑरोरा स्टाइल [Name:PokemonName Idx="1" ] कलेक्शन अब उपलब्ध!\nशानदार प्राइज़ लेना न भूलें!
 OpsEvents_Event_Rule_19185_001	इवेंट के दौरान 4 रंग की पंखुड़ी जमा कर,\nम्यास्काफ़्लोरा का यूनाइट लाइसेंस प्राप्त करें!\n\n1. इवेंट के दौरान चैलेंज मिशन को पूरा कर \n4 रंग की {0} पंखुड़ियाँ जमा करने पर, यूज़र को स्वतः ही\nम्यास्काफ़्लोरा का यूनाइट लाइसेंस मिल जाएगा।\n\n2. पंखुड़ी जमा करने वाले मिशन कई स्टेज में बटें हुए हैं।\nपहली स्टेज के मिशन पूरा करने पर, निर्धारित समय पर सारे\nरिवॉर्ड प्राप्त करने पर, नए मिशन अनलॉक होंगे।\n\n3. {1} एऑस जेम से हर रंग की पंखुड़ी खरीदने पर\nआप मिशन पूरा करे बिना ही म्यास्काफ़्लोरा के यूनाइट लाइसेंस\nको प्राप्त कर सकते हैं।\n\n4. इवेंट खत्म होने के बाद बची हुई पंखुडियाँ \n{2}:{3} के दर से एऑस टिकट में बदल जाएँगी।
 OpsEvents_Item_Name_19186_001	होम स्क्रीन बैकग्राउंड (हॉलिडे 2023)
 OpsEvents_Event_Btn_19187_001	चैलेंज
@@ -146,8 +146,8 @@ OpsEvents_Event_Banner_Title_19189_001	आज से इवेंट में �
 OpsEvents_Event_Btn_19190_001	प्राप्त करें
 System_Item_Desc_19191_001	डिस्काउंट वाले एऑस जेम की संख्या
 OpsEvents_Item_Name_19201_001	होम स्क्रीन बैकग्राउंड (हॉलिडे)
-Pkm_Suit_Name_19202_Common_001	अंधेरे का शहंशाह स्टाइल : [Name:PokemonName Idx="1" ]
-Trainner_AvatarFrame_Desc_19203_Common_001	अंधेरे का शहंशाह स्टाइल - [Name:PokemonName Idx="1" ] में शामिल
+Pkm_Suit_Name_19202_Common_001	अंधेरे का शहंशाह स्टाइल [Name:PokemonName Idx="1" ]
+Trainner_AvatarFrame_Desc_19203_Common_001	अंधेरे का शहंशाह स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 OpsEvents_Item_Name_19204_Common_001	अंधेरे का शहंशाह स्टाइल [Name:PokemonName Idx="1" ] होलोवेयर बॉक्स
 OpsEvents_Item_Desc_19205_Common_001	खोलने पर होलोवेयर प्राप्त कर सकते हैं :\nअंधेरे का शहंशाह स्टाइल (X) [Name:PokemonName Idx="1" ] और \nअंधेरे का शहंशाह स्टाइल (Y) [Name:PokemonName Idx="1" ]
 OpsEvents_Task_Title_19206_001	बोनस मिशन

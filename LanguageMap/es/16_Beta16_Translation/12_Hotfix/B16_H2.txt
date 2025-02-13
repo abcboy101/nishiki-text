@@ -42,16 +42,16 @@ OpsEvents_Item_Name_21096_001	Color de pelo verde menta
 Trainner_AvatarFrame_Desc_21098_Common_001	Incluido con [Name:PokemonName Idx="1" ] Vanguardista.
 OpsEvents_Item_Name_21099_001	Lentillas de Halloween
 OpsEvents_Item_Name_21100_001	Lentillas florales
-OpsEvents_Event_Decs_21101_Common_001	1. Durante el evento, puedes completar misiones para reunir monedas de [Name:ItemName Idx="1" ].\n\n2. Puedes canjear las monedas de [Name:ItemName Idx="2" ] por recompensas en el canje de [Name:ItemName Idx="2" ].\n\n3. Las monedas de [Name:ItemName Idx="3" ] solo son válidas durante cierto tiempo. Una vez que caduquen, desaparecerán automáticamente.
+OpsEvents_Event_Decs_21101_Common_001	1. Durante el evento, puedes completar misiones para reunir monedas [Name:ItemName Idx="1" ].\n\n2. Puedes canjear las monedas [Name:ItemName Idx="2" ] por recompensas en el canje [Name:ItemName Idx="2" ].\n\n3. Las monedas [Name:ItemName Idx="3" ] solo son válidas durante cierto tiempo. Una vez que caduquen, desaparecerán automáticamente.
 OpsEvents_Event_Name_21102_001	Palacio
-OpsEvents_Event_Tab_21103_Common_001	Evento de [Name:ItemName Idx="1" ]
-OpsEvents_Event_Tab_21104_Commo_001	Desafíos de [Name:ItemName Idx="1" ]
-OpsEvents_Event_Tab_21106_Commo_001	Canje de [Name:ItemName Idx="1" ]
-OpsEvents_Event_Tab_21107_Commo_001	Canje de [Name:ItemName Idx="1" ]
-OpsEvents_Event_Tab_21108_Commo_001	Moneda de [Name:ItemName Idx="1" ]
-OpsEvents_Event_Tab_21109_Commo_001	Se puede conseguir al completar desafíos de [Name:ItemName Idx="1" ] y puede canjearse por recompensas en el canje de [Name:ItemName Idx="1" ].\n
-OpsEvents_Event_Tab_21110_Commo_001	No puedes canjearlo porque no tienes suficientes monedas de [Name:ItemName Idx="1" ].
-OpsEvents_Event_Tab_21111_Commo_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] de [Name:ItemName Idx="1" ] por {1}?
+OpsEvents_Event_Tab_21103_Common_001	Evento [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21104_Commo_001	Desafíos [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21106_Commo_001	Canje [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21107_Commo_001	Canje [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21108_Commo_001	Moneda [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_21109_Commo_001	Se puede conseguir al completar desafíos [Name:ItemName Idx="1" ] y puede canjearse por recompensas en el canje [Name:ItemName Idx="1" ].
+OpsEvents_Event_Tab_21110_Commo_001	No puedes canjearlo porque no tienes suficientes monedas [Name:ItemName Idx="1" ].
+OpsEvents_Event_Tab_21111_Commo_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] [Name:ItemName Idx="1" ] por {1}?
 OpsEvents_Event_Title_21112_001	Bonificación por acumulación de gemas Æos
 OpsEvents_Event_Title_21113_001	Bonificación por acumulación de gemas Æos
 OpsEvents_Event_Title_21114_001	¡Puedes recibir recompensas en función de cuántas gemas Æos compres!
@@ -64,7 +64,7 @@ OpsEvents_Event_Decs_21121_001	Día 1
 OpsEvents_Event_Decs_21122_001	Día 2
 OpsEvents_Event_Decs_21123_001	Día 3
 OpsEvents_Button_Name_21124_001	Comprar gemas Æos
-OpsEvents_Event_Decs_21125_001	Solo contarán las gemas Æos que hayan sido compradas a través del menú de compras.
+OpsEvents_Event_Decs_21125_001	Solo contarán las gemas Æos que hayas adquirido desde el menú de compra de gemas Æos.
 OpsEvents_Rule_Decs_21126_001	Durante el evento, podrás obtener recompensas al comprar gemas Æos. (No contarán las gemas Æos recibidas como recompensa)
 OpsEvents_Item_Name_21127_Common_001	Moneda especial por la primera recarga\n
 OpsEvents_Item_Name_21128_001	Moneda misteriosa

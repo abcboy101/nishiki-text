@@ -76,7 +76,7 @@ OpsEvents_ItemDesc_6259_002	यूज़र को आगे बढ़ाकर उन
 OpsEvents_Item_Skill_Effect_6261_001	पिघलने की गति में बढ़ाव
 OpsEvents_ItemName_6262_001	प्रेज़ेंट
 OpsEvents_ItemName_6263_001	Big Present
-Banner_Title_5665_001	आर्मर स्टाइल: [Name:PokemonName Idx="1" ]
+Banner_Title_5665_001	आर्मर स्टाइल [Name:PokemonName Idx="1" ]
 OpsEvents_Title_6216_001	टोटल स्कोर चैलेंज
 OpsEvents_Title_6218_001	स्पेशल गिफ़्ट
 OpsEvents_Title_6219_001	Daily Collection Missions
@@ -163,8 +163,8 @@ OpsEvents_Task_Desc_7053_001	रैंक मैचों में कुल {0
 OpsEvents_Task_Desc_7054_001	रैंक मैचों में कुल{0} [Grm:Qty S="असिस्ट" P="असिस्ट्स" ] बनाएँ
 OpsEvents_Task_Desc_7055_001	रैंक मैचों में दुश्मन टीम के कुल {0} पोकेमॉन को हराएँ
 Avatar_Frame_Source_7343_001	डार्क सूट स्टाइल के साथ शामिल:[Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7344_001	हॉलिडे स्टाइल के साथ शामिल: [Name:PokemonName Idx="1" ]
-Avatar_Frame_Source_7345_001	केक स्टाइल के साथ शामिल: [Name:PokemonName Idx="1" ]
+Avatar_Frame_Source_7344_001	हॉलिडे स्टाइल [Name:PokemonName Idx="1" ] में शामिल
+Avatar_Frame_Source_7345_001	केक स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 OpsEvents_Items_Desc_General_001	रिवॉर्ड पाने के लिए जमा करें।
 OpsEvents_TaskName_6635_002	यादगार गिफ़्ट
 OpsEvents_TaskDesc_6635_002	 Pokémon[Grm:nbsp ]UNITE खेलने के लिए धन्यवाद! आपकी यादगार गिफ़्ट संलग्न है और क्लेम करने के लिए तैयार है।

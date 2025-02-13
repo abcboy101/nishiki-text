@@ -53,8 +53,8 @@ System_Download_Tips_5187_001	{0}MBの更新データをダウンロードする
 Operation_System_Cancel_001	キャンセル
 Login_ServerNoOpen_Tips_001	サーバーオープン前です。\nオープン通知をお待ちください。
 Login_ServerNoOpen_Tips_002	サーバーメンテナンス中です。\nオープン通知をお待ちください。
-Text_DmgNum_Split	,
-Text_Num_Split	,
+Text_DmgNum_Split	,_其它类别数字千分符
+Text_Num_Split	,_货币数字千分符
 Common_AnyToContinue_NS_001	任意のボタンを押して続行
 System_Return_Tips_SPOnly_7056_001	この画面では「戻る」ボタンを使用できません。
 System_Return_Tips_6337_001	もう一度タップするとゲームを終了します。

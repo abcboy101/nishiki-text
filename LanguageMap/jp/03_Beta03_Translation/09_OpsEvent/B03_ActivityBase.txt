@@ -21,7 +21,7 @@ OpsEvent_Item_SkillName_6102_001	ゆきだま
 OpsEvent_Item_SkillName_6104_001	リターンスモーク
 OpsEvent_Item_SkillName_6106_001	かいふくボム
 OpsEvent_My_Info_5872_001	ホリデーライト
-OpsEvent_Name_5870_001	チャレンジミッション
+OpsEvent_Name_5870_001	チャレンジ\nミッション
 OpsEvent_Progress_Tips_5903_001	フォトの中のシルエットに変化が起きたぞ…!?
 OpsEvent_Redirect_Option_5819_001	ホリデーアイテム 販売中！
 OpsEvent_Reward_Name_5890_001	プレゼント
@@ -44,7 +44,7 @@ OpsEvent_TaskDesc_5686_001	フレンドに{0}回チャットを送信しよう
 OpsEvent_TaskDesc_5687_001	ユナイトサークルに{0}か所入団しよう
 OpsEvent_TaskDesc_5688_001	フレンドのバトルを{0}回観戦しよう
 OpsEvent_TaskDesc_5689_001	トレーナーフォトを{0}回更新しよう
-OpsEvent_TaskDesc_5691_001	エナジーリワードでエナジーを {0}回転送しよう
+OpsEvent_TaskDesc_5691_001	エナジーリワードでエナジーを{0}回転送しよう
 EventCenter_Task_6051_001	それぞれ違う型のポケモンでバトルに{0}回参加しよう
 OpsEvent_Item_SkillDesc_6096_001	狙った相手チームのポケモンと位置を入れ替え、\nそのポケモンの移動速度を少しのあいだ下げる。\nまた、自分に少しのあいだシールド効果を付与する。
 OpsEvent_Item_SkillDesc_6096_002	少しのあいだ、命中した相手のポケモンの\n移動速度を下げた後、自分と位置を入れ替える。
@@ -148,7 +148,7 @@ OpsEvents_TaskDesc_6593_001	バトルのとっくんミッションをクリア�
 Banner_ItemDesc_6594_001	ホリデースタイル\n[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]、[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 Banner_ItemDesc_6595_001	コックスタイル-[Name:PokemonName Idx="1" ]\nコックセット
 OpsEvents_Amount_Tips_6625_001	集めた数
-OpsEvent_Name_6624_001	デイリーミッション
+OpsEvent_Name_6624_001	デイリー\nミッション
 EventCenter_EventDesc_6041_001	ユナイトバトルに参加して雪の結晶を集めると、フォト内で\nシルエットに隠されている部分が明らかになっていくよ！\n報酬も目指してがんばろう！たくさん雪の結晶を集めて、\nフォトを完成させるんだ！\n\n獲得できる雪の結晶の数は、マップやバトル形式によって\n異なります。\n・激戦！ゆきがっせん in ジーヴルシティ：{0}\n・ジーヴルシティ、マールスタジアム、ゼフィオパーク：{1}\n・スタンダードバトル：{2}\n・ランクマッチ：{3}\n1日に獲得できる雪の結晶は{4}個までです。
 Banner_Title_7043_001	ホリデースタイル
 System_Shop_TagName_7044_001	人気

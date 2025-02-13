@@ -9,14 +9,14 @@ OpsEvents_Item_Name_18839_001	Bola de Festas
 OpsEvents_Event_Rule_Desc_18840_001	Durante o período do evento, você pode obter {0} [Grm:Qty S="Bola" P="Bolas" ] de Festas todos os dias sem nenhum custo, até o máximo de {1} Bolas de Festas. Você pode usar as Bolas de Festas somente nas coleções designadas e no mesmo dia em que as obtiver, uma vez que elas serão zeradas no dia seguinte após obtê-las.
 OpsEvents_Event_Tips_18841_001	Número de Bolas de Festas obtidas: <color=#ff5215>{0}</color>/{1}
 OpsEvents_Event_Tips_18842_001	Você obteve Bolas de Festas. Você pode usar Bolas de Festas somente no mesmo dia em que as obtiver. Elas serão zeradas no dia seguinte. Use suas Bolas de Festas na Máquina de Prêmios o mais rápido possível.
-OpsEvents_Event_Tab_Name_18843_001	Desafio Solo
-OpsEvents_Event_Title_18844_001	Desafio Solo
+OpsEvents_Event_Tab_Name_18843_001	Desafio Individual
+OpsEvents_Event_Title_18844_001	Desafio Individual
 OpsEvents_Event_Title_18845_001	Você pode concluir missões em batalhas com a IA para conseguir recompensas!
 OpsEvents_Event_Tips_18847_001	Você não pode participar de desafios solo enquanto fizer parte de uma equipe.
 OpsEvents_Task_Tips_18848_001	{0}/{1}
 OpsEvents_Events_Tips_18849_001	Essa dificuldade não está disponível.
 OpsEvents_Task_Tips_18850_001	Você já concluiu as missões diárias de hoje.\nElas são atualizadas todos os dias, volte amanhã para mais!
-OpsEvents_Item_Name_18851_001	Ficha do Desafio Solo
+OpsEvents_Item_Name_18851_001	Ficha do Desafio Individual
 OpsEvents_Event_Rule_Desc_18858_001	Durante o período do evento, você pode obter 10 Bolas de Festas todos os dias sem nenhum custo, até o máximo de 100.
 OpsEvents_Event_Tips_18859_001	Você pode obter {0} [Grm:Qty S="Bola" P="Bolas" ] de Festas hoje.
 OpsEvents_Event_Tips_18860_001	Aguarde até os preços serem atualizados.
@@ -46,7 +46,7 @@ OpsEvents_Event_Purchase_Title_18907_001	Obter Pétalas
 OpsEvents_Event_Purchase_Tips_18908_001	Coletadas
 OpsEvents_Event_Purchase_Desc_18909_001	Custo da unidade:
 OpsEvents_Event_Purchase_Desc_18910_001	Total:
-OpsEvents_Item_Desc_18911_001	Você pode obter recompensas com base no número de Fichas do Desafio Solo que tiver conseguido.
+OpsEvents_Item_Desc_18911_001	Você pode obter recompensas com base no número de Fichas de Desafio Individual que tiver conseguido.
 OpsEvents_Event_Tips_18912_001	Promoção de Inverno a todo vapor!
 OpsEvents_Event_Tab_Name_18913_001	Evento do Mágico
 OpsEvents_Event_Title_18919_001	Loja da Promoção de Inverno já disponível!
@@ -155,5 +155,5 @@ OpsEvents_Task_Title_19207_001	Missões de Desafio
 OpsEvents_Task_Tips_19208_001	Concluída
 OpsEvents_Task_Tips_19209_001	As missões bônus serão desbloqueadas amanhã
 OpsEvents_Event_Desc_19216_001	Temos uma promoção especial para Novatos em andamento para os Treinadores Novatos.\nDurante a promoção, você pode obter {2} das {1} licenças Unite selecionadas por {0} [Grm:Qty S="gema" P="gemas" ] Aeos.\nA promoção não estará mais disponível {3} dias após a conta ter sido criada.
-OpsEvents_Event_Tab_19218_001	Desafio Solo
+OpsEvents_Event_Tab_19218_001	Desafio Individual
 OpsEvents_Task_Desc_19219_001	Progresso: {0}/{1}

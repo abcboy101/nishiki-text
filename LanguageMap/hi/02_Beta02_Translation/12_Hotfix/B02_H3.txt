@@ -44,9 +44,9 @@ OpsEvent_Guide_Tips_5842_001	Throw pumpkins onto Pokémon’s heads. Pokémon wh
 OpsEvent_Guide_Tips_5842_002	पम्पकिन को विरोधी पोकेमॉन के सिर पर पहनाते हैं। जिस विरोधी पोकेमॉन को पम्पकिन पहनाया जाता है वह थोड़े समय के लिए अपने मूव नहीं इस्तेमाल कर पाएंगे और फिर से इस्तेमाल करने के लिए उन्हें कुछ समय इंतज़ार करना पड़ेगा।\nवाइल्ड पोकेमॉन को हिट करने पर ये मूव उन्हें नुकसान पहुंचाता है और वे कुछ समय के लिए हिल नहीं पाते । उसके ऊपर, पम्पकिन थ्रो का कूलडाउन समय भी कम हो जाता है।
 OpsEvent_Guide_Tips_5844_001	Has the user barrel in the designated direction, shoving any opposing Pokémon it hits.
 OpsEvent_Guide_Tips_5844_002	यूज़र निर्धारित दिशा में बहुत तेज़ी से आगे बढ़ता है और टकराने वाले पोकेमॉन को धक्का देकर उड़ा देता है।\nविरोधी पोकेमॉन को हिट करने पर पम्पकिन पहनने का समय कम हो जाता है।
-Avatar_ItemName_5845_001	एक्सपर्ट स्टाइल: [Name:PokemonName Idx="1" ]
-Avatar_ItemName_5846_Common_001	सनशाइन स्टाइल: [Name:PokemonName Idx="1" ]
-Avatar_ItemName_5847_001	श्राइन स्टाइल: [Name:PokemonName Idx="1" ]
+Avatar_ItemName_5845_001	एक्सपर्ट स्टाइल [Name:PokemonName Idx="1" ]
+Avatar_ItemName_5846_Common_001	सनशाइन स्टाइल [Name:PokemonName Idx="1" ]
+Avatar_ItemName_5847_001	श्राइन स्टाइल [Name:PokemonName Idx="1" ]
 Avatar_ItemName_5848_001	सनशाइन सेट
 Avatar_ItemName_5849_001	सनशाइन सेट: हेडवेयर
 Avatar_ItemName_5850_001	सनशाइन सेट: टॉप और बॉटम
@@ -81,7 +81,7 @@ AvatarSuit_Name_6445_001	एक्सप्लोरर सेट
 AvatarSuit_Name_6446_001	मास्क्ड सेट: इनरवेयर
 AvatarSuit_Name_6447_001	एक्सप्लोरर सेट: बॉटम
 AvatarSuit_Name_6448_001	एक्सप्लोरर सेट: जूते
-AvatarSuit_Frame_Source_6460_001	सनशाइन स्टाइल के साथ शामिल: [Name:PokemonName Idx="1" ]
+AvatarSuit_Frame_Source_6460_001	सनशाइन स्टाइल [Name:PokemonName Idx="1" ] में शामिल
 AvatarSuit_Name_6461_001	छोटी आस्तीन वाली शर्ट डिज़ाइन करें (सनशाइन)
 AvatarSuit_Name_6462_001	डिज़ाइन बोर्ड शॉर्ट्स (सनशाइन)
 AvatarSuit_Name_6463_001	रबर सैंडल (व्हाइट)
