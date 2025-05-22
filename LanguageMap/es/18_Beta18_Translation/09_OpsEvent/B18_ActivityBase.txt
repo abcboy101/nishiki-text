@@ -1,0 +1,79 @@
+OpsEvents_Event_Decs_21711_001	Durante el evento, participa en combates con los Pokémon indicados y gana {0} [Grm:Qty S="vez" P="veces" ] para completar el desafío. Ten en cuenta que los combates personalizados, los combates brigada y los combates custodia no sirven.\n¡Completa el desafío con {1} Pokémon para obtener todas las recompensas!
+Pkm_Avatar_Name_21765_Common_001	[Name:PokemonName Idx="1" ] Leyenda
+OpsEvents_Banner_Title_21769_001	Leyenda
+Trainner_AvatarFrame_Desc_21770_Common_001	Incluido con [Name:PokemonName Idx="1" ] Leyenda.
+Trainner_Suit_Decs_21771_001	Conjunto Leyenda [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_21772_001	Conjunto Leyenda [Name:PokemonName Idx="1" ]: cabeza
+Trainner_Suit_Decs_21773_001	Conjunto Leyenda [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainner_Suit_Decs_21774_001	Conjunto Leyenda [Name:PokemonName Idx="1" ]: accesorio
+Trainner_Suit_Decs_21775_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Rojo)
+Trainner_Suit_Decs_21776_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Rojo): cabeza
+Trainner_Suit_Decs_21777_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Rojo): cuerpo entero
+Trainner_Suit_Decs_21778_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Rojo): accesorio
+Trainner_Suit_Decs_21779_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Cian)
+Trainner_Suit_Decs_21780_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Cian): cabeza
+Trainner_Suit_Decs_21781_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Cian): cuerpo entero
+Trainner_Suit_Decs_21782_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Cian): accesorio
+Trainner_Suit_Decs_21783_001	Lentillas avellana
+Trainner_Suit_Decs_21784_001	Color de pelo amatista
+Trainner_Suit_Decs_21785_001	Lentillas del Día de Pokémon 2025
+OpsEvents_GemSales_Tab_21794_001	Oferta especial de gemas Æos del Finde Pokémon[Grm:nbsp ]UNITE
+OpsEvents_GemSales_Title_21795_001	¡Gemas Æos en oferta!
+OpsEvents_Event_Title_21797_Common_001	Evento conmemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21798_Common_001	Desafío torrente glacial de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21799_Common_001	Desafío torrente glacial de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_21800_Common_001	Moneda torrente glacial
+OpsEvents_Event_Title_21802_Common_001	Canje torrente glacial
+OpsEvents_Event_Title_21803_Common_001	Canje torrente glacial
+OpsEvents_Event_Decs_21804_001	1. Al participar en el desafío torrente glacial de [Name:PokemonName Idx="1" ], puedes obtener monedas torrente glacial, que se pueden canjear por recompensas en el canje torrente glacial.\n\n2. Las monedas torrente glacial solo son válidas durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Decs_21805_001	No puedes canjearlo porque no tienes suficientes monedas torrente glacial.
+OpsEvents_Event_Decs_21806_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] torrente glacial por {1}?
+OpsEvents_Event_Decs_21809_001	Se puede conseguir al avanzar en el desafío torrente glacial de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje torrente glacial.
+OpsEvents_Event_Rules_21810_Common_001	Obtén la licencia Unite de [Name:PokemonName Idx="1" ] durante el evento.
+OpsEvents_Event_Title_21813_001	Premio de apoyo por iniciar sesión: torrente glacial
+OpsEvents_Event_Title_21814_001	Premio de apoyo por iniciar sesión: torrente glacial
+OpsEvents_Event_Title_21815_001	Desafío de recolección de monedas torrente glacial
+OpsEvents_Event_Title_21816_001	¡Intenta reunir monedas torrente glacial!
+OpsEvents_Event_Title_21817_001	Obtén {0} moneda[Grm:Qty P="s" ] torrente glacial
+OpsEvents_Event_Decs_21818_001	Durante el evento, ¡avanza por el mapa y reúne monedas torrente glacial!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando monedas Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta" Idx="1" ] {1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas torrente glacial que consigas al final de cada mapa es aleatoria:\n{3} moneda[Grm:Qty P="s" Idx="3" ] torrente glacial: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] torrente glacial: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} dado[Grm:Qty P="s" Idx="9" ] adicionales en el premio de apoyo por iniciar sesión: torrente glacial y en el desafío de recolección de monedas torrente glacial.
+OpsEvents_Event_Title_21819_001	¡Puedes participar en el desafío torrente glacial de [Name:PokemonName Idx="1" ] para obtener la licencia Unite de [Name:PokemonName Idx="2" ] y otras recompensas!
+OpsEvents_Event_Tab_21823_001	¡El Estadio Maremagno vuelve a estar disponible!
+OpsEvents_Event_Tab_21824_001	Evento de desafíos Maremagno
+OpsEvents_Event_Tab_21825_001	Desafíos Maremagno
+OpsEvents_Event_Name_21826_001	Participa en {0} [Grm:Qty S="combate clasificatorio" P="combates clasificatorios" ] en el Estadio Maremagno
+OpsEvents_Item_Name_21827_001	Moneda Maremagno
+OpsEvents_Item_Decs_21828_001	Se puede conseguir al completar el evento de desafíos Maremagno.
+OpsEvents_Event_Decs_21829_001	Durante el evento, puedes completar misiones y reunir monedas Maremagno para obtener recompensas.
+OpsEvents_Event_Tab_21831_001	Caja de Regalo de Pugna a 500
+OpsEvents_Event_Title_21832_001	¡Puedes reunir energía Caja de Regalo para abrir Cajas de Regalo!
+OpsEvents_Event_Rules_21833_001	Participa en {0} combate[Grm:Qty P="s" ] (Pugna a 500)
+OpsEvents_Event_Rules_21834_001	Gana {0} combate[Grm:Qty P="s" ] (Pugna a 500)
+OpsEvents_Item_Name_21835_001	Energía Caja de Regalo
+OpsEvents_Item_Decs_21836_001	Se puede conseguir al completar misiones del evento de Pugna a 500.
+OpsEvents_Event_Tab_21837_001	Regalo conmemorativo del Día de Pokémon: Cupón de descuento
+OpsEvents_Event_Title_21838_001	¡Conmemoramos el Día de Pokémon! ¡Puedes usar cupones para obtener artículos en oferta!
+OpsEvents_Event_Title_22174_001	Leyenda
+Trainner_Suit_Name_22196_001	Conjunto Leyenda [Name:PokemonName Idx="1" ]: calzado
+Trainner_Suit_Name_22197_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Rojo): calzado
+Trainner_Suit_Name_22198_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Cian): calzado
+OpsEvents_Event_Desc_22200_001	Duración del torneo
+OpsEvents_Event_Desc_22201_001	Inscripción
+OpsEvents_Item_Name_22204_001	UNITE
+OpsEvents_Item_Desc_22205_001	No se puede usar en este holoatuendo.
+OpsEvents_Item_Desc_22206_001	No tienes este espray efecto del holoatuendo.
+OpsEvents_Item_Desc_22207_001	No tienes recompensas pendientes de recibir.
+Update_Tips_Desc_22216_001	Está disponible la versión más reciente del juego. ¿Quieres actualizar ahora?
+OpsSystem_System_Name_22217_001	Premio por\ncoleccionar holoatuendos
+OpsEvents_Event_Title_22218_001	Espray efecto del holoatuendo ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_22219_001	Premio por compleción
+OpsEvents_Event_Title_22220_001	Temática obscura
+OpsEvents_Event_Desc_22223_001	En posesión
+OpsEvents_Event_Desc_22224_001	Disponible
+OpsEvents_Event_Desc_22225_001	¡Si obtienes los holoatuendos indicados y consigues puntos, puedes desbloquear el espray efecto del holoatuendo  ([Name:ItemName Idx="1" ])!
+OpsEvents_Event_Desc_22226_001	Puntos: {0}
+OpsEvents_Event_Desc_22228_001	No tienes la licencia Unite de este Pokémon.
+Spray_Error_Desc_22238_001	No hay recompensas.
+Shop_Item_Category_22246_001	Fondo de equipo Amigos de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_22247_001	¡El Finde Pokémon[Grm:nbsp ]UNITE se celebrará del día 01/03/2025 al 02/03/2025!
+OpsEvents_Event_Title_22248_001	¡El Finde Pokémon[Grm:nbsp ]UNITE se celebrará del día 05/04/2025 al 06/04/2025!
+OpsEvents_Event_Decs_22249_001	¡Oferta especial en el holoatuendo Esmoquin!

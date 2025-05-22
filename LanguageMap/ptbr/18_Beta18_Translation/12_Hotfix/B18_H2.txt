@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	Finais do NAIC
+OpsEvents_Event_Name_22438_001	Qualificatória de última chance do CMP - APAC Leste
+OpsEvents_Event_Name_22439_001	Qualificatória de última chance do CMP - APAC Oeste
+OpsEvents_Event_Name_22430_001	Qualificatória de Maio do CMP
+OpsEvents_Event_Name_22431_001	Qualificatória de Junho do CMP
+OpsEvents_Banner_Content_22528_001	Já começou a oferta especial da Festa Pikachu!
+OpsEvents_Item_Rewards_22533_Common_001	Conjunto [Name:PokemonName Idx="1" ] (aluguel de {0} dias)
+OpsEvents_Item_Rewards_22534_Common_001	Você pode obter o Conjunto [Name:PokemonName Idx="1" ] como um aluguel de {0} dias.
+Announcement_Banner_Title_22535_001	O Fim de Semana do Pokémon[Grm:nbsp ]UNITE é de 03/05/2025 a 04/05/2025!
+Announcement_Banner_Title_22536_001	O Fim de Semana do Pokémon[Grm:nbsp ] UNITE é de 07/06/2025 a 08/06/2025!
+OpsEvents_Button_Name_22537_001	Ajustes no Equilíbrio
+OpsEvents_Event_Desc_22539_001	Começou o Evento Picolé da Sorte!\nConclua missões específicas durante o evento para obter um determinado número de Picolés da Sorte. Você pode comer Picolés da Sorte para obter recompensas aleatórias. Recompensas adicionais estarão disponíveis com base no número de recompensas que já tiver conseguido.\n(Os Picolés da Sorte não serão perdidos após o evento terminar e podem ser usados no evento seguinte.)\n\nTaxas de oferta das recompensas:\n{0} × {1}: {2}%\n{3} × {4}: {5}%\nMoeda Aeos × {6}: {7}%\nMelhorador de Item × {8}: {9}%\nCupom Aeos × {10}: {11}%\nMelhorador de Item × {12}: {13}%\nCupom Aeos × {14}: {15}%\nCaixa de Emblema Prata × {16}: {17}%
+OpsEvents_Rule_Desc_22540_001	Já começou o Desafio Baú de Tesouro!\nVocê pode abrir seus Baús de Tesouro para receber recompensas aleatórias! É possível fazer a troca por determinados itens com Cupons de Troca de Tesouro, disponíveis ao abrir Baús de Tesouro!\n(Assim que o Desafio Baú de Tesouro terminar, você não poderá mais usar os Cupons de Troca de Tesouro. Eles serão convertidos automaticamente em 10 Cupons Aeos.)\n\nComo conseguir Baús de Tesouro\nÉ possível obter {0} [Grm:Qty S="Baú" P="Baús" ] de Tesouro ao iniciar uma sessão todos os dias e {2} [Grm:Qty S="Baú" P="Baús" Idx="2" ] de Tesouro ao participar de {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ]. Você pode ter até {3} [Grm:Qty S="Baú" P="Baús" Idx="3" ] de Tesouro por vez.\n\nTaxas de obtenção de Baús de Tesouro\nA probabilidade de obter cada tipo de Baú de Tesouro é diferente. Ao conseguir um Baú de Tesouro, você terá as seguintes chances de receber um dos quatro tipos:\nBaú de Tesouro (Grau 4): {4}%\nBaú de Tesouro (Grau 3): {5}%\nBaú de Tesouro (Grau 2): {6}%\nBaú de Tesouro (Grau 1): {7}%\nSe receber quatro Baús de Tesouro consecutivos que não sejam o Baú de Tesouro (Grau 4), você receberá o Baú de Tesouro (Grau 4) na quinta vez.\n\nMelhoria dos Baús de Tesouro\nVocê pode usar cartas de melhoria para melhorar Baús de Tesouro. Os Baús de Tesouro melhorados sobem um grau.\n\nDesbloqueio dos Baús de Tesouro\nOs Baús de Tesouro serão desbloqueados automaticamente após um determinado período. É possível desbloquear apenas um Baú de Tesouro de cada vez. O tempo necessário para desbloquear um Baú de Tesouro varia de acordo com o grau. Os Baús de Tesouro podem ser desbloqueados apenas um após o outro. Você pode usar Gemas Aeos para reduzir o tempo necessário para desbloquear um Baú de Tesouro. O tempo necessário para desbloquear cada tipo de Baú de Tesouro é:\nBaú de Tesouro (Grau 4): {11} [Grm:Qty S="hora" P="horas" Idx="11" ]\nBaú de Tesouro (Grau 3): {10} [Grm:Qty S="hora" P="horas" Idx="10" ]\nBaú de Tesouro (Grau 2): {9} [Grm:Qty S="hora" P="horas" Idx="9" ]\nBaú de Tesouro (Grau 1): {8} [Grm:Qty S="hora" P="horas" Idx="8" ]\n\nRecompensas dos Baús de Tesouro\nBaú de Tesouro (Grau 4)\nRecompensa garantida: {12} × {13}\n{14} × {15}: {16}%\n{17} × {18}: {19}%\n{20} × {21}: {22}%\n{23} × {24}: {25}%\n{26} × {27}: {28}%\n{29} × {30}: {31}%\n{32} × {33}: {34}%\n{35} × {36}: {37}%\n{38} × {39}: {40}%\n{41} × {42}: {43}%\n{44} × {45}: {46}%\n{47} × {48}: {49}%\n{50} × {51}: {52}%\n\nSe os Baús de Tesouro (Grau 4) tiverem sido abertos {53} vezes no total e você não tiver conseguido {54}, as recompensas e as chances de obter cada recompensa ao abrir o próximo Baú de Tesouro (Grau 4) mudarão.\n{55} × {56}: {57}%\n\nBaú de Tesouro (Grau 3)\nRecompensa garantida: {58} × {59}\n{60} × {61}: {62}%\n{63} × {64}: {65}%\n{66} × {67}: {68}%\n{69} × {70}: {71}%\n{72} × {73}: {74}%\n{75} × {76}: {77}%\n{78} × {79}: {80}%\n{81} × {82}: {83}%\n{84} × {85}: {86}%\n{87} × {88}: {89}%\n\nBaú de Tesouro (Grau 2)\nRecompensa garantida: {90} × {91}\n{92} × {93}: {94}%\n{95} × {96}: {97}%\n{98} × {99}: {100}%\n{101} × {102}: {103}%\n{104} × {105}: {106}%\n{107} × {108}: {109}%\n{110} × {111}: {112}%\n{113} × {114}: {115}%\n\nBaú de Tesouro (Grau 1)\nRecompensa garantida: {116} × {117}\n{118} × {119}: {120}%\n{121} × {122}: {123}%\n{124} × {125}: {126}%\n{127} × {128}: {129}%\n{130} × {131}: {132}%
+OpsEvents_Title_Name_22541_001	Durante o evento, de 17/04/2025, às 7h UTC até 19/04/2025, às 23h59 UTC, e no sábado e domingo seguintes, as probabilidades de obter Baús de Tesouro (Grau 3) e Baús de Tesouro (Grau 4) serão muito maiores!
+OpsEvents_Title_Name_22542_001	Durante o evento, de 17/04/2025, às 7h UTC, até 19/04/2025, às 23h59 UTC, e no sábado e domingo seguintes, as probabilidades de obter Baús de Tesouro (Grau 3) e Baús de Tesouro (Grau 4) serão muito maiores! As probabilidades de obter cada grau de baú são:\nBaú de Tesouro (Grau 1): {3}%\nBaú de Tesouro (Grau 2): {2}%\nBaú de Tesouro (Grau 3): {1}%\nBaú de Tesouro (Grau 4): {0}%\nEssas probabilidades aplicam-se apenas aos períodos indicados acima.
+Pkm_Skill_Desc_21248_002	O medidor psíquico do Pokémon carrega com base na distância que percorrer e, quando estiver cheio, o Pokémon ganha um escudo.\nO Pokémon permanece resistente a interferências enquanto o escudo estiver ativo.\nO dano causado pelos movimentos do Pokémon aumenta com base na  sua velocidade de movimento.
+Pkm_Skill_Name_21738_001	Cauda Surfista
+Pkm_Skill_Desc_21739_001	O Pokémon pode usar ataques básicos enquanto se movimenta.\nQuando usar um movimento ou um ataque básico potenciado, o Pokémon avança para a direção designada.
+Pkm_Skill_Name_21740_001	Estática
+Pkm_Skill_Desc_21741_001	Paralisa todos os oponentes próximos por um curto período quando o Pokémon sofrer dano. Esta habilidade entra em recarga após ser ativada.
+Pkm_Skill_Desc_21742_001	Se este Pokémon acertar um Pokémon oponente com um ataque básico ou movimento, o medidor de ataque básico potenciado aumenta em 1.\nQuando o medidor de ataque básico potenciado chegar a 4, o próximo ataque básico do Pokémon se torna um ataque potenciado que causa um dano maior, além de também causar dano aos Pokémon oponentes próximos ao alvo (até 5 Pokémon).
+Pkm_Skill_Name_21743_001	Trovoada de Choques
+Pkm_Skill_Desc_21744_001	Libera eletricidade no Pokémon oponente designado, causando dano aos Pokémon oponentes na área de efeito.\nAlém disso, paralisa os Pokémon oponentes por um curto período.
+Pkm_Skill_Name_21745_001	Onda de Trovão
+Pkm_Skill_Desc_21746_001	Lança uma descarga elétrica na direção designada, causando dano aos Pokémon oponentes e os deixando paralisados por um curto período.
+Pkm_Skill_Name_21747_001	Poder Armazenado
+Pkm_Skill_Desc_21748_001	Aumenta a velocidade de ataque básico do usuário por um curto período.\nOs 6 ataques básicos seguintes do usuário também lançam uma explosão em formato de estrela que causa dano adicional.
+Pkm_Skill_Name_21749_001	Poder Armazenado+
+Pkm_Skill_Desc_21750_001	Melhoria: a explosão elétrica reduz a Defesa Especial dos Pokémon oponentes. Este efeito pode acumular até {0} [Grm:Qty S="vez" P="vezes" ].
+Pkm_Skill_Name_21751_001	Relâmpago
+Pkm_Skill_Desc_21752_001	Lança uma explosão elétrica potente na direção designada, causando dano aos Pokémon oponentes que acertar e os deixando paralisados.\nSe este movimento acertar um orbe elétrico criado por Bola Elétrica, o orbe libera eletricidade e causa dano aos Pokémon oponentes próximos.
+Pkm_Skill_Name_21753_001	Relâmpago+
+Pkm_Skill_Desc_21754_001	Melhoria: em vez de paralisados, deixa os Pokémon oponentes incapazes de se mover.
+Pkm_Skill_Name_21755_001	Bola Elétrica
+Pkm_Skill_Desc_21756_001	Lança um orbe elétrico no local designado, onde ele permanece por um curto período.\nQuando um orbe elétrico toca um Pokémon oponente, o orbe libera eletricidade e causa dano aos Pokémon oponentes próximos.\nUm máximo de {0} [Grm:Qty S="uso" P="usos" ] pode ser mantido em reserva para este movimento.
+Pkm_Skill_Name_21757_001	Bola Elétrica+
+Pkm_Skill_Desc_21758_001	Melhoria: causa dano gradual aos Pokémon oponentes que este movimento acertar.
+Pkm_Skill_Name_21759_001	Psíquico
+Pkm_Skill_Desc_21760_001	Lança uma força telecinética potente na área designada, causando dano e aplicando um efeito de lentidão aos Pokémon oponentes que acertar. Se o usuário acertar os Pokémon oponentes que estiverem lentos por causa desse movimento com um ataque básico, ele causará dano adicional.\nSe este movimento acertar um orbe elétrico criado por Bola Elétrica, o orbe é puxado para o centro da área de efeito do movimento.
+Pkm_Skill_Name_21761_001	Psíquico+
+Pkm_Skill_Desc_21762_001	Melhoria: causa dano gradual na área designada por um curto período.
+Pkm_Skill_Name_21763_001	Movimento Unite: Trovejada Aérea
+Pkm_Skill_Desc_21764_001	Cria uma zona de eletricidade em formato de estrela na área designada, causando dano e aplicando um efeito de lentidão nos Pokémon oponentes que acertar.\nA zona permanece no campo por um curto período, causa dano gradual e aplica um efeito de lentidão. Se o usuário acertar com um ataque básico Pokémon oponentes dentro dessa zona, o próximo ataque básico do usuário será um ataque potenciado.
+OpsEvents_Event_Name_22655_001	Qualificatórias do Unite de Koshien
+OpsSystem_Event_Desc_22668_001	Estilo Nobre
+OpsSystem_Event_Desc_22669_001	Estilo Praia
+OpsSystem_Event_Desc_22670_001	Estilo Sagrado
+OpsSystem_Suit_Name_22671_Common_001	Conjunto Nobre ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22672_Common_001	Conjunto Nobre ([Name:PokemonName Idx="1" ]): cabeça
+OpsSystem_Suit_Name_22673_Common_001	Conjunto Nobre ([Name:PokemonName Idx="1" ]): parte superior e inferior
+OpsSystem_Suit_Name_22674_Common_001	Conjunto Nobre ([Name:PokemonName Idx="1" ]): calçados
+OpsSystem_Suit_Name_22676_Common_001	Conjunto Neo-Street ([Name:PokemonName Idx="1" ]): lentes de contato coloridas
+OpsSystem_Suit_Name_22677_Common_001	Conjunto Neo-Street ([Name:PokemonName Idx="1" ]): parte superior e inferior
+OpsSystem_Suit_Name_22682_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (rosa)
+OpsSystem_Suit_Name_22683_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (rosa): cabeça
+OpsSystem_Suit_Name_22684_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (rosa): parte superior e inferior
+OpsSystem_Suit_Name_22685_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (rosa): calçados
+OpsSystem_Suit_Name_22686_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (azul-real)
+OpsSystem_Suit_Name_22687_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (azul-real): cabeça
+OpsSystem_Suit_Name_22688_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (azul-real): parte superior e inferior
+OpsSystem_Suit_Name_22689_Common_001	Conjunto Nobre de [Name:PokemonName Idx="1" ] (azul-real): calçados
+OpsSystem_Item_Name_22690_001	Lentes de contato coloridas (verde-cobalto)
+OpsSystem_Item_Name_22691_001	Cor de cabelo (verde-esmeralda)
+Trainer_Photo_Name_22692_001	Moldura (Estilo Conto de Fadas)
+Trainer_Photo_Name_22693_001	Plano de Fundo (Estilo Conto de Fadas)
+Trainer_Photo_Name_22694_001	Adesivo (Estilo Conto de Fadas)
+Trainer_Photo_Name_22695_001	Moldura ([Name:PokemonName Idx="1" ]: Estilo Espacial)
+Trainer_Photo_Name_22696_001	Plano de fundo ([Name:PokemonName Idx="1" ]: Estilo Espacial)
+Trainer_Photo_Name_22697_001	Adesivo ([Name:PokemonName Idx="1" ]: Estilo Espacial)
+System_Rule_Tips_22699_001	Nada
+System_Achievements_Pkm_22397_001	Acerte {0} Pokémon da equipe oponente de uma só vez com um ataque potenciado ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+OpsEvents_Event_Title_22836_Common_001	Durante o evento, possuir [Name:PokemonName Idx="2" ]: [Name:ItemName Idx="1" ] dará a você uma recompensa especial!
+OpsEvents_Event_Title_22707_Common_001	Passe de Evento de [Name:PokemonName Idx="2" ]: [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_22708_Common_001	Passe de Evento de [Name:PokemonName Idx="2" ]: [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_22709_Common_001	Passe de Evento de [Name:PokemonName Idx="2" ]: [Name:ItemName Idx="1" ]

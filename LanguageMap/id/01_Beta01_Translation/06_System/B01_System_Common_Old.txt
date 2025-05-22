@@ -574,7 +574,7 @@ BattleSettings_SetDefaultTips_001	Reset semua pengaturan ke default?
 BattleSettings_SetDefaultTips2_NS	Semua pengaturan direset ke default-nya.
 BattleSettings_SetDefault_NS	Reset Semua ke Default
 BattleSettings_System_Name	Lihat Nama Pelatih
-BattleSettings_System_Outline	Garis Besar
+BattleSettings_System_Outline	Garis Luar
 BattleSettings_Voice	Pengaturan Obrolan Suara
 BattleSettings_Voice_Headset	Input
 BattleSettings_Voice_HeadsetRange	Jangkauan Input
@@ -638,7 +638,7 @@ HeadFrame_Detail_Empty_Tip	Pilih bingkai foto di sebelah kiri untuk melihat deta
 HeadFrame_Detail_Tip_Avatar	Diperoleh bersama Holowear
 HeadFrame_Filter_Prompt_ShowText	Filter menurut cara perolehan bingkai foto
 HeldItem_List_UnSelect_Text	Pilih 1 Item Pegangan.
-ItemUse_GetAward_ConfrimTip	Apakah pilihan ini benar?
+ItemUse_GetAward_ConfrimTip	Yakin memilih item ini?
 ItemUse_GetAward_Select_ItemNumTip	Pilih item: {0}/{1}
 LeaveFashionShop	Berhenti berbelanja? Semua penukaran yang belum selesai akan dibatalkan.
 OutSideBag_Title_001	Kotak Item

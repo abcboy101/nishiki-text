@@ -1,0 +1,79 @@
+OpsEvents_Event_Decs_21711_001	Etkinlik sırasında görevi tamamlamak için belirlenen Pokémon'larla maçlara katılıp {0} kez galibiyet elde edin (özel maçlar, Canavar Hücumu ve Panik Geçidi bu görev kapsamına girmez).\nTüm ödülleri almak için bu görevi toplam {1} Pokémon'la tamamlayın!
+Pkm_Avatar_Name_21765_Common_001	Peri Masalı Tarzı: [Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_21769_001	Peri Masalı Tarzı
+Trainner_AvatarFrame_Desc_21770_Common_001	Peri Masalı Tarzı: [Name:PokemonName Idx="1" ] ile birlikte
+Trainner_Suit_Decs_21771_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21772_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ]): Başlık
+Trainner_Suit_Decs_21773_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ]): Üst ve Alt
+Trainner_Suit_Decs_21774_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ]): Aksesuar
+Trainner_Suit_Decs_21775_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Kırmızı)
+Trainner_Suit_Decs_21776_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Kırmızı): Başlık
+Trainner_Suit_Decs_21777_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Kırmızı): Üst ve Alt
+Trainner_Suit_Decs_21778_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Kırmızı): Aksesuar
+Trainner_Suit_Decs_21779_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Deniz Yeşili)
+Trainner_Suit_Decs_21780_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Deniz Yeşili): Başlık
+Trainner_Suit_Decs_21781_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Deniz Yeşili): Üst ve Alt
+Trainner_Suit_Decs_21782_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Deniz Yeşili): Aksesuar
+Trainner_Suit_Decs_21783_001	Renkli Kontakt Lens (Yaprak Yeşili)
+Trainner_Suit_Decs_21784_001	Saç Rengi (Ametist)
+Trainner_Suit_Decs_21785_001	Renkli Kontakt Lens (Pokémon Günü 2025)
+OpsEvents_GemSales_Tab_21794_001	Pokémon[Grm:nbsp ]UNITE Hafta Sonu - Aeos Cevheri Özel İndirimi
+OpsEvents_GemSales_Title_21795_001	Aeos Cevherleri İndirimde!
+OpsEvents_Event_Title_21797_Common_001	[Name:PokemonName Idx="1" ] Hatıra Etkinliği
+OpsEvents_Event_Title_21798_Common_001	[Name:PokemonName Idx="1" ] Buzul Akıntısı Mücadelesi
+OpsEvents_Event_Title_21799_Common_001	[Name:PokemonName Idx="1" ] Buzul Akıntısı Mücadelesi
+OpsEvents_Item_Name_21800_Common_001	Buzul Akıntısı Parası
+OpsEvents_Event_Title_21802_Common_001	Buzul Akıntısı Takası
+OpsEvents_Event_Title_21803_Common_001	Buzul Akıntısı Takası
+OpsEvents_Event_Decs_21804_001	1. [Name:PokemonName Idx="1" ] Buzul Akıntısı Mücadelesi'ne katılarak Buzul Akıntısı Takası'ndaki ödüllerle takas edilebileceğiniz buzul akıntısı parası elde edebilirsiniz.\n\n2. Buzul akıntısı parası yalnızca belirli bir süre geçerlidir. Süreleri dolduğunda otomatik olarak Aeos biletlerine dönüştürülür.
+OpsEvents_Event_Decs_21805_001	Buzul akıntısı parası yetersiz. Takas edilemiyor.
+OpsEvents_Event_Decs_21806_001	{0} buzul akıntısı parası {1} ile takas edilsin mi?
+OpsEvents_Event_Decs_21809_001	[Name:PokemonName Idx="1" ] Buzul Akıntısı Mücadelesi'nde ilerleyerek edinilebilir ve Buzul Akıntısı Takası'nda ödüllerle takas edilebilir.
+OpsEvents_Event_Rules_21810_Common_001	Etkinlik sırasında [Name:PokemonName Idx="1" ] Unite lisansına sahip olun.
+OpsEvents_Event_Title_21813_001	Buzul Akıntısı - Destek Giriş Bonusu
+OpsEvents_Event_Title_21814_001	Buzul Akıntısı - Destek Giriş Bonusu
+OpsEvents_Event_Title_21815_001	Buzul Akıntısı Parası Toplama Mücadelesi
+OpsEvents_Event_Title_21816_001	Buzul akıntısı parası toplamaya çalışın!
+OpsEvents_Event_Title_21817_001	{0} buzul akıntısı parası edinin
+OpsEvents_Event_Decs_21818_001	Etkinlik süresince haritalarda ilerleyin ve buzul akıntısı parası toplayın!\n\n1. Etkinlik sırasında giriş yaptığınızda günde en fazla {0} zar alabilirsiniz. Bir zar atarak attığınız sayı kadar kare ilerleyebilirsiniz.\nGiriş yaparak edinilen zarlardan elinizde tek seferde sadece bir adet olabilir.\n\n2. Attığınız sayıyı beğenmezseniz Aeos parası kullanarak yeniden zar atabilirsiniz. Yeniden zar atarsanız önceki atışınızdan daha yüksek bir sayı alırsınız.\nHer zarı maksimum {1} kez yeniden atabilirsiniz.\n\n3. Bir karede durduğunuzda kutucuk görevlerinin kilidini açarsınız. Üzerinde bulunduğunuz karedeki kutucuk görevlerinden birini tamamlayana dek bir sonraki zarınızı atamazsınız. {2} Aeos cevheri kullanarak da kutucuk görevlerini tamamlayabilirsiniz.\n\n4. Her haritanın sonunda alabileceğiniz buzul akıntısı parası rastgeledir:\n{3} buzul akıntısı parası: %{4}\n{5} buzul akıntısı parası: %{6}\n\n5. Şanslı bir karede durursanız rastgele olarak {7}-{8} kare ilerlersiniz.\n\n6. Birden fazla zarınız varsa öncelikle giriş yapılarak elde edilen zarı atarsınız.\n\n7. Her gün giriş yaparak zar edinmenin yanı sıra Buzul Akıntısı - Destek Giriş Bonusu ve Buzul Akıntısı Parası Toplama Mücadelesinden de en fazla {9} adet ilave zar edinebilirsiniz.
+OpsEvents_Event_Title_21819_001	[Name:PokemonName Idx="2" ] Unite lisansı ve başka ödüller almak için [Name:PokemonName Idx="1" ] Buzul Akıntısı Mücadelesi'ne katılabilirsiniz!
+OpsEvents_Event_Tab_21823_001	Remoat Stadyumu Geri Dönüyor!
+OpsEvents_Event_Tab_21824_001	Remoat Mücadele Etkinliği
+OpsEvents_Event_Tab_21825_001	Remoat Mücadele Görevleri
+OpsEvents_Event_Name_21826_001	Remoat Stadyumu'nda toplam {0} dereceli maça katılın.
+OpsEvents_Item_Name_21827_001	Remoat Parası
+OpsEvents_Item_Decs_21828_001	Remoat Mücadele Etkinliğine katılarak edinilebilir.
+OpsEvents_Event_Decs_21829_001	Etkinlik sırasında ödül almak için görevleri tamamlayabilir ve Remoat parası toplayabilirsiniz.
+OpsEvents_Event_Tab_21831_001	500’e Yarış Mücadele Hediye Kutusu
+OpsEvents_Event_Title_21832_001	Hediye kutularını açmak için hediye kutusu enerjisi toplayabilirsiniz!
+OpsEvents_Event_Rules_21833_001	{0} 500’e Yarış maçına katılın
+OpsEvents_Event_Rules_21834_001	{0} 500’e Yarış maçı kazanın
+OpsEvents_Item_Name_21835_001	Hediye Kutusu Enerjisi
+OpsEvents_Item_Decs_21836_001	500’e Yarış Mücadele Etkinliği görevleri tamamlanarak edinilebilir
+OpsEvents_Event_Tab_21837_001	Pokémon Günü hatırası! İndirim Kuponu Hediyesi
+OpsEvents_Event_Title_21838_001	Pokémon Günü hatırası! Eşyaları indirimli olarak almak için kupon kullanabilirsiniz!
+OpsEvents_Event_Title_22174_001	Peri Masalı
+Trainner_Suit_Name_22196_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ]): Ayakkabı
+Trainner_Suit_Name_22197_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Kırmızı): Ayakkabı
+Trainner_Suit_Name_22198_001	Peri Masalı Seti ([Name:PokemonName Idx="1" ], Deniz Yeşili): Ayakkabı
+OpsEvents_Event_Desc_22200_001	Turnuva Süresi
+OpsEvents_Event_Desc_22201_001	Giriş Dönemi
+OpsEvents_Item_Name_22204_001	UNITE
+OpsEvents_Item_Desc_22205_001	Bu Hologiyside kullanılamaz.
+OpsEvents_Item_Desc_22206_001	Bu Hologiysi efekt spreyine sahip değilsiniz.
+OpsEvents_Item_Desc_22207_001	Alınabilecek ödül yok.
+Update_Tips_Desc_22216_001	Oyunun son sürümü mevcut. Şimdi güncellensin mi?
+OpsSystem_System_Name_22217_001	Hologiysi Koleksiyon Bonusu
+OpsEvents_Event_Title_22218_001	Hologiysi Efekt Spreyi ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_22219_001	Tamamlama Bonusu
+OpsEvents_Event_Title_22220_001	Karanlık Tema
+OpsEvents_Event_Desc_22223_001	Sahip Olunan
+OpsEvents_Event_Desc_22224_001	Alınabilir
+OpsEvents_Event_Desc_22225_001	Belirlenen Hologiysiyi edinip puan kazanarak Hologiysi efekt spreyinin ([Name:ItemName Idx="1" ]) kilidini açabilirsiniz!
+OpsEvents_Event_Desc_22226_001	Puan: {0}
+OpsEvents_Event_Desc_22228_001	Bu Pokémon için Unite lisansınız yok.
+Spray_Error_Desc_22238_001	Ödül yok.
+Shop_Item_Category_22246_001	Maç Öncesi Arka Planı ([Name:PokemonName Idx="1" ] ve arkadaşları)
+OpsEvents_Event_Title_22247_001	01/03/2025 ile 02/03/2025 tarihleri Pokémon[Grm:nbsp ]UNITE Hafta Sonu!
+OpsEvents_Event_Title_22248_001	05/04/2025 ile 06/04/2025 tarihleri Pokémon[Grm:nbsp ]UNITE Hafta Sonu!
+OpsEvents_Event_Decs_22249_001	Smokin Tarzı Hologiyside Özel İndirim!

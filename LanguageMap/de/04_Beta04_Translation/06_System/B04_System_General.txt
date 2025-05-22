@@ -40,16 +40,16 @@ System_BattleInvite_VersionMismatch_Tips_7003_001	Diese Person kann nicht eingel
 System_JoinBattle_VersionMismatch_Tips_7004_001	Du kannst diese Lobby nicht betreten, da sich darin ein Spieler befindet, dessen Spielversion nicht mit deiner übereinstimmt.
 Languages_Change_10_001	हिंदी
 Languages_Change_11_001	Bahasa Indonesia
-Languages_Change_12_001	Portugues do Brasil
+Languages_Change_12_001	Português do Brasil
 Languages_Change_13_001	Pусский
 Languages_Change_14_001	ไทย
-Languages_Change_15_001	Türk
+Languages_Change_15_001	Türkçe
 System_Friends_Tab_Name_7100_001	Vorige Team-Mitglieder
 System_Friends_Tab_Desc_7100_001	Trainer, mit denen du zuletzt in einem Team gekämpft\nhast (Freunde ausgenommen)
 System_Friends_Relation_Combined_7099_001	{1} von {0}
 System_Settings_QuickChat_6993_001	Möchtest du alle Einstellungen zurücksetzen?
 System_Return_WelcomeMessage_6972_001	Wie geht es dir? Dein letzter Besuch auf der Aeos-Insel ist jetzt {0} [Grm:Qty S="Tag" P="Tage" ] her.\n{1} kann es kaum erwarten, sich mit dir in einen Unite-Kampf zu stürzen! Wenn du einen Kampf beendest, habe ich auch etwas für dich, um deine Rückkehr zu feiern: {2} Aeos-[Grm:Qty S="Münze" P="Münzen" Idx="2" ] und vieles mehr!
-System_Return_Rewards_Title_7407_Common_001	[Name:PokemonName Idx="1" ]-Set\n(für {0} [Grm:Qty S="Tag" P="Tage" ] geliehen)
+System_Return_Rewards_Title_7407_Common_001	[Name:PokemonName Idx="1" ]-Set\n(für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
 System_Return_Rewards_Desc_7407_Common_001	Du kannst das [Name:PokemonName Idx="1" ]-Set {0} [Grm:Qty S="Tag" P="Tage" ] lang tragen.
 System_Settings_Privacy_Option_7614_001	Team-Einladungen von Spielern, die sich nicht auf deiner Freundesliste befinden, ablehnen
 System_Settings_Privacy_Status_7615_001	Vorübergehend unsichtbar (Bei der nächsten Anmeldung wirst du wieder als online angezeigt.)

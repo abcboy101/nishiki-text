@@ -63,7 +63,7 @@ OpsEvents_Event_Tab_19489_001	Tantangan Naga Raihan
 OpsEvents_Event_Title_19490_001	Tantangan Naga Raihan
 OpsEvents_Event_Tips_19491_001	Pilih 2 Pokémon tipe Naga kesukaanmu dan mulai tantangannya! ({0}/{1})
 OpsEvents_Event_Btn_19492_001	Mulai Tantangan
-OpsEvents_Event_Btn_19493_001	Hadiah Tantangan
+OpsEvents_Event_Btn_19493_001	Hadiah
 OpsEvents_Event_Tab_19494_001	Periode ke-1
 OpsEvents_Event_Tab_19495_001	Periode ke-2
 OpsEvents_Event_Tab_19496_001	Periode ke-3
@@ -75,7 +75,7 @@ OpsEvents_Item_Desc_19501_001	Bisa didapatkan dengan menyelesaikan misi Tantanga
 OpsEvents_Event_Tips_19502_001	Tidak dapat ditukarkan karena Koin Tantangan Naga tidak cukup.
 OpsEvents_Event_Rule_19503_001	1. Kamu bisa menukarkan Koin Tantangan Naga yang didapatkan dengan menyelesaikan misi Tantangan Naga Raihan dengan hadiah.\n\n2. Sebagian hadiah akan terbuka dan dapat ditukarkan setelah periode tertentu.
 OpsEvents_Event_Title_19504_001	Toko Spesial Naga
-OpsEvents_Event_Title_19505_001	Toko Spesial Naga Sedang Berlangsung!
+OpsEvents_Event_Title_19505_001	Kini Tersedia Toko Spesial Naga!
 OpsEvents_Event_Tab_19506_001	Kampanye Pembagian Kupon Diskon Paskah
 OpsEvents_Event_Tab_19507_001	Perayaan Pokémon Day!\nBerhadiah Kupon Diskon
 OpsEvents_Event_Title_19508_001	Perayaan Pokémon Day! Gunakan Kupon dan Beli dengan Harga Diskon!
@@ -140,8 +140,8 @@ OpsEvents_Event_Tips_19648_001	Kamu bisa mendapatkan {0} Bola Ultah hari ini.
 OpsEvents_Event_Tips_19649_001	Bola Ultah akan direset keesokan harinya.
 OpsEvents_Event_Rule_19651_001	Dengan menyelesaikan tiap misi Tantangan Pertarungan Sengit Naga, kamu bisa mendapatkan Poin Pertarungan Sengit. Jika poin mencapai jumlah tertentu, kamu bisa mendapatkan berbagai hadiah, jadi jangan lewatkan! 
 OpsEvents_Event_Title_19652_001	Bonus Permata Aeos Karnaval Naga
-OpsEvents_Task_Desc_19667_Common_001	Ikut serta {0} pertarungan dengan [Name:PokemonName Idx="1" ] berada di tim teman atau tim lawan.
-OpsEvents_Task_Desc_19668_Common_001	Ikut serta {0} pertarungan dengan [Name:PokemonName Idx="1" ] berada di tim teman atau tim lawan.
+OpsEvents_Task_Desc_19667_Common_001	Ikut serta {0} kali dalam pertarungan dengan [Name:PokemonName Idx="1" ] di tim teman atau lawan
+OpsEvents_Task_Desc_19668_Common_001	Ikut serta {0} kali dalam pertarungan dengan [Name:PokemonName Idx="1" ] di tim teman atau lawan
 OpsEvents_Mail_Title_19677_001	Hadiah Tiket Acara Mini yang Belum Diambil
 OpsEvents_Mail_Content_19678_001	Terima kasih telah ikut serta dalam "Tiket Acara Mini".\nKarena masih ada hadiah yang belum diambil, kami lampirkan di surat.\nSilakan ambil hadiah di surat.
 OpsEvents_Event_Tips_19681_001	Tidak dapat membeli karena level tiket acara sudah maksimal.

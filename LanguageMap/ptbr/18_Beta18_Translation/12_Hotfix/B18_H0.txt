@@ -1,0 +1,101 @@
+OpsEvents_Event_Desc_15432_004	1. Toda semana, durante o evento, {1} [Grm:Qty S="nova aba será desbloqueada" P="novas abas serão desbloqueadas" Idx="1" ], e você poderá tentar as novas missões que constarem [Grm:Qty S="nela" P="nelas" Idx="1" ].\n\n2. Ao trocar para uma nova aba, você poderá fazer um teste grátis aleatório de uma das evoluções de Eevee disponíveis. Você poderá usar o teste grátis até o final do evento.\n\n3. Você pode obter recompensas ao concluir missões em cada aba.
+Pkm_Skill_Desc_20524_002	Lança uma força telecinética poderosa na área designada, causando dano aos Pokémon oponentes que acertar e os deixando incapazes de agir.\nContinua a lançar a força telecinética nos Pokémon da equipe oponente que sofreram dano enquanto estiveram próximos do centro da área de efeito.\nSe este movimento for usado outra vez, puxa os Pokémon que estiverem recebendo a força telecinética na direção designada.\nEnquanto o poder misterioso estiver ativo, deixa os Pokémon oponentes incapazes de agir após puxá-los.
+System_Achievements_Desc_21303_002	Use Jato de Bolhas ou Jato de Bolhas+ para deixar Pokémon da equipe oponente incapazes de agir {0} vezes
+System_Achievements_Desc_21239_002	Use um Movimento Unite para lançar um total de {0} Pokémon da equipe oponente
+Trainner_Suit_Name_22187_001	Conjunto Ranqueado Unite (Temporada 27)
+Trainner_Suit_Name_22188_001	Conjunto Ranqueado Unite (Temporada 27): cabeça
+Trainner_Suit_Name_22189_001	Conjunto Ranqueado Unite (Temporada 27): parte superior e inferior
+Trainner_Suit_Name_22190_001	Conjunto Ranqueado Unite (Temporada 27): luvas
+Trainner_Suit_Name_22191_001	Conjunto Ranqueado Unite (Temporada 27): calçados
+OpsEvents_Item_Name_22192_001	Moldura (Temporada 27)
+OpsEvents_Item_Name_22193_001	Plano de Fundo (Temporada 27)
+OpsEvents_Item_Name_22194_001	Adesivo (Temporada 27)
+OpsEvents_Event_Title_21461_002	Loja de ofertas de Ano-Novo já disponível!
+OpsEvents_Event_Desc_22215_001	1. Durante o evento, conclua missões para obter energia de caixa de presente.\n\n2. A cada {0} em energia de caixa de presente que coletar, você pode abrir {1} [Grm:Qty S="caixa" P="caixas" Idx="1" ] de presente do Desafio Corrida até 500.\n\n3. As recompensas e as probabilidades de obter cada recompensa em uma caixa de presente do Desafio Corrida até 500 são as seguintes:\n{2}: {3}%\n{4}: {5}%\n{6}: {7}%\n{8}: {9}%\n{10}: {11}%\n{12}: {13}%\n{14}: {15}%\n{16}: {17}%\n{18}: {19}%\n{20}: {21}%\n{22}: {23}%\n{24}: {25}%\n{26}: {27}%\n{28}: {29}%\n{30}: {31}%\n{32}: {33}%\n{34}: {35}%\n{36}: {37}%\n{38}: {39}%\n{40}: {41}%\n{42}: {43}%\n{44}: {45}%\n{46}: {47}%\n{48}: {49}%\n{50}: {51}%\n{52}: {53}%\n{54}: {55}%\n{56}: {57}%\n{58}: {59}%\n{60}: {61}%\nSpray de efeito para Holowear (cintilante) por 30 dias: {62}%\nSpray de efeito para Holowear (cintilante) por 14 dias: {63}%\nSpray de efeito para Holowear (cintilante) por 7 dias: {64}%\nSpray de efeito para Holowear (coração) por 30 dias: {67}%\nSpray de efeito para Holowear (coração) por 14 dias: {66}%\nSpray de efeito para Holowear (coração) por 7 dias: {65}%\n{68}: {69}%\n{70}: {71}%\n{72}: {73}%\n{74} × {75}: {76}%\n{77} × {78}: {79}%\n{80} × {81}: {82}%\n{83} × {84}: {85}%
+OpsSystem_Help_Desc_22262_001	Bônus de Coleção de Holowear\n1. Estes bônus consistem em um bônus de conclusão e um bônus de coleção temático.\n\n2. Para ganhar o bônus de conclusão, colete todos os Holowear de determinados Pokémon para poder usar o Spray de Efeito para Holowear (UNITE) neles.\n\n3. Este bônus de conclusão está disponível apenas para os Pokémon que tiverem dois ou mais Holowear.\n\n4. O Spray de Efeito para Holowear (UNITE) pode ser usado apenas em Pokémon para os quais você possuir todos os Holowear. Se for disponibilizado um novo Holowear para um Pokémon, você não poderá mais usar o Spray de Efeito para Holowear (UNITE) para esse Pokémon até que tenha novamente coletado todos os Holowear dele.\n\n5. Para ganhar os bônus de coleção temáticos, colete todos os Holowear de um determinado tema para conseguir Pontos de Coleção. Você pode receber recompensas quando obtiver uma determinada quantidade de Pontos de Coleção.\n\n6. O Spray de Efeito para Holowear dado como bônus de coleção temático pode ser aplicado em todos os Holowear designados.
+OpsSystem_Tips_Desc_22263_001	Nenhum Pokémon selecionado
+OpsSystem_Tips_Desc_22264_001	Nenhum Holowear selecionado
+Battle_Item_Name_22250_001	Bracelete de Aceleração
+Battle_Item_Name_22252_001	Lente de Impulso
+Battle_Notify_Decs_21862_001	[Name:PokemonName Idx="1" ] aparecerá na área central do mapa depois de 8 minutos.\nAo ser derrotado, [Name:PokemonName Idx="2" ] avançará na direção de uma das áreas de gol da equipe oponente. [Name:PokemonName Idx="3" ] avançará em direção a uma área do gol dianteira se ainda restar alguma. Se ambas as áreas do gol dianteiras tiverem sido destruídas e ambas as áreas do gol do meio restarem, [Name:PokemonName Idx="3" ] avançará em direção a uma das áreas do gol do meio. Se uma área do gol do meio tiver sido destruída, [Name:PokemonName Idx="3" ] avançará na direção da área do gol da base. Quando alcançar a área de gol, [Name:PokemonName Idx="3" ] carregará por um determinado período, e a área do gol ficará indefesa.\n[Name:PokemonName Idx="4" ] ganha um escudo quando começa a carregar. O carregamento pode ser cancelado se o escudo for destruído ou afetado por uma interferência. O Pokémon reaparecerá {0} [Grm:Qty S="segundo" P="segundos" ] após a derrota.
+OpsEvents_Item_Name_17737_002	Lentes de contato coloridas (malva)
+OpsEvents_Tab_Name_22303_Common_001	Passe de Evento do Conjunto [Name:PokemonName Idx="1" ]
+OpsEvents_Tab_Name_22304_Common_001	Passe de Evento do Conjunto [Name:PokemonName Idx="1" ]
+OpsEvents_Tab_Name_22305_Common_001	Missões do Passe de Evento
+OpsEvents_Tab_Name_22306_Common_001	Passe de Evento do Conjunto [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_22316_001	Conjunto Guardião (Gelo)
+Trainner_Suit_Decs_22317_001	Conjunto Guardião (Gelo): lentes de contato coloridas
+Trainner_Suit_Decs_22318_001	Conjunto Guardião (Gelo): cabeça
+Trainner_Suit_Decs_22319_001	Conjunto Guardião (Gelo): parte superior e inferior
+Trainner_Suit_Decs_22320_001	Conjunto Guardião (Gelo): calçados
+OpsSystem_Item_Tips_22323_001	Você não pode mais usar o Spray de Efeito para Holowear (UNITE) porque um novo Holowear está disponível.
+Map_Mode_Name_22326_001	Corrida até 500
+System_Achievements_Title_22327_001	Martelo Gigatônico (Novato)
+System_Achievements_Title_22328_001	Martelo Gigatônico (Expert)
+System_Achievements_Title_22329_001	Martelo Gigatônico (Mestre)
+System_Achievements_Desc_22330_001	Acerte {0} ou mais Pokémon da equipe oponente ao mesmo tempo com Martelo Gigatônico ou Martelo Gigatônico+ ({1} [Grm:Qty S="vez" P="vezes" Idx="1" ] no total)
+System_Achievements_Title_22331_001	Clarão Deslumbrante (Novato)
+System_Achievements_Title_22332_001	Clarão Deslumbrante (Expert)
+System_Achievements_Title_22333_001	Clarão Deslumbrante (Mestre)
+System_Achievements_Desc_22334_001	Acerte os Pokémon da equipe oponente com a borda exterior de Clarão Deslumbrante ou Clarão Deslumbrante+ ({0} [Grm:Qty S="vez" P="vezes" ] no total)
+System_Achievements_Title_22335_001	Pressão (Novato)
+System_Achievements_Title_22336_001	Pressão (Expert)
+System_Achievements_Title_22337_001	Pressão (Mestre)
+System_Achievements_Desc_22338_001	Nocauteie os Pokémon da equipe oponente com os efeitos de Pressão ({0} [Grm:Qty S="vez" P="vezes" ] no total)
+System_TabName_AeosTech_22343_001	Tecnologia Aeos
+OpsEvents_Event_Title_22344_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Gracioso
+OpsEvents_Event_Title_22345_001	A Coleção [Name:PokemonName Idx="1" ]: Estilo Gracioso já está disponível! Você pode ganhar prêmios incríveis!
+OpsEvents_BP_Rewards_Desc_22346_001	Recompensas especiais do Passe de Batalha da Temporada 23!
+OpsEvents_Event_Title_22347_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Palco
+OpsEvents_Event_Title_22348_001	A Coleção [Name:PokemonName Idx="1" ]: Estilo Palco já está disponível! Você pode receber prêmios incríveis!
+OpsEvents_BP_Rewards_Desc_22349_001	Recompensas especiais do Passe de Batalha da Temporada 21
+OpsEvents_Event_Title_22350_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Banda
+OpsEvents_Event_Title_22351_001	A Coleção [Name:PokemonName Idx="1" ]: Estilo Banda já está disponível! Você pode ganhar prêmios incríveis!
+OpsEvents_BP_Rewards_Desc_22352_001	Recompensas especiais do Passe de Batalha da Temporada 9!
+OpsEvents_WCS_Title_22358_001	Copa de Março
+OpsEvents_Event_Desc_22221_001	Você pode usar o Spray de Efeito para Holowear ({0}) quando tiver coletado todos os Holowear para um determinado Pokémon!
+OpsEvents_Event_Desc_22227_001	O Spray de Efeito para Holowear ({0}) pode ser usado somente no Holowear designado.
+Pkm_Skill_Desc_21723_001	Movimento Unite: Espinhos Gélidos Infinitos
+Pkm_Skill_Desc_21727_001	Faz nevar continuamente no local designado, causando dano e aplicando um efeito de lentidão nos Pokémon oponentes que acertar.\nAo final do movimento, espalha um monte de neve que congela as áreas inundadas.\nAlém disso, os Pokémon oponentes que estiverem encharcados ficarão congelados ao serem atingidos.
+AeosTech_Tab_Name_21985_001	Selecionável com 50 Pontos de Equipe
+AeosTech_Tab_Name_21986_001	Selecionável com 100 Pontos de Equipe
+AeosTech_Tab_Name_21987_001	Selecionável com 200 Pontos de Equipe
+AeosTech_Tab_Name_21988_001	Selecionável com 350 Pontos de Equipe
+AeosTech_Lock_Tips_21991_001	Selecionável com 50 Pontos de Equipe
+AeosTech_Lock_Tips_21992_001	Selecionável com 100 Pontos de Equipe
+AeosTech_Lock_Tips_21993_001	Selecionável com 200 Pontos de Equipe
+AeosTech_Lock_Tips_21994_001	Selecionável com 350 Pontos de Equipe
+Tutorial_Dialog_NS_60036_003	Pressione <emoji=106> para conferir as Missões do Passe de Batalha
+System_ExpShare_Tips_22365_001	Defensores e Suportes não podem receber Compart. Exp.
+OpsEvents_Item_Decs_22042_002	Você pode receber um desconto de {0}% ao trocar Gemas Aeos pelo Passe Premium e {1}% de desconto ao trocar Gemas Aeos por um Passe Premium Plus. O cupom só pode ser usado no Passe Premium da Temporada {2}.\nApós o cupom expirar, ele será convertido em 100 cupons Aeos, que serão enviados para o Correio do jogo.
+Rankmatch_Mail_Title_22375_001	Banimento da Partida Ranqueada
+Rankmatch_Mail_Desc_22376_001	Esta conta foi banida de participar de Partidas Ranqueadas devido a alguma violação ou violações dos nossos Termos de Uso. Observe que violações recorrentes podem levar a restrições em algumas das funções do jogo, incluindo a suspensão ou o cancelamento do seu acesso ao jogo.
+System_Subscription_Open_Btn_22378_001	Comprar uma Assinatura do Clube UNITE ({0} por mês)? O primeiro mês não terá nenhum custo.
+System_Subscription_Open_Btn_22379_001	Mais informações (primeiro mês sem nenhum custo)
+System_Subscription_Confirmation_Desc_22380_001	Mais informações (primeiro mês sem nenhum custo)
+System_Subscription_Tips_22381_001	4. Sobre o teste gratuito do primeiro mês da Assinatura do Clube UNITE para novos membros\nSe você comprar sua primeira Assinatura do Clube UNITE na versão para iOS, o primeiro mês da sua assinatura não terá nenhum custo.\nAo comprar sua Assinatura do Clube UNITE, você poderá conferir na tela de pagamento se o teste gratuito foi aplicado.\nAssim que período do teste gratuito terminar, sua assinatura será convertida automaticamente para uma Assinatura do Clube UNITE paga, com renovação automática a partir daquele momento.\nSe desejar apenas participar do período gratuito, cancele sua assinatura durante o prazo de teste.\nConsulte a página de Suporte ao Cliente para ter ajuda no cancelamento da assinatura.\nTentativas repetidas de obter um teste gratuito por métodos irregulares podem resultar em penalidades, como, por exemplo, suspensão da conta.
+System_Subscription_Open_Btn_22382_001	Comprar uma Assinatura do Clube UNITE ({0} por mês)? O primeiro mês não terá nenhum custo para novos membros.
+System_Subscription_Open_Btn_22383_001	Mais informações (primeiro mês sem custo para novos membros)
+System_Subscription_Confirmation_Desc_22384_001	Mais informações (primeiro mês sem nenhum custo para novos membros)
+System_Subscription_Tips_22385_001	4. Sobre o teste gratuito do primeiro mês da Assinatura do Clube UNITE para novos membros\nSe você comprar sua primeira Assinatura do Clube UNITE na versão para Android, o primeiro mês da sua assinatura não terá nenhum custo.\nAo comprar sua Assinatura do Clube UNITE, você poderá conferir na tela de pagamento se o teste gratuito foi aplicado.\nAssim que período do teste gratuito terminar, sua assinatura será convertida automaticamente para uma Assinatura do Clube UNITE paga, com renovação automática a partir daquele momento.\nSe desejar apenas participar do período gratuito, cancele sua assinatura durante o prazo de teste.\nConsulte a página de Suporte ao Cliente para ter ajuda no cancelamento da assinatura.\nTentativas repetidas de obter um teste gratuito por métodos irregulares podem resultar em penalidades, como, por exemplo, suspensão da conta.
+System_PkmPreview_Help_22386_001	Ataque / Ataque Especial\nIndica se os movimentos do Pokémon causam dano de Ataque ou dano de Ataque Especial.\nQuando o Ataque aumentar, o dano causado por movimentos com base no Ataque aumentará.\nQuando o Ataque Especial aumentar, o dano causado por movimentos com base no Ataque Especial aumentará.\n\nCorpo a Corpo / À distância\nIndica se os ataques básicos do Pokémon são corpo a corpo ou à distância.\nOs ataques básicos à distância causam dano a um só Pokémon oponente, mas têm um alcance mais amplo, podendo causar dano a Pokémon oponentes que estejam mais distantes.\n\nFunções\nAs funções destacam os pontos fortes do Pokémon.\nOs Atacantes têm Ataque e Ataque Especial altos, e são excelentes para causar dano aos Pokémon oponentes.\nOs Velozes têm alta Mobilidade e são peritos em criar emboscadas para Pokémon oponentes.\nOs Versáteis são equilibrados e excelentes para desempenhar várias funções.\nOs Defensores têm alta Resistência e são excelentes para proteger Pokémon aliados.\nOs Suportes são excelentes em dar assistência à toda a equipe, recuperando PS dos Pokémon aliados e causando interferências nos Pokémon oponentes.\nDefensores e Suportes recebem Compart. Exp. por definição, em separado dos três Itens de Segurar deles.\n(Defensores e Suportes não podem receber Compart. Exp. adicional.)
+System_PkmPreview_Title_22387_001	Informações de atributos de Pokémon
+System_Subscription_Tips_22388_001	4. Sobre o teste gratuito do primeiro mês da Assinatura do Clube UNITE para novos membros\nSe você comprar sua primeira Assinatura do Clube UNITE na versão para dispositivos móveis, o primeiro mês da sua assinatura não terá nenhum custo.\nAo comprar sua Assinatura do Clube UNITE, você poderá conferir na tela de pagamento se o teste gratuito foi aplicado.\nAssim que período do teste gratuito terminar, sua assinatura será convertida automaticamente para uma Assinatura do Clube UNITE paga, com renovação automática a partir daquele momento.\nSe desejar apenas participar do período gratuito, cancele sua assinatura durante o prazo de teste.\nConsulte a página de Suporte ao Cliente para ter ajuda no cancelamento da assinatura.\nTentativas repetidas de obter um teste gratuito por métodos irregulares podem resultar em penalidades, como, por exemplo, suspensão da conta.
+AeosTech_Notify_Tab_21876_001	Suba de nível imediatamente e sempre que marcar um gol (recarga de {2}s).
+AeosTech_Tab_Name_21983_001	Tecnologia Aeos
+AeosTech_Unlock_Title_21989_001	Selecionar Tecnologia Aeos
+AeosTech_Unlock_Tips_21990_001	Selecione um item de Tecnologia Aeos
+Battle_Notify_Tab_21842_001	Tecnologia Aeos
+Battle_Notify_Decs_21843_001	A Tecnologia Aeos é um sistema exclusivo para este tipo de batalha. No início da batalha, você poderá selecionar um entre três itens de Tecnologia Aeos aleatórios. Quando seu time marcar 50, 100, 200 e 350 pontos no total, você poderá selecionar outra vez. Avalie muito bem seu Pokémon e o progresso da batalha quando fizer sua escolha!
+Battle_Notify_Decs_22260_001	[Name:PokemonName Idx="1" ] ou [Name:PokemonName Idx="2" ] aparecerá na área central do mapa depois de {0} minuto[Grm:Qty P="s" Idx="3" ]. A equipe que derrotá-lo ganhará um aumento na velocidade de marcação de gols e não poderá ser parada ao marcar. Esse efeito será encerrado quando houver um nocaute. Além disso, de {1} a {2} energias Aeos serão obtidas.\n[Name:PokemonName Idx="3" ] ou [Name:PokemonName Idx="4" ] reaparecerá {3} [Grm:Qty S="segundo" P="segundos" Idx="3" ] após ter sido derrotado.
+System_Item_Desc_22412_001	Este item altera a arte na Licença Unite de um Pokémon.\nApós ter obtido este item, você pode selecionar a Arte Licenciada que deseja exibir no menu do Pokémon.
+AeosTech_Notify_Tab_21897_001	Os ataques básicos roubam {0}% da Energia Aeos dos oponentes ({1}s de recarga).
+AeosTech_Notify_Tab_21936_001	+{0}% de dano contra oponentes que tenham menos energia que você.
+AeosTech_Notify_Tab_21963_001	Sofra −{0}% dano, além de −{1}% por cada oponente próximo.
+AeosTech_Notify_Tab_21916_001	Bom para Atacantes e Velozes.
+OpsEvents_Item_Name_22441_001	Adesivo (Estilo Festival do Ano-Novo)
+OpsEvents_Item_Name_22443_001	Moldura (Estilo Festival do Ano-Novo)
+OpsEvents_Item_Name_22444_001	Plano de fundo (Estilo Festival do Ano-Novo)
+Battle_Mode_Tips_Decs_21998_001	De 27/02/2025, às 04h UTC, até 13/03/2025, às 03h59 UTC\n
+OpsEvents_Event_Desc_22456_Common_001	Você pode ganhar uma recompensa fabulosa se tiver [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas.
+Pkm_Skill_Desc_21725_001	Quando este Pokémon causar dano a um Pokémon congelado da equipe oponente cujo PS estiver abaixo de uma determinada porcentagem, o Pokémon é nocauteado instantaneamente.\nAo usar um movimento, este Pokémon recebe um escudo, e o Medidor do Cristal fica mais cheio.\nEste escudo pode acumular até {0} [Grm:Qty S="vez" P="vezes" ].\nQuando este Pokémon usar Redemoinho ou Surfar, a área por onde o movimento passar ficará inundada.\nSe o Pokémon congelar uma área inundada, os Pokémon oponentes na área inundada também serão congelados.

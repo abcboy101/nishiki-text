@@ -1,0 +1,35 @@
+Battle_Notify_Rules_21839_001	먼저 500점을 획득한 쪽이 승리합니다.\n포켓몬이 KO 당했을 때의 대기 시간이나 잃어버리는 에오스 에너지, 획득하는 경험치는 양 팀의 레벨과 스코어의 차이에 영향을 받습니다.
+Battle_Notify_Tab_21840_001	배틀의 흐름
+Battle_Notify_Decs_21841_001	개시 0~2분: 레벨업을 하면서 {0}분 이후에 등장하는 [Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키기 위해 준비를 마칩시다. {1}분 {2}초에 맵의 위, 아래 루트에 출현하는 슈퍼 점프 패널을 사용해서 전투 중인 같은 편을 지원하러 달려갈 수도 있습니다.\n개시 2~8분: 맵 중앙에 {3}분 이후에 등장하는 [Name:PokemonName Idx="3" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="4" ][Kor:Particle char="eul_reul" ] 획득하고 배틀을 유리하게 진행시키며 상대의 골을 파괴시킵시다. {4}분에 맵 중앙 부근에 출현하는 점프 패널을 사용해서 같은 편과 합류합시다.\n개시 8분~: 8분 이후에 맵 중앙에 출현하는 [Name:PokemonName Idx="5" ][Kor:Particle char="eul_reul" ] 두고 이뤄지는 전투에서 승리하고 배틀을 유리하게 가져갑시다. 10분 이후에 출현하는 [Name:PokemonName Idx="6" ][Kor:Particle char="eun_neun" ] 매우 강력하며 상대의 골을 손상시킬 수 있어 단숨에 골을 넣을 찬스로 이어집니다.
+Battle_Notify_Decs_21844_001	레모타스타디움에는 위, 중앙, 아래의 3가지 루트가 있습니다.\n야생 포켓몬이나 상대편 포켓몬을 KO 시키고 에오스 에너지를 모아 상대의 골을 파괴합시다.\n맵에는 많은 기믹이 있으니 잘 활용해서 승리를 노려 봅시다.
+Battle_Notify_Decs_21845_001	추천 포켓몬 종류: 일반 공격이 근거리인 포켓몬, 밸런스형, 디펜스형
+Battle_Notify_Decs_21846_001	위 루트에서는 골 에리어 파괴에 필요한 에너지가 적어 초반부터 격렬한 전투가 예상됩니다.\n또한 위 루트에 출현하는 로토무는 "빛의장막"을 사용하여 원거리 공격을 감소시키기 때문에 근거리 공격을 추천합니다.
+Battle_Notify_Decs_21847_001	추천 포켓몬 종류: 일반 공격이 근거리인 포켓몬, 스피드형, 밸런스형
+Battle_Notify_Decs_21848_001	중앙 루트는 단독 행동이 잦으며 각 루트의 상황에 따라 전법을 바꾸어야 합니다.\n맵 중앙에 출현하는 야생 포켓몬에 주의해야 하기 때문에 기동 능력이 높은 포켓몬을 추천합니다.
+Battle_Notify_Decs_21849_001	추천 포켓몬 종류: 일반 공격이 원거리인 포켓몬, 어택형, 서포트형
+Battle_Notify_Decs_21850_001	아래 루트에서는 골 에리어 파괴에 필요한 에너지가 많아 안전하게 레벨업할 수 있습니다.\n또한 아래 루트에 출현하는 로토무는 "방전"을 사용하여 근처에 데미지를 주므로 원거리 공격을 추천합니다.
+Battle_Notify_Decs_21851_001	같은 편의 미들 골 중 1개가 파괴되면 스타트 지점 근처에 슈퍼 점프 패널이 출현합니다. 사용하면 맵 중앙까지 빠르게 점프할 수 있으며 착지 후에 잠시 동안 이동 속도가 오릅니다.\n\n배틀 개시 {0}분 이후 맵 중앙 근처에 점프 패널이 출현합니다. 사용하면 맵 중앙까지 점프할 수 있습니다.\n\n배틀 개시 {1}분 {2}초 이후 맵 위, 아래에 슈퍼 점프 패널이 출현합니다. 사용하면 맵 중앙까지 빠르게 점프할 수 있습니다.
+Battle_Notify_Decs_21852_001	[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ] 등의 포켓몬은 같은 편의 골을 손상시킵니다. 같은 편의 골이 손상되면 같은 팀의 포켓몬은 골 에리어에서 회복이나 실드 효과를 얻을 수 없게 됩니다. 또한 상대 팀의 포켓몬은 손상된 같은 편 골에서 단숨에 골을 넣을 수 있게 됩니다.
+Battle_Notify_Decs_21853_001	[Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ] 등의 포켓몬은 상대편 골을 손상시킵니다. 상대편 골이 손상되면 상대 팀의 포켓몬은 골 에리어에서 회복이나 실드 효과를 얻을 수 없게 됩니다. 또한 같은 팀의 포켓몬은 손상된 상대편 골에서 단숨에 골을 넣을 수 있게 됩니다.
+Battle_Notify_Decs_21854_001	상대편 골 에리어에서 자신의 보유 에너지로 골을 넣을 수 있습니다.\n골의 스코어 상한에 도달하면 골이 파괴됩니다.\n프런트 골, 미들 골, 파이널 골에 갈수록 골 속도가 감소합니다.({0}/{1}/{2}초)\n보유 에너지가 적을수록 골 속도는 증가합니다.\n또한 배틀이 시작되고 4분이 지난 시점에는 프런트 골에 골을 넣는 속도가, 6분이 지난 시점에는 미들 골에 골을 넣는 속도가 각각 증가합니다.
+Battle_Notify_Decs_21855_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 배틀 개시 {0}분 이후에 위, 아래 루트에 출현합니다.\n<color=#ff9966>위 루트의 [Name:PokemonName Idx="2" ]</color>[Kor:Particle char="eun_neun" ] 빛의장막을 사용하여 원거리 데미지를 감소시킵니다. <color=#ff9966>아래 루트의 [Name:PokemonName Idx="3" ]</color>[Kor:Particle char="eun_neun" ] 방전을 사용하여 근처에 있는 포켓몬에게 데미지를 줍니다.\n[Name:PokemonName Idx="4" ][Kor:Particle char="i_ga" ] KO 당하면 상대편 골 에리어로 진행하며 골을 손상시킵니다. [Name:PokemonName Idx="5" ][Kor:Particle char="eun_neun" ] KO 당한 {1}초 뒤에 다시 출현합니다.
+Battle_Notify_Decs_21858_001	같은 편의 <color=#ff9966>프런트 골</color>이 2개 모두 파괴되면 약간의 시야를 획득할 수 있는 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 출현합니다.\n같은 편의 <color=#ff9966>미들 골 에리어</color>가 1개라도 파괴되면 많은 시야를 획득할 수 있는 [Name:PokemonName Idx="2" ][Kor:Particle char="i_ga" ] 출현합니다.\n[Name:PokemonName Idx="3" ][Kor:Particle char="eun_neun" ] 공격당하면 KO 당하며 {0}초 후에 다시 출현합니다.
+Battle_Notify_Decs_21860_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="2" ][Kor:Particle char="eun_neun" ] 배틀 개시 {0}분 후에 맵 중앙에 출현합니다. [Name:PokemonName Idx="3" ][Kor:Particle char="eun_neun" ] KO 시킨 팀의 상대편의 골 에리어로 진행하며 대량의 에오스 에너지를 골에 넣습니다. 골 에리어에 진행할 때 KO 당하면 {1}초 후에 다시 출현합니다.
+Battle_Notify_Decs_21863_001	맵 위, 아래에 슈퍼 점프 패널이 출현!
+Battle_Notify_Decs_21864_001	맵 중앙 근처에 점프 패널이 출현!
+Battle_Notify_Decs_21865_001	스타트 지점 근처에 슈퍼 점프 패널이 출현!
+Battle_Notify_Decs_21866_001	프런트 골에서 골 속도가 증가!
+Battle_Notify_Decs_21867_001	미들 골에서 골 속도가 증가!
+Battle_Mode_Guide_Desc_9937_002	[Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 알로라 [Name:PokemonName Idx="2" ]만 배틀에 참가할 수 있습니다.\n맵에 등장하는 야생 포켓몬도 [Name:PokemonName Idx="1" ]뿐입니다.
+Battle_Mode_Tips_Title_21996_001	랭크매치: 레모타스타디움이 재등장!
+Battle_Mode_Tips_Decs_21999_001	기간 한정 맵인 레모타스타디움 개최 기간이 종료되었습니다.
+Battle_Mode_Tips_Decs_22000_001	랭크매치: 레모타스타디움 개최 중
+Battle_Mode_Tab_22006_001	NEW
+BattleNotify_Buff_Decs_22052_001	공격과 특수공격, 공격 속도가 오른다.
+BattleNotify_Buff_Decs_22183_001	같은 팀의 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 진행 중!
+BattleNotify_Buff_Decs_22184_001	상대 팀의 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 진행 중!
+BattleNotify_Buff_Decs_22185_001	왼쪽 팀의 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 진행 중!
+BattleNotify_Buff_Decs_22186_001	오른쪽 팀의 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 진행 중!
+BattleNotify_Buff_Decs_22195_001	최대 HP와 방어와 특수방어가 오른다.
+Battle_Notify_Decs_22258_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 위 루트에 출현합니다. KO 시키면 잠깐 최대 HP, 방어, 특수방어가 오릅니다. KO 당한 {0}초 후에 다시 출현합니다.
+Battle_Notify_Decs_22259_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 아래 루트에 출현합니다. KO 시키면 잠깐 공격, 특수공격, 공격 속도가 오릅니다. 출현하는 위치는 아래 루트의 골 파괴 상황에 따라 변합니다. KO 당한 {0}초 후에 다시 출현합니다.

@@ -1,0 +1,79 @@
+OpsEvents_Event_Decs_21711_001	During the event, participate in battles with designated Pokémon and win {0} [Grm:Qty S="time" P="times" ] to complete the challenge (custom battles, Boss Rush, and Panic Parade do not count for this challenge).\nComplete the challenge with a total of {1} Pokémon to receive all the rewards!
+Pkm_Avatar_Name_21765_Common_001	Fairy-Tale Style: [Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_21769_001	Fairy-Tale Style
+Trainner_AvatarFrame_Desc_21770_Common_001	Included with Fairy-Tale Style: [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_21771_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21772_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ]): Headwear
+Trainner_Suit_Decs_21773_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+Trainner_Suit_Decs_21774_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ]): Accessory
+Trainner_Suit_Decs_21775_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Red)
+Trainner_Suit_Decs_21776_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Red): Headwear
+Trainner_Suit_Decs_21777_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Red): Top and Bottom
+Trainner_Suit_Decs_21778_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Red): Accessory
+Trainner_Suit_Decs_21779_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Aqua Green)
+Trainner_Suit_Decs_21780_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Aqua Green): Headwear
+Trainner_Suit_Decs_21781_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Aqua Green): Top and Bottom
+Trainner_Suit_Decs_21782_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Aqua Green): Accessory
+Trainner_Suit_Decs_21783_001	Colored Contact Lenses (Leaf Green)
+Trainner_Suit_Decs_21784_001	Hair Color (Amethyst)
+Trainner_Suit_Decs_21785_001	Colored Contact Lenses (Pokémon Day 2025)
+OpsEvents_GemSales_Tab_21794_001	Pokémon[Grm:nbsp ]UNITE Weekend — Aeos Gem Special Sale
+OpsEvents_GemSales_Title_21795_001	Aeos Gems On Sale!
+OpsEvents_Event_Title_21797_Common_001	[Name:PokemonName Idx="1" ] Commemorative Event
+OpsEvents_Event_Title_21798_Common_001	[Name:PokemonName Idx="1" ]’s Glacial Stream Challenge
+OpsEvents_Event_Title_21799_Common_001	[Name:PokemonName Idx="1" ]’s Glacial Stream Challenge
+OpsEvents_Item_Name_21800_Common_001	Glacial Stream Coin
+OpsEvents_Event_Title_21802_Common_001	Glacial Stream Exchange
+OpsEvents_Event_Title_21803_Common_001	Glacial Stream Exchange
+OpsEvents_Event_Decs_21804_001	1. By participating in [Name:PokemonName Idx="1" ]’s Glacial Stream Challenge, you can obtain glacial stream coins, which can be exchanged for rewards at the Glacial Stream Exchange.\n\n2. Glacial stream coins are only valid for a certain time. Once they have expired, they will be automatically converted into Aeos tickets.
+OpsEvents_Event_Decs_21805_001	Insufficient glacial stream coins. Cannot exchange.
+OpsEvents_Event_Decs_21806_001	Exchange {0} glacial stream [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Decs_21809_001	Can be obtained by progressing through [Name:PokemonName Idx="1" ]ʼs Glacial Stream Challenge, and can be exchanged for rewards at the Glacial Stream Exchange.
+OpsEvents_Event_Rules_21810_Common_001	Own [Name:PokemonName Idx="1" ]’s Unite license during the event.
+OpsEvents_Event_Title_21813_001	Glacial Stream — Support Log-In Bonus
+OpsEvents_Event_Title_21814_001	Glacial Stream — Support Log-In Bonus
+OpsEvents_Event_Title_21815_001	Glacial Stream Coin Collection Challenge
+OpsEvents_Event_Title_21816_001	Try to collect glacial stream coins!
+OpsEvents_Event_Title_21817_001	Obtain {0} glacial stream [Grm:Qty S="coin" P="coins" ]
+OpsEvents_Event_Decs_21818_001	During the event, progress through the maps and collect glacial stream coins!\n\n1. When you log in during the event, you can obtain up to {0} [Grm:Qty S="die" P="dice" ] per day. You can roll a die to advance the number of squares rolled.\nYou can only own one die obtained by logging in at a time.\n\n2. If you are not happy with the number you rolled, you can reroll the die by using Aeos coins. If you roll again, you will get a number higher than the previous one.\nYou can reroll each die a maximum of {1} [Grm:Qty S="time" P="times" Idx="1" ].\n\n3. When you land on a square, you will unlock tile missions. You cannot roll the die again until you have completed one of the tile missions of the square you are currently on. You can also complete tile missions by using {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ].\n\n4. The number of glacial stream coins you can obtain from reaching the end of each map is random:\n{3} glacial stream [Grm:Qty S="coin" P="coins" Idx="3" ]: {4}%\n{5} glacial stream [Grm:Qty S="coin" P="coins" Idx="5" ]: {6}%\n\n5. Landing on a lucky square will allow you to advance {7}–{8} squares randomly.\n\n6. If you have more than one die, you will roll the die obtained by logging in first.\n\n7. Other than logging in every day, you can obtain a maximum of {9} additional [Grm:Qty S="die" P="dice" Idx="9" ] from the Glacial Stream — Support Log-In Bonus and Glacial Stream Coin Collection Challenge!
+OpsEvents_Event_Title_21819_001	You can participate in [Name:PokemonName Idx="1" ]’s Glacial Stream Challenge to obtain [Name:PokemonName Idx="2" ]’s Unite license and other rewards!
+OpsEvents_Event_Tab_21823_001	Remoat Stadium Returns!
+OpsEvents_Event_Tab_21824_001	Remoat Challenge Event
+OpsEvents_Event_Tab_21825_001	Remoat Challenge Missions
+OpsEvents_Event_Name_21826_001	Participate in a total of {0} ranked [Grm:Qty S="match" P="matches" ] in Remoat Stadium.
+OpsEvents_Item_Name_21827_001	Remoat Coin
+OpsEvents_Item_Decs_21828_001	Can be obtained by completing the Remoat Challenge Event.
+OpsEvents_Event_Decs_21829_001	During the event, you can complete missions and collect Remoat coins to obtain rewards.
+OpsEvents_Event_Tab_21831_001	First to 500 Challenge Gift Box
+OpsEvents_Event_Title_21832_001	You can collect gift box energy to open gift boxes!
+OpsEvents_Event_Rules_21833_001	Participate in {0} First to 500 [Grm:Qty S="battle" P="battles" ]
+OpsEvents_Event_Rules_21834_001	Win {0} First to 500 [Grm:Qty S="battle" P="battles" ]
+OpsEvents_Item_Name_21835_001	Gift Box Energy
+OpsEvents_Item_Decs_21836_001	Can be obtained by completing First to 500 Challenge Event missions
+OpsEvents_Event_Tab_21837_001	Pokémon Day commemoration! Discount Coupon Gift
+OpsEvents_Event_Title_21838_001	Pokémon Day commemoration! You can use coupons to obtain items at a discount!
+OpsEvents_Event_Title_22174_001	Fairy Tale
+Trainner_Suit_Name_22196_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ]): Shoes
+Trainner_Suit_Name_22197_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Red): Shoes
+Trainner_Suit_Name_22198_001	Fairy-Tale Set ([Name:PokemonName Idx="1" ], Aqua Green): Shoes
+OpsEvents_Event_Desc_22200_001	Tournament Duration
+OpsEvents_Event_Desc_22201_001	Entry Period
+OpsEvents_Item_Name_22204_001	UNITE
+OpsEvents_Item_Desc_22205_001	Cannot be used on this Holowear.
+OpsEvents_Item_Desc_22206_001	You do not own this Holowear effect spray.
+OpsEvents_Item_Desc_22207_001	There are no rewards to claim.
+Update_Tips_Desc_22216_001	The latest version of the game is available. Update now?
+OpsSystem_System_Name_22217_001	Holowear Collection Bonus
+OpsEvents_Event_Title_22218_001	Holowear Effect Spray ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_22219_001	Completion Bonus
+OpsEvents_Event_Title_22220_001	Dark Theme
+OpsEvents_Event_Desc_22223_001	Owned
+OpsEvents_Event_Desc_22224_001	Claimable
+OpsEvents_Event_Desc_22225_001	By obtaining the designated Holowear and receiving points, you can unlock Holowear Effect Spray ([Name:ItemName Idx="1" ])!
+OpsEvents_Event_Desc_22226_001	Points: {0}
+OpsEvents_Event_Desc_22228_001	You do not have a Unite license for that Pokémon.
+Spray_Error_Desc_22238_001	No rewards.
+Shop_Item_Category_22246_001	Pre-Battle Background (Friends of [Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_22247_001	2025-03-01 to 2025-03-02 is Pokémon[Grm:nbsp ]UNITE Weekend!
+OpsEvents_Event_Title_22248_001	2025-04-05 to 2025-04-06 is Pokémon[Grm:nbsp ]UNITE Weekend!
+OpsEvents_Event_Decs_22249_001	Special Sale on Tuxedo Style Holowear!

@@ -87,7 +87,7 @@ Pkm_SkillDes_9_Absol_001	Peningkatan: Memulihkan HP jika menggunakan jurus ini s
 Pkm_SkillName_DragonClawPlus_001	Dragon Claw+
 Pkm_SkillName_Electroweb_001	Jaring Elektro
 Pkm_SkillName_DoubleTeam_001	Bayangan Mengganda
-Pkm_SkillDes_7_Pikachu_001	Menyebabkan kerusakan pada Pokémon lawan di area terdampak dengan serangan ledakan listrik yang sangat kuat. Selain itu, membuat Pokémon lawan tidak dapat bergerak untuk sesaat.
+Pkm_SkillDes_7_Pikachu_001	Menyebabkan kerusakan pada Pokémon lawan di area terdampak dengan serangan ledakan listrik yang sangat kuat. Selain itu, membuat Pokémon lawan tidak dapat berkutik untuk sesaat.
 Pkm_SkillName_RapidSpin_001	Putaran Cepat
 Pkm_SkillDes_2_Squirtle_001	Menyerang dengan tembakan air. Mementalkan dan mengurangi Kecepatan Gerakan Pokémon lawan.
 Pkm_SkillName_DreamEater_001	Pemakan Mimpi
@@ -134,12 +134,12 @@ Pkm_SkillDes_2_Gastly_001	Menyerang dengan menembakkan api jahat. Menyebabkan ke
 Pkm_SkillDes_1_MrMime_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menghempaskan dan menaikkan kerusakan yang disebabkan saat berhasil mengenai Pokémon lawan.
 Pkm_Skill_Desc_12521_002	Terjadi Peningkatan Serangan pada Serangan Dasar setelah beberapa saat. Menghempaskan dan menaikkan kerusakan yang disebabkan saat berhasil mengenai Pokémon lawan.
 Pkm_SkillDes_2_MrMime_001	Menciptakan dinding cahaya ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya.
-Pkm_Skill_Desc_12523_002	Menciptakan Dinding Cahaya ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika Dinding Cahaya muncul, Pokémon lawan akan terpental dan dibuat tidak dapat berkutik untuk sesaat.
+Pkm_Skill_Desc_12523_002	Menciptakan Dinding Cahaya ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika Dinding Cahaya muncul, Pokémon lawan akan terdorong dan dibuat tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_3_MrMime_001	Menghalangi jalan Pokémon lawan dengan menciptakan dinding transparan pada area yang ditunjuk. Maksimum dua kali penggunaan dapat disimpan untuk jurus ini.
-Pkm_Skill_Desc_12524_002	Menciptakan penghalang ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika penghalang muncul, Pokémon lawan akan terpental dan dibuat tidak dapat berkutik untuk sesaat.
+Pkm_Skill_Desc_12524_002	Menciptakan barier ke lokasi yang ditunjuk dan mencegah Pokémon lawan untuk melewatinya. Jika Pokémon lawan berada di dekat lokasi ketika barier muncul, Pokémon lawan akan terdorong dan dibuat tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_7_MrMime_001	Mendorong Pokémon lawan yang ada di depan dengan menepuk kedua tangan.
-Pkm_SkillDes_8_MrMime_001	Menyerang lurus ke depan. Menyebabkan kerusakan dan mendorong Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan naik dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Guard Swap tidak akan terpental, tetapi kerusakan yang diterima naik dan tidak dapat berkutik untuk sesaat.
-Pkm_SkillDes_8_MrMime_002	Menyerang lurus ke depan. Menyebabkan kerusakan dan mendorong Pokémon lawan. Jika Pokémon lawan yang terpental menabrak penghalang, kerusakan yang diterima akan naik dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Power Swap tidak akan terpental, tetapi kerusakan yang diterima naik dan tidak dapat berkutik untuk sesaat.
+Pkm_SkillDes_8_MrMime_001	Menyerang lurus ke depan. Menyebabkan kerusakan dan mendorong Pokémon lawan. Jika Pokémon lawan yang terdorong menabrak penghalang, kerusakan yang diterima akan naik dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Guard Swap tidak akan terdorong, tetapi kerusakan yang diterima naik dan tidak dapat berkutik untuk sesaat.
+Pkm_SkillDes_8_MrMime_002	Menyerang lurus ke depan. Menyebabkan kerusakan dan mendorong Pokémon lawan. Jika Pokémon lawan yang terdorong menabrak penghalang, kerusakan yang diterima akan naik dan tidak dapat berkutik untuk sesaat. Pokémon lawan yang berada dalam kondisi Power Swap tidak akan terdorong, tetapi kerusakan yang diterima naik dan tidak dapat berkutik untuk sesaat.
 Pkm_SkillDes_10_MrMime_001	Menukar statistik Pertahanan dan Pertahanan Khusus milik sendiri dengan Pokémon lain ketika jurus ini berhasil mengenai target. Menyebabkan kerusakan dan menurunkan Kecepatan Gerakan Pokémon lawan, serta menaikkan Kecepatan Gerakan diri sendiri untuk sesaat. Jika mengenai Pokémon teman, Kecepatan Gerakan Pokémon tersebut dan diri sendiri naik untuk sesaat.
 Pkm_SkillDes_11_MrMime_001	Peningkatan: HP diri sendiri dan Pokémon teman akan terus pulih selama jurus ini aktif.
 Pkm_Skill_Desc_12520_002	Peningkatan: Jumlah kerusakan yang disebabkan oleh Pokémon teman makin naik.\nJumlah kerusakan yang disebabkan oleh Pokémon lawan makin menurun.

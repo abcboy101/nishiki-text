@@ -1,0 +1,79 @@
+OpsEvents_Event_Decs_21711_001	イベント期間中に指定されたポケモンでバトル（カスタムバトル、ボスラッシュ、パニックパレードを除く）に参加して\n{0}回勝利するとチャレンジクリアとなります。\n累計{1}匹のポケモンでチャレンジをクリアすれば\nすべての報酬を獲得できます。
+Pkm_Avatar_Name_21765_Common_001	おとぎスタイル\n[Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_21769_001	おとぎスタイル
+Trainner_AvatarFrame_Desc_21770_Common_001	おとぎスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
+Trainner_Suit_Decs_21771_001	おとぎセット（[Name:PokemonName Idx="1" ]）
+Trainner_Suit_Decs_21772_001	おとぎセット（[Name:PokemonName Idx="1" ]）：\nヘアアクセサリー
+Trainner_Suit_Decs_21773_001	おとぎセット（[Name:PokemonName Idx="1" ]）：\n上下
+Trainner_Suit_Decs_21774_001	おとぎセット（[Name:PokemonName Idx="1" ]）：\nアクセサリー
+Trainner_Suit_Decs_21775_001	おとぎセット（[Name:PokemonName Idx="1" ]）（レッド）
+Trainner_Suit_Decs_21776_001	おとぎセット（[Name:PokemonName Idx="1" ]）（レッド）：\nヘアアクセサリー
+Trainner_Suit_Decs_21777_001	おとぎセット（[Name:PokemonName Idx="1" ]）（レッド）：\n上下
+Trainner_Suit_Decs_21778_001	おとぎセット（[Name:PokemonName Idx="1" ]）（レッド）：\nアクセサリー
+Trainner_Suit_Decs_21779_001	おとぎセット（[Name:PokemonName Idx="1" ]）（アクアグリーン）
+Trainner_Suit_Decs_21780_001	おとぎセット（[Name:PokemonName Idx="1" ]）（アクアグリーン）：\nヘアアクセサリー
+Trainner_Suit_Decs_21781_001	おとぎセット（[Name:PokemonName Idx="1" ]）（アクアグリーン）：\n上下
+Trainner_Suit_Decs_21782_001	おとぎセット（[Name:PokemonName Idx="1" ]）（アクアグリーン）：\nアクセサリー
+Trainner_Suit_Decs_21783_001	カラーコンタクト\n（リーフグリーン）
+Trainner_Suit_Decs_21784_001	ヘアカラー\n（アメジスト）
+Trainner_Suit_Decs_21785_001	カラーコンタクト\n（ポケモンデー2025）
+OpsEvents_GemSales_Tab_21794_001	「ポケモンユナイトの日」ジェムスペシャルセール
+OpsEvents_GemSales_Title_21795_001	お得なジェム商品販売中！
+OpsEvents_Event_Title_21797_Common_001	[Name:PokemonName Idx="1" ]登場記念イベント
+OpsEvents_Event_Title_21798_Common_001	[Name:PokemonName Idx="1" ]の氷原の清流チャレンジ
+OpsEvents_Event_Title_21799_Common_001	[Name:PokemonName Idx="1" ]の氷原の清流チャレンジ
+OpsEvents_Item_Name_21800_Common_001	氷原の清流コイン
+OpsEvents_Event_Title_21802_Common_001	氷原の清流引換所
+OpsEvents_Event_Title_21803_Common_001	氷原の清流引換所
+OpsEvents_Event_Decs_21804_001	1.[Name:PokemonName Idx="1" ]の氷原の清流チャレンジに参加して\n氷原の清流コインを獲得すると、氷原の清流引換所で報酬と\n引き換えられます。\n\n2.氷原の清流コインには有効期限があり、期限を過ぎると自動でエオスチケットに変換されます。
+OpsEvents_Event_Decs_21805_001	氷原の清流コインが足りないため、\n引き換えられません。
+OpsEvents_Event_Decs_21806_001	{0}個の氷原の清流コインを使って{1}と引き換えますか？
+OpsEvents_Event_Decs_21809_001	[Name:PokemonName Idx="1" ]の氷原の清流チャレンジを進めると獲得でき、氷原の清流引換所で報酬と引き換えられます。
+OpsEvents_Event_Rules_21810_Common_001	イベント期間中に[Name:PokemonName Idx="1" ]のユナイトライセンスを所持している\n
+OpsEvents_Event_Title_21813_001	氷原の清流\n応援ログインボーナス
+OpsEvents_Event_Title_21814_001	氷原の清流応援ログインボーナス
+OpsEvents_Event_Title_21815_001	氷原の清流コイン\n収集チャレンジ
+OpsEvents_Event_Title_21816_001	がんばって氷原の清流コインを集めよう！
+OpsEvents_Event_Title_21817_001	氷原の清流コインを{0}個獲得する
+OpsEvents_Event_Decs_21818_001	イベント期間中にマップを進んで、\n氷原の清流コインを集めよう！\n\n1.イベント期間中にログインすると、サイコロを\n毎日{0}個ずつ獲得できます。サイコロを使用すると、\n出た目と同じ数だけマスを進むことができます。\nログインで獲得したサイコロは1つまでしか所持できません。\n\n2.サイコロの出目が悪かった場合、エオスコインを使用して\nサイコロを振り直すことができます。\n振り直した場合、出目は前回より必ず大きくなります。\nサイコロごとに{1}回まで振り直すことができます。\n\n3.マスに止まると、マス目ミッションが発生します。\n次のサイコロを振るには止まっているマスの\nマス目ミッションのいずれか1つを\nクリアする必要があります。\nまた、{2}ジェムを使用することで、\nマス目ミッションをクリアすることもできます。\n\n4.各マップのゴールで獲得できる氷原の清流コイン\n{3}氷原の清流コイン{4}%\n{5}氷原の清流コイン{6}%\n\n5.ラッキーマスに止まると、\nランダムで{7}～{8}マスを進むことができます。\n\n6.サイコロを複数持っている場合は､\nログインで獲得したサイコロから優先的に消費されます｡\n\n7.毎日のログイン以外に、氷原の清流応援ログインボーナスと氷原の清流コイン収集チャレンジに参加することで、最大サイコロ{9}個を獲得できます。
+OpsEvents_Event_Title_21819_001	[Name:PokemonName Idx="1" ]の氷原の清流チャレンジに\n参加して、\n[Name:PokemonName Idx="2" ]のユナイトライセンスや他の報酬を獲得しよう！
+OpsEvents_Event_Tab_21823_001	レモータスタジアム再登場！
+OpsEvents_Event_Tab_21824_001	レモータチャレンジイベント
+OpsEvents_Event_Tab_21825_001	レモータチャレンジミッション
+OpsEvents_Event_Name_21826_001	レモータランクマッチに累計{0}回参加します。
+OpsEvents_Item_Name_21827_001	レモータコイン
+OpsEvents_Item_Decs_21828_001	レモータチャレンジイベントをクリアすると獲得できます。
+OpsEvents_Event_Decs_21829_001	イベント期間中にミッションをクリアして、レモータコインを集めると報酬を獲得できます。
+OpsEvents_Event_Tab_21831_001	PT500チャレンジプレゼントボックス
+OpsEvents_Event_Title_21832_001	プレゼントボックスエナジーを集めて\nプレゼントボックスを開けよう！
+OpsEvents_Event_Rules_21833_001	PT500のバトルに{0}回参加しよう
+OpsEvents_Event_Rules_21834_001	PT500のバトルを{0}回勝利しよう
+OpsEvents_Item_Name_21835_001	プレゼントボックスエナジー
+OpsEvents_Item_Decs_21836_001	PT500チャレンジイベントのミッションを\nクリアすることで獲得できます。
+OpsEvents_Event_Tab_21837_001	Pokémon Day記念！\n割引クーポンプレゼント
+OpsEvents_Event_Title_21838_001	Pokémon Day記念！クーポンを使えば商品を割引で購入可能！
+OpsEvents_Event_Title_22174_001	おとぎ
+Trainner_Suit_Name_22196_001	おとぎセット（[Name:PokemonName Idx="1" ]）：\nシューズ
+Trainner_Suit_Name_22197_001	おとぎセット（[Name:PokemonName Idx="1" ]）(レッド)：\nシューズ
+Trainner_Suit_Name_22198_001	おとぎセット（[Name:PokemonName Idx="1" ]）(アクアグリーン)：\nシューズ
+OpsEvents_Event_Desc_22200_001	大会開催期間
+OpsEvents_Event_Desc_22201_001	エントリー期間
+OpsEvents_Item_Name_22204_001	ユナイト
+OpsEvents_Item_Desc_22205_001	このホロウェアに使用することはできません。
+OpsEvents_Item_Desc_22206_001	このホロウェアエフェクトスプレーは所持していません。
+OpsEvents_Item_Desc_22207_001	受け取れる報酬がありません。
+Update_Tips_Desc_22216_001	新しいバージョンが利用可能です。更新しますか？
+OpsSystem_System_Name_22217_001	ホロウェア収集特典
+OpsEvents_Event_Title_22218_001	ホロウェアエフェクトスプレー（[Name:ItemName Idx="1" ]）
+OpsEvents_Event_Title_22219_001	コンプリート特典
+OpsEvents_Event_Title_22220_001	ダークテーマ
+OpsEvents_Event_Desc_22223_001	所持
+OpsEvents_Event_Desc_22224_001	受け取り可能
+OpsEvents_Event_Desc_22225_001	対象のホロウェアを集めてポイントを獲得すると、ホロウェアエフェクトスプレー（[Name:ItemName Idx="1" ]）が使えるようになるぞ！
+OpsEvents_Event_Desc_22226_001	ポイント：{0}
+OpsEvents_Event_Desc_22228_001	このポケモンのユナイトライセンスを所持していません。
+Spray_Error_Desc_22238_001	報酬がありません。
+Shop_Item_Category_22246_001	チームアピール（[Name:PokemonName Idx="1" ]の仲間たち）
+OpsEvents_Event_Title_22247_001	3月1日と2日は「ポケモンユナイトの日」！
+OpsEvents_Event_Title_22248_001	4月5日と6日は「ポケモンユナイトの日」！
+OpsEvents_Event_Decs_22249_001	タキシードスタイル特別販売！

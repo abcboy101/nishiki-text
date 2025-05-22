@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	NAIC Final
+OpsEvents_Event_Name_22438_001	APAC East WCS LCQ
+OpsEvents_Event_Name_22439_001	APAC West WCS LCQ
+OpsEvents_Event_Name_22430_001	Penyisihan Mei WCS
+OpsEvents_Event_Name_22431_001	Penyisihan Juni WCS
+OpsEvents_Banner_Content_22528_001	Penjualan khusus Festival Pika Pika sedang berlangsung, Pika!
+OpsEvents_Item_Rewards_22533_Common_001	Busana Rental Setelan [Name:PokemonName Idx="1" ] ({0} hari)
+OpsEvents_Item_Rewards_22534_Common_001	Setelan [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+Announcement_Banner_Title_22535_001	3 dan 4 Mei adalah Hari Pokémon[Grm:nbsp ]UNITE!
+Announcement_Banner_Title_22536_001	7 dan 8 Juni adalah Hari Pokémon[Grm:nbsp ]UNITE!
+OpsEvents_Button_Name_22537_001	Detail Penyesuaian
+OpsEvents_Event_Desc_22539_001	Acara Es Mujur Berhadiah Diselenggarakan!\nSelama periode acara, kamu bisa mendapatkan sejumlah Es dengan menyelesaikan misi yang ditentukan. Jika Es digunakan, kamu bisa mendapatkan hadiah secara acak, dan bisa mendapatkan hadiah tambahan sesuai jumlah hadiah yang didapat.\n(Es Mujur tidak akan direset setelah acara selesai. Es Mujur bisa digunakan di acara selanjutnya.)\n\nPersentase hadiah yang disediakan:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\nKoin Aeos ×{6}: {7}%\nKit Penguat Item ×{8}: {9}%\nTiket Aeos ×{10}: {11}%\nKit Penguat Item ×{12}: {13}%\nTiket Aeos ×{14}: {15}%\nKotak Medali Perak Acak ×{16}: {17}%
+OpsEvents_Rule_Desc_22540_001	Tantangan Peti Harta Hadir!\nJika Peti Harta yang didapatkan dibuka, kamu akan memperoleh hadiah secara acak! Jika menggunakan tiket pertukaran Peti Harta yang didapatkan dari membuka peti, kamu bisa menukarkannya dengan item tertentu.\n(Tiket penukaran Peti Harta tidak bisa digunakan setelah acara selesai dan akan ditukar secara otomatis menjadi 10 Tiket Aeos.)\n\nMendapatkan Peti Harta\nDengan login setiap hari, kamu bisa mendapatkan {0} Peti Harta. Dengan bertarung {1} kali, kamu bisa mendapatkan {2} Peti Harta. Maksimal {3} Peti Harta yang bisa disimpan.\n\nPersentase Mendapatkan Peti Harta\nPeluang untuk mendapatkan Peti Harta berbeda setiap jenisnya. Saat mendapatkan Peti Harta, kamu bisa mendapatkan salah satu jenis peti dengan peluang berikut:\nPeti Harta (Kelas 4): {4}%\nPeti Harta (Kelas 3): {5}%\nPeti Harta (Kelas 2): {6}%\nPeti Harta (Kelas 1): {7}%\n*Jika tidak bisa mendapatkan Peti Harta (Kelas 4) 4 kali beruntun, kamu pasti bisa mendapatkan Peti Harta (Kelas 4) pada percobaan ke-5.\n\nMeningkatkan Peti Harta\nKamu dapat meningkatkan Peti Harta dengan Kartu Peningkatan. Kelas Peti Harta yang ditingkatkan akan naik satu tingkat.\n\nMembuka Peti Harta\nPeti Harta akan terbuka otomatis setelah beberapa waktu tertentu. Hingga 1 Peti Harta yang dapat dipilih untuk proses pembukaan. Masa tunggu Peti Harta berbeda tergantung dari kelasnya. Peti Harta hanya bisa dibuka secara berurutan.\nKamu bisa menggunakan Permata Aeos untuk mempersingkat masa tunggu untuk membuka peti.\nMasa tunggu Peti Harta (Kelas 1): {8} jam\nMasa tunggu Peti Harta (Kelas 2): {9} jam\nMasa tunggu Peti Harta (Kelas 3): {10} jam\nMasa tunggu Peti Harta (Kelas 4): {11} jam\n\nHadiah Peti Harta\nPeti Harta (Kelas 4)\nHadiah Terjamin: {12}×{13}\n{14}×{15}: {16}%\n{17}×{18}: {19}%\n{20}×{21}: {22}%\n{23}×{24}: {25}%\n{26}×{27}: {28}%\n{29}×{30}: {31}%\n{32}×{33}: {34}%\n{35}×{36}: {37}%\n{38}×{39}: {40}%\n{41}×{42}: {43}%\n{44}×{45}: {46}%\n{47}×{48}: {49}%\n{50}×{51}: {52}%\nJika Peti Harta (Kelas 4) dibuka dengan total {53} kali dan jika masih belum mendapatkan {54} dari Peti Harta, persentase dan hadiah yang bisa didapatkan dari Peti Harta (Kelas 4) setelahnya akan berubah menjadi:\n{55}×{56}: {57}%\n\nPeti Harta (Kelas 3)\nHadiah Terjamin: {58}×{59}\n{60}×{61}: {62}%\n{63}×{64}: {65}%\n{66}×{67}: {68}%\n{69}×{70}: {71}%\n{72}×{73}: {74}%\n{75}×{76}: {77}%\n{78}×{79}: {80}%\n{81}×{82}: {83}%\n{84}×{85}: {86}%\n{87}×{88}: {89}%\n\nPeti Harta (Kelas 2)\nHadiah Terjamin: {90}×{91}\n{92}×{93}: {94}%\n{95}×{96}: {97}%\n{98}×{99}: {100}%\n{101}×{102}: {103}%\n{104}×{105}: {106}%\n{107}×{108}: {109}%\n{110}×{111}: {112}%\n{113}×{114}: {115}%\n\nPeti Harta (Kelas 1)\nHadiah Terjamin: {116}×{117}\n{118}×{119}: {120}%\n{121}×{122}: {123}%\n{124}×{125}: {126}%\n{127}×{128}: {129}%\n{130}×{131}: {132}%
+OpsEvents_Title_Name_22541_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 17-04-2025 14.00 WIB s.d. 20-04-2025 06.59 WIB, serta Sabtu & Minggu setelahnya!
+OpsEvents_Title_Name_22542_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 17-04-2025 14.00 WIB s.d. 20-04-2025 06.59 WIB, serta Sabtu & Minggu setelahnya.\nPeluang perolehan tiap kelas Peti Harta sebagai berikut:\nPeti Harta (Kelas 4): {0}%\nPeti Harta (Kelas 3): {1}%\nPeti Harta (Kelas 2): {2}%\nPeti Harta (Kelas 1): {3}%\nPeluang perolehan seperti biasa di luar waktu yang tertera di atas.
+Pkm_Skill_Desc_21248_002	Parameter Psikisnya akan terisi sesuai dengan jarak yang ditempuh dan mendapatkan efek perisai jika terisi penuh.\nSelama memiliki efek perisai, Pokémon ini akan resistan terhadap rintangan.\nKerusakan jurus naik sesuai dengan Kecepatan Gerakan.
+Pkm_Skill_Name_21738_001	Ekor Selancar
+Pkm_Skill_Desc_21739_001	Dapat menggunakan Serangan Dasar sambil berpindah. Berpacu ke arah yang ditunjuk ketika menggunakan jurus atau Peningkatan Serangan.
+Pkm_Skill_Name_21740_001	Listrik Statis
+Pkm_Skill_Desc_21741_001	Ketika menerima kerusakan, melumpuhkan Pokémon lawan yang ada di dalam area untuk sesaat. Begitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_21742_001	Jika Serangan Dasar atau jurus mengenai Pokémon lawan, Barometer Peningkatan Serangan akan terisi 1. Jika Barometer Peningkatan Serangan terisi 4, terjadi Peningkatan Serangan pada Serangan Dasar berikutnya, meningkatan kerusakan yang disebabkan serta menyebabkan kerusakan ke Pokémon lawan yang ada di dekat target. (Maks. 5 Pokémon)
+Pkm_Skill_Name_21743_001	Sengatan Listrik
+Pkm_Skill_Desc_21744_001	Mengalirkan listrik ke Pokémon lawan yang ditunjuk, menyebabkan kerusakan ke Pokémon lawan yang ada di dalam area. Selain itu, melumpuhkan Pokémon lawan untuk sesaat.
+Pkm_Skill_Name_21745_001	Gelombang Elektromagnetik
+Pkm_Skill_Desc_21746_001	Melepaskan listrik lemah ke arah yang ditunjuk, menyebabkan kerusakan, dan melumpuhkan Pokémon lawan untuk sesaat.
+Pkm_Skill_Name_21747_001	Assist Power
+Pkm_Skill_Desc_21748_001	Kecepatan Serangan meningkat untuk sesaat. Untuk 6 Serangan Dasar berikutnya, menyebabkan kerusakan tambahan dengan menerbangkan serangan listrik berbentuk bintang.
+Pkm_Skill_Name_21749_001	Assist Power+
+Pkm_Skill_Desc_21750_001	Peningkatan: Serangan listrik menurunkan Pertahanan Khusus Pokémon lawan. Efek ini dapat ditumpuk sampai {0} kali.
+Pkm_Skill_Name_21751_001	Ledakan Listrik
+Pkm_Skill_Desc_21752_001	Melepaskan serangan listrik yang kuat ke arah yang ditunjuk, menyebabkan kerusakan, dan melumpuhkan Pokémon lawan. Jika jurus ini mengenai gumpalan listrik yang disebabkan oleh Electro Ball, gumpalan listrik itu akan melepaskan listrik dan menyebabkan kerusakan ke Pokémon lawan di sekitar.
+Pkm_Skill_Name_21753_001	Ledakan Listrik+
+Pkm_Skill_Desc_21754_001	Peningkatan: Bukan kondisi lumpuh, melainkan menyebabkan efek tidak bergerak ke Pokémon lawan.
+Pkm_Skill_Name_21755_001	Electro Ball
+Pkm_Skill_Desc_21756_001	Melepaskan gumpalan listrik ke tempat yang ditunjuk, lalu gumpalan listrik tersebut akan berdiam di tempat itu untuk sementara. Gumpalan listrik akan melepaskan listrik jika bersentuhan dengan Pokémon lawan dan menyebabkan kerusakan ke Pokémon lawan di sekitar. Maksimum {0} kali penggunaan dapat disimpan untuk jurus ini.
+Pkm_Skill_Name_21757_001	Electro Ball+
+Pkm_Skill_Desc_21758_001	Peningkatan: Menyebabkan kerusakan berkelanjutan ke Pokémon lawan yang terkena jurus ini.
+Pkm_Skill_Name_21759_001	Psikis
+Pkm_Skill_Desc_21760_001	Melepaskan kekuatan psikokinesis yang kuat ke area yang ditunjuk, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan. Menyebabkan kerusakan tambahan jika mengenakan Serangan Dasar ke Pokémon lawan yang menerima efek penurunan Kecepatan Gerakan ini. Jika jurus ini mengenai gumpalan listrik yang disebabkan Electro Ball, menarik gumpalan listrik ke area pusat jurus ini.
+Pkm_Skill_Name_21761_001	Psikis+
+Pkm_Skill_Desc_21762_001	Peningkatan: Menyebabkan kerusakan berkelanjutan ke area yang ditunjuk untuk sesaat.
+Pkm_Skill_Name_21763_001	Jurus UNITE: Aerial Voltase Penuh
+Pkm_Skill_Desc_21764_001	Menciptakan zona berbentuk bintang dengan listrik di area yang ditunjuk, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan. Zona tersebut akan tinggal di tempat untuk sementara, menyebabkan kerusakan berkelanjutan dan efek penurunan Kecepatan Gerakan. Jika mengenakan Serangan Dasar ke Pokémon lawan yang ada di dalam zona tersebut, terjadi Peningkatan Serangan pada Serangan Dasar berikutnya.
+OpsEvents_Event_Name_22655_001	Penyisihan UNITE Koshien
+OpsSystem_Event_Desc_22668_001	Wujud Bangsawan
+OpsSystem_Event_Desc_22669_001	Wujud Pantai
+OpsSystem_Event_Desc_22670_001	Wujud Suci
+OpsSystem_Suit_Name_22671_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ]
+OpsSystem_Suit_Name_22672_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ]: Aksesori Kepala
+OpsSystem_Suit_Name_22673_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ]: Atasan dan Bawahan
+OpsSystem_Suit_Name_22674_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ]: Sepatu
+OpsSystem_Suit_Name_22676_Common_001	Setelan Neo Street [Name:PokemonName Idx="1" ]: Lensa Kontak Berwarna
+OpsSystem_Suit_Name_22677_Common_001	Setelan Neo Street [Name:PokemonName Idx="1" ]: Atasan dan Bawahan
+OpsSystem_Suit_Name_22682_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Pink)
+OpsSystem_Suit_Name_22683_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Pink): Aksesori Kepala
+OpsSystem_Suit_Name_22684_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Pink): Atasan dan Bawahan
+OpsSystem_Suit_Name_22685_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Pink): Sepatu
+OpsSystem_Suit_Name_22686_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Hijau Terang)
+OpsSystem_Suit_Name_22687_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Hijau Terang): Aksesori Kepala
+OpsSystem_Suit_Name_22688_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Hijau Terang): Atasan dan Bawahan
+OpsSystem_Suit_Name_22689_Common_001	Setelan Bangsawan [Name:PokemonName Idx="1" ] (Hijau Terang): Sepatu
+OpsSystem_Item_Name_22690_001	Lensa Kontak Berwarna (Hijau Kobalt)
+OpsSystem_Item_Name_22691_001	Warna Rambut (Hijau Zamrud)
+Trainer_Photo_Name_22692_001	Bingkai (Wujud Dongeng)
+Trainer_Photo_Name_22693_001	Latar Belakang (Wujud Dongeng)
+Trainer_Photo_Name_22694_001	Stiker (Wujud Dongeng)
+Trainer_Photo_Name_22695_001	Bingkai (Wujud Ruang Angkasa [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22696_001	Latar Belakang (Wujud Ruang Angkasa [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22697_001	Stiker (Wujud Ruang Angkasa [Name:PokemonName Idx="1" ])
+System_Rule_Tips_22699_001	Tidak Ada
+System_Achievements_Pkm_22397_001	Kenakan serangan yang mendapatkan Peningkatan Serangan ke {0} Pokémon tim lawan (Total {1} kali)
+OpsEvents_Event_Title_22836_Common_001	Jika kamu memiliki [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ] selama periode acara, kamu bisa mendapatkan hadiah spesial!
+OpsEvents_Event_Title_22707_Common_001	Tiket Acara [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]
+OpsEvents_Event_Title_22708_Common_001	Tiket Acara [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]
+OpsEvents_Event_Title_22709_Common_001	Tiket Acara [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]

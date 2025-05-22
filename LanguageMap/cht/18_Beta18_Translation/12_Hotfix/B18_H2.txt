@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	NAIC Final
+OpsEvents_Event_Name_22438_001	APAC East WCS LCQ
+OpsEvents_Event_Name_22439_001	APAC West WCS LCQ
+OpsEvents_Event_Name_22430_001	WCS 5月預賽
+OpsEvents_Event_Name_22431_001	WCS 6月預賽
+OpsEvents_Banner_Content_22528_001	皮卡皮卡大集合特別促銷舉辦中！
+OpsEvents_Item_Rewards_22533_Common_001	租用時裝[Name:PokemonName Idx="1" ]套裝（{0}天）
+OpsEvents_Item_Rewards_22534_Common_001	可租用[Name:PokemonName Idx="1" ]套裝{0}天。
+Announcement_Banner_Title_22535_001	5月3日和4日是「Pokémon[Grm:nbsp ]UNITE Day」！
+Announcement_Banner_Title_22536_001	6月7日和8日是「Pokémon[Grm:nbsp ]UNITE Day」！
+OpsEvents_Button_Name_22537_001	調整內容
+OpsEvents_Event_Desc_22539_001	樂透幸運冰棒活動舉辦！\n在活動期間內完成指定任務即可獲得一定數量的冰棒。使用冰棒可隨機獲得報酬，且會根據獲得數量進一步獲得追加報酬。\n（幸運冰棒在本次活動結束後不會重置，在下一次活動時可延續使用。）\n報酬的出現機率：\n{0}×{1}：{2}%\n{3}×{4}：{5}%\n億奧斯幣×{6}：{7}%\n持有物強化組件×{8}：{9}%\n億奧斯券×{10}：{11}%\n持有物強化組件×{12}：{13}%\n億奧斯券×{14}：{15}%\n銀的徽章隨機盒×{16}：{17}%
+OpsEvents_Rule_Desc_22540_001	寶箱挑戰開始！\n獲得寶箱並開啟，即可隨機獲得報酬！使用開啟寶箱所獲得的寶物兌換券，可以兌換特定的道具！\n（寶物兌換券於活動結束後即無法使用，將自動轉換為億奧斯券×10）\n\n【取得寶箱】：每天登入可獲得{0}個，對戰{1}次後可獲得{2}個，最多可擁有{3}個寶箱。\n【寶箱取得機率】：不同種類的寶箱可取得的機率也不相同，取得寶箱時可獲得以下其中1種。\n寶箱（等級4）的取得機率：{4}%\n寶箱（等級3）的取得機率：{5}%\n寶箱（等級2）的取得機率：{6}%\n寶箱（等級1）的取得機率：{7}%\n※若連續4次皆未能獲得寶箱（等級4），則第5次必定會獲得寶箱（等級4）。\n\n【升級寶箱】：可使用升級卡來升級寶箱。進行升級的寶箱一定會提升1個等級。\n【解鎖寶箱】：經過一段時間後，寶箱會自動解鎖。每次只能有1個寶箱開始進行解鎖。解鎖所需的等待時間根據寶箱等級而有所不同。寶箱只能依序解鎖。\n可使用寶石縮短解鎖的等待時間。\n寶箱（等級1）的等待時間：{8}小時\n寶箱（等級2）的等待時間：{9}小時\n寶箱（等級3）的等待時間：{10}小時\n寶箱（等級4）的等待時間：{11}小時\n【寶箱報酬】\n寶箱（等級4）\n一定可獲得的報酬：{12}×{13}\n{14}×{15}：{16}%\n{17}×{18}：{19}%\n{20}×{21}：{22}%\n{23}×{24}：{25}%\n{26}×{27}：{28}%\n{29}×{30}：{31}%\n{32}×{33}：{34}%\n{35}×{36}：{37}%\n{38}×{39}：{40}%\n{41}×{42}：{43}%\n{44}×{45}：{46}%\n{47}×{48}：{49}%\n{50}×{51}：{52}%\n若累計開啟{53}次寶箱（等級4），並且未從寶箱中獲得{54}，開啟下一個寶箱（等級4）所能獲得的報酬及機率將變化如下。\n{55}×{56}：{57}%\n寶箱（等級3）\n一定可獲得的報酬：{58}×{59}\n{60}×{61}：{62}%\n{63}×{64}：{65}%\n{66}×{67}：{68}%\n{69}×{70}：{71}%\n{72}×{73}：{74}%\n{75}×{76}：{77}%\n{78}×{79}：{80}%\n{81}×{82}：{83}%\n{84}×{85}：{86}%\n{87}×{88}：{89}%\n寶箱（等級2）\n一定可獲得的報酬：{90}×{91}\n{92}×{93}：{94}%\n{95}×{96}：{97}%\n{98}×{99}：{100}%\n{101}×{102}：{103}%\n{104}×{105}：{106}%\n{107}×{108}：{109}%\n{110}×{111}：{112}%\n{113}×{114}：{115}%\n寶箱（等級1）\n一定可獲得的報酬：{116}×{117}\n{118}×{119}：{120}%\n{121}×{122}：{123}%\n{124}×{125}：{126}%\n{127}×{128}：{129}%\n{130}×{131}：{132}%
+OpsEvents_Title_Name_22541_001	在活動期間內，4月17日15：00(UTC+8)～4月20日07：59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升！
+OpsEvents_Title_Name_22542_001	在活動期間內，4月17日15：00(UTC+8)～04月20日07：59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升。\n各等級寶箱的取得機率將變化如下：\n寶箱（等級4）的取得機率：{0}%\n寶箱（等級3）的取得機率：{1}%\n寶箱（等級2）的取得機率：{2}%\n寶箱（等級1）的取得機率：{3}%\n上述期間以外的取得機率則維持原有機率不變。
+Pkm_Skill_Desc_21248_002	精神計量槽會根據奔跑的距離逐漸累積，全滿時會獲得護盾效果。\n在獲得護盾的期間，會處於妨礙抗性狀態。\n會根據移動速度，增加招式傷害。
+Pkm_Skill_Name_21738_001	衝浪之尾
+Pkm_Skill_Desc_21739_001	普通攻擊可在移動中使用。\n使用強化普通攻擊或招式時，會朝指定方向衝刺。
+Pkm_Skill_Name_21740_001	靜電
+Pkm_Skill_Desc_21741_001	受到傷害時，會在短時間內使範圍內的對方寶可夢陷入麻痺狀態。\n每次發動這個特性時，需要一定的間隔時間。
+Pkm_Skill_Desc_21742_001	以普通攻擊或招式命中對方寶可夢時，強化普通攻擊計量槽會累積1格。\n強化普通攻擊計量槽累積4格時，下一次普通攻擊變為強化普通攻擊，造成的傷害增加，且對目標附近的對方寶可夢也造成傷害。（最多5隻）
+Pkm_Skill_Name_21743_001	電擊
+Pkm_Skill_Desc_21744_001	朝指定的對方寶可夢放出電流，對範圍內的對方寶可夢造成傷害。\n此外，在短時間內使對方寶可夢陷入麻痺狀態。
+Pkm_Skill_Name_21745_001	電磁波
+Pkm_Skill_Desc_21746_001	朝指定方向放出微弱的電擊，對對方寶可夢造成傷害，並使其在短時間內陷入麻痺狀態。
+Pkm_Skill_Name_21747_001	輔助力量
+Pkm_Skill_Desc_21748_001	攻擊速度在短時間內會提高。\n接下來的6次普通攻擊會發出星型的電擊並造成追加傷害。
+Pkm_Skill_Name_21749_001	輔助力量+
+Pkm_Skill_Desc_21750_001	強化內容：電擊會降低對方寶可夢的特防。\n這個效果最多可疊加{0}次。
+Pkm_Skill_Name_21751_001	十萬伏特
+Pkm_Skill_Desc_21752_001	朝指定方向放出強力的電擊，對對方寶可夢造成傷害，並使其陷入麻痺狀態。\n這個招式命中「電球」招式所形成的電球時，電球會放電並對周圍的對方寶可夢造成傷害。
+Pkm_Skill_Name_21753_001	十萬伏特+
+Pkm_Skill_Desc_21754_001	強化內容：不是使對方陷入麻痺狀態，而是使其無法移動。
+Pkm_Skill_Name_21755_001	電球
+Pkm_Skill_Desc_21756_001	在指定地點放出電球。\n電球會短暫地停留在原地。\n電球若接觸到對方寶可夢便會放電，並對周圍的對方寶可夢造成傷害。\n招式最多保存{0}次。
+Pkm_Skill_Name_21757_001	電球+
+Pkm_Skill_Desc_21758_001	強化內容：這個招式會對命中的對方寶可夢造成持續傷害。
+Pkm_Skill_Name_21759_001	精神強念
+Pkm_Skill_Desc_21760_001	朝指定範圍放出強烈的念力，對對方寶可夢造成傷害並賦予減速效果。\n普通攻擊命中受到這個減速效果的對方寶可夢時，會造成追加傷害。\n這個招式命中「電球」招式所形成的電球時，會將電球拖曳至這個招式的範圍中心。
+Pkm_Skill_Name_21761_001	精神強念+
+Pkm_Skill_Desc_21762_001	強化內容：在短時間內對指定範圍造成持續傷害。
+Pkm_Skill_Name_21763_001	集結招式：萬鈞伏特騰雷域
+Pkm_Skill_Desc_21764_001	在指定範圍以電力生成星型的區域，對對方寶可夢造成傷害並賦予減速效果。\n地帶會短暫地留在原地，造成持續傷害並賦予減速效果。\n普通攻擊命中位於這個地帶內的對方寶可夢時，下一次普通攻擊變為強化普通攻擊。
+OpsEvents_Event_Name_22655_001	UNITE甲子園預賽
+OpsSystem_Event_Desc_22668_001	伯爵風格
+OpsSystem_Event_Desc_22669_001	海灘風格
+OpsSystem_Event_Desc_22670_001	神聖風格
+OpsSystem_Suit_Name_22671_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）
+OpsSystem_Suit_Name_22672_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）：髮飾
+OpsSystem_Suit_Name_22673_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）：上下組合
+OpsSystem_Suit_Name_22674_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）：鞋子
+OpsSystem_Suit_Name_22676_Common_001	新潮街頭套裝（[Name:PokemonName Idx="1" ]）：有色隱形眼鏡
+OpsSystem_Suit_Name_22677_Common_001	新潮街頭套裝（[Name:PokemonName Idx="1" ]）：上下組合
+OpsSystem_Suit_Name_22682_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（粉紅色）
+OpsSystem_Suit_Name_22683_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（粉紅色）：髮飾
+OpsSystem_Suit_Name_22684_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（粉紅色）：上下組合
+OpsSystem_Suit_Name_22685_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（粉紅色）：鞋子
+OpsSystem_Suit_Name_22686_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（淡綠色）
+OpsSystem_Suit_Name_22687_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（淡綠色）：髮飾
+OpsSystem_Suit_Name_22688_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（淡綠色）：上下組合
+OpsSystem_Suit_Name_22689_Common_001	伯爵套裝（[Name:PokemonName Idx="1" ]）（淡綠色）：鞋子
+OpsSystem_Item_Name_22690_001	有色隱形眼鏡（鈷綠色）
+OpsSystem_Item_Name_22691_001	染髮劑（翡翠綠色）
+Trainer_Photo_Name_22692_001	邊框（玄幻風格）
+Trainer_Photo_Name_22693_001	背景（玄幻風格）
+Trainer_Photo_Name_22694_001	貼紙（玄幻風格）
+Trainer_Photo_Name_22695_001	邊框（宇宙風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_22696_001	背景（宇宙風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_22697_001	貼紙（宇宙風格[Name:PokemonName Idx="1" ]）
+System_Rule_Tips_22699_001	無
+System_Achievements_Pkm_22397_001	用強化普通攻擊命中{0}隻對方隊伍的寶可夢（累計{1}次）
+OpsEvents_Event_Title_22836_Common_001	在活動期間內，只要擁有[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]，就能獲得特別的報酬！
+OpsEvents_Event_Title_22707_Common_001	[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]活動通行證
+OpsEvents_Event_Title_22708_Common_001	[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]活動通行證
+OpsEvents_Event_Title_22709_Common_001	[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]活動通行證

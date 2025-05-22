@@ -1,0 +1,79 @@
+OpsEvents_Event_Decs_21711_001	Durante o evento, participe de batalhas com os Pokémon designados e vença {0} [Grm:Qty S="vez" P="vezes" ] para concluir o desafio (batalhas personalizadas, Desafio do Chefão e Marcha Maluca não contam para este desafio).\nConclua o desafio com um total de {1} Pokémon para receber todas as recompensas!
+Pkm_Avatar_Name_21765_Common_001	[Name:PokemonName Idx="1" ]: Estilo Conto de Fadas
+OpsEvents_Banner_Title_21769_001	Estilo Conto de Fadas
+Trainner_AvatarFrame_Desc_21770_Common_001	Incluído com [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas
+Trainner_Suit_Decs_21771_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_21772_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ]: cabeça
+Trainner_Suit_Decs_21773_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ]: parte superior e inferior
+Trainner_Suit_Decs_21774_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ]: acessórios
+Trainner_Suit_Decs_21775_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (vermelho)
+Trainner_Suit_Decs_21776_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (vermelho): cabeça
+Trainner_Suit_Decs_21777_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (vermelho): parte superior e inferior
+Trainner_Suit_Decs_21778_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (vermelho): acessórios
+Trainner_Suit_Decs_21779_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (verde-água)
+Trainner_Suit_Decs_21780_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (verde-água): cabeça
+Trainner_Suit_Decs_21781_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (verde-água): parte superior e inferior
+Trainner_Suit_Decs_21782_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (verde-água): acessórios
+Trainner_Suit_Decs_21783_001	Lentes de contato coloridas (verde-folha)
+Trainner_Suit_Decs_21784_001	Cor de cabelo (ametista)
+Trainner_Suit_Decs_21785_001	Lentes de contato coloridas (Dia de Pokémon 2025)
+OpsEvents_GemSales_Tab_21794_001	Fim de Semana Pokémon[Grm:nbsp ]UNITE — Oferta especial de gemas Aeos
+OpsEvents_GemSales_Title_21795_001	Gemas Aeos em promoção!
+OpsEvents_Event_Title_21797_Common_001	Evento Comemorativo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21798_Common_001	Desafio Fluxo Glacial de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21799_Common_001	Desafio Fluxo Glacial de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_21800_Common_001	Moeda de Fluxo Glacial
+OpsEvents_Event_Title_21802_Common_001	Troca do Fluxo Glacial
+OpsEvents_Event_Title_21803_Common_001	Troca do Fluxo Glacial
+OpsEvents_Event_Decs_21804_001	1. Ao participar do Desafio Fluxo Glacial de [Name:PokemonName Idx="1" ], você poderá obter Moedas do Fluxo Glacial e trocá-las por recompensas na Troca do Fluxo Glacial.\n\n2. As Moedas do Fluxo Glacial são válidas por um determinado período. Assim que expirarem, elas serão convertidas automaticamente em cupons Aeos.
+OpsEvents_Event_Decs_21805_001	Moedas do Fluxo Glacial insuficientes. Não é possível trocar.
+OpsEvents_Event_Decs_21806_001	Trocar {0} [Grm:Qty S="Moeda" P="Moedas" ] do Fluxo Glacial por {1}?
+OpsEvents_Event_Decs_21809_001	É possível obter ao progredir pelo Desafio Fluxo Glacial de [Name:PokemonName Idx="1" ] e trocar por recompensas na Troca do Fluxo Glacial.
+OpsEvents_Event_Rules_21810_Common_001	Possua a licença Unite de [Name:PokemonName Idx="1" ] durante o evento.
+OpsEvents_Event_Title_21813_001	Fluxo Glacial — Bônus de Início de Sessão de Suporte 
+OpsEvents_Event_Title_21814_001	Fluxo Glacial — Bônus de Início de Sessão de Suporte
+OpsEvents_Event_Title_21815_001	Desafio Coleta de Moedas do Fluxo Glacial
+OpsEvents_Event_Title_21816_001	Tente coletar Moedas do Fluxo Glacial!
+OpsEvents_Event_Title_21817_001	Obtenha {0} [Grm:Qty S="Moeda" P="Moedas" ] do Fluxo Glacial
+OpsEvents_Event_Decs_21818_001	Avance durante o evento pelos mapas e colete Moedas do Fluxo Glacial!\n\n1. Ao iniciar uma sessão durante o evento, você pode obter até {0} [Grm:Qty S="dado" P="dados" ] por dia. Você pode rolar um dado para avançar o número de quadrados que tirar.\nVocê pode ter apenas um dado recebido ao iniciar uma sessão.\n\n2. Se não estiver contente com o número que tirou, você pode rolar o dado de novo usando Gemas Aeos. Se fizer isso, vai tirar um número maior que o anterior.\nVocê pode rolar novamente cada dado até {1} [Grm:Qty S="vez" P="vezes" Idx="1" ].\n\n3. Quando você parar em um quadrado, você desbloqueará as missões contidas nele. Você não pode rolar o dado de novo até ter concluído todas as missões do quadrado em que estiver. Você pode concluir as missões do quadrado usando {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos.\n\n4. O número de Moedas do Fluxo Glacial que você pode obter ao alcançar o final de cada mapa é aleatório:\n{3} [Grm:Qty S="Moeda" P="Moedas" Idx="3" ] do Fluxo Glacial: {4}%\n{5} [Grm:Qty S="moeda" P="moedas" Idx="5" ] do Fluxo Glacial: {6}%\n\n5. Parar em um Quadrado da Sorte permitirá que você avance {7}–{8} quadrados aleatoriamente.\n\n6. Se tiver mais de um dado, você vai rolar primeiro o que tiver recebido ao iniciar uma sessão.\n\n7. Além do iniciar uma sessão diariamente, você pode obter até {9} [Grm:Qty S="dado" P="dados" Idx="9" ] adicionais no Bônus de Início de Sessão de Suporte do Fluxo Glacial e no Desafio Coleta de Moedas do Fluxo Glacial!
+OpsEvents_Event_Title_21819_001	Você pode participar do Desafio Fluxo Glacial de [Name:PokemonName Idx="1" ] para obter a Licença Unite de [Name:PokemonName Idx="2" ] e outras recompensas!
+OpsEvents_Event_Tab_21823_001	O Estádio Mar Remoto está de volta!
+OpsEvents_Event_Tab_21824_001	Evento Desafio Mar Remoto
+OpsEvents_Event_Tab_21825_001	Missões do Desafio Mar Remoto
+OpsEvents_Event_Name_21826_001	Participe de {0} [Grm:Qty S="partida ranqueada" P="partidas ranqueadas" ] no Estádio Mar Remoto.
+OpsEvents_Item_Name_21827_001	Moeda do Mar Remoto
+OpsEvents_Item_Decs_21828_001	Pode ser obtido ao concluir o Evento Desafio Mar Remoto.
+OpsEvents_Event_Decs_21829_001	Durante o evento, você pode obter recompensas ao concluir missões e coletar Moedas do Mar Remoto.
+OpsEvents_Event_Tab_21831_001	Caixa de Presente do Desafio Corrida até 500
+OpsEvents_Event_Title_21832_001	Você pode coletar Energia para abrir Caixas de Presente!
+OpsEvents_Event_Rules_21833_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] de Corrida até 500
+OpsEvents_Event_Rules_21834_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] de Corrida até 500
+OpsEvents_Item_Name_21835_001	Energia de Caixa de Presente
+OpsEvents_Item_Decs_21836_001	Você pode obter ao concluir missões do Evento Desafio Corrida até 500
+OpsEvents_Event_Tab_21837_001	Presente do Dia de Pokémon: Cupom de desconto
+OpsEvents_Event_Title_21838_001	Comemoração do Dia de Pokémon! Você pode usar cupons para obter itens com desconto!
+OpsEvents_Event_Title_22174_001	Conto de Fadas
+Trainner_Suit_Name_22196_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ]: calçados
+Trainner_Suit_Name_22197_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (vermelho): calçados
+Trainner_Suit_Name_22198_001	Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ] (verde-água): calçados
+OpsEvents_Event_Desc_22200_001	Duração do torneio
+OpsEvents_Event_Desc_22201_001	Período de inscrição
+OpsEvents_Item_Name_22204_001	UNITE
+OpsEvents_Item_Desc_22205_001	Não é possível usar com este Holowear.
+OpsEvents_Item_Desc_22206_001	Você não possui este spray de efeito para Holowear.
+OpsEvents_Item_Desc_22207_001	Não há recompensas para resgatar.
+Update_Tips_Desc_22216_001	Uma versão mais recente do jogo está disponível. Atualizar agora?
+OpsSystem_System_Name_22217_001	Bônus de Coleção de Holowear
+OpsEvents_Event_Title_22218_001	Spray de efeito para Holowear ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_22219_001	Bônus de conclusão
+OpsEvents_Event_Title_22220_001	Tema das Sombras
+OpsEvents_Event_Desc_22223_001	Possui
+OpsEvents_Event_Desc_22224_001	Resgatável
+OpsEvents_Event_Desc_22225_001	Obtenha o Holowear designado e receba pontos para desbloquear o Spray de Efeito para Holowear ([Name:ItemName Idx="1" ])!
+OpsEvents_Event_Desc_22226_001	Pontos: {0}
+OpsEvents_Event_Desc_22228_001	Você não tem uma licença Unite deste Pokémon.
+Spray_Error_Desc_22238_001	Sem recompensas.
+Shop_Item_Category_22246_001	Plano de fundo pré-batalha (Amigos de [Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_22247_001	O Fim de Semana Pokémon[Grm:nbsp ]UNITE é de 01/03/2025 a 02/03/2025!
+OpsEvents_Event_Title_22248_001	O Fim de Semana Pokémon[Grm:nbsp ]UNITE é de 05/04/2025 a 06/04/2025!
+OpsEvents_Event_Decs_22249_001	Oferta especial de Holowear Estilo Smoking!

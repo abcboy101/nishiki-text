@@ -1,0 +1,101 @@
+OpsEvents_Event_Desc_15432_004	1. Per tutta la durata dell'evento, ogni settimana verr[Grm:Qty S="à" P="anno" Idx="1" ] sbloccat[Grm:Qty S="a" P="e" Idx="1" ] {1} nuov[Grm:Qty S="a" P="e" Idx="1" ] sezion[Grm:Qty S="e" P="i" Idx="1" ] che ti permetter[Grm:Qty S="à" P="anno" Idx="1" ] di affrontare le nuove missioni disponibili al [Grm:Qty S="suo" P="loro" Idx="1" ] interno.\n\n2. Passando a una nuova sezione, potrai ottenere in modo casuale una prova gratuita per una delle evoluzioni di Eevee disponibili. Potrai usufruire di questa prova gratuita fino al termine dell'evento.\n\n3. Puoi ottenere delle ricompense completando le missioni in ogni sezione.
+Pkm_Skill_Desc_20524_002	Il Pokémon attacca l'area indicata con una potente forza telecinetica che infligge danni agli avversari colpiti e li rende incapaci di agire.\nIl Pokémon continua a rilasciare forza telecinetica contro il Pokémon della squadra avversaria che si trovava più vicino al centro dell'area d'effetto quando ha subito danni.\nSe la mossa è utilizzata di nuovo, il Pokémon trascina nella direzione indicata il Pokémon della squadra avversaria che sta subendo la forza telecinetica.\nMentre il potere misterioso è attivo, il Pokémon rende gli avversari incapaci di agire dopo averli trascinati.
+System_Achievements_Desc_21303_002	Rendi dei Pokémon della squadra avversaria incapaci di agire {0} volt[Grm:Qty S="a" P="e" ] con Bollaraggio o Bollaraggio[Grm:nbsp ]+.
+System_Achievements_Desc_21239_002	Lancia in aria {0} Pokémon della squadra avversaria con una mossa Unite.
+Trainner_Suit_Name_22187_001	Set competitivo (stagione 27)
+Trainner_Suit_Name_22188_001	Set competitivo (stagione 27): accessorio capelli
+Trainner_Suit_Name_22189_001	Set competitivo (stagione 27): completo
+Trainner_Suit_Name_22190_001	Set competitivo (stagione 27): guanti
+Trainner_Suit_Name_22191_001	Set competitivo (stagione 27): scarpe
+OpsEvents_Item_Name_22192_001	Cornice (stagione 27)
+OpsEvents_Item_Name_22193_001	Sfondo (stagione 27)
+OpsEvents_Item_Name_22194_001	Adesivo (stagione 27)
+OpsEvents_Event_Title_21461_002	Negozio delle occasioni per l'anno nuovo ora disponibile!
+OpsEvents_Event_Desc_22215_001	1. Completa le missioni durante l'evento per ottenere energia pacchetto regalo.\n\n2. Per ogni {0} unità di energia pacchetto regalo che accumulerai, potrai aprire {1} pacchett[Grm:Qty S="o" P="i" Idx="1" ] regalo di sfida Gara 500.\n\n3. Le ricompense e le probabilità di ottenerle in un pacchetto regalo di sfida Gara 500 sono le seguenti:\n{2}: {3}%\n{4}: {5}%\n{6}: {7}%\n{8}: {9}%\n{10}: {11}%\n{12}: {13}%\n{14}: {15}%\n{16}: {17}%\n{18}: {19}%\n{20}: {21}%\n{22}: {23}%\n{24}: {25}%\n{26}: {27}%\n{28}: {29}%\n{30}: {31}%\n{32}: {33}%\n{34}: {35}%\n{36}: {37}%\n{38}: {39}%\n{40}: {41}%\n{42}: {43}%\n{44}: {45}%\n{46}: {47}%\n{48}: {49}%\n{50}: {51}%\n{52}: {53}%\n{54}: {55}%\n{56}: {57}%\n{58}: {59}%\n{60}: {61}%\nSpray effetto Holowear (luccicante) da 30 giorni: {62}%\nSpray effetto Holowear (luccicante) da 14 giorni: {63}%\nSpray effetto Holowear (luccicante) da 7 giorni: {64}%\nSpray effetto Holowear (cuoricino) da 30 giorni: {67}%\nSpray effetto Holowear (cuoricino) da 14 giorni: {66}%\nSpray effetto Holowear (cuoricino) da 7 giorni: {65}%\n{68}: {69}%\n{70}: {71}%\n{72}: {73}%\n{74} ×{75}: {76}%\n{77} ×{78}: {79}%\n{80} ×{81}: {82}%\n{83} ×{84}: {85}%
+OpsSystem_Help_Desc_22262_001	Bonus collezione Holowear\n1. Questi bonus consistono in un bonus di completamento e un bonus collezione a tema.\n\n2. Per quanto riguarda il bonus di completamento, collezionando tutti gli Holowear di un determinato Pokémon potrai usare lo Spray effetto Holowear (Unite) per quel Pokémon.\n\n3. Il bonus di completamento è disponibile solo per i Pokémon che hanno due o più Holowear.\n\n4. Lo Spray effetto Holowear (Unite) può essere utilizzato solo con i Pokémon dei quali hai ottenuto tutti gli Holowear. Se diventa disponibile un nuovo Holowear per un Pokémon, non potrai usare lo Spray effetto Holowear (Unite) con quel Pokémon fino a quando non avrai nuovamente collezionato tutti i suoi Holowear.\n\n5. Per il bonus collezione a tema, collezionando tutti gli Holowear di un tema specifico otterrai punti collezione. Quando avrai ottenuto un certo numero di punti, potrai ricevere delle ricompense.\n\n6. Lo Spray effetto Holowear che ottieni tramite il bonus collezione a tema può essere applicato a tutti gli Holowear indicati.
+OpsSystem_Tips_Desc_22263_001	Nessun Pokémon selezionato
+OpsSystem_Tips_Desc_22264_001	Nessun Holowear selezionato
+Battle_Item_Name_22250_001	Vigorpolsino
+Battle_Item_Name_22252_001	Vigorvisore
+Battle_Notify_Decs_21862_001	8 minuti dopo l'inizio della lotta, [Name:PokemonName Idx="1" ] apparirà nell'area centrale della mappa.\nQuando [Name:PokemonName Idx="2" ] viene sconfitto, avanza verso una delle aree goal della squadra avversaria. Se rimane almeno un'area goal frontale, [Name:PokemonName Idx="3" ] avanza verso di essa. Se entrambe le aree goal frontali sono state distrutte ma restano entrambe le mediane, avanza verso una di quest'ultime. Se una delle aree goal mediane è stata distrutta, avanza verso l'area goal finale. Raggiunta l'area goal, accumula energia per un certo lasso di tempo, per poi rendere quell'area goal vulnerabile.\nMentre accumula energia, [Name:PokemonName Idx="4" ] è protetto da uno scudo. Se lo scudo viene distrutto o se viene ostacolato (ad esempio, se viene reso incapace di agire), l'accumulo di energia può essere interrotto.\nRiapparirà sulla mappa {0} second[Grm:Qty S="o" P="i" ] dopo essere andato KO.
+OpsEvents_Item_Name_17737_002	Lenti a contatto colorate (lilla scuro)
+OpsEvents_Tab_Name_22303_Common_001	Pass evento Set [Name:PokemonName Idx="1" ]
+OpsEvents_Tab_Name_22304_Common_001	Pass evento Set [Name:PokemonName Idx="1" ]
+OpsEvents_Tab_Name_22305_Common_001	Missioni pass evento
+OpsEvents_Tab_Name_22306_Common_001	Pass evento Set [Name:PokemonName Idx="1" ]
+Trainner_Suit_Decs_22316_001	Set guardiano (ghiaccio)
+Trainner_Suit_Decs_22317_001	Set guardiano (ghiaccio): lenti a contatto colorate
+Trainner_Suit_Decs_22318_001	Set guardiano (ghiaccio): accessorio capelli
+Trainner_Suit_Decs_22319_001	Set guardiano (ghiaccio): completo
+Trainner_Suit_Decs_22320_001	Set guardiano (ghiaccio): scarpe
+OpsSystem_Item_Tips_22323_001	Non puoi più usare lo Spray effetto Holowear (Unite) perché è disponibile un nuovo Holowear.
+Map_Mode_Name_22326_001	Gara 500
+System_Achievements_Title_22327_001	Esordiente Granmartello
+System_Achievements_Title_22328_001	Specialista Granmartello
+System_Achievements_Title_22329_001	Master Granmartello
+System_Achievements_Desc_22330_001	Colpisci allo stesso tempo almeno {0} Pokémon della squadra avversaria con Granmartello o Granmartello[Grm:nbsp ]+ (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+System_Achievements_Title_22331_001	Esordiente Magibrillio
+System_Achievements_Title_22332_001	Specialista Magibrillio
+System_Achievements_Title_22333_001	Master Magibrillio
+System_Achievements_Desc_22334_001	Colpisci i Pokémon della squadra avversaria con il margine esterno di Magibrillio o Magibrillio[Grm:nbsp ]+ (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
+System_Achievements_Title_22335_001	Esordiente Pressione
+System_Achievements_Title_22336_001	Specialista Pressione
+System_Achievements_Title_22337_001	Master Pressione
+System_Achievements_Desc_22338_001	Manda KO i Pokémon della squadra avversaria con l'effetto di Pressione (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
+System_TabName_AeosTech_22343_001	Potenziamenti Heos
+OpsEvents_Event_Title_22344_001	Collezione Stile aggraziato ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_22345_001	È ora disponibile la collezione Stile aggraziato ([Name:PokemonName Idx="1" ])! Puoi ottenere fantastiche ricompense!
+OpsEvents_BP_Rewards_Desc_22346_001	Ricompense speciali del pass di lotta stagione 23!
+OpsEvents_Event_Title_22347_001	Collezione Stile palcoscenico ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_22348_001	È ora disponibile la collezione Stile palcoscenico ([Name:PokemonName Idx="1" ])! Puoi ottenere fantastiche ricompense!
+OpsEvents_BP_Rewards_Desc_22349_001	Ricompense speciali del pass di lotta stagione 21!
+OpsEvents_Event_Title_22350_001	Collezione Stile band ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_22351_001	È ora disponibile la collezione Stile band ([Name:PokemonName Idx="1" ])! Puoi ottenere fantastiche ricompense!
+OpsEvents_BP_Rewards_Desc_22352_001	Ricompense speciali del pass di lotta stagione 9!
+OpsEvents_WCS_Title_22358_001	Coppa di marzo
+OpsEvents_Event_Desc_22221_001	Puoi utilizzare lo Spray effetto Holowear ({0}) una volta collezionati tutti gli Holowear per determinati Pokémon!
+OpsEvents_Event_Desc_22227_001	Lo Spray effetto Holowear ({0}) si può applicare solo su determinati Holowear.
+Pkm_Skill_Desc_21723_001	Mossa Unite: Stalagmiti di Ghiaccio Inarrestabili
+Pkm_Skill_Desc_21727_001	Il Pokémon scatena una bufera di neve nell'area indicata che infligge danni agli avversari colpiti e li rallenta.\nNell'ultima fase della mossa, il Pokémon fa cadere un cumulo di neve che congela le aree inondate.\nInoltre, se i Pokémon avversari sono zuppi quando vengono colpiti, li congela.
+AeosTech_Tab_Name_21985_001	Punti di squadra necessari: 50
+AeosTech_Tab_Name_21986_001	Punti di squadra necessari: 100
+AeosTech_Tab_Name_21987_001	Punti di squadra necessari: 200
+AeosTech_Tab_Name_21988_001	Punti di squadra necessari: 350
+AeosTech_Lock_Tips_21991_001	Punti di squadra necessari: 50
+AeosTech_Lock_Tips_21992_001	Punti di squadra necessari: 100
+AeosTech_Lock_Tips_21993_001	Punti di squadra necessari: 200
+AeosTech_Lock_Tips_21994_001	Punti di squadra necessari: 350
+Tutorial_Dialog_NS_60036_003	Premi <emoji=106> per controllare le missioni pass di lotta.
+System_ExpShare_Tips_22365_001	Condividi esp. non può essere assegnato ai Pokémon con il ruolo di Difensore o Supporto.
+OpsEvents_Item_Decs_22042_002	Permette di ottenere uno sconto quando scambi gemme Heos per un pass premium ({0}%) o per un pass premium plus ({1}%).\nPuoi usare questo buono solo per il pass premium o il pass premium plus per la stagione {2}.\nUna volta scaduto, il buono sarà convertito in 100 coupon Heos che ti saranno inviati in allegato a un messaggio.
+Rankmatch_Mail_Title_22375_001	Sospensione dalle lotte competitive
+Rankmatch_Mail_Desc_22376_001	Questo account è stato sospeso dalla partecipazione alle lotte competitive a causa della violazione dei nostri termini di utilizzo. Ti ricordiamo che la reiterazione delle violazioni può portare a restrizioni di alcune funzioni di gioco, tra cui la sospensione o la cessazione del tuo accesso al gioco.
+System_Subscription_Open_Btn_22378_001	Vuoi sottoscrivere un abbonamento al Club Unite ({0} al mese)? Il primo mese sarà senza costo.
+System_Subscription_Open_Btn_22379_001	Ulteriori informazioni (primo mese senza costo)
+System_Subscription_Confirmation_Desc_22380_001	Ulteriori informazioni (primo mese senza costo)
+System_Subscription_Tips_22381_001	4. Informazioni sulla prova abbonamento Club Unite senza costo per il primo mese per i nuovi abbonati\nSe acquisti per la prima volta l'abbonamento al Club Unite su un dispositivo iOS, il primo mese del tuo abbonamento sarà senza costo.\nDurante l'acquisto dell'abbonamento al Club Unite, puoi controllare se la prova senza costo sarà applicata tramite la schermata di pagamento.\nUna volta terminato il periodo di prova senza costo, il tuo abbonamento sarà convertito automaticamente in un abbonamento al Club Unite a pagamento e da quel momento in poi si rinnoverà automaticamente.\nSe vuoi abbonarti soltanto per il periodo di prova senza costo, assicurati di disdire l'abbonamento durante il periodo di prova.\nPer ulteriori informazioni su come disdire l'abbonamento, visita la relativa pagina dell'assistenza clienti.\nReiterati tentativi di ottenere una prova senza costo tramite metodi non consentiti potrebbero portare a sanzioni quali la sospensione dell'account.
+System_Subscription_Open_Btn_22382_001	Vuoi sottoscrivere un abbonamento al Club Unite ({0} al mese)? Il primo mese sarà senza costo per i nuovi abbonati.
+System_Subscription_Open_Btn_22383_001	Ulteriori informazioni (primo mese senza costo per i nuovi abbonati)
+System_Subscription_Confirmation_Desc_22384_001	Ulteriori informazioni (primo mese senza costo per i nuovi abbonati)
+System_Subscription_Tips_22385_001	4. Informazioni sulla prova abbonamento Club Unite senza costo per il primo mese per i nuovi abbonati\nSe acquisti per la prima volta l'abbonamento al Club Unite su un dispositivo Android, il primo mese del tuo abbonamento sarà senza costo.\nDurante l'acquisto dell'abbonamento al Club Unite, puoi controllare se la prova senza costo sarà applicata tramite la schermata di pagamento.\nUna volta terminato il periodo di prova senza costo, il tuo abbonamento sarà convertito automaticamente in un abbonamento al Club Unite a pagamento e da quel momento in poi si rinnoverà automaticamente.\nSe vuoi abbonarti soltanto per il periodo di prova senza costo, assicurati di disdire l'abbonamento durante il periodo di prova.\nPer ulteriori informazioni su come disdire l'abbonamento, visita la relativa pagina dell'assistenza clienti.\nReiterati tentativi di ottenere una prova senza costo tramite metodi non consentiti potrebbero portare a sanzioni quali la sospensione dell'account.
+System_PkmPreview_Help_22386_001	Attacco/Attacco Speciale\nIndica se le mosse del Pokémon infliggono danni calcolati in base all'Attacco o in base all'Attacco Speciale.\nQuando aumenta l'Attacco, le mosse il cui danno è calcolato in base all'Attacco infliggono più danni.\nQuando aumenta l'Attacco Speciale, le mosse il cui danno è calcolato in base all'Attacco Speciale infliggono più danni.\n\nCorto raggio/Lungo raggio\nIndica se gli attacchi base del Pokémon sono a corto o a lungo raggio.\nGli attacchi base a corto raggio hanno una portata limitata, ma infliggono danni a tutti gli avversari nell'area d'effetto.\nGli attacchi base a lungo raggio infliggono danni solo a un avversario per volta, ma hanno una portata maggiore e possono infliggere danni ad avversari più distanti.\n\nRuoli\nIl ruolo di un Pokémon ne evidenzia i punti di forza.\nGli Attaccanti hanno Attacco e Attacco Speciale elevati, ideali per infliggere danni agli avversari.\nI Velocisti hanno una Mobilità elevata, ideale per attaccare a sorpresa gli avversari.\nI Versatili sono ben equilibrati e sono in grado di svolgere bene compiti diversi.\nI Difensori hanno una Resistenza elevata, ideale per proteggere gli alleati.\nI Supporto brillano nell'aiutare la squadra facendo recuperare i PS degli alleati e ostacolando gli avversari.\nI Difensori e i Supporto hanno un Condividi esp. preimpostato, distinto dai tre strumenti assegnabili.\n(Non è possibile assegnare un Condividi esp. aggiuntivo ai Difensori e ai Supporto.)
+System_PkmPreview_Title_22387_001	Info statistiche Pokémon
+System_Subscription_Tips_22388_001	4. Informazioni sulla prova abbonamento Club Unite senza costo per il primo mese per i nuovi abbonati\nSe acquisti per la prima volta l'abbonamento al Club Unite su un dispositivo mobile, il primo mese del tuo abbonamento sarà senza costo.\nDurante l'acquisto dell'abbonamento al Club Unite, puoi controllare se la prova senza costo sarà applicata tramite la schermata di pagamento.\nUna volta terminato il periodo di prova senza costo, il tuo abbonamento sarà convertito automaticamente in un abbonamento al Club Unite a pagamento e da quel momento in poi si rinnoverà automaticamente.\nSe vuoi abbonarti soltanto per il periodo di prova senza costo, assicurati di disdire l'abbonamento durante il periodo di prova.\nPer ulteriori informazioni su come disdire l'abbonamento, visita la relativa pagina dell'assistenza clienti.\nReiterati tentativi di ottenere una prova senza costo tramite metodi non consentiti potrebbero portare a sanzioni quali la sospensione dell'account.
+AeosTech_Notify_Tab_21876_001	+1 L. immediato e +1 per ogni goal che segni (ricarica: {2}s).
+AeosTech_Tab_Name_21983_001	Potenziamenti Heos
+AeosTech_Unlock_Title_21989_001	Seleziona potenziamento Heos
+AeosTech_Unlock_Tips_21990_001	Seleziona il potenziamento Heos desiderato
+Battle_Notify_Tab_21842_001	Potenziamenti Heos
+Battle_Notify_Decs_21843_001	I potenziamenti Heos sono un sistema esclusivo di questa modalità. All'inizio della lotta potrai selezionare uno tra tre potenziamenti Heos disponibili in modo casuale. Quando la tua squadra otterrà un totale di 50, 100, 200 e 350 punti, potrai selezionarne un altro. Tieni a mente il Pokémon scelto e il modo in cui sta procedendo la lotta quando scegli quale sfruttare!
+Battle_Notify_Decs_22260_001	{0} second[Grm:Qty S="o" P="i" ] dopo l'inizio della lotta, [Name:PokemonName Idx="1" ] o [Name:PokemonName Idx="2" ] apparirà sull'area centrale della mappa. I membri della squadra che mandano KO il Pokémon apparso diventeranno inarrestabili mentre segnano, e la loro velocità dei goal aumenterà. Questi effetti svaniscono se si viene mandati KO. Inoltre, otterranno da {1} a {2} unità di energia Heos.\n[Name:PokemonName Idx="3" ] o [Name:PokemonName Idx="4" ] riapparirà sulla mappa {3} second[Grm:Qty S="o" P="i" Idx="3" ] dopo essere andato KO.
+System_Item_Desc_22412_001	Questo strumento modifica la copertina della licenza Unite di un Pokémon.\nDopo aver ottenuto questo strumento, potrai selezionare la copertina che preferisci visualizzare nella lista Pokémon.
+AeosTech_Notify_Tab_21897_001	L'attacco base ruba {0}% dell'energia Heos avversaria (ricarica: {1}s).
+AeosTech_Notify_Tab_21936_001	+{0}% ai danni inflitti agli avversari con meno energia Heos.
+AeosTech_Notify_Tab_21963_001	-{0}% danni subiti e -{1}% per ogni avversario nei dintorni.
+AeosTech_Notify_Tab_21916_001	Per Attaccanti e Velocisti.
+OpsEvents_Item_Name_22441_001	Adesivo (Stile festa dell'anno nuovo)
+OpsEvents_Item_Name_22443_001	Cornice (Stile festa dell'anno nuovo)
+OpsEvents_Item_Name_22444_001	Sfondo (Stile festa dell'anno nuovo)
+Battle_Mode_Tips_Decs_21998_001	Dal giorno 27/02/2025 alle ore 04:00 UTC al giorno 13/03/2025 alle ore 03:59 UTC
+OpsEvents_Event_Desc_22456_Common_001	Se possiedi Stile cronache antiche ([Name:PokemonName Idx="1" ]), puoi ottenere una fantastica ricompensa.
+Pkm_Skill_Desc_21725_001	Quando il Pokémon infligge danni a dei Pokémon della squadra avversaria già congelati mentre i loro PS sono al di sotto di una certa percentuale, li manda KO istantaneamente.\nQuando il Pokémon usa una mossa, viene protetto da uno scudo e la sua barra cristallina si riempie.\nL'effetto dello scudo può accumularsi fino a {0} volt[Grm:Qty S="a" P="e" ].\nQuando il Pokémon usa Mulinello o Surf, la zona attraversata dalla mossa viene inondata.\nSe il Pokémon congela una zona inondata, congela anche gli avversari che si trovano su di essa.

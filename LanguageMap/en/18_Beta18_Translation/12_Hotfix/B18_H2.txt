@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	NAIC Final
+OpsEvents_Event_Name_22438_001	APAC East WCS LCQ
+OpsEvents_Event_Name_22439_001	APAC West WCS LCQ
+OpsEvents_Event_Name_22430_001	WCS May Qualifier
+OpsEvents_Event_Name_22431_001	WCS June Qualifier
+OpsEvents_Banner_Content_22528_001	Pika Party Special Deal Underway!
+OpsEvents_Item_Rewards_22533_Common_001	[Name:PokemonName Idx="1" ] Set ({0}-Day Rental)
+OpsEvents_Item_Rewards_22534_Common_001	You can obtain [Name:PokemonName Idx="1" ] Set as a {0}-day rental.
+Announcement_Banner_Title_22535_001	2025-05-03 to 2025-05-04 is Pokémon[Grm:nbsp ]UNITE Weekend!
+Announcement_Banner_Title_22536_001	2025-06-07 to 2025-06-08 is Pokémon[Grm:nbsp ]UNITE Weekend!
+OpsEvents_Button_Name_22537_001	Balance Adjustments
+OpsEvents_Event_Desc_22539_001	The lucky ice pops event begins!\nComplete specified missions during the event to obtain a set number of lucky ice pops. You can eat lucky ice pops to obtain random rewards. Additional rewards will be available based on the number of rewards already obtained.\n(Lucky ice pops will not reset after the event ends. They can be used during the next event.)\n\nReward Offering Rates:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\nAeos Coin ×{6}: {7}%\nItem Enhancer ×{8}: {9}%\nAeos Ticket ×{10}: {11}%\nItem Enhancer ×{12}: {13}%\nAeos Ticket ×{14}: {15}%\nSilver Emblem Box ×{16}: {17}%
+OpsEvents_Rule_Desc_22540_001	Treasure Chest Challenge Underway!\nYou can open treasure chests you have obtained to receive random rewards! You can exchange for certain items with treasure exchange coupons, which can be obtained by opening treasure chests!\n(Once the treasure chest challenge is over, you will no longer be able to use treasure exchange coupons. They will be automatically converted into 10 Aeos tickets.)\n\nObtaining Treasure Chests\nYou can obtain {0} treasure [Grm:Qty S="chest" P="chests" ] by logging in every day. You can obtain {2} treasure [Grm:Qty S="chest" P="chests" Idx="2" ] by participating in {1} [Grm:Qty S="battle" P="battles" Idx="1" ]. You can possess a total of {3} treasure [Grm:Qty S="chest" P="chests" Idx="3" ] at once.\n\nRates of Obtaining Treasure Chests\nThe probability of obtaining each type of treasure chest differs. When obtaining a treasure chest, you will obtain one of the following four types.\nTreasure Chest (Grade 4): {4}%\nTreasure Chest (Grade 3): {5}%\nTreasure Chest (Grade 2): {6}%\nTreasure Chest (Grade 1): {7}%\nIf you consecutively obtain four treasure chests that are not Treasure Chest (Grade 4), you will obtain Treasure Chest (Grade 4) on the fifth time.\n\nUpgrading Treasure Chests\nYou can use upgrade cards to upgrade treasure chests. Treasure chests that are upgraded will become one grade higher.\n\nUnlocking Treasure Chests\nTreasure chests will automatically unlock once a certain amount of time has passed. Only one treasure chest can be in the process of unlocking at a time. The amount of time needed to unlock a treasure chest will differ based on its grade. Treasure chests can only be unlocked in order.\nYou can use Aeos gems to shorten the amount of time required to unlock a treasure chest.\nThe amount of time needed to unlock each type of treasure chest:\nTreasure Chest (Grade 4): {11} [Grm:Qty S="hour" P="hours" Idx="11" ]\nTreasure Chest (Grade 3): {10} [Grm:Qty S="hour" P="hours" Idx="10" ]\nTreasure Chest (Grade 2): {9} [Grm:Qty S="hour" P="hours" Idx="9" ]\nTreasure Chest (Grade 1): {8} [Grm:Qty S="hour" P="hours" Idx="8" ]\n\nTreasure Chest Rewards\nTreasure Chest (Grade 4)\nGuaranteed Reward: {12} ×{13}\n{14} ×{15}: {16}%\n{17} ×{18}: {19}%\n{20} ×{21}: {22}%\n{23} ×{24}: {25}%\n{26} ×{27}: {28}%\n{29} ×{30}: {31}%\n{32} ×{33}: {34}%\n{35} ×{36}: {37}%\n{38} ×{39}: {40}%\n{41} ×{42}: {43}%\n{44} ×{45}: {46}%\n{47} ×{48}: {49}%\n{50} ×{51}: {52}%\n\nIf Treasure Chests (Grade 4) have been opened a total of {53} times and {54} has not been obtained, the rewards and probability of obtaining rewards upon opening the next Treasure Chest (Grade 4) will change.\n{55} ×{56}: {57}%\n\nTreasure Chest (Grade 3)\nGuaranteed Reward: {58} ×{59}\n{60} ×{61}: {62}%\n{63} ×{64}: {65}%\n{66} ×{67}: {68}%\n{69} ×{70}: {71}%\n{72} ×{73}: {74}%\n{75} ×{76}: {77}%\n{78} ×{79}: {80}%\n{81} ×{82}: {83}%\n{84} ×{85}: {86}%\n{87} ×{88}: {89}%\n\nTreasure Chest (Grade 2)\nGuaranteed Reward: {90} ×{91}\n{92} ×{93}: {94}%\n{95} ×{96}: {97}%\n{98} ×{99}: {100}%\n{101} ×{102}: {103}%\n{104} ×{105}: {106}%\n{107} ×{108}: {109}%\n{110} ×{111}: {112}%\n{113} ×{114}: {115}%\n\nTreasure Chest (Grade 1)\nGuaranteed Reward: {116} ×{117}\n{118} ×{119}: {120}%\n{121} ×{122}: {123}%\n{124} ×{125}: {126}%\n{127} ×{128}: {129}%\n{130} ×{131}: {132}%
+OpsEvents_Title_Name_22541_001	During the event, from 2025-04-17 at 07:00 UTC to 2025-04-19 at 23:59 UTC and the following Saturday and Sunday, the probability of obtaining Treasure Chests (Grade 3) and Treasure Chests (Grade 4) will be greatly increased!
+OpsEvents_Title_Name_22542_001	During the event, from 2025-04-17 at 07:00 UTC to 2025-04-19 at 23:59 UTC and the following Saturday and Sunday, the probability of obtaining Treasure Chests (Grade 3) and Treasure Chests (Grade 4) will be greatly increased! The probability of obtaining each grade of treasure chest will be as follows:\nTreasure Chest (Grade 1): {3}%\nTreasure Chest (Grade 2): {2}%\nTreasure Chest (Grade 3): {1}%\nTreasure Chest (Grade 4): {0}%\nThese probabilities only apply to the times noted above.
+Pkm_Skill_Desc_21248_002	The Pokémon’s psychic counter charges based on the distance it runs, and when the counter is full, the Pokémon is granted a shield.\nWhile the shield remains, the Pokémon is resistant to hindrances.\nThe Pokémon’s moves’ damage increases based on the Pokémon’s movement speed.
+Pkm_Skill_Name_21738_001	Surge Surfer
+Pkm_Skill_Desc_21739_001	The Pokémon can use basic attacks while moving.\nWhen the Pokémon uses a move or a boosted basic attack, it dashes in the designated direction.
+Pkm_Skill_Name_21740_001	Static
+Pkm_Skill_Desc_21741_001	Paralyzes all opponents near the Pokémon for a short time when the Pokémon receives damage. This Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_21742_001	If this Pokémon hits an opposing Pokémon with a basic attack or move, its boosted basic attack gauge increases by 1.\nWhen the boosted basic attack gauge reaches 4, the Pokémon’s next basic attack becomes a boosted attack that deals increased damage and also deals damage to opposing Pokémon near its target (up to a maximum of 5 Pokémon).
+Pkm_Skill_Name_21743_001	Thunder Shock
+Pkm_Skill_Desc_21744_001	Releases electricity at the designated opposing Pokémon, dealing damage to opposing Pokémon in the area of effect.\nAlso paralyzes opposing Pokémon for a short time.
+Pkm_Skill_Name_21745_001	Thunder Wave
+Pkm_Skill_Desc_21746_001	Has the user discharge a weak jolt of electricity in the designated direction, dealing damage to opposing Pokémon and leaving them paralyzed for a short time.
+Pkm_Skill_Name_21747_001	Stored Power
+Pkm_Skill_Desc_21748_001	For a short time, increases the user’s basic attack speed.\nThe user’s next 6 basic attacks also launch a star-shaped electric blast that deals additional damage.
+Pkm_Skill_Name_21749_001	Stored Power+
+Pkm_Skill_Desc_21750_001	Upgrade: The electric blasts decrease opposing Pokémon’s Sp. Def. This effect can stack up to {0} [Grm:Qty S="time" P="times" ].
+Pkm_Skill_Name_21751_001	Thunderbolt
+Pkm_Skill_Desc_21752_001	Has the user release a strong electric blast in the designated direction, dealing damage to opposing Pokémon it hits and leaving them paralyzed.\nIf this move hits an electric orb created by Electro Ball, the orb releases its electricity and deals damage to nearby opposing Pokémon.
+Pkm_Skill_Name_21753_001	Thunderbolt+
+Pkm_Skill_Desc_21754_001	Upgrade: Leaves opposing Pokémon unable to move instead of paralyzed.
+Pkm_Skill_Name_21755_001	Electro Ball
+Pkm_Skill_Desc_21756_001	Has the user hurl an electric orb to the designated location, where it remains for a short time.\nWhen an electric orb and an opposing Pokémon touch, the orb releases its electricity and deals damage to nearby opposing Pokémon.\nA maximum of {0} [Grm:Qty S="use" P="uses" ] can be kept in reserve for this move.
+Pkm_Skill_Name_21757_001	Electro Ball+
+Pkm_Skill_Desc_21758_001	Upgrade: Deals damage over time to opposing Pokémon hit by this move.
+Pkm_Skill_Name_21759_001	Psychic
+Pkm_Skill_Desc_21760_001	Has the user release a strong telekinetic force in the designated area, dealing damage and applying a slowing effect to opposing Pokémon it hits. If the user hits opposing Pokémon slowed by this effect with a basic attack, it deals additional damage.\nIf this move hits an electric orb created by Electro Ball, the orb is pulled to the center of this move’s area of effect.
+Pkm_Skill_Name_21761_001	Psychic+
+Pkm_Skill_Desc_21762_001	Upgrade: Deals damage over time in the designated area for a short time.
+Pkm_Skill_Name_21763_001	Unite Move: Thunderstorm Aerial
+Pkm_Skill_Desc_21764_001	Has the user create a star-shaped zone of electricity in the designated area, dealing damage and applying a slowing effect to opposing Pokémon it hits.\nThe zone remains on the field for a short time, deals damage over time, and applies a slowing effect. If the user hits opposing Pokémon in the zone with a basic attack, the user’s next basic attack becomes a boosted attack.
+OpsEvents_Event_Name_22655_001	UNITE Koshien Qualifiers
+OpsSystem_Event_Desc_22668_001	Noble Style
+OpsSystem_Event_Desc_22669_001	Beach Style
+OpsSystem_Event_Desc_22670_001	Sacred Style
+OpsSystem_Suit_Name_22671_Common_001	Noble Set ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22672_Common_001	Noble Set ([Name:PokemonName Idx="1" ]): Headwear
+OpsSystem_Suit_Name_22673_Common_001	Noble Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+OpsSystem_Suit_Name_22674_Common_001	Noble Set ([Name:PokemonName Idx="1" ]): Shoes
+OpsSystem_Suit_Name_22676_Common_001	Neo Street Set ([Name:PokemonName Idx="1" ]): Colored Contact Lenses
+OpsSystem_Suit_Name_22677_Common_001	Neo Street Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+OpsSystem_Suit_Name_22682_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Pink)
+OpsSystem_Suit_Name_22683_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Pink): Headwear
+OpsSystem_Suit_Name_22684_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Pink): Top and Bottom
+OpsSystem_Suit_Name_22685_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Pink): Shoes
+OpsSystem_Suit_Name_22686_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Royal Blue)
+OpsSystem_Suit_Name_22687_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Royal Blue): Headwear
+OpsSystem_Suit_Name_22688_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Royal Blue): Top and Bottom
+OpsSystem_Suit_Name_22689_Common_001	Noble Set ([Name:PokemonName Idx="1" ], Royal Blue): Shoes
+OpsSystem_Item_Name_22690_001	Colored Contact Lenses (Cobalt Green)
+OpsSystem_Item_Name_22691_001	Hair Color (Emerald Green)
+Trainer_Photo_Name_22692_001	Frame (Fairy-Tale Style)
+Trainer_Photo_Name_22693_001	Background (Fairy-Tale Style)
+Trainer_Photo_Name_22694_001	Sticker (Fairy-Tale Style)
+Trainer_Photo_Name_22695_001	Frame (Space Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22696_001	Background (Space Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22697_001	Sticker (Space Style: [Name:PokemonName Idx="1" ])
+System_Rule_Tips_22699_001	None
+System_Achievements_Pkm_22397_001	Hit {0} Pokémon from the opposing team at once with a boosted attack ({1} [Grm:Qty S="time" P="times" Idx="1" ] total)
+OpsEvents_Event_Title_22836_Common_001	During the event, owning [Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] will grant you a special reward!
+OpsEvents_Event_Title_22707_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] Event Pass
+OpsEvents_Event_Title_22708_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] Event Pass
+OpsEvents_Event_Title_22709_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] Event Pass

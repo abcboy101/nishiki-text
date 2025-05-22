@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	NAIC Finali
+OpsEvents_Event_Name_22438_001	Asya Pasifik (Doğu) WCS Son Şans Elemeleri
+OpsEvents_Event_Name_22439_001	Asya Pasifik (Batı) WCS Son Şans Elemeleri
+OpsEvents_Event_Name_22430_001	WCS Mayıs Elemeleri
+OpsEvents_Event_Name_22431_001	WCS Haziran Elemeleri
+OpsEvents_Banner_Content_22528_001	Pika Parti Özel Teklifi Devam Ediyor!
+OpsEvents_Item_Rewards_22533_Common_001	[Name:PokemonName Idx="1" ] Seti ({0} Günlük Kiralama)
+OpsEvents_Item_Rewards_22534_Common_001	[Name:PokemonName Idx="1" ] Setini {0} günlüğüne kiralayabilirsiniz.
+Announcement_Banner_Title_22535_001	03/05/2025 ile 04/05/2025 tarihleri Pokémon[Grm:nbsp ]UNITE Hafta Sonu!
+Announcement_Banner_Title_22536_001	07/06/2025 ile 08/06/2025 tarihleri Pokémon[Grm:nbsp ]UNITE Hafta Sonu!
+OpsEvents_Button_Name_22537_001	Denge Ayarlamaları
+OpsEvents_Event_Desc_22539_001	Şanslı buz dondurması etkinliği başlıyor!\nBelirli sayıda şanslı buz dondurması edinmek için etkinlik sırasında özel görevleri tamamlayın. Şanslı buz dondurmalarını yiyerek rastgele ödüller alabilirsiniz. Önceden aldığınız ödüllerin sayısına göre ek ödüller de mevcut olacaktır.\n(Şanslı buz dondurmaları etkinlik sona erdikten sonra sıfırlanmaz. Bir sonraki etkinlikte kullanılabilir.)\n\nÖdül Teklif Oranları:\n{0} ×{1}: %{2}\n{3} ×{4}: %{5}\nAeos Parası ×{6}: %{7}\nEşya Geliştirici ×{8}: %{9}\nAeos Bileti ×{10}: %{11}\nEşya Geliştirici ×{12}: %{13}\nAeos Bileti ×{14}: %{15}\nGümüş Amblem Kutusu ×{16}: %{17}
+OpsEvents_Rule_Desc_22540_001	Hazine Sandığı Mücadelesi Devam Ediyor!\nEdindiğiniz hazine sandıklarını açarak rastgele ödüller kazanabilirsiniz! Hazine sandıklarını açarak elde edebileceğiniz hazine takas kuponlarıyla belirli eşyaları takas edebilirsiniz!\n(Hazine sandığı mücadelesi bittiğinde hazine takası kuponlarını kullanamazsınız. Otomatik olarak 10 Aeos biletine dönüşürler.)\n\nHazine Sandığı Edinme\nHer gün giriş yaparak {0} hazine sandığı edinebilirsiniz. {1} maça katılarak {2} hazine sandığı edinebilirsiniz. Tek seferde elinizde toplam {3} hazine sandığı bulundurabilirsiniz.\n\nHazine Sandığı Edinme Oranları\nEdinme olasılıkları her hazine sandığı türü için farklılık gösterir. Bir hazine sandığı edindiğinizde aşağıdaki dört türden birini alırsınız.\nHazine Sandığı (4. Kademe): %{4}\nHazine Sandığı (3. Kademe): %{5}\nHazine Sandığı (2. Kademe): %{6}\nHazine Sandığı (1. Kademe): %{7}\nHazine Sandığı (4. Kademe) olmayan dört hazine sandığını arka arkaya edinirseniz beşinci seferde Hazine Sandığı (4. Kademe) edinirsiniz.\n\nHazine Sandıklarını Geliştirme\nHazine sandıklarını geliştirmek için geliştirme kartlarını kullanabilirsiniz. Geliştirilen hazine sandıklarının kademeleri bir seviye yükselir.\n\nHazine Sandıklarının Kilidini Açma\nBelirli bir süre geçtikten sonra hazine sandıklarının kilidi otomatik olarak açılır. Aynı anda sadece tek bir hazine sandığı açılma sürecinde olabilir. Bir hazine sandığının kilidinin açılması için gereken süre hazine sandığının derecesine göre farklılık gösterir. Hazine sandıkları yalnızca sırayla açılabilir.\nBir hazine sandığının kilidinin açılması için gereken süreyi kısaltmak üzere Aeos cevheri kullanabilirsiniz.\nHer bir hazine sandığı türünün kilidinin açılması için gereken süreler şöyledir:\nHazine Sandığı (4. Kademe): {11} saat\nHazine Sandığı (3. Kademe): {10} saat\nHazine Sandığı (2. Kademe): {9} saat\nHazine Sandığı (1. Kademe): {8} saat\n\nHazine Sandığı Ödülleri\nHazine Sandığı (4. Kademe)\nGarantili Ödül: {12} ×{13}\n{14} ×{15}: %{16}\n{17} ×{18}: %{19}\n{20} ×{21}: %{22}\n{23} ×{24}: %{25}\n{26} ×{27}: %{28}\n{29} ×{30}: %{31}\n{32} ×{33}: %{34}\n{35} ×{36}: %{37}\n{38} ×{39}: %{40}\n{41} ×{42}: %{43}\n{44} ×{45}: %{46}\n{47} ×{48}: %{49}\n{50} ×{51}: %{52}\n\nHazine Sandıkları (4. Kademe) toplam {53} kez açıldıysa ve {54} kez edinilmediyse ödüller ve Hazine Sandığı (4. Kademe) açıldığında her ödülün alınma olasılığı değişir.\n{55} ×{56}: %{57}\n\nHazine Sandığı (3. Kademe)\nGarantili Ödül: {58} ×{59}\n{60} ×{61}: %{62}\n{63} ×{64}: %{65}\n{66} ×{67}: %{68}\n{69} ×{70}: %{71}\n{72} ×{73}: %{74}\n{75} ×{76}: %{77}\n{78} ×{79}: %{80}\n{81} ×{82}: %{83}\n{84} ×{85}: %{86}\n{87} ×{88}: %{89}\n\nHazine Sandığı (2. Kademe)\nGarantili Ödül: {90} ×{91}\n{92} ×{93}: %{94}\n{95} ×{96}: %{97}\n{98} ×{99}: %{100}\n{101} ×{102}: %{103}\n{104} ×{105}: %{106}\n{107} ×{108}: %{109}\n{110} ×{111}: %{112}\n{113} ×{114}: %{115}\n\nHazine Sandığı (1. Kademe)\nGarantili Ödül: {116} ×{117}\n{118} ×{119}: %{120}\n{121} ×{122}: %{123}\n{124} ×{125}: %{126}\n{127} ×{128}: %{129}\n{130} ×{131}: %{132}
+OpsEvents_Title_Name_22541_001	Etkinlik sırasında, 17/04/2025 TSİ 10:00 ile  20/04/2025 TSİ 02:59 arasında ve takip eden cumartesi ve pazar günleri Hazine Sandığı (3. Kademe) ve Hazine Sandığı (4. Kademe) edinme olasılığı büyük ölçüde artacaktır!
+OpsEvents_Title_Name_22542_001	Etkinlik sırasında, 17/04/2025 TSİ 10:00 ile  20/04/2025 TSİ 02:59 arasında ve takip eden cumartesi ve pazar günleri Hazine Sandığı (3. Kademe) ve Hazine Sandığı (4. Kademe) edinme olasılığı büyük ölçüde artacaktır! Her bir hazine sandığı kademesinin edinilme olasılığı aşağıda verilmiştir:\nHazine Sandığı (1. Kademe): %{3}\nHazine Sandığı (2. Kademe): %{2}\nHazine Sandığı (3. Kademe): %{1}\nHazine Sandığı (4. Kademe): %{0}\nBu olasılıklar yalnızca yukarıda belirtilen tarihlerde geçerlidir.
+Pkm_Skill_Desc_21248_002	Koştuğu mesafeye göre Pokémon'un psişik sayacı dolar ve sayaç dolduğunda Pokémon bir kalkan alır.\nKalkan durduğu sürece Pokémon engellemelere karşı dayanıklı kalır.\nPokémon'un hareketlerinin verdiği hasar Pokémon'un hareket hızına göre artar.
+Pkm_Skill_Name_21738_001	Akım Sörfçüsü
+Pkm_Skill_Desc_21739_001	Pokémon hareket ederken temel saldırı kullanabilir.\nPokémon bir hareket veya yükseltilmiş temel saldırı kullandığında belirlenen yöne doğru atılır.
+Pkm_Skill_Name_21740_001	Statik
+Pkm_Skill_Desc_21741_001	Pokémon hasar aldığında yakınındaki tüm rakip Pokémon'ları kısa bir süreliğine felç eder. Bu Yetenek etkinleştikten sonra dolum süresi başlar.
+Pkm_Skill_Desc_21742_001	Bu Pokémon bir rakip Pokémon'a temel saldırı veya hareketle isabet ederse yükseltilmiş saldırı göstergesi 1 artar.\nYükseltilmiş temel saldırı göstergesi 4'e ulaştığında Pokémon'un bir sonraki temel saldırısı daha fazla hasar veren ve hedefin yakınındaki rakip Pokémon'lara da hasar veren (maksimum 5 Pokémon) bir yükseltilmiş saldırıya dönüşür.
+Pkm_Skill_Name_21743_001	Gök Gürültüsü Şoku
+Pkm_Skill_Desc_21744_001	Belirlenen rakip Pokémon'lara elektrik göndererek etki alanındaki rakip Pokémon'lara hasar verir.\nAyrıca kısa bir süreliğine rakip Pokémon'ları felç eder.
+Pkm_Skill_Name_21745_001	Gök Gürültüsü Dalgası
+Pkm_Skill_Desc_21746_001	Kullanıcının belirlenen yönde zayıf bir elektrik akımı boşaltarak rakip Pokémon'lara hasar vermesini ve onları kısa bir süreliğine felç etmesini sağlar.
+Pkm_Skill_Name_21747_001	Depolanmış Güç
+Pkm_Skill_Desc_21748_001	Kullanıcının temel saldırı hızını kısa bir süreliğine artırır.\nAyrıca kullanıcının bir sonraki 6 temel saldırısı fazladan hasar veren yıldız şeklinde elektrik patlamasına yol açar.
+Pkm_Skill_Name_21749_001	Depolanmış Güç+
+Pkm_Skill_Desc_21750_001	Geliştirme: Elektrik patlamaları rakip Pokémon'ların Öz. Sav. değerini azaltır. Bu etki en fazla {0} kez biriktirilebilir.
+Pkm_Skill_Name_21751_001	Yıldırım
+Pkm_Skill_Desc_21752_001	Kullanıcının belirlenen yönde güçlü bir elektrik patlaması göndererek isabet ettiği rakip Pokémon'lara hasar vermesini ve onları felç etmesini sağlar.\nBu hareket Elektro Top tarafından oluşturulan bir elektrik küresine isabet ederse küre elektriğini boşaltarak yakınındaki rakip Pokémon'lara hasar verir.
+Pkm_Skill_Name_21753_001	Yıldırım+
+Pkm_Skill_Desc_21754_001	Geliştirme: Rakip Pokémon'u felç etmek yerine hareketsiz bırakır.
+Pkm_Skill_Name_21755_001	Elektro Top
+Pkm_Skill_Desc_21756_001	Kullanıcının belirlenen konuma bir elektrik küresi fırlatmasını ve bu kürenin orada kısa bir süre kalmasını sağlar.\nElektrik küresi ve bir rakip Pokémon birbirine dokunduğunda küre elektriğini boşaltır ve yakınındaki rakip Pokémon'lara hasar verir.\nBu hareketin en fazla {0} kullanımı yedekte tutulabilir.
+Pkm_Skill_Name_21757_001	Elektro Top+
+Pkm_Skill_Desc_21758_001	Geliştirme: Bu hareketin isabet ettiği rakip Pokémon'lara süreli hasar verir.
+Pkm_Skill_Name_21759_001	Psişik
+Pkm_Skill_Desc_21760_001	Kullanıcının belirlenen alanda güçlü bir telekinetik güç yayarak isabet ettiği rakip Pokémon'lara hasar vermesini ve onlara bir yavaşlatma etkisi uygulamasını sağlar. Kullanıcı bu etki tarafından yavaşlatılmış rakip Pokémon'lara temel saldırıyla isabet ederse fazladan hasar verir.\nBu hareket Elektro Top tarafından oluşturulan bir elektrik küresine isabet ederse küre bu hareketin etki alanının merkezine çekilir.
+Pkm_Skill_Name_21761_001	Psişik+
+Pkm_Skill_Desc_21762_001	Geliştirme: Kısa bir süreliğine belirlenen alanda süreli hasar verir.
+Pkm_Skill_Name_21763_001	Unite Hareketi: Uçan Yıldırım Fırtınası
+Pkm_Skill_Desc_21764_001	Kullanıcının belirlenen yönde yıldız şeklinde bir elektrik bölgesi oluşturarak hasar vermesini ve isabet ettiği rakip Pokémon'lara bir yavaşlatma etkisi uygulamasını sağlar.\nBu bölge sahada kısa bir süreliğine kalarak süreli hasar verir ve yavaşlatma etkisi uygular. Kullanıcı bölgedeki rakip Pokémon'lara temel saldırıyla isabet ederse kullanıcının bir sonraki temel saldırısı yükseltilmiş saldırıya dönüşür.
+OpsEvents_Event_Name_22655_001	UNITE Koshien Elemeleri
+OpsSystem_Event_Desc_22668_001	Soylu Tarzı
+OpsSystem_Event_Desc_22669_001	Plaj Tarzı
+OpsSystem_Event_Desc_22670_001	Kutsal Tarz
+OpsSystem_Suit_Name_22671_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22672_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ]): Başlık
+OpsSystem_Suit_Name_22673_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ]): Üst ve Alt
+OpsSystem_Suit_Name_22674_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ]): Ayakkabı
+OpsSystem_Suit_Name_22676_Common_001	Neo-Sokak Seti ([Name:PokemonName Idx="1" ]): Renkli Kontakt Lens
+OpsSystem_Suit_Name_22677_Common_001	Neo-Sokak Seti ([Name:PokemonName Idx="1" ]): Üst ve Alt
+OpsSystem_Suit_Name_22682_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Pembe)
+OpsSystem_Suit_Name_22683_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Pembe): Başlık
+OpsSystem_Suit_Name_22684_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Pembe): Üst ve Alt
+OpsSystem_Suit_Name_22685_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Pembe): Ayakkabı
+OpsSystem_Suit_Name_22686_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Kraliyet Mavisi)
+OpsSystem_Suit_Name_22687_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Kraliyet Mavisi): Başlık
+OpsSystem_Suit_Name_22688_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Kraliyet Mavisi): Üst ve Alt
+OpsSystem_Suit_Name_22689_Common_001	Soylu Seti ([Name:PokemonName Idx="1" ], Kraliyet Mavisi): Ayakkabı
+OpsSystem_Item_Name_22690_001	Renkli Kontakt Lens (Kobalt Yeşili)
+OpsSystem_Item_Name_22691_001	Saç Rengi (Zümrüt Yeşili)
+Trainer_Photo_Name_22692_001	Çerçeve (Peri Masalı Tarzı)
+Trainer_Photo_Name_22693_001	Arka plan (Peri Masalı Tarzı)
+Trainer_Photo_Name_22694_001	Çıkartma (Peri Masalı Tarzı)
+Trainer_Photo_Name_22695_001	Çerçeve (Uzay Tarzı: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22696_001	Arka Plan (Uzay Tarzı: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22697_001	Çıkartma (Uzay Tarzı: [Name:PokemonName Idx="1" ])
+System_Rule_Tips_22699_001	-
+System_Achievements_Pkm_22397_001	Yükseltilmiş saldırıyla rakip takımdan {0} Pokémon'a aynı anda isabet edin (toplam {1} kere)
+OpsEvents_Event_Title_22836_Common_001	Etkinlik sırasında [Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] sahibi iseniz özel bir ödül alırsınız!
+OpsEvents_Event_Title_22707_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] Etkinlik Bileti
+OpsEvents_Event_Title_22708_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] Etkinlik Bileti
+OpsEvents_Event_Title_22709_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ] Etkinlik Bileti

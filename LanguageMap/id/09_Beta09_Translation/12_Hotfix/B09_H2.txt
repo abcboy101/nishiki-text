@@ -62,8 +62,8 @@ Pkm_Skill_Name_14678_001	Main Curang+
 Pkm_Skill_Name_14679_001	Menggeram
 Pkm_Skill_Name_14680_001	Menggeram+
 Pkm_Skill_Name_14681_001	Jurus UNITE: Tembang Rembulan
-Pkm_Skill_Desc_14682_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terpental, atau terhempas. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
-Pkm_Skill_Desc_14683_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terpental, atau terhempas. Di saat bersamaan, Pertahanan dan Pertahanan Khusus naik serta menjadi kebal rintangan untuk sesaat. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_14682_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terdorong, atau terhempas. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_14683_001	Menetralkan efek saat menerima efek yang membuat Pokémon ini tidak berkutik, terdorong, atau terhempas. Di saat bersamaan, Pertahanan dan Pertahanan Khusus naik serta menjadi kebal rintangan untuk sesaat. Memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
 Pkm_Skill_Desc_14684_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Menerjang Pokémon lawan dan menyebabkan kerusakan, lalu di saat bersamaan memulihkan HP diri sendiri. Makin sedikit sisa HP diri sendiri, makin banyak jumlah HP yang dipulihkan.
 Pkm_Skill_Desc_14685_001	Menembakkan cahaya berbentuk bintang, menyebabkan kerusakan, dan memberikan tanda ke Pokémon lawan. Kecepatan Gerakan diri sendiri naik saat berada di dekat Pokémon yang ditandai. Terjadi Peningkatan Serangan pada Serangan Dasar berikutnya jika menyebabkan kerusakan kepada Pokémon yang ditandai.
 Pkm_Skill_Desc_14686_001	Menyebabkan kerusakan kepada Pokémon lawan di sekitar dengan berpura-pura menangis, serta menurunkan Pertahanan dan Pertahanan Khususnya. Di saat bersamaan, Pokémon ini mendapatkan efek perisai.
@@ -175,10 +175,10 @@ OpsEvents_Event_Rules_14841_003	1. Mengincar Hadiah\nKamu dapat melempar bola ke
 OpsEvents_Event_Tips_14842_001	Semua hadiah hari ini telah diterima.
 OpsEvents_Event_Tips_14844_001	Hadiah ini telah diperoleh
 OpsEvents_Event_Btn_14845_001	Persingkat Masa Tunggu
-OpsEvents_Event_Tips_14846_002	Jumlah frekuensi penyingkatan masa tunggu hari ini: <color=#FF6205>{0}</color>
+OpsEvents_Event_Tips_14846_002	Frekuensi penyingkatan masa tunggu hari ini: <color=#FF6205>{0}</color>
 OpsEvents_Event_Tips_14847_001	Dapat digunakan lagi
 OpsEvents_Event_Tips_14848_001	Dipersingkat
-OpsEvents_Event_Tips_14849_001	Jumlah frekuensi masa tunggu yang dapat dipersingkat hari ini telah mencapai batas maksimal.
+OpsEvents_Event_Tips_14849_001	Frekuensi masa tunggu yang dapat dipersingkat hari ini telah mencapai batas maksimal.
 OpsEvents_Event_Tips_14850_001	Bola ini siap digunakan
 OpsEvents_Event_Unlocked_Tips_14851_001	Mesin Hadiah telah dibuka! Ayo dicoba!
 OpsEvents_Event_Guide_14852_001	Tekan tombol untuk melempar bola

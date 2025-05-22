@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	Finalveranstaltung der NAIC
+OpsEvents_Event_Name_22438_001	Asien-Pazifik (Osten) - Qualifikationshoffnungsrunde (LCQ) der WCS
+OpsEvents_Event_Name_22439_001	Asien-Pazifik (Westen) - Qualifikationshoffnungsrunde (LCQ) der WCS
+OpsEvents_Event_Name_22430_001	WCS-Qualifikations-\nveranstaltung (Mai)
+OpsEvents_Event_Name_22431_001	WCS-Qualifikations-\nveranstaltung (Juni)
+OpsEvents_Banner_Content_22528_001	Sonderangebot zur Pikachu-Party verfügbar!
+OpsEvents_Item_Rewards_22533_Common_001	[Name:PokemonName Idx="1" ]-Set (für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Rewards_22534_Common_001	Du kannst das [Name:PokemonName Idx="1" ]-Set für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+Announcement_Banner_Title_22535_001	Vom 03.05.2025 bis zum 04.05.2025 findet das Pokémon[Grm:nbsp ]UNITE-\nWochenende statt!
+Announcement_Banner_Title_22536_001	Vom 07.06.2025 bis zum 08.06.2025 findet das Pokémon[Grm:nbsp ]UNITE-\nWochenende statt!
+OpsEvents_Button_Name_22537_001	Balance-Anpassungen
+OpsEvents_Event_Desc_22539_001	Das Preis-Eis-Event beginnt!\nWährend des Events kannst du vorgegebene Missionen abschließen, um eine bestimmte Anzahl an Preis-Eis zu erhalten. Du kannst Preis-Eis verzehren, um zufällige Belohnungen zu erhalten. Außerdem werden zusätzliche Belohnungen verfügbar sein, die auf der Anzahl der bereits erhaltenen Belohnungen basieren.\n(Die Anzahl der Portionen Preis-Eis wird nach dem Ende des Events nicht zurückgesetzt. Du kannst sie während des nächsten Events weiter nutzen.)\n\nErscheinungsraten von Belohnungen:\n{0} ×{1}: {2} %\n{3} ×{4}: {5} %\nAeos-Münze ×{6}: {7} %\nItem-Verstärker ×{8}: {9} %\nAeos-Ticket ×{10}: {11} %\nItem-Verstärker ×{12}: {13} %\nAeos-Ticket ×{14}: {15} %\nStärkungsmedaillen-Box (Silber) ×{16}: {17} %
+OpsEvents_Rule_Desc_22540_001	Die Schatztruhen-Herausforderung läuft!\nDu kannst die von dir gesammelten Schatztruhen öffnen, um zufällige Belohnungen zu erhalten! Außerdem kannst du Schatz-Tausch-Coupons, welche du durch das Öffnen von Schatztruhen erhalten kannst, gegen besondere Items eintauschen!\n(Sobald die Schatztruhen-Herausforderung vorbei ist, kannst du die Schatz-Tausch-Coupons nicht länger nutzen und sie werden automatisch in 10 Aeos-Tickets umgewandelt.)\n\nErhalt von Schatztruhen\nDu kannst {0} [Grm:Qty S="Schatztruhe" P="Schatztruhen" ] erhalten, indem du dich täglich anmeldest. Zudem kannst du {2} [Grm:Qty S="Schatztruhe" P="Schatztruhen" Idx="2" ] erhalten, indem du an {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] teilnimmst. Insgesamt können sich bis zu {3} Schatztruhen gleichzeitig in deinem Besitz befinden.\n\nErscheinungsraten für den Erhalt von Schatztruhen\nDie Wahrscheinlichkeitswerte für den Erhalt der verschiedenen Arten von Schatztruhen variieren je nach Stufe. Du kannst eine der folgenden vier Arten von Truhen erhalten.\nSchatztruhe (Stufe 4): {4} %\nSchatztruhe (Stufe 3): {5} %\nSchatztruhe (Stufe 2): {6} %\nSchatztruhe (Stufe 1): {7} %\nWenn du viermal in Folge eine Schatztruhe erhältst, die nicht der Stufe 4 entspricht, erhältst du beim fünften Mal garantiert eine Schatztruhe (Stufe 4).\n\nHochstufen von Schatztruhen\nDu kannst Verbesserungs-Karten nutzen, um Schatztruhen zu verbessern. Wenn du eine Schatztruhe verbesserst, erreicht diese die nächsthöhere Stufe.\n\nÖffnen von Schatztruhen\nSchatztruhen öffnen sich automatisch, sobald eine bestimmte Zeitspanne verstrichen ist. Dabei ist zu beachten, dass sich immer nur eine Schatztruhe zu einem Zeitpunkt im Öffnungsprozess befinden kann. Die Zeitspanne, die verstreichen muss, bevor sich eine Schatztruhe öffnet, variiert je nach Stufe. Schatztruhen können nur in ihrer vorgegebenen Reihenfolge geöffnet werden.\nDu kannst Aeos-Juwelen verwenden, um die jeweilige Zeitspanne, die zum Öffnen einer Schatztruhe verstreichen muss, zu verkürzen.\nBenötigte Zeit zum Öffnen der jeweiligen Schatztruhen-Stufen:\nSchatztruhe (Stufe 4): {11} [Grm:Qty S="Stunde" P="Stunden" Idx="11" ]\nSchatztruhe (Stufe 3): {10} [Grm:Qty S="Stunde" P="Stunden" Idx="10" ]\nSchatztruhe (Stufe 2): {9} [Grm:Qty S="Stunde" P="Stunden" Idx="9" ]\nSchatztruhe (Stufe 1): {8} [Grm:Qty S="Stunde" P="Stunden" Idx="8" ]\n\nSchatztruhen-Belohnungen\nSchatztruhe (Stufe 4)\nGarantierte Belohnung: {12} ×{13}\n{14} ×{15}: {16} %\n{17} ×{18}: {19} %\n{20} ×{21}: {22} %\n{23} ×{24}: {25} %\n{26} ×{27}: {28} %\n{29} ×{30}: {31} %\n{32} ×{33}: {34} %\n{35} ×{36}: {37} %\n{38} ×{39}: {40} %\n{41} ×{42}: {43} %\n{44} ×{45}: {46} %\n{47} ×{48}: {49} %\n{50} ×{51}: {52} %\n\nWenn Schatztruhen (Stufe 4) insgesamt {53}-mal geöffnet wurden, das Item „{54}“ jedoch nicht erhalten wurde, ändern sich sowohl die Belohnungen als auch die Wahrscheinlichkeitswerte für den Erhalt besagter Belohnungen beim Öffnen von Schatztruhen (Stufe 4).\n{55} ×{56}: {57} %\n\nSchatztruhe (Stufe 3)\nGarantierte Belohnung: {58} ×{59}\n{60} ×{61}: {62} %\n{63} ×{64}: {65} %\n{66} ×{67}: {68} %\n{69} ×{70}: {71} %\n{72} ×{73}: {74} %\n{75} ×{76}: {77} %\n{78} ×{79}: {80} %\n{81} ×{82}: {83} %\n{84} ×{85}: {86} %\n{87} ×{88}: {89} %\n\nSchatztruhe (Stufe 2)\nGarantierte Belohnung: {90} ×{91}\n{92} ×{93}: {94} %\n{95} ×{96}: {97} %\n{98} ×{99}: {100} %\n{101} ×{102}: {103} %\n{104} ×{105}: {106} %\n{107} ×{108}: {109} %\n{110} ×{111}: {112} %\n{113} ×{114}: {115} %\n\nSchatztruhe (Stufe 1)\nGarantierte Belohnung: {116} ×{117}\n{118} ×{119}: {120} %\n{121} ×{122}: {123} %\n{124} ×{125}: {126} %\n{127} ×{128}: {129} %\n{130} ×{131}: {132} %
+OpsEvents_Title_Name_22541_001	Während des Events, welches vom 17.04.2025 um 07:00 Uhr (UTC) bis zum 19.04.2025 um 23:59 Uhr (UTC) sowie am darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!
+OpsEvents_Title_Name_22542_001	Während des Events, welches vom 17.04.2025 um 07:00 Uhr (UTC) bis zum 19.04.2025 um 23:59 Uhr (UTC) sowie am darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht! Im Folgenden findest du die Wahrscheinlichkeitswerte für den Erhalt der jeweiligen Stufen von Schatztruhen:\nSchatztruhe (Stufe 1): {3} %\nSchatztruhe (Stufe 2): {2} %\nSchatztruhe (Stufe 3): {1} %\nSchatztruhe (Stufe 4): {0} %\nDiese Wahrscheinlichkeitswerte gelten ausschließlich für den oben genannten Zeitraum.
+Pkm_Skill_Desc_21248_002	Der Psycho-Zähler des Pokémon füllt sich basierend auf seiner zurückgelegten Distanz. Ist der Zähler vollständig gefüllt, wird ihm ein Schild gewährt.\nSolange der Schild wirkt, ist das Pokémon resistent gegen Störungen.\nBasierend auf dem Bewegungstempo des Pokémon erhöht sich der Schaden, den seine Attacken zufügen.
+Pkm_Skill_Name_21738_001	Surf-Schweif
+Pkm_Skill_Desc_21739_001	Das Pokémon kann Standardangriffe in Bewegung ausführen.\nBeim Einsatz einer Attacke oder Ausführen eines verstärkten Angriffs prescht das Pokémon in die ausgewählte Richtung.
+Pkm_Skill_Name_21740_001	Statik
+Pkm_Skill_Desc_21741_001	Wenn das Pokémon Schaden erleidet, werden alle gegnerischen Pokémon im Umkreis für kurze Zeit paralysiert. Nachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+Pkm_Skill_Desc_21742_001	Trifft der Anwender ein gegnerisches Pokémon mit einem Standardangriff oder einer Attacke, füllt sich seine Anzeige der verstärkten Angriffe um 1.\nWenn die Anzeige der verstärkten Angriffe 4 erreicht, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff, der dem anvisierten Pokémon zusätzlichen Schaden zufügt und zudem auch gegnerischen Pokémon im Umkreis des ausgewählten Ziels Schaden zufügt. Insgesamt kann bis zu 5 Pokémon im Umkreis Schaden zugefügt werden.
+Pkm_Skill_Name_21743_001	Donnerschock
+Pkm_Skill_Desc_21744_001	Der Anwender gibt Elektrizität in Richtung des ausgewählten gegnerischen Pokémon ab und fügt gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zu.\nAußerdem werden diese für kurze Zeit paralysiert.
+Pkm_Skill_Name_21745_001	Donnerwelle
+Pkm_Skill_Desc_21746_001	Der Anwender greift mit einer schwachen Ladung Elektrizität in die ausgewählte Richtung an, wodurch gegnerischen Pokémon Schaden zugefügt wird und sie für kurze Zeit paralysiert werden.
+Pkm_Skill_Name_21747_001	Kraftvorrat
+Pkm_Skill_Desc_21748_001	Das Standardangriffstempo des Anwenders wird für kurze Zeit erhöht.\nZudem gibt der Anwender beim Ausführen der nächsten sechs Standardangriffe jeweils eine sternförmige Ladung Elektrizität ab, die zusätzlichen Schaden zufügt.
+Pkm_Skill_Name_21749_001	Kraftvorrat+
+Pkm_Skill_Desc_21750_001	Verbesserung: Die elektrischen Ladungen verringern die Sp.-Vert. gegnerischer Pokémon. Dieser Effekt lässt sich bis zu {0}-mal ansammeln.
+Pkm_Skill_Name_21751_001	Donnerblitz
+Pkm_Skill_Desc_21752_001	Der Anwender greift mit starker Elektrizität in die ausgewählte Richtung an, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird und sie für kurze Zeit paralysiert werden.\nTrifft diese Attacke auf eine durch Elektroball erzeugte geballte Ladung Strom, entlädt diese ihre Elektrizität und fügt gegnerischen Pokémon im Umkreis Schaden zu.
+Pkm_Skill_Name_21753_001	Donnerblitz+
+Pkm_Skill_Desc_21754_001	Verbesserung: Gegnerische Pokémon werden nicht paralysiert, sondern bewegungsunfähig.
+Pkm_Skill_Name_21755_001	Elektroball
+Pkm_Skill_Desc_21756_001	Der Anwender wirft eine geballte Ladung Strom auf die ausgewählte Stelle, wo sie für kurze Zeit verweilt.\nKommt die geballte Ladung Strom in Berührung mit einem gegnerischen Pokémon, entlädt sie ihre Elektrizität und fügt gegnerischen Pokémon im Umkreis Schaden zu.\nDiese Attacke verfügt über {0} [Grm:Qty S="Aufladung" P="Aufladungen" ].
+Pkm_Skill_Name_21757_001	Elektroball+
+Pkm_Skill_Desc_21758_001	Verbesserung: Gegnerischen Pokémon, die von dieser Attacke getroffen werden, wird Schaden über Zeit zugefügt.
+Pkm_Skill_Name_21759_001	Psychokinese
+Pkm_Skill_Desc_21760_001	Der Anwender entfesselt mächtige telekinetische Energie an der ausgewählten Stelle, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird. Trifft der Anwender gegnerische Pokémon, die von diesem verlangsamenden Effekt betroffen sind, mit einem Standardangriff, fügt er diesen zusätzlichen Schaden zu.\nTrifft diese Attacke auf eine durch Elektroball erzeugte geballte Ladung Strom, wird besagte Ladung in das Zentrum der Wirkungsfläche dieser Attacke gezogen.
+Pkm_Skill_Name_21761_001	Psychokinese+
+Pkm_Skill_Desc_21762_001	Verbesserung: An der ausgewählten Stelle wird für kurze Zeit Schaden über Zeit zugefügt.
+Pkm_Skill_Name_21763_001	Unite-Attacke: Funken-Floater
+Pkm_Skill_Desc_21764_001	Der Anwender erzeugt an der ausgewählten Stelle eine sternförmige Zone aus Elektrizität, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird.\nDie Zone verbleibt für kurze Zeit auf dem Feld, fügt Schaden über Zeit zu und sorgt für einen verlangsamenden Effekt. Wenn der Anwender gegnerische Pokémon innerhalb der Zone mit einem Standardangriff trifft, wird sein nächster Standardangriff zu einem verstärkten Angriff.
+OpsEvents_Event_Name_22655_001	UNITE-Qualifikationsveranstaltung (Koshien)
+OpsSystem_Event_Desc_22668_001	Adel
+OpsSystem_Event_Desc_22669_001	Strand
+OpsSystem_Event_Desc_22670_001	Erhabenheit
+OpsSystem_Suit_Name_22671_Common_001	Adel-Set ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22672_Common_001	Adel-Kopfbedeckung ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22673_Common_001	Adel-Outfit ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22674_Common_001	Adel-Schuhe ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22676_Common_001	Farbige Streetwear-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22677_Common_001	Streetwear-Outfit ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22682_Common_001	Adel-Set (rosa) ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22683_Common_001	Adel-Kopfbedeckung (rosa) ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22684_Common_001	Adel-Outfit (rosa) ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22685_Common_001	Adel-Schuhe (rosa) ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22686_Common_001	Adel-Set (königsblau) ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22687_Common_001	Adel-Kopfbedeckung (königsblau) ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22688_Common_001	Adel-Outfit (königsblau) ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22689_Common_001	Adel-Schuhe (königsblau) ([Name:PokemonName Idx="1" ])
+OpsSystem_Item_Name_22690_001	Farbige Kontaktlinsen (kobaltgrün)
+OpsSystem_Item_Name_22691_001	Haarfarbe (smaragdgrün)
+Trainer_Photo_Name_22692_001	Rahmen (Märchen)
+Trainer_Photo_Name_22693_001	Hintergrund (Märchen)
+Trainer_Photo_Name_22694_001	Sticker (Märchen)
+Trainer_Photo_Name_22695_001	Rahmen (Weltraum) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22696_001	Hintergrund (Weltraum) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22697_001	Sticker (Weltraum) ([Name:PokemonName Idx="1" ])
+System_Rule_Tips_22699_001	Keine
+System_Achievements_Pkm_22397_001	Triff {1}-mal mindestens {0} Pokémon des gegnerischen Teams durch das Ausführen eines einzelnen verstärkten Angriffs.
+OpsEvents_Event_Title_22836_Common_001	Während des Events kannst du eine besondere Belohnung erhalten, wenn du Folgendes besitzt: [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ]).
+OpsEvents_Event_Title_22707_Common_001	[Name:ItemName Idx="1" ]-Event-Pass ([Name:PokemonName Idx="2" ])
+OpsEvents_Event_Title_22708_Common_001	[Name:ItemName Idx="1" ]-Event-Pass ([Name:PokemonName Idx="2" ])
+OpsEvents_Event_Title_22709_Common_001	[Name:ItemName Idx="1" ]-Event-Pass ([Name:PokemonName Idx="2" ])

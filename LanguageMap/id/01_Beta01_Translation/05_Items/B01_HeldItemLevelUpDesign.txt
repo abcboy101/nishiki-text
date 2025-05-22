@@ -1,7 +1,7 @@
 HeldItem_ItemName_Eos4_001	Biskuit Aeos
 HeldItem_EffectDesc_WiseGlasses_001	Menaikkan Serangan Khusus sebesar {@SkillEffect1Para2%}.
 HeldItem_EffectDesc_MuscleBand_001	Ketika Serangan Dasar mengenai lawan, kerusakannya naik sebesar {@SkillEffect1Para2%} dari sisa jumlah HP Pokémon lawan.
-HeldItem_EffectDesc_FocusBand_001	Memulihkan setiap HP yang berkurang sebanyak {@SkillEffect1Para2%} per detik selama tiga detik ketika Pokémon memiliki sisa HP yang rendah.
+HeldItem_EffectDesc_FocusBand_001	Ketika HP sedang menurun, memulihkan {@SkillEffect1Para2%} dari HP yang berkurang sampai saat itu setiap detik selama 3 detik.
 HeldItem_EffectDesc_Eos1_002	Setelah menggunakan Jurus UNITE, kerusakan disebabkan akan naik sebesar {@SkillEffect1Para2%} untuk sesaat.
 HeldItem_EffectDesc_FloatStone_001	Kecepatan Gerakan meningkat sebesar {@SkillEffect1Para2%} ketika sedang tidak bertarung.
 HeldItem_EffectDesc_Eos2_001	Ketika menggunakan Jurus UNITE, diri sendiri dan Pokémon teman yang memiliki HP terendah akan mendapatkan perisai yang setara dengan {@SkillEffect1Para5%} dari HP maksimum mereka.

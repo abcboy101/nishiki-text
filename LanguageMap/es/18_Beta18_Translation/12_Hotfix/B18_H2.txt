@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	Final del Campeonato Internacional de Norteamérica (NAIC)
+OpsEvents_Event_Name_22438_001	LCQ del Campeonato Mundial de Asia Pacífico (Este)
+OpsEvents_Event_Name_22439_001	LCQ del Campeonato Mundial de Asia Pacífico (Oeste)
+OpsEvents_Event_Name_22430_001	Eliminatoria del Campeonato Mundial de mayo
+OpsEvents_Event_Name_22431_001	Eliminatoria del Campeonato Mundial de junio
+OpsEvents_Banner_Content_22528_001	Oferta especial de combates Pika Pika en curso
+OpsEvents_Item_Rewards_22533_Common_001	Conjunto [Name:PokemonName Idx="1" ] (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Rewards_22534_Common_001	Te permite usar el conjunto [Name:PokemonName Idx="1" ] como préstamo durante {0} día[Grm:Qty P="s" ].
+Announcement_Banner_Title_22535_001	¡El Finde Pokémon[Grm:nbsp ]UNITE se celebrará del día 03/05/2025 al 04/05/2025!
+Announcement_Banner_Title_22536_001	¡El Finde Pokémon[Grm:nbsp ]UNITE se celebrará del día 07/06/2025 al 08/06/2025!
+OpsEvents_Button_Name_22537_001	Ajustes de equilibrio
+OpsEvents_Event_Desc_22539_001	¡Comienza el evento de polos de la suerte!\nDurante el evento, puedes completar las misiones indicadas para recibir una cantidad determinada de polos de la suerte y conseguir recompensas aleatorias al comerlos. También habrá recompensas adicionales disponibles en función del número de recompensas que hayas conseguido. Los polos de la suerte no se reiniciarán cuando concluya el evento y podrán usarse durante el próximo evento.\n\nTasas de aparición de las recompensas:\n{0}[Grm:nbsp ]×{1}: {2}[Grm:nbsp ]%\n{3}[Grm:nbsp ]×{4}: {5}[Grm:nbsp ]%\nMonedas Æos[Grm:nbsp ]×{6}: {7}[Grm:nbsp ]%\nFicha potenciadora[Grm:nbsp ]×{8}: {9}[Grm:nbsp ]%\nCupón Æos[Grm:nbsp ]×{10}: {11}[Grm:nbsp ]%\nFicha potenciadora[Grm:nbsp ]×{12}: {13}[Grm:nbsp ]%\nCupón Æos[Grm:nbsp ]×{14}: {15}[Grm:nbsp ]%\nCaja de medalla potenciadora de plata[Grm:nbsp ]×{16}: {17}[Grm:nbsp ]%
+OpsEvents_Rule_Desc_22540_001	¡Desafío de cofres del tesoro en curso!\n\n¡Puedes abrir los cofres del tesoro que hayas obtenido para conseguir recompensas al azar! ¡Puedes canjear los cupones de cofre del tesoro, que se obtienen abriendo cofres del tesoro, por otros objetos!\nTen en cuenta que, cuando termine el desafío de cofres del tesoro, no podrás usar los cupones de cofre del tesoro y estos se convertirán automáticamente en 10 cupones Æos.\n\nCómo conseguir cofres del tesoro\nPuedes conseguir {0} cofre[Grm:Qty P="s" ] del tesoro cada día al iniciar sesión. Puedes conseguir {2} cofre[Grm:Qty P="s" Idx="2" ] del tesoro al participar en {1} combate[Grm:Qty P="s" Idx="1" ]. Puedes tener un máximo de {3} cofre[Grm:Qty P="s" Idx="3" ] del tesoro a la vez. \n\nTasas de obtención de cofres del tesoro\nLa probabilidad de aparición de cada tipo de cofre del tesoro es diferente. Cuando obtengas un cofre del tesoro, será de uno de los cuatro tipos siguientes:\nCofre del tesoro (Nv.[Grm:nbsp ]4): {4}[Grm:nbsp ]%\nCofre del tesoro (Nv.[Grm:nbsp ]3): {5}[Grm:nbsp ]%\nCofre del tesoro (Nv.[Grm:nbsp ]2): {6}[Grm:nbsp ]%\nCofre del tesoro (Nv.[Grm:nbsp ]1): {7}[Grm:nbsp ]%\nSi recibes cuatro cofres del tesoro seguidos sin que ninguno sea de Nv.[Grm:nbsp ]4, el quinto que recibas será un cofre del tesoro (Nv.[Grm:nbsp ]4).\n\nCómo mejorar cofres del tesoro\nPuedes utilizar tarjetas de mejora para mejorar cofres del tesoro. Los cofres del tesoro que mejores subirán un nivel.\n\nCómo desbloquear cofres del tesoro\nLos cofres del tesoro se desbloquearán automáticamente pasado un tiempo. Solo se puede desbloquear un cofre del tesoro a la vez y el tiempo necesario para desbloquearlos varía dependiendo de su nivel. Además, los cofres del tesoro solo pueden desbloquearse en un orden concreto.\nPuedes utilizar gemas Æos para reducir el tiempo requerido para desbloquear un cofre del tesoro.\nEl tiempo necesario para desbloquear cada tipo de cofre del tesoro es el siguiente:\nCofre del tesoro (Nv.[Grm:nbsp ]4): {11}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="11" ]\nCofre del tesoro (Nv.[Grm:nbsp ]3): {10}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="10" ]\nCofre del tesoro (Nv.[Grm:nbsp ]2): {9}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="9" ]\nCofre del tesoro (Nv.[Grm:nbsp ]1): {8}[Grm:nbsp ]hora[Grm:Qty P="s" Idx="8" ]\n\nRecompensas de los cofres del tesoro\nCofre del tesoro (Nv.[Grm:nbsp ]4)\nRecompensas garantizadas: {12}[Grm:nbsp ]×{13}\n{14}[Grm:nbsp ]×{15}: {16}[Grm:nbsp ]%\n{17}[Grm:nbsp ]×{18}: {19}[Grm:nbsp ]%\n{20}[Grm:nbsp ]×{21}: {22}[Grm:nbsp ]%\n{23}[Grm:nbsp ]×{24}: {25}[Grm:nbsp ]%\n{26}[Grm:nbsp ]×{27}: {28}[Grm:nbsp ]%\n{29}[Grm:nbsp ]×{30}: {31}[Grm:nbsp ]%\n{32}[Grm:nbsp ]×{33}: {34}[Grm:nbsp ]%\n{35}[Grm:nbsp ]×{36}: {37}[Grm:nbsp ]%\n{38}[Grm:nbsp ]×{39}: {40}[Grm:nbsp ]%\n{41}[Grm:nbsp ]×{42}: {43}[Grm:nbsp ]%\n{44}[Grm:nbsp ]×{45}: {46}[Grm:nbsp ]%\n{47}[Grm:nbsp ]×{48}: {49}[Grm:nbsp ]%\n{50}[Grm:nbsp ]×{51}: {52}[Grm:nbsp ]%\n\nSi has abierto un total de {53} cofre[Grm:Qty P="s" Idx="53" ] del tesoro (Nv.[Grm:nbsp ]4) y todavía no has obtenido la recompensa "{54}", las probabilidades de obtener cada una de las recompensas al abrir un cofre del tesoro (Nv.[Grm:nbsp ]4) cambiarán.\n{55}[Grm:nbsp ]×{56}: {57}[Grm:nbsp ]%\n\nCofre del tesoro (Nv.[Grm:nbsp ]3)\nRecompensas garantizadas: {58}[Grm:nbsp ]×{59}\n{60}[Grm:nbsp ]×{61}: {62}[Grm:nbsp ]%\n{63}[Grm:nbsp ]×{64}: {65}[Grm:nbsp ]%\n{66}[Grm:nbsp ]×{67}: {68}[Grm:nbsp ]%\n{69}[Grm:nbsp ]×{70}: {71}[Grm:nbsp ]%\n{72}[Grm:nbsp ]×{73}: {74}[Grm:nbsp ]%\n{75}[Grm:nbsp ]×{76}: {77}[Grm:nbsp ]%\n{78}[Grm:nbsp ]×{79}: {80}[Grm:nbsp ]%\n{81}[Grm:nbsp ]×{82}: {83}[Grm:nbsp ]%\n{84}[Grm:nbsp ]×{85}: {86}[Grm:nbsp ]%\n{87}[Grm:nbsp ]×{88}: {89}[Grm:nbsp ]%\n\nCofre del tesoro (Nv.[Grm:nbsp ]2)\nRecompensas garantizadas: {90}[Grm:nbsp ]×{91}\n{92}[Grm:nbsp ]×{93}: {94}[Grm:nbsp ]%\n{95}[Grm:nbsp ]×{96}: {97}[Grm:nbsp ]%\n{98}[Grm:nbsp ]×{99}: {100}[Grm:nbsp ]%\n{101}[Grm:nbsp ]×{102}: {103}[Grm:nbsp ]%\n{104}[Grm:nbsp ]×{105}: {106}[Grm:nbsp ]%\n{107}[Grm:nbsp ]×{108}: {109}[Grm:nbsp ]%\n{110}[Grm:nbsp ]×{111}: {112}[Grm:nbsp ]%\n{113}[Grm:nbsp ]×{114}: {115}[Grm:nbsp ]%\n\nCofre del tesoro (Nv.[Grm:nbsp ]1)\nRecompensas garantizadas: {116}[Grm:nbsp ]×{117}\n{118}[Grm:nbsp ]×{119}: {120}[Grm:nbsp ]%\n{121}[Grm:nbsp ]×{122}: {123}[Grm:nbsp ]%\n{124}[Grm:nbsp ]×{125}: {126}[Grm:nbsp ]%\n{127}[Grm:nbsp ]×{128}: {129}[Grm:nbsp ]%\n{130}[Grm:nbsp ]×{131}: {132}[Grm:nbsp ]%
+OpsEvents_Title_Name_22541_001	¡Durante el evento (del 17/04/2025 a las 07:00 UTC al 19/04/2025 a las 23:59 UTC, además del sábado y el domingo siguientes), la probabilidad de conseguir cofres del tesoro (Nv.[Grm:nbsp ]3) y cofres del tesoro (Nv.[Grm:nbsp ]4) aumentará mucho!
+OpsEvents_Title_Name_22542_001	¡Durante el evento (del 17/04/2025 a las 07:00 UTC al 19/04/2025 a las 23:59 UTC, además del sábado y el domingo siguientes), la probabilidad de conseguir cofres del tesoro (Nv.[Grm:nbsp ]3) y cofres del tesoro (Nv.[Grm:nbsp ]4) aumentará mucho!\n\nLa probabilidad de aparición de cada tipo de cofre del tesoro será la siguiente:\nCofre del tesoro (Nv.[Grm:nbsp ]1): {3}[Grm:nbsp ]%\nCofre del tesoro (Nv.[Grm:nbsp ]2): {2}[Grm:nbsp ]%\nCofre del tesoro (Nv.[Grm:nbsp ]3): {1}[Grm:nbsp ]%\nCofre del tesoro (Nv.[Grm:nbsp ]4): {0}[Grm:nbsp ]%\nEstas tasas de aparición solo se aplicarán durante el período indicado arriba.
+Pkm_Skill_Desc_21248_002	Acumula contadores psíquicos en función de la distancia que recorre y, cuando estos están al máximo, recibe un escudo y adquiere resiliencia a las restricciones. El daño que infligen sus movimientos aumenta en función de su velocidad de desplazamiento.
+Pkm_Skill_Name_21738_001	Cola Surf
+Pkm_Skill_Desc_21739_001	Puede usar ataques básicos mientras se desplaza y, al usar un movimiento o un ataque potenciado, se abalanza en la dirección seleccionada.
+Pkm_Skill_Name_21740_001	Electricidad Estática
+Pkm_Skill_Desc_21741_001	Paraliza temporalmente a todos los rivales cercanos cuando sufre daño. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Desc_21742_001	Si golpea a un Pokémon rival con un ataque básico o un movimiento, el medidor de ataques potenciados aumenta en uno. Si llega a cuatro, el siguiente ataque básico es un ataque potenciado que inflige daño adicional y también inflige daño a los rivales cercanos al objetivo (hasta un máximo de cinco).
+Pkm_Skill_Name_21743_001	Impactrueno
+Pkm_Skill_Desc_21744_001	Lanza una descarga eléctrica al rival seleccionado, lo que inflige daño a todos los rivales en el área de efecto y los paraliza temporalmente.
+Pkm_Skill_Name_21745_001	Onda Trueno
+Pkm_Skill_Desc_21746_001	Emite una débil descarga de electricidad en la dirección seleccionada que inflige daño a los rivales y los paraliza temporalmente.
+Pkm_Skill_Name_21747_001	Poder Reserva
+Pkm_Skill_Desc_21748_001	Aumenta temporalmente la velocidad de ataque y hace que los seis ataques básicos siguientes lancen cargas de electricidad en forma de estrella que infligen daño adicional.
+Pkm_Skill_Name_21749_001	Poder Reserva[Grm:nbsp ]+
+Pkm_Skill_Desc_21750_001	Tras la mejora, las cargas de electricidad reducen la Defensa Especial de los rivales. Este efecto puede acumularse un máximo de {0} ve[Grm:Qty S="z" P="ces" ].
+Pkm_Skill_Name_21751_001	Rayo
+Pkm_Skill_Desc_21752_001	Emite una poderosa descarga eléctrica en la dirección seleccionada que inflige daño a los Pokémon a los que alcanza y los paraliza. Si golpea a algún orbe eléctrico creado con Bola Voltio, el orbe libera su electricidad e inflige daño a los rivales cercanos.
+Pkm_Skill_Name_21753_001	Rayo[Grm:nbsp ]+
+Pkm_Skill_Desc_21754_001	Tras la mejora, inmoviliza a los rivales en vez de paralizarlos.
+Pkm_Skill_Name_21755_001	Bola Voltio
+Pkm_Skill_Desc_21756_001	Lanza un orbe eléctrico a la ubicación seleccionada, donde permanece activo durante un breve período de tiempo. Si un Pokémon rival lo toca, el orbe libera su electricidad e inflige daño a los rivales cercanos. Este movimiento puede acumular un máximo de {0} uso[Grm:Qty P="s" ].
+Pkm_Skill_Name_21757_001	Bola Voltio[Grm:nbsp ]+
+Pkm_Skill_Desc_21758_001	Tras la mejora, inflige daño continuo a los Pokémon rivales a los que golpea.
+Pkm_Skill_Name_21759_001	Psíquico
+Pkm_Skill_Desc_21760_001	Libera un fuerte pulso telequinético en la ubicación seleccionada que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los rivales a los que alcanza. Si después golpea con un ataque básico a algún rival afectado, le inflige daño adicional. Además, si este movimiento golpea a algún orbe eléctrico creado con Bola Voltio, atrae al orbe hacia el centro del área de efecto.
+Pkm_Skill_Name_21761_001	Psíquico[Grm:nbsp ]+
+Pkm_Skill_Desc_21762_001	Tras la mejora, inflige daño continuo temporalmente en la ubicación seleccionada.
+Pkm_Skill_Name_21763_001	Movimiento Unite: Tormenta Electroestelar
+Pkm_Skill_Desc_21764_001	Crea una zona electrificada en forma de estrella en la ubicación seleccionada que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los rivales a los que toca. Esta zona permanece activa temporalmente, inflige daño continuo y reduce la velocidad de desplazamiento. Además, golpear con un ataque básico a algún rival que se encuentre en la zona hace que el siguiente sea un ataque potenciado.
+OpsEvents_Event_Name_22655_001	Eliminatorias del Koshien UNITE
+OpsSystem_Event_Desc_22668_001	Noble
+OpsSystem_Event_Desc_22669_001	Playero
+OpsSystem_Event_Desc_22670_001	Divino
+OpsSystem_Suit_Name_22671_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ]
+OpsSystem_Suit_Name_22672_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ]: cabeza
+OpsSystem_Suit_Name_22673_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ]: cuerpo entero
+OpsSystem_Suit_Name_22674_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ]: calzado
+OpsSystem_Suit_Name_22676_Common_001	Conjunto Vanguardista [Name:PokemonName Idx="1" ]: lentillas de colores
+OpsSystem_Suit_Name_22677_Common_001	Conjunto Vanguardista [Name:PokemonName Idx="1" ]: cuerpo entero
+OpsSystem_Suit_Name_22682_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Rosa)
+OpsSystem_Suit_Name_22683_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Rosa): cabeza
+OpsSystem_Suit_Name_22684_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Rosa): cuerpo entero
+OpsSystem_Suit_Name_22685_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Rosa): calzado
+OpsSystem_Suit_Name_22686_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Azul regio)
+OpsSystem_Suit_Name_22687_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Azul regio): cabeza
+OpsSystem_Suit_Name_22688_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Azul regio): cuerpo entero
+OpsSystem_Suit_Name_22689_Common_001	Conjunto Noble [Name:PokemonName Idx="1" ] (Azul regio): calzado
+OpsSystem_Item_Name_22690_001	Lentillas verde cobalto
+OpsSystem_Item_Name_22691_001	Color de pelo verde esmeralda
+Trainer_Photo_Name_22692_001	Borde Leyenda
+Trainer_Photo_Name_22693_001	Fondo Leyenda
+Trainer_Photo_Name_22694_001	Sello Leyenda
+Trainer_Photo_Name_22695_001	Borde [Name:PokemonName Idx="1" ] Cosmos
+Trainer_Photo_Name_22696_001	Fondo [Name:PokemonName Idx="1" ] Cosmos
+Trainer_Photo_Name_22697_001	Sello [Name:PokemonName Idx="1" ] Cosmos
+System_Rule_Tips_22699_001	-
+System_Achievements_Pkm_22397_001	Golpea a {0} Pokémon del equipo rival al mismo tiempo utilizando un ataque potenciado ({1} [Grm:Qty S="vez" P="veces" Idx="1" ])
+OpsEvents_Event_Title_22836_Common_001	Durante el evento, ¡si tienes a [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ], obtendrás una recompensa especial!
+OpsEvents_Event_Title_22707_Common_001	Pase de evento de [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_22708_Common_001	Pase de evento de [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+OpsEvents_Event_Title_22709_Common_001	Pase de evento de [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]

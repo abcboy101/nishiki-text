@@ -894,7 +894,7 @@ Chat_Page_Player_Enter_Room	【系統】 {0} 進入了房間。
 Chat_Page_Player_Leave_Room	【系統】 {0} 離開了房間。
 Chat_Page_With_Friend	和<color=#ffc850>{0}</color>的聊天
 Chat_Picture_001	圖片
-Chat_Report_Prompt_Text	您确定要举报{0}吗？\n注：系统会将上传最近的50条聊天记录辅助审核
+Chat_Report_Prompt_Text	本当に{0}を通報しますか？\n※直近50回分のチャット記録が資料としてアップロードされます。
 FunctionEntryOnNS_GMEntryButton	練習選項
 FunctionEntryOnNS_ScoreButton	計分板
 GeneralTimeFormatDate	{0:D4}/{1:D2}/{2:D2}
@@ -941,4 +941,4 @@ RankMatch_SeasonAward_TitleText_001	第{0}賽季報酬
 Operation_System_LookUp_001	查看
 Chat_Covention_Title	關於聊天功能之使用
 Chat_Covention_Content	用戶使用本遊戲時，即表示已同意本公司的使用條款及行為規範（包括遵守為保護用戶而禁止的所有行為）。\n\n本公司會自動及手動確認用戶是否遵守以上規定。\n當用戶使用語音或文字聊天功能時，即表示已同意本公司對聊天內容進行自動及手動監測。\n\n若用戶不同意，請拒絕使用聊天功能。不同意時，將無法使用語音及文字聊天功能，但遊戲本身可繼續遊玩。用戶亦可從設定畫面開啟／關閉聊天功能。
-Login_btnReportIssue	反馈问题
+Login_btnReportIssue	お問い合わせ

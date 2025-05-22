@@ -1,0 +1,75 @@
+OpsEvents_Event_Name_22428_001	Finale NAIC
+OpsEvents_Event_Name_22438_001	Qualificazioni dell'Ultima Chance del WCS (Asia Pacifica - Est)
+OpsEvents_Event_Name_22439_001	Qualificazioni dell'Ultima Chance del WCS (Asia Pacifica - Ovest)
+OpsEvents_Event_Name_22430_001	Turno di qualificazioni di maggio al WCS
+OpsEvents_Event_Name_22431_001	Turno di qualificazioni di giugno al WCS
+OpsEvents_Banner_Content_22528_001	Offerta speciale Pikafesta in corso!
+OpsEvents_Item_Rewards_22533_Common_001	Set [Name:PokemonName Idx="1" ] (in prestito per {0} giorn[Grm:Qty S="o" P="i" ])
+OpsEvents_Item_Rewards_22534_Common_001	Permette di ottenere il Set [Name:PokemonName Idx="1" ] in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
+Announcement_Banner_Title_22535_001	Il weekend Pokémon[Grm:nbsp ]UNITE avrà luogo dal giorno 03/05/2025 al giorno 04/05/2025!
+Announcement_Banner_Title_22536_001	Il weekend Pokémon[Grm:nbsp ]UNITE avrà luogo dal giorno 07/06/2025 al giorno 08/06/2025!
+OpsEvents_Button_Name_22537_001	Modifiche bilanciamento
+OpsEvents_Event_Desc_22539_001	Inizia l'evento ghiaccioli della fortuna!\nCompleta le missioni specificate durante l'evento per ottenere un determinato numero di ghiaccioli della fortuna. Puoi ottenere ricompense casuali mangiando i ghiaccioli della fortuna. Saranno disponibili ricompense aggiuntive in base al numero di ricompense già ottenute.\n(I ghiaccioli della fortuna non si azzereranno al termine dell'evento. Si potranno utilizzare durante l'evento successivo.)\n\nTassi di comparsa delle ricompense:\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\nMonet[Grm:Qty S="a" P="e" Idx="6" ] Heos ×{6}: {7}%\nPotenziastrumenti ×{8}: {9}%\nCoupon Heos ×{10}: {11}%\nPotenziastrumenti ×{12}: {13}%\nCoupon Heos ×{14}: {15}%\nBox medaglia d'argento ×{16}: {17}%
+OpsEvents_Rule_Desc_22540_001	È in corso la sfida cofanetto del tesoro!\nPuoi aprire i cofanetti del tesoro che hai ottenuto per ottenere ricompense casuali! Puoi scambiare alcuni strumenti con coupon del tesoro, ottenibili aprendo i cofanetti del tesoro!\n(Una volta che la sfida cofanetto del tesoro si sarà conclusa, non potrai più utilizzare i coupon del tesoro. Saranno convertiti automaticamente in 10 coupon Heos.)\n\nOttenere cofanetti del tesoro\nPuoi ottenere {0} cofanett[Grm:Qty S="o" P="i" ] del tesoro accedendo al gioco ogni giorno. Puoi ottenere {2} cofanett[Grm:Qty S="o" P="i" Idx="2" ] del tesoro partecipando a {1} lott[Grm:Qty S="a" P="e" Idx="1" ]. Puoi avere fino a un massimo di {3} cofanett[Grm:Qty S="o" P="i" Idx="3" ] del tesoro contemporaneamente.\n\nTasso di ottenimento dei cofanetti del tesoro\nLa probabilità di ottenere un cofanetto del tesoro varia a seconda del suo livello. Il cofanetto del tesoro ottenuto sarà di uno dei seguenti quattro tipi.\nCofanetto del tesoro (L. 4): {4}%\nCofanetto del tesoro (L. 3): {5}%\nCofanetto del tesoro (L. 2): {6}%\nCofanetto del tesoro (L. 1): {7}%\nSe ottieni per quattro volte di fila dei cofanetti del tesoro che non sono un cofanetto del tesoro (L. 4), la quinta volta otterrai un cofanetto del tesoro (L. 4).\n\nPotenziare i cofanetti del tesoro\nPuoi usare le tessere potenziamento per potenziare i cofanetti del tesoro. Quando vengono potenziati, i cofanetti del tesoro salgono di un livello alla volta.\n\nSbloccare i cofanetti del tesoro\nI cofanetti del tesoro si sbloccano automaticamente una volta che è trascorso un determinato periodo di tempo. Solo un cofanetto per volta può essere in fase di sblocco. Il periodo di tempo necessario per sbloccare un cofanetto del tesoro varia a seconda del suo livello. I cofanetti del tesoro possono venire sbloccati solo in ordine.\nPuoi usare delle gemme Heos per accorciare il periodo di tempo richiesto per sbloccare un cofanetto del tesoro.\nIl periodo di tempo richiesto per sbloccare ciascun livello di cofanetto del tesoro è il seguente:\nCofanetto del tesoro (L. 4): {11} or[Grm:Qty S="a" P="e" Idx="11" ]\nCofanetto del tesoro (L. 3): {10} or[Grm:Qty S="a" P="e" Idx="10" ]\nCofanetto del tesoro (L. 2): {9} or[Grm:Qty S="a" P="e" Idx="9" ]\nCofanetto del tesoro (L. 1): {8} or[Grm:Qty S="a" P="e" Idx="8" ]\n\nRicompense dei cofanetti del tesoro\nCofanetto del tesoro (L. 4)\nRicompensa garantita: {12} ×{13}\n{14} ×{15}: {16}%\n{17} ×{18}: {19}%\n{20} ×{21}: {22}%\n{23} ×{24}: {25}%\n{26} ×{27}: {28}%\n{29} ×{30}: {31}%\n{32} ×{33}: {34}%\n{35} ×{36}: {37}%\n{38} ×{39}: {40}%\n{41} ×{42}: {43}%\n{44} ×{45}: {46}%\n{47} ×{48}: {49}%\n{50} ×{51}: {52}%\n\nSe hai già aperto cofanetti del tesoro (L. 4) per un totale di {53} volte, e non hai ancora ottenuto la ricompensa "{54}", le ricompense e le probabilità di ottenerle aprendo il cofanetto del tesoro (L. 4) successivo cambieranno.\n{55} ×{56}: {57}%\n\nCofanetto del tesoro (L. 3)\nRicompensa garantita: {58} ×{59}\n{60} ×{61}: {62}%\n{63} ×{64}: {65}%\n{66} ×{67}: {68}%\n{69} ×{70}: {71}%\n{72} ×{73}: {74}%\n{75} ×{76}: {77}%\n{78} ×{79}: {80}%\n{81} ×{82}: {83}%\n{84} ×{85}: {86}%\n{87} ×{88}: {89}%\n\nCofanetto del tesoro (L. 2)\nRicompensa garantita: {90} ×{91}\n{92} ×{93}: {94}%\n{95} ×{96}: {97}%\n{98} ×{99}: {100}%\n{101} ×{102}: {103}%\n{104} ×{105}: {106}%\n{107} ×{108}: {109}%\n{110} ×{111}: {112}%\n{113} ×{114}: {115}%\n\nCofanetto del tesoro (L. 1)\nRicompensa garantita: {116} ×{117}\n{118} ×{119}: {120}%\n{121} ×{122}: {123}%\n{124} ×{125}: {126}%\n{127} ×{128}: {129}%\n{130} ×{131}: {132}%
+OpsEvents_Title_Name_22541_001	Durante l'evento, dalle ore 07:00 UTC del giorno 17/04/2025 alle ore 23:59 UTC del giorno 19/04/2025, e il sabato e la domenica successivi, la probabilità di ottenere cofanetti del tesoro L. 3 e cofanetti del tesoro L. 4 aumenterà di molto!
+OpsEvents_Title_Name_22542_001	Durante l'evento, dalle ore 07:00 UTC del giorno 17/04/2025 alle ore 23:59 UTC del giorno 19/04/2025, e il sabato e la domenica successivi, la probabilità di ottenere cofanetti del tesoro L. 3 e cofanetti del tesoro L. 4 aumenterà di molto! Le probabilità di ottenimento per i cofanetti del tesoro di ciascun livello saranno le seguenti:\nCofanetto del tesoro (L. 4): {0}%\nCofanetto del tesoro (L. 3): {1}%\nCofanetto del tesoro (L. 2): {2}%\nCofanetto del tesoro (L. 1): {3}%\nQueste probabilità valgono solo per i periodi indicati sopra.
+Pkm_Skill_Desc_21248_002	Il contatore psichico del Pokémon si riempie in base alla distanza percorsa, e quando il contatore è pieno il Pokémon viene protetto da uno scudo.\nMentre lo scudo è attivo, il Pokémon è immune agli ostacoli.\nIl danno inflitto dalle mosse del Pokémon aumenta in base alla sua velocità di movimento.
+Pkm_Skill_Name_21738_001	Codasurf
+Pkm_Skill_Desc_21739_001	Il Pokémon può usare l'attacco base mentre si sposta.\nQuando il Pokémon usa una mossa o un attacco potenziato, scatta nella direzione indicata.
+Pkm_Skill_Name_21740_001	Statico
+Pkm_Skill_Desc_21741_001	Quando il Pokémon subisce danni, tutti gli avversari nell'area d'effetto vengono paralizzati per un po'.\nTra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_21742_001	Se il Pokémon colpisce un avversario con un attacco base o una mossa, la sua barra degli attacchi potenziati aumenta di uno.\nQuando la sua barra degli attacchi potenziati raggiunge 4 linee, l'attacco base successivo del Pokémon diventa un attacco potenziato che infligge più danni. Inoltre, infligge danni ai Pokémon avversari nei dintorni del suo bersaglio (fino a un massimo di 5).
+Pkm_Skill_Name_21743_001	Tuonoshock
+Pkm_Skill_Desc_21744_001	Il Pokémon rilascia verso l'avversario indicato dell'elettricità che infligge danni agli avversari nell'area d'effetto, paralizzandoli per un po'.
+Pkm_Skill_Name_21745_001	Tuononda
+Pkm_Skill_Desc_21746_001	Il Pokémon rilascia una debole scarica elettrica nella direzione indicata che infligge danni agli avversari e li paralizza per un po'.
+Pkm_Skill_Name_21747_001	Veicolaforza
+Pkm_Skill_Desc_21748_001	La velocità degli attacchi base del Pokémon aumenta per un po'.\nCon ognuno dei suoi successivi 6 attacchi base, il Pokémon scaglia anche una scarica elettrica a forma di stella che infligge danni aggiuntivi.
+Pkm_Skill_Name_21749_001	Veicolaforza[Grm:nbsp ]+
+Pkm_Skill_Desc_21750_001	Potenziata: diminuisce la Difesa Speciale dei Pokémon avversari grazie alle scariche elettriche. Questo effetto può accumularsi fino a {0} volt[Grm:Qty S="a" P="e" ].
+Pkm_Skill_Name_21751_001	Fulmine
+Pkm_Skill_Desc_21752_001	Il Pokémon emette una potente scarica elettrica nella direzione indicata che infligge danni agli avversari colpiti e li paralizza.\nSe la mossa colpisce una sfera d'energia elettrica generata con Energisfera, la sfera rilascia la sua elettricità e infligge danni ai Pokémon avversari nei dintorni.
+Pkm_Skill_Name_21753_001	Fulmine[Grm:nbsp ]+
+Pkm_Skill_Desc_21754_001	Potenziata: rende i Pokémon avversari incapaci di muoversi, invece di paralizzarli.
+Pkm_Skill_Name_21755_001	Energisfera
+Pkm_Skill_Desc_21756_001	Il Pokémon lancia nella direzione indicata una sfera d'energia elettrica che levita per un po' sul posto.\nQuando una sfera d'energia elettrica e un Pokémon avversario entrano in contatto, la sfera rilascia la sua elettricità e infligge danni agli avversari nei dintorni.\nHa un massimo di {0} utilizz[Grm:Qty S="o" P="i" ].
+Pkm_Skill_Name_21757_001	Energisfera[Grm:nbsp ]+
+Pkm_Skill_Desc_21758_001	Potenziata: infligge danni continui ai Pokémon avversari colpiti dalla mossa.
+Pkm_Skill_Name_21759_001	Psichico
+Pkm_Skill_Desc_21760_001	Il Pokémon attacca l'area indicata con una potente forza telecinetica che infligge danni agli avversari colpiti e li rallenta. Se il Pokémon colpisce con un attacco base gli avversari rallentati da questo effetto, gli infligge più danni.\nSe la mossa colpisce una sfera d'energia elettrica generata con Energisfera, la sfera viene attirata verso il centro dell'area d'effetto della mossa.
+Pkm_Skill_Name_21761_001	Psichico[Grm:nbsp ]+
+Pkm_Skill_Desc_21762_001	Potenziata: infligge danni continui nella zona indicata per un po'.
+Pkm_Skill_Name_21763_001	Mossa Unite: Tempestella Elettrica
+Pkm_Skill_Desc_21764_001	Il Pokémon genera un'area di elettricità a forma di stella nella zona indicata che infligge danni agli avversari colpiti e li rallenta.\nL'area rimane attiva sul campo per un po', infliggendo danni continui e rallentando gli avversari al suo interno. Se il Pokémon colpisce con un attacco base gli avversari che si trovano nell'area, il suo attacco base successivo diventa un attacco potenziato.
+OpsEvents_Event_Name_22655_001	Turno di qualificazioni al Koshien Pokémon UNITE
+OpsSystem_Event_Desc_22668_001	Stile nobiliare
+OpsSystem_Event_Desc_22669_001	Stile spiaggia
+OpsSystem_Event_Desc_22670_001	Stile mistico
+OpsSystem_Suit_Name_22671_Common_001	Set nobiliare ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22672_Common_001	Set nobiliare ([Name:PokemonName Idx="1" ]): accessorio capelli
+OpsSystem_Suit_Name_22673_Common_001	Set nobiliare ([Name:PokemonName Idx="1" ]): completo
+OpsSystem_Suit_Name_22674_Common_001	Set nobiliare ([Name:PokemonName Idx="1" ]): scarpe
+OpsSystem_Suit_Name_22676_Common_001	Set cyberpunk ([Name:PokemonName Idx="1" ]): lenti a contatto colorate
+OpsSystem_Suit_Name_22677_Common_001	Set cyberpunk ([Name:PokemonName Idx="1" ]): completo
+OpsSystem_Suit_Name_22682_Common_001	Set nobiliare rosa ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22683_Common_001	Set nobiliare rosa ([Name:PokemonName Idx="1" ]): accessorio capelli
+OpsSystem_Suit_Name_22684_Common_001	Set nobiliare rosa ([Name:PokemonName Idx="1" ]): completo
+OpsSystem_Suit_Name_22685_Common_001	Set nobiliare rosa ([Name:PokemonName Idx="1" ]): scarpe
+OpsSystem_Suit_Name_22686_Common_001	Set nobiliare blu reale ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_22687_Common_001	Set nobiliare blu reale ([Name:PokemonName Idx="1" ]): accessorio capelli
+OpsSystem_Suit_Name_22688_Common_001	Set nobiliare blu reale ([Name:PokemonName Idx="1" ]): completo
+OpsSystem_Suit_Name_22689_Common_001	Set nobiliare blu reale ([Name:PokemonName Idx="1" ]): scarpe
+OpsSystem_Item_Name_22690_001	Lenti a contatto colorate (verde cobalto)
+OpsSystem_Item_Name_22691_001	Colore capelli (verde smeraldo)
+Trainer_Photo_Name_22692_001	Cornice (Stile cronache antiche)
+Trainer_Photo_Name_22693_001	Sfondo (Stile cronache antiche)
+Trainer_Photo_Name_22694_001	Adesivo (Stile cronache antiche)
+Trainer_Photo_Name_22695_001	Cornice (Stile spaziale: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22696_001	Sfondo (Stile spaziale: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_22697_001	Adesivo (Stile spaziale: [Name:PokemonName Idx="1" ])
+System_Rule_Tips_22699_001	-
+System_Achievements_Pkm_22397_001	Colpisci allo stesso tempo almeno {0} Pokémon della squadra avversaria con un solo attacco potenziato (per un totale di {1} volt[Grm:Qty S="a" P="e" Idx="1" ]).
+OpsEvents_Event_Title_22836_Common_001	Essere in possesso di [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ]) durante l'evento ti permetterà di ricevere una ricompensa speciale!
+OpsEvents_Event_Title_22707_Common_001	Pass evento [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])
+OpsEvents_Event_Title_22708_Common_001	Pass evento [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])
+OpsEvents_Event_Title_22709_Common_001	Pass evento [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])

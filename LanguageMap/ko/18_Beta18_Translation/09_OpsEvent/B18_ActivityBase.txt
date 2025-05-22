@@ -1,0 +1,79 @@
+OpsEvents_Event_Decs_21711_001	이벤트 기간 중에 지정된 포켓몬으로 배틀(커스텀 배틀, 보스러시, 패닉 퍼레이드 제외)에 참가하고 {0}번 승리하면 챌린지를 클리어할 수 있습니다. 합계 {1}마리의 포켓몬으로 챌린지를 클리어하면 모든 보상을 획득할 수 있습니다.
+Pkm_Avatar_Name_21765_Common_001	동화스타일:\n[Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_21769_001	동화스타일
+Trainner_AvatarFrame_Desc_21770_Common_001	동화스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
+Trainner_Suit_Decs_21771_001	동화세트([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21772_001	동화세트([Name:PokemonName Idx="1" ]):\n헤어 액세서리
+Trainner_Suit_Decs_21773_001	동화세트([Name:PokemonName Idx="1" ]):\n상의&보텀스
+Trainner_Suit_Decs_21774_001	동화세트([Name:PokemonName Idx="1" ]):\n액세서리
+Trainner_Suit_Decs_21775_001	동화세트([Name:PokemonName Idx="1" ])(레드)
+Trainner_Suit_Decs_21776_001	동화세트([Name:PokemonName Idx="1" ])(레드):\n헤어 액세서리
+Trainner_Suit_Decs_21777_001	동화세트([Name:PokemonName Idx="1" ])(레드):\n상의&보텀스
+Trainner_Suit_Decs_21778_001	동화세트([Name:PokemonName Idx="1" ])(레드):\n액세서리
+Trainner_Suit_Decs_21779_001	동화세트([Name:PokemonName Idx="1" ])(아쿠아그린)
+Trainner_Suit_Decs_21780_001	동화세트([Name:PokemonName Idx="1" ])(아쿠아그린):\n헤어 액세서리
+Trainner_Suit_Decs_21781_001	동화세트([Name:PokemonName Idx="1" ])(아쿠아그린):\n상의&보텀스
+Trainner_Suit_Decs_21782_001	동화세트([Name:PokemonName Idx="1" ])(아쿠아그린):\n액세서리
+Trainner_Suit_Decs_21783_001	컬러 콘택트\n(리프그린)
+Trainner_Suit_Decs_21784_001	헤어 컬러\n(자수정)
+Trainner_Suit_Decs_21785_001	컬러 콘택트\n(Pokémon Day 2025)
+OpsEvents_GemSales_Tab_21794_001	"포켓몬 유나이트 데이" 에오스 젬 스페셜 세일
+OpsEvents_GemSales_Title_21795_001	유용한 에오스 젬 상품 판매 중!
+OpsEvents_Event_Title_21797_Common_001	[Name:PokemonName Idx="1" ] 등장 기념 이벤트
+OpsEvents_Event_Title_21798_Common_001	[Name:PokemonName Idx="1" ]의 빙원의 청류 챌린지
+OpsEvents_Event_Title_21799_Common_001	[Name:PokemonName Idx="1" ]의 빙원의 청류 챌린지
+OpsEvents_Item_Name_21800_Common_001	빙원의 청류 코인
+OpsEvents_Event_Title_21802_Common_001	빙원의 청류 교환소
+OpsEvents_Event_Title_21803_Common_001	빙원의 청류 교환소
+OpsEvents_Event_Decs_21804_001	1. [Name:PokemonName Idx="1" ]의 빙원의 청류 챌린지에 참가하고 빙원의 청류 코인을 획득하면 빙원의 청류 교환소에서 보상으로 교환할 수 있습니다.\n\n2. 빙원의 청류 코인은 유효 기한이 있으며 기한이 지나면 자동으로 에오스 티켓으로 교환됩니다.
+OpsEvents_Event_Decs_21805_001	빙원의 청류 코인이 부족하여 교환할 수 없습니다.
+OpsEvents_Event_Decs_21806_001	빙원의 청류 코인을 {0}개 사용해서 {1}[Kor:Particle char="gwa_wa" ] 교환하겠습니까?
+OpsEvents_Event_Decs_21809_001	[Name:PokemonName Idx="1" ]의 빙원의 청류 챌린지를 진행하면 얻을 수 있으며 빙원의 청류 교환소에서 보상과 교환할 수 있습니다.
+OpsEvents_Event_Rules_21810_Common_001	이벤트 기간 중에 [Name:PokemonName Idx="1" ] 유나이트 라이선스를 보유하고 있다
+OpsEvents_Event_Title_21813_001	빙원의 청류\n응원 로그인 보너스
+OpsEvents_Event_Title_21814_001	빙원의 청류 응원 로그인 보너스
+OpsEvents_Event_Title_21815_001	빙원의 청류 코인\n수집 챌린지
+OpsEvents_Event_Title_21816_001	힘내서 빙원의 청류 코인을 모으자!
+OpsEvents_Event_Title_21817_001	빙원의 청류 코인을 {0}개 획득한다
+OpsEvents_Event_Decs_21818_001	이벤트 기간 중에 맵을 나아가\n빙원의 청류 코인을 모으자!\n\n1. 이벤트 기간 중에 로그인하면 주사위를\n매일 {0}개씩 획득할 수 있습니다.\n주사위를 사용하면 나온 눈과 같은 수만큼 칸을 진행할 수 있습니다.\n로그인으로 획득한 주사위는 1개까지 보유할 수 있습니다.\n\n2. 주사위에서 나온 눈이 나쁜 경우 에오스 코인을 사용하여 주사위를 다시 굴릴 수 있습니다.\n다시 굴린 경우, 나오는 눈은 반드시 이전보다 큰 숫자가 나옵니다.\n주사위마다 {1}번까지 다시 굴릴 수 있습니다.\n\n3. 멈춘 칸에서 주사위 미션이 발생합니다. 다음 주사위를 던지기 위해서는 멈춘 칸의 주사위 미션 중 1개를 클리어해야 합니다. 또한 에오스 젬 {2}개를 사용하면 주사위 미션을 클리어할 수 있습니다.\n\n4. 각 맵의 골에서 획득할 수 있는 빙원의 청류 코인\n빙원의 청류 코인 {3}개: {4}%\n빙원의 청류 코인 {5}개: {6}%\n\n5. 럭키 칸에 멈추면 랜덤으로 나오는 {7}~{8}만큼 앞으로 진행할 수 있습니다.\n\n6. 주사위를 여러 개 가지고 있는 경우에는\n로그인으로 획득한 주사위부터 우선적으로 소모됩니다.\n\n7. 매일 로그인 이외에 빙원의 청류 응원 로그인 보너스와 빙원의 청류 코인 수집 챌린지에 참가하면 주사위를 최대 {9}개 획득할 수 있습니다.
+OpsEvents_Event_Title_21819_001	[Name:PokemonName Idx="1" ]의 빙원의 청류 챌린지에 참가하고\n[Name:PokemonName Idx="2" ] 유나이트 라이선스나 다른 보상을 획득하자!
+OpsEvents_Event_Tab_21823_001	레모타스타디움 재등장!
+OpsEvents_Event_Tab_21824_001	레모타 챌린지 이벤트
+OpsEvents_Event_Tab_21825_001	레모타 챌린지 미션
+OpsEvents_Event_Name_21826_001	레모타 랭크매치에 합계 {0}번 참가합니다.
+OpsEvents_Item_Name_21827_001	레모타 코인
+OpsEvents_Item_Decs_21828_001	레모타 챌린지 이벤트를 클리어하면 획득할 수 있습니다.
+OpsEvents_Event_Decs_21829_001	이벤트 기간 중에 미션을 클리어하고 레모타 코인을 모으면 보상을 획득할 수 있습니다.
+OpsEvents_Event_Tab_21831_001	PT500 챌린지 선물 박스
+OpsEvents_Event_Title_21832_001	선물 박스 에너지를 모아 선물 박스를 열자!
+OpsEvents_Event_Rules_21833_001	PT500 배틀에 {0}번 참가하자
+OpsEvents_Event_Rules_21834_001	PT500 배틀에서 {0}번 승리하자
+OpsEvents_Item_Name_21835_001	선물 박스 에너지
+OpsEvents_Item_Decs_21836_001	PT500 챌린지 이벤트의 미션을 클리어하면 획득할 수 있습니다.
+OpsEvents_Event_Tab_21837_001	Pokémon Day 기념!\n할인 쿠폰 선물
+OpsEvents_Event_Title_21838_001	Pokémon Day 기념! 쿠폰을 사용하면 상품을 할인 가격으로 구입 가능!
+OpsEvents_Event_Title_22174_001	동화
+Trainner_Suit_Name_22196_001	동화세트([Name:PokemonName Idx="1" ]):\n슈즈
+Trainner_Suit_Name_22197_001	동화세트([Name:PokemonName Idx="1" ])(레드):\n슈즈
+Trainner_Suit_Name_22198_001	동화세트([Name:PokemonName Idx="1" ])(아쿠아그린):\n슈즈
+OpsEvents_Event_Desc_22200_001	대회 개최 기간
+OpsEvents_Event_Desc_22201_001	등록 기간
+OpsEvents_Item_Name_22204_001	유나이트
+OpsEvents_Item_Desc_22205_001	이 홀로웨어에 사용할 수 없습니다.
+OpsEvents_Item_Desc_22206_001	이 홀로웨어 이펙트 스프레이는 가지고 있지 않습니다.
+OpsEvents_Item_Desc_22207_001	받을 수 있는 보상이 없습니다.
+Update_Tips_Desc_22216_001	새로운 버전을 이용할 수 있습니다. 갱신하겠습니까?
+OpsSystem_System_Name_22217_001	홀로웨어 수집 특전
+OpsEvents_Event_Title_22218_001	홀로웨어 이펙트 스프레이([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_22219_001	컴플리트 특전
+OpsEvents_Event_Title_22220_001	다크 테마
+OpsEvents_Event_Desc_22223_001	보유
+OpsEvents_Event_Desc_22224_001	수령 가능
+OpsEvents_Event_Desc_22225_001	대상 홀로웨어를 모아 포인트를 획득하면 홀로웨어 이펙트 스프레이([Name:ItemName Idx="1" ])를 사용할 수 있습니다!
+OpsEvents_Event_Desc_22226_001	포인트: {0}
+OpsEvents_Event_Desc_22228_001	이 포켓몬의 유나이트 라이선스를 가지고 있지 않습니다.
+Spray_Error_Desc_22238_001	보상이 없습니다.
+Shop_Item_Category_22246_001	팀 어필([Name:PokemonName Idx="1" ]의 동료)
+OpsEvents_Event_Title_22247_001	3월 1일과 2일은 "포켓몬 유나이트 데이"!
+OpsEvents_Event_Title_22248_001	4월 5일과 6일은 "포켓몬 유나이트 데이"!
+OpsEvents_Event_Decs_22249_001	턱시도스타일 특별 판매!

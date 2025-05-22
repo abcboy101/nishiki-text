@@ -1,0 +1,79 @@
+OpsEvents_Event_Decs_21711_001	Pendant la durée de l'évènement, participez à des combats avec des Pokémon désignés et remportez {0} partie[Grm:Qty P="s" ] pour terminer le défi (les parties personnalisées, le défi des boss et Défense drastique ne comptent pas pour ce défi).\nTerminez le défi avec {1} Pokémon pour obtenir toutes les récompenses[Grm:nbsp ]!
+Pkm_Avatar_Name_21765_Common_001	[Name:PokemonName Idx="1" ] des contes
+OpsEvents_Banner_Title_21769_001	Style des contes
+Trainner_AvatarFrame_Desc_21770_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] des contes.
+Trainner_Suit_Decs_21771_001	Tenue des contes ([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21772_001	Tenue des contes ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Decs_21773_001	Tenue des contes ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: haut et bas
+Trainner_Suit_Decs_21774_001	Tenue des contes ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: accessoire (divers)
+Trainner_Suit_Decs_21775_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (rouge)
+Trainner_Suit_Decs_21776_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (rouge)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Decs_21777_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (rouge)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Decs_21778_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (rouge)[Grm:nbsp ]: accessoire (divers)
+Trainner_Suit_Decs_21779_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (menthe à l'eau)
+Trainner_Suit_Decs_21780_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (menthe à l'eau)[Grm:nbsp ]: accessoire (tête)
+Trainner_Suit_Decs_21781_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (menthe à l'eau)[Grm:nbsp ]: haut et bas
+Trainner_Suit_Decs_21782_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (menthe à l'eau)[Grm:nbsp ]: accessoire (divers)
+Trainner_Suit_Decs_21783_001	Lentilles de couleur (vert feuille)
+Trainner_Suit_Decs_21784_001	Couleur de cheveux (améthyste)
+Trainner_Suit_Decs_21785_001	Lentilles de couleur (Journée Pokémon 2025)
+OpsEvents_GemSales_Tab_21794_001	Offre spéciale de Gemmes Æos du Week-end Pokémon[Grm:nbsp ]UNITE
+OpsEvents_GemSales_Title_21795_001	Gemmes Æos en solde[Grm:nbsp ]!
+OpsEvents_Event_Title_21797_Common_001	Évènement de célébration pour [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21798_Common_001	Défi courant glacial de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_21799_Common_001	Défi courant glacial de [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_21800_Common_001	Pièce courant glacial
+OpsEvents_Event_Title_21802_Common_001	Échange courant glacial
+OpsEvents_Event_Title_21803_Common_001	Échange courant glacial
+OpsEvents_Event_Decs_21804_001	1. En participant au défi courant glacial de [Name:PokemonName Idx="1" ], vous pouvez obtenir des pièces courant glacial à échanger contre des récompenses dans l'échange courant glacial.\n\n2. Les pièces courant glacial ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
+OpsEvents_Event_Decs_21805_001	Pièces courant glacial insuffisantes. Échange impossible.
+OpsEvents_Event_Decs_21806_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] courant glacial contre {1}[Grm:nbsp ]?
+OpsEvents_Event_Decs_21809_001	À obtenir en avançant dans le défi courant glacial de [Name:PokemonName Idx="1" ]. Peut être échangé contre des récompenses dans l'échange courant glacial.
+OpsEvents_Event_Rules_21810_Common_001	Posséder le permis Unité pour [Name:PokemonName Idx="1" ] pendant l'évènement.
+OpsEvents_Event_Title_21813_001	Bonus de connexion de soutien[Grm:nbsp ]: courant glacial 
+OpsEvents_Event_Title_21814_001	Bonus de connexion de soutien[Grm:nbsp ]: courant glacial 
+OpsEvents_Event_Title_21815_001	Défi récolte de pièces courant glacial
+OpsEvents_Event_Title_21816_001	Tentez de récolter des pièces courant glacial[Grm:nbsp ]!
+OpsEvents_Event_Title_21817_001	Récolter {0} pièce[Grm:Qty P="s" ] courant glacial
+OpsEvents_Event_Decs_21818_001	Avancez sur les cartes pendant l'évènement et récupérez des pièces courant glacial[Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} [Grm:Qty S="dé" P="dés" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez relancer le dé en utilisant des Pièces Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément compléter des missions de case en utilisant {2} [Grm:Qty S="Gemme Æos" P="Gemmes Æos" Idx="2" ].\n\n4. Le nombre de pièces courant glacial que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} pièce[Grm:Qty P="s" Idx="3" ] courant glacial[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} pièce[Grm:Qty P="s" Idx="5" ] courant glacial[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.\n\n7. Vous pouvez obtenir un maximum de {9} dé[Grm:Qty P="s" Idx="9" ] supplémentaire[Grm:Qty P="s" Idx="9" ] en vous connectant tous les jours, mais également grâce au bonus de connexion de soutien[Grm:nbsp ]: courant glacial et au défi récolte de pièces courant glacial[Grm:nbsp ]!
+OpsEvents_Event_Title_21819_001	Vous pouvez obtenir le permis Unité pour [Name:PokemonName Idx="2" ] et d'autres récompenses en participant au défi courant glacial de [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+OpsEvents_Event_Tab_21823_001	Le Stade Outremer est de retour[Grm:nbsp ]!
+OpsEvents_Event_Tab_21824_001	Évènement défi Outremer
+OpsEvents_Event_Tab_21825_001	Défis Outremer
+OpsEvents_Event_Name_21826_001	Lancer {0} partie[Grm:Qty P="s" ] classée[Grm:Qty P="s" ] au Stade Outremer
+OpsEvents_Item_Name_21827_001	Pièce Outremer
+OpsEvents_Item_Decs_21828_001	À obtenir en terminant l'évènement défi Outremer.
+OpsEvents_Event_Decs_21829_001	Durant l'évènement, vous pouvez obtenir des récompenses en terminant des missions et en récoltant des pièces Outremer.
+OpsEvents_Event_Tab_21831_001	Boîte cadeau défi Ruée vers 500 points
+OpsEvents_Event_Title_21832_001	Vous pouvez rassembler de l'énergie boîte cadeau pour ouvrir des boîtes cadeaux[Grm:nbsp ]!
+OpsEvents_Event_Rules_21833_001	Lancer {0} partie[Grm:Qty P="s" ] Ruée vers 500 points
+OpsEvents_Event_Rules_21834_001	Remporter {0} partie[Grm:Qty P="s" ] Ruée vers 500 points
+OpsEvents_Item_Name_21835_001	Énergie boîte cadeau
+OpsEvents_Item_Decs_21836_001	À obtenir en terminant les missions d'évènement défi Ruée vers 500 points.
+OpsEvents_Event_Tab_21837_001	Cadeau de célébration de la Journée Pokémon[Grm:nbsp ]: bon de réduction
+OpsEvents_Event_Title_21838_001	Célébrons la Journée Pokémon[Grm:nbsp ]! Vous pouvez obtenir des réductions sur des articles en utilisant des bons[Grm:nbsp ]!
+OpsEvents_Event_Title_22174_001	des contes
+Trainner_Suit_Name_22196_001	Tenue des contes ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_22197_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (rouge)[Grm:nbsp ]: chaussures
+Trainner_Suit_Name_22198_001	Tenue des contes ([Name:PokemonName Idx="1" ]) (menthe à l'eau)[Grm:nbsp ]: chaussures
+OpsEvents_Event_Desc_22200_001	Durée du tournoi
+OpsEvents_Event_Desc_22201_001	Période d'inscription
+OpsEvents_Item_Name_22204_001	Unité
+OpsEvents_Item_Desc_22205_001	Incompatible avec cet Holo-costume.
+OpsEvents_Item_Desc_22206_001	Vous ne possédez pas ce spray à effets Holo-costumes.
+OpsEvents_Item_Desc_22207_001	Aucune récompense à récupérer.
+Update_Tips_Desc_22216_001	Une version plus récente du jeu est disponible. Voulez-vous effectuer la mise à jour[Grm:nbsp ]?
+OpsSystem_System_Name_22217_001	Bonus de collecte d'Holo-costumes
+OpsEvents_Event_Title_22218_001	Spray à effets Holo-costumes ([Name:ItemName Idx="1" ])
+OpsEvents_Event_Title_22219_001	Bonus de réussite
+OpsEvents_Event_Title_22220_001	Thème Ténèbres
+OpsEvents_Event_Desc_22223_001	En possession
+OpsEvents_Event_Desc_22224_001	À récupérer
+OpsEvents_Event_Desc_22225_001	Vous pouvez débloquer un spray à effets Holo-costumes ([Name:ItemName Idx="1" ]) en obtenant les Holo-costumes indiqués et en accumulant des points[Grm:nbsp ]!
+OpsEvents_Event_Desc_22226_001	Points[Grm:nbsp ]: {0}
+OpsEvents_Event_Desc_22228_001	Vous ne possédez pas le permis Unité pour ce Pokémon.
+Spray_Error_Desc_22238_001	Aucune récompense.
+Shop_Item_Category_22246_001	Arrière-plan d'équipe (amis avec [Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_22247_001	Le Week-end Pokémon[Grm:nbsp ]UNITE aura lieu du 01/03/2025 au 02/03/2025[Grm:nbsp ]!
+OpsEvents_Event_Title_22248_001	Le Week-end Pokémon[Grm:nbsp ]UNITE aura lieu du 05/04/2025 au 06/04/2025[Grm:nbsp ]!
+OpsEvents_Event_Decs_22249_001	Offre spéciale sur les Holo-costumes smoking[Grm:nbsp ]!
