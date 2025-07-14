@@ -1,22 +1,22 @@
-System_Return_Tab_Name_15884_001	回归训练家特典
-System_Return_Tab_Name_15885_001	回归首战奖励
-System_Return_Gift_Title_15886_001	免费体验特典
-System_Return_Title_15887_001	获得量增加特典
-System_Return_Benefit_Name_15888_001	活跃点数获得量增加
-System_Return_Benefit_Name_15889_001	亿奥斯币获得量增加
-System_Return_Benefit_Name_15890_001	对战点数获得量增加
-System_Return_Benefit_Name_15891_001	亿奥斯能量获得量增加
-System_Return_Benefit_Desc_15892_001	对战结束时可获得的活跃点数增加{0}。
-System_Return_Benefit_Desc_15892_002	对战结束时可获得的活跃点数增加{0}。\n根据对战结果，活跃点数的增加量会有所不同。
-System_Return_Benefit_Desc_15893_001	对战结束时可获得的亿奥斯币增加{0}%。
-System_Return_Benefit_Desc_15894_001	对战结束时可获得的对战点数增加{0}%。
-System_Return_Benefit_Desc_15895_001	对战结束时可获得的亿奥斯能量增加{0}%。
-System_Return_Benefit_Tips_15896_001	回归训练家特典适用中
-System_Return_Pkm_Select_Tips_15906_001	免费体验特典：
-System_Return_Pkm_Select_Tips_15907_001	回归训练家特典：集结参赛证免费体验中！
-System_Return_Benefit_Requirement_15898_001	参加对战来获得报酬吧！
-System_Achievement_Name_Common_15902_001	对战风格切换见习生
-System_Achievement_Name_Common_15903_001	对战风格切换专家
-System_Achievement_Name_Common_15904_001	对战风格切换大师
-System_Achievement_Task_Desc_15905_001	使用集结招式后，在{0}秒内打倒对方队伍的宝可梦（累计{1}次）
-System_Achievement_Task_Desc_15976_001	用集结招式打倒{0}只对方队伍的宝可梦（累计{1}次）
+System_Return_Tab_Name_15884_001	回流特权
+System_Return_Tab_Name_15885_001	回流开局
+System_Return_Gift_Title_15886_001	限免资源
+System_Return_Title_15887_001	加成特权
+System_Return_Benefit_Name_15888_001	活跃点数加成
+System_Return_Benefit_Name_15889_001	亿奥斯币加成
+System_Return_Benefit_Name_15890_001	对战点数加成
+System_Return_Benefit_Name_15891_001	能量加成
+System_Return_Benefit_Desc_15892_001	比赛结束后，会额外获得{0}活跃点数
+System_Return_Benefit_Desc_15892_002	对战结束时可获得的活跃点数增加{0}。该数值基于比赛基础产出加成。
+System_Return_Benefit_Desc_15893_001	比赛结束后，会额外获得基础产出{0}%的亿奥斯币
+System_Return_Benefit_Desc_15894_001	比赛结束后，会额外获得基础产出{0}%的对战点数
+System_Return_Benefit_Desc_15895_001	比赛结束后，会额外获得基础产出{0}%的能量
+System_Return_Benefit_Tips_15896_001	回流特权生效中
+System_Return_Pkm_Select_Tips_15906_001	回流资源试用：
+System_Return_Pkm_Select_Tips_15907_001	回流特权：宝可梦免费试用中！
+System_Return_Benefit_Requirement_15898_001	完成比赛以获得如下奖励！
+System_Achievement_Name_Common_15902_001	集结招式新手（[Name:PokemonName Idx="1" ]）
+System_Achievement_Name_Common_15903_001	集结招式专家（[Name:PokemonName Idx="1" ]）
+System_Achievement_Name_Common_15904_001	集结招式大师（[Name:PokemonName Idx="1" ]）
+System_Achievement_Task_Desc_15905_001	使用集结招式后在{0}秒内打倒对方队伍宝可梦（累计完成{1}次）
+System_Achievement_Task_Desc_15976_001	使用集结招式打倒对方队伍宝可梦{0}只（累计完成{1}次）

@@ -245,7 +245,7 @@ Tutorial_Newbie_Guide_11691_001	在赛场上，紫色部分是<color=#ff7c00>友
 Tutorial_Newbie_Guide_Map_Desc_11692_001	目标分数
 Tutorial_Newbie_Guide_Map_Desc_11693_001	友方分数
 Tutorial_Newbie_Guide_Map_Desc_11694_001	对方分数
-Pkm_SkillDesc_8178_001	在短时间内减少自身受到的伤害。\n之后的普通攻击命中对方宝可梦时，追加一次伤害（最多3次）。
+Pkm_SkillDesc_8178_001	使用招式后，在短时间内降低自身所受到的伤害，之后的普通攻击命中对方宝可梦时造成一次额外伤害，该效果最多触发三次。
 Battle_Result_Rewards_Title_9742_001	首胜奖励
 System_Equipment_Title_10188_001	局内携带物
 System_Equipment_Subtitle_10189_001	推荐携带物
@@ -1626,7 +1626,7 @@ System_Tutorial_Help_Desc_18169_001	连接队友的宝可梦，双宝能力都�
 System_Tutorial_Help_Desc_18170_001	收集雪堆可以变身成雪球，试试用雪球卷住对方宝可梦吧！
 System_Tutorial_Help_Desc_18171_001	抓捕野生宝可梦后，可以使用该宝可梦作战哦！
 System_Tutorial_Help_Desc_18172_001	成功守卫每个波次后，选择适配的伊奥斯科技卡吧！
-System_Tutorial_Help_Desc_18173_001	接住飞往我方的顽皮雷弹，在对方半区落地即可得分！
+System_Tutorial_Help_Desc_18173_001	接住飞往我方的[Name:PokemonName Idx="1" ]，在对方半区落地即可得分！接住[Name:PokemonName Idx="2" ]可触发范围回复效果！
 Battle_Map_Help_Tips_18174_001	玩法情报
 Battle_Map_Help_Tips_18175_001	6级解锁
 Battle_Map_Help_Tips_18176_001	训练家<color=#ffe159>6</color>级时，可解锁

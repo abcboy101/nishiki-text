@@ -1,0 +1,12 @@
+Mainland_HeldItem_ElectricPendant_BuffDesc_BuffCount	通过移动和普通攻击储存能量，最大累积100层；能量存满时，下次造成伤害时会追加额外<color=#FF6161>伤害</color>
+Mainland_HeldItem_ElectricPendant_BuffDesc_BuffReady	下次造成伤害时，追加额外攻击<color=#FF6161>伤害</color>。
+Mainland_HeldItem_ElectricPendant_Desc	通过移动和普通攻击储存能量，最大累积100层；能量存满时，下次造成伤害时会追加额外<color=#FF6161>{1@SkillEffect1Para2}(+{1@SkillEffect1Para3%}攻击)伤害</color>。
+Mainland_HeldItem_ElectricPendant_ShopDesc	通过移动和普通攻击储存能量，能量存满时，下次造成伤害时会追加额外<color=#FF6161>伤害</color>。
+Mainland_HeldItem_FlowerShield_BuffDesc_CD	【共鸣护具】每次发动效果需要一定的间隔时间。
+Mainland_HeldItem_FlowerShield_BuffDesc_Shield	对对方宝可梦造成伤害时，会赋予自身和周围体力最低的的友方宝可梦<color=#E79505>护盾</color>效果。\n需要10秒等待时间可以再次发动这个效果。
+Mainland_HeldItem_FlowerShield_Desc	对对方宝可梦造成伤害时，会赋予自身和周围体力最低的友方宝可梦<color=#88DA5F>{1@SkillEffect1Para2}(+{1@SkillEffect1Para5%}最大体力)</color><color=#E79505>护盾</color>效果。\n需要10秒等待时间可以再次发动这个效果。
+Mainland_HeldItem_FlowerShield_ShopDesc	对对方宝可梦造成伤害时，会赋予自身和周围体力最低的的友方宝可梦护盾效果。\n需要10秒等待时间可以再次发动这个效果。
+BattleSettings_Control_TitleSkillOp3	自定义按键布局
+BattleSettings_Control_Controller_Text	根据您的操作偏好，调整按键布局。
+Badge_Buff_BattleDesc_105	本玩法中，[Name:PokemonName Idx="1" ]的招式「尖石攻击」的等待时间增加25%。
+Badge_Buff_Describe_044	攻击和特攻加成

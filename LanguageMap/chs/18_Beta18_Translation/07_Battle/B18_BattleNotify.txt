@@ -1,0 +1,35 @@
+Battle_Notify_Rules_21839_001	率先达到500分的一方将会获得胜利。\n宝可梦被打倒后的昏厥时间、亿能损失、经验获取等都会受到双方等级和分数差的影响。
+Battle_Notify_Tab_21840_001	战场阶段
+Battle_Notify_Decs_21841_001	第0分~2分钟：这是对局的初始阶段，主要任务是提升等级，为第一波的[Name:PokemonName Idx="1" ]争夺战做准备。第{0}分钟时，会出现上下路的【[Name:PokemonName Idx="2" ]】。第{1}分{2}秒时，会出现上下路的【跳板】。\n第2分~6分钟：这是对局的中期阶段，节奏逐渐加快、局部争夺频繁。第{3}分钟时，会在中间区域随机出现【[Name:PokemonName Idx="3" ]】或【[Name:PokemonName Idx="4" ]】。第{4}分钟时，会出现野区的【跳板】。第4分钟时，【前得分区】的基础得分时间会缩短。\n第6分~8分钟：这是游戏的后期阶段，第6分钟时，【中得分区】的基础得分时间会缩短。\n第8分~12分钟：这是游戏的终局阶段，第8分钟时，地图中央会出现【[Name:PokemonName Idx="5" ]】（能够为打倒它的一方提供强大的支持），并且所有野生宝可梦携带的亿奥斯能量翻倍。第10分钟后出生的[Name:PokemonName Idx="6" ]，将会非常难以对抗（可以瞬间使对方的得分区故障）。第12分钟时，所有野生宝可梦自身的能力将会停止上升。"
+Battle_Notify_Decs_21844_001	黎莫特竞技场分为上、中、下三条路线（区域），沿途分布着各种野生宝可梦以及地形、道具、装置等，好好利用它们才能更好的取得胜利。\n多多去打倒野生宝可梦和对方宝可梦积攒亿奥斯能量，并找机会提交亿奥斯能量得分吧。
+Battle_Notify_Decs_21845_001	推荐宝可梦类型：近战，平衡、防御型
+Battle_Notify_Decs_21846_001	上路的安全性会稍低，得分区被破坏所需的亿能更少，野生宝可梦也更加需要争夺，上路的{洛托姆}会降低受到的远程伤害，建议选择防守强的或者近战宝可梦。
+Battle_Notify_Decs_21847_001	推荐宝可梦类型：近战，敏捷、平衡型
+Battle_Notify_Decs_21848_001	中路需要单独作战，并不断依据各个分路的局势灵活调整战术，还得重点关注中央野生宝可梦的状况，建议选择机动性较强的宝可梦。
+Battle_Notify_Decs_21849_001	推荐宝可梦类型：远程，攻击、辅助型
+Battle_Notify_Decs_21850_001	下路的安全性会稍高，得分区被破坏所需的亿能更多，下路的{洛托姆}会不断朝周身放电，建议选择擅长远程攻击的宝可梦。
+Battle_Notify_Decs_21851_001	开始点的跳板：会在友方任意边路的【中得分区】被破坏时出现，可以通过该跳板快速移动至靠近中央区域的位置，并且落地时还会获得一段时间的加速效果；\n野区的跳板：总共4个，会在开局第{0}分钟时出现，可以快速跳向地图中央附近；\n上下路边缘的跳板：会在开局第{1}分{2}秒时出现，可以快速跳向地图中央附近；
+Battle_Notify_Decs_21852_001	发生故障的得分区无法为友方宝可梦回复体力，并且无法提供护盾效果。\n[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]等野生宝可梦可以使得分区故障，对方宝可梦可以在发生故障的友方得分区瞬间提交亿奥斯能量。
+Battle_Notify_Decs_21853_001	发生故障的得分区无法为对方宝可梦回复体力，并且无法提供护盾效果。\n[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]等野生宝可梦可以使得分区故障，友方宝可梦可以在发生故障的对方得分区瞬间提交亿奥斯能量。
+Battle_Notify_Decs_21854_001	可以在对方得分区提交自己的亿奥斯能量（以提升团队分数），越靠近对方开始点的得分区，需要耗费越久时间蓄力得分（分别为{0}/{1}/{2}秒）。另外，即将提交的亿奥斯能量越少则蓄力时间越短。\n【前得分区】的基础得分时间会在第4分钟时从{0}秒缩短为{3}秒；【中得分区】的基础得分时间会在第6分钟时从{1}秒缩短为{4}秒。\n除了【后得分区】（即开始点的得分区），靠外的4个得分区都有提交亿奥斯能量的上限，达到上限后就可以将其破坏，之后就能在该条分路上的下一个得分区提交亿奥斯能量了。
+Battle_Notify_Decs_21855_001	[Name:PokemonName Idx="1" ]会在开局第{0}分钟时出现在上下两路各自的中点位置：<color=#ff9966>上路[Name:PokemonName Idx="2" ]</color>会周期性的释放【光墙】（受到范围外的伤害降低，并且普通攻击会造成更高伤害、附带减速）。<color=#ff9966>下路[Name:PokemonName Idx="3" ]</color>会周期性的释放【放电】（对附近的对手造成固定伤害以及减速）。\n[Name:PokemonName Idx="4" ]被打倒后，会帮助打倒方冲向对方得分区，使其发生故障。\n[Name:PokemonName Idx="5" ]在被打倒{1}秒后，会随机出现在该条分路的中点以及各个被破坏的得分区的位置。
+Battle_Notify_Decs_21858_001	当友方的两个<color=#ff9966>前得分区</color>被破坏时，会出现较小视野半径的[Name:PokemonName Idx="1" ]。\n当友方的任意一个<color=#ff9966>中得分区</color>被破坏时，会出现较大视野半径的[Name:PokemonName Idx="2" ]。\n[Name:PokemonName Idx="3" ]在被打倒{0}秒后会再次出现。
+Battle_Notify_Decs_21860_001	对局开始{0}分钟时，地图中央会随机出现[Name:PokemonName Idx="1" ]（或[Name:PokemonName Idx="2" ]），打倒它的一方将获得它的协助：[Name:PokemonName Idx="3" ]会缓缓冲向对方的得分区提交大量亿能。\n在被打倒{1}秒后会再次随机出现[Name:PokemonName Idx="4" ]或[Name:PokemonName Idx="5" ]。
+Battle_Notify_Decs_21863_001	上下区域出现跳板！
+Battle_Notify_Decs_21864_001	野区上下侧出现跳板！
+Battle_Notify_Decs_21865_001	被摧毁得分区一方，开始点跳板刷新！
+Battle_Notify_Decs_21866_001	外得分区得分时间缩短！
+Battle_Notify_Decs_21867_001	中得分区得分时间缩短！
+Battle_Mode_Guide_Desc_9937_002	所有训练家只能选用[Name:PokemonName Idx="1" ]或阿罗拉[Name:PokemonName Idx="2" ]，野生宝可梦全都是[Name:PokemonName Idx="3" ]。
+Battle_Mode_Tips_Title_21996_001	排位赛-黎莫特竞技场 限时回归！
+Battle_Mode_Tips_Decs_21999_001	限时地图 黎莫特竞技场 开放时间已结束，请您知悉
+Battle_Mode_Tips_Decs_22000_001	排位赛：黎莫特竞技场 开放中
+Battle_Mode_Tab_22006_001	NEW
+BattleNotify_Buff_Decs_22052_001	双攻+10%，攻速+20%
+BattleNotify_Buff_Decs_22183_001	我方[Name:PokemonName Idx="1" ]发起进攻！
+BattleNotify_Buff_Decs_22184_001	对方[Name:PokemonName Idx="1" ]发起进攻！
+BattleNotify_Buff_Decs_22185_001	紫色方[Name:PokemonName Idx="1" ]发起进攻！
+BattleNotify_Buff_Decs_22186_001	橙色方[Name:PokemonName Idx="1" ]发起进攻！
+BattleNotify_Buff_Decs_22195_001	最大体力+10%、防御+25%、特防+25%
+Battle_Notify_Decs_22258_001	[Name:PokemonName Idx="1" ]出现在上路，打倒者可以获得增益效果：提升最大体力以及防御和特防。它在被打倒{0}秒后会再次随机出现。
+Battle_Notify_Decs_22259_001	[Name:PokemonName Idx="1" ]出现在下路，被打倒后提供攻击、特攻和普通攻击速度提升的增益效果。它会出现在下路得分区附近，随着得分区被破坏，它的出现位置会往后移动。它在被打倒{0}秒后会再次出现。

@@ -1,4 +1,4 @@
-OpsEvents_Task_Desc_19746_001	在亿奥斯商店购买{0}次持有物强化组件
+OpsEvents_Task_Desc_19746_001	在商店购买持有物强化组件{0}次
 OpsEvents_Task_Desc_19747_001	使用持有物强化组件提升持有物等级{0}级
 Pkm_Skill_Name_19759_001	火焰之躯
 Pkm_Skill_Name_19760_001	碎裂铠甲
@@ -32,76 +32,79 @@ Pkm_Skill_Desc_19788_001	猛撞引发的效果：\n提高攻击速度。
 Pkm_Skill_Desc_19789_001	苍炎刃鬼的普通攻击引发的效果：\n受到持续伤害。伤害叠加至最大时，增加来自苍炎刃鬼的伤害。
 Pkm_Skill_Desc_19790_001	蓄能焰袭引发的效果：\n提高攻击速度。
 Pkm_Skill_Desc_19792_001	第{0}次普通攻击为强化普通攻击，造成2次伤害。\n使用招式后，下一次普通攻击将变为强化普通攻击。
-OpsEvents_Event_Tab_19799_001	[Name:PokemonName Idx="1" ]登场纪念活动通行证
-OpsEvents_Event_Tab_19800_001	[Name:PokemonName Idx="1" ]登场纪念活动通行证
-OpsEvents_Event_Title_19801_001	[Name:PokemonName Idx="1" ]登场纪念活动通行证
-OpsEvents_Event_Tab_19803_001	[Name:PokemonName Idx="1" ]登场纪念特别挑战
-OpsEvents_Event_Tab_19804_001	[Name:PokemonName Idx="1" ]登场纪念特别挑战
-OpsEvents_Event_Title_19805_001	[Name:PokemonName Idx="1" ]登场纪念特别挑战
-OpsEvents_Event_Rule_19806_001	1.完成任务后可获得[Name:PokemonName Idx="1" ]登场纪念币。\n\n2.收集[Name:PokemonName Idx="1" ]登场纪念币，即可根据已收集的数量获得相应的报酬。
+OpsEvents_Event_Tab_19799_001	[Name:PokemonName Idx="1" ]活动通行证
+OpsEvents_Event_Tab_19800_001	[Name:PokemonName Idx="1" ]活动通行证
+OpsEvents_Event_Title_19801_001	[Name:PokemonName Idx="1" ]活动通行证
+OpsEvents_Event_Tab_19803_001	[Name:PokemonName Idx="1" ]主题挑战活动
+OpsEvents_Event_Tab_19804_001	[Name:PokemonName Idx="1" ]主题挑战活动
+OpsEvents_Event_Title_19805_001	[Name:PokemonName Idx="1" ]主题挑战活动
+OpsEvents_Event_Rule_19806_001	1.完成任务后可获得[Name:PokemonName Idx="1" ]登场纪念币。\n2.收集[Name:PokemonName Idx="2" ]登场纪念币，即可根据已收集的数量获得相应的报酬。
 OpsEvents_Item_Name_19807_001	[Name:PokemonName Idx="1" ]登场纪念币
 OpsEvents_Item_Desc_19808_001	收集[Name:PokemonName Idx="1" ]登场纪念币，即可根据已收集的数量获得相应的报酬。
-System_Championship_Tips_19809_001	赛事报名开放中
-System_Championship_Tips_19810_001	赛事举办中
-OpsEvents_Item_Name_19811_001	头像框（苍炎刃鬼）
-OpsEvents_Item_Desc_19812_001	通过活动获得
-System_Spray_Tips_19813_001	要立即前往练习场试用这个电子服特效喷雾吗？
+System_Championship_Tips_19809_001	赛事报名已开始！
+System_Championship_Tips_19810_001	线上赛事已开始！
+OpsEvents_Item_Name_19811_001	苍炎刃鬼头像框
+OpsEvents_Item_Desc_19812_001	随限时活动获取
+System_Spray_Tips_19813_001	要立即前往练习场试用这款喷雾吗？
 System_Spray_Btn_19814_001	试用
 Trainner_Avatar_Frame_Source_19831_Common_001	随伯爵风格[Name:PokemonName Idx="1" ]获得
 Trainner_Suit_Name_19833_001	冠军套装2
 Trainner_Suit_Name_19834_001	冠军套装2：发饰
 Trainner_Suit_Name_19835_001	冠军套装2：上下组合
-Trainner_Suit_Name_19836_001	冠军套装2：饰品
+Trainner_Suit_Name_19836_001	冠军套装2：手饰
 Trainner_Suit_Name_19838_001	冠军套装2：鞋子
-Trainner_Suit_Name_19839_001	冠军套装2（橙色）
-Trainner_Suit_Name_19840_001	冠军套装2（橙色）：发饰
-Trainner_Suit_Name_19841_001	冠军套装2（橙色）：上下组合
-Trainner_Suit_Name_19842_001	冠军套装2（橙色）：饰品
-Trainner_Suit_Name_19844_001	冠军套装2（橙色）：鞋子
-Trainner_Suit_Name_19845_001	冠军套装2（浅蓝色）
-Trainner_Suit_Name_19846_001	冠军套装2（浅蓝色）：发饰
-Trainner_Suit_Name_19847_001	冠军套装2（浅蓝色）：上下组合
-Trainner_Suit_Name_19848_001	冠军套装2（浅蓝色）：饰品
-Trainner_Suit_Name_19850_001	冠军套装2（浅蓝色）：鞋子
-OpsEvents_Item_Name_19981_001	有色隐形眼镜（淡金色）
-OpsEvents_Item_Name_19982_001	染发剂（水蓝色+粉色）
-Pkm_Suit_Name_19983_Common_001	武术风格（白色）[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19984_Common_001	海滩风格（粉色）[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19985_Common_001	装扮风格（黑色）[Name:PokemonName Idx="1" ]
-OpsEvents_Banner_Title_19986_001	武术风格（白色）
-OpsEvents_Banner_Title_19987_001	海滩风格（粉色）
-OpsEvents_Banner_Title_19988_001	装扮风格（黑色）
-Pkm_Skill_Desc_10179_002	强化内容：每当1个结晶命中对方宝可梦时，会对其造成相当于其剩余体力一定比例的追加伤害。
-Trainner_AvatarFrame_Desc_20094_Common_001	随伯爵风格[Name:PokemonName Idx="1" ]获得
-OpsEvents_Events_Title_20137_001	冠军活动
-OpsEvents_Events_Title_20138_001	冠军登录奖励
-OpsEvents_Events_Title_20139_001	冠军挑战任务
-OpsEvents_Events_Title_20140_001	冠军得分挑战
-OpsEvents_Event_Title_20142_Common_001	拓荒风格[Name:PokemonName Idx="1" ]珍藏
-OpsEvents_Event_Title_20143_Common_001	拓荒风格[Name:PokemonName Idx="1" ]登场！\n快来获得豪华奖品吧！
-OpsEvents_BP_Rewards_Desc_20144_001	对战通行证第5季的特别报酬！
-OpsEvents_Events_Title_20148_001	皮卡丘电子服促销中！
+Trainner_Suit_Name_19839_001	冠军套装2(橙)
+Trainner_Suit_Name_19840_001	冠军套装2(橙)：发饰
+Trainner_Suit_Name_19841_001	冠军套装2(橙)：上下组合
+Trainner_Suit_Name_19842_001	冠军套装2(橙)：手饰
+Trainner_Suit_Name_19844_001	冠军套装2(橙)：鞋子
+Trainner_Suit_Name_19845_001	冠军套装2(浅蓝)
+Trainner_Suit_Name_19846_001	冠军套装2(浅蓝)：发饰
+Trainner_Suit_Name_19847_001	冠军套装2(浅蓝)：上下组合
+Trainner_Suit_Name_19848_001	冠军套装2(浅蓝)：手饰
+Trainner_Suit_Name_19850_001	冠军套装2(浅蓝)：鞋子
+OpsEvents_Item_Name_19981_001	有色隐形眼镜(浅金)
+OpsEvents_Item_Name_19982_001	染发剂(水蓝+粉色)
+Pkm_Suit_Name_19983_Common_001	武术风格(白)[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19984_Common_001	海滩风格(粉)[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19985_Common_001	装扮风格(黑)[Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_19986_001	武术风格（白）
+OpsEvents_Banner_Title_19987_001	海滩风格（粉）
+OpsEvents_Banner_Title_19988_001	装扮风格（黑）
+Pkm_Skill_Desc_10179_002	冰伊布【冰锥】plus描述
+Trainner_AvatarFrame_Desc_20094_Common_001	随伯爵风格 [Name:PokemonName Idx="1" ]获得
+OpsEvents_Events_Title_20137_001	冠军主题活动
+OpsEvents_Events_Title_20138_001	冠军主题登录活动
+OpsEvents_Events_Title_20139_001	冠军主题活跃活动
+OpsEvents_Events_Title_20140_001	冠军主题挑战活动
+OpsEvents_Event_Title_20142_Common_001	拓荒风格[Name:PokemonName Idx="1" ]主题奖池
+OpsEvents_Event_Title_20143_Common_001	拓荒风格[Name:PokemonName Idx="1" ]主题奖池限时开启，参与赢大奖
+OpsEvents_BP_Rewards_Desc_20144_001	第5期对战通行证的特别奖励！
+OpsEvents_Events_Title_20148_001	皮卡皮卡电子服优惠中！
 Battle_Map_Guide_Help_12707_005	休闲对战时间：10分钟\n休闲对战可以在“随机匹配”和“人机对战”这2个模式中游玩。\n\n1.随机匹配：\n可以邀请好友组队进行对战。（队伍人数最多5人）\n系统会随机匹配实力相近的队友和对手。\n\n2.人机对战：\n可以邀请好友组成任意人数的队伍，和来自集结对战事务局的5位亿奥斯训练家进行对战。（队伍人数最多5人）
-MATCHROOM_MODE_RACE_MATCH_002	休闲对战-随机匹配
-MATCHROOM_MODE_RACE_MATCH_MACHINE_002	休闲对战-人机对战
-OpsEvents_Events_Title_20152_001	皮卡丘电子服促销中！
-OpsEvents_Mail_Title_20168_001	距离获得长期连续登录奖励还有6个月！
-OpsEvents_Mail_Content_20169_001	感谢您游玩《宝可梦大集结》！\n只要再连续登录6个月，即可获得长期连续登录奖励！\n对于连续6个月以上每月登录游戏的训练家，我们将每月赠送长期连续登录奖励。\n今后也请您继续支持《宝可梦大集结》！
-OpsEvents_Mail_Title_20170_001	距离获得长期连续登录奖励还有3个月！
-OpsEvents_Mail_Content_20171_001	感谢您游玩《宝可梦大集结》！\n只要再连续登录3个月，即可获得长期连续登录奖励！\n对于连续6个月以上每月登录游戏的训练家，我们将每月赠送长期连续登录奖励。\n今后也请您继续支持《宝可梦大集结》！
-OpsEvents_Mail_Title_20172_001	距离获得长期连续登录奖励还有1个月！
-OpsEvents_Mail_Content_20173_001	感谢您游玩《宝可梦大集结》！\n只要再连续登录1个月，即可获得长期连续登录奖励！\n对于连续6个月以上每月登录游戏的训练家，我们将每月赠送长期连续登录奖励。\n今后也请您继续支持《宝可梦大集结》！
-System_Achievement_Desc_20198_001	用1次“刹那魂灵残影剑”命中{0}只对方宝可梦（累计{1}次）
-System_Achievement_Title_20199_001	刹那魂灵残影剑见习生
-System_Achievement_Title_20200_001	刹那魂灵残影剑专家
-System_Achievement_Title_20201_001	刹那魂灵残影剑大师
+MATCHROOM_MODE_RACE_MATCH_002	标准对战-随机匹配
+MATCHROOM_MODE_RACE_MATCH_MACHINE_002	标准对战-人机对战
+OpsEvents_Events_Title_20152_001	皮卡皮卡电子服优惠中！
+OpsEvents_Mail_Title_20168_001	距离获得长期登录奖励还有6个月！
+OpsEvents_Mail_Content_20169_001	感谢参与宝可梦大集结！连续登录6个月即可获赠连续登录奖励！连续登录6个月以上的玩家每月都会获得礼物。请务必今后也继续在宝可梦大集结中游玩哦！
+OpsEvents_Mail_Title_20170_001	距离获得长期登录奖励还有3个月！
+OpsEvents_Mail_Content_20171_001	感谢参与宝可梦大集结！继续连续登录3个月即可获赠连续登录奖励！连续登录6个月以上的玩家每月都会获得礼物。请务必今后也继续在宝可梦大集结中游玩哦！
+OpsEvents_Mail_Title_20172_001	距离获得长期登录奖励还有1个月！
+OpsEvents_Mail_Content_20173_001	感谢参与宝可梦大集结！下月继续连续登录即可获赠连续登录奖励！连续登录6个月以上的玩家每月都会获得礼物。请务必今后也继续在宝可梦大集结中游玩哦！
+System_Achievement_Desc_20198_001	单次使用“刹那魂灵残影剑”同时命中{0}个以上对方宝可梦，累计完成{1}次。
+System_Achievement_Title_20199_001	刹那魂灵残影剑，新手
+System_Achievement_Title_20200_001	刹那魂灵残影剑，专家
+System_Achievement_Title_20201_001	刹那魂灵残影剑，大师
 OpsEvents_Event_Title_20209_001	关于请求撤销
 OpsEvents_Event_Desc_20210_001	※在购买商品后7天内可以撤回申请，但一旦商品开始提供服务或被使用之后，申请撤回将受到限制。\n※未经法定代理人同意的未成年人的申请购买可以被取消。
-OpsEvents_Item_Name_20217_001	背景（冠军）
-OpsEvents_Item_Name_20218_001	背景（夏日）
-System_Championship_Decs_Common_20219_001	地图：[Name:MapName Idx="1" ]\n使用服务器：AS09服务器\n参加限制：仅5人队伍可参赛\n其他：选秀模式，持有物固定为等级30，开放全部集结参赛证，不使用宝可梦支援徽章。\n大赛的高排名榜预定于日后在社交媒体平台公布。
-System_Championship_Decs_Common_20220_001	地图：[Name:MapName Idx="1" ]\n使用服务器：AS12服务器\n参加限制：仅5人队伍可参赛\n其他：选秀模式，持有物固定为等级30，开放全部集结参赛证，不使用宝可梦支援徽章。\n大赛的高排名榜预定于日后在社交媒体平台公布。
-System_Championship_Decs_Common_20221_001	地图：[Name:MapName Idx="1" ]\n使用服务器：SA04服务器\n参加限制：仅5人队伍可参赛\n其他：选秀模式，持有物固定为等级30，开放全部集结参赛证，不使用宝可梦支援徽章。\n大赛的高排名榜预定于日后在社交媒体平台公布。
-System_Championship_Decs_Common_20222_001	地图：[Name:MapName Idx="1" ]\n使用服务器：NA02服务器\n参加限制：仅5人队伍可参赛\n其他：选秀模式，持有物固定为等级30，开放全部集结参赛证，不使用宝可梦支援徽章。\n大赛的高排名榜预定于日后在社交媒体平台公布。
-System_Championship_Decs_Common_20223_001	地图：[Name:MapName Idx="1" ]\n使用服务器：EU01服务器\n参加限制：仅5人队伍可参赛\n其他：选秀模式，持有物固定为等级30，开放全部集结参赛证，不使用宝可梦支援徽章。\n大赛的高排名榜预定于日后在社交媒体平台公布。
-Pkm_Skill_Desc_10161_002	强化内容：肌肉计量槽到达上限时，会缩短此招式的等待时间。
+OpsEvents_Item_Name_20217_001	背景（竞技台）
+OpsEvents_Item_Name_20218_001	背景（夏日浪花）
+System_Championship_Decs_Common_20219_001	地图：[Name:MapName Idx="1" ]\n\n使用服务器：AS09服务器\n\n参加限制：仅限5人团队参加\n\n其他规定：使用banpick模式，持物等级固定为30级，没有宝可梦支援徽章。\n\n比赛的上位排名将在日后通过社交媒体上公布。
+System_Championship_Decs_Common_20220_001	地图：[Name:MapName Idx="1" ]\n\n使用服务器：AS12服务器\n\n参加限制：仅限5人团队参加\n\n其他规定：使用banpick模式，持物等级固定为30级，没有宝可梦支援徽章。\n\n比赛的上位排名将在日后通过社交媒体上公布。
+System_Championship_Decs_Common_20221_001	地图：[Name:MapName Idx="1" ]\n\n使用服务器：SA04服务器\n\n参加限制：仅限5人团队参加\n\n其他规定：使用banpick模式，持物等级固定为30级，没有宝可梦支援徽章。\n\n比赛的上位排名将在日后通过社交媒体上公布。
+System_Championship_Decs_Common_20222_001	地图：[Name:MapName Idx="1" ]\n\n使用服务器：NA02服务器\n\n参加限制：仅限5人团队参加\n\n其他规定：使用banpick模式，持物等级固定为30级，没有宝可梦支援徽章。\n\n比赛的上位排名将在日后通过社交媒体上公布。
+System_Championship_Decs_Common_20223_001	地图：[Name:MapName Idx="1" ]\n\n使用服务器：EU01服务器\n\n参加限制：仅限5人团队参加\n\n其他规定：使用banpick模式，持物等级固定为30级，没有宝可梦支援徽章。\n\n比赛的上位排名将在日后通过社交媒体上公布。
+Pkm_Skill_Desc_10161_002	强化内容：肌肉计量槽到达上限时，减少此招式3秒等待时间。
+Announcement_Version_Update_20382_001	快速模式：“皮卡皮卡大集合”将在6月22日再次开启！\n超极巨皮卡丘将再次出现！\n快来和皮卡丘们一起参加快乐的对战吧！
+Announcement_Version_Update_20383_001	新宝可梦预热：\n苍炎刃鬼即将登录亿奥斯岛！快来参与活动获取苍炎刃鬼的赠礼吧！
+Announcement_Version_Update_20384_001	长期登录奖励目前已开启开放，连续登录6个月以上（每月登录一次）即可免费获得大量亿奥斯币、折扣券等奖励！

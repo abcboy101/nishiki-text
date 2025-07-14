@@ -1,0 +1,489 @@
+NicknameFrame_Name_001	测试用昵称框1号
+NicknameFrame_Name_002	测试用昵称框2号
+NicknameFrame_Name_003	测试用昵称框3号
+NicknameFrame_Desc_001	昵称框获取条件描述1
+NicknameFrame_Desc_002	昵称框获取条件描述2
+NicknameFrame_Desc_003	昵称框获取条件描述3
+HeadIcon_Name_001	测试用头像1号
+HeadIcon_Name_002	测试用头像2号
+HeadIcon_Name_003	测试用头像3号
+HeadIcon_Name_004	测试用头像4号
+HeadIcon_Name_005	测试用头像5号
+HeadIcon_Desc_001	头像获取条件描述1
+HeadIcon_Desc_002	头像获取条件描述2
+HeadIcon_Desc_003	头像获取条件描述3
+HeadIcon_Desc_004	头像获取条件描述4
+HeadIcon_Desc_005	头像获取条件描述5
+Title_Name_001	测试用称号1号
+Title_Name_002	测试用称号2号
+Title_Name_003	测试用称号3号
+Title_Desc_001	称号获取条件描述1
+Title_Desc_002	称号获取条件描述2
+Title_Desc_003	称号获取条件描述3
+PersonalStyle_Filter_All	全部
+PersonalStyle_Filter_PKMAVATAR	电子服配套
+PersonalStyle_Filter_ACTIVITY	活动获取
+PersonalStyle_Filter_RANKINGREWARD	排行奖励
+PersonalStyle_Filter_TASK	其他
+System_Report_RoomSlogan	房间标语违规
+System_Room_Interactive	互动
+System_Badge_Mode_Desc_124	前往获得
+System_Team_Prepareforfight_NX	备战
+System_Team_SwitchModeErrorCaptain	<color=#FF7E31>{0}</color>未解锁排位赛并完成相关引导，无法一起玩。
+System_Team_SwitchModeErrorMember	您当前未解锁排位赛并完成相关引导，无法进行匹配。
+System_Room_MapHelp_NX	地图帮助
+System_Room_RoomTitle_NX	房间
+System_Room_illustrate_NX	说明
+System_Setting_Network_001	网络诊断
+System_Setting_Network_002	WIFI
+System_Setting_Network_003	非WIFI网
+System_Setting_Network_004	开始检测
+System_Setting_Network_005	疯狂检测中，请稍等。。。
+System_Setting_Network_006	互联网延迟
+System_Setting_Network_007	社区宽带延迟
+System_Setting_Network_008	共享WIFI设备
+System_Setting_Network_009	路由器延迟
+System_Setting_Network_010	基站延迟
+System_Setting_Network_011	网络类型
+System_Setting_Network_012	信号强度
+System_Setting_Network_013	当前检测不到网络，请您稍后再试~
+System_Setting_Network_014	检测出现问题，请稍后重试~
+System_Setting_Network_015	网络优化将通过WIFI和流量共同作用来提升游戏的体验，确认开启吗?
+System_Setting_Network_016	{0}ms
+System_Setting_Network_017	{0}台
+System_Camera_Name	拍照
+System_HeldItem_Attr_Name_001	每5秒回复体力
+System_Team_FollowCaptain_NX	跟随队长
+System_Team_PrepareSelect_NX	请选择你要备战的选项
+System_Personalized_ContestantCard	训练家照片编辑
+System_Personalized_Customization_Portrait	头像
+System_Personalized_Customization_NicknameFrame	昵称框
+System_Personalized_Customization_Title	称号
+System_Camera_Mode1	标准
+System_Camera_Mode2	三脚架-训练家
+System_Camera_Mode3	三脚架-宝可梦
+System_Camera_Show1	自己
+System_Camera_Show2	宝可梦
+System_Camera_Show3	好友
+System_Camera_Show4	陌生人
+System_PokemonCenter_BranchRecommend_Top	上路
+System_PokemonCenter_BranchRecommend_Middle	中路
+System_PokemonCenter_BranchRecommend_Bottom	下路
+System_ChoiceHero_ExchangeHero_Bottom	请求交换
+System_Team_Invite_RefuseTips	对方拒绝了您的邀请，请稍后再尝试。
+System_Team_Invite_PopJoinMark	邀请
+System_Team_Invite_PopJoinTitle	加入队伍验证
+System_Team_Invite_PopinviteMark	邀请
+System_Team_Invite_DenyRequests	5分钟内不接受此训练家的组队邀请
+System_History_Record_Title	历史战绩
+System_History_Record_Ranking	排位赛
+System_History_Record_Tournament	主题积分赛
+System_History_Record_ThemeGame	主题赛
+System_History_Record_SeasonPeriod	{0}年{1}月-{2}年{3}月
+System_History_Record_SessionCount	场次
+System_History_Record_VictoryCount	胜场
+System_History_Record_VictoryRate	胜率
+System_History_Record_MVPCount	MVP
+System_History_Record_AverageScore	场均得分
+System_History_Record_AverageKill	场均打倒
+System_History_Record_AverageAssist	场均协助打倒
+System_History_Record_MaxVictory	最高胜场
+System_History_Record_ParticipateCount	参赛次数
+System_History_Record_AverageVictory	平均胜场
+System_History_Record_ThemeType	主题
+System_History_Record_AverageTakeBall	场均接球
+System_History_Record_No1Count	夺冠次数
+System_History_Record_AverageKnockoutCount	场均淘汰
+System_History_Record_PassCount	通关次数
+System_History_Record_AverageRanking	场均排名
+System_History_Record_AverageTranslation	场均转化
+System_History_Record_MaxTranslation	最高转化
+System_FriendRecom_Off_Tips1	请先在设置中开启推荐
+System_FriendRecom_Off_Tips2	在设置中开启推荐后将推荐你可能感兴趣的人
+System_City_Sit_Confine_03	点击过快，请稍后再试。
+System_GetRankAward_Tips	{0}段位可领取
+System_GetRankAward_Master_Tips	大师段位{0}分可领取
+System_City_Knock_Confine_02	售货机正在备货中，请6级之后再来试试吧。
+System_Camera_NX_hide	隐藏按键
+System_Mail_mailsender	来自
+System_Mail_sendtime	时间
+System_Mail_Nomail	没有邮件
+Error_Code_95130_001	请先在设置中开启推荐
+Error_Code_95131_001	在设置中开启推荐后将推荐你可能感兴趣的训练家
+System_History_Record_ApplyCount	参与次数
+System_History_Record_9WinCount	9胜次数
+System_History_Record_MostCountPartner	最常拍档
+System_History_Record_MostCountPokemon	常用宝可梦
+System_History_Record_BestBuffGroup	高胜徽章组合
+System_History_Record_BattleCount	{0}场{1}胜
+System_History_Record_GetResult	{0}次{1}胜
+EntryCard_NoTitle	未使用称号
+EntryCard_Level	等级{0}
+EntryCard_ID	编号：
+EntryCard_ThisSeason	本赛季
+EntryCard_History	历史
+EntryCard_Now	当前
+EntryCard_BestRecord	历史最高
+EntryCard_CurrentWinCount	当前胜场
+EntryCard_NoRecord	暂无
+EntryCard_BattleCount01	排位场次
+EntryCard_BattleCount02	主题积分赛场次
+EntryCard_BattleCount03	主题赛场次
+EntryCard_BeThumbsUpCount	对战被赞
+EntryCard_ActiveDays	活跃天数
+EntryCard_PokemonNum	集结参赛证
+EntryCard_PokemonAcatarNum	电子服
+EntryCard_AcatarNum	时装
+EntryCard_ChangePokemon	切换宝可梦
+EntryCard_ThemeSettings	主题设置
+EntryCard_BeLikedLogs	点赞记录
+EntryCard_ChangePokemonTips	选择的宝可梦仅在个人资料展示，不作为亿奥斯主题赛备战用。
+System_Room_TeammatenoTech	<color=#FF7E31>{0}</color>没有解锁亿奥斯科技，无法一起玩。
+System_Room_JoinTeamToooften	你已请求加入此好友队伍，请在{0}秒后再次尝试。
+System_Settlement_MissionProgress_Over	本局完成
+System_Settlement_MissionProgress_Advance	本局推进
+System_Settlement_MissionProgress_Number	个任务
+System_DoubleCoin_Help_001	亿奥斯币获取说明
+System_DoubleCoin_Help_002	注册日算起的前两周，享有翻倍的亿奥斯币获取加成，每7天刷新当前获取量和周上限。之后恢复正常获取速度，北京时间的每周一5：00刷新当前获取量和周上限。\n多参加对局获取大量亿奥斯币购买宝可梦集结参赛证吧！
+System_DoubleCoin_Help_003	注册日算起的前两周，享有翻倍的亿奥斯币获取加成，每7天刷新当前获取量和周上限。之后恢复正常获取速度，北京时间的每周一5：00刷新当前获取量和周上限。\n多参加对局获取大量亿奥斯币购买宝可梦集结参赛证吧！
+System_TeamRequest_SourceFriend	来自<color=#FF7E31>好友</color>
+System_TeamRequest_SourcePlayRecently	来自<color=#FF7E31>最近同玩</color>
+System_TeamRequest_SourceSociety	来自<color=#FF7E31>社团</color>
+System_TeamRequest_SourceRoom	来自<color=#FF7E31>系统推荐</color>
+System_Setting_TeamRcommend	允许组队推荐
+System_Setting_FriendRecommend	允许好友推荐
+System_Badge_Mode_Title_Description1	已收集徽章
+System_Badge_Mode_Title_Description2	积分说明
+System_Badge_Mode_Title_Description3	每激活1个铜徽章，积分
+System_Badge_Mode_Title_Description4	每激活1个银徽章，积分
+System_Badge_Mode_Title_Description5	每激活1个金徽章，积分
+System_CollaborativeAction_Tips_001	暂时无人响应
+System_CollaborativeAction_Tips_002	互动超时
+System_CollaborativeAction_Tips_003	距离太远，互动已中止
+System_CollaborativeAction_Tips_004	互动已中止
+System_CollaborativeAction_Tips_005	当前状态不能执行此操作
+System_CollaborativeAction_Tips_006	距离太远啦，走近点试试吧
+System_CollaborativeAction_Tips_007	{0}拒绝了你的互动邀请
+EntryCard_ErrorCode_001	今天已经点赞太多次啦，明天再来点赞吧！
+EntryCard_BeLikedCount	历史获赞
+EntryCard_ChangeNameTips	本次修改需消耗一张{0}
+Pinkpark_notify_giftwillborn	[Name:PokemonName Idx="1" ]即将投放礼物盒！
+SkyCastle_notify_viewborn	视野探测器已充能完毕！
+SkyCastle_notify_windborn	出现上升气流环！
+EntryCard_BeLikedTime	{0}/{1}/{2}
+Battle_Item_Name_KB_Catch_Desc_1	快速靠近友方宝可梦，并使其移动至自身上方。在一段时间内，友方宝可梦进入守住状态，对战道具会更改为范围击退；自身移动速度大幅增加，并且小范围击退靠近的雪人炸弹和对方宝可梦。
+Battle_Item_Name_KB_KickBomb_Desc_1	快速向前移动，击退沿途的雪人炸弹和对方宝可梦。移动的雪人炸弹接触到对方宝可梦会立即爆炸，接触到墙会反弹。使用时短暂进入守住状态。
+Battle_Item_Name_KB_KickBomb_Desc_2	向四面八方击退雪人炸弹。
+Battle_Item_Name_KB_Catch	连携
+Battle_Item_Name_KB_KickBomb_1	冲撞
+Battle_Item_Name_KB_KickBomb_2	范围击退
+System_Maincity_Interact01_NX	打招呼
+System_Maincity_Interact02_NX	互动道具
+System_Maincity_Interact03_NX	动作
+System_Maincity_Interact04_NX	表情
+System_Maincity_Interact05_NX	资料
+Error_Code_20002_001	未拥有对应电子服
+System_GetFirstRankAward_Tips	切换排位赛，首胜奖励可领！
+Pinkpark_gift_name	礼物盒
+System_Exchange_NX_001	编辑已选徽章
+System_Exchange_NX_002	转发
+System_Exchange_NX_003	重新编辑
+System_Exchange_NX_004	删除
+System_Exchange_NX_005	交换
+System_Exchange_NX_006	查看持有物
+System_Season_ForeshowPage_BP	通行证
+System_Season_ForeshowPage_Go	前往赛季
+System_Season_ForeshowPage_DontShowToday	今日不再弹出
+System_Season_Homepage_Title	赛季
+System_Season_Homepage_EndTime	距离赛季结束还剩：{0}天{1}小时{2}分
+EntryCard_Follow	去Ta身边
+EntryCard_More	更多
+System_FriendsRecommend_Gender	性别
+System_FriendsRecommend_OnlineTime	常玩时间
+System_FriendsRecommend_Position	擅长位置
+System_FriendsRecommend_Dan	段位
+System_FriendsRecommend_NoLimit	不限
+System_FriendsRecommend_Search	搜索
+System_Season_Homepage_Introduction	赛季介绍
+System_FriendsRecommend_Male	男
+System_FriendsRecommend_Female	女
+System_FriendsRecommend_MaybeInterest	可能感兴趣的人：
+System_EnergyCenter_Rule_Title_17349_001	奖励列表及概率如下：\n---------------------------------------------\n◆ 200个亿奥斯币： 0.5%\n◆ 电子服或电子服币： 2.0%\n◆ 时装或时装币： 2.0%\n◆ 装扮道具： 2.0%\n◆ 持有物： 4.0%\n◆ 随机徽章： 28.0%\n◆ 持有物强化组件： 31.5%\n◆ 随机牵绊糖果： 30.0%
+Friend_RemarkTooLong_Illeague_Tips_10186_001	输入的文本太长，请重新输入
+Friend_RemarkUtf8Invalid_Tips_10187_001	输入的文本编码错误，请重新输入
+Friend_RemarkIlleagel_Tips_10188_001	输入的文本包含特殊字符，请重新输入
+Friend_RemarkSensitive_10189_001	输入内容不可用，请换一个吧
+System_FriendRemark_ChangeRemark	修改备注
+System_FriendRemark_Title	好友备注
+System_FriendRemark_Tips_1	请输入备注名（最多6个字）
+System_InteractiveAnim_pengquan	碰拳
+System_Chat_FirstMessage	我们已经是好友啦！以后一起玩耍吧^-^
+System_Chat_Tips_1	和新朋友打声招呼吧！
+System_Camera_Mode	模式
+System_Camera_Lookat	眼神跟随
+System_Camera_show	显示
+System_PkmInteract_NX	宝可梦互动
+System_FriendRemark_DeleteChatLogs	删除记录
+System_Setting_MainCity_MemberNum_Title	主城显示人数
+System_Setting_MainCity_MemberNum_less	少
+System_Setting_MainCity_MemberNum_Normal	中
+System_Setting_MainCity_MemberNum_More	多
+Error_Code_95150_001	没有更多满足条件的训练家了
+Error_Code_95151_001	没有找到满足条件的训练家
+System_BattlePoint_Reward_Desc_18221_001	主题积分赛开启
+System_Personalized_SocialPortrait01	社交头像
+System_Personalized_SocialPortrait02	社交账号绑定的头像，默认拥有
+System_Personalized_PlayerPortrait01	训练家头像
+System_Personalized_PlayerPortrait02	训练家头像，默认拥有
+System_Camera_PkmSet	跟随
+System_FriendRemark_Tips_2	备注修改成功！
+System_SuitIcon_Name	装扮
+System_HeldItem_Desc_17323_001	每件持有物都有1个基础效果和数条能力值。\n基础效果和能力值由持有物的类型决定。
+System_HeldItem_Desc_18087_001	能力值类型：
+System_PkmStage1_NormalItem	通用亿奥斯退化灯（强）
+System_PkmStage2_NormalItem	通用亿奥斯退化灯（弱）
+System_PkmStage1_NormalItem_Desc	使用后可将部分跟随的宝可梦连续退化2次（对只能退化1次的宝可梦使用时，该宝可梦只会退化1次），每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage2_NormalItem_Desc	使用后可将部分跟随的宝可梦退化1次，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_7	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_1	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_4	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_829	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_37	亿奥斯退化灯-阿罗拉六尾
+System_PkmStage1_Item_39	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_66	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_79	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_92	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_443	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_557	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_656	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_661	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_813	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_280	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_700	亿奥斯退化灯-伊布(仙子伊布)
+System_PkmStage1_Item_724	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_763	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_147	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_183	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_653	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_246	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_84	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_35	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_570	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_885	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_609	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_706	亿奥斯退化灯-[Name:PokemonName Idx="1" ]
+System_PkmStage1_Item_7_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_1_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_4_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_829_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_37_Desc	使用后可将跟随的阿罗拉九尾退化为阿罗拉六尾，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_39_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_66_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_79_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_92_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_443_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_557_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_656_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_661_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_813_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_280_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_700_Desc	使用后可将跟随的仙子伊布退化为伊布，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_724_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_763_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_147_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_183_Desc	使用后可将跟随的玛力露丽退化为玛力露，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_653_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_246_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_84_Desc	使用后可将跟随的嘟嘟利退化为嘟嘟，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_35_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_570_Desc	使用后可将跟随的索罗亚克退化为索罗亚，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_885_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_609_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_PkmStage1_Item_706_Desc	使用后可将跟随的[Name:PokemonName Idx="1" ]退化为[Name:PokemonName Idx="2" ]，每消耗1个退化灯增加{0}小时退化时间，可在主城-更换按钮内进行使用。通过限时活动获取。
+System_MainCity_Tickle_Tips	你好呀！{0}
+System_HeldItem_Desc_16389_001	获得持有物时将随机附带3条下列能力值：
+System_Team_Join_PopMark	请求加入
+System_FriendRecom_Label_01	当前活跃
+System_FriendRemark_Tips_3	组队
+System_FriendRemark_Tips_4	正在前往对方所在位置
+System_EntryCard_EditorMenu_tips	请选择要进行的操作
+System_EntryCard_EditorMenu_01	修改名字
+System_Settings_Privacy_Battlerecord_01	隐藏对战记录
+System_Settings_Privacy_Battlerecord_02	隐藏历史战绩
+MapName_RemoatStadium_Customize_001	黎莫特竞技场·自定义
+Battle_Mode_Name_Customize_1001	强敌大挑战·自定义
+Battle_Mode_Name_Customize_1002	守护[Name:PokemonName Idx="1" ]·自定义
+Battle_Mode_Name_Customize_1003	[Name:PokemonName Idx="1" ]排球·自定义
+Battle_Mode_Name_Customize_1004	雪球滚滚乐·自定义
+Battle_Mode_Name_Customize_1005	马力全开协力战·自定义
+Battle_Mode_Name_Customize_1006	捉捕大作战·自定义
+Battle_Mode_Name_Customize_1007	双弹排球·自定义
+Battle_Mode_Name_Customize_1008	传炸蛋·自定义
+Battle_Mode_Name_Customize_1009	双人组队淘汰赛·自定义
+Battle_Mode_Name_Customize_1012	[Name:PokemonName Idx="1" ]大挑战·自定义
+Battle_Mode_Name_Customize_1013	充电吧[Name:PokemonName Idx="1" ]·自定义
+Battle_Mode_Name_Customize_1014	合作躲避挑战·自定义
+Battle_Mode_Name_Customize_1015	单人躲避挑战·自定义
+MapName_HookGem_Customize_001	硬币抓抓乐·自定义
+MapName_GemRush_Customize_001	硬币收集大作战·自定义
+Battle_Mode_BattleRoyale_Customize_02	双人组队淘汰赛·自定义
+MapName_HookTrap_Customize_01	避开旋流激战·自定义
+MapName_FlameWheel_Customize_01	草团滚滚滚（团队赛）·自定义
+MapName_FlameWheel_Customize_04	草团滚滚滚（个人赛）·自定义
+System_HeldItem_Disassemble_Tips_16341_001	持有物分解后无法恢复，分解可以获得一定的亿奥斯能量。
+System_Team_Invite_Text	加我一个吧！
+TrainerExpGift_Tips_500_004	在紧张的主题挑战赛中一步步打败遇到的强敌吧！
+System_Collectable_HeldItem_Desc_041	请选择想要的持有物。
+System_Collectable_HeldItem_Desc_042	请锁定增加能力值
+System_Collectable_HeldItem_Desc_043	请选择给出的持有物。
+System_Invite_MapMode_01	休闲对战
+System_Invite_MapMode_02	排位赛
+System_Invite_MapMode_03	亿奥斯主题赛
+System_Invite_MapMode_04	主题积分赛
+System_Invite_MapMode_05	自定义
+System_FriendRemark_Tips_5	对方不在主城无法跟随
+EntryCard_NotUseLable	未使用标签
+System_Friends_SendCoins_Tips_RecvLimit	对方今日接收亿奥斯币数已达上限
+System_EntryCard_NoOpen	暂未开启
+System_EntryCard_NoData	暂无数据
+System_EntryCard_SeasonNoStay	新赛季敬请期待！
+System_Team_inbattle	对方在集结对战中，结束后可跟随
+System_Team_offline	对方位置已失效，暂时无法前往
+System_Recruit_StartRecording_NX	按<emoji=101>键开始录音
+System_Recruit_CompleteRecording_NX	录音完成
+System_Recruit_GiveUpRecording_NX	按<emoji=102>键放弃本次录音
+System_EntryCard_ChangeNameFailed01	训练家更名卡数量不足！
+System_maincity_interaction_001	玩耍
+System_maincity_interaction_002	捉迷藏
+System_maincity_interaction_003	敬请期待
+System_maincity_interaction_004	详情
+System_maincity_interaction_005	解锁方式：拥有该宝可梦集结参赛证
+System_maincity_interaction_006	（每日首次与宝可梦玩耍可随机增加牵绊值）
+System_maincity_interaction_007	和{0}的牵绊值增加<color=#ff7200>{1}！</color>
+System_maincity_interaction_008	宝可梦互动
+System_maincity_ erbin_001	尔宾
+System_Recruit_RoomSlogan	房间标语：
+System_maincity_interaction_009	准备好了吗？
+System_maincity_interaction_010	找到了！
+System_maincity_interaction_011	找到你了，{0}
+System_maincity_interaction_012	召回
+System_maincity_Action_001	当前状态不能执行此操作
+System_maincity_Action_002	当前状态不能执行此操作
+System_maincity_Action_003	地图出错啦，请稍后重试
+System_maincity_Action_004	未找到目标训练家
+System_maincity_Action_005	未找到目标训练家
+System_maincity_Action_006	当前状态不能执行此操作
+System_maincity_Action_007	当前状态不能执行此操作
+System_Collectable_HeldItem_Desc_044	锁定
+System_Collectable_HeldItem_Desc_045	解除锁定
+System_Collectable_HeldItem_Desc_046	编辑已选持有物
+System_popupw_subtitle_season01	新赛季/新内容/新体验
+System_popupw_subtitle_Desc_01	新赛季开启
+System_EnergyCenter_Rule_Desc_17347_001	"1、亿奥斯能量获取\n参与对战可获取亿奥斯能量，消耗亿奥斯能量可参与传送、获取奖励，每100点亿奥斯能量可传送1次。\n\n2、每周上限\n每周对战获取的亿奥斯能量存在上限，每周最多可获取{0}点亿奥斯能量，达到上限后即使再进行对战也不会获得亿奥斯能量。\n本周亿奥斯能量：{1}/{2}\n距离每周亿奥斯能量重置还剩：{3}\n每日最多传送999次\n\n3、赛季切换\n每个赛季的下篇结束时，该赛季所剩余未传送的亿奥斯能量将转换为该赛季对应的[亿奥斯能量宝箱]道具，每100亿奥斯能量转化1个宝箱。\n使用[亿奥斯能量宝箱]道具，可以获得宝箱对应赛季的奖励内容。"\n
+System_EnergyCenter_Exchange_Tips_17351_001	获取途径
+System_EnergyCenter_Exchange_Desc_17352_001	亿奥斯能量
+System_maincity_changelowlevel_001	切换形态
+System_maincity_changelowlevel_002	切换形态（<color=ffe08b>未激活</color>）
+System_maincity_changelowlevel_003	是否要将宝可梦切换成以下形态？
+System_maincity_changelowlevel_004	未激活
+System_History_Record_NoneBattle	尚未参赛
+System_maincity_coupleAction_001	接受
+Energy_Rule_Title	亿奥斯能量奖励规则说明
+System_EntryCard_Switch_OpenCard	展开训练家照片
+System_EntryCard_Switch_CloseCard	收起训练家照片
+System_Badge_Mode_Help_005	关于收集奖励
+System_Badge_Mode_Help_006	1.收集并激活当前赛季的一整组徽章，可增加对战结束后获得的亿奥斯币和亿奥斯能量的获得量。\n2.银的徽章和金的徽章增加的会更多哦。
+System_FriendSearch_Switch_Tips_01	查看Nintendo Switch好友
+EntryCard_Follow_Tips_01	是否立即前往对方身边？
+EntryCard_Follow_Tips_02	正在前往对方所在位置
+System_Trainer_Profile_Help_Desc_17412_001	在训练家信息的画面可以编辑训练家照片，确认对战记录。\n\n【个人资料】：\n可确认或编辑训练家照片。\n在正面可以通过变更训练家的表情和姿势，或变更贴纸和头像框，制作独一无二的训练家照片。\n在背面可以设置自己擅长的位置或经常登录的时间段。\n另外，来看自己的训练家照片的玩家会显示在“我的访客”当中。\n\n【对战记录】：\n可查看已参加对战的数据。\n\n【常用宝可梦】：\n可以确认该训练家经常选择的宝可梦。\n\n【徽章】：\n可以确认该训练家的徽章收集情况。\n\n【集换心愿】：\n训练家们可以通过编辑心愿单，与好友进行徽章和持有物的交换。\n不管是徽章还是持有物，目前只能在好友之间交换。其中徽章只能同品质之间交换，持有物需要符合设定能力值才能进行交换。\n♦徽章：\n1.心愿编辑成功后，相关徽章会被预扣1个，但是若给出的是同样的徽章，不管建立多少个心愿单，都会只预扣1个徽章；\n2.心愿交换成功后，给出的徽章会在预扣列表中被扣除，其余心愿中若存在给出同样的徽章，该徽章会在其他心愿单中被移除；\n3.若心愿单中的所有可给出的徽章都被移除，则该心愿单会失效；\n♦持有物：\n1.心愿编辑成功后，相关持有物会被预扣掉，作为给出对象的持有物可以同时添加至多个不同的心愿单中，直至其被交换掉；\n2.交换持有物时，可以锁定至少1条至多2条能力值不发生变化，剩余未锁定的能力值在交换完成后会进行随机重新生成；\n3.单个持有物永久可交换的次数上限并没有限制，可任意交换；\n4.若心愿单中的所有可给出持有物都被移除，则心愿单会失效。\n\n【历史战绩】：\n可以确认历史赛季的对战信息。
+EntryCard_Follow_Tips_03	静音
+System_Jiesuan_Blacklist_Tips_01	添加失败，对方是您的平台好友
+System_Invite_Limit_Tips_001	需要再次邀请该训练家时，请在{0}秒后再次尝试
+HeldItem_Empty_Tips	暂未携带持有物
+System_Setting_Network_018	流畅
+System_Setting_Network_019	较弱
+System_Setting_Network_020	较差
+System_HeldItem_Attr_Name_21_001	妨碍抗性
+System_ChangeSkillStage_001	我方
+System_ChangeSkillStage_002	对方
+System_BattleRecord_NoPermissions_Tips_001	对方设置了查看权限。
+System_Camera_ButtonShow_NX	显示按键
+System_Camera_ButtonHide_NX	隐藏按键
+System_Setting_Network_021	台
+System_Entrycard_Errorcode_Tips_001	任务未完成，系统暂未开启
+System_Room_InviteTeamToooften	你已发出组队邀请，请在{0}秒后再次尝试。
+System_maincity_Action_008	目标训练家正在繁忙中
+System_maincity_interaction_013	{0}S
+System_History_Record_001	最高段位
+System_History_Record_002	胜
+System_Mode_TrainerLevelInufficient	您当前等级不足，无法加入到此房间所选玩法地图！
+System_Room_WarzonerankingUP_Tips	{0}秒之后自动关闭
+FriendSys_NoAcceptInvitationWithin5min	5分钟内不接受此训练家的动作邀请
+FriendSys_DualStuntInvite	训练家{0}向你发起了【{1}】的请求！
+interactive06b	放烟花
+interactive07b	放礼花
+System_QTE_Error_1	您当前正在进行其它操作，不能游玩街机。
+Battle_Map_Help_Tips_18176_001	训练家<color=#ffe159>6</color>级时，可与其他训练家进行匹配对战
+System_Team_InviteRefuseTips_002	对方拒绝了您的组队邀请，请{0}秒后再尝试。
+System_Team_JoinRefuseTips	对方拒绝了您的入队请求，请{0}秒后再尝试。
+System_Room_SwitchAeosTech	您并非房主，没有此操作权限！
+System_NXGuide_PressTips_A	按下<emoji=101>键继续
+System_NXGuide_PressTips_B	按下<emoji=102>键继续
+System_NXGuide_PressTips_L	按下<emoji=103>键继续
+System_NXGuide_PressTips_4	按下<emoji=104>键继续
+System_NXGuide_PressTips_5	按下<emoji=105>键继续
+System_NXGuide_PressTips_R	按下<emoji=106>键继续
+System_NXGuide_PressTips_7	按下<emoji=107>键继续
+System_NXGuide_PressTips_8	按下<emoji=108>键继续
+System_NXGuide_PressTips_X	按下<emoji=109>键继续
+System_NXGuide_PressTips_Y	按下<emoji=110>键继续
+System_NXGuide_PressTips_ZL	按下<emoji=111>键继续
+System_NXGuide_PressTips_ZR	按下<emoji=112>键继续
+System_NXGuide_PressTips_13	按下<emoji=113>键继续
+System_NXGuide_PressTips_14	按下<emoji=114>键继续
+System_NXGuide_PressTips_15	按下<emoji=115>键继续
+System_NXGuide_PressTips_16	按下<emoji=116>键继续
+System_Mode_Title_013	快使用招式将对手推（拉）进水旋涡！
+System_Mode_Title_014	抓取“硬币”就是抓住胜利！
+System_Proinfo_tittle_007	主题乐园
+System_Mode_Title_015	3分钟内获得最多彩蛋即可获胜！
+System_Mode_Title_016	组队收集50个彩蛋即可获胜！
+System_Mode_Title_017	多多收集宝可豆吧！
+System_Mode_Title_018	你追我赶，追赶[Name:PokemonName Idx="1" ]吧！
+System_Mode_Title_019	看谁捡的宝可方块多！
+System_Mode_Title_020	“乘风”前行，移动速度更快哟！
+System_Mode_Title_021	在粉红的花园中对战吧！
+System_Mode_Title_022	注意躲避”雪人炸弹”！
+NewbieDialogue_Championship_1	嘿！刚接到尔宾通知，紧张刺激的<color=#ffd061>主题积分赛</color>已经开放，快去对战中心了解下吧！
+NewbieDialogue_Championship_2	你来啦，万众期待的<color=#ffd061>主题积分赛</color>现已正式开放，跟随我的指示了解下吧！
+NewbieDialogue_Championship_3	欢迎来到<color=#ffd061>主题积分赛</color>，全新的<color=#ffd061>奖章段位</color>正等待您的挑战，您将获得与排位赛不一样的玩法体验！
+NewbieDialogue_Championship_6	在一次报名挑战中，您将进行最多<color=#ffd061>9场随机地图</color>比赛，取得<color=#ffd061>9场比赛胜利</color>或<color=#ffd061>活力值降为0</color>挑战都将结束，
+NewbieDialogue_Championship_6_1	接下来去了解下挑战的<color=#ffd061>奖励</color>吧，请<color=#ffd061>按下<emoji=109>键</color>继续。
+NewbieDialogue_Championship_7	每赢得一场比赛胜利，就能往<color=#ffd061>储存罐</color>里累积不同数额的奖励，<color=#ffd061>挑战结束时</color>，你将获得存储罐里所有的奖励。
+NewbieDialogue_Championship_7_1	对了，挑战中的<color=#ffd061>地图规则</color>也需要了解下，请<color=#ffd061>按下<emoji=104>键</color>继续。
+NewbieDialogue_Championship_8	一次挑战共分成<color=#ffd061>3个阶段</color>，每取得<color=#ffd061>3场胜利</color>会进入下一阶段，每个阶段的地图玩法会不一样。
+NewbieDialogue_Championship_9	随着挑战的推进，您还可以从<color=#ffd061>随机的徽章效果</color>中选择强化能力，结合喜爱的宝可梦构筑出最强战斗力！
+Newbie_NX_Footnote	选择
+System_EntryCard_TurnCard	点击训练家照片可翻转
+System_Team_SystemGuideBoot	对方正被尔宾引导中，暂时无法接受信息！
+System_maincity_interaction_001_NX	距离太远啦，走近点试试吧
+Newbie_Championship_1	点击这里进入了解奖励内容
+Newbie_Championship_2	点击这里进入了解地图规则
+System_MainCity_Tickle_Name	打招呼
+System_ChoiceHero_ExchangeHero_tips	NG
+System_maincity_interaction_014	解锁方式：与该宝可梦的牵绊值达到{0}（<color=#d74141>{1}</color>/{2}）
+System_Maininterface_FunctionEntrance01	特销
+System_Maininterface_FunctionEntrance02	能量中心
+System_Maininterface_FunctionEntrance03	首充
+System_Maininterface_FunctionEntrance04	宝可梦
+System_Maininterface_FunctionEntrance05	通行证
+System_Maininterface_FunctionEntrance06	排行
+System_Maininterface_FunctionEntrance07	好友
+System_Maininterface_FunctionEntrance08	更多
+System_Maininterface_FunctionEntrance09	社区
+System_Room_GameplayUnlocked	<color=#FF7E31>{0}</color>没有解锁此地图玩法，无法一起玩。
+System_Maininterface_FunctionEntrance10	回归
+System_Maincity_FormSwitch	改变外观
+System_Maincity_FormSwitchActivation	（未激活）
+OpsEvents_shop_Item_150457_001	宝可梦参赛证

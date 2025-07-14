@@ -1,0 +1,60 @@
+Map_opening_animation_1	收集10个{硬币，此处为硬币的图标}
+Map_opening_animation_2	打倒[Name:PokemonName Idx="1" ]或躲避追击即可获胜
+Map_opening_animation_3	转化所有宝可梦即可获胜
+Map_opening_animation_4	电量先达到300即可获胜
+Map_opening_animation_5	落到对面场上3次即可获胜
+Map_opening_animation_6	打倒对方20次
+Map_opening_animation_7	5分钟内 获得更多分数
+Map_opening_animation_8	扛住所有波次攻击即可获胜
+Map_opening_animation_9	合力对抗所有强敌
+Map_opening_animation_10	抢先达到300分吧
+Map_opening_animation_11	落到对面场上7次即可获胜
+Map_opening_animation_12	传走炸蛋争取胜利吧！
+Map_opening_animation_13	成为坚持到最后的队伍即可获胜
+Map_opening_animation_14	收集10个{硬币，此处为硬币的图标}
+Map_BattleRoyale_BattleNotify_1	10秒后将刮起沙尘暴！
+Map_BattleRoyale_BattleNotify_2	躲避！沙尘暴开始蔓延
+Map_NocD_BattleNotify_01	联合打倒
+Map_NocD_BattleNotify_02	联合交分
+Map_CM_BattleNotify_01	关键抢夺
+Map_CM_BattleNotify_02	完美妨碍
+Map_BR_BattleNotify_01	弹反
+Map_BR_BattleNotify_02	救援
+Map_TD_BattleNotify_01	获得同类科技
+Map_TD_BattleNotify_02	排名第一
+Map_MB_BattleNotify_01	炸倒
+Map_MB_BattleNotify_02	幸福蛋掏出了炸蛋
+Map_MB_BattleNotify_03	随机挑选了一位幸运儿
+Map_MB_BattleNotify_04	丢到了你的身上
+Map_MB_BattleNotify_05	新炸蛋已出现
+Map_MB_BattleNotify_06	剩余2人
+Map_BM_BattleNotify_01	阻止对方在橙色落点接[Name:PokemonName Idx="1" ]
+Map_BM_BattleNotify_02	接住飞往紫色落点的[Name:PokemonName Idx="1" ]
+Map_BM_BattleNotify_03	连续接球
+Map_BM_BattleNotify_04	干扰接球
+Map_BM_BattleNotify_05	影子分身！
+Map_BM_BattleNotify_06	我方得分
+Map_BM_BattleNotify_07	对方得分
+Map_BM_BattleNotify_08	决胜时刻
+Map_BM_BattleNotify_09	我方领先
+Map_BM_BattleNotify_10	对方领先
+Map_SB_BattleNotify_01	最终时刻
+Map_SB_BattleNotify_02	连续卷入
+Map_SB_BattleNotify_03	击碎雪球
+Map_AM_BattleNotify_01	受超能力扰动，城市电力短暂受损
+Map_AM_BattleNotify_02	未转化宝可梦移速上升
+Map_AM_BattleNotify_03	转化所有宝可梦！
+Map_AM_BattleNotify_04	躲避[Name:PokemonName Idx="1" ]直到时间结束！
+Map_AM_BattleNotify_05	加入[Name:PokemonName Idx="1" ]阵营
+Map_AM_BattleNotify_06	一起转化剩余宝可梦
+Map_AM_BattleNotify_07	[Name:PokemonName Idx="1" ]阵营+1
+Map_AM_BattleNotify_08	宝可梦被转化为[Name:PokemonName Idx="1" ]阵营！
+Map_AM_Tips_01	集结招式等待时间-30%
+Map_AM_team_name_01	[Name:PokemonName Idx="1" ]阵营
+Map_AM_team_name_02	训练家
+Map_CTF_BattleNotify_01	前往中间区域获得x3收益
+Map_GR_BattleNotify_01	全体移速、伤害大幅提升！
+Map_GR_BattleNotify_02	我方倒计时
+Map_GR_BattleNotify_03	对方倒计时
+Map_GR_BattleNotify_04	关键打倒
+Map_SettlementResult_01	平局

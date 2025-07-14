@@ -1,4 +1,4 @@
-BattlePass_Name_9778_001	对战通行证第9季：【乐队风格[Name:PokemonName Idx="1" ]】
+BattlePass_Name_9778_001	对战通行证赛季9：乐队风格[Name:PokemonName Idx="1" ]
 OpsEvents_Banner_Title_9840_001	乐队风格
 OpsEvents_Banner_Title_9841_001	摇滚风格
 OpsEvents_Banner_Title_9843_001	和服风格
@@ -7,85 +7,85 @@ OpsEvents_Banner_Title_9847_001	伯爵风格
 Avatar_Frame_Source_Desc_Common_9848_001	随乐队风格[Name:PokemonName Idx="1" ]获得
 Avatar_Frame_Source_Desc_Common_9849_001	随摇滚风格[Name:PokemonName Idx="1" ]获得
 BattlePass_Shop_Name_9867_001	兑换所
-OpsEvents_Shop_Name_9868_001	1周年特别折扣商店
-OpsEvents_Shop_Event_Tab_9869_001	折扣{0}%
-OpsEvents_Shop_Event_Tab_9869_002	折扣<size=110>{0}</size><size=56>%</size>
-OpsEvents_Shop_Event_Tips_9870_001	选择喜欢的气球，获得折扣券吧！
-OpsEvents_Shop_Event_Btn_9871_001	戳破
-OpsEvents_Shop_Event_Tips_9872_001	太棒了，获得了折扣券！
+OpsEvents_Shop_Name_9868_001	神秘商店
+OpsEvents_Shop_Event_Tab_9869_001	-{0}%
+OpsEvents_Shop_Event_Tab_9869_002	-<size=110>{0}</size><size=56>%</size>
+OpsEvents_Shop_Event_Tips_9870_001	选择任意气球，获得你的幸运折扣
+OpsEvents_Shop_Event_Btn_9871_001	戳破它
+OpsEvents_Shop_Event_Tips_9872_001	获得专属幸运折扣
 OpsEvents_Shop_Event_Tips_9873_001	获得了1周年特别折扣商店的折扣券！
 OpsEvents_Shop_Event_Tips_9873_003	获得了周年特别折扣商店的折扣券！
-OpsEvents_Shop_Event_Tips_9873_002	获得了冬季促销商店的折扣券！
-OpsEvents_Shop_Event_Tips_9874_001	能免费获得折扣券哦，千万别错过！
-OpsEvents_Shop_Event_Limit_9875_001	购买数：{0}/{1}
-OpsEvents_Shop_Rewards_Title_9928_001	支援徽章
-OpsEvents_Shop_Rewards_Title_9929_001	训练家时装
-OpsEvents_Task_Title_9930_001	集结冲段位
-OpsEvents_Task_Desc_9931_001	组队参加[Name:ModeName Idx="1" ]吧！\n可额外获得活跃点数作为集结冲段位奖励哦。
-OpsEvents_Task_Bonus_Desc_9932_001	集结冲段位奖励：\n还可获得{0}/{1}次
-OpsEvents_Task_Bonus_Desc_9933_001	集结冲段位奖励：\n今天还可获得{0}/{1}次
-OpsEvents_Task_Bonus_Desc_9934_001	集结冲段位奖励：+{0}
-OpsEvents_Task_Rule_9935_001	在活动期间内，2名及以上的训练家进入[Name:ModeName Idx="1" ]的同一大厅，即可在对战结束后额外获得活跃点数作为“集结冲段位奖励”。\n\n可额外获得的活跃点数会随训练家的段位而有所不同。但若有被视为放置对战的行为，则无法获得奖励。此外，每位训练家每天最多可获得{0}次奖励。\n\n大师段位的训练家不会获得活跃点数，因此不适用本活动。但不妨以自身的实力，帮助其他想要获得集结冲段位奖励的训练家吧！
-OpsEvents_Task_Bonus_Tips_9945_001	本次活动旨在支援尚未达到大师段位的训练家获得活跃点数。\n有许多训练家在大厅等候，期待和已达到大师段位的你组队哦！现在马上前去对战吧！
-OpsEvents_Task_Title_9947_001	集结冲段位奖励
-OpsEvents_Task_Bonus_Tips_9957_001	集结冲段位奖励的获得次数\n已达到今天的上限。
-OpsEvents_Task_Title_10040_001	7天登录奖励包
-OpsEvents_Task_Title_10040_002	7天登录奖励包
-OpsEvents_Task_Subtitle_10041_001	用{0}个宝石购买{1}天登录奖励包，
-OpsEvents_Task_Subtitle_10042_001	在{0}天之内完成目标登录天数，向获得所有礼物的目标迈进！
-OpsEvents_Purchase_Tips_10043_001	确定要购买登录奖励包吗？
-OpsEvents_Banner_Tips_10044_001	不再显示。
-OpsEvents_Event_Rule_10045_001	・{5}天登录奖励包可在{0}月{1}日至{2}月{3}日期间，以{4}个宝石购买。\n\n・{6}天登录奖励包的有效期为从购买日开始的{7}天。在期限内累计登录{8}天，就能领取所有礼物。\n\n・超过有效期后将无法领取礼物，请注意不要忘记领取。
-OpsEvents_Item_Name_10302_001	特别贴纸（WCS）
-OpsEvents_Item_Name_10305_001	电子服自选盒
-OpsEvents_Item_Desc_10306_001	可从礼盒中任选{0}件喜欢的电子服。
-OpsEvents_Banner_Title_10314_001	支援徽章登场！
-OpsEvents_Banner_Desc_10315_001	来收集支援徽章吧！
-OpsEvents_Event_Title_10316_001	透心凉冰伊布大挑战
+OpsEvents_Shop_Event_Tips_9873_002	我在幸运商店的折扣
+OpsEvents_Shop_Event_Tips_9874_001	快来免费抽取你的折扣吧
+OpsEvents_Shop_Event_Limit_9875_001	限购数量：{0}/{1}
+OpsEvents_Shop_Rewards_Title_9928_001	徽章奖池
+OpsEvents_Shop_Rewards_Title_9929_001	时装奖池
+OpsEvents_Task_Title_9930_001	组队排位冲冲冲
+OpsEvents_Task_Desc_9931_001	组队参与[Name:ModeName Idx="1" ]，获取额外的活跃点数。
+OpsEvents_Task_Bonus_Desc_9932_001	集结冲段位奖励：待获得{0}/{1}次
+OpsEvents_Task_Bonus_Desc_9933_001	今天的集结冲段位奖励：待获得{0}/{1}次
+OpsEvents_Task_Bonus_Desc_9934_001	组队排位奖励：+{0}
+OpsEvents_Task_Rule_9935_001	在活动期间，当两名以上玩家进入同一[Name:ModeName Idx="1" ]大厅时，会自动激活“组队排位奖励”效果。\n\n当“组队排位奖励”效果被激活时，如果在对战中未放置对战，则可以在原有活跃点数的基础上，获得额外的活跃点数。如果在对局中放置对战，则无法获得额外的活跃点数。\n\n每位玩家每天最多享受{0}次“组队排位奖励”效果。“组队排位奖励”效果的次数按玩家独立计算，相互不影响。\n\n根据玩家目前段位的不同，每场结束后可获取的额外的活跃点数也会不同。\n\n由于大师段位中没有活跃点数，大师段位的玩家无法获取额外活跃点数奖励，但仍可以协助其他玩家组队共同激活“组队排位奖励”效果。
+OpsEvents_Task_Bonus_Tips_9945_001	恭喜，您已到达大师段位！您依然可以协助其他玩家激活“组队排位奖励”效果。
+OpsEvents_Task_Title_9947_001	组队排位奖励
+OpsEvents_Task_Bonus_Tips_9957_001	今日组队排位奖励次数已用完
+OpsEvents_Task_Title_10040_001	七日登录礼
+OpsEvents_Task_Title_10040_002	七日登录礼
+OpsEvents_Task_Subtitle_10041_001	支付{0}宝石可解锁{1}天登录礼
+OpsEvents_Task_Subtitle_10042_001	在{0}天内完成登录任务可领取所有奖励
+OpsEvents_Purchase_Tips_10043_001	确定要购买登录礼包吗？
+OpsEvents_Banner_Tips_10044_001	活动期间不再提示
+OpsEvents_Event_Rule_10045_001	1、活动激活时间：{0}月{1}日-{2}月{3}日，训练家在活动界面消耗{4}宝石即可开启{5}天登录礼活动；\n2、活动领奖时间为激活{6}天登录礼的{7}天内，训练家只需要在活动期间累计登录{8}天即可领取全部奖励；\n3、活动下线后，未领取的奖励将消失，请训练家们记得及时领取奖励。
+OpsEvents_Item_Name_10302_001	特殊贴纸（WCS）
+OpsEvents_Item_Name_10305_001	电子服自选礼盒
+OpsEvents_Item_Desc_10306_001	使用后，可从礼盒中任意选择{0}个电子服。
+OpsEvents_Banner_Title_10314_001	徽章系统上线
+OpsEvents_Banner_Desc_10315_001	多多收集徽章吧！
+OpsEvents_Event_Title_10316_001	感谢祭活跃福利
 OpsEvents_Item_Name_10317_001	任务积分
-OpsEvents_Item_Desc_10318_001	收集任务积分，获得报酬吧！
-OpsEvents_Event_Desc_10319_001	完成每日任务来收集任务积分，即可获得报酬哦。
-OpsEvents_Event_Desc_10320_001	距离挑战开始还剩{0}天
+OpsEvents_Item_Desc_10318_001	提升任务积分可以解锁奖励
+OpsEvents_Event_Desc_10319_001	每日完成任务获得任务积分，累计更多任务积分可领取奖励。
+OpsEvents_Event_Desc_10320_001	距离周年庆开启还有：{0}天
 OpsEvents_Item_Name_10322_001	特别T恤（WCS）
 OpsEvents_Review_Entrance_10366_001	宝可梦大集结周年回顾
-OpsEvents_Review_DataType_10367_001	选择次数最多的\n宝可梦
+OpsEvents_Review_DataType_10367_001	使用场次最多
 OpsEvents_Review_DataType_10369_001	最高段位
-OpsEvents_Review_DataType_10370_001	最高连胜次数
+OpsEvents_Review_DataType_10370_001	最高连胜场数
 OpsEvents_Review_DataType_10372_001	累计得分
-OpsEvents_Review_Points_10373_001	{0}
-OpsEvents_Review_Share_Tips_10374_001	分享以获得报酬吧！
-OpsEvents_Review_Share_Content_10375_001	热烈庆祝1周年，感谢有您同行！敬请期待在亿奥斯岛更加精彩的生活！
-OpsEvents_Task_Desc_10376_001	参加{0}场排位赛可获得报酬\n（每周重置）
-OpsEvents_Event_Desc_10377_001	可获得报酬的\n剩余对战次数
-OpsEvents_Event_Title_10378_001	集结冲段位！
-OpsEvents_Event_Title_10380_001	周年庆礼物
-OpsEvents_Event_Title_10381_001	每日任务
-OpsEvents_Event_Title_10382_001	每周排位赛挑战
-OpsEvents_Event_Desc_10384_001	每天登录时可领取当天的礼盒。
-OpsEvents_Event_Title_10385_001	周年庆蛋糕大挑战
+OpsEvents_Review_Points_10373_001	{0}分_Points
+OpsEvents_Review_Share_Tips_10374_001	分享周年海报，领取奖励。
+OpsEvents_Review_Share_Content_10375_001	亿奥斯岛因你而精彩，期待与你度过更多的美好时光。
+OpsEvents_Task_Desc_10376_001	通过{0}次排位赛获得报酬（每周重置）
+OpsEvents_Event_Desc_10377_001	剩余奖励次数
+OpsEvents_Event_Title_10378_001	感谢祭排位任务
+OpsEvents_Event_Title_10380_001	感谢祭礼盒
+OpsEvents_Event_Title_10381_001	感谢祭每日任务
+OpsEvents_Event_Title_10382_001	感谢祭周对战任务
+OpsEvents_Event_Desc_10384_001	每日登录可以开启礼盒
+OpsEvents_Event_Title_10385_001	感谢祭大蛋糕
 OpsEvents_Item_Name_10386_001	奶油
-OpsEvents_Item_Desc_10387_001	收集奶油，获得报酬吧！
-OpsEvents_Event_Desc_10388_001	完成任务来收集奶油吧！\n收集奶油不但能得到报酬，每当收集够一定数量，蛋糕还会变高哦！\n不断挑战任务，制作豪华的蛋糕吧！
+OpsEvents_Item_Desc_10387_001	获得更多奶油可以解锁奖励
+OpsEvents_Event_Desc_10388_001	完成任务收集奶油，收集更多奶油可以解锁奖励；收集到一定奶油数量后，可以增加感谢祭蛋糕层数。
 OpsEvents_Event_Title_11467_001	[Name:ModeName Idx="1" ]挑战任务
-OpsEvents_Event_Desc_11468_Common_001	参加{0}次[Name:ModeName Idx="1" ]
-OpsEvents_Event_Desc_11471_001	[Name:ModeName Idx="1" ]热烈举办中！
-OpsEvents_Event_Title_11512_001	亿奥斯岛即将迎来新的宝可梦……
-OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ]即将来到亿奥斯岛！
-OpsEvents_Event_Notice_11514_001	{0}天后登场
-OpsEvents_Event_Subtitle_11516_001	下一只参战的\n宝可梦是……？
-OpsEvents_Event_Tips_11577_001	请将游戏更新到最新版本。
-OpsEvents_Event_Tips_11577_002	今天游戏更新后在商店登场。
-OpsEvents_Event_Title_11578_001	1周年纪念特别礼物
-OpsEvents_Review_Share_Desc_11580_001	从<color=#fff721>{0}</color>件电子服中任选{1}件吧！
-OpsEvents_Banner_Title_11583_001	集结参赛证\n特别促销
-OpsEvents_Banner_Title_11584_001	来看看特惠中的集结参赛证吧！
-OpsEvents_Event_Title_11684_001	冰伊布即将登场！
-OpsEvents_Event_Desc_11925_001	打开并查看礼物
-OpsEvents_Event_Desc_11926_001	周年庆礼物
-OpsEvents_Event_Title_11936_001	能量加速罐\n获得活动
-OpsEvents_Event_Title_11963_001	周年庆广场
-OpsEvents_Event_Desc_11991_001	在活动期间达成指定的登录天数，即可获得能量加速罐哦！
-OpsEvents_Event_Title_11992_001	额外能量罐\n发放活动
-OpsEvents_Event_Desc_11993_001	累计登录{0}天（每周重置）
-OpsEvents_Event_Desc_11994_001	在活动期间每周累计登录{0}天，即可获得额外能量罐哦！
-OpsEvents_Banner_Desc_11988_001	为纪念1周年，特别的电子服以及为大师段位的训练家准备的特别道具登场！
+OpsEvents_Event_Desc_11468_Common_001	参与{0}场[Name:ModeName Idx="1" ]
+OpsEvents_Event_Desc_11471_001	限时开放[Name:ModeName Idx="1" ]！
+OpsEvents_Event_Title_11512_001	即将登场的宝可梦是……
+OpsEvents_Event_Title_11513_Common_001	[Name:PokemonName Idx="1" ]登场！
+OpsEvents_Event_Notice_11514_001	倒计时{0}天
+OpsEvents_Event_Subtitle_11516_001	下一只登场的宝可梦是？
+OpsEvents_Event_Tips_11577_001	游戏更新后上线
+OpsEvents_Event_Tips_11577_002	今日游戏更新后上架商城
+OpsEvents_Event_Title_11578_001	1周年纪念特别赠礼
+OpsEvents_Review_Share_Desc_11580_001	电子服<color=#fff721>{0}</color>选{1}
+OpsEvents_Banner_Title_11583_001	集结参赛证折扣促销
+OpsEvents_Banner_Title_11584_001	部分集结参赛证打折贩卖中
+OpsEvents_Event_Title_11684_001	感谢祭
+OpsEvents_Event_Desc_11925_001	打开礼盒查看礼物 
+OpsEvents_Event_Desc_11926_001	周年福利
+OpsEvents_Event_Title_11936_001	能量加速罐获取活动
+OpsEvents_Event_Title_11963_001	纪念日广场
+OpsEvents_Event_Desc_11991_001	活动期间，完成累计登录任务即可领取能量加速罐。
+OpsEvents_Event_Title_11992_001	额外能量罐发放活动
+OpsEvents_Event_Desc_11993_001	登录{0}天（每周重置）
+OpsEvents_Event_Desc_11994_001	活动期间，每周登录{0}天即可领取额外能量罐。
+OpsEvents_Banner_Desc_11988_001	我们为1周年庆典准备了特别设计的电子服和大师段位特别道具。

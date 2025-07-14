@@ -1,40 +1,40 @@
-OpsEvents_Event_Title_14982_001	WCS高排名队伍预测活动
-OpsEvents_Event_Title_14984_001	预测正确报酬
-OpsEvents_Event_Title_14985_001	预测
-OpsEvents_Event_Desc_14986_001	预测正确可获得豪华报酬！
-OpsEvents_Event_Desc_14988_001	距离预测期间结束还剩：
-OpsEvents_Event_Btn_14989_001	预测
-OpsEvents_Event_Desc_14990_001	距离公布中奖结果还剩：
+OpsEvents_Event_Title_14982_001	WCS赛事预测活动
+OpsEvents_Event_Title_14984_001	预测豪礼
+OpsEvents_Event_Title_14985_001	赛事预测
+OpsEvents_Event_Desc_14986_001	参与预测，有机会获得以下豪礼！
+OpsEvents_Event_Desc_14988_001	预测倒计时：
+OpsEvents_Event_Btn_14989_001	前往预测
+OpsEvents_Event_Desc_14990_001	开奖倒计时：
 OpsEvents_Event_Btn_14991_001	查看我的预测
-OpsEvents_Event_Rule_Btn_14992_001	得分规则
+OpsEvents_Event_Rule_Btn_14992_001	积分规则
 OpsEvents_Event_Rule_Btn_14993_001	队伍介绍
-OpsEvents_Event_Title_14994_001	预测前3名吧
+OpsEvents_Event_Title_14994_001	敬请期待_WCS
 OpsEvents_Event_Title_14995_001	我的预测
-OpsEvents_Event_Desc_14996_001	得分会在世界大赛结束后根据正确预测的数量获得。
-OpsEvents_Event_Title_14997_001	公布结果
-OpsEvents_Event_Tips_14998_001	恭喜您！超过了<color=#fdff41>{0}%</color>以上的训练家！
-OpsEvents_Event_Result_Title_14999_001	前3名预测正确
-OpsEvents_Event_Result_Title_15000_001	排名预测正确
+OpsEvents_Event_Desc_14996_001	积分在赛事结果公示后，根据预测结果获取。
+OpsEvents_Event_Title_14997_001	结果公布
+OpsEvents_Event_Tips_14998_001	恭喜超过了<color=#fdff41>{0}</color>的玩家
+OpsEvents_Event_Result_Title_14999_001	范围正确
+OpsEvents_Event_Result_Title_15000_001	名次正确
 OpsEvents_Event_Result_Title_15001_001	预测错误
-OpsEvents_Event_Rewards_Desc_15003_001	根据预测获得的得分，可领取以下报酬。
-OpsEvents_Event_Score_Desc_15004_001	{0}分
+OpsEvents_Event_Rewards_Desc_15003_001	根据竞猜积分，可获得不同奖励。
+OpsEvents_Event_Score_Desc_15004_001	{0}分_WCS
 OpsEvents_Event_Title_15005_001	队伍详情
-OpsEvents_Event_Rules_Title_15006_001	前3名预测正确<color=#fffa6b>+{0}</color>分
-OpsEvents_Event_Rules_Desc_15007_001	若预测的队伍进入前3名，则每1支队伍可获得{0}分。
-OpsEvents_Event_Rules_Desc_15008_001	若预测的队伍全部进入前3名，则可获得{0}分。
-OpsEvents_Event_Rules_Title_15009_001	排名预测正确<color=#fffa6b>+{0}</color>分
-OpsEvents_Event_Rules_Desc_15010_001	若预测的排名正确，则每1支队伍可追加获得{0}分。
-OpsEvents_Event_Rules_Desc_15011_001	若预测的排名全部正确，则可追加获得{0}分。
-OpsEvents_Event_Rules_Desc_15012_001	若预测的前3名队伍和这3支队伍的最终排名全部正确，则可获得{0}分！
-OpsEvents_Event_Rewards_Title_15013_001	获得的报酬
-OpsEvents_Event_Result_Btn_15014_001	确认结果
-OpsEvents_Event_Title_15016_001	选择队伍
-OpsEvents_Event_Tips_15017_001	预测期间已结束。请等待公布结果。
-OpsEvents_Event_Error_Tips_15020_001	预测期间已结束
-OpsEvents_Event_Error_Tips_15021_001	队伍编码不存在
-OpsEvents_Event_Error_Tips_15022_001	现在不是报酬的领取期间。
-OpsEvents_Event_Error_Tips_15023_001	已领取过报酬。
-OpsEvents_Event_Error_Tips_15024_001	队伍成员列表读取失败。
+OpsEvents_Event_Rules_Title_15006_001	范围正确<color=#fffa6b>+{0}</color>分
+OpsEvents_Event_Rules_Desc_15007_001	每预测正确一支队伍入围三强，可得{0}分
+OpsEvents_Event_Rules_Desc_15008_001	预测正确全部三强入围队伍，可得{0}分
+OpsEvents_Event_Rules_Title_15009_001	名次正确<color=#fffa6b>+{0}</color>分
+OpsEvents_Event_Rules_Desc_15010_001	每预测正确一支队伍的最终名次，可得{0}分
+OpsEvents_Event_Rules_Desc_15011_001	预测正确全部三强队伍的最终名次，可得{0}分
+OpsEvents_Event_Rules_Desc_15012_001	预测正确全部三强队伍及其具体名次，可得{0}分！
+OpsEvents_Event_Rewards_Title_15013_001	我的奖励
+OpsEvents_Event_Result_Btn_15014_001	查看结果
+OpsEvents_Event_Title_15016_001	队伍选择
+OpsEvents_Event_Tips_15017_001	预测已截止，请等待开奖。
+OpsEvents_Event_Error_Tips_15020_001	WCS赛事预测不在预测期
+OpsEvents_Event_Error_Tips_15021_001	WCS赛事预测的队伍id不存在
+OpsEvents_Event_Error_Tips_15022_001	WCS赛事预测不在开奖待领期
+OpsEvents_Event_Error_Tips_15023_001	WCS赛事预测重复领奖
+OpsEvents_Event_Error_Tips_15024_001	WCS赛事预测获取队伍成员列表失败
 OpsEvents_Event_Region_15026_001	Japan
 OpsEvents_Event_Region_15027_001	Korea
 OpsEvents_Event_Region_15028_001	Asia Pacific - East
@@ -47,57 +47,63 @@ OpsEvents_Event_Region_15034_001	Latin America - South
 OpsEvents_Event_Region_15035_001	North America
 OpsEvents_Event_Region_15036_001	Oceania
 OpsEvents_WCS_Team_Label_15513_001	未选择
-OpsEvents_Event_Title_15521_001	船长活动
-OpsEvents_Event_Title_15522_001	船长登录奖励
-OpsEvents_Event_Title_15523_001	船长挑战任务
-OpsEvents_Event_Title_15524_001	船长挑战活动
-Pkm_Suit_Name_15525_Common_001	租用电子服“船长风格[Name:PokemonName Idx="1" ]（{0}天）”
-Pkm_Suit_Desc_15526_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（船长风格）{0}天。
-OpsEvents_Rewards_Claim_Reminder_15530_001	生成并保存2周年回顾来获得奖励。
-OpsEvents_Rewards_Claim_Reminder_15531_001	生成并分享2周年回顾来获得奖励。
-OpsEvents_Rewards_Claim_Reminder_15532_001	保存2周年回顾来获得奖励。
-OpsEvents_Data_Review_Badge_15806_001	收集到的支援徽章
+OpsEvents_Event_Title_15521_001	海盗主题活动
+OpsEvents_Event_Title_15522_001	海盗主题登陆
+OpsEvents_Event_Title_15523_001	海盗主题挑战活动
+OpsEvents_Event_Title_15524_001	海盗主题对战活动
+Pkm_Suit_Name_15525_Common_001	租用电子服-船长风格[Name:PokemonName Idx="1" ]（{0}日）
+Pkm_Suit_Desc_15526_Common_001	使用后的{0}日内可以获得船长风格[Name:PokemonName Idx="1" ]的使用资格。
+OpsEvents_Rewards_Claim_Reminder_15530_001	生成并保存周年记录，领取奖励。
+OpsEvents_Rewards_Claim_Reminder_15531_001	生成并分享周年记录，领取奖励。
+OpsEvents_Rewards_Claim_Reminder_15532_001	保存周年海报，领取奖励。
+OpsEvents_Data_Review_Badge_15806_001	已拥有徽章
 Pkm_Evolve_Change_Btn_15533_001	超级进化
-Pkm_Evolve_Desc_15534_001	[Name:PokemonName Idx="1" ]的超级计量槽全满时，会在一段时间内变为超级进化的样子。
+Pkm_Evolve_Desc_15534_001	[Name:PokemonName Idx="1" ]能量满后，将超级进化。
 Pkm_Name_15543_001	超级[Name:PokemonName Idx="1" ]X
 Pkm_Name_15544_001	超级[Name:PokemonName Idx="1" ]Y
-Pkm_Skill_Desc_15593_001	变为超级进化的样子时会强化普通攻击的效果。
-Pkm_Skill_Routine_Desc_15535_001	到达<color=red>等级{0}</color>时可学习此招式。使用集结招式后会切换为另一个招式。
-Pkm_Skill_Routine_Desc_15538_001	到达<color=red>等级{0}</color>时可学习集结招式。使用集结招式后会切换基础招式。
-Pkm_Skill_Guide_Desc_15539_001	可学习火焰踢。使用集结招式后会切换为另一个招式。
-Pkm_Skill_Guide_Desc_15540_001	可学习过热。使用集结招式后会切换为另一个招式。
-Pkm_Skill_Guide_Desc_15541_001	可学习集结招式。使用集结招式后会切换基础招式。
-System_Return_Rewards_Label_15807_001	宝石购买特典
-System_Return_Rewards_Label_15808_001	特别的宝石折扣
-System_Return_Rewards_Btn_15809_001	查看
-System_Return_Rewards_Title_15810_001	宝石购买特典
-System_Return_Shop_Btn_15811_001	前往购买宝石
-System_Return_Rewards_Desc_15812_001	购买{0}以上，即可获得宝石购买特典！
-System_Return_Shop_Item_Label_15813_001	喜迎回归促销
-System_Return_Lobby_Reminder_15814_001	特别出售进行中
-OpsEvents_Event_Name_15397_001	特别新手促销
-OpsEvents_Event_Title_15398_001	时装新手促销
-OpsEvents_Event_Title_15399_001	集结参赛证新手促销
-OpsEvents_Event_Title_15400_001	电子服新手促销
-OpsEvents_Event_Desc_15401_001	从5张集结参赛证中选择1张
-OpsEvents_Event_Desc_15402_001	可使用60个宝石购买的集结参赛证\n（剩余{0}/{1}）
-OpsEvents_Shop_Purchase_Reminder_15403_001	{0}现正特惠中。要去查看吗？
-OpsEvents_Shop_Purchase_Btn_15405_001	移动到促销画面
-OpsEvents_Event_Desc_15406_001	正在进行只有新创建账号的新手训练家才可使用的特别新手促销。在促销期间，指定时装有折扣。\n促销会在创建账号14天后结束。
-OpsEvents_Event_Desc_15407_001	正在进行只有新创建账号的新手训练家才可使用的特别新手促销。在促销期间，可使用60个宝石从5张指定的集结参赛证中购买1张。\n促销会在创建账号14天后结束。
-OpsEvents_Event_Desc_15408_001	正在进行只有新创建账号的新手训练家才可使用的特别新手促销。在促销期间，训练家最初选择的宝可梦的特定电子服有折扣。\n促销会在创建账号14天后结束。
-OpsEvents_Event_Title_15409_001	[Name:PokemonName Idx="1" ]登场纪念
-OpsEvents_Event_Desc_15410_001	超梦的结晶洞窟挑战
-OpsEvents_Shop_Title_15411_001	结晶洞窟兑换所
+Pkm_Skill_Desc_15593_001	宝可梦超级进化后，普通攻击的效果将发生变化。
+Pkm_Skill_Routine_Desc_15535_001	到达<color=red>等级{0}</color>时，可学习此招式。使用集结招式后可以在两招式间切换。
+Pkm_Skill_Routine_Desc_15538_001	到达<color=red>等级{0}</color>时，可学习集结招式。使用集结招式后切换基础招式。
+Pkm_Skill_Guide_Desc_15539_001	可学习火焰踢。使用集结招式后可以在两招式间切换。
+Pkm_Skill_Guide_Desc_15540_001	可学习过热。使用集结招式后可以在两招式间切换。
+Pkm_Skill_Guide_Desc_15541_001	可学习集结招式。使用集结招式后切换基础招式。
+System_Return_Rewards_Label_15807_001	充值福利
+System_Return_Rewards_Label_15808_001	专属充值福利
+System_Return_Rewards_Btn_15809_001	立刻前往
+System_Return_Rewards_Title_15810_001	回流折扣
+System_Return_Shop_Btn_15811_001	马上充值
+System_Return_Rewards_Desc_15812_001	充值满{0}即可领取专属充值福利！
+System_Return_Shop_Item_Label_15813_001	回流折扣
+System_Return_Lobby_Reminder_15814_001	专属折扣活动进行中
+OpsEvents_Event_Name_15397_001	新人福利特惠
+OpsEvents_Event_Title_15398_001	训练家时装新手特惠活动
+OpsEvents_Event_Title_15399_001	宝可梦参赛证新手特惠活动
+OpsEvents_Event_Title_15400_001	电子服新手特惠活动
+OpsEvents_Event_Desc_15401_001	集结参赛证5选1
+OpsEvents_Event_Desc_15402_001	60宝石购买集结参赛证（剩余{0}/{1}）
+OpsEvents_Shop_Purchase_Reminder_15403_001	{0}正在活动中心中进行打折售卖，是否前往？
+OpsEvents_Shop_Purchase_Btn_15405_001	前往购买
+OpsEvents_Event_Desc_15406_001	新玩家在活动开启的14天内，会限时开启新手特惠活动。\n活动期间，玩家可以享受训练家时装特惠。\n玩家注册满14天后，活动结束。
+OpsEvents_Event_Desc_15407_001	新玩家在活动开启的14天内，会限时开启新手特惠活动。\n活动期间，玩家可以花费60宝石购买一张宝可梦集结参赛证。\n玩家注册满14天后，活动结束。
+OpsEvents_Event_Desc_15408_001	新玩家在活动开启的14天内，会限时开启新手特惠活动。\n活动期间，根据玩家所选择的新手宝可梦，可以享受对应的电子服特惠活动。\n玩家注册满14天后，活动结束。
+OpsEvents_Event_Title_15409_001	[Name:PokemonName Idx="1" ]来袭
+OpsEvents_Event_Desc_15410_001	洞窟大冒险，寻找[Name:PokemonName Idx="1" ]踪迹
+OpsEvents_Shop_Title_15411_001	[Name:PokemonName Idx="1" ]兑换所
 OpsEvents_Item_Name_15412_001	结晶洞窟币X
-OpsEvents_Task_Btn_15413_001	完成地图
-OpsEvents_Task_Desc_15414_001	要立即完成地图，获得以下报酬吗？
-OpsEvents_Task_Confirm_15415_001	确定要消耗{0}个宝石来完成地图吗？
+OpsEvents_Task_Btn_15413_001	前往终点
+OpsEvents_Task_Desc_15414_001	直接通往终点，获得奖励
+OpsEvents_Task_Confirm_15415_001	确定使用{0}前往终点吗？
 OpsEvents_Task_Routine_15416_001	路线1
 OpsEvents_Task_Routine_15417_001	路线2
-OpsEvents_Task_Rewards_Desc_15418_001	到达终点即可获得报酬。
-OpsEvents_Task_Rewards_Desc_15419_001	到达终点即可随机获得报酬。
-OpsEvents_Task_Complete_Tips_15420_001	已完成地图！\n移动到下一张地图。
-Pkm_Name_15864_001	[Name:PokemonName Idx="1" ]
-Pkm_Name_15865_001	[Name:PokemonName Idx="1" ]
-System_Return_Benefits_Desc_16154_001	在回归训练家特典适用期间，可免费体验部分集结参赛证和电子服。
+OpsEvents_Task_Rewards_Desc_15418_001	到达终点可获得报酬
+OpsEvents_Task_Rewards_Desc_15419_001	到达终点可获得随机一份报酬
+OpsEvents_Task_Complete_Tips_15420_001	恭喜抵达终点
+Pkm_Name_15864_001	[Name:PokemonName Idx="1" ]（X）
+Pkm_Name_15865_001	[Name:PokemonName Idx="1" ]（Y）
+System_Return_Benefits_Desc_16154_001	活动期间，回流玩家获得宝可梦、电子服体验资格
+Announcement_Version_Update_17192_001	地图：“防卫！宝可梦大危机”将在7月21日首次开启！！\n-训练家需要在迎击一波又一波野生宝可梦攻击的同时，保护守卫目标不被打倒。\n-比赛获得的守卫点数可以兑换在该地图中亿奥斯发射器的强化增益状态，努力让宝可梦变得更强吧！\n-超级难度成绩优异的训练家们，可登上“防卫！宝可梦大危机”的排行榜！！
+Announcement_Version_Update_17193_001	新资源上线：\n技能特效拓展包正式上架，装备在对应电子服上后可以使宝可梦技能出现新的特效。前往奖品机系统获取吧！
+Announcement_Version_Update_17194_001	周年庆特别福利（7月21日~8月31日）：\n活动期间每天可免费领取10个限定球，一共可以领取100个限定球，领取后记得当天在奖品机系统及时使用哦，祝训练家们都能投中心仪的奖品！
+Announcement_Version_Update_17195_001	超梦X正式登陆亿奥斯岛：\n超梦特别活动正式开始！每天扔出骰子，完成任务进行洞窟挑战，收集超梦代币，直接兑换超梦X的集结参赛证吧！
+Announcement_Version_Update_17196_001	周年神秘商店盛大开幕：\n超多商品上架，附带满满的优质折扣，快来抽取你的幸运折扣吧！
+Announcement_Version_Update_17197_001	周年宝石折扣开启：\n专属两档独家面额，每日限购1次，机会难得不要错过！

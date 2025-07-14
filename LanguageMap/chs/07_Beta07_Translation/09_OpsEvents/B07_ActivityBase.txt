@@ -1,8 +1,8 @@
-OpsEvents_Event_Title_11804_001	发现[Name:MapName Idx="1" ]！
-OpsEvents_Task_Name_11805_001	媞亚古币
-OpsEvents_Task_Name_11806_001	媞亚苍空遗迹每日任务
-OpsEvents_Task_Name_11807_001	媞亚苍空遗迹挑战
-OpsEvents_Task_Name_11809_001	媞亚苍空遗迹\n挑战
+OpsEvents_Event_Title_11804_001	[Name:MapName Idx="1" ]实装纪念
+OpsEvents_Task_Name_11805_001	忒伊亚纪念币
+OpsEvents_Task_Name_11806_001	忒伊亚每日任务
+OpsEvents_Task_Name_11807_001	忒伊亚特训
+OpsEvents_Task_Name_11809_001	忒伊亚挑战
 Pkm_Suit_Name_11811_Common_001	守护者风格[Name:PokemonName Idx="1" ]
 Pkm_Suit_Desc_11813_001	守护者风格
 Trainner_Suit_Name_11814_001	高雅套装
@@ -13,7 +13,7 @@ Trainner_Suit_Name_11818_001	训练家服装（丹帝）
 Trainner_Suit_Name_11824_001	守护者上装
 Trainner_Suit_Name_11825_001	诗人贝雷帽
 Trainner_Suit_Name_11826_001	诗人上装
-Trainner_Suit_Name_11827_Common_001	大脸帽（[Name:PokemonName Idx="1" ]）
+Trainner_Suit_Name_11827_Common_001	大脸帽[Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_11834_Common_001	高雅风格[Name:PokemonName Idx="1" ]
 Pkm_Suit_Desc_11852_001	随高雅风格[Name:PokemonName Idx="1" ]获得
 Pkm_Suit_Desc_11854_001	随守护者风格[Name:PokemonName Idx="1" ]获得
@@ -22,76 +22,79 @@ OpsEvents_Item_Name_11879_001	背景（[Name:PokemonName Idx="1" ]）
 OpsEvents_Item_Name_11880_001	背景（丹帝）
 OpsEvents_Item_Name_11881_001	动作（丹帝）
 OpsEvents_Banner_Title_11883_001	高雅风格
-System_Game_Mode_Name_11887_001	天降训练家！
-OpsEvents_Item_Name_11888_001	天降训练家挑战券（免费）
-OpsEvents_Item_Desc_11889_001	可用来参加“[Name:ModeName Idx="1" ]”的挑战券，免费获得。
-OpsEvents_Item_Name_11890_001	天降训练家挑战券
-OpsEvents_Item_Desc_11891_001	可用来参加“[Name:ModeName Idx="1" ]”的挑战券。
+System_Game_Mode_Name_11887_001	主代训练家乱入
+System_Game_Mode_Name_11887_lowcase	主代训练家乱入
+OpsEvents_Item_Name_11888_001	免费入场券
+OpsEvents_Item_Desc_11889_001	可以用于参加[Name:ModeName Idx="1" ]的免费入场券。
+OpsEvents_Item_Name_11890_001	入场券
+OpsEvents_Item_Desc_11891_001	可以用于参加[Name:ModeName Idx="1" ]的入场券。
 OpsEvents_Event_Title_11892_001	挑战任务
-OpsEvents_Event_Desc_11892_001	使用完成任务获得的天降币，在天降币兑换所兑换报酬吧！
-OpsEvents_Store_Name_11897_001	天降币兑换所
-OpsEvents_Item_Name_11898_001	天降币
-OpsEvents_Exchange_Confirm_11899_001	确定要兑换这个报酬吗？
-OpsEvents_Exchange_Tips_11900_001	天降币不足。
-OpsEvents_Event_Duration_11902_001	活动举办时间：{0}～{1}
-OpsEvents_Event_Desc_11903_001	参加“[Name:ModeName Idx="1" ]”或完成任务，即可获得天降币。\n在活动举办期间，可在天降币兑换所使用天降币兑换报酬。
-OpsEvents_Event_Title_11904_001	胶囊贩卖机
-OpsEvents_Exchange_Tips_11905_001	剩余兑换次数：{0}/{1}
-OpsEvents_Item_Desc_11906_001	收集媞亚古币能兑换胶囊。
-OpsEvents_Event_Tips_11907_001	累计兑换{0}个胶囊，即可获得特别报酬。
-OpsEvents_Event_Tips_11908_001	完成任务来收集媞亚古币，即可兑换胶囊哦。
-OpsEvents_Exchange_Tips_11909_001	使用{1}个媞亚古币，能兑换{0}个胶囊。
-OpsEvents_Reward_Title_11911_001	特别报酬
-OpsEvents_Reward_Title_11912_001	胶囊报酬
-OpsEvents_Purchase_Label_11913_001	冬季促销商店
-OpsEvents_Purchase_Label_11914_001	特别出售
-OpsEvents_Event_Title_12039_Common_001	梦幻的石板挑战
-OpsEvents_Event_Title_12040_001	幻之石板
-OpsEvents_Event_Title_12041_001	石板任务
-OpsEvents_Item_Name_12042_001	石板能量
-OpsEvents_Item_Name_12043_001	石板碎片的进度
-OpsEvents_Event_Tips_12044_001	每天登录来获得石板能量
-OpsEvents_Event_Tips_12045_001	拥有的石板能量已达上限。
-OpsEvents_Event_Tips_12046_001	拥有的石板能量已达上限，因此无需购买。
-OpsEvents_Event_Tips_12047_001	要使用石板能量来获得这个石板碎片吗？
-OpsEvents_Event_Tips_12048_001	获得石板碎片所需的石板能量不足。
-OpsEvents_Event_Tips_12049_001	请先完成石板任务。
-OpsEvents_Event_Tips_12050_001	使用石板能量来获得石板碎片吧。\n完成石板即可获得[Name:PokemonName Idx="1" ]的集结参赛证哦。
-OpsEvents_Event_Tips_12051_001	石板碎片的进度已达成，因此无需购买。
-OpsEvents_Event_Tips_12052_001	选择石板碎片来获得吧！
-OpsEvents_Event_Tips_12053_001	可获得
-OpsEvents_Event_Desc_12054_001	1.完成任务就能增加石板碎片的进度。石板碎片的进度到达{0}时，即可用{1}点石板能量获得石板上相应位置的石板碎片。\n\n2.每天登录可获得石板能量。最多可拥有{2}点石板能量。\n\n3.石板碎片的进度和石板能量可通过宝石购买。\n\n4.获得所有石板碎片并完成石板，即可获得[Name:PokemonName Idx="1" ]的集结参赛证。
-OpsEvents_Rewards_Email_Subject_12057_001	Google Play礼品卡活动特典
+OpsEvents_Event_Desc_11892_001	完成任务后，前往特别商店兑换限定奖励吧！
+OpsEvents_Store_Name_11897_001	特别兑换商店
+OpsEvents_Item_Name_11898_001	特别代币
+OpsEvents_Exchange_Confirm_11899_001	确认要兑换这个奖励吗？
+OpsEvents_Exchange_Tips_11900_001	特别代币数量不足。
+OpsEvents_Event_Duration_11902_001	活动开放日期：{0}～{1}
+OpsEvents_Event_Desc_11903_001	参与[Name:ModeName Idx="1" ]或完成任务均可获得特别代币。\n在活动开放期间，可以在特别兑换商店中使用特别代币兑换限定奖励。
+OpsEvents_Event_Title_11904_001	胶囊售卖机
+OpsEvents_Exchange_Tips_11905_001	剩余兑换次数{0}/{1}
+OpsEvents_Item_Desc_11906_001	使用忒伊亚纪念币可以兑换奖励
+OpsEvents_Event_Tips_11907_001	累计完成兑换达到{0}次，可以免费解锁特殊报酬
+OpsEvents_Event_Tips_11908_001	完成任务获得忒伊亚纪念币，使用忒伊亚纪念币可以兑换奖励
+OpsEvents_Exchange_Tips_11909_001	兑换{0}次报酬需要花费{1}忒伊亚纪念币
+OpsEvents_Reward_Title_11911_001	特殊报酬
+OpsEvents_Reward_Title_11912_001	胶囊奖励
+OpsEvents_Purchase_Label_11913_001	幸运商店
+OpsEvents_Purchase_Label_11914_001	限时折扣
+OpsEvents_Event_Title_12039_Common_001	[Name:PokemonName Idx="1" ]石板挑战
+OpsEvents_Event_Title_12040_001	寻找[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_12041_001	碎片线索
+OpsEvents_Item_Name_12042_001	能量
+OpsEvents_Item_Name_12043_001	石板碎片进度
+OpsEvents_Event_Tips_12044_001	每日登陆领能量
+OpsEvents_Event_Tips_12045_001	能量领取已达上限
+OpsEvents_Event_Tips_12046_001	能量已达上限，无需购买
+OpsEvents_Event_Tips_12047_001	是否消耗能量点亮该碎片？
+OpsEvents_Event_Tips_12048_001	点亮碎片需要消耗能量，当前持有能量不足
+OpsEvents_Event_Tips_12049_001	请先完成碎片任务
+OpsEvents_Event_Tips_12050_001	使用能量点亮碎片完成拼图，即可获得[Name:PokemonName Idx="1" ]集结参赛证
+OpsEvents_Event_Tips_12051_001	该任务进度已满，无需购买
+OpsEvents_Event_Tips_12052_001	点击碎片，点亮拼图
+OpsEvents_Event_Tips_12053_001	可点亮
+OpsEvents_Event_Desc_12054_001	1.完成任务可以累计石板碎片进度，当进度达到{0}时，消耗{1}点能量可以在石板上点亮对应位置的碎片；\n2.每天登陆可以领取能量，点亮石板碎片需要消耗能量，能量上限为{2}；\n3.石板碎片进度和能量可以通过宝石购买获得；\n4.点亮石板上所有的碎片，即可获得[Name:PokemonName Idx="1" ]集结参赛证
+OpsEvents_Rewards_Email_Subject_12057_001	发放礼品卡奖励
 OpsEvents_Rewards_Email_Subject_14501_001	Google Play活动特典
-OpsEvents_Rewards_Email_Content_12058_001	感谢您参加Google[Grm:nbsp ]Play礼品卡活动，在此发放特典的道具给您。
-OpsEvents_Rewards_Email_Content_14502_001	感谢您参加Google[Grm:nbsp ]Play活动。在此为您发放特典的道具。
-OpsEvents_Item_Name_12158_001	金的徽章随机盒
-OpsEvents_Item_Name_12159_001	银的徽章随机盒
-OpsEvents_Item_Desc_12160_003	打开盒子后，可从{0}种徽章中随机获得1个银或金的徽章。\n获得银的徽章的概率为{1}%，获得金的徽章的概率为{2}%。
-OpsEvents_Item_Desc_12161_003	打开盒子后，可从{0}种徽章中随机获得1个金的徽章。
-OpsEvents_Event_Tips_12181_001	领取特别报酬后，可继续兑换剩余的胶囊报酬。
-OpsEvents_Task_Desc_12201_001	赢下{0}次初级的[Name:ModeName Idx="1" ]
-OpsEvents_Task_Desc_12202_001	赢下{0}次中级的[Name:ModeName Idx="1" ]
-OpsEvents_Task_Desc_12203_001	赢下{0}次高级的[Name:ModeName Idx="1" ]
-OpsEvents_Task_Desc_12204_001	赢下{0}次超级的[Name:ModeName Idx="1" ]
-OpsEvents_Item_Name_12218_001	贴纸（高雅风格）
-OpsEvents_Item_Name_12219_001	边框（高雅风格）
-OpsEvents_Item_Name_12220_001	背景（高雅风格）
-OpsEvents_Item_Name_12221_001	动作（跃起）
-OpsEvents_Item_Name_12222_001	表情（期待）
-OpsEvents_Item_Name_12136_001	贴纸（第6赛季）
-OpsEvents_Item_Name_12137_001	边框（第6赛季）
-OpsEvents_Item_Name_12138_001	背景（第6赛季）
-Trainner_Suit_Name_12144_001	排位好手套装（第6赛季）
-Trainner_Suit_Name_12145_001	排位好手套装（第6赛季）：发饰
-Trainner_Suit_Name_12146_001	排位好手套装（第6赛季）：上下组合
-Trainner_Suit_Name_12147_001	排位好手套装（第6赛季）：饰品
-Trainner_Suit_Name_12148_001	排位好手套装（第6赛季）：袜子
-Trainner_Suit_Name_12149_001	排位好手套装（第6赛季）：鞋子
-OpsEvents_Item_Desc_12414_001	在活动期间收集天降币能兑换道具。
-OpsEvents_Item_Tag_12415_001	特价
+OpsEvents_Rewards_Email_Content_12058_001	感谢您购买Google Play礼品卡！您已成功兑换代码，奖励已添加在附件中，请您查收。
+OpsEvents_Rewards_Email_Content_14502_001	感谢您参加Google Play活动，在此发放特典的道具给您
+OpsEvents_Item_Name_12158_001	金品质徽章宝箱
+OpsEvents_Item_Name_12159_001	银品质以上徽章宝箱
+OpsEvents_Item_Desc_12160_003	打开宝箱后，可以从{0}种徽章中随机获得1个银或金的徽章。\n获得银色徽章的概率为{1}%，获得金色徽章的概率为{2}%。
+OpsEvents_Item_Desc_12161_003	打开宝箱后，可以从{0}种徽章中随机获得1个金的徽章。
+OpsEvents_Event_Tips_12181_001	领取特殊报酬后，可继续兑换剩余胶囊奖励
+OpsEvents_Email_Subject_12182_001	徽章宝箱过期补发
+OpsEvents_Email_Content_12183_001	亲爱的训练家，您的背包中有未使用的徽章宝箱。宝箱现已过期，向您补偿部分亿奥斯能量，请您查收~
+OpsEvents_Task_Desc_12201_001	赢下{0}场初级的[Name:ModeName Idx="1" ]
+OpsEvents_Task_Desc_12202_001	赢下{0}场中级的[Name:ModeName Idx="1" ]
+OpsEvents_Task_Desc_12203_001	赢下{0}场高级的[Name:ModeName Idx="1" ]
+OpsEvents_Task_Desc_12204_001	赢下{0}场超高级的[Name:ModeName Idx="1" ]
+OpsEvents_Item_Name_12218_001	贴纸(高雅风格)
+OpsEvents_Item_Name_12219_001	边框(高雅风格)
+OpsEvents_Item_Name_12220_001	背景(高雅风格)
+OpsEvents_Item_Name_12221_001	动作(高雅风格)
+OpsEvents_Item_Name_12222_001	表情(高雅风格)
+OpsEvents_Item_Name_12136_001	贴纸（第六赛季）
+OpsEvents_Item_Name_12137_001	边框（第六赛季）
+OpsEvents_Item_Name_12138_001	背景（第六赛季）
+Trainner_Suit_Name_12144_001	排位好手套装（第六赛季）
+Trainner_Suit_Name_12145_001	排位好手套装（第六赛季）：发饰
+Trainner_Suit_Name_12146_001	排位好手套装（第六赛季）：上下组合
+Trainner_Suit_Name_12147_001	排位好手套装（第六赛季）：手饰
+Trainner_Suit_Name_12148_001	排位好手套装（第六赛季）：袜子
+Trainner_Suit_Name_12149_001	排位好手套装（第六赛季）：鞋子
+OpsEvents_Item_Desc_12414_001	活动期间收集特别代币，可以兑换各种道具。
+OpsEvents_Item_Tag_12415_001	大特惠
 OpsEvents_Task_Desc_12416_Common_001	在[Name:MapName Idx="1" ]参加{0}次对战
 OpsEvents_Task_Desc_12417_Common_001	在[Name:MapName Idx="1" ]赢下{0}次对战
-OpsEvents_Task_Desc_12421_Common_001	累计打倒{0}次[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]或[Name:PokemonName Idx="3" ]
+OpsEvents_Task_Desc_12421_Common_001	累计打倒{0}次[Name:PokemonName Idx="1" ]或[Name:PokemonName Idx="2" ]或[Name:PokemonName Idx="3" ]
 Trainner_Suit_Name_12462_001	Balmain时装套装
-OpsEvents_Event_Title_12463_001	Balmain合作活动
+OpsEvents_Event_Title_12463_001	Balmain联动活动

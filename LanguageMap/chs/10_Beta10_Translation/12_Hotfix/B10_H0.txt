@@ -1,33 +1,43 @@
-Battle_HeldItem_Level_Up_Desc_15393_001	对对方宝可梦造成攻击类的伤害时，会在短时间内减弱对方宝可梦的体力回复效果{@SkillEffect1Para2%}。\n攻击类的普通攻击对对方宝可梦造成伤害时，会延长减弱体力回复效果的时间。
-Battle_HeldItem_Level_Up_Desc_15394_001	对对方宝可梦造成特攻类的伤害时，会在短时间内减弱对方宝可梦的体力回复效果{@SkillEffect1Para2%}。\n特攻类的普通攻击对对方宝可梦造成伤害时，会延长减弱体力回复效果的时间。
-Trainner_Profile_Records_Video_Edit_Btn_15395_001	结束编辑
-System_Battle_Background_Edit_Btn_15396_001	移除
+Battle_HeldItem_Level_Up_Desc_15393_001	对对方宝可梦造成攻击类型伤害时，会在短时间内减弱其{@SkillEffect1Para2%}的体力回复效果。若使用普通攻击造成了对应类型的伤害，减弱体力恢复效果的持续时间会更长。
+Battle_HeldItem_Level_Up_Desc_15394_001	对对方宝可梦造成特攻类型伤害时，会在短时间内减弱其{@SkillEffect1Para2%}的体力回复效果。若使用普通攻击造成了对应类型的伤害，减弱体力恢复效果的持续时间会更长。
+Trainner_Profile_Records_Video_Edit_Btn_15395_001	退出编辑
+System_Battle_Background_Edit_Btn_15396_001	取消使用
 System_Settings_Battle_Option_15434_001	自动反对投降投票
-System_Settings_Battle_Option_15436_001	仅每场对战的首次
-System_Settings_Battle_Option_15437_001	自动反对时隐藏投降投票
-System_Guild_Label_Footnote_15438_001	收起社团标签
-System_Guild_Label_Footnote_15439_001	展开社团标签
-OpsEvents_Rewards_Name_Common_15440_001	大脸双肩包（[Name:PokemonName Idx="1" ]）体验卡（{0}天）
+System_Settings_Battle_Option_15436_001	对局初次
+System_Settings_Battle_Option_15437_001	自动反对时不显示投降投票
+System_Guild_Label_Footnote_15438_001	收起标签列表
+System_Guild_Label_Footnote_15439_001	展开标签列表
+OpsEvents_Rewards_Name_Common_15440_001	[Name:PokemonName Idx="1" ]背包体验卡（{0}天）
 Battle_Prep_Btn_Tips_15863_001	和队友交换宝可梦
 System_Badge_Type_15869_001	白金
-OpsEvents_Event_Title_15870_Common_001	[Name:PokemonName Idx="1" ]登场纪念登录奖励
-OpsEvents_Event_Title_15871_Common_001	[Name:PokemonName Idx="1" ]登场纪念挑战活动
+OpsEvents_Event_Title_15870_Common_001	[Name:PokemonName Idx="1" ]上线纪念登录奖励
+OpsEvents_Event_Title_15871_Common_001	[Name:PokemonName Idx="1" ]上线纪念活动
 System_Battle_Result_Video_Btn_15872_001	已保存
-Battle_Item_Debuff_Desc_15911_001	咒术熏香引发的效果：\n减弱受到的体力回复效果。
-Battle_Item_Debuff_Desc_15912_001	咒术手镯引发的效果：\n减弱受到的体力恢复效果。
-OpsEvents_UniteLicense_Discount_Tips_15958_001	可使用集结参赛证新手促销的折扣来购买的内容已达上限。\n去商店看看其他集结参赛证吧。
-Pkm_Skill_Buff_Desc_15959_001	集结招式引发的效果：\n在短时间内会心一击率变为2倍，且每经过一段时间会累积会心一击进度条。
-Pkm_Suit_Name_15960_Common_001	租用电子服“甲胄风格[Name:PokemonName Idx="1" ]（{0}天）”
-Pkm_Suit_Desc_15961_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（甲胄风格）{0}天。
-Pkm_Suit_Name_15962_Common_001	租用电子服“游侠风格[Name:PokemonName Idx="1" ]（{0}天）”
-Pkm_Suit_Desc_15963_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（游侠风格）{0}天。
-OpsEvents_Banner_Title_15964_001	伊布庆典主题的队伍展示幕新登场！
-OpsEvents_Banner_Title_15966_Common_001	[Name:PokemonName Idx="1" ]庆典即将结束
-OpsEvents_Event_Tips_16075_001	计量槽会在奖品更换时重置。
-OpsEvents_Event_Tips_16075_002	计量槽会在奖品更新时重置。
-OpsEvents_Item_Name_16358_001	贴纸（相机）
-OpsEvents_Item_Name_16359_001	背景（相机）
-System_Battle_History_Play_Tips_16395_001	无法在此设备上播放回放视频。
-OpsEvents_Item_Name_16984_Common_001	租用电子服“倾奇浮世风格[Name:PokemonName Idx="1" ]（{0}天）”
-OpsEvents_Item_Desc_16985_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（倾奇浮世风格）{0}天。
-Shop_Puchase_Bundle_Btn_17030_001	查看折扣价格
+Battle_Item_Debuff_Desc_15911_001	诅咒熏香引发的效果：\n受到的体力恢复效果降低。
+Battle_Item_Debuff_Desc_15912_001	诅咒手环引发的效果：\n受到的体力恢复效果降低。
+OpsEvents_UniteLicense_Discount_Tips_15958_001	已享受优惠，请在商城中查看更多参赛证
+Pkm_Skill_Buff_Desc_15959_001	集结招式引发的效果：\n短时间内，会心一击率变成2倍，且每经过一段时间会累积会心一击进度条。
+Pkm_Suit_Name_15960_Common_001	租用电子服-甲胄风格[Name:PokemonName Idx="1" ]（{0}日）
+Pkm_Suit_Desc_15961_Common_001	使用后的{0}日内可以获得甲胄风格[Name:PokemonName Idx="1" ]的使用资格。
+Pkm_Suit_Name_15962_Common_001	租用电子服-游侠风格[Name:PokemonName Idx="1" ]（{0}日）
+Pkm_Suit_Desc_15963_Common_001	使用后的{0}日内可以获得游侠风格[Name:PokemonName Idx="1" ]的使用资格。
+OpsEvents_Banner_Title_15964_001	全新队伍展示幕上线！
+OpsEvents_Banner_Title_15966_Common_001	[Name:PokemonName Idx="1" ]月大厅即将下线
+OpsEvents_Event_Tips_16075_001	刷新后不保留奖品的当前进度
+OpsEvents_Event_Tips_16075_002	计量槽会每日重置。
+Announcement_Version_Update_16198_001	结算：对战回顾优化\n对战回顾的位置移到了结算比分板中，并新增了得分点破坏的显示。\n现在对战记录中也可以看到对战回顾了。
+Announcement_Version_Update_16199_001	设备化：编辑列表\n设备化列表新增了“编辑排序”功能，现在可以最多选择2个按钮放在列表最前面了。
+Announcement_Version_Update_16200_001	回放视频：对战录像\n新增了回放视频功能，现在可以保存和回放对战录像，并且订阅UNITE会员的话可以使用更多功能。
+Announcement_Version_Update_16201_001	观战：观战界面优化\n观战模式进行了界面优化
+Announcement_Version_Update_16202_001	设置：新增选项\n新增了自动反对投降的设置选项
+Announcement_Version_Update_16203_001	匹配界面：对战准备界面\n匹配界面进行了全新设计。
+Announcement_Version_Update_16204_001	伊布家族月 第二弹来袭（6月8日-6月22日）：\n叶伊布正式登场，伊布小队宣布成立！快叫上你的训练家伙伴穿上好看的电子服一起组队冒险，游戏局内局外都有惊喜彩蛋等待着你哦！
+Announcement_Version_Update_16205_001	订阅系统更新：\n（1）提供宝石暂存功能，最多可储存200个未领取的UNITE会员宝石\n（2）每月赠予UNITE会员2张排位保护卡，仅在本赛季期间有效\n（3）UNITE会员录像保存上限提升至20条
+OpsEvents_Item_Name_16358_001	贴纸（照相机）
+OpsEvents_Item_Name_16359_001	背景（照相机）
+Announcement_Version_Update_16355_001	快速模式：“皮卡皮卡大集合”将在6月23日再次开启！\n超极巨皮卡丘将再次出现！\n快来和皮卡丘们一起参加快乐的对战吧！
+System_Battle_History_Play_Tips_16395_001	无法在当前设备播放此回放视频
+OpsEvents_Item_Name_16984_Common_001	租用电子服-倾奇浮世风格[Name:PokemonName Idx="1" ]（{0}日）
+OpsEvents_Item_Desc_16985_Common_001	使用后的{0}日内可以获得倾奇浮世风格[Name:PokemonName Idx="1" ]电子服的使用资格
+Announcement_Version_Update_16360_001	宝可梦大集结即将迎来二周年庆典！超梦登场预热活动开启，还有各种大型活动等待着你！
+Shop_Puchase_Bundle_Btn_17030_001	确认折扣价格

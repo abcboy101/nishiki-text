@@ -1,6 +1,6 @@
 System_Email_ItemExpired_Subject_001	道具过期通知
 System_Email_ItemExpired_Content_001	由于您的<color=#fb7831>{0}×{1}</color>过期，已转换为<color=#fb7831>{2}</color>亿奥斯币。请从附件中查收。
-System_Email_ItemExpired_Content_002	由于您的<color=#fb7831>{0}×{1}</color>过期，已转换为<color=#fb7831>{2}</color>{3}。敬请查收。
+System_Email_ItemExpired_Content_002	由于您的<color=#fb7831>{0}×{1}</color>过期，已转换为<color=#fb7831>{2}</color>亿奥斯币。请从附件中查收。
 System_ItemExpired_Popup_001	道具已过期。
 OpsEvents_TaskDesc_6746_001	增加{0}个好友
 OpsEvents_TaskDesc_6747_001	查看{0}个训练家的照片
@@ -9,6 +9,8 @@ OpsEvents_TaskDesc_6749_001	在对方的后得分区得到{0}分以上
 BattlePass_Task_Title__6741_001	每周任务
 Chat_Voice_Settlement_Tips_6742_001	此设置仅适用于这场对战。若要关闭语音聊天功能，请从主页面的“设置”中更改。
 OpsEvents_NewVersionForecast_6964_001	第{0}天
+OpsEvents_NewVersionForecast_Title_6965_001	新版本介绍
+OpsEvents_NewVersionForecast_Desc_6968_001	新版本的信息公开中。每天登录，先睹为快！
 Pkm_AvatarName_7057_Common_001	神圣风格[Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7058_Common_001	嘻哈风格[Name:PokemonName Idx="1" ]
 Pkm_AvatarName_7061_Common_001	美梦风格[Name:PokemonName Idx="1" ]
@@ -82,7 +84,7 @@ OpsEvents_BP05_Name_001	开拓☆最前线
 OpsEvents_BP06_Name_001	好戏就在UNITE
 Avatar_Suit_Name_7590_001	排位好手套装（第3赛季）
 Avatar_Suit_Name_7591_001	排位好手套装（第3赛季）：发饰
-Avatar_Suit_Name_7592_001	排位好手套装（第3赛季）：上下组合
+Avatar_Suit_Name_7592_001	排位好手套装（第3赛季）：\n上下组合
 Avatar_Suit_Name_7593_001	排位好手套装（第3赛季）：饰品
 Avatar_Suit_Name_7594_001	排位好手套装（第3赛季）：袜子
 Avatar_Suit_Name_7595_001	排位好手套装（第3赛季）：鞋子
@@ -92,30 +94,30 @@ Avatar_Suit_Name_7600_001	拓荒套装：上下组合
 Banner_Title_6564_001	音乐会风格
 Banner_Title_6567_001	星空风格
 Banner_Title_6560_001	甲胄风格
-OpsEvents_ItemName_8854_001	发箍（[Name:PokemonName Idx="1" ]）（租用{0}天）
-OpsEvents_ItemDesc_8854_001	接下来的{0}天内，可穿戴发箍（[Name:PokemonName Idx="1" ]）。
-OpsEvents_ItemName_8856_001	租用参赛证自选盒（{0}天）
-OpsEvents_ItemDesc_8856_001	可选择{0}张租用参赛证（{1}天）。
+OpsEvents_ItemName_8854_001	发箍（[Name:PokemonName Idx="1" ]）（{0}日）
+OpsEvents_ItemDesc_8854_001	使用后的{0}日内可以获得发箍（[Name:PokemonName Idx="1" ]）的装扮资格
+OpsEvents_ItemName_8856_001	租用参赛证自选礼盒（{0}日）
+OpsEvents_ItemDesc_8856_001	使用后可选择{0}个租用参赛证（{1}日）的使用资格
 OpsEvents_Title_8885_001	精选活动
-OpsEvents_Title_8886_001	每日活动
-OpsEvents_Title_8887_001	春节活动
+OpsEvents_Title_8886_001	日常活动
+OpsEvents_Title_8887_001	庆祝中国新年
 OpsEvents_Title_8888_001	特别礼物
 OpsEvents_Title_8889_001	登录奖励
-OpsEvents_Desc_8890_001	登录第{0}天
-OpsEvents_ItemName_8891_001	时装自选盒
-OpsEvents_ItemDesc_8891_001	可从[Name:PokemonName Idx="1" ]套装、魔术师套装、消防套装、探案套装中任选{0}套。
-OpsEvents_ItemName_8893_001	集结参赛证自选盒
-OpsEvents_ItemDesc_8893_001	可从礼盒中任选{0}张喜欢的集结参赛证。
-OpsEvents_ItemName_8896_001	租用时装自选盒
-OpsEvents_ItemDesc_8896_001	可从[Name:PokemonName Idx="1" ]套装（租用{0}天）、魔术师套装（租用{1}天）、消防套装（租用{2}天）、探案套装（租用{3}天）中任选{4}套。
-OpsEvents_ItemName_8898_001	租用参赛证自选盒
-OpsEvents_ItemDesc_8899_Common_001	可选择1张[Name:PokemonName Idx="1" ]宝可梦的租用参赛证（{0}天）。
-OpsEvents_ItemName_8905_001	庆祝道具
-OpsEvents_ItemDesc_8907_001	可在春节活动中交换特定的道具。
-OpsEvents_Tips_8912_001	特别任务
-OpsEvents_Banner_Title_8913_001	春节登录活动开始！
-OpsEvents_Banner_Title_8914_001	特别活动开始！
-OpsEvents_Banner_Title_8915_001	春节特惠开始！
-OpsEvents_Banner_Desc_8916_001	登录游戏领取报酬吧！
-OpsEvents_Banner_Title_8917_001	电子服（星空风格）出售中！
+OpsEvents_Desc_8890_001	已登录{0}天
+OpsEvents_ItemName_8891_001	时装自选礼盒
+OpsEvents_ItemDesc_8891_001	使用礼盒后，可从[Name:PokemonName Idx="1" ]套装、魔术师套装、消防套装、探案套装中任意选择{0}套。
+OpsEvents_ItemName_8893_001	集结参赛证自选礼盒
+OpsEvents_ItemDesc_8893_001	使用礼盒后，可从礼盒中任意选择{0}个集结参赛证。
+OpsEvents_ItemName_8896_001	限时时装自选礼盒
+OpsEvents_ItemDesc_8896_001	使用礼盒后，可从[Name:PokemonName Idx="1" ]套装（租用{0}天）、魔术师套装（租用{1}天）、消防套装（租用{2}天）、探案套装（租用{3}天）中任意选择{4}套。
+OpsEvents_ItemName_8898_001	租用参赛证自选礼盒
+OpsEvents_ItemDesc_8899_Common_001	使用礼盒后，可从[Name:PokemonName Idx="1" ]宝可梦中，任意选择一个获得{0}天的租用参赛证。
+OpsEvents_ItemName_8905_001	特别兑换道具
+OpsEvents_ItemDesc_8907_001	可在庆祝中国新年活动中使用，兑换指定奖励
+OpsEvents_Tips_8912_001	限时任务
+OpsEvents_Banner_Title_8913_001	中国新年登录活动开启！
+OpsEvents_Banner_Title_8914_001	限时促销活动开启！
+OpsEvents_Banner_Title_8915_001	新年特别折扣开启！
+OpsEvents_Banner_Desc_8916_001	庆祝中国新年,登录即可获得丰厚奖励！
+OpsEvents_Banner_Title_8917_001	星空风格电子服限时出售！
 OpsEvents_Banner_Title_8918_001	电子服半价特惠中！

@@ -1,7 +1,8 @@
-OpsEvents_Event_Tips_20375_Common_001	[Name:PokemonName Idx="1" ]抢先购买特典
-OpsEvents_Event_Rules_20378_Common_001	购买[Name:PokemonName Idx="1" ]的集结参赛证
-OpsEvents_Event_Tab_20379_001	活动通行证
-OpsEvents_Event_Tips_20377_001	在活动期间购买[Name:PokemonName Idx="1" ]的集结参赛证，即可获得特别的报酬！
-OpsEvents_Event_Desc_11471_002	皮卡皮卡大集合热烈举办中！
-OpsEvents_Event_Title_20391_001	即将迎来3周年！
-OpsEvents_Item_Desc_20399_001	使用宝石购买电子服时，可以折扣{0}%的价格购买。\n每件商品仅可使用1张。无法与其他折扣一起使用。\n无法在购买最近{1}个月内登场的电子服时使用。\n超过期限后将无法使用，会自动转换为{2}亿奥斯券并通过邮件发送。
+OpsEvents_Event_Tips_20375_Common_001	与[Name:PokemonName Idx="1" ]同行
+OpsEvents_Event_Rules_20378_Common_001	拥有[Name:PokemonName Idx="1" ]参赛证
+OpsEvents_Event_Tab_20379_001	训练凭证
+Announcement_Version_Update_20385_001	苍炎刃鬼已登录亿奥斯岛！购买参赛证即可获得苍炎刃鬼背景，快来参与活动获取奖励吧！
+OpsEvents_Event_Tips_20377_001	宝石独购期间获取[Name:PokemonName Idx="1" ]可获得特别奖励！
+OpsEvents_Event_Desc_11471_002	[Name:ModeName Idx="1" ]热烈举办中！
+OpsEvents_Event_Title_20391_001	马上就3周年了！
+OpsEvents_Item_Desc_20399_001	使用宝石购买电子服时，宝石价格将折扣{0}%。每件商品仅可使用一张，近{1}个月上架的电子服不可用。\n过期后会自动转换为{2}亿奥斯券并通过邮件发送。

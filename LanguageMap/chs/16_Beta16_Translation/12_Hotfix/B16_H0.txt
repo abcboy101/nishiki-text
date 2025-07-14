@@ -1,39 +1,41 @@
-OpsEvents_Events_Desc_20953_001	1.每周登录游戏，可获得亿奥斯币。\n\n2.连续登录周数越多，可获得的亿奥斯币就越多，最多可获得1200亿奥斯币/周。\n\n3.若1周内1次都没有登录游戏，则连续登录周数会相应地减少。若3周以上没有登录游戏，则报酬会重新从第1周开始累积。\n\n4.报酬会在每周一00：00(UTC)发放。
-OpsEvents_Event_Title_20954_Common_001	骑士风格[Name:PokemonName Idx="1" ]珍藏
-OpsEvents_Event_Title_20955_Common_001	骑士风格[Name:PokemonName Idx="1" ]珍藏登场！\n快来获得豪华奖品吧！
-OpsEvents_BP_Rewards_Desc_20956_001	对战通行证第16季的特别报酬！
-OpsEvents_Event_Title_20957_Common_001	宇宙风格[Name:PokemonName Idx="1" ]珍藏
-OpsEvents_Event_Title_20958_Common_001	宇宙风格[Name:PokemonName Idx="1" ]珍藏登场！\n快来获得豪华奖品吧！
-OpsEvents_BP_Rewards_Desc_20959_001	对战通行证第2季的特别报酬！
-Trainner_Background_Name_20960_001	主页面背景（万圣节2024）
-OpsEvents_Item_Desc_20961_001	不适用于{0}之后发售的商品。
-OpsEvents_Item_Desc_20962_001	商品的发售期间在优惠券的适用范围外。
+OpsEvents_Events_Desc_20953_001	1、[Name:PokemonName Idx="1" ]的珍藏是长期活动，训练家们每周登录游戏都可以获得大量亿奥斯币奖励；\n2、连续登录周数越多，每周可以领取的亿奥斯币越多，最多每周可以获得1200亿奥斯币，奖励丰厚请不要错过；\n3、如果您在登录过程中不小心中断了一周或者两周，那么您的登录周数就会相应的减少一到两周。如果中断了三周以上，亿奥斯币数量会从第一周开始积累，还请注意。
+OpsEvents_Event_Title_20954_Common_001	骑士风格[Name:PokemonName Idx="1" ]主题奖池
+OpsEvents_Event_Title_20955_Common_001	骑士风格[Name:PokemonName Idx="1" ]主题奖池限时开启，参与赢大奖
+OpsEvents_BP_Rewards_Desc_20956_001	第16期对战通行证的特别奖励！
+OpsEvents_Event_Title_20957_Common_001	宇宙风格[Name:PokemonName Idx="1" ]主题奖池
+OpsEvents_Event_Title_20958_Common_001	宇宙风格[Name:PokemonName Idx="1" ]主题奖池限时开启，参与赢大奖
+OpsEvents_BP_Rewards_Desc_20959_001	第2期对战通行证的特别奖励！
+Trainner_Background_Name_20960_001	主页面背景（万圣2024）
+OpsEvents_Item_Desc_20961_001	{0}之后上架的商品不可用
+OpsEvents_Item_Desc_20962_001	商品上架时间不在优惠券范围内
 Trainner_Background_Name_20963_001	主页面背景（万圣节2022）
 Trainner_Background_Name_20964_001	主页面背景（1周年庆典）
 Trainner_Background_Name_20965_001	主页面背景（万圣节2021）
-OpsEvents_Item_Desc_20966_001	累计购买{0}个宝石
-Pkm_Skill_Desc_14002_002	使用招式后会大幅提高移动速度。提高后的移动速度会立即下降，之后会持续一段时间移动速度小幅提高的状态。和对方队伍的宝可梦战斗时，会延长此效果的持续时间。\n若用亿奥斯能量进行强化，则会进一步提高移动速度，并获得护盾效果。
-OpsEvents_Event_Title_20968_001	主页面背景特别出售进行中！
-OpsEvents_Event_Title_20969_001	10月5日和6日是“宝可梦集结日”！
-OpsEvents_Event_Title_20970_001	来获得豪华报酬吧！
-OpsEvents_Event_Title_20971_001	豪华报酬登场！
+OpsEvents_Item_Desc_20966_001	累计充值{0}宝石
+Pkm_Skill_Desc_14002_002	使用招式后会大幅提高移动速度。提高后的移动速度会立即下降，之后会持续段时间移动速度小幅提高的状态。和对方宝可梦战斗时，会延长此效果的持续时间。\n若用亿奥斯能量进行强化，则会进一步提高移动速度，并获得护盾效果。\n强化内容:进一步提高移动速度
+OpsEvents_Event_Title_20968_001	主页面背景特别售卖开启！
+OpsEvents_Event_Title_20969_001	10月5日与6日为unite日！！
+OpsEvents_Event_Title_20970_001	前往获取珍贵奖励吧！
+OpsEvents_Event_Title_20971_001	珍贵资源上线！
 OpsEvents_Item_Name_20972_001	新潮守护者风格
-OpsEvents_Item_Name_20973_Common_001	贴纸（[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_20973_Common_001	涂鸦贴纸[Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_20975_001	赛博
-System_Customize_tab_20980_001	队伍展示幕：\n在对战加载画面以手动或自动2种方法显示。\n\n主页面背景：\n可查看所有主页面背景。可使用已获得的主页面背景来更改主页面的背景。\n\n聊天气泡：\n可使用已拥有的聊天气泡来装饰自己聊天时的对话框。\n\n头像框：\n可使用已拥有的头像框来更改自己头像的外框。\n\n自定义：\n可变更对战中的按键外观包。
-OpsEvents_Event_Decs_20981_001	幸运雪糕
-Pkm_SkillDes_6_Pikachu_002	让电流覆盖全身进行猛撞攻击，击飞对方宝可梦。\n着地后，会在短时间内提高移动速度。
-Pkm_SkillDes_12_Pikachu_002	劈下万钧雷霆攻击周围的对方队伍的宝可梦后，对周围2只对方队伍的宝可梦数次劈下雷电进行攻击。
-Pkm_SkillDesc_Eevee4_002	用圆瞳凝视指定的对方宝可梦。招式命中时造成伤害并在短时间内降低对方宝可梦的攻击和移动速度。
-Pkm_SkillDesc_Eevee6_Plus_002	强化内容：对招式命中的对方宝可梦造成减速效果。
-OpsEvents_Event_Decs_20987_001	领取日期
-OpsEvents_Event_Decs_20988_001	领取的亿奥斯币
-BattleSettings_Control_IndicatorFollowJoystick_002	位移招式方向跟随移动方向
-System_Spray_Desc_19536_002	可为电子服赋予持续{0}天的特效。\n若穿上已使用电子服特效喷雾的电子服参加对战，则会增加对战结束时可获得的对战点数、能量、活跃点数。\n每1个电子服特效喷雾仅可为1件电子服赋予特效，敬请注意。
-System_Subscription_Tips_21000_001	1.UNITE会员特典\n加入UNITE会员，可享以下特典。\n\n・首次入会特典：{0}\n・每天免费传送能量10次\n・免费体验集结参赛证（{1}张/周）\n・免费体验宝可梦电子服（{2}件/周）\n・会员专用的特别头像框和聊天气泡\n・新款时装在发售后1周内折扣{3}%\n此折扣无法与其他折扣同时使用，仅优惠更大的折扣会生效。\n・每日获赠{4}个无偿宝石\n未领取的宝石会暂时被保存，最多可保存{5}个。\n・毎月获赠特别训练家背景\n・通过UNITE会员特典，回放视频的保存数量会增加至{6}段。\n\n特典的体验和领取，以及宝石的获得和使用，仅可在办理入会手续时所用的\nNintendo[Grm:nbsp ]Switch版或智能手机版的其中一方平台上进行。\n\n入会后可立即使用特典。特典的更新时间分别如下。\n・免费体验集结参赛证：每周一\n・免费体验宝可梦电子服：每周一\n・获赠“本月的训练家背景”：每月1日\n・入会后登录游戏可立即使用入会当月的“训练家背景”。下个月的“本月的训练家背景”，只要会员资格在当月的首日处于有效状态，便可使用。
-OpsEvents_Event_Desc_21001_001	1.在活动期间，完成任务即可获得新潮街头代币。\n\n2.新潮街头代币能在兑换所兑换报酬。\n\n3.新潮街头代币有有效期，过期后会自动消失。
-Settings_Help_tips_21002_001	使用集结招式时的切入特写显示
-Pkm_SkillDes_10_Bulbasaur_002	散落花瓣围绕自身，短时间内提高移动速度并持续造成范围伤害。\n此招式命中对方队伍的宝可梦时，会缩短“终极吸取”和“污泥炸弹”的等待时间。
-OpsEvents_Event_Tips_20474_001	万圣节冲刺活动
-OpsEvents_Event_Tips_20475_001	参加万圣节快速对战，获得大量万圣节币吧！
-OpsEvents_Event_Tips_20476_001	参加指定次数的万圣节快速对战！
+System_Customize_tab_20980_001	队伍展示幕：\n在对战加载画面以手动或自动2种方法显示。\n\n主页面背景：\n可查看所有主页面背景。可使用已获得的主页面背景来更改主页面的背景。\n\n聊天气泡：\n可使用已拥有的聊天气泡来装饰自己聊天时的对话框。\n\n头像框：\n可使用已拥有的头像框来更改自己头像的外框。\n\n电子服定制：\n可指定电子服在对局内的按键样式。
+OpsEvents_Event_Decs_20981_001	冰棒
+Pkm_SkillDes_6_Pikachu_002	让电流覆盖全身进行猛撞攻击，击飞对方宝可梦。招式结束后将进行后空翻。
+Pkm_SkillDes_12_Pikachu_002	劈下万钧雷霆攻击周围的对方队伍的宝可梦。
+Pkm_SkillDesc_Eevee4_002	用圆瞳凝视对方宝可梦。招式命中时造成伤害并在短时间内降低对方宝可梦的攻击和移动速度。
+Pkm_SkillDesc_Eevee6_Plus_002	强化内容：声波的发射次数增加1次。
+OpsEvents_Event_Decs_20987_001	领取时间
+OpsEvents_Event_Decs_20988_001	领取金额
+BattleSettings_Control_IndicatorFollowJoystick_002	招式方向跟随移动方向
+System_Spray_Desc_19536_002	可为电子服赋予持续{0}天的特效，使用装配了喷雾的电子服参与对局还可以额外获得对战点数、能量、活跃点奖励。\n1个电子服特效喷雾仅可为1件电子服赋予特效，敬请注意。
+System_Subscription_Tips_21000_001	1.UNITE会员特典\n加入UNITE会员，可享以下特典。\n\n・首次入会特典：{0}\n・每日十连能量\n・免费体验集结参赛证（{1}张/周）\n・免费体验宝可梦电子服（{2}件/周）\n・会员专用的特别头像框和聊天气泡\n・新款时装在发售后1周内折扣{3}%，时装折扣与其他折扣活动同时存在时，生效最高优惠，不会叠加计算。\n・每日获赠{4}个宝石，未领取的宝石可以暂时缓存，最多可储存{5}个宝石\n・每月获赠一款特别的训练家背景\n・录相功能订阅版本，订阅会员录像保存上限提升至{6}条。\n特典的体验和领取，以及宝石的获得和使用，仅可在办理入会手续的平台上进行。\n\n入会后可立即使用特典。特典的更新时间分别如下。\n・免费体验集结参赛证：每周一\n・免费体验宝可梦电子服：每周一\n・获赠“本月的训练家背景”：每月1日\n・订阅系统的周限免宝可梦集结参赛证和周限免电子服将在每周一更新，每月订阅赠送训练家背景将在每月第一天更新；\n・开通订阅后登录游戏，可以立即获得当月的订阅赠送训练家背景，续订成功开启下一期订阅并登录游戏后时，可获得下月的订阅训练家背景；\n
+OpsEvents_Event_Desc_21001_001	1、活动期间，完成主题挑战任务即可获取兑换代币；\n2、可在主题兑换商店中，使用代币兑换奖励。\n3、代币有有效期，过期后清零。
+Settings_Help_tips_21002_001	集结招式立绘显示
+Pkm_SkillDes_10_Bulbasaur_002	散落花瓣围绕自身，短时间内提高移动速度并持续造成范围伤害。
+OpsEvents_Event_Tips_20474_001	万圣节冲刺活动！
+OpsEvents_Event_Tips_20475_001	多多参与万圣短模式，赢取大量万圣节代币！
+OpsEvents_Event_Tips_20476_001	累计参与指定次数的万圣短模式！
+Announcement_Version_Update_21062_001	新宝可梦预热：[Name:PokemonName Idx="1" ]即将登录亿奥斯岛！
+Announcement_Version_Update_21063_001	新潮主题电子服[Name:PokemonName Idx="1" ]来袭！快来对战通行证一探究竟吧！

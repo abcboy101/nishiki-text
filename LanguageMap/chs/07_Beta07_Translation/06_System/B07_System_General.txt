@@ -1,43 +1,43 @@
-System_Acheivement_Desc_12031_001	在1次对战中合计{0}次以上用“大字爆炎”或“大字爆炎+”的第二段攻击命中对方队伍的宝可梦（累计{1}次对战）
-System_Acheivement_Name_12032_001	大字爆炎见习生
-System_Acheivement_Name_12032_002	大字爆炎见习生（[Name:PokemonName Idx="1" ]）
+System_Acheivement_Desc_12031_001	单局使用“大字爆炎”或“大字爆炎+”的第二段伤害，命中{0}次对方队伍宝可梦，累计{1}局。
+System_Acheivement_Name_12032_001	大字爆炎新手
+System_Acheivement_Name_12032_002	大字爆炎新手([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12033_001	大字爆炎专家
-System_Acheivement_Name_12033_002	大字爆炎专家（[Name:PokemonName Idx="1" ]）
+System_Acheivement_Name_12033_002	大字爆炎专家([Name:PokemonName Idx="1" ])
 System_Acheivement_Name_12034_001	大字爆炎大师
-System_Acheivement_Name_12034_002	大字爆炎大师（[Name:PokemonName Idx="1" ]）
-System_Acheivement_Desc_12035_001	在1次对战中合计{0}次以上用“精神冲击”或“精神冲击+”命中对方队伍的宝可梦并使其无法动弹（累计{1}次对战）
-System_Acheivement_Name_12036_001	精神冲击见习生（[Name:PokemonName Idx="1" ]）
+System_Acheivement_Name_12034_002	大字爆炎大师([Name:PokemonName Idx="1" ])
+System_Acheivement_Desc_12035_001	单局使用“精神冲击”或“精神冲击+”命中并眩晕{0}次对方队伍宝可梦，累计{1}局。
+System_Acheivement_Name_12036_001	精神冲击新手（[Name:PokemonName Idx="1" ]）
 System_Acheivement_Name_12037_001	精神冲击专家（[Name:PokemonName Idx="1" ]）
 System_Acheivement_Name_12038_001	精神冲击大师（[Name:PokemonName Idx="1" ]）
-System_Badge_Plan_Name_12157_001	不使用宝可梦支援徽章
-System_Medal_Title_12162_001	得分奖牌
-System_Medal_Title_12163_001	打倒奖牌
-System_Medal_Title_12164_001	协助攻击奖牌
-System_Medal_Title_12165_001	防御奖牌
-System_Medal_Title_12166_001	回复奖牌
-System_Medal_Desc_12167_001	达到一定以上的得分，可获得奖牌。\n得分越高，奖牌等级越高。
-System_Medal_Desc_12168_001	打倒对方宝可梦达到一定次数以上，可获得奖牌。\n打倒的次数越多，奖牌等级越高。
-System_Medal_Desc_12169_001	协助打倒对方宝可梦达到一定次数以上可获得奖牌。\n协助攻击次数越多，获得的奖牌等级越高。
-System_Medal_Desc_12170_001	受到的伤害达到一定量以上，可获得奖牌。\n受到的伤害量越多，奖牌等级越高。
-System_Medal_Desc_12171_001	回复达到一定量以上，可获得奖牌。\n回复量越多，奖牌等级越高。
+System_Badge_Plan_Name_12157_001	不使用徽章
+System_Medal_Title_12162_001	得分评价
+System_Medal_Title_12163_001	打倒评价
+System_Medal_Title_12164_001	助攻评价
+System_Medal_Title_12165_001	团队保护评价
+System_Medal_Title_12166_001	团队回复评价
+System_Medal_Desc_12167_001	得分超过一定分数可获得奖牌，分数越高，奖牌越高级
+System_Medal_Desc_12168_001	打倒对方宝可梦超过一定次数可获得奖牌，次数越多，奖牌越高级
+System_Medal_Desc_12169_001	协助打倒对方宝可梦超过一定次数可获得奖牌，协助打倒次数越多，训练家获得的奖牌越高级。
+System_Medal_Desc_12170_001	承受的攻击超过一定量可获得奖牌，承受量越高，奖牌越高级
+System_Medal_Desc_12171_001	回复超过一定量可获得奖牌，回复量越高，奖牌越高级
 System_Medal_Title_12172_001	奖牌说明
-System_Medal_Type_12173_001	金奖牌
-System_Medal_Type_12174_001	银奖牌
-System_Medal_Type_12175_001	铜奖牌
-System_Medal_Type_12176_001	金奖牌{0}
-System_Medal_Type_12177_001	银奖牌{0}
-System_Medal_Type_12178_001	铜奖牌{0}
-System_Medal_Type_12179_001	对战风格奖牌
-System_Medal_Type_12180_001	对战奖牌
-System_Badge_Btn_12393_001	添加徽章方案
-System_Badge_Tips_12395_001	亿奥斯币不足，因此无法添加。
-System_Badge_Tips_12396_001	添加还需
-System_Badge_Tips_12397_001	已添加
+System_Medal_Type_12173_001	金牌
+System_Medal_Type_12174_001	银牌
+System_Medal_Type_12175_001	铜牌
+System_Medal_Type_12176_001	金牌{0}
+System_Medal_Type_12177_001	银牌{0}
+System_Medal_Type_12178_001	铜牌{0}
+System_Medal_Type_12179_001	宝可梦类型奖牌
+System_Medal_Type_12180_001	通用奖牌
+System_Badge_Btn_12393_001	解锁
+System_Badge_Tips_12395_001	所需亿奥斯币不足，无法解锁
+System_Badge_Tips_12396_001	解锁还需
+System_Badge_Tips_12397_001	解锁成功
 System_Medal_Type_12398_Common_001	[Name:PokemonType Idx="1" ]奖牌
-System_Medal_Type_Name_Common_15338_001	[Name:PokemonType Idx="1" ]奖牌
-System_Medal_Type_Desc_12403_Common_001	在对战中表现优秀，可获得对战风格奖牌。\n[Name:PokemonType Idx="1" ]宝可梦的表现越优秀，训练家获得的奖牌等级越高。
-OpsEvents_Comics_Title_11713_001	画廊
-System_BattlePass_Purchase_Tips_12410_001	距离豪华通行证下架还剩：<color=#fcfb04>{0}天</color>
+System_Medal_Type_Name_Common_15338_001	[Name:PokemonType Idx="1" ]奖牌_no_linebreak
+System_Medal_Type_Desc_12403_Common_001	对局表现优异可获得宝可梦类型奖牌，[Name:PokemonType Idx="1" ]宝可梦表现越优异，训练家获得的奖牌品质越高级。
+OpsEvents_Comics_Title_11713_001	集结漫画
+System_BattlePass_Purchase_Tips_12410_001	豪华通行证下架倒计时：<color=#fcfb04>{0}天</color>
 System_BattlePass_Purchase_Tips_12411_001	已下架
-System_Badge_Plan_Tips_12413_001	要开放此自定义栏位吗？
-System_Season_End_Tips_12424_001	本赛季的排位赛即将结束
+System_Badge_Plan_Tips_12413_001	是否解锁此方案？
+System_Season_End_Tips_12424_001	当前排位赛赛季即将结束

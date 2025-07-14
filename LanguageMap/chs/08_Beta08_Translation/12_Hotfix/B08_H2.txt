@@ -15,7 +15,7 @@ Trainner_Suit_Name_13473_001	排位好手套装（第9赛季）
 Trainner_Suit_Name_13474_001	排位好手套装（第9赛季）：发饰
 Trainner_Suit_Name_13475_001	排位好手套装（第9赛季）：上衣
 Trainner_Suit_Name_13476_001	排位好手套装（第9赛季）：下装
-Trainner_Suit_Name_13477_001	排位好手套装（第9赛季）：手套
+Trainner_Suit_Name_13477_001	排位好手套装（第9赛季）：手饰
 Trainner_Suit_Name_13478_001	排位好手套装（第9赛季）：袜子
 Trainner_Suit_Name_13479_001	排位好手套装（第9赛季）：鞋子
 Trainner_Suit_Name_13480_001	漆黑英雄套装
@@ -27,27 +27,27 @@ Trainner_Suit_Name_13485_001	漆黑英雄套装（红）：上下组合
 Trainner_Suit_Name_13486_001	漆黑英雄套装（蓝）
 Trainner_Suit_Name_13487_001	漆黑英雄套装（蓝）：发饰
 Trainner_Suit_Name_13488_001	漆黑英雄套装（蓝）：上下组合
-Trainner_Suit_Name_13489_001	甜蜜套装
-Trainner_Suit_Name_13490_001	甜蜜套装：发饰
-Trainner_Suit_Name_13491_001	甜蜜套装：上下组合
-Trainner_Suit_Name_13492_001	甜蜜套装：袜子
-Trainner_Suit_Name_13493_001	甜蜜套装：鞋子
+Trainner_Suit_Name_13489_001	甜美套装
+Trainner_Suit_Name_13490_001	甜美套装：发饰
+Trainner_Suit_Name_13491_001	甜美套装：上下组合
+Trainner_Suit_Name_13492_001	甜美套装：袜子
+Trainner_Suit_Name_13493_001	甜美套装：鞋子
 Trainner_Suit_Name_13494_001	丸子头
 Trainner_Suit_Name_13495_001	蝴蝶结发箍
 Trainner_Suit_Name_13496_001	蕾丝手套
-Trainner_Suit_Name_13497_001	锦标赛时尚套装（ACL2023）
+Trainner_Suit_Name_13497_001	锦标赛时尚套装（ACL2022）
 OpsEvents_Item_Name_13504_001	边框（第9赛季）
 OpsEvents_Item_Name_13505_001	背景（第9赛季）
 OpsEvents_Item_Name_13506_001	贴纸（第9赛季）
-OpsEvents_Item_Name_13507_001	贴纸（漆黑英雄风格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_13507_001	贴纸（黑暗英雄风格[Name:PokemonName Idx="1" ]）
 OpsEvents_Item_Name_13508_001	贴纸（漆黑英雄风格）
 OpsEvents_Item_Name_13509_001	边框（漆黑英雄风格）
 OpsEvents_Item_Name_13510_001	背景（漆黑英雄风格）
 OpsEvents_Item_Name_13511_001	背景（茶会风格）
 OpsEvents_Item_Name_13512_001	边框（茶会风格）
-OpsEvents_Event_Title_13751_001	甜蜜登录奖励
-OpsEvents_Event_Title_13752_001	甜蜜挑战任务
-OpsEvents_Event_Title_13753_001	甜蜜活动
+OpsEvents_Event_Title_13751_001	情人节特别签到
+OpsEvents_Event_Title_13752_001	情人节特别对战
+OpsEvents_Event_Title_13753_001	情人节特别活动
 Pkm_Skill_Name_13807_001	集结招式：龙骑射击
 Pkm_Skill_Name_13829_001	恒净之躯
 Pkm_Skill_Name_13833_001	龙息+
@@ -69,59 +69,59 @@ Pkm_Skill_Desc_13856_001	潜灵奇袭引发的效果：\n提高普通攻击的�
 Pkm_Skill_Desc_13857_001	潜灵奇袭引发的效果：\n提高攻击。
 OpsEvents_Item_Name_13858_Common_001	运动集结风格（黄色）[Name:PokemonName Idx="1" ]
 OpsEvents_Item_Name_13858_Common_002	集结风格（黄色）[Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_13922_001	贴纸（活动003）
-OpsEvents_Item_Name_13923_001	贴纸（活动004）
+OpsEvents_Item_Name_13922_001	贴纸（WT2023）
+OpsEvents_Item_Name_13923_001	贴纸（Challenge Day）
 OpsEvents_Item_Name_13924_Common_001	大脸双肩包（[Name:PokemonName Idx="1" ]）（{0}天）
-OpsEvents_Item_Desc_13925_Common_001	可免费体验大脸双肩包（[Name:PokemonName Idx="1" ]）{0}天。
-OpsEvents_Rewards_Desc_13926_001	礼物获得数：<color=#ff6c13>{0}</color>/<color=#ff6c13>{1}</color>\n梦幻的徽章获得数：<color=#ff6c13>{2}</color>/<color=#ff6c13>{3}</color>
-OpsEvents_Friends_Invite_Rules_13927_001	1.训练家等级到达{0}后，邀请码便会生效。各训练家都会有专用的邀请码。每位训练家可通过邀请码邀请的训练家人数无上限。\n2.仅注册《宝可梦大集结》不超过{1}天，且训练家等级在{2}以下的训练家才可关联邀请码。每位训练家最多可关联{3}组邀请码，关联后便无法变更。\n3.受邀请的训练家完成关联后，发出邀请的训练家可获得1个礼物，最多可获得{4}个。受邀请的训练家完成活跃任务后，发出邀请的训练家可获得1个铜的梦幻的徽章，最多可获得{5}个。\n4.虽然以游客账号游玩的训练家也能关联邀请码，但不会计算进朋友邀请任务的进度当中。
-OpsEvents_Item_Name_13928_001	朋友邀请礼物
+OpsEvents_Item_Desc_13925_Common_001	在{0}天内可以免费使用大脸双肩包（[Name:PokemonName Idx="1" ]）。
+OpsEvents_Rewards_Desc_13926_001	已获取的礼盒个数：<color=#ff6c13>{0}</color>/<color=#ff6c13>{1}</color>\n已获取的梦幻徽章个数：<color=#ff6c13>{2}</color>/<color=#ff6c13>{3}</color>
+OpsEvents_Friends_Invite_Rules_13927_001	1.训练家等级到达{0}级后邀请码开始生效，每位玩家的邀请码都是独特的。每位玩家可以邀请的人数不设上限。\n2.绑定他人的邀请码需要满足以下条件：注册时间不超过{1}天且等级不超过{2}级。每位玩家仅可绑定{3}个邀请码，绑定成功之后无法更换。\n3.被邀请的玩家完成绑定时，邀请人可以获得一个礼盒奖励，最多获得{4}个；被邀请的玩家完成活跃任务时，邀请人可以获得一个铜品质的梦幻徽章，最多获得{5}个。\n4.游客模式下的玩家仅能绑定邀请码，无法完成后续任务。
+OpsEvents_Item_Name_13928_001	好友邀请礼盒
 OpsEvents_Event_Redirect_14203_001	关于Asia Champions League 2023
-OpsEvents_Event_Title_14204_001	集结了亚洲各地区最强队伍的联盟赛事
-OpsEvents_Event_Desc_14205_001	ACL2023举办中
-OpsEvents_Event_Desc_14206_001	锦标赛时尚套装（ACL2023）出售中
-System_Trainner_Backgroud_Title_14207_001	队伍展示幕
-System_Trainner_Backgroud_Desc_14208_001	队伍展示幕预览
-System_Trainner_Backgroud_Btn_14209_001	队伍展示幕的说明
-System_Trainner_Backgroud_Tips_14210_001	队伍展示幕的说明
-System_Trainner_Backgroud_Rules_14211_001	队伍展示幕的呈现方法：\n队伍展示幕可手动或自动呈现。\n\n1.手动呈现\n在训练家信息的画面设置已拥有的队伍展示幕后，使用对战加载画面的按键即可手动呈现队伍展示幕。\n\n2.自动呈现\n部分队伍展示幕只要满足特别的呈现条件，就会在对战加载画面自动呈现队伍展示幕。\n\n呈现的优先顺序：\n\n1.对于具有特别的呈现条件的队伍展示幕，若满足其条件，则总是会最优先自动呈现。\n这种情况下，不会使用事先设置的用于手动呈现的队伍展示幕。\n\n2.对于具有特别的呈现条件的队伍展示幕，若未满足其条件，则会呈现最先按下对战加载画面的按键的训练家事先设置的队伍展示幕。\n每个队伍1次可呈现1种队伍展示幕。\n\n队伍展示幕的效果：\n效果会受设备的画质设置影响。\n根据使用的设备不同，队伍展示幕的效果显示可能会有不同。
-System_Trainner_Backgroud_Desc_14212_001	呈现条件：
-System_Trainner_Backgroud_Desc_14213_001	在对战加载画面抢先按下按键来呈现
-System_Trainner_Backgroud_Desc_14214_001	特别的呈现条件：
+OpsEvents_Event_Title_14204_001	亚洲各地区最强队伍同台竞技的联盟大会
+OpsEvents_Event_Desc_14205_001	亚洲联盟大会举办中
+OpsEvents_Event_Desc_14206_001	（锦标赛时装套装（ACL2022）发售中
+System_Trainner_Backgroud_Title_14207_001	对战加载背景
+System_Trainner_Backgroud_Desc_14208_001	对战加载背景效果展示
+System_Trainner_Backgroud_Btn_14209_001	使用规则
+System_Trainner_Backgroud_Tips_14210_001	对战加载背景规则说明
+System_Trainner_Backgroud_Rules_14211_001	对战加载背景分为两种触发条件：\n手动触发：获取对战加载背景资源后，点击“使用”按钮，即可将其设置为手动触发的对战加载背景。\n自动触发：无需获取对战加载背景资源，满足条件后，在对战加载界面中即可自动触发对战加载背景。\n\n对战加载背景展示规则：\n1.当手动触发和自动触发都满足条件时，将默认按自动触发方式展示。\n2.手动触发情况下，每一轮从同一阵营中，选取最先点击按钮的训练家所使用的对战加载背景进行展示。按钮被点击后，会进入等待时间。双方阵营都可以独立展示对战加载背景。\n3.自动触发情况下，默认自动循环播放对战加载背景。\n\n对战加载背景效果表现：\n不同性能的机型上，对战加载背景表现的效果不一致。效果与当前设置的游戏画质相关。
+System_Trainner_Backgroud_Desc_14212_001	触发条件:
+System_Trainner_Backgroud_Desc_14213_001	对战加载界面中手动触发
+System_Trainner_Backgroud_Desc_14214_001	特殊触发条件：
 System_Trainner_Backgroud_Desc_14215_001	若队友全员使用以下任意电子服，则会在对战加载画面自动呈现。
-System_Trainner_Backgroud_Desc_14215_002	若队友全员使用以下任意<color=#f96726>电子服</color>，会在对战加载画面自动呈现。
-System_Trainner_Backgroud_Btn_14217_001	获得
-System_Trainner_Backgroud_Tips_14220_001	在此画面最先按下右侧的按键即可呈现队伍展示幕。
-System_Trainner_Backgroud_Tips_14221_001	抢先按下按键来呈现队伍展示幕吧！
-System_Trainner_Backgroud_Tips_14222_001	漂亮的团队合作！正在自动呈现队伍展示幕
-Battle_Guide_Tips_14227_001	队伍对抗战追加了全马力对战。这次我们准备了特殊规则，会随机选择所用的宝可梦，记得来玩玩看哦！
-Battle_Guide_Tips_14228_001	对战指南
-OpsEvents_Item_Desc_13759_001	随佳节风格（蓝色）[Name:PokemonName Idx="1" ]获得
-OpsEvents_Item_Name_13760_001	佳节风格（蓝色）[Name:PokemonName Idx="1" ]
-OpsEvents_Item_Name_14197_001	贴纸（红队）
-OpsEvents_Item_Name_14198_001	边框（全马力队伍对抗战胜者）
-OpsEvents_Item_Name_14199_001	背景（全马力队伍对抗战胜者）
-OpsEvents_Item_Name_14200_001	贴纸（蓝队）
-OpsEvents_Item_Name_14201_001	边框（全马力队伍对抗战挑战者）
-OpsEvents_Item_Name_14202_001	背景（全马力队伍对抗战挑战者）
-System_Championship_Title_14234_001	第1次 游戏内测试赛事
-System_Championship_Desc_14235_001	不支持的语言。
-OpsEvents_Banner_Title_14238_001	佳节风格（蓝色）
+System_Trainner_Backgroud_Desc_14215_002	若队友全员使用以下任意<color=#f96726>电子服</color>，则会在对战加载画面自动呈现。
+System_Trainner_Backgroud_Btn_14217_001	获取
+System_Trainner_Backgroud_Tips_14220_001	在对战加载界面中，抢先点击右侧按钮，即可使用对战加载背景
+System_Trainner_Backgroud_Tips_14221_001	拼手速抢天幕
+System_Trainner_Backgroud_Tips_14222_001	默契的团队
+Battle_Guide_Tips_14227_001	玛尔竞技场：全马力对战新增了随机模式，有空的时候来体验一下吧！
+Battle_Guide_Tips_14228_001	查看对战指南
+OpsEvents_Item_Desc_13759_001	随佳节风格（蓝）[Name:PokemonName Idx="1" ]获得
+OpsEvents_Item_Name_13760_001	佳节风格（蓝）[Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_14197_001	贴纸（红阵营）
+OpsEvents_Item_Name_14198_001	边框（对抗赛胜者）
+OpsEvents_Item_Name_14199_001	背景（对抗赛胜者）
+OpsEvents_Item_Name_14200_001	贴纸（蓝阵营）
+OpsEvents_Item_Name_14201_001	边框（勇敢的挑战者）
+OpsEvents_Item_Name_14202_001	背景（勇敢的挑战者）
+System_Championship_Title_14234_001	【東京サーバー】第1回 ゲーム内テスト大会
+System_Championship_Desc_14235_001	本大会は日本を対象に行われる事前エントリー制のテスト大会です。\n\n大会の上位ランキングは1月10日（月）にポケモンユナイト公式Twitterで発表予定です。\n\n\n\nスタジアム：テイア蒼空遺跡スタジアム\n\n使用サーバー：東京サーバー\n\n参加制限：５人チームでのみ参加可能\n\nその他：ドラフトピック、もちものLv30固定、ポケモンサポートメダルは無し
+OpsEvents_Banner_Title_14238_001	佳节风格（蓝）
 OpsEvents_Event_Title_14301_001	雪人刮刮乐
-OpsEvents_Reward_Btn_14302_001	兑换刮刮乐
-OpsEvents_Event_Score_Desc_14303_001	累计积分
-OpsEvents_Event_Desc_14304_001	参加活动即有机会获得雪人主题队伍展示幕！
-OpsEvents_Rewards_Detals_14305_001	本活动的所有报酬及出现概率
-OpsEvents_Card_Desc_14306_001	刮开刮刮乐，获得报酬吧！
-OpsEvents_Card_Btn_14307_001	刮开
+OpsEvents_Reward_Btn_14302_001	兑换刮刮卡
+OpsEvents_Event_Score_Desc_14303_001	我的积分
+OpsEvents_Event_Desc_14304_001	参与活动，有机会获得雪人主题的对战加载背景！
+OpsEvents_Rewards_Detals_14305_001	本次活动全部奖励及其概率
+OpsEvents_Card_Desc_14306_001	刮开涂层有惊喜
+OpsEvents_Card_Btn_14307_001	刮开涂层
 OpsEvents_Task_Desc_14308_001	购买{0}
-OpsEvents_Event_Rules_14309_001	1.完成挑战任务即可获得积分。\n2.每{0}积分可兑换1张刮刮乐。刮开刮刮乐即可获得豪华报酬。
-OpsEvents_Item_Desc_14310_001	可免费使用队伍展示幕（雪人）（{0}天）。
-OpsEvents_Item_Name_14311_001	队伍展示幕（雪人）（{0}天）
-OpsEvents_Item_Name_14312_001	队伍展示幕（雪人）
+OpsEvents_Event_Rules_14309_001	1、完成挑战任务，可以获取积分。\n2、每{0}积分可以兑换一张刮刮卡，刮刮卡内含丰厚的奖励。
+OpsEvents_Item_Desc_14310_001	可以在{0}天内免费使用对战加载背景（雪人）。
+OpsEvents_Item_Name_14311_001	对战加载背景（雪人）（{0}天）
+OpsEvents_Item_Name_14312_001	对战加载背景（雪人）
 OpsEvents_Banner_Title_14313_001	新功能上线
-OpsEvents_Event_Title_14314_001	队伍展示幕上线
-OpsEvents_Banner_Desc_14315_001	使用后可在对战加载画面显示特别的效果。
-OpsEvents_Banner_Desc_14476_001	运动集结风格（黄色）
-OpsEvents_Event_Desc_14503_001	累计刮开{0}张刮刮乐即可获得特别报酬。
-OpsEvents_Event_Rewards_Desc_14504_001	若获得的队伍展示幕和已拥有的重复，则会转换为{0}积分。
+OpsEvents_Event_Title_14314_001	对战加载背景上线
+OpsEvents_Banner_Desc_14315_001	使用后，可在对战加载界面表现特殊的效果。
+OpsEvents_Banner_Desc_14476_001	运动集结风格（黄）
+OpsEvents_Event_Desc_14503_001	累计兑换{0}张刮刮卡，即可获得特别报酬。
+OpsEvents_Event_Rewards_Desc_14504_001	重复获得对战加载背景时将折算为{0}积分。

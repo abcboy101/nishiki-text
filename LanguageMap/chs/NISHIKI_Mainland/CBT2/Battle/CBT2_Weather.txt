@@ -1,0 +1,55 @@
+Battle_Weather_Name_Clear	晴天：
+Battle_Weather_Name_Rain	雨天：
+Battle_Weather_Name_Snow	下雪：
+Battle_Weather_Name_Smog	起雾：
+Battle_Weather_Name_Wind	起风：
+Battle_Weather_Name_Sun	大晴天：
+Battle_Weather_Name_Hail	冰雹：
+Battle_Weather_Name_Sandstorm	沙暴：
+Battle_Weather_Name_Clear1	晴天
+Battle_Weather_Name_Rain1	雨天
+Battle_Weather_Name_Snow1	下雪
+Battle_Weather_Name_Smog1	起雾
+Battle_Weather_Name_Wind1	起风
+Battle_Weather_Name_Sun1	大晴天
+Battle_Weather_Name_Hail1	冰雹
+Battle_Weather_Name_Sandstorm1	沙暴
+Battle_Weather_Name_Clear_Des1	无任何天气影响。
+Battle_Weather_Name_Rain_Des0	宝可梦脱战回复体力。
+Battle_Weather_Name_Rain_Des1	使用连接装置可回复连接宝可梦的全部体力。
+Battle_Weather_Name_Rain_Des2	雪球惯性增加，滚动速度增加。
+Battle_Weather_Name_Rain_Des3	[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]每隔一段时间会弱化双方一个得分区；宝可梦脱战回复体力。
+Battle_Weather_Name_Rain_Des4	「[Name:PokemonName Idx="1" ]」排球提供的回复范围增加，回复效果提升。
+Battle_Weather_Name_Rain_Des5	反射盾成功抵挡伤害时，减少等待时间。
+Battle_Weather_Name_Rain_Des6	每个波次结束时，宝可梦回复全部体力。
+Battle_Weather_Name_Snow_Des0	宝可梦防御和特防增加。
+Battle_Weather_Name_Snow_Des1	宝可梦防御和特防增加。
+Battle_Weather_Name_Snow_Des2	雪球体积增加，体力增加。
+Battle_Weather_Name_Snow_Des3	宝可梦防御和特防增加。
+Battle_Weather_Name_Snow_Des4	宝可梦防御和特防增加。
+Battle_Weather_Name_Snow_Des5	宝可梦防御和特防增加。
+Battle_Weather_Name_Snow_Des6	普通攻击会周期性获得强化，对对方宝可梦及其周围同阵营宝可梦造成一次范围伤害并附带冰冻效果。
+Battle_Weather_Name_Smog_Des0	场内随机位置刷新雾气区域，雾气作用与草丛相同。
+Battle_Weather_Name_Smog_Des1	场内随机位置刷新雾气区域，雾气作用与草丛相同。
+Battle_Weather_Name_Smog_Des2	场内随机位置刷新雾气区域，雾气作用与草丛相同。
+Battle_Weather_Name_Smog_Des3	场内随机位置刷新雾气区域，雾气作用与草丛相同。
+Battle_Weather_Name_Smog_Des4	场内随机位置刷新雾气区域，雾气作用与草丛相同。
+Battle_Weather_Name_Smog_Des5	使用反射盾会触发雾之笼罩：躲闪一切攻击，持续7秒。该效果有内置等待时间。
+Battle_Weather_Name_Smog_Des6	受到攻击时会触发雾之笼罩：躲闪一切通常攻击，持续3秒。\n该效果有内置等待时间。
+Battle_Weather_Name_Wind_Des0	宝可梦脱战移速增加。
+Battle_Weather_Name_Wind_Des1	使用连接装置时，连接目标移动速度大幅提升。
+Battle_Weather_Name_Wind_Des2	雪球跳跃距离增加，等待时间增加。
+Battle_Weather_Name_Wind_Des3	打倒宝可梦后，短时间内移速大幅增加。
+Battle_Weather_Name_Wind_Des4	在「[Name:PokemonName Idx="1" ]」排球周围的旋风中获得大幅移速提升。
+Battle_Weather_Name_Wind_Des5	训练家宝可梦和头目宝可梦移速增加。
+Battle_Weather_Name_Wind_Des6	宝可梦脱战移速增加。
+Battle_Weather_Name_Sun_Des0	宝可梦等待时间降低、攻速增加。
+Battle_Weather_Name_Sun_Des1	连接装置等待时间、持续时间减少。
+Battle_Weather_Name_Sun_Des2	雪球体积减小、雪球互撞会掉出雪堆。
+Battle_Weather_Name_Sun_Des3	替换为抓捕宝可梦时得分翻倍。
+Battle_Weather_Name_Sun_Des4	在落点接触「[Name:PokemonName Idx="1" ]」排球的宝可梦短时间内等待时间降低、攻速移速增加。
+Battle_Weather_Name_Sun_Des5	救援友方宝可梦需要的时间缩短。
+Battle_Weather_Tips_001	当前天气：
+Battle_Weather_Tips_002	{0}后更换为：
+Battle_Weather_Name_Sunny	晴天：
+Battle_Weather_Name_Rain_Sunny1	无任何影响。

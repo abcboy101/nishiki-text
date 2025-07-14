@@ -1,28 +1,32 @@
-OpsEvents_Event_Title_14437_001	[Name:PokemonName Idx="1" ]庆典
-OpsEvents_Event_Title_14438_001	[Name:PokemonName Idx="1" ]特别商店
+OpsEvents_Event_Title_14437_001	[Name:PokemonName Idx="1" ]家族月
+OpsEvents_Event_Title_14438_001	[Name:PokemonName Idx="1" ]商店
 OpsEvents_Rewards_Overview_Btn_15331_001	查看概率
-OpsEvents_Rewards_Overview_Title_15332_001	关于此奖品的概率
-OpsEvents_Rewards_Overview_Desc_15333_001	若要获得此奖品，需要使计量槽变为全满。此奖品的计量槽进度：
-OpsEvents_Rewards_Overview_Desc_15334_001	进度+{0}: {1:N4}％
-OpsEvents_Play_Guide_15335_001	按A键投球
-Battle_Task_Countdown_Tips_15358_001	任务更新中
-OpsEvents_Event_Rule_Title_15362_001	关于奖品机
-Shop_Purchase_Item_Desc_15359_001	使用此道具即可将眼睛的颜色变更为特定的颜色。
-Trainner_Apperance_Item_Desc_14817_001	使用染发剂即可解锁新的发色。变更发色需要另外使用亿奥斯券。
-Trainner_Apperance_Item_Desc_14818_001	使用有色隐形眼镜即可解锁新的瞳色。变更瞳色需要另外使用亿奥斯券。
+OpsEvents_Rewards_Overview_Title_15332_001	关于该奖品的概率
+OpsEvents_Rewards_Overview_Desc_15333_001	获取该奖品需要投球进度满{0}，该奖品每次被球击中后的进度增加值及对应概率如下：
+OpsEvents_Rewards_Overview_Desc_15334_001	进度+{0}: {1:N4}%
+OpsEvents_Play_Guide_15335_001	按A键开始投球
+Battle_Task_Countdown_Tips_15358_001	任务刷新中
+OpsEvents_Event_Rule_Title_15362_001	关于幸运投球
+Shop_Purchase_Item_Desc_15359_001	美瞳染色道具，使用后即可解锁对应资源。
+Trainner_Apperance_Item_Desc_14817_001	使用染发剂后，解锁新的发色，如需更改发色需要额外的费用
+Trainner_Apperance_Item_Desc_14818_001	使用美瞳后，解锁新的瞳色，如需更改瞳色需要额外的费用
 OpsEvents_Event_Title_15336_Common_001	[Name:PokemonName Idx="1" ]庆典电子服特典
-OpsEvents_Banner_Desc_15423_001	去[Name:PokemonName Idx="1" ]特别商店看看优惠商品和特别的商品吧！
-OpsEvents_Banner_Desc_15424_001	能够以优惠价格同时购买电子服和贴纸！
-OpsEvents_Banner_Title_15428_001	特别的商品登场！
-OpsEvents_Banner_Desc_15429_001	在奖品机的报酬中登场！
-System_Badge_Footnote_15430_001	<emoji=101>继续　<emoji=109>保存
-OpsEvents_Event_Desc_15431_001	活动期间，若已拥有伊布庆典相关的特定电子服，即可在活动画面领取以该电子服为主题的贴纸。
-OpsEvents_Event_Desc_15432_001	1.活动期间，每周会解锁1个新的标签页，可挑战标签页中的新任务。\n2.选择新的标签页并点击画面中央，即可随机获得免费体验1只已登场的伊布的机会。免费体验可使用至活动结束。\n3.完成各标签页中的任务即可获得报酬。
+OpsEvents_Banner_Desc_15423_001	前往[Name:PokemonName Idx="1" ]商店购买吧！
+OpsEvents_Banner_Desc_15424_001	以划算的价格购入电子服和贴纸！
+OpsEvents_Banner_Title_15428_001	特别商品上架！
+OpsEvents_Banner_Desc_15429_001	前往幸运投球系统获取吧！
+System_Badge_Footnote_15430_001	按<emoji=101>继续，按<emoji=109>保存
+OpsEvents_Event_Desc_15431_001	活动期间，购买或已拥有指定活动【伊布庆典电子服特典】指定电子服，即可领取指定电子服对应形象的贴纸奖励。
+OpsEvents_Event_Desc_15432_001	1.活动期间，每隔一周会自动解锁下一个活动页签。\n2.在每个页签下，首次点击时，会随机获得一只已上线{伊布}的免费使用权，该使用权持续到整个活动结束。\n3.完成每个页签下的挑战任务，即可获取丰厚的奖励。
 OpsEvents_Task_Desc_Common_15441_001	用[Name:PokemonName Idx="1" ]赢下{0}次对战
-OpsEvents_Banner_Title_15453_001	[Name:PokemonName Idx="1" ]特别商店开放
-OpsEvents_Banner_Title_15454_001	奖品机登场！
-OpsEvents_Rewards_Introduction_Title_15457_001	奖品计量槽的长度
-OpsEvents_Rewards_Introduction_Desc_15458_001	根据奖品计量槽的长度，奖品划分为S、A、B、C共4个级别。
-OpsEvents_Banner_Title_15819_001	预定于今天在商店登场！
-Pkm_Suit_Name_16212_Common_001	租用电子服“格子风格[Name:PokemonName Idx="1" ]（{0}天）”
-Pkm_Suit_Desc_16213_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（格子风格）{0}天。
+OpsEvents_Banner_Title_15453_001	[Name:PokemonName Idx="1" ]商店开启
+OpsEvents_Banner_Title_15454_001	投球系统开启！
+OpsEvents_Rewards_Introduction_Title_15457_001	奖品的稀有度
+OpsEvents_Rewards_Introduction_Desc_15458_001	奖品的稀有度从高到低依次分为S、A、B、C共4个等级，高稀有度奖品的投球进度要求也相对较高。
+Announcement_Version_Update_15815_001	伊布庆典即将开启！（5月11-5月24日）：\n分享伊布庆典即将开启的信息，即可获得大脸帽（伊布）！\n在伊布庆典开启前，提前感受节日氛围吧！
+Announcement_Version_Update_15816_001	伊布庆典（5月25日-6月22日）：\n可爱的伊布们作为主角的伊布庆典开启了！\n在伊布庆典中可以参与不同活动获取各种报酬。伊布商店页准备了许多有趣的商品，快来看看吧。\n以伊布们为主题的新短时长模式也即将开启！快来和大家一起体验有趣又可爱的战斗吧。
+Announcement_Version_Update_15817_001	奖品机特别开放：\n可以投球获取目标报酬的奖品机特别开放！\n曾经的特别报酬说不定也会出现？\n每天还可获得免费的投球机会，快来参加吧！
+Announcement_Version_Update_15818_001	新快速模式“布伊布伊大集合”将从5月25日起开放！\n\n在“布伊布伊大集合”中能免费体验所有伊布们的参赛证。\n\n还能展示魅力完成魅力任务提高魅力等级，魅力等级提高还能加速得分哦！\n\n快来和可爱的伊布们一起参加快乐的对战吧！
+OpsEvents_Banner_Title_15819_001	宝可梦今日即将上架商店
+Pkm_Suit_Name_16212_Common_001	租用电子服-格子风格[Name:PokemonName Idx="1" ]（{0}日）
+Pkm_Suit_Desc_16213_Common_001	使用后的{0}日内可以获得格子风格[Name:PokemonName Idx="1" ]电子服的使用资格

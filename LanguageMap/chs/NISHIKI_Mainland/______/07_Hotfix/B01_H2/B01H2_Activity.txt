@@ -1,0 +1,5 @@
+Mainland_Eldegoss_Passive	受到对手的伤害时，自身<color=#88DA5F>回复</color><game><game>{1@RealTotalNumber}点</game><color=#E07EFC><lobby>{1@SkillEffect1Para2}(+{1@SkillEffect1Para4%}特攻)</lobby></color>体力，并在1秒内降低对手90%移动速度。\n该特性有15秒的等待时间。
+Newbie_TaskDesc_25033002_001	参加{0}场排位赛或集结巅峰赛
+Activity_Task_WinRank_001	赢下{0}场排位赛或集结巅峰赛
+ActivityBase_TaskName12_001	参加20场排位赛或集结巅峰赛
+ActivityBase_Rank_Battle_001	参加{0}场排位赛或集结巅峰赛

@@ -1,74 +1,74 @@
-OpsEvents_Event_Tips_18667_001	免费的球仅可在此珍藏使用，\n无法用于其他珍藏。
-OpsEvents_Event_Title_18675_001	佳节纪念 最多免费100次！奖品机游玩机会！
-OpsEvents_Event_Title_18676_001	冬季促销商店开放中！
-OpsEvents_Event_Shop_Name_18677_001	冬季促销商店
-OpsEvents_Event_Title_18678_001	魔法师登录奖励
-OpsEvents_Event_Title_18679_001	魔法师挑战任务
-OpsEvents_Event_Title_18680_001	魔法师得分挑战
-OpsEvents_Item_Name_18839_001	佳节球
-OpsEvents_Event_Rule_Desc_18840_001	在活动期间，每天可免费获得{0}个佳节球，最多可获得{1}个佳节球。\n佳节球仅可在当天用于指定的珍藏，次日会被重置。
-OpsEvents_Event_Tips_18841_001	已获得的佳节球数量：<color=#ff5215>{0}</color>/{1}
-OpsEvents_Event_Tips_18842_001	已获得佳节球。\n佳节球仅可在获得当天使用，次日会被重置。\n请尽快在奖品机使用。
-OpsEvents_Event_Tab_Name_18843_001	单人挑战
-OpsEvents_Event_Title_18844_001	单人挑战
-OpsEvents_Event_Title_18845_001	完成与电脑对战的任务，获得报酬吧。
-OpsEvents_Event_Tips_18847_001	无法在参加队伍的状态下参加单人挑战。
+OpsEvents_Event_Tips_18667_001	纪念球只能用于本奖池，无法用于其他奖池
+OpsEvents_Event_Title_18675_001	年末投球福利大放送
+OpsEvents_Event_Title_18676_001	雪祭限时大促
+OpsEvents_Event_Shop_Name_18677_001	雪祭特别折扣商店
+OpsEvents_Event_Title_18678_001	魔法师主题登录任务
+OpsEvents_Event_Title_18679_001	魔法师主题活跃任务
+OpsEvents_Event_Title_18680_001	魔法师主题挑战任务
+OpsEvents_Item_Name_18839_001	福利球
+OpsEvents_Event_Rule_Desc_18840_001	活动期间，每天可免费领取{0}个活动限定球，最多可累计领取{1}个。\n活动限定球只能在领取当天且指定奖池使用，过期清零。\n
+OpsEvents_Event_Tips_18841_001	当前已领球数：<color=#ff5215>{0}</color>/{1}\n
+OpsEvents_Event_Tips_18842_001	活动限定球仅限领取当天使用，已直接添加到投球系统，请您尽快前往投球系统的指定奖池使用！
+OpsEvents_Event_Tab_Name_18843_001	大师之路
+OpsEvents_Event_Title_18844_001	SOLO挑战
+OpsEvents_Event_Title_18845_001	完成与AI对局的任务后，获得奖励。
+OpsEvents_Event_Tips_18847_001	提示信息：单人玩法，无法组队状态下进行
 OpsEvents_Task_Tips_18848_001	{0}/{1}
-OpsEvents_Events_Tips_18849_001	该难度尚未解锁。
-OpsEvents_Task_Tips_18850_001	已完成每日任务。\n任务将会每天更新，明天再来挑战吧。
-OpsEvents_Item_Name_18851_001	单人挑战代币
-OpsEvents_Event_Rule_Desc_18858_001	在活动期间，每天可免费获得10个佳节球，最多可获得100个佳节球。
-OpsEvents_Event_Tips_18859_001	今天可获得{0}个佳节球。
-OpsEvents_Event_Tips_18860_001	请等待奖品更新。
-OpsEvents_Event_Tips_18861_001	佳节球会在次日被重置。
-OpsEvents_Banner_Title_18862_001	快闪促销包
-OpsEvents_Event_Btn_18864_001	移动到购买画面
+OpsEvents_Events_Tips_18849_001	此难度未解锁
+OpsEvents_Task_Tips_18850_001	今日任务已完成，任务将在明日刷新
+OpsEvents_Item_Name_18851_001	训练师印记
+OpsEvents_Event_Rule_Desc_18858_001	活动期间每天可免费领取10个限定球，一共可以领取100个限定球。
+OpsEvents_Event_Tips_18859_001	今天可免费领取{0}个福利球
+OpsEvents_Event_Tips_18860_001	请等待当前奖品更新后再领取\n
+OpsEvents_Event_Tips_18861_001	福利活动限定球，次日清零
+OpsEvents_Banner_Title_18862_001	幸运礼包
+OpsEvents_Event_Btn_18864_001	前往购买
 OpsEvents_Event_Tips_18865_001	剩余时间{0}
-OpsEvents_Event_Title_18866_001	快闪促销优惠
-OpsEvents_Events_Tips_18867_001	购买次数上限：{0}
-OpsEvents_Event_Task_Desc_18693_001	分享{0}次[Name:PokemonName Idx="1" ]的花瓣挑战
-OpsEvents_Event_Task_Desc_18694_001	在练习场使用{0}次[Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_18695_001	完成任务并收集4色花瓣各100片，即可免费获得[Name:PokemonName Idx="1" ]的集结参赛证。
-OpsEvents_Event_Task_Tips_18696_001	完成上一阶段的任务后解锁
+OpsEvents_Event_Title_18866_001	超级特惠
+OpsEvents_Events_Tips_18867_001	限购次数：{0}
+OpsEvents_Event_Task_Desc_18693_001	分享{0}次[Name:PokemonName Idx="1" ]的花瓣挑战活动
+OpsEvents_Event_Task_Desc_18694_001	在训练场使用{0}次[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_18695_001	完成任务收集四色花瓣，免费领取[Name:PokemonName Idx="1" ]参赛证
+OpsEvents_Event_Task_Tips_18696_001	上一阶段任务完成后解锁
 OpsEvents_Event_Task_Tips_18697_001	距离任务解锁还剩：{0}
-OpsEvents_Event_Item_Desc_18698_001	活动道具。\n可兑换[Name:PokemonName Idx="1" ]的集结参赛证。\n活动结束后，剩余的花瓣会自动转换为亿奥斯券。
+OpsEvents_Event_Item_Desc_18698_001	活动道具，用于兑换[Name:PokemonName Idx="1" ]参赛证，活动结束后剩余的花瓣将会自动兑换成亿奥斯券
 OpsEvents_Event_Title_18699_001	[Name:PokemonName Idx="1" ]的花瓣挑战
 OpsEvents_Event_Title_18700_001	[Name:PokemonName Idx="1" ]登场纪念活动
 OpsEvents_Event_Item_Name_18701_001	白色花瓣
 OpsEvents_Event_Item_Name_18702_001	黄色花瓣
 OpsEvents_Event_Item_Name_18703_001	粉色花瓣
 OpsEvents_Event_Item_Name_18704_001	蓝色花瓣
-OpsEvents_Event_Task_Desc_18822_001	保存{0}次[Name:PokemonName Idx="1" ]的花瓣挑战
-OpsEvents_Event_Task_Desc_18904_001	使用辅助型或防御型宝可梦赢下{0}次对战
-OpsEvents_Event_Task_Desc_18905_001	用平衡型、敏捷型或攻击型宝可梦赢下{0}次对战
+OpsEvents_Event_Task_Desc_18822_001	保存{0}次[Name:PokemonName Idx="1" ]的花瓣挑战活动
+OpsEvents_Event_Task_Desc_18904_001	使用辅助型或防御型宝可梦赢下{0}场比赛
+OpsEvents_Event_Task_Desc_18905_001	使用平衡型或敏捷型或攻击型宝可梦赢下{0}场比赛
 OpsEvents_Event_Purchase_Btn_18906_001	购买花瓣
 OpsEvents_Event_Purchase_Title_18907_001	购买花瓣
-OpsEvents_Event_Purchase_Tips_18908_001	已收集
+OpsEvents_Event_Purchase_Tips_18908_001	已收集完成
 OpsEvents_Event_Purchase_Desc_18909_001	单价：
 OpsEvents_Event_Purchase_Desc_18910_001	合计：
-OpsEvents_Item_Desc_18911_001	根据收集的单人挑战代币枚数可获得相应的报酬。
-OpsEvents_Event_Tips_18912_001	冬季促销进行中！
+OpsEvents_Item_Desc_18911_001	收集训练师印记可以获得对应奖励。
+OpsEvents_Event_Tips_18912_001	特别促销进行中！
 OpsEvents_Event_Tab_Name_18913_001	魔法师活动
-OpsEvents_Event_Title_18919_001	冬季促销商店开放中！
-OpsEvents_Event_Title_18920_001	佳节纪念！赠送折扣优惠券
-OpsEvents_Event_Tips_18921_001	活动尚未开始。敬请期待！
-OpsEvents_Event_Title_18927_001	商店的商品宝石价格优惠50%，仅限1件！
-OpsEvents_Event_Rule_18928_001	1.通过本活动获得的折扣优惠券，可在各商店购买集结参赛证、电子服和时装时使用。无法和其他折扣一起使用。\n\n2.每张折扣优惠券仅可以折扣价格购买1件商品。\n\n3.折扣优惠券有有效期。过期后将无法使用，并会自动转换为亿奥斯券。
-OpsEvents_Event_Tips_18929_001	宝石折扣出售中！剩余{0}
-Pkm_Suit_Name_19019_Common_001	暗黑领主风格[Name:PokemonName Idx="1" ]（X）
-Pkm_Suit_Name_19020_Common_001	暗黑领主风格[Name:PokemonName Idx="1" ]（Y）
+OpsEvents_Event_Title_18919_001	特别促销进行中！
+OpsEvents_Event_Title_18920_001	年末商城半价狂欢
+OpsEvents_Event_Tips_18921_001	活动暂未开始，敬请期待
+OpsEvents_Event_Title_18927_001	仅限1次！\n当期商品可享50%优惠！
+OpsEvents_Event_Rule_18928_001	1.通过本活动获取的折扣券，可用于购买一般商城的参赛证、电子服、时装，但不与其他优惠活动叠加。\n2.一张折扣券仅能对应享受1次优惠。\n3.折扣券的使用有限制时间，到期后失效并且会自动转化为少量亿奥斯券。
+OpsEvents_Event_Tips_18929_001	宝石让利贩售中！剩余{0}
+Pkm_Suit_Name_19019_Common_001	暗黑领主风格[Name:PokemonName Idx="1" ](X)
+Pkm_Suit_Name_19020_Common_001	暗黑领主风格[Name:PokemonName Idx="1" ](Y)
 Pkm_Suit_Name_19021_Common_001	暗黑魔法师风格[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19031_Common_001	茶会风格（茶色）[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19032_Common_001	星星披风风格（水蓝色）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19031_Common_001	茶会风格（褐色）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19032_Common_001	星星披风风格（浅蓝色）[Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_19033_Common_001	星空风格（紫色）[Name:PokemonName Idx="1" ]
 OpsEvents_Banner_Title_19037_001	暗黑魔法师风格
-OpsEvents_Banner_Title_19043_001	茶会风格（茶色）
-OpsEvents_Banner_Title_19044_001	星星披风风格（水蓝色）
-OpsEvents_Banner_Title_19045_001	星空风格（紫色）
-Trainner_AvatarFrame_Desc_19046_Common_001	随暗黑领主风格[Name:PokemonName Idx="1" ]（X）获得
-Trainner_AvatarFrame_Desc_19047_Common_001	随暗黑领主风格[Name:PokemonName Idx="1" ]（Y）获得
+OpsEvents_Banner_Title_19043_001	茶会风格(褐色)
+OpsEvents_Banner_Title_19044_001	星星披风风格(浅蓝色)
+OpsEvents_Banner_Title_19045_001	星空风格(紫色)
+Trainner_AvatarFrame_Desc_19046_Common_001	随暗黑领主风格[Name:PokemonName Idx="1" ](X)获得
+Trainner_AvatarFrame_Desc_19047_Common_001	随暗黑领主风格[Name:PokemonName Idx="1" ](Y)获得
 Trainner_AvatarFrame_Desc_19048_Common_001	随暗黑魔法师风格[Name:PokemonName Idx="1" ]获得
-OpsEvents_Item_Name_19050_001	染发剂（紫红色）
+OpsEvents_Item_Name_19050_001	染发剂（红紫色）
 OpsEvents_Item_Name_19051_001	有色隐形眼镜（浅灰色）
 Trainner_Suit_Name_19052_001	暗黑领主套装
 Trainner_Suit_Name_19053_001	暗黑领主套装：发饰
@@ -96,64 +96,64 @@ Trainner_Suit_Name_19074_001	贴纸（第17赛季）
 Trainner_Suit_Name_19075_001	边框（第18赛季）
 Trainner_Suit_Name_19076_001	背景（第18赛季）
 Trainner_Suit_Name_19077_001	贴纸（第18赛季）
-OpsEvents_Event_Task_Desc_19084_001	使用{0}只不同的宝可梦赢下对战
+OpsEvents_Event_Task_Desc_19084_001	使用{0}只不同的宝可梦获得胜利
 EventCenter_Label_6037_002	全集结参赛证大出租
 OpsEvent_Event_Title_5910_003	在标准对战和快速对战中可随意使用所有集结参赛证！
-OpsEvents_Event_Task_Desc_19086_001	参加{0}次“雪中激战吉弗市”的对战
-OpsEvents_Event_Task_Desc_19087_001	赢下{0}次“雪中激战吉弗市”的对战
-OpsEvents_Event_Task_Desc_19088_001	累计获得{0}个佳节彩灯
-OpsEvents_Banner_Title_19093_001	宝石促销进行中！\n每天可优惠购买宝石<color=#ff8415>{0}</color>次，不要错过哦！
-Pkm_Skill_Effect_Tips_18326_001	要立即前往练习场试用这个招式特效吗？
-Pkm_Skill_Effect_Tag_18330_001	招式特效
-OpsEvents_Event_Desc_15402_002	可使用60个宝石购买的集结参赛证\n<color=#fcff00>（剩余{0}/{1}）</color>
-OpsEvent_Banner_Title_19114_001	宝石特别促销
-OpsEvents_Item_Name_19115_001	有色隐形眼镜（闪蓝色）
-OpsEvents_Event_Title_19136_Common_001	高雅风格[Name:PokemonName Idx="1" ]珍藏
-OpsEvents_Event_Tab_19137_001	高级电子服获得机会！
-OpsEvents_Event_Title_19138_Common_001	高雅风格[Name:PokemonName Idx="1" ]珍藏登场！\n快来获得豪华奖品吧！
+OpsEvents_Event_Task_Desc_19086_001	参与{0}次雪祭短模式
+OpsEvents_Event_Task_Desc_19087_001	赢得{0}场雪祭短模式
+OpsEvents_Event_Task_Desc_19088_001	累计获得{0}个光辉
+OpsEvents_Banner_Title_19093_001	宝石特惠开放中！\n各优惠档位每日限购<color=#ff8415>{0}</color>次！
+Pkm_Skill_Effect_Tips_18326_001	要立即前往练习场试用吗？
+Pkm_Skill_Effect_Tag_18330_001	特效
+OpsEvents_Event_Desc_15402_002	可使用60个宝石购买的集结参赛证<color=#fcff00>（剩余{0}/{1}）</color>
+OpsEvent_Banner_Title_19114_001	宝石特惠活动
+OpsEvents_Item_Name_19115_001	有色隐形眼镜（冰晶蓝）
+OpsEvents_Event_Title_19136_Common_001	高雅风格[Name:PokemonName Idx="1" ]主题奖池
+OpsEvents_Event_Tab_19137_001	投球惊喜奖励
+OpsEvents_Event_Title_19138_Common_001	高雅风格[Name:PokemonName Idx="1" ]主题奖池限时开启，参与赢大奖！
 Pkm_Suit_Name_19142_Common_001	戏曲风格[Name:PokemonName Idx="1" ]
 Pkm_Suit_Name_19147_Common_001	青花瓷风格[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19152_Common_001	装扮风格（紫红色）[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19153_Common_001	武术风格（绿色）[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_19154_Common_001	装扮风格（深蓝色）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19152_Common_001	装扮风格(紫红)[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19153_Common_001	武术风格(绿)[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_19154_Common_001	装扮风格(深蓝)[Name:PokemonName Idx="1" ]
 OpsEvents_Banner_Title_19155_001	戏曲风格
 OpsEvents_Banner_Title_19159_001	青花瓷风格
-OpsEvents_Banner_Title_19163_001	装扮风格（紫红色）
-OpsEvents_Banner_Title_19164_001	武术风格（绿色）
-OpsEvents_Banner_Title_19165_001	装扮风格（深蓝色）
+OpsEvents_Banner_Title_19163_001	装扮风格(紫红)
+OpsEvents_Banner_Title_19164_001	武术风格(绿)
+OpsEvents_Banner_Title_19165_001	装扮风格(深蓝)
 Pkm_Avatar_Frame_Desc_19166_Common_001	随戏曲风格[Name:PokemonName Idx="1" ]获得
-OpsEvents_Item_Name_19169_001	染发剂（靛蓝色）
-OpsEvents_Item_Name_19170_001	有色隐形眼镜（浅蓝色）
-OpsEvents_Item_Name_19171_001	染发剂（粉彩绿色）
-OpsEvents_Item_Name_19172_001	有色隐形眼镜（青竹绿色）
+OpsEvents_Item_Name_19169_001	染发剂(靛蓝)
+OpsEvents_Item_Name_19170_001	有色隐形眼镜(水浅青)
+OpsEvents_Item_Name_19171_001	染发剂（柳绿）
+OpsEvents_Item_Name_19172_001	有色隐形眼镜（青竹绿）
 Trainner_Suit_Name_19173_001	戏曲套装
 Trainner_Suit_Name_19174_001	戏曲套装：发饰
 Trainner_Suit_Name_19175_001	戏曲套装：上下组合
-Trainner_Suit_Name_19176_001	戏曲套装（蓝色）
-Trainner_Suit_Name_19177_001	戏曲套装（蓝色）：发饰
-Trainner_Suit_Name_19178_001	戏曲套装（蓝色）：上下组合
-Trainner_Suit_Name_19179_001	戏曲套装（桃粉色）
-Trainner_Suit_Name_19180_001	戏曲套装（桃粉色）：发饰
-Trainner_Suit_Name_19181_001	戏曲套装（桃粉色）：上下组合
-OpsEvents_Event_Title_19182_Common_001	极光风格[Name:PokemonName Idx="1" ]珍藏
-OpsEvents_Event_Tab_19183_001	高级电子服获得机会！
-OpsEvents_Event_Title_19184_Common_001	极光风格[Name:PokemonName Idx="1" ]珍藏登场！\n快来获得豪华奖品吧！
-OpsEvents_Event_Rule_19185_001	在活动期间收集4色花瓣来获得魔幻假面喵的集结参赛证吧！\n\n1.在活动期间完成挑战任务并收集4色花瓣各{0}片，即可自动获得魔幻假面喵的集结参赛证。\n\n2.收集花瓣的任务会分多个阶段解锁。到达特定时间或完成上一阶段的所有任务并领取报酬，即可解锁新的任务。\n\n3.若用{1}宝石购买各种花瓣，可在不解锁任务的情况下获得魔幻假面喵的集结参赛证。\n\n4.剩余的花瓣会在活动结束后以{2}：{3}的比例转换为亿奥斯券。
-OpsEvents_Item_Name_19186_001	主页面背景（佳节2023）
-OpsEvents_Event_Btn_19187_001	挑战
+Trainner_Suit_Name_19176_001	戏曲套装(蓝色)
+Trainner_Suit_Name_19177_001	戏曲套装(蓝色)：发饰
+Trainner_Suit_Name_19178_001	戏曲套装(蓝色)：上下组合
+Trainner_Suit_Name_19179_001	戏曲套装(粉色)
+Trainner_Suit_Name_19180_001	戏曲套装(粉色)：发饰
+Trainner_Suit_Name_19181_001	戏曲套装(粉色)：上下组合
+OpsEvents_Event_Title_19182_Common_001	极光风格[Name:PokemonName Idx="1" ]主题奖池
+OpsEvents_Event_Tab_19183_001	投球赢大奖
+OpsEvents_Event_Title_19184_Common_001	极光风格[Name:PokemonName Idx="1" ]主题奖池限时开启，参与赢大奖！
+OpsEvents_Event_Rule_19185_001	活动期间收集四色花瓣，免费兑换{魔幻假面喵}集结参赛证\n1.活动期间完成挑战任务领取四色花瓣，当四色花瓣数量都达到{0}个，会自动获取{魔幻假面喵}集结参赛证；\n2.花瓣对应的任务分阶段显示，需要到达特定时间且上一阶段的任务都完成并领取奖励后才能解锁新一阶段的任务;\n3.花费{1}宝石可以直接购买四色花瓣，快速获取{魔幻假面喵}集结参赛证；\n4.多余的花瓣在活动结束后将会按照{2}：{3}的比率，兑换成亿奥斯券;
+OpsEvents_Item_Name_19186_001	主页面背景（雪祭2023）
+OpsEvents_Event_Btn_19187_001	前往战斗
 OpsEvents_Event_Btn_19188_001	一键领取
-OpsEvents_Event_Banner_Title_19189_001	预定于今天在活动登场！
+OpsEvents_Event_Banner_Title_19189_001	预定于今天在活动登场
 OpsEvents_Event_Btn_19190_001	前往获取
-System_Item_Desc_19191_001	已优惠的宝石数量
-OpsEvents_Item_Name_19201_001	主页面背景（佳节）
+System_Item_Desc_19191_001	已优惠宝石量
+OpsEvents_Item_Name_19201_001	主界面背景（雪祭风格）
 Pkm_Suit_Name_19202_Common_001	暗黑领主风格[Name:PokemonName Idx="1" ]
 Trainner_AvatarFrame_Desc_19203_Common_001	随暗黑领主风格[Name:PokemonName Idx="1" ]获得
-OpsEvents_Item_Name_19204_Common_001	暗黑领主风格[Name:PokemonName Idx="1" ]电子服礼盒
-OpsEvents_Item_Desc_19205_Common_001	打开后可获得电子服：\n暗黑领主风格[Name:PokemonName Idx="1" ]（X）和暗黑领主风格[Name:PokemonName Idx="1" ]（Y）
+OpsEvents_Item_Name_19204_Common_001	暗黑领主风格[Name:PokemonName Idx="1" ]电子服宝箱
+OpsEvents_Item_Desc_19205_Common_001	开启后可获取电子服：黑暗领主风格[Name:PokemonName Idx="1" ]（X）与黑暗领主风格[Name:PokemonName Idx="2" ]（Y）
 OpsEvents_Task_Title_19206_001	奖励任务
 OpsEvents_Task_Title_19207_001	挑战任务
-OpsEvents_Task_Tips_19208_001	完成
-OpsEvents_Task_Tips_19209_001	奖励任务将于明天起解锁
-OpsEvents_Event_Desc_19216_001	正在进行只有新手训练家才可使用的特别新手促销。在促销期间，可使用{0}个宝石从{1}张指定的集结参赛证中购买{2}张。\n促销会在创建账号{3}天后结束。
-OpsEvents_Event_Tab_19218_001	单人挑战
-OpsEvents_Task_Desc_19219_001	进度：{0}/{1}
+OpsEvents_Task_Tips_19208_001	挑战完成
+OpsEvents_Task_Tips_19209_001	你将在明天获得奖励任务
+OpsEvents_Event_Desc_19216_001	正在进行只有新创建账号的新手训练家才可使用的特别新手促销。\n在促销期间，可使用{0}个宝石从{1}张指定的集结参赛证中购买{2}张。\n促销会在创建账号{3}天后结束。
+OpsEvents_Event_Tab_19218_001	SOLO挑战任务
+OpsEvents_Task_Desc_19219_001	进度:{0}/{1}

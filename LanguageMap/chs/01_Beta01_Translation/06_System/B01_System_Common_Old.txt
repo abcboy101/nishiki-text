@@ -42,9 +42,9 @@ RoleCreate_Personal_Clothes_0	活力集结套装
 InBatlle_FinalStretchTips_001	最后冲刺
 Mail_SendTime_Today	今天
 Setting_LanguageChangeTips	要变更为显示以下语言吗？\n\n变更后的语言：{0}\n\n※确定后游戏会重启。
-Setting_LanguageChangeTips_Part1	确定要变更为显示以下语言吗？
-Setting_LanguageChangeTips_Part2	变更后的语言：
-Setting_LanguageChangeTips_Part3	※确定后会重启游戏。
+Setting_LanguageChangeTips_Part1	要变更为显示以下语言吗？\n\n变更后的语言：{0}\n\n※确定后游戏会重启。
+Setting_LanguageChangeTips_Part2	要变更为显示以下语言吗？\n\n变更后的语言：{0}\n\n※确定后游戏会重启。
+Setting_LanguageChangeTips_Part3	要变更为显示以下语言吗？\n\n变更后的语言：{0}\n\n※确定后游戏会重启。
 TrainingGM_Monster	野生宝可梦
 BattleSettings_Control_CancelMode_Basic	滑至取消按键（默认）
 OutSideBag_SellTip2	是否出售该道具？
@@ -152,7 +152,7 @@ BattlePass_Title_001	对战通行证
 NS_SaveAndQuit	保存且退出
 MATCHROOM_ROOM_KICKED_OUT	您被请离了大厅。
 NS_SkillEnterEditMode	更换招式路线
-FriendSys_LastOnlineDayAgo	最近上线已过去{0}天以上
+FriendSys_LastOnlineDayAgo	离线
 TalentGrowth_ReplaceLearning_BtnText1_1	等级<size=30>{0}</size>
 HeroSelection_BranchAdjust_Middle	我去中央区域
 Lobby_BattleExitAbnormallyTitle_Normal	比赛异常退出。
@@ -354,7 +354,7 @@ Profile_Victory_Color	<color=#E68B45>胜利</color>
 Hud_BufferEffectImprisonment	无法移动
 BattleResync	正在重新连接中……
 TalentGrowthReplaceLearningPanelTitle2	{0}招式出现分支，可在以下2个招式中选择1个。
-NewbieGift_TitleDesc	每天上午8点（UTC+8）更新登录奖励。登录游戏领取吧！
+NewbieGift_TitleDesc	每天上午8点（北京时间）更新登录奖励。登录游戏领取吧！
 BattleSettings_Control_SkillLock	招式瞄准设置
 Switch_UseItemNum_Confirm	要使用几个{name1}呢？
 BattleSettings_Control_TitleSkillOp	招式操作方式
@@ -439,7 +439,7 @@ Settlement_Time_Min	{0}分{1}秒
 Battle_Result_Time_12901_001	{0}分{1}秒
 Settings_System_001	系统设置
 Operation_System_Notice_001	公告
-BattlePass_SeasonHalf_Down_001	下半季
+BattlePass_SeasonHalf_Down_001	下半赛季
 BattlePass_TreasureBox_001	满级报酬
 BeautyShop_Item_Current_001	当前
 Operation_System_Change_001	更换
@@ -484,22 +484,22 @@ BattlePass_BuyLevel_Success	购买成功，通行证等级升至{0}级。
 BattlePass_BuyPassElitePassTitle	豪华通行证
 BattlePass_BuyPassNormalPassTitle	高级通行证
 BattlePass_BuyPassSuccess	购买成功！
-BattlePass_ChallengeTaskCnt	每季任务完成数
+BattlePass_ChallengeTaskCnt	赛季任务完成数
 Operation_Activity_Daily_001	每日任务
 BattlePass_DailyTaskCnt	每日任务达成数
 BattlePass_Expired_Tips_001	已过期
 BattlePass_GetRewarded	已领取
 BattlePass_GoTo	挑战
 BattlePass_HaveNoTask	任务暂未开放。
-BattlePass_HistoryTitle	每季档案
+BattlePass_HistoryTitle	赛季档案
 BattlePass_LevelBought	等级购买
 BattlePass_LevelBuyTip	购买<color=#ff9c00><size=20>  {0}-{1}  </size></color>级，可立即获得以下报酬。
 BattlePass_PayDescription	<color=#FFF21A><size=48>对战通行证</size></color>报酬
 BattlePass_Reward	报酬
 BattlePass_RewardDetail	报酬说明
 BattlePass_RewardDetailTip	开启通行证礼盒将有一定概率获得以下报酬。
-BattlePass_SeasonTask	每季任务
-BattlePass_SeasonTitle_Num_001	第{0}季
+BattlePass_SeasonTask	赛季任务
+BattlePass_SeasonTitle_Num_001	第{0}赛季
 BattlePass_SeasonTitle_Num_12867_001	第{0}赛季
 BattlePass_Task	任务
 BattlePass_TaskFinishTotalCount	<color=#000000>{0}</color>/{1}
@@ -647,7 +647,7 @@ MatchRoom_Matching_BottomTip	当前匹配人数较少，请耐心等待。
 MatchRoom_Matching_EstimatedMathing	预测时间：{0:D2}:{1:D2}
 MatchRoom_Matching_NoEstimatedTime	暂时无法预测时间
 Modify_MainOwer_Name	确认要将训练家名称修改为<color=#ff7c00>{0}</color>吗？
-Modify_MainOwer_Name_002	确定要将训练家名称修改为{0}吗？
+Modify_MainOwer_Name_002	确认要将训练家名称修改为<color=#ff7c00>{0}</color>吗？
 Modify_MainOwer_Name_RemainTime	您已在{0}时变更过训练家名称，距离下次变更所需时间：<color=#ff7c00>{1}</color>
 Modify_Success	修改成功。
 NS_Fabulous	点赞

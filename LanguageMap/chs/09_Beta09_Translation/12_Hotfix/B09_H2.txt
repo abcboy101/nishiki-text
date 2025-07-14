@@ -1,18 +1,19 @@
-OpsEvents_Challenge_Guide_Tips_14450_001	快来解锁任务吧！
-OpsEvents_Challenge_Guide_Desc_14451_Common_001	随机解锁[Name:PokemonName Idx="1" ]挑战任务，获得[Name:PokemonName Idx="2" ]的免费体验吧！
-OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	现已能够免费体验[Name:PokemonName Idx="1" ]。
+Announcement_Version_Update_14439_001	媞亚苍空遗迹（天降训练家！）地图再次限时开启，训练家们变得更加强大！\n主代训练家乱入在特定时间内开放，挑战对象是5位强大的训练家和他们的宝可梦搭档，挑战有四个难度，挑战后可获得特别代币，用于兑换特别奖励，加油通过5位训练家的挑战吧！
+OpsEvents_Challenge_Guide_Tips_14450_001	点击开启任务
+OpsEvents_Challenge_Guide_Desc_14451_Common_001	随机开启[Name:PokemonName Idx="1" ]挑战任务，并获得[Name:PokemonName Idx="2" ]的免费体验
+OpsEvents_Experience_Card_Activated_Tips_14452_Common_001	已激活[Name:PokemonName Idx="1" ]的免费体验
 OpsEvents_Season_Desc_14457_001	第{0}期
-System_Background_Entrance_Name_14505_001	自定义
-System_Background_Type_14506_001	主页面背景
-System_Background_Change_Tips_14507_001	已变更主页面背景！
-System_Background_Change_Tips_14508_001	已暂时变更为当前的主页面背景。可自由变更为其他背景。
-System_Background_Change_Tips_14509_001	当前无法获得此主页面背景。
-System_Background_Change_Btn_14510_001	分享
-System_Background_Share_Desc_14511_001	第{0}个主页背景
-System_Background_Tag_14512_001	活动
-System_Background_FootNote_14513_001	变更主页面背景
-System_Settings_Option_14517_001	宝可梦等级提升时显示信息
-OpsEvents_Rewards_Desc_14519_Common_001	拥有格子风格[Name:PokemonName Idx="1" ]后可获得报酬。
+System_Background_Entrance_Name_14505_001	个性定制
+System_Background_Type_14506_001	主页背景
+System_Background_Change_Tips_14507_001	成功切换主页背景！
+System_Background_Change_Tips_14508_001	已临时切换为当前主页背景，可自行更换
+System_Background_Change_Tips_14509_001	该主页背景暂时无法获取
+System_Background_Change_Btn_14510_001	拍照
+System_Background_Share_Desc_14511_001	我的第{0}个主页背景
+System_Background_Tag_14512_001	活动限时
+System_Background_FootNote_14513_001	更换主页背景
+System_Settings_Option_14517_001	显示宝可梦升级时的提示文字
+OpsEvents_Rewards_Desc_14519_Common_001	拥有格子风格[Name:PokemonName Idx="1" ]即可获得该奖励
 Pkm_Suit_Name_14526_Common_001	妖异风格[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Frame_Desc_14527_Common_001	随妖异风格[Name:PokemonName Idx="1" ]获得
 OpsEvents_Item_Name_14528_Common_001	贴纸（妖异风格[Name:PokemonName Idx="1" ]）
@@ -78,151 +79,152 @@ Pkm_Skill_Desc_14694_001	强化内容：延长最后一声咆哮使对方宝可�
 Pkm_Skill_Desc_14695_001	在脱离战斗期间会持续回复自身体力。\n使用招式时会腾空跳起，吸收周围的对方宝可梦的护盾效果化为己用，随后在着地的瞬间对范围内的对方宝可梦造成伤害，并使其无法动弹。\n之后在短时间内，范围内的对方宝可梦获得护盾效果时，会吸收部分效果化为己用。
 Pkm_Skill_Desc_14696_001	移花接木引发的效果：\n增加移花接木的第2段攻击造成的伤害。
 Pkm_Skill_Desc_14697_001	集结招式引发的效果：\n持续回复自身体力。
-OpsEvents_Banner_Title_14698_Common_001	获得[Name:PokemonName Idx="1" ]的免费体验并完成任务吧。
-OpsEvents_Event_Title_14699_001	宝可梦集结日特别任务
+OpsEvents_Banner_Title_14698_Common_001	获得[Name:PokemonName Idx="1" ]的免费体验，并完成一系列挑战任务。
+OpsEvents_Event_Title_14699_001	宝可梦uniteday特别任务
 OpsEvents_Event_Title_14700_001	白金徽章任务
-OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]庆典挑战
-OpsEvents_Event_Title_14708_Common_001	白金徽章获得任务
-Pkm_Skill_Desc_14711_001	喷射火焰+引发的效果：\n增加伤害。
+OpsEvents_Event_Title_14707_Common_001	[Name:PokemonName Idx="1" ]家族大挑战
+OpsEvents_Event_Title_14708_Common_001	[Name:PokemonName Idx="1" ]白金徽章特别纪念赠礼
+Pkm_Skill_Desc_14711_001	喷射火焰+引发的效果：伤害提升。
 OpsEvents_Trainner_Suit_Name_14736_001	排位好手套装（第12赛季）
 OpsEvents_Trainner_Suit_Name_14737_001	排位好手套装（第12赛季）：发饰
-OpsEvents_Trainner_Suit_Name_14738_001	排位好手套装（第12赛季）：上装
+OpsEvents_Trainner_Suit_Name_14738_001	排位好手套装（第12赛季）：上衣
 OpsEvents_Trainner_Suit_Name_14739_001	排位好手套装（第12赛季）：下装
-OpsEvents_Trainner_Suit_Name_14740_001	排位好手套装（第12赛季）：饰品
+OpsEvents_Trainner_Suit_Name_14740_001	排位好手套装（第12赛季）：手饰
 OpsEvents_Trainner_Suit_Name_14741_001	排位好手套装（第12赛季）：袜子
 OpsEvents_Trainner_Suit_Name_14742_001	排位好手套装（第12赛季）：鞋子
 OpsEvents_Item_Name_14743_001	边框（第12赛季）
 OpsEvents_Item_Name_14744_001	背景（第12赛季）
 OpsEvents_Item_Name_14745_001	贴纸（第12赛季）
-OpsEvents_Daily_Task_Progress_Desc_14748_Common_001	和[Name:PokemonName Idx="1" ]散步了1千米
+OpsEvents_Daily_Task_Progress_Desc_14748_Common_001	[Name:PokemonName Idx="1" ]前进1km
 OpsEvents_Daily_Task_Btn_14749_001	去散步
-OpsEvents_Daily_Task_Desc_14750_001	完成隐藏任务，获得报酬吧
-OpsEvents_Daily_Task_Desc_14751_001	在队伍凑齐5只进化结果不同的[Name:PokemonName Idx="1" ]的状态下参加1次对战
-OpsEvents_Daily_Task_Progress_14752_001	{0}千米
-Battle_Map_Name_14754_Common_001	布伊布伊大集合
+OpsEvents_Daily_Task_Desc_14750_001	寻找隐藏条件，获得隐藏奖励
+OpsEvents_Daily_Task_Desc_14751_001	完成一场有5只不同[Name:PokemonName Idx="1" ]团队阵容的对局
+OpsEvents_Daily_Task_Progress_14752_001	{0}KM
+Battle_Map_Name_14754_Common_001	[Name:PokemonName Idx="1" ]大乱斗
 Battle_Team_Status_Tips_14761_001	得分速度提高！
 Battle_Team_Status_Tips_14762_001	得分速度大幅提高！
-Battle_Team_Status_Tips_14763_001	已达到最高魅力等级！可快速得分！
-Battle_Notice_Team_Level_Up_14764_001	魅力等级提升！
-Battle_Notice_Team_Level_Up_14765_001	友方全队的得分速度提高！
-Battle_Notice_Team_Level_Up_14766_001	对方全队的得分速度提高！
-Battle_Notice_Team_Level_Up_14767_001	魅力等级达到最高！
-Battle_Notice_Team_Level_Up_14768_001	友方全队可快速得分。
-Battle_Notice_Team_Level_Up_14769_001	对方全队可快速得分。
-Battle_Notice_Team_Task_Complete_14771_001	友方队伍已完成魅力任务！
-Battle_Notice_Team_Task_Complete_14772_001	对方队伍已完成魅力任务！
-Battle_Notice_Boss_Defeated_14773_001	友方队伍得分+15！且友方全队可快速得分！
-Battle_Notice_Boss_Defeated_14774_001	对方队伍得分+15！且对方全队可快速得分！
-Battle_Notice_New_Feature_Guide_14775_001	成功展示魅力或完成魅力任务来提升魅力等级吧！
-Battle_Special_Skill_Name_14776_001	展示魅力
-Battle_Special_Skill_Desc_14777_001	成功展示魅力后，友方队伍可获得魅力点数。\n即使展示魅力被中断，也可获得部分魅力点数，因此请积极地展示魅力吧！
-Battle_Special_Skill_Buff_Desc_14778_001	在短时间内，在近距离受到对方宝可梦的攻击时，会使该对方宝可梦在短时间内陷入着迷状态。处于着迷状态的对方宝可梦将擅自朝着自身的方向移动。每次发动这个特性时，需要一定的间隔时间。
+Battle_Team_Status_Tips_14763_001	可爱爆表，可快速得分！
+Battle_Notice_Team_Level_Up_14764_001	展示等级提升！
+Battle_Notice_Team_Level_Up_14765_001	友方全体得分速度提高！
+Battle_Notice_Team_Level_Up_14766_001	对方全体得分速度提高！
+Battle_Notice_Team_Level_Up_14767_001	展示等级提升至最大！
+Battle_Notice_Team_Level_Up_14768_001	友方全体可快速得分！
+Battle_Notice_Team_Level_Up_14769_001	对方全体可快速得分！
+Battle_Notice_Team_Task_Complete_14771_001	友方队伍完成了展示任务！
+Battle_Notice_Team_Task_Complete_14772_001	对方队伍完成了展示任务！
+Battle_Notice_Boss_Defeated_14773_001	友方队伍+15分，友方全体可快速得分！
+Battle_Notice_Boss_Defeated_14774_001	对方队伍+15分，对方全体可快速得分！
+Battle_Notice_New_Feature_Guide_14775_001	使用展示和完成任务，提升展示等级！
+Battle_Special_Skill_Name_14776_001	展示
+Battle_Special_Skill_Desc_14777_001	展示一段动作后可获得展示积分，并且自身周围会产生亿奥斯能量。\n另外，即使使用该招式时被妨碍也可以获得部分展示积分和产生部分亿奥斯能量。
+Battle_Special_Skill_Buff_Desc_14778_001	一段时间内，在近距离受到对方宝可梦的攻击时，会让发动攻击的对方宝可梦在短时间内陷入着迷状态。处于着迷状态的对方宝可梦将擅自朝着自身的方向移动。另外，该效果的再次发动需要一定的间隔时间。
 Battle_Special_Skill_Buff_Desc_14779_001	得分速度提高。
 Battle_Special_Skill_Buff_Desc_14780_001	得分速度大幅提高。
-Battle_Special_Skill_Buff_Desc_14781_001	在短时间内提高宝可梦的移动速度，并可快速得分。
-Battle_Team_Task_Status_Tips_14782_001	已完成魅力任务！
-Battle_Team_Task_Status_Tips_14783_001	魅力任务尚未完成！
-Battle_Team_Task_Status_Tips_14783_002	魅力任务未能完成。
-Battle_Random_Task_Desc_14784_001	打倒[Name:PokemonName Idx="1" ]{0}次
-Battle_Random_Task_Desc_14785_001	打倒对方宝可梦{0}次
-Battle_Random_Task_Desc_14786_Common_001	打倒[Name:PokemonName Idx="1" ]或[Name:PokemonName Idx="2" ]{0}次
+Battle_Special_Skill_Buff_Desc_14781_001	一段时间内，宝可梦移动速度提高，并且可快速得分。
+Battle_Team_Task_Status_Tips_14782_001	已完成任务！
+Battle_Team_Task_Status_Tips_14783_001	未完成任务！
+Battle_Team_Task_Status_Tips_14783_002	没能完成展示任务!
+Battle_Random_Task_Desc_14784_001	打倒{0}只[Name:PokemonName Idx="1" ]
+Battle_Random_Task_Desc_14785_001	打倒{0}只对方宝可梦
+Battle_Random_Task_Desc_14786_Common_001	打倒{0}只[Name:PokemonName Idx="1" ]或[Name:PokemonName Idx="2" ]
 Battle_Random_Task_Desc_14788_001	移动{0}米
-Battle_Random_Task_Desc_14789_001	展示魅力{0}次
-Battle_Random_Task_Desc_14790_001	收集{0}亿奥斯能量
-Battle_Random_Task_Desc_14791_001	拾取{0}亿奥斯能量
-Battle_Random_Task_Desc_14792_001	完成2连打倒{0}次
-Battle_Random_Task_Desc_14793_001	在一定时间内打倒对方宝可梦{0}次
-Battle_Random_Task_Desc_14794_001	对对方宝可梦造成{0}伤害
-Battle_Random_Task_Desc_14795_001	对对方宝可梦造成妨碍效果{0}次
-Battle_Random_Task_Desc_14796_001	用普通攻击命中对方宝可梦{0}次
-Battle_Random_Task_Desc_14797_001	用招式命中对方宝可梦{0}次
-Battle_Random_Task_Desc_14798_001	用集结招式命中对方宝可梦{0}次
+Battle_Random_Task_Desc_14789_001	使用{0}次展示招式
+Battle_Random_Task_Desc_14790_001	获得{0}点亿奥斯能量
+Battle_Random_Task_Desc_14791_001	捡起{0}点亿奥斯能量球
+Battle_Random_Task_Desc_14792_001	完成{0}次2连打倒
+Battle_Random_Task_Desc_14793_001	短时间内打倒{0}只对方宝可梦
+Battle_Random_Task_Desc_14794_001	给予对方宝可梦{0}点伤害
+Battle_Random_Task_Desc_14795_001	给予对方宝可梦{0}次妨碍效果
+Battle_Random_Task_Desc_14796_001	通常攻击命中{0}次对方宝可梦
+Battle_Random_Task_Desc_14797_001	招式命中{0}次对方宝可梦
+Battle_Random_Task_Desc_14798_001	集结招式命中{0}次对方宝可梦
 Battle_Random_Task_Desc_14799_001	食用{0}个树果
-Battle_Random_Task_Desc_14800_001	回复{0}体力
-Battle_Guide_Title_14801_001	魅力点数的获得方法
-Battle_Guide_Title_14802_001	魅力等级
-Battle_Guide_Overview_14803_001	选择[Name:PokemonName Idx="1" ]，在对战中提升魅力等级来提高得分速度，赢得对战吧！
-Battle_Guide_Content_14804_001	打倒或协助友方打倒对方宝可梦后，会在短时间内获得展示魅力的机会。若成功展示魅力，可获得魅力点数。
-Battle_Guide_Content_14805_001	完成对战中出现的魅力任务也可以获得魅力点数，因此请和友方合作，不断完成任务吧！
-Battle_Guide_Content_14806_001	获得魅力点数并提高魅力等级，会提高友方队伍的得分速度。\n魅力等级提升至最高后，友方全队可在短时间内快速得分并提高移动速度。
-Battle_Guide_Content_14807_001	打倒超极巨化[Name:PokemonName Idx="1" ]后，魅力等级会提升至最高。\n另外，友方全队会获得亿奥斯能量和迷人之躯的效果。
-Pkm_Skill_Buff_Desc_14809_001	金属爪引发的效果：\n提高普通攻击的速度。
-OpsEvents_Event_Title_14810_001	妖异登录奖励
-OpsEvents_Event_Title_14811_001	妖异挑战活动
-OpsEvents_Event_Title_14812_001	妖异挑战任务
-OpsEvents_Event_Title_14813_001	妖异活动
-OpsEvents_Item_Name_14819_001	有色隐形眼镜（黄色）
+Battle_Random_Task_Desc_14800_001	回复{0}点体力值
+Battle_Guide_Title_14801_001	展示和完成任务
+Battle_Guide_Title_14802_001	展示等级
+Battle_Guide_Overview_14803_001	选择各种[Name:PokemonName Idx="1" ]，通过在比赛中提升展示等级获得胜利吧！
+Battle_Guide_Content_14804_001	打倒对方宝可梦或完成助攻时，可以使用展示招式增加友方的展示积分，并在周围产生亿奥斯能量。
+Battle_Guide_Content_14805_001	另外，完成期间出现的展示任务也可以增加展示积分，并在友方全体周围产生亿奥斯能量。
+Battle_Guide_Content_14806_001	通过获取展示积分，提升展示等级，可以提高友方全体的得分速度。\n展示等级提升至最大时，一段时间内友方宝可梦可快速得分，并且移动速度提高。
+Battle_Guide_Content_14807_001	打倒超极巨[Name:PokemonName Idx="1" ]后，我方宝可梦都会获得亿奥斯能量和迷人之躯效果。\n另外，展示等级直接提升至最大。
+Pkm_Skill_Buff_Desc_14809_001	金属爪引发的效果：普通攻击的速度变得更快。
+OpsEvents_Event_Title_14810_001	奇幻和风主题登陆
+OpsEvents_Event_Title_14811_001	奇幻和风主题挑战活动
+OpsEvents_Event_Title_14812_001	奇幻和风主题对战活动
+OpsEvents_Event_Title_14813_001	奇幻和风主题活动
+OpsEvents_Item_Name_14819_001	有色隐形眼镜（黄）
 OpsEvents_Item_Name_14820_001	有色隐形眼镜（淡青色）
-OpsEvents_Item_Name_14821_001	有色隐形眼镜（闪棕色）
-OpsEvents_Item_Name_14822_001	染发剂（红色）
+OpsEvents_Item_Name_14821_001	有色隐形眼镜（浅棕）
+OpsEvents_Item_Name_14822_001	染发剂（红）
 OpsEvents_Item_Name_14823_001	染发剂（淡紫色）
-Pkm_Suit_Name_14824_Common_001	集结风格（粉色）[Name:PokemonName Idx="1" ]
-Pkm_Suit_Name_14825_Common_001	集结风格（绿色）[Name:PokemonName Idx="1" ]
-Trainner_Suit_Name_14826_001	妖异套装（桃粉色）
-Trainner_Suit_Name_14827_001	妖异套装（桃粉色）：上下组合
-Trainner_Suit_Name_14828_001	妖异套装（桃粉色）：发饰
-Trainner_Suit_Name_14829_001	妖异套装（水蓝色）
-Trainner_Suit_Name_14830_001	妖异套装（水蓝色）：上下组合
-Trainner_Suit_Name_14831_001	妖异套装（水蓝色）：发饰
-OpsEvents_Event_Title_14833_001	奖品机
-OpsEvents_Event_Tips_14834_001	请选择目标奖品
-OpsEvents_Event_Tips_14835_001	距离下次奖品更新还剩：{0}
+Pkm_Suit_Name_14824_Common_001	集结风格（粉）[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_14825_Common_001	集结风格（绿）[Name:PokemonName Idx="1" ]
+Trainner_Suit_Name_14826_001	妖异套装（粉）
+Trainner_Suit_Name_14827_001	妖异套装（粉）：上下组合
+Trainner_Suit_Name_14828_001	妖异套装（粉）：发饰
+Trainner_Suit_Name_14829_001	妖异套装（蓝）
+Trainner_Suit_Name_14830_001	妖异套装（蓝）：上下组合
+Trainner_Suit_Name_14831_001	妖异套装（蓝）：发饰
+OpsEvents_Event_Title_14833_001	幸运投球
+OpsEvents_Event_Tips_14834_001	请先选择一个目标奖品
+OpsEvents_Event_Tips_14835_001	距离下次奖品刷新剩余：{0}
 OpsEvents_Event_Btn_14836_001	投球
-OpsEvents_Event_Tips_14837_001	已拥有该道具，因此无法设为目标。
-OpsEvents_Event_Tips_14838_001	奖品已更新。
-OpsEvents_Event_Rules_14841_002	1.选择目标奖品：\n在有球可使用的状态下，将奖品选为目标并向其投球。球一定会击中奖品，并增加数格计量槽。\n但部分已拥有的道具（电子服等）即便作为奖品出现也无法选为目标。\n\n2.球的获得方法：\n投球后，该球会进入{0}小时的等待时间，等待时间结束前无法使用。\n若没有可使用的球，可消耗宝石来缩短剩余的等待时间。若要缩短等待时间，每缩短{1}分钟需要{2}宝石。若未满{3}分钟，则会按照{4}分钟计算。\n每天最多可使用宝石来缩短等待时间{5}次。\n\n3.奖品的获得方法：\n每个奖品设有计量槽，投球击中奖品后计量槽至少会增加{6}。计量槽全满后即可获得奖品。\n相同奖品每天最多可获得{7}次。\n\n4.奖品的更新：\n奖品会每天自动更换，计量槽会在奖品更换时重置。
-OpsEvents_Event_Rules_14841_003	1.选择目标奖品：\n在有球可使用的状态下，将奖品选为目标并向其投球。球一定会击中奖品，并增加数格计量槽。\n但部分已拥有的道具（电子服等）即便作为奖品出现也无法选为目标。\n\n2.球的获得方法：\n投球后，该球会进入{0}小时的等待时间，等待时间结束前无法使用。\n若没有可使用的球，可消耗宝石来缩短剩余的等待时间。若要缩短等待时间，每缩短{1}分钟需要{2}宝石。若未满{3}分钟，则会按照{4}分钟计算。\n每天最多可使用宝石来缩短等待时间{5}次。\n\n3.奖品的获得方法：\n每个奖品设有计量槽，投球击中奖品后计量槽至少会增加{6}。计量槽全满后即可获得奖品。\n相同奖品每天最多可获得{7}次。\n\n4.奖品的更新：\n每天会进行奖品更新，计量槽会在奖品更新时重置。
-OpsEvents_Event_Tips_14842_001	今天的奖品已全部获得
-OpsEvents_Event_Tips_14844_001	已获得此奖品
-OpsEvents_Event_Btn_14845_001	缩短等待时间
+OpsEvents_Event_Tips_14837_001	您已拥有该道具，无法作为投球目标
+OpsEvents_Event_Tips_14838_001	奖池更新了，快来看看吧
+OpsEvents_Event_Rules_14841_002	1.选择目标奖品：\n在有球可使用的状态下，将奖品选为目标并向其投球。球一定会击中奖品，并增加数格计量槽。\n但部分已拥有的道具（集结参赛证、电子服等）无法选为目标。\n\n2.球的获得方法：\n投球后，该球会进入{0}小时的等待时间，等待时间结束前无法使用。\n若没有可使用的球，可消耗宝石来缩短剩余的等待时间。若要缩短等待时间，每缩短{1}分钟需要{2}宝石。若未满{3}分钟，则会按照{4}分钟计算。\n每天可消耗宝石来缩短等待时间的次数上限为{5}次。\n\n3.奖品的获得方法：\n每个奖品设有计量槽，投球击中奖品后计量槽至少会增加{6}。计量槽全满后即可获得奖品。\n相同奖品每天最多可获得{7}次。\n\n4.奖品计量槽的长度：\n根据奖品计量槽的长度，奖品划分为S、A、B、C共4个级别。\n\n5.奖品的更新：\n奖品会每天自动更换，计量槽会在奖品更换时重置。
+OpsEvents_Event_Rules_14841_003	1.选择目标奖品：\n在有球可使用的状态下，将奖品选为目标并向其投球。球一定会击中奖品，并增加数格计量槽。\n但部分已拥有的道具（电子服等）即便作为奖品出现也无法选为目标。\n\n2.球的获得方法：\n投球后，该球会进入{0}小时的等待时间，等待时间结束前无法使用。\n若没有可使用的球，可消耗宝石来缩短剩余的等待时间。若要缩短等待时间，每缩短{1}分钟需要{2}宝石。若未满{3}分钟，则会按照{4}分钟计算。\n每天最多可使用宝石来缩短等待时间{5}次。\n\n3.奖品的获得方法：\n每个奖品设有计量槽，投球击中奖品后计量槽至少会增加{6}。计量槽全满后即可获得奖品。\n相同奖品每天最多可获得{7}次。\n\n4.奖品的更新：\n奖品会每天自动更换，计量槽会每日重置。
+OpsEvents_Event_Tips_14842_001	今日奖品已清空
+OpsEvents_Event_Tips_14844_001	您已获得该奖品
+OpsEvents_Event_Btn_14845_001	加速冷却
 OpsEvents_Event_Tips_14846_002	今天缩短等待时间的次数：<color=#FF6205>{0}</color>
-OpsEvents_Event_Tips_14847_001	已再次变为可使用
-OpsEvents_Event_Tips_14848_001	已缩短
+OpsEvents_Event_Tips_14847_001	已恢复使用
+OpsEvents_Event_Tips_14848_001	加速成功
 OpsEvents_Event_Tips_14849_001	今天缩短等待时间的次数已达上限
-OpsEvents_Event_Tips_14850_001	此球已可使用
-OpsEvents_Event_Unlocked_Tips_14851_001	奖品机已解锁！\n快来试试看吧！
-OpsEvents_Event_Guide_14852_001	按下按键来投球吧
-OpsEvents_Banner_Title_14855_001	集结风格（粉色）
-OpsEvents_Banner_Title_14856_001	集结风格（绿色）
-Pkm_Suit_Name_14857_Common_001	租用电子服“风雅风格[Name:PokemonName Idx="1" ]（{0}天）”
-Pkm_Suit_Desc_14858_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（风雅风格）{0}天。
-Pkm_Suit_Name_14859_Common_001	租用电子服“妖异风格[Name:PokemonName Idx="1" ]（{0}天）”
-Pkm_Suit_Desc_14860_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（妖异风格）{0}天。
-OpsEvents_Background_Name_14862_Common_001	队伍展示幕（[Name:PokemonName Idx="1" ]庆典2023）
+OpsEvents_Event_Tips_14850_001	当前所选球已恢复使用
+OpsEvents_Event_Unlocked_Tips_14851_001	幸运投球已解锁，快来体验吧！
+OpsEvents_Event_Guide_14852_001	点击按钮开始投球
+OpsEvents_Banner_Title_14855_001	集结风格（粉）
+OpsEvents_Banner_Title_14856_001	集结风格（绿）
+Pkm_Suit_Name_14857_Common_001	租用电子服-风雅风格[Name:PokemonName Idx="1" ]（{0}日）
+Pkm_Suit_Desc_14858_Common_001	使用后的{0}日内可以获得风雅风格[Name:PokemonName Idx="1" ]的使用资格。
+Pkm_Suit_Name_14859_Common_001	租用电子服-妖异风格[Name:PokemonName Idx="1" ]（{0}日）
+Pkm_Suit_Desc_14860_Common_001	使用后的{0}日内可以获得妖异风格[Name:PokemonName Idx="1" ]的使用资格。
+OpsEvents_Background_Name_14862_Common_001	队伍展示幕（[Name:PokemonName Idx="1" ]）
 Trainner_Suit_Desc_14863_001	妖异套装
 Trainner_Suit_Desc_14864_001	妖异套装：上下组合
 Trainner_Suit_Desc_14865_001	妖异套装：发饰
-OpsEvents_Item_Name_14866_001	[Name:PokemonName Idx="1" ]集结参赛证碎片自选盒
-OpsEvents_Item_Desc_14867_001	可从指定的集结参赛证碎片中任选1种喜欢的集结参赛证碎片。
-OpsEvents_Item_Name_14868_Common_001	[Name:PokemonName Idx="1" ]的集结参赛证碎片
-OpsEvents_Event_Title_15038_001	和[Name:PokemonName Idx="1" ]散步！
-OpsEvents_Event_Title_15039_001	戴上[Name:PokemonName Idx="1" ]的帽子，参加[Name:PokemonName Idx="2" ]庆典吧！
-OpsEvents_Event_Desc_15040_001	收集{0}个集结参赛证碎片即可兑换该集结参赛证。若已拥有该集结参赛证则无法兑换。
-OpsEvents_Event_Title_15041_Common_001	[Name:PokemonName Idx="1" ]登场纪念登录奖励
-OpsEvents_Event_Title_15043_001	[Name:PokemonName Idx="1" ]庆典对战挑战
-OpsEvents_Task_Desc_15044_001	用[Name:PokemonName Idx="1" ]赢下{0}次任意的对战
-OpsEvent_Banner_Title_15046_001	[Name:PokemonName Idx="1" ]庆典即将举办！
-OpsEvent_Banner_Desc_15047_001	距离举办还剩：{0}天
-OpsEvent_Banner_Share_Desc_15048_001	分享活动即可获得报酬。
-OpsEvent_Banner_Share_Desc_15049_001	分享游戏内的活动来免费获得：
-OpsEvent_Event_Title_15050_001	布伊布伊大集合任务
-OpsEvent_Event_Title_15051_001	布伊布伊大集合挑战
-OpsEvent_Event_Desc_15052_001	完成布伊布伊大集合的每日任务和对战任务，即可获得布伊布伊大集合徽章。可根据获得的徽章数量领取各种各样的报酬。多多参加布伊布伊大集合，完成任务吧！
-OpsEvent_Event_Task_Desc_15053_001	赢下{0}次布伊布伊大集合的对战
-OpsEvent_Event_Task_Desc_15054_001	参加{0}次布伊布伊大集合的对战
-OpsEvent_Event_Task_Desc_15055_001	在布伊布伊大集合中打倒{0}次超极巨化[Name:PokemonName Idx="2" ]
-OpsEvent_Event_Task_Desc_15056_001	和好友一起参加{0}次布伊布伊大集合的对战
-OpsEvent_Event_Task_Desc_15057_001	用进化结果不同的[Name:PokemonName Idx="2" ]参加{0}次布伊布伊大集合的对战
-OpsEvent_Item_Desc_15058_001	可根据获得的布伊布伊大集合徽章数量领取报酬。
-OpsEvent_Event_Desc_15059_001	完成每天的活动任务，即可和[Name:PokemonName Idx="1" ]一起散步1千米。每天最多可完成2个任务，根据散步的距离可获得各种各样的报酬。
-OpsEvent_Event_Desc_15060_001	按下右下角的分享按键，可以随机生成4种精美的活动分享图片。分享活动分享图片即可领取报酬。
-Trainner_DIY_Desc_15061_001	队伍展示幕：\n在对战加载画面以手动或自动2种方法显示。\n\n主页面背景：\n可查看所有主页面背景。可使用已获得的主页面背景来更改主页面的背景。\n\n聊天气泡：\n可使用已拥有的聊天气泡来装饰自己聊天时的对话框。\n\n头像框：\n可使用已拥有的头像框来更改自己头像的外框。
+OpsEvents_Item_Name_14866_001	[Name:PokemonName Idx="1" ]参赛证兑换券自选宝箱
+OpsEvents_Item_Desc_14867_001	使用后，可以选择一种参赛证兑换券。
+OpsEvents_Item_Name_14868_Common_001	[Name:PokemonName Idx="1" ]参赛证兑换券
+OpsEvents_Event_Title_15038_001	天天和[Name:PokemonName Idx="1" ]散步
+OpsEvents_Event_Title_15039_001	戴上[Name:PokemonName Idx="1" ]帽，加入[Name:PokemonName Idx="2" ]月
+OpsEvents_Event_Desc_15040_001	集齐{0}个兑换券即可兑换对应的集结参赛证，已拥有对应集结参赛证的情况下不可再次兑换。
+OpsEvents_Event_Title_15041_Common_001	[Name:PokemonName Idx="1" ]上线纪念登录奖励
+OpsEvents_Event_Title_15043_001	[Name:PokemonName Idx="1" ]胜利挑战
+OpsEvents_Task_Desc_15044_001	使用[Name:PokemonName Idx="1" ]赢下{0}次任意模式对局
+OpsEvent_Banner_Title_15046_001	[Name:PokemonName Idx="1" ]家族月即将开启
+OpsEvent_Banner_Desc_15047_001	距离{0}天后正式开启
+OpsEvent_Banner_Share_Desc_15048_001	分享活动即可获得报酬
+OpsEvent_Banner_Share_Desc_15049_001	登录游戏免费获得报酬：
+OpsEvent_Event_Title_15050_001	[Name:PokemonName Idx="1" ]大乱斗任务
+OpsEvent_Event_Title_15051_001	[Name:PokemonName Idx="1" ]大乱斗挑战
+OpsEvent_Event_Desc_15052_001	在[Name:PokemonName Idx="1" ]大乱斗中完成每日任务和对战任务可以获得不同数量的[Name:PokemonName Idx="2" ]徽章，丰富的报酬等你來拿！多多参与[Name:PokemonName Idx="3" ]大乱斗完成任务获得[Name:PokemonName Idx="4" ]徽章吧！
+OpsEvent_Event_Task_Desc_15053_001	赢下{0}次[Name:PokemonName Idx="1" ]大乱斗
+OpsEvent_Event_Task_Desc_15054_001	参与{0}次[Name:PokemonName Idx="1" ]大乱斗
+OpsEvent_Event_Task_Desc_15055_001	在[Name:PokemonName Idx="1" ]大乱斗中打到{0}次超极巨[Name:PokemonName Idx="2" ]
+OpsEvent_Event_Task_Desc_15056_001	在[Name:PokemonName Idx="1" ]大乱斗中与好友一同参与{0}次对战
+OpsEvent_Event_Task_Desc_15057_001	在[Name:PokemonName Idx="1" ]大乱斗中使用{0}次不同的[Name:PokemonName Idx="2" ]参与对战
+OpsEvent_Item_Desc_15058_001	获得[Name:PokemonName Idx="1" ]徽章可解锁奖励
+OpsEvent_Event_Desc_15059_001	完成每天的活动任务，则可以与[Name:PokemonName Idx="1" ]一起散步1KM，每天最多完成两个任务。不同散步距离的长短对应不同的报酬等你解锁
+OpsEvent_Event_Desc_15060_001	点击右下角的分享按钮将生成精美的[Name:PokemonName Idx="1" ]图片，成功分享后即可获得奖励。如果点击多次分享，还将会生成不同[Name:PokemonName Idx="2" ]的精美图片
+Trainner_DIY_Desc_15061_001	队伍展示幕：\n可通过手动呈现和自动呈现两种方式，在对战加载界面中展示你的队伍展示幕。\n\n主页背景：\n可以预览所有主页背景，可以切换使用已解锁的主页背景。\n\n聊天气泡：\n可使用拥有的聊天气泡来装饰自己聊天时的对话框。\n\n头像框：\n可使用拥有的头像框来更改自己头像的外框。
 Trainner_Background_Name_15063_001	主页面背景（[Name:PokemonName Idx="1" ]庆典2023）
-Trainner_Background_15064_001	主页面背景（观景台）
-OpsEvents_Error_Tips_15065_001	由于奖品已更新，因此无法投球。
-OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ]庆典期间特别促销！
-OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ]庆典期间特别出售！
-OpsEvents_Task_Complete_Desc_15071_001	今天的任务已完成
-OpsEvents_Event_Time_Remain_15072_001	此奖品内容的期间还剩：{0}
-OpsEvents_Banner_Desc_15330_001	新一季对战通行证开始！提高对战通行证等级来获得段位保护卡吧！
-OpsEvents_Rewards_Box_Name_15380_001	集结参赛证碎片自选盒
+Trainner_Background_15064_001	主页面背景（展望平台）
+OpsEvents_Error_Tips_15065_001	抱歉，当前奖品已刷新，本次投球终止。
+OpsEvents_Banner_Title_15066_001	[Name:PokemonName Idx="1" ]月期间商品特别折扣！
+OpsEvents_Banner_Title_15068_001	[Name:PokemonName Idx="1" ]月期间商品特别售卖！
+OpsEvents_Task_Complete_Desc_15071_001	今日任务已完成
+OpsEvents_Event_Time_Remain_15072_001	本期奖池剩余时间：{0}
+System_Announcement_Version_Update_15329_001	新增段位保护卡，精英及以下段位玩家对局失败时会自动消费道具不掉星，马上完成对战通行证任务领取吧！ \n
+OpsEvents_Banner_Desc_15330_001	妖异风格[Name:PokemonName Idx="1" ]开始，升级通行证获得段位保护卡吧
+OpsEvents_Rewards_Box_Name_15380_001	参赛证兑换券自选宝箱

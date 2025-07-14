@@ -6,7 +6,7 @@ OpsEvent_Calendar_5814_001	星期四
 OpsEvent_Calendar_5815_001	星期五
 OpsEvent_Calendar_5816_001	星期六
 OpsEvent_Calendar_Name_001	活动日历
-OpsEvent_Collect_Tips_5882_001	季节赠礼
+OpsEvent_Collect_Tips_5882_001	期间限定
 OpsEvent_Countdown_End_5818_001	距离结束还剩：{0}天{1}小时
 OpsEvent_Countdown_Start_5817_001	距离开始还剩：{0}天{1}小时
 OpsEvent_Event_Title_5910_001	在标准对战和快速对战中可随意使用所有集结参赛证！
@@ -20,7 +20,7 @@ OpsEvent_Item_SkillName_6100_001	牵引烟雾
 OpsEvent_Item_SkillName_6102_001	雪球
 OpsEvent_Item_SkillName_6104_001	回送烟雾
 OpsEvent_Item_SkillName_6106_001	回复炸弹
-OpsEvent_My_Info_5872_001	佳节彩灯
+OpsEvent_My_Info_5872_001	光辉
 OpsEvent_Name_5870_001	挑战任务
 OpsEvent_Progress_Tips_5903_001	照片中的剪影发生变化了……！？
 OpsEvent_Redirect_Option_5819_001	佳节道具出售中！
@@ -44,10 +44,12 @@ OpsEvent_TaskDesc_5686_001	与好友聊天{0}次
 OpsEvent_TaskDesc_5687_001	加入{0}个集结社团
 OpsEvent_TaskDesc_5688_001	观看好友对战{0}次
 OpsEvent_TaskDesc_5689_001	更新训练家照片{0}次
+OpsEvent_TaskDesc_5690_001	将持有物强化至{0}级
 OpsEvent_TaskDesc_5691_001	在能量奖励传送{0}次能量
+OpsEvent_TaskDesc_5692_001	让宝可梦穿上电子服参加{0}次对战
 EventCenter_Task_6051_001	用不同类型的宝可梦参加{0}次对战
 OpsEvent_Item_SkillDesc_6096_001	与命中的对方队伍的宝可梦互换位置，并在短时间内降低其移动速度。此外，自身会在短时间内获得护盾效果。
-OpsEvent_Item_SkillDesc_6096_002	在短时间内降低命中的对方宝可梦的移动速度，之后自身与其互换位置。
+OpsEvent_Item_SkillDesc_6096_002	与命中的对方队伍的宝可梦互换位置，并在短时间内降低其移动速度。此外，自身会在短时间内获得护盾效果。
 OpsEvent_Item_SkillDesc_6098_001	发射磁铁，将命中的对方宝可梦往自身的方向拖拽，并在短时间内降低其移动速度。
 OpsEvent_Item_SkillDesc_6100_001	发射烟雾团。烟雾团接触到对方宝可梦时将呈圆形散开，并在短时间内降低范围内的对方宝可梦的移动速度。随后，将范围内的对方宝可梦拖拽至圆心，并让其在短时间内无法动弹。
 OpsEvent_Item_SkillDesc_6102_001	变成大雪球并滚动。接触到对方宝可梦时将对其造成伤害并将其击飞。
@@ -58,12 +60,12 @@ EventCenter_Title_6037_001	全员大集结！
 NewbieGift_TitleDesc_001	每天{0}点更新报酬。登录游戏领取吧！
 EventCenter_Finish_Btn_001	挑战
 EventCenter_Event_Status_Closed_001	暂未开放
-EventCenter_EventDesc_6039_001	收集佳节彩灯，把树点亮吧！完成任务即可获得佳节彩灯。\n把树点亮后可以获得特殊的报酬！快来多多收集佳节彩灯吧！
+EventCenter_EventDesc_6039_001	收集光辉，把树点亮！完成任务就能获得光辉。\n把树点亮后可以获得特殊的报酬，快来收集光辉吧！
 EventCenter_EventDesc_6040_001	活动期间，有各式各样的礼物等着你！\n\n除了每天内容随机变化的礼物，还有可从多个候选中挑选的特别礼物。特别礼物仅限特定期间内获得，且最多只有三次机会。千万不要错过！\n\n要记得在活动期间内登录哦！
 EventCenter_Task_6046_001	参加{0}次“雪中激战吉弗市”的对战
 EventCenter_Task_6047_001	将对方宝可梦变成雪人{0}次
 EventCenter_Task_6048_001	成功使用特殊对战道具{0}次
-EventCenter_Task_6049_001	协助友方将对方宝可梦变成雪人{0}次
+EventCenter_Task_6049_001	协助队友将对方宝可梦变成雪人{0}次
 EventCenter_Task_6050_001	在对战中获得{0}个礼物
 Banner_Title_5667_001	阿勃梭鲁大恶客
 OpsEvents_ItemName_6255_001	得分区强化器
@@ -72,7 +74,7 @@ OpsEvents_ItemName_6257_001	集结球充能器
 OpsEvents_ItemDesc_6257_001	让提高得分速度用的能量变为全满。自身会在短时间内提高移动速度。
 OpsEvents_ItemName_6259_001	顺风扇
 OpsEvents_ItemDesc_6259_001	沿着顺风朝前方快速移动。在快速移动中接触到对方宝可梦时，会将其击退。
-OpsEvents_ItemDesc_6259_002	乘着顺风向前冲刺。击退在冲刺期间接触到的对方宝可梦，直到其撞到障碍物。
+OpsEvents_ItemDesc_6259_002	沿着顺风朝前方快速移动。在快速移动中接触到对方宝可梦时，会将其击退。
 OpsEvents_Item_Skill_Effect_6261_001	加速融化
 OpsEvents_ItemName_6262_001	礼物
 OpsEvents_ItemName_6263_001	大礼物
@@ -153,7 +155,7 @@ EventCenter_EventDesc_6041_001	通过参加集结对战收集雪之结晶，能�
 Banner_Title_7043_001	佳节风格
 System_Shop_TagName_7044_001	畅销
 System_Shop_TagName_7045_001	特惠
-System_Shop_TagName_7046_001	特别促销
+System_Shop_TagName_7046_001	期间限定
 OpsEvents_Task_Desc_7047_001	累计使用{0}次超级弹跳装置
 OpsEvents_Task_Desc_7048_001	在排位赛中累计使用{0}次超级弹跳装置
 OpsEvents_Task_Desc_7050_001	在排位赛中累计完成{0}次得分

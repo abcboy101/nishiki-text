@@ -1,55 +1,55 @@
-Battle_TD_Shop_Buff_Label_16236_001	等级{0}
-OpsEvents_Banner_Title_16246_001	礼服风格（青绿色）
-OpsEvents_Banner_Title_16247_001	特别风格（藏蓝色）
-OpsEvents_Event_Progress_16357_001	今天登录获得的免费骰子的使用情况：{0}/{1}
-Battle_TD_Loading_Tips_16356_001	受到巨锻匠的挑衅，大量因亿奥斯能量的力量而变得强大的宝可梦会一起进攻过来。\n与队友合作，将巨锻匠守护到最后吧！
-OpsEvents_Item_Name_17013_001	主页面背景（2周年庆典）
-OpsEvents_Item_Desc_17014_001	拥有武术风格[Name:PokemonName Idx="1" ]（X）后可获得报酬。
-OpsEvents_Event_Shop_Btn_17015_001	去购买
+Battle_TD_Shop_Buff_Label_16236_001	Lv.{0}
+OpsEvents_Banner_Title_16246_001	礼服风格（青绿）
+OpsEvents_Banner_Title_16247_001	特别风格（藏青）
+OpsEvents_Event_Progress_16357_001	今日免费登录骰子使用情况：{0}/{1}
+Battle_TD_Loading_Tips_16356_001	因亿奥斯能量的力量变得强大的宝可梦受到守护对象的挑衅而进攻过来了，在他们的进攻中保护好守护对象！
+OpsEvents_Item_Name_17013_001	主页面背景（二周年庆典）
+OpsEvents_Item_Desc_17014_001	拥有功夫风格[Name:PokemonName Idx="1" ]X即可获得该奖励
+OpsEvents_Event_Shop_Btn_17015_001	前往购物
 Pkm_Suit_Name_17017_001	武术风格[Name:PokemonName Idx="1" ]（X）
 Pkm_Suit_Name_17018_001	武术风格[Name:PokemonName Idx="1" ]（Y）
 OpsEvents_Banner_Title_17019_001	武术风格（X）
 OpsEvents_Banner_Title_17020_001	武术风格（Y）
-OpsEvents_Event_Desc_17021_001	参加[Name:PokemonName Idx="1" ]的结晶洞窟挑战并收集结晶洞窟币Y，即可兑换集结参赛证 Y [Name:PokemonName Idx="3" ]和其他报酬。
-OpsEvents_Event_Help_Desc_17022_001	在活动期间探索结晶洞窟，寻找[Name:PokemonName Idx="1" ]的痕迹吧。\n\n1.在活动期间登录游戏，每天可获得{0}个骰子。使用骰子后，掷出几点就可以前进几格。通过登录获得的骰子最多仅可拥有1个。\n2.骰子掷出的点数不佳时，可使用亿奥斯币重新投掷。若重新投掷，则掷出的数字一定会比上次更大。每个骰子最多可重新投掷{1}次。\n3.在格子上停留时，会根据格子上星星的数量发生不同难度的格子任务。若要再次投掷骰子，则需要完成任意1个当前停留的格子的格子任务。\n4.使用{2}个宝石即可立即完成任务。若使用宝石来完成任务，可获得的结晶洞窟币Y会增加{3}。\n5.抵达地图的岔路时可选择路线，格子任务的难度较高的路线有一定概率可获得更多报酬。\n{4}结晶洞窟币Y{5}%\n{6}结晶洞窟币Y{7}%\n6.在幸运格子上停留，即可随机前进{8}～{9}格。\n7.在[Name:MapName Idx="2" ]中获得的活动点数兑换的骰子可继续使用。\n8.若拥有多个骰子，则会优先消耗通过登录获得的骰子。
-TrainingGM_OpenAI_002	攻击
-TrainingGM_CloseAI_002	攻击
+OpsEvents_Event_Desc_17021_001	参与[Name:PokemonName Idx="1" ]的洞窟大冒险活动累积结晶洞窟币Y，可以在结晶洞窟兑换所中兑换集结参赛证 Y [Name:PokemonName Idx="2" ]和其他奖励
+OpsEvents_Event_Help_Desc_17022_001	活动期间探索地下洞窟，寻找[Name:PokemonName Idx="1" ]Y踪迹\n1.活动期间每天登陆可获得{0}个骰子，使用骰子随机获得行动点数，在地图中前进对应数量的格子；\n2.使用骰子后如果不满意随机获得的行动点数，可以花费金币重掷骰子，再次重掷获得的行动点数必定大于上次，每个骰子最多可以重掷{1}次\n3.到达不同的格子会根据格子显示的星星数量获得不同难度的站点任务。完成其中一个站点任务后才能继续使用骰子进行下一次行动；\n4.花费{2}宝石可以直接完成任务；花费宝石完成任务可以额外获得{3}个结晶洞窟币Y\n5.在地图分岔路需要选择路线，不同路线对应奖励也不一样，站点任务难度更高的路线有概率随机获得更多的奖励。\n{4}结晶洞窟币Y{5}%\n{6}结晶洞窟币Y{7}%\n6.地图中将存在有利格，到达有利格时将自动前进{8}~{9}对应格数；\n7.通过[Name:MapName Idx="2" ]兑换的骰子可以继续使用在[Name:PokemonName Idx="3" ]Y洞窟挑战中；\n8.每日登录获取的骰子不可叠加；拥有多个骰子的时候会优先消耗每日登录获取的骰子。
+TrainingGM_OpenAI_002	开启/关闭 攻击
+TrainingGM_CloseAI_002	开启/关闭 攻击
 OpsEvents_Item_Name_17199_001	结晶洞窟币Y
-Pkm_Suit_Name_17200_Common_001	租用电子服“海洋风格[Name:PokemonName Idx="1" ]（{0}天）”
-Pkm_Suit_Name_17201_Common_001	可租用[Name:PokemonName Idx="1" ]的电子服（海洋风格）{0}天。
-OpsEvents_Shop_Name_17202_001	2周年特别折扣商店
-OpsEvents_Event_Title_17203_001	免费领取[Name:PokemonName Idx="1" ]的电子服
-OpsEvents_Event_Desc_17204_001	在活动期间，若拥有[Name:PokemonName Idx="1" ]的特定电子服，即可免费领取指定的电子服。
-OpsEvents_Banner_Title_17205_001	只有已购买超梦的电子服的玩家才能追加免费领取电子服。
+Pkm_Suit_Name_17200_Common_001	租用电子服-海洋风格[Name:PokemonName Idx="1" ]（{0}日）
+Pkm_Suit_Name_17201_Common_001	使用后的{0}日内可以获得海洋风格[Name:PokemonName Idx="1" ]的使用资格。
+OpsEvents_Shop_Name_17202_001	二周年幸运商店
+OpsEvents_Event_Title_17203_001	[Name:PokemonName Idx="1" ]（X）与[Name:PokemonName Idx="2" ]（Y）电子服活动
+OpsEvents_Event_Desc_17204_001	活动期间，若已拥有指定的[Name:PokemonName Idx="1" ]（X）电子服，即可在活动界面领取指定的[Name:PokemonName Idx="2" ]（Y）电子服。
+OpsEvents_Banner_Title_17205_001	前往活动获取吧！
 Trainner_Suit_Name_17242_001	演剧套装
 Trainner_Suit_Name_17243_001	演剧套装：发饰
 Trainner_Suit_Name_17244_001	演剧套装：上下组合
 Avatar_Frame_Source_17245_Common_001	随演剧风格[Name:PokemonName Idx="1" ]获得
-OpsEvents_Item_Name_17357_001	结晶洞窟币X
+OpsEvents_Item_Name_17357_001	结晶洞窟币X_复数形式
 Trainner_Suit_Name_17380_001	船长套装2
 Trainner_Suit_Name_17381_001	船长套装2：发饰
 Trainner_Suit_Name_17382_001	船长套装2：上下组合
-Trainner_Suit_Name_17383_001	船长套装2（绿色）
-Trainner_Suit_Name_17384_001	船长套装2（绿色）：发饰
-Trainner_Suit_Name_17385_001	船长套装2（绿色）：上下组合
-Trainner_Suit_Name_17386_001	船长套装2（浅紫色）
-Trainner_Suit_Name_17387_001	船长套装2（浅紫色）：发饰
-Trainner_Suit_Name_17388_001	船长套装2（浅紫色）：上下组合
-System_Return_Benefits_Result_Desc_17480_001	回归对战奖励：+{0}
-System_Achievement_Name_Common_17481_001	对战风格切换新手
+Trainner_Suit_Name_17383_001	船长套装2（绿）
+Trainner_Suit_Name_17384_001	船长套装2（绿）：发饰
+Trainner_Suit_Name_17385_001	船长套装2（绿）：上下组合
+Trainner_Suit_Name_17386_001	船长套装2（浅紫）
+Trainner_Suit_Name_17387_001	船长套装2（浅紫）：发饰
+Trainner_Suit_Name_17388_001	船长套装2（浅紫）：上下组合
+System_Return_Benefits_Result_Desc_17480_001	回流对局奖励：+{0}
+System_Achievement_Name_Common_17481_001	集结招式新手（[Name:PokemonName Idx="1" ]）
 System_Achievement_Name_Common_17481_002	无限精神燃烧新手
-System_Achievement_Name_Common_17482_001	对战风格切换专家
+System_Achievement_Name_Common_17482_001	集结招式专家（[Name:PokemonName Idx="1" ]）
 System_Achievement_Name_Common_17482_002	无限精神燃烧专家
-System_Achievement_Name_Common_17483_001	对战风格切换大师
+System_Achievement_Name_Common_17483_001	集结招式大师（[Name:PokemonName Idx="1" ]）
 System_Achievement_Name_Common_17483_002	无限精神燃烧大师
-OpsEvents_Item_Name_17494_Common_001	租用电子服“[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]（{0}天）”
-OpsEvents_Item_Desc_17495_Common_001	可租用[Name:PokemonName Idx="2" ]的电子服（[Name:ItemName Idx="1" ]）{0}天。
-Shop_Purchase_UniteLicense_Reminder_17554_001	此集结参赛证现正在集结对战事务局外特惠中。\n选择“查看折扣价格”将会移动到促销画面，选择“购买”将会以原本的价格<emoji=501>{0}购买。
-Shop_Purchase_UniteLicense_Reminder_17555_001	此集结参赛证现正在集结对战事务局外特惠中。\n选择“查看折扣价格”将会移动到促销画面，选择“购买”将会以原本的价格<emoji=502>{0}购买。
-OpsEvents_Banner_Title_17566_001	2周年特别折扣商店开放！
-OpsEvents_Banner_Title_17567_001	去2周年特别折扣商店看看优惠商品吧！
+OpsEvents_Item_Name_17494_Common_001	租用电子服-[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]（{0}日）
+OpsEvents_Item_Desc_17495_Common_001	使用后的{0}日内可以获得[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]的使用资格。
+Shop_Purchase_UniteLicense_Reminder_17554_001	此集结参赛证现在在集结对战事务局以外的地方打折售卖中，\n选择“确认折扣后价格”就可以跳转至打折中的画面，选择“购买”即可按照原始价格<emoji=501>{0}购买。
+Shop_Purchase_UniteLicense_Reminder_17555_001	此集结参赛证现在在集结对战事务局以外的地方打折售卖中，\n选择“确认折扣后价格”就可以跳转至打折中的画面，选择“购买”即可按照原始价格<emoji=502>{0}购买。
+OpsEvents_Banner_Title_17566_001	2周年特别折扣商店特别开启！
+OpsEvents_Banner_Title_17567_001	快来2周年特别折扣商店看一看优惠的商品吧！
 OpsEvents_Item_Name_17837_001	骰子
-OpsEvents_Item_Desc_17838_001	使用骰子后，掷出几点就可以前进几格。
-OpsEvents_Shop_Exchange_Tips_17839_001	由于结晶洞窟币不足，因此无法兑换。
+OpsEvents_Item_Desc_17838_001	使用骰子后，掷出几点就可以前进几个格子。
+OpsEvents_Shop_Exchange_Tips_17839_001	由于已拥有的结晶洞窟币数量不足，因此无法兑换。
 System_Test_18078_Common_001	[Name:ItemName Idx="1" ]
 System_Test_18127_Common_001	[Name:MapName Idx="1" ]1

@@ -52,7 +52,7 @@ Global_AgeRequirPage_NS_MenuQuitText	退出游戏
 System_Download_Tips_5187_001	有{0}MB的更新数据需要下载，要立刻下载吗？\n※当前未处于Wi-Fi环境，建议在Wi-Fi环境下下载。\n
 Operation_System_Cancel_001	取消
 Login_ServerNoOpen_Tips_001	服务器尚未开放，开放时间请留意官方公告。
-Login_ServerNoOpen_Tips_002	服务器维护中。\n开放时间请留意官方公告。
+Login_ServerNoOpen_Tips_002	服务器维护中，开放时间请留意官方公告。
 Text_DmgNum_Split	,
 Text_Num_Split	,
 Common_AnyToContinue_NS_001	按任意键继续
@@ -60,21 +60,30 @@ System_Return_Tips_SPOnly_7056_001	此画面中无法使用“返回”键。
 System_Return_Tips_6337_001	再点击一次则会退出游戏。
 Common_AnyToClose_001	点击屏幕任意处关闭。
 Settlement_Common_Button_Continue_001	继续
-System_Update_Failure_Tips_9169_001	检测出数据异常，请重试。
-System_Update_Failure_Tips_9772_001	数据异常。\n如有问题，请联系客服。
+System_Update_Failure_Tips_9169_001	资源异常，无法完成校验，请重试
+System_Update_Failure_Tips_9772_001	检测出数据异常，请联系客服处理
+Login_tips3	根据国家新闻出版署《关于防止未成年人沉迷网络游戏工作的通知》要求，所有网络游戏用户均需使用有效身份信息完成游戏账号的实名注册，未成年玩家将受到防沉迷功能限制。
 Exception_MessageTitle	重大错误
-System_BackgroundDownload_Tips_9896_001	处于Wi-Fi环境时，即使游戏没有全屏显示，也会继续下载数据。
-System_BackgroundDownload_Tips_9897_001	下载完毕。\n请继续游玩《宝可梦大集结》。
-System_BackgroundDownload_Tips_9898_001	当前未处于Wi-Fi环境，因此无法在后台下载。
-System_BackgroundDownload_Tips_9899_001	设备的存储空间不足，因此无法下载。
-System_BackgroundDownload_Tips_9900_001	游戏发生不明异常，将中止数据的后台更新。
-System_Notification_Download_10416_001	正在后台进行下载
-System_Settings_Download_Option_10417_001	在登录前下载更新数据
+System_Login_Terms_Title_9747_001	同意用户参与保密协议
+System_Login_Terms_Desc_9748_001	若要游玩《宝可梦大集结》，请先同意用户参与保密协议。
+System_Login_Terms_Text_9749_001	用户参与保密协议
+System_Login_Terms_Tips_9750_001	已同意用户参与保密协议
+System_Login_Terms_Tips_9751_001	请先阅读用户参与保密协议。
+System_Login_Terms_Content_9760_001	本人应腾讯科技（上海）有限公司（以下简称腾讯）邀请，参与本次“产品用户体验测试”，并自愿签署《用户参与保密协议》。\n\n协议涉及的责任与义务如下： \n1、本人在产品体验测试过程中获得的任何资料、数据、图片和信息等必须绝对保密（秘密信息）。未经腾讯书面同意，不得向第三人纰漏、泄露或授权他人使用秘密信息。非因用户参与产品体验及测试目的，亦不得使用秘密信息。 \n2、不得出现针对本次测试的任何评论外发（先游APP和网页端的评论除外），包括但不限于在各类游戏论坛、百度贴吧，在QQ群泄露测试信息，在游戏媒体投稿相关文章等，一经出现立刻取消本次体验测试资格。 \n3、不得出现产品体验测试内容（包括官方Q群号）的任何形式泄露，包括视频直播、截图外发、其他社区发帖等，一经出现取消本次测试资格，情节严重者取消后续一切合作。 \n4、本人保证只可在“必须知晓“的情况下，得知秘密信息，并确保参与体验测试之前，阅读和严格遵守本保密协议。 \n5、本人保护腾讯的资料如同保护自己专有的和敏感性的机密一样。程序如下： \na）在严格“必须知晓”的情况下，限制所有关于腾讯的资料的传递散布。 \nb）文件分类：根据腾讯的通知，所有被腾讯界定为保密和有限制的资料，需要交回腾讯保管或者销毁。 \nc）资料的公开：所有为腾讯研究或者开发的资料，不能泄露给任何个人或者组织。 \n6、如有违反或者可能违反本协议的情况发生，本人应立即通知腾讯。 \n7、若本人有违反本协议规定之情况，即视为违约行为，本人赔偿腾讯因此所受之损害及所失之利益。
+System_BackgroundDownload_Tips_9896_001	处于WIFI状态下时最小化不会中断下载
+System_BackgroundDownload_Tips_9897_001	下载已经完成，请继续你的游玩吧
+System_BackgroundDownload_Tips_9898_001	您因未使用WIFI网络导致游戏后台下载失败
+System_BackgroundDownload_Tips_9899_001	您手机因内存不足下载失败
+System_BackgroundDownload_Tips_9900_001	因某些原因无法后台下载更新内容
+System_Notification_Download_10416_001	后台下载中
+System_Settings_Download_Option_10417_001	登录前更新下载
 System_Settings_Download_Option_10417_002	在后台下载更新数据
-System_Launch_Error_Tips_11962_001	游戏启动时发生错误。\n请重试。
+System_Launch_Error_Tips_11962_001	游戏启动发生错误，请重试
 System_Preload_Notice_Test_12644_001	This application is a development version.\nLeakage of information can cause serious damage to the project.\nPlease handle information with care.\nThank you for your cooperation.
 System_Preload_Notice_Test_Title_12645_001	Caution
 Login_Global_SuppotID	Support ID:{0}
 System_CDKEY_Error_Input_00001	网络异常，请检查网络稍后重试。错误码:{0}
 VERSION_UPDATE_PREDOWNLOAD_DLC	正在解压预下载资源中，此过程请勿退出游戏......
 VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流量
+fontGroup_2	Nishiki_Font_chs_Bold
+fontGroup_3	Nishiki_Font_Aeos_Language

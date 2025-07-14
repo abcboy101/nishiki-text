@@ -26,10 +26,10 @@ OpsEvents_Title_6383_001	满级体验活动
 HeldItem_ItemName_6384_001	锐利之爪
 HeldItem_ItemName_6385_001	讲究眼镜
 HeldItem_ItemName_6386_001	弱点保险
-HeldItem_ItemDesc_6384_001	使用招式后，下一次普通攻击会增加伤害。另外，让近距离类别的宝可梦携带时，该次普通攻击在命中后，还会在短时间内降低对方宝可梦的移动速度。
+HeldItem_ItemDesc_6384_001	使用招式后，下一次普通攻击会增加伤害。另外，让擅长近距离战斗的宝可梦携带时，该次普通攻击在命中后，还会在短时间内降低对方宝可梦的移动速度。
 HeldItem_ItemDesc_6385_001	招式命中时增加伤害。
 HeldItem_ItemDesc_6386_001	受到伤害后，短时间内提高自身的攻击。受到伤害的次数越多，攻击提高的幅度越大。
-HeldItem_ItemDesc_Upgrade_6384_001	使用招式后，下一次普通攻击会追加一次{@SkillEffect1Para2}以上的伤害，且攻击越高追加的伤害越高。让近距离类别的宝可梦携带时，该次追加伤害命中对方宝可梦后，还会在短时间内降低其移动速度。
+HeldItem_ItemDesc_Upgrade_6384_001	使用招式后，下一次普通攻击会追加一次{@SkillEffect1Para2}以上的伤害，且攻击越高追加的伤害越高。让擅长近距离战斗的宝可梦携带时，该次追加伤害命中对方宝可梦后，还会在短时间内降低其移动速度。
 HeldItem_ItemDesc_Upgrade_6385_001	招式命中时追加一次{@SkillEffect1Para2}以上的伤害，且特攻越高追加的伤害越高。
 HeldItem_ItemDesc_Upgrade_6386_001	受到伤害后，短时间内自身的攻击提高{@SkillEffect1Para2%}以上。受到伤害的次数越多，攻击提高的幅度越大。
 HeldItem_BuffDesc_6384_001	普通攻击造成的伤害会增加。

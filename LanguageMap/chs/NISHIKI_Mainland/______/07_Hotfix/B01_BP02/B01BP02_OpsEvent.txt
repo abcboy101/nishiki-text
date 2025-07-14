@@ -1,0 +1,532 @@
+Bpaward_bp02_Tips_001	航海探险记
+Bpaward_bp02_Tips_002	航海探险记
+Activity_Huiliu_ICON	<color=#f6e01a><size=14>{0}天</size></color>\n回归礼
+Activity_Huiliu_ICON_Select	<color=#ffffff><size=14>{0}天</size></color>\n回归礼
+Activity_Rocket_Title	追击火箭队
+Activity_Rocket_001	武藏
+Activity_Rocket_002	我是武藏
+Activity_Rocket_003	小次郎
+Activity_Rocket_004	我是小次郎
+Activity_Rocket_005	火箭队
+Activity_Rocket_006	我们是火箭队，专门用宝可梦来做坏事的组织！
+Activity_Rocket_007	听说这个岛上蕴含着强大的亿奥斯能量，我们可要好好利用一下了！
+Activity_Rocket_008	琳恩博士
+Activity_Rocket_009	不好了，我的[Name:PokemonName Idx="1" ]被火箭队抓走了。他们留下了这段影像，请协助我救出[Name:PokemonName Idx="2" ]。
+Activity_Rocket_010	火箭队就在前方不远处，收集他们留下的线索，找到他们！
+Activity_Rocket_011	不会轻易让你们追上的！
+Activity_Rocket_012	收集线索并救出[Name:PokemonName Idx="1" ]，即可领取<color=#f7e14b>火箭队制服</color>！
+Activity_Rocket_013	<size=24>{0}</size>格
+Activity_Rocket_014	拥有：{0}
+Activity_Rocket_015	收集线索
+Activity_Rocket_016	消耗
+Activity_Rocket_017	x{0}
+Activity_Rocket_018	前进
+Activity_Rocket_019	一键领取
+Activity_Rocket_020	每日任务0点重置，累计任务不重置
+Activity_Rocket_021	太好了，这个机关可以让我们免费前进一次！
+Activity_Rocket_022	本次免费
+Activity_Rocket_023	这下中招了吧，老老实实后退一步！
+Activity_Rocket_024	挑战关卡
+Activity_Rocket_025	可恶，前方有火箭队守卫在巡逻，得花点技巧才能过去。
+Activity_Rocket_026	这是通往火箭队基地深处的暗门，得先找到密码才能打开。
+Activity_Rocket_027	[Name:PokemonName Idx="1" ]被困住了，得协助他突破火箭队的重重包围。
+Activity_Rocket_028	终于成功救出[Name:PokemonName Idx="1" ]了，在右侧栏点击领取火箭队制服吧！
+Activity_Rocket_029	反正已经把基地入口交给警卫了，咱们休息一下也没什么吧~
+Activity_Rocket_030	话说，基地的<color=#ffffff>暗门密码</color>是什么来着？
+Activity_Rocket_031	好好调查亿奥斯岛的<color=#ffffff>音乐舞台前方地面</color>吧。
+Activity_Rocket_032	输入密码
+Activity_Rocket_033	密码错误，请再次尝试
+Activity_Rocket_034	给火箭队捣乱的家伙，可不是说走就能走的！
+Activity_Rocket_035	[Name:PokemonName Idx="1" ]你没事真是太好了，火箭队我是不会原谅你们的！
+Activity_Rocket_036	[Name:PokemonName Idx="1" ]，使用十万伏特！
+Activity_Rocket_037	好讨厌的感觉啊~
+Activity_Huiliu_ICON_00	好讨厌的感觉啊~
+BpGeneral_bp02_Tips_001	本期对战通行证已结束，请开启新一期通行证
+EntryCard_paster_1007006136	边框（水伊布）
+EntryCard_paster_1007006137	边框（火伊布）
+EntryCard_paster_1007006138	边框（雷伊布）
+OpsEvent_Box_Title_BP01_029	联动边框自选礼盒
+OpsEvent_Box_Title_BP01_030	走吧皮卡丘&伊布联动活动获得，打开后可从以下奖励中自选一个，包括：边框（水伊布）、边框（火伊布）、边框（雷伊布）
+Activity_ChatBless_001	新春祝福礼
+Activity_ChatBless_002	新春大吉 感恩有你
+Activity_ChatBless_003	{0}/{1}
+Activity_ChatBless_004	前往
+Activity_ChatBless_005	领取
+Activity_ChatBless_006	已领取
+Activity_ChatBless_007	新年新气象！在综合聊天频道发送祝福语【新春大吉】，一起为新年加油打气！
+Activity_ChatBless_008	新春大吉
+Activity_ChatBless_009	万事顺意
+Activity_ChatBless_010	神秘礼
+Activity_ChatBless_011	您在综合聊天频道发送了隐藏祝福语，特此赠送一份小礼祝您游戏愉快！
+OpsEvents_Event_Title_bp01_1511379	格斗·水
+OpsEvents_Event_Title_bp01_1511380	格斗·恶
+OpsEvents_Event_Title_bp01_1511381	<size=28><color=#ffffff>格斗·水</color></size>
+OpsEvents_Event_Title_bp01_1511382	<size=28><color=#ffffff>格斗·恶</color></size>
+OpsEvents_Event_Title_bp01_1511383	<color=#369ff9>连击</color>
+OpsEvents_Event_Title_bp01_1511384	<color=#d93f37>一击</color>
+OpsEvents_Event_Title_bp01_1511385	<size=30><color=#FFFFFF>流</color></size>
+OpsEvents_Event_Title_bp01_1511386	双流派
+OpsEvents_Event_Title_bp01_1511387	拳法宝可梦
+OpsEvents_Event_Title_bp01_1511388	<color=#e94722>[Name:PokemonName Idx="1" ]</color><color=#FFFFFF>已登场</color>!
+OpsEvents_Event_Title_bp01_1511389	<color=#e94722>[Name:PokemonName Idx="1" ]</color><color=#FFFFFF>即将登场</color>!
+OpsEvents_Event_Title_bp01_1511390	<size=88><color=#EDE927>倒计时天数</color></size>
+OpsEvents_Event_Title_bp01_1511391	<size=44><color=#369ff9>连击</color></size>
+OpsEvents_Event_Title_bp01_1511392	<size=44><color=#d93f37>一击</color></size>
+OpsEvents_Event_Title_bp01_1511393	<size=44><color=#FFFFFF>流</color></size>
+OpsEvents_Event_Title_bp01_1511369	[Name:PokemonName Idx="1" ]庆典天幕
+OpsEvents_Event_Title_bp02_1511394	载具
+OpsEvents_Event_Title_bp02_1511395	显示载具
+OpsEvents_Event_Title_bp02_1511396	驾驶效果
+OpsEvents_Event_Title_bp02_1511397	载具附赠载具服&坐载具会换上载具服
+OpsEvents_Event_Title_bp02_1511398	该服饰随载具附赠
+OpsEvents_Event_Title_bp02_1511450	测试语音1：皮卡皮卡
+OpsEvents_Event_Title_bp02_1511451	测试语音2：皮卡皮卡丘
+OpsEvents_Event_Title_bp02_1511454	测试语音5:喵
+OpsEvents_Event_Title_bp02_1511455	语音主题1
+OpsEvents_Event_Title_bp02_1511456	语音主题2
+OpsEvents_Event_Title_bp02_1511457	单条语音测试
+System_share_BP02_001	小红书
+System_share_BP02_002	哔哩哔哩
+System_share_BP02_003	TapTap
+OpsEvents_Event_Title_Digtreasure_B02_001	免费得套装
+OpsEvents_Event_Title_Digtreasure_B02_002	挖矿石大冒险
+OpsEvents_Event_Title_Digtreasure_B02_003	是否前往任务获取<color=#e06b00> {0} </color>
+OpsEvents_Event_Title_Digtreasure_B02_004	是否进入下一层，可随时返回上一层哦~
+OpsEvents_Event_Title_Digtreasure_B02_005	点击沙堆可挖掘矿石
+OpsEvents_Event_Title_Digtreasure_B02_006	再挖<color=#f2e45b>{0}次</color>必出矿石挖掘图纸解锁新沙滩！
+OpsEvents_Event_Title_Digtreasure_B02_007	已拥有：
+OpsEvents_Event_Title_Digtreasure_B02_008	我的矿石
+OpsEvents_Event_Title_Digtreasure_B02_009	任务
+OpsEvents_Event_Title_Digtreasure_B02_010	发现藏宝图啦！！
+OpsEvents_Event_Title_Digtreasure_B02_011	获得{0}
+OpsEvents_Event_Title_Digtreasure_B02_012	挖到宝啦！
+OpsEvents_Event_Title_Digtreasure_B02_013	点亮领奖
+OpsEvents_Event_Title_Digtreasure_B02_014	随机挖1次
+OpsEvents_Event_Title_Digtreasure_B02_015	随机挖5次
+OpsEvents_Event_Title_Digtreasure_B02_016	{0}号沙滩
+Trainner_Suit_Name_40625_0	[Name:PokemonName Idx="1" ]套装2
+Trainner_Suit_Name_40625_1	[Name:PokemonName Idx="1" ]套装2:袜子
+Trainner_Suit_Name_40625_2	[Name:PokemonName Idx="1" ]套装2:鞋子
+Trainner_Suit_Name_40625_3	[Name:PokemonName Idx="1" ]套装2:服饰
+Trainner_Suit_Name_40653	脸部饰品(冰雪）
+Trainner_Suit_Name_40654	披风夹克衫(冰雪）
+Trainner_Suit_Name_40655	靴子(冰雪)
+Trainner_Suit_Name_40751_0	火箭队制服
+Trainner_Suit_Name_40751_1	训练家装束（小次郎）
+Trainner_Suit_Name_40751_2	训练家装束（武藏）
+Trainner_Suit_Name_40753	特别T恤([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_bp02_1511523	驾驶状态
+OpsEvents_Event_Title_bp02_1511524	显示时装
+OpsEvents_Event_Title_bp02_1511525	载具
+OpsEvents_Event_Title_bp02_1511526	喇叭
+OpsEvents_Event_Title_bp02_1511527	载具效果
+OpsEvents_Event_Title_bp02_1511528	特殊动作
+OpsEvents_Event_Title_bp02_1511529	收回载具
+OpsEvents_Event_Title_bp02_1511568	完成每日任务和每周任务可以获得宝箱进度，当宝箱进度达到100及以上时，点击宝箱可获得随机奖励。\n关于奖励概率：\n[Name:PokemonName Idx="1" ]羁绊糖果*5  ：25%\n[Name:PokemonName Idx="2" ]羁绊糖果*8  ：15%\n[Name:PokemonName Idx="3" ]羁绊糖果*10  ：5%\n金币*50  ：10%\n金币*100  ：4%\n金币*200  ：0.5%\n持有物强化组件*50  ：6%\n持有物强化组件*100  ：4%\n持有物强化组件*200  ：0.5%\n能量*100  ：10%\n随机铜徽章*2  ：10%\n高级亲密糖果*1  ：7.5%
+OpsEvents_Event_Title_bp02_1511569	???
+OpsEvents_Event_Title_bp02_1511570	爱出风头的[Name:PokemonName Idx="1" ]想上舞台表演
+OpsEvents_Event_Title_bp02_1511571	爱出风头的[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_bp02_1511572	暂未拥有[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_000912_001	新春庆典风格水箭龟
+Pkm_Suit_Name_009410_001	新潮街头风格[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_089206_001	守护者风格[Name:PokemonName Idx="1" ]
+Pkm_Suit_Name_100803_001	青铜风格[Name:PokemonName Idx="1" ]
+Trainner_Suit_Name_19064_001	集结战斗服
+Trainner_Suit_Name_19065_001	集结战斗服：发饰
+Trainner_Suit_Name_19066_001	集结战斗服：服饰
+Trainner_Suit_Name_19067_001	集结战斗服：袜子
+System_Team_DisbandedCannotInvite	当前队伍已解散，请重新邀约！
+System_Team_DisbandedCannotJoin	对方队伍已解散，请重新邀约！
+OpsEvents_Event_Title_bp02_1511548	[Name:PokemonName Idx="1" ]签到
+OpsEvents_Event_Title_bp02_1511552	[Name:PokemonName Idx="1" ]挑战
+Trainner_Suit_Name_406671_1	暖呼呼套装：发饰
+Trainner_Suit_Name_406671_2	暖呼呼套装：组合
+Trainner_Suit_Name_406671_3	暖呼呼套装：手饰
+Trainner_Suit_Name_406671_4	暖呼呼套装：袜子
+Trainner_Suit_Name_406671_5	暖呼呼套装：鞋子
+Trainner_Suit_Name_40674_1	新春套装：发饰
+Trainner_Suit_Name_40674_2	新春套装：上衣
+Trainner_Suit_Name_40674_3	新春套装：下装
+Trainner_Suit_Name_40674_4	新春套装：鞋子
+Trainner_Suit_Name_40675_1	新春套装2：面饰
+Trainner_Suit_Name_40675_2	新春套装2：发饰
+Trainner_Suit_Name_40675_3	新春套装2：上衣
+Trainner_Suit_Name_40675_4	新春套装2：下装
+Trainner_Suit_Name_40675_5	新春套装2：手饰
+Trainner_Suit_Name_40675_6	新春套装2：袜子
+Trainner_Suit_Name_40675_7	新春套装2：鞋子
+Trainner_Suit_Name_40687_1	青铜套装([Name:PokemonName Idx="1" ]):美瞳
+Trainner_Suit_Name_40687_3	青铜套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_40705_1	[Name:PokemonName Idx="1" ]套装：袜子
+Trainner_Suit_Name_40705_2	[Name:PokemonName Idx="1" ]套装：鞋子
+Trainner_Suit_Name_40705_3	[Name:PokemonName Idx="1" ]套装：组合
+Trainner_Suit_Name_b02_01	宇宙套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_02	[Name:PokemonName Idx="1" ]套装:发饰
+Trainner_Suit_Name_b02_03	[Name:PokemonName Idx="1" ]套装:组合
+Trainner_Suit_Name_b02_04	[Name:PokemonName Idx="1" ]套装:手饰
+Trainner_Suit_Name_b02_05	[Name:PokemonName Idx="1" ]套装:鞋子
+Trainner_Suit_Name_b02_06	[Name:PokemonName Idx="1" ]套装:袜子
+Trainner_Suit_Name_b02_07	戏曲套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_08	戏曲套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_09	未来西装套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_10	未来西装套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_11	未来西装套装([Name:PokemonName Idx="1" ]):饰品
+Trainner_Suit_Name_b02_12	暗黑领主套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_13	暗黑领主套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_14	[Name:PokemonName Idx="1" ]套装:发饰
+Trainner_Suit_Name_b02_15	[Name:PokemonName Idx="1" ]套装:上衣
+Trainner_Suit_Name_b02_16	[Name:PokemonName Idx="1" ]套装:下装
+Trainner_Suit_Name_b02_17	[Name:PokemonName Idx="1" ]套装:手饰
+Trainner_Suit_Name_b02_18	[Name:PokemonName Idx="1" ]套装:鞋子
+Trainner_Suit_Name_b02_19	粉彩套装([Name:PokemonName Idx="1" ]):袜子
+Trainner_Suit_Name_b02_20	粉彩套装([Name:PokemonName Idx="1" ]):鞋子
+Trainner_Suit_Name_b02_21	粉彩套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_22	神圣套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_23	神圣套装([Name:PokemonName Idx="1" ]):鞋子
+Trainner_Suit_Name_b02_24	神圣套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_25	演剧套装(仙子伊布):发饰
+Trainner_Suit_Name_b02_26	演剧套装(仙子伊布):组合
+Trainner_Suit_Name_b02_27	格子风格套装(仙子伊布):发饰
+Trainner_Suit_Name_b02_28	格子风格套装(仙子伊布):组合
+Trainner_Suit_Name_b02_29	格子风格套装(仙子伊布):手饰
+Trainner_Suit_Name_b02_30	魔术师套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_31	魔术师套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_32	消防套装([Name:PokemonName Idx="1" ])：发饰
+Trainner_Suit_Name_b02_33	消防套装([Name:PokemonName Idx="1" ])：背饰
+Trainner_Suit_Name_b02_34	消防套装([Name:PokemonName Idx="1" ])：上衣
+Trainner_Suit_Name_b02_35	消防套装([Name:PokemonName Idx="1" ])：饰品
+Trainner_Suit_Name_b02_36	消防套装([Name:PokemonName Idx="1" ])：下装
+Trainner_Suit_Name_b02_37	细雪套装(阿罗拉九尾:发饰
+Trainner_Suit_Name_b02_38	细雪套装(阿罗拉九尾):组合
+Trainner_Suit_Name_b02_39	细雪套装(阿罗拉九尾):袜子
+Trainner_Suit_Name_b02_40	细雪套装(阿罗拉九尾):鞋子
+Trainner_Suit_Name_b02_41	茶歇甜心套装：发饰
+Trainner_Suit_Name_b02_42	茶歇甜心套装：鞋子
+Trainner_Suit_Name_b02_43	茶歇甜心套装：袜子
+Trainner_Suit_Name_b02_44	茶歇甜心套装：组合
+Trainner_Suit_Name_b02_45	游侠风格套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_46	厨师风格套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_47	厨师风格套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_48	厨师风格套装([Name:PokemonName Idx="1" ]):袜子
+Trainner_Suit_Name_b02_49	厨师风格套装([Name:PokemonName Idx="1" ]):鞋子
+Trainner_Suit_Name_b02_50	西装套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_51	西装套装([Name:PokemonName Idx="1" ]):上衣
+Trainner_Suit_Name_b02_52	西装套装([Name:PokemonName Idx="1" ]):下装
+Trainner_Suit_Name_b02_53	西装套装([Name:PokemonName Idx="1" ]):饰品
+Trainner_Suit_Name_b02_54	西装套装([Name:PokemonName Idx="1" ]):鞋子
+Trainner_Suit_Name_b02_55	船长套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_56	船长套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_57	极光套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_58	极光套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_59	极光套装([Name:PokemonName Idx="1" ]):手饰
+Trainner_Suit_Name_b02_60	极光套装([Name:PokemonName Idx="1" ]):鞋子
+Trainner_Suit_Name_b02_61	冠军套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_62	冠军套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_63	冠军套装([Name:PokemonName Idx="1" ]):手饰
+Trainner_Suit_Name_b02_64	冠军套装([Name:PokemonName Idx="1" ]):鞋子
+Trainner_Suit_Name_b02_65	妖异套装([Name:PokemonName Idx="1" ]克):发饰
+Trainner_Suit_Name_b02_66	妖异套装([Name:PokemonName Idx="1" ]克):组合
+Trainner_Suit_Name_b02_67	漆黑英雄套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Name_b02_68	漆黑英雄套装([Name:PokemonName Idx="1" ]):组合
+Trainner_Suit_Name_b02_69	戏曲套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_70	甲贺忍蛙套装
+Trainner_Suit_Name_b02_71	宇宙套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_72	暗黑领主套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_73	未来西装套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_74	[Name:PokemonName Idx="1" ]套装
+Trainner_Suit_Name_b02_75	粉彩套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_76	神圣套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_77	粉彩套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_78	冠军套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_79	演剧套装(仙子伊布)
+Trainner_Suit_Name_b02_80	格子风格套装(仙子伊布)
+Trainner_Suit_Name_b02_81	消防套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_82	魔术师套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_83	细雪套装(阿罗拉九尾)
+Trainner_Suit_Name_b02_84	妖异套装(索罗亚克)
+Trainner_Suit_Name_b02_85	漆黑英雄套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_86	茶歇甜心套装
+Trainner_Suit_Name_b02_87	厨师套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_88	西装套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Name_b02_89	船长套装([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_bp02_1511530	“食力”宝可梦
+OpsEvents_Event_Title_bp02_1511531	<color=#9be8fc>[Name:PokemonName Idx="1" ]</color>参战!
+OpsEvents_Event_Title_bp02_1511532	[Name:PokemonName Idx="1" ]签到礼
+OpsEvents_Event_Title_bp02_1511533	把树果藏进尾巴的防御大师
+OpsEvents_Event_Title_bp02_1511534	“食力”逼人的防御大师
+OpsEvents_Event_Title_bp02_1511535	[Name:PokemonName Idx="1" ]闪亮登场
+OpsEvents_Event_Title_bp02_1511536	以雷电将大地化为灰烬!
+OpsEvents_Event_Title_bp02_1511537	[Name:PokemonName Idx="1" ]即将登场
+OpsEvents_Event_Title_bp02_1511538	已登场
+OpsEvents_Event_Title_bp02_1511539	距离登场
+OpsEvents_Event_Title_bp02_1511540	来自未来的[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_bp02_1511541	以雷电之力照亮未来!
+OpsEvents_Event_Title_bp02_1511542	[Name:PokemonName Idx="1" ]签到礼
+OpsEvents_Event_Title_bp02_1511543	[Name:PokemonName Idx="1" ]试玩
+OpsEvents_Event_Title_bp02_1511544	[Name:PokemonName Idx="1" ]签到
+OpsEvents_Event_Title_bp02_1511545	[Name:PokemonName Idx="1" ]试玩
+OpsEvents_Event_Title_bp02_1511546	新宝可梦试玩
+OpsEvents_Event_Title_bp02_1511549	<size=44>突袭锁定胜局，上演千变万花的魔法!</size>
+OpsEvents_Event_Title_bp02_1511550	首只双流派宝可梦
+OpsEvents_Event_Title_bp02_1511551	[Name:PokemonName Idx="1" ]挑战
+OpsEvents_Event_Title_bp02_1511553	[Name:PokemonName Idx="1" ]挑战
+OpsEvents_Event_Title_Digtreasure_B02_017	累计收集数量：<color=#5e7d00><size=30>{0}</size></color>/{1}
+OpsEvents_Event_Title_Digtreasure_B02_018	累计收集种类：<color=#5e7d00><size=30>{0}</size></color>/{1}
+OpsEvents_Event_Title_Digtreasure_B02_019	任务列表
+OpsEvents_Event_Title_Digtreasure_B02_020	每收集一种矿石，可得<emoji=304>x{0}
+OpsEvents_Event_Title_Digtreasure_B02_021	集齐<color=#fffd73>12种</color>矿石，<color=#fffd73>小刚同款套装免费得！</color>
+OpsEvents_Event_Title_Digtreasure_B02_022	集齐矿石可兑换
+OpsEvents_Event_Title_Digtreasure_B02_023	小刚套装
+OpsEvents_Event_Title_Digtreasure_B02_024	参与游戏内矿石收集活动，免费领取小刚同款时装
+OpsEvents_Event_Title_Digtreasure_B02_025	{0}x{1}
+OpsEvents_Event_Title_OGT_B02_001	春节果树
+OpsEvents_Event_Title_OGT_B02_002	新年快乐
+OpsEvents_Event_Title_OGT_B02_003	岁岁平安
+OpsEvents_Event_Title_OGT_B02_004	财源滚滚
+OpsEvents_Event_Title_OGT_B02_005	吉祥如意
+OpsEvents_Event_Title_OGT_B02_006	鸿运当头
+OpsEvents_Event_Title_OGT_B02_007	心想事成
+OpsEvents_Event_Title_OGT_B02_008	笑口常开
+OpsEvents_Event_Title_OGT_B02_009	身体健康
+OpsEvents_Event_Title_OGT_B02_010	事业有成
+OpsEvents_Event_Title_OGT_B02_011	步步高升
+OpsEvents_Event_Title_OGT_B02_012	金玉满堂
+OpsEvents_Event_Title_OGT_B02_013	年年有余
+OpsEvents_Event_Title_OGT_B02_014	福星高照
+OpsEvents_Event_Title_OGT_B02_015	好运连连
+OpsEvents_Event_Title_OGT_B02_016	四季平安
+OpsEvents_Event_Title_OGT_B02_017	合家欢乐
+OpsEvents_Event_Title_OGT_B02_018	财源广进
+OpsEvents_Event_Title_OGT_B02_019	喜气洋洋
+OpsEvents_Event_Title_OGT_B02_020	一帆风顺
+OpsEvents_Event_Title_OGT_B02_021	万事亨通
+OpsEvents_Event_Title_OGT_B02_022	幸福美满
+OpsEvents_Event_Title_OGT_B02_023	五福临门
+OpsEvents_Event_Title_OGT_B02_024	龙马精神
+OpsEvents_Event_Title_OGT_B02_025	财源茂盛
+OpsEvents_Event_Title_OGT_B02_026	喜从天降
+OpsEvents_Event_Title_OGT_B02_027	事业发达
+OpsEvents_Event_Title_OGT_B02_028	家庭和睦
+OpsEvents_Event_Title_OGT_B02_029	幸福安康
+OpsEvents_Event_Title_OGT_B02_030	金榜题名
+OpsEvents_Event_Title_OGT_B02_031	财源不断
+OpsEvents_Event_Title_OGT_B02_032	学业进步
+OpsEvents_Event_Title_OGT_B02_033	事业成功
+OpsEvents_Event_Title_OGT_B02_034	健康长寿
+OpsEvents_Event_Title_OGT_B02_035	幸福吉祥
+OpsEvents_Event_Title_OGT_B02_036	财源滚滚来
+OpsEvents_Event_Title_OGT_B02_037	好运天天有
+OpsEvents_Event_Title_OGT_B02_038	家和万事兴
+OpsEvents_Event_Title_OGT_B02_039	事业步步高
+OpsEvents_Event_Title_OGT_B02_040	财源日日增
+OpsEvents_Event_Title_OGT_B02_041	健康又快乐
+OpsEvents_Event_Title_OGT_B02_042	家庭幸福美满
+OpsEvents_Event_Title_OGT_B02_043	事业成功乐悠悠
+OpsEvents_Event_Title_OGT_B02_044	家庭和睦乐融融
+OpsEvents_Event_Title_OGT_B02_045	财源滚滚福星照
+OpsEvents_Event_Title_OGT_B02_046	查看
+OpsEvents_Event_Title_OGT_B02_047	查看
+OpsEvents_Event_Title_OGT_B02_048	今天的幸运宝可梦
+OpsEvents_Event_Title_OGT_B02_049	“{0}”
+OpsEvents_Event_Title_OGT_B02_050	祝您
+Activity_Rocket_039	重置
+Activity_New version_1207	12月7日迎满月
+Bp01_happytower_desc_008	请先充能，可获取东方奇幻套装
+Bp01_happytower_desc_009	请先充能，可获取高雅风格（仙子伊布）套装
+Bp01_happytower_desc_010	请先充能，可获取雨衣套装([Name:PokemonName Idx="1" ])
+OpsEvents_Shop_Item_1512036	在这里，您还可以选择心爱的载具，换上配套的载具服，环游全岛和朋友们打招呼！
+OpsEvents_Shop_Item_150445	功夫学徒([Name:PokemonName Idx="1" ]):发饰
+OpsEvents_Shop_Item_150500	功夫学徒([Name:PokemonName Idx="1" ]):发饰
+OpsEvents_Shop_Item_150501	功夫学徒([Name:PokemonName Idx="1" ]):服饰
+OpsEvents_Shop_Item_150502	功夫学徒([Name:PokemonName Idx="1" ]):袜子
+OpsEvents_Shop_Item_150503	功夫学徒([Name:PokemonName Idx="1" ]):鞋子
+Honor_Broadcast_1010000006	新春风格
+Honor_Broadcast_Desc_1010000006	财源滚滚！
+PersonaliseButton_Desc_BP02_03	新春主题按键
+GroupBuying_Tips_019	获奖玩家
+GroupBuying_Tips_020	成团惊喜奖:
+GroupBuying_Tips_021	点击加入{0}的【{1}】拼团
+GroupBuying_Tips_022	体验卡{0}天
+OpsEvents_Event_Title_Digtreasure_B02_026	本层剩余挖掘区域不足5个，试试【随机挖1次】吧
+OpsEvents_Event_Title_Digtreasure_B02_027	本层已经没有可挖掘的区域拉~快去其他层看看吧
+OpsEvents_Event_Title_Digtreasure_B02_028	本层还未解锁，快去上一层寻找「矿石挖掘图纸」吧
+OpsEvents_Event_Title_Digtreasure_B02_031	粉心晶石
+OpsEvents_Event_Title_Digtreasure_B02_032	古铜集结石
+OpsEvents_Event_Title_Digtreasure_B02_033	幻彩棱镜石
+OpsEvents_Event_Title_Digtreasure_B02_034	翠绿灵石
+OpsEvents_Event_Title_Digtreasure_B02_035	海蓝宝石
+OpsEvents_Event_Title_Digtreasure_B02_036	金辉石
+OpsEvents_Event_Title_Digtreasure_B02_037	红宝石
+OpsEvents_Event_Title_Digtreasure_B02_038	星星辉石
+OpsEvents_Event_Title_Digtreasure_B02_039	橙光石
+OpsEvents_Event_Title_Digtreasure_B02_040	紫晶幽石
+OpsEvents_Event_Title_Digtreasure_B02_041	紫粉灵石
+OpsEvents_Event_Title_Digtreasure_B02_042	银矿
+OpsEvents_Event_Title_Digtreasure_B02_043	璀璨的粉心晶石。这些晶石不仅美丽，而且经常被认为会给予人们爱与希望。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_044	从地底发掘出的不知名遗物，人们对其有很多的猜测，其中有一些为研究历史提供了宝贵的资料。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_045	幻彩棱镜石能够折射出如梦似幻的色彩，仿佛留住了彩虹一样。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_046	翠绿灵石，每一颗看起来都满目翠绿，一片欣欣向荣之意。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_047	迷人的蓝宝石不仅是美丽的象征，在有些地方也被认为是希望的化身。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_048	这种矿石因其金色的光泽而得名，是富裕和繁荣的象征。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_049	红宝石有着炙热的红色，常被人们同热情、勇气等品质联系在一起。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_050	这种矿石在夜空下能够发出柔和而神秘的光芒，仿佛是星星的光辉洒落人间，因此得名星星辉石。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_051	橙光石，光泽看起来非常的柔和且温暖，相传吸收了月亮的光芒，会在月光下闪闪发光。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_052	紫晶幽石，它深邃的紫色光芒，有人说它能够激发创造力和灵感。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_053	紫粉灵石，有着规则的形状和淡淡的白光，在太阳光下更加闪耀，切割后可以制成各种美丽的饰品。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_054	银矿有独特的白色光泽，可塑性较强，加工后可以制成各种美丽的饰品。\n\n（该矿石在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，仅在活动中有效）
+OpsEvents_Event_Title_Digtreasure_B02_055	在亿奥斯岛上住着一群善良勇敢的训练家们，他们心中充满了对未知的渴望和对冒险的激情！\n\n有一天有训练家在沙滩上发现了一些好看的矿石，一传十十传百，更多的训练家开始了矿石挖掘之旅。\n\n为了鼓励训练家们大胆探索，亿奥斯岛决定奖励<color=#fa883a>集齐12种矿石</color>的训练家！\n\n参与规则：\n（1）每找到一种矿石，可领取1份奖励\n（2）集齐全部种类的矿石，可获得<color=#fa883a>小刚同款时装</color>：训练家服装（小刚）\n\n矿石散落在各个地方，快去收集吧！加油训练家！
+OpsEvents_Event_Title_Digtreasure_B02_056	在亿奥斯岛上住着一群善良勇敢的训练家们，他们心中充满了对未知的渴望和对冒险的激情！\n\n有一天有训练家在沙滩上发现了一些好看的矿石，一传十十传百，更多的训练家开始了矿石挖掘之旅。\n\n为了鼓励训练家们大胆探索，亿奥斯岛决定奖励<color=#fa883a>集齐12种矿石</color>的训练家！\n\n参与规则：\n（1）完成任务，可以获得<color=#fa883a>矿石铲</color>\n（2）使用矿石铲可以在沙滩上挖掘，<color=#fa883a>每挖掘1次，消耗1个矿石铲</color>\n（3）沙滩上可能会挖出：道具，矿石，金矿石铲，矿石挖掘图纸，空\n（4）部分物品的功能：\n「金矿石铲」：只能通过挖掘获得，如果挖出金矿石铲，则立马<color=#fa883a>挖开该点位上下左右4个方向的挖掘点</color>，如果4个方向已被挖开，则不会重复挖掘\n「矿石挖掘图纸」：只能通过挖掘获得，如果挖出矿石挖掘图纸，则可立马<color=#fa883a>解锁下一个新沙滩（挖掘区域）</color>，沙滩按编号顺序依次解锁\n（5）已经成功解锁的沙滩，可以<color=#fa883a>随时返回</color>\n\n加油呀，训练家！
+OpsEvents_Event_Title_Digtreasure_B02_057	在亿奥斯岛上住着一群善良勇敢的训练家们，他们心中充满了对未知的渴望和对冒险的激情！\n\n有一天有训练家在沙滩上发现了一些好看的矿石，一传十十传百，更多的训练家开始了矿石挖掘之旅。\n\n为了鼓励训练家们大胆探索，亿奥斯岛决定奖励努力收集矿石的训练家！\n\n参与规则：\n（1）每找到一种矿石，可领取1份奖励\n（2）收集更多的矿石，可获得<color=#fa883a>小刚同款时装</color>：训练家服装（小刚）\n\n矿石散落在各个地方，快去收集吧！加油训练家！
+OpsEvents_Event_Title_Digtreasure_B02_058	在亿奥斯岛上住着一群善良勇敢的训练家们，他们心中充满了对未知的渴望和对冒险的激情！\n\n有一天有训练家在沙滩上发现了一些好看的矿石，一传十十传百，更多的训练家开始了矿石挖掘之旅。\n\n为了鼓励训练家们大胆探索，亿奥斯岛决定奖励<color=#fa883a>集齐12种矿石</color>的训练家！\n\n参与规则：\n（1）完成任务，可以获得<color=#fa883a>矿石铲</color>\n（2）使用矿石铲可以在沙滩上挖掘，<color=#fa883a>每挖掘1次，消耗1个矿石铲</color>\n（3）沙滩上可能会挖出：道具，矿石，金矿石铲，矿石挖掘图纸，空\n（4）部分物品的功能：\n「金矿石铲」：只能通过挖掘获得，如果挖出金矿石铲，则立马<color=#fa883a>挖开该点位上下左右4个方向的挖掘点</color>，如果4个方向已被挖开，则不会重复挖掘\n「矿石挖掘图纸」：只能通过挖掘获得，如果挖出矿石挖掘图纸，则可立马<color=#fa883a>解锁下一个新沙滩（挖掘区域）</color>，沙滩按编号顺序依次解锁\n（5）已经成功解锁的沙滩，可以<color=#fa883a>随时返回</color>\n\n加油呀，训练家！
+OpsEvents_Event_Title_Digtreasure_B02_059	金铲
+OpsEvents_Event_Title_Digtreasure_B02_060	矿石挖掘图纸
+OpsEvents_Event_Title_Digtreasure_B02_061	矿石铲
+OpsEvents_Event_Title_Digtreasure_B02_062	该道具在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，只能通过挖掘获得。如果挖出金矿石铲，则立马挖开该点位上下左右4个方向的挖掘点。仅在活动中有效。
+OpsEvents_Event_Title_Digtreasure_B02_063	该道具在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得，用于解锁新的沙滩（挖掘区域）。
+OpsEvents_Event_Title_Digtreasure_B02_064	该道具在走吧[Name:PokemonName Idx="1" ]/[Name:PokemonName Idx="2" ]联动的矿石收集活动中获得与使用，到期未使用将自动过期。
+OpsEvents_Event_Title_game_B01_008	冬日登录礼
+OpsEvents_Event_Title_game_B01_009	庆典登录送
+OpsEvents_Event_Title_game_B01_010	TIMI周年庆
+OpsEvents_Event_Title_game_B01_011	天美周年庆2024登录礼
+OpsEvents_Event_Title_game_B01_012	在一起，就是快乐的艺术！
+OpsEvents_Event_Title_game_B01_013	深圳大师赛
+Pkm_UniteLicense_Name_1008	集结参赛证-[Name:PokemonName Idx="1" ]
+Pkm_UniteLicense_Desc_1008 	使用后可以获得[Name:PokemonName Idx="1" ]参赛资格
+OpsEvents_Event_Title_Horticulture_B02_001	开心扭扭乐
+OpsEvents_Event_Title_Horticulture_B02_002	做任务获得扭扭币
+OpsEvents_Event_Title_Horticulture_B02_003	活动规则
+OpsEvents_Event_Title_YBday_B01_020	跨年5日累登
+OpsEvents_Event_Title_YBday_B01_021	新年开一局吧
+OpsEvents_Event_Title_YBday_B01_022	祝各位训练家新年快乐！
+EntryCard_frame_1007006156	边框（新春庆典风格）
+EntryCard_frame_1007006157	边框（青铜风格）
+EntryCard_frame_1007006158	边框（新春）
+EntryCard_frame_1007006159	边框（新潮街头风格）
+EntryCard_frame_1007006160	边框（冰雪世界）
+EntryCard_frame_1007006161	边框（春节眺望）
+EntryCard_frame_1007006162	边框（超核特供）
+EntryCard_Bg_1007005193	背景（新春庆典风格）
+EntryCard_Bg_1007005194	背景（青铜风格）
+EntryCard_Bg_1007005195	背景（新春）
+EntryCard_Bg_1007005196	背景（新潮街头风格）
+EntryCard_Bg_1007005197	背景（冰雪世界）
+EntryCard_Bg_1007005198	背景（[Name:PokemonName Idx="1" ]庆新年）
+EntryCard_Bg_1007005199	背景（新春主题）
+EntryCard_Bg_1007005200	背景（火箭队）
+EntryCard_Bg_1007005201	背景（超核特供）
+EntryCard_paster_1007004487	贴纸（演剧风格仙子伊布）
+EntryCard_paster_1007004488	贴纸（佳节风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004489	贴纸（神圣风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004490	贴纸（冠军风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004491	贴纸（海洋风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004492	贴纸（佳节风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004493	贴纸（佳节风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004494	贴纸（船长风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004495	贴纸（S1巅峰赛下篇）
+EntryCard_paster_1007004496	贴纸（火箭队）
+EntryCard_paster_1007004497	贴纸（[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004498	贴纸（火箭队的[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004499	贴纸（[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004500	贴纸（[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004501	贴纸（超核特供）
+PersonaliseButton_Common_Desc_01	配套电子服主题按键
+Replay_Aicreateerrorcode_003	设备中未安装哔哩哔哩！
+Replay_Aicreateerrorcode_004	设备中未安装TapTap！
+Replay_Aicreateerrorcode_005	#宝可梦大集结
+SixPoint_Tips_001	活动说明
+SixPoint_Tips_002	活动期间累计登录1-7天可以领取奖励，也可以花费6元解锁进阶奖励，领取双子顽趣时装。
+SixPoint_Tips_003	满月超值礼
+Bp01_luckyice_desc_026	达成任务条件，即可领取主题按键以及播报，更有珍稀边框、背景等你领取！
+Bp01_luckyice_desc_027	戏韵风华！
+Bp01_luckyice_desc_028	拥有【戏曲风格[Name:PokemonName Idx="1" ]】
+Bp01_luckyice_desc_029	拥有【戏曲风格[Name:PokemonName Idx="1" ]】
+Bp01_luckyice_desc_030	拥有[Name:PokemonName Idx="1" ]的集结参赛证
+Bp01_luckyice_desc_031	拥有任意一个[Name:PokemonName Idx="1" ]的电子服
+Bp01_luckyice_desc_032	戏韵风华来袭！
+OpsEvents_Event_Title_b01_1511887	领信物兑好礼
+Activity_Calendar_015	冰冠恋歌上线
+Activity_Calendar_016	圣月魔法师上线
+Activity_Calendar_017	双子顽趣套装上线
+Activity_Calendar_018	冰冠恋歌上线
+Activity_Rocket_048	在强敌大挑战（新春）模式中打败[Name:PokemonName Idx="1" ]
+Activity_Rocket_049	在强敌大挑战（新春）模式中成功弹反{0}次[Name:PokemonName Idx="1" ]
+Error_Code_95202_001	核心奖励已经全部抽取完
+OneMonth_questionnaire_001	满月问卷调查
+OneMonth_questionnaire_002	满月票选福利
+OpsEvents_Event_Title_1512082	前往练习场试玩[Name:PokemonName Idx="1" ]，并完成相关挑战({0}/1）
+OpsEvents_Event_Title_1512083	前往练习场试玩[Name:PokemonName Idx="1" ]，并完成相关挑战({0}/1）
+OpsEvents_Event_Title_1512084	前往练习场试玩[Name:PokemonName Idx="1" ]，并完成相关挑战({0}/1）
+OpsEvents_Event_Title_1512085	前往练习场试玩[Name:PokemonName Idx="1" ]，并完成相关挑战({0}/1）
+OpsEvents_Event_Title_1512155	位置已经有人，请等空闲再试
+OpsEvents_Event_Title_1512156	暂未拥有火箭队制服，请先获得该时装
+OpsEvents_Event_Title_1512161	天美周年庆
+OpsEvents_Event_Title_1512162	查看满月福利
+OpsEvents_Event_Title_1512163	每日登录领取信物，通过信物可以兑换奖励。
+OpsEvents_Event_Title_1512164	完成任务获得兑换代币，通过兑换代币在兑换所中兑换奖励。
+OpsEvents_Event_Title_1512255	[Name:PokemonName Idx="1" ]攻略
+OpsEvents_Event_Title_1512257	首只双流派拳法宝可梦
+OpsEvents_Event_Title_DM_010	回答正确拉
+OpsEvents_Event_Title_DM_011	回答错误拉
+OpsEvents_Event_Title_DM_012	回答过了
+OpsEvents_Event_Title_DM_013	这是第二个灯谜
+OpsEvents_Event_Title_DM_014	这是第三个灯谜
+OpsEvents_Event_Title_DM_015	这是第四个灯谜
+OpsEvents_Event_Title_DM_016	这是第五个灯谜
+OpsEvents_Event_Title_DM_017	这是第六个灯谜
+OpsEvents_Event_Title_DM_018	这是第七个灯谜
+OpsEvents_Shop_Item_bp01_1512156	任务
+OpsEvents_Shop_Item_bp01_1512157	点亮《伙伴记忆》高雅风格仙子伊布套装（共5个部件）、高雅风格仙子伊布可领取<color=#ff7316>动态贴纸</color>
+Pikachu_Box_Title_BP01_001	时装部件自选箱（{0}天）
+Pikachu_Box_Title_BP01_002	打开后可自选一件时装部件进行租用。
+Vip_NewSurface_005	会员标识
+EntryCard_paster_1007004472	贴纸（新春庆典风格[Name:PokemonName Idx="1" ]）
+EntryCard_paster_1007004474	贴纸（新春庆典金币）
+EntryCard_paster_1007004475	贴纸（新春庆典飘带）
+EntryCard_paster_1007004476	贴纸（新潮街头耳机）
+EntryCard_paster_1007004479	贴纸（雪景水晶球）
+EntryCard_paster_1007004480	贴纸（集结球窗花）
+EntryCard_paster_1007004481	贴纸（新春孔明灯）
+HeadIcon_Name_1010200023	新春庆典风格[Name:PokemonName Idx="1" ]头像
+HeadIcon_Name_1010200026	小刚头像
+HeadIcon_Name_1010200027	超核特供头像
+Honor_Broadcast_1010000007	万家灯火
+Honor_Broadcast_1010000008	烟火庆贺
+Honor_Broadcast_Desc_1010000007	愿事事顺遂
+Honor_Broadcast_Desc_1010000008	以烟火照亮新的旅途
+NicknameFrame_Name_1010100011	甜蜜昵称框
+NicknameFrame_Name_1010100012	火箭队昵称框
+Pkm_Avatar_Label_1006070605_02	闪闪亮亮欢庆佳节
+Pkm_Avatar_Label_1006070605_10	可爱登场
+GroupBuying_Tips_1512324	超值拼拼团
+GroupBuying_Tips_1512325	参与活动，超低折扣完成好友拼团
+GroupBuying_Tips_1512326	好友
+GroupBuying_Tips_1512327	已邀请
+GroupBuying_Tips_1512328	拼团失败
+GroupBuying_Tips_1512329	倒计时结束仍未成团，可重新发起拼团。
+GroupBuying_Tips_1512330	匹配中
+GroupBuying_Tips_1512331	QQ好友
+GroupBuying_Tips_1512332	好友
+EntryCard_paster_1007004485	贴纸（青铜风格[Name:PokemonName Idx="1" ]）
+GroupBuying_Tips_1512347	此拼团人数已满，可选择发起拼团。
+AvatarFrame_Name_1007000029	圣诞心愿头像框
+AvatarFrame_Duration_Desc_1007000029	可在{0}天内获得「圣诞心愿头像框」的使用权
+EntryCard_paster_1007004009	贴纸（佳节风格袜子）
+EntryCard_paster_1007004011	贴纸（佳节风格帽子）
+OpsEvent_Box_Title_BP01_034	新春礼盒
+OpsEvent_Box_Title_BP01_035	打开后可获得精良电子服随机箱（1天）*1、亲密糖果*3、亿奥斯能量*100
+OpsEvents_Event_Title_game_B01_014	佳节换新衣
+OpsEvents_Event_Title_game_B01_015	5日累登福利
+OpsEvents_Event_Title_game_B01_016	佳节5日累登福利
+OpsEvents_Event_Title_Digtreasure_B02_065	矿石获取：
+OpsEvents_Event_Title_Digtreasure_B02_066	一键前往活动，获取更多矿石~
+OpsEvents_Event_Title_Digtreasure_B02_067	前往获取：
+OpsEvents_Event_Title_Digtreasure_B02_068	活动1
+OpsEvents_Event_Title_Digtreasure_B02_069	活动2
+OpsEvents_Event_Title_Digtreasure_B02_070	活动3
+OpsEvents_Event_Title_Digtreasure_B02_071	活动4
+OpsEvents_Event_Title_Digtreasure_B02_072	{0}，{1}！
+WinterEvent_Point_Title_01	2024佳节积分
+WinterEvent_Point_Desc_01	通过活动获得
+Activity_Rocket_050	火箭队线索
+Activity_Rocket_051	跳过动画
+OpsEvents_Shop_Item_bp03_1511563	五连打倒

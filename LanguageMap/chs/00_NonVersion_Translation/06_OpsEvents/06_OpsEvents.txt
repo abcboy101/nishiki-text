@@ -1,5 +1,74 @@
-OpsEvents_TaskDesc_Template_7845_Common_001	和好友一起在[Name:MapName Idx="1" ]赢下{0}次对战
-OpsEvents_TaskDesc_Template_7855_Common_001	和好友一起在[Name:MapName Idx="1" ]参加{0}次对战
-OpsEvents_TaskDesc_Template_8314_001	用不同类型的宝可梦赢下{0}场对战
+OpsEvents_TaskDesc_Template_8190_Common_001	在[Name:MapName Idx="1" ]累计打倒{0}次[Name:PokemonName Idx="2" ]
+OpsEvents_TaskDesc_Template_7650_Common_001	在[Name:MapName Idx="1" ]累计打倒{0}只对方队伍的宝可梦
+OpsEvents_TaskDesc_Template_7658_Common_001	在[Name:MapName Idx="1" ]累计打断得分{0}次
+OpsEvents_TaskDesc_Template_7666_Common_001	在[Name:MapName Idx="1" ]单局获得{0}分
+OpsEvents_TaskDesc_Template_7674_Common_001	在[Name:MapName Idx="1" ]累计使用{0}次集结招式
+OpsEvents_TaskDesc_Template_8205_Common_001	在[Name:MapName Idx="1" ]累计拾取{0}个文柚果
+OpsEvents_TaskDesc_Template_8455_Common_001	在[Name:ModeName Idx="1" ]中累计协助攻击{0}次
+OpsEvents_TaskDesc_Template_7698_Common_001	在[Name:ModeName Idx="1" ]中累计打断得分{0}次
+OpsEvents_TaskDesc_Template_7702_001	在[Name:ModeName Idx="1" ]中累计获得全场最佳{0}次
+OpsEvents_TaskDesc_Template_7706_Common_001	在[Name:ModeName Idx="1" ]中单局获得{0}分
+OpsEvents_TaskDesc_Template_7708_001	以{0}以上的分数差赢下{1}次对战
+OpsEvents_TaskDesc_Template_7709_Common_001	在[Name:MapName Idx="1" ]以{0}以上的分数差赢下{1}次对战
+OpsEvents_TaskDesc_Template_7719_001	协助队友把对方变成雪人（累计协助攻击）
+OpsEvents_TaskDesc_Template_8467_Common_001	在[Name:ModeName Idx="1" ]中累计打倒{0}只对方队伍的宝可梦
+OpsEvents_TaskDesc_Template_8219_Common_001	在[Name:MapName Idx="1" ]累计得到{0}分
+OpsEvents_TaskDesc_Template_8473_Common_001	在[Name:ModeName Idx="1" ]中累计得到{0}分
+OpsEvents_TaskDesc_Template_8223_001	累计获得{0}次[Name:ModeName Idx="1" ]-[Name:MapName Idx="2" ]对战全场最佳
+OpsEvents_TaskDesc_Template_7747_Common_001	在[Name:MapName Idx="1" ]累计拾取{0}分
+OpsEvents_TaskDesc_Template_8228_Common_001	在[Name:MapName Idx="1" ]累计完成{0}次得分
+OpsEvents_TaskDesc_Template_8486_Common_001	在[Name:ModeName Idx="1" ]中累计完成{0}次得分
+OpsEvents_TaskDesc_Template_7766_Common_001	在[Name:MapName Idx="1" ]累计协助攻击{0}次
+OpsEvents_TaskDesc_Template_7781_Common_001	在[Name:MapName Idx="1" ]获得全场最佳{0}次
+OpsEvents_TaskDesc_Template_8241_Common_001	在[Name:MapName Idx="1" ]累计打倒{0}只处于加速状态的对方队伍的宝可梦
+OpsEvents_TaskDesc_Template_8244_001	在[Name:MapName Idx="1" ]累计站在传送带上{0}秒
+OpsEvents_TaskDesc_Template_7800_Common_001	在[Name:ModeName Idx="1" ]中累计打倒{0}次[Name:PokemonName Idx="2" ]
+OpsEvents_TaskDesc_Template_7833_Common_001	在[Name:MapName Idx="1" ]累计打倒{0}只野生宝可梦
+OpsEvents_TaskDesc_Template_8521_001	[Name:ModeName Idx="1" ]累计打倒{0}次[Name:PokemonName Idx="2" ]
+OpsEvents_TaskDesc_Template_7842_001	{0}只以上友方宝可梦一起在同一得分区得分{1}次
+OpsEvents_TaskDesc_Template_7845_Common_001	在[Name:MapName Idx="1" ]和好友一起赢下{0}次对战
+OpsEvents_TaskDesc_Template_8529_Common_001	和好友一起赢下{0}次[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7855_Common_001	在[Name:MapName Idx="1" ]和好友一起参加{0}次对战
+OpsEvents_TaskDesc_Template_8536_Common_001	和好友一起参加{0}次[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7866_001	向好友发送邀请{0}次
+OpsEvents_TaskDesc_Template_7870_001	观战好友对战{0}次
+OpsEvents_TaskDesc_Template_8268_Common_001	在[Name:MapName Idx="1" ]赢下{0}次[Name:ModeName Idx="2" ]
+OpsEvents_TaskDesc_Template_8549_Common_001	赢下{0}次[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8271_Common_001	在[Name:MapName Idx="1" ]参加{0}次[Name:ModeName Idx="2" ]
+OpsEvents_TaskDesc_Template_8554_001	参加{0}次[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7892_Common_001	在[Name:MapName Idx="1" ]使用[Name:PokemonType Idx="2" ]宝可梦参加{0}次对战
+OpsEvents_TaskDesc_Template_7917_Common_001	在[Name:MapName Idx="1" ]携带对战道具参加{0}次对战
+OpsEvents_TaskDesc_Template_7922_Common_001	在[Name:MapName Idx="1" ]使用持有物参加{0}次对战
+OpsEvents_TaskDesc_Template_8596_Common_001	在[Name:ModeName Idx="1" ]中累计使用{0}次超级弹跳装置
+OpsEvents_TaskDesc_Template_7927_Common_001	在[Name:MapName Idx="1" ]累计使用{0}次超级弹跳装置
+OpsEvents_TaskDesc_Template_8600_Common_001	使用{0}种不同类型的宝可梦参加[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7934_Common_001	使用{0}种不同类型的宝可梦参加[Name:MapName Idx="1" ]对战
+OpsEvents_TaskDesc_Template_8314_001	使用{0}种不同类型的宝可梦赢下对战
+OpsEvents_TaskDesc_Template_7962_Common_001	在[Name:MapName Idx="1" ]使用[Name:PokemonType Idx="2" ]宝可梦赢下{0}次对战
 OpsEvents_TaskDesc_Template_8634_Common_001	赢下{0}场[Name:ModeName Idx="1" ]
-OpsEvents_TaskDesc_Template_8680_Common_001	赢下{0}次[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8635_001	参加{0}场[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7998_001	正式上线纪念礼物
+OpsEvents_TaskDesc_Template_7999_001	上线{0}日纪念礼物
+OpsEvents_TaskDesc_Template_8001_001	SP版上线{0}日纪念礼物
+OpsEvents_TaskDesc_Template_8002_001	预约注册人数{0}人突破！
+OpsEvents_TaskDesc_Template_8015_001	使用道具技能{0}次
+OpsEvents_TaskDesc_Template_8016_001	获得礼物盒子{0}次
+OpsEvents_TaskDesc_Template_8018_001	使用{0}张亿奥斯币加速卡
+OpsEvents_TaskDesc_Template_8019_001	使用{0}张对战点数加速卡
+OpsEvents_TaskDesc_Template_8032_001	使用除伤药外的任意对战道具完成{0}场对战
+OpsEvents_TaskDesc_Template_8668_001	使用{0}次快捷发言“进攻！”
+OpsEvents_TaskDesc_Template_8669_Common_001	在[Name:ModeName Idx="1" ]中以{0}以上的分数差赢下{1}次对战
+OpsEvents_TaskDesc_Template_8672_Common_001	在[Name:ModeName Idx="1" ]中累计拾取{0}分
+OpsEvents_TaskDesc_Template_8679_001	在任意模式单局获得{0}分
+OpsEvents_TaskDesc_Template_8680_Common_001	在[Name:ModeName Idx="1" ]中赢下{0}次对战
+OpsEvents_TaskDesc_Template_8683_Common_001	在[Name:ModeName Idx="1" ]中使用[Name:PokemonType Idx="2" ]宝可梦参加{0}次对战
+OpsEvents_TaskDesc_Template_8686_Common_001	在[Name:ModeName Idx="1" ]中参加{0}次对战
+OpsEvents_TaskDesc_Template_8700_Common_001	在[Name:ModeName Idx="1" ]中携带对战道具参加{0}次对战
+OpsEvents_TaskDesc_Template_8704_Common_001	在[Name:ModeName Idx="1" ]中使用[Name:PokemonType Idx="2" ]宝可梦赢下{0}次对战
+OpsEvents_TaskDesc_Template_8723_Common_001	在[Name:ModeName Idx="1" ]中累计打倒{0}只野生宝可梦
+OpsEvents_TaskDesc_Template_8725_Common_001	在[Name:ModeName Idx="1" ]中累计打倒{0}只处于加速状态的对方队伍的宝可梦
+OpsEvents_TaskDesc_Template_8728_Common_001	在[Name:ModeName Idx="1" ]中获得全场最佳{0}次
+OpsEvents_TaskDesc_Template_8730_Common_001	在[Name:ModeName Idx="1" ]中使用{0}次集结招式
+OpsEvents_TaskDesc_Template_8733_Common_001	在[Name:ModeName Idx="1" ]中累计拾取{0}个文柚果
+OpsEvents_TaskDesc_Template_8738_001	累计打断得分{0}次
+OpsEvents_TaskDesc_Template_8743_Common_001	使用[Name:PokemonType Idx="1" ]宝可梦赢下{0}次对战

@@ -1,71 +1,75 @@
 System_Shop_Purchase_Tips_19229_001	选择优惠券
-OpsEvents_Task_Desc_19230_Common_001	用[Name:PokemonName Idx="2" ]（X）参加{0}次[Name:ModeName Idx="1" ]
-OpsEvents_Task_Desc_19231_Common_001	在[Name:ModeName Idx="1" ]以体力低于10%的状态打倒{0}只对方宝可梦
-OpsEvents_TaskDesc_Template_7706_Common_002	在[Name:ModeName Idx="1" ]的1次对战中得到{0}分以上
-OpsEvents_Task_Desc_19233_Common_001	在[Name:ModeName Idx="1" ]的1次对战中使用{0}次集结招式
-OpsEvents_Task_Desc_19235_Common_001	在[Name:ModeName Idx="1" ]打倒[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]或[Name:PokemonName Idx="4" ]{0}次
-OpsEvents_TaskDesc_Template_7800_Common_002	在[Name:ModeName Idx="1" ]打倒{0}次[Name:PokemonName Idx="2" ]
-OpsEvents_TaskDesc_Template_8467_Common_002	在[Name:ModeName Idx="1" ]打倒{0}只对方队伍的宝可梦
-OpsEvents_TaskDesc_Template_8723_Common_002	在[Name:ModeName Idx="1" ]打倒{0}只野生宝可梦
-OpsEvents_TaskDesc_Template_7702_002	在[Name:ModeName Idx="1" ]获得{0}次全场最佳
-OpsEvents_Task_Desc_19241_Common_001	在[Name:ModeName Idx="1" ]拾取{0}个沙鳞果（绿色树果）
-OpsEvents_TaskDesc_Template_8733_Common_002	在[Name:ModeName Idx="1" ]拾取{0}个文柚果（黄色树果）
-OpsEvents_TaskDesc_Template_8596_Common_002	在[Name:ModeName Idx="1" ]使用{0}次超级弹跳装置
-OpsEvents_TaskDesc_Template_7674_Common_002	在[Name:MapName Idx="1" ]使用{0}次集结招式
-OpsEvents_TaskDesc_Template_8486_Common_002	在[Name:ModeName Idx="1" ]完成{0}次得分
-OpsEvents_TaskDesc_Template_8455_Common_002	在[Name:ModeName Idx="1" ]协助攻击{0}次
-OpsEvents_Task_Desc_19247_Common_001	在[Name:ModeName Idx="1" ]造成{0}伤害
-OpsEvents_Task_Desc_19248_Common_001	在[Name:ModeName Idx="1" ]回复{0}体力
-OpsEvents_Task_Desc_19249_Common_001	在[Name:ModeName Idx="1" ]完成{0}连打倒对方宝可梦{1}次
-OpsEvents_TaskDesc_Template_7709_Common_002	在[Name:ModeName Idx="1" ]以{1}分以上的分差赢下{0}次对战
-OpsEvents_Task_Desc_19251_Common_001	用[Name:PokemonName Idx="2" ]在[Name:ModeName Idx="1" ]赢下{0}次对战
-OpsEvents_Task_Desc_19252_Common_001	用[Name:PokemonName Idx="2" ]在[Name:ModeName Idx="1" ]协助攻击{0}次
-OpsEvents_Task_Desc_19253_Common_001	用[Name:PokemonName Idx="2" ]在[Name:ModeName Idx="1" ]打倒{0}只对方宝可梦
-OpsEvents_TaskDesc_Template_8683_Common_002	用[Name:PokemonType Idx="2" ]宝可梦在[Name:ModeName Idx="1" ]参加{0}次对战
-OpsEvents_TaskDesc_Template_8704_Common_002	用[Name:PokemonType Idx="2" ]宝可梦赢下{0}次[Name:ModeName Idx="1" ]
-OpsEvents_Task_Desc_19260_Common_001	用[Name:PokemonName Idx="2" ]在[Name:ModeName Idx="1" ]的1场对战中得到{0}分以上
-OpsEvents_Task_Desc_19272_Common_001	在[Name:ModeName Idx="1" ]用集结招式打倒{0}只对方宝可梦
-OpsEvents_Task_Desc_19273_Common_001	携带持有物在[Name:ModeName Idx="1" ]参加{0}次对战
-OpsEvents_TaskDesc_Template_8700_Common_002	在[Name:ModeName Idx="1" ]的1场对战中使用对战道具1次以上
-OpsEvents_Event_Tips_19275_001	对战通行证第12季的特别报酬！
-OpsEvents_Event_Tips_19276_001	对战通行证第10季的特别报酬！
-OpsEvents_Task_Desc_19277_Common_001	使用对战道具参加{0}次[Name:ModeName Idx="1" ]
-OpsEvents_Task_Desc_13683_Common_002	累计打倒{0}次[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]或[Name:PokemonName Idx="4" ]
-Battle_Item_Desc_19282_001	通过移动和普通攻击储蓄能量。\n若在能量变为全满时对对方宝可梦造成伤害，则会造成追加伤害。
-Battle_Item_Desc_19283_001	对对方宝可梦造成伤害时，会赋予自身和周围的友方宝可梦护盾效果。\n每次发动这个效果时，需要一定的间隔时间。
-System_Item_Tips_19284_001	{0}宝石以上可使用
-System_Item_Tips_19285_001	已选择的优惠券：{0}
-System_Item_Reminder_Tips_19286_001	有可使用的优惠券！
-System_Lobby_ModeChange_Tips_19287_001	此模式为一人专用。
+OpsEvents_Task_Desc_19230_Common_001	在[Name:ModeName Idx="1" ]中使用[Name:PokemonName Idx="2" ]X参加{0}次对战
+OpsEvents_Task_Desc_19231_Common_001	在[Name:ModeName Idx="1" ]中宝可梦体力低于10%以下打倒对方宝可梦{0}次
+OpsEvents_TaskDesc_Template_7706_Common_002	在[Name:ModeName Idx="1" ]中单局获得{0}分
+OpsEvents_Task_Desc_19233_Common_001	在[Name:ModeName Idx="1" ]中单局使用{0}次集结招式
+OpsEvents_Task_Desc_19235_Common_001	在[Name:ModeName Idx="1" ]中累计打倒[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]或[Name:PokemonName Idx="4" ]{0}次
+OpsEvents_TaskDesc_Template_7800_Common_002	在[Name:ModeName Idx="1" ]中累计打倒{0}次[Name:PokemonName Idx="2" ]
+OpsEvents_TaskDesc_Template_8467_Common_002	在[Name:ModeName Idx="1" ]中累计打倒{0}只对方队伍的宝可梦
+OpsEvents_TaskDesc_Template_8723_Common_002	在[Name:ModeName Idx="1" ]中累计打倒{0}只野生宝可梦
+OpsEvents_TaskDesc_Template_7702_002	在[Name:ModeName Idx="1" ]中累计获得全场最佳{0}次
+OpsEvents_Task_Desc_19241_Common_001	在[Name:ModeName Idx="1" ]中累计拾取{0}个沙鳞果
+OpsEvents_TaskDesc_Template_8733_Common_002	在[Name:ModeName Idx="1" ]中累计拾取{0}个文柚果
+OpsEvents_TaskDesc_Template_8596_Common_002	在[Name:ModeName Idx="1" ]中累计使用{0}次超级弹跳装置
+OpsEvents_TaskDesc_Template_7674_Common_002	在[Name:MapName Idx="1" ]中累计使用{0}次集结招式
+OpsEvents_TaskDesc_Template_8486_Common_002	在[Name:ModeName Idx="1" ]中累计完成{0}次得分
+OpsEvents_TaskDesc_Template_8455_Common_002	在[Name:ModeName Idx="1" ]中累计协助攻击{0}次
+OpsEvents_Task_Desc_19247_Common_001	在[Name:ModeName Idx="1" ]中累计造成伤害{0}点
+OpsEvents_Task_Desc_19248_Common_001	在[Name:ModeName Idx="1" ]中累计治疗{0}点HP
+OpsEvents_Task_Desc_19249_Common_001	在[Name:ModeName Idx="1" ]中连续打倒{0}只对方宝可梦{1}次
+OpsEvents_TaskDesc_Template_7709_Common_002	在[Name:ModeName Idx="1" ]中以{1}分以上的分数差赢下{0}次对战
+OpsEvents_Task_Desc_19251_Common_001	在[Name:ModeName Idx="1" ]中使用[Name:PokemonName Idx="2" ]累计赢下{0}次对战
+OpsEvents_Task_Desc_19252_Common_001	在[Name:ModeName Idx="1" ]中使用[Name:PokemonName Idx="2" ]累计助攻{0}次
+OpsEvents_Task_Desc_19253_Common_001	在[Name:ModeName Idx="1" ]中使用[Name:PokemonName Idx="2" ]打倒对方宝可梦{0}次
+OpsEvents_TaskDesc_Template_8683_Common_002	在[Name:ModeName Idx="1" ]中使用[Name:PokemonType Idx="2" ]宝可梦参加{0}次对战
+OpsEvents_TaskDesc_Template_8704_Common_002	在[Name:ModeName Idx="1" ]中使用[Name:PokemonType Idx="2" ]宝可梦赢下{0}次对战
+OpsEvents_Task_Desc_19260_Common_001	在[Name:ModeName Idx="1" ]中使用[Name:PokemonName Idx="2" ]单局游戏累计获得{0}分
+OpsEvents_Task_Desc_19272_Common_001	在[Name:ModeName Idx="1" ]中使用集结招式击败对方宝可梦{0}次
+OpsEvents_Task_Desc_19273_Common_001	在[Name:ModeName Idx="1" ]中携带持有物参加{0}次对战
+OpsEvents_TaskDesc_Template_8700_Common_002	在[Name:ModeName Idx="1" ]中携带对战道具参加{0}次对战
+OpsEvents_Event_Tips_19275_001	第12期对战通行证的特别奖励！
+OpsEvents_Event_Tips_19276_001	第10期对战通行证的特别奖励！
+OpsEvents_Task_Desc_19277_Common_001	在[Name:ModeName Idx="1" ]中使用对战道具参加{0}次对战
+OpsEvents_Task_Desc_13683_Common_002	累计打倒{0}次[Name:PokemonName Idx="1" ]或[Name:PokemonName Idx="2" ]或[Name:PokemonName Idx="3" ]或[Name:PokemonName Idx="4" ]
+Battle_Item_Desc_19282_001	进行移动和普通攻击时会产生充能，充能完成后下一次对敌人造成伤害时会附加一次额外伤害。
+Battle_Item_Desc_19283_001	对敌方英雄造成伤害，则会给自己和周围的一名队友添加一层护盾，该效果有一定冷却时间。
+System_Item_Tips_19284_001	满{0}宝石可用
+System_Item_Tips_19285_001	已选择：{0}
+System_Item_Reminder_Tips_19286_001	您有优惠券尚未使用
+System_Lobby_ModeChange_Tips_19287_001	此模式仅限单人玩家参与。
 OpsEvents_Banner_Title_19288_001	星星披风风格
-OpsEvents_Banner_Title_19292_001	以优惠价格获得电子服和时装吧！
-OpsEvents_Banner_Title_19293_001	冬季促销商店开放！
-OpsEvents_Item_Name_19294_001	背景（宫殿）
-OpsEvents_Item_Name_19295_001	背景（雪景球）
+OpsEvents_Banner_Title_19292_001	以划算的价格获取电子服与时装！
+OpsEvents_Banner_Title_19293_001	雪祭神秘商店开启！
+OpsEvents_Item_Name_19294_001	背景（宫廷天台）
+OpsEvents_Item_Name_19295_001	背景（魔法球）
 OpsEvents_Token_Desc_19296_001	×{0}
-OpsEvents_Event_Title_19297_001	佳节宝石购买特典
-OpsEvents_Event_Title_19298_001	在活动期间购买宝石来获得特典报酬吧！
-OpsEvents_Event_Task_19299_001	购买{0}次任意金额的宝石
-Pkm_Skill_Desc_12249_002	强化内容：招式每命中1只对方宝可梦，招式的等待时间缩短0.5秒。
-OpsEvents_Banner_Title_18863_001	<color=#fe7d15>858%</color>的额外赠送宝石！\n仅出售2天，快来购买吧！
-OpsEvents_Event_Title_19305_001	春节登录活动
-OpsEvents_Event_Title_19306_001	甜蜜挑战
-OpsEvents_Item_Name_19307_001	甜蜜点数
-OpsEvents_Item_Desc_19308_001	收集一定甜蜜点数后可获得活动报酬。
-OpsEvents_Event_Rule_19309_001	1.在活动期间，完成活动任务即可获得甜蜜点数，最多可获得{0}甜蜜点数。\n\n2.根据收集的甜蜜点数可获得相应的报酬。\n\n3.甜蜜点数有有效期，过期后会自动消失。
-OpsEvents_Event_Title_19310_001	戏曲活动
-OpsEvents_Event_Title_19311_001	戏曲登录奖励
-OpsEvents_Event_Title_19312_001	戏曲挑战任务
-OpsEvents_Event_Title_19313_001	戏曲得分挑战
+OpsEvents_Event_Title_19297_001	充值活动
+OpsEvents_Event_Title_19298_001	限时充值拿好礼！
+OpsEvents_Event_Task_19299_001	充值任意额度宝石{0}次
+Announcement_Version_Update_19300_001	雪祭短模式&特别活动开启（12月5日-12月28日）：\n快来体验雪祭短模式并赢取特别奖励吧！
+Announcement_Version_Updaan_19301_001	单人PVE挑战模式开启（12月7日-1月15日）：\n完成专属挑战任务，领取丰富的活动奖励！
+Announcement_Version_Updagr_19302_001	新年特别福利（12月7日-1月11日）：\n活动期间每天可免费领取10个限定球，一共可以领取100个限定球，领取后记得当天在奖品机系统及时使用哦，祝训练家们都能投中心仪的奖品！
+Announcement_Version_Updav__19303_001	排位赛：\n达到超级-5阶、高级-5阶、精英-5阶、专家-5阶的训练家，赛季内不会再因为失败而降低大段位；
+Pkm_Skill_Desc_12249_002	强化内容：招式每命中一个对方宝可梦，都会缩短等待时间0.5秒。\n
+OpsEvents_Banner_Title_18863_001	<color=#fe7d15>858%</color>额外回馈宝石，仅有一次机会马上购买！
+OpsEvents_Event_Title_19305_001	新春7日登录活动
+OpsEvents_Event_Title_19306_001	情人节甜蜜挑战
+OpsEvents_Item_Name_19307_001	甜蜜印记
+OpsEvents_Item_Desc_19308_001	收集满一定数量的甜蜜印记即可获取情人节活动奖励。
+OpsEvents_Event_Rule_19309_001	1、活动期间，完成对应任务即可获得甜蜜印记，最多可获取{0}个。\n2、收集满对应数量的甜蜜印记即可领取对应奖励。\n3、甜蜜印记有时效性，过期后自动消失。
+OpsEvents_Event_Title_19310_001	京剧主题活动
+OpsEvents_Event_Title_19311_001	京剧主题登录活动
+OpsEvents_Event_Title_19312_001	京剧主题活跃活动
+OpsEvents_Event_Title_19313_001	京剧主题挑战活动
 Lobby_Battle_19317_001	集结对战
-OpsEvents_Banner_Title_19318_001	在活动期间购买宝石来获得报酬吧！
+OpsEvents_Banner_Title_19318_001	限时充值拿好礼！
 System_Shop_Purchase_Tips_19319_001	（折扣价）
-OpsEvents_Event_Tab_Name_19320_001	甜蜜活动
-System_Shop_Item_Tips_18806_001	有<color=#ff6c12>{0}</color>张可使用的优惠券
-System_Shop_Item_Tips_18807_001	有<color=#ff6c12>{0}</color>张不可使用的优惠券
-Pkm_Skill_Desc_16126_002	将指定的对方宝可梦向自身的方向拖拽并锁定。\n锁定的对方宝可梦会降低移动速度，并增加受到的伤害。\n一段时间后，根据对方宝可梦在锁定期间受到的伤害量，对对方宝可梦造成伤害。
-OpsEvents_Event_Rule_Desc_18846_001	规则说明：\n1.完成单人挑战活动的任务即可获得单人挑战代币。收集单人挑战代币即可获得报酬。（在活动画面可确认所有报酬。）\n获得所有报酬后将无法再获得单人挑战代币。\n\n2.单人挑战活动的任务仅可在[Name:ModeName Idx="1" ]完成。\n（即便游玩其他模式也无法完成任务。）\n\n3.任务分为每日任务和挑战任务。\n每日任务存在可反复完成的任务和每天仅可完成{0}次的任务。每日任务会在次日更新。\n完成挑战任务后将解锁下一个任务。解锁全部挑战任务后，次日将解锁奖励任务。\n以完成所有挑战任务为目标加油吧！
-Pkm_Skill_Desc_16140_002	击退并锁定指定的对方宝可梦。\n锁定的对方宝可梦会降低移动速度，并增加受到的伤害。\n一段时间后，根据对方宝可梦在锁定期间受到的伤害量，对对方宝可梦造成伤害。
+OpsEvents_Event_Tab_Name_19320_001	情人节主题活动
+System_Shop_Item_Tips_18806_001	有<color=#ff6c12>{0}</color>张优惠券可使用
+System_Shop_Item_Tips_18807_001	有<color=#ff6c12>{0}</color>张优惠券不可使用
+Pkm_Skill_Desc_16126_002	B4184-超梦（X）-招式“预知未来”描述
+OpsEvents_Event_Rule_Desc_18846_001	规则说明：\n1.SOLO挑战活动中所有任务都需要在本玩法中完成。（游玩其他模式不计算任务进度）\n\n2.完成任务可获得对应数量的solo挑战币，收集满一定挑战币可获得下方进度条上的对应奖励。（可左右拖动进度条查看全部奖励。）\n\n3.活动任务分为挑战任务、每日任务。\n挑战任务的每日完成数量无限制，但完成总数有上限，全部完成后将会在次日变更为额外奖励任务。\n每日任务每天只能完成{0}次，完成后次日刷新。
+Pkm_Skill_Desc_16140_002	B4184-超梦（Y）-招式“预知未来”描述
 OpsEvents_Guide_Btn_7122_002	X
 Battle_TD_Help_Desc_15480_002	参加“危机惊袭大防卫！”即可根据对战结果获得活动点数。使用活动点数可获得报酬和亿奥斯发射器的增强道具。\n另外，获得高分的训练家还可登上“危机惊袭大防卫！”的排行榜！\n\n在活动举办期间，即使“危机惊袭大防卫！”结束，已获得的活动点数、增强道具和排名也不会被重置。
 Battle_TD_Item_Help_Desc_15509_002	参加“危机惊袭大防卫！”可获得活动点数。\n“危机惊袭大防卫！”的分数越高，可获得的活动点数就越高。\n在活动点数商店使用活动点数可获得报酬和亿奥斯发射器的增强道具。（部分道具需要完成特定难度才会解锁）\n在活动举办期间，即使“危机惊袭大防卫！”结束，已获得的活动点数、增强道具和排名也不会被重置。\n\n报酬的获得：\n可使用活动点数来获得报酬。\n各报酬分别设有获得的次数限制。\n\n增强道具的获得：\n可使用活动点数来获得增强道具。\n高等级的强化道具会在获得低等级的强化道具后解锁。\n若已获得不同等级的相同增强道具，则仅会发挥等级较高的道具的效果。\n增强效果仅会在“危机惊袭大防卫！”内发动。

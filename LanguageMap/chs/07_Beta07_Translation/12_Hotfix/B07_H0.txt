@@ -1,88 +1,94 @@
-Pkm_Skill_Desc_12389_001	集结招式引发的效果：\n获得护盾效果，在短时间内提高移动速度。
-Pkm_Skill_Desc_12390_001	集结招式引发的效果：\n获得护盾效果，在短时间内提高移动速度并缩短所有招式的等待时间。
-Pkm_Skill_Desc_12391_001	集结招式引发的效果：\n获得护盾效果，在短时间内提高移动速度和普通攻击的速度。
-Pkm_Skill_Desc_12392_001	集结招式引发的效果：\n获得护盾效果，在短时间内提高移动速度和普通攻击的速度，并缩短所有招式的等待时间。
+Pkm_Skill_Desc_12389_001	集结招式引发的效果：获得护盾效果，短时间内提高自身的移动速度。
+Pkm_Skill_Desc_12390_001	集结招式引发的效果：获得护盾效果，短时间内提高自身的移动速度，所有招式的等待时间降低。
+Pkm_Skill_Desc_12391_001	集结招式引发的效果：获得护盾效果，短时间内提高自身的移动速度和普通攻击的速度。
+Pkm_Skill_Desc_12392_001	集结招式引发的效果：获得护盾效果，短时间内提高自身的移动速度和普通攻击的速度，且所有招式的等待时间降低。。
 System_Achievement_Name_12509_001	打倒“传说的巨人”的新手
 System_Achievement_Name_12510_001	打倒“传说的巨人”的专家
 System_Achievement_Name_12511_001	打倒“传说的巨人”的大师
-System_Achievement_Desc_12512_001	累计与队友合作打倒{0}次传说的巨人（[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]、[Name:PokemonName Idx="4" ]中任意一只）
+System_Achievement_Desc_12512_001	累计与队友合作打倒传说的巨人([Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]、[Name:PokemonName Idx="4" ])中的任意一个共{0}次
 System_Achievement_Name_12513_001	新手级终结者（[Name:PokemonName Idx="1" ]）
 System_Achievement_Name_12514_001	专家级终结者（[Name:PokemonName Idx="1" ]）
 System_Achievement_Name_12515_001	大师级终结者（[Name:PokemonName Idx="1" ]）
 System_Achievement_Desc_12516_001	累计对[Name:PokemonName Idx="1" ]造成{0}次致命伤害
-Battle_Flash_Chat_12528_001	我会积极战斗！
-Battle_Flash_Chat_12529_001	我的行动会以得分优先。
-Battle_Flash_Chat_12530_001	我会优先升级。
-Battle_Flash_Chat_12531_001	我会协助升级。
-Battle_Flash_Chat_12532_001	我来造成伤害！
-Battle_Flash_Chat_12533_001	我来妨碍！
-Battle_Flash_Chat_12534_001	我来支援！
-Battle_Flash_Chat_12535_Common_001	需要[Name:PokemonType Idx="1" ]！
-System_Privacy_Notice_12540_001	《宝可梦大集结》会收集以下信息，用于调查使用服务相关的动向、有效地运营服务、发布推送通知等广告及信息、防止作弊行为等。\n\n・用户数、流量\n・登录信息、游玩数据\n・游戏运行相关的异常\n\n以上信息均会遵循隐私权政策使用。\n\n即使您不同意提供上述资料，也可以游玩《宝可梦大集结》。
-Announcement_VersionUpdate_12541_001	新的成就任务已更新，快去挑战吧。\n另外，藏饱栗鼠、阿勃梭鲁、捷拉奥拉的宝可梦成就任务难度已降低，也试着挑战一下吧。\n
-Pkm_Skill_Name_12542_001	重置招式
-Pkm_Skill_Desc_12543_001	能够重新选择所有招式。\n成功打倒对手、协助攻击对手或完成得分时，会缩短此招式的等待时间。
-System_Badge_Plan_Tips_12454_001	未按照顺序开放方案。
-System_Badge_Plan_Tips_12455_001	开放方案所需的亿奥斯币不足。
-System_Badge_Plan_Tips_12456_001	此方案已开放。
-OpsEvents_Banner_Title_12569_001	兑换所即将更新。
-OpsEvents_Banner_Desc_12570_001	不要忘记去兑换哦！
-OpsEvents_Banner_Title_12571_001	兑换所更新
-OpsEvents_Banner_Desc_12572_001	确认一下新的商品内容吧！
-Announcement_Version_Update_12573_001	电子服券兑换以及时装券兑换将于9月21日更新。\n商品内容将变为定期更换，且兑换所需的票券数也将变更。\n不要忘记尽早去兑换哦！
-System_Mode_Guide_Tips_12563_001	去看看[Name:ModeName Idx="1" ]吧！
-System_Privacy_Tips_Title_12550_001	关于广告跟踪
-OpsEvents_Task_Desc_12551_001	现在此石板碎片的进度为{0}%
-Announcement_Version_Update_12560_001	新增了画廊功能，可阅读漫画《漫画Pokémon UNITE～亿奥斯岛欢迎你～》了。
-Pkm_Skill_Desc_12553_001	高速移动引发的效果：\n降低进入冲刺状态所需的移动量。
-Pkm_Skill_Desc_12554_001	嘟飞猛进引发的效果：\n降低进入冲刺状态所需的移动量。
-System_Mode_Select_Tips_12555_001	您确定加入[Name:ModeName Idx="1" ]的大厅吗？
-Battle_Buff_Desc_12650_001	在短时间内提高友方宝可梦的防御和特防。
-Battle_Buff_Desc_12651_001	在短时间内提高友方宝可梦的攻击和特攻。
-Battle_Buff_Desc_12652_001	在短时间内逐渐回复友方宝可梦的体力。
-Battle_Buff_Desc_12653_001	在短时间内缩短宝可梦的招式的等待时间。
-Battle_Lobby_Tips_12656_001	若没有训练家闯入而完成了匹配，闯入的几率会随匹配次数提高。
-Battle_Buff_Desc_12657_001	在护盾持续期间，会提高得分速度，且得分时不会被打断。
-Battle_Buff_Broadcast_12658_001	短时间内友方全队的防御和特防提高！
-Battle_Buff_Broadcast_12659_001	短时间内对方全队的防御和特防提高！
-Battle_Buff_Broadcast_12660_001	短时间内左侧全队的防御和特防提高！
-Battle_Buff_Broadcast_12661_001	短时间内右侧全队的防御和特防提高！
-Battle_Buff_Broadcast_12662_001	短时间内友方全队的攻击和特攻提高！
-Battle_Buff_Broadcast_12663_001	短时间内对方全队的攻击和特攻提高！
-Battle_Buff_Broadcast_12664_001	短时间内左侧全队的攻击和特攻提高！
-Battle_Buff_Broadcast_12665_001	短时间内右侧全队的攻击和特攻提高！
-Battle_Buff_Broadcast_12666_001	短时间内逐渐回复友方全队的体力！
-Battle_Buff_Broadcast_12667_001	短时间内逐渐回复对方全队的体力！
-Battle_Buff_Broadcast_12668_001	短时间内逐渐回复左侧全队的体力！
-Battle_Buff_Broadcast_12669_001	短时间内逐渐回复右侧全队的体力！
-Battle_Buff_Broadcast_12670_001	友方全队获得可在得分时不会被打断并提高得分速度的护盾！
-Battle_Buff_Broadcast_12671_001	对方全队获得可在得分时不会被打断并提高得分速度的护盾！
-Battle_Buff_Broadcast_12672_001	左侧全队获得可在得分时不会被打断并提高得分速度的护盾！
-Battle_Buff_Broadcast_12673_001	右侧全队获得可在得分时不会被打断并提高得分速度的护盾！
-Battle_Buff_Broadcast_12674_001	[Name:PokemonName Idx="1" ]正在向友方得分区前进并发动攻击。
-Battle_Buff_Broadcast_12675_001	[Name:PokemonName Idx="1" ]正在向对方得分区前进并发动攻击。
-Battle_Buff_Broadcast_12676_001	[Name:PokemonName Idx="1" ]正在向左侧的得分区前进并发动攻击。
-Battle_Buff_Broadcast_12677_001	[Name:PokemonName Idx="1" ]正在向右侧的得分区前进并发动攻击。
-Battle_Map_Guide_Tips_12698_001	[Name:PokemonName Idx="1" ]到达对方得分区时会使其发生故障。\n得分区发生故障时，无法在得分区回复体力，也无法获得护盾效果。
-Battle_Map_Guide_Tips_12699_001	[Name:PokemonName Idx="1" ]会出现在上路。\n被打倒后，它会向对方得分区前进并发起攻击，到达得分区时会使其发生故障。
-Battle_Map_Guide_Tips_12700_001	打倒[Name:PokemonName Idx="1" ]后，会获得橙色光环。\n在被橙色光环包围期间，会获得在短时间内降低移动速度的效果。
-Battle_Map_Guide_Tips_12701_001	[Name:MapName Idx="1" ]的[Name:PokemonName Idx="2" ]会在最后冲刺时间出现。\n打倒[Name:PokemonName Idx="3" ]后，友方队伍全员会获得可在得分时不会被打断并提高得分速度的护盾！
-Battle_Map_Guide_Tips_12702_001	打倒[Name:PokemonName Idx="1" ]后，会获得紫色光环。\n被紫色光环包围期间，会缩短招式的等待时间。
-Battle_Map_Guide_Tips_12703_001	下路每次会随机出现[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]中的1只。\n打倒[Name:PokemonName Idx="4" ]后，友方队伍全员会在短时间内获得提高体力回复速度的效果。
-Battle_Map_Guide_Tips_12704_001	下路每次会随机出现[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]中的1只。\n打倒[Name:PokemonName Idx="4" ]后，友方队伍全员会在短时间内获得提高防御和特防的效果。
-Battle_Map_Guide_Tips_12705_001	下路每次会随机出现[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]中的1只。\n打倒[Name:PokemonName Idx="4" ]后，友方队伍全员会在短时间内获得提高攻击和特攻的效果。
-Battle_Map_Guide_Tips_12706_001	当[Name:PokemonName Idx="1" ]在中央区域出现时，会在对战地图的固定位置上形成气流。\n宝可梦进入气流时，在短时间内会获得提高移动速度的效果。\n出现的气流数量会根据被破坏的得分区数量而改变，在有得分区的位置上不会形成气流。
-Battle_Map_Guide_Help_12707_002	标准对战地图：黎莫特竞技场&媞亚苍空遗迹（5打5）\n标准对战时间：10分钟\n标准对战可以在“随机匹配”、“友谊赛”和“人机对战”这3个模式中游玩。\n\n1.随机匹配：\n可以邀请好友组队进行对战。（队伍人数最多5人）\n系统会随机匹配实力相近的队友和对手。\n\n2.友谊赛：\n可以邀请好友或亿奥斯训练家进行对战。（对战人数最多10人）\n在这个模式中，作为厅主的训练家可以调整亿奥斯训练家的队伍。\n\n3.人机对战：\n可以邀请好友组成任意人数的队伍，和来自集结对战事务局的5位亿奥斯训练家进行对战。（队伍人数最多5人）
-Battle_Map_Guide_Help_12707_003	标准对战地图：黎莫特竞技场（5打5）&媞亚苍空遗迹（5打5）\n标准对战时间：10分钟\n标准对战可以在“随机匹配”和“人机对战”这2个模式中游玩。\n\n1.随机匹配：\n可以邀请好友组队进行对战。（队伍人数最多5人）\n系统会随机匹配实力相近的队友和对手。\n\n2.人机对战：\n可以邀请好友组成任意人数的队伍，和来自集结对战事务局的5位亿奥斯训练家进行对战。（队伍人数最多5人）
+Battle_Flash_Chat_12528_001	我积极参加战斗
+Battle_Flash_Chat_12529_001	我重视得分
+Battle_Flash_Chat_12530_001	我优先升级
+Battle_Flash_Chat_12531_001	我帮助升级
+Battle_Flash_Chat_12532_001	输出交给我
+Battle_Flash_Chat_12533_001	控制交给我
+Battle_Flash_Chat_12534_001	辅助交给我
+Battle_Flash_Chat_12535_Common_001	我们需要[Name:PokemonType Idx="1" ]
+System_Privacy_Notice_12540_001	《宝可梦大集结》收集以下信息，以便调查服务使用动向、有效运营服务、发布推送通知等广告和信息、防止作弊等。\n·用户数、流量\n·登录信息、播放数据\n·关于性能的错误\n以上信息是根据隐私政策使用的。\n即使不同意以上信息，也可以使用《宝可梦大集结》。
+Announcement_VersionUpdate_12541_001	新的成就任务已更新上线，欢迎训练家们前来挑战。另外，降低藏饱栗鼠、阿勃梭鲁、捷拉奥拉的宝可梦成就任务难度。
+Pkm_Skill_Name_12542_001	招式变更
+Pkm_Skill_Desc_12543_001	B2790 梦幻招式-“招式变更”效果描述
+System_Badge_Plan_Tips_12454_001	方案未按顺序解锁
+System_Badge_Plan_Tips_12455_001	方案解锁货币不足
+System_Badge_Plan_Tips_12456_001	此方案已解锁
+OpsEvents_Banner_Title_12569_001	兑换商店即将更新
+OpsEvents_Banner_Desc_12570_001	趁现在赶紧兑换吧！
+OpsEvents_Banner_Title_12571_001	兑换商店现已更新
+OpsEvents_Banner_Desc_12572_001	来确认新内容吧！
+Announcement_Version_Update_12573_001	兑换商店即将在9月12日更新。\n之后将每周更新新的系列，更换所需的券数也将更改。\n趁现在赶紧交换吧！
+System_Mode_Guide_Tips_12563_001	查看[Name:ModeName Idx="1" ]模式吧！
+System_Privacy_Tips_Title_12550_001	广告跟踪说明
+OpsEvents_Task_Desc_12551_001	当前类型的石板碎片收集进度达到{0}%
+Announcement_Version_Update_12560_001	新增了全新的“展览馆”系统，点击头像打开系统列表，再找到“展览馆”按钮就可以在宝可梦大集结中观看全新的集结漫画了。
+Pkm_Skill_Desc_12553_001	高速移动引发的效果：持续期间进入奔跑状态所需要的移动值降低。
+Pkm_Skill_Desc_12554_001	集结招式引发的效果：持续期间进入奔跑状态所需要的移动值降低。
+System_Mode_Select_Tips_12555_001	确认要前往[Name:ModeName Idx="1" ]的大厅吗？
+Battle_Buff_Desc_12650_001	短时间内，提高宝可梦的防御和特防。
+Battle_Buff_Desc_12651_001	短时间内，提高宝可梦的攻击和特攻。
+Battle_Buff_Desc_12652_001	短时间内，提高宝可梦的体力回复速度。
+Battle_Buff_Desc_12653_001	短时间内，减少宝可梦的招式等待时间。
+Battle_Lobby_Tips_12656_001	当没有遇到训练家乱入时，乱入概率随着匹配次数逐渐提高。
+Battle_Buff_Desc_12657_001	护盾存在期间，得分时不会被打断且速度加快！
+Battle_Buff_Broadcast_12658_001	友方全体获得防御和特防提高效果！
+Battle_Buff_Broadcast_12659_001	对方全体获得防御和特防提高效果！
+Battle_Buff_Broadcast_12660_001	紫色方全体获得防御和特防提高效果！
+Battle_Buff_Broadcast_12661_001	橙色方全体获得防御和特防提高效果！
+Battle_Buff_Broadcast_12662_001	友方全体获得攻击和特攻提高效果！
+Battle_Buff_Broadcast_12663_001	对方全体获得攻击和特攻提高效果！
+Battle_Buff_Broadcast_12664_001	紫色方全体获得攻击和特攻提高效果！
+Battle_Buff_Broadcast_12665_001	橙色方全体获得攻击和特攻提高效果！
+Battle_Buff_Broadcast_12666_001	友方全体获得体力回复速度提高效果！
+Battle_Buff_Broadcast_12667_001	对方全体获得体力回复速度提高效果！
+Battle_Buff_Broadcast_12668_001	紫色方全体获得体力回复速度提高效果！
+Battle_Buff_Broadcast_12669_001	橙色方全体获得体力回复速度提高效果！
+Battle_Buff_Broadcast_12670_001	友方全体获得得分护盾，得分时不会被打断且速度加快！
+Battle_Buff_Broadcast_12671_001	对方全体获得得分护盾，得分时不会被打断且速度加快！
+Battle_Buff_Broadcast_12672_001	紫色方全体获得得分护盾，得分时不会被打断且速度加快！
+Battle_Buff_Broadcast_12673_001	橙色方全体获得得分护盾，得分时不会被打断且速度加快！
+Battle_Buff_Broadcast_12674_001	[Name:PokemonName Idx="1" ]向友方得分区发起进攻。
+Battle_Buff_Broadcast_12675_001	[Name:PokemonName Idx="1" ]向对方得分区发起进攻。
+Battle_Buff_Broadcast_12676_001	[Name:PokemonName Idx="1" ]向紫色方得分区发起进攻。
+Battle_Buff_Broadcast_12677_001	[Name:PokemonName Idx="1" ]向橙色方得分区发起进攻。
+Battle_Map_Guide_Tips_12698_001	发生故障的得分区无法回复体力，并且无法提供护盾效果。\n[Name:PokemonName Idx="1" ]进攻对方得分区后会使其发生故障。
+Battle_Map_Guide_Tips_12699_001	[Name:PokemonName Idx="1" ]会出现在上路。当它被打倒后，会前往对方得分区，并令其发生故障。
+Battle_Map_Guide_Tips_12700_001	打倒[Name:PokemonName Idx="1" ]后，会有橙色光环包围宝可梦。在橙色光环存在期间内命中对方宝可梦时，会造成额外伤害并且在短时间内降低其移动速度。
+Battle_Map_Guide_Tips_12701_001	[Name:MapName Idx="1" ]的[Name:PokemonName Idx="2" ]会在最后冲刺时出现。\n打倒[Name:PokemonName Idx="3" ]后，所有友方宝可梦均会获得得分护盾，护盾持续期间得分不会被打断且得分速度加快。
+Battle_Map_Guide_Tips_12702_001	打倒[Name:PokemonName Idx="1" ]后，会有紫色光环包围宝可梦。在紫色光环存在期间内，招式等待时间会缩短。
+Battle_Map_Guide_Tips_12703_001	下路每次会随机出现[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]中的一个。\n打倒[Name:PokemonName Idx="4" ]后的一段时间内，所有友方宝可梦会获得体力回复速度提高的效果。
+Battle_Map_Guide_Tips_12704_001	下路每次会随机出现[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]中的一个。\n打倒[Name:PokemonName Idx="4" ]后的一段时间内，所有友方宝可梦会获得防御和特防提高的效果。
+Battle_Map_Guide_Tips_12705_001	下路每次会随机出现[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]中的一个。\n打倒[Name:PokemonName Idx="4" ]后的一段时间内，所有友方宝可梦会获得攻击和特攻提高的效果。
+Battle_Map_Guide_Tips_12706_001	[Name:PokemonName Idx="1" ]在中央区域出现时战场中会刮起大风，在战场的固定位置形成气流，玩家进入气流之后会获得短时间的移动速度提升效果。\n气流出现的数量和得分区的摧毁程度有关系，得分区仍然存在的位置则不会出现气流。\n[Name:PokemonName Idx="2" ]被打倒时气流会消失。
+Battle_Map_Guide_Help_12707_002	标准对战使用地图：黎莫特竞技场＆媞亚苍空遗迹（5打5）\n标准对战比赛时间：10分钟\n标准对战分为三种对战模式：<随机匹配>、<友谊赛>与<人机对战>；\n1.随机匹配：训练家可以邀请好友组成任意规模的队伍（队伍人数上限为5人）来进行对战。系统将随机匹配水平相近的队友和对手；\n\n2.友谊赛：训练家可以邀请好友或亿奥斯训练家（对战人数上限为10人）来进行对战。在本模式下，作为大厅拥有者的训练家可自主调整亿奥斯训练家的队伍；\n\n3.人机对战：训练家可以邀请好友组成任意规模的队伍（队伍人数上限为5人），与5名来自对战事务局的亿奥斯训练家进行对战。
+Battle_Map_Guide_Help_12707_003	标准对战使用地图：黎莫特竞技场（5打5）＆媞亚苍空遗迹（5打5）\n标准对战比赛时间：10分钟\n标准对战分为两种对战模式：<随机匹配>与<人机对战>；\n1.随机匹配：训练家可以邀请好友组成任意规模的队伍（队伍人数上限为5人）来进行对战。系统将随机匹配水平相近的队友和对手；\n\n2.人机对战：训练家可以邀请好友组成任意规模的队伍（队伍人数上限为5人），与5名来自对战事务局的亿奥斯训练家进行对战。
 Battle_Map_Guide_Help_12707_004	标准对战时间：10分钟\n标准对战可以在“随机匹配”和“人机对战”这2个模式中游玩。\n\n1.随机匹配：\n可以邀请好友组队进行对战。（队伍人数最多5人）\n系统会随机匹配实力相近的队友和对手。\n\n2.人机对战：\n可以邀请好友组成任意人数的队伍，和来自集结对战事务局的5位亿奥斯训练家进行对战。（队伍人数最多5人）
 Pkm_Skill_Branch_Overview_12708_001	路线三
 Pkm_Skill_Branch_Overview_12709_001	学习路线三
-OpsEvents_Task_Name_11808_Common_001	烈空坐降临
+OpsEvents_Task_Name_11808_Common_001	[Name:PokemonName Idx="1" ]挑战
 Pkm_Growth_Branch_Title_12711_001	{0}选{1}
 OpsEvents_Item_Name_12714_001	贴纸（活动002）
 System_Purchase_Progress_Btn_12715_001	购买进度
-System_Account_Delete_Tips_12717_001	感谢您游玩《宝可梦大集结》。\n期待能和您再见。
+System_Account_Delete_Tips_12717_001	感谢您游玩宝可梦大集结，期待与您下次再见！
+Announcement_Version_Update_12833_001	优化了对局结算中的能量获取方式，不再只根据输赢固定获取，表现越好，获得的能量越多。
+Announcement_Version_Update_12834_001	新增了徽章方案解锁功能，现在可以使用更多徽章方案了。
+Announcement_Version_Update_12835_001	备战界面新增了“不使用徽章”选项，现在可以选择不携带徽章进入对战了。
+Announcement_Version_Update_12836_001	削弱了宝可梦支援徽章黑色组合的招式等待时间缩短效果；\n调整了宝可梦支援徽章效果中的的“会心一击率”、“攻击”和“特攻”的属性值
 Pkm_Skill_Name_12886_001	集结招式：神秘幻影
 Pkm_Skill_Name_12887_001	集结招式：翠星划落
 Pkm_Skill_Name_12888_001	集结招式：赤星划落
 Pkm_Skill_Name_12890_001	集结招式：嘟飞猛进
+Announcement_Version_Update_12899_001	集结招式引发的效果为能更好适应对战及不同定位，做出以下调整：\n1、集结招式引发的效果特效表现品质升级\n2、效果与定位匹配度升级：\n敏捷型：使用集结招式后，短时间内获得少量护盾及大量移动速度。\n防御型：使用集结招式后，短时间内获得大量护盾及少量移动速度。\n攻击型：使用集结招式后，短时间内获得少量护盾、少量移动速度及大量攻击速度或等待时间减少。\n平衡型：使用集结招式后，短时间内获得少量护盾、少量移动速度及大量攻击速度或等待时间减少。\n辅助型：使用集结招式后，短时间内获得少量护盾、少量移动速度及大量等待时间减少。\n\n具体效果还会因宝可梦的特点有细微差异。
+Announcement_Version_Update_12900_001	媞亚苍空遗迹地图在排位赛、标准对战、自定义对战中开放。\n野生宝可梦全面更新，传说宝可梦——烈空坐登场！

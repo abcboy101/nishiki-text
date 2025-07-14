@@ -1,28 +1,28 @@
-OpsEvents_Event_Tab_19547_001	群龙嘉年华分享活动
-OpsEvents_Banner_Title_19632_001	群龙嘉年华分享活动举办中
-OpsEvents_Banner_Title_19633_001	参加活动，即可获得大脸帽（[Name:PokemonName Idx="1" ]）体验卡。
-OpsEvents_Purchase_Tips_19732_001	此时装现正在亿奥斯商店外特惠中。\n选择“查看折扣价格”将会移动到促销画面，选择“购买”将会以原本的价格购买。
-Pkm_Skill_Effect_Name_19740_001	招式特效\n妖异风格[Name:PokemonName Idx="1" ]-招式{0}
-Pkm_Skill_Effect_Name_19741_001	默认特效\n妖异风格[Name:PokemonName Idx="1" ]-招式{0}
+OpsEvents_Event_Tab_19547_001	龙月预热活动
+OpsEvents_Banner_Title_19632_001	龙月预热活动已开启
+OpsEvents_Banner_Title_19633_001	参与活动即可获得[Name:PokemonName Idx="1" ]大脸帽体验卡
+OpsEvents_Purchase_Tips_19732_001	此时装现正在亿奥斯商店外特惠中。\n选择“查看折扣价格”将会移动到促销画面，选择“购买”将会以原本的价格购买
+Pkm_Skill_Effect_Name_19740_001	招式特效-妖异风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_Name_19741_001	默认特效-妖异风格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Suit_Name_19414_Common_001	舞者风格[Name:PokemonName Idx="1" ]
-Pkm_Preview_Desc_19744_001	电子服将在宝可梦进化后显示。
-OpsEvents_Task_Desc_19745_001	在[Name:ModeName Idx="1" ]赢下{0}次对战（可重复完成）
-Pkm_Skill_Desc_18763_002	在按住集结招式键期间深深潜入水中，变为不会被对方宝可梦瞄准的状态，但自身也无法攻击。松开集结招式键时，会猛力跃起进行攻击。\n若潜水一段时间，则会在跃起地点生成漩涡，并持续造成减速效果。若潜水更长时间，则会在跃起地点生成龙卷风，并击飞命中的对方宝可梦。
-Pkm_Skill_Desc_18755_002	吹出强烈的气息，对对方宝可梦造成伤害，并使其陷入麻痹状态。\n用此招式使对方宝可梦陷入麻痹状态时，会在短时间内强化普通攻击，提高攻击速度并增加造成的伤害。\n用此招式命中的对方宝可梦越多，攻击速度提高得越多。（最多{0}只）
-Pkm_SkillDesc5_Zeraora_002	放出电流进行攻击，对周围的对方宝可梦造成伤害。招式命中时自身会获得护盾效果。若对方宝可梦因捷拉奥拉而处于麻痹状态，则在招式结束时会将对方宝可梦向自身拖拽，对其再次造成伤害并使其无法动弹。
-Pkm_Skill_Desc_16121_002	用普通攻击对对方宝可梦造成伤害时，会增加超级计量槽。超级计量槽增加越多，攻击、防御和特防提高越多。\n等级5之后，在超级计量槽全满时，会使用携带的亿奥斯能量，在一段时间内变为超级进化的样子，进一步提高攻击、防御和特防，并提高移动速度。消耗的亿奥斯能量的量越多，变为超级进化的样子的时间越长。
-Pkm_Skill_Desc_16135_002	用普通攻击造成伤害时，会增加超级计量槽。超级计量槽增加越多，特攻和攻击速度提高越多。\n等级5之后，在超级计量槽全满时，会使用携带的亿奥斯能量，在一段时间内变为超级进化的样子，进一步提高特攻和攻击速度，并提高移动速度。消耗的亿奥斯能量的量越多，变为超级进化的样子的时间越长。
-System_Spray_Tips_19728_001	未适用
-System_Spray_Desc_19536_001	可为电子服赋予持续{0}天的特效。\n每1个电子服特效喷雾仅可为1件电子服赋予特效，敬请注意。
-System_Spray_Name_19796_001	电子服特效喷雾（[Name:ItemName Idx="1" ]）
-Battle_TD_Quick_Chat_Content_16007_002	一起打倒解放[Name:PokemonName Idx="1" ]吧！
-Battle_TD_Quick_Chat_Content_16008_002	一起打倒解放[Name:PokemonName Idx="1" ]吧！
-OpsEvents_Purchase_Tips_19742_001	部分时装现正在亿奥斯商店外特惠中。\n选择“查看详情”将会移动到促销画面，选择“继续购买”将会以原本的价格购买。
-OpsEvents_Event_Title_19797_001	参加[Name:PokemonName Idx="1" ]的三明治挑战，获得[Name:PokemonName Idx="2" ]的集结参赛证和其他报酬吧！
+Pkm_Preview_Desc_19744_001	宝可梦在进化后会显示出电子服。
+OpsEvents_Task_Desc_19745_001	在[Name:ModeName Idx="1" ]中赢下{0}次对战（可重复完成）
+Pkm_Skill_Desc_18763_002	B4266-暴鲤龙-集结招式描述
+Pkm_Skill_Desc_18755_002	B4266-暴鲤龙-招式龙息描述
+Pkm_SkillDesc5_Zeraora_002	放出电流进行攻击，对周围的对方宝可梦造成伤害。招式命中时自身会获得护盾效果。当放电攻击结束时，会将捷拉奥拉施加麻痹状态的对方宝可梦向自身拖拽，对其再次造成伤害并使其无法动弹。
+Pkm_Skill_Desc_16121_002	B4184-超梦（X）-特性描述
+Pkm_Skill_Desc_16135_002	B4184-超梦（Y）-特性描述
+System_Spray_Tips_19728_001	未装备
+System_Spray_Desc_19536_001	可为电子服赋予持续{0}天的特效。\n1个电子服特效喷雾仅可为1件电子服赋予特效，敬请注意。
+System_Spray_Name_19796_001	电子服喷雾（[Name:ItemName Idx="1" ]）
+Battle_TD_Quick_Chat_Content_16007_002	一起打倒解放[Name:PokemonName Idx="1" ]吧！_Male
+Battle_TD_Quick_Chat_Content_16008_002	一起打倒解放[Name:PokemonName Idx="1" ]吧！_Female
+OpsEvents_Purchase_Tips_19742_001	购物列表中有部分时装正在亿奥斯商店外特惠中。\n选择“查看折扣价格”将会移动到促销画面，选择“购买”将会以原本的价格购买
+OpsEvents_Event_Title_19797_001	快来参与[Name:PokemonName Idx="1" ]的三明治挑战活动，获取[Name:PokemonName Idx="2" ]参赛证和其他奖励吧！
 Battle_Rank_Banpick_Des_12797_002	能够在组队的过程中享受到策略性的选秀模式全新开放。\n拥有14张以上集结参赛证的强大训练家可以参加。\n各队伍分别决定2只禁止使用的宝可梦，友方或对方玩家先选择的宝可梦将变得无法选择，所以宝可梦的选择会变得比往常更加重要哦。
 OpsEvents_Item_Name_19859_001	边框（第19赛季）
 OpsEvents_Item_Name_19860_001	背景（第19赛季）
 OpsEvents_Item_Name_19861_001	贴纸（第19赛季）
 System_Achievement_Desc_18870_002	用“陀螺球”或“陀螺球+”旋转的外侧同时命中{0}只以上对方队伍的宝可梦（累计{1}次）
 OpsEvents_Mail_Title_19863_001	宝石折扣优惠券特别礼物
-OpsEvents_Mail_Content_19864_001	特别为您赠送宝石折扣优惠券，在商店用宝石购买商品时可享受折扣！\n请从附件中查收。\n本邮件中发放的宝石折扣优惠券有有效期，请尽快查收。\n宝石折扣优惠券的有效期可在商店的折扣优惠券一览中确认。
+OpsEvents_Mail_Content_19864_001	为您赠送可用于在商店使用宝石购买商品时的宝石折扣券！\n请在附件查收特别赠礼。\n\n随邮件赠送的宝石折扣券有有效期，请尽早查收。\n宝石折扣券的有效期可在商店的折扣券一览界面确认。

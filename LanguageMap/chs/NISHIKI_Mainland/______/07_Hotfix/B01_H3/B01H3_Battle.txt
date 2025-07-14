@@ -1,0 +1,26 @@
+Badge_Buff_BattleDesc_103	本玩法中，[Name:PokemonName Idx="1" ]的招式「重磅冲撞」的等待时间增加37.5%。
+Badge_Buff_BattleDesc_104	本玩法中，[Name:PokemonName Idx="1" ]的体力增长值降低29%。
+Mainland_HeldItem_BatteryB_BuffDesc_CD	猛攻哑铃每次触发需要等待30秒。
+Mainland_HeldItem_BatteryB_BuffDesc_Lv1	每次成功得分后，永久增加<color=#FF6161>攻击</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryB_BuffDesc_Lv2	每次成功得分后，永久增加<color=#FF6161>攻击</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryB_BuffDesc_Lv3	每次成功得分后，永久增加<color=#FF6161>攻击</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryB_Desc	每次成功得分后，永久增加<color=#FF6161>{1@SkillEffect1Para2%}攻击</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryB_ShopDesc	每次成功得分后，永久增加攻击。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryC_BuffDesc_CD	进击眼镜每次触发需要等待30秒。
+Mainland_HeldItem_BatteryC_BuffDesc_Lv1	每次成功得分后，永久增加<color=#E07EFC>特攻</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryC_BuffDesc_Lv2	每次成功得分后，永久增加<color=#E07EFC>特攻</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryC_BuffDesc_Lv3	每次成功得分后，永久增加<color=#E07EFC>特攻</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryC_Desc	每次成功得分后，永久增加<color=#E07EFC>{1@SkillEffect1Para2%}特攻</color>。本效果每30秒最多触发1次，最多叠加5次。
+Mainland_HeldItem_BatteryC_ShopDesc	每次成功得分后，永久增加特攻。本效果每30秒最多触发1次，最多叠加10次。
+Map_TrackGem_BattleNotify_02_1	躲避！
+Map_TrackGem_BattleNotify_02_2	<color=#FF7C79>黑色宝可方块</color>\n大量出现
+Map_TrackGem_BattleNotify_03_1	躲避！
+Map_TrackGem_BattleNotify_03_2	<color=#FF7C79>暴风</color>\n大量出现
+Mainland_Psyduck_S21	向指定位置使用强大念力，造成<game>{1@RealTotalNumber}</game><color=#E07EFC><lobby>{1@SkillEffect1Para2}(+{1@SkillEffect1Para4%}特攻)</lobby>伤害</color>和0.25秒<color=#FE7EC9>无法动弹</color>，并对范围中心最近的对方宝可梦持续放出念力。2秒内可以将其向指定方向<color=#FE7EC9>拖拽</color>。\n如果没有指令则会在2秒后向可达鸭方向<color=#FE7EC9>拖拽</color>，<color=#FE7EC9>拖拽</color>期间会<color=#FE7EC9>无法动弹</color>。\n<color=#FE7EC9>头痛</color>状态下：拖拽到终点后目标会受到额外0.5秒<color=#FE7EC9>无法动弹</color>。
+Mainland_Psyduck_SkillEnhanceTitle6	追加无法动弹效果
+Mainland_Duraludon_SkillEnhanceDec9	招式每命中一名对手，获得{2@SkillEffect1Para2}(+{2@SkillEffect1Para3%}攻击)护盾，并提升{3@SkillEffect1Para2%}攻击。
+Pkm_Skill_Preview_Title_15952_001	招式学习
+Map_TrackGem_BattleNotify_01_1	快捡！
+Mainland_HeldItem_FloatStone_BuffDesc_Lv1	轻石：<color=#E79505>移动速度</color>提升。
+Mainland_HeldItem_FloatStone_BuffDesc_Lv2	轻石：<color=#E79506>移动速度</color>提升。
+Mainland_HeldItem_FloatStone_BuffDesc_Lv3	轻石：<color=#E79507>移动速度</color>提升。

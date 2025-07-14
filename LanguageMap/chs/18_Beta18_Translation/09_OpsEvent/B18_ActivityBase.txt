@@ -1,0 +1,80 @@
+OpsEvents_Event_Decs_21711_001	活动期间，使用活动指定宝可梦参与对战（媞亚苍空遗迹的排位模式,休闲模式,人机,单人挑战）获胜{0}次后可完成挑战，累计完成{1}只宝可梦的挑战即可领取全部奖励！
+Pkm_Avatar_Name_21765_Common_001	玄幻风格[Name:PokemonName Idx="1" ]
+OpsEvents_Banner_Title_21769_001	玄幻风格
+Trainner_AvatarFrame_Desc_21770_Common_001	随玄幻风格[Name:PokemonName Idx="1" ]获得
+Trainner_Suit_Decs_21771_001	玄幻套装([Name:PokemonName Idx="1" ])
+Trainner_Suit_Decs_21772_001	玄幻套装([Name:PokemonName Idx="1" ]):发饰
+Trainner_Suit_Decs_21773_001	玄幻套装([Name:PokemonName Idx="1" ]):上下组合
+Trainner_Suit_Decs_21774_001	玄幻套装([Name:PokemonName Idx="1" ]):手饰
+Trainner_Suit_Decs_21775_001	玄幻套装([Name:PokemonName Idx="1" ])(枫叶红)
+Trainner_Suit_Decs_21776_001	玄幻套装([Name:PokemonName Idx="1" ])(枫叶红):发饰
+Trainner_Suit_Decs_21777_001	玄幻套装([Name:PokemonName Idx="1" ])(枫叶红):上下组合
+Trainner_Suit_Decs_21778_001	玄幻套装([Name:PokemonName Idx="1" ])(枫叶红):手饰
+Trainner_Suit_Decs_21779_001	玄幻套装([Name:PokemonName Idx="1" ])(水绿色)
+Trainner_Suit_Decs_21780_001	玄幻套装([Name:PokemonName Idx="1" ])(水绿色):发饰
+Trainner_Suit_Decs_21781_001	玄幻套装([Name:PokemonName Idx="1" ])(水绿色):上下组合
+Trainner_Suit_Decs_21782_001	玄幻套装([Name:PokemonName Idx="1" ])(水绿色):手饰
+Trainner_Suit_Decs_21783_001	有色隐形眼镜(叶绿色)
+Trainner_Suit_Decs_21784_001	染发剂(紫水晶)
+Trainner_Suit_Decs_21785_001	有色隐形眼镜(宝可梦日2025)
+OpsEvents_GemSales_Tab_21794_001	集结日宝石优惠
+OpsEvents_GemSales_Title_21795_001	宝石限时优惠中！
+OpsEvents_Event_Title_21797_Common_001	[Name:PokemonName Idx="1" ]挑战
+OpsEvents_Event_Title_21798_Common_001	[Name:PokemonName Idx="1" ]挑战
+OpsEvents_Event_Title_21799_Common_001	[Name:PokemonName Idx="1" ]挑战
+OpsEvents_Item_Name_21800_Common_001	[Name:PokemonName Idx="1" ]挑战币
+OpsEvents_Event_Title_21802_Common_001	[Name:PokemonName Idx="1" ]兑换商店
+OpsEvents_Event_Title_21803_Common_001	[Name:PokemonName Idx="1" ]兑换商店
+OpsEvents_Event_Decs_21804_001	1、参与[Name:PokemonName Idx="1" ]挑战活动累积[Name:PokemonName Idx="2" ]挑战币，可以在[Name:PokemonName Idx="3" ]兑换所兑换奖励；\n2、[Name:PokemonName Idx="4" ]挑战币有活动时效，过期后将自动消失。
+OpsEvents_Event_Decs_21805_001	由于已拥有的[Name:PokemonName Idx="1" ]挑战币不足，因此无法兑换。
+OpsEvents_Event_Decs_21806_001	确定使用{0}个[Name:PokemonName Idx="1" ]挑战币兑换{1}吗？
+OpsEvents_Event_Decs_21809_001	探索[Name:PokemonName Idx="1" ]活动地图获取；可在[Name:PokemonName Idx="2" ]兑换所中兑换奖励。
+OpsEvents_Event_Rules_21810_Common_001	拥有[Name:PokemonName Idx="1" ]的集结参赛证
+OpsEvents_Event_Title_21813_001	[Name:PokemonName Idx="1" ]特别登录活动
+OpsEvents_Event_Title_21814_001	[Name:PokemonName Idx="1" ]特别登录活动
+OpsEvents_Event_Title_21815_001	[Name:PokemonName Idx="1" ]挑战币收集活动
+OpsEvents_Event_Title_21816_001	努力收集[Name:PokemonName Idx="1" ]挑战币吧！
+OpsEvents_Event_Title_21817_001	收集{0}个[Name:PokemonName Idx="1" ]挑战币
+OpsEvents_Event_Decs_21818_001	活动期间探索地图，收集[Name:PokemonName Idx="1" ]挑战币！\n1.活动期间每天登陆可获得{0}个骰子，使用骰子随机获得行动点数，在地图中前进对应数量的格子；\n2.使用骰子后如果不满意随机获得的行动点数，可以花费金币重掷骰子，再次重掷获得的行动点数必定大于上次，每个骰子最多可以重掷{1}次\n3.到达不同的格子会获得站点任务。完成其中一个站点任务后才能继续使用骰子进行下一次行动，花费{2}宝石可以直接完成任务；\n4.每张地图终点掉落的[Name:PokemonName Idx="2" ]挑战币。\n{3}[Name:PokemonName Idx="3" ]挑战币{4}%\n{5}[Name:PokemonName Idx="4" ]挑战币{6}%\n5.地图中将存在有利格，到达有利格时将自动前进{7}~{8}对应格数；\n6.每日登录获取的骰子不可叠加；拥有多个骰子的时候会优先消耗每日登录获取的骰子。\n7.除每日登录外，还可以通过特别登录活动与收集活动获取最多{9}个骰子！
+OpsEvents_Event_Title_21819_001	快来参与[Name:PokemonName Idx="1" ]的挑战活动，获取[Name:PokemonName Idx="2" ]参赛证和其他奖励吧！
+OpsEvents_Event_Tab_21823_001	限时集结！黎莫特
+OpsEvents_Event_Tab_21824_001	黎莫特挑战活动
+OpsEvents_Event_Tab_21825_001	黎莫特挑战每日任务
+OpsEvents_Event_Name_21826_001	累计参加{0}次黎莫特排位
+OpsEvents_Item_Name_21827_001	黎莫特币
+OpsEvents_Item_Decs_21828_001	完成黎莫特挑战活动获得。
+OpsEvents_Event_Decs_21829_001	活动期间，完成活动任务收集对应数量{黎莫特币}即可获取奖励。
+OpsEvents_Event_Tab_21831_001	500分模式惊喜礼盒
+OpsEvents_Event_Title_21832_001	收集能量开启惊喜礼盒吧！
+OpsEvents_Event_Rules_21833_001	参加{0}场500分模式对局
+OpsEvents_Event_Rules_21834_001	赢得{0}场500分模式对局
+OpsEvents_Item_Name_21835_001	惊喜礼盒能量
+OpsEvents_Item_Decs_21836_001	通过完成500分模式限时挑战活动任务获取。
+OpsEvents_Event_Tab_21837_001	2025宝可梦日优惠券活动！
+OpsEvents_Event_Title_21838_001	领取优惠券购买心仪的商品吧！
+OpsEvents_Event_Title_22174_001	玄幻
+Trainner_Suit_Name_22196_001	玄幻套装([Name:PokemonName Idx="1" ]):鞋子
+Trainner_Suit_Name_22197_001	玄幻套装([Name:PokemonName Idx="1" ])(枫叶红):鞋子
+Trainner_Suit_Name_22198_001	玄幻套装([Name:PokemonName Idx="1" ])(水绿色):鞋子
+OpsEvents_Event_Desc_22200_001	开始时间
+OpsEvents_Event_Desc_22201_001	报名时间
+OpsEvents_Item_Name_22204_001	彩虹
+OpsEvents_Item_Desc_22205_001	喷雾不能用于此电子服
+OpsEvents_Item_Desc_22206_001	喷雾资源不存在
+OpsEvents_Item_Desc_22207_001	没有可领取的奖励
+Update_Tips_Desc_22216_001	当前检测到商店有新版本可以更新，是否前往更新？
+OpsSystem_System_Name_22217_001	收集特典
+OpsEvents_Event_Title_22218_001	[Name:ItemName Idx="1" ]主题喷雾
+OpsEvents_Event_Title_22219_001	大集结
+OpsEvents_Event_Title_22220_001	暗炎夜袭
+OpsEvents_Event_Desc_22222_001	未集齐
+OpsEvents_Event_Desc_22223_001	已拥有
+OpsEvents_Event_Desc_22224_001	可领取
+OpsEvents_Event_Desc_22225_001	收集下列电子服获得点数，解锁主题限定喷雾
+OpsEvents_Event_Desc_22226_001	收集点数: {0}
+OpsEvents_Event_Desc_22228_001	未拥有参赛证
+Spray_Error_Desc_22238_001	奖励为空
+Shop_Item_Category_22246_001	队伍展示幕（[Name:PokemonName Idx="1" ]伙伴）
+OpsEvents_Event_Title_22247_001	3月1日与2日为unite日！！
+OpsEvents_Event_Title_22248_001	4月5日与6日为unite日！！
+OpsEvents_Event_Decs_22249_001	礼服风格主题资源特别售卖！

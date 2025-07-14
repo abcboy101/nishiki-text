@@ -1,0 +1,49 @@
+Mainland_BuffDes_HT_02	[Name:PokemonName Idx="1" ]招式等待时间减少！
+FlameWheel_AirDrop_01	10秒后，将会向地图高亮区域投放大量彩蛋！
+FlameWheel_AirDrop_02	彩蛋已投放在地图高亮区域！
+FlameWheel_AirDrop	奖励区
+hooktrap_Slowpoke_S12	乘着海浪向前进行突击，对范围内的对方宝可梦造成</game><color=#c853ff>特殊伤害</color>以及<color=#ff3939>击飞</color>效果。
+hooktrap_Slowpoke_S22	利用超能力进行攻击。命中时，使对方宝可梦陷入<color=#ff3939>无法动弹</color>状态，并将其拉向自身位置。
+hooktrap_Yinsheng_01	使用后获得一定时间的隐身效果
+hooktrap__Landmine_01	使用后获得水泡护盾，自身拥有水泡护盾时，可以阻挡一次对方<color=#67cbff>意念移物</color>招式，并对其造成一次<color=#ff559d>击晕</color>效果
+hooktrap_EjectButton_01	向朝向面位瞬移一段距离，并且在原地留下一个替身玩偶。
+hooktrap_Yinsheng_02	烟雾球
+hooktrap__Landmine_02	水泡护盾
+Mainland_HT_BerryName_001	龙火果
+Battle_Mode_Name_30006	草团滚滚滚（团队赛）
+Battle_Mode_Name_30007	草团滚滚滚（个人赛）
+Battle_Item_Name_FlameWhee_Upspeed	冲刺吸吸吸
+Battle_Item_Name_FlameWhee_Upspeed_Desc	在1秒内获得大量的<color=#ff9921>移速上升</color>，加速时会吸附附近的彩蛋和树果。
+Battle_Item_Name_FlameWheel_new_noentity_desc	在10秒内卷入草团，获得护盾并不停滚动。前进过程中会产生带有伤害效果的彩蛋，并击飞路径上的对方宝可梦。
+Battle_Mode_Name_15000055	守护[Name:PokemonName Idx="1" ]：初级
+Battle_Mode_Name_15000056	守护[Name:PokemonName Idx="1" ]：中级
+Battle_Mode_Name_15000057	守护[Name:PokemonName Idx="1" ]：高级
+Map_BattleSignal_Mainland_1001	跟随<color=#c853ff>{0}</color>在草丛埋伏
+Map_BattleSignal_Mainland_1002	防守<color=#c853ff>友方得分区</color>
+Map_BattleSignal_Mainland_1003	进攻<color=#ff9921>对方得分区</color>
+Map_BattleSignal_Mainland_1004	从<color=#ff9921>对方得分区</color>撤退
+Map_BattleSignal_Mainland_1005	从<color=#ff9921>{0}</color>处撤退
+Map_BattleSignal_Mainland_1006	和<color=#c853ff>{0}</color>一起防守
+Map_BattleSignal_Mainland_1007	和<color=#c853ff>{0}</color>一起进攻
+Map_BattleSignal_Mainland_1008	阻止<color=#ff9921>{0}</color>进攻
+Map_BattleSignal_Mainland_1009	在<color=#c853ff>{0}</color>处集合
+Map_BattleSignal_Mainland_1010	在<color=#ff9921>{0}</color>处集合
+Map_BattleSignal_Mainland_1011	在{0}处集合
+Map_BattleSignal_Mainland_1012	在<color=#c853ff>友方得分区</color>集合
+Map_BattleSignal_Mainland_1013	在<color=#ff9921>对方得分区</color>集合
+Map_Notify_NetworkUnavailable	<color=#b2f1ff>【系统】</color>
+Battle_Item_Name_MtB_ThrowBomb	传炸蛋
+BattleSignal_Mainland_135	提示区出现大量彩蛋！
+BattleSignal_Mainland_136	快前往提示区！
+Map_BattleRoyale_BattleNotify_5	10秒后刮起沙尘暴！
+Map_BattleRoyale_BattleNotify_6	沙尘暴开始蔓延，注意躲避！
+Map_HT_Battlenotify_01	差一点！
+Map_HT_Battlenotify_02	逃过一劫！
+Map_HT_Battlenotify_03	招式等待时间减少！
+Map_BattleRoyale_Magnet	援护磁铁
+Map_BattleRoyale_Magnet_Details	借助磁力快速靠近队友，为彼此都添加护盾。
+Map_MapHelp_RemoatStadium_Desc_001	<color=#ff9966>念力土偶：</color>\n对局进行到第30秒时，上路靠上位置会出现念力土偶。打倒念力土偶的宝可梦可以获得持续一段时间的<color=#ffd061>特殊强化效果</color>：提升最大体力以及招式等待时间缩减。\n该效果可以受到亿奥斯科技【持久强化效果】的影响。
+Map_MapHelp_RemoatStadium_Desc_002	<color=#ff9966>小磁怪：</color>\n当己方的<color=#ffd061>两座外得分区</color>被破坏时，会在野区出现较小视野半径的小磁怪。\n当己方的<color=#ffd061>任意中得分区</color>被破坏时，会在野区出现较大视野半径的小磁怪。\n小磁怪被对方宝可梦打倒后，经过一段时间会再次出现。
+Map_MapHelp_RemoatStadium_Desc_003	<color=#ff9966>雷吉铎拉戈：</color>\n对局开始2分钟时，中央区域会随机出现雷吉铎拉戈（或雷吉艾勒奇），打倒方阵营的宝可梦将获得妨碍免疫护盾、得分速度提升100%（被打倒时会移除），并获得10~20点亿能。\n在被打倒90秒后会再次随机出现雷吉铎拉戈或雷吉艾勒奇。
+Map_MapHelp_RemoatStadium_Desc_004	<color=#ff9966>雷吉艾勒奇：</color>\n对局进行到第2分钟时，地区中央区域靠下位置有可能出现雷吉艾勒奇。打倒它的一方将获得持续一段时间的<color=#ffd061>妨碍无效护盾，并获得雷吉艾勒奇的协助：冲向对方下路得分区直接提交亿能。</color>
+Map_MapHelp_RemoatStadium_Desc_005	<color=#ff9966>惊角鹿：</color>\n对局进行到第10秒时，下路得分区附近会出现惊角鹿。打倒惊角鹿的宝可梦可以获得持续一段时间的<color=#ffd061>特殊强化效果</color>：提升攻击、特攻以及普通攻击速度。\n该效果可以受到亿奥斯科技【持久强化效果】的影响。

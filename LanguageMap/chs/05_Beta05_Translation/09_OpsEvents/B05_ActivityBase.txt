@@ -1,29 +1,29 @@
 OpsEvents_SpecialEvent_Title_9288_001	每日园艺
 OpsEvents_SpecialEvent_Desc_9289_001	点击浇水
-OpsEvents_SpecialEvent_Desc_9290_001	每天登录，勤奋浇水吧！
-OpsEvents_SpecialEvent_Rules_9291_001	每天登录并浇水，获得花朵币吧！\n浇水达到一定次数时，可获得报酬哦。
-OpsEvents_SpecialEvent_Title_9292_001	每日任务\n～倾奇浮世异奥事～
-OpsEvents_SpecialEvent_Desc_9294_001	可获得的报酬：
-OpsEvents_SpecialEvent_Desc_9295_001	电子服租用结束日期：{0}
-OpsEvents_SpecialEvent_Rules_9296_001	完成活动期间内的每日任务，收集花朵币吧！\n参加活动即可获得以下报酬哦。\n・租用参赛证-[Name:PokemonName Idx="1" ]（{0}天）\n・租用电子服-祭典外套风格（[Name:PokemonName Idx="2" ]）（可使用至活动结束）
-OpsEvents_SpecialEvent_Rules_9297_001	完成活动期间内的每日任务，收集花朵币吧！\n参加活动即可获得以下报酬哦。\n・租用参赛证-[Name:PokemonName Idx="1" ]（{0}天）\n・租用电子服-倾奇浮世风格（[Name:PokemonName Idx="2" ]）（可使用至活动结束）
-OpsEvents_SpecialEvent_Title_9298_001	每周礼物
-OpsEvents_SpecialEvent_Title_9299_001	每日礼物
-OpsEvents_SpecialEvent_Rules_9300_001	每天参加{0}场对战即可获得{1}枚花朵币。
-OpsEvents_SpecialEvent_Desc_9301_001	参加以下任意模式的对战，\n每周可追加获得一次花朵币。\n・[Name:ModeName Idx="1" ]\n・[Name:ModeName Idx="2" ]\n・[Name:ModeName Idx="3" ]
-OpsEvents_SpecialEvent_Desc_9302_001	通过{0}次对战获得报酬（每天重置）：
-OpsEvents_SpecialEvent_Desc_9303_001	可获得花朵币的\n今日剩余对战次数
-OpsEvents_SpecialEvent_Desc_9304_001	花朵币兑换所
-OpsEvents_SpecialEvent_Desc_9305_001	收集花朵币后，就去兑换所兑换道具吧！\n兑换所共有{0}处。随着季的进行，将按第{1}、第{2}处的顺序依次开放哦。\n活动结束后，每{3}枚花朵币会转换为{4}亿奥斯币，并通过邮件发送给您。要记得领取哦！
-OpsEvents_SpecialEvent_Desc_9306_001	第{0}兑换所
-OpsEvents_SpecialEvent_Desc_9307_001	暂未开放
-OpsEvents_SpecialEvent_Desc_9308_001	距离开放还剩：{0}
-OpsEvents_SpecialEvent_Banner_Desc_9309_001	每天浇水，获得报酬吧！
-OpsEvents_SpecialEvent_Banner_Desc_9310_001	完成任务，获得花朵币吧！
-OpsEvents_SpecialEvent_Banner_Desc_9311_001	倾奇浮世风格[Name:PokemonName Idx="1" ]在兑换所登场！
-OpsEvents_SpecialEvent_Banner_Desc_9312_001	参加对战，收集花朵币吧！
-OpsEvents_SpecialEvent_ItemName_9313_001	花朵币
-OpsEvents_SpecialEvent_ItemDesc_9314_001	收集花朵币能兑换道具。
-OpsEvents_Task_Desc_9876_Common_001	租用电子服“祭典外套风格（[Name:PokemonName Idx="1" ]）”
+OpsEvents_SpecialEvent_Desc_9290_001	累计浇水获取奖励
+OpsEvents_SpecialEvent_Rules_9291_001	每日参与浇水，培养树苗，可以获取花！累计浇水达到相应次数，更有额外奖励！
+OpsEvents_SpecialEvent_Title_9292_001	亿奥斯对战任务
+OpsEvents_SpecialEvent_Desc_9294_001	可获得以下奖励：
+OpsEvents_SpecialEvent_Desc_9295_001	电子服租用到期日：{0}
+OpsEvents_SpecialEvent_Rules_9296_001	参与活动，可以立即激活[Name:PokemonName Idx="1" ]租用参赛证{0}日和持续到活动结束的祭典外套风格[Name:PokemonName Idx="2" ]电子服的租用资格。完成每日不同的任务，可以收集花。
+OpsEvents_SpecialEvent_Rules_9297_001	参与活动，可以立即激活[Name:PokemonName Idx="1" ]租用参赛证{0}日和持续到活动结束的倾奇浮世风格[Name:PokemonName Idx="2" ]电子服的租用资格。完成每日不同的任务，可以收集花。
+OpsEvents_SpecialEvent_Title_9298_001	对战祝福
+OpsEvents_SpecialEvent_Title_9299_001	每日奖励
+OpsEvents_SpecialEvent_Rules_9300_001	每日前{0}次对战可获得{1}个花。
+OpsEvents_SpecialEvent_Desc_9301_001	每周首次对战获得额外奖励，获得额外奖的模式有[Name:ModeName Idx="1" ]、[Name:ModeName Idx="2" ]和[Name:ModeName Idx="3" ]。
+OpsEvents_SpecialEvent_Desc_9302_001	每天前{0}次对战可以获得：
+OpsEvents_SpecialEvent_Desc_9303_001	剩余奖励次数：
+OpsEvents_SpecialEvent_Desc_9304_001	花交换所
+OpsEvents_SpecialEvent_Desc_9305_001	收集花朵币后，就去兑换所兑换道具吧！兑换所共有{0}处。随着赛季的进行，将按第{1}、第{2}处的顺序依次开放哦。活动结束后，花朵币将以{3}：{4}的比例回收为亿奥斯币，请在邮件中领取。
+OpsEvents_SpecialEvent_Desc_9306_001	第{0}期
+OpsEvents_SpecialEvent_Desc_9307_001	敬请期待
+OpsEvents_SpecialEvent_Desc_9308_001	距离开启：\n{0}
+OpsEvents_SpecialEvent_Banner_Desc_9309_001	每日浇水，获取报酬！
+OpsEvents_SpecialEvent_Banner_Desc_9310_001	完成任务，收集花！
+OpsEvents_SpecialEvent_Banner_Desc_9311_001	倾奇浮世风格[Name:PokemonName Idx="1" ]上架花交换所
+OpsEvents_SpecialEvent_Banner_Desc_9312_001	参与对战，收集花！
+OpsEvents_SpecialEvent_ItemName_9313_001	花
+OpsEvents_SpecialEvent_ItemDesc_9314_001	收集花能兑换道具
+OpsEvents_Task_Desc_9876_Common_001	祭典外套风格[Name:PokemonName Idx="1" ]限时租用
 OpsEvents_Theme_Title_9914_001	宝可梦集结日
-OpsEvents_Theme_Desc_9915_001	亿奥斯币增量活动进行中
+OpsEvents_Theme_Desc_9915_001	亿奥斯币大量产出

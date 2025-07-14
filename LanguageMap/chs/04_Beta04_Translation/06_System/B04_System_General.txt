@@ -58,12 +58,12 @@ System_Friends_Reject_Option_7629_001	拒绝并屏蔽
 Error_Code_7630_001	有玩家为摄影师，因此无法切换。\n请重试。
 MatchRoom_ErrTips_2149_002	无法开始对战。\n至少需要1个不是电脑的训练家。
 System_Settings_Privacy_Friendship_8162_001	友好度显示开关
-Guild_Activity_StartTime_002	开始时间：{0}
-Guild_Activity_TimeToEnd_002	结束时间：{0}
-GeneralTimeFormatDateTime_002	{0:D4}/{1:D2}/{2:D2} {3:D2}:{4:D2} 
-SystemHelp_MapHelp_StandardBattles_002	对战地图：黎莫特竞技场（5打5）\n对战时间：10分钟\n\n可以在随机匹配和人机对战这2个模式中游玩。\n\n1.随机匹配：\n系统会随机匹配实力相近的玩家。还可以邀请好友加入自己的队伍。\n\n2.人机对战：\n与由5个训练家组成的队伍对战。既可以独自1人开始匹配，又可以在大厅邀请好友开始对战。
-SystemHelp_MapHelp_QuickBattles_002	快速对战有3种地图，每种地图的规则也不相同。地图每天都会替换。\n1.玛尔竞技场\n2.奥拉公园\n3.吉弗市\n\n无论哪种地图都可以在随机匹配和人机对战这2个模式中游玩。\n\n1.随机匹配：\n系统会随机匹配实力相近的玩家。还可以邀请好友加入自己的队伍。\n\n2.人机对战：\n与由训练家组成的队伍对战。既可以独自1人开始匹配，又可以在大厅邀请好友开始对战。
-BattlePass_HistoryTitle_002	对战通行证记录
+Guild_Activity_StartTime_002	活动将于{0}开始
+Guild_Activity_TimeToEnd_002	活动将于{0}结束
+GeneralTimeFormatDateTime_002	{0:D2}:{1:D2} {2:D4}/{3:D2}/{4:D2}
+SystemHelp_MapHelp_StandardBattles_002	对战地图：黎莫特竞技场（5打5）\n对战时间：10分钟\n\n可以在随机匹配、友谊赛、人机对战这3个模式中游玩。\n\n1.随机匹配：\n系统会随机匹配实力相近的玩家。还可以邀请好友加入自己的队伍。\n\n2.友谊赛：\n可以邀请好友或来自集结对战事务局的训练家进行对战。\n\n3.人机对战：\n与由5个训练家组成的队伍对战。既可以独自1人开始匹配，又可以在大厅邀请好友开始对战。
+SystemHelp_MapHelp_QuickBattles_002	快速对战有3种地图，每种地图的规则也不相同。地图每天都会替换。\n1.玛尔竞技场\n2.奥拉公园\n3.吉弗市\n\n无论哪种地图都可以在随机匹配、友谊赛、人机对战这3个模式中游玩。\n\n1.随机匹配：\n系统会随机匹配实力相近的玩家。还可以邀请好友加入自己的队伍。\n\n2.友谊赛：\n可以邀请好友或来自集结对战事务局的训练家进行对战。\n\n3.人机对战：\n与由训练家组成的队伍对战。既可以独自1人开始匹配，又可以在大厅邀请好友开始对战。
+BattlePass_HistoryTitle_002	赛季档案
 System_Trainner_Avatar_Tips_7528_002	您使用了未拥有的贴纸或边框。\n是否取消本次更改，恢复为上次保存的训练家照片？
 System_Time_Duration_General_8959_001	{0}天{1}小时{2}分钟
 System_Time_Duration_General_8960_001	{0}小时{1}分钟
