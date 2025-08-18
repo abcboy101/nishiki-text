@@ -661,7 +661,7 @@ OutSideBag_AoescoinDouble_Remainingtime1	{0} [Grm:Qty_RU S="день" P="дня"
 OutSideBag_AoescoinDouble_Remainingtime2	{0} [Grm:Qty_RU S="час" P="часа" O="часов" ]
 System_Remainingtime_Min_3	{0}м
 System_Remainingtime_Sec_4	{0}с
-System_Remainingtime_Sec_12891_001	{0}[Grm:nbsp ][Grm:Qty_RU S="секунда" P="секунды" O="секунд" ]
+System_Remainingtime_Sec_12891_001	{0}с
 Outsideitem_AoescoinDouble_Use1	Добавлено усиление на {1} [Grm:Qty_RU S="день" P="дня" O="дней" Idx="1" ] для предмета {0}.
 PersonSettle_AddSpeed	Активировано накопление энергии!
 PersonSettle_Energy	Энергия Эйос

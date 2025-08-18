@@ -1,0 +1,35 @@
+OpsEvents_Event_Name_23023_001	Teatime
+OpsEvents_Event_Title_23140_001	Du kannst am Feen-Festival teilnehmen, um tolle Belohnungen zu erhalten!
+OpsEvents_Event_Title_23139_001	Das Feen-Festival läuft!
+OpsEvents_Event_Desc_23138_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil, in [Grm:Qty S="dem" P="denen" ] ein Feen-Pokémon Teil eines Teams ist.
+OpsEvents_Event_Desc_23137_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon mit einem Feen-Pokémon.
+OpsEvents_Event_Desc_23136_001	Erziele insgesamt {0} [Grm:Qty S="Punkt" P="Punkte" ] mit Feen-Pokémon.
+OpsEvents_Event_Desc_23135_001	Nimm mit einem Feen-Pokémon {0}-mal an „Abwehrgerangel“ teil.
+OpsEvents_Event_Desc_23134_001	Nimm mit einem Feen-Pokémon an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvents_Banner_Title_23119_001	Neuer Kampfpass jetzt verfügbar!
+OpsEvents_Event_Tips_23114_001	Geöffnete Schatztruhen (Stufe 4): <color=#fff837>{0}</color>
+Battle_Electrode_Guide_002	Wenn du Lektrobal zurück auf die Seite des gegnerischen Teams schleuderst, wird ein Teil der KP deines Pokémon regeneriert. Du kannst gegnerische Pokémon außerdem davon abhalten, Lektrobal ihrerseits zu schleudern, indem du sie angreifst oder störst.
+Battle_Electrode_Guide_001	Sobald Lektrobal auf die Seite deines Teams zufliegt, solltest du dich dort positionieren, wo es hinfällt, um es zurück zur gegnerischen Seite zu schleudern. Du erzielst einen Punkt, wenn Lektrobal auf dem Boden des gegnerischen Gebiets aufschlägt.
+Battle_Electrode_Announcement_Desc_007	Bewegungstempo und Tempo der KP-Wiederherstellung werden erhöht.
+Battle_Electrode_Announcement_Desc_006	Matchball!
+Battle_Electrode_Announcement_Desc_005	Schleudere Lektrobal zurück
+Battle_Electrode_Announcement_Desc_004	Runde beginnen
+Battle_Electrode_Announcement_Desc_003	Das gegnerische Team hat gepunktet!
+Battle_Electrode_Announcement_Desc_002	Dein Team hat gepunktet!
+Battle_Electrode_Announcement_Desc_001	Schleudere Lektrobal zurück und sorge dafür, dass es auf dem Boden der gegnerischen Seite aufkommt!
+Battle_Electrode_Board_Desc_001	Das erste Team, das drei Punkte erzielt, gewinnt.
+Battle_Electrode_Name_001	Lektrobal-Volleyball
+Pkm_Skill_Desc_23090_001	Der Anwender greift an, indem er Schlagsahne wirft.
+System_Event_Title_Desc_23011_001	Wenn du Feen-Pokémon in deinem Team hast, wird <color=#ef348a>Granforgita</color> mächtige Attacken ausführen!
+OpsEvents_Event_Tab_23015_001	[Name:ItemName Idx="1" ]-Missionen
+OpsEvents_Event_Desc_23041_001	1. Während des Events kannst du besondere Belohnungen erhalten, indem du bestimmte Unite-Lizenzen sammelst.\n\n2. Unite-Lizenzen, die im Rahmen des Events gesammelt werden können:\n{0}\n{1}\n{2}\n{3}\n{4}\n{5}\n{6}\n{7}\n{8}\n{9}\n{10}\n{11}\n{12}
+Pkm_Skill_Desc_21224_003	Das Bewegungstempo des Anwenders wird für kurze Zeit erhöht.\nBewegt sich der Anwender auf ein Pokémon des gegnerischen Teams zu, das unter einer Störung leidet, wird sein Bewegungstempo noch weiter erhöht.\nWenn der Anwender dem Pokémon des gegnerischen Teams mit seinem nächsten Standardangriff Schaden zufügt, stiehlt er einen Teil der Verteidigung und Sp.-Vert. dieses Pokémon und nutzt diese Werte für kurze Zeit für sich selbst.\nTrifft diese Attacke Pokémon des gegnerischen Teams, wird die Aufladezeit der verstärkten Standardangriffe des Anwenders für kurze Zeit verkürzt.
+Error_Code_22007_001	Eines deiner Team-Mitglieder hat Ergebnisse der vorigen Saison noch nicht bestätigt. Diese müssen in der Lobby bestätigt werden.
+OpsEvents_Event_Desc_22986_Common_001	Triff {0}-mal mindestens zwei Pokémon des gegnerischen Teams durch den Einsatz von [Name:PokemonName Idx="1" ]s Diebeskuss.
+OpsEvents_Event_Desc_22979_Common_001	Triff {0}-mal mindestens zwei Pokémon des gegnerischen Teams gleichzeitig durch den Einsatz von [Name:PokemonName Idx="1" ]s Riesenhammer.
+Pkm_Skill_Desc_22562_001	Der Anwender hinterlässt einen Klacks Schlagsahne an der ausgewählten Stelle, wo dieser für kurze Zeit verbleibt.\nWenn ein verbündetes Pokémon diesen Klacks aufhebt, werden dessen KP wiederhergestellt und sein Bewegungstempo wird erhöht. Zudem füllt sich die Süßeleiste des Anwenders.\nIst die Süßeleiste des Anwenders vollständig gefüllt, wird der nächste Klacks Sahne noch süßer, wodurch mehr KP wiederhergestellt werden und das Bewegungstempo noch weiter erhöht wird.\nDiese Attacke verfügt über {0} [Grm:Qty S="Aufladung" P="Aufladungen" ].
+OpsEvents_Event_Desc_22985_Common_001	Triff {0}-mal Pokémon des gegnerischen Teams durch den Einsatz von [Name:PokemonName Idx="1" ]s Seher oder Seher+, um so die Aufladezeit der Attacke zu verkürzen.
+System_Button_Desc_23498_001	Oberes Team
+System_Button_Desc_23499_001	Unteres Team
+System_Button_Desc_23496_001	Einstellungen
+System_Button_Desc_23497_001	Wahlpriorität

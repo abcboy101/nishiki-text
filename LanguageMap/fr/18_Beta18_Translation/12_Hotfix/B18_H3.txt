@@ -40,7 +40,7 @@ OpsSystem_Suit_Name_22792_Common_001	Gants cosplay ([Name:PokemonName Idx="1" ])
 OpsSystem_Item_Name_22833_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] justicier.
 Battle_Notify_Decs_21863_002	Des tremplins sont apparus en haut et en bas de la carte[Grm:nbsp ]!
 Battle_Notify_Decs_21865_002	Un tremplin est apparu près de la base[Grm:nbsp ]!
-System_Rule_Desc_22842_001	Vous pouvez appliquer un effet à un Holo-costume pour [Name:PokemonName Idx="1" ] pendant {0} jour[Grm:Qty S="s" ].\nVeuillez noter que ce spray à effets Holo-costumes ne peut être appliqué qu'à un Holo-costume pour [Name:PokemonName Idx="2" ].
+System_Rule_Desc_22842_001	Vous pouvez appliquer un effet à un Holo-costume pour [Name:PokemonName Idx="1" ] pendant {0} jour[Grm:Qty P="s" ].\nVeuillez noter que ce spray à effets Holo-costumes ne peut être appliqué qu'à un Holo-costume pour [Name:PokemonName Idx="2" ].
 OpsEvents_Event_Title_22844_001	Le festival féerique est bientôt disponible[Grm:nbsp ]!
 OpsEvents_Event_Tips_22846_001	Récompenses que vous pouvez obtenir pendant l'évènement
 OpsEvents_Event_Tips_22845_001	Exemples de récompenses que vous pouvez recevoir

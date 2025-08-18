@@ -1,0 +1,251 @@
+HeldItem_EffectDesc_RockyHelmet_003	어느 정도 데미지를 받으면 주변에 있는 상대편 포켓몬에게 각 포켓몬 최대 HP의 {1@SkillEffect1Para5%}에 해당하는 데미지를 준다.
+OutsideItem_Detail_1002001017_002	보유하고 있으면 데미지를 받았을 때\n주변에 있는 상대편 포켓몬에게도 데미지를 준다.
+AeosTech_Notify_Tab_21876_003	이 에오스 테크 보너스를 레벨 1에 획득하면 레벨이 오른다. 또한 상대 팀의 포켓몬이나 대형 야생 포켓몬을 KO 시킬 때마다 레벨이 오르게 된다.(대기 시간 30초)
+AeosTech_Notify_Tab_21882_002	이 에오스 테크 보너스를 레벨 1에 획득하면 레벨이 오른다. 또한 골을 넣을 때마다 레벨이 오른다.(대기 시간 60초)
+Battle_Electrode_Announcement_Desc_008	매치 포인트:\n이동 속도가 오르며 기술 대기 시간이 짧아진다.
+OpsEvents_Event_Title_23741_002	비치드레스세트
+OpsEvents_Event_Title_23433_Common_001	[Name:ItemName Idx="1" ] 이벤트 패스
+OpsEvents_Event_Title_23434_Common_001	[Name:ItemName Idx="1" ] 이벤트 패스
+OpsEvents_Event_Title_23435_Common_001	[Name:ItemName Idx="1" ] 이벤트 패스
+Pkm_Skill_Desc_22499_001	지정한 같은 편 포켓몬을 북돋우며\n자신과 같은 편 포켓몬은 실드 효과를 얻는다.\n라티오스를 북돋으면 이동 속도도 오른다.\n북돋아진 같은 편 포켓몬이\n다음에 사용하는 공격은 추가 데미지를 준다.\n기술을 재사용할 수 있으며 재사용하면\n지정한 같은 편 포켓몬을 다시 북돋는다.\n1번째와 동일한 같은 편 포켓몬을 지정하면\n그 같은 편 포켓몬에게 날아가며\n자신도 북돋아진 상태가 된다.
+Pkm_Skill_Desc_22500_002	업그레이드 후에는 실드 효과가 강화된다.
+System_Notify_Tips_24233_001	원하는 상품이 포함된 컬렉션으로 바꾸자
+Pkm_Skill_Desc_24259_001	하늘을 날아 같은 팀의 라티오스가 있는 곳까지 간다. 한번 이 특성이 발동되면 다음에 발동될 때까지 일정 시간이 필요하다. 라티오스의 특성이 대기 시간에 들어가면 이 특성도 대기 시간에 들어간다.
+OpsEvents_Event_Title_24260_001	애니버서리 기념
+Pkm_Skill_Desc_22495_002	지정한 방향으로 안개의 깃털을 날린다.\n일정 시간이 지나거나 기술을 다시 사용하면\n깃털이 터져서 안개 공간을 만든다.\n공간 안에 있는 상대편 포켓몬에게\n데미지와 감속 효과를 주고 마크를 부여한다.\n마크가 부여된 상대편 포켓몬은\n주는 데미지가 감소한다.\n라티아스나 라티오스가 마크가 부여된\n포켓몬에게 데미지를 주면\n마크가 사라지기까지의 시간이 길어진다.
+Pkm_Skill_Desc_22524_002	업그레이드 후에는 염동력 탄환이 상대편 포켓몬의\n감소한 HP의 일정 비율에 해당하는 데미지를 추가로 준다.
+Pkm_Skill_Desc_22521_002	눈부신 빛의 구체를 하늘로 쏜다.\n일정 시간이 지나거나 기술을 다시 사용하면\n빛을 단번에 발산해 상대편 포켓몬에게\n데미지와 감속 효과를 주고 마크를 부여한다.\n자신이나 같은 편 라티아스가 마크가 부여된\n상대편 포켓몬에게 주는 데미지가 증가한다.
+Trainer_Suit_Name_24007_001	유니폼(WCS2025_SP)
+OpsEvents_Banner_Title_24021_001	WCS2025 개최 중
+OpsEvents_WCS_Share_Desc_15316_002	"Pokémon[Grm:nbsp ]UNITE"의 세계 대회 <color=#f28312>포켓몬 WCS2025</color> "Pokémon[Grm:nbsp ]UNITE" 부문이 개최됩니다. 세계 각지의 탑 트레이너가 펼치는 수준 높은 유나이트배틀을 꼭 관전해 보세요! 게임 내 관련 이벤트에 참가하고 <color=#f28312>홀로웨어 셀렉트 박스</color>를 획득해 봅시다!
+OpsEvents_Event_Tips_20186_002	WCS{0} 시합을 {1}번 관전한다
+OpsEvents_WCS_Schedule_15323_002	8월 16일 02:00 ~ 8월 16일 12:00(KST)
+OpsEvents_WCS_Schedule_15324_002	8월 17일 02:00 ~ 8월 17일 12:00(KST)
+OpsEvents_WCS_Schedule_15325_002	8월 18일 02:00 ~ 8월 18일 03:30(KST)
+OpsEvents_WCS_Rules_15320_002	1. 세계 대회 결승전 종료 후,\n공식 방송에서 {0}자릿수의 당첨 번호를 발표합니다.\n게임 내의 이벤트 화면을 통한 발표는\n공식 방송에서 발표된 뒤에 공개됩니다.\n이벤트 화면의 발표 시간을 참조해 주십시오.\n\n2. 트레이너가 보유한 럭키 티켓의 아래 {1}자릿수가\n발표된 번호와 일치한 경우에는 1등상, 아래 {2}자릿수가\n발표된 번호의 아래 {3}자릿수와 같은 경우에는 2등상,\n아래 {4}자릿수가 발표된 번호의 아래 {5}자릿수와 같은 경우에는\n3등상을 획득할 수 있습니다.\n럭키 티켓이 3등상 이상에 당첨되지 않은 경우에는\n참가상을 획득할 수 있습니다.\n럭키 티켓에서는 당첨된 가장 높은 상만 획득할 수 있습니다.\n\n예시: 럭키 티켓 번호가 12345678이고\n당첨 번호가 95678인 경우 \n럭키 티켓 번호의 아래 {6}자릿수 (5678)이\n당첨 번호의 아래 {7}자릿수 (5678)과 동일하기 때문에\n2등상을 획득할 수 있습니다.\n이러한 경우 3등상 이하는 획득할 수 없습니다.\n\n3. {8}장 이상의 럭키 티켓이 같은 상에 당첨된 경우에는\n당첨 수에 따라 보상이 배로 증가합니다.\n\n예시: 트레이너가 보유한 럭키 티켓 중에\n{9}장이 2등상에 당첨된 경우, 2등상의 보상이 {10}배가 됩니다.\n\n4. 당첨 번호가 발표된 뒤에는 럭키 티켓을 획득할 수 없습니다.\n당첨 찬스를 놓치지 않도록 이벤트 기간 중에\n미션을 클리어하고 럭키 티켓을 획득합시다.\n\n또한 "관전하기" 미션은 세계 대회 개최 중에만\n클리어할 수 있기 때문에 이벤트 화면의 세계 대회 스케줄에서\n클리어할 수 있는 시간을 확인해 주십시오.
+OpsEvents_Event_Tips_24630_001	REsourceful
+OpsEvents_Event_Tips_24629_001	CHR.Dustwind
+OpsEvents_Event_Tips_24628_001	CHR.Yuj1
+OpsEvents_Event_Tips_24627_001	CHR.MewCue
+OpsEvents_Event_Tips_24626_001	CHR.Sakurai
+OpsEvents_Event_Tips_24625_001	CHR.JACK
+OpsEvents_Event_Tips_24624_001	NOVA.KunWen
+OpsEvents_Event_Tips_24623_001	NOVA.Ye0221
+OpsEvents_Event_Tips_24622_001	NOVA.jingqu
+OpsEvents_Event_Tips_24621_001	NOVA.u1
+OpsEvents_Event_Tips_24620_001	NOVA.FangYu
+OpsEvents_Event_Tips_24619_001	NOVA.xiaofei
+OpsEvents_Event_Tips_24618_001	SPL・TomWon
+OpsEvents_Event_Tips_24617_001	SPL・Jordy
+OpsEvents_Event_Tips_24616_001	SPL•Taddy
+OpsEvents_Event_Tips_24615_001	Kirby
+OpsEvents_Event_Tips_24614_001	Sky
+OpsEvents_Event_Tips_24613_001	RL • Bora
+OpsEvents_Event_Tips_24612_001	RL・luniar
+OpsEvents_Event_Tips_24611_001	RL・Oblivion
+OpsEvents_Event_Tips_24610_001	PikaDiff_TTV
+OpsEvents_Event_Tips_24609_001	RL・Celest
+OpsEvents_Event_Tips_24608_001	RL・Dispenza
+OpsEvents_Event_Tips_24607_001	Smuglax
+OpsEvents_Event_Tips_24606_001	V1・Likoツ
+OpsEvents_Event_Tips_24605_001	V1 • Wailord
+OpsEvents_Event_Tips_24604_001	UV • Ryker
+OpsEvents_Event_Tips_24603_001	V1・Scarf
+OpsEvents_Event_Tips_24602_001	V1・Rustic
+OpsEvents_Event_Tips_24601_001	Duskrunner5
+OpsEvents_Event_Tips_24600_001	ttvLutano
+OpsEvents_Event_Tips_24599_001	ttvVinDiesel
+OpsEvents_Event_Tips_24598_001	mach
+OpsEvents_Event_Tips_24597_001	Oogwаy
+OpsEvents_Event_Tips_24596_001	YT・jㄴ
+OpsEvents_Event_Tips_24595_001	Metallic
+OpsEvents_Event_Tips_24594_001	OG
+OpsEvents_Event_Tips_24593_001	OJ・Flareons
+OpsEvents_Event_Tips_24592_001	OJ・Rollin
+OpsEvents_Event_Tips_24591_001	OJ・zugrug
+OpsEvents_Event_Tips_24590_001	OJ・Kraitos
+OpsEvents_Event_Tips_24589_001	DimLitSkies
+OpsEvents_Event_Tips_24588_001	LG・Overlord
+OpsEvents_Event_Tips_24587_001	LG・otter
+OpsEvents_Event_Tips_24586_001	LG・Trainer
+OpsEvents_Event_Tips_24585_001	LG・kyriaos
+OpsEvents_Event_Tips_24584_001	LG・slashcan
+OpsEvents_Event_Tips_24583_001	KOM・Dodo
+OpsEvents_Event_Tips_24582_001	KOM • Nirami
+OpsEvents_Event_Tips_24581_001	KOM・Toast
+OpsEvents_Event_Tips_24580_001	Xante
+OpsEvents_Event_Tips_24579_001	PotatoUwU
+OpsEvents_Event_Tips_24578_001	KOM · 999Marv
+OpsEvents_Event_Tips_24577_001	G5・Bun
+OpsEvents_Event_Tips_24576_001	G5 • Sazuro
+OpsEvents_Event_Tips_24575_001	G5・Megu
+OpsEvents_Event_Tips_24574_001	G5 Lunder
+OpsEvents_Event_Tips_24573_001	G5・Yûtao
+OpsEvents_Event_Tips_24572_001	Noun・Blaine
+OpsEvents_Event_Tips_24571_001	Noun・Gatlue
+OpsEvents_Event_Tips_24570_001	ADESu
+OpsEvents_Event_Tips_24569_001	indie
+OpsEvents_Event_Tips_24568_001	Noun・BruvHD
+OpsEvents_Event_Tips_24567_001	Toonslim
+OpsEvents_Event_Tips_24566_001	INF・Garden
+OpsEvents_Event_Tips_24565_001	INF・Imath
+OpsEvents_Event_Tips_24564_001	INF・Gøhan.
+OpsEvents_Event_Tips_24563_001	INF・Tint4飯
+OpsEvents_Event_Tips_24562_001	INF・Riolu
+OpsEvents_Event_Tips_24561_001	INF・Yirou
+OpsEvents_Event_Tips_24560_001	BadxPandah
+OpsEvents_Event_Tips_24559_001	FS・Tempo
+OpsEvents_Event_Tips_24558_001	FS・Anemo
+OpsEvents_Event_Tips_24557_001	FS・DrakenN
+OpsEvents_Event_Tips_24556_001	FS・Zynuz
+OpsEvents_Event_Tips_24555_001	FS・Khea
+OpsEvents_Event_Tips_24554_001	Leto
+OpsEvents_Event_Tips_24553_001	STMN・Pachy
+OpsEvents_Event_Tips_24552_001	STMN・Ranma
+OpsEvents_Event_Tips_24551_001	STMN・Yiiinn
+OpsEvents_Event_Tips_24550_001	STMN・Frank
+OpsEvents_Event_Tips_24549_001	STMN・Regi
+OpsEvents_Event_Tips_24548_001	9!
+OpsEvents_Event_Tips_24547_001	MrNishino
+OpsEvents_Event_Tips_24546_001	BLK・Texas
+OpsEvents_Event_Tips_24545_001	DønLux
+OpsEvents_Event_Tips_24544_001	7Froy
+OpsEvents_Event_Tips_24543_001	Fersaw
+OpsEvents_Event_Tips_24542_001	・Ritsuヅ・
+OpsEvents_Event_Tips_24541_001	Mufasa°
+OpsEvents_Event_Tips_24540_001	HƚtmanㅤR
+OpsEvents_Event_Tips_24539_001	ttvMinatoGG
+OpsEvents_Event_Tips_24538_001	Anysus
+OpsEvents_Event_Tips_24537_001	TTVXilekira
+OpsEvents_Event_Tips_24536_001	KyluK
+OpsEvents_Event_Tips_24535_001	Angelzin
+OpsEvents_Event_Tips_24534_001	TZ ・Falbツ
+OpsEvents_Event_Tips_24533_001	LeLzikaシ
+OpsEvents_Event_Tips_24532_001	TZ ・ Souto
+OpsEvents_Event_Tips_24531_001	MatzzZ
+OpsEvents_Event_Tips_24530_001	NrQ
+OpsEvents_Event_Tips_24529_001	AF・Antharas
+OpsEvents_Event_Tips_24528_001	AF・Deusébom
+OpsEvents_Event_Tips_24527_001	AF・Leozinツ
+OpsEvents_Event_Tips_24526_001	AF・DUGAM3Sツ
+OpsEvents_Event_Tips_24525_001	LD・Piachu
+OpsEvents_Event_Tips_24524_001	LD・Repec
+OpsEvents_Event_Tips_24523_001	LD・Noah
+OpsEvents_Event_Tips_24522_001	LD・KGiEY
+OpsEvents_Event_Tips_24521_001	KYris
+OpsEvents_Event_Tips_24520_001	LD・Ka1
+OpsEvents_Event_Tips_24519_001	Ex_Comi
+OpsEvents_Event_Tips_24518_001	Ex_Lip
+OpsEvents_Event_Tips_24517_001	Ex_Garam
+OpsEvents_Event_Tips_24516_001	Ex_Seram
+OpsEvents_Event_Tips_24515_001	Ex_Divel
+OpsEvents_Event_Tips_24514_001	Ex_Pistеriо
+OpsEvents_Event_Tips_24513_001	INS_katastol
+OpsEvents_Event_Tips_24512_001	INS_Obuyan
+OpsEvents_Event_Tips_24511_001	INS_sSlime
+OpsEvents_Event_Tips_24510_001	INS_USAKAZU
+OpsEvents_Event_Tips_24509_001	INS_TsunTsun
+OpsEvents_Event_Tips_24508_001	INS_Luuna
+OpsEvents_Event_Tips_24507_001	QTD_Omuterö
+OpsEvents_Event_Tips_24506_001	QTD_hayatobi
+OpsEvents_Event_Tips_24505_001	QTD_Teacher
+OpsEvents_Event_Tips_24504_001	QTD_Hachi
+OpsEvents_Event_Tips_24503_001	QTD_Bacon
+OpsEvents_Event_Tips_24502_001	QTD_Suix
+OpsEvents_Event_Tips_24501_001	ZETA_1LevUP
+OpsEvents_Event_Tips_24500_001	ZETA_Tomato
+OpsEvents_Event_Tips_24499_001	ZETA_Rom
+OpsEvents_Event_Tips_24498_001	ZETA_Wajiro
+OpsEvents_Event_Tips_24497_001	ZETA_Tоmy
+OpsEvents_Event_Tips_24496_001	ZETA_Vitoppo
+OpsEvents_Event_Tips_24495_001	RC_Haruta
+OpsEvents_Event_Tips_24494_001	RC_Pavóne
+OpsEvents_Event_Tips_24493_001	RC_Häruto
+OpsEvents_Event_Tips_24492_001	RC_Satake
+OpsEvents_Event_Tips_24491_001	RC_piui
+OpsEvents_Event_Tips_24490_001	RC_Tamerin
+OpsEvents_Event_Tips_24489_001	S8uL.Reapy
+OpsEvents_Event_Tips_24488_001	S8uL・Snowy
+OpsEvents_Event_Tips_24487_001	S8uL・Kyurem
+OpsEvents_Event_Tips_24486_001	S8uL・RëX
+OpsEvents_Event_Tips_24485_001	S8uL.Badshah
+OpsEvents_Event_Tips_24484_001	S8uLAllMight
+OpsEvents_Event_Tips_24483_001	CKL・BxLight
+OpsEvents_Event_Tips_24482_001	CKL・SCGSGC
+OpsEvents_Event_Tips_24481_001	CKL・MarkGod
+OpsEvents_Event_Tips_24480_001	CKL・Nottyza
+OpsEvents_Event_Tips_24479_001	CKL・Sunzage
+OpsEvents_Event_Tips_24478_001	CKL・MuDeok
+OpsEvents_Event_Tips_24477_001	Vivy
+OpsEvents_Event_Tips_24476_001	ONYX~Resorte
+OpsEvents_Event_Tips_24475_001	ONYX~Cain
+OpsEvents_Event_Tips_24474_001	ONYX~alr
+OpsEvents_Event_Tips_24473_001	ONYX~FGinkyZ
+OpsEvents_Event_Tips_24472_001	ONYX~DRAGODZ
+OpsEvents_Event_Tips_24471_001	ONIC・Mars
+OpsEvents_Event_Tips_24470_001	ONIC・Cell
+OpsEvents_Event_Tips_24469_001	ONIC・illuna
+OpsEvents_Event_Tips_24468_001	ONIC・AXQ
+OpsEvents_Event_Tips_24467_001	ONIC・Zoe
+OpsEvents_Event_Tips_24466_001	ONICeeyorr王
+OpsEvents_Event_Tips_24465_001	NเgнtmewFoxү
+OpsEvents_Event_Tips_24464_001	PRX・Solo
+OpsEvents_Event_Tips_24463_001	PRX・YeMu
+OpsEvents_Event_Tips_24462_001	PRX・Ht
+OpsEvents_Event_Tips_24461_001	PRX・Yang
+OpsEvents_Event_Tips_24460_001	PRX・Reßöngs
+OpsEvents_Event_Tips_24459_001	Hi5_77chin
+OpsEvents_Event_Tips_24458_001	Hi5_94
+OpsEvents_Event_Tips_24457_001	Hi5_ZzzRay
+OpsEvents_Event_Tips_24456_001	Hi5_Ice
+OpsEvents_Event_Tips_24455_001	Hi5_ikura
+OpsEvents_Event_Tips_24454_001	Hi5_Shingdí
+OpsEvents_Event_Tips_24453_001	TLN • Berty
+OpsEvents_Event_Tips_24452_001	TLN • Lance
+OpsEvents_Event_Tips_24451_001	TLN • Dylan
+OpsEvents_Event_Tips_24450_001	TLN • Kyy
+OpsEvents_Event_Tips_24449_001	TLN • SynC1
+OpsEvents_Event_Tips_24448_001	TLN • RBX
+OpsEvents_Event_Tips_24447_001	INSOMNIA
+OpsEvents_Event_Tips_24446_001	Champion Road
+OpsEvents_Event_Tips_24445_001	NOVA
+OpsEvents_Event_Tips_24444_001	Splash
+OpsEvents_Event_Tips_24443_001	Revelation
+OpsEvents_Event_Tips_24442_001	Version 1
+OpsEvents_Event_Tips_24441_001	U NEED COAСHING
+OpsEvents_Event_Tips_24440_001	Orange Juicers
+OpsEvents_Event_Tips_24439_001	Luminosity
+OpsEvents_Event_Tips_24438_001	Komaï eSport
+OpsEvents_Event_Tips_24437_001	Gen 5
+OpsEvents_Event_Tips_24436_001	Nouns Esports
+OpsEvents_Event_Tips_24435_001	INFAMOUS GAMING
+OpsEvents_Event_Tips_24434_001	Peru Unite
+OpsEvents_Event_Tips_24433_001	Stamina Esports
+OpsEvents_Event_Tips_24432_001	CACM Esports
+OpsEvents_Event_Tips_24431_001	Santos Laguna
+OpsEvents_Event_Tips_24430_001	Crias do Jake
+OpsEvents_Event_Tips_24429_001	Aegis Flame
+OpsEvents_Event_Tips_24428_001	LastDance
+OpsEvents_Event_Tips_24427_001	TeamEX
+OpsEvents_Event_Tips_24426_001	QT DIG∞
+OpsEvents_Event_Tips_24425_001	ZETA DIVISION
+OpsEvents_Event_Tips_24424_001	REJECT
+OpsEvents_Event_Tips_24423_001	S8UL ESPORTS
+OpsEvents_Event_Tips_24422_001	CAKEKALOK
+OpsEvents_Event_Tips_24421_001	ONYX
+OpsEvents_Event_Tips_24420_001	ONIC RISE
+OpsEvents_Event_Tips_24419_001	Paper Rex
+OpsEvents_Event_Tips_24418_001	Hi5
+OpsEvents_Event_Tips_24417_001	TALON
+OpsEvents_Event_Tips_24416_001	CN
+OpsEvents_Event_Tips_24415_001	OC
+OpsEvents_Event_Tips_24414_001	NA
+OpsEvents_Event_Tips_24413_001	EU
+OpsEvents_Event_Tips_24412_001	LA-S
+OpsEvents_Event_Tips_24411_001	LA-N
+OpsEvents_Event_Tips_24410_001	BR
+OpsEvents_Event_Tips_24409_001	KR
+OpsEvents_Event_Tips_24408_001	JP
+OpsEvents_Event_Tips_24407_001	IN
+OpsEvents_Event_Tips_24406_001	AP-W
+OpsEvents_Event_Tips_24405_001	AP-E

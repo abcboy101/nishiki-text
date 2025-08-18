@@ -7,8 +7,8 @@ OpsEvents_Event_Decs_21550_001	Puoi acquistare una determinata quantità di gemm
 OpsEvents_Event_Decs_21552_001	Non è possibile far girare la ruota più volte consecutive perché non hai abbastanza tentativi a disposizione.
 Pkm_Skill_Desc_21553_001	Effetto Calmamente: l'Attacco Speciale, la Difesa Speciale e la velocità di movimento aumentano.
 Pkm_Skill_Desc_21554_001	Effetto Congiura: l'attacco base successivo infligge danni aggiuntivi.
-OpsEvents_Event_Name_21555_Common_001	[Name:ItemName Idx="1" ] (in prestito per {0} giorn[Grm:Qty S="o" P="i" ])
-OpsEvents_Event_Decs_21556_Common_001	Permette di ottenere [Name:ItemName Idx="1" ] in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
+OpsEvents_Event_Name_21555_Common_001	Articolo di moda in prestito per {0} giorn[Grm:Qty S="o" P="i" ]: [Name:ItemName Idx="1" ]
+OpsEvents_Event_Decs_21556_Common_001	Permette di ottenere l'articolo di moda [Name:ItemName Idx="1" ] in prestito per {0} giorn[Grm:Qty S="o" P="i" ].
 OpsEvents_Event_Title_21557_Common_001	Pass evento festivo
 OpsEvents_Event_Title_21558_Common_001	Pass evento festivo
 OpsEvents_Event_Title_21559_Common_001	Pass evento festivo

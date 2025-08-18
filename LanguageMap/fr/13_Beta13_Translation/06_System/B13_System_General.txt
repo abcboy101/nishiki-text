@@ -1,7 +1,7 @@
 Pkm_Suit_Source_Desc_18668_001	À obtenir dans la boutique de lots
-Pkm_Skill_Effect_Name_18672_Common_001	Effet spécial\n[Name:PokemonName Idx="1" ] groupe de musique - capacité {0}
-Pkm_Skill_Effect_Name_18673_Common_001	Effet spécial\n[Name:PokemonName Idx="1" ] aurore boréale - capacité {0}
-Pkm_Skill_Effect_Name_18674_Common_001	Effet standard\n[Name:PokemonName Idx="1" ] aurore boréale - capacité {0}
+Pkm_Skill_Effect_Name_18672_Common_001	Effet spécial\n[Name:PokemonName Idx="1" ] groupe de musique[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_Name_18673_Common_001	Effet spécial\n[Name:PokemonName Idx="1" ] aurore boréale[Grm:nbsp ]: capacité[Grm:nbsp ]{0}
+Pkm_Skill_Effect_Name_18674_Common_001	Effet standard\n[Name:PokemonName Idx="1" ] aurore boréale[Grm:nbsp ]: capacité[Grm:nbsp ]{0}
 Tutorial_NPCDialog_18811_001	Participe à nouveau à un Combat Unité et atteins le <color=red>niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ] 3</color> pour obtenir le permis Unité pour <color=red>[Name:PokemonName Idx="1" ]</color>[Grm:nbsp ]! Allez, il est temps de se lancer dans un Combat Unité[Grm:nbsp ]!
 Tutorial_NPCDialog_18812_Common_001	Tu as obtenu le permis Unité pour <color=red>[Name:PokemonName Idx="1" ]</color>. Maintenant, il est temps de participer à un Combat Unité pour l'essayer[Grm:nbsp ]!
 Tutorial_NPCDialog_18813_001	Continue à participer à des Combats Unité et atteins le <color=red>niveau de [Grm:Gen M="Dresseur" F="Dresseuse" ] 4</color> pour obtenir l'objet de combat <color=red>Potion</color>, ainsi que <color=red>2[Grm:nbsp ]000 Pièce Æos</color>[Grm:nbsp ]! Continue comme ça[Grm:nbsp ]!

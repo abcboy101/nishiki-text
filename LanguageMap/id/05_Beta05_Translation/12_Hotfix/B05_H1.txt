@@ -4,8 +4,8 @@ Pkm_Skill_Name_9611_001	Assist Power
 Pkm_Skill_Name_9612_001	Assist Power+
 Pkm_Skill_Name_9613_001	Bersuara
 Pkm_Skill_Name_9615_001	Sinar Psikedelik+
-Pkm_Skill_Desc_9618_001	Ketika hampir terkena rintangan, menghindari rintangan tersebut, dan menjadi kebal untuk sesaat.\nJika Ability ini telah aktif untuk sekali, memerlukan sejumlah masa tunggu untuk mengaktifkan Ability ini kembali.
-Pkm_Skill_Desc_9619_001	Ketika hampir terkena rintangan, menghindari rintangan tersebut, dan menjadi kebal untuk sesaat.\nDi saat yang sama, menyebabkan kerusakan ke Pokémon lawan yang memberikan rintangan, lalu akan menurunkan Kecepatan Gerakan mereka untuk sesaat.\nJika Ability ini telah aktif untuk sekali, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_9618_001	Ketika hampir terkena rintangan, menghindari rintangan tersebut, dan menjadi kebal untuk sesaat. Begitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_9619_001	Ketika hampir terkena rintangan, menghindari rintangan tersebut, dan menjadi kebal untuk sesaat. Di saat yang sama, menyebabkan kerusakan ke Pokémon lawan yang memberikan rintangan, lalu akan menurunkan Kecepatan Gerakan mereka untuk sesaat.\nBegitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
 Pkm_Skill_Desc_9620_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Kerusakan yang disebabkan naik saat serangan berhasil mengenai lawan.
 Pkm_Skill_Desc_9621_001	Terjadi Peningkatan Serangan pada Serangan Dasar setelah beberapa saat, dan menembakkan sinar ke depan.\nKerusakan yang disebabkan ke Pokémon lawan yang terkena serangan naik, dan menurunkan Kecepatan Gerakan mereka untuk sesaat.
 Pkm_Skill_Desc_9622_001	Menyerang dan menyebabkan kerusakan ke Pokémon lawan dengan menembakkan sinar berbentuk bintang.
@@ -20,7 +20,7 @@ Pkm_Skill_Desc_9630_003	Mengunci satu Pokémon lawan sebagai target. Setelah beb
 Pkm_Skill_Desc_9631_001	Peningkatan: Menaikkan kerusakan yang disebabkan ke Pokémon lawan yang telah ditargetkan dengan jurus Penglihatan Masa Depan [Name:PokemonName Idx="1" ].
 Pkm_Skill_Desc_9632_001	Mendorong dan melayangkan Pokémon lawan yang berada di area terdampak ke udara dengan kekuatan psikokinesis, lalu menyebabkan ledakan setelah jeda waktu.\nMenyebabkan kerusakan dan menghempaskan Pokémon lawan yang berada di area terdampak.
 Pkm_Skill_Name_9641_001	Pusaran Api+
-Pkm_Skill_Desc_9644_001	Jika menggunakan jurus saat sisa HP rendah, akan menyebabkan kerusakan tambahan pada Pokémon lawan dengan api.\nJika Ability ini telah aktif untuk sekali, memerlukan sejumlah waktu untuk mengaktifkan kembali Ability ini.
+Pkm_Skill_Desc_9644_001	Jika menggunakan jurus saat sisa HP rendah, akan menyebabkan kerusakan tambahan pada Pokémon lawan dengan api. Begitu aktif, memerlukan sejumlah waktu untuk mengaktifkan kembali Ability ini.
 Pkm_Skill_Desc_9646_001	Menembakkan api kecil ke depan. Menyebabkan kerusakan ke Pokémon lawan yang terkena jurus.
 Pkm_Skill_Desc_9647_001	Menembakkan api dengan huruf "besar" ke depan, menyebabkan kerusakan ke Pokémon lawan yang terkena jurus.\nJejak yang dilalui huruf "besar" menjadi zona api. Ledakan akan terjadi dengan jeda waktu, dan menyebabkan kerusakan ke Pokémon lawan di area terdampak.
 Pkm_Skill_Desc_9648_001	Peningkatan: Kerusakan yang disebabkan naik.

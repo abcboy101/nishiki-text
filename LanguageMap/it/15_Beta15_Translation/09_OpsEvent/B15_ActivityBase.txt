@@ -93,7 +93,7 @@ OpsEvents_Event_Tips_20183_001	Pass evento WCS 2024
 OpsEvents_Event_Tips_20184_001	Pass evento WCS 2024
 OpsEvents_Event_Tips_20185_001	Missioni pass evento
 OpsEvents_Event_Tips_20186_001	Assisti al WCS 2024 {0} volt[Grm:Qty S="a" P="e" ].
-OpsEvents_Item_Decs_20204_001	Potrai scegliere {0} licenz[Grm:Qty S="a" P="e" ] prestito da {1} giorn[Grm:Qty S="o" P="i" Idx="1" ] di Pokémon a scelta dalla seguente lista:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Decs_20204_001	Potrai scegliere {0} licenz[Grm:Qty S="a" P="e" ] prestito da {1} giorn[Grm:Qty S="o" P="i" Idx="1" ] di [Grm:Qty S="un Pokémon" P="Pokémon" ] a scelta dalla seguente lista:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Item_Decs_20206_001	Potrai scegliere {0} Holowear (in prestito per {1} giorn[Grm:Qty S="o" P="i" Idx="1" ]) a scelta dalla seguente lista:\n[Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])\n[Name:ItemName Idx="3" ] ([Name:PokemonName Idx="4" ])\n[Name:ItemName Idx="5" ] ([Name:PokemonName Idx="6" ])\n[Name:ItemName Idx="7" ] ([Name:PokemonName Idx="8" ])\n[Name:ItemName Idx="9" ] ([Name:PokemonName Idx="10" ])
 OpsEvents_Events_Tips_20207_001	(Pass evento premium)
 OpsEvents_Events_Tips_20208_001	(Punti pass evento)

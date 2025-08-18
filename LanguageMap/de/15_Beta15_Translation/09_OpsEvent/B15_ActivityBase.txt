@@ -93,7 +93,7 @@ OpsEvents_Event_Tips_20183_001	Event-Pass zur WCS 2024
 OpsEvents_Event_Tips_20184_001	Event-Pass zur WCS 2024
 OpsEvents_Event_Tips_20185_001	Event-Pass-Missionen
 OpsEvents_Event_Tips_20186_001	Schaue {0}-mal bei der WCS 2024 zu!
-OpsEvents_Item_Decs_20204_001	Du kannst {0} [Grm:Qty S="Leihlizenz" P="Leihlizenzen" ] ({1} [Grm:Qty S="Tag" P="Tage" Idx="1" ]) für Pokémon deiner Wahl aus der folgenden Liste erhalten:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Decs_20204_001	Du kannst {0} [Grm:Qty S="Leihlizenz" P="Leihlizenzen" ] ({1} [Grm:Qty S="Tag" P="Tage" Idx="1" ]) für [Grm:Qty S="ein Pokémon" P="Pokémon" ] deiner Wahl aus der folgenden Liste erhalten:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Item_Decs_20206_001	Du kannst dir {0} Holowear-Artikel aus der folgenden Liste aussuchen und für {1} [Grm:Qty S="Tag" P="Tage" Idx="1" ] leihen:\n[Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])\n[Name:ItemName Idx="3" ] ([Name:PokemonName Idx="4" ])\n[Name:ItemName Idx="5" ] ([Name:PokemonName Idx="6" ])\n[Name:ItemName Idx="7" ] ([Name:PokemonName Idx="8" ])\n[Name:ItemName Idx="9" ] ([Name:PokemonName Idx="10" ])
 OpsEvents_Events_Tips_20207_001	(Premium-Event-Pass)
 OpsEvents_Events_Tips_20208_001	(Event-Pass-Punkte)

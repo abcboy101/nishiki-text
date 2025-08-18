@@ -1,0 +1,35 @@
+OpsEvents_Event_Name_23023_001	Hora del Té
+OpsEvents_Event_Title_23140_001	¡Puedes participar en el Festival Hada para conseguir recompensas increíbles!
+OpsEvents_Event_Title_23139_001	¡Festival Hada en curso!
+OpsEvents_Event_Desc_23138_001	Participa en {0} combate[Grm:Qty P="s" ] en [Grm:Qty S="el" P="los" ] que cualquiera de los equipos use algún Pokémon de tipo Hada
+OpsEvents_Event_Desc_23137_001	Derrota a Pokémon rivales con un Pokémon de tipo Hada {0} [Grm:Qty S="vez" P="veces" ]
+OpsEvents_Event_Desc_23136_001	Anota {0} puntos con un Pokémon de tipo Hada
+OpsEvents_Event_Desc_23135_001	Participa en {0} combate[Grm:Qty P="s" ] custodia con un Pokémon de tipo Hada
+OpsEvents_Event_Desc_23134_001	Participa en {0} combate[Grm:Qty P="s" ] con un Pokémon de tipo Hada
+OpsEvents_Banner_Title_23119_001	¡Nuevo pase de combate ya disponible!
+OpsEvents_Event_Tips_23114_001	Número de cofres del tesoro (Nv.[Grm:nbsp ]4) que has abierto: <color=#fff837>{0}</color>
+Battle_Electrode_Guide_002	Volear a Electrode hacia la zona rival restablece algunos PS a tu Pokémon. También puedes atacar u obstaculizar a los Pokémon rivales para impedir que voleen a Electrode.
+Battle_Electrode_Guide_001	Cuando Electrode vaya a caer en la zona aliada, colócate en el punto donde vaya a impactar para volearlo de vuelta a la zona rival. Si Electrode toca el suelo en la zona rival, marcarás un tanto.
+Battle_Electrode_Announcement_Desc_007	Velocidad de desplazamiento[Grm:nbsp ]↑ y\nvelocidad de recuperación de PS[Grm:nbsp ]↑
+Battle_Electrode_Announcement_Desc_006	¡Tanto decisivo!
+Battle_Electrode_Announcement_Desc_005	Volea a Electrode
+Battle_Electrode_Announcement_Desc_004	Comenzar ronda
+Battle_Electrode_Announcement_Desc_003	¡El equipo rival ha marcado un tanto!
+Battle_Electrode_Announcement_Desc_002	¡Tu equipo ha marcado un tanto!
+Battle_Electrode_Announcement_Desc_001	¡Volea a Electrode para que toque el suelo en la zona rival!
+Battle_Electrode_Board_Desc_001	El primer equipo en marcar tres tantos gana.
+Battle_Electrode_Name_001	Voleibol con Electrode
+Pkm_Skill_Desc_23090_001	Ataca lanzando nata montada.
+System_Event_Title_Desc_23011_001	¡Si hay algún Pokémon de tipo Hada en tu equipo, <color=#ef348a>Tinkaton</color> usará potentes movimientos!
+OpsEvents_Event_Tab_23015_001	Misión temática: [Name:ItemName Idx="1" ]
+OpsEvents_Event_Desc_23041_001	1. Durante el evento, puedes recibir recompensas al hacerte con ciertas licencias Unite.\n\n2. Licencias Unite que forman parte del evento:\n{0}\n{1}\n{2}\n{3}\n{4}\n{5}\n{6}\n{7}\n{8}\n{9}\n{10}\n{11}\n{12}
+Pkm_Skill_Desc_21224_003	Aumenta la velocidad de desplazamiento temporalmente y la aumenta aún más cuando se desplaza en dirección a un Pokémon del equipo rival que sufra restricciones. Si inflige daño a un Pokémon del equipo rival con su siguiente ataque básico, roba y utiliza temporalmente parte de la Defensa y Defensa Especial de este. Además, al golpear a Pokémon del equipo rival, se reduce el tiempo de recarga de los ataques potenciados.
+Error_Code_22007_001	Alguien de tu equipo no ha confirmado los resultados de la temporada anterior. Se confirman en la antesala.
+OpsEvents_Event_Desc_22986_Common_001	Como [Name:PokemonName Idx="1" ], golpea a 2 o más Pokémon del equipo rival con Beso Drenaje {0}[Grm:nbsp ][Grm:Qty S="vez" P="veces" ]
+OpsEvents_Event_Desc_22979_Common_001	Como [Name:PokemonName Idx="1" ], golpea a dos Pokémon del equipo rival o más al mismo tiempo utilizando Martillo Colosal {0}[Grm:nbsp ][Grm:Qty S="vez" P="veces" ]
+Pkm_Skill_Desc_22562_001	Coloca una roseta de nata montada en la ubicación seleccionada, donde permanece activa durante un breve período de tiempo. Si un aliado la recoge, restablece algunos PS, aumenta su velocidad de desplazamiento y aumenta el medidor de dulzor del usuario. Cuando el medidor está lleno, la siguiente roseta de nata es mucho más dulce, restablece más PS y aumenta más la velocidad de desplazamiento del Pokémon que la recoja. Este movimiento puede acumular un máximo de {0} uso[Grm:Qty P="s" ].
+OpsEvents_Event_Desc_22985_Common_001	Como [Name:PokemonName Idx="1" ], golpea a Pokémon del equipo rival con Premonición o Premonición[Grm:nbsp ]+ para reducir el tiempo de recarga {0}[Grm:nbsp ][Grm:Qty S="vez" P="veces" ]
+System_Button_Desc_23498_001	Equipo de arriba
+System_Button_Desc_23499_001	Equipo de abajo
+System_Button_Desc_23496_001	Ajustes
+System_Button_Desc_23497_001	Prioridad de veto

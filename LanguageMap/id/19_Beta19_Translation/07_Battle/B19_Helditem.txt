@@ -1,0 +1,26 @@
+HeldItem_EffectDesc_MuscleBand_002	Ketika Serangan Dasar mengenai target, kerusakannya meningkat sebesar {1@SkillEffect1Para2%} dari sisa jumlah HP Pokémon lawan.
+HeldItem_EffectDesc_WiseGlasses_002	Serangan Kh. meningkat {1@SkillEffect1Para2%}.
+HeldItem_EffectDesc_FocusBand_002	Ketika HP sedang menurun, memulihkan {1@SkillEffect1Para2%} dari HP yang berkurang sampai saat itu setiap detik selama 3 detik.
+HeldItem_EffectDesc_Eos1_003	Ketika menggunakan Jurus UNITE, kerusakan yang disebabkan meningkat {1@SkillEffect1Para2%} untuk sesaat.
+HeldItem_EffectDesc_FloatStone_002	Ketika sedang tidak bertarung, Kecepatan Gerakan meningkat sebesar {1@SkillEffect1Para2%}.
+HeldItem_Effect_Desc_11725_003	Ketika menggunakan Jurus UNITE, memberikan efek perisai ke diri sendiri dan Pokémon teman di sekitar yang memiliki HP terendah sebesar {1@SkillEffect1Para5%} dari HP maks. diri sendiri 
+HeldItem_EffectDesc_10587_003	Mendapatkan efek perisai yang setara dengan {1@SkillEffect1Para5%} dari HP maksimum saat berusaha mencetak gol. Makin tinggi level diri sendiri, efek perisai pun menjadi lebih besar dan menjadi kebal terhadap gangguan saat mencetak gol selama efek perisai aktif.
+HeldItem_EffectDesc_Eos4_002	Ketika mencetak gol, HP maks. meningkat {1@SkillEffect1Para2}.
+HeldItem_EffectDesc_Eos5_002	Ketika mencetak gol, Serangan meningkat {1@SkillEffect1Para2}.
+HeldItem_EffectDesc_Eos5_SP_002	Ketika mencetak gol, Serangan Kh. meningkat {1@SkillEffect1Para2}.
+HeldItem_EffectDesc_Leftovers_002	Ketika sedang tidak bertarung, memulihkan HP sebesar {1@SkillEffect1Para2%} HP maks. setiap detik.
+HeldItem_Desc_ExpShare_002	Meningkatkan Poin Pengalaman sebesar {1@SkillEffect1Para2} per detik selama jumlah Poin Pengalaman diri sendiri terendah di dalam tim. Selain itu, jika rekan tim yang ada di dekatmu membuat KO Pokémon liar, Poin Pengalaman yang didapatkan rekan tim yang membuat KO menjadi sedikit lebih banyak.
+HeldItem_EffectDesc_AssaultVest_002	Ketika sedang tidak bertarung, mendapatkan efek perisai yang dapat meniadakan kerusakan Serangan Kh. sebesar {1@SkillEffect1Para5%} dari HP maks.
+HeldItem_EffectDesc_RockyHelmet_002	Ketika menerima sejumlah kerusakan tertentu, menyebabkan kerusakan ke Pokémon lawan di sekitar yang setara dengan {1@SkillEffect1Para5%} dari HP maks. Pokémon tersebut.
+HeldItem_ItemDesc_Upgrade_6384_002	Serangan Dasar setelah menggunakan jurus menyebabkan kerusakan tambahan {1@SkillEffect1Para2} atau lebih untuk satu kali. Makin tinggi Serangan, makin besar kerusakan tambahan yang disebabkan. Saat item ini dipegang oleh Pokémon serangan jarak dekat, kerusakan tambahan ini juga menurunkan Kecepatan Gerakan Pokémon lawan untuk sesaat.
+HeldItem_ItemDesc_Upgrade_6385_002	Menyebabkan kerusakan tambahan {1@SkillEffect1Para2} atau lebih satu kali saat jurus mengenai target. Makin tinggi Serangan Kh,, makin besar kerusakan tambahan yang disebabkan.
+HeldItem_ItemDesc_Upgrade_6386_002	Ketika menerima kerusakan, Serangan diri sendiri meningkat {1@SkillEffect1Para2%} atau lebih untuk sesaat. Kenaikan Serangan terus bertambah seiring dengan frekuensi kerusakan yang diterima.
+Battle_HeldItem_Desc_14493_002	Saat memberikan efek pemulihan dan perisai ke Pokémon teman selain diri sendiri, efek pemulihan meningkat {1@SkillEffect1Para2%} dan efek perisai meningkat {1@SkillEffect2Para2%}.
+Pkm_Skill_Desc_13692_002	Setelah melakukan Serangan Dasar sebanyak tiga kali, Kecepatan Serangan Dasar meningkat {1@SkillEffect1Para2%} untuk sesaat.
+Pkm_Skill_Desc_13693_002	Saat menyebabkan kerusakan dengan Serangan Dasar bertipe Serangan, memulihkan HP sejumlah {1@SkillEffect1Para2%} dari kerusakan yang disebabkan.
+Battle_HeldItem_Desc_14492_002	Kerusakan yang disebabkan serangan bertipe Serangan Kh. mengabaikan {@SkillEffect1Para2%} Pertahanan Kh. Pokémon lawan.
+Battle_HeldItem_Level_Up_Desc_15393_002	Saat menyebabkan kerusakan bertipe Serangan pada Pokémon lawan, menurunkan efek pemulihan HP Pokémon lawan sebesar {1@SkillEffect1Para2%} untuk sesaat.\nSaat menyebabkan kerusakan dengan Serangan Dasar bertipe Serangan pada Pokémon lawan, durasi penurunan efek pemulihan HP diperpanjang.
+Battle_HeldItem_Level_Up_Desc_15394_002	Saat menyebabkan kerusakan bertipe Serangan Kh. pada Pokémon lawan, menurunkan efek pemulihan HP Pokémon lawan sebesar {1@SkillEffect1Para2%} untuk sesaat.\nSaat menyebabkan kerusakan dengan Serangan Dasar bertipe Serangan Kh. pada Pokémon lawan, durasi penurunan efek pemulihan HP diperpanjang.
+HeldItem_EffectDesc_ShellBell_002	Memulihkan HP diri sendiri sebesar {1@SkillEffect1Para2} atau lebih saat jurus mengenai target. Makin tinggi Serangan Kh., makin banyak jumlah HP yang pulih.
+Battle_Item_Desc_22251_002	Serangan akan naik {1@SkillEffect1Para2%} ketika kamu membuat KO Pokémon tim lawan. Naik setengahnya ketika kamu membantu membuat KO Pokémon tim lawan.
+Battle_Item_Desc_22253_002	Serangan Kh. akan naik {1@SkillEffect1Para2%} ketika kamu membuat KO Pokémon tim lawan. Naik setengahnya ketika kamu membantu membuat KO Pokémon tim lawan.

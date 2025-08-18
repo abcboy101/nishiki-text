@@ -1,0 +1,26 @@
+HeldItem_EffectDesc_MuscleBand_002	Al acertar con un ataque básico, inflige daño adicional equivalente al {1@SkillEffect1Para2%} de los PS restantes del Pokémon rival.
+HeldItem_EffectDesc_WiseGlasses_002	Aumentan el Ataque Especial un {1@SkillEffect1Para2%}.
+HeldItem_EffectDesc_FocusBand_002	Cuando quedan pocos PS, restablece durante tres segundos un {1@SkillEffect1Para2%} por segundo de los PS que se han perdido.
+HeldItem_EffectDesc_Eos1_003	Aumenta temporalmente el daño infligido un {1@SkillEffect1Para2%} al usar el movimiento Unite.
+HeldItem_EffectDesc_FloatStone_002	Aumenta la velocidad de desplazamiento un {1@SkillEffect1Para2%} al no estar en combate.
+HeldItem_Effect_Desc_11725_003	Al usar el movimiento Unite, otorga a tu Pokémon y al aliado cercano que menos PS tenga un escudo equivalente al {1@SkillEffect1Para5%} de los PS máximos del portador.
+HeldItem_EffectDesc_10587_003	Otorga un escudo equivalente al {1@SkillEffect1Para5%} de los PS máximos al intentar marcar tantos, que serán imbloqueables mientras el escudo esté activo. Cuanto mayor sea el nivel del Pokémon, más resistente será el escudo.
+HeldItem_EffectDesc_Eos4_002	Aumenta los PS máximos en {1@SkillEffect1Para2} al marcar tantos.
+HeldItem_EffectDesc_Eos5_002	Aumentan el Ataque en {1@SkillEffect1Para2} al marcar un tanto.
+HeldItem_EffectDesc_Eos5_SP_002	Aumentan el Ataque Especial en {1@SkillEffect1Para2} al marcar un tanto.
+HeldItem_EffectDesc_Leftovers_002	Restablecen un {1@SkillEffect1Para2%} de los PS máximos por segundo al no estar en combate.
+HeldItem_Desc_ExpShare_002	Si se tiene la experiencia más baja del equipo, proporciona {1@SkillEffect1Para2} puntos de experiencia extra por segundo. También aporta algo de experiencia extra a los aliados cercanos que derroten Pokémon salvajes.
+HeldItem_EffectDesc_AssaultVest_002	Al no estar en combate, otorga un escudo contra Ataques Especiales equivalente al {1@SkillEffect1Para5%} de los PS máximos.
+HeldItem_EffectDesc_RockyHelmet_002	Inflige a los Pokémon rivales cercanos un daño equivalente al {1@SkillEffect1Para5%} de los PS máximos de cada uno cuando se recibe cierta cantidad de daño.
+HeldItem_ItemDesc_Upgrade_6384_002	Tras usar un movimiento, aumenta el daño infligido con el siguiente ataque básico en {1@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque de tu Pokémon, más lo incrementará. Si la lleva un Pokémon que utiliza ataques básicos de corto alcance, también reduce temporalmente la velocidad de desplazamiento de los rivales al infligir el daño adicional.
+HeldItem_ItemDesc_Upgrade_6385_002	Aumenta el daño infligido con movimientos en {1@SkillEffect1Para2} o más. Cuanto mayor sea el Ataque Especial, más lo incrementará.
+HeldItem_ItemDesc_Upgrade_6386_002	Aumenta temporalmente el Ataque un {1@SkillEffect1Para2%} o más al recibir daño. Cuantas más veces se reciba daño, más se incrementará el Ataque.
+Battle_HeldItem_Desc_14493_002	Potencia los efectos curativos en un {1@SkillEffect1Para2%} y los escudos en un {1@SkillEffect2Para2%} al usarlos en los aliados.
+Pkm_Skill_Desc_13692_002	Aumenta temporalmente la velocidad de ataque un {1@SkillEffect1Para2%} tras el tercer ataque básico.
+Pkm_Skill_Desc_13693_002	Recupera una cantidad de PS equivalente al {1@SkillEffect1Para2%} del daño infligido con los ataques básicos de Ataque.
+Battle_HeldItem_Desc_14492_002	Hace que el daño infligido por Ataques Especiales ignore la Defensa Especial de los Pokémon rivales en un {1@SkillEffect1Para2%}.
+Battle_HeldItem_Level_Up_Desc_15393_002	Si inflige daño de Ataque a un Pokémon rival, reduce temporalmente los efectos de recuperación de PS en un {1@SkillEffect1Para2%}. Si inflige daño de Ataque con ataques básicos, reduce los efectos de recuperación de PS durante más tiempo.
+Battle_HeldItem_Level_Up_Desc_15394_002	Si inflige daño de Ataque Especial a un Pokémon rival, reduce temporalmente los efectos de recuperación de PS en un {1@SkillEffect1Para2%}. Si inflige daño de Ataque Especial con ataques básicos, reduce los efectos de recuperación de PS durante más tiempo.
+HeldItem_EffectDesc_ShellBell_002	Restablece un mínimo de {1@SkillEffect1Para2} PS al acertar con un movimiento. Cuanto mayor sea el Ataque Especial, más PS restablecerá.
+Battle_Item_Desc_22251_002	Aumenta el Ataque un {1@SkillEffect1Para2%} al derrotar a un Pokémon del equipo rival, y la mitad de ese porcentaje al conseguir una asistencia.
+Battle_Item_Desc_22253_002	Aumenta el Ataque Especial un {1@SkillEffect1Para2%} al derrotar a un Pokémon del equipo rival, y la mitad de ese porcentaje al conseguir una asistencia.

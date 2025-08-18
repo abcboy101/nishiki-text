@@ -1,0 +1,35 @@
+OpsEvents_Event_Name_23023_001	Tea Party
+OpsEvents_Event_Title_23140_001	You can participate in Fairy Festival to obtain fabulous rewards!
+OpsEvents_Event_Title_23139_001	Fairy Festival underway!
+OpsEvents_Event_Desc_23138_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] that include a Fairy-type Pokémon on either team
+OpsEvents_Event_Desc_23137_001	Knock out opposing Pokémon as a Fairy-type Pokémon a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Event_Desc_23136_001	Score a total of {0} points as Fairy-type Pokémon
+OpsEvents_Event_Desc_23135_001	Participate in Panic Parade as a Fairy-type Pokémon {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Event_Desc_23134_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] as Fairy-type Pokémon
+OpsEvents_Banner_Title_23119_001	New Battle Pass Now Available!
+OpsEvents_Event_Tips_23114_001	Number of Opened Treasure Chests (Grade 4): <color=#fff837>{0}</color>
+Battle_Electrode_Guide_002	Volleying Electrode back toward the opposing team’s side will restore some of your Pokémon’s HP. You can also attack, hinder, or obstruct opposing Pokémon to prevent them from volleying Electrode themselves.
+Battle_Electrode_Guide_001	Once Electrode flies into your team’s side, stand where it is falling to send it flying back toward the opposing team’s side. You’ll score a point whenever Electrode hits the ground on the opposing team’s side.
+Battle_Electrode_Announcement_Desc_007	Movement speed and HP recovery speed increased.
+Battle_Electrode_Announcement_Desc_006	Match point!
+Battle_Electrode_Announcement_Desc_005	Volley Electrode back
+Battle_Electrode_Announcement_Desc_004	Begin Round
+Battle_Electrode_Announcement_Desc_003	The opposing team scored!
+Battle_Electrode_Announcement_Desc_002	Your team scored!
+Battle_Electrode_Announcement_Desc_001	Volley Electrode back, and make it hit the ground on the opposing team’s side!
+Battle_Electrode_Board_Desc_001	The first to score three points wins
+Battle_Electrode_Name_001	Electrode Volleyball
+Pkm_Skill_Desc_23090_001	Attacks by throwing whipped cream.
+System_Event_Title_Desc_23011_001	If you have Fairy-type Pokémon on your team, <color=#ef348a>Tinkaton</color> will bust out some powerful moves!
+OpsEvents_Event_Tab_23015_001	[Name:ItemName Idx="1" ]-Themed Mission
+OpsEvents_Event_Desc_23041_001	1. During the event, you can obtain special rewards by collecting specific Unite licenses.\n\n2. Unite licenses included in this event:\n{0}\n{1}\n{2}\n{3}\n{4}\n{5}\n{6}\n{7}\n{8}\n{9}\n{10}\n{11}\n{12}
+Pkm_Skill_Desc_21224_003	Increases the user’s movement speed for a short time.\nWhen the user is moving toward a hindered Pokémon from the opposing team, its movement speed is further increased.\nAlso, when the user deals damage to Pokémon from the opposing team with its next basic attack, the user steals and uses a portion of the Pokémon’s Defense and Sp. Def for a short time.\nIf this move hits Pokémon from the opposing team, the cooldown of the user’s boosted basic attacks is reduced for a short time.
+Error_Code_22007_001	You have a teammate who has not confirmed the previous season’s results, which need to be confirmed in the lobby.
+OpsEvents_Event_Desc_22986_Common_001	Hit two or more Pokémon from the opposing team with [Name:PokemonName Idx="1" ]’s Draining Kiss ({0} [Grm:Qty S="time" P="times" ] total)
+OpsEvents_Event_Desc_22979_Common_001	Hit two or more Pokémon from the opposing team at the same time with [Name:PokemonName Idx="1" ]’s Gigaton Hammer ({0} [Grm:Qty S="time" P="times" ] total)
+Pkm_Skill_Desc_22562_001	Has the user place a dollop of whipped cream at the designated location.\nThe dollop stays at that location for a short time. When an ally Pokémon picks up the dollop, their HP is restored, their movement speed increases, and the user’s sweet gauge increases.\nWhen the user’s sweet gauge is full, the next dollop becomes sweeter, restoring more HP and increasing movement speed even more.\nA maximum of {0} [Grm:Qty S="use" P="uses" ] can be kept in reserve for this move.
+OpsEvents_Event_Desc_22985_Common_001	Hit Pokémon from the opposing team with [Name:PokemonName Idx="1" ]’s Future Sight or Future Sight+ to reduce the move’s cooldown {0} [Grm:Qty S="time" P="times" ]
+System_Button_Desc_23498_001	Top Team
+System_Button_Desc_23499_001	Bottom Team
+System_Button_Desc_23496_001	Settings
+System_Button_Desc_23497_001	Draft Pick Priority Team

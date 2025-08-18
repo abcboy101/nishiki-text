@@ -1,0 +1,35 @@
+OpsEvents_Event_Name_23023_001	Festa do Chá 
+OpsEvents_Event_Title_23140_001	Você pode participar do Festival das Fadas e obter recompensas incríveis!
+OpsEvents_Event_Title_23139_001	Começou o Festival das Fadas!
+OpsEvents_Event_Desc_23138_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] que incluam Pokémon de tipo Fada em uma das equipes
+OpsEvents_Event_Desc_23137_001	Nocauteie Pokémon oponentes como Pokémon de tipo Fada {0} [Grm:Qty S="vez" P="vezes" ] no total
+OpsEvents_Event_Desc_23136_001	Marque um total de {0} pontos como Pokémon de tipo Fada
+OpsEvents_Event_Desc_23135_001	Participe da Marcha Maluca como Pokémon de tipo Fada {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_Event_Desc_23134_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] como Pokémon de tipo Fada
+OpsEvents_Banner_Title_23119_001	Novo Passe de Batalha já disponível!
+OpsEvents_Event_Tips_23114_001	Número de Baús de Tesouro (Grau 4) abertos: <color=#fff837>{0}</color>
+Battle_Electrode_Guide_002	Devolver Electrode para o lado da equipe oponente recuperará parte do PS do seu Pokémon. Você poderá ainda atacar, causar interferências ou obstruir Pokémon oponentes para impedir que eles devolvam Electrode.
+Battle_Electrode_Guide_001	Assim que Electrode voar para dentro da área da sua equipe, fique onde ele estiver caindo para mandá-lo de volta para o lado da equipe oponente. Você marcará um ponto sempre que Electrode acertar o chão no lado da equipe oponente.
+Battle_Electrode_Announcement_Desc_007	Aumento na velocidade de movimento e na velocidade de recuperação de PS.
+Battle_Electrode_Announcement_Desc_006	Ponto decisivo!
+Battle_Electrode_Announcement_Desc_005	Devolva Electrode
+Battle_Electrode_Announcement_Desc_004	Começar rodada
+Battle_Electrode_Announcement_Desc_003	Ponto da equipe oponente!
+Battle_Electrode_Announcement_Desc_002	Ponto da sua equipe!
+Battle_Electrode_Announcement_Desc_001	Devolva Electrode e faça com que ele acerte o chão na área da equipe oponente!
+Battle_Electrode_Board_Desc_001	Vence quem marcar três pontos primeiro
+Battle_Electrode_Name_001	Vôlei de Electrode
+Pkm_Skill_Desc_23090_001	Ataca lançando chantili.
+System_Event_Title_Desc_23011_001	Se você tiver Pokémon de tipo Fada na sua equipe, <color=#ef348a>Tinkaton</color> usará movimentos poderosos!
+OpsEvents_Event_Tab_23015_001	Missão Temática: [Name:ItemName Idx="1" ]
+OpsEvents_Event_Desc_23041_001	1. Durante o evento, você pode obter recompensas especiais ao colecionar Licenças Unite específicas.\n\n2. Licenças Unite inclusas neste evento:\n{0}\n{1}\n{2}\n{3}\n{4}\n{5}\n{6}\n{7}\n{8}\n{9}\n{10}\n{11}\n{12}
+Pkm_Skill_Desc_21224_003	Aumenta a velocidade de movimento do usuário por um curto período.\nA velocidade de movimento do usuário aumenta ainda mais quando ele estiver se movendo na direção de um Pokémon da equipe oponente afetado por interferências.\nAlém disso, quando o usuário causar dano a Pokémon oponentes com seu próximo ataque básico, o usuário rouba e usa uma porção da Defesa e da Defesa Especial dos Pokémon atacados, por um curto período.\nSe este movimento acertar os Pokémon da equipe oponente, a recarga dos ataques básicos potenciados do usuário é reduzida por um curto período.
+Error_Code_22007_001	Uma pessoa na sua equipe não confirmou os resultados da temporada anterior. Isso precisa ser feito no Lobby.
+OpsEvents_Event_Desc_22986_Common_001	Acerte dois ou mais Pokémon da equipe oponente com Beijo Drenante de [Name:PokemonName Idx="1" ] ({0} [Grm:Qty S="vez" P="vezes" ] no total)
+OpsEvents_Event_Desc_22979_Common_001	Acerte dois ou mais Pokémon da equipe oponente ao mesmo tempo com Martelo Gigatônico de [Name:PokemonName Idx="1" ] ({0} [Grm:Qty S="vez" P="vezes" ] no total)
+Pkm_Skill_Desc_22562_001	O usuário coloca uma gotinha de chantili no local designado.\nA gotinha fica nesse local por um curto período. Quando um Pokémon aliado pega a gotinha, os PS dele são restaurados, a velocidade de movimento dele aumenta e o medidor de doce do usuário aumenta.\nQuando o medidor de doce do usuário estiver cheio, a gotinha seguinte fica mais doce, recuperando mais PS e aumentando ainda mais a velocidade de movimento.\nUm máximo de {0} [Grm:Qty S="uso" P="usos" ] pode ser mantido em reserva para este movimento.
+OpsEvents_Event_Desc_22985_Common_001	Acerte Pokémon da equipe oponente com Visão do Futuro ou Visão do Futuro+ de [Name:PokemonName Idx="1" ] para reduzir a recarga do movimento {0} [Grm:Qty S="vez" P="vezes" ]
+System_Button_Desc_23498_001	Equipe de cima
+System_Button_Desc_23499_001	Equipe de baixo
+System_Button_Desc_23496_001	Configurações
+System_Button_Desc_23497_001	Equipe prioritária na Seleção Preliminar

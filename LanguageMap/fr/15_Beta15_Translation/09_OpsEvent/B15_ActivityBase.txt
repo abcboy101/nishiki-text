@@ -93,7 +93,7 @@ OpsEvents_Event_Tips_20183_001	Pass d'évènement CMP 2024
 OpsEvents_Event_Tips_20184_001	Pass d'évènement CMP 2024
 OpsEvents_Event_Tips_20185_001	Missions du Pass d'évènement
 OpsEvents_Event_Tips_20186_001	Regarder les CMP 2024 {0} fois
-OpsEvents_Item_Decs_20204_001	Vous pouvez choisir {0} permis temporaire[Grm:Qty P="s" ] de {1} jour[Grm:Qty P="s" Idx="1" ] pour le Pokémon de votre choix parmi les suivants[Grm:nbsp ]:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
+OpsEvents_Item_Decs_20204_001	Vous pouvez choisir {0} permis temporaire[Grm:Qty P="s" ] de {1} jour[Grm:Qty P="s" Idx="1" ] pour le[Grm:Qty P="s" ] Pokémon de votre choix parmi les suivants[Grm:nbsp ]:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]
 OpsEvents_Item_Decs_20206_001	Vous pouvez choisir {0} Holo-costume[Grm:Qty P="s" ] temporaire[Grm:Qty P="s" ] de {1} jour[Grm:Qty P="s" Idx="1" ] au choix parmi les suivants[Grm:nbsp ]:\n[Name:ItemName Idx="1" ][Grm:nbsp ]: [Name:PokemonName Idx="2" ]\n[Name:ItemName Idx="3" ][Grm:nbsp ]: [Name:PokemonName Idx="4" ]\n[Name:ItemName Idx="5" ][Grm:nbsp ]: [Name:PokemonName Idx="6" ]\n[Name:ItemName Idx="7" ][Grm:nbsp ]: [Name:PokemonName Idx="8" ]\n[Name:ItemName Idx="9" ][Grm:nbsp ]: [Name:PokemonName Idx="10" ]
 OpsEvents_Events_Tips_20207_001	(Pass d'évènement premium)
 OpsEvents_Events_Tips_20208_001	(points de Pass d'évènement)
@@ -111,8 +111,8 @@ System_Subscription_Outlook_Desc_20324_001	Début d'une nouvelle saison
 System_Subscription_Outlook_Desc_20325_001	Bonus de connexion en cours
 System_Subscription_Outlook_Desc_20326_001	Évènement défi en cours
 System_Subscription_Outlook_Desc_20327_001	Nouvel arrivage maintenant disponible
-Pkm_Skill_Effect_Name_20331_Common_001	Effet spécial\n[Name:PokemonName Idx="1" ] seigneur ténébreux - capacité {0}
-Pkm_Skill_Effect_Name_20332_Common_001	Effet standard\n[Name:PokemonName Idx="1" ] seigneur ténébreux - capacité {0}
+Pkm_Skill_Effect_Name_20331_Common_001	Effet spécial\n[Name:PokemonName Idx="1" ] seigneur ténébreux[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_Name_20332_Common_001	Effet standard\n[Name:PokemonName Idx="1" ] seigneur ténébreux[Grm:nbsp ]: capacité {0}
 OpsEvents_Banner_Title_20333_001	Le Week-end Pokémon[Grm:nbsp ]UNITE aura lieu du 03/08/2024 au 04/08/2024[Grm:nbsp ]!
 OpsEvents_Banner_Title_20334_001	Le Week-end Pokémon[Grm:nbsp ]UNITE aura lieu du 07/09/2024 au 08/09/2024[Grm:nbsp ]!
 OpsEvents_Banner_Title_20335_001	Vous pouvez utiliser un bon pour obtenir des objets en réduction[Grm:nbsp ]!

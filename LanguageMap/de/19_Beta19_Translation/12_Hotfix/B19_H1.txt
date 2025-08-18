@@ -1,0 +1,30 @@
+Pkm_Skill_Desc_13996_002	Wenn du das Icon zum Punkten gedrückt hältst, wird das Schwert des Pokémon mit dieser Fähigkeit mit Aeos-Energie aufgeladen und seine Standardangriffe werden für kurze Zeit zu verstärkten Angriffen. Außerdem kann das Pokémon während der Wirkungsdauer ein Mal eine verstärkte Version einer seiner Attacken ausführen.\nJe länger das Icon zum Punkten gedrückt gehalten wird, desto mehr Aeos-Energie wird auf das Schwert übertragen, wodurch die Wirkungsdauer des Verstärkungseffekts auf Standardangriffe und Attacken verlängert wird.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.\nVerstärkte Angriffe haben eine größere Wirkungsfläche und fügen zusätzlichen Schaden zu. Die Höhe dieses Schadens steht in einem proportionalen Verhältnis zu den KP des gegnerischen Pokémon.
+Pkm_Skill_Desc_23209_001	Zauberschein: Das Bewegungstempo wird erhöht.
+Pkm_Skill_Desc_22282_002	Konfusion: Das Bewegungstempo wird erhöht.
+OpsSystem_Suit_Name_23123_Common_001	Streetwear-Outfit ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_23124_Common_001	Farbige Streetwear-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_23125_Common_001	Streetwear-Set ([Name:PokemonName Idx="1" ])
+OpsSystem_Avatar_Name_23127_Common_001	Pyjama ([Name:PokemonName Idx="1" ])
+OpsSystem_Suit_Name_23129_001	Rangkampf-Set (Saison 30)
+OpsSystem_Suit_Name_23130_001	Rangkampf-Kopfbedeckung (Saison 30)
+OpsSystem_Suit_Name_23131_001	Rangkampf-Outfit (Saison 30)
+OpsSystem_Suit_Name_23132_001	Rangkampf-Handschuhe (Saison 30)
+OpsSystem_Suit_Name_23133_001	Rangkampf-Schuhe (Saison 30)
+OpsSystem_Item_Name_23155_Common_001	In der Pyjama-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Trainer_Photo_Name_23179_001	Sticker (Streetwear)
+Trainer_Photo_Name_23180_001	Hintergrund (Streetwear)
+Trainer_Photo_Name_23181_001	Rahmen (Streetwear)
+Pkm_TalentDes_1_Snorlax_003	Erhöht das Bewegungstempo des Pokémon, wenn es sich in Richtung von Beeren oder Essen bewegt.
+Pkm_Skill_Desc_23195_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der gegnerischen Pokémon zusätzlichen Schaden zufügt und sie für kurze Zeit paralysiert.
+Pkm_Skill_Desc_22561_001	Der Anwender sendet seine liebliche Stimme in die ausgewählte Richtung, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird. Zudem werden ihr Angriff und Spezial-Angriff verringert und die Süßeleiste des Anwenders füllt sich.
+Pkm_Skill_Desc_22567_001	Der Anwender kreiert einen riesigen Kuchen und platziert sich auf diesem. Außerdem erhält er einen Schild.\nVon seinem Platz auf dem Kuchen teilt er Schlagsahne an verbündete Pokémon im Umkreis aus.\nBei verbündeten Pokémon, die Schlagsahne erhalten, werden KP wiederhergestellt. Zudem werden ihre maximalen KP für kurze Zeit erhöht.\nDiese Unite-Attacke endet, wenn der Anwender seinen Schild verliert.
+OpsEvents_Help_Tips_23200_001	Das Holowear-Effektspray für {0} ist jetzt freigeschaltet. Du kannst es im Holowear-Sammelbonus-Menü finden.
+Pkm_Skill_Desc_21274_002	Agilität: Das Bewegungstempo wird erhöht.
+OpsEvents_Item_Desc_23206_Common_001	Du kannst {0} [Grm:Qty S="Leihlizenz" P="Leihlizenzen" ] ({1} [Grm:Qty S="Tag" P="Tage" Idx="1" ]) für [Grm:Qty S="ein Pokémon" P="Pokémon" ] deiner Wahl aus der folgenden Liste erhalten:\n[Name:PokemonName Idx="1" ]\n[Name:PokemonName Idx="2" ]\n[Name:PokemonName Idx="3" ]\n[Name:PokemonName Idx="4" ]\n[Name:PokemonName Idx="5" ]\n[Name:PokemonName Idx="6" ]\n[Name:PokemonName Idx="7" ]\n[Name:PokemonName Idx="8" ]\n[Name:PokemonName Idx="9" ]\n[Name:PokemonName Idx="10" ]
+OpsEvents_Item_Desc_23207_001	Leihlizenz-Box ({0} [Grm:Qty S="Tag" P="Tage" ]) zum vierjährigen Jubiläum
+OpsEvents_Item_Rewards_23177_001	Kann durch das Abschließen der [Name:ItemName Idx="1" ] erhalten werden. Verdiene eine vorgegebene Anzahl, um Belohnungen zu erhalten.
+Pkm_Skill_Desc_20535_002	Erleidet das Pokémon mit dieser Fähigkeit auf Spezial-Angriffen basierten Schaden durch ein Pokémon des gegnerischen Teams, wird der erlittene Schaden für kurze Zeit verringert. Außerdem fügt der nächste Standardangriff des Pokémon zusätzlichen Schaden zu.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+Pkm_Skill_Desc_22563_002	Der Anwender verströmt einen süßen Duft an der ausgewählten Stelle, der gegnerischen Pokémon Schaden zufügt und einen verlangsamenden Effekt auf sie anwendet.\nFür kurze Zeit verbleibt ein Duftkreis, der gegnerischen Pokémon, die ihn berühren, Schaden zufügt. Zudem wird ein verlangsamender Effekt auf sie angewandt und die Süßeleiste des Anwenders füllt sich.
+OpsSystem_Suit_Name_23126_Common_001	Streetwear ([Name:PokemonName Idx="1" ])
+OpsSystem_Item_Name_23154_Common_001	In der Streetwear-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+OpsEvents_Avatar_Title_23776_001	Streetwear

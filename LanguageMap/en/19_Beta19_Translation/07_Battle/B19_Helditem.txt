@@ -1,0 +1,26 @@
+HeldItem_EffectDesc_MuscleBand_002	When basic attacks hit, the damage is increased by {1@SkillEffect1Para2%} of the opposing Pokémon’s remaining HP.
+HeldItem_EffectDesc_WiseGlasses_002	Increases Sp. Atk by {1@SkillEffect1Para2%}.
+HeldItem_EffectDesc_FocusBand_002	When the Pokémon drops to low HP, then each second for three seconds, it recovers {1@SkillEffect1Para2%} of the HP it had lost.
+HeldItem_EffectDesc_Eos1_003	After the Pokémon uses its Unite Move, the damage the Pokémon deals is increased by {1@SkillEffect1Para2%} for a short time.
+HeldItem_EffectDesc_FloatStone_002	Increases movement speed by {1@SkillEffect1Para2%} when the Pokémon is not in combat.
+HeldItem_Effect_Desc_11725_003	When the Pokémon uses its Unite Move, that Pokémon and the nearby ally Pokémon with the lowest HP are each granted a shield equal to {1@SkillEffect1Para5%} of the holder’s max HP.
+HeldItem_EffectDesc_10587_003	While the Pokémon is attempting to score a goal, it is granted a shield equal to {1@SkillEffect1Para5%} of its max HP. The higher the Pokémon’s level, the stronger the shield will be. The Pokémon’s goals cannot be interrupted while it is shielded.
+HeldItem_EffectDesc_Eos4_002	When the Pokémon scores a goal, its max HP increases by {1@SkillEffect1Para2}.
+HeldItem_EffectDesc_Eos5_002	When the Pokémon scores a goal, its Attack increases by {1@SkillEffect1Para2}.
+HeldItem_EffectDesc_Eos5_SP_002	When the Pokémon scores a goal, its Sp. Atk increases by {1@SkillEffect1Para2}.
+HeldItem_EffectDesc_Leftovers_002	When the Pokémon is not in combat, it recovers {1@SkillEffect1Para2%} of its max HP every second.
+HeldItem_Desc_ExpShare_002	While the Pokémon has the fewest Exp. Points on its team, it gains {1@SkillEffect1Para2} more Exp. Points per second. In addition, when a nearby teammate defeats a wild Pokémon, that teammate gains slightly more Exp. Points.
+HeldItem_EffectDesc_AssaultVest_002	When the Pokémon is not in combat, it is granted a shield that nullifies Sp. Atk damage equal to {1@SkillEffect1Para5%} of its max HP.
+HeldItem_EffectDesc_RockyHelmet_002	When the Pokémon receives a certain amount of damage, damage is dealt to nearby opposing Pokémon equal to {1@SkillEffect1Para5%} of those Pokémon’s max HP.
+HeldItem_ItemDesc_Upgrade_6384_002	After the Pokémon uses a move, a minimum of {1@SkillEffect1Para2} damage is added to its next basic attack. The higher the Pokémon’s Attack is, the more this additional damage is increased. When this item is held by a Melee Pokémon, this additional damage also decreases the movement speed of opposing Pokémon for a short time.
+HeldItem_ItemDesc_Upgrade_6385_002	Adds a minimum of {1@SkillEffect1Para2} damage to moves when they hit. The higher the Pokémon’s Sp. Atk is, the more this additional damage is increased.
+HeldItem_ItemDesc_Upgrade_6386_002	Increases the Pokémon’s Attack for a short time by a minimum of {1@SkillEffect1Para2%} when the Pokémon receives damage. This increase grows larger the more times damage is received.
+Battle_HeldItem_Desc_14493_002	Increases recovery effect by {1@SkillEffect1Para2%} and shield effect by {1@SkillEffect2Para2%} when they’re granted to ally Pokémon.
+Pkm_Skill_Desc_13692_002	Increases your Pokémon’s basic attack speed by {1@SkillEffect1Para2%} for a short time after three basic attacks.
+Pkm_Skill_Desc_13693_002	Restores HP equal to {1@SkillEffect1Para2%} of damage dealt with Attack-based basic attacks.
+Battle_HeldItem_Desc_14492_002	Makes damage dealt by your Pokémon’s Sp. Atk attacks ignore {1@SkillEffect1Para2%} of opposing Pokémon’s Sp. Def.
+Battle_HeldItem_Level_Up_Desc_15393_002	When Attack-based damage is dealt to opposing Pokémon, their HP recovery effect is weakened by {1@SkillEffect1Para2%} for a short time. \nThe HP recovery effect is weakened for longer when dealing damage to opposing Pokémon with Attack-based basic attacks.
+Battle_HeldItem_Level_Up_Desc_15394_002	When Sp. Atk-based damage is dealt to opposing Pokémon, their HP recovery effect is weakened by {1@SkillEffect1Para2%} for a short time. \nThe HP recovery effect is weakened for longer when dealing damage to opposing Pokémon with Sp. Atk-based basic attacks.
+HeldItem_EffectDesc_ShellBell_002	When the Pokémon hits with a move, it recovers a minimum of {1@SkillEffect1Para2} HP. The higher the Pokémon’s Sp. Atk, the more HP it recovers.
+Battle_Item_Desc_22251_002	Increases your Attack by {1@SkillEffect1Para2%} when you knock out a Pokémon from the opposing team. Increases by half when you assist in knocking out a Pokémon from the opposing team.
+Battle_Item_Desc_22253_002	Increases your Sp. Atk by {1@SkillEffect1Para2%} when you knock out a Pokémon from the opposing team. Increases by half when you assist in knocking out a Pokémon from the opposing team.

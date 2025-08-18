@@ -1,0 +1,35 @@
+OpsEvents_Event_Name_23023_001	Pause goûter
+OpsEvents_Event_Title_23140_001	Vous pouvez participer au festival féerique pour obtenir d'incroyables récompenses[Grm:nbsp ]!
+OpsEvents_Event_Title_23139_001	Festival féerique en cours[Grm:nbsp ]!
+OpsEvents_Event_Desc_23138_001	Lancer {0} partie[Grm:Qty P="s" ] incluant un Pokémon de type Fée dans l'une des deux équipes
+OpsEvents_Event_Desc_23137_001	Mettre K.O. des Pokémon de l'équipe adverse {0} fois avec un Pokémon de type Fée
+OpsEvents_Event_Desc_23136_001	Marquer un total de {0} points avec un Pokémon de type Fée
+OpsEvents_Event_Desc_23135_001	Lancer {0} partie[Grm:Qty P="s" ] Défense drastique avec un Pokémon de type Fée
+OpsEvents_Event_Desc_23134_001	Lancer {0} partie[Grm:Qty P="s" ] avec un Pokémon de type Fée
+OpsEvents_Banner_Title_23119_001	Nouveau Pass de combat disponible[Grm:nbsp ]!
+OpsEvents_Event_Tips_23114_001	Coffres au trésor (grade 4) ouverts[Grm:nbsp ]: <color=#fff837>{0}</color>
+Battle_Electrode_Guide_002	Récupérez quelques PV pour votre Pokémon en renvoyant Électrode vers la zone de l'équipe adverse. Vous pouvez également attaquer ou gêner les Pokémon adverses avec des contrôles de foule pour les empêcher de renvoyer Électrode vers vous.
+Battle_Electrode_Guide_001	Quand Électrode est envoyé dans votre zone, placez-vous à l'endroit où il va atterrir pour le renvoyer dans la zone de l'équipe adverse. Vous gagnerez un point si Électrode touche le sol de la zone de l'équipe adverse.
+Battle_Electrode_Announcement_Desc_007	Vitesse de déplacement et vitesse de régénération des PV augmentées.
+Battle_Electrode_Announcement_Desc_006	Balle de match[Grm:nbsp ]!
+Battle_Electrode_Announcement_Desc_005	Renvoyer Électrode
+Battle_Electrode_Announcement_Desc_004	Début du tour
+Battle_Electrode_Announcement_Desc_003	L'équipe adverse a marqué[Grm:nbsp ]!
+Battle_Electrode_Announcement_Desc_002	Votre équipe a marqué[Grm:nbsp ]!
+Battle_Electrode_Announcement_Desc_001	Renvoyez Électrode, et assurez-vous qu'il touche le sol dans la zone de l'équipe adverse[Grm:nbsp ]!
+Battle_Electrode_Board_Desc_001	La première équipe à marquer 3 points gagne.
+Battle_Electrode_Name_001	Volley-ball avec Électrode
+Pkm_Skill_Desc_23090_001	Le lanceur attaque en envoyant de la crème fouettée.
+System_Event_Title_Desc_23011_001	Si vous avez des Pokémon de type Fée dans votre équipe, <color=#ef348a>Forgelina</color> utilisera de puissantes capacités[Grm:nbsp ]!
+OpsEvents_Event_Tab_23015_001	Missions sur le thème[Grm:nbsp ]: [Name:ItemName Idx="1" ]
+OpsEvents_Event_Desc_23041_001	1. Pendant la durée de l'évènement, vous pouvez obtenir des récompenses spéciales en rassemblant les permis Unité indiqués.\n\n2. Les permis Unité qui font partie de cet évènement sont les suivants[Grm:nbsp ]:\n{0}\n{1}\n{2}\n{3}\n{4}\n{5}\n{6}\n{7}\n{8}\n{9}\n{10}\n{11}\n{12}
+Pkm_Skill_Desc_21224_003	Augmente la vitesse de déplacement du lanceur pendant une courte durée.\nQuand le lanceur se déplace en direction d'un Pokémon de l'équipe adverse affecté par des contrôles de foule, sa vitesse de déplacement augmente davantage.\nDe plus, quand le lanceur inflige des dégâts à un Pokémon adverse avec sa prochaine attaque de base, il vole à son profit une partie de la Défense et de la Défense Spéciale du Pokémon touché pendant une courte durée.\nSi cette capacité touche un Pokémon de l'équipe adverse, le délai de récupération des attaques de base renforcées du lanceur est réduit pendant une courte durée.
+Error_Code_22007_001	Un coéquipier n'a pas confirmé les résultats de la saison précédente. Ceux-ci doivent être confirmés depuis le salon.
+OpsEvents_Event_Desc_22986_Common_001	Toucher au moins deux Pokémon de l'équipe adverse avec Vampibaiser de [Name:PokemonName Idx="1" ] (Total[Grm:nbsp ]: {0} fois)
+OpsEvents_Event_Desc_22979_Common_001	Toucher au moins deux Pokémon de l'équipe adverse à la fois avec Marteau Mastoc ou Marteau Mastoc[Grm:nbsp ]+ de [Name:PokemonName Idx="1" ] (Total[Grm:nbsp ]: {0} fois)
+Pkm_Skill_Desc_22562_001	Le lanceur place une cuillerée de crème fouettée à l'endroit indiqué.\nLa cuillerée reste à cet endroit pendant une courte durée. Quand un Pokémon allié ramasse la cuillerée, ses PV sont restaurés, sa vitesse de déplacement augmente, et la jauge sucrée du lanceur augmente.\nQuand la jauge sucrée du lanceur est pleine, la prochaine cuillerée est encore plus sucrée, ce qui restaure plus de PV et augmente davantage la vitesse de déplacement.\nCette capacité a un maximum de {0} utilisation[Grm:Qty P="s" ].
+OpsEvents_Event_Desc_22985_Common_001	Toucher des Pokémon de l'équipe adverse avec Prescience ou Prescience[Grm:nbsp ]+ de [Name:PokemonName Idx="1" ] pour réduire le délai de récupération de la capacité {0} fois
+System_Button_Desc_23498_001	Équipe du haut
+System_Button_Desc_23499_001	Équipe du bas
+System_Button_Desc_23496_001	Paramètres
+System_Button_Desc_23497_001	Priorité du mode draft

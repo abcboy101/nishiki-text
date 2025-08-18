@@ -1,7 +1,7 @@
 Battle_Rank_Banpick_Confirm_12742_001	Nomina a <color=#ff7c00>{0}</color> Pokémon que quieras vetar ({1}/<color=#ff7c00>{2}</color>)
 Battle_Rank_Banpick_Name_12744_001	Modo veto
 Battle_Rank_Banpick_Rule_Title_12745_001	Reglas del modo veto
-Battle_Rank_Banpick_Rule_Desc_12747_001	1. Por cada equipo, el Pokémon que reciba más nominaciones quedará vetado para el combate y no se podrá usar.\n2. En caso de empate entre varios Pokémon, se vetará uno de ellos al azar.\n3. Ambos equipos pueden nominar al mismo Pokémon para vetarlo.
+Battle_Rank_Banpick_Rule_Desc_12747_001	1. Por cada equipo, el Pokémon que se nomine más veces quedará vetado para el combate y no se podrá usar.\n2. En caso de empate entre varios Pokémon, se vetará uno de ellos al azar.\n3. Ambos equipos pueden nominar al mismo Pokémon para vetarlo.
 Battle_Rank_Banpick_Phase_12748_001	Fase de veto
 Battle_Rank_Banpick_Phase_12749_001	Fase de selección
 Battle_Rank_Banpick_Phase_12750_001	Fase de preparación
@@ -44,7 +44,7 @@ System_Tutorial_Tips_12967_001	Ver información del modo veto
 Battle_Rank_Banpick_Tips_13084_001	No puedes enviar más de una petición de cambio a la vez. Espera un poco.
 Battle_Rank_Banpick_Chat_13248_001	¡Gracias! ¡Lucharé bien con este Pokémon!
 Battle_Rank_Banpick_Footnote_13249_001	Ver aliados
-Battle_Rank_Banpick_Rules_13516_001	Por cada equipo, el Pokémon que sea nominado más veces quedará vetado durante el combate y no se podrá usar. En caso de empate entre varios Pokémon, se vetará uno de ellos al azar.
+Battle_Rank_Banpick_Rules_13516_001	Por cada equipo, el Pokémon que se nomine más veces quedará vetado para el combate y no se podrá usar. En caso de empate entre varios Pokémon, se vetará uno de ellos al azar.
 Battle_Rank_Banpick_Tips_13517_001	{0} no puede participar porque tiene no tiene {1} o más licencias Unite.
 Battle_Rank_Banpick_Error_Tips_13604_001	No se puede completar porque alguien ya ha elegido a ese Pokémon.
 Battle_Rank_Banpick_Map_Name_13632_001	Ruinas Celestes de Tea (modo veto)

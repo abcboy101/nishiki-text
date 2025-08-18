@@ -1,0 +1,26 @@
+HeldItem_EffectDesc_MuscleBand_002	일반 공격이 명중했을 때 데미지가 상대편 포켓몬의 남은 HP의 {1@SkillEffect1Para2%}만큼 증가한다. 
+HeldItem_EffectDesc_WiseGlasses_002	특수공격이 {1@SkillEffect1Para2%} 오른다.
+HeldItem_EffectDesc_FocusBand_002	HP가 낮아졌을 때 3초 동안 그때까지 줄어든 HP의 {1@SkillEffect1Para2%}[Kor:Particle char="eul_reul" ] 매초마다 회복한다.
+HeldItem_EffectDesc_Eos1_003	유나이트 기술을 사용하면 주는 데미지가 잠시 동안 {1@SkillEffect1Para2%} 증가한다.
+HeldItem_EffectDesc_FloatStone_002	전투에서 벗어나 있는 동안 이동 속도가 {1@SkillEffect1Para2%} 오른다.
+HeldItem_Effect_Desc_11725_003	유나이트 기술을 사용하면 자신과 주변에서 HP가 가장 적은 같은 편 포켓몬에게 자신의 최대 HP의 {1@SkillEffect1Para5%}에 해당하는 실드 효과를 부여한다.
+HeldItem_EffectDesc_10587_003	골을 넣으려고 할 때 최대 HP의 {1@SkillEffect1Para5%}에 해당하는 실드 효과를 얻는다. 자신의 레벨이 높을수록 실드 효과는 커지며 실드 효과가 유효한 동안에는 골을 방해받지 않게 된다.
+HeldItem_EffectDesc_Eos4_002	골을 넣으면 최대 HP가 {1@SkillEffect1Para2} 증가한다.
+HeldItem_EffectDesc_Eos5_002	골을 넣으면 공격이 {1@SkillEffect1Para2} 오른다.
+HeldItem_EffectDesc_Eos5_SP_002	골을 넣으면 특수공격이 {1@SkillEffect1Para2} 오른다.
+HeldItem_EffectDesc_Leftovers_002	전투에서 벗어나 있는 동안 매초 최대 HP의 {1@SkillEffect1Para2%}[Kor:Particle char="eul_reul" ] 회복한다.
+HeldItem_Desc_ExpShare_002	자신의 경험치가 같은 팀에서 가장 낮은 동안 1초가 지날 때마다 얻는 경험치가 {1@SkillEffect1Para2} 증가한다. 또한 가까이에 있는 팀원이 야생 포켓몬을 KO 시킬 때 KO 시킨 팀원이 얻는 경험치가 조금 많아진다.
+HeldItem_EffectDesc_AssaultVest_002	전투에서 벗어나 있는 동안 특수공격에 의한 데미지를 무효로 하는 실드를 최대 HP의 {1@SkillEffect1Para5%}만큼 얻을 수 있다.
+HeldItem_EffectDesc_RockyHelmet_002	어느 정도 데미지를 받으면 주변에 있는 상대편 포켓몬에게 각 포켓몬 최대 HP의 {1@SkillEffect1Para5%}에 해당하는 데미지를 준다.
+HeldItem_ItemDesc_Upgrade_6384_002	기술을 사용한 다음 일반 공격으로 {1@SkillEffect1Para2} 이상의 추가 데미지를 1번 준다. 추가 데미지는 공격이 높을수록 증가한다. 근거리 카테고리인 포켓몬에게 지니게 하면 추가 데미지를 줬을 때 상대편 포켓몬의 이동 속도를 잠시 동안 떨어뜨린다.
+HeldItem_ItemDesc_Upgrade_6385_002	기술이 명중했을 때 {1@SkillEffect1Para2} 이상의 추가 데미지를 1번 준다. 추가 데미지는 특수공격이 높을수록 증가한다.
+HeldItem_ItemDesc_Upgrade_6386_002	데미지를 받으면 잠시 동안 자신의 공격이 {1@SkillEffect1Para2%} 이상 오른다. 공격의 상승폭은 데미지를 받은 횟수에 따라 커진다.
+Battle_HeldItem_Desc_14493_002	자신 이외의 같은 편 포켓몬에게 회복이나 실드 효과를 줄 때 회복의 효과가 {1@SkillEffect1Para2%} 오르고 실드 효과가 {1@SkillEffect2Para2%} 오른다.
+Pkm_Skill_Desc_13692_002	일반 공격을 3번 한 뒤, 잠시 동안 자신의 일반 공격 속도가 {1@SkillEffect1Para2%} 오른다.
+Pkm_Skill_Desc_13693_002	공격으로 계산되는 일반 공격으로 데미지를 주었을 때\n그 공격으로 준 데미지의 {1@SkillEffect1Para2%}의 HP를 회복한다.
+Battle_HeldItem_Desc_14492_002	특수공격으로 계산되는 공격으로 주는 데미지가 상대편 포켓몬의 특수방어를 {1@SkillEffect1Para2%} 무시한다.
+Battle_HeldItem_Level_Up_Desc_15393_002	상대편 포켓몬에게 공격으로 계산되는 데미지를 주었을 때 잠시 동안 상대편 포켓몬의 HP 회복 효과를 {1@SkillEffect1Para2%} 약하게 만든다. 공격으로 계산되는 일반 공격으로 상대편 포켓몬에게 데미지를 주었을 때 HP 회복 효과를 약하게 하는 시간이 길어진다.
+Battle_HeldItem_Level_Up_Desc_15394_002	상대편 포켓몬에게 특수공격으로 계산되는 데미지를 주었을 때 잠시 동안 상대편 포켓몬의 HP 회복 효과를 {1@SkillEffect1Para2%} 약하게 만든다. 특수공격으로 계산되는 일반 공격으로 상대편 포켓몬에게 데미지를 주었을 때 HP 회복 효과를 약하게 하는 시간이 길어진다.
+HeldItem_EffectDesc_ShellBell_002	기술이 명중했을 때 자신의 HP를 {1@SkillEffect1Para2} 이상 회복한다. 특수공격이 높을수록 HP의 회복량이 많아진다.
+Battle_Item_Desc_22251_002	상대 팀의 포켓몬을 KO 시키면 공격이 {1@SkillEffect1Para2%} 오른다. 상대 팀의 포켓몬의 KO를 어시스트하면 그 절반이 오른다.
+Battle_Item_Desc_22253_002	상대 팀의 포켓몬을 KO 시키면 특수공격이 {1@SkillEffect1Para2%} 오른다. 상대 팀의 포켓몬의 KO를 어시스트하면 그 절반이 오른다.

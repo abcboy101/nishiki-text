@@ -1,0 +1,26 @@
+HeldItem_EffectDesc_MuscleBand_002	Quando un attacco base va a segno, i danni inflitti aumentano (+{1@SkillEffect1Para2%} dei PS rimanenti del Pokémon avversario colpito).
+HeldItem_EffectDesc_WiseGlasses_002	Aumentano l'Attacco Speciale (+{1@SkillEffect1Para2%}).
+HeldItem_EffectDesc_FocusBand_002	Se al Pokémon rimangono pochi PS, questo strumento gli fa recuperare una parte ({1@SkillEffect1Para2%}) dei PS persi al secondo per tre secondi.
+HeldItem_EffectDesc_Eos1_003	Quando il Pokémon utilizza la mossa Unite, i danni inflitti aumentano per un po' (+{1@SkillEffect1Para2%}).
+HeldItem_EffectDesc_FloatStone_002	Quando il Pokémon non sta partecipando attivamente alla lotta, la sua velocità di movimento aumenta (+{1@SkillEffect1Para2%}).
+HeldItem_Effect_Desc_11725_003	Quando utilizza la mossa Unite, il Pokémon e l'alleato nei dintorni con meno PS ricevono uno scudo corrispondente a una parte ({1@SkillEffect1Para5%}) dei PS massimi di chi ha l'oggetto.
+HeldItem_EffectDesc_10587_003	Mentre il Pokémon segna un goal, è protetto da uno scudo corrispondente a una parte ({1@SkillEffect1Para5%}) dei suoi PS massimi. Mentre lo scudo è attivo, il suo tentativo di goal non può essere interrotto.
+HeldItem_EffectDesc_Eos4_002	Quando il Pokémon sta segnando un goal, i suoi PS massimi aumentano (+{1@SkillEffect1Para2}).
+HeldItem_EffectDesc_Eos5_002	Quando il Pokémon segna un goal, il suo Attacco aumenta (+{1@SkillEffect1Para2%}).
+HeldItem_EffectDesc_Eos5_SP_002	Quando il Pokémon segna un goal, il suo Attacco Speciale aumenta (+{1@SkillEffect1Para2}).
+HeldItem_EffectDesc_Leftovers_002	Quando il Pokémon non sta partecipando attivamente alla lotta, recupera una parte ({1@SkillEffect1Para2%}) dei suoi PS massimi ogni secondo.
+HeldItem_Desc_ExpShare_002	Finché il Pokémon ha meno Punti Esperienza del resto della squadra, riceve Punti Esperienza ({1@SkillEffect1Para2} al secondo). Tuttavia, non riceve Punti Esperienza per i Pokémon selvatici mandati KO dai compagni di squadra.
+HeldItem_EffectDesc_AssaultVest_002	Quando il Pokémon non sta partecipando attivamente alla lotta, viene protetto da uno scudo ({1@SkillEffect1Para5%} dei PS massimi) che annulla i danni da Attacco Speciale.
+HeldItem_EffectDesc_RockyHelmet_002	Quando il Pokémon subisce un certo numero di danni, gli avversari nei dintorni subiscono danni di conseguenza ({1@SkillEffect1Para5%} dei loro PS massimi).
+HeldItem_ItemDesc_Upgrade_6384_002	Dopo l'utilizzo di una mossa, l'attacco base successivo infligge per una volta almeno {1@SkillEffect1Para2} danni aggiuntivi. Più l'Attacco del Pokémon è alto, maggiori saranno i danni aggiuntivi inflitti. Se lo strumento viene assegnato a un Pokémon esperto nella lotta a distanza ravvicinata, l'attacco con danni aggiuntivi diminuisce per un po' la velocità di movimento dell'avversario colpito.
+HeldItem_ItemDesc_Upgrade_6385_002	Infligge per una volta almeno {1@SkillEffect1Para2} danni aggiuntivi quando una mossa va a segno. Più l'Attacco Speciale del Pokémon è alto, maggiori sono i danni aggiuntivi inflitti.
+HeldItem_ItemDesc_Upgrade_6386_002	Quando il Pokémon subisce dei danni, aumenta per un po' il suo Attacco ({1@SkillEffect1Para2%} almeno). Più volte il Pokémon subisce danni e più l'Attacco aumenta.
+Battle_HeldItem_Desc_14493_002	Potenzia gli effetti di recupero (+{1@SkillEffect1Para2%}) e gli scudi (+{1@SkillEffect2Para2%}) conferiti dal Pokémon agli alleati.
+Pkm_Skill_Desc_13692_002	Dopo tre attacchi base, la velocità degli attacchi base del Pokémon aumenta per un po' ({1@SkillEffect1Para2%}).
+Pkm_Skill_Desc_13693_002	Fa recuperare PS pari a una parte ({1@SkillEffect1Para2%}) dei danni inflitti dagli attacchi base i cui danni sono calcolati in base all'Attacco.
+Battle_HeldItem_Desc_14492_002	Fa sì che i danni inflitti calcolati in base all'Attacco Speciale del Pokémon ignorino parte ({1@SkillEffect1Para2%}) della Difesa Speciale degli avversari.
+Battle_HeldItem_Level_Up_Desc_15393_002	Quando infliggi danni calcolati in base all'Attacco, gli effetti di recupero PS degli avversari colpiti saranno indeboliti del {1@SkillEffect1Para2%} per un po'.\nSe infliggi danni di questo tipo tramite attacchi base, l'indebolimento degli effetti di recupero PS durerà più a lungo.
+Battle_HeldItem_Level_Up_Desc_15394_002	Quando infliggi danni calcolati in base all'Attacco Speciale, gli effetti di recupero PS degli avversari colpiti saranno indeboliti del {1@SkillEffect1Para2%} per un po'.\nSe infliggi danni di questo tipo tramite attacchi base, l'indebolimento degli effetti di recupero PS durerà più a lungo.
+HeldItem_EffectDesc_ShellBell_002	Quando il Pokémon manda a segno una mossa, recupera una parte di PS ({1@SkillEffect1Para2} o più) in misura proporzionale al suo Attacco Speciale.
+Battle_Item_Desc_22251_002	Aumenta l'Attacco (+{1@SkillEffect1Para2%}) quando mandi KO un Pokémon della squadra avversaria. L'aumento è della metà quando effettui un assist.
+Battle_Item_Desc_22253_002	Aumenta l'Attacco Speciale (+{1@SkillEffect1Para2%}) quando mandi KO un Pokémon della squadra avversaria. L'aumento è della metà quando effettui un assist.
