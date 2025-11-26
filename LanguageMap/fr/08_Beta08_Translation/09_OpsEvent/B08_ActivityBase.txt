@@ -36,7 +36,7 @@ OpsEvents_Event_Title_13394_001	Évènement aurore boréale
 OpsEvents_Event_Title_13395_001	Évènement partie classée aurore boréale
 OpsEvents_Event_Title_13514_001	Cadeau spécial pour le nouvel an
 OpsEvents_Item_Name_13515_001	Boîte d'Holo-costumes temporaires
-OpsEvents_Item_Desc_13518_001	Vous pouvez choisir {0} [Grm:Qty S="Holo-costume temporaire" P="Holo-costumes temporaires" ] dans cette boîte (location de {1} jour[Grm:Qty P="s" Idx="1" ]).
+OpsEvents_Item_Desc_13518_001	Vous pouvez choisir {0} Holo-costume[Grm:Qty P="s" ] temporaire[Grm:Qty P="s" ] dans cette boîte (location de {1} jour[Grm:Qty P="s" Idx="1" ]).
 OpsEvents_Battle_Item_Name_13667_001	Relance de permis
 OpsEvents_Battle_Item_Desc_13668_001	Vous permet de recevoir un autre permis Unité disponible.
 OpsEvents_BattlePass_Reward_Desc_13670_001	Autocollants spéciaux

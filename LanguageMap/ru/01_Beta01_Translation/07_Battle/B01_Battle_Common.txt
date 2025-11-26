@@ -31,7 +31,7 @@ Settlement_BattleReview_ChangData_Enemy	Противники
 Settlement_BattleReview_ChangData_Friendly	Союзники
 BackToRoom_CreditNotEnough_Member	Недостаточно очков за игру по правилам. Не удалось вернуться в лобби.
 BackToRoom_CreditNotEnough_Teamleader	Не удаётся вернуться в лобби, поскольку у создавшего его игрока недостаточно очков за игру по правилам. Возврат в главное меню.
-InBattle_FPSInfo	Кадров/с: {0}
+InBattle_FPSInfo	К/с: {0}
 InBattle_KOReviewWidget_DamagePercentage	({0}%)
 MATCHROOM_ROOM_RANK_RACE_Tips2	Не удаётся начать подбор соперников, поскольку в команде четыре игрока.
 Settlement_AllExp	Всего

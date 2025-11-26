@@ -29,7 +29,7 @@ Chat_Page_Hint_Choose_Friend	¿Con quién quieres chatear?
 HeldItem_Display_Message_ToGet_001	¿Quieres ir a la sección {1} para adquirir el artículo {0}?
 HeldItem_Whole_ToGet	Obtener
 PurchaseResult_Insufficient	<color=#ff7a32>{0}</color> insuficientes.
-PurchaseResult_MakeUp	<color=#ff7a32>{0}</color> necesarias para pagar la diferencia: {1}. ¿Quieres continuar?
+PurchaseResult_MakeUp	Elige si quieres cubrir la diferencia con {1}[Grm:nbsp ]<color=#ff7a32>{0}</color>.
 PurchaseResult_NeedLabel	Necesitas: 
 PurchaseResult_TopUp	¿Quieres comprar gemas Æos?
 Shop_UnitPrice	Precio:

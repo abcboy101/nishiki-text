@@ -46,9 +46,9 @@ Trainer_Photo_Name_23971_001	Cadre (tenue punk (violet))
 Trainer_Photo_Name_23972_001	Arrière-plan (tenue punk (violet))
 Trainer_Photo_Name_23973_001	Cadre (tenue de chanteuse (Gardevoir))
 Trainer_Photo_Name_23974_001	Arrière-plan (tenue de chanteuse (Gardevoir))
-OpsEvents_Item_Name_23975_001	Tenue punk (violet, en location pendant {0} [Grm:Qty S="jour" P="jours" ])
-OpsEvents_Item_Desc_23976_001	Vous pouvez obtenir la tenue punk (violet) en location pendant {0} jour[Grm:Qty P="s" ].
-OpsEvents_Item_Name_23977_001	Tenue de chanteuse ([Name:PokemonName Idx="1" ], en location pendant {0} [Grm:Qty S="jour" P="jours" ])
+OpsEvents_Item_Name_23975_001	Tenue punk (violet) temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Desc_23976_001	Vous pouvez obtenir la tenue punk (violet) temporaire en location pendant {0} jour[Grm:Qty P="s" ].
+OpsEvents_Item_Name_23977_001	Tenue de chanteuse ([Name:PokemonName Idx="1" ]) temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
 OpsEvents_Item_Desc_23978_001	Vous pouvez obtenir la tenue de chanteuse ([Name:PokemonName Idx="1" ]) en location pendant {0} jour[Grm:Qty P="s" ].
 OpsEvents_Title_Name_23979_001	Pendant l'évènement, du 24/07/2025 à 00:00 UTC au 27/07/2025 à 23:59 UTC ainsi que tous les samedis et dimanches qui suivent, les chances d'obtenir des coffres au trésor (grade 3) et des coffres au trésor (grade 4) seront grandement augmentées[Grm:nbsp ]!
 OpsEvents_Title_Name_23980_001	Pendant l'évènement, du 24/07/2025 à 00:00 UTC au 27/07/2025 à 23:59 UTC ainsi que tous les samedis et dimanches qui suivent, les chances d'obtenir des coffres au trésor (grade 3) et des coffres au trésor (grade 4) seront grandement augmentées[Grm:nbsp ]! Les probabilités d'obtention pour chaque grade de coffre au trésor seront les suivantes[Grm:nbsp ]:\nCoffre au trésor (grade 1)[Grm:nbsp ]: {3}[Grm:nbsp ]%\nCoffre au trésor (grade 2)[Grm:nbsp ]: {2}[Grm:nbsp ]%\nCoffre au trésor (grade 3)[Grm:nbsp ]: {1}[Grm:nbsp ]%\nCoffre au trésor (grade 4)[Grm:nbsp ]: {0}[Grm:nbsp ]%\nCes probabilités s'appliquent uniquement aux périodes indiquées ci-dessus.

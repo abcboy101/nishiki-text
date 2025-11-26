@@ -1,0 +1,129 @@
+OpsSystem_Rule_Desc_24121_002	Fondo de equipo:\nEl fondo de equipo que se muestra en la pantalla de carga del combate se puede activar de forma manual o automática.\n\nFondo de pantalla de inicio:\nMuestra todos los fondos de pantalla de inicio.\nPuedes cambiar el fondo de pantalla de inicio por cualquiera de los que ya tengas.\n\nBocadillos de diálogo del chat:\nPuedes cambiar los bocadillos de diálogo del chat por cualquiera de los que tengas.\n\nIcono:\nPuedes cambiar tu icono por cualquiera de los que tengas.\n\nMarco:\nTe permite decorar tu icono con los marcos que has conseguido.\n\nPersonalización de botones:\nTe permite cambiar la apariencia de los botones que aparecen durante el combate. (Los paquetes de personalización de botones son exclusivos de la versión móvil).\n\nNotificaciones de combate:\nPuedes cambiar la apariencia de las notificaciones que aparecen durante el combate.
+OpsEvents_Item_Name_25003_Common_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Refinado\n({0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25004_Common_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Refinado como préstamo durante {0} día[Grm:Qty P="s" ].
+System_Item_Name_25005_001	Fondo de equipo Turista
+OpsEvents_Item_Name_25006_001	Conjunto Dulce[Grm:nbsp ]2 (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25007_001	Te permite usar el Conjunto Dulce[Grm:nbsp ]2 como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Event_Title_25008_001	Pase de evento Conjunto Dulce[Grm:nbsp ]2
+OpsEvents_Event_Title_25009_001	Pase de evento Conjunto Dulce[Grm:nbsp ]2
+OpsEvents_Event_Title_25010_001	Pase de evento Conjunto Dulce[Grm:nbsp ]2
+System_Event_Title_25094_001	Puntos de licencia
+System_Event_Title_25095_Common_001	Puntos de licencia de [Name:PokemonName Idx="1" ]
+System_Notify_Content_25128_001	No es posible iniciar sesión a través de esta plataforma ni vincular tu cuenta a ella. Utiliza otro método e inténtalo de nuevo.
+System_Event_Title_25135_001	Realiza estudios para llenar el medidor de estudio en una cantidad al azar.
+OpsEvents_Event_Desc_25163_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_25177_001	Tiempo restante del cofre del tesoro extra: {0}. Una vez que el tiempo se agote, no podrás adquirir el cofre del tesoro extra.
+OpsEvents_Event_Title_25176_001	Cofre del tesoro extra
+Trainer_Item_Desc_23173_002	Al derrotar a Pokémon salvajes, aumenta la energía Æos conseguida un {1@SkillEffect1Para2%} y la velocidad de anotación un {2@SkillEffect1Para1%}.
+System_Event_Title_25224_001	Puntos de licencia de [Name:PokemonName Idx="1" ] (X)
+System_Event_Title_25225_001	Puntos de licencia de [Name:PokemonName Idx="1" ] (Y)
+System_Event_Title_25291_001	Puedes elegir a un Pokémon y desbloquear su licencia Unite.
+System_Event_Title_25292_001	En proceso
+System_Event_Title_25293_001	Por desbloquear
+System_Event_Title_25294_001	En posesión
+System_Event_Title_25295_001	Conseguir puntos de licencia
+System_Event_Title_25296_001	Adquirir ahora
+System_Event_Title_25297_001	Puntos de licencia
+System_Event_Title_25298_001	Puntos de licencia
+System_Event_Title_25299_001	No tienes suficientes puntos de licencia. Elige si quieres cubrir la diferencia con gemas Æos.
+System_Event_Title_25300_001	Se desbloqueará con puntos de licencia de este Pokémon.
+System_Event_Title_25301_001	Para desbloquear
+System_Event_Title_25302_001	Aquí se muestran los Pokémon que no eligieras en etapas anteriores del periplo de licencia.
+System_Event_Title_25303_001	Se puede desbloquear con puntos de licencia tras completar la etapa anterior del periplo de licencia.
+System_Event_Title_25304_001	Pokémon por elegir
+System_Event_Title_25305_001	Elige a un Pokémon para desbloquear su licencia Unite.
+System_Event_Title_25306_001	Selección especial
+System_Event_Title_25307_001	Los puntos de licencia de este Pokémon que sobren se convertirán en puntos de licencia universales.
+System_Event_Title_25308_001	Has superado en {0} el máximo de puntos de licencia de este Pokémon. Un total de {1} punto[Grm:Qty P="s" Idx="1" ] se convertirá[Grm:Qty P="n" Idx="1" ] en puntos de licencia universales.
+System_Event_Title_25309_001	{0}
+System_Event_Title_25320_001	Los puntos de licencia de un Pokémon específico sirven para desbloquear la licencia Unite de dicho Pokémon durante su periplo de licencia.
+System_Event_Desc_25321_001	Los puntos de licencia sirven para desbloquear la licencia Unite de un Pokémon durante su periplo de licencia.
+Pkm_Skill_Effect_25325_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Cosmos: Movimiento {0}
+Pkm_Skill_Effect_25326_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Cosmos: Movimiento {0}
+Pkm_Skill_Effect_25327_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Cosmos: Movimiento {0}
+Pkm_Skill_Effect_25328_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Ladrón de Guante Blanco: Movimiento {0}
+Pkm_Skill_Effect_25329_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Ladrón de Guante Blanco: Movimiento {0}
+Pkm_Skill_Effect_25330_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Ladrón de Guante Blanco: Movimiento {0}
+Pkm_Skill_Effect_25331_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (X): Movimiento {0}
+Pkm_Skill_Effect_25332_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (X): Movimiento {0}
+Pkm_Skill_Effect_25333_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (X): Movimiento {0}
+Pkm_Skill_Effect_25334_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (Y): Movimiento {0}
+Pkm_Skill_Effect_25335_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (Y): Movimiento {0}
+Pkm_Skill_Effect_25336_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (Y): Movimiento {0}
+Pkm_Skill_Effect_25337_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Boxeador: Movimiento {0}
+Pkm_Skill_Effect_25338_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Boxeador: Movimiento {0}
+Pkm_Skill_Effect_25340_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Boxeador: Movimiento {0}
+Pkm_UniteLicense_Desc_25345_001	Sacrifica algunos PS para crear un área maldita que inflige daño continuo y reduce la velocidad de desplazamiento de los rivales. La reducción de la velocidad es mayor cuantos menos PS propios le queden. Mientras el movimiento está activo, el poder de la maldición aumenta cada vez que inflige o sufre daño y, al liberarla, inflige daño adicional a los rivales en el área de efecto. Si acumula el máximo posible de poder, estos también quedan incapacitados y el tiempo de recarga de Punzada Rama, Asta Drenaje y Divide Dolor se elimina.
+OpsEvents_Item_Name_25346_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Concierto\n({0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25347_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Concierto como préstamo durante {0} día[Grm:Qty P="s" ].
+Trainer_Photo_Name_25348_001	Sello [Name:PokemonName Idx="1" ] Concierto
+Trainer_Photo_Name_25349_001	Borde [Name:PokemonName Idx="1" ] Concierto
+Trainer_Photo_Name_25350_001	Fondo [Name:PokemonName Idx="1" ] Concierto
+Trainer_Item_Name_25427_001	Lentillas morado brillante
+Trainer_Item_Name_25435_001	Fondo de pantalla de inicio Drama
+Trainer_Item_Name_25436_001	Fondo de pantalla de inicio Jerarca de las Sombras
+Trainer_Item_Name_25437_001	Fondo de pantalla de inicio Cosplay
+OpsEvents_Button_Name_25438_001	Paquete de personalización de botones (exclusivo de la versión móvil) para [Name:PokemonName Idx="1" ] Leyenda
+OpsEvents_Button_Desc_25439_001	El paquete de personalización de botones (exclusivo de la versión móvil) para [Name:PokemonName Idx="1" ] Leyenda solamente se puede conseguir y utilizar en la versión para dispositivos móviles. Además, debes tener en tu posesión el holoatuendo correspondiente.
+OpsEvents_Button_Name_25440_001	Paquete de personalización de botones (exclusivo de la versión móvil) para [Name:PokemonName Idx="1" ] Concierto
+OpsEvents_Button_Desc_25441_001	El paquete de personalización de botones (exclusivo de la versión móvil) para [Name:PokemonName Idx="1" ] Concierto solamente se puede conseguir y utilizar en la versión para dispositivos móviles. Además, debes tener en tu posesión el holoatuendo correspondiente.
+OpsEvents_Item_Name_25442_001	Notificaciones de combate superheroicas
+Pkm_Skill_Desc_24402_001	Acero Templado: Escudo al infligir daño con movimientos a Pokémon del equipo rival. Solo se activa una vez cada 5 segundos.
+System_Mail_Title_24022_002	Participación pasiva
+System_Tab_Title_25470_001	Destacados
+System_Tab_Title_25471_001	Licencias Unite
+System_Tab_Title_25472_001	Todos
+System_Tab_Title_25473_001	Equilibrados
+System_Tab_Title_25474_001	Auxiliares
+System_Tab_Title_25475_001	Ofensivos
+System_Tab_Title_25476_001	Ágiles
+System_Tab_Title_25477_001	Defensivos
+System_Tab_Title_25478_001	Canje de cupones
+System_Tab_Title_25479_001	Canje de holoatuendos
+System_Tab_Title_25480_001	Canje de moda
+System_Tab_Title_25481_001	Holoatuendos
+System_Tab_Title_25482_001	Moda
+System_Tab_Title_25483_001	Conjuntos
+System_Tab_Title_25484_001	Cabeza
+System_Tab_Title_25485_001	Cuerpo entero
+System_Tab_Title_25486_001	Chaquetas
+System_Tab_Title_25487_001	Parte superior
+System_Tab_Title_25488_001	Parte inferior
+System_Tab_Title_25489_001	Calcetines
+System_Tab_Title_25490_001	Calzado
+System_Tab_Title_25491_001	Accesorios y guantes
+System_Tab_Title_25492_001	Espalda
+System_Tab_Title_25493_001	Objetos equipados
+System_Tab_Title_25494_001	Personalizar
+System_Tab_Title_25495_001	Fondos de pantalla de inicio
+System_Tab_Title_25496_001	Paquetes de personalización de botones
+System_Tab_Title_25497_001	Notificaciones de combate
+System_Tab_Title_25498_001	Diseños de licencia
+System_Tab_Title_25499_001	Fondos de equipo
+System_Tab_Title_25500_001	Objetos de combate
+System_Tab_Title_25501_001	Fotos Unite
+System_Tab_Title_25502_001	Otros
+System_Tab_Title_25503_001	Tienda
+System_Achievement_Desc_12512_002	Derrota a un titán legendario ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ] o [Name:PokemonName Idx="5" ]) con tu equipo un total de {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvents_Item_Name_25526_Common_001	Icono [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Name_25528_001	Icono Halloween 2025
+OpsEvents_Event_Desc_24835_002	¡Ahora puedes estudiar a [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir informes. Usa los informes para llenar el medidor de estudio un 5[Grm:nbsp ]%, un 10[Grm:nbsp ]%, un 15[Grm:nbsp ]% o un 20[Grm:nbsp ]% (todas las cantidades tienen la misma probabilidad de un 25[Grm:nbsp ]%).\n\n2. El siguiente estudio se desbloquea al llenar el medidor de estudio.\n\n3. Existen tres tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {0} gema[Grm:Qty P="s" ] Æos.\nLas misiones semanales se reinician cada lunes a las 00:00 UTC y las puedes completar al instante usando {1} gema[Grm:Qty P="s" Idx="1" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. Puedes recibir monedas de estudio al llenar el medidor de estudio. Estas se pueden canjear por la licencia Unite de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Desc_25088_002	Si tienes datos de guardado de Leyendas[Grm:nbsp ]Pokémon:[Grm:nbsp ]Z-A, puedes recibir artículos de moda especiales cuando descargues la actualización programada para el 16/10/2025 a las 4:00 UTC. Estos artículos de moda especiales también se pueden obtener en el evento que comienza el 17/11/2025 a las 00:00 UTC.
+Pkm_Skill_Desc_23616_002	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional y que, al golpear a Pokémon del equipo rival, reduce el tiempo de recarga de la habilidad.
+Pkm_Skill_Desc_23634_002	Se emboza en agua temporalmente, lo que reduce el daño que recibe y aumenta su velocidad de desplazamiento. Al reactivar el movimiento, se abalanza en la dirección seleccionada, lo que inflige daño y empuja a los rivales en su trayectoria, y, a continuación, salta en la dirección opuesta. Si golpea a un Pokémon del equipo rival con la segunda fase del movimiento, recibe un escudo.
+Pkm_Skill_Desc_23718_001	Asesta un tajo horizontal hacia delante que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los rivales a los que alcanza, además de erigir un escudo. Si los golpea con el borde del ancla, inflige daño adicional y los incapacita.
+Pkm_Skill_Desc_23720_001	Esgrime el ancla en diagonal, lo que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los rivales. Cada tercera vez que se usa el movimiento, genera un torbellino a su alrededor que atrae a los rivales cercanos. Los ataques básicos reducen el tiempo de recarga de este movimiento al acertar.
+OpsEvents_Event_Title_24846_001	Estudio {0}
+OpsEvents_Event_Tips_24850_001	Estudio intensivo
+OpsEvents_Event_Tips_24851_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para llenar el medidor de estudio?
+OpsEvents_Event_Name_25678_001	Tienda especial de Halloween
+System_Event_Name_25696_001	Moneda de estudio
+System_Event_Desc_25697_001	Puedes reunir monedas de estudio para recibir recompensas en función de la cantidad de monedas que hayas conseguido.
+OpsEvents_Event_Tips_25698_001	No puedes canjearlo porque no tienes suficientes monedas de estudio.
+OpsEvents_Event_Desc_25699_001	1. Durante el evento, puedes completar misiones para reunir monedas de estudio.\n\n2. Puedes canjear las monedas de estudio por recompensas en el canje del estudio.\n\n3. Las monedas de estudio solo son válidas durante cierto tiempo. Una vez que caduquen, desaparecerán automáticamente.
+OpsEvents_Play_Confirm_Tips_16182_002	¿Quieres usar {0} cup[Grm:Qty S="ón" P="ones" ] Æos para volver a tirar el dado? Está garantizado un resultado más alto que el de la tirada anterior.\nPuedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ] ({2}/{3}).
+OpsEvents_Event_Desc_24954_002	Durante el evento, ¡avanza por el mapa y reúne monedas reflejo melódico!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando cupones Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas reflejo melódico que puedes recibir al llegar al final del mapa está determinada por una probabilidad fija:\n{3} moneda[Grm:Qty P="s" Idx="3" ] reflejo melódico: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] reflejo melódico: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} [Grm:Qty S="dado adicional" P="dados adicionales" Idx="9" ] en el premio de apoyo por iniciar sesión y en el desafío de recolección de monedas.
+Pkm_Skill_Desc_25723_001	Se envuelve en fuego y carga contra los rivales. Tras lanzarlos por los aires, erige un escudo a su alrededor y, al megaevolucionar, también lanza a los rivales cercanos por los aires. Además, al golpear a un Pokémon del equipo rival, el tiempo de recarga de este movimiento se reduce.
+Pkm_Skill_Desc_25721_001	Golpea a los rivales con un puñetazo ardiente que les inflige daño y los empuja, además de provocarles quemaduras. Al megaevolucionar, provoca quemaduras a todos los Pokémon a los que golpea.
+Pkm_Avatar_Name_24729_Common_001	[Name:PokemonName Idx="1" ] Concierto
+Pkm_Avatar_Desc_24734_Common_001	Incluido con [Name:PokemonName Idx="1" ] Concierto.

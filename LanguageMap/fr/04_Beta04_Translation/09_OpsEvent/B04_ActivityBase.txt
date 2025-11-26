@@ -92,7 +92,7 @@ Avatar_Suit_Name_7600_001	Tenue du Far West[Grm:nbsp ]: haut et bas
 Banner_Title_6564_001	Style musical
 Banner_Title_6567_001	Style astral
 Banner_Title_6560_001	Style samouraï
-OpsEvents_ItemName_8854_001	Serre-tête ([Name:PokemonName Idx="1" ]) (en location pendant {0} [Grm:Qty S="jour" P="jours" ])
+OpsEvents_ItemName_8854_001	Serre-tête ([Name:PokemonName Idx="1" ]) temporaire (en location pendant {0} [Grm:Qty S="jour" P="jours" ])
 OpsEvents_ItemDesc_8854_001	Vous permet de porter le serre-tête ([Name:PokemonName Idx="1" ]) pendant {0} [Grm:Qty S="jour" P="jours" ].
 OpsEvents_ItemName_8856_001	Boîte de permis temporaires ({0} [Grm:Qty S="jour" P="jours" ])
 OpsEvents_ItemDesc_8856_001	Vous pouvez choisir {0} permis [Grm:Qty S="temporaire" P="temporaires" ] de {1} [Grm:Qty S="jour" P="jours" Idx="1" ].
@@ -107,7 +107,7 @@ OpsEvents_ItemDesc_8891_001	Vous pouvez choisir {0} [Grm:Qty S="tenue" P="tenues
 OpsEvents_ItemName_8893_001	Boîte de permis Unité
 OpsEvents_ItemDesc_8893_001	Vous pouvez choisir {0} permis Unité dans cette boîte.
 OpsEvents_ItemName_8896_001	Boîte d'articles de mode temporaires
-OpsEvents_ItemDesc_8896_001	Vous pouvez choisir {4} [Grm:Qty S="tenue" P="tenues" Idx="4" ] parmi les suivantes[Grm:nbsp ]: tenue [Name:PokemonName Idx="1" ] (location de {0} [Grm:Qty S="jour" P="jours" ]), tenue d'illusionniste (location de {1} [Grm:Qty S="jour" P="jours" Idx="1" ]), tenue de pompier (location de {2} [Grm:Qty S="jour" P="jours" Idx="2" ]), tenue de détective (location de {3} [Grm:Qty S="jour" P="jours" Idx="3" ]).
+OpsEvents_ItemDesc_8896_001	Vous pouvez choisir {4} [Grm:Qty S="tenue" P="tenues" Idx="4" ] parmi les suivantes[Grm:nbsp ]: tenue [Name:PokemonName Idx="1" ] temporaire (en location pendant {0} jour[Grm:Qty P="s" ]), tenue d'illusionniste temporaire (en location pendant {1} jour[Grm:Qty P="s" Idx="1" ]), tenue de pompier temporaire (en location pendant {2} jour[Grm:Qty P="s" Idx="2" ]), tenue de détective temporaire (en location pendant {3} [Grm:Qty P="s" Idx="3" ]).
 OpsEvents_ItemName_8898_001	Boîte de permis temporaires
 OpsEvents_ItemDesc_8899_Common_001	Vous pouvez choisir un permis temporaire de {0} [Grm:Qty S="jour" P="jours" ] pour un Pokémon [Name:PokemonName Idx="1" ].
 OpsEvents_ItemName_8905_001	Cadeau de célébration

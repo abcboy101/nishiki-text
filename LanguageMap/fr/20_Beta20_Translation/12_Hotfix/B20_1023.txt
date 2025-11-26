@@ -1,0 +1,129 @@
+OpsSystem_Rule_Desc_24121_002	Arrière-plan d'équipe[Grm:nbsp ]:\nL'arrière-plan d'équipe affiché sur l'écran de chargement de combat peut être choisi manuellement ou automatiquement.\n\nArrière-plan du menu principal[Grm:nbsp ]:\nAffiche tous les arrière-plans du menu principal.\nPermet aux joueurs et joueuses de changer l'arrière-plan du menu principal en sélectionnant un arrière-plan parmi ceux possédés.\n\nBulles pour le chat[Grm:nbsp ]:\nPermet aux joueurs et joueuses de choisir une bulle pour le chat parmi celles possédées.\n\nIcône[Grm:nbsp ]:\nPermet aux joueurs et joueuses de choisir une icône parmi celles possédées.\n\nCadre d'avatar[Grm:nbsp ]:\nPermet aux joueurs et joueuses de décorer l'icône de leur avatar grâce à des cadres d'avatar.\n\nBoutons de combat[Grm:nbsp ]:\nLes joueurs peuvent changer l'apparence des boutons affichés pendant les combats.\n(Les boîtes de personnalisation des boutons sont exclusives à la version mobile.)\n\nNotifications de combat[Grm:nbsp ]:\nPermet aux joueurs et joueuses de modifier l'apparence des notifications lors d'un combat.
+OpsEvents_Item_Name_25003_Common_001	Holo-costume temporaire[Grm:nbsp ]: [Name:PokemonName Idx="1" ] raffiné (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25004_Common_001	Vous permet d'utiliser l'Holo-costume temporaire [Name:PokemonName Idx="1" ] raffiné pendant {0} jour[Grm:Qty P="s" ].
+System_Item_Name_25005_001	Arrière-plan d'équipe (touriste)
+OpsEvents_Item_Name_25006_001	Tenue sucrée 2 temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25007_001	Vous pouvez obtenir la tenue sucrée 2 en location pendant {0} jour[Grm:Qty P="s" ].
+OpsEvents_Event_Title_25008_001	Pass d'évènement tenue sucrée 2
+OpsEvents_Event_Title_25009_001	Pass d'évènement tenue sucrée 2
+OpsEvents_Event_Title_25010_001	Pass d'évènement tenue sucrée 2
+System_Event_Title_25094_001	Points de permis
+System_Event_Title_25095_Common_001	Points de permis spécifiques à [Name:PokemonName Idx="1" ]
+System_Notify_Content_25128_001	Vous ne pouvez pas vous connecter ou associer votre compte de cette façon. Veuillez utiliser une méthode différente.
+System_Event_Title_25135_001	Effectuez des recherches pour remplir la jauge de recherche d'une valeur aléatoire.
+OpsEvents_Event_Desc_25163_Common_001	Lancer {0} partie[Grm:Qty P="s" ] avec [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_25177_001	Temps restant pour le coffre au trésor bonus[Grm:nbsp ]: {0}.\nLorsque le temps sera écoulé, vous ne pourrez plus obtenir le coffre au trésor bonus.
+OpsEvents_Event_Title_25176_001	Coffre au trésor bonus
+Trainer_Item_Desc_23173_002	Lorsqu'un Pokémon sauvage est mis K.O., l'énergie Æos obtenue augmente de {1@SkillEffect1Para2%} et la vitesse de panier augmente de {2@SkillEffect1Para1%}.
+System_Event_Title_25224_001	Points de permis spécifiques à [Name:PokemonName Idx="1" ] (X)
+System_Event_Title_25225_001	Points de permis spécifiques à [Name:PokemonName Idx="1" ] (Y)
+System_Event_Title_25291_001	Vous pouvez sélectionner un Pokémon et débloquer son permis Unité.
+System_Event_Title_25292_001	En cours
+System_Event_Title_25293_001	Se débloque bientôt
+System_Event_Title_25294_001	En votre possession
+System_Event_Title_25295_001	Obtenir des points de permis
+System_Event_Title_25296_001	Obtenir immédiatement
+System_Event_Title_25297_001	Points de permis
+System_Event_Title_25298_001	Points de permis
+System_Event_Title_25299_001	Points de permis insuffisants. Veuillez apporter l'appoint en Gemmes Æos pour continuer.
+System_Event_Title_25300_001	Les points de permis de ce Pokémon vont être utilisés pour débloquer ceci.
+System_Event_Title_25301_001	Requis pour débloquer
+System_Event_Title_25302_001	Les Pokémon n'ayant pas été choisis lors de précédents parcours de permis sont affichés ici.
+System_Event_Title_25303_001	Peut être débloqué avec des points de permis après avoir terminé le parcours de permis précédent.
+System_Event_Title_25304_001	Pokémon pas encore choisi
+System_Event_Title_25305_001	Veuillez choisir le Pokémon dont vous souhaitez débloquer le permis Unité.
+System_Event_Title_25306_001	Sélection spéciale
+System_Event_Title_25307_001	Le surplus des points de permis spécifiques à ce Pokémon va être converti en points de permis communs.
+System_Event_Title_25308_001	Vous excédez le nombre maximum de points de permis spécifiques à ce Pokémon de {0}. Un total de {1} points va être converti en points de permis communs.
+System_Event_Title_25309_001	{0}
+System_Event_Title_25320_001	Les points de permis spécifiques à un seul Pokémon peuvent être utilisés lors d'un parcours de permis pour débloquer le permis Unité du Pokémon en question.
+System_Event_Desc_25321_001	Les points de permis peuvent être utilisés lors d'un parcours de permis pour débloquer le permis Unité d'un Pokémon.
+Pkm_Skill_Effect_25325_001	Effet standard\n[Name:PokemonName Idx="1" ] dans les étoiles - capacité {0}
+Pkm_Skill_Effect_25326_001	Effet spécial\n[Name:PokemonName Idx="1" ] dans les étoiles - capacité {0}
+Pkm_Skill_Effect_25327_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] dans les étoiles - capacité {0}
+Pkm_Skill_Effect_25328_001	Effet standard\n[Name:PokemonName Idx="1" ] gentleman cambrioleur - capacité {0}
+Pkm_Skill_Effect_25329_001	Effet spécial\n[Name:PokemonName Idx="1" ] gentleman cambrioleur - capacité {0}
+Pkm_Skill_Effect_25330_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] gentleman cambrioleur - capacité {0}
+Pkm_Skill_Effect_25331_001	Effet standard\n[Name:PokemonName Idx="1" ] seigneur ténébreux (X) - capacité {0}
+Pkm_Skill_Effect_25332_001	Effet spécial\n[Name:PokemonName Idx="1" ] seigneur ténébreux (X) - capacité {0}
+Pkm_Skill_Effect_25333_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] seigneur ténébreux (X) - capacité {0}
+Pkm_Skill_Effect_25334_001	Effet standard\n[Name:PokemonName Idx="1" ] seigneur ténébreux (Y) - capacité {0}
+Pkm_Skill_Effect_25335_001	Effet spécial\n[Name:PokemonName Idx="1" ] seigneur ténébreux (Y) - capacité {0}
+Pkm_Skill_Effect_25336_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] seigneur ténébreux (Y) - capacité {0}
+Pkm_Skill_Effect_25337_001	Effet standard\n[Name:PokemonName Idx="1" ] boxeur - capacité {0}
+Pkm_Skill_Effect_25338_001	Effet spécial\n[Name:PokemonName Idx="1" ] boxeur - capacité {0}
+Pkm_Skill_Effect_25340_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] boxeur - capacité {0}
+Pkm_UniteLicense_Desc_25345_001	Le lanceur crée une zone maudite en échange d'une partie de ses PV. Les Pokémon adverses dans la zone d'effet subissent des dégâts sur la durée et leur vitesse de déplacement est réduite. Plus les PV restants du lanceur sont bas, plus le ralentissement est important.\nTant que cette capacité est active, la puissance de la malédiction augmente chaque fois que le lanceur subit ou inflige des dégâts. Quand il libère la puissance de la malédiction, les Pokémon adverses dans la zone d'effet subissent à nouveau des dégâts. Au même moment, si la puissance de la malédiction a atteint son maximum, les Pokémon adverses sont incapables d'agir et le délai de récupération de Tapotige, Encornebois et Balance est réinitialisé.
+OpsEvents_Item_Name_25346_001	Holo-costume temporaire[Grm:nbsp ]: [Name:PokemonName Idx="1" ] musical (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25347_001	Vous permet d'utiliser l'Holo-costume temporaire [Name:PokemonName Idx="1" ] musical pendant {0} jour[Grm:Qty P="s" ].
+Trainer_Photo_Name_25348_001	Autocollant ([Name:PokemonName Idx="1" ] musical)
+Trainer_Photo_Name_25349_001	Cadre ([Name:PokemonName Idx="1" ] musical)
+Trainer_Photo_Name_25350_001	Arrière-plan ([Name:PokemonName Idx="1" ] musical)
+Trainer_Item_Name_25427_001	Lentilles de couleur (violet brillant)
+Trainer_Item_Name_25435_001	Arrière-plan du menu principal (de l'opéra)
+Trainer_Item_Name_25436_001	Arrière-plan du menu principal (seigneur ténébreux)
+Trainer_Item_Name_25437_001	Arrière-plan du menu principal (soirée déguisée)
+OpsEvents_Button_Name_25438_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] des contes (exclusivité version mobile)
+OpsEvents_Button_Desc_25439_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] des contes (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Button_Name_25440_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] musical (exclusivité version mobile)
+OpsEvents_Button_Desc_25441_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] musical (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Item_Name_25442_001	Notifications de combat (justicier)
+Pkm_Skill_Desc_24402_001	Expert Acier[Grm:nbsp ]: le lanceur obtient un bouclier lorsque l'une de ses capacités inflige des dégâts aux Pokémon de l'équipe adverse. Cet effet ne s'active qu'une fois toutes les 5[Grm:nbsp ]secondes.
+System_Mail_Title_24022_002	Inactivité
+System_Tab_Title_25470_001	Recommandations
+System_Tab_Title_25471_001	Permis Unité
+System_Tab_Title_25472_001	Tous
+System_Tab_Title_25473_001	Polyvalents
+System_Tab_Title_25474_001	Soutiens
+System_Tab_Title_25475_001	Attaquants
+System_Tab_Title_25476_001	Rapides
+System_Tab_Title_25477_001	Défenseurs
+System_Tab_Title_25478_001	Échanges de tickets
+System_Tab_Title_25479_001	Échange d'Holo-costumes
+System_Tab_Title_25480_001	Échange d'articles de mode
+System_Tab_Title_25481_001	Holo-costumes
+System_Tab_Title_25482_001	Articles de mode
+System_Tab_Title_25483_001	Tenues
+System_Tab_Title_25484_001	Accessoires (tête)
+System_Tab_Title_25485_001	Hauts et bas
+System_Tab_Title_25486_001	Vestes
+System_Tab_Title_25487_001	Hauts
+System_Tab_Title_25488_001	Bas
+System_Tab_Title_25489_001	Chaussettes et collants
+System_Tab_Title_25490_001	Chaussures
+System_Tab_Title_25491_001	Accessoires (divers)
+System_Tab_Title_25492_001	Accessoires (dos)
+System_Tab_Title_25493_001	Objets tenus
+System_Tab_Title_25494_001	Apparence
+System_Tab_Title_25495_001	Arrière-plans du menu principal
+System_Tab_Title_25496_001	Boîtes de personnalisation des boutons
+System_Tab_Title_25497_001	Notifications de combat
+System_Tab_Title_25498_001	Illustrations pour permis
+System_Tab_Title_25499_001	Arrière-plans d'équipe
+System_Tab_Title_25500_001	Objets de combat
+System_Tab_Title_25501_001	Photos Unité
+System_Tab_Title_25502_001	Autres
+System_Tab_Title_25503_001	Boutique
+System_Achievement_Desc_12512_002	Mettre un colosse légendaire K.O. ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ] ou [Name:PokemonName Idx="5" ]) avec votre équipe un total de {0} fois
+OpsEvents_Item_Name_25526_Common_001	Icône ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_25528_001	Icône (Halloween 2025)
+OpsEvents_Event_Desc_24835_002	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de 5[Grm:nbsp ]%, 10[Grm:nbsp ]%, 15[Grm:nbsp ]% ou 20[Grm:nbsp ]% (toutes ces valeurs ont le même taux de probabilité correspondant à 25[Grm:nbsp ]%).\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n3. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {1} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\n4. Vous pouvez obtenir des pièces de recherche en remplissant la jauge de recherche[Grm:nbsp ]! Celles-ci peuvent ensuite être échangées afin d'obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Event_Desc_25088_002	Si vous possédez une sauvegarde de Légendes[Grm:nbsp ]Pokémon[Grm:nbsp ]:[Grm:nbsp ]Z-A, vous pouvez recevoir des articles de mode spéciaux en téléchargeant la mise à jour prévue pour le 16/10/2025 à 04:00 UTC.\nCes articles de mode spéciaux peuvent également être obtenus au cours de l'évènement qui débute le 17/11/2025 à 00:00 UTC.
+Pkm_Skill_Desc_23616_002	La troisième attaque de base est renforcée, ce qui inflige plus de dégâts. Toucher un Pokémon de l'équipe adverse avec une attaque renforcée réduit le délai de récupération du talent de ce Pokémon.
+Pkm_Skill_Desc_23634_002	Le lanceur s'enveloppe d'eau, ce qui réduit les dégâts qu'il subit et augmente sa vitesse de déplacement.\nQuand cette capacité est de nouveau utilisée, le lanceur charge dans la direction indiquée, ce qui inflige des dégâts et repousse les Pokémon adverses, avant de bondir dans la direction opposée.\nSi des Pokémon de l'équipe adverse sont touchés par la deuxième phase de cette capacité, le lanceur bénéficie d'un effet de bouclier.
+Pkm_Skill_Desc_23718_001	Le lanceur fait une taillade horizontale devant lui avec son ancre, ce qui inflige des dégâts, applique un effet ralentissant à la cible touchée, et accorde un bouclier au lanceur.\nIl inflige des dégâts supplémentaires aux Pokémon adverses touchés par la tranche de l'ancre et les rend incapables d'agir.
+Pkm_Skill_Desc_23720_001	Le lanceur balance son ancre en diagonale, ce qui inflige des dégâts et applique un effet ralentissant aux Pokémon adverses.\nChaque troisième utilisation de la capacité génère un tourbillon centré sur le lanceur, ce qui attire les Pokémon adverses proches.\nLe délai de récupération de cette capacité diminue chaque fois que le lanceur touche une cible avec une attaque de base.
+OpsEvents_Event_Title_24846_001	Recherche {0}
+OpsEvents_Event_Tips_24850_001	Super recherche
+OpsEvents_Event_Tips_24851_001	Utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour remplir la jauge de recherche ?
+OpsEvents_Event_Name_25678_001	Boutique spéciale d'Halloween
+System_Event_Name_25696_001	Pièce de recherche
+System_Event_Desc_25697_001	Vous pouvez rassembler des pièces de recherche afin de recevoir des récompenses en fonction du nombre de pièces que vous avez reçues.
+OpsEvents_Event_Tips_25698_001	Pièces de recherche insuffisantes. Échange impossible.
+OpsEvents_Event_Desc_25699_001	1. Pendant la durée de l'évènement, vous pouvez compléter des missions pour obtenir des pièces de recherche.\n\n2. Les pièces de recherche peuvent être échangées contre des récompenses dans l'échange de recherche.\n\n3. Les pièces de recherche ne sont valides que pendant une certaine durée. Une fois expirées, elles disparaitront automatiquement.
+OpsEvents_Play_Confirm_Tips_16182_002	Utiliser {0} Ticket[Grm:Qty P="s" ] Æos pour relancer le dé[Grm:nbsp ]? Si vous relancez le dé, le chiffre obtenu sera à coup sûr plus élevé que le précédent. Vous pouvez lancer chaque dé un maximum de {1} fois. ({2}/{3})
+OpsEvents_Event_Desc_24954_002	Avancez sur les cartes pendant l'évènement et récupérez des pièces mélodie des reflets aquatiques[Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} dé[Grm:Qty P="s" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu. Vous ne pouvez posséder qu'un seul dé obtenu lors de votre connexion à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez relancer le dé en utilisant des Tickets Æos. Si vous relancez le dé, vous obtiendrez à coup sûr un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être lancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case. Vous ne pouvez pas lancer votre prochain dé avant d'avoir complété l'une des missions de la case actuelle. Vous pouvez également terminer des missions de case instantanément en utilisant {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. Le nombre de pièces mélodie des reflets aquatiques que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} pièce[Grm:Qty P="s" Idx="3" ] mélodie des reflets aquatiques[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} pièce[Grm:Qty P="s" Idx="5" ] mélodie des reflets aquatiques[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Si vous possédez plusieurs dés, celui que vous obtenez lors de votre connexion est lancé en premier.\n\n7. En plus de ceux que vous recevez en vous connectant quotidiennement, vous pouvez obtenir {9} dé[Grm:Qty P="s" Idx="9" ] supplémentaire[Grm:Qty P="s" Idx="9" ] grâce au bonus de connexion de soutien et au défi récolte de pièces[Grm:nbsp ]!
+Pkm_Skill_Desc_25723_001	Le lanceur attaque en chargeant vers l'avant, entouré de flammes. Si la capacité touche un Pokémon adverse, il est projeté dans les airs, et le lanceur obtient un bouclier.\nQuand le lanceur méga-évolue, les Pokémon adverses proches sont aussi projetés dans les airs.\nToucher un Pokémon de l'équipe adverse avec cette capacité réduit aussi le délai de récupération de cette capacité.
+Pkm_Skill_Desc_25721_001	Le lanceur attaque en donnant un coup de poing enflammé. Les Pokémon adverses touchés subissent des dégâts, sont repoussés et brûlés.\nQuand le lanceur méga-évolue, tous les Pokémon touchés sont brûlés.
+Pkm_Avatar_Name_24729_Common_001	[Name:PokemonName Idx="1" ] musical
+Pkm_Avatar_Desc_24734_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] musical.

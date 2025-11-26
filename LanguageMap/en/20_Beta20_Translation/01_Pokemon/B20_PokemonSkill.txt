@@ -1,0 +1,104 @@
+Pkm_Skill_Name_23671_001	Iron Fist
+Pkm_Skill_Desc_23674_001	Becomes a boosted attack with every third attack, lunging at an opposing Pokémon and dealing increased damage.
+Pkm_Skill_Name_23676_001	Nuzzle
+Pkm_Skill_Desc_23677_001	Has the user nuzzle its electrified cheeks against the designated opposing Pokémon, dealing damage and leaving them paralyzed.
+Pkm_Skill_Name_23678_001	Scratch
+Pkm_Skill_Desc_23679_001	Has the user attack a designated opposing Pokémon with its sharp claws, dealing damage.
+Pkm_Skill_Name_23681_001	Thunder Punch
+Pkm_Skill_Desc_23683_001	Has the user unleash an electrified punch in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon it hits.\n[System:Color a="255" ]Fighter Mode: This move has a shorter range and no longer applies a slowing effect, but it deals increased damage.[System:Color a="255" ]
+Pkm_Skill_Name_23851_001	Thunder Punch+
+Pkm_Skill_Desc_23852_001	Upgrade: Increases the damage dealt by this move.
+Pkm_Skill_Name_23685_001	Volt Switch
+Pkm_Skill_Name_23853_001	Volt Switch+
+Pkm_Skill_Name_23692_001	Supercell Slam
+Pkm_Skill_Name_23856_001	Supercell Slam+
+Pkm_Skill_Desc_23857_001	Upgrade: Strengthens the slowing effect applied to opposing Pokémon.\nFighter Mode: Further increases damage dealt by this move.
+Pkm_Skill_Name_23694_001	Mach Punch
+Pkm_Skill_Name_23859_001	Mach Punch+
+Pkm_Skill_Desc_23861_001	Upgrade: Increases the length of time opposing Pokémon are left unable to act.\nFighter Mode: Increases damage dealt by this move.
+Pkm_Skill_Name_23696_001	Unite Move: Zip Zap Full-Charge Spark
+Pkm_Skill_Desc_23698_001	Iron Fist Effect: Basic attack speed increased when in Fighter Mode.
+Pkm_BattlePass_Name_23619_001	Solar Power
+Pkm_UniteLicense_Desc_23621_001	When the Pokémon uses a move, it deals increased damage but loses some HP.\nThis Ability’s effect does not trigger when the Pokémon is in tall grass.\nWhen the Pokémon deals damage with a basic attack to opposing Pokémon that have been burned by its moves, HP is restored.
+Pkm_BattlePass_Name_23622_001	Tough Claws
+Pkm_BattlePass_Desc_23629_001	Has the user grab a Pokémon from the opposing team and slam it onto the ground from the air.\nAfter using this Unite Move, the user Mega Evolves.
+Pkm_Skill_Name_23589_001	Justified
+Pkm_Skill_Desc_23590_001	When the Pokémon is damaged by an opposing Pokémon, its Attack increases.\nThis effect can stack up to {0} [Grm:Qty S="time" P="times" ].
+Pkm_Skill_Desc_23597_001	Adaptability Effect: Attack increased.
+Pkm_Skill_Desc_23598_001	Justified Effect: Attack increased.
+Pkm_Skill_Name_23723_001	Steelworker
+Pkm_Skill_Desc_23714_001	Has the user attack by slamming its body.
+Pkm_Skill_Name_23724_001	Payback
+Pkm_Skill_Desc_23716_001	Has the user swing its anchor, dealing damage and applying a slowing effect to opposing Pokémon it hits.\nThe user deals increased damage if opposing Pokémon hit the user with an attack while this move is being used.
+Pkm_Skill_Name_23725_001	Bulldoze
+Pkm_Skill_Desc_23717_001	Has the user shake the ground by slamming its anchor, dealing damage to opposing Pokémon and throwing them.
+Pkm_Skill_Name_23726_001	Power Whip
+Pkm_Skill_Name_23868_001	Power Whip+
+Pkm_Skill_Desc_23872_001	Upgrade: Increases the duration opposing Pokémon are left unable to act.
+Pkm_Skill_Name_23727_001	Anchor Shot
+Pkm_Skill_Desc_23719_001	Has the user throw its anchor in the designated direction and catch an opposing Pokémon with it, dealing damage and leaving it unable to act.\nThe user then pulls the opposing Pokémon toward itself.
+Pkm_Skill_Name_23869_001	Anchor Shot+
+Pkm_Skill_Desc_23873_001	Upgrade: Increases the amount of damage dealt to the pulled opposing Pokémon.
+Pkm_Skill_Name_23728_001	Whirlpool
+Pkm_Skill_Name_23870_001	Whirlpool+
+Pkm_Skill_Desc_23874_001	Upgrade: Further reduces this move’s cooldown every time the user hits with a basic attack.
+Pkm_Skill_Name_23729_001	Heavy Slam
+Pkm_Skill_Desc_23721_001	Has the user lob its anchor in the designated direction, dealing damage to opposing Pokémon at the point of impact and leaving them unable to act.\nOpposing Pokémon near the point of impact take damage and have a slowing effect applied to them.\nThe user then slams its heavy body down at the anchor’s point of impact, dealing damage and applying a slowing effect to opposing Pokémon it hits.
+Pkm_Skill_Name_23871_001	Heavy Slam+
+Pkm_Skill_Desc_23875_001	Upgrade: When the user slams its heavy body down, opposing Pokémon at the center of the point of impact are left unable to act.
+Pkm_Skill_Name_23730_001	Unite Move: Seaweed Snare
+Pkm_Skill_Desc_23722_001	Has the user throw its anchor and ensnare a designated Pokémon from the opposing team with its long chain, dealing damage and leaving it unable to act.\nThe user then charges at that Pokémon, dealing damage and leaving it unable to act.\nIf other Pokémon from the opposing team are hit by the anchor or the charge, they take damage and are shoved.\nThe user converts a portion of the damage dealt while using this Unite Move into HP recovery.
+Pkm_Skill_Name_23672_001	Torrent
+Pkm_Skill_Desc_23675_001	When the Pokémon deals damage to opposing Pokémon, or when a set amount of time passes, the Torrent gauge increases (max 100).\nIf a move is used when the Torrent gauge exceeds a certain amount, the Torrent gauge is consumed, and that move becomes boosted. \nIf the Pokémonʼs HP is below a certain percentage, the amount the Torrent gauge increases is greater.
+Pkm_Skill_Desc_23684_001	Becomes a boosted attack with every third attack, dealing increased damage.
+Pkm_Skill_Desc_23686_001	Becomes a boosted attack with every third attack, dealing increased damage and greatly increasing the Torrent gauge.
+Pkm_Skill_Name_23687_001	Water Gun
+Pkm_Skill_Desc_23688_001	Has the user blast a forceful shot of water in the designated direction, dealing damage to opposing Pokémon it hits.\nWhen this move is boosted by Torrent, it deals increased damage. (Torrent gauge consumed: {0})
+Pkm_Skill_Name_23689_001	Peck
+Pkm_Skill_Desc_23691_001	Has the user jab its sharply pointed beak in the designated direction, dealing damage to opposing Pokémon it hits.\nWhen this move is boosted by Torrent, it also applies a slowing effect. (Torrent gauge consumed: {0})
+Pkm_Skill_Name_23699_001	Hydro Cannon
+Pkm_Skill_Desc_23700_001	Has the user launch a watery blast in the designated direction, dealing damage to opposing Pokémon it hits and leaving them unable to act.\nWhen this move is boosted by Torrent, a whirlpool appears when it hits, dealing damage over time. The user also recovers HP when in contact with the whirlpool. (Torrent gauge consumed: {0})
+Pkm_Skill_Name_23876_001	Hydro Cannon+
+Pkm_Skill_Desc_23701_001	Upgrade: Reduces this move’s cooldown when it hits Pokémon from the opposing team.
+Pkm_Skill_Desc_23703_001	Has the user charge in the designated direction, dealing damage to opposing Pokémon with wings of steel and shoving them.\nWhen this move is boosted by Torrent, the user receives a shield effect. (Torrent gauge consumed: {0})
+Pkm_Skill_Desc_23704_001	Upgrade: Strengthens the effect of the shield granted by this move.
+Pkm_Skill_Name_23705_001	Whirlpool
+Pkm_Skill_Name_23880_001	Whirlpool+
+Pkm_Skill_Desc_23707_001	Upgrade: Increases the damage the whirlpool deals.
+Pkm_Skill_Name_23708_001	Aqua Jet
+Pkm_Skill_Name_23881_001	Aqua Jet+
+Pkm_Skill_Desc_23710_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Name_23711_001	Unite Move: Sovereign Slide
+Pkm_Skill_Desc_23712_001	Has the user slide at high speed in the designated direction and form a whirlpool on impact, dealing damage to opposing Pokémon it hits and throwing them.\nThe whirlpool remains centered on the user for a short time, applying a slowing effect to opposing Pokémon.\nWhile the whirlpool remains, the amount the Torrent gauge increases is greater.\n
+Pkm_Skill_Name_23613_001	Anticipation
+Pkm_Skill_Desc_23612_001	Restores the Pokémonʼs HP and nullifies damage from Pokémon from the opposing team.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Name_23614_001	Water Absorb
+Pkm_Skill_Desc_23615_001	Grants a water shield whenever a set amount of time passes.\nIf the Pokémon takes damage while the water shield is active, the shield nullifies the damage and restores the Pokémonʼs HP instead.\nThis Ability goes on cooldown after it’s triggered.\nHitting a Pokémon from the opposing team with a move or boosted attack will reduce this Abilityʼs cooldown.
+Pkm_Skill_Desc_23867_001	Becomes a boosted attack with every third attack, dealing increased damage.
+Pkm_Skill_Desc_23616_001	Becomes a boosted attack with every third attack, dealing increased damage.
+Pkm_Skill_Name_23617_001	Swift
+Pkm_Skill_Desc_23618_001	Has the user shoot star-shaped rays in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon.
+Pkm_Skill_Name_23620_001	Tackle
+Pkm_Skill_Desc_23623_001	Has the user charge in the designated direction, dealing damage to opposing Pokémon it hits and shoving them.
+Pkm_Skill_Name_23624_001	Hydro Pump
+Pkm_Skill_Desc_23626_001	Has the user continuously launch a huge volume of pressurized water in the designated direction, dealing damage to opposing Pokémon it hits and shoving them.\nThe move ends by unleashing a powerful blast of water, dealing damage to opposing Pokémon it hits and shoving them.
+Pkm_Skill_Name_23862_001	Hydro Pump+
+Pkm_Skill_Desc_23641_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Name_23628_001	Aqua Ring
+Pkm_Skill_Desc_23630_001	Has the user jump in the designated direction, creating a continuous wave centered on itself.\nAlly Pokémon who come in contact with the wave are enveloped by a veil of water that continually restores HP.
+Pkm_Skill_Name_23863_001	Aqua Ring+
+Pkm_Skill_Desc_23642_001	Upgrade: Increases the amount of HP restored.
+Pkm_Skill_Name_23631_001	Muddy Water
+Pkm_Skill_Desc_23632_001	Has the user splash muddy water around itself, dealing damage, applying a slowing effect, and shoving opposing Pokémon.
+Pkm_Skill_Name_23864_001	Muddy Water+
+Pkm_Skill_Desc_23643_001	Upgrade: Strengthens the slowing effect applied to opposing Pokémon.
+Pkm_Skill_Name_23633_001	Flip Turn
+Pkm_Skill_Desc_23634_001	Has the user cloak itself in water, reducing damage received and increasing movement speed.\nThe user then charges in the designated direction, dealing damage and shoving opposing Pokémon before jumping back in the opposite direction.
+Pkm_Skill_Name_23865_001	Flip Turn+
+Pkm_Skill_Desc_23644_001	Upgrade: Further reduces damage the user receives.
+Pkm_Skill_Name_23635_001	Unite Move: Aquamarine Splash
+Pkm_Skill_Desc_23637_001	Has the user jump up high and dive underwater, creating a current that pulls in nearby opposing Pokémon.\nAfterward, the user leaps out of the water, dealing damage to nearby opposing Pokémon and throwing them when it lands.
+Pkm_Skill_Desc_23639_001	Nullifies the effects of a move used by a Pokémon from the opposing team.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_23640_001	Nullifies the effects of a move used by a Pokémon from the opposing team.\nThis Ability goes on cooldown after it’s triggered.\nHitting a Pokémon from the opposing team with a move or boosted attack will reduce this Abilityʼs cooldown.
+Pkm_Skill_Desc_21216_002	Has the user charge power, then use its hammer to send a rock flying to the designated location, dealing damage to opposing Pokémon at the rock’s point of impact and applying a slowing effect to them.\nDamage is also dealt to opposing Pokémon that are hit by the swinging hammer.\nThe longer power is charged, the farther the rock can fly.\nThe stronger the hammer, the farther the rock can fly.
+Pkm_Skill_Desc_24009_001	Move effects change after the Pokémon loses all the electricity stored in its fluffy fur.

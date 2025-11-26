@@ -1,0 +1,129 @@
+OpsSystem_Rule_Desc_24121_002	隊伍展示幕：\n以自動或手動2種方式在對戰讀取畫面顯示。\n\n主畫面背景：\n能確認全部的主畫面背景。\n可用已獲得的主畫面背景變更主畫面的背景。\n\n對話框：\n可用擁有的對話框變更自己的聊天用對話框。\n\n頭像：\n可用擁有的頭像變更個人頭像。\n\n頭像框：\n可用擁有的頭像框變更個人頭像外框。\n\n按鍵：\n可變更對戰中的按鍵外觀。\n（按鍵外觀套組為智慧型手機版專用）\n\n對戰廣播：\n可變更對戰中的廣播外觀。
+OpsEvents_Item_Name_25003_Common_001	租用電子服：高雅風格[Name:PokemonName Idx="1" ]（{0}天）
+OpsEvents_Item_Name_25004_Common_001	可租用高雅風格[Name:PokemonName Idx="1" ]{0}天。
+System_Item_Name_25005_001	隊伍展示幕（觀光客風格）
+OpsEvents_Item_Name_25006_001	租用時裝：甜蜜套裝2（{0}天）
+OpsEvents_Item_Name_25007_001	可租用甜蜜套裝2（{0}天）。
+OpsEvents_Event_Title_25008_001	甜蜜套裝2活動通行證
+OpsEvents_Event_Title_25009_001	甜蜜套裝2活動通行證
+OpsEvents_Event_Title_25010_001	甜蜜套裝2活動通行證
+System_Event_Title_25094_001	參賽證點數
+System_Event_Title_25095_Common_001	[Name:PokemonName Idx="1" ]參賽證點數
+System_Notify_Content_25128_001	無法透過這個方式登入或連動，請改用其他方式重新嘗試。
+System_Event_Title_25135_001	進行調查後，調查計量槽將隨機增加。
+OpsEvents_Event_Desc_25163_Common_001	用[Name:PokemonName Idx="1" ]參加{0}場對戰
+OpsEvents_Event_Title_25177_001	獎勵寶箱的剩餘時間為{0}。剩餘時間一旦變為0，將無法領取獎勵寶箱。
+OpsEvents_Event_Title_25176_001	獎勵寶箱
+Trainer_Item_Desc_23173_002	打倒野生寶可夢時可獲得的億奧斯能量增加{1@SkillEffect1Para2%}，且得分速度提升{2@SkillEffect1Para1%}。
+System_Event_Title_25224_001	[Name:PokemonName Idx="1" ]（X）參賽證點數
+System_Event_Title_25225_001	[Name:PokemonName Idx="1" ]（Y）參賽證點數
+System_Event_Title_25291_001	可選擇1隻寶可夢來獲得參賽證
+System_Event_Title_25292_001	正在開放
+System_Event_Title_25293_001	即將開放
+System_Event_Title_25294_001	已獲得
+System_Event_Title_25295_001	獲得參賽證點數
+System_Event_Title_25296_001	立即獲得
+System_Event_Title_25297_001	參賽證點數
+System_Event_Title_25298_001	參賽證點數
+System_Event_Title_25299_001	參賽證點數不足。要使用寶石補足不夠的點數嗎？
+System_Event_Title_25300_001	開放時需使用該寶可夢的參賽證點數。
+System_Event_Title_25301_001	開放所需
+System_Event_Title_25302_001	之前的參賽證之旅中未獲選的寶可夢會顯示在這裡。
+System_Event_Title_25303_001	完成前一個參賽證之旅後，就能使用參賽證點數開放。
+System_Event_Title_25304_001	未定的寶可夢
+System_Event_Title_25305_001	請選擇想開放的寶可夢參賽證。
+System_Event_Title_25306_001	特別自選
+System_Event_Title_25307_001	超過上限的寶可夢參賽證點數將轉換為一般的參賽證點數。
+System_Event_Title_25308_001	寶可夢的參賽證點數已超過上限{0}點。\n累計{1}點即將轉換為一般的參賽證點數。
+System_Event_Title_25309_001	{0}
+System_Event_Title_25320_001	特定寶可夢的參賽證點數。可用來在參賽證之旅中開放指定寶可夢的集結參賽證。
+System_Event_Desc_25321_001	參賽證點數。可用來在參賽證之旅中開放寶可夢的集結參賽證。
+Pkm_Skill_Effect_25325_001	預設特效\n宇宙風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25326_001	招式特效\n宇宙風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25327_001	招式特效擴充包\n宇宙風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25328_001	預設特效\n怪盜風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25329_001	招式特效\n怪盜風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25330_001	招式特效擴充包\n怪盜風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25331_001	預設特效\n暗黑領主風格[Name:PokemonName Idx="1" ]（X）-招式{0}
+Pkm_Skill_Effect_25332_001	招式特效\n暗黑領主風格[Name:PokemonName Idx="1" ]（X）-招式{0}
+Pkm_Skill_Effect_25333_001	招式特效擴充包\n暗黑領主風格[Name:PokemonName Idx="1" ]（X）-招式{0}
+Pkm_Skill_Effect_25334_001	預設特效\n暗黑領主風格[Name:PokemonName Idx="1" ]（Y）-招式{0}
+Pkm_Skill_Effect_25335_001	招式特效\n暗黑領主風格[Name:PokemonName Idx="1" ]（Y）-招式{0}
+Pkm_Skill_Effect_25336_001	招式特效擴充包\n暗黑領主風格[Name:PokemonName Idx="1" ]（Y）-招式{0}
+Pkm_Skill_Effect_25337_001	預設特效\n冠軍風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25338_001	招式特效\n冠軍風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25340_001	招式特效擴充包\n冠軍風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_UniteLicense_Desc_25345_001	消耗自身HP，生成受詛咒的區域，對範圍內的對方寶可夢造成持續傷害，並降低其移動速度。自身的剩餘HP越低，降低對方移動速度的效果越強。\n在招式期間內，每當自身給予或受到傷害時都會累積詛咒之力。釋放累積的詛咒之力，就會對範圍內的對方寶可夢造成追加傷害。若將詛咒之力累積到最大值再釋放，將使對方寶可夢無法動彈。\n此外，「木枝突刺」、「木角」、「分擔痛楚」的等待時間會立即歸零。
+OpsEvents_Item_Name_25346_001	租用電子服：音樂會風格[Name:PokemonName Idx="1" ]（{0}天）
+OpsEvents_Item_Name_25347_001	可租用音樂會風格[Name:PokemonName Idx="1" ]{0}天。
+Trainer_Photo_Name_25348_001	貼紙（音樂會風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_25349_001	邊框（音樂會風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_25350_001	背景（音樂會風格[Name:PokemonName Idx="1" ]）
+Trainer_Item_Name_25427_001	有色隱形眼鏡（閃耀紫色）
+Trainer_Item_Name_25435_001	主畫面背景（戲曲風格）
+Trainer_Item_Name_25436_001	主畫面背景（暗黑領主風格）
+Trainer_Item_Name_25437_001	主畫面背景（變裝派對風格）
+OpsEvents_Button_Name_25438_001	按鍵外觀套組（智慧型手機版專用）玄幻風格[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25439_001	按鍵外觀套組（智慧型手機版專用）玄幻風格[Name:PokemonName Idx="1" ]僅於智慧型手機版上販售，且只可於智慧型手機版上使用。若要使用，必須持有與其成套的特定電子服。
+OpsEvents_Button_Name_25440_001	按鍵外觀套組（智慧型手機版專用）音樂會風格[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25441_001	按鍵外觀套組（智慧型手機版專用）音樂會風格[Name:PokemonName Idx="1" ]僅於智慧型手機版上販售，且只可於智慧型手機版上使用。若要使用，必須持有與其成套的特定電子服。
+OpsEvents_Item_Name_25442_001	對戰廣播（英雄風格）
+Pkm_Skill_Desc_24402_001	鋼能力者產生的效果：\n用招式對對方隊伍的寶可夢造成傷害時，會獲得護盾。這個效果每5秒只會發生1次。
+System_Mail_Title_24022_002	消極遊玩
+System_Tab_Title_25470_001	推薦
+System_Tab_Title_25471_001	集結參賽證
+System_Tab_Title_25472_001	全部
+System_Tab_Title_25473_001	平衡型
+System_Tab_Title_25474_001	輔助型
+System_Tab_Title_25475_001	攻擊型
+System_Tab_Title_25476_001	敏捷型
+System_Tab_Title_25477_001	防禦型
+System_Tab_Title_25478_001	票券兌換所
+System_Tab_Title_25479_001	兌換電子服
+System_Tab_Title_25480_001	兌換時裝
+System_Tab_Title_25481_001	電子服
+System_Tab_Title_25482_001	時裝
+System_Tab_Title_25483_001	套裝
+System_Tab_Title_25484_001	髮飾
+System_Tab_Title_25485_001	上下組合
+System_Tab_Title_25486_001	夾克
+System_Tab_Title_25487_001	上裝
+System_Tab_Title_25488_001	下身
+System_Tab_Title_25489_001	襪子
+System_Tab_Title_25490_001	鞋子
+System_Tab_Title_25491_001	飾品
+System_Tab_Title_25492_001	背飾
+System_Tab_Title_25493_001	持有物
+System_Tab_Title_25494_001	個人化
+System_Tab_Title_25495_001	主畫面背景
+System_Tab_Title_25496_001	按鍵外觀套組
+System_Tab_Title_25497_001	對戰廣播
+System_Tab_Title_25498_001	參賽證圖面
+System_Tab_Title_25499_001	隊伍展示幕
+System_Tab_Title_25500_001	對戰道具
+System_Tab_Title_25501_001	訓練家照片
+System_Tab_Title_25502_001	其他道具
+System_Tab_Title_25503_001	商店
+System_Achievement_Desc_12512_002	累計和隊友一起打倒{0}次傳說的巨人（[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]、[Name:PokemonName Idx="4" ]、[Name:PokemonName Idx="5" ]中任1隻）
+OpsEvents_Item_Name_25526_Common_001	頭像（[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_25528_001	頭像（2025年萬聖節）
+OpsEvents_Event_Desc_24835_002	在活動期間內調查[Name:PokemonName Idx="1" ]的相關資訊吧！\n1.在活動期間內，透過每天登入遊戲或完成任務，可獲得報告。若使用報告，調查計量槽會增加5%、10%、15%、20%中的其中一個數值。各數值的出現機率均為25%。\n\n2.調查計量槽達到100%時，即可開放下一個調查。\n\n3.任務分為「每日任務」、「每週任務」、「特別任務」三種。\n每日任務將於每天8:00(UTC+8)重置，可以使用{0}寶石來立即完成任務。\n每週任務將於每週一8:00(UTC+8)重置，可以使用{1}寶石來立即完成任務。\n特別任務在活動期間內隨時都可以挑戰，可以使用{2}寶石來立即完成任務。\n\n4.累積調查計量槽可獲得調查幣。使用調查幣可在兌換所兌換[Name:PokemonName Idx="2" ]的集結參賽證。
+OpsEvents_Event_Desc_25088_002	若您擁有《寶可夢傳說[Grm:nbsp ]Z-A》的儲存資料，在下載預定於10月16日13點起發佈的更新資料後，將能獲得特別的時裝。\n※這件特別的時裝也能在11月17日08:00（UTC+8）起舉辦的活動中獲得。
+Pkm_Skill_Desc_23616_002	第3次普通攻擊為強化普通攻擊，造成的傷害增加。強化普通攻擊命中對方隊伍的寶可夢時，特性的等待時間會縮短。
+Pkm_Skill_Desc_23634_002	在短時間內讓水流圍繞全身，受到的傷害減少，且移動速度提高。\n再次使用招式時，朝指定方向猛衝，對對方寶可夢造成傷害，並將其擊退，自己則會朝反方向跳躍。\n第2階段命中對方隊伍的寶可夢時，會獲得護盾效果。
+Pkm_Skill_Desc_23718_001	用錨橫掃前方。\n命中時造成傷害並賦予減速效果，且自身會獲得護盾。錨的前端會造成追加傷害，並使對方無法動彈。
+Pkm_Skill_Desc_23720_001	揮下錨，對對方寶可夢造成傷害並賦予減速效果。\n使用這個招式3次時，會以自身為中心引發水流漩渦，並將周圍的對方寶可夢往中心拖曳。\n每當普通攻擊命中時，這個招式的等待時間會縮短。
+OpsEvents_Event_Title_24846_001	調查{0}
+OpsEvents_Event_Tips_24850_001	超級調查
+OpsEvents_Event_Tips_24851_001	要使用{0}個寶石來將這個調查計量槽累積到全滿嗎？
+OpsEvents_Event_Name_25678_001	萬聖節特別商店
+System_Event_Name_25696_001	調查幣
+System_Event_Desc_25697_001	收集[Name:ItemName Idx="1" ]，即可根據收集的硬幣獲得相應的報酬。
+OpsEvents_Event_Tips_25698_001	[Name:ItemName Idx="1" ]不足，所以無法兌換。
+OpsEvents_Event_Desc_25699_001	1.在活動期間完成任務即可獲得[Name:ItemName Idx="1" ]。\n2.可以在兌換所將[Name:ItemName Idx="2" ]兌換成報酬。\n3.[Name:ItemName Idx="3" ]設有有效期限，超過期限將會自動消失。
+OpsEvents_Play_Confirm_Tips_16182_002	要使用{0}億奧斯券重新擲骰子嗎？\n若重新擲骰子，將一定會擲出比上一次更大的數字。\n每個骰子最多可以重新擲{1}次。（{2}/{3}）
+OpsEvents_Event_Desc_24954_002	在活動期間內循地圖前進，收集水鏡旋律幣吧！\n\n1.在活動期間，每天登入遊戲都能獲得{0}個骰子。使用骰子就可以前進和擲出的點數相同的格子數。\n透過登入遊戲獲得的骰子最多只能持有1個。\n\n2.若對骰子擲出的點數不滿，可以使用億奧斯券重新擲骰子。\n若重新擲骰子，將一定會擲出比上一次更大的點數。\n每個骰子最多可以重新擲{1}次。\n\n3.停在格子上時，會發生格子任務。必須完成目前停留的格子的任1個格子任務，才能擲下一個骰子。此外，也可以使用{2}寶石來立即完成格子任務。\n\n4.可在每個地圖上的終點獲得的水鏡旋律幣：\n{3}水鏡旋律幣{4}%\n{5}水鏡旋律幣{6}%\n\n5.若停在幸運格，能隨機前進{7}～{8}格。\n\n6.若同時持有多個骰子，將優先消耗透過登入遊戲獲得的骰子。\n\n7.除了每天登入遊戲之外，還能透過聲援登入獎勵和參加水鏡旋律幣收集挑戰來獲得骰子，最多可獲得{9}個骰子。
+Pkm_Skill_Desc_25723_001	讓火焰圍繞全身進行猛撞，擊飛對方寶可夢，同時自己將獲得護盾。\n超級進化後，連周圍的對方寶可夢也能擊飛。\n此外，命中對方隊伍的寶可夢時，招式的等待時間會縮短。
+Pkm_Skill_Desc_25721_001	用帶有火焰的拳頭攻擊。招式命中時會造成傷害並擊退對方寶可夢。被擊退的對方寶可夢會陷入灼傷狀態。\n超級進化後，招式命中的所有寶可夢都會陷入灼傷狀態。
+Pkm_Avatar_Name_24729_Common_001	音樂會風格[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Desc_24734_Common_001	隨音樂會風格[Name:PokemonName Idx="1" ]獲得

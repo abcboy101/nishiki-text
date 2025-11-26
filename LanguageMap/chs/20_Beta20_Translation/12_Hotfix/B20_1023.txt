@@ -1,0 +1,129 @@
+OpsSystem_Rule_Desc_24121_002	队伍展示幕：\n在对战加载画面以手动或自动2种方法显示。\n\n主页面背景：\n可查看所有主页面背景。可使用已获得的主页面背景来更改主页面的背景。\n\n聊天气泡：\n可使用已拥有的聊天气泡来装饰自己聊天时的对话框。\n\n头像：\n可使用已拥有的头像来更改自己的头像。\n\n头像框：\n可使用已拥有的头像框来更改自己头像的外框。\n\n按键：\n可变更对战中的按键外观。\n（按键外观包为智能手机版专用）\n\n对战广播：\n可变更对战中的广播外观。\n
+OpsEvents_Item_Name_25003_Common_001	租用电子服高雅风格[Name:PokemonName Idx="1" ]（{0}天）
+OpsEvents_Item_Name_25004_Common_001	可租用高雅风格[Name:PokemonName Idx="1" ]{0}天。
+System_Item_Name_25005_001	队伍展示幕（观光客风格）
+OpsEvents_Item_Name_25006_001	租用时装甜蜜套装2（{0}天）
+OpsEvents_Item_Name_25007_001	可租用甜蜜套装2（{0}天）。
+OpsEvents_Event_Title_25008_001	甜蜜套装2活动通行证
+OpsEvents_Event_Title_25009_001	甜蜜套装2活动通行证
+OpsEvents_Event_Title_25010_001	甜蜜套装2活动通行证
+System_Event_Title_25094_001	参赛证点数
+System_Event_Title_25095_Common_001	[Name:PokemonName Idx="1" ]参赛证点数
+System_Notify_Content_25128_001	无法通过此方式登录或关联，请用其他方式重试。
+System_Event_Title_25135_001	进行调查后，会随机增加调查计量槽。
+OpsEvents_Event_Desc_25163_Common_001	用[Name:PokemonName Idx="1" ]参加{0}次对战
+OpsEvents_Event_Title_25177_001	奖励宝箱的剩余时间为{0}。剩余时间变为0后将无法领取奖励宝箱。
+OpsEvents_Event_Title_25176_001	奖励宝箱
+Trainer_Item_Desc_23173_002	打倒野生宝可梦时可获得的亿奥斯能量增加{1@SkillEffect1Para2%}，且得分速度提高{2@SkillEffect1Para1%}。
+System_Event_Title_25224_001	[Name:PokemonName Idx="1" ]（X）参赛证点数
+System_Event_Title_25225_001	[Name:PokemonName Idx="1" ]（Y）参赛证点数
+System_Event_Title_25291_001	可选择1只宝可梦来获得参赛证
+System_Event_Title_25292_001	正在解锁
+System_Event_Title_25293_001	即将解锁
+System_Event_Title_25294_001	已获得
+System_Event_Title_25295_001	获得参赛证点数
+System_Event_Title_25296_001	立即获得
+System_Event_Title_25297_001	参赛证点数
+System_Event_Title_25298_001	参赛证点数
+System_Event_Title_25299_001	参赛证点数不足。要使用宝石补足差额吗？
+System_Event_Title_25300_001	需要使用该宝可梦的参赛证点数才能解锁。
+System_Event_Title_25301_001	解锁需要
+System_Event_Title_25302_001	这里将显示在之前的参赛证之旅中未被选择的宝可梦。
+System_Event_Title_25303_001	完成之前的参赛证之旅后，即可使用参赛证点数解锁。
+System_Event_Title_25304_001	未定的宝可梦
+System_Event_Title_25305_001	请选择想解锁的宝可梦的参赛证。
+System_Event_Title_25306_001	特别自选
+System_Event_Title_25307_001	超过上限的宝可梦的参赛证点数将转换为通用参赛证点数。
+System_Event_Title_25308_001	宝可梦的参赛证点数有{0}个已超出上限。\n累计{1}个将转换为通用参赛证点数。
+System_Event_Title_25309_001	{0}
+System_Event_Title_25320_001	特定宝可梦的参赛证点数。可在参赛证之旅中用于解锁指定宝可梦的集结参赛证。
+System_Event_Desc_25321_001	参赛证点数。可在参赛证之旅中用于解锁宝可梦的集结参赛证。
+Pkm_Skill_Effect_25325_001	默认特效\n宇宙风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25326_001	招式特效\n宇宙风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25327_001	招式特效扩充包\n宇宙风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25328_001	默认特效\n怪盗风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25329_001	招式特效\n怪盗风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25330_001	招式特效扩充包\n怪盗风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25331_001	默认特效\n暗黑领主风格[Name:PokemonName Idx="1" ]（X）-招式{0}
+Pkm_Skill_Effect_25332_001	招式特效\n暗黑领主风格[Name:PokemonName Idx="1" ]（X）-招式{0}
+Pkm_Skill_Effect_25333_001	招式特效扩充包\n暗黑领主风格[Name:PokemonName Idx="1" ]（X）-招式{0}
+Pkm_Skill_Effect_25334_001	默认特效\n暗黑领主风格[Name:PokemonName Idx="1" ]（Y）-招式{0}
+Pkm_Skill_Effect_25335_001	招式特效\n暗黑领主风格[Name:PokemonName Idx="1" ]（Y）-招式{0}
+Pkm_Skill_Effect_25336_001	招式特效扩充包\n暗黑领主风格[Name:PokemonName Idx="1" ]（Y）-招式{0}
+Pkm_Skill_Effect_25337_001	默认特效\n冠军风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25338_001	招式特效\n冠军风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25340_001	招式特效扩充包\n冠军风格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_UniteLicense_Desc_25345_001	消耗自身体力，生成一片咒术区域。对范围内的对方宝可梦造成持续伤害并降低其移动速度。自身剩余体力越低，降低对方宝可梦移动速度的效果越强。\n使用招式期间，每次造成伤害或受到伤害都会积蓄咒术之力。若释放积蓄的咒术之力，则会对范围内的对方宝可梦造成追加伤害。此时，若咒术之力已积蓄至最大，则会使对方宝可梦无法动弹。另外，还会立即解除“木枝突刺”、“木角”、“分担痛楚”的等待时间。
+OpsEvents_Item_Name_25346_001	租用电子服音乐会风格[Name:PokemonName Idx="1" ]（{0}天）
+OpsEvents_Item_Name_25347_001	可租用音乐会风格[Name:PokemonName Idx="1" ]{0}天。
+Trainer_Photo_Name_25348_001	贴纸（音乐会风格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_25349_001	边框（音乐会风格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_25350_001	背景（音乐会风格[Name:PokemonName Idx="1" ]）
+Trainer_Item_Name_25427_001	有色隐形眼镜（闪耀紫色）
+Trainer_Item_Name_25435_001	主页面背景（戏曲风格）
+Trainer_Item_Name_25436_001	主页面背景（暗黑领主风格）
+Trainer_Item_Name_25437_001	主页面背景（变装派对风格）
+OpsEvents_Button_Name_25438_001	按键外观包（智能手机版专用）玄幻风格[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25439_001	按键外观包（智能手机版专用）玄幻风格[Name:PokemonName Idx="1" ]仅在智能手机版中出售，且仅可在智能手机版中使用。若要使用，则需持有与其成套的特定电子服。
+OpsEvents_Button_Name_25440_001	按键外观包（智能手机版专用）音乐会风格[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25441_001	按键外观包（智能手机版专用）音乐会风格[Name:PokemonName Idx="1" ]仅在智能手机版中出售，且仅可在智能手机版中使用。若要使用，则需持有与其成套的特定电子服。
+OpsEvents_Item_Name_25442_001	对战广播（英雄风格）
+Pkm_Skill_Desc_24402_001	钢能力者引发的效果：\n用招式对对方队伍的宝可梦造成伤害时，会获得护盾。此效果每5秒只会发生1次。
+System_Mail_Title_24022_002	消极游玩
+System_Tab_Title_25470_001	推荐
+System_Tab_Title_25471_001	集结参赛证
+System_Tab_Title_25472_001	全部
+System_Tab_Title_25473_001	平衡型
+System_Tab_Title_25474_001	辅助型
+System_Tab_Title_25475_001	攻击型
+System_Tab_Title_25476_001	敏捷型
+System_Tab_Title_25477_001	防御型
+System_Tab_Title_25478_001	票券兑换所
+System_Tab_Title_25479_001	电子服兑换
+System_Tab_Title_25480_001	时装兑换
+System_Tab_Title_25481_001	电子服
+System_Tab_Title_25482_001	时装
+System_Tab_Title_25483_001	套装
+System_Tab_Title_25484_001	发饰
+System_Tab_Title_25485_001	上下组合
+System_Tab_Title_25486_001	夹克衫
+System_Tab_Title_25487_001	上装
+System_Tab_Title_25488_001	下装
+System_Tab_Title_25489_001	袜子
+System_Tab_Title_25490_001	鞋子
+System_Tab_Title_25491_001	饰品
+System_Tab_Title_25492_001	背饰
+System_Tab_Title_25493_001	持有物
+System_Tab_Title_25494_001	自定义
+System_Tab_Title_25495_001	主页面背景
+System_Tab_Title_25496_001	按键外观包
+System_Tab_Title_25497_001	对战广播
+System_Tab_Title_25498_001	参赛证图面
+System_Tab_Title_25499_001	队伍展示幕
+System_Tab_Title_25500_001	对战道具
+System_Tab_Title_25501_001	训练家照片
+System_Tab_Title_25502_001	其他道具
+System_Tab_Title_25503_001	商店
+System_Achievement_Desc_12512_002	累计与队友合作打倒{0}次传说的巨人（[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]、[Name:PokemonName Idx="4" ]、[Name:PokemonName Idx="5" ]中任意一只）
+OpsEvents_Item_Name_25526_Common_001	头像（[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_25528_001	头像（2025年万圣节）
+OpsEvents_Event_Desc_24835_002	在活动期间调查[Name:PokemonName Idx="1" ]相关的信息吧！\n1.在活动期间，通过每天登录游戏或完成任务可获得报告。使用报告后，调查计量槽会随机增加5%、10%、15%、20%中的某个数值。各数值出现的几率均为25%。\n2.调查计量槽达到100%后，即可解锁下一次调查。\n3.任务分为“每日任务”、“每周任务”和“特别任务”3种。\n每日任务会在每天8:00（UTC+8）重置，可使用{0}个宝石立即完成。\n每周任务会在每周一8:00（UTC+8）重置，可使用{1}个宝石立即完成。\n特别任务在活动期间随时都能挑战，可使用{2}个宝石立即完成。\n4.每当调查计量槽增加时均可获得调查币，使用调查币可在兑换所兑换[Name:PokemonName Idx="2" ]的集结参赛证。
+OpsEvents_Event_Desc_25088_002	若您拥有《宝可梦传说[Grm:nbsp ]Z-A》的保存数据，并下载预定于10月16日12:00（UTC+8）之后上线的更新数据，即可获得特别的时装。\n※特别的时装在11月17日08:00（UTC+8）之后举办的活动中也可获得。
+Pkm_Skill_Desc_23616_002	第3次普通攻击为强化普通攻击，增加造成的伤害。强化普通攻击命中对方队伍的宝可梦时，会缩短特性的等待时间。
+Pkm_Skill_Desc_23634_002	在短时间内让水流覆盖全身，减少受到的伤害并提高移动速度。\n再次使用招式时，会向指定方向冲刺，对对方宝可梦造成伤害并将其击退，自身则会向反方向跳跃。\n第2段攻击命中对方队伍的宝可梦时，会获得护盾效果。
+Pkm_Skill_Desc_23718_001	用锚横扫前方，命中时造成伤害和减速效果，且自身会获得护盾。锚的前端会造成追加伤害，并使其无法动弹。
+Pkm_Skill_Desc_23720_001	挥下锚，对对方宝可梦造成伤害和减速效果。\n使用此招式3次时，会以自身为中心在周围卷起水流漩涡，并拖拽周围的对方宝可梦。\n每当普通攻击命中时，都会缩短此招式的等待时间。
+OpsEvents_Event_Title_24846_001	调查{0}
+OpsEvents_Event_Tips_24850_001	超级调查
+OpsEvents_Event_Tips_24851_001	要使用{0}个宝石将此调查计量槽累积至全满吗？
+OpsEvents_Event_Name_25678_001	万圣节特别商店
+System_Event_Name_25696_001	调查币
+System_Event_Desc_25697_001	收集[Name:ItemName Idx="1" ]，即可根据已收集的硬币获得相应的报酬。
+OpsEvents_Event_Tips_25698_001	由于[Name:PokemonName Idx="1" ]不足，因此无法兑换。
+OpsEvents_Event_Desc_25699_001	1.在活动期间，完成任务即可获得[Name:ItemName Idx="1" ]。\n\n2.[Name:ItemName Idx="2" ]能在兑换所兑换报酬。\n\n3.[Name:ItemName Idx="3" ]有有效期，过期后会自动消失。
+OpsEvents_Play_Confirm_Tips_16182_002	要使用{0}亿奥斯券来重新投掷骰子吗？\n若重新投掷，则一定会掷出比上次更大的数字。\n每个骰子最多可重新投掷{1}次。（{2}/{3}）
+OpsEvents_Event_Desc_24954_002	活动期间在地图上前进，收集水镜旋律币吧！\n\n1.在活动期间登录游戏，每天可获得{0}个骰子。使用骰子后，掷出几点就可以前进几格。通过登录获得的骰子最多仅可拥有1个。\n\n2.骰子掷出的点数不佳时，可使用亿奥斯券重新投掷。若重新投掷，则掷出的数字一定会比上次更大。每个骰子最多可重新投掷{1}次。\n\n3.在格子上停留时会发生格子任务。若要再次投掷骰子，则需要完成任意1个当前停留的格子的格子任务。\n另外，使用{2}个宝石还可立即完成格子任务。\n\n4.在各地图终点可获得的水镜旋律币\n{3}水镜旋律币{4}%\n{5}水镜旋律币{6}%\n\n5.在幸运格子上停留，即可随机前进{7}～{8}格。\n\n6.若拥有多个骰子，则会优先消耗通过登录获得的骰子。\n\n7.除了每天登录游戏，通过支援登录奖励和参加水镜旋律币收集挑战，可获得最多{9}个骰子。
+Pkm_Skill_Desc_25723_001	让火焰覆盖全身进行猛撞，击飞对方宝可梦。此时自身将获得护盾。\n超级进化后，还会击飞周围的对方宝可梦。\n另外，命中对方队伍的宝可梦时，会缩短招式的等待时间。
+Pkm_Skill_Desc_25721_001	用充满火焰的拳头攻击。招式命中时，对对方宝可梦造成伤害并将其击退。另外，会让击退的对方宝可梦陷入灼伤状态。\n超级进化后，会让招式命中的所有宝可梦陷入灼伤状态。
+Pkm_Avatar_Name_24729_Common_001	音乐会风格[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Desc_24734_Common_001	随音乐会风格[Name:PokemonName Idx="1" ]获得

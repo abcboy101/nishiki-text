@@ -1,0 +1,49 @@
+OpsEvents_Event_Title_24892_001	Event zur Veröffentlichung von Pokémon-Legenden:[Grm:nbsp ]Z-A
+OpsEvents_Event_Title_24891_001	Speicherdaten-Bonus (Pokémon-Legenden:[Grm:nbsp ]Z-A)
+OpsEvents_Event_Title_24889_001	Speicherdaten-Bonus
+OpsEvents_Event_Title_24883_001	Herausforderungs-Event zur Veröffentlichung von Pokémon-Legenden:[Grm:nbsp ]Z-A
+OpsEvents_Event_Title_24882_001	Herausforderungs-Event zur Spielveröffentlichung
+OpsEvents_Event_Title_24881_001	Anmeldebonus zur Veröffentlichung von Pokémon-Legenden:[Grm:nbsp ]Z-A
+OpsEvents_Event_Title_24879_001	Anmeldebonus zur Spielveröffentlichung
+Pkm_Skill_Desc_24811_001	Das Pokémon erhält jedes Mal, wenn eine Attacke gegnerische Pokémon trifft, eine Verstärkungsaufladung. Insgesamt können bis zu {0} [Grm:Qty S="Verstärkungsaufladung" P="Verstärkungsaufladungen" ] gespeichert werden.\nBeim Verbrauch einer Verstärkungsaufladung wird der nächste Standardangriff des Pokémon zu einem verstärkten Angriff und zudem garantiert ein Volltreffer.\nFügt das Pokémon gegnerischen Pokémon mit einem Standardangriff Schaden zu, während diese aufgrund einer seiner Attacken unter Verbrennungen leiden, regeneriert es KP.
+Pkm_Skill_Name_24810_001	Krallenwucht
+OpsEvents_Event_Content_24643_001	Im Besitz
+OpsEvents_Event_Content_24642_001	NEU!
+OpsEvents_Event_Title_24641_001	Alle Artikel
+Map_Mode_Name_24632_001	Theia-Himmelsruinen (Veto-Modus, 3 Pokémon ausgeschlossen)
+Map_Mode_Name_24631_001	Theia-Himmelsruinen (Veto-Modus, 2 Pokémon ausgeschlossen)
+Battle_Mail_Desc_24403_001	Der Kampf kann nicht fortgeführt werden.
+Pkm_Skill_Effect_24334_001	Attacken-Spezialeffekt-Paket\nErhabenheit ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_24333_001	Attacken-Effekt\nErhabenheit ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_24330_001	Attacken-Spezialeffekt-Paket\nPalast ([Name:PokemonName Idx="1" ]): Attacke {0}
+OpsEvents_Event_Title_24328_001	Kampfpass Saison 27: Spezialbelohnungen!
+OpsEvents_Event_Title_24327_001	Palast-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_Event_Title_24326_001	Palast-Kollektion ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Effect_24331_001	Standardeffekt\nErhabenheit ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Name_24647_001	Anpassung
+Pkm_Skill_Desc_24648_001	Jedes Mal, wenn eine Attacke gegnerische Pokémon trifft, erhöht sich der Angriffs-Wert. Dieser Effekt lässt sich bis zu {0}-mal ansammeln.
+OpsEvents_Event_Content_24644_001	Erhalten
+OpsEvents_Rule_Tips_23825_001	{0} [Name:PokemonName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Title_25086_001	Countdown zur Veröffentlichung von Pokémon-Legenden:[Grm:nbsp ]Z-A
+OpsEvents_Event_Desc_25088_001	Wenn du Speicherdaten aus Pokémon-Legenden:[Grm:nbsp ]Z-A besitzt, kannst du besondere Modeartikel erhalten, indem du das Update herunterlädst, dessen Veröffentlichung am 16.10.2025 um 04:00 Uhr (UTC) geplant ist.
+OpsEvents_Event_Tips_25161_001	Sobald der Countdown endet, werden ein Herausforderungs-Event und ein Speicherdaten-Bonus-Event stattfinden!
+OpsEvents_Event_Tips_25182_001	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] verwenden, um die Mission abzuschließen?
+OpsEvents_Item_Tips_25183_001	Du kannst Sondertrainings-Chancen erhalten, um im Rahmen des Mega-Lucario-Events mehr Sondertrainingseinheiten absolvieren zu können.
+System_Mode_Title_25267_Common_001	[Ostasien] {0}. [Name:PokemonName Idx="1" ]-Cup
+System_Mode_Title_25268_Common_001	[Indien] {0}. [Name:PokemonName Idx="1" ]-Cup
+System_Mode_Title_25269_Common_001	[Lateinamerika] {0}. [Name:PokemonName Idx="1" ]-Cup
+System_Mode_Title_25270_Common_001	[Nordamerika] {0}. [Name:PokemonName Idx="1" ]-Cup
+System_Mode_Title_25271_Common_001	[Europa] {0}. [Name:PokemonName Idx="1" ]-Cup
+System_Help_Desc_25260_001	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: AS09\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 30 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25261_001	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: AS12\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 30 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25262_001	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: SA04\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 30 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25263_001	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: NA02\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 30 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25264_001	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: EU01\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 30 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+OpsEvents_Event_Title_25322_001	Sondertrainings-Chancen
+OpsEvents_Title_Name_25323_001	Während des Events, welches vom 03.10.2025 um 07:00 Uhr (UTC) bis zum 05.10.2025 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!
+OpsEvents_Title_Name_25324_001	Während des Events, welches vom 03.10.2025 um 07:00 Uhr (UTC) bis zum 05.10.2025 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht! Im Folgenden findest du die Wahrscheinlichkeitswerte für den Erhalt der jeweiligen Stufen von Schatztruhen:\nSchatztruhe (Stufe 1): {3} %\nSchatztruhe (Stufe 2): {2} %\nSchatztruhe (Stufe 3): {1} %\nSchatztruhe (Stufe 4): {0} %\nDiese Wahrscheinlichkeitswerte gelten ausschließlich für den oben genannten Zeitraum.
+OpsSystem_Suit_Name_23658_Common_001	Farbige [Name:PokemonName Idx="1" ]-Kontaktlinsen
+Battle_Rank_Banpick_Des_12797_004	Der Veto-Modus, in dem dein Team seine Pokémon strategisch zusammen-\nstellen kann, ist verfügbar. Teilnahmeberechtigt sind Trainer mit mindestens {0}\nUnite-Lizenzen. Zunächst stimmen beide Teams getrennt für den Ausschluss\nvon je {1} Pokémon ab. Legen Trainer danach ihre Pokémon für den Kampf\nfest, sind nur die wählbar, die bisher weder von anderen Team-Mitgliedern noch\nvon Gegnern gewählt wurden. So ist Team-Zusammenstellung wichtiger denn je.
+OpsEvents_Item_Desc_24323_001	Du kannst dir das Modeartikel-Set „Cosplay-Set ([Name:PokemonName Idx="1" ])“ für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Event_Desc_24388_002	Du kannst ein Sondertraining mit [Name:PokemonName Idx="1" ] absolvieren!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Sondertrainings-Chancen zu erhalten. Absolviere das Sondertraining, um die Mega-Leiste um {0} bis {1}[Grm:nbsp ]% zu füllen. Alle möglichen Füllmengen verfügen über den gleichen Wahrscheinlichkeitswert von ungefähr 33[Grm:nbsp ]%.\n2. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {3} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="3" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {4} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="4" ] einsetzen, um sie direkt abzuschließen.\n3. Durch das Füllen der Mega-Leiste kannst du Belohnungen erhalten. Erreicht die Leiste 100 %, erhältst du die Unite-Lizenz für [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Name_25602_001	Laden zur Feier der Mega-Entwicklung

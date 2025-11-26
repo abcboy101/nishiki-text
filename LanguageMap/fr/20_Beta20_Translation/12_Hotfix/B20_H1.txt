@@ -1,0 +1,48 @@
+OpsEvents_Banner_Title_24312_001	Ce week-end, c'est le week-end Pokémon[Grm:nbsp ]UNITE[Grm:nbsp ]!
+OpsEvents_Banner_Title_24311_001	Les arrière-plans d'équipe sont disponibles[Grm:nbsp ]! Vous pouvez les obtenir avec le distributeur de cadeaux[Grm:nbsp ]!
+OpsEvents_Banner_Title_24310_001	Des lots avec Holo-costumes et boîtes d'effets spéciaux pour capacités sont disponibles[Grm:nbsp ]! Vous pouvez les obtenir avec le distributeur de cadeaux[Grm:nbsp ]!
+OpsEvents_Banner_Title_24309_001	Des notifications de combat sont disponibles[Grm:nbsp ]!
+OpsEvents_Event_Title_24320_001	Pass d'évènement tenue de dryade
+OpsEvents_Event_Title_24319_001	Pass d'évènement tenue de dryade
+OpsEvents_Event_Title_24318_001	Pass d'évènement tenue de dryade
+OpsEvents_Banner_Title_24341_001	La personnalisation d'icône est disponible[Grm:nbsp ]!
+OpsEvents_Item_Name_24322_001	Tenue de dryade temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Desc_24324_001	Vous permet de porter la tenue de dryade temporaire pendant {0} jour[Grm:Qty P="s" ].
+OpsEvents_Item_Name_24321_001	Tenue de cosplay ([Name:PokemonName Idx="1" ]) temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Event_Title_24317_001	Pass d'évènement tenue de cosplay ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_24380_001	[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_24388_001	Vous pouvez suivre un entraînement spécial avec [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des sessions d'entraînement spécial.\nSuivre un entraînement spécial remplit la Méga-Jauge de {0} à {1}. Chaque valeur a la même probabilité d'obtention d'environ 33[Grm:nbsp ]%.\n2. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées chaque vendredi à 00:00 UTC. Vous pouvez utiliser {5} Gemme[Grm:Qty P="s" Idx="5" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {6} Gemme[Grm:Qty P="s" Idx="6" ] Æos pour les terminer instantanément.\n3. Vous pouvez obtenir des récompenses en remplissant la Méga-Jauge[Grm:nbsp ]! Remplissez la Méga-Jauge à 100[Grm:nbsp ]% pour obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Event_Desc_24391_001	Entraînements spéciaux disponibles[Grm:nbsp ]: {0}
+OpsEvents_Event_Desc_24389_001	La Méga-Jauge est pleine[Grm:nbsp ]! Bravo[Grm:nbsp ]!
+OpsEvents_Event_Desc_24387_001	Vous pouvez obtenir des sessions d'entraînement spécial en complétant des missions[Grm:nbsp ]!
+OpsEvents_Event_Desc_24386_001	Voulez-vous utiliser {0} Gemmes Æos pour suivre un entraînement super-spécial[Grm:nbsp ]? L'entraînement super-spécial remplit la Méga-Jauge d'un coup.
+OpsEvents_Event_Content_24385_001	Méga-Jauge +[Grm:nbsp ]{0}
+OpsEvents_Event_Title_24384_001	Entraînement super-spécial
+OpsEvents_Event_Desc_24383_001	Missions
+OpsEvents_Event_Desc_24382_001	Entraînement spécial
+OpsEvents_Event_Title_24874_001	Vous pouvez obtenir le permis Unité pour [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+OpsEvents_Event_Title_24873_001	Spécial
+OpsEvents_Event_Title_24872_001	Méga-Jauge
+OpsEvents_Event_Desc_24376_001	Vous pouvez participer à l'évènement afin d'obtenir le permis Unité pour [Name:PokemonName Idx="1" ] et d'autres récompenses incroyables[Grm:nbsp ]!
+OpsEvents_Event_Desc_24375_001	Avancez sur les cartes pendant l'évènement et récupérez des pièces de l'empereur du givre[Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} dé[Grm:Qty P="s" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez relancer le dé en utilisant des Pièces Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément compléter des missions de case en utilisant {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. Le nombre de pièces de l'empereur du givre que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} pièce[Grm:Qty P="s" Idx="3" ] de l'empereur du givre[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} pièce[Grm:Qty P="s" Idx="5" ] de l'empereur du givre[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.\n\n7. En plus du dé obtenu en vous connectant tous les jours, vous pouvez obtenir un maximum de {9} dé[Grm:Qty P="s" Idx="9" ] supplémentaire[Grm:Qty P="s" Idx="9" ] grâce au bonus de connexion de soutien[Grm:nbsp ]: l'empereur du givre et au défi de l'empereur du givre[Grm:nbsp ]!
+OpsEvents_Event_Desc_24374_001	Récolter {0} pièce[Grm:Qty P="s" ] de l'empereur du givre
+OpsEvents_Event_Desc_24373_001	Tentez de récolter des pièces de l'empereur du givre[Grm:nbsp ]!
+OpsEvents_Event_Desc_24372_001	Défi récolte de pièces de l'empereur du givre
+OpsEvents_Event_Desc_24371_001	Bonus de connexion de soutien[Grm:nbsp ]: l'empereur du givre
+OpsEvents_Event_Desc_24370_001	Bonus de connexion de soutien[Grm:nbsp ]: l'empereur du givre
+OpsEvents_Item_Desc_24366_001	Pièce de l'empereur du givre
+OpsEvents_Item_Desc_24365_001	À obtenir en avançant dans le défi de l'empereur du givre de [Name:PokemonName Idx="1" ] et peut être échangée contre des récompenses dans l'échange de l'empereur du givre.
+OpsEvents_Event_Desc_24364_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] de l'empereur du givre contre l'article {1}[Grm:nbsp ]?
+OpsEvents_Event_Desc_24363_001	Pièces de l'empereur du givre insuffisantes. Échange impossible.
+OpsEvents_Event_Desc_24362_001	1. En participant au défi de l'empereur du givre de [Name:PokemonName Idx="1" ], vous pouvez obtenir des pièces de l'empereur du givre à échanger contre des récompenses dans l'échange de l'empereur du givre.\n\n2. Les pièces de l'empereur du givre ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
+OpsEvents_Event_Title_24361_001	Échange de l'empereur du givre
+OpsEvents_Event_Title_24360_001	Échange de l'empereur du givre
+OpsEvents_Event_Title_24359_001	Défi de l'empereur du givre de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_24358_001	Défi de l'empereur du givre de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_24357_001	Défi de l'empereur du givre de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_24274_Common_001	Vous pouvez obtenir une incroyable récompense si vous possédez [Name:PokemonName Idx="1" ] royal.
+Pkm_Skill_Desc_23700_002	Le lanceur projette un missile d'eau dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et les rend incapables d'agir.\nQuand cette capacité est renforcée par Torrent, un siphon se crée et inflige des dégâts sur la durée. Le lanceur récupère également des PV quand il est en contact avec le siphon (quantité de la jauge Torrent consommée[Grm:nbsp ]: {0}).
+Trainer_Photo_Name_24270_002	Cadre ([Name:PokemonName Idx="1" ] artiste de cirque)
+Trainer_Photo_Name_24271_002	Arrière-plan ([Name:PokemonName Idx="1" ] artiste de cirque)
+OpsSystem_Avatar_Name_23507_Common_001	[Name:PokemonName Idx="1" ] déguisement
+Trainer_Photo_Name_24269_002	Autocollant ([Name:PokemonName Idx="1" ] artiste de cirque)

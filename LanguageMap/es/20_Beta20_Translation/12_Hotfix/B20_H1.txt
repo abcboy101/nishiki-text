@@ -1,0 +1,48 @@
+OpsEvents_Banner_Title_24312_001	¡Este finde es Finde Pokémon[Grm:nbsp ]UNITE!
+OpsEvents_Banner_Title_24311_001	¡Fondos de equipo ya disponibles! ¡Puedes obtenerlos en el tiro al premio!
+OpsEvents_Banner_Title_24310_001	¡Holoatuendos y paquetes de mejora de efectos de movimientos ya disponibles! ¡Puedes obtenerlos en el tiro al premio!
+OpsEvents_Banner_Title_24309_001	¡Ahora puedes personalizar las notificaciones de combate!
+OpsEvents_Event_Title_24320_001	Pase de evento Conjunto Dríade
+OpsEvents_Event_Title_24319_001	Pase de evento Conjunto Dríade
+OpsEvents_Event_Title_24318_001	Pase de evento Conjunto Dríade
+OpsEvents_Banner_Title_24341_001	¡Ahora puedes personalizar tu icono!
+OpsEvents_Item_Name_24322_001	Conjunto Dríade (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Desc_24324_001	Te permite usar el Conjunto Dríade como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Item_Name_24321_001	Conjunto Disfraz [Name:PokemonName Idx="1" ] (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_Event_Title_24317_001	Pase de evento Conjunto Disfraz [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_24380_001	[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_24388_001	¡Puedes someterte a un entrenamiento intensivo con [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir sesiones de entrenamiento intensivo. Completa entrenamientos intensivos para llenar el Megamedidor entre {0} y {1} punto[Grm:Qty P="s" Idx="1" ] (todas las cantidades tienen la misma probabilidad de aproximadamente un 33[Grm:nbsp ]%).\n\n2. Existen varios tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\nLas misiones semanales se reinician cada viernes a las 00:00 UTC y las puedes completar al instante usando {5} gema[Grm:Qty P="s" Idx="5" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {6} gema[Grm:Qty P="s" Idx="6" ] Æos.\n\n3. Puedes recibir recompensas al llenar el Megamedidor. ¡Llénalo entero para obtener la licencia Unite de [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Desc_24391_001	Sesiones de entrenamiento intensivo: {0}
+OpsEvents_Event_Desc_24389_001	¡El Megamedidor está lleno! ¡Enhorabuena!
+OpsEvents_Event_Desc_24387_001	¡Puedes completar misiones para conseguir sesiones de entrenamiento intensivo!
+OpsEvents_Event_Desc_24386_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para completar un entrenamiento superintensivo? El entrenamiento superintensivo llena el Megamedidor al instante.
+OpsEvents_Event_Content_24385_001	Megamedidor[Grm:nbsp ]+{0}
+OpsEvents_Event_Title_24384_001	Entrenamiento superintensivo
+OpsEvents_Event_Desc_24383_001	Misiones
+OpsEvents_Event_Desc_24382_001	Entrenamiento intensivo
+OpsEvents_Event_Title_24874_001	¡Puedes obtener la licencia Unite de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_24873_001	Especial
+OpsEvents_Event_Title_24872_001	Megamedidor
+OpsEvents_Event_Desc_24376_001	¡Puedes participar en el evento para obtener la licencia Unite de [Name:PokemonName Idx="1" ] y muchas recompensas más!
+OpsEvents_Event_Desc_24375_001	Durante el evento, ¡avanza por el mapa y reúne monedas emperador escarchado!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando monedas Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas emperador escarchado que puedes recibir al llegar al final del mapa está determinada por una probabilidad fija:\n{3} moneda[Grm:Qty P="s" Idx="3" ] emperador escarchado: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] emperador escarchado: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} [Grm:Qty S="dado adicional" P="dados adicionales" Idx="9" ] en el premio de apoyo por iniciar sesión y en el desafío de recolección de monedas.
+OpsEvents_Event_Desc_24374_001	Obtén {0} moneda[Grm:Qty P="s" ] emperador escarchado
+OpsEvents_Event_Desc_24373_001	¡Intenta reunir monedas emperador escarchado!
+OpsEvents_Event_Desc_24372_001	Desafío de recolección de monedas emperador escarchado
+OpsEvents_Event_Desc_24371_001	Premio de apoyo por iniciar sesión: emperador escarchado
+OpsEvents_Event_Desc_24370_001	Premio de apoyo por iniciar sesión: emperador escarchado
+OpsEvents_Item_Desc_24366_001	Moneda emperador escarchado
+OpsEvents_Item_Desc_24365_001	Se puede conseguir al avanzar en el desafío emperador escarchado de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje emperador escarchado.
+OpsEvents_Event_Desc_24364_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] emperador escarchado por {1}?
+OpsEvents_Event_Desc_24363_001	No puedes canjearlo porque no tienes suficientes monedas emperador escarchado.
+OpsEvents_Event_Desc_24362_001	1. Al participar en el desafío emperador escarchado de [Name:PokemonName Idx="1" ], puedes obtener monedas emperador escarchado, que se pueden canjear por recompensas en el canje emperador escarchado.\n\n2. Las monedas emperador escarchado solo son válidas durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Title_24361_001	Canje emperador escarchado
+OpsEvents_Event_Title_24360_001	Canje emperador escarchado
+OpsEvents_Event_Title_24359_001	Desafío emperador escarchado de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_24358_001	Desafío emperador escarchado de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_24357_001	Desafío emperador escarchado de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_24274_Common_001	Puedes conseguir una gran recompensa si tienes a [Name:PokemonName Idx="1" ] Real.
+Pkm_Skill_Desc_23700_002	Dispara agua en la dirección seleccionada, lo que inflige daño a los Pokémon rivales a los que alcanza y los incapacita. Si se potencia con Torrente, consume {0} punto[Grm:Qty P="s" ] del medidor de Torrente para que se forme un remolino de agua que inflige daño continuo. Si entra en contacto con el remolino, recupera PS.
+Trainer_Photo_Name_24270_002	Borde [Name:PokemonName Idx="1" ] Circense
+Trainer_Photo_Name_24271_002	Fondo [Name:PokemonName Idx="1" ] Circense
+OpsSystem_Avatar_Name_23507_Common_001	[Name:PokemonName Idx="1" ] Disfraz Tétrico
+Trainer_Photo_Name_24269_002	Sello [Name:PokemonName Idx="1" ] Circense

@@ -4,8 +4,8 @@ OpsEvents_Event_Name_22439_001	Qualificatória de última chance do CMP - APAC O
 OpsEvents_Event_Name_22430_001	Qualificatória de Maio do CMP
 OpsEvents_Event_Name_22431_001	Qualificatória de Junho do CMP
 OpsEvents_Banner_Content_22528_001	Já começou a oferta especial da Festa Pikachu!
-OpsEvents_Item_Rewards_22533_Common_001	Conjunto [Name:PokemonName Idx="1" ] (aluguel de {0} dias)
-OpsEvents_Item_Rewards_22534_Common_001	Você pode obter o Conjunto [Name:PokemonName Idx="1" ] como um aluguel de {0} dias.
+OpsEvents_Item_Rewards_22533_Common_001	Conjunto [Name:PokemonName Idx="1" ] (aluguel de {0} [Grm:Qty S="dia" P="dias" ])
+OpsEvents_Item_Rewards_22534_Common_001	Você pode obter o Conjunto [Name:PokemonName Idx="1" ] como um aluguel de {0} [Grm:Qty S="dia" P="dias" ].
 Announcement_Banner_Title_22535_001	O Fim de Semana do Pokémon[Grm:nbsp ]UNITE é de 03/05/2025 a 04/05/2025!
 Announcement_Banner_Title_22536_001	O Fim de Semana do Pokémon[Grm:nbsp ] UNITE é de 07/06/2025 a 08/06/2025!
 OpsEvents_Button_Name_22537_001	Ajustes no Equilíbrio

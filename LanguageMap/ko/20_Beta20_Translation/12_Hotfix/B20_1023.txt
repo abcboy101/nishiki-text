@@ -1,0 +1,129 @@
+OpsSystem_Rule_Desc_24121_002	팀 어필:\n수동 혹은 자동 2가지 방법으로\n배틀 로딩 화면에 표시됩니다.\n\n홈 배경:\n모든 홈 배경을 확인할 수 있습니다.\n이미 획득한 홈 배경을 사용하여\n홈 화면의 배경을 변경할 수 있습니다.\n\n채팅 말풍선:\n가지고 있는 채팅 말풍선으로\n채팅 중 자신의 말풍선을 변경할 수 있습니다.\n\n아이콘:\n가지고 있는 아이콘을 사용하여\n자신의 아이콘을 변경할 수 있습니다.\n\n아이콘 프레임:\n가지고 있는 아이콘 프레임을 사용하여\n자신의 아이콘의 틀을 변경할 수 있습니다.\n\n버튼:\n배틀 중 버튼의 모습을 변경할 수 있습니다.\n(버튼 바꾸기 팩은 스마트폰 버전 전용입니다)\n\n배틀 내레이션:\n배틀 중에 보이는 내레이션의 모습을 변경할 수 있습니다.
+OpsEvents_Item_Name_25003_Common_001	렌탈 홀로웨어\n엘리건트스타일: [Name:PokemonName Idx="1" ]({0}일간)
+OpsEvents_Item_Name_25004_Common_001	엘리건트스타일: [Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] {0}일간 렌탈할 수 있다.
+System_Item_Name_25005_001	팀 어필(투어리스트스타일)
+OpsEvents_Item_Name_25006_001	렌탈 패션: 스위트세트2({0}일간)
+OpsEvents_Item_Name_25007_001	스위트세트2를 {0}일간 렌탈할 수 있다.
+OpsEvents_Event_Title_25008_001	스위트세트2 이벤트 패스
+OpsEvents_Event_Title_25009_001	스위트세트2 이벤트 패스
+OpsEvents_Event_Title_25010_001	스위트세트2 이벤트 패스
+System_Event_Title_25094_001	라이선스 포인트
+System_Event_Title_25095_Common_001	[Name:PokemonName Idx="1" ] 라이선스 포인트
+System_Notify_Content_25128_001	이 방법으로는 로그인 혹은 연동할 수 없습니다. 방법을 바꿔 다시 시도해 주십시오.
+System_Event_Title_25135_001	리서치하면 리서치 게이지가 랜덤하게 증가합니다.
+OpsEvents_Event_Desc_25163_Common_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eu_" ]로 배틀에 {0}번 참가하자
+OpsEvents_Event_Title_25177_001	보너스 보물상자의 남은 시간은 {0}입니다. 남은 시간이 0이 되면 보너스 보물상자를 받지 못하게 됩니다.
+OpsEvents_Event_Title_25176_001	보너스 보물상자
+Trainer_Item_Desc_23173_002	야생 포켓몬을 KO 시킬 때 획득할 수 있는 에오스 에너지가 {1@SkillEffect1Para2%} 증가하고 골 속도가 {2@SkillEffect1Para1%} 증가합니다.
+System_Event_Title_25224_001	[Name:PokemonName Idx="1" ](X) 라이선스 포인트
+System_Event_Title_25225_001	[Name:PokemonName Idx="1" ](Y) 라이선스 포인트
+System_Event_Title_25291_001	포켓몬을 1마리 선택해서 라이선스를 획득할 수 있습니다
+System_Event_Title_25292_001	개방 중
+System_Event_Title_25293_001	곧 개방
+System_Event_Title_25294_001	획득 완료
+System_Event_Title_25295_001	라이선스 포인트 획득
+System_Event_Title_25296_001	바로 획득
+System_Event_Title_25297_001	라이선스 포인트
+System_Event_Title_25298_001	라이선스 포인트
+System_Event_Title_25299_001	라이선스 포인트가 부족합니다. 에오스 젬을 사용해서 부족한 만큼을 추가하겠습니까?
+System_Event_Title_25300_001	개방하기 위해서 해당 포켓몬의 라이선스 포인트를 사용합니다.
+System_Event_Title_25301_001	개방에 필요
+System_Event_Title_25302_001	이전 라이선스 저니에서 선택하지 않은 포켓몬이 이곳에 표시됩니다.
+System_Event_Title_25303_001	직전 라이선스 저니를 클리어하면 라이선스 포인트로 개방할 수 있습니다.
+System_Event_Title_25304_001	미정인 포켓몬
+System_Event_Title_25305_001	개방하고 싶은 포켓몬의 라이선스를 선택해 주십시오.
+System_Event_Title_25306_001	스페셜 셀렉트
+System_Event_Title_25307_001	상한을 초과한 포켓몬의 라이선스 포인트는 일반 라이선스 포인트로 전환됩니다.
+System_Event_Title_25308_001	포켓몬의 라이선스 포인트가 {0}개 상한을 초과하였습니다.\n합계 {1}개가 일반 라이선스 포인트로 전환되었습니다.
+System_Event_Title_25309_001	{0}
+System_Event_Title_25320_001	특정 포켓몬의 라이선스 포인트입니다. 라이선스 저니에서 대상 포켓몬의 유나이트 라이선스 개방에 사용할 수 있습니다.
+System_Event_Desc_25321_001	라이선스 저니에서 포켓몬의 유나이트 라이선스 개방에 사용할 수 있습니다.
+Pkm_Skill_Effect_25325_001	기본 이펙트\n우주스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25326_001	기술 이펙트\n우주스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25327_001	기술 이펙트 확장팩\n우주스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25328_001	기본 이펙트\n괴도스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25329_001	기술 이펙트\n괴도스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25330_001	기술 이펙트 확장팩\n괴도스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25331_001	기본 이펙트\n다크로드스타일: [Name:PokemonName Idx="1" ](X) - 기술 {0}
+Pkm_Skill_Effect_25332_001	기술 이펙트\n다크로드스타일: [Name:PokemonName Idx="1" ](X) - 기술 {0}
+Pkm_Skill_Effect_25333_001	기술 이펙트 확장팩\n다크로드스타일: [Name:PokemonName Idx="1" ](X) - 기술 {0}
+Pkm_Skill_Effect_25334_001	기본 이펙트\n다크로드스타일: [Name:PokemonName Idx="1" ](Y) - 기술 {0}
+Pkm_Skill_Effect_25335_001	기술 이펙트\n다크로드스타일: [Name:PokemonName Idx="1" ](Y) - 기술 {0}
+Pkm_Skill_Effect_25336_001	기술 이펙트 확장팩\n다크로드스타일: [Name:PokemonName Idx="1" ](Y) - 기술 {0}
+Pkm_Skill_Effect_25337_001	기본 이펙트\n챔피언스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25338_001	기술 이펙트\n챔피언스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_25340_001	기술 이펙트 확장팩\n챔피언스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_UniteLicense_Desc_25345_001	자신의 HP를 대가로 저주받은 공간을 만든다.\n범위 안에 있는 상대편 포켓몬에게\n지속 데미지를 주고 이동 속도를 떨어뜨린다.\n이동 속도를 떨어뜨리는 효과는\n자신의 남은 HP가 적을수록 강해진다.\n기술을 사용하는 동안에는 데미지를 주거나\n받을 때마다 저주의 힘이 쌓여 간다.\n쌓인 저주의 힘을 해방하면 범위 안에 있는\n상대편 포켓몬에게 추가 데미지를 준다.\n이때 저주의 힘이 최대까지 쌓여 있으면\n상대편 포켓몬을 행동 불가로 만든다.\n또한 "가지찌르기", "우드혼",\n"아픔나누기"의 대기 시간이 0초가 된다.
+OpsEvents_Item_Name_25346_001	렌탈 홀로웨어\n콘서트스타일: [Name:PokemonName Idx="1" ]({0}일간)
+OpsEvents_Item_Name_25347_001	콘서트스타일: [Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] {0}일간 렌탈할 수 있다.
+Trainer_Photo_Name_25348_001	실(콘서트스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_25349_001	프레임(콘서트스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_25350_001	배경(콘서트스타일: [Name:PokemonName Idx="1" ])
+Trainer_Item_Name_25427_001	컬러 콘택트\n(퍼플샤인)
+Trainer_Item_Name_25435_001	홈 배경(무대스타일)
+Trainer_Item_Name_25436_001	홈 배경(다크로드스타일)
+Trainer_Item_Name_25437_001	홈 배경(가장무도회스타일)
+OpsEvents_Button_Name_25438_001	버튼 바꾸기 팩(스마트폰 버전 전용)\n동화스타일: [Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25439_001	버튼 바꾸기 팩(스마트폰 버전 전용) 동화스타일: [Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 스마트폰 버전에서만 판매하고 있으며 스마트폰 버전에서만 이용할 수 있습니다. 이용하기 위해서는 세트가 되는 특정 홀로웨어를 보유하고 있어야 합니다.
+OpsEvents_Button_Name_25440_001	버튼 바꾸기 팩(스마트폰 버전 전용)\n콘서트스타일: [Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25441_001	버튼 바꾸기 팩(스마트폰 버전 전용) 콘서트스타일: [Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 스마트폰 버전에서만 판매하고 있으며 스마트폰 버전에서만 이용할 수 있습니다. 이용하기 위해서는 세트가 되는 특정 홀로웨어를 보유하고 있어야 합니다.
+OpsEvents_Item_Name_25442_001	배틀 내레이션(영웅스타일)
+Pkm_Skill_Desc_24402_001	강철술사 효과:\n기술로 상대 팀의 포켓몬에게 데미지를 주었을 때 실드를 획득한다.\n이 효과는 5초마다 1번만 발생한다.
+System_Mail_Title_24022_002	소극적인 플레이
+System_Tab_Title_25470_001	추천
+System_Tab_Title_25471_001	유나이트 라이선스
+System_Tab_Title_25472_001	모두
+System_Tab_Title_25473_001	밸런스형
+System_Tab_Title_25474_001	서포트형
+System_Tab_Title_25475_001	어택형
+System_Tab_Title_25476_001	스피드형
+System_Tab_Title_25477_001	디펜스형
+System_Tab_Title_25478_001	티켓 교환소
+System_Tab_Title_25479_001	홀로웨어 교환
+System_Tab_Title_25480_001	패션 교환
+System_Tab_Title_25481_001	홀로웨어
+System_Tab_Title_25482_001	패션
+System_Tab_Title_25483_001	세트
+System_Tab_Title_25484_001	헤어 액세서리
+System_Tab_Title_25485_001	상의&보텀스
+System_Tab_Title_25486_001	재킷
+System_Tab_Title_25487_001	상의
+System_Tab_Title_25488_001	보텀스
+System_Tab_Title_25489_001	레그웨어
+System_Tab_Title_25490_001	슈즈
+System_Tab_Title_25491_001	액세서리
+System_Tab_Title_25492_001	백 아이템
+System_Tab_Title_25493_001	지닌물건
+System_Tab_Title_25494_001	커스터마이즈
+System_Tab_Title_25495_001	홈 배경
+System_Tab_Title_25496_001	버튼 바꾸기 팩
+System_Tab_Title_25497_001	배틀 내레이션
+System_Tab_Title_25498_001	라이선스 아트
+System_Tab_Title_25499_001	팀 어필
+System_Tab_Title_25500_001	배틀 아이템
+System_Tab_Title_25501_001	트레이너 포토
+System_Tab_Title_25502_001	다른 아이템
+System_Tab_Title_25503_001	숍
+System_Achievement_Desc_12512_002	팀으로 전설의 거인([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ], [Name:PokemonName Idx="5" ] 중 1마리)을 합계 {0}번 KO 시키자
+OpsEvents_Item_Name_25526_Common_001	아이콘([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_25528_001	아이콘(2025년 핼러윈)
+OpsEvents_Event_Desc_24835_002	이벤트 기간 중에 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 관련된 정보를 리서치하자!\n\n1. 이벤트 기간 중에 매일 로그인 혹은 미션을 클리어하면 리포트를 얻을 수 있습니다. 리포트를 사용하면 리서치 게이지가 5%, 10%, 15%, 20% 중 하나만큼 늘어납니다. 각각의 수치가 나올 확률은 균등한 25%입니다.\n\n2. 리서치 게이지가 100%가 되면 다음 리서치를 개방할 수 있습니다.\n\n3. 미션은 "일일", "주간", "스페셜" 3종류로 나눠집니다.\n일일 미션은 매일 9:00(KST)에 초기화되며 에오스 젬 {0}개를 사용하면 바로 클리어할 수 있습니다.\n주간 미션은 매주 월요일 9:00(KST)에 초기화되며 에오스 젬 {1}개를 사용하면 바로 클리어할 수 있습니다.\n스페셜 미션은 이벤트 기간 중이라면 언제든 도전할 수 있으며 에오스 젬 {2}개를 사용하면 바로 클리어할 수 있습니다.\n\n4. 리서치 게이지가 진행될 때마다 리서치 코인을 획득할 수 있으며 리서치 코인을 사용해 교환소에서 [Name:PokemonName Idx="2" ] 유나이트 라이선스로 교환할 수 있습니다.
+OpsEvents_Event_Desc_25088_002	「Pokémon LEGENDS Z-A」의 저장 데이터를 보유하고 있는 경우, 10월 16일 13:00(KST) 이후에 배포 예정인 갱신 데이터를 다운로드하면 특별한 패션을 획득할 수 있습니다.\n※특별한 패션은 11월 17일 09:00(KST) 이후에 개최되는 이벤트에서도 획득할 수 있습니다.
+Pkm_Skill_Desc_23616_002	3번째 일반 공격은 강화 공격이 되며 주는 데미지가 증가한다. 강화 공격을 상대 팀의 포켓몬에게 명중시키면 특성의 대기 시간이 짧아진다.
+Pkm_Skill_Desc_23634_002	잠시 동안 물을 둘러 받는 데미지가\n감소하고 이동 속도가 오른다.\n기술을 다시 사용하면 지정한 방향으로 돌진하여\n상대편 포켓몬에게 데미지를 주고 밀쳐내며\n자신은 반대 방향으로 점프한다.\n2번째 공격을 상대 팀의 포켓몬에게 명중시키면\n실드 효과를 얻는다.
+Pkm_Skill_Desc_23718_001	전방을 닻으로 휩쓴다.\n명중했을 때 데미지와 감속 효과를 주고 실드를 얻는다.\n닻 끝부분은 추가 데미지를 주고 행동 불가로 만든다.
+Pkm_Skill_Desc_23720_001	닻을 내리쳐서 상대편 포켓몬에게 데미지와 감속 효과를 준다.\n이 기술은 3번 사용하면 자신을 중심으로 회오리치는 물줄기를 발생시켜 주변에 있는 상대편 포켓몬을 끌어온다.\n일반 공격이 명중할 때마다 이 기술의 대기 시간이 짧아진다.
+OpsEvents_Event_Title_24846_001	리서치 {0}
+OpsEvents_Event_Tips_24850_001	슈퍼 리서치
+OpsEvents_Event_Tips_24851_001	에오스 젬 {0}개를 사용해서 이 리서치 게이지를 가득 채우겠습니까?
+OpsEvents_Event_Name_25678_001	핼러윈 스페셜 숍
+System_Event_Name_25696_001	리서치 코인
+System_Event_Desc_25697_001	[Name:ItemName Idx="1" ][Kor:Particle char="eul_reul" ] 모으면 모은 코인에 따라 보상을 획득할 수 있습니다.
+OpsEvents_Event_Tips_25698_001	[Name:ItemName Idx="1" ][Kor:Particle char="i_ga" ] 부족하여 교환할 수 없습니다.
+OpsEvents_Event_Desc_25699_001	1. 이벤트 기간 중에 미션을 클리어하면 [Name:ItemName Idx="1" ][Kor:Particle char="eul_reul" ] 획득할 수 있습니다.\n\n2. [Name:ItemName Idx="2" ][Kor:Particle char="eun_neun" ] 교환소에서 보상과 교환할 수 있습니다.\n\n3. [Name:ItemName Idx="3" ]에는 유효 기한이 있으며 기한이 지나면 자동으로 사라집니다.
+OpsEvents_Play_Confirm_Tips_16182_002	에오스 티켓 {0}개를 사용해서\n주사위를 다시 굴리겠습니까?\n다시 굴리는 경우\n반드시 이전보다 큰 숫자가 나옵니다.\n주사위마다 {1}번까지\n다시 굴릴 수 있습니다.({2}/{3})
+OpsEvents_Event_Desc_24954_002	이벤트 기간 중에 맵을 나아가\n거울 같은 수면의 선율 코인을 모으자!\n\n1. 이벤트 기간 중에 로그인하면 주사위를\n매일 {0}개씩 획득할 수 있습니다.\n주사위를 사용하면 나온 눈과 같은 수만큼 칸을 진행할 수 있습니다.\n로그인으로 획득한 주사위는 1개까지 보유할 수 있습니다.\n\n2. 주사위에서 나온 눈이 나쁜 경우 에오스 티켓을 사용하여 주사위를 다시 굴릴 수 있습니다.\n다시 굴린 경우, 나오는 눈은 반드시 이전보다 큰 숫자가 나옵니다.\n주사위마다 {1}번까지 다시 굴릴 수 있습니다.\n\n3. 멈춘 칸에서 주사위 미션이 발생합니다. 다음 주사위를 던지기 위해서는 멈춘 칸의 주사위 미션 중 1개를 클리어해야 합니다. 또한 에오스 젬 {2}개를 사용하면 주사위 미션을 클리어할 수 있습니다.\n\n4. 각 맵의 골에서 획득할 수 있는 거울 같은 수면의 선율 코인\n거울 같은 수면의 선율 코인 {3}개: {4}%\n거울 같은 수면의 선율 코인 {5}개: {6}%\n\n5. 럭키 칸에 멈추면 랜덤으로 나오는 {7}~{8}만큼 앞으로 진행할 수 있습니다.\n\n6. 주사위를 여러 개 가지고 있는 경우에는\n로그인으로 획득한 주사위부터 우선적으로 소모됩니다.\n\n7. 매일 로그인 이외에 응원 로그인 보너스와 코인 수집 챌린지에 참가하면 주사위를 최대 {9}개 획득할 수 있습니다.
+Pkm_Skill_Desc_25723_001	불꽃을 두르고 돌진하여 상대편 포켓몬을 날려버린다.\n이때 자신은 실드 효과를 얻는다.\n메가진화하면 주변에 있는 상대편 포켓몬도 날려버린다.\n또한 상대 팀의 포켓몬에게 명중시키면\n기술 대기 시간이 짧아진다.
+Pkm_Skill_Desc_25721_001	불꽃을 담은 펀치로 공격한다.\n기술이 명중했을 때 상대편 포켓몬에게 데미지를 주고 밀쳐낸다.\n또한 밀쳐낸 상대편 포켓몬을 화상 상태로 만든다.\n메가진화하면 기술이 명중한 모든 포켓몬을\n화상 상태로 만든다.
+Pkm_Avatar_Name_24729_Common_001	콘서트스타일:\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Desc_24734_Common_001	콘서트스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다

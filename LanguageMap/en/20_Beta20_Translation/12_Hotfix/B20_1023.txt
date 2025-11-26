@@ -1,0 +1,129 @@
+OpsSystem_Rule_Desc_24121_002	Pre-Battle Background:\nThe pre-battle background shown on the battle loading screen is chosen either manually or automatically.\n\nMain Menu Background:\nDisplays all main menu backgrounds. \nPlayers can change their main menu background by selecting one they already own.\n\nChat Speech Bubble:\nPlayers can change their chat speech bubble to any that they own.\n\nIcon:\nPlayers can change their icon to any that they own.\n\nPortrait Frame:\nPlayers can use portrait frames to decorate their portraits.\n\nBattle Buttons:\nPlayers can change the appearance of buttons that appear in battle.\n(Button customization packs are mobile version exclusive.)\n\nBattle Notification:\nPlayers can change the appearance of battle notifications that show in battle.
+OpsEvents_Item_Name_25003_Common_001	Elegant Style: [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Name_25004_Common_001	You can obtain Elegant Style: [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+System_Item_Name_25005_001	Pre-Battle Background (Tourist Style)
+OpsEvents_Item_Name_25006_001	Sweet Set 2 ({0}-Day Fashion Rental)
+OpsEvents_Item_Name_25007_001	You can obtain Sweet Set 2 as a {0}-day fashion rental.
+OpsEvents_Event_Title_25008_001	Sweet Set 2 Event Pass
+OpsEvents_Event_Title_25009_001	Sweet Set 2 Event Pass
+OpsEvents_Event_Title_25010_001	Sweet Set 2 Event Pass
+System_Event_Title_25094_001	License Points
+System_Event_Title_25095_Common_001	[Name:PokemonName Idx="1" ] License Points
+System_Notify_Content_25128_001	You cannot log in or link via this method. Please use a different method and try again.
+System_Event_Title_25135_001	Conduct research to increase the Research Gauge by a random amount.
+OpsEvents_Event_Desc_25163_Common_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] as [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_25177_001	Time remaining on Bonus Treasure Chest: {0}. When the timer reaches 0, you will be unable to obtain the Bonus Treasure Chest.
+OpsEvents_Event_Title_25176_001	Bonus Treasure Chest
+Trainer_Item_Desc_23173_002	For defeating wild Pokémon, Aeos energy acquired will increase by {1@SkillEffect1Para2%} and goal-scoring speed will increase by {2@SkillEffect1Para1%}.\n
+System_Event_Title_25224_001	[Name:PokemonName Idx="1" ] (X) License Points
+System_Event_Title_25225_001	[Name:PokemonName Idx="1" ] (Y) License Points
+System_Event_Title_25291_001	You can select a Pokémon to unlock their Unite license
+System_Event_Title_25292_001	Unlocking
+System_Event_Title_25293_001	Not Yet Unlocked
+System_Event_Title_25294_001	Obtained
+System_Event_Title_25295_001	Obtain license points
+System_Event_Title_25296_001	Obtain immediately
+System_Event_Title_25297_001	License Points
+System_Event_Title_25298_001	License Points
+System_Event_Title_25299_001	Insufficient license points. Please select whether to supplement with Aeos gems.
+System_Event_Title_25300_001	This Pokémon’s license points will be used to unlock.
+System_Event_Title_25301_001	Needed to unlock
+System_Event_Title_25302_001	Pokémon not selected in past License Journey stages will be displayed here.
+System_Event_Title_25303_001	Can be unlocked with license points after completing the previous License Journey stage.
+System_Event_Title_25304_001	Pokémon Not Yet Selected
+System_Event_Title_25305_001	Please choose a Pokémon to unlock the Unite license for.
+System_Event_Title_25306_001	Special Selection
+System_Event_Title_25307_001	Excess license points for this Pokémon will be converted into universal license points.
+System_Event_Title_25308_001	You have exceeded the maximum number of license points for this Pokémon by {0}.\nA total of {1} will be converted into universal license points.
+System_Event_Title_25309_001	{0}
+System_Event_Title_25320_001	License points for specific Pokémon. Can be used during a License Journey to unlock the specified Pokémon’s Unite license.
+System_Event_Desc_25321_001	License points can be used during a License Journey to unlock a Pokémon’s Unite license.
+Pkm_Skill_Effect_25325_001	Default Effect\nSpace Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25326_001	Move Effect\nSpace Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25327_001	Move Effect Enhancement Pack\nSpace Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25328_001	Default Effect\nPhantom Thief Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25329_001	Move Effect\nPhantom Thief Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25330_001	Move Effect Enhancement Pack\nPhantom Thief Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25331_001	Default Effect\nDark Lord Style (X): [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25332_001	Move Effect\nDark Lord Style (X): [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25333_001	Move Effect Enhancement Pack\nDark Lord Style (X): [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25334_001	Default Effect\nDark Lord Style (Y): [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25335_001	Move Effect\nDark Lord Style (Y): [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25336_001	Move Effect Enhancement Pack\nDark Lord Style (Y): [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25337_001	Default Effect\nChampion Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25338_001	Move Effect\nChampion Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25340_001	Move Effect Enhancement Pack\nChampion Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_UniteLicense_Desc_25345_001	Has the user create a cursed zone in exchange for some of its HP, dealing damage over time to opposing Pokémon in the area of effect and decreasing their movement speed. The lower the user’s remaining HP is, the greater the decrease in movement speed.\nWhile using this move, the user builds up curse power every time it deals or receives damage. Releasing this built-up power will deal additional damage to opposing Pokémon in the area of effect. If the curse power is at maximum when it’s released, opposing Pokémon are left unable to act, and the cooldowns of Branch Poke, Horn Leech, and Pain Split are reset.
+OpsEvents_Item_Name_25346_001	Concert Style: [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Name_25347_001	You can obtain Concert Style: [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+Trainer_Photo_Name_25348_001	Sticker (Concert Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_25349_001	Frame (Concert Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_25350_001	Background (Concert Style: [Name:PokemonName Idx="1" ])
+Trainer_Item_Name_25427_001	Colored Contact Lenses (Purple Shine)
+Trainer_Item_Name_25435_001	Main Menu Background (Stage Style)
+Trainer_Item_Name_25436_001	Main Menu Background (Dark Lord Style)
+Trainer_Item_Name_25437_001	Main Menu Background (Costume Party Style)
+OpsEvents_Button_Name_25438_001	Fairy-Tale Style: [Name:PokemonName Idx="1" ] Button Customization Pack (Mobile Version Exclusive)
+OpsEvents_Button_Desc_25439_001	Fairy-Tale Style: [Name:PokemonName Idx="1" ] button customization pack (mobile version exclusive) can only be obtained and used on the mobile version. You must own Holowear of the same style to use it.
+OpsEvents_Button_Name_25440_001	Concert Style: [Name:PokemonName Idx="1" ] Button Customization Pack (Mobile Version Exclusive)
+OpsEvents_Button_Desc_25441_001	Concert Style: [Name:PokemonName Idx="1" ] button customization pack (mobile version exclusive) can only be obtained and used on the mobile version. You must own Holowear of the same style to use it.
+OpsEvents_Item_Name_25442_001	Battle Notification (Super Suit Style)
+Pkm_Skill_Desc_24402_001	Steelworker Effect: The user is granted a shield when one of its moves deals damage to Pokémon from the opposing team. This effect only activates once every 5 seconds.
+System_Mail_Title_24022_002	Idling
+System_Tab_Title_25470_001	Recommended
+System_Tab_Title_25471_001	Unite Licenses
+System_Tab_Title_25472_001	All
+System_Tab_Title_25473_001	All-Rounders
+System_Tab_Title_25474_001	Supporters
+System_Tab_Title_25475_001	Attackers
+System_Tab_Title_25476_001	Speedsters
+System_Tab_Title_25477_001	Defenders
+System_Tab_Title_25478_001	Ticket Exchange
+System_Tab_Title_25479_001	Holowear Exchange
+System_Tab_Title_25480_001	Fashion Exchange
+System_Tab_Title_25481_001	Holowear
+System_Tab_Title_25482_001	Fashion
+System_Tab_Title_25483_001	Sets
+System_Tab_Title_25484_001	Headwear
+System_Tab_Title_25485_001	Top and Bottom Sets
+System_Tab_Title_25486_001	Jackets
+System_Tab_Title_25487_001	Tops
+System_Tab_Title_25488_001	Bottoms
+System_Tab_Title_25489_001	Socks
+System_Tab_Title_25490_001	Shoes
+System_Tab_Title_25491_001	Accessories
+System_Tab_Title_25492_001	Back Items
+System_Tab_Title_25493_001	Held Items
+System_Tab_Title_25494_001	Customize
+System_Tab_Title_25495_001	Main Menu Backgrounds
+System_Tab_Title_25496_001	Button Customization Packs
+System_Tab_Title_25497_001	Battle Notifications
+System_Tab_Title_25498_001	License Art
+System_Tab_Title_25499_001	Pre-Battle Backgrounds
+System_Tab_Title_25500_001	Battle Items
+System_Tab_Title_25501_001	Unite Snapshots
+System_Tab_Title_25502_001	Other
+System_Tab_Title_25503_001	Shop
+System_Achievement_Desc_12512_002	Defeat a Legendary giant ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ], or [Name:PokemonName Idx="5" ]) with your team a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Item_Name_25526_Common_001	Icon ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_25528_001	Icon (Halloween 2025)
+OpsEvents_Event_Desc_24835_002	You can conduct research on [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get theses. Use theses to increase the Research Gauge by 5%, 10%, 15%, or 20%. All values have an equal chance of 25%.\n\n2. The next research will be unlocked once the Research Gauge reaches 100%.\n\n3. There are three types of mission: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {0} Aeos [Grm:Qty S="gem" P="gems" ] to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use {1} Aeos [Grm:Qty S="gem" P="gems" Idx="1" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ] to clear them instantly.\n\n4. You can obtain research coins as the Research Gauge fills, which can be exchanged for [Name:PokemonName Idx="2" ]’s Unite license.
+OpsEvents_Event_Desc_25088_002	If you have save data from Pokémon[Grm:nbsp ]Legends:[Grm:nbsp ]Z-A, you can receive special fashion items by downloading the update scheduled to be released on 2025-10-16 at 04:00 UTC.\nThe special fashion items can also be obtained via the event that starts on 2025-11-17 at 00:00 UTC.
+Pkm_Skill_Desc_23616_002	Becomes a boosted attack with every third attack, dealing increased damage. Hitting a Pokémon from the opposing team with a boosted attack will reduce this Pokémon’s Ability cooldown.
+Pkm_Skill_Desc_23634_002	Has the user cloak itself in water, reducing damage received and increasing movement speed.\nWhen this move is used again, the user charges in the designated direction, dealing damage and shoving opposing Pokémon before jumping back in the opposite direction.\nIf Pokémon from the opposing team are hit with the second stage of this move, the user is granted a shield effect.
+Pkm_Skill_Desc_23718_001	Has the user slash its anchor horizontally in front of itself, dealing damage and applying a slowing effect when it hits and granting the user a shield. The edge of the anchor deals additional damage and leaves opposing Pokémon it hits unable to act.
+Pkm_Skill_Desc_23720_001	Has the user swing its anchor diagonally, dealing damage and applying a slowing effect to opposing Pokémon.\nEvery third time the move is used, it generates a whirlpool centered on the user, pulling in nearby opposing Pokémon.\nThis move’s cooldown is reduced every time the user hits with a basic attack.
+OpsEvents_Event_Title_24846_001	Research {0}
+OpsEvents_Event_Tips_24850_001	Super Research
+OpsEvents_Event_Tips_24851_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to fill up the Research Gauge?
+OpsEvents_Event_Name_25678_001	Halloween Special Shop
+System_Event_Name_25696_001	Research Coin
+System_Event_Desc_25697_001	You can collect research coins to claim rewards based on the number of coins you have obtained.
+OpsEvents_Event_Tips_25698_001	Insufficient research coins. Cannot exchange.
+OpsEvents_Event_Desc_25699_001	1. During the event, you can complete missions to obtain research coins.\n\n2. Research coins can be exchanged for rewards at the Research Exchange.\n\n3. Research coins are only valid for a certain time. Once they have expired, they automatically disappear.
+OpsEvents_Play_Confirm_Tips_16182_002	Use {0} Aeos [Grm:Qty S="ticket" P="tickets" ] to roll the die again?\nIf you roll again, you are guaranteed to get a number higher than the previous one.\nYou can roll each die up to {1} times. ({2}/{3})
+OpsEvents_Event_Desc_24954_002	During the event, progress through the maps and collect refracted melody coins!\n\n1. When you log in during the event, you can obtain up to {0} [Grm:Qty S="die" P="dice" ] per day. You can roll a die to advance the number of squares rolled.\nYou can only own one die obtained by logging in at a time.\n\n2. If you are not happy with the number you rolled, you can reroll the die by using Aeos tickets. If you roll again, you are guaranteed to get a number higher than the previous one.\nYou can roll each die up to {1} [Grm:Qty S="time" P="times" Idx="1" ].\n\n3. When you land on a square, you will unlock tile missions. You cannot roll the die again until you have completed one of the tile missions of the square you are currently on. You can also complete tile missions by using {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ].\n\n4. The number of refracted melody coins you can obtain from reaching the end of each map is random:\n{3} refracted melody [Grm:Qty S="coin" P="coins" Idx="3" ]: {4}%\n{5} refracted melody [Grm:Qty S="coin" P="coins" Idx="5" ]: {6}%\n\n5. Landing on a lucky square will allow you to advance {7}–{8} squares randomly.\n\n6. If you have more than one die, you will roll the die obtained by logging in first.\n\n7. Besides obtaining dice by logging in every day, you can also obtain up to {9} additional [Grm:Qty S="die" P="dice" Idx="9" ] from the Support Log-In Bonus and Coin Collection Challenge!
+Pkm_Skill_Desc_25723_001	Has the user charge forward cloaked in fire, throwing opposing Pokémon. Also grants the user a shield.\nWhen the user has Mega Evolved, nearby opposing Pokémon are also thrown.\nHitting a Pokémon from the opposing team with this move also reduces this move’s cooldown.
+Pkm_Skill_Desc_25721_001	Has the user punch with a fiery fist, dealing damage and shoving opposing Pokémon when it hits. Also leaves the opposing Pokémon it shoves burned.\nWhen the user has Mega Evolved, all Pokémon it hits are burned.
+Pkm_Avatar_Name_24729_Common_001	Concert Style: [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Desc_24734_Common_001	Included with Concert Style: [Name:PokemonName Idx="1" ]

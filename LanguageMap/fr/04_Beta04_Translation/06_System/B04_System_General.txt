@@ -49,7 +49,7 @@ System_Friends_Tab_Desc_7100_001	Équipiers récents (hors amis)
 System_Friends_Relation_Combined_7099_001	{0} ({1})
 System_Settings_QuickChat_6993_001	Voulez-vous rétablir les paramètres par défaut[Grm:nbsp ]?
 System_Return_WelcomeMessage_6972_001	Comment vas-tu[Grm:nbsp ]? Cela faisait un moment qu'on ne t'avait pas [Grm:Gen M="vu" F="vue" ] à Æos. {0} jours, pour être exacte.\nCela te dirait de lancer un Combat Unité avec {1}[Grm:nbsp ]? Je sais que c'est soudain, mais il a attendu ton retour avec impatience, tu sais... Après cette partie, je te donnerai des cadeaux pour te souhaiter un bon retour : {2} Pièce[Grm:Qty P="s" Idx="2" ] Æos... et d'autres surprises, mais je ne t'en dis pas plus pour le moment[Grm:nbsp ]!
-System_Return_Rewards_Title_7407_Common_001	Tenue [Name:PokemonName Idx="1" ]\n(en location pendant {0} [Grm:Qty S="jour" P="jours" ])
+System_Return_Rewards_Title_7407_Common_001	Tenue [Name:PokemonName Idx="1" ] temporaire\n(en location pendant {0} [Grm:Qty S="jour" P="jours" ])
 System_Return_Rewards_Desc_7407_Common_001	Vous permet de porter la tenue [Name:PokemonName Idx="1" ] pendant {0} [Grm:Qty S="jour" P="jours" ].
 System_Settings_Privacy_Option_7614_001	Refuser les invitations à rejoindre une équipe hormis celles provenant d'amis
 System_Settings_Privacy_Status_7615_001	Passer «[Grm:nbsp ]invisible[Grm:nbsp ]» temporairement (vous apparaîtrez de nouveau en ligne lorsque vous relancerez le jeu)

@@ -1,0 +1,48 @@
+OpsEvents_Banner_Title_24312_001	Dieses Wochenende findet das Pokémon[Grm:nbsp ]UNITE-\nWochenende statt!
+OpsEvents_Banner_Title_24311_001	Team-Hintergründe jetzt verfügbar! Du kannst sie beim Preiswerfen erhalten!
+OpsEvents_Banner_Title_24310_001	Holowear und Attacken-Spezialeffekt-Pakete jetzt verfügbar! Du kannst sie beim Preiswerfen erhalten!
+OpsEvents_Banner_Title_24309_001	Kampfmitteilungen jetzt verfügbar!
+OpsEvents_Event_Title_24320_001	Waldgeist-Set-Event-Pass
+OpsEvents_Event_Title_24319_001	Waldgeist-Set-Event-Pass
+OpsEvents_Event_Title_24318_001	Waldgeist-Set-Event-\nPass
+OpsEvents_Banner_Title_24341_001	Icon-Anpassung jetzt verfügbar!
+OpsEvents_Item_Name_24322_001	Waldgeist-Set (Modeartikel für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Desc_24324_001	Du kannst dir das Modeartikel-Set „Waldgeist-Set“ für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Item_Name_24321_001	Cosplay-Set ([Name:PokemonName Idx="1" ]) (Modeartikel für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Event_Title_24317_001	Cosplay-Set-Event-Pass ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_24380_001	[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_24388_001	Du kannst ein Sondertraining mit [Name:PokemonName Idx="1" ] absolvieren!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Sondertrainings-Chancen zu erhalten. Absolviere das Sondertraining, um die Mega-Leiste um {0} bis {1} Einheiten zu füllen. Alle möglichen Füllmengen verfügen über den gleichen Wahrscheinlichkeitswert von ungefähr 33 %.\n2. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Freitag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {5} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="5" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {6} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="6" ] einsetzen, um sie direkt abzuschließen.\n3. Durch das Füllen der Mega-Leiste kannst du Belohnungen erhalten. Erreicht die Leiste 100 %, erhältst du die Unite-Lizenz für [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Desc_24391_001	Sondertrainings-Chancen: {0}
+OpsEvents_Event_Desc_24389_001	Die Mega-Leiste ist voll! Herzlichen Glückwunsch!
+OpsEvents_Event_Desc_24387_001	Du kannst Missionen abschließen, um Sondertrainings-Chancen zu erhalten!
+OpsEvents_Event_Desc_24386_001	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] verwenden, um ein Sondertraining zu absolvieren? Ein Super-Sondertraining füllt die Mega-Leiste direkt vollständig auf.
+OpsEvents_Event_Content_24385_001	Mega-Leiste +{0}
+OpsEvents_Event_Title_24384_001	Super-Sondertraining
+OpsEvents_Event_Desc_24383_001	Missionen
+OpsEvents_Event_Desc_24382_001	Sondertraining
+OpsEvents_Event_Title_24874_001	Du kannst die Unite-Lizenz für [Name:PokemonName Idx="1" ] erhalten!
+OpsEvents_Event_Title_24873_001	Spezial
+OpsEvents_Event_Title_24872_001	Mega-Leiste
+OpsEvents_Event_Desc_24376_001	Du kannst am Event teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="1" ] und andere tolle Belohnungen zu erhalten!
+OpsEvents_Event_Desc_24375_001	Spiele dich während des Events durch die Karten, um Eisschollen-Münzen zu sammeln!\n\n1. Wenn du dich während des Events anmeldest, kannst du täglich bis zu {0} Würfel erhalten. Du kannst einen Würfel werfen und darfst um so viele Felder vorrücken, wie der Würfel Augen zeigt. Es kann sich jeweils nur ein Würfel, den du beim Anmelden erhalten hast, in deinem Besitz befinden.\n\n2. Wenn du mit deiner gewürfelten Augenzahl nicht zufrieden bist, kannst du Aeos-Münzen einsetzen, um erneut zu würfeln und dabei garantiert eine höhere Augenzahl zu erzielen.\nDu kannst jeden Würfel bis zu {1}-mal erneut werfen.\n\n3. Sobald du auf einem Feld landest, werden Spielbrett-Missionen freigeschaltet. Du kannst den nächsten Würfel erst werfen, nachdem du eine der Spielbrett-Missionen des Felds abgeschlossen hast, auf dem du dich gerade befindest. Zudem kannst du eine Mission sofort abschließen, indem du {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzt.\n\n4. Die Anzahl an Eisschollen-Münzen, die du beim Abschluss einer Karte jeweils erhalten kannst, basiert auf einer festgelegten Wahrscheinlichkeit:\n{3} Eisschollen-[Grm:Qty S="Münze" P="Münzen" Idx="3" ]: {4} %\n{5} Eisschollen-[Grm:Qty S="Münze" P="Münzen" Idx="5" ]: {6} %\n\n5. Wenn du auf einem Bonusfeld landest, darfst du zwischen {7} und {8} Felder vorrücken. Die Anzahl an Feldern, um die du vorrücken darfst, wird nach dem Zufallsprinzip festgelegt.\n\n6. Wenn du mehrere Würfel besitzt, wird der Würfel, den du beim Anmelden erhalten hast, zuerst aufgebraucht.\n\n7. Neben dem Erhalt von Würfeln durch tägliches Anmelden ist es dir außerdem möglich, bis zu {9} [Grm:Qty S="zusätzlichen" P="zusätzliche" Idx="9" ] Würfel im Rahmen des Unterstützungs-Anmeldebonus und der Herausforderung zum Sammeln von Münzen zu erhalten!
+OpsEvents_Event_Desc_24374_001	Erhalte {0} Eisschollen-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Desc_24373_001	Versuche, Eisschollen-Münzen zu sammeln!
+OpsEvents_Event_Desc_24372_001	Herausforderung zum Sammeln von Eisschollen-Münzen
+OpsEvents_Event_Desc_24371_001	Eisschollen-\nUnterstützungs-\nAnmeldebonus
+OpsEvents_Event_Desc_24370_001	Eisschollen-\nUnterstützungs-\nAnmeldebonus
+OpsEvents_Item_Desc_24366_001	Eisschollen-Münze
+OpsEvents_Item_Desc_24365_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Eisschollen-\nHerausforderung erhalten und im Eisschollen-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Desc_24364_001	{0} Eisschollen-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Desc_24363_001	Du besitzt nicht genug Eisschollen-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Desc_24362_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Eisschollen-Herausforderung kannst du Eisschollen-Münzen erhalten, welche im Eisschollen-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. Eisschollen-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit werden sie automatisch in Aeos-Tickets umgewandelt.
+OpsEvents_Event_Title_24361_001	Eisschollen-Tausch
+OpsEvents_Event_Title_24360_001	Eisschollen-Tausch
+OpsEvents_Event_Title_24359_001	[Name:PokemonName Idx="1" ]s Eisschollen-\nHerausforderung
+OpsEvents_Event_Title_24358_001	[Name:PokemonName Idx="1" ]s Eisschollen-\nHerausforderung
+OpsEvents_Event_Title_24357_001	[Name:PokemonName Idx="1" ]s Eisschollen-\nHerausforderung
+OpsEvents_Event_Desc_24274_Common_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt: Königshaus ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_23700_002	Der Anwender greift mit einer Wasserkanone in die ausgewählte Richtung an, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird. Zudem werden sie handlungsunfähig.\nWird die Attacke durch Sturzbach verstärkt, erscheint ein Wasserstrudel, der Schaden über Zeit zufügt. Außerdem regeneriert der Anwender KP, wenn er mit diesem Wasserstrudel in Kontakt kommt. (Menge an verbrauchten Einheiten der Sturzbachleiste: {0})
+Trainer_Photo_Name_24270_002	Rahmen (Zirkus) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_24271_002	Hintergrund (Zirkus) ([Name:PokemonName Idx="1" ])
+OpsSystem_Avatar_Name_23507_Common_001	Verkleidung ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_24269_002	Sticker (Zirkus) ([Name:PokemonName Idx="1" ])

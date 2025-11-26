@@ -1,0 +1,129 @@
+OpsSystem_Rule_Desc_24121_002	チームアピール：\n手動もしくは自動の2つの方法で\nバトルローディング画面に表示されます。\n\nホーム背景：\nすべてのホーム背景を確認できます。\n獲得済みのホーム背景を使って、\nホーム画面の背景を変更できます。\n\nチャット用吹き出し：\n所有しているチャット用吹き出しを使って、\nチャットの自分の吹き出しを変更できます。\n\nアイコン：\n所有しているアイコンを使って、\n自分のアイコンを変更できます。\n\nアイコンフレーム：\n所有しているアイコンフレームを使って、\n自分のアイコンの枠を変更できます。\n\nボタン：\nバトル中のボタンの見た目を変更できます。\n（ボタン着せ替えパックはスマートフォン版専用です）\n\nバトルアナウンス：\nバトル中のアナウンスの見た目を変更できます。
+OpsEvents_Item_Name_25003_Common_001	レンタルホロウェア-エレガントスタイル[Name:PokemonName Idx="1" ]（{0}日間）
+OpsEvents_Item_Name_25004_Common_001	エレガントスタイル[Name:PokemonName Idx="1" ]を{0}日間レンタルすることができる。
+System_Item_Name_25005_001	チームアピール（ツーリストスタイル）
+OpsEvents_Item_Name_25006_001	レンタルファッション-スイートセット2（{0}日間）
+OpsEvents_Item_Name_25007_001	スイートセット2を{0}日間レンタルすることができる。
+OpsEvents_Event_Title_25008_001	スイートセット2イベントパス
+OpsEvents_Event_Title_25009_001	スイートセット2イベントパス
+OpsEvents_Event_Title_25010_001	スイートセット2イベントパス
+System_Event_Title_25094_001	ライセンスポイント
+System_Event_Title_25095_Common_001	[Name:PokemonName Idx="1" ]ライセンスポイント
+System_Notify_Content_25128_001	この方法ではログインまたは連携できません、方法を変えてもう一度お試しください。
+System_Event_Title_25135_001	リサーチすると、リサーチゲージがランダムで増加します。
+OpsEvents_Event_Desc_25163_Common_001	[Name:PokemonName Idx="1" ]でバトルに{0}回参加しよう
+OpsEvents_Event_Title_25177_001	ボーナス宝箱の残り時間は{0}です。残り時間が0になるとボーナス宝箱は受け取れなくなります。
+OpsEvents_Event_Title_25176_001	ボーナス宝箱
+Trainer_Item_Desc_23173_002	野生ポケモンをKOした時に獲得できるエオスエナジーが{1@SkillEffect1Para2%}増加し、ゴール速度が{2@SkillEffect1Para1%}アップします。
+System_Event_Title_25224_001	[Name:PokemonName Idx="1" ]（X）ライセンスポイント
+System_Event_Title_25225_001	[Name:PokemonName Idx="1" ]（Y）ライセンスポイント
+System_Event_Title_25291_001	ポケモンを1匹選んでライセンスを獲得できます
+System_Event_Title_25292_001	解放中
+System_Event_Title_25293_001	まもなく解放
+System_Event_Title_25294_001	獲得済
+System_Event_Title_25295_001	ライセンスポイントを獲得
+System_Event_Title_25296_001	すぐに獲得
+System_Event_Title_25297_001	ライセンスポイント
+System_Event_Title_25298_001	ライセンスポイント
+System_Event_Title_25299_001	ライセンスポイントが足りません。ジェムを使用して不足分を補いますか？
+System_Event_Title_25300_001	解放にはそのポケモンのライセンスポイントを使用します。
+System_Event_Title_25301_001	解放に必要
+System_Event_Title_25302_001	以前のライセンスジャーニーで選ばれなかったポケモンがここに表示されます。
+System_Event_Title_25303_001	ひとつ前のライセンスジャーニーをクリアするとライセンスポイントで解放できるようになります。
+System_Event_Title_25304_001	未定のポケモン
+System_Event_Title_25305_001	解放したいポケモンのライセンスを選んでください。
+System_Event_Title_25306_001	スペシャルセレクト
+System_Event_Title_25307_001	上限を超えたポケモンのライセンスポイントは通常のライセンスポイントに変換されます。
+System_Event_Title_25308_001	ポケモンのライセンスポイントが{0}個上限を超えました。\n累計{1}個が通常のライセンスポイントに変換されています。
+System_Event_Title_25309_001	{0}
+System_Event_Title_25320_001	特定のポケモンのライセンスポイント。ライセンスジャーニーにて対象のポケモンのユナイトライセンスの解放に使用できます。
+System_Event_Desc_25321_001	ライセンスジャーニーにてポケモンのユナイトライセンスの解放に使用できます。
+Pkm_Skill_Effect_25325_001	デフォルトエフェクト\nうちゅうスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25326_001	わざエフェクト\nうちゅうスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25327_001	わざエフェクト拡張パック\nうちゅうスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25328_001	デフォルトエフェクト\nかいとうスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25329_001	わざエフェクト\nかいとうスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25330_001	わざエフェクト拡張パック\nかいとうスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25331_001	デフォルトエフェクト\nダークロードスタイル[Name:PokemonName Idx="1" ]（X）-わざ{0}
+Pkm_Skill_Effect_25332_001	わざエフェクト\nダークロードスタイル[Name:PokemonName Idx="1" ]（X）-わざ{0}
+Pkm_Skill_Effect_25333_001	わざエフェクト拡張パック\nダークロードスタイル[Name:PokemonName Idx="1" ]（X）-わざ{0}
+Pkm_Skill_Effect_25334_001	デフォルトエフェクト\nダークロードスタイル[Name:PokemonName Idx="1" ]（Y）-わざ{0}
+Pkm_Skill_Effect_25335_001	わざエフェクト\nダークロードスタイル[Name:PokemonName Idx="1" ]（Y）-わざ{0}
+Pkm_Skill_Effect_25336_001	わざエフェクト拡張パック\nダークロードスタイル[Name:PokemonName Idx="1" ]（Y）-わざ{0}
+Pkm_Skill_Effect_25337_001	デフォルトエフェクト\nチャンピオンスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25338_001	わざエフェクト\nチャンピオンスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_25340_001	わざエフェクト拡張パック\nチャンピオンスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_UniteLicense_Desc_25345_001	自分のHPとひきかえに、のろわれたゾーンを\n生み出す。範囲内にいる相手のポケモンに\n継続ダメージを与え、移動速度を下げる。\n移動速度を下げる効果は、自分の残りHPが\n少ないほど強くなる。\nわざを使っているあいだ、ダメージを与えたり\n受けたりするたびに、のろいの力が溜まっていく。\n溜まったのろいの力を解放すると、範囲内にいる\n相手のポケモンに追加ダメージを与える。\nこのとき、のろいの力が最大まで溜まっていると、\n相手のポケモンを行動不能にする。\nまた、「えだづき」、「ウッドホーン」、\n「いたみわけ」の待ち時間がすぐ0秒になる。
+OpsEvents_Item_Name_25346_001	レンタルホロウェア-コンサートスタイル[Name:PokemonName Idx="1" ]（{0}日間）
+OpsEvents_Item_Name_25347_001	コンサートスタイル[Name:PokemonName Idx="1" ]を{0}日間レンタルすることができる。
+Trainer_Photo_Name_25348_001	シール（コンサートスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_25349_001	フレーム（コンサートスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_25350_001	背景（コンサートスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Item_Name_25427_001	カラーコンタクト（パープルシャイン）
+Trainer_Item_Name_25435_001	ホーム背景（しばいスタイル）
+Trainer_Item_Name_25436_001	ホーム背景（ダークロードスタイル）
+Trainer_Item_Name_25437_001	ホーム背景（かそうパーティースタイル）
+OpsEvents_Button_Name_25438_001	ボタン着せ替えパック（スマートフォン版専用）\nおとぎスタイル[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25439_001	ボタン着せ替えパック（スマートフォン版専用）おとぎスタイル[Name:PokemonName Idx="1" ]はスマートフォン版のみで販売されており、スマートフォン版のみで利用できます。利用するためにはセットとなる特定のホロウェアを所持している必要があります。
+OpsEvents_Button_Name_25440_001	ボタン着せ替えパック（スマートフォン版専用）\nコンサートスタイル[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Desc_25441_001	ボタン着せ替えパック（スマートフォン版専用）コンサートスタイル[Name:PokemonName Idx="1" ]はスマートフォン版のみで販売されており、スマートフォン版のみで利用できます。利用するためにはセットとなる特定のホロウェアを所持している必要があります。
+OpsEvents_Item_Name_25442_001	バトルアナウンス（ヒーロースタイル）
+Pkm_Skill_Desc_24402_001	はがねつかいによる効果：\nわざで相手チームのポケモンにダメージを与えたとき、\nシールドを獲得する。この効果は5秒ごとに1回しか発生しない。
+System_Mail_Title_24022_002	消極的なプレイ
+System_Tab_Title_25470_001	おすすめ
+System_Tab_Title_25471_001	ユナイトライセンス
+System_Tab_Title_25472_001	すべて
+System_Tab_Title_25473_001	バランス型
+System_Tab_Title_25474_001	サポート型
+System_Tab_Title_25475_001	アタック型
+System_Tab_Title_25476_001	スピード型
+System_Tab_Title_25477_001	ディフェンス型
+System_Tab_Title_25478_001	チケット引換所
+System_Tab_Title_25479_001	ホロウェア引換
+System_Tab_Title_25480_001	ファッション引換
+System_Tab_Title_25481_001	ホロウェア
+System_Tab_Title_25482_001	ファッション
+System_Tab_Title_25483_001	セット
+System_Tab_Title_25484_001	ヘアアクセサリー
+System_Tab_Title_25485_001	上下
+System_Tab_Title_25486_001	ジャケット
+System_Tab_Title_25487_001	トップス
+System_Tab_Title_25488_001	ボトムス
+System_Tab_Title_25489_001	レッグウェア
+System_Tab_Title_25490_001	シューズ
+System_Tab_Title_25491_001	アクセサリー
+System_Tab_Title_25492_001	バックアイテム
+System_Tab_Title_25493_001	もちもの
+System_Tab_Title_25494_001	カスタマイズ
+System_Tab_Title_25495_001	ホーム背景
+System_Tab_Title_25496_001	ボタン着せ替えパック
+System_Tab_Title_25497_001	バトルアナウンス
+System_Tab_Title_25498_001	ライセンスアート
+System_Tab_Title_25499_001	チームアピール
+System_Tab_Title_25500_001	バトルアイテム
+System_Tab_Title_25501_001	トレーナーフォト
+System_Tab_Title_25502_001	ほかのアイテム
+System_Tab_Title_25503_001	ショップ
+System_Achievement_Desc_12512_002	チームで伝説の巨人（[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]、[Name:PokemonName Idx="3" ]、[Name:PokemonName Idx="4" ]、[Name:PokemonName Idx="5" ]のいずれか1匹）を累計{0}回KOしよう
+OpsEvents_Item_Name_25526_Common_001	アイコン([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_25528_001	アイコン(2025年ハロウィン)
+OpsEvents_Event_Desc_24835_002	イベント期間中に[Name:PokemonName Idx="1" ]に関する情報を\nリサーチしよう！\n1.イベント期間中、毎日ログインすることやミッションを\nクリアすることでレポートを獲得でき、\nレポートを使用すれば、リサーチゲージが5%、10%、15%、20%の\nいずれかで増えます。\nそれぞれの値がでる確率は均等で25%です。\n\n2.リサーチゲージが100%になると、\n次のリサーチを解放できます。\n\n3.ミッションは「デイリー」、「ウィークリー」、「スペシャル」の\n3種類に分かれています。\nデイリーミッションは毎日09:00(JST)にリセットされ、\n{0}ジェムを使用することですぐクリアできます。\nウィークリーミッションは毎週月曜日09:00(JST)に\nリセットされ、\n{1}ジェムを使用することですぐクリアできます。\nスペシャルミッションはイベント期間中であればいつでも\n挑戦することができ、\n{2}ジェムを使用することですぐクリアできます。\n\n4.リサーチゲージが進むごとにリサーチコインを獲得でき、\nリサーチコインを使って引換所で[Name:PokemonName Idx="2" ]の\nユナイトライセンスと引き換えられます。
+OpsEvents_Event_Desc_25088_002	『Pokémon[Grm:nbsp ]LEGENDS[Grm:nbsp ]Z-A』のセーブデータを所有していれば、10月16日13時以降に配信予定の更新データをダウンロードすると、特別なファッションを獲得できます。\n※特別なファッションは、11月17日09:00（JST）以降に開催されるイベントでも獲得できます。
+Pkm_Skill_Desc_23616_002	3回目の通常攻撃は強化攻撃となり、与えるダメージが増加する。強化攻撃を相手チームのポケモンに命中させると、とくせいの待ち時間が短くなる。
+Pkm_Skill_Desc_23634_002	少しのあいだ水をまとい、受けるダメージが\n軽減され、移動速度が上がる。\nわざを再度使用すると、指定した方向に突進し、\n相手のポケモンにダメージを与えて、つきとばし、\n自分は反対方向へジャンプする。\n2段目が相手チームのポケモンに命中すると、\nシールド効果を獲得する。
+Pkm_Skill_Desc_23718_001	前方を錨で薙ぎ払う。\n命中時にダメージと減速効果を与え、\nシールドを獲得する。錨の先端は\n追加ダメージを与えて、行動不能にする。
+Pkm_Skill_Desc_23720_001	錨を振り下ろして、相手のポケモンにダメージと減速効果を与える。\nこのわざを3回使用すると、自分を中心に渦を巻く水流が発生し、周囲の相手のポケモンを引き寄せる。\n通常攻撃が命中するたびにこのわざの待ち時間が短くなる。
+OpsEvents_Event_Title_24846_001	リサーチ{0}
+OpsEvents_Event_Tips_24850_001	スーパーリサーチ
+OpsEvents_Event_Tips_24851_001	{0}ジェムを使用して、このリサーチゲージを満タンにしますか？
+OpsEvents_Event_Name_25678_001	ハロウィンスペシャルショップ
+System_Event_Name_25696_001	リサーチコイン
+System_Event_Desc_25697_001	[Name:ItemName Idx="1" ]を集めると、集めたコインに応じた報酬を獲得できます。
+OpsEvents_Event_Tips_25698_001	[Name:ItemName Idx="1" ]が足りないため、引き換えられません。
+OpsEvents_Event_Desc_25699_001	1.イベント期間中、ミッションをクリアすると[Name:ItemName Idx="1" ]を獲得できます。\n2.[Name:ItemName Idx="2" ]は、引換所で報酬と引き換えられます。\n3.[Name:ItemName Idx="3" ]には有効期限があり、期限を過ぎると自動的に消去されます。
+OpsEvents_Play_Confirm_Tips_16182_002	{0}エオスチケットを使用して、サイコロを振り直しますか？\n振り直した場合、前回より大きい数字が必ず出ます。\nサイコロごとに{1}回まで振り直すことができます。（{2}/{3}）
+OpsEvents_Event_Desc_24954_002	イベント期間中にマップを進んで、\n水鏡の旋律コインを集めよう！\n\n1.イベント期間中にログインすると、サイコロを\n毎日{0}個ずつ獲得できます。サイコロを使用すると、\n出た目と同じ数だけマスを進むことができます。\nログインで獲得したサイコロは1つまでしか所持できません。\n\n2.サイコロの出目が悪かった場合、エオスチケットを使用して\nサイコロを振り直すことができます。\n振り直した場合、出目は前回より必ず大きくなります。\nサイコロごとに{1}回まで振り直すことができます。\n\n3.マスに止まると、マス目ミッションが発生します。\n次のサイコロを振るには止まっているマスの\nマス目ミッションのいずれか1つを\nクリアする必要があります。\nまた、{2}ジェムを使用することで、\nマス目ミッションをクリアすることもできます。\n\n4.各マップのゴールで獲得できる水鏡の旋律コイン\n{3}水鏡の旋律コイン{4}%\n{5}水鏡の旋律コイン{6}%\n\n5.ラッキーマスに止まると、\nランダムで{7}～{8}マスを進むことができます。\n\n6.サイコロを複数持っている場合は､\nログインで獲得したサイコロから優先的に消費されます｡\n\n7.毎日のログイン以外に、応援ログインボーナスとコイン収集チャレンジに参加することで、サイコロを最大{9}個獲得できます。\n
+Pkm_Skill_Desc_25723_001	ほのおをまとって突進し、相手のポケモンを\nふきとばす。このとき自分はシールド効果を得る。\nメガシンカすると、周囲の相手のポケモンも\nふきとばすようになる。\nまた、相手チームのポケモンに命中させると、\nわざの待ち時間が短くなる。
+Pkm_Skill_Desc_25721_001	ほのおをこめたパンチで攻撃する。わざ命中時に\n相手のポケモンにダメージを与え、つきとばす。\nまた、つきとばした相手のポケモンを\nやけど状態にする。\nメガシンカすると、わざが命中した\nすべてのポケモンをやけど状態にする。
+Pkm_Avatar_Name_24729_Common_001	コンサートスタイル\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Desc_24734_Common_001	コンサートスタイル-[Name:PokemonName Idx="1" ]に\n含まれます

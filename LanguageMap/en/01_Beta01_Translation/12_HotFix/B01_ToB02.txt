@@ -29,7 +29,7 @@ Chat_Page_Hint_Choose_Friend	Choose a friend to chat with.
 HeldItem_Display_Message_ToGet_001	Go to the {1} screen to receive {0}?
 HeldItem_Whole_ToGet	Obtain
 PurchaseResult_Insufficient	Insufficient <color=#ff7a32>{0}</color>.
-PurchaseResult_MakeUp	Use <color=#ff7a32>{0}</color> ×{1} to make up for insufficient funds?
+PurchaseResult_MakeUp	Please select whether to supplement with <color=#ff7a32>{0}</color> ×{1}.
 PurchaseResult_NeedLabel	Needed:
 PurchaseResult_TopUp	Purchase Aeos gems?
 Shop_UnitPrice	Unit Cost

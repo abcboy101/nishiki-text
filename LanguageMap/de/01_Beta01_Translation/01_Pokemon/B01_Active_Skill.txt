@@ -102,7 +102,7 @@ Pkm_SkillName_SludgeBomb_001	Matschbombe
 Pkm_SkillDes_9_Ralts_001	Verbesserung: Jedes Mal, wenn einer der Angriffe trifft, erhöht sich der Schaden, den diese zufügen.
 Pkm_SkillName_ShadowBall_001	Spukball
 Pkm_SkillName_Bulldoze_001	Dampfwalze
-Pkm_SkillDes_5_Charmander_001	Der Anwender greift mit einem feurigen Schlag an. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt, sie werden weggestoßen und sie erleiden Verbrennungen.
+Pkm_SkillDes_5_Charmander_001	Der Anwender greift mit einem feurigen Schlag an. Wenn die Attacke trifft, wird gegnerischen Pokémon Schaden zugefügt und sie werden weggestoßen. Weggestoßene gegnerische Pokémon erleiden zudem Verbrennungen.
 Pkm_SkillDes_1_Fletchling_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der einen Wirbel aus Feuer erzeugt, welcher gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt. Selbst wenn der Anwender nach zwei Standardangriffen länger nicht kämpft, wird sein nächster Angriff zu einem verstärkten Angriff.
 Pkm_SkillDes_2_Fletchling_001	Der Anwender fliegt zu einem gegnerischen Pokémon und greift es dreimal an.
 Pkm_SkillDes_8_Fletchling_001	Verbesserung: Wenn die Attacke trifft, ignorieren die Attacken und Standardangriffe des Anwenders für kurze Zeit einen Teil der Verteidigung gegnerischer Pokémon.
@@ -366,7 +366,7 @@ Pkm_SkillName_RolloutPlus_001	Walzer+
 Pkm_SkillName_Rollout_001	Walzer
 Pkm_SkillName_SingPlus_001	Gesang+
 Pkm_SkillName_Sing_001	Gesang
-Pkm_SkillDes_8_Jigglypuff_002	Der Anwender erhält einen Schild und rollt vorwärts. Wenn er dabei gegnerische Pokémon trifft, fügt er ihnen Schaden zu und sie werden hochgeschleudert. Trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung und die derzeitige Aufladezeit von Klaps, Duplexhieb oder Zauberschein fällt weg.
+Pkm_SkillDes_8_Jigglypuff_002	Der Anwender erhält einen Schild und rollt vorwärts. Wenn er dabei gegnerische Pokémon trifft, fügt er ihnen Schaden zu und sie werden hochgeschleudert. Trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung und die derzeitigen Aufladezeiten von Klaps, Duplexhieb oder Zauberschein entfallen.
 Pkm_SkillDes_10_Snorlax_001	Verbesserung: Der Schaden, den diese Attacke verursacht, wird erhöht. Wenn der Anwender während der Wirkungsdauer dieser Attacke über wenige KP verfügt und ein gegnerisches Pokémon mit einem Standardangriff trifft, regeneriert er KP.
 PkmTool_SkillName_Gear_001	Trägheitsrauch
 PkmTool_SkillName_Tail_001	Eneco-Rute
@@ -375,7 +375,7 @@ Pkm_SkillDes_2_Jigglypuff_001	Der Anwender führt vor sich eine Angriffsserie au
 Pkm_SkillDes_4_Jigglypuff_001	Verbesserung: Die Anzahl der Angriffe mit dieser Attacke wird erhöht.
 Pkm_SkillDes_6_Jigglypuff_001	Verbesserung: Wenn gegnerische Pokémon vom ersten Angriff dieser Attacke getroffen werden, wird ihr Bewegungstempo für kurze Zeit verringert.
 Pkm_SkillDes_5_Jigglypuff_001	Der Anwender feuert einen mächtigen Lichtblitz auf die ausgewählte Stelle ab und fügt allen gegnerischen Pokémon innerhalb der Wirkungsfläche zweimal Schaden zu.
-Pkm_SkillDes_7_Jigglypuff_002	Der Anwender erhält einen Schild und rollt vorwärts. Wenn er dabei gegnerische Pokémon trifft, werden diese weggestoßen. Trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung und die derzeitige Aufladezeit von Klaps, Duplexhieb oder Zauberschein fällt weg.
+Pkm_SkillDes_7_Jigglypuff_002	Der Anwender erhält einen Schild und rollt vorwärts. Wenn er dabei gegnerische Pokémon trifft, werden diese weggestoßen. Trifft er auf ein Hindernis, ändert sich seine Bewegungsrichtung und die derzeitige Aufladezeiten von Klaps, Duplexhieb oder Zauberschein entfallen.
 Pkm_SkillDes_9_Jigglypuff_001	Verbesserung: Gegnerische Pokémon werden länger hochgeschleudert.
 Pkm_SkillDes_11_Jigglypuff_001	Verbesserung: Gegnerische Pokémon werden länger in Schlaf versetzt.
 Pkm_SkillDesc_1003940_001	Der Anwender lässt eine Melodie erklingen, wodurch er sich und allen verbündeten Pokémon im Umkreis einen Schild gewährt. Außerdem heilt er die Statusprobleme aller betroffenen Pokémon und macht sie für kurze Zeit immun gegenüber Störungen.

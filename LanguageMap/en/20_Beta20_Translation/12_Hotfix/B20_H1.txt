@@ -1,0 +1,48 @@
+OpsEvents_Banner_Title_24312_001	This weekend is Pokémon[Grm:nbsp ]UNITE Weekend!
+OpsEvents_Banner_Title_24311_001	Pre-battle backgrounds now available! You can obtain them via the Prize Machine!
+OpsEvents_Banner_Title_24310_001	Holowear and move effect enhancement packs now available! You can obtain them via the Prize Machine!
+OpsEvents_Banner_Title_24309_001	Battle notifications now available!
+OpsEvents_Event_Title_24320_001	Dryad Set Event Pass
+OpsEvents_Event_Title_24319_001	Dryad Set Event Pass
+OpsEvents_Event_Title_24318_001	Dryad Set Event Pass
+OpsEvents_Banner_Title_24341_001	Icon customization now available!
+OpsEvents_Item_Name_24322_001	Dryad Set ({0}-Day Fashion Rental)
+OpsEvents_Item_Desc_24324_001	You can obtain Dryad Set as a {0}-day fashion rental.
+OpsEvents_Item_Name_24321_001	Cosplay Set ([Name:PokemonName Idx="1" ], {0}-Day Fashion Rental)
+OpsEvents_Event_Title_24317_001	Cosplay Set ([Name:PokemonName Idx="1" ]) Event Pass
+OpsEvents_Event_Title_24380_001	[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_24388_001	You can undergo special training with [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get special training chances. Undergo special training to increase the Mega Gauge by {0}–{1}. All values have an equal chance of approximately 33%.\n2. There are multiple mission types: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ] to clear them instantly.\nWeekly missions are reset every Friday at 00:00 UTC. You can use {5} Aeos [Grm:Qty S="gem" P="gems" Idx="5" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {6} Aeos [Grm:Qty S="gem" P="gems" Idx="6" ] to clear them instantly.\n3. You can obtain rewards by increasing the Mega Gauge! Increase the Mega Gauge to 100% to obtain the Unite license for [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Desc_24391_001	Special Training Chances: {0}
+OpsEvents_Event_Desc_24389_001	The Mega Gauge is full! Congratulations!
+OpsEvents_Event_Desc_24387_001	You can complete missions to get special training chances!
+OpsEvents_Event_Desc_24386_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to undergo super special training? Super special training instantly fills the Mega Gauge.
+OpsEvents_Event_Content_24385_001	Mega Gauge +{0}
+OpsEvents_Event_Title_24384_001	Super Special Training
+OpsEvents_Event_Desc_24383_001	Missions
+OpsEvents_Event_Desc_24382_001	Special Training
+OpsEvents_Event_Title_24874_001	You can obtain the Unite license for [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_24873_001	Special
+OpsEvents_Event_Title_24872_001	Mega Gauge
+OpsEvents_Event_Desc_24376_001	You can participate in the event to obtain the Unite license for [Name:PokemonName Idx="1" ] and other fabulous rewards!
+OpsEvents_Event_Desc_24375_001	During the event, progress through the maps and collect hoarfrost emperor coins!\n\n1. When you log in during the event, you can obtain up to {0} [Grm:Qty S="die" P="dice" ] per day. You can roll a die to advance the number of squares rolled. You can own only one die obtained by logging in at a time.\n\n2. If you’re not happy with a number you rolled, you can use Aeos coins to reroll the die for a guaranteed higher number. You can reroll each die up to {1} [Grm:Qty S="time" P="times" Idx="1" ].\n\n3. When you land on a square, you’ll unlock tile missions. You cannot roll the die again until you’ve completed one of the tile missions for the square you’re on. You can also complete tile missions by using {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ].\n\n4. The number of hoarfrost emperor coins you’ll obtain when reaching the end of each map has a fixed probability:\n{3} hoarfrost emperor [Grm:Qty S="coin" P="coins" Idx="3" ]: {4}%\n{5} hoarfrost emperor [Grm:Qty S="coin" P="coins" Idx="5" ]: {6}%\n\n5. Landing on a lucky square will allow you to advance {7}–{8} squares randomly.\n\n6. If you have more than one die, you’ll roll the die obtained by logging in first.\n\n7. Besides obtaining dice by logging in every day, you can also obtain up to {9} additional [Grm:Qty S="die" P="dice" Idx="9" ] from the Support Log-In Bonus and Coin Collection Challenge!
+OpsEvents_Event_Desc_24374_001	Obtain {0} hoarfrost emperor [Grm:Qty S="coin" P="coins" ]
+OpsEvents_Event_Desc_24373_001	Try to collect hoarfrost emperor coins!
+OpsEvents_Event_Desc_24372_001	Hoarfrost Emperor Coin Collection Challenge
+OpsEvents_Event_Desc_24371_001	Hoarfrost Emperor — Support Log-In Bonus
+OpsEvents_Event_Desc_24370_001	Hoarfrost Emperor — Support Log-In Bonus
+OpsEvents_Item_Desc_24366_001	Hoarfrost Emperor Coin
+OpsEvents_Item_Desc_24365_001	Can be obtained by progressing through [Name:PokemonName Idx="1" ]’s Hoarfrost Emperor Challenge, and can be exchanged for rewards at the Hoarfrost Emperor Exchange.
+OpsEvents_Event_Desc_24364_001	Exchange {0} hoarfrost emperor [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Desc_24363_001	Insufficient hoarfrost emperor coins. Cannot exchange.
+OpsEvents_Event_Desc_24362_001	1. By participating in [Name:PokemonName Idx="1" ]’s Hoarfrost Emperor Challenge, you can obtain hoarfrost emperor coins, which can be exchanged for rewards at the Hoarfrost Emperor Exchange.\n\n2. Hoarfrost emperor coins are only valid for a certain time. Once they have expired, they will be automatically converted into Aeos tickets.
+OpsEvents_Event_Title_24361_001	Hoarfrost Emperor Exchange
+OpsEvents_Event_Title_24360_001	Hoarfrost Emperor Exchange
+OpsEvents_Event_Title_24359_001	[Name:PokemonName Idx="1" ]’s Hoarfrost Emperor Challenge
+OpsEvents_Event_Title_24358_001	[Name:PokemonName Idx="1" ]’s Hoarfrost Emperor Challenge
+OpsEvents_Event_Title_24357_001	[Name:PokemonName Idx="1" ]’s Hoarfrost Emperor Challenge
+OpsEvents_Event_Desc_24274_Common_001	You can earn a fabulous reward if you own Regal Style: [Name:PokemonName Idx="1" ].
+Pkm_Skill_Desc_23700_002	Has the user launch a watery blast in the designated direction, dealing damage to opposing Pokémon it hits and leaving them unable to act.\nWhen this move is boosted by Torrent, a whirlpool appears and deals damage over time. The user also recovers HP when in contact with the whirlpool. (Torrent gauge consumed: {0})
+Trainer_Photo_Name_24270_002	Frame (Performer Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_24271_002	Background (Performer Style: [Name:PokemonName Idx="1" ])
+OpsSystem_Avatar_Name_23507_Common_001	Costume Style: [Name:PokemonName Idx="1" ]
+Trainer_Photo_Name_24269_002	Sticker (Performer Style: [Name:PokemonName Idx="1" ])
