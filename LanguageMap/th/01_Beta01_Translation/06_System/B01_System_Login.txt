@@ -12,7 +12,7 @@ Login_Global_SelectLoginType	เลือกวิธีการล็อกอ
 Login_Global_Facebook_001	Facebook
 Login_Global_NoRelate_Text_001	ไม่เชื่อมโยงตอนนี้
 Login_Global_btnNsMobile	ย้ายการเข้าถึงไปยังข้อมูลบันทึกเวอร์ชันสมาร์ตโฟน
-Login_Global_btnNsMobileDesc	ไม่พบข้อมูลบันทึก Pokémon[Grm:nbsp ]UNITE ในบัญชี Nintendo นี้\nหากคุณเคยเล่นเวอร์ชันสมาร์ตโฟนแล้วและต้องการย้ายข้อมูลบันทึกนั้น\nคุณต้องเชื่อมโยงเวอร์ชันมือถือกับบัญชี Nintendo หรือบัญชีโปเกมอนเทรนเนอร์คลับก่อน
+Login_Global_btnNsMobileDesc	ไม่พบข้อมูลบันทึก Pokémon[Grm:nbsp ]UNITE ในบัญชี Nintendo Account นี้\nหากคุณเคยเล่นเวอร์ชันสมาร์ตโฟนแล้วและต้องการย้ายข้อมูลบันทึกนั้น\nคุณต้องเชื่อมโยงเวอร์ชันมือถือกับบัญชี Nintendo Account หรือบัญชีโปเกมอนเทรนเนอร์คลับก่อน
 Login_Global_btnNsNewGame	เริ่มเกมใหม่
 Login_Global_btnNsPTCS	โอนถ่ายการเข้าถึงข้อมูลโดยใช้\nโปเกมอนเทรนเนอร์คลับ
 Login_NetworkError_ConnectColdDownTime	เกิดข้อผิดพลาดทางเครือข่าย โปรดลองอีกครั้งใน {0} วินาที
@@ -37,7 +37,7 @@ Global_RelatePTCSWidget_TitileText	เชื่อมโยงบัญชีโ
 Login_PTCS_AgeCheckFail_001	การตรวจสอบสิทธิ์สำหรับบัญชีโปเกมอนเทรนเนอร์คลับ\nที่คุณเชื่อมโยงหมดอายุแล้ว โปรดล็อกอินอีกครั้ง
 Login_PTCS_WrongAccount_001	บัญชีโปเกมอนเทรนเนอร์คลับนี้ยังไม่ได้ถูกเชื่อมโยง\nโปรดล็อกอินด้วยบัญชีที่เชื่อมโยงแล้ว
 Login_PTCS_SuccessTips_001	ล็อกอินสำเร็จ อัปเดตการตรวจสอบสิทธิ์บัญชีโปเกมอนเทรนเนอร์คลับของคุณแล้ว
-Global_AgeRequirPage_NS_DecText_002	The Pokémon Company จะดึงข้อมูลอายุจากบัญชี Nintendo ของผู้ใช้\n\nข้อมูลนี้ใช้สำหรับการทำงานของเกม Pokémon[Grm:nbsp ]UNITE เท่านั้น
+Global_AgeRequirPage_NS_DecText_002	The Pokémon Company จะดึงข้อมูลอายุจากบัญชี Nintendo Account ของผู้ใช้\n\nข้อมูลนี้ใช้สำหรับการทำงานของเกม Pokémon[Grm:nbsp ]UNITE เท่านั้น
 Global_BirthdayInputPage_Description_002	Pokémon[Grm:nbsp ]UNITE จะดึงข้อมูลอายุจากผู้ใช้\n\nข้อมูลนี้ใช้สำหรับการทำงานของเกม Pokémon[Grm:nbsp ]UNITE เท่านั้น
 Global_PTCSBinding_NS_ConfirmBtnText_001	เชื่อมโยงบัญชี
 Login_NationSelect_37_002	อื่น ๆ

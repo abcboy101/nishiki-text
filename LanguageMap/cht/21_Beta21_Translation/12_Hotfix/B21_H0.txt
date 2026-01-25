@@ -1,0 +1,253 @@
+System_Level_Name_25433_001	傳奇
+System_Item_Name_25446_001	隊伍展示幕（煙火）
+Battle_Mode_Tips_25626_001	相同操作過於頻繁。請稍待片刻後再次嘗試。
+Pkm_Skill_Desc_22526_002	朝指定方向放出超能力，對對方寶可夢造成傷害並賦予減速效果。\n若再次使用，會朝指定的對方寶可夢放出超能力，使其無法動彈。\n若指定的寶可夢與第1階段命中的寶可夢不同，將會讓2隻寶可夢像互相吸引般移動，相撞後將使彼此無法動彈。
+Pkm_Skill_Desc_25043_002	強化內容：招式造成的傷害增加。
+System_Mode_Content_25652_001	消耗{0}段位點數。
+System_Mode_Content_25653_001	傳奇
+System_Mode_Content_25654_001	道具
+System_Mode_Content_25655_001	使用
+System_Mode_Content_25656_001	生效中
+System_Mode_Content_25657_001	距離段位提升還需要{0}點數
+System_Mode_Content_25658_001	受到傷害 No.{0}
+System_Mode_Content_25659_001	造成傷害No.{0}
+System_Mode_Content_25660_001	得分No.{0}
+System_Mode_Content_25661_001	協助攻擊 No.{0}
+System_Mode_Content_25662_001	樹果 No.{0}
+System_Mode_Content_25663_001	擊中要害 No.{0}
+System_Mode_Content_25664_001	睡眠 No.{0}
+System_Mode_Content_25665_001	麻痺 No.{0}
+System_Item_Title_25666_001	傳奇段位頭像框（第{0}賽季）
+System_Item_Title_25667_001	在排位賽到達傳奇段位即可獲得
+HelpSystem_TextContent_24_007	使用地圖：媞亞蒼空遺跡＆黎莫特競技場（5對5）\n比賽時間：10分鐘\n\n排位賽是為玩家決定段位的賽季制比賽。\n在賽季期間內到達一定的段位時，可得到對應該段位的報酬。\n\n組隊規則：\n玩家可單獨參加排位賽，也可組成2人、3人、5人的隊伍參賽。\n\n※組隊參加排位賽時，若是2人、3人的隊伍，隊友間的段位差距以1個段位為限；若是5人的隊伍，隊友間的段位差距以2個段位為限。\n\n提升段位的條件：\n根據排位賽的對戰結果可獲得段位點數。\n段位有階位之分，各個階位的進度將顯示於段位點數的計量槽。\n段位點數的計量槽會根據對戰結果發生變化，全滿後將會提升階位，低於0則會降低階位。\n到達各段位的最高階位後，將會提升段位。段位提升後，會從該段位的最低階位開始。\n\n參加排位賽時消耗的段位點數：\n對戰開始時會消耗一定的段位點數。消耗的段位點數會隨段位增減。\n若使用段位點數保護卡，下一場對戰不需消耗段位點數即可開始對戰。\n※處於超級：5階、高級：5階、精英：5階、專家：5階、大師段位時，若是參加排位賽所需的段位點數不足，則僅會消耗現有的點數便開始配對。\n\n根據對戰結果獲得的段位點數：\n可根據對戰勝負獲得段位點數。可獲得的段位點數會隨段位增減。\n此外。依照對戰中的活躍程度可獲得獎勵，並根據獎勵內容計入段位點數。\n若偵測到隊友放置對戰，將退還部分或所有消耗的段位點數。\n\n放置對戰：\n若放置對戰之行為經查證屬實，可獲得的段位點數將發生變化。
+Battle_Rank_Help_Desc_7560_001	段位從新手到傳奇分成{0}個階段。在排位賽中獲得段位點數將能提升段位，失去的段位點數超過一定數值則會使段位降低。
+Battle_Rank_Help_Desc_7564_001	根據排位賽的對戰結果可獲得段位點數。\n段位有階位之分，各個階位的進度將顯示於段位點數的計量槽。\n段位點數的計量槽會根據對戰結果發生變化，全滿後將會提升階位，低於0則會降低階位。\n到達各段位的最高階位後，將會提升段位。段位提升後，會從該段位的最低階位開始。
+System_Report_Email_Content_11736_002	經調查，您在{0}的比賽中配對到的隊友確實有放置對戰之行為。\n今後我們將更加嚴格地取締這類行為。\n作為補償，我們已為您的段位點數增加{1}。\n今後也請繼續支持《Pokémon[Grm:nbsp ]UNITE》。
+System_Mode_Content_25672_001	使用{0}
+System_Item_Title_25673_001	段位點數保護卡（第{0}賽季）
+System_Mode_Content_25676_001	勝利
+System_Mode_Content_25677_001	敗北
+System_Mode_Content_25679_001	擁有：{0}
+System_Mode_Content_25651_001	消耗：
+System_Event_Title_25684_001	參賽證之旅
+System_Event_Title_25685_001	從{0}張中選擇1張
+System_Event_Title_25687_001	獲得
+System_Event_Desc_25688_001	要用{0}寶石來獲得集結參賽證嗎？\n※已獲得的參賽證點數越多，要用寶石獲得時所需的寶石數便越少。
+System_Event_Desc_25689_001	在這個層級可從{0}張中選擇1張。獲得{1}集結參賽證後，未獲選的集結參賽證今後將會出現在參賽證點數相同的層級中。
+System_Event_Desc_25690_001	先前在{0}點數的層級中未獲選的寶可夢會顯示在這裡。
+System_Event_Desc_25691_001	在這個層級，可從尚未獲得的集結參賽證中開放喜歡的參賽證。
+System_Event_Desc_25692_001	已獲得
+System_Event_Title_25693_001	未定
+System_Event_Title_25300_001	開放時需優先使用該寶可夢專用的參賽證點數。
+System_Event_Tips_25695_001	確定要開放{0}的集結參賽證嗎？獲得後將無法變更。
+System_Rule_Desc_25709_001	消耗<color=#ff7c00>段位點數</color>或使用<color=#ff7c00>段位點數保護卡</color>，即可參加排位賽喔。\n對戰結束後，將會更新訓練家的<color=#ff7c00>段位點數</color>並提升段位。\n挑戰更高的段位吧！
+Tutorial_NPCDialog_20010_1_002	歡迎來到<color=#ff7c00>排位賽</color>！\n排位賽的對戰結果會決定<color=#ff7c00>訓練家的段位</color>。\n我很期待你來挑戰喔！
+Pkm_Skill_Desc_25052_001	攻擊對方隊伍的寶可夢時，可獲得對方的對戰道具。\n打倒野生寶可夢時，可隨機獲得對戰道具。\n發動這個特性後，需要一定的間隔時間。\n朝有億奧斯能量或金幣的方向移動時，移動速度會提高。\n若拾取金幣，移動速度會在短時間內提高。
+Pkm_Skill_Desc_25061_001	撲向指定的對方寶可夢並用爪子攻擊，對其造成傷害並使其無法動彈。\n招式命中時，會獲得護盾效果。\n此外，攻擊命中後，能朝指定方向移動。下一次普通攻擊會變為強化普通攻擊。
+Pkm_Skill_Desc_25079_001	瞄準指定的對方隊伍的寶可夢，投擲大量的金幣造成傷害。\n路徑上若有對方寶可夢，將命中該寶可夢。\n在攻擊期間內，每經過一段時間在攻擊命中的對方寶可夢的附近會掉落金幣。
+Pkm_Skill_Desc_25078_001	朝指定方向投擲金幣，對對方寶可夢造成傷害並賦予減速效果。\n命中的對方寶可夢的附近會掉落金幣。\n招式最多保存{0}次。\n若拾取金幣，增加這個招式的保存次數所需的時間會縮短。
+System_Button_Name_25611_001	以這個隊伍重試
+Battle_Notify_Tips_25621_001	使用語音聊天稱讚隊友吧！
+Battle_Notify_Tips_25617_001	上一次的比賽合作無間呢！
+Battle_Notify_Tips_25618_001	雖然輸了但很盡興！謝謝陪我一起玩！
+Battle_Notify_Tips_25619_001	多虧了大家才能贏呢！謝謝你們！
+Battle_Notify_Tips_25620_001	真想再一起玩呢！我會發好友申請給你喔！
+Battle_Notify_Tips_25743_001	剛才的判斷真厲害！長知識了！
+Battle_Notify_Tips_25744_001	你的操作真的超帥的！
+Battle_Notify_Tips_25745_001	感謝支援，你是名符其實的全場最佳！
+Battle_Notify_Tips_25746_001	保持這個狀態再來一次！
+System_Item_Desc_25766_001	下一場對戰消耗的段位點數為0。
+Pkm_Skill_Desc_25056_001	朝指定的對方寶可夢快速衝刺，對命中的對方寶可夢造成傷害。
+Pkm_Skill_Desc_25068_001	用爪子朝指定的對方寶可夢連續抓2次造成傷害，並獲得護盾效果。\n根據最近對對方寶可夢造成傷害的次數，抓的次數會隨之增加。（最多5次）\n招式命中時，造成傷害的次數將重新計算。\n若在抓的次數達到最多時命中，「佯攻」、「出奇一擊」和「惡意追擊」的等待時間將會歸零。
+System_Item_Desc_25675_001	使用後，參加排位賽所需消耗的點數將變為0。（即使放置對戰，也會消耗道具）
+Trainer_Item_Name_25804_001	主畫面背景（風雅風格）
+Trainer_Item_Name_25805_001	主畫面背景（極光風格）
+Trainer_Item_Name_25806_001	主畫面背景（佳節風格）
+Trainer_Item_Name_25807_001	主畫面背景（佳節2025）
+Pkm_Skill_Effect_25808_001	招式特效擴充包\n極光風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25809_001	招式特效擴充包\n暖呼呼風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25810_001	招式特效\n暖呼呼風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_25811_001	預設特效\n暖呼呼風格[Name:PokemonName Idx="1" ]-招式{0}
+OpsEvents_Event_Title_25812_001	暖呼呼風格[Name:PokemonName Idx="1" ]珍藏
+OpsEvents_Event_Title_25813_001	暖呼呼風格[Name:PokemonName Idx="1" ]珍藏登場！\n快來獲得豪華獎品吧！
+OpsEvents_Event_Title_25814_001	對戰通行證第28季的特別報酬！
+OpsEvents_Event_Title_25815_001	若擁有招式特效擴充包\n暗黑領主風格[Name:PokemonName Idx="1" ]（X）-招式1，就能獲得報酬。
+OpsEvents_Event_Title_25816_001	若擁有招式特效擴充包\n暗黑領主風格[Name:PokemonName Idx="1" ]（X）-招式2，就能獲得報酬。
+Pkm_Avatar_Name_25817_001	綠洲風格[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_25818_001	綠洲風格
+Pkm_Avatar_Desc_25819_001	隨綠洲風格[Name:PokemonName Idx="1" ]獲得
+Pkm_Avatar_Name_25820_001	新潮守護者風格[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_25821_001	新潮守護者風格
+Pkm_Avatar_Desc_25822_001	隨新潮守護者風格[Name:PokemonName Idx="1" ]獲得
+Trainer_Suit_Name_25823_001	新潮守護者套裝（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_25824_001	新潮守護者套裝（[Name:PokemonName Idx="1" ]）：有色隱形眼鏡
+Trainer_Suit_Name_25825_001	新潮守護者套裝（[Name:PokemonName Idx="1" ]）：上下組合
+OpsEvents_Event_Title_25841_001	玄幻風格[Name:PokemonName Idx="1" ]（Y）獲得活動
+OpsEvents_Event_Title_25842_001	若擁有玄幻風格[Name:PokemonName Idx="1" ]（X），\n就能免費獲得玄幻風格[Name:PokemonName Idx="2" ]（Y）。
+OpsEvents_Event_Title_25843_001	免費獲得玄幻風格[Name:PokemonName Idx="1" ]（Y）！
+OpsEvents_Event_Title_25844_001	若擁有玄幻風格[Name:PokemonName Idx="1" ]（X）即可獲得。
+OpsEvents_Item_Name_25861_001	租用電子服「玄幻風格[Name:PokemonName Idx="1" ]（X）（{0}天）」
+OpsEvents_Item_Name_25862_001	租用電子服「玄幻風格[Name:PokemonName Idx="1" ]（Y）（{0}天）」
+OpsEvents_Item_Name_25871_001	可租用玄幻風格[Name:PokemonName Idx="1" ]（X）{0}天。
+OpsEvents_Item_Name_25872_001	可租用玄幻風格[Name:PokemonName Idx="1" ]（Y）{0}天。
+OpsEvents_Title_Name_25879_001	在活動期間內，12月12日08:00(UTC+8)～12月15日07:59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升！
+OpsEvents_Title_Name_25880_001	在活動期間內，12月12日08:00(UTC+8)～12月15日07:59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升。\n各等級寶箱的取得機率將變化如下：\n寶箱（等級4）：{0}%\n寶箱（等級3）：{1}%\n寶箱（等級2）：{2}%\n寶箱（等級1）：{3}%\n上述期間以外的取得機率則維持原有機率不變。
+OpsEvents_Title_Name_25885_001	在活動期間內，12月18日08:00(UTC+8)～12月22日07:59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升！
+OpsEvents_Title_Name_25886_001	在活動期間內，12月18日08:00(UTC+8)～12月22日07:59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升。\n各等級寶箱的取得機率將變化如下：\n寶箱（等級4）：{0}%\n寶箱（等級3）：{1}%\n寶箱（等級2）：{2}%\n寶箱（等級1）：{3}%\n上述期間以外的取得機率則維持原有機率不變。
+System_Event_Title_25889_001	專用參賽證點數一覽
+OpsEvents_Event_Title_25890_001	[Name:PokemonName Idx="1" ]的1萬公尺挑戰
+OpsEvents_Event_Name_25891_001	去聲援[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25892_001	超級聲援
+OpsEvents_Event_Name_25893_001	{0}公尺
+OpsEvents_Event_Name_25894_001	高度
+OpsEvents_Event_Name_25895_001	聲援挑戰
+OpsEvents_Event_Desc_25896_001	聲援[Name:PokemonName Idx="1" ]的1萬公尺挑戰。
+OpsEvents_Event_Tips_25897_001	連按按鍵來聲援[Name:PokemonName Idx="1" ]吧！
+OpsEvents_Event_Title_25899_001	垂釣挑戰
+OpsEvents_Event_Title_25900_001	獲得[Name:PokemonName Idx="1" ]的集結參賽證吧！
+OpsEvents_Event_Title_25901_001	[Name:PokemonName Idx="1" ]的垂釣高手挑戰
+OpsEvents_Event_Name_25902_001	超級釣竿
+OpsEvents_Event_Name_25903_001	高級釣竿
+OpsEvents_Event_Name_25904_001	超級暴鯉龍登場紀念幣
+OpsEvents_Event_Desc_25906_001	游標移動至黃色區域後，就按「拉」吧！
+OpsEvents_Event_Desc_25907_001	拉
+OpsEvents_Event_Desc_25908_001	恭喜！釣到了鯉魚王喔！
+OpsEvents_Event_Desc_25909_001	恭喜！釣到了暴鯉龍喔！
+OpsEvents_Event_Desc_25910_001	要使用{0}寶石來租用超級釣竿進行垂釣嗎？\n可獲得{1}超級暴鯉龍登場紀念幣。
+OpsEvents_Event_Desc_25911_001	要使用{0}寶石來租用高級釣竿進行垂釣嗎？\n可獲得{1}超級暴鯉龍登場紀念幣。
+OpsEvents_Event_Desc_25912_001	使用超級釣竿釣到了大量的鯉魚王！
+OpsEvents_Event_Desc_25913_001	使用高級釣竿釣到了大量的鯉魚王！
+OpsEvents_Event_Desc_25914_001	來釣鯉魚王吧！\n1.在活動期間內，透過每天登入遊戲或完成任務，可參加垂釣挑戰。若參加垂釣挑戰，可獲得{0}、{1}、{2}、{3}超級暴鯉龍登場紀念幣。各數值的出現機率均為{4}%。\n\n2.任務分為「每日任務」、「每週任務」、「特別任務」三種。\n每日任務將於每天8:00(UTC+8)重置，可以使用5寶石來立即完成任務。\n每週任務將於每週一8:00(UTC+8)重置，可以使用10寶石來立即完成任務。\n特別任務在活動期間內隨時都可以挑戰，可以使用5寶石來立即完成任務。\n\n3.收集超級暴鯉龍登場紀念幣，即可在兌換所兌換[Name:PokemonName Idx="1" ]的集結參賽證及其他報酬。
+OpsEvents_Event_Title_25898_001	超級釣竿
+OpsEvents_Event_Desc_25905_001	可以在[Name:PokemonName Idx="1" ]的垂釣高手挑戰活動中進行垂釣喔。
+OpsEvents_Event_Name_25918_001	垂釣挑戰
+OpsEvents_Event_Desc_25919_001	1.參加垂釣挑戰，就能獲得超級暴鯉龍登場紀念幣。\n\n2.超級暴鯉龍登場紀念幣到達一定數量後，即可獲得報酬。
+OpsEvents_Event_Desc_25920_001	若參加垂釣挑戰，可獲得{0}、{1}、{2}、{3}超級暴鯉龍登場紀念幣。各數值的出現機率均為{4}%。
+OpsEvents_Event_Title_25931_001	您沒有這隻寶可夢的集結參賽證。請先購買。
+System_Title_Tips_25932_001	可在商店獲得。
+System_Title_Tips_25935_001	此商品正在商店以外的地方特惠中。\n選擇「查看詳情」將會移動到特惠畫面，選擇「購買」將會以原本的價格購買。
+System_Title_Tips_25936_001	部分時裝正在商店以外的地方特惠中。\n選擇「查看詳情」將會移動到特惠畫面，選擇「繼續購買」將會以原本的價格購買。
+System_Title_Tips_25937_001	這件時裝正在商店以外的地方特惠中。\n選擇「查看詳情」將會移動到特惠畫面，選擇「繼續購買」將會以原本的價格購買。
+System_Title_Tips_25938_001	這件電子服正在商店以外的地方特惠中。\n選擇「查看詳情」將會移動到特惠畫面，選擇「繼續購買」將會以原本的價格購買。
+System_Title_Tips_25939_001	必須使用持有物強化組件來升級持有物。\n持有物強化組件能透過報酬獲得，或是在商店購買。
+System_Title_Desc_25940_001	可在商店兌換部分時裝。
+System_Title_Desc_25941_001	可在商店兌換部分電子服。
+System_Title_Tips_25942_001	已購買
+System_Title_Tips_25943_001	開啟商店
+System_Title_Tips_25944_001	以更加優惠的價格販售中！
+System_Title_Tips_25945_001	有可使用的優惠券！
+System_Title_Tips_25946_001	使用優惠券折扣{0}
+System_Title_Tips_25947_001	可使用{0}
+System_Title_Tips_25948_001	使用優惠券就能優惠{0}個寶石！
+System_Title_Tips_25949_001	{0}折扣{1}
+Map_Title_Name_25951_001	媞亞蒼空遺跡（蓋歐卡）
+Map_Rule_Desc_25952_001	HP會持續地回復，且得分速度提升。\n（若寶可夢被打倒，這個效果將轉移至將其打倒的寶可夢身上）
+Map_Help_Desc_25954_001	打倒[Name:PokemonName Idx="1" ]的隊伍，全隊的得分速度會提升，並獲得持續地回復HP的效果。\n此外，對方隊伍的得分區的護盾效果和HP回復效果將會消失。
+Map_Help_Desc_25955_001	若在擁有這個效果時被對方隊伍的寶可夢打倒，獲得的效果將轉移至該對方隊伍的寶可夢身上。
+Map_Help_Desc_25956_001	[Name:PokemonName Idx="1" ]會出現在中央區域。\n將其打倒後，會在短時間內獲得得分速度提升的效果。\n（獲得打倒[Name:PokemonName Idx="2" ]所能獲得的效果時，這個效果將會消失）
+Map_Notify_Desc_25957_001	正在攻擊[Name:PokemonName Idx="1" ]
+Map_Notify_Desc_25958_001	正在攻擊[Name:PokemonName Idx="1" ]
+Map_Notify_Desc_25959_001	一起打倒[Name:PokemonName Idx="1" ]吧！
+Map_Notify_Desc_25960_001	一起打倒[Name:PokemonName Idx="1" ]吧！
+Map_Notify_Title_25962_001	對方全隊獲得回復效果和得分速度提升的效果！\n我方隊伍的得分區的護盾效果和回復效果消失！
+Map_Notify_Title_25961_001	我方全隊獲得回復效果和得分速度提升的效果！\n對方隊伍的得分區的護盾效果和回復效果消失！
+Map_Notify_Title_25965_001	左側全隊獲得回復效果和得分速度提升的效果！\n右側隊伍的得分區的護盾效果和回復效果消失！
+Map_Notify_Title_25966_001	右側全隊獲得回復效果和得分速度提升的效果！\n左側隊伍的得分區的護盾效果和回復效果消失！
+OpsEvents_Event_Name_25967_001	聲援挑戰
+OpsEvents_Event_Desc_25968_001	要消耗{0}個寶石來進行超級聲援嗎？\n若進行超級聲援，即可到達高度１萬公尺並獲得[Name:PokemonName Idx="1" ]的集結參賽證。\n\n※超級聲援所需的寶石數會根據剩餘公尺數減少。
+OpsEvents_Event_Desc_25969_001	聲援[Name:PokemonName Idx="1" ]的1萬公尺挑戰吧！\n1.在活動期間內，透過每天登入遊戲或完成任務，可進行聲援挑戰。若進行聲援挑戰，高度會增加{0}、{1}、{2}、{3}公尺的其中一個數值。各數值的出現機率均為{4}%。\n\n2.任務分為「每日任務」、「每週任務」、「特別任務」三種。\n每日任務將於每天8:00(UTC+8)重置，可以使用5寶石來立即完成任務。\n每週任務將於每週一8:00(UTC+8)重置，可以使用10寶石來立即完成任務。\n特別任務在活動期間內隨時都可以挑戰，可以使用5寶石來立即完成任務。\n\n3.高度到達一定的公尺數可獲得報酬。到達1萬公尺時，即可獲得[Name:PokemonName Idx="2" ]的集結參賽證。
+Pkm_Skill_Desc_25070_001	朝指定方向猛衝，對對方寶可夢造成傷害。\n根據這個招式命中的對方寶可夢最近受到傷害的次數，自身的HP會隨之回復。\n對最近受到傷害5次以上的對方寶可夢造成的傷害會增為2倍，且傷害的次數將重新計算。
+OpsEvents_Event_Title_25972_001	頭目大挑戰
+OpsEvents_Event_Title_25973_001	遊戲內賽事
+OpsEvents_Event_Title_25974_001	危機驚襲大防衛
+OpsEvents_Event_Title_25975_001	群龍集結！全力爆發對戰
+OpsEvents_Event_Title_25976_001	賽事模式
+OpsEvents_Event_Title_25977_001	推薦！
+OpsEvents_Event_Name_25980_001	佳節特別商店
+System_Help_Desc_25260_002	地圖：[Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\n使用伺服器：AS09伺服器\n參賽限制：賽事分為5人隊伍參賽、2～3人隊伍參賽、1人模式參賽，共3種形式。\n其他：選秀模式、持有物固定為40級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Help_Desc_25261_002	地圖：[Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\n使用伺服器：AS12伺服器\n參賽限制：賽事分為5人隊伍參賽、2～3人隊伍參賽、1人模式參賽，共3種形式。\n其他：選秀模式、持有物固定為40級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Help_Desc_25262_002	地圖：[Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\n使用伺服器：SA04伺服器\n參賽限制：賽事分為5人隊伍參賽、2～3人隊伍參賽、1人模式參賽，共3種形式。\n其他：選秀模式、持有物固定為40級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Help_Desc_25263_002	地圖：[Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\n使用伺服器：NA02伺服器\n參賽限制：賽事分為5人隊伍參賽、2～3人隊伍參賽、1人模式參賽，共3種形式。\n其他：選秀模式、持有物固定為40級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Help_Desc_25264_002	地圖：[Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\n使用伺服器：EU01伺服器\n參賽限制：賽事分為5人隊伍參賽、2～3人隊伍參賽、1人模式參賽，共3種形式。\n其他：選秀模式、持有物固定為40級、開放所有集結參賽證、不使用寶可夢支援徽章\n賽事的傑出排行榜將於日後在社群平台公布。
+System_Mode_Tips_25990_001	已使用，故無法重複使用。
+Pkm_Skill_Desc_25993_001	發射烈焰進行攻擊。\n招式命中時使對方寶可夢陷入灼傷狀態，並在短時間內提高自身的移動速度。\n超級進化後，會使移動速度進一步提高。
+Pkm_Skill_Desc_25994_001	用大字形的火焰攻擊。留在地面上的火焰將對對方寶可夢造成持續傷害，並在短時間內降低對方寶可夢的移動速度。\n超級進化後，招式的範圍會擴大。
+Pkm_Skill_Desc_25995_001	抓起對方隊伍的寶可夢從空中摔向地面。\n在這之後會超級進化，並在一段時間內無視障礙物在空中移動。\n超級進化期間內的招式和普通攻擊會強化。\n超級進化期間內的普通攻擊可使對方寶可夢陷入灼傷狀態，且命中對方時會回復HP。
+Trainer_Photo_Name_24824_002	邊框（玄幻套裝）（耿鬼）
+Trainer_Photo_Name_24825_002	背景（玄幻套裝）（耿鬼）
+Pkm_Skill_Desc_23697_002	朝指定的對方隊伍的寶可夢衝撞，並放出積蓄在體毛的所有電力，對對方寶可夢及其周圍造成傷害。\n使用集結招式後，會失去全身的電力，並在一定時間內進入格鬥模式。\n此集結招式的計量槽僅會在普通攻擊或招式命中時累積。\n格鬥模式：普通攻擊和招式的效果會產生變化，且不再累積集結招式的計量槽。
+System_Event_Desc_26002_001	1.可以透過對戰通行證或各種活動來獲得參賽證點數，並可用來開放在層級內選擇的集結參賽證。\n\n2.兌換選擇的集結參賽證後，在該層級未選擇的集結參賽證，今後有可能會出現在參賽證點數相同的層級。\n\n3.特別自選：在這個特別層級，可以選擇並開放任意1個未擁有的集結參賽證。\n\n4.除了共通的參賽證點數，還能透過活動等途徑獲得特定寶可夢專用的參賽證點數。這類點數不僅可以用來開放集結參賽證，也可以用於預先開放。\n\n5.在擁有寶可夢的集結參賽證的狀態下，若獲得該寶可夢的專用參賽證點數並超過上限，剩餘的專用參賽證點數每5點將轉換為共通的參賽證點數1點。\n\n6.在開放中的層級裡，已獲得的參賽證點數越多，要用寶石獲得時所需的寶石數便越少。
+Pkm_Skill_Desc_26015_001	使用招式時，移動速度會在短時間內提高。\n藉由打倒對方寶可夢或成功得分等方式活躍於對戰中時，奮鬥計量槽會增加。\n當奮鬥計量槽全滿時，會進化成暴鯉龍。
+Pkm_Skill_Desc_25123_001	吹出強烈的氣息，對對方寶可夢造成傷害，並使其陷入麻痺狀態。\n用這個招式使對方寶可夢陷入麻痺狀態時，普通攻擊會在短時間內強化，且造成的傷害增加。\n超級進化後，也會追擊遠處的對方寶可夢並發動普通攻擊，但在短時間內無法進行其他行動。
+Pkm_Skill_Desc_25124_001	以驚人的氣勢連續突擊3次，對對方寶可夢造成傷害。\n可以改變每次突擊的方向。\n突擊命中2次時會獲得護盾效果，命中3次時會擊飛對方寶可夢。\n超級進化後，即使沒命中對方寶可夢，也會產生命中時的效果。\n此外，每當這個招式命中時，等待時間會縮短。
+System_Mode_Tips_26030_001	確認到{0}，因此可獲得的段位點數會減少。
+OpsEvents_Event_Title_26031_001	甜蜜風格[Name:PokemonName Idx="1" ]珍藏
+OpsEvents_Event_Title_26032_001	甜蜜風格[Name:PokemonName Idx="1" ]珍藏登場！\n快來獲得豪華獎品吧！
+OpsEvents_Event_Title_26033_001	新潮街頭風格[Name:PokemonName Idx="1" ]珍藏
+OpsEvents_Event_Title_26034_001	新潮街頭風格[Name:PokemonName Idx="1" ]珍藏登場！\n快來獲得豪華獎品吧！
+Pkm_Skill_Effect_26035_001	預設特效\n新潮街頭風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26037_001	招式特效\n新潮街頭風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26038_001	招式特效擴充包\n新潮街頭風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26040_001	預設特效\n神聖風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26041_001	招式特效\n神聖風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26042_001	招式特效擴充包\n神聖風格[Name:PokemonName Idx="1" ]-招式{0}
+Trainer_AvatarFrame_Name_26043_001	傳奇段位頭像框（第32賽季）
+Pkm_Avatar_Name_26044_001	冠軍風格（金色）[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_26045_001	冠軍風格（金色）
+Pkm_Avatar_Desc_26046_001	隨冠軍風格（金色）[Name:PokemonName Idx="1" ]獲得
+Trainer_Suit_Name_26047_001	派對禮服套裝
+Trainer_Suit_Name_26048_001	派對禮服套裝：有色隱形眼鏡
+Trainer_Suit_Name_26049_001	派對禮服套裝：上下組合
+Pkm_Avatar_Name_26050_001	極光風格（耀光色）[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_26051_001	極光風格（耀光色）
+Pkm_Avatar_Desc_26052_001	隨極光風格（耀光色）[Name:PokemonName Idx="1" ]獲得
+Pkm_Skill_Effect_26056_001	招式特效擴充包\n浪客風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26057_001	預設特效\n玄幻風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26058_001	招式特效\n玄幻風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26059_001	招式特效擴充包\n玄幻風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_26060_001	招式特效擴充包\n佳節風格[Name:PokemonName Idx="1" ]-招式{0}
+OpsEvents_Banner_Title_26076_001	參賽證之旅登場紀念！特別對戰通行證
+System_Rank_Season_Reward_Help_Desc_10039_002	1.對戰結束後，寶可夢會獲得名為「寶可夢點數」的對戰點數。寶可夢點數不受排位賽的賽季影響，會持續累積。\n\n2.以寶可夢點數為基礎，會另外計算出「訓練家點數」。\n　想知道還需要多少點數才會提升訓練家等級時，可查看訓練家點數內的「累計點數」。隨著累計點數增加，訓練家等級將逐漸提升。\n\n3.設有對應訓練家等級的報酬。累計點數的報酬不會重置。
+System_Notify_Tips_26093_001	購買的虛擬內容採授權形式提供，並受使用條款約束。
+OpsEvents_Event_Title_26089_001	【重要】關於變更參賽證獲得方法和廢止億奧斯幣
+OpsEvents_Event_Title_26090_001	關於變更參賽證獲得方法和廢止億奧斯幣
+OpsEvents_Event_Title_26091_001	關於獲得參賽證和廢止億奧斯幣
+OpsEvents_Event_Title_26092_001	重要公告
+System_Mode_Content_26094_001	打倒 No.{0}
+System_Mode_Content_26095_001	造成傷害 No.{0}
+System_Mode_Content_26096_001	回復量 No.{0}
+System_Mode_Content_26097_001	野生寶可夢 No.{0}
+System_Mode_Content_26098_001	得分防衛 No.{0}
+System_Mode_Content_26099_001	彈跳 No.{0}
+System_Mode_Content_26100_001	安全 No.{0}
+System_Mode_Content_26101_Common_001	打倒[Name:PokemonName Idx="1" ]
+System_Mode_Content_26207_001	中毒 No.{0}
+System_Mode_Content_26208_001	冰凍 No.{0}
+System_Mode_Content_26209_001	灼傷 No.{0}
+System_Achievements_Desc_25090_001	在1場對戰中{0}次以上，用「撿拾」獲得對戰道具（累計{1}場對戰）
+OpsEvents_Event_Desc_26257_001	要使用{0}個億奧斯幣兌換{1}嗎？
+OpsEvents_Event_Desc_26258_001	億奧斯幣不足，所以無法兌換。
+OpsEvents_Event_Desc_26260_001	億奧斯幣兌換所
+System_Event_Title_26210_001	您已擁有在參賽證之旅中可獲得的所有集結參賽證。\n敬請期待新集結參賽證的登場！
+OpsEvents_Title_Name_26263_001	每日幸運盒
+OpsEvents_Title_Name_26264_001	可依據機率獲得以下報酬：\n{0}x{1}：{2}%\n{3}x{4}：{5}%\n{6}x{7}：{8}%\n{9}x{10}：{11}%\n{12}x{13}：{14}%\n{15}x{16}：{17}%\n{18}x{19}：{20}%\n{21}x{22}：{23}%
+Tutorial_NPCDialog_18813_002	就這樣接著參加集結對戰並到達<color=red>訓練家等級4</color>，就能領取對戰道具<color=red>傷藥</color>喔！繼續加油吧！
+OpsEvents_Event_Desc_24028_002	樂透幸運冰棒活動舉辦！\n在活動期間內完成指定任務即可獲得一定數量的冰棒。使用冰棒可隨機獲得報酬，且會根據獲得數量進一步獲得追加報酬。\n（幸運冰棒在本次活動結束後不會重置，在下一次活動時可延續使用。）\n報酬的出現機率：\n{0}×{1}：{2}%\n億奧斯券×{3}：{4}%\n持有物強化組件×{5}：{6}%\n億奧斯券×{7}：{8}%\n持有物強化組件×{9}：{10}%\n億奧斯券×{11}：{12}%\n銀的徽章隨機盒×{13}：{14}%
+Pkm_Skill_Effect_24861_002	招式特效\n佳節風格[Name:PokemonName Idx="1" ]專用-招式{0}
+Pkm_Skill_Effect_24998_002	招式特效\n演劇風格[Name:PokemonName Idx="1" ]專用-招式{0}
+Pkm_Skill_Desc_23626_002	朝指定方向持續猛烈地噴射水流，對對方寶可夢造成傷害，並將其擊退。\n最後發射強力水流，對對方寶可夢造成傷害，並將其擊退。
+System_Mode_Content_26504_001	獎勵
+Trainer_Item_Desc_26539_001	若15秒內未受到特攻傷害，會獲得使HP上限{1@SkillEffect1Para5%}之特攻傷害無效的護盾。
+Trainer_Item_Desc_26540_001	若15秒內未受到特攻傷害，會獲得使特攻傷害無效的護盾。
+OpsEvents_Event_Desc_26588_001	可依據機率獲得以下報酬。\n參賽證點數×1：26.79%\n參賽證點數×2：15%\n參賽證點數×5：7%\n參賽證點數×10：1.2%\n集結參賽證×1：0.01%\n持有物強化組件×2：25%\n持有物強化組件×5：15%\n億奧斯券×10：10%\n關於集結參賽證，凡是2025年9月5日以前登場的寶可夢，其參賽證會以相同機率出現。
+System_Coin_Limit_Tips_11753_002	這位好友今天收到的禮物已到達上限。
+System_Friends_SendCoins_Tips_9226_002	今天已向此好友贈送過禮物。
+OpsEvents_Event_Decs_21530_003	以任意金額購入寶石1次（在遊戲內的「購買寶石」頁面以外的消費不包含在內），就能連續3天領取寶石購買特典特別幣。獲得的寶石購買特典特別幣可在寶石購買特典特別幣兌換所兌換報酬。\n若在寶石購買特典特別幣兌換所兌換了您已擁有的集結參賽證，將會轉換為1000億奧斯券，敬請注意。
+System_Mode_Tips_26653_001	段位點數保護卡發動中
+System_Rule_Tips_26391_001	您的隊伍優先
+System_Rule_Tips_26392_001	您的隊伍後攻
+System_Rule_Tips_26646_001	優先
+System_Rule_Tips_26647_001	後攻
+System_Mode_Tips_26648_001	由於下一場對戰所需的參加點數為0，因此無法使用段位點數保護卡。
+System_Spray_Desc_19536_003	能賦予電子服可持續{0}天的特效。\n若穿著使用了電子服特效噴霧的電子服參加對戰，對戰結束時能獲得的對戰點數、能量和段位點數將會增加。\n每1個電子服特效噴霧僅能對1件電子服賦予特效，敬請留意。
+System_Rank_Rewards_Desc_9605_002	大師段位點數{0}的報酬

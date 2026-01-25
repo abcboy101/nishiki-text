@@ -1,0 +1,253 @@
+System_Level_Name_25433_001	Legenda
+System_Item_Name_25446_001	Latar Belakang Tim (Kembang Api)
+Battle_Mode_Tips_25626_001	Aksi yang sama terlalu sering dilakukan. Mohon tunggu sebentar dan coba lagi.
+Pkm_Skill_Desc_22526_002	Memancarkan kekuatan super ke arah yang ditunjuk, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan.\nKetika jurus ini digunakan sekali lagi, akan memancarkan kekuatan super ke Pokémon lawan yang ditunjuk dan membuatnya tidak berkutik.\nJika menunjuk Pokémon yang berbeda dengan yang terkena jurus tahap 1, kedua Pokémon tersebut akan berpindah seakan saling menarik, dan akan menjadi tidak berkutik ketika bertabrakan.
+Pkm_Skill_Desc_25043_002	Peningkatan: Kerusakan yang disebabkan oleh jurus ini meningkat.
+System_Mode_Content_25652_001	{0} Poin Peringkat digunakan.
+System_Mode_Content_25653_001	Legenda
+System_Mode_Content_25654_001	Item
+System_Mode_Content_25655_001	Gunakan
+System_Mode_Content_25656_001	Berlaku
+System_Mode_Content_25657_001	{0} poin lagi untuk naik peringkat
+System_Mode_Content_25658_001	Penerima Kerusakan No. {0}
+System_Mode_Content_25659_001	Penyebab Kerusakan No. {0}
+System_Mode_Content_25660_001	Pencetak Skor No. {0}
+System_Mode_Content_25661_001	Pemberi Bantuan No. {0}
+System_Mode_Content_25662_001	Pemakan Beri No. {0}
+System_Mode_Content_25663_001	Penyerang Titik Kritis No. {0}
+System_Mode_Content_25664_001	Penidur No. {0}
+System_Mode_Content_25665_001	Pelumpuh No. {0}
+System_Item_Title_25666_001	Bingkai Foto Peringkat Legenda (Serial {0})
+System_Item_Title_25667_001	Diperoleh di Peringkat Legenda dalam Pertandingan Peringkat
+HelpSystem_TextContent_24_007	Peta Pertarungan: Reruntuhan Langit Biru Theia & Stadium Remoat (5-lawan-5)\nDurasi Pertarungan: 10 Menit\n\nPertandingan Peringkat adalah pertarungan serial yang akan menentukan peringkat pemain. Jika pemain mencapai peringkat tertentu selama periode serial, pemain dapat menerima hadiah sesuai dengan peringkat tersebut.\n\nKomposisi Tim:\nPemain bisa ikut serta dalam Pertandingan Peringkat secara tunggal. Mereka juga bisa membentuk tim yang terdiri dari 2, 3, atau 5 pemain (termasuk diri mereka sendiri) untuk ikut berpartisipasi.\n※Saat membentuk tim untuk ikut serta dalam Pertandingan Peringkat, mohon jaga perbedaan peringkat antar rekan tim maks. 1 tingkat untuk tim yang terdiri dari 2 atau 3 pemain, dan maks. 2 tingkat untuk tim yang terdiri dari 5 pemain.\n\nPeningkatan Peringkat:\nPemain bisa mendapatkan Poin Peringkat sesuai dengan hasil pertarungan Pertandingan Peringkat. Peringkat dibagi menjadi beberapa kelas, dan progres setiap kelas akan ditampilkan dengan parameter Poin Peringkat.\nParameter Poin Peringkat akan berubah sesuai dengan hasil pertarungan. Kelas akan naik ketika parameter sudah penuh, sebaliknya kelas akan turun jika parameter di bawah 0.\nKetika pemain naik dari kelas tertinggi pada tiap peringkat, peringkat pemain akan meningkat. Saat ini terjadi, pemain akan berada di kelas terendah pada peringkat yang baru dicapai.\n\nPenggunaan Poin Peringkat saat Ikut Serta dalam Pertandingan Peringkat:\nSejumlah Poin Peringkat akan digunakan saat memulai pertarungan. Poin Peringkat yang digunakan berubah tergantung peringkat.\nJika menggunakan Kartu Proteksi Poin Peringkat, pemain bisa memulai pertarungan berikutnya tanpa menggunakan Poin Peringkat.\n※Ketika pemain yang berada di Pelatih Super: Kelas 5, Pelatih Hiper: Kelas 5, Pelatih Elite: Kelas 5, Pelatih Eksper: Kelas 5, dan Peringkat Master tidak memiliki cukup Poin Peringkat yang diperlukan untuk ikut serta dalam Pertandingan Peringkat, semua poin yang ada akan digunakan dan pencocokan akan dimulai.\n\nPerolehan Poin Peringkat Berdasarkan Hasil Pertarungan:\nPemain bisa mendapatkan Poin Peringkat sesuai dengan hasil kemenangan dan kekalahan di pertarungan. Poin Pertarungan yang bisa diperoleh berubah sesuai dengan peringkat. Selain itu, pemain bisa mendapatkan bonus sesuai dengan kinerja mereka dalam pertarungan, dan Poin Peringkat akan ditambahkan sesuai dengan isi bonus.\nJika pengabaian pertarungan oleh rekan tim telah terdeteksi, sebagian atau semua Poin Peringkat yang telah digunakan akan dikembalikan.\n\nPengabaian Pertarungan:\nKetika pengabaian pertarungan ditemukan, Poin Peringkat yang bisa didapatkan akan berubah.\n
+Battle_Rank_Help_Desc_7560_001	Peringkat dibagi menjadi {0} tingkat, dari Pemula hingga Legenda. Peringkat akan naik dengan memperoleh Poin Peringkat di Pertandingan Peringkat, sebaliknya peringkat akan turun ketika kehilangan sejumlah Poin Peringkat tertentu atau lebih.
+Battle_Rank_Help_Desc_7564_001	Pemain bisa mendapatkan Poin Peringkat sesuai dengan hasil pertarungan Pertandingan Peringkat. Peringkat dibagi menjadi beberapa kelas, dan progres setiap kelas akan ditampilkan dengan parameter Poin Peringkat.\nParameter Poin Peringkat akan berubah sesuai dengan hasil pertarungan. Kelas akan naik ketika parameter sudah penuh, sebaliknya kelas akan turun jika parameter di bawah 0.\nKetika pemain naik dari kelas tertinggi pada tiap Peringkat, Peringkat pemain akan meningkat. Saat ini terjadi, pemain akan berada di kelas terendah pada Peringkat yang baru dicapai.
+System_Report_Email_Content_11736_002	Telah ditemukan tindakan pengabaian pertarungan pada pertarungan {0} oleh pemain yang menjadi rekan timmu melalui pencocokan.\nKami akan menindak lebih tegas tindakan serupa untuk ke depannya. Selain itu, meskipun tidak seberapa, kami akan meningkatkan Poin Peringkatmu sebesar {1} sebagai kompensasi.\nKami berharap para pemain dapat terus menikmati Pokémon[Grm:nbsp ]UNITE.
+System_Mode_Content_25672_001	{0} digunakan.
+System_Item_Title_25673_001	Kartu Proteksi Poin Peringkat (Serial {0})
+System_Mode_Content_25676_001	Menang
+System_Mode_Content_25677_001	Kalah
+System_Mode_Content_25679_001	Dimiliki: {0}
+System_Mode_Content_25651_001	Digunakan:
+System_Event_Title_25684_001	Perjalanan Lisensi
+System_Event_Title_25685_001	Pilih 1 dari {0}
+System_Event_Title_25687_001	Dapatkan
+System_Event_Desc_25688_001	Gunakan {0} Permata Aeos untuk mendapatkan Lisensi Unite?\n*Makin banyak Poin Lisensi yang sudah didapatkan, makin sedikit jumlah Permata Aeos yang diperlukan.
+System_Event_Desc_25689_001	Pada tahap ini, kamu bisa memilih 1 dari {0}. Begitu mendapatkan Lisensi UNITE {1}, Lisensi UNITE yang tidak dipilih akan muncul lagi nanti di tahap dengan poin lisensi yang sama.
+System_Event_Desc_25690_001	Pokémon yang belum dipilih di tahap {0} poin sebelumnya akan ditampilkan di sini.
+System_Event_Desc_25691_001	Pada tahap ini, kamu bisa membuka lisensi yang kamu sukai dari Lisensi UNITE yang belum didapatkan.
+System_Event_Desc_25692_001	Dimiliki
+System_Event_Title_25693_001	Belum Dipilih
+System_Event_Title_25300_001	Poin lisensi eksklusif Pokémon tersebut akan digunakan lebih dulu untuk membuka lisensinya.
+System_Event_Tips_25695_001	Buka Lisensi UNITE {0}? Kamu tidak bisa mengubah pilihanmu setelah mendapatkan Lisensi UNITE tersebut.
+System_Rule_Desc_25709_001	Kamu bisa ikut serta dalam Pertandingan Peringkat dengan menggunakan <color=#ff7c00>Poin Peringkat</color> atau <color=#ff7c00>Kartu Proteksi Poin Peringkat</color>.\nSetelah pertarungan berakhir, <color=#ff7c00>Poin Peringkat</color> Pelatih akan diperbarui dan peringkatmu akan naik. Berusahalah untuk meraih peringkat yang lebih tinggi!
+Tutorial_NPCDialog_20010_1_002	Selamat datang di <color=#ff7c00>Pertandingan Peringkat</color>!\nPada Pertandingan Peringkat, hasil setiap pertarungan akan menentukan <color=#ff7c00>Peringkat Pelatihmu</color>! Aku tidak sabar untuk menyaksikan aksimu!
+Pkm_Skill_Desc_25052_001	Ketika menyerang Pokémon tim lawan, bisa mendapatkan item pertarungan lawan.\nKetika membuat Pokémon liar KO, bisa mendapatkan item pertarungan secara acak.\nBegitu aktif, memerlukan sejumlah waktu untuk mengaktifkan kembali Ability ini.\nSaat bergerak ke arah Energi Aeos atau koin koban, Kecepatan Gerakan naik.\nJika memungut koin, Kecepatan Gerakan naik untuk sesaat.
+Pkm_Skill_Desc_25061_001	Menerjang ke Pokémon lawan yang ditunjuk, menyerangnya dengan cakar, lalu menyebabkan kerusakan dan kondisi tidak berkutik. Ketika jurus mengenai sasaran, mendapatkan efek perisai. Selain itu, setelah serangan mengenai sasaran, ia bisa berpindah ke arah yang ditunjuk. Terjadi Peningkatan Serangan pada Serangan Dasar berikutnya.
+Pkm_Skill_Desc_25079_001	Menyebabkan kerusakan dengan melemparkan banyak koin koban yang ditargetkan ke Pokémon lawan yang ditunjuk. Ketika ada Pokémon lawan di tengah lemparan, koin koban akan mengenai Pokémon tersebut. Selama menyerang, koin koban jatuh di dekat Pokémon lawan yang terkena serangan setiap jangka waktu tertentu.
+Pkm_Skill_Desc_25078_001	Melempar koin koban ke arah yang ditunjuk, lalu menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan. Koin koban akan jatuh di dekat Pokémon lawan yang terkena jurus. Maksimum {0} kali penggunaan dapat disimpan untuk jurus ini. Dengan memungut koin koban, waktu yang dibutuhkan sampai jumlah penggunaan jurus yang disimpan ini bertambah akan makin singkat.
+System_Button_Name_25611_001	Coba lagi dengan Tim ini
+Battle_Notify_Tips_25621_001	Ayo puji rekan timmu dengan obrolan suara!
+Battle_Notify_Tips_25617_001	Kerja sama kita sangat baik di pertandingan sebelumnya!
+Battle_Notify_Tips_25618_001	Meskipun kita kalah, aku merasa senang! Terima kasih sudah bermain bersamaku!
+Battle_Notify_Tips_25619_001	Kita menang berkat kalian semua! Terima kasih!
+Battle_Notify_Tips_25620_001	Aku ingin bermain bersamamu lagi! Aku akan mengirim permintaan pertemanan, ya!
+Battle_Notify_Tips_25743_001	Penilaian yang luar biasa! Ini jadi pelajaran untukku!
+Battle_Notify_Tips_25744_001	Permainanmu benar-benar keren!
+Battle_Notify_Tips_25745_001	Terima kasih atas dukunganmu! Kamulah MVP yang sebenarnya!
+Battle_Notify_Tips_25746_001	Ayo tetap pertahankan permainan kita sekali lagi!
+System_Item_Desc_25766_001	Pada pertarungan berikutnya, jumlah Poin Peringkat yang digunakan adalah 0.
+Pkm_Skill_Desc_25056_001	Berpacu dengan cepat menuju Pokémon lawan yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan yang terkena jurus ini.
+Pkm_Skill_Desc_25068_001	Mencakar Pokémon lawan yang ditunjuk 2 kali berturut-turut dengan cakar, menyebabkan kerusakan, lalu mendapatkan efek perisai. \nJumlah mencakar akan meningkat sesuai dengan berapa kali kerusakan yang disebabkan pada Pokémon lawan sebelumnya. (maks. 5 kali).\nPada saat mengenakan jurus ke lawan, hitungan jumlah kali kerusakan yang diberikan akan direset. Ketika mengenakan jumlah kali cakaran maksimum, masa tunggu Feint, Serangan Tipuan, dan Pemastian akan direset.
+System_Item_Desc_25675_001	Ketika digunakan, jumlah poin yang dibutuhkan untuk ikut serta dalam Pertandingan Peringkat menjadi 0. (Item ini akan tetap dikonsumsi meskipun mengabaikan pertandingan)
+Trainer_Item_Name_25804_001	Latar Belakang Utama (Wujud Anggun)
+Trainer_Item_Name_25805_001	Latar Belakang Utama (Wujud Aurora)
+Trainer_Item_Name_25806_001	Latar Belakang Utama (Wujud Liburan)
+Trainer_Item_Name_25807_001	Latar Belakang Utama (Liburan 2025)
+Pkm_Skill_Effect_25808_001	Paket Ekspansi Tampilan Jurus\nWujud Aurora [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_25809_001	Paket Ekspansi Tampilan Jurus\nWujud Hangat [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_25810_001	Tampilan Jurus\nWujud Hangat [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_25811_001	Tampilan Dasar\nWujud Hangat [Name:PokemonName Idx="1" ] - Jurus {0}
+OpsEvents_Event_Title_25812_001	Koleksi Wujud\nHangat [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_25813_001	Koleksi Wujud Hangat [Name:PokemonName Idx="1" ] hadir!\nAyo dapatkan hadiah mewahnya!
+OpsEvents_Event_Title_25814_001	Hadiah Spesial Tiket Pertarungan Musim 28!
+OpsEvents_Event_Title_25815_001	Kamu bisa mendapatkan hadiah jika memiliki:\nPaket Ekspansi Tampilan Jurus\nWujud Tuan Kegelapan (X) [Name:PokemonName Idx="1" ] - Jurus 1
+OpsEvents_Event_Title_25816_001	Kamu bisa mendapatkan hadiah jika memiliki:\nPaket Ekspansi Tampilan Jurus\nWujud Tuan Kegelapan (X) [Name:PokemonName Idx="1" ] - Jurus 2
+Pkm_Avatar_Name_25817_001	Wujud Oasis\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_25818_001	Wujud Oasis
+Pkm_Avatar_Desc_25819_001	Disertai dengan Wujud Oasis [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_25820_001	Wujud Penjaga Neo\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_25821_001	Wujud Penjaga Neo
+Pkm_Avatar_Desc_25822_001	Disertai dengan Wujud Penjaga Neo [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_25823_001	Setelan Penjaga Neo [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_25824_001	Setelan Penjaga Neo [Name:PokemonName Idx="1" ]: Lensa Kontak Berwarna
+Trainer_Suit_Name_25825_001	Setelan Penjaga Neo [Name:PokemonName Idx="1" ]: Atasan dan Bawahan
+OpsEvents_Event_Title_25841_001	Acara Perolehan Wujud Dongeng (Y) [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_25842_001	Jika memiliki Wujud Dongeng (X) [Name:PokemonName Idx="1" ], kamu dapat memperoleh Wujud Dongeng (Y) [Name:PokemonName Idx="2" ] secara gratis.
+OpsEvents_Event_Title_25843_001	Dapatkan Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] secara gratis!
+OpsEvents_Event_Title_25844_001	Bisa didapatkan jika kamu memiliki Wujud Dongeng (X) [Name:PokemonName Idx="1" ].
+OpsEvents_Item_Name_25861_001	Holowear Rental Wujud Dongeng (X) [Name:PokemonName Idx="1" ] ({0} hari)
+OpsEvents_Item_Name_25862_001	Holowear Rental Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] ({0} hari)
+OpsEvents_Item_Name_25871_001	Wujud Dongeng (X) [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+OpsEvents_Item_Name_25872_001	Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+OpsEvents_Title_Name_25879_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 12-12-2025 07.00 WIB s.d. 15-12-2025 06.59 WIB, serta Sabtu & Minggu setelahnya!
+OpsEvents_Title_Name_25880_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 12-12-2025 07.00 WIB s.d. 15-12-2025 06.59 WIB, serta Sabtu & Minggu setelahnya.\nPeluang perolehan tiap kelas Peti Harta sebagai berikut:\nPeti Harta (Kelas 4): {0}%\nPeti Harta (Kelas 3): {1}%\nPeti Harta (Kelas 2): {2}%\nPeti Harta (Kelas 1): {3}%\nPeluang perolehan seperti biasa di luar waktu yang tertera di atas.
+OpsEvents_Title_Name_25885_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 18-12-2025 07.00 WIB s.d. 22-12-2025 06.59 WIB, serta Sabtu & Minggu setelahnya!
+OpsEvents_Title_Name_25886_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 18-12-2025 07.00 WIB s.d. 22-12-2025 06.59 WIB, serta Sabtu & Minggu setelahnya.\nPeluang perolehan tiap kelas Peti Harta sebagai berikut:\nPeti Harta (Kelas 4): {0}%\nPeti Harta (Kelas 3): {1}%\nPeti Harta (Kelas 2): {2}%\nPeti Harta (Kelas 1): {3}%\nPeluang perolehan seperti biasa di luar waktu yang tertera di atas.
+System_Event_Title_25889_001	Poin Lisensi Eksklusif
+OpsEvents_Event_Title_25890_001	Tantangan 10.000 Meter [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25891_001	Dukung [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25892_001	Dukungan Super
+OpsEvents_Event_Name_25893_001	{0} meter
+OpsEvents_Event_Name_25894_001	Ketinggian
+OpsEvents_Event_Name_25895_001	Tantangan Dukungan
+OpsEvents_Event_Desc_25896_001	Dukung Tantangan 10.000 Meter [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Tips_25897_001	Tekan tombol berulang kali untuk mendukung [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_25899_001	Tantangan Memancing
+OpsEvents_Event_Title_25900_001	Dapatkan Lisensi UNITE [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_25901_001	Tantangan Ahli Pancing [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25902_001	Kail Super
+OpsEvents_Event_Name_25903_001	Kail Hiper
+OpsEvents_Event_Name_25904_001	Koin Perayaan Kehadiran Mega Gyarados
+OpsEvents_Event_Desc_25906_001	Ketika kursor berpindah ke area berwarna kuning, ketuk Tarik!
+OpsEvents_Event_Desc_25907_001	Tarik
+OpsEvents_Event_Desc_25908_001	Selamat! Kamu berhasil memancing Magikarp!
+OpsEvents_Event_Desc_25909_001	Selamat! Kamu berhasil memancing Gyarados!
+OpsEvents_Event_Desc_25910_001	Gunakan {0} Permata Aeos untuk menyewa Kail Super?\nKamu bisa mendapatkan {1} Koin Perayaan Kehadiran Mega Gyarados.
+OpsEvents_Event_Desc_25911_001	Gunakan {0} Permata Aeos untuk menyewa Kail Hiper?\nKamu bisa mendapatkan {1} Koin Perayaan Kehadiran Mega Gyarados.
+OpsEvents_Event_Desc_25912_001	Kamu telah menangkap banyak Magikarp dengan Kail Super!
+OpsEvents_Event_Desc_25913_001	Kamu telah menangkap banyak Magikarp dengan Kail Hiper!
+OpsEvents_Event_Desc_25914_001	Ayo memancing Magikarp!\n1. Selama periode acara, kamu bisa login setiap hari dan menyelesaikan misi untuk mengikuti Tantangan Memancing. Dengan menyelesaikan Tantangan Memancing, kamu bisa mendapatkan {0}, {1}, {2}, atau {3} Koin Perayaan Kehadiran Mega Gyarados. Setiap nilai memiliki peluang yang sama untuk muncul sebesar {4}%.\n\n2. Misi dibagi menjadi 3 jenis: Harian, Mingguan, dan Spesial.\nMisi Harian direset setiap hari pukul 07.00 (WIB) dan bisa langsung diselesaikan dengan menggunakan 5 Permata Aeos.\nMisi Mingguan direset setiap Senin, pukul 07.00 (WIB) dan bisa langsung diselesaikan dengan menggunakan 10 Permata Aeos.\nMisi Spesial bisa dilakukan kapan saja selama periode acara dan bisa langsung diselesaikan dengan menggunakan 5 Permata Aeos.\n\n3. Jika mengumpulkan Koin Perayaan Kehadiran Mega Gyarados, kamu bisa menukarkannya dengan Lisensi UNITE [Name:PokemonName Idx="1" ] atau hadiah lainnya di Penukaran.
+OpsEvents_Event_Title_25898_001	Kail Super
+OpsEvents_Event_Desc_25905_001	Kamu bisa memancing di Acara Tantangan Ahli Pancing [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Name_25918_001	Tantangan Memancing
+OpsEvents_Event_Desc_25919_001	1. Kamu bisa mendapatkan Koin Perayaan Kehadiran Mega Gyarados dengan menyelesaikan Tantangan Memancing.\n\n2. Ketika kamu mengumpulkan sejumlah tertentu Koin Perayaan Kehadiran Mega Gyarados, kamu bisa mendapatkan hadiah.
+OpsEvents_Event_Desc_25920_001	Ketika kamu menyelesaikan Tantangan Memancing, kamu bisa mendapatkan {0}, {1}, {2}, atau {3} Koin Perayaan Kehadiran Mega Gyarados. Setiap nilai memiliki peluang muncul yang sama sebesar {4}%.
+OpsEvents_Event_Title_25931_001	Kamu tidak memiliki Lisensi UNITE untuk Pokémon tersebut. Silakan beli terlebih dahulu.
+System_Title_Tips_25932_001	Bisa didapatkan di Toko.
+System_Title_Tips_25935_001	Produk ini sedang diobral di luar Toko. \nPilih "Lihat Detail" untuk berpindah ke layar obral, atau pilih "Lanjut Beli" untuk membeli dengan harga awal.
+System_Title_Tips_25936_001	Saat ini beberapa item busana sedang diobral di luar Toko. \nPilih "Lihat Detail" untuk berpindah ke layar obral, atau pilih "Lanjut Beli" untuk membeli dengan harga awal.
+System_Title_Tips_25937_001	Saat ini item busana ini sedang diobral di luar Toko. \nPilih "Lihat Detail" untuk berpindah ke layar obral, atau pilih "Lanjut Beli" untuk membeli dengan harga awal.
+System_Title_Tips_25938_001	Saat ini Holowear ini sedang diobral di luar Toko. \nPilih "Lihat Detail" untuk berpindah ke layar obral, atau pilih "Lanjut Beli" untuk membeli dengan harga awal.
+System_Title_Tips_25939_001	Kit Penguat Item dibutuhkan untuk meningkatkan Item Pegangan. Kamu bisa mendapatkan Kit Penguat Item sebagai hadiah atau membelinya di Toko.
+System_Title_Desc_25940_001	Bisa ditukar dengan beberapa item busana di Toko.
+System_Title_Desc_25941_001	Bisa ditukar dengan beberapa Holowear di Toko.
+System_Title_Tips_25942_001	Dimiliki
+System_Title_Tips_25943_001	Buka Toko
+System_Title_Tips_25944_001	Sedang obral dengan harga yang lebih hemat!
+System_Title_Tips_25945_001	Ada kupon yang bisa digunakan!
+System_Title_Tips_25946_001	Diskon {0} dengan kupon
+System_Title_Tips_25947_001	{0} Bisa Digunakan
+System_Title_Tips_25948_001	Hemat {0} Permata Aeos jika menggunakan kupon!
+System_Title_Tips_25949_001	{0} - Diskon {1}
+Map_Title_Name_25951_001	Reruntuhan Langit Biru Theia (Kyogre)
+Map_Rule_Desc_25952_001	HP akan pulih secara berkelanjutan dan kecepatan mencetak gol meningkat. (Jika Pokémon KO, efek ini akan berpindah ke Pokémon yang membuatnya KO.)
+Map_Help_Desc_25954_001	Tim yang membuat [Name:PokemonName Idx="1" ] KO akan mendapatkan peningkatan kecepatan mencetak gol dan efek pemulihan HP secara berkelanjutan.\nSelain itu, efek perisai dan efek pemulihan HP di zona gol tim lawan akan menghilang.
+Map_Help_Desc_25955_001	Ketika Pokémon yang memiliki efek ini dibuat KO oleh Pokémon tim lawan, efek yang didapatkan akan berpindah ke Pokémon tim lawan yang membuatnya KO.
+Map_Help_Desc_25956_001	[Name:PokemonName Idx="1" ] akan muncul di area tengah.\nKetika membuatnya KO, akan mendapatkan efek peningkatan kecepatan mencetak gol untuk sesaat.\n(Efek ini akan menghilang jika mendapatkan efek yang bisa diperoleh saat [Name:PokemonName Idx="2" ] KO)
+Map_Notify_Desc_25957_001	Sedang menyerang [Name:PokemonName Idx="1" ]
+Map_Notify_Desc_25958_001	Sedang menyerang [Name:PokemonName Idx="1" ]
+Map_Notify_Desc_25959_001	Buat [Name:PokemonName Idx="1" ] KO bersama!
+Map_Notify_Desc_25960_001	Buat [Name:PokemonName Idx="1" ] KO bersama!
+Map_Notify_Title_25962_001	Tim lawan mendapatan efek pemulihan dan efek peningkatan kecepatan mencetak gol!\nEfek perisai dan efek pemulihan di zona gol timmu telah menghilang!
+Map_Notify_Title_25961_001	Timmu mendapatan efek pemulihan dan efek peningkatan kecepatan mencetak gol!\nEfek perisai dan efek pemulihan di zona gol tim lawan telah menghilang!
+Map_Notify_Title_25965_001	Tim sisi kiri mendapatan efek pemulihan dan efek peningkatan kecepatan mencetak gol!\nEfek perisai dan efek pemulihan di zona gol tim sisi kanan telah menghilang!
+Map_Notify_Title_25966_001	Tim sisi kanan mendapatan efek pemulihan dan efek peningkatan kecepatan mencetak gol!\nEfek perisai dan efek pemulihan di zona gol tim sisi kiri telah menghilang!
+OpsEvents_Event_Name_25967_001	Tantangan Dukungan
+OpsEvents_Event_Desc_25968_001	Gunakan {0} Permata Aeos dan lakukan Dukungan Super?\nJika melakukan Dukungan Super, kamu bisa mendapatkan Lisensi UNITE [Name:PokemonName Idx="1" ] ketika ia mencapai ketinggian 10.000 meter.\n\n※Jumlah Permata Aeos yang dibutuhkan untuk Dukungan Super akan berkurang sesuai dengan jumlah ketinggian yang tersisa.
+OpsEvents_Event_Desc_25969_001	Ayo dukung [Name:PokemonName Idx="1" ] di Tantangan 10.000 Meter!\n\n1. Selama periode acara, kamu bisa login setiap hari dan menyelesaikan misi untuk mengikuti Tantangan Dukungan. Ketika melakukan Tantangan Dukungan, ketinggian akan meningkat {0}, {1}, {2}, atau {3} meter. Setiap nilai memiliki peluang yang sama untuk muncul sebesar {4}%.\n\n2. Misi dibagi menjadi 3 jenis: Harian, Mingguan, dan Spesial.\nMisi Harian direset setiap hari pukul 07.00 (WIB) dan bisa langsung diselesaikan dengan menggunakan 5 Permata Aeos.\nMisi Mingguan direset setiap Senin, pukul 07.00 (WIB) dan bisa langsung diselesaikan dengan menggunakan 10 Permata Aeos.\nMisi Spesial bisa dilakukan kapan saja selama periode acara dan bisa langsung diselesaikan dengan menggunakan 5 Permata Aeos.\n\n3. Ketika ketinggian mencapai sejumlah meter tertentu, kamu bisa mendapatkan hadiah. Jika mencapai 10.000 meter, kamu bisa mendapatkan Lisensi UNITE [Name:PokemonName Idx="2" ]!
+Pkm_Skill_Desc_25070_001	Menerjang ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan. Diri sendiri akan memulihkan HP sesuai dengan berapa kali kerusakan yang sebelumnya diterima oleh Pokémon lawan yang terkena jurus ini.\nKerusakan yang disebabkan untuk Pokémon lawan yang sebelumnya menerima 5 kali atau lebih menjadi 2 kali lipat, dan hitungan jumlah kali kerusakan akan direset.
+OpsEvents_Event_Title_25972_001	Terjangan Bos
+OpsEvents_Event_Title_25973_001	Turnamen dalam Game
+OpsEvents_Event_Title_25974_001	Gelombang Pokémon
+OpsEvents_Event_Title_25975_001	Pertarungan Sengit Naga
+OpsEvents_Event_Title_25976_001	Mode Turnamen
+OpsEvents_Event_Title_25977_001	Rekomendasi!
+OpsEvents_Event_Name_25980_001	Toko Spesial Liburan
+System_Help_Desc_25260_002	Peta: [Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\nServer: AS09\nKetentuan: Dapat berpartisipasi dengan format solo, atau tim beranggotakan 2, 3, atau 5 orang.\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 40, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Help_Desc_25261_002	Peta: [Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\nServer: AS12\nKetentuan: Dapat berpartisipasi dengan format solo, atau tim beranggotakan 2, 3, atau 5 orang.\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 40, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Help_Desc_25262_002	Peta: [Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\nServer: SA04\nKetentuan: Dapat berpartisipasi dengan format solo, atau tim beranggotakan 2, 3, atau 5 orang.\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 40, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Help_Desc_25263_002	Peta: [Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\nServer: NA02\nKetentuan: Dapat berpartisipasi dengan format solo, atau tim beranggotakan 2, 3, atau 5 orang.\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 40, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Help_Desc_25264_002	Peta: [Name:MapName Idx="1" ]（[Name:PokemonName Idx="2" ]）\nServer: EU01\nKetentuan: Dapat berpartisipasi dengan format solo, atau tim beranggotakan 2, 3, atau 5 orang.\nLainnya: Mode Draft, level item pegangan ditetapkan Lv. 40, semua Lisensi UNITE dibuka, tidak memakai medali peningkat Pokémon.\nJuara teratas turnamen akan diumumkan melalui medsos di kemudian hari.
+System_Mode_Tips_25990_001	Tidak bisa digunakan karena telah digunakan.
+Pkm_Skill_Desc_25993_001	Menyerang dengan menyemburkan api secara dahsyat. Ketika terkena jurus ini, Pokémon lawan akan menderita luka bakar dan Kecepatan Gerakan Pokémon ini naik untuk sesaat.\nKetika Berevolusi Mega, Kecepatan Gerakan akan makin naik.
+Pkm_Skill_Desc_25994_001	Menyerang dengan menembakkan api besar. Menyebabkan kerusakan secara berkelanjutan pada Pokémon lawan selama api terus membara di tanah. Selain itu, menurunkan Kecepatan Gerakan Pokémon lawan untuk sesaat.\nKetika Berevolusi Mega, area yang terdampak jurus akan meluas.
+Pkm_Skill_Desc_25995_001	Menangkap, mengangkat, kemudian membanting Pokémon lawan dari udara ke tanah. Setelah itu, Pokémon ini Berevolusi Mega dan menjadi bisa bergerak dengan bebas melewati penghalang untuk jangka waktu tertentu. Selama Evolusi Mega, jurus dan Serangan Dasar akan diperkuat.\nSerangan Dasar selama Evolusi Mega bisa membuat Pokémon lawan menderita luka bakar dan memulihkan HP sendiri ketika mengenakannya ke lawan.
+Trainer_Photo_Name_24824_002	Bingkai (Setelan Dongeng Gengar)
+Trainer_Photo_Name_24825_002	Latar Belakang (Setelan Dongeng Gengar)
+Pkm_Skill_Desc_23697_002	Menyerbu Pokémon tim lawan yang ditunjuk, melepaskan seluruh listrik yang disimpan pada bulu tubuhnya, dan menyebabkan kerusakan ke Pokémon lawan dan yang ada di sekitarnya. Setelah menggunakan Jurus UNITE, kehilangan seluruh listrik dalam tubuhnya, dan beralih ke Mode Petarung dalam jangka waktu tertentu. Parameter Jurus UNITE ini hanya terisi saat mengenakan Serangan Dasar atau jurus pada target.\nMode Petarung: Serangan Dasar dan efek jurus berubah, serta parameter Jurus UNITE tidak lagi terisi.
+System_Event_Desc_26002_001	1. Kamu bisa mendapatkan Poin Lisensi melalui berbagai acara atau Tiket Pertarungan, serta bisa membuka Lisensi UNITE yang dipilih dalam setiap tahap.\n\n2. Setelah menukarkan Lisensi UNITE yang dipilih, Lisensi UNITE yang tidak dipilih akan muncul lagi nanti di tahap dengan poin lisensi yang sama.\n\n3. Pilihan Spesial: Pada tahap spesial ini, kamu bisa memilih dan membuka 1 Lisensi UNITE apa saja yang tidak kamu miliki.\n\n4. Selain Poin Lisensi universal, ada kalanya kamu bisa mendapatkan Poin Lisensi eksklusif Pokémon tertentu di acara dan lainnya. Poin ini bisa digunakan untuk membuka Lisensi UNITE, atau kamu juga bisa membukanya terlebih dahulu.\n\n5. Jika kamu melewati batas perolehan Poin Linsensi eksklusif Pokémon ketika kamu sudah memiliki Lisensi UNITE Pokémon tersebut, Poin Lisensi eksklusif yang berlebih akan dikonversi menjadi 1 Poin Lisensi universal untuk setiap 5 Poin Lisensi eksklusif.\n\n6. Makin banyak Poin Lisensi yang sudah didapatkan di tahap yang sedang terbuka, makin sedikit jumlah Permata Aeos yang diperlukan untuk memperoleh Lisensi UNITE.
+Pkm_Skill_Desc_26015_001	Ketika menggunakan jurus, Kecepatan Gerakan akan naik untuk sesaat.\nKetika membuat Pokémon lawan KO, mencetak gol, atau berkontribusi dalam pertarungan, Parameter Usahanya akan meningkat. Ketika Parameter Usaha sudah penuh, Pokémon ini akan berevolusi menjadi Gyarados.
+Pkm_Skill_Desc_25123_001	Menghembuskan napas yang dahsyat, lalu menyebabkan kerusakan dan kondisi lumpuh ke Pokémon lawan.\nJika jurus ini membuat Pokémon lawan lumpuh, untuk sesaat terjadi Peningkatan Serangan pada Serangan Dasar dan kerusakan yang disebabkan meningkat.\nKetika Berevolusi Mega, ia juga akan mengejar Pokémon lawan yang jauh dan melakukan Serangan Dasar, tetapi ia menjadi tidak bisa melakukan tindakan lain untuk sesaat.
+Pkm_Skill_Desc_25124_001	Menyerbu 3 kali secara beruntun dengan intens dan menyebabkan kerusakan ke Pokémon lawan. Arah serbuan dapat diganti setiap 1 kali serbuan. Mendapatkan efek perisai ketika serbuan mengenai lawan 2 kali dan menghempaskan Pokémon lawan saat serbuan mengenainya 3 kali.\nKetika Berevolusi Mega, efek saat jurus mengenai target akan terjadi meskipun jurus tidak mengenai Pokémon lawan. Selain itu, setiap kali jurus ini mengenai lawan, masa tunggu jurus akan dipersingkat.
+System_Mode_Tips_26030_001	Poin Peringkat yang dapat diperoleh berkurang karena {0} telah ditemukan. 
+OpsEvents_Event_Title_26031_001	Koleksi Wujud\nManisan [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26032_001	Koleksi Wujud Manisan [Name:PokemonName Idx="1" ] Hadir! Ayo Dapatkan Hadiah Mewahnya!
+OpsEvents_Event_Title_26033_001	Koleksi Wujud\nNeo Street [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26034_001	Koleksi Neo Street [Name:PokemonName Idx="1" ] Hadir! Ayo Dapatkan Hadiah Mewahnya!
+Pkm_Skill_Effect_26035_001	Tampilan Dasar\nWujud Neo Street [Name:PokemonName Idx="1" ] - Jurus {0} 
+Pkm_Skill_Effect_26037_001	Tampilan Jurus\nWujud Neo Street [Name:PokemonName Idx="1" ] - Jurus {0} 
+Pkm_Skill_Effect_26038_001	Paket Ekspansi Tampilan Jurus\nWujud Neo Street [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_26040_001	Tampilan Dasar\nWujud Suci [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_26041_001	Tampilan Jurus\nWujud Suci [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_26042_001	Paket Ekspansi Tampilan Jurus\nWujud Suci [Name:PokemonName Idx="1" ] - Jurus {0}
+Trainer_AvatarFrame_Name_26043_001	Bingkai Foto Peringkat Legenda (Serial 32)
+Pkm_Avatar_Name_26044_001	Wujud Juara (Emas)\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_26045_001	Wujud Juara (Emas)
+Pkm_Avatar_Desc_26046_001	Disertai dengan Wujud Juara (Emas) [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_26047_001	Setelan Gaun Pesta
+Trainer_Suit_Name_26048_001	Setelan Gaun Pesta: Lensa Kontak Berwarna
+Trainer_Suit_Name_26049_001	Setelan Gaun Pesta: Atasan dan Bawahan
+Pkm_Avatar_Name_26050_001	Wujud Aurora (Berkilau)\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_26051_001	Wujud Aurora (Berkilau)
+Pkm_Avatar_Desc_26052_001	Disertai dengan Wujud Aurora (Berkilau) [Name:PokemonName Idx="1" ]
+Pkm_Skill_Effect_26056_001	Paket Ekspansi Tampilan Jurus\nWujud Pengembara [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_26057_001	Tampilan Dasar\nWujud Dongeng [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_26058_001	Tampilan Jurus\nWujud Dongeng [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_26059_001	Paket Ekspansi Tampilan Jurus\nWujud Dongeng [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_26060_001	Paket Ekspansi Tampilan Jurus\nWujud Liburan [Name:PokemonName Idx="1" ] - Jurus {0}
+OpsEvents_Banner_Title_26076_001	Tiket Pertarungan Spesial Perayaan Perilisan Perjalanan Lisensi! 
+System_Rank_Season_Reward_Help_Desc_10039_002	1. Setelah pertarungan selesai, Pokémon akan mendapatkan poin pertarungan yang disebut dengan Poin Pokémon. Poin Pokémon akan ditotalkan tanpa memandang serial dari Pertandingan Peringkat.\n\n2. Poin Pelatih dihitung berdasarkan Poin Pokémon.\nJika ingin tahu berapa banyak level Pelatih akan naik, silakan lihat "Total Poin" dari poin Pelatih. Level Pelatih akan meningkat seiring dengan terkumpulnya Total Poin.\n\n3. Terdapat hadiah yang akan diberikan berdasarkan level Pelatih. Hadiah dari Total Poin tidak akan direset.
+System_Notify_Tips_26093_001	Pembelian konten virtual disediakan dalam bentuk lisensi dan tunduk pada Ketentuan Penggunaan.
+OpsEvents_Event_Title_26089_001	PENTING: Perubahan Cara Perolehan Lisensi & Peniadaan Koin Aeos
+OpsEvents_Event_Title_26090_001	Perubahan Cara Perolehan Lisensi & Peniadaan Koin Aeos
+OpsEvents_Event_Title_26091_001	Perolehan Lisensi & Peniadaan Koin
+OpsEvents_Event_Title_26092_001	Pengumuman Penting
+System_Mode_Content_26094_001	Pembuat KO No. {0}
+System_Mode_Content_26095_001	Penyebab Kerusakan No. {0}
+System_Mode_Content_26096_001	Jumlah Pemulihan No. {0}
+System_Mode_Content_26097_001	Pokémon Liar No. {0}
+System_Mode_Content_26098_001	Pelindung Gol No. {0}
+System_Mode_Content_26099_001	Peloncat No. {0}
+System_Mode_Content_26100_001	Pemain Aman No. {0}
+System_Mode_Content_26101_Common_001	Pembuat KO [Name:PokemonName Idx="1" ]
+System_Mode_Content_26207_001	Peracun No. {0}
+System_Mode_Content_26208_001	Pembeku No. {0}
+System_Mode_Content_26209_001	Pembakar No. {0}
+System_Achievements_Desc_25090_001	Dalam pertarungan tunggal, dapatkan item pertarungan dengan Memungut {0} kali atau lebih (Total {1} pertarungan).
+OpsEvents_Event_Desc_26257_001	Tukarkan {0} Koin Aeos dengan {1}?
+OpsEvents_Event_Desc_26258_001	Tidak dapat ditukarkan karena Koin Aeos tidak cukup.
+OpsEvents_Event_Desc_26260_001	Penukaran Koin Aeos
+System_Event_Title_26210_001	Kamu sudah memiliki semua Lisensi UNITE yang dapat diperoleh di Perjalanan Lisensi. Nantikan Lisensi UNITE baru yang akan hadir di masa mendatang!
+OpsEvents_Title_Name_26263_001	Kotak Mujur Harian
+OpsEvents_Title_Name_26264_001	Kamu bisa mendapatkan hadiah di bawah ini dengan peluang berikut:\n{0}×{1}: {2}%\n{3}×{4}: {5}%\n{6}×{7}: {8}%\n{9}×{10}: {11}%\n{12}×{13}: {14}%\n{15}×{16}: {17}%\n{18}×{19}: {20}%\n{21}×{22}: {23}%
+Tutorial_NPCDialog_18813_002	Terus ikut serta dalam Pertarungan UNITE untuk mencapai <color=red>Pelatih level 4</color> dan dapatkan item pertarungan <color=red>Obat Luka</color>! Lanjutkan usahamu!
+OpsEvents_Event_Desc_24028_002	Acara Es Mujur Berhadiah Diselenggarakan!\nSelama periode acara, kamu bisa mendapatkan sejumlah Es dengan menyelesaikan misi yang ditentukan. Jika Es digunakan, kamu bisa mendapatkan hadiah secara acak, dan bisa mendapatkan hadiah tambahan sesuai jumlah hadiah yang didapat. (Es Mujur tidak akan direset meskipun acara telah selesai dan dapat digunakan di acara selanjutnya.)\nPersentasi hadiah yang disediakan:\n{0}×{1}: {2}%\nTiket Aeos ×{3}: {4}%\nKit Penguat Item ×{5}: {6}%\nTiket Aeos ×{7}: {8}%\nKit Penguat Item ×{9}: {10}%\nTiket Aeos ×{11}: {12}%\nKotak Medali Perak Acak ×{13}: {14}%
+Pkm_Skill_Effect_24861_002	Tampilan Jurus\nWujud Liburan Eksklusif [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Effect_24998_002	Tampilan Jurus\nWujud Teater Eksklusif [Name:PokemonName Idx="1" ] - Jurus {0}
+Pkm_Skill_Desc_23626_002	Menembakkan air secara terus-menerus dengan intens ke arah yang ditunjuk, memberikan kerusakan ke Pokémon lawan, dan mendorongnya. Di saat akhir, menembakkan arus air yang sangat kuat, menyebabkan kerusakan ke Pokémon lawan, dan mendorongnya.
+System_Mode_Content_26504_001	Bonus
+Trainer_Item_Desc_26539_001	Jika tidak menerima kerusakan dari Serangan Khusus selama 15 detik, bisa memperoleh perisai yang meniadakan kerusakan dari Serangan Khusus yang setara {1@SkillEffect1Para5%} dari HP maksimum.
+Trainer_Item_Desc_26540_001	Jika tidak menerima kerusakan dari Serangan Khusus selama 15 detik, akan memperoleh perisai yang meniadakan kerusakan dari Serangan Khusus.
+OpsEvents_Event_Desc_26588_001	Kamu bisa mendapatkan hadiah di bawah ini dengan peluang berikut.\nPoin Lisensi×1: 26,79%\nPoin Lisensi×2: 15%\nPoin Lisensi×5: 7%\nPoin Lisensi×10: 1,2%\nLisensi UNITE×1: 0,01%\nKit Penguat Item×2: 25%\nKit Penguat Item×5: 15%\nTiket Aeos×10: 10%\nLisensi UNITE akan menampilkan Pokémon yang hadir sebelum 5 September 2025 dengan peluang kemunculan yang sama.
+System_Coin_Limit_Tips_11753_002	Teman ini telah menerima hadiah hingga batas maksimum hari ini.
+System_Friends_SendCoins_Tips_9226_002	Telah memberikan hadiah kepada teman ini untuk hari ini.
+OpsEvents_Event_Decs_21530_003	Setelah membeli Permata Aeos seharga berapa pun (tidak termasuk pembelian di luar layar pembelian Permata Aeos dalam game), kamu bisa mendapatkan Koin Spesial Bonus Pembelian Permata Aeos selama 3 hari. Kamu dapat menukarkan Koin Spesial Bonus Pembelian Permata Aeos yang didapatkan dengan hadiah di Penukaran.\nHarap diperhatikan, jika kamu melakukan penukaran dengan Lisensi UNITE yang sudah dimiliki di Penukaran Koin Spesial Bonus Pembelian Permata Aeos, maka koin tersebut akan dikonversikan ke 1.000 Tiket Aeos.
+System_Mode_Tips_26653_001	Kartu Proteksi Poin Peringkat aktif
+System_Rule_Tips_26391_001	Tim kamu pilih pertama
+System_Rule_Tips_26392_001	Tim kamu pilih kedua
+System_Rule_Tips_26646_001	Pilih Pertama
+System_Rule_Tips_26647_001	Pilih Kedua
+System_Mode_Tips_26648_001	Kartu Proteksi Poin Peringkat tidak bisa digunakan karena poin partisipasi yang diperlukan untuk pertarungan berikutnya adalah 0.
+System_Spray_Desc_19536_003	Kamu dapat memberikan efek ke Holowear untuk {0} hari.\nJika berpartisipasi ke dalam pertarungan dengan Holowear yang memakai Semprotan Efek Holowear, Poin Pertarungan, Energi, dan Poin Peringkat yang didapatkan di akhir pertarungan akan bertambah.\nHarap diperhatikan bahwa hanya 1 Semprotan Efek Holowear yang dapat diterapkan untuk 1 Holowear.
+System_Rank_Rewards_Desc_9605_002	Hadiah Peringkat Master Poin {0}

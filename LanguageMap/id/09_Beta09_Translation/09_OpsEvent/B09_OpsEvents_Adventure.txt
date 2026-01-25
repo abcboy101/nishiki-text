@@ -9,7 +9,7 @@ OpsEvents_Purchase_Btn_13893_001	Beli Dadu Petualangan
 OpsEvents_Adventure_Btn_13894_001	Misi Jejak
 OpsEvents_Adventure_Desc_13895_001	Login setiap hari untuk mendapatkan Dadu Petualanganmu! Selesaikan Misi Jejak pada setiap kotak untuk melanjutkan progres!
 OpsEvents_Adventure_Tips_13896_001	Tidak dapat digunakan karena item tidak cukup.
-OpsEvents_Adventure_Tips_13897_001	Kamu tidak dapat berpindah ke kotak selanjutnya jika belum menyelesaikan misi jejak dari kotak yang dipijak saat ini.
+OpsEvents_Adventure_Tips_13897_001	Kamu tidak dapat berpindah ke petak selanjutnya jika belum menyelesaikan misi jejak dari petak yang dipijak saat ini.
 OpsEvents_Adventure_Tips_13898_001	Maju <color=#ffdf4c>{0}</color> petak
 OpsEvents_Adventure_Tips_13899_001	Selamat! Kamu telah menyelesaikan petualangan ke-{0}!
 OpsEvents_Adventure_Share_Desc_13900_001	Selamat! Kamu telah bertemu dengan Pokémon ke-{0}!
@@ -21,7 +21,7 @@ OpsEvents_Adventure_Task_Desc_13905_001	Temukan {0} Pokémon
 OpsEvents_Adventure_Task_Desc_13906_001	Temukan [Name:PokemonName Idx="1" ]
 OpsEvents_Adventure_Task_Desc_13907_001	Temukan semua Pokémon
 OpsEvents_Adventure_Share_Desc_13908_001	{0} Pencapaian Petualangan selesai!
-OpsEvents_Adventure_Tips_13909_001	Dapat bergerak ke kotak berikutnya setelah menyelesaikan salah satu misi dan menerima hadiah.
+OpsEvents_Adventure_Tips_13909_001	Dapat bergerak ke petak berikutnya setelah menyelesaikan salah satu misi dan menerima hadiah.
 OpsEvents_Adventure_Tips_13910_001	Kamu telah menerima hadiah spesial Petualangan Hutan Kuno Zacian.
 OpsEvents_Adventure_Tips_13911_001	Telah mencapai batas pembelian Dadu Petualangan.
 OpsEvents_Adventure_Rules_13912_001	Selama periode acara, kamu bisa mendapatkan hadiah khusus jika memulai Petualangan Hutan Kuno Zacian.\n\n1. Ketika login selama periode acara, kamu bisa mendapatkan {0} Dadu Petualangan. Kamu dapat bergerak melewati kotak sesuai dengan angka yang muncul saat menggunakan Dadu Petualangan.\n\n2. Ketika berhenti di sebuah kotak, kamu akan bertemu dengan Pokémon secara acak. Selain bisa mendapatkan holowear rental dan lisensi rental Pokémon tersebut, misi jejak dari kotak tersebut juga akan terbuka. Kamu tidak dapat melempar Dadu Petualangan berikutnya sebelum menyelesaikan misi jejak tersebut.\n\n3. Ketika menyelesaikan putaran pertama petualanganmu, kamu bisa mendapatkan lisensi rental: [Name:PokemonName Idx="1" ]. Mulai dari putaran kedua, jalur petualangan akan berubah melingkar. Setiap melewati kotak gol, kamu akan mendapatkan hadiah atas penyelesaian putaran tersebut dan dapat memulai putaran petarungan berikutnya.\n\n4. Di peta terdapat kotak bonus, dan kamu dapat maju beberapa kotak lagi sesuai dengan angka yang ditampilkan dalam kotak bonus tersebut.\n\n5. Kamu dapat memperoleh pencapaian petualangan jika memenuhi syarat tertentu.\n\n6. Jumlah maks Dadu Petualangan yang dapat dibeli: {1}.\n

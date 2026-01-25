@@ -262,7 +262,7 @@ Operation_System_Use_001	Gunakan
 Settlement_ReStart	Bertarung Lagi
 Hud_BufferEffectDizzy	Tidak Berkutik
 RoleCreate_Step5Title	Pilih <color=#FE9A2D>warna rambutmu</color>.
-matchroomrank_MasterScoreRankNotInRank	Tidak Berperingkat
+matchroomrank_MasterScoreRankNotInRank	Di Luar Peringkat
 RoleCreate_Named_Input_001	Masukkan Nama Pelatih
 Ranking_PlayerScore	Total Skor\n(Pertandingan Peringkat)
 FriendSys_InTeam	Dalam sebuah Tim
@@ -319,7 +319,7 @@ Quality_Highest	Tertinggi
 MATCHROOM_QUITE_ROOM_RETIREMENT	Simpan dan Kembali
 BattleSettings_System_BrightnessLow	Kegelapan
 Operation_System_BuyTips	Pembayaran
-FriendSys_SelfTeam	Tim Teman
+FriendSys_SelfTeam	Tim Sendiri
 Shop_Price	Harga
 Tutorial_Newbie_RewardHero_Congrats_001	Diterima!
 FriendSys_InBatting	Dalam Pertandingan
@@ -463,7 +463,7 @@ Activity_TimeFormat	{2}-{1}-{0}
 Activity_TimeInfoText	Durasi Acara: <color=#FFF21A>{0} – {1}</color>
 Common_SpAttack_5	Serangan Khusus
 Common_SpDefence_6	Pertahanan Khusus
-BATTLE_SWITCH_KEYMAP_10	Gerakan
+BATTLE_SWITCH_KEYMAP_10	Berpindah
 BATTLE_SWITCH_KEYMAP_11	Target Jurus
 BattleSetting_SWITCH_KEYMAP_12	Batalkan Jurus
 BATTLE_SWITCH_KEYMAP_14	Lihat Peta
@@ -624,7 +624,7 @@ Credit_Deduce_Reason_3	KO Sendiri yang Disengaja
 Credit_Deduce_Reason_4	Memberi Rekan Tim Rintangan
 Credit_Deduce_Reason_5	Penggunaan Alat Kecurangan
 DebrisShop_EmptyShopTips	Tidak ada item yang dapat ditukarkan.
-Debris_Exchange_001	Tukarkan
+Debris_Exchange_001	Penukaran
 ENM_CREDIT_DEDUCE_REASON_NOT_CONFIRM_MATCH	Meninggalkan Tim Hasil Pencocokan
 EnergyAccelerate_Energy_EnergyNameText	Tangki Peningkat Energi
 Operation_System_Using_1	Digunakan

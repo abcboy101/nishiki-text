@@ -23,21 +23,20 @@ System_Event_Title_25293_001	Not Yet Unlocked
 System_Event_Title_25294_001	Obtained
 System_Event_Title_25295_001	Obtain license points
 System_Event_Title_25296_001	Obtain immediately
-System_Event_Title_25297_001	License Points
+System_Event_Title_25297_001	Exclusive License Points
 System_Event_Title_25298_001	License Points
 System_Event_Title_25299_001	Insufficient license points. Please select whether to supplement with Aeos gems.
-System_Event_Title_25300_001	This Pokémon’s license points will be used to unlock.
 System_Event_Title_25301_001	Needed to unlock
 System_Event_Title_25302_001	Pokémon not selected in past License Journey stages will be displayed here.
 System_Event_Title_25303_001	Can be unlocked with license points after completing the previous License Journey stage.
 System_Event_Title_25304_001	Pokémon Not Yet Selected
 System_Event_Title_25305_001	Please choose a Pokémon to unlock the Unite license for.
 System_Event_Title_25306_001	Special Selection
-System_Event_Title_25307_001	Excess license points for this Pokémon will be converted into universal license points.
+System_Event_Title_25307_001	Excess license points for a Pokémon will be converted into universal license points.
 System_Event_Title_25308_001	You have exceeded the maximum number of license points for this Pokémon by {0}.\nA total of {1} will be converted into universal license points.
 System_Event_Title_25309_001	{0}
 System_Event_Title_25320_001	License points for specific Pokémon. Can be used during a License Journey to unlock the specified Pokémon’s Unite license.
-System_Event_Desc_25321_001	License points can be used during a License Journey to unlock a Pokémon’s Unite license.
+System_Event_Desc_25321_001	Can be used during a License Journey to unlock a Pokémon’s Unite license.
 Pkm_Skill_Effect_25325_001	Default Effect\nSpace Style: [Name:PokemonName Idx="1" ] - Move {0}
 Pkm_Skill_Effect_25326_001	Move Effect\nSpace Style: [Name:PokemonName Idx="1" ] - Move {0}
 Pkm_Skill_Effect_25327_001	Move Effect Enhancement Pack\nSpace Style: [Name:PokemonName Idx="1" ] - Move {0}
@@ -104,7 +103,7 @@ System_Tab_Title_25500_001	Battle Items
 System_Tab_Title_25501_001	Unite Snapshots
 System_Tab_Title_25502_001	Other
 System_Tab_Title_25503_001	Shop
-System_Achievement_Desc_12512_002	Defeat a Legendary giant ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ], or [Name:PokemonName Idx="5" ]) with your team a total of {0} [Grm:Qty S="time" P="times" ]
+System_Achievement_Desc_12512_002	Defeat a legendary giant ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ], or [Name:PokemonName Idx="5" ]) with your team a total of {0} [Grm:Qty S="time" P="times" ]
 OpsEvents_Item_Name_25526_Common_001	Icon ([Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_25528_001	Icon (Halloween 2025)
 OpsEvents_Event_Desc_24835_002	You can conduct research on [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get theses. Use theses to increase the Research Gauge by 5%, 10%, 15%, or 20%. All values have an equal chance of 25%.\n\n2. The next research will be unlocked once the Research Gauge reaches 100%.\n\n3. There are three types of mission: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {0} Aeos [Grm:Qty S="gem" P="gems" ] to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use {1} Aeos [Grm:Qty S="gem" P="gems" Idx="1" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ] to clear them instantly.\n\n4. You can obtain research coins as the Research Gauge fills, which can be exchanged for [Name:PokemonName Idx="2" ]’s Unite license.

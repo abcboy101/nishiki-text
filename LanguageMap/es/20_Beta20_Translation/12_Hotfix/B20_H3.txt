@@ -29,20 +29,20 @@ Trainer_Suit_Name_24709_001	Conjunto Sakura (Azul índigo)
 Trainer_Suit_Name_24710_001	Conjunto Sakura (Azul índigo): cabeza
 Trainer_Suit_Name_24711_001	Conjunto Sakura (Azul índigo): cuerpo entero
 Trainer_Suit_Name_24712_001	Conjunto Sakura (Azul índigo): calzado
-OpsEvents_Item_Name_24762_001	Conjunto Patinaje sobre Hielo (Préstamo de {0} día[Grm:Qty P="s" ])
-OpsEvents_Item_Desc_24763_001	Te permite usar el Conjunto Patinaje sobre Hielo como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Item_Name_24762_001	Conjunto Patinaje (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Desc_24763_001	Te permite usar el Conjunto Patinaje como préstamo durante {0} día[Grm:Qty P="s" ].
 OpsEvents_Item_Name_24764_001	Conjunto Leyenda [Name:PokemonName Idx="1" ] (Préstamo de {0} día[Grm:Qty P="s" ])
 OpsEvents_Item_Name_24793_Common_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Leyenda ({0} día[Grm:Qty P="s" ])
 OpsEvents_Item_Desc_24795_Common_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Leyenda como préstamo durante {0} día[Grm:Qty P="s" ].
 Trainer_Photo_Name_24812_Common_001	Sello [Name:PokemonName Idx="1" ] Leyenda
 Trainer_Photo_Name_24813_Common_001	Borde [Name:PokemonName Idx="1" ] Leyenda
 Trainer_Photo_Name_24814_Common_001	Fondo [Name:PokemonName Idx="1" ] Leyenda
-Trainer_Photo_Name_24815_001	Borde Conjunto Patinaje sobre Hielo
+Trainer_Photo_Name_24815_001	Borde Conjunto Patinaje
 Trainer_Photo_Name_24820_001	Sello [Name:PokemonName Idx="1" ] Leyenda[Grm:nbsp ]2
 Trainer_Photo_Name_24821_001	Sello [Name:PokemonName Idx="1" ] Leyenda[Grm:nbsp ]3
 Trainer_Photo_Name_24824_001	Borde Conjunto Leyenda
 Trainer_Photo_Name_24825_001	Fondo Conjunto Leyenda
-Trainer_Photo_Name_24827_001	Fondo Conjunto Patinaje sobre Hielo
+Trainer_Photo_Name_24827_001	Fondo Conjunto Patinaje
 OpsEvents_Item_Desc_24830_001	Te permite usar el Conjunto Leyenda [Name:PokemonName Idx="1" ] como préstamo durante {0} día[Grm:Qty P="s" ].
 Trainer_Suit_Name_24832_001	Conjunto [Name:PokemonName Idx="1" ]: parte inferior
 Trainer_Suit_Name_24833_001	Conjunto [Name:PokemonName Idx="1" ]: calcetines
@@ -84,7 +84,7 @@ OpsEvents_Event_Title_24937_001	Evento de iconos de Entrenador
 OpsEvents_Event_Title_24938_001	¡Puedes completar misiones para obtener iconos de Entrenador!
 OpsEvents_Event_Desc_24939_001	En el menú Personalizar, puedes cambiar tu icono de Entrenador por otro que hayas obtenido al completar misiones.
 OpsEvents_Event_Desc_24952_001	1. Puedes completar misiones para hacerte con monedas conmemorativas de [Name:PokemonName Idx="1" ].\n\n2. Podrás recibir recompensas en función de la cantidad de monedas conmemorativas de [Name:PokemonName Idx="2" ] que hayas conseguido.
-OpsEvents_Event_Desc_24954_001	Durante el evento, ¡avanza por el mapa y reúne monedas reflejo melódico!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando monedas Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas reflejo melódico que puedes recibir al llegar al final del mapa está determinada por una probabilidad fija:\n{3} moneda[Grm:Qty P="s" Idx="3" ] reflejo melódico: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] reflejo melódico: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} [Grm:Qty S="dado adicional" P="dados adicionales" Idx="9" ] en el premio de apoyo por iniciar sesión y en el desafío de recolección de monedas.
+OpsEvents_Event_Desc_24954_001	Durante el evento, ¡avanza por el mapa y reúne monedas reflejo melódico!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando monedas Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas reflejo melódico que puedes recibir al llegar al final del mapa es aleatoria:\n{3} moneda[Grm:Qty P="s" Idx="3" ] reflejo melódico: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] reflejo melódico: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} [Grm:Qty S="dado adicional" P="dados adicionales" Idx="9" ] en el premio de apoyo por iniciar sesión y en el desafío de recolección de monedas.
 OpsEvents_Event_Desc_24955_Common_001	Obtén {0} moneda[Grm:Qty P="s" ] reflejo melódico
 OpsEvents_Event_Title_24956_Common_001	¡Intenta reunir monedas reflejo melódico!
 OpsEvents_Event_Title_24957_Common_001	Desafío de recolección de monedas reflejo melódico

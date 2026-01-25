@@ -1,0 +1,253 @@
+System_Level_Name_25433_001	Lendário
+System_Item_Name_25446_001	Plano de Fundo Pré-batalha (Fogos de Artifício)
+Battle_Mode_Tips_25626_001	Muitos comandos ao mesmo tempo. Aguarde e tente novamente.
+Pkm_Skill_Desc_22526_002	Lança poder psíquico na direção designada, causando dano e aplicando um efeito de lentidão nos Pokémon oponentes que acertar.\nEste movimento pode ser usado uma segunda vez para lançar poder psíquico em um Pokémon oponente designado, deixando-o incapaz de agir. Se o segundo Pokémon que este movimento acertar for diferente do primeiro, os dois Pokémon são puxados um na direção do outro e ficam incapazes de agir, se colidirem.
+Pkm_Skill_Desc_25043_002	Melhoria: aumenta o dano causado por este movimento.
+System_Mode_Content_25652_001	{0} [Grm:Qty S="Ponto" P="Pontos" ] de Ranque [Grm:Qty S="usado" P="usados" ].
+System_Mode_Content_25653_001	Lendário
+System_Mode_Content_25654_001	Itens
+System_Mode_Content_25655_001	Usar
+System_Mode_Content_25656_001	Ativo
+System_Mode_Content_25657_001	{0} [Grm:Qty S="Ponto" P="Pontos" ] de Ranque até o próximo ranque
+System_Mode_Content_25658_001	N°{0} em dano recebido
+System_Mode_Content_25659_001	N°{0} em dano causado
+System_Mode_Content_25660_001	N°{0} em gols marcados
+System_Mode_Content_25661_001	N°{0} em assistências
+System_Mode_Content_25662_001	N°{0} em Frutas comidas
+System_Mode_Content_25663_001	N°{0} em acertos críticos
+System_Mode_Content_25664_001	N°{0} em oponentes adormecidos
+System_Mode_Content_25665_001	N°{0} em oponentes paralisados
+System_Item_Title_25666_001	Moldura de Retrato do Ranque Lendário (Temporada {0})
+System_Item_Title_25667_001	É possível obter ao alcançar o Ranque Lendário nas Partidas Ranqueadas
+HelpSystem_TextContent_24_007	Mapa: Ruínas Celestes de Theia e Estádio Mar Remoto (5 contra 5)\nTempo de batalha: 10 minutos\n\nPartidas Ranqueadas são batalhas divididas em temporadas nas quais os jogadores são classificados individualmente. Durante uma temporada, os jogadores que alcançarem ranques podem receber recompensas com base no ranque alcançado.\n\nComposição da equipe:\nOs jogadores podem participar de Partidas Ranqueadas sozinhos. Eles também podem formar equipes de duas, três ou cinco pessoas (incluindo o jogador).\n(Ao participar com uma equipe de dois ou três jogadores, mantenha a diferença de ranque entre os companheiros de equipe em um máximo de um. Quando participar de uma equipe de cinco, mantenha a diferença de ranque entre os companheiros de equipe em um máximo de dois ou três.)\n\nPromoção de ranque:\nOs jogadores receberão Pontos de Ranque com base nos resultados das Partidas Ranqueadas. Os ranques são subdivididos em classes, e o progresso do jogador em cada classe será exibido em um medidor de Pontos de Ranque.\nSe o medidor de Pontos de Ranque ficar cheio, a classe do ranque do jogador aumentará. Se o medidor ficar abaixo de zero, a classe do ranque do jogador diminuirá.\nSe o jogador avançar além da classe mais alta do seu ranque, o ranque aumentará, e a classe será redefinida para a mais baixa do novo ranque.\n\nUso de Pontos de Ranque:\nSerá necessário usar uma certa quantidade de Pontos de Ranque ao iniciar uma Partida Ranqueada. A quantidade de pontos usada varia de acordo com o ranque.\nSe usar um Cartão de Proteção de Pontos de Ranque, o jogador poderá iniciar a próxima Partida Ranqueada sem gastar Pontos de Ranque.\n(Jogadores na classe 5 dos Ranques Grande, Expert, Experiente, Ultra ou Mestre que não tiverem pontos suficientes para iniciar uma Partida Ranqueada terão todos os pontos restantes consumidos.)\n\nComo obter Pontos de Ranque:\nOs jogadores receberão Pontos de Ranque com base nos resultados das Partidas Ranqueadas. A quantidade de pontos obtida varia conforme o ranque do jogador.\nTambém é possível receber bônus de acordo com o desempenho na Partida Ranqueada, que podem incluir Pontos de Ranque adicionais.\nSe for detectada inatividade na equipe do jogador, parte ou todos os Pontos de Ranque usados serão devolvidos ao jogador.\n\nInatividade:\nSe for detectada inatividade, a quantidade de Pontos de Ranque recebida pelo jogador será alterada.
+Battle_Rank_Help_Desc_7560_001	Há {0} ranques, que variam de Novato a Lendário. Os jogadores podem subir de ranque ao obter Pontos de Ranque em Partidas Ranqueadas, mas perderão ranque se perderem uma certa quantidade desses pontos.
+Battle_Rank_Help_Desc_7564_001	Os jogadores recebem Pontos de Ranque com base nos resultados das Partidas Ranqueadas. Cada ranque é subdividido em classes, e o progresso do jogador em cada classe de ranque será mostrado em um medidor de Pontos de Ranque.\nQuando o medidor fica completo, a classe do jogador sobe. Se o medidor ficar abaixo de zero, a classe diminui.\nAo avançar além da classe mais alta do ranque atual, o jogador sobe de ranque e começa na classe mais baixa do novo ranque.
+System_Report_Email_Content_11736_002	Em uma batalha recente ({0}), um ou mais colegas da sua equipe encontrados por pareamento foram confirmados como inativos.\nEstamos trabalhando para reduzir esse tipo de comportamento.\nAlém disso, como compensação, aumentamos seus Pontos de Ranque em {1}.\nEsperamos que você continue aproveitando o Pokémon[Grm:nbsp ]UNITE.
+System_Mode_Content_25672_001	Usado: {0}.
+System_Item_Title_25673_001	Cartão de Proteção de Pontos de Ranque da Temporada {0}
+System_Mode_Content_25676_001	Vitória 
+System_Mode_Content_25677_001	Derrota 
+System_Mode_Content_25679_001	Possui: {0}
+System_Mode_Content_25651_001	Usado: 
+System_Event_Title_25684_001	Jornada de Licenças
+System_Event_Title_25685_001	Escolha 1 de {0}
+System_Event_Title_25687_001	Obter
+System_Event_Desc_25688_001	Usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para obter a Licença Unite agora? (Quanto mais Pontos de Licença tiver, menos Gemas Aeos serão necessárias.)
+System_Event_Desc_25689_001	Você pode escolher 1 de {0} nesta fase. Após trocar pela Licença Unite de {1}, as Licenças Unite não selecionadas naquela fase que exigem o mesmo número de Pontos de Licença para desbloqueio serão exibidas.
+System_Event_Desc_25690_001	Pokémon que não foram selecionados em fases anteriores de {0} pontos serão exibidos aqui.
+System_Event_Desc_25691_001	Nesta fase, selecione uma Licença Unite que ainda não possui para começar a desbloqueá-la.
+System_Event_Desc_25692_001	Obtido
+System_Event_Title_25693_001	Ainda não selecionado
+System_Event_Title_25300_001	Ao desbloquear uma Licença Unite, os Pontos de Licença exclusivos daquele Pokémon serão usados primeiro.
+System_Event_Tips_25695_001	Gostaria de tentar desbloquear a Licença Unite de {0}? Esta escolha não pode ser desfeita.
+System_Rule_Desc_25709_001	Você pode participar de partidas ranqueadas usando <color=#ff7c00>Pontos de Ranque</color> ou <color=#ff7c00>Cartões de Proteção de Pontos de Ranque</color>.\nQuando a batalha terminar, seus <color=#ff7c00>Pontos de Ranque</color> serão atualizados e seu ranque pode aumentar. Dê o seu melhor e busque ranques mais altos!
+Tutorial_NPCDialog_20010_1_002	[Grm:Gen M="Bem-vindo" F="Bem-vinda" ] às <color=#ff7c00>Partidas Ranqueadas</color>!\nNas Partidas Ranqueadas, o resultado de cada batalha afetará seu <color=#ff7c00>Ranque de Treinador</color>. Mal posso esperar para ver como você se sai!
+Pkm_Skill_Desc_25052_001	Ataque Pokémon oponentes para surrupiar os itens de batalha.\nDerrote Pokémon selvagens para surrupiar um item de batalha aleatório.\nEsta Habilidade entra em recarga após ser ativada.\nMover-se em direção a Energia Aeos ou Moedas de Ouro aumenta a velocidade de movimento do Pokémon.\nApanhar Moedas de Ouro aumenta a velocidade e movimento do Pokémon por um curto período.
+Pkm_Skill_Desc_25061_001	Salta sobre o Pokémon oponente designado e o arranha com suas garras, causando dano e o deixando incapaz de agir.\nQuando este movimento acerta, o usuário recebe um efeito de escudo e pode mover-se rapidamente em uma direção designada.\nO próximo ataque básico do usuário torna-se um ataque potenciado.
+Pkm_Skill_Desc_25079_001	Lança uma enxurrada de Moedas de Ouro na direção do Pokémon designado da equipe oponente, causando dano. Se algum Pokémon da equipe oponente entrar na trajetória das moedas, ele será acertado no lugar do alvo original.\nDurante o ataque, as moedas cairão periodicamente perto do Pokémon da equipe oponente acertados pelo movimento.
+Pkm_Skill_Desc_25078_001	Lança uma Moeda de Ouro na direção designada, causando dano e aplicando um efeito de lentidão nos Pokémon oponentes que acertar.\nMoedas de Ouro cairão perto dos Pokémon oponentes que acertar.\nÉ possível reservar no máximo {0} [Grm:Qty S="uso" P="usos" ] para este movimento.\nApanhe Moedas de Ouro para reduzir o tempo até o número de usos reservados aumentar.
+System_Button_Name_25611_001	Continuar com esta equipe
+Battle_Notify_Tips_25621_001	Você pode usar o bate-papo por voz para torcer pelos seus companheiros de equipe!
+Battle_Notify_Tips_25617_001	Excelente trabalho de equipe na última batalha!
+Battle_Notify_Tips_25618_001	A gente perdeu, mas eu me diverti! Valeu por jogar!
+Battle_Notify_Tips_25619_001	Valeu, pessoal! A gente ganhou!
+Battle_Notify_Tips_25620_001	Quero muito jogar na mesma equipe de novo! Mandei um pedido de amizade!
+Battle_Notify_Tips_25743_001	Jogou bem! Tá dando aula!
+Battle_Notify_Tips_25744_001	Jogada impressionante!
+Battle_Notify_Tips_25745_001	Valeu pelo apoio! O verdadeiro MVP!
+Battle_Notify_Tips_25746_001	Continue assim na próxima batalha!
+System_Item_Desc_25766_001	A próxima Partida Ranqueada não consumirá Pontos de Ranque.
+Pkm_Skill_Desc_25056_001	Avança na direção do Pokémon oponente designado, causando dano aos Pokémon oponentes que acertar.
+Pkm_Skill_Desc_25068_001	Golpeia duas vezes o Pokémon oponente designado com suas garras afiadas, causando dano e ganhando um efeito de escudo.\nO número de golpes aumenta (até 5 no máximo) com base no número de vezes em que o usuário tiver causado dano recentemente a Pokémon oponentes.\nQuando este movimento acerta, a contagem reinicia.\nSe chegar ao número máximo de golpes acertados, as recargas para Fintar, Ataque Dissimulado e Asseveração reiniciarão.
+System_Item_Desc_25675_001	Quando usado, zera o número de Pontos de Ranque necessários para participar da próxima Partida Ranqueada. (Este item será consumido mesmo se inatividade for detectada.)
+Trainer_Item_Name_25804_001	Plano de Fundo do menu principal (Estilo Gracioso)
+Trainer_Item_Name_25805_001	Plano de Fundo do menu principal (Estilo Aurora)
+Trainer_Item_Name_25806_001	Plano de Fundo do menu principal (Estilo Festas)
+Trainer_Item_Name_25807_001	Plano de Fundo do menu principal (Festas 2025)
+Pkm_Skill_Effect_25808_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Aurora - Movimento {0}
+Pkm_Skill_Effect_25809_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Quentinho - Movimento {0}
+Pkm_Skill_Effect_25810_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Quentinho - Movimento {0}
+Pkm_Skill_Effect_25811_001	Efeito padrão\n[Name:PokemonName Idx="1" ]: Estilo Quentinho - Movimento {0}
+OpsEvents_Event_Title_25812_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Quentinho
+OpsEvents_Event_Title_25813_001	A Coleção [Name:PokemonName Idx="1" ]: Estilo Quentinho já está disponível! Você pode ganhar prêmios incríveis!
+OpsEvents_Event_Title_25814_001	Recompensas especiais do Passe de Batalha da Temporada 28!
+OpsEvents_Event_Title_25815_001	Você pode ganhar uma recompensa incrível se tiver:\nPacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (X) - Movimento 1
+OpsEvents_Event_Title_25816_001	Você pode ganhar uma recompensa incrível se tiver:\nPacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (X) - Movimento 2
+Pkm_Avatar_Name_25817_001	[Name:PokemonName Idx="1" ]: Estilo Oásis
+Pkm_Avatar_Title_25818_001	Estilo Oásis
+Pkm_Avatar_Desc_25819_001	Incluso com [Name:PokemonName Idx="1" ]: Estilo Oásis
+Pkm_Avatar_Name_25820_001	[Name:PokemonName Idx="1" ]: Estilo Neo-Guardião
+Pkm_Avatar_Title_25821_001	Estilo Neo-Guardião
+Pkm_Avatar_Desc_25822_001	Incluso com [Name:PokemonName Idx="1" ]: Estilo Neo-Guardião
+Trainer_Suit_Name_25823_001	Conjunto Neo-Guardião de [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_25824_001	Conjunto Neo-Guardião de [Name:PokemonName Idx="1" ]: lentes de contato coloridas
+Trainer_Suit_Name_25825_001	Conjunto Neo-Guardião de [Name:PokemonName Idx="1" ]: partes superior e inferior
+OpsEvents_Event_Title_25841_001	Evento [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (Y)
+OpsEvents_Event_Title_25842_001	Se possuir [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (X), você poderá obter [Name:PokemonName Idx="2" ]: Estilo Conto de Fadas (Y) gratuitamente.
+OpsEvents_Event_Title_25843_001	Você pode obter [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (Y) gratuitamente!
+OpsEvents_Event_Title_25844_001	Você pode ganhar uma recompensa incrível se tiver [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (X).
+OpsEvents_Item_Name_25861_001	[Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (X) (aluguel de Holowear por {0} dia[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25862_001	[Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (Y) (aluguel de Holowear por {0} dia[Grm:Qty P="s" ])
+OpsEvents_Item_Name_25871_001	Você pode obter [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (X) como aluguel de Holowear por {0} dia[Grm:Qty P="s" ].
+OpsEvents_Item_Name_25872_001	Você pode obter [Name:PokemonName Idx="1" ]: Estilo Conto de Fadas (Y) como aluguel de Holowear por {0} dia[Grm:Qty P="s" ].
+OpsEvents_Title_Name_25879_001	Durante o evento, de 12/12/2025, às 0h UTC, até 14/12/2025, às 23h59 UTC, e todos os sábados e domingos seguintes, as chances de obter Baús de Tesouro (Grau 3) e Baús de Tesouro (Grau 4) serão muito maiores!
+OpsEvents_Title_Name_25880_001	Durante o evento, de 12/12/2025, às 0h UTC, até 14/12/2025, às 23h59 UTC, e todos os sábados e domingos seguintes, as chances de obter Baús de Tesouro (Grau 3) e Baús de Tesouro (Grau 4) serão muito maiores!\nAs probabilidades de obter cada grau de baú são:\nBaú de Tesouro (Grau 1): {3}%\nBaú de Tesouro (Grau 2): {2}%\nBaú de Tesouro (Grau 3): {1}%\nBaú de Tesouro (Grau 4): {0}%\nEssas probabilidades aplicam-se apenas aos períodos indicados acima.
+OpsEvents_Title_Name_25885_001	Durante o evento, de 18/12/2025, às 0h UTC, até 21/12/2025, às 23h59 UTC, e todos os sábados e domingos seguintes, as chances de obter Baús de Tesouro (Grau 3) e Baús de Tesouro (Grau 4) serão muito maiores!
+OpsEvents_Title_Name_25886_001	Durante o evento, de 18/12/2025, às 0h UTC, até 21/12/2025, às 23h59 UTC, e todos os sábados e domingos seguintes, as chances de obter Baús de Tesouro (Grau 3) e Baús de Tesouro (Grau 4) serão muito maiores!\nAs probabilidades de obter cada grau de baú são:\nBaú de Tesouro (Grau 1): {3}%\nBaú de Tesouro (Grau 2): {2}%\nBaú de Tesouro (Grau 3): {1}%\nBaú de Tesouro (Grau 4): {0}%\nEssas probabilidades aplicam-se apenas aos períodos indicados acima.
+System_Event_Title_25889_001	Pontos de Licença Exclusivos
+OpsEvents_Event_Title_25890_001	Desafio de 10.000 Metros de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25891_001	Torcer por [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25892_001	Supertorcida
+OpsEvents_Event_Name_25893_001	{0} [Grm:Qty S="metro" P="metros" ]
+OpsEvents_Event_Name_25894_001	Altitude
+OpsEvents_Event_Name_25895_001	Desafio da Torcida
+OpsEvents_Event_Desc_25896_001	Torcer por [Name:PokemonName Idx="1" ] no Desafio de 10.000 Metros.
+OpsEvents_Event_Tips_25897_001	Pressione o botão repetidamente para torcer por [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_25899_001	Desafio de Pesca
+OpsEvents_Event_Title_25900_001	Você pode obter a Licença Unite de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_25901_001	Desafio do Pescador Mestre de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25902_001	Vara Grande
+OpsEvents_Event_Name_25903_001	Hipervara
+OpsEvents_Event_Name_25904_001	Moeda Comemorativa de Mega Gyarados
+OpsEvents_Event_Desc_25906_001	Quando o cursor entrar na área amarela, toque em Recolher!
+OpsEvents_Event_Desc_25907_001	Recolher
+OpsEvents_Event_Desc_25908_001	Parabéns! Você pegou um Magikarp!
+OpsEvents_Event_Desc_25909_001	Parabéns! Você pegou um Gyarados!
+OpsEvents_Event_Desc_25910_001	Usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para alugar uma Vara Grande?\nVocê pode obter {1} [Grm:Qty S="Moeda Comemorativa" P="Moedas Comemorativas" Idx="1" ] de Mega Gyarados.
+OpsEvents_Event_Desc_25911_001	Usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para alugar uma Hipervara?\nVocê pode obter {1} [Grm:Qty S="Moeda Comemorativa" P="Moedas Comemorativas" Idx="1" ] de Mega Gyarados.
+OpsEvents_Event_Desc_25912_001	Você pegou muitos Magikarp usando a Vara Grande!
+OpsEvents_Event_Desc_25913_001	Você pegou muitos Magikarp usando a Hipervara!
+OpsEvents_Event_Desc_25914_001	Você pode pescar Magikarp!\n1. Durante o evento, você pode iniciar sessão diariamente e completar missões para tentar desafios de pesca. Ao concluir desafios de pesca, você pode obter {0}, {1}, {2} ou {3} Moedas Comemorativas de Mega Gyarados. Todos os valores têm chances iguais de {4}%.\n\n2. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são renovadas todos os dias à 0h UTC. É possível usar 5 Gemas Aeos para concluí-las instantaneamente.\nAs missões semanais são renovadas nas segundas-feiras à 0h UTC. É possível usar 10 Gemas Aeos para concluí-las instantaneamente.\nJá as missões especiais você pode tentar a qualquer momento durante o evento. É possível usar 5 Gemas Aeos para concluí-las instantaneamente.\n\n3. Você pode coletar Moedas Comemorativas de Mega Gyarados para trocar pela Licença Unite de [Name:PokemonName Idx="1" ] e outras recompensas na Troca de Moedas Comemorativas de Mega Gyarados.
+OpsEvents_Event_Title_25898_001	Aluguel de Vara Especial
+OpsEvents_Event_Desc_25905_001	Você pode pescar no Evento Desafio do Pescador Mestre de [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Name_25918_001	Desafio de Pesca
+OpsEvents_Event_Desc_25919_001	1. Você pode concluir o Desafio de Pesca para coletar Moedas Comemorativas de Mega Gyarados.\n\n2. Quando coletar um certo número de Moedas Comemorativas de Mega Gyarados, você pode receber recompensas.
+OpsEvents_Event_Desc_25920_001	Ao concluir os desafios de pesca, você poderá obter {0}, {1}, {2} ou {3} Moedas Comemorativas de Mega Gyarados. Todos os valores têm chances iguais de {4}%.
+OpsEvents_Event_Title_25931_001	Você não tem a Licença Unite deste Pokémon. Primeiro obtenha a Licença Unite.
+System_Title_Tips_25932_001	Pode ser obtido na loja
+System_Title_Tips_25935_001	Este item agora está em promoção fora da Loja. Você pode conferir os detalhes ou pode selecionar Obter para prosseguir com a compra deste item pelo preço normal.
+System_Title_Tips_25936_001	Alguns Itens Fashion agora estão em promoção fora da Loja. Você pode conferir os detalhes ou selecionar Obter para prosseguir com a compra destes Itens Fashion pelo preço normal.
+System_Title_Tips_25937_001	Este Item Fashion agora está em promoção fora da Loja. Você pode conferir os detalhes ou pode selecionar Obter para prosseguir com a compra deste Item Fashion pelo preço normal.
+System_Title_Tips_25938_001	Este Holowear agora está em promoção fora da Loja. Você pode conferir os detalhes ou pode selecionar Obter para prosseguir com a compra deste Holowear pelo preço normal.
+System_Title_Tips_25939_001	Você precisará de Melhoradores de Item para melhorar seus Itens de Segurar.\nVocê pode obtê-los na Loja ou como recompensas.
+System_Title_Desc_25940_001	Pode ser trocado por alguns Itens Fashion na Loja.
+System_Title_Desc_25941_001	Pode ser trocado por alguns Holowear na Loja.
+System_Title_Tips_25942_001	Já possui
+System_Title_Tips_25943_001	Loja
+System_Title_Tips_25944_001	Agora em promoção com grandes descontos!
+System_Title_Tips_25945_001	Você tem cupons que podem ser usados.
+System_Title_Tips_25946_001	Desconto de {0} Gemas com cupom
+System_Title_Tips_25947_001	{0} [Grm:Qty S="Disponível" P="Disponíveis" ]
+System_Title_Tips_25948_001	Você pode usar um cupom para receber um desconto de {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos!
+System_Title_Tips_25949_001	{0} – Desconto de {1} [Grm:Qty S="Gema" P="Gemas" Idx="1" ]
+Map_Title_Name_25951_001	Ruínas Celestes de Theia (Kyogre)
+Map_Rule_Desc_25952_001	Dará ao seu Pokémon recuperação contínua de PS e mais velocidade de marcação de gols. (Se o Pokémon com este efeito for derrotado por um Pokémon da equipe oponente, o efeito será transferido para aquele Pokémon.)
+Map_Help_Desc_25954_001	Derrotar [Name:PokemonName Idx="1" ] dará à sua equipe recuperação contínua de PS e aumentará a velocidade de marcação de gols.\nAlém disso, os efeitos de recuperação de PS e escudos concedidos pelas áreas do gol da equipe oponente serão desabilitados.
+Map_Help_Desc_25955_001	Se um Pokémon com este efeito for nocauteado por um Pokémon da equipe oponente, o efeito será transferido para aquele Pokémon.
+Map_Help_Desc_25956_001	[Name:PokemonName Idx="1" ] vai aparecer na área central.\nDerrotá-lo aumentará a velocidade de marcação de gols do seu Pokémon por um curto período.\n(Este efeito vai desaparecer se você obtiver o efeito ao derrotar [Name:PokemonName Idx="2" ].)
+Map_Notify_Desc_25957_001	Atacando [Name:PokemonName Idx="1" ]!
+Map_Notify_Desc_25958_001	Atacando [Name:PokemonName Idx="1" ]!
+Map_Notify_Desc_25959_001	Vamos derrotar [Name:PokemonName Idx="1" ] juntos!
+Map_Notify_Desc_25960_001	Vamos derrotar [Name:PokemonName Idx="1" ] juntos!
+Map_Notify_Title_25962_001	A equipe oponente recebeu recuperação contínua de PS e aumento na velocidade de marcação de gols!\nSua equipe perdeu a recuperação de PS e o efeito de escudo recebido nas áreas de gol!
+Map_Notify_Title_25961_001	Sua equipe recebeu recuperação contínua de PS e aumento na velocidade de marcação de gols!\nA equipe oponente perdeu a recuperação de PS e o efeito de escudo recebido nas áreas de gol!
+Map_Notify_Title_25965_001	A equipe da esquerda recebeu recuperação contínua de PS e aumento na velocidade de marcação de gols!\nA equipe da direita perdeu a recuperação de PS e o efeito de escudo recebido nas áreas de gol!
+Map_Notify_Title_25966_001	A equipe da direita recebeu recuperação contínua de PS e aumento na velocidade de marcação de gols!\nA equipe da esquerda perdeu a recuperação de PS e o efeito de escudo recebido nas áreas de gol!
+OpsEvents_Event_Name_25967_001	Desafio da Torcida
+OpsEvents_Event_Desc_25968_001	Usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para fazer uma supertorcida?\n\nVocê pode fazer uma supertorcida para ajudar [Name:PokemonName Idx="1" ] a alcançar 10.000 metros de altitude e obter sua Licença Unite!\n\n(A quantidade de Gemas Aeos necessárias será reduzida de acordo com a altitude restante.)
+OpsEvents_Event_Desc_25969_001	Você pode torcer por [Name:PokemonName Idx="1" ] no Desafio de 10.000 Metros!\n1. Durante o evento, você pode iniciar uma sessão todos os dias e concluir missões para participar do Desafio da Torcida.\nO Desafio da Torcida pode aumentar a altitude de [Name:PokemonName Idx="1" ] em {0}, {1}, {2} ou {3} metros. Todos os valores têm chances iguais de {4}%.\n\n2. Há diversos tipos de missões: diárias, semanais e especiais.\nAs missões diárias são renovadas todos os dias, à 0h UTC. Você pode usar 5 gemas Aeos para concluí-las instantaneamente.\nAs missões semanais são redefinidas toda segunda-feira, à 0h UTC.  Você pode usar 10 gemas Aeos para concluí-las instantaneamente.\nAs missões especiais podem ser aceitas a qualquer momento durante o evento. Você pode usar 5 gemas Aeos para concluí-las instantaneamente.\n\n3. Você pode obter recompensas ao atingir determinadas altitudes! Assim que alcançar 10.000 metros, você poderá obter a Licença Unite de [Name:PokemonName Idx="2" ]!
+Pkm_Skill_Desc_25070_001	Avança na direção designada, causando dano aos Pokémon oponentes e recuperando seus PS.\nQuanto mais vezes tiver causado dano recentemente a Pokémon oponentes, mais PS serão recuperados.\nSe tiver causado dano cinco ou mais vezes, este movimento causará dano duplo aos Pokémon oponentes. Em seguida, a contagem será reiniciada.
+OpsEvents_Event_Title_25972_001	Desafio do Chefão
+OpsEvents_Event_Title_25973_001	Torneio no Jogo
+OpsEvents_Event_Title_25974_001	Marcha Maluca
+OpsEvents_Event_Title_25975_001	Batalha Explosiva! Confronto Dracônico
+OpsEvents_Event_Title_25976_001	Torneio
+OpsEvents_Event_Title_25977_001	Recomendado!
+OpsEvents_Event_Name_25980_001	Loja Especial de Fim de Ano
+System_Help_Desc_25260_002	Mapa de Batalha: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServidor: AS09\nTamanho da equipe: os Treinadores podem participar sozinhos ou em equipes de dois, três ou cinco jogadores.\nInformações adicionais:\n- Seleção preliminar;\n- Itens de segurar afixados no grau 40;\n- Licenças Unite de teste para todos os Pokémon disponíveis;\n- Sem emblemas de Pokémon +
+System_Help_Desc_25261_002	Mapa de Batalha: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServidor: AS12\nTamanho da equipe: os Treinadores podem participar sozinhos ou em equipes de dois, três ou cinco jogadores.\nInformações adicionais:\n- Seleção preliminar;\n- Itens de segurar afixados no grau 40;\n- Licenças Unite de teste para todos os Pokémon disponíveis;\n- Sem emblemas de Pokémon +
+System_Help_Desc_25262_002	Mapa de Batalha: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServidor: SA04\nTamanho da equipe: os Treinadores podem participar sozinhos ou em equipes de dois, três ou cinco jogadores.\nInformações adicionais:\n- Seleção preliminar;\n- Itens de segurar afixados no grau 40;\n- Licenças Unite de teste para todos os Pokémon disponíveis;\n- Sem emblemas de Pokémon +
+System_Help_Desc_25263_002	Mapa de Batalha: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServidor: NA02\nTamanho da equipe: os Treinadores podem participar sozinhos ou em equipes de dois, três ou cinco jogadores.\nInformações adicionais:\n- Seleção preliminar;\n- Itens de segurar afixados no grau 40;\n- Licenças Unite de teste para todos os Pokémon disponíveis;\n- Sem emblemas de Pokémon +
+System_Help_Desc_25264_002	Mapa de Batalha: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServidor: EU01\nTamanho da equipe: os Treinadores podem participar sozinhos ou em equipes de dois, três ou cinco jogadores.\nInformações adicionais:\n- Seleção preliminar;\n- Itens de segurar afixados no grau 40;\n- Licenças Unite de teste para todos os Pokémon disponíveis;\n- Sem emblemas de Pokémon +
+System_Mode_Tips_25990_001	Já está em uso e não pode ser reutilizado.
+Pkm_Skill_Desc_25993_001	Ataca com uma intensa explosão de fogo. Quando este movimento acerta, o Pokémon oponente fica queimado, e a velocidade de movimento deste Pokémon aumenta por um curto período.\nAo Megaevoluir, sua velocidade de movimento será aumentada ainda mais.
+Pkm_Skill_Desc_25994_001	Dispara fogo intenso e voraz, causando dano gradual aos Pokémon oponentes, enquanto as chamas queimam no chão e reduzem a velocidade de movimento dos Pokémon oponentes por um curto período.\nAo Megaevoluir, a área de efeito deste movimento aumentará.
+Pkm_Skill_Desc_25995_001	Agarra um Pokémon da equipe oponente, ergue-o no ar e o lança no chão.\nMegaevolui após o uso deste Movimento Unite e, por um curto período, pode mover-se livremente sobre os obstáculos.\nQuando estiver Megaevoluído, seus ataques básicos causam mais dano, podem deixar o Pokémon oponente queimando e restauram PS ao causar dano a um Pokémon oponente.
+Trainer_Photo_Name_24824_002	Moldura (Conjunto Conto de Fadas (Gengar))
+Trainer_Photo_Name_24825_002	Plano de Fundo (Conjunto Conto de Fadas (Gengar))
+Pkm_Skill_Desc_23697_002	Ataca na direção do Pokémon designado da equipe oponente e descarrega a eletricidade armazenada no seu pelo felpudo, causando dano ao Pokémon alvo e aos Pokémon oponentes próximos.\nApós usar este Movimento Unite, o usuário perde toda a eletricidade armazenada no pelo e entra no Modo Lutador por um determinado período.\nO medidor do Movimento Unite carregará apenas quando os ataques básicos e os movimentos do usuário acertarem.\nModo Lutador: os ataques básicos e os efeitos de movimento mudam, e o medidor do Movimento Unite não carrega.
+System_Event_Desc_26002_001	1. Por meio do Passe de Batalha e de vários eventos, é possível obter Pontos de Licença para desbloquear a Licença Unite selecionada em uma fase específica.\n\n2. Após trocar pela Licença Unite selecionada, outras Licenças Unite não escolhidas naquela fase que exigem a mesma quantidade de Pontos de Licença aparecerão.\n\n3. Seleção Especial: nesta fase especial, você pode escolher e desbloquear uma Licença Unite que ainda não possui.\n\n4. Além dos Pontos de Licença universais, que podem ser usados para qualquer Licença Unite, também é possível obter Pontos de Licença exclusivos para Pokémon específicos. Estes pontos podem ser obtidos em eventos e outras fontes e permitem desbloquear Licenças Unite, até mesmo antecipadamente.\n\n5. Se restarem Pontos de Licença exclusivos após obter a Licença Unite daquele Pokémon, eles serão convertidos em Pontos de Licença universais na proporção de 1:5.\n\n6. Quanto mais Pontos de Licença você tiver para a fase que estiver desbloqueando, menos Gemas Aeos serão necessárias para obter a Licença Unite.
+Pkm_Skill_Desc_26015_001	Quando o Pokémon usa um movimento, sua velocidade de movimento aumenta por um curto período.\nToda vez que o Pokémon com esta habilidade nocautear um Pokémon oponente, marcar um gol ou fizer qualquer outra contribuição na batalha, o medidor de esforço aumentará.\nQuando o medidor de esforço estiver cheio, o Pokémon evoluirá para Gyarados.
+Pkm_Skill_Desc_25123_001	O usuário exala um sopro poderoso, causando dano aos Pokémon oponentes e os deixando paralisados.\nSe o usuário paralisar um Pokémon oponente com este movimento, os ataques básicos do usuário se tornarão potenciados por um curto período, causando mais dano.\nQuando o usuário Megaevoluir, seus ataques básicos perseguirão Pokémon oponentes distantes, mas o usuário não poderá realizar outras ações por um curto período.
+Pkm_Skill_Desc_25124_001	O usuário dispara três vezes seguidas com velocidade espantosa, causando dano aos Pokémon oponentes que acertar.\nO usuário pode mudar de direção entre os ataques.\nSe o segundo ataque acertar um Pokémon oponente, o usuário receberá um escudo. Se o terceiro ataque acertar um Pokémon oponente, ele será lançado para longe.\nQuando o usuário Megaevoluir, a recarga deste movimento será reduzida toda vez que acertar. Além disso, os efeitos dos ataques são recebidos mesmo quando eles não acertarem.
+System_Mode_Tips_26030_001	O número de Pontos de Ranque obtido será reduzido devido a {0}.
+OpsEvents_Event_Title_26031_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Doce
+OpsEvents_Event_Title_26032_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Doce está disponível! Você pode ganhar prêmios fabulosos!
+OpsEvents_Event_Title_26033_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Neo-Street
+OpsEvents_Event_Title_26034_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Neo-Street está disponível! Você pode ganhar prêmios fabulosos!
+Pkm_Skill_Effect_26035_001	Efeito padrão\n[Name:PokemonName Idx="1" ]: Estilo Neo-Street - Movimento {0}
+Pkm_Skill_Effect_26037_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Neo-Street - Movimento {0}
+Pkm_Skill_Effect_26038_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Evento Neo-Street - Movimento {0}
+Pkm_Skill_Effect_26040_001	Efeito padrão\n[Name:PokemonName Idx="1" ]: Estilo Sagrado - Movimento {0}
+Pkm_Skill_Effect_26041_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Sagrado - Movimento {0}
+Pkm_Skill_Effect_26042_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Sagrado - Movimento {0}
+Trainer_AvatarFrame_Name_26043_001	Moldura do Ranque Lendário (Temporada 32)
+Pkm_Avatar_Name_26044_001	[Name:PokemonName Idx="1" ]: Estilo Campeão (ouro)
+Pkm_Avatar_Title_26045_001	Estilo Campeão (ouro)
+Pkm_Avatar_Desc_26046_001	Incluso com [Name:PokemonName Idx="1" ]: Estilo Campeão (ouro)
+Trainer_Suit_Name_26047_001	Conjunto Vestido de Festa
+Trainer_Suit_Name_26048_001	Conjunto Vestido de Festa: lentes de contato coloridas
+Trainer_Suit_Name_26049_001	Conjunto Vestido de Festa: partes superior e inferior
+Pkm_Avatar_Name_26050_001	[Name:PokemonName Idx="1" ]: Estilo Aurora (purpurina)
+Pkm_Avatar_Title_26051_001	Estilo Aurora (purpurina)
+Pkm_Avatar_Desc_26052_001	Incluso com [Name:PokemonName Idx="1" ]: Estilo Aurora (purpurina)
+Pkm_Skill_Effect_26056_001	Pacote de Aprimoramento de Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Andarilho - Movimento {0}
+Pkm_Skill_Effect_26057_001	Efeito padrão\n[Name:PokemonName Idx="1" ]: Estilo Conto de Fadas - Movimento {0}
+Pkm_Skill_Effect_26058_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Conto de Fadas - Movimento {0}
+Pkm_Skill_Effect_26059_001	Pacote de Aprimoramento de Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Conto de Fadas - Movimento {0}
+Pkm_Skill_Effect_26060_001	Pacote de Aprimoramento de Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Festas - Movimento {0}
+OpsEvents_Banner_Title_26076_001	Chegaram as Jornadas de Licenças!\nPasse de Batalha Especial Comemorativo
+System_Rank_Season_Reward_Help_Desc_10039_002	1. Após cada batalha, os Pokémon ganham Pontos de Batalha, chamados de Pontos de Pokémon, contabilizados independentemente da temporada de Partidas Ranqueadas.\n\n2. Os Pontos de Treinador são calculados com base nos Pontos de Pokémon.\nQuando quiser saber quantos pontos mais serão necessários para seu Treinador subir de nível, você pode conferir o total de pontos do seu Treinador. Quanto mais Pontos de Treinador você coletar, maior será o nível do seu Treinador.\n\n3. Há recompensas baseadas no nível do Treinador. Essas recompensas não são redefinidas após cada temporada.
+System_Notify_Tips_26093_001	As compras de conteúdo virtual são fornecidas como licença e estão sujeitas aos nossos Termos.
+OpsEvents_Event_Title_26089_001	Notificação importante: uma nova forma de obter Licenças Unite de Pokémon e descontinuação das Moedas Aeos
+OpsEvents_Event_Title_26090_001	Uma nova forma de obter Licenças Unite e a descontinuação das Moedas Aeos
+OpsEvents_Event_Title_26091_001	Obtendo Licenças Unite e descontinuação das Moedas Aeos
+OpsEvents_Event_Title_26092_001	Notificação importante
+System_Mode_Content_26094_001	N°{0} em nocautes
+System_Mode_Content_26095_001	N°{0} em dano causado
+System_Mode_Content_26096_001	N°{0} em PS recuperado
+System_Mode_Content_26097_001	N°{0} em nocautes de Pokémon selvagens
+System_Mode_Content_26098_001	N°{0} em gols defendidos
+System_Mode_Content_26099_001	N°{0} em saltos
+System_Mode_Content_26100_001	N°{0} em sobrevivência
+System_Mode_Content_26101_Common_001	[Name:PokemonName Idx="1" ] derrotado
+System_Mode_Content_26207_001	N°{0} em oponentes envenenados
+System_Mode_Content_26208_001	N°{0} em oponentes congelados
+System_Mode_Content_26209_001	N°{0} em oponentes queimados
+System_Achievements_Desc_25090_001	Em uma única batalha, surrupie itens de batalha com Pegar {0} ou mais vezes ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
+OpsEvents_Event_Desc_26257_001	Trocar {0} [Grm:Qty S="Moeda" P="Moedas" ] Aeos por {1}? 
+OpsEvents_Event_Desc_26258_001	Moedas Aeos insuficientes. Não é possível trocar.
+OpsEvents_Event_Desc_26260_001	Troca de Moedas Aeos
+System_Event_Title_26210_001	Você já possui todas as Licenças Unite que podem ser obtidas por meio da Jornada de Licença. Fique de olho em mais Licenças Unite chegando no futuro!
+OpsEvents_Title_Name_26263_001	Caixa da Sorte Diária
+OpsEvents_Title_Name_26264_001	Você pode receber as seguintes recompensas com uma probabilidade fixa:\n{0} × {1}: {2}%\n{3} × {4}: {5}%\n{6} × {7}: {8}%\n{9} × {10}: {11}%\n{12} × {13}: {14}%\n{15} × {16}: {17}%\n{18} × {19}: {20}%\n{21} × {22}: {23}%
+Tutorial_NPCDialog_18813_002	Continue participando de Batalhas Unite e alcance o <color=red>nível 4 de Treinador</color> para resgatar o item de batalha <color=red>Poção</color>! Continue assim!
+OpsEvents_Event_Desc_24028_002	Começou o evento Picolé da Sorte!\nConclua missões específicas durante o evento para obter uma certa quantidade de Picolés da Sorte. Você pode comer os Picolés da Sorte para receber recompensas aleatórias. Recompensas adicionais estarão disponíveis com base na quantidade de recompensas já recebidas. \n(Os Picolés da Sorte não serão perdidos após o evento terminar e poderão ser usados no evento seguinte.)\n\nTaxas de oferta das recompensas:\n{0} × {1}: {2}%\nCupom Aeos × {3}: {4}%\nMelhorador de Item × {5}: {6}%\nCupom Aeos × {7}: {8}%\nMelhorador de Item × {9}: {10}%\nCupom Aeos × {11}: {12}%\nCaixa de Emblema Prata × {13}: {14}%
+Pkm_Skill_Effect_24861_002	Efeito de Movimento\nExclusivo de [Name:PokemonName Idx="1" ]: Estilo Festas - Movimento {0}
+Pkm_Skill_Effect_24998_002	Efeito de Movimento\nExclusivo de [Name:PokemonName Idx="1" ]: Estilo Teatral - Movimento {0}
+Pkm_Skill_Desc_23626_002	Lança continuamente uma quantidade enorme de água pressurizada na direção designada, causando dano aos Pokémon oponentes que acertar, aplicando um efeito de lentidão, e os empurrando para longe.\nO movimento termina liberando uma explosão potente de água, causando dano aos Pokémon oponentes que acertar e os empurrando novamente.
+System_Mode_Content_26504_001	Bônus 
+Trainer_Item_Desc_26539_001	Se o Pokémon não sofrer dano de Ataque Especial por 15 segundos, receberá um escudo que anula o dano de Ataque Especial igual a {1@SkillEffect1Para5%} dos PS máx. dele.
+Trainer_Item_Desc_26540_001	Se o Pokémon não sofrer dano de Ataque Especial por 15 segundos, receberá um escudo que anula o dano de Ataque Especial.
+OpsEvents_Event_Desc_26588_001	Você pode obter as seguintes recompensas:\nPonto de Licença ×1: 26.79%\nPonto de Licença ×2: 15%\nPonto de Licença ×5: 7%\nPonto de Licença ×10: 1.2%\nLicença Unite ×1: 0.01%\nMelhorador de item ×2: 25%\nMelhorador de item ×5: 15%\nCupom Aeos ×10: 10%\nSomente aparecerão Licenças Unite de Pokémon que estavam disponíveis antes do dia 05/09/2025. Todas terão chances iguais de aparecer.
+System_Coin_Limit_Tips_11753_002	Esse amigo já recebeu o número máximo de presentes hoje.
+System_Friends_SendCoins_Tips_9226_002	Você já deu presentes para esse amigo hoje.
+OpsEvents_Event_Decs_21530_003	Para obter as Moedas Especiais do Bônus de Gemas Aeos ao longo de 3 dias, você pode comprar qualquer quantidade de Gemas Aeos uma vez (restrito às Gemas Aeos compradas no menu Comprar Gemas Aeos dentro do jogo). É possível trocar as Moedas Especiais do Bônus de Gemas Aeos por recompensas na Troca de Moedas Especiais do Bônus de Gemas Aeos.\nCaso você receba uma Licença Unite que já possui na Troca de Moedas Especiais do Bônus de Gemas Aeos, ela será convertida em 1.000 Cupons Aeos.
+System_Mode_Tips_26653_001	Cartão de Proteção de Ranque ativo
+System_Rule_Tips_26391_001	Sua equipe é a primeira a escolher!
+System_Rule_Tips_26392_001	Sua equipe é a segunda a escolher!
+System_Rule_Tips_26646_001	Primeira escolha
+System_Rule_Tips_26647_001	Segunda escolha
+System_Mode_Tips_26648_001	Não é possível usar um Cartão de Proteção de Pontos de Ranque, pois o número de Pontos de Ranque necessários para iniciar a próxima partida é 0.
+System_Spray_Desc_19536_003	Você pode adicionar um efeito a um Holowear por {0} [Grm:Qty S="dia" P="dias" ].\nParticipar de uma batalha com um Holowear que tenha um spray de efeito para Holowear aplicado aumenta a quantidade de Pontos de Batalha, energia e Pontos de Ranque recebidos ao final de uma batalha.\nCada spray pode adicionar um efeito a apenas um Holowear.
+System_Rank_Rewards_Desc_9605_002	Recompensa de {0} pontos do Ranque Mestre

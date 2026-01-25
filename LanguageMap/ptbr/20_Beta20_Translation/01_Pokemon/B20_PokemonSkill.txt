@@ -19,7 +19,7 @@ Pkm_Skill_Desc_23861_001	Melhoria: aumenta a duração em que os Pokémon oponen
 Pkm_Skill_Name_23696_001	Movimento Unite: Eletropatada
 Pkm_Skill_Desc_23698_001	Efeito Punho de Ferro: a velocidade do ataque básico aumenta no Modo Lutador.
 Pkm_BattlePass_Name_23619_001	Poder Solar
-Pkm_UniteLicense_Desc_23621_001	Causa mais dano quando o Pokémon usar um movimento, mas perde um pouco de PS.\nO efeito desta Habilidade não é ativado quando o Pokémon estiver na grama alta.\nQuando o Pokémon causar dano com um ataque básico a Pokémon oponentes que tenham sido queimados pelos movimentos dele, recupera PS.
+Pkm_UniteLicense_Desc_23621_001	Causa mais dano quando o Pokémon usar um movimento, mas perde um pouco de PS.\nO efeito desta Habilidade não é ativado quando o Pokémon estiver na grama alta.\nAo causar dano com um ataque básico a Pokémon oponentes que tenham sido queimados por seus movimentos, o usuário recupera PS.
 Pkm_BattlePass_Name_23622_001	Garras Firmes
 Pkm_BattlePass_Desc_23629_001	O usuário agarra um Pokémon da equipe oponente e o lança no chão.\nMegaevolui após usar este Movimento Unite
 Pkm_Skill_Name_23589_001	Justificado
@@ -73,7 +73,7 @@ Pkm_Skill_Desc_23712_001	Desliza em alta velocidade na direção designada e for
 Pkm_Skill_Name_23613_001	Presságio
 Pkm_Skill_Desc_23612_001	Recupera os PS do Pokémon e anula o dano causado pelos Pokémon da equipe oponente.\nEsta Habilidade entra em recarga após ser ativada.
 Pkm_Skill_Name_23614_001	Absorção Aquática
-Pkm_Skill_Desc_23615_001	Concede escudo de água após determinado intervalo de tempo.\nSe o Pokémon sofrer dano enquanto o escudo de água estiver ativo, o escudo anula o dano e recupera os PS do Pokémon.\nEsta Habilidade entra em recarga após ser ativada.\nAcertar um Pokémon da equipe oponente com um movimento ou ataque potenciado reduz a recarga dessa Habilidade.
+Pkm_Skill_Desc_23615_001	Concede um escudo de água após determinado intervalo de tempo.\nSe o Pokémon sofrer dano enquanto o escudo de água estiver ativo, o escudo anula o dano e recupera os PS do Pokémon.\nEsta Habilidade entra em recarga após ser ativada.\nAcertar um Pokémon da equipe oponente com um movimento ou ataque potenciado reduz a recarga dessa Habilidade.
 Pkm_Skill_Desc_23867_001	Torna-se um ataque potenciado a cada terceiro ataque, causando mais dano.
 Pkm_Skill_Desc_23616_001	Torna-se um ataque potenciado a cada terceiro ataque, causando mais dano.
 Pkm_Skill_Name_23617_001	Ataque Veloz
@@ -81,7 +81,7 @@ Pkm_Skill_Desc_23618_001	Lança raios em forma de estrela na direção designada
 Pkm_Skill_Name_23620_001	Investida
 Pkm_Skill_Desc_23623_001	Avança na direção designada, causando dano aos Pokémon oponentes que acertar e os empurrando.
 Pkm_Skill_Name_23624_001	Jato d'Água
-Pkm_Skill_Desc_23626_001	Lança continuamente uma quantidade enorme de água pressurizada na direção designada, causando dano aos Pokémon oponentes que acertar e os empurrando.\nO movimento termina liberando uma explosão potente de água, causando dano aos Pokémon oponentes que acertar e os empurrando.
+Pkm_Skill_Desc_23626_001	Lança continuamente uma quantidade enorme de água pressurizada na direção designada, causando dano aos Pokémon oponentes que acertar e os repelindo.\nO movimento termina liberando uma explosão potente de água, causando dano aos Pokémon oponentes que acertar e os empurrando.
 Pkm_Skill_Name_23862_001	Jato d'Água+
 Pkm_Skill_Desc_23641_001	Melhoria: reduz a recarga deste movimento.
 Pkm_Skill_Name_23628_001	Aqua Arco

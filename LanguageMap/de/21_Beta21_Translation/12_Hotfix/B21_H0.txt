@@ -1,0 +1,253 @@
+System_Level_Name_25433_001	Legende
+System_Item_Name_25446_001	Team-Hintergrund (Feuerwerk)
+Battle_Mode_Tips_25626_001	Zu viele Eingaben. Bitte warte und versuche es dann erneut.
+Pkm_Skill_Desc_22526_002	Der Anwender feuert Psycho-Kräfte in die ausgewählte Richtung ab, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird.\nDiese Attacke kann erneut eingesetzt werden, um Psycho-Kräfte direkt auf ein ausgewähltes gegnerisches Pokémon abzufeuern und dieses handlungsunfähig zu machen. Handelt es sich dabei um ein anderes Pokémon als das zuvor getroffene, so werden die beiden Pokémon aufeinander zugezogen. Falls sie dabei zusammenstoßen, werden beide Pokémon handlungsunfähig.
+Pkm_Skill_Desc_25043_002	Verbesserung: Der durch diese Attacke verursachte Schaden wird erhöht.
+System_Mode_Content_25652_001	{0} Rang[Grm:Qty S="punkt" P="punkte" ] verwendet.
+System_Mode_Content_25653_001	Legende
+System_Mode_Content_25654_001	Items
+System_Mode_Content_25655_001	Nutzen
+System_Mode_Content_25656_001	Aktiv
+System_Mode_Content_25657_001	Noch {0} Rang[Grm:Qty S="punkt" P="punkte" ] bis zum nächsten Rang.
+System_Mode_Content_25658_001	Schaden-\nWegstecker: Nr. {0}
+System_Mode_Content_25659_001	Schaden-Austeiler: Nr. {0}
+System_Mode_Content_25660_001	Punktemacher: Nr. {0}
+System_Mode_Content_25661_001	K.O.-Assistent: Nr. {0}
+System_Mode_Content_25662_001	Beerenverzehrer: Nr. {0}
+System_Mode_Content_25663_001	Volltreffer-Ass: Nr. {0}
+System_Mode_Content_25664_001	Schlaf-Experte: Nr. {0}
+System_Mode_Content_25665_001	Paralyse-Experte: Nr. {0}
+System_Item_Title_25666_001	Legenden-Rang-Icon-Rahmen (Saison {0})
+System_Item_Title_25667_001	Kann durch das Erreichen des Legenden-Rangs in Rangkämpfen erhalten werden
+HelpSystem_TextContent_24_007	Karte: Theia-Himmelsruinen und Remota-Stadion (5 gegen 5)\nDauer: 10 Minuten\n\nRangkämpfe folgen einem Saisonsystem, bei dem individuelle Spieler um den höchsten Rang kämpfen. Während einer Saison können sie abhängig von ihrem erreichten Rang Belohnungen erhalten.\n\nTeam-Zusammenstellung:\nSpieler können allein oder in einer Gruppe aus zwei, drei oder fünf Spielern an Rangkämpfen teilnehmen.\nBei der Teilnahme an Rangkämpfen im Team gilt es zu beachten, dass der Rangunterschied zwischen Team-Mitgliedern in Gruppen aus zwei oder drei Spielern maximal einen Rang und in Gruppen aus fünf Spielern maximal zwei Ränge betragen darf.\n\nRangaufstiege:\nSpieler erhalten Rangpunkte, die auf den Ergebnissen der ausgetragenen Rangkämpfe basieren. Ränge werden in Klassen untergliedert und der Fortschritt eines Spielers innerhalb einer Klasse wird auf der Rangpunkt-Leiste angezeigt.\nIst die Leiste vollständig gefüllt, steigt der Spieler in der Klasse seines Rangs auf. Fällt die Leiste unter den Nullwert, steigt der Spieler hingegen in der Klasse seines Rangs ab.\nBefindet sich ein Spieler beim Füllen der Leiste bereits in der höchsten Klasse eines Rangs, steigt er im Rang selbst auf und wird daraufhin der niedrigsten Klasse seines neuen Rangs zugeteilt.\n\nEinsatz von Rangpunkten:\nZu Beginn jedes Rangkampfs wird eine bestimmte Menge an Rangpunkten verbraucht. Die Anzahl der erforderlichen Punkte variiert je nach Rang.\nVerwendet ein Spieler eine Rangpunkt-Schutz-Karte, kann dieser am nächsten Rangkampf teilnehmen, ohne Rangpunkte einzusetzen.\nBei Spielern, welche in „Super: Klasse 5“, „Hyper: Klasse 5“, „Elite: Klasse 5“, „Ultra: Klasse 5“ und „Meister: Klasse 5“ nicht genug Rangpunkte besitzen, um einen Rangkampf zu beginnen, werden stattdessen alle verfügbaren Rangpunkte verbraucht.\n\nErhalt von Rangpunkten:\nSpieler erhalten Rangpunkte basierend auf den Ergebnissen ihrer absolvierten Rangkämpfe. Die Anzahl der erhaltenen Punkte variiert je nach Rang.\nSpieler können zudem Boni wie etwa zusätzliche Rangpunkte erhalten, die auf ihrer Aktivität im Kampf basieren.\nWird im Team eines Spielers Untätigkeit im Kampf festgestellt, werden dem Spieler einige oder alle verbrauchten Rangpunkte gutgeschrieben.\n\nUntätigkeit:\nWird Untätigkeit im Kampf festgestellt, ändert sich die Anzahl der Rangpunkte, die der Spieler erhält.
+Battle_Rank_Help_Desc_7560_001	Insgesamt gibt es {0} Ränge, die erreicht werden können, vom Anfänger-Rang bis hin zum Legenden-Rang. Spieler können im Rang aufsteigen, indem sie durch die Teilnahme an Rangkämpfen Rangpunkte verdienen, jedoch ist zu beachten, dass sie beim Verlust einer bestimmten Anzahl an Rangpunkten auch im Rang absteigen können.
+Battle_Rank_Help_Desc_7564_001	Spieler erhalten Rangpunkte, die auf den Ergebnissen der ausgetragenen Rangkämpfe basieren. Ränge werden in Klassen untergliedert und der Fortschritt eines Spielers innerhalb einer Klasse wird auf der Rangpunkt-Leiste angezeigt. Ist die Leiste vollständig gefüllt, steigt der Spieler in der Klasse seines Rangs auf. Fällt die Leiste unter den Nullwert, steigt der Spieler hingegen in der Klasse seines Rangs ab.\nBefindet sich ein Spieler beim Füllen der Leiste bereits in der höchsten Klasse eines Rangs, steigt er im Rang selbst auf und wird daraufhin der niedrigsten Klasse seines neuen Rangs zugeteilt.
+System_Report_Email_Content_11736_002	In einem Kampf am {0} wurde mindestens eines deiner über die Spielersuche gefundenen Team-Mitglieder als untätig bestätigt.\nWir arbeiten daran, derartiges Verhalten fortan strenger zu kontrollieren.\nAußerdem haben wir zum Ausgleich deine Rangpunkte um {1} erhöht.\nWir hoffen, dass dir Pokémon[Grm:nbsp ]UNITE weiterhin viel Spaß macht.
+System_Mode_Content_25672_001	{0} verwendet.
+System_Item_Title_25673_001	Rangpunkt-Schutz-Karte (Saison {0})
+System_Mode_Content_25676_001	Sieg 
+System_Mode_Content_25677_001	Niederlage 
+System_Mode_Content_25679_001	Im Besitz: {0}
+System_Mode_Content_25651_001	Verwendet: 
+System_Event_Title_25684_001	Lizenz-Abenteuer
+System_Event_Title_25685_001	Wähle 1 von {0}
+System_Event_Title_25687_001	Erhalten
+System_Event_Desc_25688_001	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] zum sofortigen Erhalt der Unite-Lizenz verwenden? (Je mehr Lizenz-Punkte du hast, desto weniger Aeos-Juwelen werden benötigt.)
+System_Event_Desc_25689_001	Du kannst in dieser Phase 1 von {0} auswählen. Nachdem du die Unite-Lizenz für {1} im Tausch erhalten hast, werden Unite-Lizenzen angezeigt, die bisher noch nicht ausgewählt wurden und die die gleiche Anzahl an Lizenz-Punkten zum Freischalten erfordern.
+System_Event_Desc_25690_001	Hier erscheinen Pokémon,\ndie in vorherigen {0}-Pkt.-\nPhasen nicht gewählt wurden.
+System_Event_Desc_25691_001	In dieser Phase kannst du eine Unite-Lizenz wählen, die du noch nicht hast, und versuchen, sie freizuschalten.
+System_Event_Desc_25692_001	Erhalten
+System_Event_Title_25693_001	Noch nicht ausgewählt
+System_Event_Title_25300_001	Beim Freischalten einer Unite-Lizenz werden exklusive Lizenz-Punkte, die nur für das relevante Pokémon eingesetzt werden können, zuerst verbraucht.
+System_Event_Tips_25695_001	Unite-Lizenz für {0} als Freischaltziel festlegen? Diese Wahl kann später nicht rückgängig gemacht werden.
+System_Rule_Desc_25709_001	Du kannst entweder <color=#ff7c00>Rangpunkte</color> oder <color=#ff7c00>Rangpunkt-Schutz-Karten</color> einsetzen, um an Rangkämpfen teilzunehmen.\nNach Ende des Kampfes werden deine <color=#ff7c00>Rangpunkte</color> aktualisiert und du kannst im Rang aufsteigen. Gib also dein Bestes und nimm die Spitzenränge ins Visier!
+Tutorial_NPCDialog_20010_1_002	Willkommen bei den <color=#ff7c00>Rangkämpfen</color>! Anhand dieser Kämpfe entscheidet sich <color=#ff7c00>der Rang eines Trainers</color>. Ich bin schon gespannt, zu sehen, wie du dich schlägst!
+Pkm_Skill_Desc_25052_001	Greift das Pokémon mit dieser Fähigkeit ein Pokémon des gegnerischen Teams an, stiehlt es dessen Kampf-Item.\nBeim Besiegen eines wilden Pokémon wird ein zufälliges Kampf-Item stibitzt.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.\nDas Bewegungstempo des Pokémon wird erhöht, während es sich auf Aeos-Energie oder Münzen zubewegt.\nSammelt das Pokémon Münzen auf, wird sein Bewegungstempo für kurze Zeit ebenfalls erhöht.
+Pkm_Skill_Desc_25061_001	Der Anwender macht einen Satz in Richtung des ausgewählten gegnerischen Pokémon, kratzt es mit seinen Krallen und fügt ihm damit Schaden zu. Zudem wird es handlungsunfähig.\nWenn die Attacke trifft, wird dem Anwender ein Schild gewährt und er kann sich flink in die ausgewählte Richtung bewegen.\nDer nächste Standardangriff des Anwenders wird zu einem verstärkten Angriff.
+Pkm_Skill_Desc_25079_001	Der Anwender beschießt das ausgewählte Pokémon des gegnerischen Teams mit Münzen, wodurch diesem Schaden zugefügt wird. Schreiten andere Pokémon des gegnerischen Teams in die Flugbahn dieser Geschosse, werden sie stattdessen von den Münzen getroffen.\nWährend des Beschusses fallen regelmäßig Münzen in der Nähe von getroffenen Pokémon des gegnerischen Teams zu Boden.
+Pkm_Skill_Desc_25078_001	Der Anwender wirft eine Münze in die ausgewählte Richtung, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird.\nZudem fallen in der Nähe getroffener gegnerischer Pokémon Münzen zu Boden.\nDiese Attacke verfügt über {0} [Grm:Qty S="Aufladung" P="Aufladungen" ].\nDas Aufsammeln von Münzen verkürzt die Zeit, bis eine weitere Aufladung verfügbar wird.
+System_Button_Name_25611_001	Erneut zusammen kämpfen
+Battle_Notify_Tips_25621_001	Du kannst den Sprach-Chat nutzen, um Team-Mitglieder anzufeuern!
+Battle_Notify_Tips_25617_001	Hervorragende Teamarbeit im letzten Kampf!
+Battle_Notify_Tips_25618_001	Ich hatte trotz Niederlage eine Menge Spaß. Danke!
+Battle_Notify_Tips_25619_001	Vielen Dank allerseits. Ein verdienter Sieg!
+Battle_Notify_Tips_25620_001	Mögen wir bald wieder im selben Team spielen. Ich hab dir eine Freundschaftsanfrage gesandt!
+Battle_Notify_Tips_25743_001	Gut gespielt! Da kann ich mir noch einiges abgucken.
+Battle_Notify_Tips_25744_001	Beeindruckendes Spiel!
+Battle_Notify_Tips_25745_001	Danke für die Unterstützung, du bist der wahre MVP!
+Battle_Notify_Tips_25746_001	Weiter so im nächsten Kampf!
+System_Item_Desc_25766_001	Der nächste Rangkampf wird keine Rangpunkte verbrauchen.
+Pkm_Skill_Desc_25056_001	Der Anwender prescht auf das ausgewählte gegnerische Pokémon zu, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird.
+Pkm_Skill_Desc_25068_001	Der Anwender beharkt das ausgewählte gegnerische Pokémon zweimal mit scharfen Klauen, wodurch diesem Schaden zugefügt und dem Anwender ein Schild gewährt wird.\nDie Anzahl der Klauenhiebe kann sich bis auf maximal fünf erhöhen und basiert darauf, wie oft der Anwender gegnerischen Pokémon kurz zuvor Schaden zugefügt hat.\nWenn diese Attacke trifft, wird dieser Zähler für ausgeteilten Schaden zurückgesetzt.\nWenn die Attacke mit der maximalen Anzahl an Klauenhieben trifft, entfallen die Aufladezeiten von Offenlegung, Finte und Gewissheit.\n
+System_Item_Desc_25675_001	Bei Verwendung wird die Anzahl der Rangpunkte, die zur Teilnahme am nächsten Rangkampf erforderlich sind, auf Null reduziert. (Dieses Item wird auch dann verbraucht, wenn Untätigkeit im Kampf festgestellt wird.)
+Trainer_Item_Name_25804_001	Hauptmenü-Hintergrund (Anmut)
+Trainer_Item_Name_25805_001	Hauptmenü-Hintergrund (Aurora)
+Trainer_Item_Name_25806_001	Hauptmenü-Hintergrund (Winterzauber)
+Trainer_Item_Name_25807_001	Hauptmenü-Hintergrund (Winterzauber 2025)
+Pkm_Skill_Effect_25808_001	Attacken-Spezialeffekt-Paket\nAurora ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_25809_001	Attacken-Spezialeffekt-Paket\nWinterwärme ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_25810_001	Attacken-Effekt\nWinterwärme ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_25811_001	Standardeffekt\nWinterwärme ([Name:PokemonName Idx="1" ]): Attacke {0}
+OpsEvents_Event_Title_25812_001	Winterwärme-Kollektion ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_25813_001	Winterwärme-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_Event_Title_25814_001	Kampfpass Saison 28: Spezialbelohnungen!
+OpsEvents_Event_Title_25815_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt:\nAttacken-Spezialeffekt-Paket\nLordschaft (X) ([Name:PokemonName Idx="1" ]): Attacke 1
+OpsEvents_Event_Title_25816_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt:\nAttacken-Spezialeffekt-Paket\nLordschaft (X) ([Name:PokemonName Idx="1" ]): Attacke 2
+Pkm_Avatar_Name_25817_001	Oase ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Title_25818_001	Oase
+Pkm_Avatar_Desc_25819_001	In der Oasen-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Avatar_Name_25820_001	Ordnungshüter ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Title_25821_001	Ordnungshüter
+Pkm_Avatar_Desc_25822_001	In der Ordnungshüter-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Trainer_Suit_Name_25823_001	Ordnungshüter-Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_25824_001	Farbige Ordnungshüter-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_25825_001	Ordnungshüter-Outfit ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_25841_001	Märchen-Event (Y) ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_25842_001	Wenn du die Holowear „Märchen (X)“ für [Name:PokemonName Idx="1" ] besitzt, kannst du die Holowear „Märchen (Y)“ für [Name:PokemonName Idx="2" ] kostenlos erhalten.
+OpsEvents_Event_Title_25843_001	[Name:PokemonName Idx="1" ]s Holowear\n„Märchen[Grm:nbsp ](Y)“ kostenlos erhältlich!
+OpsEvents_Event_Title_25844_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt: Märchen (X) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_25861_001	Märchen (X) ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Name_25862_001	Märchen (Y) ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Name_25871_001	Du kannst dir das Holowear-Set „Märchen (X)“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Item_Name_25872_001	Du kannst dir das Holowear-Set „Märchen (Y)“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Title_Name_25879_001	Während des Events, welches vom 12.12.2025 um 00:00 Uhr (UTC) bis zum 14.12.2025 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!
+OpsEvents_Title_Name_25880_001	Während des Events, welches vom 12.12.2025 um 00:00 Uhr (UTC) bis zum 14.12.2025 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!\nIm Folgenden findest du die Wahrscheinlichkeitswerte für den Erhalt der jeweiligen Stufen von Schatztruhen:\nSchatztruhe (Stufe 1): {3} %\nSchatztruhe (Stufe 2): {2} %\nSchatztruhe (Stufe 3): {1} %\nSchatztruhe (Stufe 4): {0} %\nDiese Wahrscheinlichkeitswerte gelten ausschließlich für den oben genannten Zeitraum.
+OpsEvents_Title_Name_25885_001	Während des Events, welches vom 18.12.2025 um 00:00 Uhr (UTC) bis zum 21.12.2025 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!
+OpsEvents_Title_Name_25886_001	Während des Events, welches vom 18.12.2025 um 00:00 Uhr (UTC) bis zum 21.12.2025 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!\nIm Folgenden findest du die Wahrscheinlichkeitswerte für den Erhalt der jeweiligen Stufen von Schatztruhen:\nSchatztruhe (Stufe 1): {3} %\nSchatztruhe (Stufe 2): {2} %\nSchatztruhe (Stufe 3): {1} %\nSchatztruhe (Stufe 4): {0} %\nDiese Wahrscheinlichkeitswerte gelten ausschließlich für den oben genannten Zeitraum.
+System_Event_Title_25889_001	Exklusive Lizenz-Punkte
+OpsEvents_Event_Title_25890_001	10 000-Meter-\nHerausforderung\nvon [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25891_001	Feuere [Name:PokemonName Idx="1" ] an
+OpsEvents_Event_Name_25892_001	Extralaut anfeuern
+OpsEvents_Event_Name_25893_001	{0} Meter
+OpsEvents_Event_Name_25894_001	Höhe
+OpsEvents_Event_Name_25895_001	Anfeuer-Herausforderung
+OpsEvents_Event_Desc_25896_001	Feuere [Name:PokemonName Idx="1" ] bei seiner\n10[Grm:nbsp ]000-Meter-Herausforderung an.
+OpsEvents_Event_Tips_25897_001	Drücke wiederholt den Knopf, um [Name:PokemonName Idx="1" ] anzufeuern.
+OpsEvents_Event_Title_25899_001	Angel-Her-\nausforderung
+OpsEvents_Event_Title_25900_001	Du kannst die Unite-Lizenz für [Name:PokemonName Idx="1" ] erhalten!
+OpsEvents_Event_Title_25901_001	[Name:PokemonName Idx="1" ]’ Meisterangler-\nHerausforderung
+OpsEvents_Event_Name_25902_001	1-a-Angel
+OpsEvents_Event_Name_25903_001	Spitzenangel
+OpsEvents_Event_Name_25904_001	Feierliche Münze (Mega-Garados)
+OpsEvents_Event_Desc_25906_001	Tippe auf „Einholen“, sobald der Cursor im gelben Bereich ist!
+OpsEvents_Event_Desc_25907_001	Einholen
+OpsEvents_Event_Desc_25908_001	Glückwunsch! Du hast ein Karpador gefangen!
+OpsEvents_Event_Desc_25909_001	Glückwunsch! Du hast ein Garados gefangen!
+OpsEvents_Event_Desc_25910_001	Möchtest du {0} Aeos-[Grm:Qty S="Juwel" P="Juwelen" ] verwenden, um eine 1-a-Angel auszuleihen? Du kannst bis zu {1} Feierliche [Grm:Qty S="Münze" P="Münzen" Idx="1" ] (Mega-Garados) erhalten.
+OpsEvents_Event_Desc_25911_001	Möchtest du {0} Aeos-[Grm:Qty S="Juwel" P="Juwelen" ] verwenden, um eine Spitzenangel auszuleihen? Du kannst bis zu {1} Feierliche [Grm:Qty S="Münze" P="Münzen" Idx="1" ] (Mega-Garados) erhalten.
+OpsEvents_Event_Desc_25912_001	Du hast mit der 1-a-Angel eine Menge Karpador an Land gezogen!
+OpsEvents_Event_Desc_25913_001	Du hast mit der Spitzenangel eine Menge Karpador an Land gezogen!
+OpsEvents_Event_Desc_25914_001	Du kannst Karpador angeln!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um dich an Angel-Herausforderungen zu versuchen. Durch das Absolvieren von Angel-Herausforderungen kannst du {0}, {1}, {2} oder {3} Feierliche Münzen (Mega-Garados) erhalten. Alle möglichen Mengen an Münzen verfügen über den gleichen Wahrscheinlichkeitswert von {4} %.\n\n2. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst 5 Aeos-Juwelen einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst 10 Aeos-Juwelen einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst 5 Aeos-Juwelen einsetzen, um sie direkt abzuschließen.\n\n3. Du kannst Feierliche Münzen (Mega-Garados) sammeln, um diese im Feierlichen Münztausch (Mega-Garados) gegen die Unite-Lizenz für [Name:PokemonName Idx="1" ] und andere Belohnungen einzutauschen.
+OpsEvents_Event_Title_25898_001	Angelverleih
+OpsEvents_Event_Desc_25905_001	Du kannst im Rahmen von [Name:PokemonName Idx="1" ]’ Meisterangler-Herausforderung die Angel auswerfen.
+OpsEvents_Event_Name_25918_001	Angel-Herausforderung
+OpsEvents_Event_Desc_25919_001	1. Du kannst Angel-Herausforderungen absolvieren, um Feierliche Münzen (Mega-Garados) zu sammeln.\n\n2. Wenn du eine bestimmte Anzahl an Feierlichen Münzen (Mega-Garados) sammelst, kannst du Belohnungen erhalten.
+OpsEvents_Event_Desc_25920_001	Durch das Absolvieren von Angel-Herausforderungen kannst du {0}, {1}, {2} oder {3} Feierliche Münzen (Mega-Garados) erhalten. Alle möglichen Mengen verfügen über den gleichen Wahrscheinlichkeitswert von {4} %.
+OpsEvents_Event_Title_25931_001	Du hast keine Unite-Lizenz für dieses Pokémon. Bitte bringe diese zuerst in deinen Besitz.
+System_Title_Tips_25932_001	Im Shop erhältlich
+System_Title_Tips_25935_001	Dieses Item ist jetzt außerhalb des Shops zum ermäßigten Preis erhältlich. Du kannst das Item zum normalen Preis erhalten, indem du „Erhalten“ wählst, oder dir das erwähnte Angebot ansehen.
+System_Title_Tips_25936_001	Einige Modeartikel sind jetzt außerhalb des Shops zum ermäßigten Preis erhältlich. Du kannst die Modeartikel zum normalen Preis erhalten, indem du „Erhalten“ wählst, oder dir das erwähnte Angebot ansehen.
+System_Title_Tips_25937_001	Dieser Modeartikel ist jetzt außerhalb des Shops zum ermäßigten Preis erhältlich. Du kannst den Modeartikel zum normalen Preis erhalten, indem du „Erhalten“ wählst, oder dir das erwähnte Angebot ansehen.
+System_Title_Tips_25938_001	Diese Holowear ist jetzt außerhalb des Shops zum ermäßigten Preis erhältlich. Du kannst die Holowear zum normalen Preis erhalten, indem du „Erhalten“ wählst, oder dir das erwähnte Angebot ansehen.
+System_Title_Tips_25939_001	Zum Verstärken von getragenen Items benötigst du Item-Verstärker, die du als Belohnung oder im Shop via Tausch erhalten kannst.
+System_Title_Desc_25940_001	Kann im Shop gegen bestimmte Modeartikel eingetauscht werden.
+System_Title_Desc_25941_001	Kann im Shop gegen bestimmte Holowear eingetauscht werden.
+System_Title_Tips_25942_001	Bereits im Besitz
+System_Title_Tips_25943_001	Shop
+System_Title_Tips_25944_001	Jetzt im Angebot mit großem Rabatt!
+System_Title_Tips_25945_001	Dir stehen einsetzbare Coupons zur Verfügung.
+System_Title_Tips_25946_001	-{0} [Grm:Qty S="Juwel" P="Juwelen" ] mit Coupon
+System_Title_Tips_25947_001	{0} verfügbar
+System_Title_Tips_25948_001	Du kannst einen Coupon einsetzen, um eine Ermäßigung von {0} Aeos-[Grm:Qty S="Juwel" P="Juwelen" ] zu erhalten!
+System_Title_Tips_25949_001	{0} (-{1} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="1" ])
+Map_Title_Name_25951_001	Theia-Himmelsruinen (Kyogre)
+Map_Rule_Desc_25952_001	Dein Pokémon kann kontinuierlich KP regenerieren und schneller Treffer erzielen. (Wird das Pokémon mit diesem Effekt von einem Pokémon des gegnerischen Teams besiegt, wird der Effekt auf jenes Pokémon übertragen.)
+Map_Help_Desc_25954_001	Besiegst du [Name:PokemonName Idx="1" ], regeneriert dein Team kontinuierlich KP und kann schneller Treffer erzielen.\nAußerdem werden die von den gegnerischen Punktezonen gewährten KP-Wiederherstellungs- und Schild-Effekte deaktiviert.
+Map_Help_Desc_25955_001	Wird ein Pokémon mit diesem Effekt von einem Pokémon des gegnerischen Teams besiegt, wird der Effekt auf jenes Pokémon übertragen.
+Map_Help_Desc_25956_001	[Name:PokemonName Idx="1" ] wird im zentralen Areal auftauchen.\nBesiegst du es, kann dein Pokémon für kurze Zeit schneller Treffer erzielen.\n(Dieser Effekt verschwindet, falls du den Effekt für das Besiegen von [Name:PokemonName Idx="2" ] erhältst.)
+Map_Notify_Desc_25957_001	Ich greife [Name:PokemonName Idx="1" ] an!
+Map_Notify_Desc_25958_001	Ich greife [Name:PokemonName Idx="1" ] an!
+Map_Notify_Desc_25959_001	Besiegen wir gemeinsam [Name:PokemonName Idx="1" ]!
+Map_Notify_Desc_25960_001	Besiegen wir gemeinsam [Name:PokemonName Idx="1" ]!
+Map_Notify_Title_25962_001	Das gegnerische Team kann schneller Treffer erzielen und kontinuierlich KP wiederherstellen!\nDie von den Punktezonen deines Teams gewährten KP-Wiederherstellungs- und Schild-Effekte wurden deaktiviert.
+Map_Notify_Title_25961_001	Dein Team kann schneller Treffer erzielen und kontinuierlich KP wiederherstellen!\nDie von den gegnerischen Punktezonen gewährten KP-Wiederherstellungs- und Schild-Effekte wurden deaktiviert.
+Map_Notify_Title_25965_001	Das Team zur Linken kann schneller Treffer erzielen und kontinuierlich KP wiederherstellen!\nDie von den Punktezonen des Teams zur Rechten gewährten KP-Wiederherstellungs- und Schild-Effekte wurden deaktiviert.
+Map_Notify_Title_25966_001	Das Team zur Rechten kann schneller Treffer erzielen und kontinuierlich KP wiederherstellen!\nDie von den Punktezonen des Teams zur Linken gewährten KP-Wiederherstellungs- und Schild-Effekte wurden deaktiviert.
+OpsEvents_Event_Name_25967_001	Anfeuer-Her-\nausforderung
+OpsEvents_Event_Desc_25968_001	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] zum extralauten Anfeuern verwenden?\n\nDu kannst [Name:PokemonName Idx="1" ] extralaut anfeuern, um ihm dabei zu helfen, 10 000 Meter in die Höhe zu fliegen, und daraufhin seine Unite-Lizenz zu erhalten.\n\n(Die Anzahl an Aeos-Juwelen, die zum extralauten Anfeuern benötigt werden, werden je nach verbleibender Distanz verringert.)
+OpsEvents_Event_Desc_25969_001	Du kannst [Name:PokemonName Idx="1" ] bei seiner\n10[Grm:nbsp ]000-Meter-Herausforderung anfeuern!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um dich an Anfeuer-Herausforderungen zu versuchen. Durch das Absolvieren von Anfeuer-Herausforderungen kannst du den Höhenflug von Mega-Glurak[Grm:nbsp ]Y um {0}, {1}, {2} oder {3} Meter vorantreiben. Alle möglichen Meterzahlen verfügen über den gleichen Wahrscheinlichkeitswert von {4} %.\n\n2. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst 5 Aeos-Juwelen einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst 10 Aeos-Juwelen einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst 5 Aeos-Juwelen einsetzen, um sie direkt abzuschließen.\n\n3. Durch das Erreichen bestimmter Höhenlagen kannst du Belohnungen erhalten. Sobald 10[Grm:nbsp ]000[Grm:nbsp ]Meter erreicht wurden, kannst du die Unite-Lizenz für [Name:PokemonName Idx="2" ] erhalten!
+Pkm_Skill_Desc_25070_001	Der Anwender macht einen Satz in die ausgewählte Richtung, wodurch gegnerischen Pokémon Schaden zugefügt wird. Zudem regeneriert der Anwender KP.\nJe öfter der Anwender gegnerischen Pokémon kurz zuvor Schaden zugefügt hat, desto höher die Menge an KP, die vom Anwender regeneriert werden.\nPokémon, denen der Anwender kurz zuvor bereits mindestens fünfmal Schaden zugefügt hat, erleiden durch diese Attacke die doppelte Schadensmenge. Der Zähler wird daraufhin zurückgesetzt.
+OpsEvents_Event_Title_25972_001	Alle gegen Einen
+OpsEvents_Event_Title_25973_001	Turnier im Spiel
+OpsEvents_Event_Title_25974_001	Abwehrgerangel
+OpsEvents_Event_Title_25975_001	Karacho-Kampf: Drachentrubel
+OpsEvents_Event_Title_25976_001	Turnier
+OpsEvents_Event_Title_25977_001	Empfohlen!
+OpsEvents_Event_Name_25980_001	Winterzauber-\nSpezialladen
+System_Help_Desc_25260_002	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: AS09\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 40 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25261_002	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: AS12\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 40 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25262_002	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: SA04\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 40 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25263_002	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: NA02\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 40 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Help_Desc_25264_002	Karte: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: EU01\nTeamgröße: Trainer können entweder allein oder in Teams von zwei, drei oder fünf Spielern teilnehmen.\nWeitere Informationen:\n- Veto-Modus\n- Getragene Items auf Level 40 festgelegt\n- Probe-Unite-Lizenzen für alle Pokémon verfügbar\n- Keine Pokémon-Stärkungsmedaillen
+System_Mode_Tips_25990_001	Dies ist bereits im Einsatz und kann nicht erneut verwendet werden.
+Pkm_Skill_Desc_25993_001	Der Anwender stößt eine mächtige Flamme aus. Wenn die Attacke trifft, erleiden gegnerische Pokémon Verbrennungen und das Bewegungstempo des Anwenders wird für kurze Zeit erhöht.\nWenn der Anwender eine Mega-Entwicklung durchgeführt hat, wird das Bewegungstempo noch weiter erhöht.
+Pkm_Skill_Desc_25994_001	Der Anwender greift mit einer gewaltigen Feuersbrunst an, die Flammen auf dem Boden hinterlässt. Diese fügen gegnerischen Pokémon Schaden über Zeit zu und verringern für kurze Zeit ihr Bewegungstempo.\nWenn der Anwender eine Mega-Entwicklung durchgeführt hat, vergrößert sich die Wirkungsfläche dieser Attacke.
+Pkm_Skill_Desc_25995_001	Der Anwender schnappt sich ein gegnerisches Pokémon, fliegt mit ihm in die Lüfte und schleudert es zu Boden.\nNach Einsatz der Unite-Attacke führt der Anwender eine Mega-Entwicklung durch und kann sich für eine bestimmte Zeit über Hindernisse hinwegbewegen.\nWenn der Anwender eine Mega-Entwicklung durchgeführt hat, werden seine Attacken und Standardangriffe verstärkt.\nZudem fügen seine Standardangriffe zusätzlichen Schaden zu, können bei gegnerischen Pokémon Verbrennungen verursachen und erlauben es dem Anwender im Falle eines Treffers, KP zu regenerieren.
+Trainer_Photo_Name_24824_002	Rahmen (Märchen-Set) (Gengar)
+Trainer_Photo_Name_24825_002	Hintergrund (Märchen-Set) (Gengar)
+Pkm_Skill_Desc_23697_002	Der Anwender stürmt auf das ausgewählte Pokémon des gegnerischen Teams zu und entlädt den in seinem flauschigen Fell gespeicherten Strom, wodurch sowohl dem ausgewählten Pokémon als auch gegnerischen Pokémon im Umkreis Schaden zugefügt wird.\nNach Einsatz der Unite-Attacke wird die gesamte Menge an Strom, die im Fell des Anwenders gespeichert wurde, verbraucht und er wechselt für eine bestimmte Zeit in den Kämpfer-Modus.\nDie Unite-Attackenleiste wird nur gefüllt, wenn die Standardangriffe und Attacken des Anwenders treffen.\nKämpfer-Modus: Die Effekte von Standardangriffen und Attacken verändern sich und die Unite-Attackenleiste wird nicht gefüllt.
+System_Event_Desc_26002_001	1. Mithilfe des Kampfpasses und durch die Teilnahme an verschiedenen Events kannst du Lizenz-Punkte erhalten, mit denen du die Unite-Lizenz, die in einer bestimmten Phase des Lizenz-Abenteuers ausgewählt wurde, freischalten kannst.\n\n2. Nachdem du die gewünschte Unite-Lizenz im Tausch erhalten hast, werden Unite-Lizenzen angezeigt, die die gleiche Anzahl an Lizenz-Punkten erfordern und bisher noch nicht ausgewählt wurden.\n\n3. Im Rahmen der Spezialauswahl, einer besonderen Phase des Lizenz-Abenteuers, kannst du eine Unite-Lizenz auswählen und freischalten, die sich noch nicht in deinem Besitz befindet.\n\n4. Neben Standard-Lizenz-Punkten, die für jede beliebige Unite-Lizenz verwendet werden können, kannst du auch exklusive Lizenz-Punkte erhalten, die nur für spezifische Pokémon eingesetzt werden können. Diese können unter anderem in Events gesammelt und daraufhin zum Freischalten von Unite-Lizenzen genutzt werden, selbst im Voraus.\n\n5. Solltest du nach dem Erhalt einer Unite-Lizenz überschüssige exklusive Lizenz-Punkte für das entsprechende Pokémon haben, werden diese in Standard-Lizenz-Punkte umgewandelt. Dies erfolgt in einem Verhältnis von fünf exklusiven Lizenz-Punkten zu einem Standard-Lizenz-Punkt.\n\n6. Je mehr Lizenz-Punkte dir für die freizuschaltende Phase zur Verfügung stehen, desto weniger Aeos-Juwelen werden für den Erhalt der Unite-Lizenz benötigt.
+Pkm_Skill_Desc_26015_001	Setzt das Pokémon eine Attacke ein, wird sein Bewegungstempo für kurze Zeit erhöht.\nJedes Mal, wenn das Pokémon mit dieser Fähigkeit ein gegnerisches Pokémon besiegt, einen Treffer in einer Punktezone erzielt oder sich anderweitig am Kampf beteiligt, füllt sich seine Aufwandsleiste.\nIst die Aufwandsleiste vollständig gefüllt, führt das Pokémon eine Entwicklung zu Garados durch.
+Pkm_Skill_Desc_25123_001	Der Anwender stößt zerstörerisch heißen Atem aus, der getroffenen gegnerischen Pokémon Schaden zufügt und sie zudem paralysiert.\nWird ein gegnerisches Pokémon durch diese Attacke paralysiert, werden die Standardangriffe des Anwenders für kurze Zeit zu verstärkten Angriffen, die zusätzlichen Schaden zufügen.\nWenn der Anwender eine Mega-Entwicklung durchgeführt hat, erwischen seine Standardangriffe gegnerische Pokémon in der Ferne, jedoch kann er für kurze Zeit keine anderen Handlungen ausführen.
+Pkm_Skill_Desc_25124_001	Der Anwender führt drei Angriffe in Folge mit rasender Geschwindigkeit aus, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird.\nDer Anwender kann dabei vor jedem Angriff die Richtung wechseln.\nWenn der zweite Angriff ein gegnerisches Pokémon trifft, wird dem Anwender ein Schild gewährt. Wenn der dritte Angriff ein gegnerisches Pokémon trifft, wird dieses hochgeschleudert.\nWenn der Anwender eine Mega-Entwicklung durchgeführt hat, wird die Aufladezeit dieser Attacke mit jedem erzielten Treffer verkürzt und selbst bei einem Fehlschlag werden die jeweiligen Effekte der ausgeführten Angriffe aktiviert.
+System_Mode_Tips_26030_001	Die Anzahl der Rangpunkte wird aufgrund des folgenden Verstoßes verringert: {0}
+OpsEvents_Event_Title_26031_001	Charme-Kollektion ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26032_001	Charme-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_Event_Title_26033_001	Streetwear-Kollektion ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26034_001	Streetwear-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+Pkm_Skill_Effect_26035_001	Standardeffekt\nStreetwear ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26037_001	Attacken-Effekt\nStreetwear ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26038_001	Attacken-Spezialeffekt-Paket\nStreetwear ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26040_001	Standardeffekt\nErhabenheit ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26041_001	Attacken-Effekt\nErhabenheit ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26042_001	Attacken-Spezialeffekt-Paket\nErhabenheit ([Name:PokemonName Idx="1" ]): Attacke {0}
+Trainer_AvatarFrame_Name_26043_001	Legenden-Rang-Icon-Rahmen (Saison 32)
+Pkm_Avatar_Name_26044_001	Champion (gold) ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Title_26045_001	Champion (gold)
+Pkm_Avatar_Desc_26046_001	In der Champion-Holowear (gold) für [Name:PokemonName Idx="1" ] beinhaltet
+Trainer_Suit_Name_26047_001	Party-Set
+Trainer_Suit_Name_26048_001	Farbige Party-Kontaktlinsen
+Trainer_Suit_Name_26049_001	Party-Outfit
+Pkm_Avatar_Name_26050_001	Aurora (Glitzer) ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Title_26051_001	Aurora (Glitzer)
+Pkm_Avatar_Desc_26052_001	In der Aurora-Holowear (Glitzer) für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Skill_Effect_26056_001	Attacken-Spezialeffekt-Paket\nWanderschaft ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26057_001	Standardeffekt\nMärchen ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26058_001	Attacken-Effekt\nMärchen ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26059_001	Attacken-Spezialeffekt-Paket\nMärchen ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_26060_001	Attacken-Spezialeffekt-Paket\nWinterzauber ([Name:PokemonName Idx="1" ]): Attacke {0}
+OpsEvents_Banner_Title_26076_001	Besonderer Kampfpass zur Feier der neu verfügbaren Lizenz-Abenteuer!
+System_Rank_Season_Reward_Help_Desc_10039_002	1. Nach jedem Kampf verdienen Pokémon Kampfpunkte, die sogenannten Pokémon-Punkte.\nPokémon-Punkte werden unabhängig von der Rangkampf-Saison berechnet.\n\n2. Trainer-Punkte werden basierend auf Pokémon-Punkten berechnet.\nWenn du wissen möchtest, wie viele Punkte noch zum Erhöhen des Trainer-Levels benötigt werden, kannst du deine Gesamten Trainer-Punkte einsehen. Je mehr Trainer-Punkte du sammelst, desto höher steigst du im Level auf.\n\n3. Es gibt Belohnungen, die sich nach dem Trainer-Level richten. Diese Belohnungen werden nicht am Ende jeder Saison zurückgesetzt.
+System_Notify_Tips_26093_001	Käuflich erworbene virtuelle Inhalte werden als Lizenz bereitgestellt und unterliegen unseren Bedingungen.
+OpsEvents_Event_Title_26089_001	Wichtige Benachrichtigung: Neue Methode zum Pokémon-Unite-Lizenz-Erhalt und Einstellung von Aeos-Münzen
+OpsEvents_Event_Title_26090_001	Neue Methode zum Erhalt von Unite-Lizenzen und Einstellung von Aeos-Münzen
+OpsEvents_Event_Title_26091_001	Erhalt von Unite-Lizenzen und Einstellung von Aeos-Münzen
+OpsEvents_Event_Title_26092_001	Wichtige Benachrichtigung
+System_Mode_Content_26094_001	K.O.-Schläger: Nr. {0}
+System_Mode_Content_26095_001	Schaden-Austeiler: Nr. {0}
+System_Mode_Content_26096_001	KP-Auftanker: Nr. {0}
+System_Mode_Content_26097_001	Wilde-Pokémon-\nBezwinger: Nr. {0}
+System_Mode_Content_26098_001	Punktezonen-\nVerteidiger: Nr. {0}
+System_Mode_Content_26099_001	Sprungfeld-Ass: Nr. {0}
+System_Mode_Content_26100_001	K.O.-Vermeider: Nr. {0}
+System_Mode_Content_26101_Common_001	[Name:PokemonName Idx="1" ] wurde besiegt
+System_Mode_Content_26207_001	Vergiftungs-\nExperte: Nr. {0}
+System_Mode_Content_26208_001	Einfrier-Experte: Nr. {0}
+System_Mode_Content_26209_001	Verbrennungs-\nExperte: Nr. {0}
+System_Achievements_Desc_25090_001	Stiehl in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] jeweils mindestens {0}-mal Kampf-Items mithilfe von Mitnahme.
+OpsEvents_Event_Desc_26257_001	{0} [Grm:Qty S="Aeos-Münze" P="Aeos-Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Desc_26258_001	Du besitzt nicht genug Aeos-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Desc_26260_001	Aeos-Münztausch
+System_Event_Title_26210_001	Du besitzt bereits alle Unite-Lizenzen, die durch das Lizenz-Abenteuer erhalten werden können. Du kannst dich auf weitere Unite-Lizenzen freuen, die in Zukunft hinzugefügt werden!
+OpsEvents_Title_Name_26263_001	Tägliche Glücksbox
+OpsEvents_Title_Name_26264_001	Du kannst die folgenden Belohnungen basierend auf einem festgelegten Wahrscheinlichkeitswert erhalten.\n{0} ×{1}: {2} %\n{3} ×{4}: {5} %\n{6} ×{7}: {8} %\n{9} ×{10}: {11} %\n{12} ×{13}: {14} %\n{15} ×{16}: {17} %\n{18} ×{19}: {20} %\n{21} ×{22}: {23} %
+Tutorial_NPCDialog_18813_002	Nimm weiterhin an Unite-Kämpfen teil und erreiche <color=red>Trainer-Level 4</color>, um das Kampf-Item <color=red>Trank</color> zu erhalten! Weiter so!
+OpsEvents_Event_Desc_24028_002	Das Preis-Eis-Event beginnt!\nWährend des Events kannst du vorgegebene Missionen abschließen, um eine bestimmte Anzahl an Preis-Eis zu erhalten. Du kannst Preis-Eis verzehren, um zufällige Belohnungen zu erhalten. Außerdem werden zusätzliche Belohnungen verfügbar sein, die auf der Anzahl der bereits erhaltenen Belohnungen basieren.\n(Die Anzahl der Portionen Preis-Eis wird nach dem Ende des Events nicht zurückgesetzt. Du kannst sie während des nächsten Events weiter nutzen.)\n\nErscheinungsraten von Belohnungen:\n{0} ×{1}: {2} %\nAeos-Ticket ×{3}: {4} %\nItem-Verstärker ×{5}: {6} %\nAeos-Ticket ×{7}: {8} %\nItem-Verstärker ×{9}: {10} %\nAeos-Ticket ×{11}: {12} %\nStärkungsmedaillen-Box (Silber) ×{13}: {14} %
+Pkm_Skill_Effect_24861_002	Attacken-Effekt\nWinterzauber (Nur für [Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_24998_002	Attacken-Effekt\nTheater (Nur für [Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Desc_23626_002	Der Anwender spritzt kontinuierlich eine Menge Wasser mit Hochdruck in die ausgewählte Richtung, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird. Zudem werden sie weggestoßen und es wird ein verlangsamender Effekt auf sie angewandt.\nZum Abschluss entfesselt der Anwender einen besonders kräftigen Wasserschub, der getroffenen gegnerischen Pokémon ebenfalls Schaden zufügt und diese erneut wegstößt.
+System_Mode_Content_26504_001	Bonus 
+Trainer_Item_Desc_26539_001	Gewährt dem Träger einen Schild in Höhe von {1@SkillEffect1Para5%} seiner maximalen KP, der ihn vor Spezial-Angriffs-Schaden schützt, wenn dieser zuvor 15 Sekunden lang keinen Schaden durch einen Spezial-Angriff erleidet.
+Trainer_Item_Desc_26540_001	Gewährt dem Träger einen Schild, der ihn vor Spezial-Angriffs-Schaden schützt, wenn dieser zuvor 15 Sekunden lang keinen Schaden durch einen Spezial-Angriff erleidet.
+OpsEvents_Event_Desc_26588_001	Du kannst die folgenden Belohnungen erhalten.\nLizenz-Punkt ×1: 26,79 %\nLizenz-Punkt ×2: 15 %\nLizenz-Punkt ×5: 7 %\nLizenz-Punkt ×10: 1,2 %\nUnite-Lizenz ×1: 0,01 %\nItem-Verstärker ×2: 25 %\nItem-Verstärker ×5: 15 %\nAeos-Ticket ×10: 10 %\nEs werden nur Unite-Lizenzen für Pokémon erscheinen, die bereits vor dem 05.09.2025 verfügbar waren, und sie werden alle mit der gleichen Wahrscheinlichkeit erscheinen.
+System_Coin_Limit_Tips_11753_002	Dieser Freund hat heute bereits die maximale Anzahl an Geschenken erhalten.
+System_Friends_SendCoins_Tips_9226_002	Du hast diesem Freund heute bereits Geschenke geschickt.
+OpsEvents_Event_Decs_21530_003	Im Menü zum Kauf von Aeos-Juwelen kannst du jede verfügbare Anzahl an Aeos-Juwelen einmal erwerben, um über einen Zeitraum von drei Tagen Aeos-Juwelen-Bonus-Spezialmünzen zu erhalten. Aeos-Juwelen-Bonus-Spezialmünzen können im Aeos-Juwelen-Bonus-Spezialmünztausch gegen Belohnungen eingetauscht werden.\nHinweis: Wenn du eine Unite-Lizenz, die du bereits besitzt, aus dem Aeos-Juwelen-Bonus-Spezialmünztausch erhältst, wird diese beim Erhalt stattdessen in 1000 Aeos-Tickets umgewandelt.
+System_Mode_Tips_26653_001	Rang-Schutz-Karte jetzt aktiv
+System_Rule_Tips_26391_001	Dein Team wählt zuerst!
+System_Rule_Tips_26392_001	Dein Team wählt als Zweites!
+System_Rule_Tips_26646_001	Erste Wahl
+System_Rule_Tips_26647_001	Zweite Wahl
+System_Mode_Tips_26648_001	Es kann keine Rangpunkt-Schutz-Karte verwendet werden, da die Anzahl an Rangpunkten, die zum Start des nächsten Kampfes benötigt wird, bereits 0 beträgt.
+System_Spray_Desc_19536_003	Du kannst Holowear für eine Dauer von {0} [Grm:Qty S="Tag" P="Tagen" ] mit einem Effekt versehen.\nWenn du mit Holowear, auf die ein Holowear-Effektspray angewandt wurde, an einem Kampf teilnimmst, erhöht sich die Menge an Kampfpunkten, Energie und Rangpunkten, die du am Ende des Kampfes erhältst.\nBitte beachte, dass pro Holowear-Effektspray jeweils nur eine Holowear mit einem Effekt versehen werden kann.
+System_Rank_Rewards_Desc_9605_002	Belohnung für das Erreichen von {0} Meister-Rangpunkten

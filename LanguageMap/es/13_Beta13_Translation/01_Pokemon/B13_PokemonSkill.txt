@@ -44,7 +44,7 @@ Pkm_Skill_Desc_18750_001	Cuando un rival le inflige daño, su velocidad de despl
 Pkm_Skill_Desc_18751_001	Se reducen los tiempos de recarga de todos sus movimientos al derrotar a un Pokémon rival o conseguir una asistencia.
 Pkm_Skill_Desc_18752_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional.
 Pkm_Skill_Desc_18753_001	Da una sacudida que inflige daño a los rivales cercanos. Cuantos menos PS le queden, más daño infligirá.
-Pkm_Skill_Desc_18754_001	Salta a la ubicación seleccionada. Este movimiento puede acumular un máximo de {0} uso[Grm:Qty P="s" ].
+Pkm_Skill_Desc_18754_001	Salta a la ubicación seleccionada. Este movimiento puede acumular un máximo de {0} [Grm:Qty S="uso" P="usos" ].
 Pkm_Skill_Desc_18755_001	Exhala una poderosa bocanada que inflige daño a los rivales y los paraliza. Si golpea a un Pokémon rival, sus ataques básicos se convierten temporalmente en ataques potenciados que infligen daño adicional y, además, aumenta su velocidad de ataque. Cuantos más rivales alcance (hasta un máximo de {0}), más aumentará su velocidad de ataque.
 Pkm_Skill_Desc_18756_001	Tras la mejora, tanto este movimiento como los ataques básicos infligen más daño.
 Pkm_Skill_Desc_18757_001	Sacude la cola varias veces durante cierto tiempo. Si golpea tres veces a los rivales, puede volver a usar el movimiento. Al reactivar el movimiento, acumula energía y hace un barrido con la cola para atacar en un área mayor. Además, si acumula energía durante cierto tiempo antes de atacar, el área de efecto aumenta e inflige daño adicional.

@@ -57,7 +57,7 @@ OpsEvents_Event_Rule_19482_001	1. Dengan berpartisipasi dalam Tantangan Sandwich
 OpsEvents_Event_Tips_19483_001	Tidak dapat ditukarkan karena Sandwich Aeos tidak cukup.
 OpsEvents_Event_Tips_19484_001	Gunakan {0} Permata Aeos untuk menyelesaikan misi jejak?
 OpsEvents_Event_Tips_19485_001	Dengan menyelesaikan salah satu misi berikut, kamu bisa mendapatkan hadiah dan bergerak ke petak berikutnya.
-OpsEvents_Task_Desc_19486_001	Ikut serta {0} pertarungan dengan kondisi [Name:PokemonName Idx="1" ] berada di tim teman atau lawan
+OpsEvents_Task_Desc_19486_001	Ikut serta {0} pertarungan dengan kondisi [Name:PokemonName Idx="1" ] berada di tim sendiri atau lawan
 OpsEvents_Item_Desc_19487_001	Bisa didapatkan dengan menjalankan Tantangan Sandwich [Name:PokemonName Idx="1" ], dan bisa ditukarkan dengan hadiah di Penukaran Sandwich.
 OpsEvents_Event_Tab_19489_001	Tantangan Naga Raihan
 OpsEvents_Event_Title_19490_001	Tantangan Naga Raihan
@@ -140,8 +140,8 @@ OpsEvents_Event_Tips_19648_001	Kamu bisa mendapatkan {0} Bola Ultah hari ini.
 OpsEvents_Event_Tips_19649_001	Bola Ultah akan direset keesokan harinya.
 OpsEvents_Event_Rule_19651_001	Dengan menyelesaikan tiap misi Tantangan Pertarungan Sengit Naga, kamu bisa mendapatkan Poin Pertarungan Sengit. Jika poin mencapai jumlah tertentu, kamu bisa mendapatkan berbagai hadiah, jadi jangan lewatkan! 
 OpsEvents_Event_Title_19652_001	Bonus Permata Aeos Karnaval Naga
-OpsEvents_Task_Desc_19667_Common_001	Ikut serta {0} kali dalam pertarungan dengan [Name:PokemonName Idx="1" ] di tim teman atau lawan
-OpsEvents_Task_Desc_19668_Common_001	Ikut serta {0} kali dalam pertarungan dengan [Name:PokemonName Idx="1" ] di tim teman atau lawan
+OpsEvents_Task_Desc_19667_Common_001	Ikut serta {0} kali dalam pertarungan dengan [Name:PokemonName Idx="1" ] di tim sendiri atau lawan
+OpsEvents_Task_Desc_19668_Common_001	Ikut serta {0} kali dalam pertarungan dengan [Name:PokemonName Idx="1" ] di tim sendiri atau lawan
 OpsEvents_Mail_Title_19677_001	Hadiah Tiket Acara Mini yang Belum Diambil
 OpsEvents_Mail_Content_19678_001	Terima kasih telah ikut serta dalam "Tiket Acara Mini".\nKarena masih ada hadiah yang belum diambil, kami lampirkan di surat.\nSilakan ambil hadiah di surat.
 OpsEvents_Event_Tips_19681_001	Tidak dapat membeli karena level tiket acara sudah maksimal.

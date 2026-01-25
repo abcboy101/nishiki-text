@@ -23,21 +23,20 @@ System_Event_Title_25293_001	Se débloque bientôt
 System_Event_Title_25294_001	En votre possession
 System_Event_Title_25295_001	Obtenir des points de permis
 System_Event_Title_25296_001	Obtenir immédiatement
-System_Event_Title_25297_001	Points de permis
+System_Event_Title_25297_001	Points de permis exclusifs
 System_Event_Title_25298_001	Points de permis
 System_Event_Title_25299_001	Points de permis insuffisants. Veuillez apporter l'appoint en Gemmes Æos pour continuer.
-System_Event_Title_25300_001	Les points de permis de ce Pokémon vont être utilisés pour débloquer ceci.
 System_Event_Title_25301_001	Requis pour débloquer
-System_Event_Title_25302_001	Les Pokémon n'ayant pas été choisis lors de précédents parcours de permis sont affichés ici.
-System_Event_Title_25303_001	Peut être débloqué avec des points de permis après avoir terminé le parcours de permis précédent.
+System_Event_Title_25302_001	Les Pokémon n'ayant pas été choisis lors de précédentes phases du parcours de permis sont affichés ici.
+System_Event_Title_25303_001	Peut être débloqué avec des points de permis après avoir terminé l'étape précédente du parcours de permis.
 System_Event_Title_25304_001	Pokémon pas encore choisi
 System_Event_Title_25305_001	Veuillez choisir le Pokémon dont vous souhaitez débloquer le permis Unité.
 System_Event_Title_25306_001	Sélection spéciale
-System_Event_Title_25307_001	Le surplus des points de permis spécifiques à ce Pokémon va être converti en points de permis communs.
-System_Event_Title_25308_001	Vous excédez le nombre maximum de points de permis spécifiques à ce Pokémon de {0}. Un total de {1} points va être converti en points de permis communs.
+System_Event_Title_25307_001	Le surplus des points de permis spécifiques à un Pokémon sera converti en points de permis communs.
+System_Event_Title_25308_001	Vous excédez le nombre maximum de points de permis spécifiques à ce Pokémon de {0}.\nUn total de {1} points va être converti en points de permis communs.
 System_Event_Title_25309_001	{0}
 System_Event_Title_25320_001	Les points de permis spécifiques à un seul Pokémon peuvent être utilisés lors d'un parcours de permis pour débloquer le permis Unité du Pokémon en question.
-System_Event_Desc_25321_001	Les points de permis peuvent être utilisés lors d'un parcours de permis pour débloquer le permis Unité d'un Pokémon.
+System_Event_Desc_25321_001	S'utilise lors d'un parcours de permis pour débloquer le permis Unité d'un Pokémon.
 Pkm_Skill_Effect_25325_001	Effet standard\n[Name:PokemonName Idx="1" ] dans les étoiles - capacité {0}
 Pkm_Skill_Effect_25326_001	Effet spécial\n[Name:PokemonName Idx="1" ] dans les étoiles - capacité {0}
 Pkm_Skill_Effect_25327_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] dans les étoiles - capacité {0}
@@ -107,7 +106,7 @@ System_Tab_Title_25503_001	Boutique
 System_Achievement_Desc_12512_002	Mettre un colosse légendaire K.O. ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ] ou [Name:PokemonName Idx="5" ]) avec votre équipe un total de {0} fois
 OpsEvents_Item_Name_25526_Common_001	Icône ([Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_25528_001	Icône (Halloween 2025)
-OpsEvents_Event_Desc_24835_002	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de 5[Grm:nbsp ]%, 10[Grm:nbsp ]%, 15[Grm:nbsp ]% ou 20[Grm:nbsp ]% (toutes ces valeurs ont le même taux de probabilité correspondant à 25[Grm:nbsp ]%).\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n3. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {1} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\n4. Vous pouvez obtenir des pièces de recherche en remplissant la jauge de recherche[Grm:nbsp ]! Celles-ci peuvent ensuite être échangées afin d'obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Event_Desc_24835_002	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de 5[Grm:nbsp ]%, 10[Grm:nbsp ]%, 15[Grm:nbsp ]% ou 20[Grm:nbsp ]% (toutes ces valeurs ont le même taux de probabilité correspondant à 25[Grm:nbsp ]%).\n\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n\n3. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {1} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\n\n4. Vous pouvez obtenir des pièces de recherche en remplissant la jauge de recherche[Grm:nbsp ]! Celles-ci peuvent ensuite être échangées afin d'obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
 OpsEvents_Event_Desc_25088_002	Si vous possédez une sauvegarde de Légendes[Grm:nbsp ]Pokémon[Grm:nbsp ]:[Grm:nbsp ]Z-A, vous pouvez recevoir des articles de mode spéciaux en téléchargeant la mise à jour prévue pour le 16/10/2025 à 04:00 UTC.\nCes articles de mode spéciaux peuvent également être obtenus au cours de l'évènement qui débute le 17/11/2025 à 00:00 UTC.
 Pkm_Skill_Desc_23616_002	La troisième attaque de base est renforcée, ce qui inflige plus de dégâts. Toucher un Pokémon de l'équipe adverse avec une attaque renforcée réduit le délai de récupération du talent de ce Pokémon.
 Pkm_Skill_Desc_23634_002	Le lanceur s'enveloppe d'eau, ce qui réduit les dégâts qu'il subit et augmente sa vitesse de déplacement.\nQuand cette capacité est de nouveau utilisée, le lanceur charge dans la direction indiquée, ce qui inflige des dégâts et repousse les Pokémon adverses, avant de bondir dans la direction opposée.\nSi des Pokémon de l'équipe adverse sont touchés par la deuxième phase de cette capacité, le lanceur bénéficie d'un effet de bouclier.

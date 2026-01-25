@@ -23,10 +23,9 @@ System_Event_Title_25293_001	即将解锁
 System_Event_Title_25294_001	已获得
 System_Event_Title_25295_001	获得参赛证点数
 System_Event_Title_25296_001	立即获得
-System_Event_Title_25297_001	参赛证点数
+System_Event_Title_25297_001	专用参赛证点数
 System_Event_Title_25298_001	参赛证点数
 System_Event_Title_25299_001	参赛证点数不足。要使用宝石补足差额吗？
-System_Event_Title_25300_001	需要使用该宝可梦的参赛证点数才能解锁。
 System_Event_Title_25301_001	解锁需要
 System_Event_Title_25302_001	这里将显示在之前的参赛证之旅中未被选择的宝可梦。
 System_Event_Title_25303_001	完成之前的参赛证之旅后，即可使用参赛证点数解锁。
@@ -34,10 +33,10 @@ System_Event_Title_25304_001	未定的宝可梦
 System_Event_Title_25305_001	请选择想解锁的宝可梦的参赛证。
 System_Event_Title_25306_001	特别自选
 System_Event_Title_25307_001	超过上限的宝可梦的参赛证点数将转换为通用参赛证点数。
-System_Event_Title_25308_001	宝可梦的参赛证点数有{0}个已超出上限。\n累计{1}个将转换为通用参赛证点数。
+System_Event_Title_25308_001	宝可梦的参赛证点数已超出上限{0}个。\n累计{1}个将转换为通用参赛证点数。
 System_Event_Title_25309_001	{0}
 System_Event_Title_25320_001	特定宝可梦的参赛证点数。可在参赛证之旅中用于解锁指定宝可梦的集结参赛证。
-System_Event_Desc_25321_001	参赛证点数。可在参赛证之旅中用于解锁宝可梦的集结参赛证。
+System_Event_Desc_25321_001	可在参赛证之旅中用于解锁宝可梦的集结参赛证。
 Pkm_Skill_Effect_25325_001	默认特效\n宇宙风格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_25326_001	招式特效\n宇宙风格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_25327_001	招式特效扩充包\n宇宙风格[Name:PokemonName Idx="1" ]-招式{0}

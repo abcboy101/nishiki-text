@@ -18,7 +18,7 @@ HeldItem_ItemDesc_Upgrade_6386_002	Ketika menerima kerusakan, Serangan diri send
 Battle_HeldItem_Desc_14493_002	Saat memberikan efek pemulihan dan perisai ke Pokémon teman selain diri sendiri, efek pemulihan meningkat {1@SkillEffect1Para2%} dan efek perisai meningkat {1@SkillEffect2Para2%}.
 Pkm_Skill_Desc_13692_002	Setelah melakukan Serangan Dasar sebanyak tiga kali, Kecepatan Serangan Dasar meningkat {1@SkillEffect1Para2%} untuk sesaat.
 Pkm_Skill_Desc_13693_002	Saat menyebabkan kerusakan dengan Serangan Dasar bertipe Serangan, memulihkan HP sejumlah {1@SkillEffect1Para2%} dari kerusakan yang disebabkan.
-Battle_HeldItem_Desc_14492_002	Kerusakan yang disebabkan serangan bertipe Serangan Kh. mengabaikan {@SkillEffect1Para2%} Pertahanan Kh. Pokémon lawan.
+Battle_HeldItem_Desc_14492_002	Kerusakan yang disebabkan serangan bertipe Serangan Kh. mengabaikan {1@SkillEffect1Para2%} Pertahanan Kh. Pokémon lawan.
 Battle_HeldItem_Level_Up_Desc_15393_002	Saat menyebabkan kerusakan bertipe Serangan pada Pokémon lawan, menurunkan efek pemulihan HP Pokémon lawan sebesar {1@SkillEffect1Para2%} untuk sesaat.\nSaat menyebabkan kerusakan dengan Serangan Dasar bertipe Serangan pada Pokémon lawan, durasi penurunan efek pemulihan HP diperpanjang.
 Battle_HeldItem_Level_Up_Desc_15394_002	Saat menyebabkan kerusakan bertipe Serangan Kh. pada Pokémon lawan, menurunkan efek pemulihan HP Pokémon lawan sebesar {1@SkillEffect1Para2%} untuk sesaat.\nSaat menyebabkan kerusakan dengan Serangan Dasar bertipe Serangan Kh. pada Pokémon lawan, durasi penurunan efek pemulihan HP diperpanjang.
 HeldItem_EffectDesc_ShellBell_002	Memulihkan HP diri sendiri sebesar {1@SkillEffect1Para2} atau lebih saat jurus mengenai target. Makin tinggi Serangan Kh., makin banyak jumlah HP yang pulih.

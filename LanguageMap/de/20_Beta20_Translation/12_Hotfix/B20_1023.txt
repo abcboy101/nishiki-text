@@ -1,4 +1,4 @@
-OpsSystem_Rule_Desc_24121_002	Team-Hintergrund:\nDas Festlegen des Team-Hintergrunds, der auf dem Kampf-Ladebildschirm angezeigt wird, kann manuell oder automatisch erfolgen.\n\nHauptmenü-Hintergrund:\nHier werden alle verfügbaren Hauptmenü-Hintergründe angezeigt.\nDu kannst deinen Hintergrund ändern, indem du aus den Hauptmenü-Hintergründen in deinem Besitz auswählst.\n\nSprechblasen für den Chat:\nHier kannst du die Sprechblasen für den Chat aus denen, die sich in deinem Besitz befinden, auswählen und beliebig ändern.\n\nIcon:\nHier kannst du dein Icon aus denen, die sich in deinem Besitz befinden, auswählen und beliebig ändern.\n\nRahmen:\nHier kannst du dein Unite-Foto mit einem der verfügbaren Rahmen verzieren.\n\nKampfknöpfe:\nHier kannst du das Aussehen von Schaltflächen, die im Kampf erscheinen, ändern. (Knöpfe-Anpassungs-Sets sind ausschließlich für die Mobilgerät-Version erhältlich).\n\nKampfmitteilungen:\nHier kannst du das Design von Mitteilungen, die im Kampf erscheinen, ändern.
+OpsSystem_Rule_Desc_24121_002	Team-Hintergrund:\nDas Festlegen des Team-Hintergrunds, der auf dem Kampf-Ladebildschirm angezeigt wird, kann manuell oder automatisch erfolgen.\n\nHauptmenü-Hintergrund:\nHier werden alle verfügbaren Hauptmenü-Hintergründe angezeigt.\nDu kannst deinen Hintergrund ändern, indem du aus den Hauptmenü-Hintergründen in deinem Besitz auswählst.\n\nSprechblasen für den Chat:\nHier kannst du die Sprechblasen für den Chat aus denen, die sich in deinem Besitz befinden, auswählen und beliebig ändern.\n\nIcon:\nHier kannst du dein Icon aus denen, die sich in deinem Besitz befinden, auswählen und beliebig ändern.\n\nIcon-Rahmen:\nHier kannst du dein Unite-Foto mit einem der verfügbaren Rahmen verzieren.\n\nKampfknöpfe:\nHier kannst du das Aussehen von Schaltflächen, die im Kampf erscheinen, ändern. (Knöpfe-Anpassungs-Sets sind ausschließlich für die Mobilgerät-Version erhältlich).\n\nKampfmitteilungen:\nHier kannst du das Design von Mitteilungen, die im Kampf erscheinen, ändern.
 OpsEvents_Item_Name_25003_Common_001	Barde ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
 OpsEvents_Item_Name_25004_Common_001	Du kannst dir das Holowear-Set „Barde“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
 System_Item_Name_25005_001	Team-Hintergrund (Tourismus)
@@ -23,21 +23,20 @@ System_Event_Title_25293_001	Noch nicht freigeschaltet
 System_Event_Title_25294_001	Erhalten
 System_Event_Title_25295_001	Lizenz-Punkte erhalten
 System_Event_Title_25296_001	Sofort erhalten
-System_Event_Title_25297_001	Lizenz-Punkte
+System_Event_Title_25297_001	Exklusive Lizenz-Punkte
 System_Event_Title_25298_001	Lizenz-Punkte
 System_Event_Title_25299_001	Du besitzt nicht genug Lizenz-Punkte. Bitte wähle aus, ob du Aeos-Juwelen zum Ausgleich verwenden möchtest.
-System_Event_Title_25300_001	Die Lizenz-Punkte dieses Pokémon werden zum Freischalten verwendet.
 System_Event_Title_25301_001	Zum Freischalten benötigt
-System_Event_Title_25302_001	Hier werden Pokémon angezeigt, die für vergangene Lizenz-Abenteuer-Phasen bisher nicht ausgewählt wurden.
+System_Event_Title_25302_001	Hier werden Pokémon angezeigt, die in vergangenen Lizenz-Abenteuer-Phasen bisher nicht ausgewählt wurden.
 System_Event_Title_25303_001	Kann nach Abschluss der vorherigen Lizenz-Abenteuer-Phase mit Lizenz-Punkten freigeschaltet werden.
 System_Event_Title_25304_001	Noch nicht ausgewählte Pokémon
 System_Event_Title_25305_001	Bitte wähle ein Pokémon aus, dessen Unite-Lizenz du freischalten möchtest.
 System_Event_Title_25306_001	Spezialauswahl
-System_Event_Title_25307_001	Überschüssige Lizenz-Punkte für dieses Pokémon werden in Standard-Lizenz-Punkte umgewandelt.
+System_Event_Title_25307_001	Überschüssige Lizenz-Punkte für Pokémon werden in Standard-Lizenz-Punkte umgewandelt.
 System_Event_Title_25308_001	Du hast die maximale Anzahl an Lizenz-Punkten für dieses Pokémon um {0} überschritten.\n{1} [Grm:Qty S="Punkt wird" P="Punkte werden" Idx="1" ] in [Grm:Qty S="einen Standard-Lizenz-Punkt" P="Standard-Lizenz-Punkte" Idx="1" ] umgewandelt.
 System_Event_Title_25309_001	{0}
 System_Event_Title_25320_001	Lizenz-Punkte für bestimmte Pokémon. Diese können während eines Lizenz-Abenteuers eingesetzt werden, um die Unite-Lizenz des jeweils angegebenen Pokémon freizuschalten.
-System_Event_Desc_25321_001	Lizenz-Punkte können während eines Lizenz-Abenteuers eingesetzt werden, um die Unite-Lizenz eines Pokémon freizuschalten.
+System_Event_Desc_25321_001	Können während eines Lizenz-Abenteuers eingesetzt werden, um die Unite-Lizenz eines Pokémon freizuschalten.
 Pkm_Skill_Effect_25325_001	Standardeffekt\nWeltraum ([Name:PokemonName Idx="1" ]): Attacke {0}
 Pkm_Skill_Effect_25326_001	Attacken-Effekt\nWeltraum ([Name:PokemonName Idx="1" ]): Attacke {0}
 Pkm_Skill_Effect_25327_001	Attacken-Spezialeffekt-Paket\nWeltraum ([Name:PokemonName Idx="1" ]): Attacke {0}

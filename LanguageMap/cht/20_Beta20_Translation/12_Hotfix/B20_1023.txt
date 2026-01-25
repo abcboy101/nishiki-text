@@ -26,7 +26,6 @@ System_Event_Title_25296_001	立即獲得
 System_Event_Title_25297_001	參賽證點數
 System_Event_Title_25298_001	參賽證點數
 System_Event_Title_25299_001	參賽證點數不足。要使用寶石補足不夠的點數嗎？
-System_Event_Title_25300_001	開放時需使用該寶可夢的參賽證點數。
 System_Event_Title_25301_001	開放所需
 System_Event_Title_25302_001	之前的參賽證之旅中未獲選的寶可夢會顯示在這裡。
 System_Event_Title_25303_001	完成前一個參賽證之旅後，就能使用參賽證點數開放。
@@ -37,7 +36,7 @@ System_Event_Title_25307_001	超過上限的寶可夢參賽證點數將轉換為
 System_Event_Title_25308_001	寶可夢的參賽證點數已超過上限{0}點。\n累計{1}點即將轉換為一般的參賽證點數。
 System_Event_Title_25309_001	{0}
 System_Event_Title_25320_001	特定寶可夢的參賽證點數。可用來在參賽證之旅中開放指定寶可夢的集結參賽證。
-System_Event_Desc_25321_001	參賽證點數。可用來在參賽證之旅中開放寶可夢的集結參賽證。
+System_Event_Desc_25321_001	可用來在參賽證之旅中開放寶可夢的集結參賽證。
 Pkm_Skill_Effect_25325_001	預設特效\n宇宙風格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_25326_001	招式特效\n宇宙風格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_25327_001	招式特效擴充包\n宇宙風格[Name:PokemonName Idx="1" ]-招式{0}

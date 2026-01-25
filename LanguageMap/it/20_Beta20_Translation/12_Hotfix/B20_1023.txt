@@ -23,21 +23,20 @@ System_Event_Title_25293_001	Non ancora sbloccata
 System_Event_Title_25294_001	Ottenuta
 System_Event_Title_25295_001	Ottenere punti licenza
 System_Event_Title_25296_001	Ottieni subito
-System_Event_Title_25297_001	Punti licenza
+System_Event_Title_25297_001	Punti licenza esclusivi
 System_Event_Title_25298_001	Punti licenza
 System_Event_Title_25299_001	Non hai abbastanza punti licenza. Scegli se aggiungere delle gemme Heos.
-System_Event_Title_25300_001	I punti licenza di questo Pokémon verranno usati per lo sblocco.
 System_Event_Title_25301_001	Per lo sblocco
-System_Event_Title_25302_001	I Pokémon non selezionati per i percorsi licenza passati compariranno qui.
-System_Event_Title_25303_001	Si può sbloccare con i punti licenza dopo aver completato il percorso licenza precedente.
+System_Event_Title_25302_001	I Pokémon non selezionati nelle tappe precedenti del percorso licenza compariranno qui.
+System_Event_Title_25303_001	Si può sbloccare con i punti licenza dopo aver completato la tappa precedente del percorso licenza.
 System_Event_Title_25304_001	Pokémon non ancora selezionato
 System_Event_Title_25305_001	Scegli un Pokémon per il quale sbloccare la licenza Unite.
 System_Event_Title_25306_001	Selezione speciale
-System_Event_Title_25307_001	I punti licenza in eccesso di questo Pokémon saranno convertiti in punti licenza universali.
+System_Event_Title_25307_001	I punti licenza esclusivi in eccesso saranno convertiti in punti licenza universali.
 System_Event_Title_25308_001	Hai superato di {0} il numero massimo di punti licenza di questo Pokémon.\nUn totale di {1} verrà convertito in punti licenza universali.
 System_Event_Title_25309_001	{0}
 System_Event_Title_25320_001	Punti licenza di un Pokémon specifico. Si possono usare durante un percorso licenza per sbloccare la licenza Unite di quel Pokémon.
-System_Event_Desc_25321_001	I punti licenza si possono usare durante un percorso licenza per sbloccare la licenza Unite di un Pokémon.
+System_Event_Desc_25321_001	Si possono usare durante un percorso licenza per sbloccare la licenza Unite di un Pokémon.
 Pkm_Skill_Effect_25325_001	Effetto predefinito\nStile spaziale ([Name:PokemonName Idx="1" ]): mossa {0}
 Pkm_Skill_Effect_25326_001	Effetto speciale\nStile spaziale ([Name:PokemonName Idx="1" ]): mossa {0}
 Pkm_Skill_Effect_25327_001	Pacco effetti speciali\nStile spaziale ([Name:PokemonName Idx="1" ]): mossa {0}

@@ -57,14 +57,14 @@ OpsEvents_Event_Desc_22221_001	Kamu bisa menggunakan Semprotan Efek Holowear ({0
 OpsEvents_Event_Desc_22227_001	Hanya bisa menggunakan Semprotan Efek Holowear ({0}) pada Holowear terkait.
 Pkm_Skill_Desc_21723_001	Jurus UNITE: Duri Es Infinit
 Pkm_Skill_Desc_21727_001	Menurunkan secara terus-menerus salju di tempat yang ditunjuk, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan. Di akhir, menurunkan banyak salju dan membekukan area yang terisi air. Selain itu, jika Pokémon lawan memiliki tanda basah, mereka akan dibuat beku.
-AeosTech_Tab_Name_21985_001	Dapat dipilih saat total skor tim teman mencapai 50
-AeosTech_Tab_Name_21986_001	Dapat dipilih saat total skor tim teman mencapai 100
-AeosTech_Tab_Name_21987_001	Dapat dipilih saat total skor tim teman mencapai 200
-AeosTech_Tab_Name_21988_001	Dapat dipilih saat total skor tim teman mencapai 350
-AeosTech_Lock_Tips_21991_001	Dapat dipilih saat total skor tim teman mencapai 50
-AeosTech_Lock_Tips_21992_001	Dapat dipilih saat total skor tim teman mencapai 100
-AeosTech_Lock_Tips_21993_001	Dapat dipilih saat total skor tim teman mencapai 200
-AeosTech_Lock_Tips_21994_001	Dapat dipilih saat total skor tim teman mencapai 350
+AeosTech_Tab_Name_21985_001	Dapat dipilih saat total skor tim sendiri mencapai 50
+AeosTech_Tab_Name_21986_001	Dapat dipilih saat total skor tim sendiri mencapai 100
+AeosTech_Tab_Name_21987_001	Dapat dipilih saat total skor tim sendiri mencapai 200
+AeosTech_Tab_Name_21988_001	Dapat dipilih saat total skor tim sendiri mencapai 350
+AeosTech_Lock_Tips_21991_001	Dapat dipilih saat total skor tim sendiri mencapai 50
+AeosTech_Lock_Tips_21992_001	Dapat dipilih saat total skor tim sendiri mencapai 100
+AeosTech_Lock_Tips_21993_001	Dapat dipilih saat total skor tim sendiri mencapai 200
+AeosTech_Lock_Tips_21994_001	Dapat dipilih saat total skor tim sendiri mencapai 350
 Tutorial_Dialog_NS_60036_003	Tekan <emoji=106> untuk memeriksa misi tiket pertarungan
 OpsEvents_Item_Decs_22042_002	Kamu bisa membeli dengan harga yang didiskon {0}% saat membeli Tiket Premium dan harga yang didiskon {1}% saat membeli Tiket Premium Plus dengan Permata Aeos. Hanya berlaku untuk Tiket Premium atau Tiket Premium Plus musim {2}. Tidak dapat digunakan setelah kedaluwarsa dan akan dikonversikan menjadi 100 Tiket Aeos yang dikirim melalui surat.
 Rankmatch_Mail_Title_22375_001	Notifikasi Pembatasan Pertandingan Peringkat
@@ -95,5 +95,5 @@ OpsEvents_Item_Name_22441_001	Stiker (Wujud Festival Tahun Baru)
 OpsEvents_Item_Name_22443_001	Bingkai (Wujud Festival Tahun Baru)
 OpsEvents_Item_Name_22444_001	Latar Belakang (Wujud Festival Tahun Baru)
 Battle_Mode_Tips_Decs_21998_001	27-2-2025 11.00 (WIB) s.d. 13-3-2025 10.59 (WIB)
-OpsEvents_Event_Desc_22456_Common_001	Jika kamu memiliki Wujud Dongeng [Name:PokemonName Idx="1" ], kamu bisa mendapatkan hadiah.
+OpsEvents_Event_Desc_22456_Common_001	Dapat memperoleh hadiah jika memiliki Wujud Dongeng [Name:PokemonName Idx="1" ].
 Pkm_Skill_Desc_21725_001	Saat menyebabkan kerusakan ke Pokémon tim lawan yang membeku, \nPokémon ini membuat KO secara instan Pokémon tim lawan jika HP berada di bawah persentase tertentu. Mendapatkan efek perisai jika jurus digunakan dan Barometer Kristal akan terisi. Efek perisai dapat ditumpuk. (Maks. {0} kali)\nKetika menggunakan jurus Pusaran Air dan Berselancar, menjadikan area yang dilewati jurus terisi air. Ketika membekukan area yang terisi air, Pokémon yang ada di dalam area juga akan membeku.

@@ -28,7 +28,7 @@ MATCHROOM_ROOM_SELF_COLOR	<color=#FFFF00>{0}</color>
 NewbieChallenge_TaskDetailItem_TaskProgress	<color=#faa032>{0}</color>/{1}
 Settlement_BattleReview	Tinjau Pertarungan
 Settlement_BattleReview_ChangData_Enemy	Tim Lawan
-Settlement_BattleReview_ChangData_Friendly	Tim Teman
+Settlement_BattleReview_ChangData_Friendly	Tim Sendiri
 BackToRoom_CreditNotEnough_Member	Poin sportivitas kurang. Tidak dapat kembali ke lobi.
 BackToRoom_CreditNotEnough_Teamleader	Tidak dapat kembali ke lobi karena poin sportivitas pembuat lobi tidak cukup. Kembali ke menu utama.
 InBattle_FPSInfo	FPS: {0}

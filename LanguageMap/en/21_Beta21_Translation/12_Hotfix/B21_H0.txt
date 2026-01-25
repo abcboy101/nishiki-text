@@ -1,0 +1,253 @@
+System_Level_Name_25433_001	Legend
+System_Item_Name_25446_001	Pre-Battle Background (Fireworks)
+Battle_Mode_Tips_25626_001	Too many inputs. Please wait and try again.
+Pkm_Skill_Desc_22526_002	Has the user unleash psychic power in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon it hits.\nThis move can be used again to unleash psychic power at a designated opposing Pokémon, leaving it unable to act. If the second Pokémon hit by this move is different from the first, the two Pokémon are pulled toward each other and are left unable to act if they collide.
+Pkm_Skill_Desc_25043_002	Upgrade: Increases the damage dealt by this move.
+System_Mode_Content_25652_001	{0} rank [Grm:Qty S="point" P="points" ] used.
+System_Mode_Content_25653_001	Legend
+System_Mode_Content_25654_001	Items
+System_Mode_Content_25655_001	Use
+System_Mode_Content_25656_001	Active
+System_Mode_Content_25657_001	{0} rank [Grm:Qty S="point" P="points" ] until the next rank
+System_Mode_Content_25658_001	#{0} Damage Taker
+System_Mode_Content_25659_001	#{0} Damage Dealer
+System_Mode_Content_25660_001	#{0} Goal Scorer
+System_Mode_Content_25661_001	#{0} Assister
+System_Mode_Content_25662_001	#{0} Berry Eater
+System_Mode_Content_25663_001	#{0} Critical Hitter
+System_Mode_Content_25664_001	#{0} Opponent Sleeper
+System_Mode_Content_25665_001	#{0} Opponent Paralyzer
+System_Item_Title_25666_001	Legend Rank Portrait Frame (Season {0})
+System_Item_Title_25667_001	Can be obtained by reaching Legend rank in ranked matches
+HelpSystem_TextContent_24_007	Battle Map: Theia Sky Ruins and Remoat Stadium (5-on-5)\nBattle Time: 10 Minutes\n\nRanked matches are battles with seasons where individual players are ranked. During a season, players who reach certain ranks can receive rewards based on the rank reached.\n\nTeam Composition:\nPlayers can participate in ranked matches solo. They may also form teams of two, three, or five (including themselves) to participate.\n(When participating with a team, please keep the rank difference between teammates to a maximum of one in teams of two or three and to a maximum of two in teams of five.)\n\nRank Increases:\nPlayers will receive rank points based on the results of ranked matches. Ranks are subdivided into classes, and the player’s progress in each rank class will be shown on a rank point gauge.\nIf the rank point gauge becomes full, the player’s rank class increases. If the rank point gauge becomes less than zero, the player’s rank class decreases.\nIf the player advances past the highest class for their rank, their rank itself will increase, and their class will become the lowest class for their new rank.\n\nUsing Rank Points:\nA certain number of rank points will be used when starting a ranked match. The number of rank points used will change depending on rank.\nIf the player uses a rank point protection card, they can start the next ranked match without using rank points.\n(Players in Class 5 of Great, Expert, Veteran, Ultra, or Master that have insufficient rank points to start a ranked match will instead have all existing rank points consumed.)\n\nObtaining Rank Points:\nPlayers will receive rank points based on the results of ranked matches. The number of rank points a player receives will change depending on their rank.\nPlayers can also receive bonuses based on their performance in a ranked match, which can include additional rank points.\nIf idling is detected on the player’s team, some or all of the used rank points will be returned to the player.\n\nIdling:\nIf idling is detected, the number of rank points the player receives will change.
+Battle_Rank_Help_Desc_7560_001	There are {0} ranks, ranging from Beginner to Legend. Players can increase their rank by obtaining rank points from ranked matches, but their rank will decrease if they lose a certain number of rank points.
+Battle_Rank_Help_Desc_7564_001	Players will receive rank points based on the results of ranked matches. Ranks are subdivided into classes, and the player’s progress in each rank class will be shown on a rank point gauge.\nIf the rank point gauge becomes full, the player’s rank class increases. If the rank point gauge becomes less than zero, the player’s rank class decreases.\nIf the player advances past the highest class for their rank, their rank itself will increase, and their class will become the lowest class for their new rank.
+System_Report_Email_Content_11736_002	It’s been confirmed that during a recent battle ({0}), one or more of your teammates found via matchmaking had been idling.\nWe’re working to more strictly control this type of behavior moving forward.\nFurthermore, in return, we have increased your rank points by {1}.\nWe hope you continue to enjoy playing Pokémon[Grm:nbsp ]UNITE.
+System_Mode_Content_25672_001	{0} used.
+System_Item_Title_25673_001	Season {0} Rank Point Protection Card
+System_Mode_Content_25676_001	Victory 
+System_Mode_Content_25677_001	Defeat 
+System_Mode_Content_25679_001	Owned: {0}
+System_Mode_Content_25651_001	Used: 
+System_Event_Title_25684_001	License Journey
+System_Event_Title_25685_001	Choose 1 of {0}
+System_Event_Title_25687_001	Obtain
+System_Event_Desc_25688_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to obtain the Unite license now? (The more license points you have, the fewer Aeos gems will be needed.)
+System_Event_Desc_25689_001	You can choose 1 of {0} at this stage. After you have exchanged for {1}’s Unite license, Unite licenses that were not selected in that stage and require the same number of license points to unlock will appear.
+System_Event_Desc_25690_001	Pokémon that have not been selected in previous {0}-point stages will appear here.
+System_Event_Desc_25691_001	For this stage, you can select one Unite license you have not yet obtained to work toward unlocking it.
+System_Event_Desc_25692_001	Obtained
+System_Event_Title_25693_001	Not Yet Selected
+System_Event_Title_25300_001	When unlocking a Unite license, license points exclusive to that Pokémon will be used first.
+System_Event_Tips_25695_001	Work toward unlocking {0}’s Unite license? This choice cannot be undone.
+System_Rule_Desc_25709_001	You can participate in ranked matches by using <color=#ff7c00>rank points</color> or <color=#ff7c00>rank point protection cards</color>.\nWhen the battle ends, your <color=#ff7c00>rank points</color> will be updated and your rank can increase. Try your best and aim for higher ranks!
+Tutorial_NPCDialog_20010_1_002	Welcome to <color=#ff7c00>ranked matches</color>!\nIn ranked matches, the results of each battle will affect your <color=#ff7c00>Trainer rank</color>. I can’t wait to see how you do!
+Pkm_Skill_Desc_25052_001	Attacking Pokémon from the opposing team will pilfer their battle item.\nDefeating a wild Pokémon will pilfer a random battle item.\nThis Ability goes on cooldown after it’s triggered.\nMoving toward Aeos energy or gold coins increases the Pokémon’s movement speed.\nPicking up gold coins increases the Pokémon’s movement speed for a short time.
+Pkm_Skill_Desc_25061_001	Has the user pounce at the designated opposing Pokémon and scratch them with its claws, dealing damage and leaving them unable to act.\nWhen this move hits, the user is granted a shield effect and can quickly move in a designated direction.\nThe user’s next basic attack becomes a boosted attack.
+Pkm_Skill_Desc_25079_001	Has the user unleash a barrage of gold coins toward the designated Pokémon from the opposing team, dealing damage. If Pokémon from the opposing team step in the coins’ path, the coins will hit them instead.\nDuring the attack, coins will periodically drop near Pokémon from the opposing team hit by the move.
+Pkm_Skill_Desc_25078_001	Has the user hurl a gold coin in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon it hits.\nGold coins will drop near opposing Pokémon it hits.\nA maximum of {0} [Grm:Qty S="use" P="uses" ] can be kept in reserve for this move.\nPicking up gold coins reduces the time until another reserve use becomes available.
+System_Button_Name_25611_001	Rematch with This Team
+Battle_Notify_Tips_25621_001	You can use voice chat to cheer on teammates!
+Battle_Notify_Tips_25617_001	Excellent teamwork last battle!
+Battle_Notify_Tips_25618_001	Although we lost, I had fun! Thanks for playing!
+Battle_Notify_Tips_25619_001	Thanks, everyone! We won!
+Battle_Notify_Tips_25620_001	I look forward to playing on the same team again! I sent you a friend request!
+Battle_Notify_Tips_25743_001	Well played! Taking notes!
+Battle_Notify_Tips_25744_001	Impressive play!
+Battle_Notify_Tips_25745_001	Thanks for the support! You’re the true MVP!
+Battle_Notify_Tips_25746_001	Keep it up in the next battle!
+System_Item_Desc_25766_001	The next ranked match will not use up any rank points.
+Pkm_Skill_Desc_25056_001	Has the user dash at the designated opposing Pokémon, dealing damage to opposing Pokémon it hits.
+Pkm_Skill_Desc_25068_001	Has the user swipe twice with its sharp claws at the designated opposing Pokémon, dealing damage and granting the user a shield effect.\nThe number of swipes increases (up to 5 maximum) based on the number of times the user has recently dealt damage to opposing Pokémon.\nWhen this move hits, that number of times resets.\nIf the maximum number of swipes hit, the cooldowns for Feint, Feint Attack, and Assurance reset.
+System_Item_Desc_25675_001	When used, it reduces to zero the number of rank points needed to participate in the next ranked match. (This item will be consumed even if idling is detected.)
+Trainer_Item_Name_25804_001	Main Menu Background (Graceful Style)
+Trainer_Item_Name_25805_001	Main Menu Background (Aurora Style)
+Trainer_Item_Name_25806_001	Main Menu Background (Holiday Style)
+Trainer_Item_Name_25807_001	Main Menu Background (Holiday 2025)
+Pkm_Skill_Effect_25808_001	Move Effect Enhancement Pack\nAurora Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25809_001	Move Effect Enhancement Pack\nWarm Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25810_001	Move Effect\nWarm Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_25811_001	Default Effect\nWarm Style: [Name:PokemonName Idx="1" ] - Move {0}
+OpsEvents_Event_Title_25812_001	Warm Style: [Name:PokemonName Idx="1" ] Collection
+OpsEvents_Event_Title_25813_001	Warm Style: [Name:PokemonName Idx="1" ] collection available now! You can earn fabulous prizes!
+OpsEvents_Event_Title_25814_001	Battle Pass Season 28 Special Rewards!
+OpsEvents_Event_Title_25815_001	You can earn a fabulous reward if you own the following item:\nMove Effect Enhancement Pack\nDark Lord Style (X): [Name:PokemonName Idx="1" ] - Move 1
+OpsEvents_Event_Title_25816_001	You can earn a fabulous reward if you own the following item:\nMove Effect Enhancement Pack\nDark Lord Style (X): [Name:PokemonName Idx="1" ] - Move 2
+Pkm_Avatar_Name_25817_001	Oasis Style: [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_25818_001	Oasis Style
+Pkm_Avatar_Desc_25819_001	Included with Oasis Style: [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_25820_001	Neo Guardian Style: [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_25821_001	Neo Guardian Style
+Pkm_Avatar_Desc_25822_001	Included with Neo Guardian Style: [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_25823_001	Neo Guardian Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_25824_001	Neo Guardian Set ([Name:PokemonName Idx="1" ]): Colored Contact Lenses
+Trainer_Suit_Name_25825_001	Neo Guardian Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+OpsEvents_Event_Title_25841_001	Fairy-Tale Style (Y): [Name:PokemonName Idx="1" ] Event
+OpsEvents_Event_Title_25842_001	If you own Fairy-Tale Style (X): [Name:PokemonName Idx="1" ], you can obtain Fairy-Tale Style (Y): [Name:PokemonName Idx="2" ] at no cost.
+OpsEvents_Event_Title_25843_001	You can obtain Fairy-Tale Style (Y): [Name:PokemonName Idx="1" ] at no cost!
+OpsEvents_Event_Title_25844_001	You can earn a fabulous reward if you own Fairy-Tale Style (X): [Name:PokemonName Idx="1" ].
+OpsEvents_Item_Name_25861_001	Fairy-Tale Style (X): [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Name_25862_001	Fairy-Tale Style (Y): [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Name_25871_001	You can obtain Fairy-Tale Style (X): [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+OpsEvents_Item_Name_25872_001	You can obtain Fairy-Tale Style (Y): [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+OpsEvents_Title_Name_25879_001	During the event, from 2025-12-12 at 00:00 UTC to 2025-12-14 at 23:59 UTC, and every Saturday and Sunday thereafter, the probability of obtaining Treasure Chests (Grade 3) and Treasure Chests (Grade 4) will be greatly increased!
+OpsEvents_Title_Name_25880_001	During the event, from 2025-12-12 at 00:00 UTC to 2025-12-14 at 23:59 UTC, and every Saturday and Sunday thereafter, the probability of obtaining Treasure Chests (Grade 3) and Treasure Chests (Grade 4) will be greatly increased!\nThe probability of obtaining each grade of treasure chest will be as follows:\nTreasure Chest (Grade 1): {3}%\nTreasure Chest (Grade 2): {2}%\nTreasure Chest (Grade 3): {1}%\nTreasure Chest (Grade 4): {0}%\nThese probabilities only apply to the times noted above.
+OpsEvents_Title_Name_25885_001	During the event, from 2025-12-18 at 00:00 UTC to 2025-12-21 at 23:59 UTC, and every Saturday and Sunday thereafter, the probability of obtaining Treasure Chests (Grade 3) and Treasure Chests (Grade 4) will be greatly increased!
+OpsEvents_Title_Name_25886_001	During the event, from 2025-12-18 at 00:00 UTC to 2025-12-21 at 23:59 UTC, and every Saturday and Sunday thereafter, the probability of obtaining Treasure Chests (Grade 3) and Treasure Chests (Grade 4) will be greatly increased!\nThe probability of obtaining each grade of treasure chest will be as follows:\nTreasure Chest (Grade 1): {3}%\nTreasure Chest (Grade 2): {2}%\nTreasure Chest (Grade 3): {1}%\nTreasure Chest (Grade 4): {0}%\nThese probabilities only apply to the times noted above.
+System_Event_Title_25889_001	Exclusive License Points
+OpsEvents_Event_Title_25890_001	[Name:PokemonName Idx="1" ]’s 10,000-Meter Challenge
+OpsEvents_Event_Name_25891_001	Cheer on [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_25892_001	Super Cheer
+OpsEvents_Event_Name_25893_001	{0} meters
+OpsEvents_Event_Name_25894_001	Altitude
+OpsEvents_Event_Name_25895_001	Cheer Challenge
+OpsEvents_Event_Desc_25896_001	Cheer on [Name:PokemonName Idx="1" ] in its 10,000-Meter Challenge.
+OpsEvents_Event_Tips_25897_001	Press the button repeatedly to cheer on [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_25899_001	Fishing Challenge
+OpsEvents_Event_Title_25900_001	You can obtain the Unite license for [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_25901_001	[Name:PokemonName Idx="1" ]’s Master Angler Challenge
+OpsEvents_Event_Name_25902_001	Great Rod
+OpsEvents_Event_Name_25903_001	Hyper Rod
+OpsEvents_Event_Name_25904_001	Mega Gyarados Commemorative Coin
+OpsEvents_Event_Desc_25906_001	When the cursor enters the yellow area, tap Reel In!
+OpsEvents_Event_Desc_25907_001	Reel In
+OpsEvents_Event_Desc_25908_001	Congratulations! You caught a Magikarp!
+OpsEvents_Event_Desc_25909_001	Congratulations! You caught a Gyarados!
+OpsEvents_Event_Desc_25910_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to rent a Great Rod?\nYou can obtain {1} Mega Gyarados commemorative [Grm:Qty S="coin" P="coins" Idx="1" ].
+OpsEvents_Event_Desc_25911_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to rent a Hyper Rod?\nYou can obtain {1} Mega Gyarados commemorative [Grm:Qty S="coin" P="coins" Idx="1" ].
+OpsEvents_Event_Desc_25912_001	You caught a lot of Magikarp using the Great Rod!
+OpsEvents_Event_Desc_25913_001	You caught a lot of Magikarp using the Hyper Rod!
+OpsEvents_Event_Desc_25914_001	You can catch Magikarp!\n1. During the event, you can log in daily and clear missions to attempt fishing challenges. By completing fishing challenges, you can obtain {0}, {1}, {2}, or {3} Mega Gyarados commemorative coins. All values have an equal chance of {4}%.\n\n2. There are three types of mission: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use 5 Aeos gems to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use 10 Aeos gems to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use 5 Aeos gems to clear them instantly.\n\n3. You can collect Mega Gyarados commemorative coins to exchange for [Name:PokemonName Idx="1" ]’s Unite license and other rewards at the Mega Gyarados Commemorative Coin Exchange.
+OpsEvents_Event_Title_25898_001	Special Rod Rental
+OpsEvents_Event_Desc_25905_001	You can fish in [Name:PokemonName Idx="1" ]’s Master Angler Challenge Event.
+OpsEvents_Event_Name_25918_001	Fishing Challenge
+OpsEvents_Event_Desc_25919_001	1. You can complete the fishing challenge to collect Mega Gyarados commemorative coins.\n\n2. When you collect a certain number of Mega Gyarados commemorative coins, you can receive rewards.
+OpsEvents_Event_Desc_25920_001	By completing fishing challenges, you can obtain {0}, {1}, {2}, or {3} Mega Gyarados commemorative coins. All values have an equal chance of {4}%.
+OpsEvents_Event_Title_25931_001	You do not have the Unite license for that Pokémon. Please obtain its Unite license first.
+System_Title_Tips_25932_001	Can be obtained at the shop
+System_Title_Tips_25935_001	This item is now on sale outside of the shop. You can view the details, or you can proceed with obtaining this item at the normal price by selecting Obtain.
+System_Title_Tips_25936_001	Some fashion items are now on sale outside of the shop. You can view the details, or you can proceed with obtaining these fashion items at the normal price by selecting Obtain.
+System_Title_Tips_25937_001	This fashion item is now on sale outside of the shop. You can view the details, or you can proceed with obtaining this fashion item at the normal price by selecting Obtain.
+System_Title_Tips_25938_001	This Holowear is now on sale outside of the shop. You can view the details, or you can proceed with obtaining this Holowear at the normal price by selecting Obtain.
+System_Title_Tips_25939_001	You’ll need item enhancers to upgrade your held items.\nYou can get them as rewards or exchange for them at the shop.
+System_Title_Desc_25940_001	Can be exchanged for some fashion items at the shop.
+System_Title_Desc_25941_001	Can be exchanged for some Holowear at the shop.
+System_Title_Tips_25942_001	Already Owned
+System_Title_Tips_25943_001	Shop
+System_Title_Tips_25944_001	Now on sale at a great discount!
+System_Title_Tips_25945_001	You have coupons that can be used.
+System_Title_Tips_25946_001	{0} gems off with coupon
+System_Title_Tips_25947_001	{0} Available
+System_Title_Tips_25948_001	You can use a coupon to get a discount of {0} Aeos [Grm:Qty S="gem" P="gems" ]!
+System_Title_Tips_25949_001	{0} – {1}-Gem Discount
+Map_Title_Name_25951_001	Theia Sky Ruins (Kyogre)
+Map_Rule_Desc_25952_001	Grants your Pokémon continual HP recovery and increased goal-scoring speed. (If the Pokémon with this effect is defeated by a Pokémon from the opposing team, the effect will transfer to that Pokémon.)
+Map_Help_Desc_25954_001	Defeating [Name:PokemonName Idx="1" ] will give your team continual HP recovery and increased goal-scoring speed.\nAdditionally, the HP recovery and shield effects granted by the opposing team’s goal zones will be disabled.
+Map_Help_Desc_25955_001	If a Pokémon with this effect is knocked out by a Pokémon from the opposing team, the effect will transfer to that Pokémon.
+Map_Help_Desc_25956_001	[Name:PokemonName Idx="1" ] will appear in the central area.\nFor a short time after you defeat [Name:PokemonName Idx="1" ], your goal-scoring speed will be increased.\n(This effect will disappear if you obtain the effect from defeating [Name:PokemonName Idx="2" ].)
+Map_Notify_Desc_25957_001	Attacking [Name:PokemonName Idx="1" ]!
+Map_Notify_Desc_25958_001	Attacking [Name:PokemonName Idx="1" ]!
+Map_Notify_Desc_25959_001	Let’s defeat [Name:PokemonName Idx="1" ] together!
+Map_Notify_Desc_25960_001	Let’s defeat [Name:PokemonName Idx="1" ] together!
+Map_Notify_Title_25962_001	The opposing team gained continual HP recovery and increased goal-scoring speed!\nThe HP recovery and shield effects granted by your team’s goal zones have disappeared!
+Map_Notify_Title_25961_001	Your team gained continual HP recovery and increased goal-scoring speed!\nThe HP recovery and shield effects granted by the opposing team’s goal zones have disappeared!
+Map_Notify_Title_25965_001	The left team gained continual HP recovery and increased goal-scoring speed!\nThe HP recovery and shield effects granted by the right team’s goal zones have disappeared!
+Map_Notify_Title_25966_001	The right team gained continual HP recovery and increased goal-scoring speed!\nThe HP recovery and shield effects granted by the left team’s goal zones have disappeared!
+OpsEvents_Event_Name_25967_001	Cheer Challenge
+OpsEvents_Event_Desc_25968_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to super cheer?\n\nYou can super cheer to help [Name:PokemonName Idx="1" ] reach 10,000 meters and obtain its Unite license.\n\n(The amount of Aeos gems required will be reduced depending on the remaining altitude.)
+OpsEvents_Event_Desc_25969_001	You can cheer on [Name:PokemonName Idx="1" ] in its 10,000-Meter Challenge!\n1. During the event, you can log in daily and clear missions to take on the cheer challenge. \nThe cheer challenge can increase [Name:PokemonName Idx="1" ]’s altitude by {0}, {1}, {2}, or {3} meters. All values have an equal chance of {4}%.\n\n2. There are multiple mission types: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use 5 Aeos gems to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use 10 Aeos gems to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use 5 Aeos gems to clear them instantly.\n\n3. You can obtain rewards by reaching certain altitudes! Once you reach 10,000 meters, you can obtain the Unite license for [Name:PokemonName Idx="2" ]!
+Pkm_Skill_Desc_25070_001	Has the user charge in the designated direction, dealing damage to opposing Pokémon and restoring the user’s HP.\nThe more times the user has recently dealt damage to the opposing Pokémon, the more the user’s HP is restored.\nThis move deals double damage to opposing Pokémon the user has recently dealt damage to five or more times. The count of times then resets.
+OpsEvents_Event_Title_25972_001	Boss Rush
+OpsEvents_Event_Title_25973_001	In-Game Tournament
+OpsEvents_Event_Title_25974_001	Panic Parade
+OpsEvents_Event_Title_25975_001	Full-Burst Battle! Dragon Dustup
+OpsEvents_Event_Title_25976_001	Tournament
+OpsEvents_Event_Title_25977_001	Recommended!
+OpsEvents_Event_Name_25980_001	Holiday Special Shop
+System_Help_Desc_25260_002	Battle Map: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: AS09\nTeam Size: Trainers can participate either solo or in teams of two, three, or five\nAdditional Info:\n- Draft pick\n- Held items fixed at grade 40\n- Trial Unite licenses available for all Pokémon\n- No Pokémon boost emblems
+System_Help_Desc_25261_002	Battle Map: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: AS12\nTeam Size: Trainers can participate either solo or in teams of two, three, or five\nAdditional Info:\n- Draft pick\n- Held items fixed at grade 40\n- Trial Unite licenses available for all Pokémon\n- No Pokémon boost emblems
+System_Help_Desc_25262_002	Battle Map: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: SA04\nTeam Size: Trainers can participate either solo or in teams of two, three, or five\nAdditional Info:\n- Draft pick\n- Held items fixed at grade 40\n- Trial Unite licenses available for all Pokémon\n- No Pokémon boost emblems
+System_Help_Desc_25263_002	Battle Map: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: NA02\nTeam Size: Trainers can participate either solo or in teams of two, three, or five\nAdditional Info:\n- Draft pick\n- Held items fixed at grade 40\n- Trial Unite licenses available for all Pokémon\n- No Pokémon boost emblems
+System_Help_Desc_25264_002	Battle Map: [Name:MapName Idx="1" ] ([Name:PokemonName Idx="2" ])\nServer: EU01\nTeam Size: Trainers can participate either solo or in teams of two, three, or five\nAdditional Info:\n- Draft pick\n- Held items fixed at grade 40\n- Trial Unite licenses available for all Pokémon\n- No Pokémon boost emblems
+System_Mode_Tips_25990_001	This is already in use and cannot be used again.
+Pkm_Skill_Desc_25993_001	Has the user attack with an intense blast of fire. When this move hits, it leaves opposing Pokémon burned and increases the user’s movement speed for a short time.\nWhen the user Mega Evolves, its movement speed is further increased.
+Pkm_Skill_Desc_25994_001	Has the user blast intense, all-consuming fire, dealing damage over time to opposing Pokémon while the flames burn on the ground and decreasing opposing Pokémon’s movement speed for a short time.\nWhen the user Mega Evolves, this move’s area of effect is increased.
+Pkm_Skill_Desc_25995_001	Has the user grab a Pokémon from the opposing team and slam it onto the ground from the air.\nAfter using this Unite Move, the user Mega Evolves and, for a set amount of time, can move freely over obstacles.\nWhen the user Mega Evolves, its moves and basic attacks are boosted.\nWhen the user is Mega Evolved, its basic attacks deal increased damage, can leave opposing Pokémon burned, and restore the user’s HP when they hit an opposing Pokémon.
+Trainer_Photo_Name_24824_002	Frame (Fairy-Tale Set (Gengar))
+Trainer_Photo_Name_24825_002	Background (Fairy-Tale Set (Gengar))
+Pkm_Skill_Desc_23697_002	Has the user charge toward the designated Pokémon from the opposing team and discharge electricity stored in the user’s fluffy fur, dealing damage to the Pokémon and nearby opposing Pokémon.\nAfter using this Unite Move, the user loses all the electricity stored in its fluffy fur and enters Fighter Mode for a set amount of time.\nThe Unite Move gauge will only charge when the user’s basic attacks and moves hit.\nFighter Mode: Basic attacks and move effects change, and the Unite Move gauge does not charge.
+System_Event_Desc_26002_001	1. Via the battle pass and by participating in various events, you can obtain license points to unlock the Unite license selected at a specific stage.\n\n2. After you exchange for the selected Unite license, Unite licenses not selected at that stage that require the same number of license points will appear.\n\n3. Special Selection: In this special stage, you can select and unlock one Unite license you have not yet obtained.\n\n4. Besides universal license points, which can be used toward any Unite license, you can also obtain license points exclusive to specific Pokémon. These can be obtained via events and other sources and can be used to unlock Unite licenses—even in advance.\n\n5. If you have leftover exclusive license points after obtaining that Pokémon’s Unite license, they will be converted to universal license points at a ratio of 5 exclusive license points to 1 universal license point.\n\n6. The more license points you have for the stage you are currently unlocking, the fewer Aeos gems will be required to obtain the Unite license.
+Pkm_Skill_Desc_26015_001	When the Pokémon uses a move, its movement speed increases for a short time.\nEach time the Pokémon with this Ability knocks out an opposing Pokémon, scores a goal, or otherwise makes a contribution in battle, its effort gauge increases.\nOnce the effort gauge is full, the Pokémon evolves into Gyarados.
+Pkm_Skill_Desc_25123_001	Has the user exhale a mighty gust, dealing damage to opposing Pokémon and leaving them paralyzed.\nIf the user paralyzes an opposing Pokémon with this move, the user’s basic attacks are boosted for a short time, dealing increased damage.\nWhen the user Mega Evolves, its basic attacks will chase down distant opposing Pokémon, but the user will be unable to perform other actions for a short while.
+Pkm_Skill_Desc_25124_001	Has the user charge three times in a row at awesome speed, dealing damage to opposing Pokémon it hits.\nThe user can change direction between each charge.\nIf the second charge hits an opposing Pokémon, the user is granted a shield. If the third charge hits an opposing Pokémon, the opposing Pokémon is thrown.\nWhen the user Mega Evolves, this move’s cooldown is reduced every time it lands successfully, and charge effects are granted even on a miss.
+System_Mode_Tips_26030_001	The number of rank points earned will be reduced due to {0}.
+OpsEvents_Event_Title_26031_001	Sweet Style: [Name:PokemonName Idx="1" ] Collection
+OpsEvents_Event_Title_26032_001	Sweet Style: [Name:PokemonName Idx="1" ] collection available now! You can earn fabulous prizes!
+OpsEvents_Event_Title_26033_001	Neo Street Style: [Name:PokemonName Idx="1" ] Collection
+OpsEvents_Event_Title_26034_001	Neo Street Style: [Name:PokemonName Idx="1" ] collection available now! You can earn fabulous prizes!
+Pkm_Skill_Effect_26035_001	Default Effect\nNeo Street Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26037_001	Move Effect\nNeo Street Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26038_001	Move Effect Enhancement Pack\nNeo Street Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26040_001	Default Effect\nSacred Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26041_001	Move Effect\nSacred Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26042_001	Move Effect Enhancement Pack\nSacred Style: [Name:PokemonName Idx="1" ] - Move {0}
+Trainer_AvatarFrame_Name_26043_001	Legend Rank Portrait Frame (Season 32)
+Pkm_Avatar_Name_26044_001	Champion Style (Gold): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_26045_001	Champion Style (Gold)
+Pkm_Avatar_Desc_26046_001	Included with Champion Style (Gold): [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_26047_001	Party Dress Set
+Trainer_Suit_Name_26048_001	Party Dress Set: Colored Contact Lenses
+Trainer_Suit_Name_26049_001	Party Dress Set: Top and Bottom
+Pkm_Avatar_Name_26050_001	Aurora Style (Sparkle): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Title_26051_001	Aurora Style (Sparkle)
+Pkm_Avatar_Desc_26052_001	Included with Aurora Style (Sparkle): [Name:PokemonName Idx="1" ]
+Pkm_Skill_Effect_26056_001	Move Effect Enhancement Pack\nWanderer Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26057_001	Default Effect\nFairy-Tale Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26058_001	Move Effect\nFairy-Tale Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26059_001	Move Effect Enhancement Pack\nFairy-Tale Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_26060_001	Move Effect Enhancement Pack\nHoliday Style: [Name:PokemonName Idx="1" ] - Move {0}
+OpsEvents_Banner_Title_26076_001	Introducing License Journeys! Commemorative Special Battle Pass
+System_Rank_Season_Reward_Help_Desc_10039_002	1. After each battle, Pokémon earn Battle Points called Pokémon points. \nPokémon points are totaled regardless of the ranked match season.\n\n2. Trainer points are calculated based on Pokémon points.\nWhen you want to know how many more points are needed until your Trainer level increases, you can check your total Trainer points. As you collect Trainer points, your Trainer level will increase.\n\n3. There are rewards based on Trainer level. These rewards do not reset after each season.
+System_Notify_Tips_26093_001	Virtual content purchases are provided as a license and subject to our Terms.
+OpsEvents_Event_Title_26089_001	Important Notification: Regarding a New Way to Obtain Pokémon Unite Licenses and the Discontinuation of Aeos Coins
+OpsEvents_Event_Title_26090_001	A New Way to Obtain Unite Licenses and the Discontinuation of Aeos Coins
+OpsEvents_Event_Title_26091_001	Obtaining Unite Licenses and the Discontinuation of Aeos Coins 
+OpsEvents_Event_Title_26092_001	Important Notification
+System_Mode_Content_26094_001	#{0} KOer
+System_Mode_Content_26095_001	#{0} Damage Dealer
+System_Mode_Content_26096_001	#{0} HP Recoverer
+System_Mode_Content_26097_001	#{0} Wild Pokémon Defeater
+System_Mode_Content_26098_001	#{0} Goal Defender
+System_Mode_Content_26099_001	#{0} Jumper
+System_Mode_Content_26100_001	#{0} Survivor
+System_Mode_Content_26101_Common_001	[Name:PokemonName Idx="1" ] Defeated
+System_Mode_Content_26207_001	#{0} Opponent Poisoner
+System_Mode_Content_26208_001	#{0} Opponent Freezer
+System_Mode_Content_26209_001	#{0} Opponent Burner
+System_Achievements_Desc_25090_001	In a single battle, pilfer battle items with Pickup {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+OpsEvents_Event_Desc_26257_001	Exchange {0} Aeos [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Desc_26258_001	Insufficient Aeos coins. Cannot exchange.
+OpsEvents_Event_Desc_26260_001	Aeos Coin Exchange
+System_Event_Title_26210_001	You already own all the Unite licenses that can be obtained via License Journey. Please look forward to more Unite licenses being added in the future!
+OpsEvents_Title_Name_26263_001	Daily Lucky Box
+OpsEvents_Title_Name_26264_001	You can receive the following rewards at a fixed probability.\n{0} ×{1}: {2}%\n{3} ×{4}: {5}%\n{6} ×{7}: {8}%\n{9} ×{10}: {11}%\n{12} ×{13}: {14}%\n{15} ×{16}: {17}%\n{18} ×{19}: {20}%\n{21} ×{22}: {23}%
+Tutorial_NPCDialog_18813_002	Continue participating in Unite Battles and reach <color=red>Trainer level 4</color> to claim the battle item <color=red>Potion</color>! Keep it up!
+OpsEvents_Event_Desc_24028_002	The lucky ice pops event begins!\nComplete specified missions during the event to obtain a set number of lucky ice pops. You can eat lucky ice pops to obtain random rewards. Additional rewards will be available based on the number of rewards already obtained.\n(Lucky ice pops will not reset after the event ends. They can be used during the next event.)\n\nReward Offering Rates:\n{0} ×{1}: {2}%\nAeos Ticket ×{3}: {4}%\nItem Enhancer ×{5}: {6}%\nAeos Ticket ×{7}: {8}%\nItem Enhancer ×{9}: {10}%\nAeos Ticket ×{11}: {12}%\nSilver Emblem Box ×{13}: {14}%
+Pkm_Skill_Effect_24861_002	Move Effect\nHoliday Style: [Name:PokemonName Idx="1" ] Exclusive - Move {0}
+Pkm_Skill_Effect_24998_002	Move Effect\nTheater Style: [Name:PokemonName Idx="1" ] Exclusive - Move {0}
+Pkm_Skill_Desc_23626_002	Has the user continuously launch a huge volume of pressurized water in the designated direction, dealing damage to opposing Pokémon it hits, shoving them, and applying a slowing effect.\nThe move ends by unleashing a powerful blast of water, dealing damage to opposing Pokémon it hits and shoving them again.
+System_Mode_Content_26504_001	Bonus 
+Trainer_Item_Desc_26539_001	If the Pokémon has not received Sp. Atk damage for 15 seconds, it is granted a shield that nullifies Sp. Atk damage equal to {1@SkillEffect1Para5%} of its max HP.
+Trainer_Item_Desc_26540_001	If the Pokémon has not received Sp. Atk damage for 15 seconds, it is granted a shield that nullifies Sp. Atk damage.
+OpsEvents_Event_Desc_26588_001	You can obtain the following rewards:\nLicense point ×1: 26.79%\nLicense point ×2: 15%\nLicense point ×5: 7%\nLicense point ×10: 1.2%\nUnite license ×1: 0.01%\nItem enhancer ×2: 25%\nItem enhancer ×5: 15%\nAeos ticket ×10: 10%\nOnly Pokémon Unite licenses that were available before 2025-09-05 will appear, and all will have an equal chance of appearing.
+System_Coin_Limit_Tips_11753_002	This friend has already received the maximum amount of presents today.
+System_Friends_SendCoins_Tips_9226_002	You have already given this friend presents today.
+OpsEvents_Event_Decs_21530_003	You can purchase any number of Aeos gems once (limited to Aeos gems purchased from the in-game Aeos gem purchase menu) to claim Aeos gems bonus special coins over a 3-day period. Aeos gems bonus special coins can be exchanged for rewards at the Aeos Gems Bonus Special Coins Exchange.\nPlease be aware that if you receive a Unite license you already own from the Aeos Gems Bonus Special Coin Exchange, it will be converted into 1,000 Aeos tickets.
+System_Mode_Tips_26653_001	Rank protection card now active
+System_Rule_Tips_26391_001	Your team chooses first!
+System_Rule_Tips_26392_001	Your team chooses second!
+System_Rule_Tips_26646_001	First pick
+System_Rule_Tips_26647_001	Second pick
+System_Mode_Tips_26648_001	Unable to use a rank point protection card, as the number of rank points required to start the next match is 0.
+System_Spray_Desc_19536_003	You can add an effect to Holowear for {0} [Grm:Qty S="day" P="days" ].\nParticipating in a battle with Holowear that has Holowear effect spray applied will increase the amount of battle points, energy, and rank points received at the end of battle.\nPlease note that you can add an effect to only one Holowear per Holowear effect spray.
+System_Rank_Rewards_Desc_9605_002	{0} Master rank points reward

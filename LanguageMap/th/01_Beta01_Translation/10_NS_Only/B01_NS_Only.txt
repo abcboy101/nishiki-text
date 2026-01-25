@@ -1,7 +1,7 @@
 Switch_btn_preview	ดูตัวอย่าง
 Global_AgeRequirPage_NS_ConfirmBtnText	ยืนยันอายุ
-Global_AgeRequirPage_NS_DecText	The Pokémon Company จะดึงข้อมูลอายุจากบัญชี Nintendo ของผู้ใช้\n\nข้อมูลนี้ใช้สำหรับการทำงานของเกม Pokémon[Grm:nbsp ]UNITE เท่านั้น
-Global_AgeRequirPage_NS_DecText2	*หลังจากการยืนยันอายุ เกมจะเชื่อมโยงกับบัญชี Nintendo ของคุณทันทีและบัญชี Pokémon[Grm:nbsp ]UNITE จะถูกสร้างขึ้นให้คุณ
+Global_AgeRequirPage_NS_DecText	The Pokémon Company จะดึงข้อมูลอายุจากบัญชี Nintendo Account ของผู้ใช้\n\nข้อมูลนี้ใช้สำหรับการทำงานของเกม Pokémon[Grm:nbsp ]UNITE เท่านั้น
+Global_AgeRequirPage_NS_DecText2	*หลังจากการยืนยันอายุ เกมจะเชื่อมโยงกับบัญชี Nintendo Account ของคุณทันทีและบัญชี Pokémon[Grm:nbsp ]UNITE จะถูกสร้างขึ้นให้คุณ
 Global_AgeRequirPage_NS_Title	การยืนยันอายุ
 Global_AgreementPage_DetailContent	ก่อนเล่นโปเกมอนยูไนต์ โปรดตรวจสอบข้อกำหนดการใช้งานและนโยบายความเป็นส่วนตัวด้านล่างนี้ด้วย
 Global_AgreementPage_ReadPrivacyPolicyTips	โปรดอ่านนโยบายความเป็นส่วนตัว
@@ -22,5 +22,5 @@ Chat_Length_Tips_NX_001	กดปุ่ม X เพื่อพิมพ์ (ไ
 OpsEvent_14Days_Open_Tips_NX_001	กด [Grm:nbsp ]<emoji=101>[Grm:nbsp ] เพื่อดู
 Invite_NS_002	เชิญเพื่อนคนอื่น ๆ
 System_Help_Payment_001	เพชรเอออสที่ซื้อบน Nintendo Switch สามารถใช้ได้กับโปเกมอนยูไนต์เวอร์ชัน Nintendo Switch เท่านั้น\n\nนอกจากนี้ จำนวนเงินที่สามารถใช้ในการซื้อสินค้าในเดือนหนึ่งอาจถูกจำกัดตามอายุของคุณ\n(หากถูกจำกัดในกรณีนี้ จำนวนเงินต่อเดือนจะถูกคำนวณแยกต่างหากสำหรับเวอร์ชัน Nintendo Switch และมือถือ)\n\nหากคุณพบข้อผิดพลาดขณะซื้อเพชรเอออส โปรดติดต่อฝ่ายสนับสนุนลูกค้าด้วย
-FriendSys_PlatformFiend	บัญชี Nintendo
-Login_HelpTips_Content_001	ล็อกอินบัญชี:\nหากคุณกำลังเล่นโปเกมอนยูไนต์เวอร์ชัน Nintendo[Grm:nbsp ]Switch สามารถเข้าถึงข้อมูลบันทึกได้ผ่านทางบัญชี Nintendo ที่เชื่องโยงกับผู้ใช้บนระบบ Nintendo[Grm:nbsp ]Switch ได้\n\nคุณยังสามารถเลือกที่จะเชื่อมโยงข้อมูลโปเกมอนยูไนต์กับบัญชีโปเกมอนเทรนเนอร์คลับของคุณได้\n\nเพื่อการย้ายการเข้าถึงข้อมูลบันทึกของโปเกมอนยูไนต์ที่มีอยู่ คุณต้องทำให้บัญชี Nintendo เชื่อมโยงกับระบบ Nintendo Switch เหมือนกับที่คุณใช้เล่นโปเกมอนยูไนต์ก่อนหรือใช้บัญชีโปเกมอนเทรนเนอร์คลับก็ได้\n\n\nหากคุณไม่สามารถผ่านหน้าจอล็อกอินได้:\nตรวจสอบให้แน่ใจว่าการตั้งค่าอินเทอร์เน็ตของระบบ Nintendo[Grm:nbsp ]Switch ถูกกำหนดค่าอย่างถูกต้องแล้ว\n\nหากคุณไม่สามารถเริ่มเกมได้:\nตรวจสอบให้แน่ใจว่าบัญชี Nintendo ของคุณเชื่อมโยงกับระบบ Nintendo[Grm:nbsp ]Switch แล้ว
+FriendSys_PlatformFiend	บัญชี Nintendo Account
+Login_HelpTips_Content_001	ล็อกอินบัญชี:\nหากคุณกำลังเล่นโปเกมอนยูไนต์เวอร์ชัน Nintendo[Grm:nbsp ]Switch สามารถเข้าถึงข้อมูลบันทึกได้ผ่านทางบัญชี Nintendo Account ที่เชื่องโยงกับผู้ใช้บนระบบ Nintendo[Grm:nbsp ]Switch ได้\n\nคุณยังสามารถเลือกที่จะเชื่อมโยงข้อมูลโปเกมอนยูไนต์กับบัญชีโปเกมอนเทรนเนอร์คลับของคุณได้\n\nเพื่อการย้ายการเข้าถึงข้อมูลบันทึกของโปเกมอนยูไนต์ที่มีอยู่ คุณต้องทำให้บัญชี Nintendo Account เชื่อมโยงกับระบบ Nintendo Switch เหมือนกับที่คุณใช้เล่นโปเกมอนยูไนต์ก่อนหรือใช้บัญชีโปเกมอนเทรนเนอร์คลับก็ได้\n\n\nหากคุณไม่สามารถผ่านหน้าจอล็อกอินได้:\nตรวจสอบให้แน่ใจว่าการตั้งค่าอินเทอร์เน็ตของระบบ Nintendo[Grm:nbsp ]Switch ถูกกำหนดค่าอย่างถูกต้องแล้ว\n\nหากคุณไม่สามารถเริ่มเกมได้:\nตรวจสอบให้แน่ใจว่าบัญชี Nintendo Account ของคุณเชื่อมโยงกับระบบ Nintendo[Grm:nbsp ]Switch แล้ว

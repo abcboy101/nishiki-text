@@ -23,21 +23,20 @@ System_Event_Title_25293_001	Bloqueado
 System_Event_Title_25294_001	Obtido
 System_Event_Title_25295_001	Obter Pontos de Licença
 System_Event_Title_25296_001	Obter imediatamente
-System_Event_Title_25297_001	Pontos de Licença
+System_Event_Title_25297_001	Pontos de Licença Exclusivos
 System_Event_Title_25298_001	Pontos de Licença
 System_Event_Title_25299_001	Pontos de Licença insuficientes. Selecione se deseja complementar com Gemas Aeos.
-System_Event_Title_25300_001	Os Pontos de Licença deste Pokémon serão usados para desbloquear.
 System_Event_Title_25301_001	Necessário para desbloquear
-System_Event_Title_25302_001	Aqui serão exibidos os Pokémon não selecionados em Jornadas de Licença anteriores.
-System_Event_Title_25303_001	Pode ser desbloqueado com Pontos de Licença após a conclusão da Jornada de Licença anterior.
+System_Event_Title_25302_001	Aqui serão exibidos os Pokémon não selecionados em fases das Jornadas de Licença anteriores.
+System_Event_Title_25303_001	Pode ser desbloqueado com Pontos de Licença após a conclusão da fase da Jornada de Licença anterior.
 System_Event_Title_25304_001	Pokémon ainda não selecionados
 System_Event_Title_25305_001	Escolha um Pokémon para desbloquear sua Licença Unite.
 System_Event_Title_25306_001	Seleção Especial
-System_Event_Title_25307_001	Os Pontos de Licença em excesso para este Pokémon serão convertidos em Pontos de Licença normais.
-System_Event_Title_25308_001	Você excedeu em {0} o número máximo de Pontos de Licença para este Pokémon.\nUm total de {1} será convertido em Pontos de Licença normais.
+System_Event_Title_25307_001	Os Pontos de Licença em excesso para este Pokémon serão convertidos em Pontos de Licença universais.
+System_Event_Title_25308_001	Você excedeu em {0} o número máximo de Pontos de Licença para este Pokémon.\nUm total de {1} será convertido em Pontos de Licença universais.
 System_Event_Title_25309_001	{0}
 System_Event_Title_25320_001	Pontos de Licença para Pokémon específicos. Podem ser usados durante uma Jornada de Licença para desbloquear a Licença Unite do Pokémon específico.
-System_Event_Desc_25321_001	É possível usar os Pontos de Licença durante uma Jornada de Licença para desbloquear a Licença Unite de um Pokémon.
+System_Event_Desc_25321_001	É possível usar durante uma Jornada de Licença para desbloquear a Licença Unite de um Pokémon.
 Pkm_Skill_Effect_25325_001	Efeito padrão\n[Name:PokemonName Idx="1" ]: Estilo Espacial - Movimento {0}
 Pkm_Skill_Effect_25326_001	Efeito de movimento\n[Name:PokemonName Idx="1" ]: Estilo Espacial - Movimento {0}
 Pkm_Skill_Effect_25327_001	Pacote de Aprimoramento de Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Espacial - Movimento {0}
@@ -104,10 +103,10 @@ System_Tab_Title_25500_001	Itens de Batalha
 System_Tab_Title_25501_001	Retratos Unite
 System_Tab_Title_25502_001	Outros
 System_Tab_Title_25503_001	Loja
-System_Achievement_Desc_12512_002	Derrote um gigante Lendário ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ] ou [Name:PokemonName Idx="4" ]) com sua equipe um total de {0} [Grm:Qty S="vezes" P="vezes" ].
+System_Achievement_Desc_12512_002	Derrote um gigante Lendário ([Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], [Name:PokemonName Idx="4" ] ou [Name:PokemonName Idx="5" ]) com sua equipe um total de {0} [Grm:Qty S="vezes" P="vezes" ].
 OpsEvents_Item_Name_25526_Common_001	Ícone ([Name:PokemonName Idx="1" ])
 OpsEvents_Item_Name_25528_001	Ícone (Halloween 2025)
-OpsEvents_Event_Desc_24835_002	Você pode fazer pesquisas de [Name:PokemonName Idx="1" ]!\n1. Durante o evento, é possível iniciar sessão diariamente e cumprir missões para receber teses. Use-as para aumentar o Medidor de Pesquisa em 5%, 10%, 15% ou 20%. Todos os valores têm chances iguais de 25%.\n2. A próxima pesquisa será desbloqueada assim que o Medidor de Pesquisa atingir 100%.\n3. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são redefinidas todos os dias à 0h UTC. É possível usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para concluí-las instantaneamente.\nAs missões semanais são redefinidas toda segunda-feira à 0h UTC. É possível usar {1} [Grm:Qty S="Gema" P="Gemas" Idx="1" ] Aeos para concluí-las instantaneamente.\nJá as missões especiais você pode tentar a qualquer momento durante o evento. É possível usar {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos para concluí-las instantaneamente.\n4. Moedas de Pesquisa podem ser obtidas conforme o Medidor de Pesquisa for preenchido. É possível trocar tais moedas pela Licença Unite de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Desc_24835_002	Você pode fazer pesquisas de [Name:PokemonName Idx="1" ]!\n1. Durante o evento, é possível iniciar sessão diariamente e cumprir missões para receber teses. Use-as para aumentar o Medidor de Pesquisa em 5%, 10%, 15% ou 20%. Todos os valores têm chances iguais de 25%.\n\n2. A próxima pesquisa será desbloqueada assim que o Medidor de Pesquisa atingir 100%.\n\n3. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são redefinidas todos os dias à 0h UTC. É possível usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para concluí-las instantaneamente.\nAs missões semanais são redefinidas toda segunda-feira à 0h UTC. É possível usar {1} [Grm:Qty S="Gema" P="Gemas" Idx="1" ] Aeos para concluí-las instantaneamente.\nJá as missões especiais você pode tentar a qualquer momento durante o evento. É possível usar {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos para concluí-las instantaneamente.\n\n4. Moedas de Pesquisa podem ser obtidas conforme o Medidor de Pesquisa for preenchido. É possível trocar tais moedas pela Licença Unite de [Name:PokemonName Idx="2" ].
 OpsEvents_Event_Desc_25088_002	Se você tiver dados salvos de Pokémon[Grm:nbsp ] Legends:[Grm:nbsp ]Z-A, você poderá receber itens fashion ao baixar a atualização programada para o dia 16/10/2025, às 4h UTC.\nTambém será possível obter os itens fashion por meio do evento que começa em 17/11/2025, às 0h UTC.
 Pkm_Skill_Desc_23616_002	Torna-se um ataque potenciado a cada terceiro ataque, causando mais dano. Acertar um Pokémon da equipe oponente com um ataque potenciado reduzirá a recarga da Habilidade desse Pokémon.
 Pkm_Skill_Desc_23634_002	O usuário se esconde na água, reduzindo o dano sofrido e aumentando a velocidade de movimento. \nQuando este movimento for usado outra vez, o usuário avança na direção designada, causando dano e empurrando longe Pokémon oponentes e então salta de volta na direção oposta.\nSe Pokémon da equipe oponente forem atingidos com a segunda etapa deste movimento, o usuário recebe um efeito de escudo.
