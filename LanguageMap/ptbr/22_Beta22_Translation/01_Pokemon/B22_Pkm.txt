@@ -1,1 +1,72 @@
+Pkm_Skill_Name_26408_001	Estática
+Pkm_Skill_Desc_26410_001	Quando o Pokémon com esta Habilidade sofre dano causado por Pokémon da equipe oponente, ele os paralisa.\nEsta Habilidade entra em recarga após ser ativada.\nQuando o Pokémon com esta Habilidade acerta um alvo com um ataque potenciado, Trovoada de Choques ou Relâmpago, ele cria um campo elétrico que vai se manter por um curto período, causando dano e aplicando um efeito de lentidão aos Pokémon oponentes dentro dele.
+Pkm_Skill_Name_26411_001	Ataque básico
+Pkm_Skill_Desc_26412_001	Lança um orbe elétrico, causando dano aos Pokémon oponentes. Ao passar um determinado tempo, o próximo ataque básico torna-se um ataque potenciado, lançando um orbe elétrico poderoso e causando dano a Pokémon oponentes. Se este movimento acertar Pokémon da equipe oponente, a recarga do ataque potenciado é reduzida.
+Pkm_Skill_Name_26413_001	Ataque potenciado
+Pkm_Skill_Desc_26414_001	Lança um orbe elétrico, causando dano aos Pokémon oponentes. Ao passar um determinado tempo, o próximo ataque básico torna-se um ataque potenciado, lançando um orbe elétrico poderoso e causando dano a Pokémon oponentes. Se este movimento acertar Pokémon da equipe oponente, a recarga do ataque potenciado é reduzida.
+Pkm_Skill_Name_26415_001	Trovoada de Choques
+Pkm_Skill_Desc_26416_001	Ataca com um impulso elétrico.\nSe esse movimento acertar um Pokémon oponente, também dá choque e causa dano a um Pokémon oponente próximo.
+Pkm_Skill_Name_26417_001	Descarga
+Pkm_Skill_Desc_26418_001	Solta uma erupção de eletricidade pelas plumas, causando dano aos Pokémon oponentes próximos e os deixando paralisados.\nSe houver um campo elétrico dentro da área de efeito deste movimento, o campo elétrico é absorvido, aumentando a área e a duração do movimento.
+Pkm_Skill_Name_26419_001	Relâmpago
+Pkm_Skill_Desc_26420_001	Lança uma explosão elétrica potente na área designada, causando dano e paralisando Pokémon oponentes.\nDeixa um campo elétrico na área de efeito do movimento.
+Pkm_Skill_Name_26524_001	Relâmpago+
+Pkm_Skill_Desc_26525_001	Melhoria: reduz a recarga deste movimento com base no número de Pokémon que acertar.
+Pkm_Skill_Name_26421_001	Canhão Zap
+Pkm_Skill_Desc_26423_001	Faz um disparo elétrico como um canhão, causando dano aos Pokémon oponentes que acertar.\nQuando o orbe elétrico passa por um campo elétrico, ele aumenta de tamanho e vai mais longe, causando ainda mais dano aos Pokémon oponentes e os deixando incapazes de agir.
+Pkm_Skill_Name_26530_001	Canhão Zap+
+Pkm_Skill_Desc_26531_001	Melhoria: quando o orbe elétrico passa por um campo elétrico, aumentam o tamanho do orbe e o tempo que os Pokémon oponentes ficam incapazes de agir.
+Pkm_Skill_Name_26424_001	Movimento Unite: Cerco de Alta Voltagem
+Pkm_Skill_Desc_26425_001	O Pokémon lança raios continuamente na área designada criando um campo elétrico. Raios causam dano e aplicam paralisia quando acertam um Pokémon oponente. Se os raios atingirem o mesmo Pokémon oponente {0} [Grm:Qty S="vez" P="vezes" ] consecutivas, ele fica incapaz de agir. Se os raios acertarem uma das áreas do gol da equipe oponente {1} [Grm:Qty S="vez" P="vezes" Idx="1" ], essa área do gol fica indefesa e {2} Pokémon [Grm:Qty S="aliado pode" P="aliados podem" Idx="2" ] marcar gol imediatamente.
+Pkm_Skill_Desc_26426_001	Efeito Estática: quando este Pokémon sofre dano de Pokémon da equipe oponente próximos, ele os paralisa.
+Pkm_Skill_Desc_26428_001	A descarga pode ser potenciada até duas vezes ao passar por campos elétricos.
+Pkm_Skill_Name_26433_001	Manto Nevado
+Pkm_Skill_Desc_26437_001	Após usar um movimento, o Pokémon fica oculto pela geada por um curto período, o que reduz o dano sofrido.\nSe o Pokémon usar um movimento para se cercar de neve, reduz ainda mais o dano sofrido e aumenta a duração do efeito.\nVento Congelante, Nevasca e o Movimento Unite do Pokémon aplicam um contador de congelamento ao Pokémon oponente que acertarem.\nO Pokémon congela ao chegar a {0} contador[Grm:Qty P="es" ] de congelamento.
+Pkm_Skill_Name_26438_001	Ataque básico
+Pkm_Skill_Desc_26439_001	Lança gelo que causa dano e aplica um efeito de lentidão aos Pokémon oponentes.
+Pkm_Skill_Name_26441_001	Vento Congelante
+Pkm_Skill_Desc_26444_001	Lança um sopro de ar gelado na direção designada, causando dano a Pokémon oponentes e fazendo nevar, o que congela o chão por um curto período.
+Pkm_Skill_Name_26447_001	Caco de Gelo
+Pkm_Skill_Desc_26450_001	O Pokémon lança um pedaço de gelo na direção designada, causando dano aos Pokémon oponentes que acertar.\nSe este movimento acertar um Pokémon oponente que tenha um contador de congelamento, esse Pokémon congela instantaneamente.\nSe este movimento acertar um Pokémon oponente que esteja congelado, o gelo se estilhaça e causa ainda mais dano.
+Pkm_Skill_Name_26452_001	Nevasca
+Pkm_Skill_Desc_26454_001	Invoca uma nevasca uivante ao redor de si, aplicando um contador de congelamento e causando dano a Pokémon oponentes.\nSe o contador de congelamento de um Pokémon oponente chegar a {0}, esse Pokémon congela.
+Pkm_Skill_Name_26532_001	Nevasca+
+Pkm_Skill_Name_26455_001	Raio Congelante
+Pkm_Skill_Desc_26456_001	Dispara um feixe de energia gélida na direção designada, causando dano a Pokémon oponentes.\nSe este movimento acertar um Pokémon oponente que tenha um contador de congelamento, esse Pokémon congela.\nSe este movimento acertar um Pokémon oponente que esteja congelado, o gelo se estilhaça e causa ainda mais dano. 
+Pkm_Skill_Name_26535_001	Raio Congelante+
+Pkm_Skill_Desc_26536_001	Melhoria: aumenta a duração deste movimento e deixa Pokémon oponentes congelados.
+Pkm_Skill_Name_26458_001	Movimento Unite: Asa de Nevasca
+Pkm_Skill_Desc_26463_001	Efeito Manto Nevado: após usar um movimento, o Pokémon fica coberto de geada por um curto período, o que reduz o dano sofrido.\nSe o Pokémon usar um movimento para se cercar de neve, reduz ainda mais o dano sofrido e aumenta a duração do efeito.
+Pkm_Skill_Desc_26468_001	A área de gol congelada da sua equipe está sob ataque.
+Pkm_Skill_Name_26506_001	Corpo de Chamas
+Pkm_Skill_Desc_26507_001	Quando um ataque básico ou um movimento causa dano a Pokémon oponentes, eles ficam queimados, e o contador de queimadura aumenta.
+Pkm_Skill_Name_26509_001	Ataque de Asa
+Pkm_Skill_Desc_26510_001	Abre suas asas e dispara na direção designada, causando dano a Pokémon oponentes.
+Pkm_Skill_Name_26511_001	Incinerar
+Pkm_Skill_Name_26513_001	Ataque do Céu
+Pkm_Skill_Name_26514_001	Ataque do Céu+
+Pkm_Skill_Name_26517_001	Onda de Calor
+Pkm_Skill_Name_26518_001	Onda de Calor+
+Pkm_Skill_Name_26521_001	Movimento Unite: Inferno da Ave de Fogo
+Pkm_Skill_Desc_25123_002	O usuário exala um sopro poderoso, causando dano aos Pokémon oponentes e os deixando paralisados.\nSe o usuário paralisar um Pokémon oponente com este movimento, os ataques básicos do usuário se tornarão potenciados por um curto período, causando mais dano.\nQuando o usuário Megaevoluir, seus ataques básicos perseguirão Pokémon oponentes distantes, mas o usuário não poderá realizar outras ações por um curto período.
+Pkm_Skill_Desc_25074_002	Asseveração de Meowth aumenta o dano sofrido.
+Pkm_Skill_Desc_25052_002	Ataque Pokémon oponentes para surrupiar os itens de batalha.\nDerrote Pokémon selvagens para surrupiar um item de batalha aleatório.\nEsta Habilidade entra em recarga após ser ativada.\nApanhar Moedas de Ouro aumenta a velocidade e movimento do Pokémon por um curto período.\nMover-se em direção à Energia Aeos ou às Moedas de Ouro aumenta a velocidade de movimento do Pokémon.
+Pkm_Skill_Name_26427_001	Supercrescimento
+Pkm_Skill_Desc_26453_001	Quando os PS de um Pokémon ou de um Pokémon aliado estão abaixo de uma determinada porcentagem, a recuperação de PS dos movimentos de ambos aumenta.
+Pkm_Skill_Desc_26505_001	Agita suas vinhas e dá uma cabeçada, causando dano a Pokémon oponentes.
+Pkm_Skill_Name_26430_001	Folha Mágica
+Pkm_Skill_Desc_26457_001	Espalha folhas diferentes, causando dano e aplicando um efeito de lentidão em Pokémon oponentes.
+Pkm_Skill_Name_26431_001	Síntese
+Pkm_Skill_Desc_26460_001	Produz energia através da fotossíntese em torno de um Pokémon designado, recuperando PS de Pokémon aliados na área de efeito.\nPor um curto período, os Pokémon oponentes na área de efeito causam menos dano.
+Trainer_Skill_Name_26432_001	Nó de Grama
+Pkm_Skill_Pkm_26462_001	Corta na direção designada com suas vinhas, causando dano a Pokémon oponentes e os deixando incapazes de se mover.\nQuando este movimento atinge a floração máxima, as vinhas ficam mais grossas e, quando acertam um Pokémon oponente, elas se espalham em torno desse Pokémon e prendem outros Pokémon oponentes próximos, os deixando incapazes de se mover por um determinado período.
+Pkm_Skill_Name_26526_001	Nó de Grama+
+Pkm_Skill_Desc_26467_001	Melhoria: reduz a recarga deste movimento.
+Pkm_Skill_Name_26440_001	Nevasca de Pétalas
+Pkm_Skill_Desc_26464_001	Cria uma nevasca de pétalas violenta na direção designada, causando dano e aplicando um efeito de lentidão a Pokémon oponentes.\nOs PS de Pokémon aliados próximos são recuperados.\nQuando este movimento atinge a floração máxima, a área de efeito da nevasca aumenta e permanece por um determinado período.\nA velocidade de movimento dos Pokémon aliados dentro da área de efeito também aumenta.
+Pkm_Skill_Name_26527_001	Nevasca de Pétalas+
+Pkm_Skill_Desc_26469_001	Melhoria: aumenta quantidade de PS que este movimento recupera.
+Pkm_Skill_Name_26445_001	Movimento Unite: Aroma do Florescimento Total
+Pkm_Skill_Desc_26466_001	Emite um aroma doce das flores em seu pescoço, causando dano aos Pokémon oponentes.\nO aroma aplaca a ânsia de lutar, reduzindo o dano causado por Pokémon oponentes próximos.\nEnquanto o aroma estiver no ar, o próximo movimento é potenciado e torna-se uma floração máxima.\nO medidor de Movimento Unite carrega quando um movimento acerta Pokémon oponentes.
+Pkm_Skill_Desc_26470_001	Um aroma doce acalma a ânsia de lutar, reduzindo o dano causado pelos Pokémon oponentes.
 Pkm_Skill_Desc_23683_003	Desfere um soco eletrificado na direção designada, causando dano e paralisando os Pokémon oponentes atingidos.\nModo Lutador: este movimento tem um alcance mais curto e não aplica um efeito de lentidão, entretanto causa mais dano.

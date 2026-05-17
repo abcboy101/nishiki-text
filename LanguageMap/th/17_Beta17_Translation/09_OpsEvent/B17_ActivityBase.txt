@@ -34,28 +34,28 @@ OpsEvents_Event_Decs_21332_001	ตั้งค่าโบนัสโปรแ�
 OpsEvents_Event_Decs_21333_001	เปิด
 OpsEvents_Event_Decs_21334_001	ปิด
 OpsEvents_Event_Tab_21335_001	โบนัสโปรแกรม\nยูไนต์พรีเมียม
-OpsEvents_Event_Decs_21336_001	ขั้นที่ {0}
-OpsEvents_Event_Decs_21337_001	โบนัสขั้นที่ {0}
-OpsEvents_Event_Decs_21338_001	ขั้นปัจจุบันของคุณ: ขั้นที่ {0}
-OpsEvents_Event_Decs_21339_001	ซื้อเพชรเอออสจำนวนเท่าใดก็ได้เพื่อกลับไปยังขั้นที่สูงสุดที่เคยไปถึง
+OpsEvents_Event_Decs_21336_001	ด่านที่ {0}
+OpsEvents_Event_Decs_21337_001	โบนัสด่านที่ {0}
+OpsEvents_Event_Decs_21338_001	ด่านปัจจุบันของคุณ: ด่านที่ {0}
+OpsEvents_Event_Decs_21339_001	ซื้อเพชรเอออสจำนวนเท่าใดก็ได้เพื่อกลับไปยังด่านที่สูงสุดที่เคยไปถึง
 OpsEvents_Event_Decs_21340_001	โปรแกรมยูไนต์พรีเมียม
-OpsEvents_Event_Decs_21341_001	ขั้นก่อนหน้า
-OpsEvents_Event_Decs_21342_001	ขั้นต่อไป
-OpsEvents_Event_Decs_21343_001	ถึงขั้นสูงสุดแล้ว
-OpsEvents_Event_Decs_21344_001	เมื่อซื้อเพชรเอออสจำนวนเท่าใดก็ได้ จะได้กลับไปยังขั้นที่ {0}
+OpsEvents_Event_Decs_21341_001	ด่านก่อนหน้า
+OpsEvents_Event_Decs_21342_001	ด่านต่อไป
+OpsEvents_Event_Decs_21343_001	ถึงด่านสูงสุดแล้ว
+OpsEvents_Event_Decs_21344_001	เมื่อซื้อเพชรเอออสจำนวนเท่าใดก็ได้ จะได้กลับไปยังด่านที่ {0}
 OpsEvents_Event_Decs_21345_001	รายละเอียดเกี่ยวกับโปรแกรมนี้
 OpsEvents_Event_Decs_21346_001	สามารถรับแต้มได้จากทั้งการซื้อเพชรเอออส\nและการซื้อโดยตรง
 OpsEvents_Event_Decs_21347_001	สามารถรับได้จากโบนัสโปรแกรมยูไนต์พรีเมียม
-OpsEvents_Event_Decs_21348_001	ขั้นปัจจุบัน {0}
-OpsEvents_Event_Decs_21349_001	รับแต้มยูไนต์พรีเมียมอีก {0} แต้ม เพื่อเลื่อนขั้น
-OpsEvents_Event_Decs_21350_001	รับ<color=#fff259>แต้มยูไนต์พรีเมียมอีก {0} แต้ม</color> เพื่อเลื่อนขั้นเป็น<color=#fff259>ขั้นที่ {1}</color>
-OpsEvents_Event_Decs_21351_001	ขั้นของคุณ
-OpsEvents_Event_Decs_21352_001	ขั้นที่ {0}
-OpsEvents_Event_Decs_21354_001	ซื้อ<color=#fff259>เพชรเอออส {0} เม็ด</color> เพื่อเลื่อนขั้นเป็น<color=#fff259>ขั้นที่ {1}</color>
+OpsEvents_Event_Decs_21348_001	ด่านปัจจุบัน {0}
+OpsEvents_Event_Decs_21349_001	รับแต้มยูไนต์พรีเมียมอีก {0} แต้ม เพื่อเลื่อนด่านขึ้น
+OpsEvents_Event_Decs_21350_001	รับ<color=#fff259>แต้มยูไนต์พรีเมียมอีก {0} แต้ม</color> เพื่อเลื่อนด่านขึ้นเป็น<color=#fff259>ด่านที่ {1}</color>
+OpsEvents_Event_Decs_21351_001	ด่านของคุณ
+OpsEvents_Event_Decs_21352_001	ด่านที่ {0}
+OpsEvents_Event_Decs_21354_001	ซื้อ<color=#fff259>เพชรเอออส {0} เม็ด</color> เพื่อเลื่อนด่านขึ้นเป็น<color=#fff259>ด่านที่ {1}</color>
 OpsEvents_Event_Title_21372_001	วันที่ 7 กับ 8 ธันวาคม\nเป็น "วันโปเกมอนยูไนต์"!
 OpsEvents_Event_Title_21373_001	วันที่ 4 กับ 5 มกราคม เป็น "วันโปเกมอนยูไนต์"!
 OpsEvents_Item_Name_21374_001	หิมะและน้ำแข็ง
-OpsEvents_Event_Decs_21438_001	โบนัสขั้นที่ {0}
+OpsEvents_Event_Decs_21438_001	โบนัสด่านที่ {0}
 Pkm_Avatar_Name_21439_Common_001	สไตล์แว่นกันแดด:\n[Name:PokemonName Idx="1" ]
 Trainner_Suit_Decs_21440_001	สไตล์แว่นกันแดด
 Trainner_Suit_Decs_21441_001	เซ็ตปีใหม่

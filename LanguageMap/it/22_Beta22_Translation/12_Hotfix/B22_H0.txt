@@ -1,0 +1,100 @@
+Pkm_SkillDes_10_Squirtle_002	Il Pokémon cavalca un'onda e attacca i Pokémon avversari, respingendoli e rendendoli incapaci di agire. Mentre questa mossa è in uso, il Pokémon è immune agli ostacoli e, quando va a segno, viene protetto da uno scudo. Quando la mossa termina, il Pokémon può saltare nella direzione indicata.
+Pkm_SkillDes_11_Squirtle_002	Potenziata: aumenta l'effetto dello scudo.
+System_Mode_Title_27023_001	Gioca in modalità giocatore singolo
+OpsEvents_Event_Title_27024_001	Sconto speciale gemme Heos (esclusiva per il primo acquisto)
+System_Mode_Tips_27039_001	Impossibile completare la missione perché la lotta è stata persa.
+Trainer_Suit_Name_27045_001	Cappellino speciale (PUACL 2026)
+Trainer_Suit_Name_27046_001	Maglietta speciale (PUACL 2026)
+Trainer_Item_Name_27047_001	Lenti a contatto colorate (cuoricino viola)
+Trainer_Item_Name_27048_001	Lenti a contatto colorate (tratteggio oro)
+Trainer_Item_Name_27049_001	Lenti a contatto colorate (trina verde)
+System_Notify_Tips_27050_001	Download non riuscito. Controlla la tua connessione, riavvia l'app e riprova.
+System_Notify_Tips_27051_001	Non c'è abbastanza spazio libero sul tuo dispositivo. Fai spazio sul tuo dispositivo e riavvia l'app.
+System_Notify_Tips_27052_001	Aggiornamento non riuscito. Riavvia l'app e riprova.
+System_Mode_Tips_27054_001	Hai sbloccato la modalità difficile.
+Tutorial_Task_Desc_27055_001	Raccogli {0} Baccapitaya.
+Tutorial_Task_Desc_27056_001	Manda KO il boss n° {0}.
+Tutorial_Task_Desc_27056_002	Manda KO il primo boss.
+Tutorial_Task_Desc_27056_003	Manda KO il secondo boss.
+Tutorial_Task_Desc_27056_004	Manda KO il terzo boss.
+Tutorial_Task_Desc_27057_001	Effettua {0} sostituzion[Grm:Qty S="e" P="i" ] con Pokémon selvatici.
+Tutorial_Task_Desc_27059_001	Ottieni {0} punt[Grm:Qty S="o" P="i" ] caricando Charjabug.
+Tutorial_Task_Desc_26982_001	Vinci delle lotte con un Pokémon [Name:PokemonType Idx="1" ] o [Name:PokemonType Idx="2" ].
+Tutorial_Task_Desc_26934_001	Vinci delle lotte con un Pokémon [Name:PokemonType Idx="1" ].
+Tutorial_Task_Desc_26983_Common_001	Vinci delle lotte con [Name:PokemonName Idx="1" ].
+Tutorial_Task_Desc_27060_001	Manda KO {0} gigant[Grm:Qty S="e" P="i" ] leggendar[Grm:Qty S="io" P="i" ].
+OpsEvents_Item_Name_27110_001	Messaggio lotta (Stile pattuglia spaziale: [Name:PokemonName Idx="1" ])
+System_Mode_Tips_27070_001	Non è possibile essere in più lobby contemporaneamente. Vuoi uscire dalla lobby in cui ti trovi?
+System_Mode_Name_27138_001	Si può utilizzare nel negozio del trasmettitore Heos per ottenere potenziamenti del trasmettitore Heos.
+System_Mode_Desc_26544_001	NOVITÀ
+System_Title_Name_26925_001	Allenatore_%s
+System_Mode_Tips_26699_001	La modalità difficile diventerà disponibile una volta completata la tappa {0}-{1} in modalità facile.
+Error_Code_Tips_27164_001	Non ci sono strumenti. Riprova più tardi.
+Error_Code_Tips_27165_001	Hai superato il limite di strumenti ottenibili tramite scambio.
+Error_Code_Tips_27166_001	Ottieni prima l'effetto del potenziamento del trasmettitore Heos di un livello inferiore.
+Error_Code_Tips_27168_001	Si sblocca al completamento della tappa 1-4.
+System_Mode_Tips_27169_001	Non è possibile ottenere ricompense senza completare almeno una missione.
+Map_Rule_Desc_27171_001	Puoi ottenere punti evento giocando alla modalità "[Name:MapName Idx="1" ]".\nPuoi scambiare i punti evento per delle ricompense e per dei potenziamenti del trasmettitore Heos.\nI potenziamenti ottenuti verranno attivati fin dall'inizio della lotta. Potrai comunque esaminarli per tutta la sua durata.
+Pkm_Skill_Desc_27173_001	Difesa e Difesa Speciale aumentate.
+Pkm_Skill_Desc_27174_001	Velocità degli attacchi base aumentata.
+Pkm_Skill_Desc_27175_001	Il Pokémon recupera PS gradualmente.
+Error_Code_Tips_27191_001	Completa la tappa {0}-{1} a difficoltà facile per sbloccare "{2}"
+Battle_TD_Item_Help_Desc_15508_002	Qui puoi controllare le informazioni relative agli effetti dei potenziamenti del trasmettitore Heos.\nPuoi ottenere i potenziamenti del trasmettitore Heos scambiando punti nel negozio del trasmettitore Heos.\nSe ottieni più di un effetto dello stesso tipo, si attiverà solo quello di livello più alto.\nGli effetti dei potenziamenti del trasmettitore Heos saranno applicati contemporaneamente al tuo Pokémon e agli alleati.\nGli effetti dei potenziamenti del trasmettitore Heos si attiveranno solo in modalità giocatore singolo.
+Battle_Mode_Content_26825_001	Partecipando in modalità giocatore singolo, puoi ottenere dei punti trasmettitore Heos, che puoi scambiare nel negozio del trasmettitore Heos con effetti dei potenziamenti del trasmettitore Heos.\nSe ottieni più di un effetto dello stesso tipo, si attiverà solo quello di livello più alto.\nGli effetti dei potenziamenti del trasmettitore Heos saranno applicati contemporaneamente al tuo Pokémon e agli alleati.\nGli effetti dei potenziamenti del trasmettitore Heos si attiveranno solo in modalità giocatore singolo.
+Battle_Mode_Desc_26805_001	È disponibile una nuova modalità: la modalità giocatore singolo!\nOgni tappa ha delle missioni specifiche, con ricompense che si possono ottenere al completamento.\nUna volta completata una tappa, si sblocca la successiva.\n\nPartecipando in modalità giocatore singolo, puoi ottenere dei punti trasmettitore Heos, che puoi scambiare nel negozio del trasmettitore Heos con effetti dei potenziamenti del trasmettitore Heos.\nSe ottieni più di un effetto dello stesso tipo, si attiverà solo quello di livello più alto.\nGli effetti dei potenziamenti del trasmettitore Heos saranno applicati contemporaneamente al tuo Pokémon e agli alleati.\nGli effetti dei potenziamenti del trasmettitore Heos si attiveranno solo in modalità giocatore singolo.\n\nLa modalità difficile si sbloccherà dopo che avrai completato un certo numero di tappe della modalità facile.
+OpsEvents_Event_Title_27317_001	Evento spettatori della PUACL 2026
+OpsEvents_Event_Title_27318_001	Puoi guardare le finali della PUACL 2026 per ottenere ricompense speciali!
+OpsEvents_Event_Title_27319_001	Giorno 1: 28/03/2026, dalle ore 00:30 UTC alle ore 12:30 UTC
+OpsEvents_Event_Title_27320_001	Giorno 2: 29/03/2026, dalle ore 00:30 UTC alle ore 12:30 UTC
+OpsEvents_Event_Title_27321_001	Assisti alle finali della PUACL 2026!
+OpsEvents_Event_Title_27322_001	Puoi guardare le lotte delle finali della PUACL 2026 per ottenere ricompense speciali!
+System_Mode_Desc_27323_001	Potenzia la tua squadra!
+System_Mode_Desc_27324_001	Puoi ottenere effetti di potenziamento del trasmettitore Heos per aumentare la potenza della tua squadra.
+System_Mode_Desc_27326_001	Puoi aumentare la tua potenza dando al tuo Pokémon strumenti assegnabili e potenziandoli.
+System_Notify_Tips_27397_001	Inserisci il tuo nome [Grm:Gen M="Allenatore" F="Allenatrice" ].
+System_Notify_Tips_27398_001	Usa questo strumento per cambiare il tuo nome [Grm:Gen M="Allenatore" F="Allenatrice" ]!
+Pkm_Skill_Desc_26508_001	Ogni {0} attacchi base diventa un attacco potenziato che infligge più danni.\nQuando un attacco potenziato colpisce degli avversari, il Pokémon può usare subito un'altra mossa e il suo indicatore Unite si carica leggermente.
+Pkm_Skill_Desc_26512_001	Il Pokémon lancia una sfera di fiamme nella direzione indicata che infligge danni agli avversari.\nPiù è carico il contatore scottatura dei Pokémon avversari colpiti, più danni vengono inflitti.\nQuando la mossa colpisce un avversario, il contatore scottatura di quel Pokémon si ripristina.
+Pkm_Skill_Desc_26515_001	Il Pokémon spalanca le ali e attacca con uno scatto potente nella direzione indicata, infliggendo danni agli avversari.\nQuando la mossa colpisce degli avversari, la Difesa e la Difesa Speciale del Pokémon aumentano per un po' in base al numero di Pokémon avversari colpiti.
+Pkm_Skill_Desc_26516_001	Potenziata: quando la mossa colpisce dei Pokémon della squadra avversaria, il Pokémon viene protetto da uno scudo.
+Pkm_Skill_Desc_26519_001	Il Pokémon attacca con una folata di vento caldo nella direzione indicata che infligge danni agli avversari e fa recuperare gradualmente PS al Pokémon per un po'.\nPiù è carico il contatore scottatura degli avversari colpiti, più danni infligge.\nQuando la mossa colpisce un avversario, il contatore scottatura di quel Pokémon si ripristina.
+Pkm_Skill_Desc_26520_001	Potenziata: il tempo di ricarica della mossa viene ridotto se infligge danni a Pokémon della squadra avversaria.
+Pkm_Skill_Desc_26523_001	Il Pokémon vola ancora più in alto e scaglia nella direzione indicata una sfera di fuoco incandescente che infligge danni agli avversari e carica completamente il loro contatore scottatura.\nDopo aver usato la mossa, le zone attorno alle aree goal avversarie in cui è possibile segnare diventano visibili al Pokémon.
+Tutorial_Task_Desc_3_002	Manda KO un Pokémon avversaro.
+Pkm_Skill_Desc_26461_001	Il Pokémon scatena attorno a sé una violenta tempesta che infligge danni agli avversari.\nSe la mossa colpisce una delle aree goal della squadra alleata, la congela e impedisce ai Pokémon della squadra avversaria di segnarvi.\nIl ghiaccio che ricopre l'area goal si scioglie dopo che quest'area ha subito un certo numero di danni dai Pokémon della squadra avversaria.
+System_Achievements_Desc_27430_001	Colpisci Pokémon della squadra avversaria il cui contatore scottatura è carico al massimo con Ondacalda o Ondacalda[Grm:nbsp ]+ (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
+System_Achievements_Title_27431_001	Esordiente Ondacalda
+System_Achievements_Title_27432_001	Specialista Ondacalda
+System_Achievements_Title_27433_001	Master Ondacalda
+OpsEvents_Event_Title_27434_001	Avviso: cambiamenti al modo in cui i Pokémon imparano le mosse
+Tutorial_Task_Desc_2_002	Segna un goal.
+Trainer_Item_Name_26785_001	Colore capelli (argento)
+Battle_TD_Open_Notice_15481_002	Super agguato selvatico per i 30 anni di Pokémon, un nuovo tipo di lotta PvE, è ora disponibile! Proteggi [Name:PokemonName Idx="1" ] dagli attacchi dei Pokémon selvatici!
+OpsEvents_Event_Title_27508_001	Guarda
+Trainner_Suit_Decs_20796_002	Set [Name:PokemonName Idx="1" ] 2: borsa
+Pkm_Skill_Desc_26533_001	Potenziata: aumenta i danni inflitti e la velocità di riempimento del contatore gelo degli avversari.
+Battle_Electrode_Announcement_Desc_009	Aumenta la velocità di movimento e riduce il tempo di ricarica delle mosse.
+System_Notify_Tips_27560_001	Proviamo la modalità giocatore singolo!
+System_Notify_Tips_27561_001	In questa modalità, la CPU controlla sia i tuoi compagni di squadra sia i tuoi avversari. Puoi provare combinazioni di Pokémon e stili di lotta diversi per completarla!\nCompletandola, puoi ottenere punti licenza e licenze prestito di Pokémon comparsi nella tappa!
+System_Notify_Tips_27562_001	Qui puoi leggere informazioni sugli avversari e i compagni di squadra che troverai in questa tappa. Scegli un Pokémon per affrontarla!
+System_Notify_Tips_27563_001	Le licenze Unite si possono ottenere con i percorsi licenza.\nSblocca una licenza Unite ad ogni tappa dei percorsi licenza accumulando punti licenza mentre giochi in modalità giocatore singolo, sfrutti i pass di lotta e in altri modi.\nDopo aver scambiato la licenza Unite selezionata, appariranno di nuovo in tappe successive le licenze Unite non selezionate in quella tappa che richiedono lo stesso numero di punti licenza.
+System_Notify_Tips_27564_001	Quando completi una tappa in modalità giocatore singolo, puoi ottenere punti trasmettitore Heos da usare per aumentare la potenza della tua squadra.\nScambiamo quelli che hai ottenuto dalla sfida appena conclusa per ottenere dei potenziamenti!
+OpsEvents_Event_Title_27690_001	Tour mondiale Volley Electrode
+OpsEvents_Event_Title_27691_001	Confermato il tour mondiale!
+OpsEvents_Event_Title_27692_001	Puoi controllare i dettagli sul sito e iscriverti al torneo!
+OpsEvents_Event_Title_27693_001	Allenamento speciale Volley Electrode
+OpsEvents_Event_Title_27694_001	Allenamento speciale Volley Electrode
+OpsEvents_Event_Title_27695_001	Sfida 101 vittorie Volley Electrode
+OpsEvents_Event_Title_27696_001	Sfida 101 vittorie Volley Electrode
+OpsSystem_Notify_Desc_27706_001	Modalità giocatore singolo ora disponibile!
+OpsSystem_Notify_Desc_27707_001	Groudon fa la sua comparsa nelle lotte competitive!
+OpsEvents_Banner_Title_27709_001	Regalo per il Pokémon Day: puoi ottenere punti licenza bonus!
+Tutorial_Dialog_Text_60004_002	Partecipa a una lotta competitiva
+System_Mode_Title_27837_001	Non disponibile in questa regione.
+System_Mode_Title_27838_001	Non disponibile in questa regione.
+System_Help_Desc_27839_001	Non disponibile in questa regione.
+System_Help_Desc_27842_001	Non disponibile in questa regione.
+System_Mail_Title_27843_001	Non disponibile in questa regione.
+System_Mail_Title_27844_001	Non disponibile in questa regione.
+System_Mail_Desc_27845_001	Non disponibile in questa regione.
+System_Mail_Desc_27846_001	Non disponibile in questa regione.

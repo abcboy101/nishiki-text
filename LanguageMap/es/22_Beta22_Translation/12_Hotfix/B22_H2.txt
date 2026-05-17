@@ -1,0 +1,201 @@
+Pkm_Skill_Name_26442_001	Torrente
+Pkm_Skill_Desc_26475_001	Se reducen los tiempos de recarga de todos sus movimientos cuando sus PS se ven reducidos a la mitad o menos.
+Pkm_Skill_Name_26476_001	Ataque básico
+Pkm_Skill_Desc_26477_001	Araña con las garras a los rivales y les inflige daño.
+Pkm_Skill_Name_26451_001	Mordisco
+Pkm_Skill_Desc_26480_001	Muerde con los colmillos afilados, lo que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los rivales. Además, el siguiente ataque básico es un ataque potenciado.
+Pkm_Skill_Name_26459_001	Arañazo
+Pkm_Skill_Desc_26481_001	Se abalanza en la dirección seleccionada y rasguña con sus afiladas garras a los Pokémon rivales, lo que les inflige daño y los incapacita.
+Pkm_Skill_Name_26471_001	Triturar
+Pkm_BattlePass_Desc_26482_001	Dispone de varios colmillos con distintos efectos. Si se reactiva el movimiento, selecciona uno de los tres efectos, lo aplica al siguiente ataque básico y, después, aumenta temporalmente la velocidad de ataque.\nColmillos codiciosos: Si un ataque básico acierta, recupera PS.\nColmillos rompedores: Si un ataque básico alcanza a un Pokémon rival, reduce su Defensa.\nColmillos constringentes: Si un ataque básico alcanza a un Pokémon rival, reduce su velocidad de desplazamiento.
+Pkm_Skill_Name_26537_001	Triturar[Grm:nbsp ]+
+Pkm_Skill_Desc_26485_001	Tras la mejora, inflige más daño.
+Pkm_Skill_Name_26473_001	Cascada
+Pkm_Skill_Desc_26483_001	Se abalanza en la dirección seleccionada, lo que le otorga un escudo e inflige daño a los Pokémon rivales a los que golpea, además de causarles un efecto adicional según la distancia recorrida. Si la distancia es poca, los incapacita. Si la distancia es mayor, los lanza por los aires.
+Pkm_Skill_Name_26538_001	Cascada[Grm:nbsp ]+
+Pkm_Skill_Desc_26486_001	Tras la mejora, lanza por los aires a los rivales sin importar la distancia recorrida.
+Pkm_Skill_Name_26474_001	Movimiento Unite: Dentellada Desenfrenada
+Pkm_Skill_Desc_26484_001	Emite un atemorizador rugido que reduce el tiempo de recarga temporalmente. Al reactivar el movimiento Unite, se abalanza y le hinca los dientes al Pokémon del equipo rival seleccionado, lo que le inflige daño. El daño infligido dependerá del número de efectos adicionales producidos por Triturar.
+Pkm_Skill_Name_26487_001	Mar Llamas
+Pkm_Skill_Desc_26488_001	Cuando inflige daño a un rival, su furia aumenta. Si la furia llega al máximo, el Ataque Especial aumenta, los movimientos se potencian y se reducen los tiempos de recarga. Tras esto, la furia no aumenta durante un determinado período de tiempo.
+Pkm_Skill_Desc_26489_001	El tercer ataque básico consecutivo es un ataque potenciado que escupe fuego e inflige daño a los rivales en un área de efecto.
+Pkm_Skill_Name_26490_001	Ascuas
+Pkm_Skill_Desc_26491_001	Lanza pequeñas llamaradas a hasta {0} Pokémon rivales. Si la furia está al máximo, apunta a hasta {1} Pokémon rivales y, si acierta, les provoca quemaduras.
+Pkm_Skill_Name_26492_001	Placaje
+Pkm_Skill_Desc_26493_001	Embiste a los rivales seleccionados, lo que les inflige daño y les aplica un efecto de reducción de la velocidad de desplazamiento, además de erigir un escudo. Tras usar el movimiento, el siguiente ataque básico es un ataque potenciado. Si la furia está al máximo, incapacita a los rivales golpeados.
+Pkm_Skill_Name_26494_001	Estallido
+Pkm_Skill_Desc_26495_001	Escupe llamas al cielo {0} [Grm:Qty S="vez" P="veces" ] con una furia explosiva. Acto seguido, estas llamas caen sobre los Pokémon rivales cercanos, lo que les inflige daño. Si la furia está al máximo, el número de llamas aumenta en {1}.
+Pkm_Skill_Name_26497_001	Estallido[Grm:nbsp ]+
+Pkm_Skill_Desc_26498_001	Tras la mejora, inflige más daño.
+Pkm_Skill_Name_26496_001	Rueda Fuego
+Pkm_Skill_Desc_26499_001	Se emboza en fuego y carga contra los rivales, lo que les inflige daño y los incapacita. Además, erige un escudo y convierte el siguiente ataque básico en un ataque potenciado. Si acierta a algún rival, salta y cae sobre él, lo que inflige daño a los Pokémon rivales cercanos y les aplica un efecto de reducción de la velocidad de desplazamiento. Si la furia está al máximo, lanza por los aires a los rivales sobre los que haya caído.
+Pkm_Skill_Name_26500_001	Rueda Fuego[Grm:nbsp ]+
+Pkm_Skill_Desc_26501_001	Tras la mejora, la potencia del escudo otorgado por este movimiento es mayor.
+Pkm_Skill_Name_26502_001	Movimiento Unite: Combustión Camufladora
+Pkm_Skill_Desc_26503_001	Causa una onda de choque al frotar su pelaje ardiente, lo que inflige daño a los Pokémon rivales cercanos y los empuja. Además, el área circundante se ve envuelta en llamas que infligen daño continuo a los rivales. Al ocultarse entre las llamas, se camufla con ellas, lo que impide que los Pokémon rivales puedan seleccionarlo como objetivo.
+OpsEvents_Event_Title_26593_001	Canje de la aventura en Johto
+OpsEvents_Event_Title_26594_001	Canje de la aventura en Johto
+OpsEvents_Event_Desc_26595_001	1. Al participar en el desafío de la aventura en Johto de [Name:PokemonName Idx="1" ], puedes obtener monedas de la aventura en Johto de [Name:PokemonName Idx="2" ], que se pueden canjear por recompensas en el canje de la aventura en Johto.\n\n2. Las monedas de la aventura en Johto de [Name:PokemonName Idx="3" ] solo son válidas durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Title_26597_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] de la aventura en Johto de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Title_26598_001	Se puede conseguir al avanzar en el desafío de la aventura en Johto de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje de la aventura en Johto.
+OpsEvents_Event_Name_26599_001	Moneda de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26600_001	Premio por iniciar sesión: aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26601_001	Desafío rec. monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26602_001	¡Intenta reunir monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_26603_001	Obtén {0} monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26604_001	Durante el evento, ¡avanza por el mapa y reúne monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando cupones Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas de la aventura en Johto de [Name:PokemonName Idx="1" ] que consigas al final de cada mapa es aleatoria:\n{3} moneda[Grm:Qty P="s" Idx="3" ] de la aventura en Johto de [Name:PokemonName Idx="1" ]: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] de la aventura en Johto de [Name:PokemonName Idx="1" ]: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} [Grm:Qty S="dado adicional" P="dados adicionales" Idx="9" ] en el premio de apoyo por iniciar sesión y en el desafío de recolección de monedas.
+OpsEvents_Event_Title_26605_001	¡Puedes participar en el evento para obtener la licencia Unite de [Name:PokemonName Idx="1" ] y muchas recompensas más!
+OpsEvents_Item_Name_27067_001	Cupón de descuento del {1}[Grm:nbsp ]% en gemas Æos para {0}
+OpsEvents_Item_Desc_27068_001	Permite aplicar un descuento del {1}[Grm:nbsp ]% al adquirir con gemas Æos el holoatuendo {0}. Solo se puede usar un cupón por artículo y no se puede combinar con otros descuentos.\n\nAl caducar, se convertirá en {2} [Grm:Qty S="cupón" P="cupones" Idx="2" ] Æos que se te enviará[Grm:Qty P="n" Idx="2" ] en un mensaje.
+Trainer_Photo_Name_27111_001	Sello [Name:PokemonName Idx="1" ] Aurora
+Trainer_Photo_Name_27112_001	Borde [Name:PokemonName Idx="1" ] Aurora
+Trainer_Photo_Name_27113_001	Fondo [Name:PokemonName Idx="1" ] Aurora
+Trainer_Photo_Name_27114_001	Borde Conjunto Aurora [Name:PokemonName Idx="1" ]
+Trainer_Photo_Name_27115_001	Fondo Conjunto Aurora [Name:PokemonName Idx="1" ]
+Trainer_Photo_Name_27116_001	Sello [Name:PokemonName Idx="1" ] Ilusionista de las Tinieblas
+Trainer_Photo_Name_27117_001	Borde [Name:PokemonName Idx="1" ] Ilusionista de las Tinieblas
+Trainer_Photo_Name_27118_001	Fondo [Name:PokemonName Idx="1" ] Ilusionista de las Tinieblas
+OpsEvents_Item_Name_27121_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Aurora ({0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Name_27122_001	Préstamo de holoatuendo [Name:PokemonName Idx="1" ] Ilusionista de las Tinieblas ({0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Name_27123_001	Conjunto Aurora [Name:PokemonName Idx="1" ] (Préstamo de {0} día[Grm:Qty P="s" ])
+OpsEvents_Item_Name_27125_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Aurora como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Item_Name_27126_001	Te permite usar el holoatuendo [Name:PokemonName Idx="1" ] Ilusionista de las Tinieblas como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Item_Desc_27127_001	Te permite usar el Conjunto Aurora [Name:PokemonName Idx="1" ] como préstamo durante {0} día[Grm:Qty P="s" ].
+OpsEvents_Button_Name_27129_001	Paquete de personalización de botones (exclusivo de la versión móvil) para [Name:PokemonName Idx="1" ] Aurora
+OpsEvents_Button_Name_27130_001	Paquete de personalización de botones (exclusivo de la versión móvil) para [Name:PokemonName Idx="1" ] Ilusionista de las Tinieblas
+OpsEvents_Item_Desc_27131_Common_001	Puedes aplicarle un efecto a un holoatuendo de [Name:PokemonName Idx="1" ] durante {0} día[Grm:Qty P="s" ].\nTen en cuenta que este espray efecto del holoatuendo solo puede aplicarse a los holoatuendos de [Name:PokemonName Idx="2" ].
+OpsEvents_Item_Name_27140_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Leyenda
+OpsEvents_Item_Name_27141_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Vanguardista
+OpsEvents_Item_Name_27142_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Circense
+OpsEvents_Item_Name_27143_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Maravilla
+OpsEvents_Item_Name_27144_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Cantante
+OpsEvents_Item_Name_27145_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Leyenda
+OpsEvents_Item_Name_27146_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Cosmos
+OpsEvents_Item_Name_27147_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Superhéroe
+OpsEvents_Item_Name_27148_001	Notificaciones de combate comiqueras
+OpsEvents_Item_Name_27149_001	Notificaciones de combate Año Nuevo
+OpsEvents_Item_Name_27150_001	Notificaciones de combate dulces
+OpsEvents_Item_Name_27151_001	Notificaciones de combate [Name:PokemonName Idx="1" ] Festival de Año Nuevo
+Pkm_Item_Desc_27156_001	Este objeto cambia el diseño de la licencia Unite de un Pokémon.
+System_Mode_Tips_27170_001	No has podido entrar en la antesala de los miembros del equipo. Se ha creado una nueva antesala.
+Pkm_Skill_Effect_27176_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Dríade: Movimiento {0}
+Pkm_Skill_Effect_27179_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Dríade: Movimiento {0}
+Pkm_Skill_Effect_27180_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Dríade: Movimiento {0}
+Trainer_Item_Name_27181_001	Fondo de pantalla de inicio Aurora 2
+Trainer_Item_Name_27182_001	Fondo de pantalla de inicio Circense
+Trainer_Item_Name_27183_001	Fondo de pantalla de inicio Ilusionista de las Tinieblas
+OpsEvents_Event_Title_27194_001	Desafío de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27195_001	Desafío de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27196_001	Canje de la aventura en Johto
+OpsEvents_Event_Title_27197_001	Canje de la aventura en Johto
+OpsEvents_Event_Desc_27198_001	1. Al participar en el desafío de la aventura en Johto de [Name:PokemonName Idx="1" ], puedes obtener monedas de la aventura en Johto de [Name:PokemonName Idx="2" ], que se pueden canjear por recompensas en el canje de la aventura en Johto.\n\n2. Las monedas de la aventura en Johto de [Name:PokemonName Idx="3" ] solo son válidas durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Tips_27199_001	No puedes canjearlo porque no tienes suficientes monedas de la aventura en Johto de [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Title_27200_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] de la aventura en Johto de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Title_27201_001	Se puede conseguir al avanzar en el desafío de la aventura en Johto de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje de la aventura en Johto.
+OpsEvents_Event_Name_27202_001	Moneda de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27203_001	Premio por iniciar sesión: aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27204_001	Desafío rec. monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27205_001	¡Intenta reunir monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_27206_001	Obtén {0} monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27208_001	¡Puedes participar en el evento para obtener la licencia Unite de [Name:PokemonName Idx="1" ] y muchas recompensas más!
+OpsEvents_Event_Title_27215_001	Canje de la aventura en Johto
+OpsEvents_Event_Title_27216_001	Canje de la aventura en Johto
+OpsEvents_Event_Desc_27217_001	1. Al participar en el desafío de la aventura en Johto de [Name:PokemonName Idx="1" ], puedes obtener monedas de la aventura en Johto de [Name:PokemonName Idx="2" ], que se pueden canjear por recompensas en el canje de la aventura en Johto.\n\n2. Las monedas de la aventura en Johto de [Name:PokemonName Idx="3" ] solo son válidas durante cierto tiempo. Una vez que caduquen, se convertirán automáticamente en cupones Æos.
+OpsEvents_Event_Tips_27218_001	No puedes canjearlo porque no tienes suficientes monedas de la aventura en Johto de [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Tips_27219_001	No puedes canjearlo porque no tienes suficientes monedas de la aventura en Johto de [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Title_27220_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] de la aventura en Johto de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Title_27221_001	Se puede conseguir al avanzar en el desafío de la aventura en Johto de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje de la aventura en Johto.
+OpsEvents_Event_Name_27222_001	Moneda de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27223_001	Premio por iniciar sesión: aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27224_001	Desafío rec. monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27225_001	¡Intenta reunir monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_27226_001	Obtén {0} monedas de la aventura en Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27228_001	¡Puedes participar en el evento para obtener la licencia Unite de [Name:PokemonName Idx="1" ] y muchas recompensas más!
+OpsEvents_Event_Title_27231_001	Colección [Name:PokemonName Idx="1" ] Hora del Té
+OpsEvents_Event_Title_27232_001	¡Colección [Name:PokemonName Idx="1" ] Hora del Té ya disponible! ¡Puedes conseguir grandes premios!
+OpsEvents_Event_Title_27233_001	¡Recompensas especiales de la 32.ª temporada del pase de combate!
+Trainer_Suit_Name_27249_001	Conjunto Aurora [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27250_001	Conjunto Aurora [Name:PokemonName Idx="1" ]: lentillas de colores
+Trainer_Suit_Name_27251_001	Conjunto Aurora [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainer_Suit_Name_27252_001	Conjunto Ilusionista de las Tinieblas [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27253_001	Conjunto Ilusionista de las Tinieblas [Name:PokemonName Idx="1" ]: lentillas de colores
+Trainer_Suit_Name_27254_001	Conjunto Ilusionista de las Tinieblas [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainer_Suit_Name_27255_001	Conjunto Gala (Rojo)
+Trainer_Suit_Name_27256_001	Conjunto Gala (Rojo): cuerpo entero
+Trainer_Suit_Name_27257_001	Conjunto Steampunk [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27258_001	Conjunto Steampunk [Name:PokemonName Idx="1" ]: lentillas de colores
+Trainer_Suit_Name_27259_001	Conjunto Steampunk [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainer_Suit_Name_27260_001	Conjunto Bandolero [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27261_001	Conjunto Bandolero [Name:PokemonName Idx="1" ]: lentillas de colores
+Trainer_Suit_Name_27262_001	Conjunto Bandolero [Name:PokemonName Idx="1" ]: cuerpo entero
+Trainer_Suit_Name_27263_001	Conjunto Turista
+Trainer_Suit_Name_27264_001	Conjunto Turista: lentillas de colores
+Trainer_Suit_Name_27265_001	Conjunto Turista: cuerpo entero
+Trainer_Suit_Name_27267_001	Conjunto Liko
+Trainer_Suit_Name_27268_001	Conjunto Rod
+Trainer_Item_Name_27269_001	Color de pelo turquesa
+Trainer_Item_Name_27270_001	Lentillas lima
+Trainer_Item_Name_27271_001	Color de pelo viridián
+Trainer_Item_Name_27272_001	Color de pelo rosa intenso
+Trainer_Item_Name_27273_001	Lentillas escarlata
+OpsEvents_Banner_Title_27275_001	Jerarca de las Sombras
+Pkm_Avatar_Name_27287_001	[Name:PokemonName Idx="1" ] Vigilante Vanguardista
+Pkm_Item_Desc_27288_001	Incluido con [Name:PokemonName Idx="1" ] Vigilante Vanguardista.
+Pkm_Avatar_Name_27291_001	Festival de Año Nuevo
+Pkm_Avatar_Name_27292_001	Vigilante Vanguardista
+Pkm_Avatar_Name_27293_001	Divino
+Pkm_Avatar_Name_27294_001	Invernal
+Pkm_Avatar_Name_27295_001	Danzante
+Pkm_Avatar_Name_27296_001	Capitán
+Trainer_Item_Name_27297_001	Color de pelo cinabrio
+Trainer_Item_Name_27298_001	Lentillas amarillo mostaza
+Trainer_Item_Name_27299_001	Lentillas azul ola
+Trainer_Item_Name_27300_001	Lentillas con estrella
+Trainer_Item_Name_27301_001	Lentillas azul turquí
+Trainer_Item_Name_27308_001	Lentillas del quinto aniversario de Pokémon[Grm:nbsp ]UNITE
+Trainer_Item_Name_27309_001	Lentillas cian
+Trainer_Suit_Name_27310_001	Conjunto Matsuri [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27313_001	Conjunto Matsuri [Name:PokemonName Idx="1" ]: lentillas de colores
+Trainer_Suit_Name_27314_001	Conjunto Matsuri [Name:PokemonName Idx="1" ]: cuerpo entero
+System_BossRush_Guide_Tips_11529_002	El combate brigada tiene tres niveles de dificultad: fácil, intermedio y difícil. Al incrementar la dificultad, los jefes Pokémon serán más fuertes y ganarás más puntos.\n\nEstos niveles de dificultad solo están disponibles en combates rápidos.
+System_Game_Mode_Desc_12213_002	Hay cuatro dificultades en total, y debes completar cada una para desbloquear la siguiente. En cada dificultad te enfrentarás a una combinación de Entrenadores distinta.\n\nEstos niveles de dificultad solo están disponibles en combates rápidos.
+System_BossRush_Guide_Tips_11519_002	Formar equipo con miembros de tu Círculo Unite para acometer este desafío os permitirá obtener puntos de Círculo dependiendo del daño infligido al jefe Pokémon. Si lográis derrotar a los tres jefes Pokémon antes de que se acabe la cuenta atrás, todo el tiempo restante se convertirá en puntos de Círculo. ¡Colabora con los miembros de tu Círculo para acabar con ellos!\n\nLa información relativa a los puntos de Círculo solo afecta a los combates rápidos.
+HelpSystem_TextContent_28_003	Las clasificaciones se dividen en cinco apartados:\n\n1) Tablón de rangos: los jugadores aparecen clasificados según su rango. En caso de empate, el orden se decide según la cantidad de puntos de rango que tengan los empatados.\n\n2) Por Pokémon: los jugadores aparecen clasificados según el porcentaje de victorias que tengan con cada Pokémon. En caso de empate, el orden se decide según el número de victorias de los empatados.\n\n3) Felicitaciones: los jugadores aparecen clasificados según la cantidad de felicitaciones que hayan recibido en los combates.\n\n4) Puntuación: los jugadores aparecen clasificados según la puntuación más alta conseguida en un combate clasificatorio. El resto de las modalidades no se tiene en cuenta.\n\n5) Victorias consecutivas: los jugadores aparecen clasificados según su racha de victorias más larga. Las victorias consecutivas en combates casuales, combates clasificatorios y combates rápidos se calculan de manera independiente.
+System_Event_Title_25307_003	Si ya tienes la licencia Unite de un Pokémon, los puntos de licencia de ese Pokémon que sobren se convertirán en puntos de licencia universales.
+Pkm_Skill_Effect_27720_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Sofisticado: Movimiento {0}
+Pkm_Skill_Effect_27721_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Sofisticado: Movimiento {0}
+Pkm_Skill_Effect_27722_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Sofisticado: Movimiento {0}
+OpsSystem_Notify_Desc_27728_001	¡Participa en combates con Pokémon de la región de Johto!
+OpsSystem_Notify_Desc_27729_001	¡Los próximos Pokémon en unirse a los combates!
+System_Mode_Name_27138_002	Se puede usar en la tienda de mejoras Æos para obtener efectos de mejoras Æos.
+Pkm_Skill_Desc_26508_002	El ataque básico se convierte en un ataque potenciado que inflige daño adicional cada {0} ataques consecutivos. Si golpea con un ataque potenciado a un Pokémon rival, puede usar un movimiento al instante, y, al usarlo, el medidor Unite se carga ligeramente.
+Battle_Mode_Tips_Decs_21999_002	El mapa por tiempo limitado {0} ya no está disponible. Reinicia el juego para ver el mapa siguiente.
+OpsEvents_Event_Title_27808_001	Festival de Johto
+OpsEvents_Event_Title_27809_001	¡Comienza el Festival de Johto!
+OpsEvents_Event_Title_27810_001	Festival de Johto
+OpsEvents_Event_Title_27811_001	¡Puedes completar misiones para obtener recompensas!
+OpsEvents_Event_Title_27812_001	Festival de Johto
+OpsEvents_Task_Desc_27813_001	Completa {0} combate[Grm:Qty P="s" ] del Festival de Johto
+OpsEvents_Task_Desc_27814_001	Gana {0} combate[Grm:Qty P="s" ] del Festival de Johto
+OpsEvents_Task_Desc_27815_Common_001	Gana {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ] con [Name:PokemonName Idx="1" ]
+OpsSystem_TabName_Tab_27807_001	¡Tiro al premio permanente ya disponible! ¡Puedes conseguir recompensas increíbles!
+System_Notify_Tips_23850_002	A partir de finales de septiembre de 2026, ya no podrás vincular tu cuenta a Facebook. Es posible que no puedas volver a iniciar sesión si no has vinculado tu cuenta a otra plataforma que no sea Facebook, así que asegúrate de vincularla a alguna otra.
+Trainer_Item_Name_27832_001	Lentillas lima
+Trainer_Item_Name_27833_001	Color de pelo rosa intenso
+Pkm_Skill_Desc_23683_004	Lanza un puñetazo eléctrico en la dirección seleccionada que inflige daño y paraliza a los Pokémon rivales a los que golpea. En modo Lucha, el alcance del movimiento se reduce y no paraliza, pero inflige daño adicional.
+OpsEvents_Event_Name_27848_001	Tienda especial de Johto
+Map_Title_Title_27849_001	Festival de Johto
+OpsSystem_Avatar_Name_26963_001	[Name:PokemonName Idx="1" ] Dríade
+Trainner_AvatarFrame_Desc_26966_001	Incluido con [Name:PokemonName Idx="1" ] Dríade.
+System_Rule_Tips_27765_001	Esta licencia Unite no se puede usar en este momento.
+System_Tab_Name_27699_001	Modo veto con descarte
+System_Banner_Name_27700_001	Pokémon vetados
+System_Rule_Tips_27701_001	El anfitrión ha modificado la lista de Pokémon vetados. ¡No te olvides de echarle un vistazo!
+System_Rule_Tips_27702_001	No se pueden guardar los cambios en la lista de Pokémon vetados tantas veces seguidas. Espera {0} segundo[Grm:Qty P="s" ] y vuelve a intentarlo.
+System_Rule_Tips_27703_001	No se puede iniciar el Combate Unite porque uno o más jugadores no tienen suficientes licencias Unite.
+System_Rule_Name_27704_001	Ver
+System_Rule_Name_27705_001	Se puede ver
+NPCDialog_Text_9187_003	¡Bonito tanto! ¡<color=#ff7c00>Entrenador[Grm:Gen F="a" ]</color>, eres un hacha! Bueno, ahora toca <color=#ff7c00>practicar cómo marcar tantos</color>.
+Tutorial_NPCDialog_10001_1_003	¡Pues prepárate para practicar conmigo y con este [Name:PokemonName Idx="1" ] del Instituto Æos!
+Tutorial_NPCDialog_10000_6_003	¡Déjelo en mis manos, Profesora Ósfora! Encantado de conocerte.\nNecesitas que te echen un cable con los Combates Unite, ¿verdad, Entrenador[Grm:Gen F="a" ]?
+Pkm_Skill_Desc_26507_002	Cuando inflige daño a los rivales con un ataque básico o un movimiento, les provoca quemaduras y aumenta su contador de quemadura, que puede acumularse un máximo de {0} ve[Grm:Qty S="z" P="ces" ].

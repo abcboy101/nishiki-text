@@ -1,1 +1,72 @@
+Pkm_Skill_Name_26408_001	Listrik Statis
+Pkm_Skill_Desc_26410_001	Ketika menerima kerusakan dari Pokémon tim lawan yang ada di sekitar, akan membuat Pokémon tim lawan lumpuh. Begitu aktif, memerlukan sejumlah waktu untuk mengaktifkan kembali Ability ini.\nKetika mengenakan Peningkatan Serangan, Sengatan Listrik, dan Ledakan Listrik, akan menciptakan zona arus listrik. Zona arus listrik akan tetap berada di tempatnya untuk sesaat, lalu menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan pada Pokémon lawan di dalam zona tersebut.
+Pkm_Skill_Name_26411_001	Serangan Dasar
+Pkm_Skill_Desc_26412_001	Melontarkan listrik dan menyebabkan kerusakan pada Pokémon lawan. Akan terjadi Peningkatan Serangan pada Serangan Dasar berikutnya setiap jangka waktu tertentu yang melontarkan listrik dan menyebabkan kerusakan pada Pokémon lawan. Ketika jurus mengenai Pokémon tim lawan, masa tunggu Peningkatan Serangan dipersingkat.
+Pkm_Skill_Name_26413_001	Peningkatan Serangan
+Pkm_Skill_Desc_26414_001	Melontarkan listrik dan menyebabkan kerusakan pada Pokémon lawan. Akan terjadi Peningkatan Serangan pada Serangan Dasar berikutnya setiap jangka waktu tertentu yang melontarkan listrik dan menyebabkan kerusakan pada Pokémon lawan. Ketika jurus mengenai Pokémon tim lawan, masa tunggu Peningkatan Serangan dipersingkat.
+Pkm_Skill_Name_26415_001	Sengatan Listrik
+Pkm_Skill_Desc_26416_001	Menyerang dengan melontarkan listrik.\nKetika mengenai Pokémon lawan, listrik akan merambat pada 1 Pokémon lawan lain yang berada di sekitarnya dan menyebabkan kerusakan.
+Pkm_Skill_Name_26417_001	Pelepasan Listrik
+Pkm_Skill_Desc_26418_001	Memancarkan listrik dari seluruh tubuh, lalu menyebabkan kerusakan pada Pokémon lawan yang berada di sekitar dan membuatnya lumpuh.\nKetika ada zona arus listrik di area terdampak, akan menyerap zona arus listrik sehingga area yang terdampak jurus ini akan meluas dan durasinya akan diperpanjang.
+Pkm_Skill_Name_26419_001	Ledakan Listrik
+Pkm_Skill_Desc_26420_001	Melepaskan serangan listrik yang kuat ke area yang ditunjuk, lalu menyebabkan kerusakan pada Pokémon lawan dan membuatnya lumpuh.\nSetelah itu, meninggalkan zona arus listrik yang luas di dalam jangkauan serangan.
+Pkm_Skill_Name_26524_001	Ledakan Listrik+
+Pkm_Skill_Desc_26525_001	Peningkatan: Masa tunggu jurus ini dipersingkat sesuai dengan jumlah Pokémon yang terkena jurus.
+Pkm_Skill_Name_26421_001	Meriam Elektromagnetik
+Pkm_Skill_Desc_26423_001	Menembakkan gumpalan listrik seperti meriam ke arah yang ditunjuk. Ketika mengenai sasaran, gumpalan listrik tersebut akan meledak di tempat, melibatkan Pokémon lawan yang berada di sekitar dan memberikannya kerusakan.\nKetika gumpalan listrik melewati zona arus listrik, gumpalan listrik akan menyerap zona arus listrik, lalu membesar dan terbang lebih jauh. Selain itu, kerusakan yang disebabkan meningkat dan efek tidak berkutik ditambahkan pada Pokémon lawan yang terlibat ledakan.
+Pkm_Skill_Name_26530_001	Meriam Elektromagnetik+
+Pkm_Skill_Desc_26531_001	Peningkatan: Gumpalan listrik makin membesar ketika melewati zona arus listrik dan durasi tidak berkutik yang disebabkan ke Pokémon lawan diperpanjang.
+Pkm_Skill_Name_26424_001	Jurus UNITE: Kepungan Voltase Tinggi
+Pkm_Skill_Desc_26425_001	Menjatuhkan halilintar secara terus-menerus secara acak ke area yang ditunjuk. Zona arus listrik akan tercipta di tempat jatuhnya halilintar.\nKetika halilintar mengenai Pokémon lawan, akan menyebabkan kerusakan dan kondisi lumpuh. Jika mengenai Pokémon lawan yang sama {0} kali, akan membuat Pokémon tersebut tidak berkutik. Selain itu, jika mengenai zona gol tim lawan {1} kali, akan merusak zona gol, dan bisa langsung mencetak gol {2} kali,.
+Pkm_Skill_Desc_26426_001	Efek Listrik Statis: Ketika menerima kerusakan dari Pokémon tim lawan yang berada di sekitarnya, ia akan membuat Pokémon tersebut lumpuh.
+Pkm_Skill_Desc_26428_001	Pelepasan Listrik dapat diperkuat hingga maks. 2 kali dengan melewati zona arus listrik.
+Pkm_Skill_Name_26433_001	Persembunyian Salju
+Pkm_Skill_Desc_26437_001	Setelah menggunakan jurus, akan diselimuti hawa dingin untuk sesaat, dan mengurangi kerusakan yang diterima diri sendiri. Selama diselimuti salju akibat jurus, kerusakan yang diterima akan makin berkurang dan durasi efeknya diperpanjang.\nKetika mengenakan Angin Dingin, Badai Salju, atau Jurus UNITE pada Pokémon lawan, akan memberikan Penghitung Beku.\nPokémon lawan yang diberikan {0} Penghitung Beku akan membeku.
+Pkm_Skill_Name_26438_001	Serangan Dasar
+Pkm_Skill_Desc_26439_001	Menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan pada Pokémon lawan dengan melontarkan es.
+Pkm_Skill_Name_26441_001	Angin Dingin
+Pkm_Skill_Desc_26444_001	Mengembuskan angin dingin ke arah yang ditunjuk, lalu menyebabkan kerusakan pada Pokémon lawan, dan menurunkan salju serta membekukan tanah untuk sesaat.
+Pkm_Skill_Name_26447_001	Beling Es
+Pkm_Skill_Desc_26450_001	Melontarkan gumpalan es ke arah yang ditunjuk dan memberikan kerusakan pada Pokémon lawan yang terkena gumpalan. Ketika mengenai Pokémon lawan yang diberikan Penghitung Beku, akan membuat Pokémon lawan membeku secara instan.\nSelain itu, jika mengenai Pokémon lawan yang dibuat membeku, es akan pecah dan menyebabkan kerusakan tambahan.
+Pkm_Skill_Name_26452_001	Badai Salju
+Pkm_Skill_Desc_26454_001	Menciptakan amukan badai salju yang berpusat pada diri sendiri, lalu menyebabkan kerusakan pada Pokémon lawan dan memberikan Penghitung Beku.\nKetika {0} Penghitung Beku diberikan, Pokémon lawan akan membeku.
+Pkm_Skill_Name_26532_001	Badai Salju+
+Pkm_Skill_Name_26455_001	Sinar Pembeku
+Pkm_Skill_Desc_26456_001	Menembakkan sinar dingin ke arah yang ditunjuk dan menyebabkan kerusakan pada Pokémon lawan.\nKetika mengenai Pokémon lawan yang diberikan Penghitung Beku, akan membuat Pokémon lawan membeku.\nSelain itu, jika jurus mengenai Pokémon lawan yang membeku, es akan pecah dan menyebabkan kerusakan tambahan.
+Pkm_Skill_Name_26535_001	Sinar Pembeku+
+Pkm_Skill_Desc_26536_001	Peningkatan: Durasi membeku yang disebabkan oleh jurus ini diperpanjang.
+Pkm_Skill_Name_26458_001	Jurus UNITE: Blizar Sayap Es
+Pkm_Skill_Desc_26463_001	Efek Persembunyian Salju: Setelah menggunakan jurus, akan diselimuti hawa dingin untuk sesaat, dan mengurangi kerusakan yang diterima diri sendiri. Selama diselimuti salju akibat jurus, kerusakan yang diterima akan makin berkurang, dan durasi efeknya diperpanjang.
+Pkm_Skill_Desc_26468_001	Gol tim sendiri yang membeku sedang diserang.
+Pkm_Skill_Name_26506_001	Tubuh Api
+Pkm_Skill_Desc_26507_001	Ketika menyebabkan kerusakan pada Pokémon lawan dengan jurus atau Serangan Dasar, akan menyebabkan luka bakar pada Pokémon lawan dan memberikan Penghitung Api.
+Pkm_Skill_Name_26509_001	Hantaman Sayap
+Pkm_Skill_Desc_26510_001	Melebarkan sayap, lalu menabrakan tubuhnya ke arah yang ditunjuk, dan menyebabkan kerusakan pada Pokémon lawan.
+Pkm_Skill_Name_26511_001	Membakar Habis
+Pkm_Skill_Name_26513_001	Serangan Langit
+Pkm_Skill_Name_26514_001	Serangan Langit+
+Pkm_Skill_Name_26517_001	Angin Panas
+Pkm_Skill_Name_26518_001	Angin Panas+
+Pkm_Skill_Name_26521_001	Jurus UNITE: Inferno Burung Api
+Pkm_Skill_Desc_25123_002	Menghembuskan napas yang dahsyat, lalu menyebabkan kerusakan dan kondisi lumpuh ke Pokémon lawan.\nJika mengenakan jurus ini ke Pokémon lawan, untuk sesaat terjadi Peningkatan Serangan pada Serangan Dasar dan kerusakan yang disebabkan meningkat.\nKetika Berevolusi Mega, ia juga akan mengejar Pokémon lawan yang jauh dan melakukan Serangan Dasar, tetapi ia menjadi tidak bisa melakukan tindakan lain untuk sesaat.
+Pkm_Skill_Desc_25074_002	Kerusakan yang diterima akibat Pemastian milik Meowth meningkat.
+Pkm_Skill_Desc_25052_002	Ketika menyerang Pokémon tim lawan, bisa mendapatkan item pertarungan lawan.\nKetika membuat Pokémon liar KO, bisa mendapatkan item pertarungan secara acak.\nBegitu aktif, memerlukan sejumlah waktu untuk mengaktifkan kembali Ability ini.\nJika memungut koin koban, masa tunggu Ability ini makin singkat.\nSaat bergerak ke arah Energi Aeos atau koin koban, Kecepatan Gerakan naik.
+Pkm_Skill_Name_26427_001	Hijau Rindang
+Pkm_Skill_Desc_26453_001	Efek pemulihan HP yang disebabkan pada Pokémon teman yang HP-nya tersisa di bawah persentasi tertentu menguat.
+Pkm_Skill_Desc_26505_001	Menyerang dengan sulur ranting dan sundulan, lalu menyebabkan kerusakan pada Pokémon lawan.
+Pkm_Skill_Name_26430_001	Magical Leaf
+Pkm_Skill_Desc_26457_001	Menerbangkan daun misterius, lalu menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan pada Pokémon lawan.
+Pkm_Skill_Name_26431_001	Fotosintesis
+Pkm_Skill_Desc_26460_001	Menerangi area di sekitar Pokémon teman yang ditunjuk dan memulihkan Pokémon rekan yang berada di area terdampak.\nKerusakan yang disebabkan oleh Pokémon lawan yang berada di area yang terdampak jurus ini akan berkurang untuk sesaat.
+Trainer_Skill_Name_26432_001	Ikatan Rumput
+Pkm_Skill_Pkm_26462_001	Meluncurkan jalar ke arah yang ditunjuk, lalu menyebabkan kerusakan pada Pokémon lawan yang terkena dan membuatnya tidak bergerak.\nPada jurus Mekar Penuh, jalar yang diluncurkan menjadi lebih besar. Selain itu, jalar akan melebar setelah mengenai sasaran, lalu menjerat juga Pokémon lawan lain yang ada di sekitar dan membuatnya tidak bergerak setelah jangka waktu tertentu.
+Pkm_Skill_Name_26526_001	Ikatan Rumput+
+Pkm_Skill_Desc_26467_001	Peningkatan: Masa tunggu jurus dipersingkat.
+Pkm_Skill_Name_26440_001	Badai Bunga
+Pkm_Skill_Desc_26464_001	Menyerang dengan menyebarkan kelopak bunga ke arah yang ditunjuk, lalu menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan pada Pokémon lawan yang berada di area terdampak, serta memulihkan HP Pokémon rekan.\nSelain itu, memulihkan juga HP Pokémon rekan sekitar diri sendiri.\nPada jurus Mekar Penuh, jangkauan kelopak bunga yang tersebar akan meluas dan terus berada di tempatnya untuk jangka waktu tertentu.\nSelain itu, menaikkan Kecepatan Gerakan Pokémon teman di dalam area terdampak.
+Pkm_Skill_Name_26527_001	Badai Bunga+
+Pkm_Skill_Desc_26469_001	Peningkatan: Jumlah HP yang pulih karena jurus meningkat.
+Pkm_Skill_Name_26445_001	Jurus UNITE: Aroma Mekar Penuh
+Pkm_Skill_Desc_26466_001	Menyebarkan aroma manis dari kelopak bunga di sekitar lehernya dan menyebabkan kerusakan pada Pokémon lawan. Selain itu, menurunkan semangat bertarung Pokémon lawan di sekitarnya, dan mengurangi kerusakan yang diberikan. Selama menyebarkan aroma manis, jurus yang selanjutnya digunakan akan diperkuat dan menjadi jurus Mekar Penuh.\nKetika mengenakan jurus ke Pokémon lawan, parameter Jurus UNITE akan terisi.
+Pkm_Skill_Desc_26470_001	Aroma manis meredupkan semangat bertarung dan menurunkan kerusakan yang diberikan.
 Pkm_Skill_Desc_23683_003	Melayangkan pukulan berbalut listrik ke arah yang ditunjuk, menyebabkan kerusakan dan kondisi lumpuh pada Pokémon lawan.\nMode Petarung: Jarak jangkauan jurus makin pendek dan tidak lagi menyebabkan efek penurunan Kecepatan Gerakan, tetapi kerusakan akan meningkat.

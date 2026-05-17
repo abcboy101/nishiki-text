@@ -1,1 +1,72 @@
+Pkm_Skill_Name_26408_001	Statico
+Pkm_Skill_Desc_26410_001	Quando il Pokémon subisce danni dai Pokémon della squadra avversaria nei dintorni, li paralizza.\nTra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.\nSe il Pokémon colpisce gli avversari con un attacco potenziato, Tuonoshock o Fulmine, genera un'area di elettricità, che resta attiva sul campo per un po', infligge danni e rallenta gli avversari al suo interno.
+Pkm_Skill_Name_26411_001	Attacco base
+Pkm_Skill_Desc_26412_001	Il Pokémon lancia una sfera di elettricità che infligge danni agli avversari.\nPeriodicamente, il successivo attacco base del Pokémon diventa un attacco potenziato con cui il Pokémon lancia una potente sfera di elettricità che infligge danni agli avversari. Se la mossa colpisce dei Pokémon della squadra avversaria, si riduce il tempo di ricarica degli attacchi potenziati del Pokémon.
+Pkm_Skill_Name_26413_001	Attacco potenziato
+Pkm_Skill_Desc_26414_001	Il Pokémon lancia una sfera di elettricità che infligge danni agli avversari.\nPeriodicamente, il successivo attacco base del Pokémon diventa un attacco potenziato con cui il Pokémon lancia una potente sfera di elettricità che infligge danni agli avversari. Se la mossa colpisce dei Pokémon della squadra avversaria, si riduce il tempo di ricarica degli attacchi potenziati del Pokémon.
+Pkm_Skill_Name_26415_001	Tuonoshock
+Pkm_Skill_Desc_26416_001	Il Pokémon attacca con una scarica elettrica.\nSe la mossa colpisce un avversario, l'elettricità si propaga a un Pokémon avversario e gli infligge danni.
+Pkm_Skill_Name_26417_001	Scarica
+Pkm_Skill_Desc_26418_001	Il Pokémon sprigiona un bagliore elettrico dalle sue ali che infligge danni agli avversari nei dintorni e li paralizza.\nSe nell'area d'effetto della mossa è attiva un'area di elettricità, questa viene assorbita, aumentando l'area d'effetto e la durata della mossa.
+Pkm_Skill_Name_26419_001	Fulmine
+Pkm_Skill_Desc_26420_001	Il Pokémon emette nella zona indicata una potente scarica elettrica che infligge danni e paralizza gli avversari.\nNell'area d'effetto della mossa si attiva un'area di elettricità.
+Pkm_Skill_Name_26524_001	Fulmine[Grm:nbsp ]+
+Pkm_Skill_Desc_26525_001	Potenziata: riduce il tempo di ricarica della mossa in base al numero di avversari colpiti.
+Pkm_Skill_Name_26421_001	Elettrocannone
+Pkm_Skill_Desc_26423_001	Il Pokémon emette una sfera di elettricità potente come un cannone che provoca un'esplosione elettrica nel punto d'impatto, infliggendo danni agli avversari che si trovano nell'area d'effetto.\nQuando la sfera di elettricità passa attraverso un'area di elettricità, la assorbe, aumentando la sua dimensione, la distanza percorsa, e i danni inflitti agli avversari.\nInoltre, gli avversari colpiti dall'esplosione vengono resi incapaci di agire.
+Pkm_Skill_Name_26530_001	Elettrocannone[Grm:nbsp ]+
+Pkm_Skill_Desc_26531_001	Potenziata: quando passa attraverso un'area di elettricità, la sfera di elettricità aumenta di dimensione e i Pokémon avversari restano incapaci di agire più a lungo.
+Pkm_Skill_Name_26424_001	Mossa Unite: Scariche Ipervoltaiche
+Pkm_Skill_Desc_26425_001	Il Pokémon rilascia continuamente delle scariche di fulmine nella zona indicata. Quando una scarica colpisce un avversario, gli infligge danni e lo paralizza. Se le scariche colpiscono lo stesso avversario {0} volte di seguito, lo rendono incapace di agire. Se le scariche colpiscono una delle aree goal della squadra avversaria {1} volte, la rendono vulnerabile e {2} Pokémon alleat[Grm:Qty S="o può" P="i possono" Idx="2" ] segnare immediatamente.
+Pkm_Skill_Desc_26426_001	Effetto Statico: quando subisce danni dai Pokémon della squadra avversaria nei dintorni, il Pokémon li paralizza.
+Pkm_Skill_Desc_26428_001	Passando attraverso delle aree di elettricità, è possibile potenziare Scarica (fino a un massimo di 2 volte).
+Pkm_Skill_Name_26433_001	Mantelneve
+Pkm_Skill_Desc_26437_001	Dopo aver usato una mossa, il Pokémon viene avvolto per un po' in un manto di nevischio che riduce i danni subiti.\nSe il Pokémon usa una mossa per circondarsi di neve, i danni subiti si riducono ulteriormente e la durata dell'effetto aumenta.\nVentogelato, Bora e la mossa Unite del Pokémon applicano un contatore gelo agli avversari colpiti.\nSe il contatore gelo di un avversario arriva a {0}, quel Pokémon viene congelato.
+Pkm_Skill_Name_26438_001	Attacco base
+Pkm_Skill_Desc_26439_001	Il Pokémon scaglia un pezzo di ghiaccio che rallenta gli avversari e gli infligge danni.
+Pkm_Skill_Name_26441_001	Ventogelato
+Pkm_Skill_Desc_26444_001	Il Pokémon attacca nella direzione indicata con una folata di aria gelida che infligge danni ai Pokémon avversari e provoca una nevicata che congela il terreno per un po'.
+Pkm_Skill_Name_26447_001	Geloscheggia
+Pkm_Skill_Desc_26450_001	Il Pokémon lancia nella direzione indicata un pezzo di ghiaccio che infligge danni agli avversari colpiti.\nSe la mossa colpisce un avversario con un contatore gelo, lo congela istantaneamente.\nSe la mossa colpisce un avversario congelato, il ghiaccio si frantuma e gli infligge danni aggiuntivi.
+Pkm_Skill_Name_26452_001	Bora
+Pkm_Skill_Desc_26454_001	Il Pokémon scatena una tremenda tempesta di ghiaccio intorno a sé, imponendo sugli avversari un contatore gelo e infliggendogli danni.\nSe il contatore gelo di un avversario arriva a {0}, quel Pokémon viene congelato.
+Pkm_Skill_Name_26532_001	Bora[Grm:nbsp ]+
+Pkm_Skill_Name_26455_001	Geloraggio
+Pkm_Skill_Desc_26456_001	Il Pokémon emette un raggio di energia gelida nella direzione indicata che infligge danni agli avversari.\nSe la mossa colpisce un avversario con un contatore gelo, lo congela.\nSe la mossa colpisce un avversario congelato, il ghiaccio si frantuma e gli infligge danni aggiuntivi.
+Pkm_Skill_Name_26535_001	Geloraggio[Grm:nbsp ]+
+Pkm_Skill_Desc_26536_001	Potenziata: gli avversari restano congelati più a lungo.
+Pkm_Skill_Name_26458_001	Mossa Unite: Folate Glaciali
+Pkm_Skill_Desc_26463_001	Effetto Mantelneve: dopo aver usato una mossa, il Pokémon viene avvolto per un po' in un manto di nevischio che riduce i danni subiti.\nSe il Pokémon usa una mossa per circondarsi di neve, i danni subiti sono ridotti ulteriormente e la durata dell'effetto aumenta.
+Pkm_Skill_Desc_26468_001	Un'area goal ghiacciata della tua squadra è sotto attacco.
+Pkm_Skill_Name_26506_001	Corpodifuoco
+Pkm_Skill_Desc_26507_001	Quando un attacco base o una mossa infligge danni agli avversari, li scotta e carica il loro contatore scottatura.
+Pkm_Skill_Name_26509_001	Attacco d'Ala
+Pkm_Skill_Desc_26510_001	Il Pokémon spiega le grandi ali possenti e si lancia alla carica nella direzione indicata, infliggendo danni agli avversari.
+Pkm_Skill_Name_26511_001	Bruciatutto
+Pkm_Skill_Name_26513_001	Aeroattacco
+Pkm_Skill_Name_26514_001	Aeroattacco[Grm:nbsp ]+
+Pkm_Skill_Name_26517_001	Ondacalda
+Pkm_Skill_Name_26518_001	Ondacalda[Grm:nbsp ]+
+Pkm_Skill_Name_26521_001	Mossa Unite: Fuoco e Fiamme dall'Alto
+Pkm_Skill_Desc_25123_002	Il Pokémon attacca esalando un potente respiro, infliggendo danni agli avversari e paralizzandoli.\nSe colpisce un avversario con questa mossa, gli attacchi base del Pokémon vengono potenziati per un po', infliggendo più danni.\nQuando il Pokémon si megaevolve, i suoi attacchi base inseguiranno gli avversari lontani, ma il Pokémon sarà incapace di effettuare altre azioni per un po'.
+Pkm_Skill_Desc_25074_002	I danni subiti aumentano a causa di Garanzia di Meowth.
+Pkm_Skill_Desc_25052_002	Il Pokémon sgraffigna lo strumento lotta ai Pokémon della squadra avversaria che attacca.\nMandare KO un Pokémon selvatico permette al Pokémon di sgraffignare uno strumento lotta casuale.\nTra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.\nRaccogliere monete d'oro riduce il tempo di ricarica dell'abilità.\nLa velocità di movimento del Pokémon aumenta quando si muove verso energia Heos o monete d'oro.
+Pkm_Skill_Name_26427_001	Erbaiuto
+Pkm_Skill_Desc_26453_001	Quando i PS del Pokémon o di un alleato scendono sotto una certa percentuale, la quantità di PS recuperati tramite le mosse aumenta.
+Pkm_Skill_Desc_26505_001	Il Pokémon schiocca le liane in avanti con una testata, infliggendo danni agli avversari.
+Pkm_Skill_Name_26430_001	Fogliamagica
+Pkm_Skill_Desc_26457_001	Il Pokémon sparpaglia strane foglie che infliggono danni e rallentano gli avversari.
+Pkm_Skill_Name_26431_001	Sintesi
+Pkm_Skill_Desc_26460_001	Il Pokémon produce energia tramite la fotosintesi attorno al Pokémon indicato, facendo recuperare PS agli alleati nell'area d'effetto.\nPer un po', gli avversari nell'area d'effetto infliggono danni ridotti.
+Trainer_Skill_Name_26432_001	Laccioerboso
+Pkm_Skill_Pkm_26462_001	Il Pokémon attacca con delle liane nella direzione indicata, infliggendo danni agli avversari e rendendoli incapaci di agire.\nQuando la mossa è usata in piena fioritura, le liane del Pokémon diventano più spesse e, dopo che la mossa va a segno, si estendono attorno al bersaglio e intrappolano altri avversari nei dintorni, rendendoli incapaci di agire per un certo lasso di tempo.
+Pkm_Skill_Name_26526_001	Laccioerboso[Grm:nbsp ]+
+Pkm_Skill_Desc_26467_001	Potenziata: il tempo di ricarica della mossa viene ridotto.
+Pkm_Skill_Name_26440_001	Fiortempesta
+Pkm_Skill_Desc_26464_001	Il Pokémon attacca nella direzione indicata con una tempesta di fiori che infligge danni e rallenta gli avversari.\nInoltre, gli alleati nei dintorni del Pokémon recuperano PS.\nQuando la mossa è usata in piena fioritura, l'area d'effetto della tempesta aumenta e i petali permangono per un certo lasso di tempo.\nInoltre, la velocità di movimento degli alleati nell'area d'effetto aumenta.
+Pkm_Skill_Name_26527_001	Fiortempesta[Grm:nbsp ]+
+Pkm_Skill_Desc_26469_001	Potenziata: la quantità di PS che permette di recuperare aumenta.
+Pkm_Skill_Name_26445_001	Mossa Unite: Effluvio Floreale
+Pkm_Skill_Desc_26466_001	Il Pokémon emana un profumo dolce dai petali che ha attorno al collo, infliggendo danni agli avversari.\nInoltre, l'aroma placa gli istinti aggressivi, riducendo i danni inflitti dagli avversari nei dintorni.\nFinché l'aroma permane, la mossa successiva del Pokémon sarà potenziata da una piena fioritura.\nQuando una mossa colpisce degli avversari, l'indicatore Unite si carica.
+Pkm_Skill_Desc_26470_001	Un aroma dolce placa il bisogno di lottare, diminuendo i danni inflitti ai Pokémon avversari.
 Pkm_Skill_Desc_23683_003	Il Pokémon sferra un pugno elettrico nella direzione indicata, infliggendo danni agli avversari colpiti e paralizzandoli.\nPosa Lotta: la mossa ha una portata minore e non applica più un effetto rallentante, ma infligge più danni.

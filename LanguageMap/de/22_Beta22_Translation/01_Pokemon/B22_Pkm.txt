@@ -1,1 +1,72 @@
+Pkm_Skill_Name_26408_001	Statik
+Pkm_Skill_Desc_26410_001	Erleidet das Pokémon mit dieser Fähigkeit Schaden durch Pokémon des gegnerischen Teams im Umkreis, werden diese paralysiert.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.\nWenn das Pokémon mit dieser Fähigkeit mit Donnerschock, Donnerblitz oder einem verstärkten Angriff trifft, wird ein elektrisches Feld erzeugt. Das elektrische Feld bleibt für kurze Zeit bestehen und fügt gegnerischen Pokémon, die sich darin aufhalten, Schaden zu. Zudem wird ein verlangsamender Effekt auf sie angewandt.
+Pkm_Skill_Name_26411_001	Standardangriff
+Pkm_Skill_Desc_26412_001	Der Anwender wirft eine geballte Ladung Strom, die gegnerischen Pokémon Schaden zufügt. Nachdem eine bestimmte Zeit vergangen ist, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff, bei dem eine besonders mächtige Ladung Strom geworfen wird, die gegnerischen Pokémon ebenfalls Schaden zufügt. Trifft dieser Angriff Pokémon des gegnerischen Teams, wird die Aufladezeit der verstärkten Angriffe des Anwenders verkürzt.
+Pkm_Skill_Name_26413_001	Verstärkter Angriff
+Pkm_Skill_Desc_26414_001	Der Anwender wirft eine geballte Ladung Strom, die gegnerischen Pokémon Schaden zufügt. Nachdem eine bestimmte Zeit vergangen ist, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff, bei dem eine besonders mächtige Ladung Strom geworfen wird, die gegnerischen Pokémon ebenfalls Schaden zufügt. Trifft dieser Angriff Pokémon des gegnerischen Teams, wird die Aufladezeit der verstärkten Angriffe des Anwenders verkürzt.
+Pkm_Skill_Name_26415_001	Donnerschock
+Pkm_Skill_Desc_26416_001	Der Anwender greift mit einem elektrischen Schock an.\nWenn die Attacke ein gegnerisches Pokémon trifft, bekommt ein gegnerisches Pokémon im Umkreis ebenfalls einen Stromschlag ab, der ihm Schaden zufügt.
+Pkm_Skill_Name_26417_001	Ladungsstoß
+Pkm_Skill_Desc_26418_001	Der Anwender stößt über sein Gefieder Elektrizität aus, die gegnerischen Pokémon im Umkreis Schaden zufügt und sie zudem paralysiert.\nBefindet sich ein elektrisches Feld innerhalb der Wirkungsfläche der Attacke, wird dieses absorbiert, wodurch besagte Wirkungsfläche vergrößert und die Dauer der Attacke verlängert wird.
+Pkm_Skill_Name_26419_001	Donnerblitz
+Pkm_Skill_Desc_26420_001	Der Anwender entfesselt einen starken Stromstoß an der ausgewählten Stelle, der gegnerischen Pokémon Schaden zufügt und sie paralysiert.\nEin elektrisches Feld bleibt innerhalb der Wirkungsfläche der Attacke zurück.
+Pkm_Skill_Name_26524_001	Donnerblitz+
+Pkm_Skill_Desc_26525_001	Verbesserung: Für jedes getroffene Pokémon wird die Aufladezeit der Attacke verkürzt.
+Pkm_Skill_Name_26421_001	Blitzkanone
+Pkm_Skill_Desc_26423_001	Der Anwender feuert einen kanonenähnlichen Elektroschuss ab, der bei Einschlag explodiert. Gegnerischen Pokémon, die sich innerhalb der Wirkungsfläche der verursachten Explosion aufhalten, wird Schaden zugefügt.\nWenn das Geschoss ein elektrisches Feld durchquert, absorbiert es dieses Feld, wird größer und legt eine längere Strecke zurück. Gegnerischen Pokémon innerhalb der Wirkungsfläche der verursachten Explosion wird daraufhin zudem zusätzlicher Schaden zugefügt und sie werden handlungsunfähig.
+Pkm_Skill_Name_26530_001	Blitzkanone+
+Pkm_Skill_Desc_26531_001	Verbesserung: Wenn das Geschoss ein elektrisches Feld durchquert, wird es noch größer und gegnerische Pokémon bleiben länger handlungsunfähig.
+Pkm_Skill_Name_26424_001	Unite-Attacke: Blitz-Tohuwabohu
+Pkm_Skill_Desc_26425_001	Der Anwender lässt an der ausgewählten Stelle Blitze vom Himmel bersten, an deren Einschlagsort ein elektrisches Feld entsteht. Trifft ein Blitz ein gegnerisches Pokémon, wird diesem Schaden zugefügt und es wird paralysiert. Wenn dasselbe gegnerische Pokémon {0}-mal in Folge von Blitzen getroffen wird, wird es handlungsunfähig. Wenn eine der gegnerischen Punktezonen {1}-mal in Folge von Blitzen getroffen wird, wird deren Abwehr geschwächt und {2} [Grm:Qty S="verbündetes" P="verbündete" Idx="2" ] Pokémon [Grm:Qty S="kann" P="können" Idx="2" ] sofort Punkte erzielen.
+Pkm_Skill_Desc_26426_001	Statik: Wenn das Pokémon Schaden durch Pokémon des gegnerischen Teams im Umkreis erleidet, werden diese paralysiert.
+Pkm_Skill_Desc_26428_001	Ladungsstoß kann durch das Durchqueren von elektrischen Feldern bis zu zweimal verstärkt werden.
+Pkm_Skill_Name_26433_001	Schneemantel
+Pkm_Skill_Desc_26437_001	Nach Einsatz einer Attacke wird das Pokémon für kurze Zeit von frostiger Luft ummantelt, wodurch der von ihm erlittene Schaden verringert wird.\nWenn das Pokémon sich durch den Einsatz einer Attacke zudem in Schnee hüllt, wird der erlittene Schaden noch weiter verringert und die Wirkungsdauer des Effekts erhöht.\nEissturm, Blizzard und die Unite-Attacke des Pokémon versehen getroffene gegnerische Pokémon mit einem Frost-Zähler.\nWenn die Anzahl der Frost-Zähler-Einheiten eines gegnerischen Pokémon {0} erreicht, wird es eingefroren.
+Pkm_Skill_Name_26438_001	Standardangriff
+Pkm_Skill_Desc_26439_001	Der Anwender feuert ein Eisgeschoss ab, das gegnerischen Pokémon Schaden zufügt und einen verlangsamenden Effekt auf sie anwendet.
+Pkm_Skill_Name_26441_001	Eissturm
+Pkm_Skill_Desc_26444_001	Der Anwender lässt einen eisigen Wind in die ausgewählte Richtung aufkommen, der gegnerischen Pokémon Schaden zufügt und für Schneefall sorgt, welcher den Boden für kurze Zeit einfriert.
+Pkm_Skill_Name_26447_001	Eissplitter
+Pkm_Skill_Desc_26450_001	Der Anwender feuert einen Eisklumpen in die ausgewählte Richtung ab, der getroffenen gegnerischen Pokémon Schaden zufügt.\nWenn die Attacke ein mit einem Frost-Zähler versehenes gegnerisches Pokémon trifft, wird dieses Pokémon sofort eingefroren.\nWenn die Attacke ein eingefrorenes gegnerisches Pokémon trifft, zerspringt das Eis und dem gegnerischen Pokémon wird zusätzlicher Schaden zugefügt.
+Pkm_Skill_Name_26452_001	Blizzard
+Pkm_Skill_Desc_26454_001	Der Anwender entfesselt um sich herum einen heftigen Schneesturm, der gegnerische Pokémon mit einem Frost-Zähler versieht und ihnen Schaden zufügt.\nWenn die Anzahl der Frost-Zähler-Einheiten eines gegnerischen Pokémon {0} erreicht, wird es eingefroren.
+Pkm_Skill_Name_26532_001	Blizzard+
+Pkm_Skill_Name_26455_001	Eisstrahl
+Pkm_Skill_Desc_26456_001	Der Anwender feuert einen eisigen Strahl in die ausgewählte Richtung ab, der gegnerischen Pokémon Schaden zufügt.\nWenn die Attacke ein mit einem Frost-Zähler versehenes gegnerisches Pokémon trifft, wird dieses Pokémon sofort eingefroren.\nWenn die Attacke ein bereits eingefrorenes gegnerisches Pokémon trifft, zerspringt das Eis und dem gegnerischen Pokémon wird zusätzlicher Schaden zugefügt.
+Pkm_Skill_Name_26535_001	Eisstrahl+
+Pkm_Skill_Desc_26536_001	Verbesserung: Gegnerische Pokémon bleiben durch den Einsatz dieser Attacke länger eingefroren.
+Pkm_Skill_Name_26458_001	Unite-Attacke: Eisiges Unwetter
+Pkm_Skill_Desc_26463_001	Schneemantel: Nach Einsatz einer Attacke wird das Pokémon für kurze Zeit von frostiger Luft ummantelt, wodurch der von ihm erlittene Schaden verringert wird.\nWenn das Pokémon sich durch den Einsatz einer Attacke zudem in Schnee hüllt, wird der erlittene Schaden noch weiter verringert und die Wirkungsdauer des Effekts erhöht.
+Pkm_Skill_Desc_26468_001	Die eingefrorene Punktezone deines Teams wird angegriffen.
+Pkm_Skill_Name_26506_001	Flammkörper
+Pkm_Skill_Desc_26507_001	Wenn ein Standardangriff oder eine Attacke gegnerischen Pokémon Schaden zufügt, erleiden sie Verbrennungen und ihr Brand-Zähler wird gefüllt.
+Pkm_Skill_Name_26509_001	Flügelschlag
+Pkm_Skill_Desc_26510_001	Der Anwender gleitet mit ausgebreiteten Flügeln in die ausgewählte Richtung, wodurch gegnerischen Pokémon Schaden zugefügt wird.
+Pkm_Skill_Name_26511_001	Einäschern
+Pkm_Skill_Name_26513_001	Himmelsfeger
+Pkm_Skill_Name_26514_001	Himmelsfeger+
+Pkm_Skill_Name_26517_001	Hitzewelle
+Pkm_Skill_Name_26518_001	Hitzewelle+
+Pkm_Skill_Name_26521_001	Unite-Attacke: Fliegende Feuersbrunst
+Pkm_Skill_Desc_25123_002	Der Anwender stößt zerstörerisch heißen Atem aus, der getroffenen gegnerischen Pokémon Schaden zufügt und sie zudem paralysiert.\nWird ein gegnerisches Pokémon von dieser Attacke getroffen, werden die Standardangriffe des Anwenders für kurze Zeit zu verstärkten Angriffen, die zusätzlichen Schaden zufügen.\nWenn der Anwender eine Mega-Entwicklung durchgeführt hat, erwischen seine Standardangriffe gegnerische Pokémon in der Ferne, jedoch kann er für kurze Zeit keine anderen Handlungen ausführen.
+Pkm_Skill_Desc_25074_002	Der erlittene Schaden wird durch Mauzis Einsatz von Gewissheit erhöht.
+Pkm_Skill_Desc_25052_002	Greift das Pokémon mit dieser Fähigkeit ein Pokémon des gegnerischen Teams an, stiehlt es dessen Kampf-Item.\nBeim Besiegen eines wilden Pokémon wird ein zufälliges Kampf-Item stibitzt.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.\nSammelt das Pokémon Münzen auf, wird die Aufladezeit der Fähigkeit verkürzt.\nDas Bewegungstempo des Pokémon wird erhöht, während es sich auf Aeos-Energie oder Münzen zubewegt.
+Pkm_Skill_Name_26427_001	Notdünger
+Pkm_Skill_Desc_26453_001	Wenn sich die KP dieses Pokémon oder eines verbündeten Pokémon unter einem bestimmten prozentualen Wert befinden, wird die Menge an KP, die das jeweilige Pokémon durch seine Attacken regeneriert, erhöht.
+Pkm_Skill_Desc_26505_001	Der Anwender teilt mit seinen peitschenähnlichen Ranken eine Kopfnuss aus, die gegnerischen Pokémon Schaden zufügt.
+Pkm_Skill_Name_26430_001	Zauberblatt
+Pkm_Skill_Desc_26457_001	Der Anwender verstreut geheimnisvolle Blätter, die gegnerischen Pokémon Schaden zufügen. Zudem wird ein verlangsamender Effekt auf sie angewandt.
+Pkm_Skill_Name_26431_001	Synthese
+Pkm_Skill_Desc_26460_001	Der Anwender erzeugt durch Fotosynthese Energie im Bereich um ein ausgewähltes Pokémon herum, wodurch bei verbündeten Pokémon innerhalb der Wirkungsfläche KP wiederhergestellt werden.\nGegnerische Pokémon innerhalb der Wirkungsfläche fügen für kurze Zeit verringerten Schaden zu.
+Trainer_Skill_Name_26432_001	Strauchler
+Pkm_Skill_Pkm_26462_001	Der Anwender peitscht mit seinen Ranken in die ausgewählte Richtung, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird und sie bewegungsunfähig werden.\nBefindet sich die Attacke durch den Einsatz von Besänftigender Blütenduft in voller Blüte, werden die Ranken des Anwenders kräftiger und nachdem ein gegnerisches Pokémon von ihnen getroffen wird, breiten sich um dieses herum weitere Ranken aus, die gegnerische Pokémon im Umfeld umschlingen und sie für eine bestimmte Zeit bewegungsunfähig machen.
+Pkm_Skill_Name_26526_001	Strauchler+
+Pkm_Skill_Desc_26467_001	Verbesserung: Die Aufladezeit der Attacke wird verkürzt.
+Pkm_Skill_Name_26440_001	Blütenwirbel
+Pkm_Skill_Desc_26464_001	Der Anwender erzeugt einen turbulenten Blütenwirbel in die ausgewählte Richtung, der gegnerischen Pokémon Schaden zufügt und einen verlangsamenden Effekt auf sie anwendet.\nBei verbündeten Pokémon im Umkreis des Anwenders werden ebenfalls die KP wiederhergestellt.\nBefindet sich die Attacke durch den Einsatz von Besänftigender Blütenduft in voller Blüte, wird die Wirkungsfläche des Blütenwirbels vergrößert und die Blüten verweilen für eine bestimmte Zeit.\nZudem wird das Bewegungstempo von verbündeten Pokémon innerhalb der Wirkungsfläche erhöht.
+Pkm_Skill_Name_26527_001	Blütenwirbel+
+Pkm_Skill_Desc_26469_001	Verbesserung: Die Menge an KP, die diese Attacke regeneriert, wird erhöht.
+Pkm_Skill_Name_26445_001	Unite-Attacke: Besänftigender Blütenduft
+Pkm_Skill_Desc_26466_001	Der Anwender verströmt einen leicht süßlichen Duft, der von den Blütenblättern um seinen Hals ausgeht und gegnerischen Pokémon Schaden zufügt.\nDieser Duft lässt zudem die Kampfeslust schwinden, wodurch der von gegnerischen Pokémon im Umfeld verursachte Schaden verringert wird.\nWährend der Duft anhält, wird die nächste Attacke des Anwenders in volle Blüte versetzt und somit verstärkt.\nWenn eine Attacke gegnerische Pokémon trifft, wird die Unite-Attackenleiste gefüllt.
+Pkm_Skill_Desc_26470_001	Ein süßlicher Duft lässt die Kampfeslust schwinden, wodurch der Schaden, der gegnerischen Pokémon zugefügt wird, verringert wird.
 Pkm_Skill_Desc_23683_003	Der Anwender feuert einen elektrischen Schlag in die ausgewählte Richtung ab, der getroffenen gegnerischen Pokémon Schaden zufügt und sie paralysiert.\nKämpfer-Modus: Die Attacke hat eine verringerte Reichweite und wendet keinen verlangsamenden Effekt an, fügt jedoch zusätzlichen Schaden zu.

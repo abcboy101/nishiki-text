@@ -1,1 +1,72 @@
+Pkm_Skill_Name_26408_001	Static
+Pkm_Skill_Desc_26410_001	When the Pokémon with this Ability receives damage from nearby Pokémon from the opposing team, it paralyzes them.\nThis Ability goes on cooldown after it’s triggered.\nWhen the Pokémon with this Ability hits with a boosted attack, Thunder Shock, or Thunderbolt, it creates an electric field. The electric field will remain for a short time, dealing damage and applying a slowing effect to opposing Pokémon in it.
+Pkm_Skill_Name_26411_001	Basic Attack
+Pkm_Skill_Desc_26412_001	Has the user hurl an electric orb, dealing damage to opposing Pokémon. Whenever a set amount of time passes, the user’s next basic attack becomes a boosted attack, launching a powerful electric orb and dealing damage to opposing Pokémon. If this move hits Pokémon from the opposing team, the user’s boosted attack cooldowns are reduced.
+Pkm_Skill_Name_26413_001	Boosted Attack
+Pkm_Skill_Desc_26414_001	Has the user hurl an electric orb, dealing damage to opposing Pokémon. Whenever a set amount of time passes, the user’s next basic attack becomes a boosted attack, launching a powerful electric orb and dealing damage to opposing Pokémon. If this move hits Pokémon from the opposing team, the user’s boosted attack cooldowns are reduced.
+Pkm_Skill_Name_26415_001	Thunder Shock
+Pkm_Skill_Desc_26416_001	Has the user attack with a jolt of electricity.\nIf this move hits an opposing Pokémon, it also zaps a nearby opposing Pokémon, dealing damage to it.
+Pkm_Skill_Name_26417_001	Discharge
+Pkm_Skill_Desc_26418_001	Has the user let loose a flare of electricity from its feathers, dealing damage to nearby opposing Pokémon and leaving them paralyzed.\nIf there is an electric field within this move’s area of effect, the electric field is absorbed, increasing this move’s area of effect and duration.
+Pkm_Skill_Name_26419_001	Thunderbolt
+Pkm_Skill_Desc_26420_001	Has the user unleash a strong electric blast to the designated area, dealing damage and paralyzing opposing Pokémon.\nAn electric field is left in the move’s area of effect.
+Pkm_Skill_Name_26524_001	Thunderbolt+
+Pkm_Skill_Desc_26525_001	Upgrade: Reduces this move’s cooldown based on the number of Pokémon it hits.
+Pkm_Skill_Name_26421_001	Zap Cannon
+Pkm_Skill_Desc_26423_001	Has the user fire an electric cannon-like blast that explodes on contact, dealing damage to opposing Pokémon caught in the explosion’s area of effect.\nWhen the electric orb passes through an electric field, it absorbs the electric field, increasing its size, travel distance, and damage dealt to opposing Pokémon.\nOpposing Pokémon caught in the explosion are also left unable to act.
+Pkm_Skill_Name_26530_001	Zap Cannon+
+Pkm_Skill_Desc_26531_001	Upgrade: When the electric orb passes through an electric field, the orb’s size increases, along with the duration opposing Pokémon are left unable to act.
+Pkm_Skill_Name_26424_001	Unite Move: High-Voltage Siege
+Pkm_Skill_Desc_26425_001	Has the user continuously drop lightning bolts in the designated area, creating an electric field where the lightning strikes. The lightning bolts paralyze and deal damage to opposing Pokémon they hit. If lightning bolts hit the same opposing Pokémon {0} consecutive times, that Pokémon will be left unable to act. If lightning bolts hit one of the opposing team’s goal zones {1} times, that goal zone will become defenseless, and {2} ally Pokémon will be able to score immediately.
+Pkm_Skill_Desc_26426_001	Static Effect: When this Pokémon receives damage from nearby Pokémon from the opposing team, it paralyzes them.
+Pkm_Skill_Desc_26428_001	Discharge can be boosted up to two times, by passing through electric fields.
+Pkm_Skill_Name_26433_001	Snow Cloak
+Pkm_Skill_Desc_26437_001	After using a move, the Pokémon is cloaked in frost for a short time, reducing damage taken.\nIf the Pokémon uses a move to surround itself in snow, it further reduces damage taken and increases the effect’s duration.\nIcy Wind, Blizzard, and the Pokémon’s Unite Move apply a freeze counter to opposing Pokémon they hit.\nIf an opposing Pokémon’s freeze counter reaches {0}, that Pokémon becomes frozen.
+Pkm_Skill_Name_26438_001	Basic Attack
+Pkm_Skill_Desc_26439_001	Has the user hurl ice, applying a slowing effect and dealing damage to opposing Pokémon.
+Pkm_Skill_Name_26441_001	Icy Wind
+Pkm_Skill_Desc_26444_001	Has the user blast a gust of chilled air in the designated direction, dealing damage to opposing Pokémon and causing snow to fall, freezing the ground for a short time.
+Pkm_Skill_Name_26447_001	Ice Shard
+Pkm_Skill_Desc_26450_001	Has the user hurl a chunk of ice in the designated direction, dealing damage to opposing Pokémon it hits.\nIf this move hits an opposing Pokémon that has a freeze counter, that Pokémon becomes instantly frozen.\nIf this move hits an opposing Pokémon that is frozen, the ice shatters to deal additional damage.
+Pkm_Skill_Name_26452_001	Blizzard
+Pkm_Skill_Desc_26454_001	Has the user summon a howling blizzard centered on itself, applying a freeze counter and dealing damage to opposing Pokémon.\nIf an opposing Pokémon’s freeze counter reaches {0}, that Pokémon becomes frozen.
+Pkm_Skill_Name_26532_001	Blizzard+
+Pkm_Skill_Name_26455_001	Ice Beam
+Pkm_Skill_Desc_26456_001	Has the user shoot out a beam of icy-cold energy in the designated direction, dealing damage to opposing Pokémon.\nIf this move hits an opposing Pokémon that has a freeze counter, that Pokémon becomes frozen.\nIf this move hits an opposing Pokémon that is frozen, the ice shatters to deal additional damage.
+Pkm_Skill_Name_26535_001	Ice Beam+
+Pkm_Skill_Desc_26536_001	Upgrade: Increases the duration this move leaves opposing Pokémon frozen.
+Pkm_Skill_Name_26458_001	Unite Move: Ice Wing Whiteout
+Pkm_Skill_Desc_26463_001	Snow Cloak Effect: After using a move, the Pokémon is cloaked in frost for a short time, reducing damage taken.\nIf the Pokémon uses a move to surround itself in snow, it further reduces damage taken and increases the effect’s duration.
+Pkm_Skill_Desc_26468_001	Your team’s frozen goal zone is under attack.
+Pkm_Skill_Name_26506_001	Flame Body
+Pkm_Skill_Desc_26507_001	When a basic attack or move deals damage to opposing Pokémon, it leaves them burned and increases their burn counter.
+Pkm_Skill_Name_26509_001	Wing Attack
+Pkm_Skill_Desc_26510_001	Has the user spread its wings and charge in the designated direction, dealing damage to opposing Pokémon.
+Pkm_Skill_Name_26511_001	Incinerate
+Pkm_Skill_Name_26513_001	Sky Attack
+Pkm_Skill_Name_26514_001	Sky Attack+
+Pkm_Skill_Name_26517_001	Heat Wave
+Pkm_Skill_Name_26518_001	Heat Wave+
+Pkm_Skill_Name_26521_001	Unite Move: Firebird Inferno
+Pkm_Skill_Desc_25123_002	Has the user exhale a mighty gust, dealing damage to opposing Pokémon and leaving them paralyzed.\nIf an opposing Pokémon is hit with this move, the user’s basic attacks are boosted for a short time, dealing increased damage.\nWhen the user Mega Evolves, its basic attacks will chase down distant opposing Pokémon, but the user will be unable to perform other actions for a short while.
+Pkm_Skill_Desc_25074_002	Damage received increased due to Meowth’s Assurance.
+Pkm_Skill_Desc_25052_002	Attacking Pokémon from the opposing team will pilfer their battle item.\nDefeating a wild Pokémon will pilfer a random battle item.\nThis Ability goes on cooldown after it’s triggered.\nPicking up gold coins reduces this Abilityʼs cooldown.\nMoving toward Aeos energy or gold coins increases the Pokémon’s movement speed.
+Pkm_Skill_Name_26427_001	Overgrow
+Pkm_Skill_Desc_26453_001	When the Pokémon or an ally Pokémonʼs HP is below a certain percentage, that Pokémon’s HP recovery from its moves is increased.
+Pkm_Skill_Desc_26505_001	Has the user whip its vines in a headbutt, dealing damage to opposing Pokémon.
+Pkm_Skill_Name_26430_001	Magical Leaf
+Pkm_Skill_Desc_26457_001	Has the user scatter curious leaves, dealing damage and applying a slowing effect to opposing Pokémon.
+Pkm_Skill_Name_26431_001	Synthesis
+Pkm_Skill_Desc_26460_001	Has the user photosynthesize and produce energy around a designated Pokémon, restoring the HP of ally Pokémon in the area of effect.\nFor a short time, opposing Pokémon in the area of effect deal decreased damage.
+Trainer_Skill_Name_26432_001	Grass Knot
+Pkm_Skill_Pkm_26462_001	Has the user slash its vines in the designated direction, dealing damage to opposing Pokémon and leaving them unable to move.\nWhen this move is in full bloom, the user’s vines grow thicker, and after this move hits an opposing Pokémon, vines will also spread around that Pokémon and ensnare other nearby opposing Pokémon, leaving them unable to move for a set amount of time.
+Pkm_Skill_Name_26526_001	Grass Knot+
+Pkm_Skill_Desc_26467_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Name_26440_001	Petal Blizzard
+Pkm_Skill_Desc_26464_001	Has the user stir up a violent petal blizzard in the designated direction, dealing damage and applying a slowing effect to opposing Pokémon.\nThe HP of ally Pokémon near the user is also restored.\nWhen this move is in full bloom, the blizzard’s area of effect is increased and remains for a set amount of time.\nMovement speed is also increased for ally Pokémon within the area of effect.
+Pkm_Skill_Name_26527_001	Petal Blizzard+
+Pkm_Skill_Desc_26469_001	Upgrade: Increases the amount of HP this move restores.
+Pkm_Skill_Name_26445_001	Unite Move: Full Bloom Aroma
+Pkm_Skill_Desc_26466_001	Has the user emit a sweet aroma from the flowers around its neck, dealing damage to opposing Pokémon.\nThe aroma also soothes the urge to fight, decreasing the damage dealt by nearby opposing Pokémon.\nWhile the aroma lingers, the user’s next move will be boosted, becoming full bloom.\nWhen a move hits opposing Pokémon, the Unite Move gauge charges.
+Pkm_Skill_Desc_26470_001	A sweet aroma soothes the urge to fight, decreasing damage dealt to opposing Pokémon.
 Pkm_Skill_Desc_23683_003	Has the user unleash an electrified punch in the designated direction, dealing damage and paralyzing opposing Pokémon it hits.\n[System:Color a="255" ]Fighter Mode: This move has a shorter range and does not apply a slowing effect, but it deals increased damage.[System:Color a="255" ]

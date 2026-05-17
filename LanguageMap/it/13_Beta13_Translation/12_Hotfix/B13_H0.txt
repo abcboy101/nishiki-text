@@ -16,7 +16,7 @@ OpsEvents_TaskDesc_Template_8486_Common_002	Segna {0} goal ([Name:ModeName Idx="
 OpsEvents_TaskDesc_Template_8455_Common_002	Effettua {0} assist ([Name:ModeName Idx="1" ]).
 OpsEvents_Task_Desc_19247_Common_001	Infliggi una quantità di danni pari a {0} ([Name:ModeName Idx="1" ]).
 OpsEvents_Task_Desc_19248_Common_001	Recupera {0} PS ([Name:ModeName Idx="1" ]).
-OpsEvents_Task_Desc_19249_Common_001	Realizza {1} combo mandando KO {0} avversar[Grm:Qty S="io" P="i" ] di seguito ([Name:ModeName Idx="1" ]).
+OpsEvents_Task_Desc_19249_Common_001	Effettua una combo da {0} KO su Pokémon della squadra avversaria {1} [Grm:Qty S="volta" P="volte" Idx="1" ] ([Name:ModeName Idx="1" ]).
 OpsEvents_TaskDesc_Template_7709_Common_002	Vinci {0} lott[Grm:Qty S="a" P="e" ] con una differenza di almeno {1} punt[Grm:Qty S="o" P="i" Idx="1" ] ([Name:ModeName Idx="1" ]).
 OpsEvents_Task_Desc_19251_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ]).
 OpsEvents_Task_Desc_19252_Common_001	Effettua {0} assist con [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ]).

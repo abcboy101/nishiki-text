@@ -1,1 +1,72 @@
-Pkm_Skill_Desc_23683_003	Le lanceur envoie un coup de poing électrique dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et les paralyse.\nMode Combattant[Grm:nbsp ]: la portée de la capacité est réduite, mais elle inflige plus de dégâts.
+Pkm_Skill_Name_26408_001	Statik
+Pkm_Skill_Desc_26410_001	Lorsque le Pokémon avec ce talent subit des dégâts infligés par des Pokémon de l'équipe adverse proches, il les paralyse.\nUne fois activé, ce talent passe en récupération.\nSi le Pokémon avec ce talent touche un Pokémon adverse avec une capacité renforcée, Éclair ou Tonnerre, cela crée une zone électrifiée. Cette zone électrifiée restera en place pendant une courte durée, ce qui inflige des dégâts et applique un effet ralentissant aux Pokémon adverses situés dans la zone.
+Pkm_Skill_Name_26411_001	Attaque de base
+Pkm_Skill_Desc_26412_001	Le lanceur envoie une boule d'électricité, ce qui inflige des dégâts aux Pokémon adverses. Chaque fois qu'un certain temps s'est écoulé, la prochaine attaque de base est renforcée et projette une puissante boule d'électricité, ce qui inflige des dégâts aux Pokémon adverses. Si cette capacité touche un Pokémon de l'équipe adverse, le délai de récupération de l'attaque renforcée du lanceur est réduit.
+Pkm_Skill_Name_26413_001	Attaque renforcée
+Pkm_Skill_Desc_26414_001	Le lanceur envoie une boule d'électricité, ce qui inflige des dégâts aux Pokémon adverses. Chaque fois qu'un certain temps s'est écoulé, la prochaine attaque de base est renforcée et projette une puissante boule d'électricité, ce qui inflige des dégâts aux Pokémon adverses. Si cette capacité touche un Pokémon de l'équipe adverse, le délai de récupération de l'attaque renforcée du lanceur est réduit.
+Pkm_Skill_Name_26415_001	Éclair
+Pkm_Skill_Desc_26416_001	Le lanceur attaque grâce à une décharge électrique. Si cette capacité touche un Pokémon adverse, un Pokémon adverse proche est également électrifié, ce qui lui inflige des dégâts.
+Pkm_Skill_Name_26417_001	Coup d'Jus
+Pkm_Skill_Desc_26418_001	Le lanceur lâche un flamboiement d'électricité de ses plumes, ce qui inflige des dégâts aux Pokémon adverses proches et les paralyse.\nSi une zone électrifiée est présente dans la zone d'effet de cette capacité, la zone électrifiée est absorbée, ce qui agrandit la zone d'effet et rallonge la durée de l'effet de la capacité.
+Pkm_Skill_Name_26419_001	Tonnerre
+Pkm_Skill_Desc_26420_001	Le lanceur envoie une forte décharge électrique vers l'endroit indiqué, ce qui inflige des dégâts continus et paralyse les Pokémon adverses. Une zone électrifiée est laissée dans la zone d'effet de la capacité.
+Pkm_Skill_Name_26524_001	Tonnerre[Grm:nbsp ]+
+Pkm_Skill_Desc_26525_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de la capacité en fonction du nombre de Pokémon touchés.
+Pkm_Skill_Name_26421_001	Élecanon
+Pkm_Skill_Desc_26423_001	Le lanceur envoie un boulet de canon électrifié, ce qui inflige des dégâts aux Pokémon adverses touchés.\nLorsque la boule d'électricité passe à travers une zone électrifiée, sa taille augmente et elle se déplace plus loin, ce qui inflige davantage de dégâts aux Pokémon adverses et les rend incapables d'agir.
+Pkm_Skill_Name_26530_001	Élecanon[Grm:nbsp ]+
+Pkm_Skill_Desc_26531_001	Amélioration[Grm:nbsp ]: lorsque la boule d'électricité passe à travers une zone électrifiée, sa taille augmente et la durée durant laquelle les Pokémon adverses sont incapables d'agir est rallongée.
+Pkm_Skill_Name_26424_001	Capacité Unité[Grm:nbsp ]: Déluge Survolté
+Pkm_Skill_Desc_26425_001	Le lanceur fait tomber des éclairs en continu et de façon aléatoire dans la zone d'effet indiquée. Lorsque l'un des éclairs touche un Pokémon adverse, il lui inflige des dégâts et le paralyse et une zone électrifiée se crée. Si les éclairs touchent le même Pokémon adverse {0} fois d'affilée, le Pokémon adverse deviendra incapable d'agir. Si les éclairs touchent un des objectifs de l'équipe adverse {1} fois, l'objectif est alors affaibli et {2} Pokémon allié[Grm:Qty P="s" Idx="2" ] peu[Grm:Qty S="t" P="vent" Idx="2" ] immédiatement marquer.
+Pkm_Skill_Desc_26426_001	Statik[Grm:nbsp ]: lorsque le Pokémon subit des dégâts infligés par des Pokémon de l'équipe adverse proches, il les paralyse.
+Pkm_Skill_Desc_26428_001	La capacité Coup d'Jus peut être renforcée un maximum de deux fois, en traversant des zones électrifiées.
+Pkm_Skill_Name_26433_001	Rideau Neige
+Pkm_Skill_Desc_26437_001	Après avoir utilisé une capacité, le Pokémon s'enveloppe de givre pendant une courte durée, ce qui réduit les dégâts reçus.\nSi le Pokémon utilise une capacité pour s'entourer de neige, cela réduit encore plus les dégâts qu'il subit et la durée de l'effet est rallongée.\nVent Glace, Blizzard et la capacité Unité du Pokémon appliquent une charge de gel aux Pokémon adverses touchés.\nSi un Pokémon adverse accumule {0} charge[Grm:Qty P="s" ] de gel, ce Pokémon devient gelé.
+Pkm_Skill_Name_26438_001	Attaque de base
+Pkm_Skill_Desc_26439_001	Le lanceur envoie de la glace, ce qui applique un effet ralentissant et inflige des dégâts aux Pokémon adverses.
+Pkm_Skill_Name_26441_001	Vent Glace
+Pkm_Skill_Desc_26444_001	Le lanceur projette une bourrasque glaciale dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses et fait tomber de la neige, ce qui gèle le sol pendant une courte durée.
+Pkm_Skill_Name_26447_001	Éclats Glace
+Pkm_Skill_Desc_26450_001	Le lanceur jette un éclat de glace dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés.\nSi cette capacité touche un Pokémon adverse avec une charge de gel, ce Pokémon devient instantanément gelé.\nSi cette capacité touche un Pokémon adverse gelé, la glace se brise et inflige des dégâts supplémentaires.
+Pkm_Skill_Name_26452_001	Blizzard
+Pkm_Skill_Desc_26454_001	Le lanceur déclenche une violente tempête de neige autour de lui-même, ce qui applique une charge de gel et inflige des dégâts aux Pokémon adverses.\nSi un Pokémon adverse accumule {0} charge[Grm:Qty P="s" ] de gel, ce Pokémon devient gelé.
+Pkm_Skill_Name_26532_001	Blizzard[Grm:nbsp ]+
+Pkm_Skill_Name_26455_001	Laser Glace
+Pkm_Skill_Desc_26456_001	Le lanceur projette un rayon de glace dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses.\nSi cette capacité touche un Pokémon adverse avec une charge de gel, ce Pokémon devient gelé.\nSi cette capacité touche un Pokémon adverse gelé, la glace se brise et inflige des dégâts supplémentaires.
+Pkm_Skill_Name_26535_001	Laser Glace[Grm:nbsp ]+
+Pkm_Skill_Desc_26536_001	Amélioration[Grm:nbsp ]: augmente la durée pendant laquelle cette capacité gèle les Pokémon adverses.
+Pkm_Skill_Name_26458_001	Capacité Unité[Grm:nbsp ]: Battement Glaçant
+Pkm_Skill_Desc_26463_001	Rideau Neige[Grm:nbsp ]: après avoir utilisé une capacité, le Pokémon s'enveloppe de givre pendant une courte durée, ce qui réduit les dégâts qu'il subit.\nSi le Pokémon utilise une capacité pour s'entourer de neige, cela réduit encore plus les dégâts qu'il subit et la durée de l'effet est rallongée.
+Pkm_Skill_Desc_26468_001	L'objectif gelé de votre équipe est attaqué.
+Pkm_Skill_Name_26506_001	Corps Ardent
+Pkm_Skill_Desc_26507_001	Quand une attaque de base ou une capacité inflige des dégâts à des Pokémon adverses, elle les brûle et une charge de brûlure leur est appliquée.
+Pkm_Skill_Name_26509_001	Cru-Ailes
+Pkm_Skill_Desc_26510_001	Le lanceur déploie ses ailes et charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses.
+Pkm_Skill_Name_26511_001	Calcination
+Pkm_Skill_Name_26513_001	Piqué
+Pkm_Skill_Name_26514_001	Piqué[Grm:nbsp ]+
+Pkm_Skill_Name_26517_001	Canicule
+Pkm_Skill_Name_26518_001	Canicule[Grm:nbsp ]+
+Pkm_Skill_Name_26521_001	Capacité Unité[Grm:nbsp ]: Brasier Aérien
+Pkm_Skill_Desc_25123_002	Le lanceur attaque avec un souffle puissant, ce qui inflige des dégâts aux Pokémon adverses et les paralyse.\nSi un Pokémon adverse est touché par cette capacité, les attaques de base du lanceur sont renforcées pendant une courte durée, infligeant davantage de dégâts.\nQuand le lanceur méga-évolue, ses attaques de base poursuivent des Pokémon adverses à distance, mais le lanceur est incapable d'effectuer d'autres actions pendant une courte durée.
+Pkm_Skill_Desc_25074_002	Les dégâts subis sont augmentés dû à l'Assurance de Miaouss.
+Pkm_Skill_Desc_25052_002	Le Pokémon dérobe l'objet de combat des Pokémon de l'équipe adverse lorsqu'il attaque.\nLorsqu'il met un Pokémon sauvage K.O., il dérobe un objet de combat aléatoire.\nUne fois activé, ce talent passe en récupération.\nRamasser des pièces d'or réduit le délai de récupération de ce talent.\nLa vitesse de déplacement du Pokémon augmente quand il se dirige vers de l'énergie Æos ou des pièces d'or.
+Pkm_Skill_Name_26427_001	Engrais
+Pkm_Skill_Desc_26453_001	Lorsque les PV du Pokémon ou d'un Pokémon allié sont en dessous d'un certain pourcentage, la quantité de PV soignés par les capacités du Pokémon concerné augmente.
+Pkm_Skill_Desc_26505_001	Le lanceur fait claquer ses lianes avec un coup de tête, ce qui inflige des dégâts aux Pokémon adverses.
+Pkm_Skill_Name_26430_001	Feuille Magik
+Pkm_Skill_Desc_26457_001	Le lanceur disperse d'étranges feuilles, ce qui inflige des dégâts et applique un effet ralentissant aux Pokémon adverses.
+Pkm_Skill_Name_26431_001	Synthèse
+Pkm_Skill_Desc_26460_001	Le lanceur photosynthétise, ce qui produit de l'énergie autour d'un Pokémon et soigne les PV des Pokémon alliés dans la zone d'effet.\nPendant une courte durée, les Pokémon adverses dans la zone d'effet infligent des dégâts réduits.
+Trainer_Skill_Name_26432_001	Nœud Herbe
+Pkm_Skill_Pkm_26462_001	Le lanceur utilise ses lianes pour taillader dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses et les immobilise.\nQuand cette capacité est en pleine floraison, les lianes du lanceur s'agrandissent, et lorsque cette capacité touche un Pokémon adverse, les lianes se répandent autour de ce dernier et piègent les Pokémon adverses proches, les immobilisant pendant une certaine durée.
+Pkm_Skill_Name_26526_001	Nœud Herbe[Grm:nbsp ]+
+Pkm_Skill_Desc_26467_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de cette capacité.
+Pkm_Skill_Name_26440_001	Tempête Florale
+Pkm_Skill_Desc_26464_001	Le lanceur déclenche une violente tempête de pétales dans la direction indiquée, ce qui inflige des dégâts et applique un effet ralentissant aux Pokémon adverses. \nLes PV des Pokémon alliés proches du lanceur seront aussi soignés. Quand cette capacité est en pleine floraison, la zone d'effet de la tempête s'agrandit et les pétales restent pendant une certaine durée.\nLa vitesse de déplacement augmente également pour tous les Pokémon alliés se trouvant dans la zone d'effet.
+Pkm_Skill_Name_26527_001	Tempête Florale[Grm:nbsp ]+
+Pkm_Skill_Desc_26469_001	Amélioration[Grm:nbsp ]: augmente le nombre de PV soignés par cette capacité.
+Pkm_Skill_Name_26445_001	Capacité Unité[Grm:nbsp ]: Arôme Envoûtant
+Pkm_Skill_Desc_26466_001	Le lanceur émet un arôme envoutant depuis les pétales qui entourent son cou, ce qui inflige des dégâts aux Pokémon adverses. Cet arôme réprime l'envie de se battre, ce qui réduit les dégâts infligés par les Pokémon adverses proches.\nTant que cet arôme persiste, la prochaine capacité du lanceur sera renforcée et sera en pleine floraison.\nLorsque la capacité touche un Pokémon adverse, la jauge Unité se charge.
+Pkm_Skill_Desc_26470_001	Un arôme envoûtant réprime l'envie d'attaquer, ce qui réduit les dégâts infligés aux Pokémon adverses.
+Pkm_Skill_Desc_23683_003	Le lanceur envoie un coup de poing électrique dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et les paralyse.\nMode Combattant[Grm:nbsp ]: cette capacité n'applique pas un effet ralentissant et sa portée est réduite, mais elle inflige plus de dégâts.

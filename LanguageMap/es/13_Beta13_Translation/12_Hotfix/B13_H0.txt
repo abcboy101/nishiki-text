@@ -16,7 +16,7 @@ OpsEvents_TaskDesc_Template_8486_Common_002	Marca {0} tanto[Grm:Qty P="s" ] ([Na
 OpsEvents_TaskDesc_Template_8455_Common_002	Consigue {0} asistencia[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19247_Common_001	Inflige {0} puntos de daño ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19248_Common_001	Recupera {0} PS ([Name:ModeName Idx="1" ])
-OpsEvents_Task_Desc_19249_Common_001	Consigue una racha de {0} KO a Pokémon rivales {1} [Grm:Qty S="vez" P="veces" Idx="1" ] ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19249_Common_001	Consigue una racha de {0} KO a Pokémon del equipo rival {1} [Grm:Qty S="vez" P="veces" Idx="1" ] ([Name:ModeName Idx="1" ])
 OpsEvents_TaskDesc_Template_7709_Common_002	Gana {0} combate[Grm:Qty P="s" ] con un margen de {1} punto[Grm:Qty P="s" Idx="1" ] o más ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19251_Common_001	Gana usando a [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19252_Common_001	Consigue {0} asistencia[Grm:Qty P="s" ] con [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])

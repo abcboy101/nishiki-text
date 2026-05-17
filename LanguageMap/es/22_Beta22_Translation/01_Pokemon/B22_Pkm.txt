@@ -1,1 +1,72 @@
+Pkm_Skill_Name_26408_001	Electricidad Estática
+Pkm_Skill_Desc_26410_001	Al recibir daño de los Pokémon cercanos del equipo rival, los paraliza. Si acierta con un ataque potenciado, Impactrueno o Rayo, crea un campo de electricidad que dura un breve período de tiempo y que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los Pokémon que están en él. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Name_26411_001	Ataque básico
+Pkm_Skill_Desc_26412_001	Dispara un orbe eléctrico que inflige daño a los rivales. Cada cierto tiempo, su siguiente ataque básico se convierte en un ataque potenciado que lanza un potente orbe eléctrico que inflige daño a los rivales. Si acierta a un Pokémon del equipo rival, se reduce el tiempo de recarga de los ataques potenciados.
+Pkm_Skill_Name_26413_001	Ataque potenciado
+Pkm_Skill_Desc_26414_001	Dispara un orbe eléctrico que inflige daño a los rivales. Cada cierto tiempo, su siguiente ataque básico se convierte en un ataque potenciado que lanza un potente orbe eléctrico que inflige daño a los rivales. Si acierta a un Pokémon del equipo rival, se reduce el tiempo de recarga de los ataques potenciados.
+Pkm_Skill_Name_26415_001	Impactrueno
+Pkm_Skill_Desc_26416_001	Ataca lanzando una bola de electricidad. Si golpea a un rival, la descarga también alcanza a un rival cercano y le inflige daño.
+Pkm_Skill_Name_26417_001	Chispazo
+Pkm_Skill_Desc_26418_001	Emite una ráfaga eléctrica desde sus plumas que inflige daño a los rivales cercanos y los paraliza. Si hay un campo de electricidad en el área de efecto del movimiento, se absorbe el campo y aumentan tanto el área de efecto como la duración de este movimiento.
+Pkm_Skill_Name_26419_001	Rayo
+Pkm_Skill_Desc_26420_001	Libera una potente descarga de electricidad en el área seleccionada que inflige daño, paraliza a los rivales y deja tras de sí un campo de electricidad en el área de efecto del movimiento.
+Pkm_Skill_Name_26524_001	Rayo[Grm:nbsp ]+
+Pkm_Skill_Desc_26525_001	Tras la mejora, reduce el tiempo de recarga del movimiento en función del número de Pokémon a los que alcanza.
+Pkm_Skill_Name_26421_001	Electrocañón
+Pkm_Skill_Desc_26423_001	Lanza un proyectil eléctrico que explota al entrar en contacto, lo que inflige daño a los rivales que se encuentren en el área de efecto de la explosión. Si el proyectil atraviesa un campo de electricidad, lo absorbe, por lo que aumenta en tamaño y en alcance e inflige daño adicional a los rivales, además de incapacitarlos.
+Pkm_Skill_Name_26530_001	Electrocañón[Grm:nbsp ]+
+Pkm_Skill_Desc_26531_001	Tras la mejora, cuando el proyectil atraviesa un campo de electricidad, el tamaño del proyectil aumenta y la incapacitación dura más.
+Pkm_Skill_Name_26424_001	Movimiento Unite: Asedio Supervoltaico
+Pkm_Skill_Desc_26425_001	Desencadena rayos continuamente en el área seleccionada y origina un campo de electricidad donde caen. Si un rayo alcanza a un rival, le inflige daño y lo paraliza. Si los rayos golpean {0} ve[Grm:Qty S="z" P="ces seguidas" ] a un mismo rival, lo incapacitan, mientras que si los rayos alcanzan {1} ve[Grm:Qty S="z" P="ces" Idx="1" ] una base enemiga, esta queda vulnerable, lo que permite que {2} Pokémon aliado[Grm:Qty P="s" Idx="2" ] pueda[Grm:Qty P="n" Idx="2" ] marcar inmediatamente.
+Pkm_Skill_Desc_26426_001	Elec. Estática: Paraliza a los Pokémon cercanos del equipo rival cuando sufre daño.
+Pkm_Skill_Desc_26428_001	Chispazo puede potenciarse un máximo de dos veces al pasar por campos de electricidad.
+Pkm_Skill_Name_26433_001	Manto Níveo
+Pkm_Skill_Desc_26437_001	Tras usar un movimiento, se cubre temporalmente con una capa de escarcha que reduce el daño que recibe. Si usa un movimiento para rodearse de nieve, reduce aún más el daño recibido y aumenta la duración del efecto. Viento Hielo, Ventisca y el movimiento Unite otorgan un contador de escarcha a los rivales a los que golpean. Si un rival acumula {0} contador[Grm:Qty P="es" ], ese Pokémon queda congelado.
+Pkm_Skill_Name_26438_001	Ataque básico
+Pkm_Skill_Desc_26439_001	Arroja un carámbano de hielo que inflige daño a los rivales y reduce su velocidad de desplazamiento.
+Pkm_Skill_Name_26441_001	Viento Hielo
+Pkm_Skill_Desc_26444_001	Libera una ráfaga de aire helado en la dirección seleccionada que inflige daño a los rivales y hace que nieve, lo que congela el suelo temporalmente.
+Pkm_Skill_Name_26447_001	Canto Helado
+Pkm_Skill_Desc_26450_001	Lanza un pedazo de hielo en la dirección seleccionada que inflige daño a los rivales a los que alcanza. Si golpea a un rival que tenga algún contador de escarcha, el Pokémon queda congelado y, si el rival ya está congelado, el hielo se quiebra y le inflige daño adicional.
+Pkm_Skill_Name_26452_001	Ventisca
+Pkm_Skill_Desc_26454_001	Provoca una violenta ventisca a su alrededor que otorga un contador de escarcha e inflige daño a los rivales. Si un rival acumula {0} contador[Grm:Qty P="es" ] de escarcha, ese Pokémon queda congelado.
+Pkm_Skill_Name_26532_001	Ventisca[Grm:nbsp ]+
+Pkm_Skill_Name_26455_001	Rayo Hielo
+Pkm_Skill_Desc_26456_001	Dispara un rayo de energía gélida en la dirección seleccionada que inflige daño a los rivales. Si golpea a un rival que tenga algún contador de escarcha, el Pokémon queda congelado y, si el rival ya está congelado, el hielo se quiebra y le inflige daño adicional.
+Pkm_Skill_Name_26535_001	Rayo Hielo[Grm:nbsp ]+
+Pkm_Skill_Desc_26536_001	Tras la mejora, la congelación dura más.
+Pkm_Skill_Name_26458_001	Movimiento Unite: Oleada Heladora
+Pkm_Skill_Desc_26463_001	Manto Níveo: Tras usar un movimiento, se cubre temporalmente con una capa de escarcha que reduce el daño que recibe. Si usa un movimiento para rodearse de nieve, reduce aún más el daño recibido y aumenta la duración del efecto.
+Pkm_Skill_Desc_26468_001	La base aliada congelada está en peligro.
+Pkm_Skill_Name_26506_001	Cuerpo Llama
+Pkm_Skill_Desc_26507_001	Cuando inflige daño a los rivales con un ataque básico o un movimiento, les provoca quemaduras y aumenta su contador de quemadura.
+Pkm_Skill_Name_26509_001	Ataque Ala
+Pkm_Skill_Desc_26510_001	Abre las alas y arremete en la dirección seleccionada, lo que inflige daño a los Pokémon rivales.
+Pkm_Skill_Name_26511_001	Calcinación
+Pkm_Skill_Name_26513_001	Ataque Aéreo
+Pkm_Skill_Name_26514_001	Ataque Aéreo[Grm:nbsp ]+
+Pkm_Skill_Name_26517_001	Onda Ígnea
+Pkm_Skill_Name_26518_001	Onda Ígnea[Grm:nbsp ]+
+Pkm_Skill_Name_26521_001	Movimiento Unite: Fogarada Piroaviar
+Pkm_Skill_Desc_25123_002	Exhala una poderosa bocanada que inflige daño a los rivales y los paraliza. Si golpea a un Pokémon rival, sus ataques básicos se convierten temporalmente en ataques potenciados que infligen daño adicional. Al megaevolucionar, sus ataques básicos persiguen a los rivales lejanos, pero no puede realizar ninguna otra acción durante un breve período de tiempo.
+Pkm_Skill_Desc_25074_002	Buena Baza de Meowth: Daño recibido[Grm:nbsp ]↑
+Pkm_Skill_Desc_25052_002	Al atacar a un Pokémon del equipo rival, le birla el objeto de combate y si derrota a un Pokémon salvaje, el objeto de combate robado será uno al azar. Su velocidad de desplazamiento aumenta al dirigirse hacia energía Æos y monedas de oro, y reduce el tiempo de recarga de la habilidad al recoger estas últimas. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Name_26427_001	Espesura
+Pkm_Skill_Desc_26453_001	Cuando sus PS o los de un Pokémon aliado están por debajo de cierto porcentaje, sus movimientos curativos restablecen más PS.
+Pkm_Skill_Desc_26505_001	Propina un cabezazo con la ayuda de sus lianas que inflige daño a los Pokémon rivales.
+Pkm_Skill_Name_26430_001	Hoja Mágica
+Pkm_Skill_Desc_26457_001	Esparce extrañas hojas que infligen daño y aplican un efecto de reducción de la velocidad de desplazamiento a los rivales.
+Pkm_Skill_Name_26431_001	Síntesis
+Pkm_Skill_Desc_26460_001	Produce energía gracias a la fotosíntesis alrededor del Pokémon seleccionado, lo que restablece PS a los Pokémon aliados en el área de efecto. Además, los Pokémon rivales en el área de efecto infligen temporalmente menos daño.
+Trainer_Skill_Name_26432_001	Hierba Lazo
+Pkm_Skill_Pkm_26462_001	Lanza lianas en la dirección seleccionada, lo que inflige daño a los Pokémon rivales y los inmoviliza. Si el movimiento está en plena floración, las lianas se vuelven más frondosas y, si acierta a un Pokémon rival, atrapa al objetivo y a los rivales cercanos y los inmoviliza temporalmente.
+Pkm_Skill_Name_26526_001	Hierba Lazo[Grm:nbsp ]+
+Pkm_Skill_Desc_26467_001	Tras la mejora, el tiempo de recarga de este movimiento es menor.
+Pkm_Skill_Name_26440_001	Tormenta Floral
+Pkm_Skill_Desc_26464_001	Desata un intenso vendaval de pétalos en la dirección seleccionada, lo que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los rivales, además de restablecer los PS de los aliados cercanos a su alrededor. Si el movimiento está en plena floración, el área de efecto del vendaval aumenta y este permanece activo durante un determinado período de tiempo. Además, aumenta la velocidad de desplazamiento de los aliados en el área de efecto.
+Pkm_Skill_Name_26527_001	Tormenta Floral[Grm:nbsp ]+
+Pkm_Skill_Desc_26469_001	Tras la mejora, restablece más PS.
+Pkm_Skill_Name_26445_001	Movimiento Unite: Fragancia Floral
+Pkm_Skill_Desc_26466_001	Desprende un dulce aroma por las flores del cuello que inflige daño a los Pokémon rivales, merma las ganas de combatir y reduce el daño que los rivales cercanos infligen. Mientras el aroma perdura, el siguiente ataque es un ataque potenciado en plena floración. Si un movimiento acierta a algún rival, el medidor Unite se carga.
+Pkm_Skill_Desc_26470_001	Desprende un dulce aroma que suprime las ganas de combatir y reduce el daño infligido a los Pokémon rivales.
 Pkm_Skill_Desc_23683_003	Lanza un puñetazo eléctrico en la dirección seleccionada que inflige daño y paraliza a los Pokémon rivales a los que golpea. En modo Lucha, el alcance del movimiento se reduce y no reduce la velocidad de desplazamiento, pero inflige daño adicional.

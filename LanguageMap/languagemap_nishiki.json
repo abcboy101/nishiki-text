@@ -179,6 +179,10 @@
 					"B23",
 					"B23_H0",
 					"B23_H2",
+					"B23_0716",
+					"B23_H3",
+					"B24",
+					"B24_H0",
 					"B99",
 					"RB03x"
 				]
@@ -237,6 +241,26 @@
 					"PT20",
 					"noPT"
 				]
+			},
+			{
+				"name": "LRT: Info for Legal (FR)",
+				"type": "String",
+				"offset": 10
+			},
+			{
+				"name": "LRT: Info for Legal (IT)",
+				"type": "String",
+				"offset": 14
+			},
+			{
+				"name": "LRT: Info for Legal (GE)",
+				"type": "String",
+				"offset": 18
+			},
+			{
+				"name": "LRT: Info for Legal (SP)",
+				"type": "String",
+				"offset": 22
 			}
 		]
 	},
@@ -962,8 +986,14 @@
 		"23_Beta23_Translation/01_Pokemon/B23_Pkm.mstxt",
 		"23_Beta23_Translation/06_System/B23_System.mstxt",
 		"23_Beta23_Translation/09_OpsEvent/B23_OpsEvent.mstxt",
+		"23_Beta23_Translation/12_Hotfix/B23_0716.mstxt",
 		"23_Beta23_Translation/12_Hotfix/B23_H0.mstxt",
 		"23_Beta23_Translation/12_Hotfix/B23_H2.mstxt",
+		"23_Beta23_Translation/12_Hotfix/B23_H3.mstxt",
+		"24_Beta24_Translation/01_Pokemon/B24_Pkm.mstxt",
+		"24_Beta24_Translation/06_System/B24_System.mstxt",
+		"24_Beta24_Translation/09_OpsEvent/B24_OpsEvent.mstxt",
+		"24_Beta24_Translation/12_Hotfix/B24_H0.mstxt",
 		"99_L10n Instruction/L10n Instructions from TIMI_1.txt",
 		"99_L10n Instruction/99_Beta99_Translation/06_System/B99_Medal.mstxt",
 		"99_L10n Instruction/99_Beta99_Translation/zz_TobeConfirmed/B99_ToBeConfirmed.mstxt",

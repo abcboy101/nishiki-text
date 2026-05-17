@@ -1,0 +1,201 @@
+Pkm_Skill_Name_26442_001	Sturzbach
+Pkm_Skill_Desc_26475_001	Beträgt der KP-Wert des Pokémon mit dieser Fähigkeit 50 % oder weniger, wird die Aufladezeit all seiner Attacken verkürzt.
+Pkm_Skill_Name_26476_001	Standardangriff
+Pkm_Skill_Desc_26477_001	Der Anwender greift gegnerische Pokémon mit seinen Klauen an und fügt ihnen Schaden zu.
+Pkm_Skill_Name_26451_001	Biss
+Pkm_Skill_Desc_26480_001	Der Anwender beißt mit äußerst spitzen Zähnen zu, wodurch gegnerischen Pokémon Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird. Außerdem wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
+Pkm_Skill_Name_26459_001	Kratzer
+Pkm_Skill_Desc_26481_001	Der Anwender prescht in die ausgewählte Richtung und zerkratzt gegnerische Pokémon mit seinen scharfen Klauen, wodurch ihnen Schaden zugefügt wird. Zudem werden sie handlungsunfähig.
+Pkm_Skill_Name_26471_001	Knirscher
+Pkm_BattlePass_Desc_26482_001	Der Anwender wechselt zwischen den Effekten seiner Reißzähne.\nBei erneutem Einsatz dieser Attacke wird einer der drei verfügbaren Effekte auf den nächsten Standardangriff angewandt.\nGierige Reißzähne: Wenn ein Standardangriff trifft, werden die KP des Anwenders regeneriert.\nZermalmende Reißzähne: Wenn ein Standardangriff ein gegnerisches Pokémon trifft, wird dessen Verteidigung verringert.\nSchneidende Reißzähne: Wenn ein Standardangriff ein gegnerisches Pokémon trifft, wird ein verlangsamender Effekt auf dieses angewandt.
+Pkm_Skill_Name_26537_001	Knirscher+
+Pkm_Skill_Desc_26485_001	Verbesserung: Der durch diese Attacke verursachte Schaden wird erhöht.
+Pkm_Skill_Name_26473_001	Kaskade
+Pkm_Skill_Desc_26483_001	Der Anwender stürzt sich mit viel Schwung in die ausgewählte Richtung, wodurch gegnerischen Pokémon Schaden zugefügt und dem Anwender ein Schild gewährt wird.\nWenn die Attacke gegnerische Pokémon trifft, ist ihr Effekt abhängig von der Distanz, die der Anwender zurückgelegt hat.\nWenn die Distanz unter einem bestimmten Wert liegt, werden die Pokémon handlungsunfähig. Wenn die Distanz einen bestimmten Wert überschreitet, werden die Pokémon hochgeschleudert.
+Pkm_Skill_Name_26538_001	Kaskade+
+Pkm_Skill_Desc_26486_001	Verbesserung: Gegnerische Pokémon werden unabhängig von der Distanz, die der Anwender zurücklegt, hochgeschleudert. 
+Pkm_Skill_Name_26474_001	Unite-Attacke: Großmaulbeißer
+Pkm_Skill_Desc_26484_001	Der Anwender gibt ein furchteinflößendes Knurren von sich, welches die Aufladezeit von Attacken für kurze Zeit verkürzt.\nBei erneutem Einsatz der Unite-Attacke stürzt er sich auf das ausgewählte Pokémon des gegnerischen Teams und fügt diesem mit seinen Reißzähnen Schaden zu.\nDer Schaden, der dem Pokémon des gegnerischen Teams durch diese Attacke zugefügt wird, basiert auf der Anzahl der durch Knirscher angewandten Zusatzeffekte.
+Pkm_Skill_Name_26487_001	Großbrand
+Pkm_Skill_Desc_26488_001	Wenn das Pokémon mit dieser Fähigkeit gegnerischen Pokémon Schaden zufügt, nimmt seine Wut zu.\nWenn die Wut des Pokémon das Maximum erreicht hat, wird sein Spezial-Angriff erhöht und seine Attacken werden verstärkt. Zudem wird die Aufladezeit aller Attacken verkürzt.\nAnschließend kann für eine bestimmte Zeit keine Wut angestaut werden.
+Pkm_Skill_Desc_26489_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, bei dem der Anwender Feuer speit und gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt.
+Pkm_Skill_Name_26490_001	Glut
+Pkm_Skill_Desc_26491_001	Der Anwender schießt kleine Flammen auf bis zu {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon.\nWenn die Wut des Anwenders das Maximum erreicht hat, [Grm:Qty S="wird" P="werden" Idx="1" ] bis zu {1} [Grm:Qty S="gegnerisches" P="gegnerische" Idx="1" ] Pokémon ins Visier genommen und getroffene gegnerische Pokémon erleiden Verbrennungen.
+Pkm_Skill_Name_26492_001	Tackle
+Pkm_Skill_Desc_26493_001	Der Anwender rammt das ausgewählte gegnerische Pokémon mit vollem Körpereinsatz, wodurch diesem Schaden zugefügt, ein verlangsamender Effekt auf es angewandt und dem Anwender ein Schild gewährt wird.\nNach Einsatz der Attacke wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.\nWenn die Wut des Anwenders das Maximum erreicht hat, werden getroffene gegnerische Pokémon handlungsunfähig.
+Pkm_Skill_Name_26494_001	Eruption
+Pkm_Skill_Desc_26495_001	Der Anwender entfesselt in explosiver Rage eine mächtige Flamme gen Himmel. Diese regnet anschließend in Form von {0} [Grm:Qty S="Feuergeschoss" P="Feuergeschossen" ] auf gegnerische Pokémon im Umkreis herab, wodurch ihnen Schaden zugefügt wird.\nWenn die Wut des Anwenders das Maximum erreicht hat, erhöht sich die Anzahl der Feuergeschosse um {1}.
+Pkm_Skill_Name_26497_001	Eruption+
+Pkm_Skill_Desc_26498_001	Verbesserung: Der durch diese Attacke verursachte Schaden wird erhöht.
+Pkm_Skill_Name_26496_001	Flammenrad
+Pkm_Skill_Desc_26499_001	Der Anwender hüllt sich in Flammen und rollt vorwärts, wodurch gegnerischen Pokémon Schaden zugefügt wird. Außerdem werden diese handlungsunfähig, dem Anwender wird ein Schild gewährt und sein nächster Standardangriff wird zu einem verstärkten Angriff.\nWenn der Anwender ein gegnerisches Pokémon trifft, springt er während des Rollens nach oben und kommt mit Wucht auf dem Boden auf, wodurch gegnerischen Pokémon im Umkreis Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird.\nWenn die Wut des Anwenders das Maximum erreicht hat, werden getroffene gegnerische Pokémon hochgeschleudert, wenn der Anwender nach seinem Sprung auf dem Boden landet.
+Pkm_Skill_Name_26500_001	Flammenrad+
+Pkm_Skill_Desc_26501_001	Verbesserung: Der durch diese Attacke gewährte Schild wird verstärkt.
+Pkm_Skill_Name_26502_001	Unite-Attacke: Explosives Hitzeflimmern
+Pkm_Skill_Desc_26503_001	Der Anwender reibt sein flammendes Fell und erzeugt dadurch eine Schockwelle, die gegnerischen Pokémon im Umkreis Schaden zufügt. Zudem werden sie weggestoßen.\nAnschließend wird der Bereich um den Anwender herum in versengende Flammen gehüllt, die gegnerischen Pokémon Schaden über Zeit zufügen.\nDer Anwender ist innerhalb der Flammen perfekt getarnt und nur schwer zu sehen, wodurch er nicht von gegnerischen Pokémon, welche sich außerhalb der Flammen befinden, anvisiert werden kann.
+OpsEvents_Event_Title_26593_001	Johto-Abenteuer-Tausch
+OpsEvents_Event_Title_26594_001	Johto-Abenteuer-Tausch
+OpsEvents_Event_Desc_26595_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Johto-Abenteuer-Herausforderung kannst du [Name:PokemonName Idx="2" ]-Münzen erhalten, welche im Johto-Abenteuer-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. [Name:PokemonName Idx="3" ]-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit werden sie automatisch in Aeos-Tickets umgewandelt.
+OpsEvents_Event_Title_26597_001	{0} [Name:PokemonName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Title_26598_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Johto-Abenteuer-Herausforderung erhalten und im Johto-Abenteuer-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Name_26599_001	[Name:PokemonName Idx="1" ]-Münze
+OpsEvents_Event_Title_26600_001	[Name:PokemonName Idx="1" ]s Johto-\nAbenteuer-Unterstütz.-\nAnmeldebonus
+OpsEvents_Event_Title_26601_001	Herausforderung zum Sammeln von [Name:PokemonName Idx="1" ]-Münzen
+OpsEvents_Event_Title_26602_001	Versuche, [Name:PokemonName Idx="1" ]-Münzen zu sammeln!
+OpsEvents_Event_Title_26603_001	Erhalte {0} [Name:PokemonName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Title_26604_001	Spiele dich während des Events durch die Karten, um [Name:PokemonName Idx="1" ]-Münzen zu sammeln!\n\n1. Wenn du dich während des Events anmeldest, kannst du täglich bis zu {0} Würfel erhalten. Du kannst einen Würfel werfen und darfst um so viele Felder vorrücken, wie der Würfel Augen zeigt.\nEs kann sich jeweils nur ein Würfel, den du beim Anmelden erhalten hast, in deinem Besitz befinden.\n\n2. Wenn du mit deiner gewürfelten Augenzahl nicht zufrieden bist, kannst du Aeos-Tickets einsetzen, um erneut zu würfeln. Wenn du erneut würfelst, wird die Augenzahl höher sein als bei deinem letzten Wurf.\nDu kannst jeden Würfel bis zu {1}-mal erneut werfen.\n\n3. Sobald du auf einem Feld landest, werden Spielbrett-Missionen freigeschaltet. Du kannst den nächsten Würfel erst werfen, nachdem du eine der Spielbrett-Missionen des Felds abgeschlossen hast, auf dem du dich gerade befindest. Zudem kannst du eine Mission sofort abschließen, indem du {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzt.\n\n4. Die Anzahl an [Name:PokemonName Idx="1" ]-Münzen, die du beim Abschluss einer Karte jeweils erhalten kannst, wird zufällig festgelegt:\n{3} [Name:PokemonName Idx="2" ]-[Grm:Qty S="Münze" P="Münzen" Idx="3" ]: {4} %\n{5} [Name:PokemonName Idx="3" ]-[Grm:Qty S="Münze" P="Münzen" Idx="5" ]: {6} %\n\n5. Wenn du auf einem Bonusfeld landest, darfst du zwischen {7} und {8} Felder vorrücken. Die Anzahl an Feldern, um die du vorrücken darfst, wird nach dem Zufallsprinzip festgelegt.\n\n6. Wenn du mehrere Würfel besitzt, wird der Würfel, den du beim Anmelden erhalten hast, zuerst aufgebraucht.\n\n7. Neben dem Erhalt von Würfeln durch tägliches Anmelden ist es dir außerdem möglich, bis zu {9} [Grm:Qty S="zusätzlichen" P="zusätzliche" Idx="9" ] Würfel im Rahmen des Unterstützungs-Anmeldebonus und der Herausforderung zum Sammeln von Münzen zu erhalten!
+OpsEvents_Event_Title_26605_001	Du kannst am Event teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="1" ] und andere tolle Belohnungen zu erhalten!
+OpsEvents_Item_Name_27067_001	{0}-Angebotscoupon (-{1} % Aeos-Juwelen)
+OpsEvents_Item_Desc_27068_001	Du kannst eine Ermäßigung von {1} % erhalten, wenn du Aeos-Juwelen gegen die {0}-Holowear eintauschst.\nDu kannst nur einen Coupon pro Item verwenden.\nDieser Coupon kann nicht in Kombination mit anderen Ermäßigungen eingesetzt werden.\nNach dem Ablauf seiner Gültigkeit wird der Coupon in {2} Aeos-[Grm:Qty S="Ticket" P="Tickets" Idx="2" ] umgewandelt, [Grm:Qty S="welches" P="welche" Idx="2" ] dir im Anschluss unter „Nachrichten“ zugesandt [Grm:Qty S="wird" P="werden" Idx="2" ].
+Trainer_Photo_Name_27111_001	Sticker (Aurora) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27112_001	Rahmen (Aurora) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27113_001	Hintergrund (Aurora) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27114_001	Rahmen (Aurora-Set) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27115_001	Hintergrund (Aurora-Set) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27116_001	Sticker (Hokuspokus) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27117_001	Rahmen (Hokuspokus) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27118_001	Hintergrund (Hokuspokus) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27121_001	Aurora ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Name_27122_001	Hokuspokus ([Name:PokemonName Idx="1" ]) (Holowear für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Name_27123_001	Aurora-Set ([Name:PokemonName Idx="1" ]) (Modeartikel für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Name_27125_001	Du kannst dir das Holowear-Set „Aurora“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Item_Name_27126_001	Du kannst dir das Holowear-Set „Hokuspokus“ für [Name:PokemonName Idx="1" ] für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Item_Desc_27127_001	Du kannst dir das Modeartikel-Set „Aurora-Set ([Name:PokemonName Idx="1" ])“ für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Button_Name_27129_001	Aurora-Knöpfe-Anpassungs-Set ([Name:PokemonName Idx="1" ]) für die Mobilgerät-Version
+OpsEvents_Button_Name_27130_001	Hokuspokus-Knöpfe-Anpassungs-Set ([Name:PokemonName Idx="1" ]) für die Mobilgerät-Version
+OpsEvents_Item_Desc_27131_Common_001	Du kannst die Holowear für [Name:PokemonName Idx="1" ] für eine Dauer von {0} [Grm:Qty S="Tag" P="Tagen" ] mit einem Effekt versehen.\nBitte beachte, dass dieses Holowear-Effektspray nur auf die Holowear für [Name:PokemonName Idx="2" ] angewandt werden kann.
+OpsEvents_Item_Name_27140_001	Kampfmitteilungen (Märchen) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27141_001	Kampfmitteilungen (Streetwear) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27142_001	Kampfmitteilungen (Zirkus) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27143_001	Kampfmitteilungen (Fantasie) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27144_001	Kampfmitteilungen (Sängerin) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27145_001	Kampfmitteilungen (Märchen) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27146_001	Kampfmitteilungen (Weltraum) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27147_001	Kampfmitteilungen (Heldentum) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27148_001	Kampfmitteilungen (Comic)
+OpsEvents_Item_Name_27149_001	Kampfmitteilungen (Neujahr)
+OpsEvents_Item_Name_27150_001	Kampfmitteilungen (Charme)
+OpsEvents_Item_Name_27151_001	Kampfmitteilungen (Neujahrsfest) ([Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_27156_001	Dieses Item ändert das Design der Unite-Lizenz eines Pokémon.
+System_Mode_Tips_27170_001	Beitritt zur Lobby des Team-Mitglieds fehlgeschlagen. Es wurde eine neue Lobby erstellt.
+Pkm_Skill_Effect_27176_001	Standardeffekt\nWaldgeist ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_27179_001	Attacken-Effekt\nWaldgeist ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_27180_001	Attacken-Spezialeffekt-Paket\nWaldgeist ([Name:PokemonName Idx="1" ]): Attacke {0}
+Trainer_Item_Name_27181_001	Hauptmenü-Hintergrund (Aurora) 2
+Trainer_Item_Name_27182_001	Hauptmenü-Hintergrund (Zirkus)
+Trainer_Item_Name_27183_001	Hauptmenü-Hintergrund (Hokuspokus)
+OpsEvents_Event_Title_27194_001	[Name:PokemonName Idx="1" ]s\nJohto-Abenteuer-\nHerausforderung
+OpsEvents_Event_Title_27195_001	[Name:PokemonName Idx="1" ]s\nJohto-Abenteuer-\nHerausforderung
+OpsEvents_Event_Title_27196_001	Johto-Abenteuer-Tausch
+OpsEvents_Event_Title_27197_001	Johto-Abenteuer-Tausch
+OpsEvents_Event_Desc_27198_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Johto-Abenteuer-Herausforderung kannst du [Name:PokemonName Idx="2" ]-Münzen erhalten, welche im Johto-Abenteuer-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. [Name:PokemonName Idx="3" ]-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit werden sie automatisch in Aeos-Tickets umgewandelt.
+OpsEvents_Event_Tips_27199_001	Du besitzt nicht genug [Name:PokemonName Idx="1" ]-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Title_27200_001	{0} [Name:PokemonName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Title_27201_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Johto-Abenteuer-Herausforderung erhalten und im Johto-Abenteuer-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Name_27202_001	[Name:PokemonName Idx="1" ]-Münze
+OpsEvents_Event_Title_27203_001	[Name:PokemonName Idx="1" ]s Johto-\nAbenteuer-Unterstütz.-\nAnmeldebonus
+OpsEvents_Event_Title_27204_001	Herausforderung zum Sammeln von [Name:PokemonName Idx="1" ]-Münzen
+OpsEvents_Event_Title_27205_001	Versuche, [Name:PokemonName Idx="1" ]-Münzen zu sammeln!
+OpsEvents_Event_Title_27206_001	Erhalte {0} [Name:PokemonName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Title_27208_001	Du kannst am Event teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="1" ] und andere tolle Belohnungen zu erhalten!
+OpsEvents_Event_Title_27215_001	Johto-Abenteuer-Tausch
+OpsEvents_Event_Title_27216_001	Johto-Abenteuer-Tausch
+OpsEvents_Event_Desc_27217_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Johto-Abenteuer-Herausforderung kannst du [Name:PokemonName Idx="2" ]-Münzen erhalten, welche im Johto-Abenteuer-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. [Name:PokemonName Idx="3" ]-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit werden sie automatisch in Aeos-Tickets umgewandelt.
+OpsEvents_Event_Tips_27218_001	Du besitzt nicht genug [Name:PokemonName Idx="1" ]-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Tips_27219_001	Du besitzt nicht genug [Name:PokemonName Idx="1" ]-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Title_27220_001	{0} [Name:PokemonName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Title_27221_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Johto-Abenteuer-Herausforderung erhalten und im Johto-Abenteuer-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Name_27222_001	[Name:PokemonName Idx="1" ]-Münze
+OpsEvents_Event_Title_27223_001	[Name:PokemonName Idx="1" ]s Johto-\nAbenteuer-Unterstütz.-\nAnmeldebonus
+OpsEvents_Event_Title_27224_001	Herausforderung zum Sammeln von [Name:PokemonName Idx="1" ]-Münzen
+OpsEvents_Event_Title_27225_001	Versuche, [Name:PokemonName Idx="1" ]-Münzen zu sammeln!
+OpsEvents_Event_Title_27226_001	Erhalte {0} [Name:PokemonName Idx="1" ]-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Title_27228_001	Du kannst am Event teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="1" ] und andere tolle Belohnungen zu erhalten!
+OpsEvents_Event_Title_27231_001	Teatime-Kollektion ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27232_001	Teatime-Kollektion ([Name:PokemonName Idx="1" ]) jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_Event_Title_27233_001	Kampfpass Saison 32: Spezialbelohnungen!
+Trainer_Suit_Name_27249_001	Aurora-Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27250_001	Farbige Aurora-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27251_001	Aurora-Outfit ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27252_001	Hokuspokus-Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27253_001	Farbige Hokuspokus-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27254_001	Hokuspokus-Outfit ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27255_001	Party-Set (rot)
+Trainer_Suit_Name_27256_001	Party-Outfit (rot)
+Trainer_Suit_Name_27257_001	Steampunk-Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27258_001	Farbige Steampunk-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27259_001	Steampunk-Outfit ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27260_001	Wanderschaft-Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27261_001	Farbige Wanderschaft-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27262_001	Wanderschaft-Outfit ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27263_001	Tourismus-Set
+Trainer_Suit_Name_27264_001	Farbige Tourismus-Kontaktlinsen
+Trainer_Suit_Name_27265_001	Tourismus-Outfit
+Trainer_Suit_Name_27267_001	Liko-Set
+Trainer_Suit_Name_27268_001	Rory-Set
+Trainer_Item_Name_27269_001	Haarfarbe (blaugrün)
+Trainer_Item_Name_27270_001	Farbige Kontaktlinsen (hellgrün)
+Trainer_Item_Name_27271_001	Haarfarbe (opalgrün)
+Trainer_Item_Name_27272_001	Haarfarbe (pink)
+Trainer_Item_Name_27273_001	Farbige Kontaktlinsen (leuchtorange)
+OpsEvents_Banner_Title_27275_001	Lordschaft
+Pkm_Avatar_Name_27287_001	Ordnungshüter ([Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_27288_001	In der Ordnungshüter-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Avatar_Name_27291_001	Neujahrsfest
+Pkm_Avatar_Name_27292_001	Ordnungshüter
+Pkm_Avatar_Name_27293_001	Erhabenheit
+Pkm_Avatar_Name_27294_001	Winterwärme
+Pkm_Avatar_Name_27295_001	Tanz
+Pkm_Avatar_Name_27296_001	Pirat
+Trainer_Item_Name_27297_001	Haarfarbe (ziegelrot)
+Trainer_Item_Name_27298_001	Farbige Kontaktlinsen (senfgelb)
+Trainer_Item_Name_27299_001	Farbige Kontaktlinsen (kristallblau)
+Trainer_Item_Name_27300_001	Farbige Kontaktlinsen (fuchsiafarbener Stern)
+Trainer_Item_Name_27301_001	Farbige Kontaktlinsen (mitternachtsblau)
+Trainer_Item_Name_27308_001	Farbige Kontaktlinsen (Fünftes Jubiläumsfest von Pokémon[Grm:nbsp ]UNITE)
+Trainer_Item_Name_27309_001	Farbige Kontaktlinsen (blassblau)
+Trainer_Suit_Name_27310_001	Festival-Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27313_001	Farbige Festival-Kontaktlinsen ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27314_001	Festival-Outfit ([Name:PokemonName Idx="1" ])
+System_BossRush_Guide_Tips_11529_002	Bei „Alle gegen Einen“ gibt es drei Schwierigkeitsgrade: „Leicht“, „Mittel“ und „Schwer“.\nJe höher der Schwierigkeitsgrad, desto stärker werden die Boss-Pokémon, gegen die du kämpfst, und desto mehr Punkte kannst du verdienen.\nHinweis: Die oben aufgeführten Schwierigkeitsgrade sind ausschließlich in Schnellen Kämpfen verfügbar.
+System_Game_Mode_Desc_12213_002	Es gibt insgesamt vier Schwierigkeitsgrade. Du kannst sie freischalten, indem du den jeweils darunter liegenden Grad abschließt.\nJe nach Schwierigkeitsgrad wirst du mit unterschiedlichen Trainer-Kombinationen konfrontiert.\nHinweis: Die oben aufgeführten Schwierigkeitsgrade sind ausschließlich in Schnellen Kämpfen verfügbar.
+System_BossRush_Guide_Tips_11519_002	Wenn du bei dieser Herausforderung ein Team mit Mitgliedern deiner Unite-Crew bildest, kannst du Crew-Punkte verdienen, deren Anzahl auf dem erlittenen Schaden der Boss-Pokémon basiert.\nWenn du die drei Boss-Pokémon vor Ablauf des Zeitlimits besiegst, wird die verbleibende Zeit in Crew-Punkte umgewandelt.\nArbeitet als Crew-Mitglieder zusammen, um sie zu erledigen!\nHinweis: Die oben aufgeführten Informationen zu Crew-Punkten beziehen sich ausschließlich auf Schnelle Kämpfe.
+HelpSystem_TextContent_28_003	Es gibt fünf Arten von Ranglisten:\n\n1. Spieler-Rangliste:\nHier werden Spieler basierend auf dem Rang aufgelistet, den sie in Rangkämpfen erreicht haben. Bei Spielern mit demselben Rang entscheidet die Anzahl ihrer Rangpunkte darüber, wie weit oben sie auf der Rangliste stehen.\n\n2. Pokémon-Rangliste:\nHier werden Spieler basierend auf ihrer Siegesrate mit bestimmten Pokémon aufgelistet. Bei gleicher Siegesrate entscheidet die Gesamtzahl der Siege über die Platzierung.\n\n3. „Sehr gut“-Rangliste:\nHier werden Spieler basierend auf der Anzahl von „Sehr gut!“ aufgelistet, die sie in Kämpfen erhalten haben.\n\n4. Punkte-Rangliste:\nHier werden Spieler basierend auf der höchsten Gesamtpunktzahl aufgelistet, die sie in einem einzelnen Rangkampf erreicht haben. Die Gesamtpunktzahl aus anderen Kampfmodi zählt nicht.\n\n5. Siegesserien-Rangliste:\nHier werden Spieler basierend auf ihrer längsten erreichten Siegesserie aufgelistet. Die Siegesserien werden nach Zwanglosen Kämpfen, Rangkämpfen und Schnellen Kämpfen getrennt aufgeschlüsselt.
+System_Event_Title_25307_003	Überschüssige Lizenz-Punkte für Pokémon, deren Lizenz du bereits besitzt, werden in Standard-Lizenz-Punkte umgewandelt.
+Pkm_Skill_Effect_27720_001	Standardeffekt\nAnmut ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_27721_001	Attacken-Effekt\nAnmut ([Name:PokemonName Idx="1" ]): Attacke {0}
+Pkm_Skill_Effect_27722_001	Attacken-Spezialeffekt-Paket\nAnmut ([Name:PokemonName Idx="1" ]): Attacke {0}
+OpsSystem_Notify_Desc_27728_001	Du kannst mit Pokémon aus der Johto-Region kämpfen!
+OpsSystem_Notify_Desc_27729_001	Die nächsten Pokémon stürzen sich ins Kampfgetümmel!
+System_Mode_Name_27138_002	Kann im Aeos-Administrator-Laden eingetauscht werden, um Booster-Effekte zu erhalten.
+Pkm_Skill_Desc_26508_002	Jeder {0}. Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt, wenn er trifft.\nWenn ein verstärkter Angriff gegnerische Pokémon trifft, kann der Anwender sofort eine Attacke einsetzen. Wird eine Attacke sofort eingesetzt, wird die Unite-Attackenleiste leicht gefüllt.
+Battle_Mode_Tips_Decs_21999_002	Der Verfügbarkeitszeitraum der Karte „{0}“ ist abgelaufen. Bitte starte das Spiel neu, um die nächste Karte zu sehen.
+OpsEvents_Event_Title_27808_001	Johto-Festival
+OpsEvents_Event_Title_27809_001	Das Johto-Festival beginnt!
+OpsEvents_Event_Title_27810_001	Johto-Festival
+OpsEvents_Event_Title_27811_001	Du kannst Missionen abschließen, um Belohnungen zu erhalten!
+OpsEvents_Event_Title_27812_001	Johto-Festival
+OpsEvents_Task_Desc_27813_001	Schließe {0} Johto-Festival-[Grm:Qty S="Kampf" P="Kämpfe" ] ab.
+OpsEvents_Task_Desc_27814_001	Gewinne insgesamt {0} Johto-Festival-[Grm:Qty S="Kampf" P="Kämpfe" ].
+OpsEvents_Task_Desc_27815_Common_001	Gewinne {0} [Grm:Qty S="Rangkampf" P="Rangkämpfe" ] mit [Name:PokemonName Idx="1" ].
+OpsSystem_TabName_Tab_27807_001	Preiswerfen ist jetzt dauerhaft verfügbar! Du kannst fantastische Belohnungen erhalten!
+System_Notify_Tips_23850_002	Ab Ende September 2026 wird es dir nicht länger möglich sein, dein Konto mit Facebook zu verknüpfen. Falls du dein Konto bisher mit keiner anderen Plattform als Facebook verknüpft hast, wirst du dich möglicherweise nicht mehr anmelden können. Bitte stelle daher sicher, dass dein Konto mit einer anderen Plattform verknüpft ist.
+Trainer_Item_Name_27832_001	Farbige Kontaktlinsen (hellgrün)
+Trainer_Item_Name_27833_001	Haarfarbe (pink)
+Pkm_Skill_Desc_23683_004	Der Anwender feuert einen elektrischen Schlag in die ausgewählte Richtung ab, der getroffenen gegnerischen Pokémon Schaden zufügt und sie paralysiert.\nKämpfer-Modus: Die Attacke hat eine verringerte Reichweite und gegnerische Pokémon werden nicht paralysiert, es wird jedoch zusätzlicher Schaden zugefügt.
+OpsEvents_Event_Name_27848_001	Johto-Spezialladen
+Map_Title_Title_27849_001	Johto-Festival
+OpsSystem_Avatar_Name_26963_001	Waldgeist ([Name:PokemonName Idx="1" ])
+Trainner_AvatarFrame_Desc_26966_001	In der Waldgeist-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+System_Rule_Tips_27765_001	Diese Unite-Lizenz ist derzeit vom Einsatz ausgeschlossen.
+System_Tab_Name_27699_001	All-Star-Veto-Modus
+System_Banner_Name_27700_001	Ausgeschlossene Pokémon
+System_Rule_Tips_27701_001	Der Host hat die Liste ausgeschlossener Pokémon geändert. Das solltest du dir ansehen!
+System_Rule_Tips_27702_001	Das Speichern mehrerer Änderungen an der Liste ausgeschlossener Pokémon innerhalb kurzer Zeit ist fehlgeschlagen.\nBitte versuche es in {0} [Grm:Qty S="Sekunde" P="Sekunden" ] erneut.
+System_Rule_Tips_27703_001	Einige Trainer verfügen nicht über genügend Unite-Lizenzen. Unite-Kampf konnte nicht gestartet werden.
+System_Rule_Name_27704_001	Ansehen
+System_Rule_Name_27705_001	Kann angesehen werden
+NPCDialog_Text_9187_003	Treffer!\nDu hast echt was auf dem Kasten, <color=#ff7c00>Trainer</color>!\nLass uns als Nächstes zu einer <color=#ff7c00>Übung im Punkten</color> übergehen!
+Tutorial_NPCDialog_10001_1_003	Also gut, Trainer! Lass mich dir gleich mal die Grundlagen erklären! Dabei wird uns das [Name:PokemonName Idx="1" ] aus dem Forschungsinstitut helfen.
+Tutorial_NPCDialog_10000_6_003	Natürlich, Professorin. Überlassen Sie das nur mir! Schön, dich kennenzulernen, Trainer. Dann erklär ich dir mal, wie genau Unite-Kämpfe funktionieren!
+Pkm_Skill_Desc_26507_002	Wenn ein Standardangriff oder eine Attacke gegnerischen Pokémon Schaden zufügt, erleiden sie Verbrennungen und ihr Brand-Zähler wird gefüllt.\nDieser Effekt lässt sich bis zu {0}-mal ansammeln.

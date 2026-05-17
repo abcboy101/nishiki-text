@@ -427,7 +427,7 @@ MATCHING_ExitTip	¿Quieres cancelar el emparejamiento?
 HeadFrame_Goto_Acquired_001	Conseguir
 BattleSettings_Control_Camera_Slow	Baja
 TrainnerInfo_RandomMatch_001	Encuentro aleatorio
-Lobby_BattleExitAbnormallyContent_GameEnd	Puedes comprobar los resultados del combate en el menú Estadísticas de la pantalla de información de Entrenador.\nEl encuentro ha terminado de forma inesperada, por lo que puede que los resultados no se hayan registrado correctamente.
+Lobby_BattleExitAbnormallyContent_GameEnd	Puedes comprobar los resultados del combate en el menú Estadísticas de la pantalla de información de Entrenador.\nEl encuentro ha terminado de forma inesperada y puede que los resultados no se hayan registrado correctamente.
 Mail_ConfirmDeleteSingleMail	¿Quieres eliminar este mensaje?
 InBattle_RetryReCon	Reconexión fallida.
 BattleSettings_Control_CancelMode_CancelSkill	Cancelar
@@ -551,7 +551,7 @@ LobbyRetryConnectToRelay	Reconectando...
 Lobby_Battle	Combate Unite
 LoginWakeUp_Tip	Estás intentando iniciar sesión con una cuenta diferente a la usada anteriormente. ¿Quieres continuar con esta cuenta?
 Login_InputUserName	Introduce tu ID y tu contraseña.
-Login_tips2	©2021 Pokémon. ©1995-2021 Nintendo/Creatures Inc./GAME FREAK inc.\n©2021 Tencent.
+Login_tips2	©Pokémon/Nintendo/Creatures/GAME FREAK\n©2021 Tencent
 Purchase_TwoMoneyChoice_001	así como
 MATCHROOM_ROOM_RANK_RACE_PLAYER1	Rangos
 MATCHROOM_ROOM_RANK_RACE_SEASON_ENDLEVEL	Rango final

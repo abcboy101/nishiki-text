@@ -17,12 +17,12 @@ Trainer_Suit_Name_25413_001	Rangkampf-Schuhe (Saison 34)
 Trainer_Item_Name_25414_001	Rahmen (Saison 34)
 Trainer_Item_Name_25415_001	Hintergrund (Saison 34)
 Trainer_Item_Name_25416_001	Sticker (Saison 34)
-Trainer_AvatarFrame_Name_26027_001	Legenden-Rang-Icon-Rahmen (Saison 33)
-Trainer_AvatarFrame_Name_26028_001	Legenden-Rang-Icon-Rahmen (Saison 34)
+Trainer_AvatarFrame_Name_26027_001	Legenden-Rang-\nIcon-Rahmen (Saison 33)
+Trainer_AvatarFrame_Name_26028_001	Legenden-Rang-\nIcon-Rahmen (Saison 34)
 System_Avatar_Tips_26075_001	Bitte bring zuerst die Unite-Lizenz für [Name:PokemonName Idx="1" ] in deinen Besitz.
 Map_Item_Desc_26077_001	Tsitrubeeren stellen KP wieder her, wenn sie aufgehoben werden.
 System_Item_Desc_26080_001	Dieses Item ändert den Hintergrund deines Hauptmenüs.\nNach Erhalt eines Hintergrunds kannst du ihn über das „Anpassen“-Menü auswählen und zu diesem wechseln.
-Trainer_AvatarFrame_Name_26108_001	Legenden-Rang-Icon-Rahmen (Saison 35)
+Trainer_AvatarFrame_Name_26108_001	Legenden-Rang-\nIcon-Rahmen (Saison 35)
 Trainer_Item_Name_26111_001	Hauptmenü-Hintergrund (Neujahr)
 Trainer_Item_Name_26112_001	Hauptmenü-Hintergrund (Streetwear)
 Trainer_Item_Name_26113_001	Hauptmenü-Hintergrund (Showdown)
@@ -117,27 +117,27 @@ Trainer_Suit_Name_26341_001	Streetwear-Outfit ([Name:PokemonName Idx="1" ])
 Trainer_Suit_Name_26355_001	[Name:PokemonName Idx="1" ]-Set 2 (gelb)
 Trainer_Suit_Name_26356_001	[Name:PokemonName Idx="1" ]-Kopfbedeckung 2 (gelb)
 Trainer_Suit_Name_26357_001	[Name:PokemonName Idx="1" ]-Outfit 2 (gelb)
-Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ]-Rucksack 2 (gelb)
+Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ]-Rücken-Accessoire 2 (gelb)
 Trainer_Suit_Name_26359_001	[Name:PokemonName Idx="1" ]-Socken 2 (gelb)
 Trainer_Suit_Name_26360_001	[Name:PokemonName Idx="1" ]-Schmuck 2 (gelb)
 Trainer_Suit_Name_26361_001	[Name:PokemonName Idx="1" ]-Schuhe 2 (gelb)
 Trainer_Suit_Name_26362_001	[Name:PokemonName Idx="1" ]-Set 2 (blau)
 Trainer_Suit_Name_26363_001	[Name:PokemonName Idx="1" ]-Kopfbedeckung 2 (blau)
-Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ]-Rucksack 2 (blau)
+Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ]-Rücken-Accessoire 2 (blau)
 Trainer_Suit_Name_26365_001	[Name:PokemonName Idx="1" ]-Socken 2 (blau)
 Trainer_Suit_Name_26366_001	[Name:PokemonName Idx="1" ]-Schmuck 2 (blau)
 Trainer_Suit_Name_26367_001	[Name:PokemonName Idx="1" ]-Schuhe 2 (blau)
 Trainer_Suit_Name_26368_001	[Name:PokemonName Idx="1" ]-Set 2 (rosa)
 Trainer_Suit_Name_26369_001	[Name:PokemonName Idx="1" ]-Kopfbedeckung 2 (rosa)
 Trainer_Suit_Name_26370_001	[Name:PokemonName Idx="1" ]-Outfit 2 (rosa)
-Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ]-Rucksack 2 (rosa)
+Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ]-Rücken-Accessoire 2 (rosa)
 Trainer_Suit_Name_26372_001	[Name:PokemonName Idx="1" ]-Socken 2 (rosa)
 Trainer_Suit_Name_26373_001	[Name:PokemonName Idx="1" ]-Schmuck 2 (rosa)
 Trainer_Suit_Name_26374_001	[Name:PokemonName Idx="1" ]-Schuhe 2 (rosa)
 Trainer_Suit_Name_26375_001	[Name:PokemonName Idx="1" ]-Set 2 (weiß)
 Trainer_Suit_Name_26376_001	[Name:PokemonName Idx="1" ]-Kopfbedeckung 2 (weiß)
 Trainer_Suit_Name_26377_001	[Name:PokemonName Idx="1" ]-Outfit 2 (weiß)
-Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ]-Rucksack 2 (weiß)
+Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ]-Rücken-Accessoire 2 (weiß)
 Trainer_Suit_Name_26379_001	[Name:PokemonName Idx="1" ]-Socken 2 (weiß)
 Trainer_Suit_Name_26380_001	[Name:PokemonName Idx="1" ]-Schmuck 2 (weiß)
 Trainer_Suit_Name_26381_001	[Name:PokemonName Idx="1" ]-Schuhe 2 (weiß)
@@ -150,7 +150,7 @@ OpsEvents_Task_Desc_26695_001	Schließe {0} [Grm:Qty S="Kanto-Spezialkampf" P="K
 OpsEvents_Event_Title_26696_001	Event zur großen Eröffnung von PokéPark[Grm:nbsp ]KANTO
 Trainer_Suit_Name_26705_001	[Name:PokemonName Idx="1" ]-Outfit 2 (blau)
 System_Title_Title_26706_001	Wunsch-Lizenz wählen
-System_Title_Title_26707_001	Ausgewählt
+System_Title_Title_26707_001	Ziel ausgewählt
 Trainer_Photo_Name_26725_001	Sticker (Märchen-Set) ([Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26726_001	Rahmen (Märchen-Set) ([Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26728_001	Hintergrund (Märchen-Set) ([Name:PokemonName Idx="1" ])
@@ -158,7 +158,7 @@ OpsEvents_Item_Name_26729_001	Märchen-Set ([Name:PokemonName Idx="1" ]) (Modear
 OpsEvents_Item_Desc_26730_001	Du kannst dir das Modeartikel-Set „Märchen-Set ([Name:PokemonName Idx="1" ])“ für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
 OpsEvents_Title_Name_26731_001	Während des Events, welches vom 30.01.2026 um 00:00 Uhr (UTC) bis zum 01.02.2026 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!
 OpsEvents_Title_Name_26732_001	Während des Events, welches vom 30.01.2026 um 00:00 Uhr (UTC) bis zum 01.02.2026 um 23:59 Uhr (UTC) sowie an jedem darauffolgenden Samstag und Sonntag stattfindet, sind die Wahrscheinlichkeitswerte für den Erhalt von Schatztruhen der Stufen 3 und 4 stark erhöht!\nIm Folgenden findest du die Wahrscheinlichkeitswerte für den Erhalt der jeweiligen Stufen von Schatztruhen:\nSchatztruhe (Stufe 1): {3} %\nSchatztruhe (Stufe 2): {2} %\nSchatztruhe (Stufe 3): {1} %\nSchatztruhe (Stufe 4): {0} %\nDiese Wahrscheinlichkeitswerte gelten ausschließlich für den oben genannten Zeitraum.
-OpsEvents_Event_Title_20711_002	Schatztruhen-\nHerausforderung
+OpsEvents_Event_Title_20711_002	Schatztruhen-Herausforderung
 OpsEvents_Event_Name_25980_002	Winterzauber-\nSpezialladen
 OpsEvents_Event_Desc_26787_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] in „Karpador-Kollision“ teil.
 OpsEvents_Event_Desc_26788_001	Karpador-Kollision

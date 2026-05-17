@@ -97,7 +97,7 @@ Login_Global_btnNsPTCS_002	透過寶可夢訓練家中央站繼承資料
 Login_Global_PTCS_002	寶可夢訓練家中央站
 System_Account_Delete_Tips_11494_002	・執行此操作將刪除《Pokémon[Grm:nbsp ]UNITE》的帳號。和《Pokémon[Grm:nbsp ]UNITE》連動的外部服務的帳號不會被刪除。\n・一旦刪除《Pokémon[Grm:nbsp ]UNITE》的帳號，到目前為止的遊玩紀錄、擁有的道具和寶石等所有資料都將消失。\n・透過和外部服務的帳號連動且共用儲存資料的其他裝置，也將無法遊玩。\n・若您是連動Nintendo[Grm:nbsp ]Account或寶可夢訓練家中央站帳號來遊玩Nintendo[Grm:nbsp ]Switch版《Pokémon[Grm:nbsp ]UNITE》，在Nintendo[Grm:nbsp ]Switch版《Pokémon[Grm:nbsp ]UNITE》上也將無法使用此儲存資料。\n・《Pokémon[Grm:nbsp ]UNITE》的帳號和資料一經刪除便無法復原。\n・「UNITE會員」不會自動解約。\n・請注意，您必須另外向支付業者辦理解約。若您是從Nintendo[Grm:nbsp ]Switch版《Pokémon[Grm:nbsp ]UNITE》加入「UNITE會員」，則必須在Nintendo[Grm:nbsp ]eShop辦理解約。
 System_Championship_Tips_13134_002	若要參加賽事，必須先連動寶可夢訓練家中央站帳號。
-Login_HelpTips_Content_002	關於帳號登入：\n遊玩Nintendo[Grm:nbsp ]Switch版《Pokémon[Grm:nbsp ]UNITE》時，儲存資料會保存至與Nintendo[Grm:nbsp ]Switch主機上的用戶連動之Nintendo Account。\n\n玩家也可任意將《Pokémon[Grm:nbsp ]UNITE》的資料連動至寶可夢訓練家中央站帳號。\n\n若要繼承過去的資料遊玩《Pokémon[Grm:nbsp ]UNITE》，請將Nintendo[Grm:nbsp ]Switch主機上的Nintendo Account切換至該帳號，或使用寶可夢訓練家中央站帳號。\n\n\n若您卡在登入畫面，無法進入遊戲：\n請檢查Nintendo[Grm:nbsp ]Switch主機的網路環境是否正常。\n\n若您無法開始遊戲：\n請檢查Nintendo[Grm:nbsp ]Switch主機是否已和Nintendo Account連動。
+Login_HelpTips_Content_002	關於帳號登入：\n遊玩Nintendo[Grm:nbsp ]Switch版《Pokémon[Grm:nbsp ]UNITE》時，儲存資料會保存至與Nintendo[Grm:nbsp ]Switch主機上的用戶連動之Nintendo[Grm:nbsp ]Account。\n\n玩家也可任意將《Pokémon[Grm:nbsp ]UNITE》的資料連動至寶可夢訓練家中央站帳號。\n\n若要繼承過去的資料遊玩《Pokémon[Grm:nbsp ]UNITE》，請將Nintendo[Grm:nbsp ]\nSwitch主機上的Nintendo[Grm:nbsp ]Account切換至該帳號，或使用寶可夢訓練家中央站帳號。\n\n\n若您卡在登入畫面，無法進入遊戲：\n請檢查Nintendo[Grm:nbsp ]Switch主機的網路環境是否正常。\n\n若您無法開始遊戲：\n請檢查Nintendo[Grm:nbsp ]Switch主機是否已和Nintendo[Grm:nbsp ]Account連動。
 Login_HelpTips_Content_Mobile_002	關於帳號登入：\n《Pokémon[Grm:nbsp ]UNITE》可與多種平台連動。\n即使是不同的裝置，只要與同一個平台連動，就可以使用同一個儲存資料遊玩。\n\n若您已經在遊玩Nintendo[Grm:nbsp ]Switch版《Pokémon[Grm:nbsp ]UNITE》，在初次啟動智慧型手機版遊戲時，用已連動的Nintendo Account進行連動，即可使用同一個儲存資料遊玩。\n\n此外，透過寶可夢訓練家中央站帳號，也能在Nintendo[Grm:nbsp ]Switch版和智慧型手機版上使用相同的資料。\n\n若您想將已經在遊玩的智慧型手機版的儲存資料連動至Nintendo[Grm:nbsp ]Switch版，請先連動Nintendo Account或寶可夢訓練家中央站帳號，再啟動Nintendo[Grm:nbsp ]Switch版遊戲。
 Global_RelateAccountWidget_UsePTCS_Tips_002	請在監護人的陪同下，使用寶可夢訓練家中央站帳號。
 Global_RelatePTCSWidget_AgeDiff_MenuDecText_002	帳號資訊有誤，請用您的帳號登入。若要建立寶可夢訓練家中央站的帳號，或有登入上的困難，請向監護人尋求協助。
@@ -117,27 +117,27 @@ Trainer_Suit_Name_26341_001	新潮街頭套裝（[Name:PokemonName Idx="1" ]）�
 Trainer_Suit_Name_26355_001	[Name:PokemonName Idx="1" ]套裝2（黃色）
 Trainer_Suit_Name_26356_001	[Name:PokemonName Idx="1" ]套裝2（黃色）：髮飾
 Trainer_Suit_Name_26357_001	[Name:PokemonName Idx="1" ]套裝2（黃色）：上下組合
-Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ]套裝2（黃色）：雙肩包
+Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ]套裝2（黃色）：背飾
 Trainer_Suit_Name_26359_001	[Name:PokemonName Idx="1" ]套裝2（黃色）：襪子
 Trainer_Suit_Name_26360_001	[Name:PokemonName Idx="1" ]套裝2（黃色）：飾品
 Trainer_Suit_Name_26361_001	[Name:PokemonName Idx="1" ]套裝2（黃色）：鞋子
 Trainer_Suit_Name_26362_001	[Name:PokemonName Idx="1" ]套裝2（藍色）
 Trainer_Suit_Name_26363_001	[Name:PokemonName Idx="1" ]套裝2（藍色）：髮飾
-Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ]套裝2（藍色）：雙肩包
+Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ]套裝2（藍色）：背飾
 Trainer_Suit_Name_26365_001	[Name:PokemonName Idx="1" ]套裝2（藍色）：襪子
 Trainer_Suit_Name_26366_001	[Name:PokemonName Idx="1" ]套裝2（藍色）：飾品
 Trainer_Suit_Name_26367_001	[Name:PokemonName Idx="1" ]套裝2（藍色）：鞋子
 Trainer_Suit_Name_26368_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）
 Trainer_Suit_Name_26369_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）：髮飾
 Trainer_Suit_Name_26370_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）：上下組合
-Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）：雙肩包
+Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）：背飾
 Trainer_Suit_Name_26372_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）：襪子
 Trainer_Suit_Name_26373_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）：飾品
 Trainer_Suit_Name_26374_001	[Name:PokemonName Idx="1" ]套裝2（粉紅色）：鞋子
 Trainer_Suit_Name_26375_001	[Name:PokemonName Idx="1" ]套裝2（白色）
 Trainer_Suit_Name_26376_001	[Name:PokemonName Idx="1" ]套裝2（白色）：髮飾
 Trainer_Suit_Name_26377_001	[Name:PokemonName Idx="1" ]套裝2（白色）：上下組合
-Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ]套裝2（白色）：雙肩包
+Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ]套裝2（白色）：背飾
 Trainer_Suit_Name_26379_001	[Name:PokemonName Idx="1" ]套裝2（白色）：襪子
 Trainer_Suit_Name_26380_001	[Name:PokemonName Idx="1" ]套裝2（白色）：飾品
 Trainer_Suit_Name_26381_001	[Name:PokemonName Idx="1" ]套裝2（白色）：鞋子
@@ -167,5 +167,5 @@ System_Event_Title_25307_002	超過上限的寶可夢參賽證點數將轉換為
 System_Event_Title_25308_002	寶可夢的參賽證點數已超過上限{0}點。\n累計{1}點即將轉換為共通的參賽證點數。
 HeldItem_Desc_ExpShare_003	當自身的經驗值為我方最低時，每秒獲得的經驗值增加{1@SkillEffect1Para2}。
 HeldItem_Desc_ExpShare_Simple_002	自身的經驗值為隊伍內最低的期間，隨時間自然獲得的經驗值會增加。
-Pkm_Skill_Desc_25021_002	會在按住招式鍵的期間舉起堅硬的蔥葉。舉起後短時間內能完全防住攻擊，隨後減少受到的傷害。放開招式鍵時會朝指定方向突擊，造成傷害。用蔥葉承受攻擊時，會強化第2階段，額外賦予減速效果並獲得護盾。成功完全防住攻擊時，另一個招式的等待時間會縮短。
+Pkm_Skill_Desc_25021_002	會在按住招式鍵的期間舉起堅硬的蔥葉。\n舉起後短時間內能完全防住攻擊，隨後減少受到的傷害。\n放開招式鍵時會朝指定方向突擊，造成傷害。\n用蔥葉承受攻擊時，會強化第2階段，額外賦予減速效果並獲得護盾。\n成功完全防住攻擊時，另一個招式的等待時間會縮短。
 Pkm_UniteLicense_Name_27161_001	伽勒爾大蔥鴨

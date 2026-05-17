@@ -1,0 +1,100 @@
+Pkm_SkillDes_10_Squirtle_002	Der Anwender surft auf einer Welle, durch die gegnerische Pokémon weggestoßen und handlungsunfähig werden. Während der Wirkungsdauer dieser Attacke ist der Anwender immun gegenüber Störungen und erhält einen Schild, wenn die Attacke trifft. Außerdem kann er zum Ende der Attacke in eine ausgewählte Richtung springen.
+Pkm_SkillDes_11_Squirtle_002	Verbesserung: Die Wirkung des gewährten Schilds wird verstärkt.
+System_Mode_Title_27023_001	Solo spielen
+OpsEvents_Event_Title_27024_001	Besonderes Aeos-Juwelen-Angebot (Nur beim Erstkauf)
+System_Mode_Tips_27039_001	Kampf verloren. Die Mission konnte nicht abgeschlossen werden.
+Trainer_Suit_Name_27045_001	Spezielle Kappe (PUACL 2026)
+Trainer_Suit_Name_27046_001	Spezielles T-Shirt (PUACL 2026)
+Trainer_Item_Name_27047_001	Farbige Kontaktlinsen (lilafarbene Herzchen)
+Trainer_Item_Name_27048_001	Farbige Kontaktlinsen (messingfarbene Pünktchen)
+Trainer_Item_Name_27049_001	Farbige Kontaktlinsen (smaragdgrüne Rüsche)
+System_Notify_Tips_27050_001	Download fehlgeschlagen. Bitte überprüfe deine Verbindung, starte das Spiel neu und versuche es erneut.\n
+System_Notify_Tips_27051_001	Dein Gerät verfügt nicht über ausreichend freien Speicherplatz. Bitte schaffe Platz auf deinem Gerät und starte das Spiel neu.
+System_Notify_Tips_27052_001	Das Spiel konnte nicht aktualisiert werden. Bitte starte es neu und versuche es erneut.
+System_Mode_Tips_27054_001	Der Schwierigkeitsgrad „Schwer“ wurde freigeschaltet
+Tutorial_Task_Desc_27055_001	Sammle {0} [Grm:Qty S="Tahaybeere" P="Tahaybeeren" ] auf.
+Tutorial_Task_Desc_27056_001	Besiege den {0}. Boss.
+Tutorial_Task_Desc_27056_002	Besiege den ersten Boss.
+Tutorial_Task_Desc_27056_003	Besiege den zweiten Boss.
+Tutorial_Task_Desc_27056_004	Besiege den dritten Boss.
+Tutorial_Task_Desc_27057_001	Wechsle {0}-mal ein wildes Pokémon ein.
+Tutorial_Task_Desc_27059_001	Sammle {0} [Grm:Qty S="Punkt" P="Punkte" ] durch das Aufladen von Akkup.
+Tutorial_Task_Desc_26982_001	Gewinne Kämpfe mit einem [Name:PokemonType Idx="1" ]- oder [Name:PokemonType Idx="2" ]-Pokémon.
+Tutorial_Task_Desc_26934_001	Gewinne Kämpfe mit einem [Name:PokemonType Idx="1" ]-Pokémon.
+Tutorial_Task_Desc_26983_Common_001	Gewinne Kämpfe mit [Name:PokemonName Idx="1" ].
+Tutorial_Task_Desc_27060_001	Besiege {0} [Grm:Qty S="Legendären Giganten" P="Legendäre Giganten" ].
+OpsEvents_Item_Name_27110_001	Kampfmitteilungen (Ordnungshüter) ([Name:PokemonName Idx="1" ])
+System_Mode_Tips_27070_001	Du kannst dich nicht gleichzeitig in mehreren Lobbys befinden. Möchtest du die aktuelle Lobby verlassen?
+System_Mode_Name_27138_001	Kann im Aeos-Administrator-Laden eingetauscht werden, um Booster-Effekte zu erhalten.
+System_Mode_Desc_26544_001	Neu
+System_Title_Name_26925_001	Trainer_%s
+System_Mode_Tips_26699_001	Der Schwierigkeitsgrad „Schwer“ wird freigeschaltet, sobald du Stufe {0}-{1} auf „Leicht“ abgeschlossen hast.
+Error_Code_Tips_27164_001	Es sind keine Items vorhanden. Bitte versuche es später erneut.
+Error_Code_Tips_27165_001	Du hast bereits die maximale Anzahl dieses Items eingetauscht.
+Error_Code_Tips_27166_001	Bitte bringe zuerst den Aeos-Administrator-Booster-Effekt in deinen Besitz, der einen Level unter diesem liegt.
+Error_Code_Tips_27168_001	Wird freigeschaltet, sobald Stufe 1–4 auf dem Schwierigkeitsgrad „Leicht“ abgeschlossen wurde.
+System_Mode_Tips_27169_001	Du musst mindestens eine Mission abschließen, um Belohnungen erhalten zu können.
+Map_Rule_Desc_27171_001	Du kannst Event-Punkte erhalten, indem du an „[Name:MapName Idx="1" ]“ teilnimmst.\nDu kannst Event-Punkte gegen Belohnungen und Aeos-Administrator-Booster eintauschen.\nBooster, die du erhältst, werden direkt nach Kampfbeginn wirksam. Du kannst sie zudem auch während des Kampfes überprüfen.
+Pkm_Skill_Desc_27173_001	Die Vert. und Sp.-Vert. werden erhöht.
+Pkm_Skill_Desc_27174_001	Standardangriffe erfolgen schneller.
+Pkm_Skill_Desc_27175_001	Dein Pokémon regeneriert kontinuierlich KP.
+Error_Code_Tips_27191_001	Schließe Stufe {0}-{1} auf „Leicht“ ab, um Folgendes freizuschalten: {2}
+Battle_TD_Item_Help_Desc_15508_002	Hier kannst du die Details zu den Effekten von Aeos-Administrator-Boostern einsehen.\nEffekte von Aeos-Administrator-Boostern können im Aeos-Administrator-Laden im Tausch gegen Punkte erhalten werden.\nWenn du mehrere Booster-Effekte derselben Art erhältst, wird nur der Booster-Effekt mit dem höchsten Level verwendet.\nDie Effekte von Aeos-Administrator-Boostern werden gleichzeitig sowohl auf dein eigenes als auch verbündete Pokémon angewandt und werden ausschließlich im Solo-Modus wirksam.
+Battle_Mode_Content_26825_001	Durch die Teilnahme am Solo-Modus kannst du Aeos-Administrator-Punkte erhalten, welche im Aeos-Administrator-Laden gegen Aeos-Administrator-Booster eingetauscht werden können.\nWenn du mehrere Booster-Effekte derselben Art erhältst, wird nur der Booster-Effekt mit dem höchsten Level verwendet.\nDie Effekte von Aeos-Administrator-Boostern werden gleichzeitig sowohl auf dein eigenes als auch verbündete Pokémon angewandt und werden ausschließlich im Solo-Modus wirksam.
+Battle_Mode_Desc_26805_001	Der neue Modus „Solo-Modus“ ist jetzt verfügbar!\nJede Stufe bietet bestimmte Missionen, für deren Abschluss Belohnungen erhalten werden können.\nSobald eine Stufe erfolgreich abgeschlossen wurde, wird die nächste freigeschaltet.\n\nDurch die Teilnahme am Solo-Modus kannst du Aeos-Administrator-Punkte erhalten, welche im Aeos-Administrator-Laden gegen Aeos-Administrator-Booster eingetauscht werden können.\nWenn du mehrere Booster-Effekte derselben Art erhältst, wird nur der Booster-Effekt mit dem höchsten Level verwendet.\nDie Effekte von Aeos-Administrator-Boostern werden gleichzeitig sowohl auf dein eigenes als auch verbündete Pokémon angewandt und werden ausschließlich im Solo-Modus wirksam.\n\nDer Schwierigkeitsgrad „Schwer“ wird freigeschaltet, sobald eine bestimmte Anzahl an Stufen auf dem Schwierigkeitsgrad „Leicht“ abgeschlossen wurde.
+OpsEvents_Event_Title_27317_001	Zuschauer-Event (PUACL 2026)
+OpsEvents_Event_Title_27318_001	Du kannst dir das Finale der PUACL 2026 anschauen, um besondere Belohnungen zu erhalten!
+OpsEvents_Event_Title_27319_001	Tag 1: Am 28.03.2026 von 00:30 Uhr (UTC) bis 12:30 Uhr (UTC)
+OpsEvents_Event_Title_27320_001	Tag 2: Am 29.03.2026 von 00:30 Uhr (UTC) bis 12:30 Uhr (UTC)
+OpsEvents_Event_Title_27321_001	Schau beim Finale der PUACL 2026 zu!
+OpsEvents_Event_Title_27322_001	Du kannst dir die Finalkämpfe der PUACL 2026 anschauen, um besondere Belohnungen zu erhalten!
+System_Mode_Desc_27323_001	Stärke dein Team!
+System_Mode_Desc_27324_001	Du kannst Effekte von Aeos-Administrator-Boostern erhalten, um die Kampfkraft deines Teams zu verbessern.
+System_Mode_Desc_27326_001	Du kannst deine Kampfkraft erhöhen, indem du deinem Pokémon Items zum Tragen gibst und diese verstärkst.
+System_Notify_Tips_27397_001	Bitte gib deinen Trainer-Namen ein.
+System_Notify_Tips_27398_001	Mit diesem Item kannst du deinen Trainer-Namen ändern!
+Pkm_Skill_Desc_26508_001	Jeder {0}. Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt, wenn er trifft.\nWenn ein verstärkter Angriff gegnerische Pokémon trifft, kann der Anwender sofort eine Attacke einsetzen und die Unite-Attackenleiste wird leicht gefüllt.
+Pkm_Skill_Desc_26512_001	Der Anwender feuert ein flammendes Geschoss in die ausgewählte Richtung ab, welches gegnerischen Pokémon Schaden zufügt.\nJe voller der Brand-Zähler des getroffenen gegnerischen Pokémon, desto mehr Schaden wird zugefügt.\nWenn die Attacke ein gegnerisches Pokémon trifft, wird dessen Brand-Zähler zurückgesetzt.
+Pkm_Skill_Desc_26515_001	Der Anwender fegt mit ausgebreiteten Flügeln und besonders viel Kraft in die ausgewählte Richtung, wodurch gegnerischen Pokémon Schaden zugefügt wird.\nWenn die Attacke gegnerische Pokémon trifft, werden die Verteidigung und Sp.-Vert. des Anwenders für kurze Zeit erhöht. Je mehr gegnerische Pokémon getroffen werden, desto stärker erhöhen sich die Verteidigung und Sp.-Vert. des Anwenders.
+Pkm_Skill_Desc_26516_001	Verbesserung: Der Anwender erhält einen Schild, wenn die Attacke Pokémon des gegnerischen Teams trifft.
+Pkm_Skill_Desc_26519_001	Der Anwender greift an, indem er heiße Luft in die ausgewählte Richtung ausstößt, welche gegnerischen Pokémon Schaden zufügt. Zudem regeneriert der Anwender für kurze Zeit KP.\nJe voller der Brand-Zähler des getroffenen gegnerischen Pokémon, desto mehr Schaden wird zugefügt.\nWenn die Attacke ein gegnerisches Pokémon trifft, wird dessen Brand-Zähler zurückgesetzt.
+Pkm_Skill_Desc_26520_001	Verbesserung: Die Aufladezeit der Attacke wird verkürzt, wenn sie Pokémon des gegnerischen Teams Schaden zufügt.
+Pkm_Skill_Desc_26523_001	Der Anwender steigt in die Höhe und feuert ein loderndes Flammengeschoss auf die ausgewählte Stelle ab, welches gegnerischen Pokémon Schaden zufügt und deren Brand-Zähler vollständig füllt.\nNach Einsatz dieser Attacke werden die Bereiche um gegnerische Punktezonen, in denen Punkte erzielt werden können, für den Anwender sichtbar.
+Tutorial_Task_Desc_3_002	Besiege ein gegnerisches Pokémon.
+Pkm_Skill_Desc_26461_001	Der Anwender entfesselt um sich herum einen gnadenlos wütenden Schneesturm, der gegnerischen Pokémon Schaden zufügt.\nWenn diese Attacke eine verbündete Punktezone trifft, friert diese ein und Pokémon des gegnerischen Teams können dort keine Punkte erzielen.\nNachdem Pokémon des gegnerischen Teams eine bestimmte Menge an Schaden verursacht haben, verschwindet das Eis, das die Punktezone bedeckt.
+System_Achievements_Desc_27430_001	Triff {0}-mal Pokémon des gegnerischen Teams, deren Brand-Zähler vollständig gefüllt ist, mit Hitzewelle oder Hitzewelle+.
+System_Achievements_Title_27431_001	Hitzewelle (Neuling)
+System_Achievements_Title_27432_001	Hitzewelle (Amateur)
+System_Achievements_Title_27433_001	Hitzewelle (Profi)
+OpsEvents_Event_Title_27434_001	Wichtig: Änderungen\ndaran, wie Pokémon-\nAttacken erlernt werden
+Tutorial_Task_Desc_2_002	Erziele einen Treffer.
+Trainer_Item_Name_26785_001	Haarfarbe (antiksilber)
+Battle_TD_Open_Notice_15481_002	„30[Grm:nbsp ]Jahre Pokémon: Super-Abwehrgerangel“, ein neuer Modus für PvE-Kämpfe, ist verfügbar! Schütze [Name:PokemonName Idx="1" ] vor den Angriffen wilder Pokémon!
+OpsEvents_Event_Title_27508_001	Zuschauen
+Trainner_Suit_Decs_20796_002	[Name:PokemonName Idx="1" ]-Rucksack 2
+Pkm_Skill_Desc_26533_001	Verbesserung: Der zugefügte Schaden wird erhöht und der Frost-Zähler gegnerischer Pokémon wird häufiger um Einheiten aufgefüllt.
+Battle_Electrode_Announcement_Desc_009	Das Bewegungstempo wird erhöht und die Aufladezeit von Attacken verkürzt.
+System_Notify_Tips_27560_001	Versuchen wir uns am Solo-Modus!
+System_Notify_Tips_27561_001	In diesem Modus werden alle Team-Mitglieder und Gegner von CPUs gesteuert.\nDu kannst verschiedene Pokémon und Kampfstile ausprobieren, während du darauf hinarbeitest, eine Stufe abzuschließen!\nDurch den Abschluss einer Stufe kannst du Lizenz-Punkte und Leihlizenzen für Pokémon erhalten, die in dieser Stufe aufgetaucht sind!
+System_Notify_Tips_27562_001	Hier kannst du Informationen über die Gegner und Team-Mitglieder dieser Stufe einsehen. Wähle ein Pokémon für diese Stufe aus!
+System_Notify_Tips_27563_001	Unite-Lizenzen können im Rahmen von Lizenz-Abenteuern erhalten werden.\nSammle Lizenz-Punkte im Solo-Modus, mit Kampfpässen und auf andere Weisen, um nach Abschluss jeder Lizenz-Abenteuer-Phase eine Unite-Lizenz freizuschalten.\nNachdem du die ausgewählte Unite-Lizenz im Tausch erhalten hast, werden Unite-Lizenzen, die in dieser Phase nicht ausgewählt wurden und die die gleiche Anzahl an Lizenz-Punkten zum Freischalten erfordern, in späteren Phasen erneut erscheinen.
+System_Notify_Tips_27564_001	Wenn du Stufen im Solo-Modus abschließt, kannst du Aeos-Administrator-Punkte erhalten, mit denen du die Kampfkraft deines Teams erhöhen kannst.\nDu hast für deinen Kampf gerade bereits ein paar Punkte erhalten. Warum tauschst du sie nicht direkt gegen Booster-Effekte ein?
+OpsEvents_Event_Title_27690_001	Lektrobal-Volleyball-\nWelttournee
+OpsEvents_Event_Title_27691_001	Welttournee steht an!
+OpsEvents_Event_Title_27692_001	Mehr Details findest du auf der Internetseite, wo du dich auch für das Turnier anmelden kannst!
+OpsEvents_Event_Title_27693_001	Lektrobal-Volleyball-\nSondertraining
+OpsEvents_Event_Title_27694_001	Lektrobal-Volleyball-Sondertraining
+OpsEvents_Event_Title_27695_001	Lektrobal-Volleyball:\n101-Siege-\nHerausforderung
+OpsEvents_Event_Title_27696_001	Lektrobal-Volleyball: 101-Siege-Herausforderung
+OpsSystem_Notify_Desc_27706_001	Solo-Modus jetzt verfügbar!
+OpsSystem_Notify_Desc_27707_001	Groudon erscheint in Rangkämpfen!
+OpsEvents_Banner_Title_27709_001	Feier des Pokémon[Grm:nbsp ]Day! Du kannst mehr Lizenz-Punkte erhalten!
+Tutorial_Dialog_Text_60004_002	Nimm an einem Rangkampf teil.
+System_Mode_Title_27837_001	In dieser Region nicht verfügbar.
+System_Mode_Title_27838_001	In dieser Region nicht verfügbar.
+System_Help_Desc_27839_001	In dieser Region nicht verfügbar.
+System_Help_Desc_27842_001	In dieser Region nicht verfügbar.
+System_Mail_Title_27843_001	In dieser Region nicht verfügbar.
+System_Mail_Title_27844_001	In dieser Region nicht verfügbar.
+System_Mail_Desc_27845_001	In dieser Region nicht verfügbar.
+System_Mail_Desc_27846_001	In dieser Region nicht verfügbar.

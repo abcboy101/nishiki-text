@@ -16,7 +16,7 @@ OpsEvents_TaskDesc_Template_8486_Common_002	Marquer {0} [Grm:Qty S="panier" P="p
 OpsEvents_TaskDesc_Template_8455_Common_002	Réaliser {0} [Grm:Qty S="assistance" P="assistances" ] ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19247_Common_001	Infliger des dégâts à hauteur de {0} ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19248_Common_001	Régénérer {0} PV ([Name:ModeName Idx="1" ])
-OpsEvents_Task_Desc_19249_Common_001	Mettre {0} Pokémon adverses K.O. d'affilée {1} fois ([Name:ModeName Idx="1" ])
+OpsEvents_Task_Desc_19249_Common_001	Mettre K.O. {0} Pokémon de l'équipe adverse d'affilée {1} fois ([Name:ModeName Idx="1" ])
 OpsEvents_TaskDesc_Template_7709_Common_002	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un écart d'au moins {1} [Grm:Qty S="point" P="points" Idx="1" ] ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19251_Common_001	Remporter {0} partie[Grm:Qty P="s" ] avec [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])
 OpsEvents_Task_Desc_19252_Common_001	Réaliser {0} assistance[Grm:Qty P="s" ] avec [Name:PokemonName Idx="2" ] ([Name:ModeName Idx="1" ])

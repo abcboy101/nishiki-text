@@ -16,7 +16,7 @@ OpsEvents_TaskDesc_Template_8486_Common_002	In [Name:ModeName Idx="1" ] format, 
 OpsEvents_TaskDesc_Template_8455_Common_002	In [Name:ModeName Idx="1" ] format, make {0} [Grm:Qty S="assist" P="assists" ]
 OpsEvents_Task_Desc_19247_Common_001	In [Name:ModeName Idx="1" ] format, deal {0} damage
 OpsEvents_Task_Desc_19248_Common_001	In [Name:ModeName Idx="1" ] format, recover {0} HP
-OpsEvents_Task_Desc_19249_Common_001	In [Name:ModeName Idx="1" ] format, achieve a {0}-KO streak on opposing Pokémon {1} [Grm:Qty S="time" P="times" Idx="1" ]
+OpsEvents_Task_Desc_19249_Common_001	In [Name:ModeName Idx="1" ] format, achieve a {0}-KO streak on Pokémon from the opposing team {1} [Grm:Qty S="time" P="times" Idx="1" ]
 OpsEvents_TaskDesc_Template_7709_Common_002	In [Name:ModeName Idx="1" ] format, win {0} [Grm:Qty S="time" P="times" ] by {1} [Grm:Qty S="point" P="points" Idx="1" ] or more
 OpsEvents_Task_Desc_19251_Common_001	Win in [Name:ModeName Idx="1" ] format using [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="time" P="times" ]
 OpsEvents_Task_Desc_19252_Common_001	In [Name:ModeName Idx="1" ] format, make an assist {0} [Grm:Qty S="time" P="times" ] using [Name:PokemonName Idx="2" ]

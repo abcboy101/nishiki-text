@@ -1,0 +1,145 @@
+Trainer_AvatarFrame_Name_26109_001	Cadre d'avatar de rang Légende (saison 36)
+Trainer_AvatarFrame_Name_26110_001	Cadre d'avatar de rang Légende (saison 37)
+Pkm_Skill_Effect_26211_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] danse[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_26212_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] antique[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_26213_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] justicier[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_26214_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] héros ténébreux[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_26215_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] néo-urbain[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_26216_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] tropical[Grm:nbsp ]: capacité {0}
+Pkm_Skill_Effect_26217_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] groupe de musique[Grm:nbsp ]: capacité {0}
+OpsEvents_Button_Name_26218_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] aristocrate (exclusivité version mobile)
+OpsEvents_Button_Name_26219_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] néo-urbain (exclusivité version mobile)
+OpsEvents_Button_Name_26220_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] néo-gardien (exclusivité version mobile)
+OpsEvents_Button_Name_26221_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] néo-gardien (exclusivité version mobile)
+OpsEvents_Button_Name_26222_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] artiste de cirque (exclusivité version mobile)
+OpsEvents_Button_Name_26223_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] merveille (exclusivité version mobile)
+OpsEvents_Button_Desc_26224_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] aristocrate (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Button_Desc_26225_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] néo-urbain (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Button_Desc_26227_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] néo-gardien (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Button_Desc_26229_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] artiste de cirque (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Button_Desc_26230_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] merveille (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Item_Name_26231_001	Notifications de combat (néo-urbain)
+OpsEvents_Item_Name_26232_001	Notifications de combat (néo-gardien)
+OpsEvents_Item_Name_26233_001	Notifications de combat (néo-gardien)
+OpsEvents_Item_Name_26234_001	Notifications de combat (merveille)
+OpsEvents_Item_Name_26235_001	Notifications de combat (chanteuse)
+Pkm_Avatar_Name_26318_001	[Name:PokemonName Idx="1" ] steampunk
+Pkm_Avatar_Desc_26326_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] steampunk.
+Pkm_Avatar_Name_26334_001	Style steampunk
+Pkm_Avatar_Name_26335_001	Style en armure
+Pkm_Avatar_Name_26336_001	Style néo-urbain
+Pkm_Avatar_Name_26337_001	Style du Nouvel An
+Pkm_Avatar_Name_26338_001	Style justicier
+Trainer_Suit_Name_26342_001	Tenue néo-urbaine (bleu)
+Trainer_Suit_Name_26343_001	Tenue néo-urbaine (bleu)[Grm:nbsp ]: lentilles de couleur
+Trainer_Suit_Name_26344_001	Tenue néo-urbaine (bleu)[Grm:nbsp ]: haut et bas
+Trainer_Item_Name_26345_001	Lentilles de couleur (Journée Pokémon 2026)
+Trainer_Item_Name_26346_001	Lentilles de couleur (cramoisi)
+Trainer_Item_Name_26347_001	Lentilles de couleur (étoile jaune)
+Trainer_Item_Name_26348_001	Lentilles de couleur (bleu glacial)
+System_Event_Desc_26587_001	Les permis Unité n'ayant pas été sélectionnés cette fois-ci et qui se débloquent en échange du même nombre de points de permis apparaîtront après l'obtention de ce permis Unité.
+System_Achievements_Desc_26608_001	Toucher avec une capacité Unité des Pokémon de l'équipe adverse qui sont sous les effets additionnels de Mâchouille (Total[Grm:nbsp ]: {0} fois)\n
+System_Event_Tips_26621_001	Échanger {0} point[Grm:Qty P="s" ] de permis exclusif[Grm:Qty P="s" ] contre ce permis Unité[Grm:nbsp ]?\nAprès cet échange, les points de permis exclusifs supplémentaires seront convertis en points de permis communs selon un ratio de 5 points de permis exclusifs pour 1 point de permis commun.
+System_Event_Tips_26622_001	Échanger {0} point[Grm:Qty P="s" ] de permis exclusif[Grm:Qty P="s" ] et {1} point[Grm:Qty P="s" ] de permis commun[Grm:Qty P="s" ] contre ce permis Unité[Grm:nbsp ]?
+System_Event_Tips_26623_001	Échanger {0} point[Grm:Qty P="s" ] de permis exclusif[Grm:Qty P="s" ] et {1} point[Grm:Qty P="s" ] de permis commun[Grm:Qty P="s" ] contre ce permis Unité[Grm:nbsp ]?\nVous pouvez en choisir 1 parmi {3}, à cette étape. Les permis Unité n'ayant pas été sélectionnés cette fois-ci et qui se débloquent en échange du même nombre de points de permis apparaîtront après.
+OpsEvents_Event_Desc_26654_001	Mettre K.O. 2 Pokémon adverses d'affilée un total de {0} fois
+OpsEvents_Event_Title_26659_001	Connexion spéciale de la Journée[Grm:nbsp ]Pokémon
+OpsEvents_Event_Desc_15431_002	Si vous possédez un des Holo-costumes à l'affiche du festival d'Évoli pendant que le festival est en cours, vous pourrez récupérer un autocollant correspondant depuis l'écran de l'évènement pour chaque Holo-costume en votre possession.
+Map_Event_Title_26690_001	Défense drastique des 30[Grm:nbsp ]ans de Pokémon
+Pkm_Skill_Effect_Name_18673_002	Effet spécial\n[Name:PokemonName Idx="1" ] aurore boréale (exclusif)[Grm:nbsp ]: capacité[Grm:nbsp ]{0}
+OpsEvents_Event_Tips_26596_001	Pièces du défi [Name:PokemonName Idx="1" ] insuffisantes. Échange impossible.
+OpsEvents_Event_Name_26724_001	Boutique spéciale de la Journée[Grm:nbsp ]Pokémon
+Trainer_Photo_Name_26746_001	Autocollant ([Name:PokemonName Idx="1" ] néo-gardien)
+Trainer_Photo_Name_26747_001	Cadre ([Name:PokemonName Idx="1" ] néo-gardien)
+Trainer_Photo_Name_26748_001	Arrière-plan ([Name:PokemonName Idx="1" ] néo-gardien)
+Trainer_Photo_Name_26749_001	Cadre (tenue néo-gardien ([Name:PokemonName Idx="1" ]))
+Trainer_Photo_Name_26750_001	Arrière-plan (tenue néo-gardien ([Name:PokemonName Idx="1" ]))
+Trainer_Photo_Name_26751_001	Cadre (tenue néo-urbaine (bleu))
+Trainer_Photo_Name_26752_001	Arrière-plan (tenue néo-urbaine (bleu))
+OpsEvents_Item_Name_26753_001	[Name:PokemonName Idx="1" ] néo-gardien temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Name_26754_001	Tenue néo-gardien ([Name:PokemonName Idx="1" ]) temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Name_26755_001	Tenue néo-urbaine (bleu) temporaire (en location pendant {0} jour[Grm:Qty P="s" ])
+OpsEvents_Item_Name_26756_001	Vous permet d'utiliser l'Holo-costume temporaire [Name:PokemonName Idx="1" ] néo-gardien pendant {0} jour[Grm:Qty P="s" ].
+OpsEvents_Item_Desc_26757_001	Vous pouvez obtenir la tenue néo-gardien ([Name:PokemonName Idx="1" ]) temporaire en location pendant {0} jour[Grm:Qty P="s" ].
+OpsEvents_Item_Desc_26758_001	Vous pouvez obtenir la tenue néo-urbaine (bleu) temporaire en location pendant {0} jour[Grm:Qty P="s" ].
+OpsEvents_Button_Name_26759_001	Boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] oasis (exclusivité version mobile)
+OpsEvents_Button_Desc_26760_001	La boîte de personnalisation des boutons pour [Name:PokemonName Idx="1" ] oasis (exclusivité version mobile) peut être obtenue et utilisée uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Event_Title_26761_001	Collection [Name:PokemonName Idx="1" ] noble
+OpsEvents_Event_Title_26762_001	La collection [Name:PokemonName Idx="1" ] noble est disponible[Grm:nbsp ]! Vous pouvez obtenir de beaux cadeaux[Grm:nbsp ]!
+OpsEvents_Event_Title_26763_001	Pass de combat saison 31[Grm:nbsp ]: récompenses spéciales[Grm:nbsp ]!
+OpsEvents_Event_Title_26764_001	Pass d'évènement [Name:PokemonName Idx="1" ] seigneur ténébreux
+Trainer_Item_Name_26776_001	Arrière-plan du menu principal (néo-gardien)
+Trainer_Item_Name_26777_001	Arrière-plan du menu principal (antique)
+Trainer_Item_Name_26778_001	Arrière-plan du menu principal (raffiné)
+Trainer_Item_Name_26783_001	Couleur de cheveux (vert cobalt)
+Trainer_Item_Name_26784_001	Lentilles de couleur (orange)
+Trainer_Item_Name_26786_001	Lentilles de couleur (jaune-vert)
+OpsEvents_Event_Title_26790_001	Participer à la Défense drastique des 30[Grm:nbsp ]ans de Pokémon {0} fois
+OpsEvents_Event_Title_26792_001	Défense drastique des 30[Grm:nbsp ]ans de Pokémon\n
+OpsEvents_Event_Title_26793_001	Évènement spécial de la Défense drastique des 30[Grm:nbsp ]ans de Pokémon
+OpsEvents_Event_Title_26798_001	Célébration des 30[Grm:nbsp ]ans de Pokémon[Grm:nbsp ]!
+OpsEvents_Event_Title_26799_001	Évènement de célébration des 30[Grm:nbsp ]ans de Pokémon
+OpsEvents_Event_Title_26800_001	Évènement de célébration des 30[Grm:nbsp ]ans de Pokémon
+System_Mode_Tips_26782_001	Nous avons détecté de l'inactivité de la part d'un coéquipier. Vous avez reçu {0} point[Grm:Qty P="s" ] de rang en guise de compensation.
+OpsEvents_Event_Title_Desc_26808_001	Recherche sur [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26814_001	Missions
+OpsEvents_Event_Title_26815_001	Défi {0}
+OpsEvents_Event_Title_26816_001	Crête ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26817_001	Bec ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26818_001	Yeux ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26819_001	Corps ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26820_001	Serres ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26821_001	Ailes ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26822_001	Plumes caudales ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26829_001	Vous pouvez rassembler des pièces de défi afin de recevoir des récompenses en fonction du nombre de pièces que vous avez obtenues.
+OpsEvents_Event_Title_26830_001	Vous pouvez rassembler des pièces de défi afin de recevoir des récompenses en fonction du nombre de pièces que vous avez obtenues.
+OpsEvents_Event_Desc_26831_001	Pièce de défi
+OpsEvents_Event_Desc_26842_001	Continuer la recherche
+OpsEvents_Event_Title_26811_001	Super recherche
+OpsEvents_Event_Title_26812_001	Recherche en cours
+OpsEvents_Event_Title_26813_001	Recherche
+OpsEvents_Event_Title_26846_001	Continuer la recherche
+OpsEvents_Event_Title_26824_001	Continuer la recherche
+OpsEvents_Event_Title_26823_001	Continuer la recherche
+OpsEvents_Event_Title_26827_001	Utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour remplir la jauge de recherche ?
+OpsEvents_Event_Title_26828_001	Pièce de recherche
+OpsEvents_Event_Desc_26854_001	En mode solo, terminer le niveau {0}
+OpsEvents_Event_Desc_26855_001	En mode solo, terminer le niveau {0} avec 3 étoiles
+OpsEvents_Event_Desc_26858_001	Évènement de célébration du mode solo
+OpsEvents_Event_Desc_26832_001	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de 8[Grm:nbsp ]%, 10[Grm:nbsp ]%, 12[Grm:nbsp ]% ou 16[Grm:nbsp ]% (toutes ces valeurs ont le même taux de probabilité correspondant à 25[Grm:nbsp ]%).\n\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n\n3. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {1} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\n\n4. Vous pouvez obtenir des pièces de recherche en remplissant la jauge de recherche[Grm:nbsp ]! Celles-ci peuvent ensuite être échangées afin d'obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Event_Desc_26861_001	1. Vous pouvez participer au mode solo et terminer des missions d'évènement pour obtenir les récompenses de mission correspondantes.\n\n2. Vous pouvez gagner encore plus de récompenses en terminant les niveaux indiqués et en terminant les niveaux indiqués avec 3 étoiles.
+OpsEvents_Event_Desc_26849_001	En mode solo, remporter {0} partie[Grm:Qty P="s" ]
+OpsEvents_Title_Name_26886_001	Du début de l'évènement au premier dimanche suivant, ainsi que tous les samedis et dimanches qui suivent, les chances d'obtenir des coffres au trésor (grade 3) et des coffres au trésor (grade 4) seront grandement augmentées[Grm:nbsp ]!\nLes probabilités d'obtention pour chaque grade de coffre au trésor seront les suivantes[Grm:nbsp ]:\nCoffre au trésor (grade 1)[Grm:nbsp ]: {3}[Grm:nbsp ]%\nCoffre au trésor (grade 2)[Grm:nbsp ]: {2}[Grm:nbsp ]%\nCoffre au trésor (grade 3)[Grm:nbsp ]: {1}[Grm:nbsp ]%\nCoffre au trésor (grade 4)[Grm:nbsp ]: {0}[Grm:nbsp ]%\nCes probabilités s'appliquent uniquement aux périodes indiquées ci-dessus.
+OpsEvents_Title_Name_26887_001	Du début de l'évènement au premier dimanche suivant, ainsi que tous les samedis et dimanches qui suivent, les chances d'obtenir des coffres au trésor (grade 3) et des coffres au trésor (grade 4) seront grandement augmentées[Grm:nbsp ]!
+OpsEvents_Event_Desc_26901_001	En mode solo, terminer le niveau {0} (facile)
+OpsEvents_Event_Desc_26902_001	En mode solo, terminer le niveau {0} (difficile)
+OpsEvents_Event_Desc_26903_001	En mode solo, terminer le niveau {0} avec 3 étoiles (facile)
+OpsEvents_Event_Desc_26904_001	En mode solo, terminer le niveau {0} avec 3 étoiles (difficile)
+OpsEvents_Button_Desc_26906_001	Cet objet peut être obtenu et utilisé uniquement depuis la version mobile du jeu. Vous devez posséder l'Holo-costume correspondant pour l'utiliser.
+OpsEvents_Item_Name_26908_Common_001	UNITE (exclusif à [Name:PokemonName Idx="1" ])
+OpsSystem_Avatar_Name_26960_Common_001	[Name:PokemonName Idx="1" ] illusionniste ténébreux
+Trainner_AvatarFrame_Desc_26962_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] illusionniste ténébreux
+OpsSystem_Avatar_Name_26971_001	Style aurore boréale
+OpsSystem_Avatar_Name_26972_001	Style en armure
+OpsSystem_Avatar_Name_26973_001	Style dryade
+OpsSystem_Avatar_Name_26974_001	Style illusionniste ténébreux
+Trainner_AvatarFrame_Desc_26999_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] exploration.
+Trainner_AvatarFrame_Desc_27003_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] vagabond.
+OpsSystem_Avatar_Name_27005_001	Style festival
+OpsSystem_Avatar_Name_27006_001	Style illusionniste ténébreux
+OpsSystem_Avatar_Name_27007_001	Style steampunk
+OpsSystem_Avatar_Name_27008_001	Style vagabond
+OpsSystem_Avatar_Name_27009_001	Style merveille
+OpsSystem_Avatar_Name_27010_001	Style exploration
+OpsSystem_Avatar_Name_27011_001	Style exploration
+OpsSystem_Avatar_Name_27012_001	Style merveille
+OpsSystem_Avatar_Name_27013_001	Style royal
+OpsSystem_Avatar_Name_27014_001	Style sur scène
+Trainer_Item_Name_27015_001	Arrière-plan du menu principal (raffiné)
+Trainer_Suit_Name_26949_001	Tenue néo-urbaine (bleu)[Grm:nbsp ]: accessoire (tête)
+Trainer_Suit_Name_26950_001	Tenue néo-urbaine (bleu)[Grm:nbsp ]: accessoire (divers)
+Trainer_Suit_Name_26951_001	Tenue néo-urbaine (bleu)[Grm:nbsp ]: chaussures
+System_Title_Tips_25935_002	Cet article est actuellement en vente en réduction hors de la boutique. Vous pouvez consulter les détails de cette offre ou vous pouvez procéder à l'achat de cet article à son prix normal en sélectionnant «[Grm:nbsp ]Obtenir[Grm:nbsp ]».
+System_Title_Tips_25936_002	Certains articles de mode sont actuellement en vente en réduction hors de la boutique. Vous pouvez consulter les détails de cette offre ou vous pouvez procéder à l'achat de ces articles de mode à leur prix normal en sélectionnant «[Grm:nbsp ]Obtenir[Grm:nbsp ]».
+System_Title_Tips_25937_002	Cet article de mode est actuellement en vente en réduction hors de la boutique. Vous pouvez consulter les détails de cette offre ou vous pouvez procéder à l'achat de cet article de mode à son prix normal en sélectionnant «[Grm:nbsp ]Obtenir[Grm:nbsp ]».
+System_Title_Tips_25938_002	Cet Holo-costume est actuellement en vente en réduction hors de la boutique. Vous pouvez consulter les détails de cette offre ou vous pouvez procéder à l'achat de cet Holo-costume à son prix normal en sélectionnant «[Grm:nbsp ]Obtenir[Grm:nbsp ]».

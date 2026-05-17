@@ -1,0 +1,201 @@
+Pkm_Skill_Name_26442_001	Torrent
+Pkm_Skill_Desc_26475_001	When the Pokémon with this Ability is at half HP or less, its move cooldowns are reduced.
+Pkm_Skill_Name_26476_001	Basic Attack
+Pkm_Skill_Desc_26477_001	Has the user slash its claws at opposing Pokémon, dealing damage to them.
+Pkm_Skill_Name_26451_001	Bite
+Pkm_Skill_Desc_26480_001	Has the user bite with its viciously sharp fangs, dealing damage and applying a slowing effect to opposing Pokémon. The next basic attack also becomes a boosted attack.
+Pkm_Skill_Name_26459_001	Scratch
+Pkm_Skill_Desc_26481_001	Has the user dash in the designated direction and rake opposing Pokémon with its sharp claws, dealing damage and leaving them unable to act.
+Pkm_Skill_Name_26471_001	Crunch
+Pkm_BattlePass_Desc_26482_001	Has the user cycle between fangs that have various effects.\nUsing this move again selects one of three effects, applies it to the next basic attack, and increases basic attack speed for a short time afterward.\nGluttonous fangs: When a basic attack hits, the user’s HP is restored.\nDestructive fangs: When a basic attack hits an opposing Pokémon, that Pokémon’s Defense decreases.\nClamping fangs: When a basic attack hits an opposing Pokémon, it applies a slowing effect.
+Pkm_Skill_Name_26537_001	Crunch+
+Pkm_Skill_Desc_26485_001	Upgrade: Increases the damage dealt by this move.
+Pkm_Skill_Name_26473_001	Waterfall
+Pkm_Skill_Desc_26483_001	Has the user storm in the designated direction, dealing damage to opposing Pokémon and granting the user a shield effect.\nWhen this move hits opposing Pokémon, its effect differs depending on the distance stormed. If the distance was under a certain amount, the Pokémon are left unable to act. If the distance was over a certain amount, the Pokémon are thrown.
+Pkm_Skill_Name_26538_001	Waterfall+
+Pkm_Skill_Desc_26486_001	Upgrade: Throws opposing Pokémon regardless the distance stormed.
+Pkm_Skill_Name_26474_001	Unite Move: Big Jaw Bite
+Pkm_Skill_Desc_26484_001	Has the user let out an intimidating growl, reducing move cooldowns for a short time.\nWhen this Unite Move is used again, the user charges at the designated Pokémon from the opposing team and sinks its teeth into them, dealing damage.\nThe amount of damage dealt to Pokémon from the opposing team will be based on the number of additional effects applied by Crunch.
+Pkm_Skill_Name_26487_001	Blaze
+Pkm_Skill_Desc_26488_001	When the Pokémon with this Ability deals damage to opposing Pokémon, its rage increases.\nWhen the Pokémon reaches peak rage, its Sp. Atk is increased, its moves are boosted, and its move cooldowns are reduced.\nAfterward, rage does not increase for a set amount of time.
+Pkm_Skill_Desc_26489_001	Becomes a boosted attack with every third attack, breathing fire and dealing damage to opposing Pokémon in the area of effect.
+Pkm_Skill_Name_26490_001	Ember
+Pkm_Skill_Desc_26491_001	Has the user attack by shooting small flames at up to {0} opposing Pokémon.\nWhen the user is at peak rage, this move will target up to {1} opposing Pokémon and leave them burned when it hits.
+Pkm_Skill_Name_26492_001	Tackle
+Pkm_Skill_Desc_26493_001	Has the user charge, slamming into the designated opposing Pokémon with its whole body, dealing damage and applying a slowing effect to them, and granting the user a shield effect.\nAfter this move is used, the user’s next basic attack becomes a boosted attack.\nWhen the user is at peak rage, opposing Pokémon it hits are left unable to act.
+Pkm_Skill_Name_26494_001	Eruption
+Pkm_Skill_Desc_26495_001	Has the user launch flames skyward {0} [Grm:Qty S="time" P="times" ] in an explosive fury. The flames then rain down on nearby opposing Pokémon, dealing damage.\nWhen the user is at peak rage, the number of flames increases by {1}.
+Pkm_Skill_Name_26497_001	Eruption+
+Pkm_Skill_Desc_26498_001	Upgrade: Increases the damage dealt by this move.
+Pkm_Skill_Name_26496_001	Flame Wheel
+Pkm_Skill_Desc_26499_001	Has the user cloak itself in fire and charge forward, dealing damage to opposing Pokémon it hits and leaving them unable to act. The user is also granted a shield effect, and the next basic attack becomes a boosted attack.\nIf the user hits an opposing Pokémon, the user jumps and crashes down, dealing damage and applying a slowing effect to nearby opposing Pokémon.\nWhen the user is at peak rage, opposing Pokémon it hits upon landing are thrown.
+Pkm_Skill_Name_26500_001	Flame Wheel+
+Pkm_Skill_Desc_26501_001	Upgrade: Strengthens the shield effect granted by this move.
+Pkm_Skill_Name_26502_001	Unite Move: Explosive Heat Haze
+Pkm_Skill_Desc_26503_001	Has the user create a shock wave by rubbing its blazing fur together, dealing damage to nearby opposing Pokémon and shoving them.\nThe surrounding area is then engulfed in searing flames, dealing damage over time to opposing Pokémon.\nThe user also blends into the searing flames and becomes hard to see, and opposing Pokémon outside of the flames are unable to target it.
+OpsEvents_Event_Title_26593_001	Johto Adventure Exchange
+OpsEvents_Event_Title_26594_001	Johto Adventure Exchange
+OpsEvents_Event_Desc_26595_001	1. By participating in [Name:PokemonName Idx="1" ]’s Johto Adventure Challenge, you can obtain [Name:PokemonName Idx="2" ]’s Johto Adventure coins, which can be exchanged for rewards at the Johto Adventure Exchange.\n\n2. [Name:PokemonName Idx="3" ]’s Johto Adventure coins are only valid for a certain time. Once they have expired, they will be automatically converted into Aeos tickets.
+OpsEvents_Event_Title_26597_001	Exchange {0} [Name:PokemonName Idx="1" ]’s Johto Adventure [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Title_26598_001	Can be obtained by progressing through [Name:PokemonName Idx="1" ]’s Johto Adventure Challenge, and can be exchanged for rewards at the Johto Adventure Exchange.
+OpsEvents_Event_Name_26599_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Coin
+OpsEvents_Event_Title_26600_001	[Name:PokemonName Idx="1" ]’s Johto Adventure — Support Log-In Bonus
+OpsEvents_Event_Title_26601_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Coin Collection Challenge
+OpsEvents_Event_Title_26602_001	Try to collect [Name:PokemonName Idx="1" ]’s Johto Adventure coins!
+OpsEvents_Event_Title_26603_001	Obtain {0} [Name:PokemonName Idx="1" ]’s Johto Adventure coins
+OpsEvents_Event_Title_26604_001	During the event, progress through the maps and collect [Name:PokemonName Idx="1" ]’s Johto Adventure coins!\n\n1. When you log in during the event, you can obtain up to {0} [Grm:Qty S="die" P="dice" ] per day. You can roll a die to advance the number of squares rolled.\nYou can only own one die obtained by logging in at a time.\n\n2. If you are not happy with the number you rolled, you can reroll the die by using Aeos tickets. If you roll again, you will get a number higher than the previous one.\nYou can reroll each die a maximum of {1} [Grm:Qty S="time" P="times" Idx="1" ].\n\n3. When you land on a square, you will unlock tile missions. You cannot roll the die again until you have completed one of the tile missions of the square you are currently on. You can also complete tile missions by using {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ].\n\n4. The number of [Name:PokemonName Idx="1" ]’s Johto Adventure coins you can obtain from reaching the end of each map is random:\n{3} [Name:PokemonName Idx="1" ]’s Johto Adventure coins: {4}%\n{5} [Name:PokemonName Idx="1" ]’s Johto Adventure coins: {6}%\n\n5. Landing on a lucky square will allow you to advance {7}–{8} squares randomly.\n\n6. If you have more than one die, you will roll the die obtained by logging in first.\n\n7. Besides obtaining dice by logging in every day, you can also obtain up to {9} additional [Grm:Qty S="die" P="dice" Idx="9" ] from the Support Log-In Bonus and Coin Collection Challenge!
+OpsEvents_Event_Title_26605_001	You can participate in the event to obtain the Unite license for [Name:PokemonName Idx="1" ] and other fabulous rewards!
+OpsEvents_Item_Name_27067_001	{0} {1}%-Off Aeos Gems Discount Coupon
+OpsEvents_Item_Desc_27068_001	When exchanging Aeos gems for the Holowear {0}, you can get a {1}% discount.\nYou can use only one coupon per item.\nThis coupon cannot be used with other discounts.\nOnce this coupon expires, it will be converted into {2} Aeos [Grm:Qty S="ticket" P="tickets" Idx="2" ] that will be sent to your mail.\n
+Trainer_Photo_Name_27111_001	Sticker (Aurora Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27112_001	Frame (Aurora Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27113_001	Background (Aurora Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27114_001	Frame (Aurora Set ([Name:PokemonName Idx="1" ]))
+Trainer_Photo_Name_27115_001	Background (Aurora Set ([Name:PokemonName Idx="1" ]))
+Trainer_Photo_Name_27116_001	Sticker (Dark Magician Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27117_001	Frame (Dark Magician Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27118_001	Background (Dark Magician Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27121_001	Aurora Style: [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Name_27122_001	Dark Magician Style: [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Name_27123_001	Aurora Set ([Name:PokemonName Idx="1" ], {0}-Day Fashion Rental)
+OpsEvents_Item_Name_27125_001	You can obtain Aurora Style: [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+OpsEvents_Item_Name_27126_001	You can obtain Dark Magician Style: [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+OpsEvents_Item_Desc_27127_001	You can obtain Aurora Set ([Name:PokemonName Idx="1" ]) as a {0}-day fashion rental.
+OpsEvents_Button_Name_27129_001	Aurora Style: [Name:PokemonName Idx="1" ] Button Customization Pack (Mobile Version Exclusive)
+OpsEvents_Button_Name_27130_001	Dark Magician Style: [Name:PokemonName Idx="1" ] Button Customization Pack (Mobile Version Exclusive)
+OpsEvents_Item_Desc_27131_Common_001	You can add an effect to [Name:PokemonName Idx="1" ]ʼs Holowear for {0} [Grm:Qty S="day" P="days" ].\nPlease note that this Holowear effect spray can only be applied to Holowear for [Name:PokemonName Idx="2" ].
+OpsEvents_Item_Name_27140_001	Battle Notification (Fairy-Tale Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27141_001	Battle Notification (Neo Street Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27142_001	Battle Notification (Performer Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27143_001	Battle Notification (Miracle Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27144_001	Battle Notification (Songstress Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27145_001	Battle Notification (Fairy-Tale Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27146_001	Battle Notification (Space Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27147_001	Battle Notification (Super Suit Style: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27148_001	Battle Notification (Comic)
+OpsEvents_Item_Name_27149_001	Battle Notification (New Year)
+OpsEvents_Item_Name_27150_001	Battle Notification (Sweet)
+OpsEvents_Item_Name_27151_001	Battle Notification (New Year Festival Style: [Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_27156_001	This item changes the art on a Pokémon’s Unite license.
+System_Mode_Tips_27170_001	You were unable to join your teammates’ lobby. A new lobby has been created.
+Pkm_Skill_Effect_27176_001	Default Effect\nDryad Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_27179_001	Move Effect\nDryad Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_27180_001	Move Effect Enhancement Pack\nDryad Style: [Name:PokemonName Idx="1" ] - Move {0}
+Trainer_Item_Name_27181_001	Main Menu Background (Aurora Style) 2
+Trainer_Item_Name_27182_001	Main Menu Background (Performer Style)
+Trainer_Item_Name_27183_001	Main Menu Background (Dark Magician Style)
+OpsEvents_Event_Title_27194_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Challenge
+OpsEvents_Event_Title_27195_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Challenge
+OpsEvents_Event_Title_27196_001	Johto Adventure Exchange
+OpsEvents_Event_Title_27197_001	Johto Adventure Exchange
+OpsEvents_Event_Desc_27198_001	1. By participating in [Name:PokemonName Idx="1" ]’s Johto Adventure Challenge, you can obtain [Name:PokemonName Idx="2" ]’s Johto Adventure coins, which can be exchanged for rewards at the Johto Adventure Exchange.\n\n2. [Name:PokemonName Idx="3" ]’s Johto Adventure coins are only valid for a certain time. Once they have expired, they will be automatically converted into Aeos tickets.
+OpsEvents_Event_Tips_27199_001	Insufficient number of [Name:PokemonName Idx="1" ]’s Johto Adventure coins. Cannot exchange.
+OpsEvents_Event_Title_27200_001	Exchange {0} [Name:PokemonName Idx="1" ]’s Johto Adventure [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Title_27201_001	Can be obtained by progressing through [Name:PokemonName Idx="1" ]’s Johto Adventure Challenge, and can be exchanged for rewards at the Johto Adventure Exchange.
+OpsEvents_Event_Name_27202_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Coin
+OpsEvents_Event_Title_27203_001	[Name:PokemonName Idx="1" ]’s Johto Adventure — Support Log-In Bonus
+OpsEvents_Event_Title_27204_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Coin Collection Challenge
+OpsEvents_Event_Title_27205_001	Try to collect [Name:PokemonName Idx="1" ]’s Johto Adventure coins!
+OpsEvents_Event_Title_27206_001	Obtain {0} [Name:PokemonName Idx="1" ]’s Johto Adventure coins
+OpsEvents_Event_Title_27208_001	You can participate in the event to obtain the Unite license for [Name:PokemonName Idx="1" ] and other fabulous rewards!
+OpsEvents_Event_Title_27215_001	Johto Adventure Exchange
+OpsEvents_Event_Title_27216_001	Johto Adventure Exchange
+OpsEvents_Event_Desc_27217_001	1. By participating in [Name:PokemonName Idx="1" ]’s Johto Adventure Challenge, you can obtain [Name:PokemonName Idx="2" ]’s Johto Adventure coins, which can be exchanged for rewards at the Johto Adventure Exchange.\n\n2. [Name:PokemonName Idx="3" ]’s Johto Adventure coins are only valid for a certain time. Once they have expired, they will be automatically converted into Aeos tickets.
+OpsEvents_Event_Tips_27218_001	Insufficient number of [Name:PokemonName Idx="1" ]’s Johto Adventure coins. Cannot exchange.
+OpsEvents_Event_Tips_27219_001	Insufficient number of [Name:PokemonName Idx="1" ]’s Johto Adventure coins. Cannot exchange.
+OpsEvents_Event_Title_27220_001	Exchange {0} [Name:PokemonName Idx="1" ]’s Johto Adventure [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Title_27221_001	Can be obtained by progressing through [Name:PokemonName Idx="1" ]’s Johto Adventure Challenge, and can be exchanged for rewards at the Johto Adventure Exchange.
+OpsEvents_Event_Name_27222_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Coin
+OpsEvents_Event_Title_27223_001	[Name:PokemonName Idx="1" ]’s Johto Adventure — Support Log-In Bonus
+OpsEvents_Event_Title_27224_001	[Name:PokemonName Idx="1" ]’s Johto Adventure Coin Collection Challenge
+OpsEvents_Event_Title_27225_001	Try to collect [Name:PokemonName Idx="1" ]’s Johto Adventure coins!
+OpsEvents_Event_Title_27226_001	Obtain {0} [Name:PokemonName Idx="1" ]’s Johto Adventure coins
+OpsEvents_Event_Title_27228_001	You can participate in the event to obtain the Unite license for [Name:PokemonName Idx="1" ] and other fabulous rewards!
+OpsEvents_Event_Title_27231_001	Tea Party Style: [Name:PokemonName Idx="1" ] Collection
+OpsEvents_Event_Title_27232_001	Tea Party Style: [Name:PokemonName Idx="1" ] collection available now! You can earn fabulous prizes!
+OpsEvents_Event_Title_27233_001	Battle Pass Season 32 Special Rewards!
+Trainer_Suit_Name_27249_001	Aurora Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27250_001	Aurora Set ([Name:PokemonName Idx="1" ]): Colored Contact Lenses
+Trainer_Suit_Name_27251_001	Aurora Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+Trainer_Suit_Name_27252_001	Dark Magician Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27253_001	Dark Magician Set ([Name:PokemonName Idx="1" ]): Colored Contact Lenses
+Trainer_Suit_Name_27254_001	Dark Magician Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+Trainer_Suit_Name_27255_001	Party Dress Set (Red)
+Trainer_Suit_Name_27256_001	Party Dress Set (Red): Top and Bottom
+Trainer_Suit_Name_27257_001	Steampunk Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27258_001	Steampunk Set ([Name:PokemonName Idx="1" ]): Colored Contact Lenses
+Trainer_Suit_Name_27259_001	Steampunk Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+Trainer_Suit_Name_27260_001	Wanderer Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27261_001	Wanderer Set ([Name:PokemonName Idx="1" ]): Colored Contact Lenses
+Trainer_Suit_Name_27262_001	Wanderer Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+Trainer_Suit_Name_27263_001	Tourist Set
+Trainer_Suit_Name_27264_001	Tourist Set: Colored Contact Lenses
+Trainer_Suit_Name_27265_001	Tourist Set: Top and Bottom
+Trainer_Suit_Name_27267_001	Liko Set
+Trainer_Suit_Name_27268_001	Roy Set
+Trainer_Item_Name_27269_001	Hair Color (Turquoise)
+Trainer_Item_Name_27270_001	Colored Contact Lenses (Lime Green)
+Trainer_Item_Name_27271_001	Hair Color (Viridian Green)
+Trainer_Item_Name_27272_001	Hair Color (Hot Pink)
+Trainer_Item_Name_27273_001	Colored Contact Lenses (Scarlet)
+OpsEvents_Banner_Title_27275_001	Dark Lord Style
+Pkm_Avatar_Name_27287_001	Neo Guardian Style: [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27288_001	Included with Neo Guardian Style: [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_27291_001	New Year Festival Style
+Pkm_Avatar_Name_27292_001	Neo Guardian Style
+Pkm_Avatar_Name_27293_001	Sacred Style
+Pkm_Avatar_Name_27294_001	Warm Style
+Pkm_Avatar_Name_27295_001	Dancer Style
+Pkm_Avatar_Name_27296_001	Captain Style
+Trainer_Item_Name_27297_001	Hair Color (Cinnabar)
+Trainer_Item_Name_27298_001	Colored Contact Lenses (Mustard)
+Trainer_Item_Name_27299_001	Colored Contact Lenses (Wave Blue)
+Trainer_Item_Name_27300_001	Colored Contact Lenses (Star Heart)
+Trainer_Item_Name_27301_001	Colored Contact Lenses (Snow Blue)
+Trainer_Item_Name_27308_001	Colored Contact Lenses (Pokémon[Grm:nbsp ]UNITE 5th Anniversary)
+Trainer_Item_Name_27309_001	Colored Contact Lenses (Sheer Blue)
+Trainer_Suit_Name_27310_001	Festival Set ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27313_001	Festival Set ([Name:PokemonName Idx="1" ]): Colored Contact Lenses
+Trainer_Suit_Name_27314_001	Festival Set ([Name:PokemonName Idx="1" ]): Top and Bottom
+System_BossRush_Guide_Tips_11529_002	Boss Rush has three difficulty levels: Casual, Intermediate, and Extreme.\nAs the difficulty increases, the Boss Pokémon you face will become stronger, and the points you earn will increase.\nNote: The difficulty levels listed above are only available in quick battles.
+System_Game_Mode_Desc_12213_002	There are four difficulty levels in total. You can unlock each difficulty level by successfully completing the level that comes before it.\nThe combination of Trainers you’ll face will change depending on the difficulty level.\nNote: The difficulty levels listed above are only available in quick battles. 
+System_BossRush_Guide_Tips_11519_002	Forming a team with members of your Unite squad to take on this challenge will allow you to earn squad points based on the amount of damage dealt to the Boss Pokémon.\nIf you defeat the three Boss Pokémon with time left over, any remaining time will be converted to squad points.\nWork together with your squad members to take them down!\nNote: The information on squad points above only applies to quick battles.
+HelpSystem_TextContent_28_003	There are five categories of rankings.\n\n1. Rankings Board: Players are ranked based on their rank from ranked matches. Players with the same rank are ordered from highest to lowest based on their number of rank points.\n\n2. Rankings by Pokémon: Players are ranked based on their win rate with each Pokémon. Players with the same win rate are ordered from highest to lowest based on number of wins.\n\n3. Praise Rankings: Players are ranked based on the total number of “Good job!” accolades they received during battles.\n\n4. Score Rankings: Players are ranked based on their highest total score from any single ranked match. (Only scores from ranked matches are calculated.)\n\n5. Win Streak Rankings: Players are ranked based on their win streak length. Win streak rankings are calculated separately for casual battles, quick battles, and ranked matches.
+System_Event_Title_25307_003	If you already own a Pokémon’s Unite license, excess license points for that Pokémon will be converted into universal license points.
+Pkm_Skill_Effect_27720_001	Default Effect\nGraceful Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_27721_001	Move Effect\nGraceful Style: [Name:PokemonName Idx="1" ] - Move {0}
+Pkm_Skill_Effect_27722_001	Move Effect Enhancement Pack\nGraceful Style: [Name:PokemonName Idx="1" ] - Move {0}
+OpsSystem_Notify_Desc_27728_001	Battle with Pokémon from the Johto region!
+OpsSystem_Notify_Desc_27729_001	The next Pokémon to join the fray!
+System_Mode_Name_27138_002	Can be used at the Aeos Shooter Shop to obtain Aeos Shooter boost effects.
+Pkm_Skill_Desc_26508_002	Becomes a boosted attack every {0} attacks, dealing increased damage when it hits.\nWhen a boosted attack hits opposing Pokémon, the user can use one move instantly.\nWhen a move is used instantly, the Unite Move gauge charges slightly.
+Battle_Mode_Tips_Decs_21999_002	The duration for {0} has ended. Restart the game to see the next map.
+OpsEvents_Event_Title_27808_001	Johto Festival
+OpsEvents_Event_Title_27809_001	Johto Festival begins!
+OpsEvents_Event_Title_27810_001	Johto Festival
+OpsEvents_Event_Title_27811_001	You can complete missions to earn rewards!
+OpsEvents_Event_Title_27812_001	Johto Festival
+OpsEvents_Task_Desc_27813_001	Complete Johto Festival battles {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_Task_Desc_27814_001	Win a total of {0} Johto Festival [Grm:Qty S="battle" P="battles" ]
+OpsEvents_Task_Desc_27815_Common_001	Win a ranked match with [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="time" P="times" ]
+OpsSystem_TabName_Tab_27807_001	Permanent Prize Machine now available! You can get fabulous rewards!
+System_Notify_Tips_23850_002	Starting from the end of September 2026, you will no longer be able to link your account to Facebook. If you have not linked your account to a platform other than Facebook, you might not be able to log in again. Please make sure you link your account to another platform.
+Trainer_Item_Name_27832_001	Colored Contact Lenses (Lime Green)
+Trainer_Item_Name_27833_001	Hair Color (Hot Pink)
+Pkm_Skill_Desc_23683_004	Has the user unleash an electrified punch in the designated direction, dealing damage and paralyzing opposing Pokémon it hits.\n[System:Color a="255" ]Fighter Mode: This move has a shorter range and does not paralyze, but deals increased damage.[System:Color a="255" ]
+OpsEvents_Event_Name_27848_001	Johto Special Shop
+Map_Title_Title_27849_001	Johto Festival
+OpsSystem_Avatar_Name_26963_001	Dryad Style: [Name:PokemonName Idx="1" ]
+Trainner_AvatarFrame_Desc_26966_001	Included with Dryad Style: [Name:PokemonName Idx="1" ]
+System_Rule_Tips_27765_001	This Unite license is currently banned.
+System_Tab_Name_27699_001	All-Star Draft Pick
+System_Banner_Name_27700_001	Banned Pokémon
+System_Rule_Tips_27701_001	The host has manually changed the list of banned Pokémon. Make sure to check it out!
+System_Rule_Tips_27702_001	Unable to repeatedly save changes to the list of banned Pokémon within a short period of time.\nPlease try again in {0} [Grm:Qty S="second" P="seconds" ].
+System_Rule_Tips_27703_001	There are Trainers with an insufficient number of available Unite licenses. Unable to start the Unite Battle.
+System_Rule_Name_27704_001	Check
+System_Rule_Name_27705_001	Can Be Checked
+NPCDialog_Text_9187_003	Goooal!\nYou’re amazing, <color=#ff7c00>Trainer</color>! You have talent! \nWell then, let’s head to the <color=#ff7c00>full-fledged goal-scoring practice</color>!
+Tutorial_NPCDialog_10001_1_003	Well then, Trainer, let’s go ahead and have a little practice with the research institute’s [Name:PokemonName Idx="1" ].
+Tutorial_NPCDialog_10000_6_003	Leave it to me, Professor Phorus!\nNice to meet you, Trainer. If an explanation of Unite Battles is what you need, then I’m your man!
+Pkm_Skill_Desc_26507_002	When a basic attack or move deals damage to opposing Pokémon, it leaves them burned and increases their burn counter.\nBurn counters can stack up to {0} times.

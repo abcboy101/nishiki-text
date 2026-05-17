@@ -54,7 +54,7 @@ Pkm_Skill_Desc_12375_001	Temporalmente y de forma gradual, recupera sus PS y res
 Pkm_Skill_Desc_12376_001	Tras la mejora, el área de efecto y la duración son mayores.
 Pkm_Skill_Desc_12377_001	Lanza un beso drenante a los rivales cercanos, lo que les inflige daño y les hace exhalar un icono de corazón. Estos corazones vuelan desde los rivales hacia los aliados cercanos a ellos que menos PS tengan y restablecen algunos de sus PS. Si no hay ningún aliado cerca, los corazones restablecen sus propios PS.
 Pkm_Skill_Desc_12378_001	Tras la mejora, el área de efecto y la cantidad de PS restablecidos son mayores.
-Pkm_Skill_Desc_12379_001	Emite un cautivador grito que inflige daño a los rivales cercanos y reduce temporalmente su velocidad de desplazamiento.
+Pkm_Skill_Desc_12379_001	Emite un grito fascinante que inflige daño a los rivales cercanos y reduce temporalmente su velocidad de desplazamiento.
 Pkm_Skill_Desc_12380_001	Crea una zona de alta gravedad a su alrededor que permanece activa durante cierto período de tiempo. En ella, sus ataques básicos cambian e infligen daño adicional. Además, la velocidad de desplazamiento de los rivales disminuye gradualmente mientras estén dentro de la zona de alta gravedad y los efectos de desplazamiento de sus movimientos no tienen lugar. Si un rival entra en la zona de alta gravedad mediante un movimiento, queda temporalmente incapacitado y dicho movimiento se cancela.
 Pkm_Skill_Desc_12381_001	Tras la mejora, el área y la duración de los efectos son mayores.
 Pkm_Skill_Desc_12382_001	Agita el dedo mientras se desplaza hasta la ubicación seleccionada, lo que atrae la atención de los rivales con los que entra en contacto y de aquellos que estén cerca de la ubicación seleccionada. Los rivales afectados se ven forzados temporalmente a acercarse al usuario y a emplear contra él ataques básicos. Además, el usuario recibe un escudo al usar el movimiento.
@@ -88,7 +88,7 @@ Pkm_Skill_Desc_12451_001	Se abalanza sobre un Pokémon del equipo rival y le pro
 Pkm_Skill_Desc_12452_001	Danza Espada: Ataque[Grm:nbsp ]↑
 Pkm_Skill_Desc_12453_001	Experto: El siguiente ataque básico es doble
 Pkm_Skill_Overview_12457_001	Al llegar al <color=red>Nv.[Grm:nbsp ]{0}</color>, podrás elegir {2} movimiento[Grm:Qty P="s" Idx="2" ] de entre estos {1}.
-Pkm_Skill_Overview_12458_001	{0} movimiento[Grm:Qty P="s" ] tiene[Grm:Qty P="n" ] varias opciones y podrás elegir {2} movimiento[Grm:Qty P="s" Idx="2" ] de entre estos {1}.
+Pkm_Skill_Overview_12458_001	El movimiento {0} tiene varias opciones y podrás elegir {2} movimiento[Grm:Qty P="s" Idx="2" ] de entre estos {1}.
 Pkm_Skill_Overview_12459_001	Tras desbloquear el botón de reinicio de movimientos, estos se pueden volver a aprender.
 Pkm_Skill_Overview_12460_001	El Pokémon puede evolucionar o no en función de los movimientos escogidos.
 Pkm_Skill_Overview_12461_001	El movimiento Unite que aprenda el Pokémon dependerá de si ha evolucionado o no.

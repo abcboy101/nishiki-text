@@ -16,7 +16,7 @@ OpsEvents_TaskDesc_Template_8486_Common_002	Erziele {0} Treffer im Modus „[Nam
 OpsEvents_TaskDesc_Template_8455_Common_002	Beteilige dich {0}-mal an einem K.O. im Modus „[Name:ModeName Idx="1" ]“.
 OpsEvents_Task_Desc_19247_Common_001	Verursache Schaden in Höhe von {0} im Modus „[Name:ModeName Idx="1" ]“.
 OpsEvents_Task_Desc_19248_Common_001	Regeneriere {0} KP im Modus „[Name:ModeName Idx="1" ]“.
-OpsEvents_Task_Desc_19249_Common_001	Erreiche {1}-mal ein {0}er-K.O. gegen gegnerische Pokémon im Modus „[Name:ModeName Idx="1" ]“.
+OpsEvents_Task_Desc_19249_Common_001	Erreiche {1}-mal ein {0}er-K.O. gegen Pokémon des gegnerischen Teams im Modus „[Name:ModeName Idx="1" ]“.
 OpsEvents_TaskDesc_Template_7709_Common_002	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] mit einem Vorsprung von mindestens {1} [Grm:Qty S="Punkt" P="Punkten" Idx="1" ] im Modus „[Name:ModeName Idx="1" ]“.
 OpsEvents_Task_Desc_19251_Common_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] mit [Name:PokemonName Idx="2" ] im Modus „[Name:ModeName Idx="1" ]“.
 OpsEvents_Task_Desc_19252_Common_001	Beteilige dich mit [Name:PokemonName Idx="2" ] {0}-mal an einem K.O. im Modus „[Name:ModeName Idx="1" ]“.

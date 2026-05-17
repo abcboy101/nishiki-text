@@ -1,0 +1,100 @@
+Pkm_SkillDes_10_Squirtle_002	Le lanceur charge vers l'avant sur une vague. Les Pokémon adverses touchés sont repoussés et ne peuvent plus agir. Pendant l'utilisation, le lanceur est insensible aux contrôles de foule et obtient un bouclier. Après l'utilisation, il peut sauter dans la direction indiquée.
+Pkm_SkillDes_11_Squirtle_002	Amélioration[Grm:nbsp ]: renforce l'effet de bouclier octroyé par cette capacité.
+System_Mode_Title_27023_001	Jouer au mode solo
+OpsEvents_Event_Title_27024_001	Offre spéciale de Gemmes Æos (exclusivité du premier achat)
+System_Mode_Tips_27039_001	Impossible de terminer la mission, car vous avez perdu la partie.
+Trainer_Suit_Name_27045_001	Casquette spéciale (PUACL 2026)
+Trainer_Suit_Name_27046_001	T-shirt spécial (PUACL 2026)
+Trainer_Item_Name_27047_001	Lentilles de couleur (cœur violet)
+Trainer_Item_Name_27048_001	Lentilles de couleur (pointillé laiton)
+Trainer_Item_Name_27049_001	Lentilles de couleur (champ vert)
+System_Notify_Tips_27050_001	Le téléchargement a échoué. Veuillez vérifier votre connexion, relancer l'application et réessayer.
+System_Notify_Tips_27051_001	Espace insuffisant sur votre appareil. Veuillez libérer de l'espace et relancer l'application.
+System_Notify_Tips_27052_001	La mise à jour a échoué. Relancez l'application et réessayez.
+System_Mode_Tips_27054_001	Le mode difficile a été débloqué.
+Tutorial_Task_Desc_27055_001	Ramasser un total de {0} Baie[Grm:Qty P="s" ] Pitaye
+Tutorial_Task_Desc_27056_001	Mettre le boss nº[Grm:nbsp ]{0} K.O
+Tutorial_Task_Desc_27056_002	Mettre le premier boss K.O.
+Tutorial_Task_Desc_27056_003	Mettre le deuxième boss K.O.
+Tutorial_Task_Desc_27056_004	Mettre le troisième boss K.O.
+Tutorial_Task_Desc_27057_001	Échanger avec un Pokémon sauvage {0} fois
+Tutorial_Task_Desc_27059_001	Obtenir {0} point[Grm:Qty P="s" ] en rechargeant Chrysapile
+Tutorial_Task_Desc_26982_001	Remporter des parties avec un Pokémon [Name:PokemonType Idx="1" ] ou [Name:PokemonType Idx="2" ]
+Tutorial_Task_Desc_26934_001	Remporter des parties avec un Pokémon [Name:PokemonType Idx="1" ]
+Tutorial_Task_Desc_26983_Common_001	Remporter des parties avec [Name:PokemonName Idx="1" ]
+Tutorial_Task_Desc_27060_001	Mettre {0} colosse[Grm:Qty P="s" ] légendaire[Grm:Qty P="s" ] K.O.
+OpsEvents_Item_Name_27110_001	Notifications de combat ([Name:PokemonName Idx="1" ] néo-gardien)
+System_Mode_Tips_27070_001	Vous ne pouvez pas rejoindre plusieurs salons en même temps. Voulez-vous quitter le salon actuel[Grm:nbsp ]?
+System_Mode_Name_27138_001	S'utilise dans la boutique du transmetteur Æos pour obtenir des effets de boost du transmetteur Æos.
+System_Mode_Desc_26544_001	Nouveau
+System_Title_Name_26925_001	Dresseur_%s
+System_Mode_Tips_26699_001	Le mode difficile sera disponible lorsque vous terminerez le niveau {0}-{1} du mode facile.
+Error_Code_Tips_27164_001	Il n'y a pas d'objets. Veuillez réessayer ultérieurement.
+Error_Code_Tips_27165_001	Vous avez dépassé la limite d'échanges possibles pour cet objet.
+Error_Code_Tips_27166_001	Veuillez d'abord obtenir l'effet du boost du transmetteur Æos du niveau inférieur.
+Error_Code_Tips_27168_001	Se débloquera lorsque le niveau 1-4 sera terminé en mode facile.
+System_Mode_Tips_27169_001	Vous devez terminer au moins une mission pour pouvoir obtenir des récompenses.
+Map_Rule_Desc_27171_001	Vous pouvez obtenir des points d'évènement en participant à [Name:MapName Idx="1" ].\nVous pouvez échanger des points d'évènement contre des récompenses et des boosts du transmetteur Æos.\nLes boosts obtenus sont appliqués dès que le combat commence. Vous pouvez également les vérifier pendant le combat.
+Pkm_Skill_Desc_27173_001	La Défense et la Défense Spéciale sont augmentées.
+Pkm_Skill_Desc_27174_001	La vitesse d'attaque de base est augmentée.
+Pkm_Skill_Desc_27175_001	Votre Pokémon régénère des PV en continu.
+Error_Code_Tips_27191_001	Terminer le niveau {0}-{1} en mode facile pour débloquer {2}
+Battle_TD_Item_Help_Desc_15508_002	Vous pouvez consulter les détails des effets de boost du transmetteur Æos.\nVous pouvez obtenir des effets de boost du transmetteur Æos en utilisant des points dans la boutique du transmetteur Æos.\nSi vous obtenez plusieurs effets de boost du même type, seul l'effet de boost avec le niveau le plus élevé sera appliqué.\nLes effets de boost du transmetteur Æos seront appliqués à votre Pokémon et aux Pokémon alliés en même temps.\nLes effets de boost ne seront activés qu'en mode solo.
+Battle_Mode_Content_26825_001	En participant au mode solo, vous pouvez obtenir des points du transmetteur Æos, qui en retour peuvent être échangés contre des effets de boost du transmetteur Æos dans la boutique du transmetteur Æos.\nSi vous obtenez plusieurs effets de boost du même type, seul l'effet de boost avec le niveau le plus élevé sera appliqué.\nLes effets de boost du transmetteur Æos ne seront activés qu'en mode solo.
+Battle_Mode_Desc_26805_001	Un nouveau mode est disponible[Grm:nbsp ]: le mode solo[Grm:nbsp ]!\nChaque niveau a des missions spécifiques avec des récompenses à débloquer à la clé.\nAprès avoir terminé un niveau, le niveau suivant est débloqué.\n\nEn participant au mode solo, vous pouvez obtenir des points du transmetteur Æos, qui en retour peuvent être échangés contre des effets de boost du transmetteur Æos dans la boutique du transmetteur Æos.\nSi vous obtenez plusieurs effets de boost du même type, seul l'effet de boost avec le niveau le plus élevé sera appliqué.\nLes effets de boost du transmetteur Æos ne seront activés qu'en mode solo.\n\nLe mode difficile sera débloqué une fois un certain nombre de niveaux du mode facile terminés.
+OpsEvents_Event_Title_27317_001	Évènement des spectateurs de la PUACL 2026
+OpsEvents_Event_Title_27318_001	Vous pouvez regarder la finale de la PUACL 2026 pour obtenir des récompenses spéciales[Grm:nbsp ]!
+OpsEvents_Event_Title_27319_001	Jour 1[Grm:nbsp ]: de 00:30 UTC à 12:30 UTC le 28/03/2026
+OpsEvents_Event_Title_27320_001	Jour 2[Grm:nbsp ]: de 00:30 UTC à 12:30 UTC le 29/03/2026
+OpsEvents_Event_Title_27321_001	Regardez la finale de la PUACL 2026[Grm:nbsp ]!
+OpsEvents_Event_Title_27322_001	Vous pouvez regarder les combats de la finale de la PUACL 2026 pour obtenir des récompenses spéciales[Grm:nbsp ]!
+System_Mode_Desc_27323_001	Renforcez votre équipe[Grm:nbsp ]!
+System_Mode_Desc_27324_001	Vous pouvez obtenir des effets de boost du transmetteur Æos pour améliorer la puissance de combat de votre équipe.
+System_Mode_Desc_27326_001	Vous pouvez augmenter votre puissance de combat en donnant des objets tenus à votre Pokémon et en les améliorant.
+System_Notify_Tips_27397_001	Entrez votre nom.
+System_Notify_Tips_27398_001	Utilisez cet objet pour changer votre nom[Grm:nbsp ]!
+Pkm_Skill_Desc_26508_001	L'attaque de base est renforcée toutes les {0} attaques, ce qui inflige plus de dégâts quand elle touche un adversaire.\nQuand une attaque renforcée touche des Pokémon adverses, le lanceur peut instantanément utiliser une autre capacité, et la jauge Unité se charge légèrement.
+Pkm_Skill_Desc_26512_001	Le lanceur envoie une boule de feu dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses.\nPlus les Pokémon adverses touchés ont accumulé de charges de brûlure, plus cette capacité leur inflige de dégâts.\nQuand cette capacité touche un Pokémon adverse, la charge de brûlure de celui-ci est réinitialisée.
+Pkm_Skill_Desc_26515_001	Le lanceur déploie ses ailes et attaque avec une charge renforcée dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses.\nQuand cette capacité touche des Pokémon adverses, pendant une courte durée, la Défense et Défense Spéciale du lanceur sont augmentées en fonction du nombre de Pokémon adverses touchés par la capacité.
+Pkm_Skill_Desc_26516_001	Amélioration[Grm:nbsp ]: octroie un bouclier au lanceur quand cette capacité touche des Pokémon de l'équipe adverse.
+Pkm_Skill_Desc_26519_001	Le lanceur provoque une vague de chaleur dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses, et les PV du lanceur sont restaurés progressivement pendant une courte durée.\nPlus les Pokémon adverses touchés ont accumulé de charges de brûlure, plus cette capacité leur inflige de dégâts.\nQuand cette capacité touche un Pokémon adverse, la charge de brûlure de celui-ci est réinitialisée.
+Pkm_Skill_Desc_26520_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de la capacité quand elle inflige des dégâts à des Pokémon de l'équipe adverse.
+Pkm_Skill_Desc_26523_001	Le lanceur s'élance dans les airs et relâche une boule de feu incandescente dans la zone indiquée, ce qui inflige des dégâts aux Pokémon adverses et leur applique la quantité de charges de brûlure maximale.\nAprès l'utilisation de cette capacité, la zone autour des objectifs adverses où il est possible de marquer un panier deviendra visible pour le lanceur.
+Tutorial_Task_Desc_3_002	Mettre K.O. un Pokémon adverse
+Pkm_Skill_Desc_26461_001	Le lanceur déclenche une puissante et violente tempête de neige autour de lui-même, ce qui inflige des dégâts aux Pokémon adverses.\nSi cette capacité touche un des objectifs de votre équipe, l'objectif se gèlera et les Pokémon de l'équipe adverse ne pourront pas marquer de panier dans celui-ci.\nLa glace couvrant l'objectif disparaîtra après avoir subi une certaine quantité de dégâts infligés par les Pokémon de l'équipe adverse.
+System_Achievements_Desc_27430_001	Toucher des Pokémon de l'équipe adverse dont la charge de brûlure est au maximum avec Canicule ou Canicule[Grm:nbsp ]+ (Total[Grm:nbsp ]: {0} fois)
+System_Achievements_Title_27431_001	Canicule (Débutant)
+System_Achievements_Title_27432_001	Canicule (Intermédiaire)
+System_Achievements_Title_27433_001	Canicule (Avancé)
+OpsEvents_Event_Title_27434_001	Important[Grm:nbsp ]: ajustements de l'apprentissage des capacités de Pokémon
+Tutorial_Task_Desc_2_002	Marquer 1 panier
+Trainer_Item_Name_26785_001	Couleur de cheveux (argenté)
+Battle_TD_Open_Notice_15481_002	«[Grm:nbsp ]Défense drastique des 30[Grm:nbsp ]ans de Pokémon[Grm:nbsp ]», un nouveau mode de combat JcE, est disponible[Grm:nbsp ]! Protégez [Name:PokemonName Idx="1" ] des attaques de Pokémon sauvages[Grm:nbsp ]!
+OpsEvents_Event_Title_27508_001	Regarder
+Trainner_Suit_Decs_20796_002	Tenue [Name:PokemonName Idx="1" ] 2[Grm:nbsp ]: accessoire (dos)
+Pkm_Skill_Desc_26533_001	Amélioration[Grm:nbsp ]: augmente les dégâts infligés et le taux auquel la charge de gel est appliquée aux Pokémon adverses.
+Battle_Electrode_Announcement_Desc_009	Vitesse de déplacement augmentée et délai de récupération des capacités réduit.
+System_Notify_Tips_27560_001	Essayons maintenant le mode solo[Grm:nbsp ]!
+System_Notify_Tips_27561_001	Dans ce mode, tous tes coéquipiers et tes adversaires sont contrôlés par l'ordinateur. Profites-en pour expérimenter avec différents Pokémon et styles de combat tout en essayant de terminer le niveau[Grm:nbsp ]!\nEn le terminant, tu pourras obtenir des points de permis et des permis temporaires de Pokémon qui apparaissent dans le niveau[Grm:nbsp ]!
+System_Notify_Tips_27562_001	Tu peux consulter ici les détails de tes adversaires et coéquipiers de ce niveau. Sélectionne un Pokémon pour te lancer[Grm:nbsp ]!
+System_Notify_Tips_27563_001	Les permis Unité peuvent être obtenus dans les parcours de permis.\nVous pouvez obtenir des points de licence dans le mode solo, les Pass de combat et bien plus, pour débloquer un permis Unité à chaque étape du parcours de permis.\nAprès l'obtention d'un permis, les permis Unité n'ayant pas été sélectionnés à cette étape et qui se débloquent en échange du même nombre de points de permis apparaîtront dans des étapes ultérieures nécessitant le même nombre de points de permis.
+System_Notify_Tips_27564_001	Quand tu termines des niveaux en mode solo, tu peux obtenir des points du transmetteur Æos et les utiliser pour renforcer la puissance de combat de ton équipe.\nTu viens d'en recevoir pour cette partie, alors échange-les contre des effets de boost[Grm:nbsp ]!
+OpsEvents_Event_Title_27690_001	Tour du monde Volley-ball avec Électrode
+OpsEvents_Event_Title_27691_001	Tour du monde confirmé[Grm:nbsp ]!
+OpsEvents_Event_Title_27692_001	Pour plus d'informations et pour participer au tournoi, veuillez consulter le site internet officiel[Grm:nbsp ]!
+OpsEvents_Event_Title_27693_001	Entraînement spécial de Volley-ball avec Électrode
+OpsEvents_Event_Title_27694_001	Entraînement spécial de Volley-ball avec Électrode
+OpsEvents_Event_Title_27695_001	Défi 101 victoires de Volley-ball avec Électrode
+OpsEvents_Event_Title_27696_001	Défi 101 victoires de Volley-ball avec Électrode
+OpsSystem_Notify_Desc_27706_001	Le mode solo est disponible[Grm:nbsp ]!
+OpsSystem_Notify_Desc_27707_001	Groudon apparaît dans les parties classées[Grm:nbsp ]!
+OpsEvents_Banner_Title_27709_001	Points de permis augmentés pour\ncélébrer la Journée Pokémon[Grm:nbsp ]!
+Tutorial_Dialog_Text_60004_002	Lancez une partie classée.
+System_Mode_Title_27837_001	Ne s'applique pas à cette région.
+System_Mode_Title_27838_001	Ne s'applique pas à cette région.
+System_Help_Desc_27839_001	Ne s'applique pas à cette région.
+System_Help_Desc_27842_001	Ne s'applique pas à cette région.
+System_Mail_Title_27843_001	Ne s'applique pas à cette région.
+System_Mail_Title_27844_001	Ne s'applique pas à cette région.
+System_Mail_Desc_27845_001	Ne s'applique pas à cette région.
+System_Mail_Desc_27846_001	Ne s'applique pas à cette région.

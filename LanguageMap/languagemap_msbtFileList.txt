@@ -6,6 +6,7 @@ B01_Newbie_Base.msbt
 B12_H0.msbt
 B19_0731.msbt
 B05_Battle_General.msbt
+B22_H3.msbt
 B15_H0.msbt
 B20_Battle.msbt
 B10_WCS.msbt
@@ -64,7 +65,7 @@ B07_ActivityBase.msbt
 B04_BattleSignalCommunicate.msbt
 B01_NPCDialog.msbt
 B06_System_Badge.msbt
-B01_System_ReportText.msbt
+B22_OpsEvent.msbt
 B19_H0.msbt
 ProgramCodeOnly.msbt
 B05_H3.msbt
@@ -90,6 +91,7 @@ Preload.msbt
 B13_Battle_General.msbt
 B01_H1.msbt
 02_ThaiDictionary.msbt
+B22_H0.msbt
 B01_Battle_Common.msbt
 B01_H0.msbt
 B02_PokemonSkill.msbt
@@ -101,6 +103,7 @@ B01_Pokemon_Talent.msbt
 B07_System_Game_Mode.msbt
 B08_System_General.msbt
 B02_System_Help.msbt
+B01_System_ReportText.msbt
 B17_ActivityBase.msbt
 B01_Passive_Skill.msbt
 B01_System_Settings.msbt
@@ -234,6 +237,7 @@ B01_NS_Only.msbt
 B16_H1.msbt
 B17_System_General.msbt
 B05_Tutorial.msbt
+B22_System.msbt
 B04_System_General.msbt
 MSTag_PokemonName.msbt
 B19_ActivityBase.msbt
@@ -277,3 +281,4 @@ B04_PokemonSkill.msbt
 B16_H0.msbt
 B10_H5_TD.msbt
 NISHIKI_ingame_broadcast_20210205_Voice_script.msbt
+B22_H2.msbt

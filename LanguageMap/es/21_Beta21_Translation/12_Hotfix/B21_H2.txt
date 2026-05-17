@@ -117,27 +117,27 @@ Trainer_Suit_Name_26341_001	Conjunto Vanguardista [Name:PokemonName Idx="1" ]: c
 Trainer_Suit_Name_26355_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo)
 Trainer_Suit_Name_26356_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo): cabeza
 Trainer_Suit_Name_26357_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo): cuerpo entero
-Trainer_Suit_Name_26358_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo): mochila
+Trainer_Suit_Name_26358_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo): espalda
 Trainer_Suit_Name_26359_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo): calcetines
 Trainer_Suit_Name_26360_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo): accesorio
 Trainer_Suit_Name_26361_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Amarillo): calzado
 Trainer_Suit_Name_26362_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul)
 Trainer_Suit_Name_26363_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): cabeza
-Trainer_Suit_Name_26364_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): mochila
+Trainer_Suit_Name_26364_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): espalda
 Trainer_Suit_Name_26365_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): calcetines
 Trainer_Suit_Name_26366_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): accesorio
 Trainer_Suit_Name_26367_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): calzado
 Trainer_Suit_Name_26368_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa)
 Trainer_Suit_Name_26369_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa): cabeza
 Trainer_Suit_Name_26370_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa): cuerpo entero
-Trainer_Suit_Name_26371_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa): mochila
+Trainer_Suit_Name_26371_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa): espalda
 Trainer_Suit_Name_26372_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa): calcetines
 Trainer_Suit_Name_26373_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa): accesorio
 Trainer_Suit_Name_26374_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Rosa): calzado
 Trainer_Suit_Name_26375_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco)
 Trainer_Suit_Name_26376_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco): cabeza
 Trainer_Suit_Name_26377_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco): cuerpo entero
-Trainer_Suit_Name_26378_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco): mochila
+Trainer_Suit_Name_26378_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco): espalda
 Trainer_Suit_Name_26379_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco): calcetines
 Trainer_Suit_Name_26380_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco): accesorio
 Trainer_Suit_Name_26381_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Blanco): calzado
@@ -150,7 +150,7 @@ OpsEvents_Task_Desc_26695_001	Completa {0} combate[Grm:Qty P="s" ] de Combate es
 OpsEvents_Event_Title_26696_001	Evento conmemorativo de la inauguración del PokéPark[Grm:nbsp ]KANTO
 Trainer_Suit_Name_26705_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): cuerpo entero
 System_Title_Title_26706_001	Seleccionar objetivo
-System_Title_Title_26707_001	Ya seleccionado
+System_Title_Title_26707_001	Objetivo seleccionado
 Trainer_Photo_Name_26725_001	Sello Conjunto Leyenda [Name:PokemonName Idx="1" ]
 Trainer_Photo_Name_26726_001	Borde Conjunto Leyenda [Name:PokemonName Idx="1" ]
 Trainer_Photo_Name_26728_001	Fondo Conjunto Leyenda [Name:PokemonName Idx="1" ]
@@ -167,5 +167,5 @@ System_Event_Title_25307_002	Los puntos de licencia de Pokémon que sobren se co
 System_Event_Title_25308_002	Has superado en {0} el máximo de puntos de licencia de este Pokémon. Un total de {1} punto[Grm:Qty P="s" Idx="1" ] se convertirá[Grm:Qty P="n" Idx="1" ] en puntos de licencia universales.
 HeldItem_Desc_ExpShare_003	Si se tiene la experiencia más baja del equipo, proporciona {1@SkillEffect1Para2} puntos de experiencia extra por segundo.
 HeldItem_Desc_ExpShare_Simple_002	Aumenta los puntos de experiencia obtenidos por segundo cuando se tiene la cantidad de experiencia más baja del equipo.
-Pkm_Skill_Desc_25021_002	Alza las hojas del puerro mientras se mantiene pulsado el botón del movimiento, lo que para y anula cualquier ataque temporalmente y reduce el daño recibido durante un breve período de tiempo. Al soltar el botón, se lanza en la dirección seleccionada e inflige daño. Si anula un ataque, la segunda fase del movimiento se potencia, lo que inflige daño adicional, aplica un efecto de reducción de la velocidad de desplazamiento y erige un escudo. Además, si consigue parar un ataque, el tiempo de recarga de la segunda fase del movimiento es menor.
+Pkm_Skill_Desc_25021_002	Alza las hojas del puerro mientras se mantiene pulsado el botón del movimiento, lo que para y anula cualquier ataque y reduce el daño recibido. Al soltar el botón, se lanza en la dirección seleccionada e inflige daño. Si anula un ataque, la segunda fase del movimiento se potencia, lo que inflige daño adicional, aplica un efecto de reducción de la velocidad de desplazamiento y erige un escudo. Además, si consigue parar un ataque, el tiempo de recarga de la segunda fase del movimiento es menor.
 Pkm_UniteLicense_Name_27161_001	Farfetch'd de Galar

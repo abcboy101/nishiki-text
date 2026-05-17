@@ -1,0 +1,91 @@
+System_Mode_Content_26199_001	#{0} Hinderer
+System_Mode_Content_26200_001	#{0} Marathoner
+System_Mode_Content_26201_001	#{0} Unite Move Damage Dealer
+System_Mode_Content_26202_001	#{0} Battle Item User
+System_Mode_Content_26203_001	#{0} Basic Attack User
+System_Mode_Content_26204_001	#{0} Move User
+System_Mode_Content_26205_001	#{0} Shield User
+System_Mode_Content_26206_001	#{0} Confuser
+System_Mode_Content_26245_001	#{0} in Exp. Points
+System_Mode_Content_26244_001	#{0} Opponent Spotter
+System_Mode_Content_26247_001	#{0} Aeos Energy Collector
+System_Mode_Content_26248_001	#{0} Tall Grass Prowler
+System_Mode_Content_26249_001	#{0} Goal Zone Guarder
+System_Mode_Content_26250_001	#{0} Aeos Energy Stealer
+System_Mode_Content_26251_001	#{0} Team Player
+System_Mode_Content_26252_001	#{0} Legendary Giant Defeater
+System_Mode_Content_26253_001	#{0} Brawler
+System_Achievements_Desc_26296_001	Use a Unite Move to make an opposing goal zone defenseless ({0} [Grm:Qty S="time" P="times" ] total)
+System_Achievements_Desc_26299_001	Use a Unite Move to defend an ally goal zone ({0} [Grm:Qty S="time" P="times" ] total)
+System_Achievements_Desc_26305_001	Use a Unite Move to reduce damage from opponents {0} [Grm:Qty S="time" P="times" ] ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievements_Desc_26388_001	Enter rage mode {0} [Grm:Qty S="time" P="times" ]
+System_Mode_Title_26541_001	Solo Mode
+System_Mode_Title_26542_001	Easy
+System_Mode_Title_26543_001	Hard
+System_Mode_Name_26545_001	{0}-{1}
+System_Mode_Name_26549_001	Missions
+System_Mode_Name_26550_001	Easy
+System_Mode_Name_26551_001	Hard
+System_Mode_Name_26552_001	Aeos Shooter
+System_Mode_Tips_26556_001	This stage has not been unlocked.
+System_Mode_Name_26560_001	Sp. Def Boost Lv. {0}
+System_Mode_Name_26561_001	Defense Boost Lv. {0}
+System_Mode_Name_26562_001	Damage Boost Lv. {0}
+System_Mode_Desc_26568_001	Slightly increases your Pokémon’s Defense.
+System_Mode_Desc_26569_001	Increases your Pokémon’s Defense.
+System_Mode_Desc_26570_001	Moderately increases your Pokémon’s Defense.
+System_Mode_Desc_26571_001	Greatly increases your Pokémon’s Defense.
+System_Mode_Desc_26582_001	This Week’s Challenges 
+System_Mode_Desc_26583_001	Completion Requirements: 
+System_Mode_Desc_26584_001	Completion Rewards: 
+System_Mode_Tips_26585_001	You have already obtained the maximum amount of weekly challenge rewards. Would you like to continue playing?
+System_Mode_Tips_26586_001	Recommended combat power: 
+System_Mode_Tips_26629_001	Current combat power: 
+System_Mode_Tips_26630_001	Eligible Pokémon: 
+System_Mode_Tips_26631_001	ALL
+System_Mode_Tips_26632_001	You cannot claim completion rewards because inappropriate conduct was detected during the battle.
+System_Mode_Desc_26661_001	Attack increases by {0}%.
+System_Mode_Desc_26662_001	Sp. Atk increases by {0}%.
+System_Mode_Desc_26663_001	Defense increases by {0}%.
+System_Mode_Desc_26664_001	Sp. Def increases by {0}%.
+System_Mode_Desc_26665_001	Damage increases by {0}%.
+System_Mode_Desc_26666_001	Max HP increases by {0}%.
+System_Mode_Desc_26667_001	Basic attack speed increases by {0}%.
+System_Mode_Desc_26668_001	Cooldowns reduce by {0}%.
+System_Mode_Desc_26669_001	Movement speed increases by {0}%.
+System_Mode_Desc_26670_001	Critical-hit rate increases by {0}%.
+System_Mode_Desc_26671_001	Recovery effects increase by {0}%.
+System_Mode_Title_26698_001	Select Battle Mode
+System_Mode_Tips_26700_001	Please select a stage.
+System_Mode_Desc_26702_001	Ally Team: 
+System_Button_Name_26703_001	Return to Stage Selection
+System_Achievements_Desc_8077_003	Pick up a total of {0} [Grm:Qty S="Berry" P="Berries" ] off the ground
+System_Mode_Name_26578_001	Aeos Shooter Points
+System_Mode_Name_26553_001	Aeos Shooter Shop
+System_Mode_Tips_26580_001	Insufficient points.
+System_Mode_Name_26581_001	Can be obtained at the Aeos Shooter Shop
+Battle_Mode_Content_26905_001	This is a tutorial stage. Start the battle?
+Tutorial_Task_Desc_26932_001	Win a battle as either {0} or {1} Pokémon
+Tutorial_Task_Desc_26933_001	Win battles as {0} different Pokémon
+Tutorial_Task_Desc_26934_001	Win {0} [Grm:Qty S="battle" P="battles" ]
+Tutorial_Task_Desc_26939_001	Achieve a {0}-KO streak on Pokémon from the opposing team
+Tutorial_Task_Desc_26941_001	Receive a total of {0}+ damage
+Tutorial_Task_Desc_26942_001	Recover a total of {0}+ HP
+Tutorial_Task_Desc_26943_001	Score {0} [Grm:Qty S="goal" P="goals" ] in a single battle
+Tutorial_Task_Desc_26944_001	Pick up a total of {0} [Grm:Qty S="Berry" P="Berries" ]
+Tutorial_Task_Desc_26945_001	Volley Electrode back {0} [Grm:Qty S="time" P="times" ] in a single battle
+Tutorial_Task_Desc_26947_001	Pick up [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="time" P="times" ] in a single battle
+Tutorial_Task_Desc_26948_001	Win a battle
+Trainer_Suit_Name_26952_001	Unite Ranked Set (Season 35)
+Trainer_Suit_Name_26953_001	Unite Ranked Set (Season 35): Headwear
+Trainer_Suit_Name_26954_001	Unite Ranked Set (Season 35): Top and Bottom
+Trainer_Suit_Name_26955_001	Unite Ranked Set (Season 35): Gloves
+Trainer_Suit_Name_26956_001	Unite Ranked Set (Season 35): Shoes
+Trainer_Item_Name_26957_001	Frame (Season 35)
+Trainer_Item_Name_26958_001	Background (Season 35)
+Trainer_Item_Name_26959_001	Sticker (Season 35)
+System_Mode_Name_26975_001	Easy {0}-{1}
+System_Mode_Name_26976_001	Hard {0}-{1}
+Tutorial_Task_Desc_26940_001	Deal a total of {0}+ damage to opposing Pokémon
+Tutorial_Task_Desc_26981_001	Level up your Pokémon to Lv. {0} during a battle
+Tutorial_Task_Desc_26984_001	Use {1} during a battle ({0} [Grm:Qty S="time" P="times" ] total)

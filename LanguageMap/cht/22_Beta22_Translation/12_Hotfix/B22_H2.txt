@@ -1,0 +1,201 @@
+Pkm_Skill_Name_26442_001	激流
+Pkm_Skill_Desc_26475_001	HP在一半以下時，招式的等待時間縮短。
+Pkm_Skill_Name_26476_001	普通攻擊
+Pkm_Skill_Desc_26477_001	用爪子抓擊對方寶可夢。
+Pkm_Skill_Name_26451_001	咬住
+Pkm_Skill_Desc_26480_001	下一次普通攻擊會變為強化普通攻擊，咬住對方寶可夢，造成傷害並賦予減速效果。
+Pkm_Skill_Name_26459_001	抓
+Pkm_Skill_Desc_26481_001	朝指定方向快速衝刺並用爪子攻擊，對對方寶可夢造成傷害並使其無法動彈。
+Pkm_Skill_Name_26471_001	咬碎
+Pkm_BattlePass_Desc_26482_001	使用招式時會準備具有額外效果的牙齒。\n再次使用時會從3種效果中選擇1種，並在下一次普通攻擊額外賦予選擇的效果，且之後攻擊速度會在短時間內提高。\n貪欲之牙：普通攻擊命中時會回復HP。\n破壞之牙：降低普通攻擊命中的對方寶可夢的防禦。\n緊咬之牙：賦予普通攻擊命中的對方寶可夢減速效果。
+Pkm_Skill_Name_26537_001	咬碎+
+Pkm_Skill_Desc_26485_001	強化內容：這個招式造成的傷害會增加。
+Pkm_Skill_Name_26473_001	攀瀑
+Pkm_Skill_Desc_26483_001	朝指定方向猛衝，對命中的對方寶可夢造成傷害，並獲得護盾效果。\n若命中對方寶可夢時猛衝的距離在一定距離以下，會使對方寶可夢無法動彈；若在一定距離以上，則會擊飛對方寶可夢。
+Pkm_Skill_Name_26538_001	攀瀑+
+Pkm_Skill_Desc_26486_001	強化內容：能不受猛衝的距離影響擊飛對方寶可夢。
+Pkm_Skill_Name_26474_001	集結招式：大顎碎咬
+Pkm_Skill_Desc_26484_001	大動作威嚇，在一段時間內招式的等待時間會縮短。\n再次使用集結招式時，會撲向指定的對方隊伍的寶可夢，用力咬住並造成傷害。\n根據對方隊伍的寶可夢被賦予的「咬碎」追加效果的數量，此傷害會隨之增加。
+Pkm_Skill_Name_26487_001	猛火
+Pkm_Skill_Desc_26488_001	對對方寶可夢造成傷害時，怒氣會上升。\n當怒氣達到上限時，情緒會激昂，且招式的等待時間會縮短。\n情緒激昂時，特攻會提高，且招式會強化。\n怒氣一旦平息，在一段時間內怒氣不會再上升。
+Pkm_Skill_Desc_26489_001	第3次普通攻擊為強化普通攻擊，會噴出火焰對範圍內的對方寶可夢造成傷害。
+Pkm_Skill_Name_26490_001	火花
+Pkm_Skill_Desc_26491_001	向周圍最多{0}隻對方寶可夢發射小型火焰進行攻擊。\n情緒激昂時，攻擊對象會變為最多{1}隻，並使命中的對方寶可夢陷入灼傷狀態。
+Pkm_Skill_Name_26492_001	撞擊
+Pkm_Skill_Desc_26493_001	用整個身體朝對手撞擊，造成傷害並賦予減速效果，且自身獲得護盾效果。\n使用招式後，下一次普通攻擊會變為強化普通攻擊。\n情緒激昂時，會使命中的對方寶可夢無法動彈。
+Pkm_Skill_Name_26494_001	噴火
+Pkm_Skill_Desc_26495_001	讓怒氣爆發，朝上空噴出{0}次火焰。噴出的火焰會朝周圍的對方寶可夢落下並造成傷害。\n情緒激昂時，噴出火焰的次數會增加{1}次。
+Pkm_Skill_Name_26497_001	噴火+
+Pkm_Skill_Desc_26498_001	強化內容：這個招式造成的傷害會增加。
+Pkm_Skill_Name_26496_001	火焰輪
+Pkm_Skill_Desc_26499_001	讓火焰圍繞全身後猛衝，對命中的對方寶可夢造成傷害，並使其無法動彈。同時自身會獲得護盾效果，且下一次普通攻擊會變為強化普通攻擊。\n命中對方寶可夢時，會跳起然後猛力落下，對周圍造成傷害並賦予減速效果。\n情緒激昂時，落下時會將對方寶可夢擊飛。
+Pkm_Skill_Name_26500_001	火焰輪+
+Pkm_Skill_Desc_26501_001	強化內容：透過這個招式獲得的護盾效果增強。
+Pkm_Skill_Name_26502_001	集結招式：爆炎熱浪
+Pkm_Skill_Desc_26503_001	摩擦熊熊燃燒著的體毛，掀起爆炸氣浪，對周圍的對方寶可夢造成傷害並將其擊退。\n在這之後，用灼熱的火焰燃燒周圍，對對方寶可夢造成持續傷害。\n此外，會將身影融入升起的熱浪中，變得不會被位於灼熱火焰之外的寶可夢鎖定。
+OpsEvents_Event_Title_26593_001	城都冒險兌換所
+OpsEvents_Event_Title_26594_001	城都冒險兌換所
+OpsEvents_Event_Desc_26595_001	1.參加[Name:PokemonName Idx="1" ]的城都冒險挑戰並獲得城都冒險幣（[Name:PokemonName Idx="2" ]）後，可在城都冒險兌換所兌換報酬。\n\n2.城都冒險幣（[Name:PokemonName Idx="3" ]）有有效期限，超過期限後將自動轉換為億奧斯券。
+OpsEvents_Event_Title_26597_001	要使用{0}個城都冒險幣（[Name:PokemonName Idx="1" ]）兌換{1}嗎？
+OpsEvents_Event_Title_26598_001	進行[Name:PokemonName Idx="1" ]的城都冒險挑戰即可獲得，並可在城都冒險兌換所兌換報酬。
+OpsEvents_Event_Name_26599_001	城都冒險幣（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_26600_001	[Name:PokemonName Idx="1" ]的城都冒險聲援登入獎勵
+OpsEvents_Event_Title_26601_001	城都冒險幣（[Name:PokemonName Idx="1" ]）收集挑戰
+OpsEvents_Event_Title_26602_001	來挑戰收集城都冒險幣（[Name:PokemonName Idx="1" ]）吧！
+OpsEvents_Event_Title_26603_001	獲得{0}個城都冒險幣（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_26604_001	在活動期間內循地圖前進，收集城都冒險幣（[Name:PokemonName Idx="1" ]）吧！\n\n1.在活動期間，每天登入遊戲都能獲得{0}個骰子。使用骰子就可以前進和擲出的點數相同的格子數。\n透過登入遊戲獲得的骰子最多只能持有1個。\n\n2.若對骰子擲出的點數不滿，可以使用億奧斯券重新擲骰子。\n若重新擲骰子，將一定會擲出比上一次更大的點數。\n每個骰子最多可以重新擲{1}次。\n\n3.停在格子上時，會發生格子任務。必須完成目前停留的格子的任1個格子任務，才能擲下一個骰子。此外，也可以使用{2}寶石來立即完成格子任務。\n\n4.可在每個地圖上的終點獲得的城都冒險幣（[Name:PokemonName Idx="1" ]）數量：\n{3}城都冒險幣（[Name:PokemonName Idx="2" ]）{4}%\n{5}城都冒險幣（[Name:PokemonName Idx="3" ]）{6}%\n\n5.若停在幸運格，能隨機前進{7}～{8}格。\n\n6.若同時持有多個骰子，將優先消耗透過登入遊戲獲得的骰子。\n\n7.除了每天登入遊戲之外，還能透過聲援登入獎勵和參加城都冒險幣收集挑戰來獲得骰子，最多可獲得{9}個骰子。
+OpsEvents_Event_Title_26605_001	快來參加活動，獲得[Name:PokemonName Idx="1" ]及精美報酬吧！
+OpsEvents_Item_Name_27067_001	{0}-{1}%寶石折扣優惠券
+OpsEvents_Item_Desc_27068_001	使用寶石購買{0}電子服時，可以用折扣{1}%的價格購買商品。\n每樣商品限用1張。\n無法與其他折扣合併使用。\n超過期限後將無法使用，屆時會轉換為{2}億奧斯券並透過郵件發送。
+Trainer_Photo_Name_27111_001	貼紙（極光風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27112_001	邊框（極光風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27113_001	背景（極光風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27114_001	邊框（極光套裝）（[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27115_001	背景（極光套裝）（[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27116_001	貼紙（暗黑魔法師風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27117_001	邊框（暗黑魔法師風格[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27118_001	背景（暗黑魔法師風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27121_001	租用電子服「極光風格[Name:PokemonName Idx="1" ]（{0}天）」
+OpsEvents_Item_Name_27122_001	租用電子服「暗黑魔法師風格[Name:PokemonName Idx="1" ]（{0}天）」
+OpsEvents_Item_Name_27123_001	租用時裝：極光套裝（[Name:PokemonName Idx="1" ]）（{0}天）
+OpsEvents_Item_Name_27125_001	可租用極光風格[Name:PokemonName Idx="1" ]{0}天。
+OpsEvents_Item_Name_27126_001	可租用暗黑魔法師風格[Name:PokemonName Idx="1" ]{0}天。
+OpsEvents_Item_Desc_27127_001	可租用極光套裝（[Name:PokemonName Idx="1" ]）{0}天。
+OpsEvents_Button_Name_27129_001	按鍵外觀套組（智慧型手機版專用）極光風格[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_27130_001	按鍵外觀套組（智慧型手機版專用）暗黑魔法師風格[Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_27131_Common_001	能賦予[Name:PokemonName Idx="1" ]的電子服持續{0}天的特效。\n這個電子服特效噴霧僅能對[Name:PokemonName Idx="2" ]的電子服賦予特效，敬請留意。
+OpsEvents_Item_Name_27140_001	對戰廣播（玄幻風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27141_001	對戰廣播（新潮街頭風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27142_001	對戰廣播（表演者風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27143_001	對戰廣播（魔幻風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27144_001	對戰廣播（歌姬風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27145_001	對戰廣播（玄幻風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27146_001	對戰廣播（宇宙風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27147_001	對戰廣播（英雄風格[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27148_001	對戰廣播（漫畫）
+OpsEvents_Item_Name_27149_001	對戰廣播（新春）
+OpsEvents_Item_Name_27150_001	對戰廣播（甜蜜）
+OpsEvents_Item_Name_27151_001	對戰廣播（新春慶典風格[Name:PokemonName Idx="1" ]）
+Pkm_Item_Desc_27156_001	可為寶可夢的集結參賽證更換圖面的道具。
+System_Mode_Tips_27170_001	由於無法進入隊友的大廳，已重新創建大廳。
+Pkm_Skill_Effect_27176_001	預設特效\n林間隙光風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_27179_001	招式特效\n林間隙光風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_27180_001	招式特效擴充包\n林間隙光風格[Name:PokemonName Idx="1" ]-招式{0}
+Trainer_Item_Name_27181_001	主畫面背景（極光風格）2
+Trainer_Item_Name_27182_001	主畫面背景（表演者風格）
+Trainer_Item_Name_27183_001	主畫面背景（暗黑魔法師風格）
+OpsEvents_Event_Title_27194_001	[Name:PokemonName Idx="1" ]的城都冒險挑戰
+OpsEvents_Event_Title_27195_001	[Name:PokemonName Idx="1" ]的城都冒險挑戰
+OpsEvents_Event_Title_27196_001	城都冒險兌換所
+OpsEvents_Event_Title_27197_001	城都冒險兌換所
+OpsEvents_Event_Desc_27198_001	1.參加[Name:PokemonName Idx="1" ]的城都冒險挑戰並獲得城都冒險幣（[Name:PokemonName Idx="2" ]）後，可在城都冒險兌換所兌換報酬。\n\n2.城都冒險幣（[Name:PokemonName Idx="3" ]）有有效期限，超過期限後將自動轉換為億奧斯券。
+OpsEvents_Event_Tips_27199_001	城都冒險幣（[Name:PokemonName Idx="1" ]）不足，所以無法兌換。
+OpsEvents_Event_Title_27200_001	要使用{0}個城都冒險幣（[Name:PokemonName Idx="1" ]）兌換{1}嗎？
+OpsEvents_Event_Title_27201_001	進行[Name:PokemonName Idx="1" ]的城都冒險挑戰即可獲得，並可在城都冒險兌換所兌換報酬。
+OpsEvents_Event_Name_27202_001	城都冒險幣（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_27203_001	[Name:PokemonName Idx="1" ]的城都冒險聲援登入獎勵
+OpsEvents_Event_Title_27204_001	城都冒險幣（[Name:PokemonName Idx="1" ]）收集挑戰
+OpsEvents_Event_Title_27205_001	來挑戰收集城都冒險幣（[Name:PokemonName Idx="1" ]）吧！
+OpsEvents_Event_Title_27206_001	獲得{0}個城都冒險幣（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_27208_001	快來參加活動，獲得[Name:PokemonName Idx="1" ]及精美報酬吧！
+OpsEvents_Event_Title_27215_001	城都冒險兌換所
+OpsEvents_Event_Title_27216_001	城都冒險兌換所
+OpsEvents_Event_Desc_27217_001	1.參加[Name:PokemonName Idx="1" ]的城都冒險挑戰並獲得城都冒險幣（[Name:PokemonName Idx="2" ]）後，可在城都冒險兌換所兌換報酬。\n\n2.城都冒險幣（[Name:PokemonName Idx="3" ]）有有效期限，超過期限後將自動轉換為億奧斯券。
+OpsEvents_Event_Tips_27218_001	城都冒險幣（[Name:PokemonName Idx="1" ]）不足，所以無法兌換。
+OpsEvents_Event_Tips_27219_001	城都冒險幣（[Name:PokemonName Idx="1" ]）不足，所以無法兌換。
+OpsEvents_Event_Title_27220_001	要使用{0}個城都冒險幣（[Name:PokemonName Idx="1" ]）兌換{1}嗎？
+OpsEvents_Event_Title_27221_001	進行[Name:PokemonName Idx="1" ]的城都冒險挑戰即可獲得，並可在城都冒險兌換所兌換報酬。
+OpsEvents_Event_Name_27222_001	城都冒險幣（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_27223_001	[Name:PokemonName Idx="1" ]的城都冒險聲援登入獎勵
+OpsEvents_Event_Title_27224_001	城都冒險幣（[Name:PokemonName Idx="1" ]）收集挑戰
+OpsEvents_Event_Title_27225_001	來挑戰收集城都冒險幣（[Name:PokemonName Idx="1" ]）吧！
+OpsEvents_Event_Title_27226_001	獲得{0}個城都冒險幣（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_27228_001	快來參加活動，獲得[Name:PokemonName Idx="1" ]及精美報酬吧！
+OpsEvents_Event_Title_27231_001	茶會風格[Name:PokemonName Idx="1" ]珍藏
+OpsEvents_Event_Title_27232_001	茶會風格[Name:PokemonName Idx="1" ]珍藏登場！\n快來獲得豪華獎品吧！
+OpsEvents_Event_Title_27233_001	對戰通行證第32季的特別報酬！
+Trainer_Suit_Name_27249_001	極光套裝（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27250_001	極光套裝（[Name:PokemonName Idx="1" ]）：有色隱形眼鏡
+Trainer_Suit_Name_27251_001	極光套裝（[Name:PokemonName Idx="1" ]）：上下組合
+Trainer_Suit_Name_27252_001	暗黑魔法師套裝（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27253_001	暗黑魔法師套裝（[Name:PokemonName Idx="1" ]）：有色隱形眼鏡
+Trainer_Suit_Name_27254_001	暗黑魔法師套裝（[Name:PokemonName Idx="1" ]）：上下組合
+Trainer_Suit_Name_27255_001	派對禮服套裝（紅色）
+Trainer_Suit_Name_27256_001	派對禮服套裝（紅色）：上下組合
+Trainer_Suit_Name_27257_001	時空齒輪套裝（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27258_001	時空齒輪套裝（[Name:PokemonName Idx="1" ]）：有色隱形眼鏡
+Trainer_Suit_Name_27259_001	時空齒輪套裝（[Name:PokemonName Idx="1" ]）：上下組合
+Trainer_Suit_Name_27260_001	浪客套裝（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27261_001	浪客套裝（[Name:PokemonName Idx="1" ]）：有色隱形眼鏡
+Trainer_Suit_Name_27262_001	浪客套裝（[Name:PokemonName Idx="1" ]）：上下組合
+Trainer_Suit_Name_27263_001	遊客套裝
+Trainer_Suit_Name_27264_001	遊客套裝：有色隱形眼鏡
+Trainer_Suit_Name_27265_001	遊客套裝：上下組合
+Trainer_Suit_Name_27267_001	莉可套裝
+Trainer_Suit_Name_27268_001	羅伊套裝
+Trainer_Item_Name_27269_001	染髮劑（藍青色）
+Trainer_Item_Name_27270_001	有色隱形眼鏡（淺綠）
+Trainer_Item_Name_27271_001	染髮劑（鉻綠色）
+Trainer_Item_Name_27272_001	染髮劑（豔粉色）
+Trainer_Item_Name_27273_001	有色隱形眼鏡（橙紅色）
+OpsEvents_Banner_Title_27275_001	暗黑領主風格
+Pkm_Avatar_Name_27287_001	新潮守護者風格[Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27288_001	隨新潮守護者風格[Name:PokemonName Idx="1" ]獲得
+Pkm_Avatar_Name_27291_001	新春慶典風格
+Pkm_Avatar_Name_27292_001	新潮守護者風格
+Pkm_Avatar_Name_27293_001	神聖風格
+Pkm_Avatar_Name_27294_001	暖呼呼風格
+Pkm_Avatar_Name_27295_001	舞者風格
+Pkm_Avatar_Name_27296_001	船長風格
+Trainer_Item_Name_27297_001	染髮劑（朱紅色）
+Trainer_Item_Name_27298_001	有色隱形眼鏡（黃芥末色）
+Trainer_Item_Name_27299_001	有色隱形眼鏡（水波綠色）
+Trainer_Item_Name_27300_001	有色隱形眼鏡（星心）
+Trainer_Item_Name_27301_001	有色隱形眼鏡（灰雪色）
+Trainer_Item_Name_27308_001	有色隱形眼鏡（Pokémon[Grm:nbsp ]UNITE 5週年紀念）
+Trainer_Item_Name_27309_001	有色隱形眼鏡（透光綠色）
+Trainer_Suit_Name_27310_001	慶典套裝（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27313_001	慶典套裝（[Name:PokemonName Idx="1" ]）：有色隱形眼鏡
+Trainer_Suit_Name_27314_001	慶典套裝（[Name:PokemonName Idx="1" ]）：上下組合
+System_BossRush_Guide_Tips_11529_002	「頭目大挑戰」有3種難度，分別為初級、中級、超級。\n隨著難度提高，頭目寶可夢會變強，可獲得的點數也會增加。\n注意：\n上述難度僅存在於快速對戰。
+System_Game_Mode_Desc_12213_002	共有4種難度可以挑戰。在低難度挑戰成功，就會開放下一個難度。\n要挑戰的訓練家組合會依照難度而改變。\n注意：\n上述難度僅存在於快速對戰。
+System_BossRush_Guide_Tips_11519_002	若和集結社團的成員組隊挑戰，\n將能依照給予頭目寶可夢的傷害量獲得相應的社團點數。\n若在時限內打倒3隻頭目寶可夢，剩餘的時間將換算並計入社團點數。\n和社團的成員合力來挑戰吧！\n注意：\n上述有關社團點數的內容僅存在於快速對戰。
+HelpSystem_TextContent_28_003	排行榜分為5種類型。\n\n1.段位榜：按照玩家的段位排序。段位相同時將按照段位點數排序。\n\n2.寶可夢個別榜：在每隻寶可夢各自的排行榜中，按照該寶可夢的勝率排序。勝率相同時將按照勝場數排序。\n\n3.點讚榜：按照玩家在對戰中累計獲得的讚數排序。\n\n4.得分榜：按照玩家在單場排位賽中獲得的累計分數排序。\n※僅統計排位賽\n\n5.連勝榜：按照玩家的最高連勝場數排序。休閒對戰、排位賽、快速對戰個別統計。
+System_Event_Title_25307_003	若已擁有集結參賽證，超過上限的寶可夢參賽證點數將轉換為共通的參賽證點數。
+Pkm_Skill_Effect_27720_001	預設特效\n風雅風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_27721_001	招式特效\n風雅風格[Name:PokemonName Idx="1" ]-招式{0}
+Pkm_Skill_Effect_27722_001	招式特效擴充包\n風雅風格[Name:PokemonName Idx="1" ]-招式{0}
+OpsSystem_Notify_Desc_27728_001	用城都地區的寶可夢們來對戰！
+OpsSystem_Notify_Desc_27729_001	即將參戰的寶可夢們！
+System_Mode_Name_27138_002	可用來在億奧斯發射器商店購買億奧斯發射器。
+Pkm_Skill_Desc_26508_002	第{0}次普通攻擊為強化普通攻擊，造成的傷害增加。\n用強化普通攻擊命中對方寶可夢時，會變得能立即使用1次招式。\n立即使用招式後，集結招式計量槽會小幅累積。
+Battle_Mode_Tips_Decs_21999_002	地圖「{0}」的期間已結束。重新啟動後，會切換為下一張地圖。
+OpsEvents_Event_Title_27808_001	城都慶典
+OpsEvents_Event_Title_27809_001	城都慶典開始！
+OpsEvents_Event_Title_27810_001	城都慶典
+OpsEvents_Event_Title_27811_001	完成任務，獲得報酬吧！
+OpsEvents_Event_Title_27812_001	城都慶典
+OpsEvents_Task_Desc_27813_001	在城都慶典對戰{0}次
+OpsEvents_Task_Desc_27814_001	在城都慶典累計贏得{0}場對戰
+OpsEvents_Task_Desc_27815_Common_001	用[Name:PokemonName Idx="1" ]贏得{0}場排位賽
+OpsSystem_TabName_Tab_27807_001	常設獎品機登場！快來獲得豪華獎品！
+System_Notify_Tips_23850_002	和Facebook連動的功能預定於2026年9月底停止。若尚未透過Facebook以外的平台連動帳號，屆時可能無法登入遊戲，請務必和其他平台的帳號完成連動。
+Trainer_Item_Name_27832_001	有色隱形眼鏡（淺綠）
+Trainer_Item_Name_27833_001	染髮劑（豔粉色）
+Pkm_Skill_Desc_23683_004	朝指定方向使出帶有電流的拳頭，對對方寶可夢造成傷害，並使其陷入麻痺狀態。格鬥模式：招式能到達的距離會變短，且不再賦予麻痺狀態，但造成的傷害會增加。
+OpsEvents_Event_Name_27848_001	城都特別商店
+Map_Title_Title_27849_001	城都慶典
+OpsSystem_Avatar_Name_26963_001	林間隙光風格[Name:PokemonName Idx="1" ]
+Trainner_AvatarFrame_Desc_26966_001	隨林間隙光風格[Name:PokemonName Idx="1" ]獲得
+System_Rule_Tips_27765_001	這張集結參賽證目前禁止使用。
+System_Tab_Name_27699_001	全明星選秀
+System_Banner_Name_27700_001	寶可夢的禁止使用狀況
+System_Rule_Tips_27701_001	廳主已手動變更全明星選秀模式中禁止使用的寶可夢。去查看一下吧！
+System_Rule_Tips_27702_001	無法在短時間內連續儲存禁止使用的寶可夢的設定。請在{0}秒後重試。
+System_Rule_Tips_27703_001	由於有訓練家可使用的集結參賽證數量不足，所以無法開始集結對戰。
+System_Rule_Name_27704_001	查看
+System_Rule_Name_27705_001	可查看
+NPCDialog_Text_9187_003	得分成功！\n<color=#ff7c00>訓練家</color>，你真厲害。很有才能喔！\n好～我們就一鼓作氣，<color=#ff7c00>正式進入得分練習</color>吧！
+Tutorial_NPCDialog_10001_1_003	那麼，訓練家，先跟我和研究所的[Name:PokemonName Idx="1" ]一起去練習吧！
+Tutorial_NPCDialog_10000_6_003	沒問題，琳恩博士！\n你好，訓練家。接下來就由我來介紹集結對戰。
+Pkm_Skill_Desc_26507_002	用普通攻擊或招式對對方寶可夢造成傷害時，會使對方寶可夢陷入「灼傷」狀態，並賦予火焰的指示物。\n火焰的指示物最多可疊加{0}次。

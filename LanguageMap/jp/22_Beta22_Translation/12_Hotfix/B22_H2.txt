@@ -1,0 +1,201 @@
+Pkm_Skill_Name_26442_001	げきりゅう
+Pkm_Skill_Desc_26475_001	HPが半分以下のとき、わざの待ち時間が短くなる。
+Pkm_Skill_Name_26476_001	通常攻撃
+Pkm_Skill_Desc_26477_001	爪でひっかいて相手のポケモンを攻撃する。
+Pkm_Skill_Name_26451_001	かみつく
+Pkm_Skill_Desc_26480_001	次の通常攻撃が強化攻撃になり、相手のポケモンにかみついてダメージと減速効果を与える。
+Pkm_Skill_Name_26459_001	ひっかく
+Pkm_Skill_Desc_26481_001	指定した方向に素早くダッシュして爪で攻撃し、\n相手のポケモンにダメージを与えて、行動不能にする。
+Pkm_Skill_Name_26471_001	かみくだく
+Pkm_BattlePass_Desc_26482_001	わざを使用すると追加の効果を持つキバの準備をする。\n再度使用すると3種類ある効果の中から1つを選択し、次の通常攻撃で選択した効果を追加で与え、その後少しの間攻撃速度が上がる。\nむさぼるキバ：通常攻撃が命中するとHPが回復するようになる。\nはかいのキバ：通常攻撃が命中した相手のポケモンの防御を下げる。\nくらいつくキバ：通常攻撃が命中した相手のポケモンに減速効果を与える。
+Pkm_Skill_Name_26537_001	かみくだく+
+Pkm_Skill_Desc_26485_001	アップグレード後は、\nこのわざで与えるダメージが増加する。
+Pkm_Skill_Name_26473_001	たきのぼり
+Pkm_Skill_Desc_26483_001	指定した方向に突き進み、命中した相手のポケモンにダメージを与えて、シールド効果を獲得する。\n相手のポケモンに命中した時に突き進んだ距離が\n一定距離以下であれば相手のポケモンを\n行動不能にし、\n一定距離以上であれば相手のポケモンをふきとばす。
+Pkm_Skill_Name_26538_001	たきのぼり+
+Pkm_Skill_Desc_26486_001	アップグレード後は、\n突き進んだ距離に関係なく相手のポケモンを\nふきとばすようになる。
+Pkm_Skill_Name_26474_001	ユナイトわざ：大顎クラッシュバイト
+Pkm_Skill_Desc_26484_001	大きく威嚇して、しばらくのあいだ、わざの待ち時間が短くなる。\n再度ユナイトわざを使うと、指定した相手チームのポケモンに飛びつき力強くかみついて\nダメージを与える。\nこのダメージは、相手チームのポケモンに与えられている「かみくだく」の追加効果の数に応じて増加する。
+Pkm_Skill_Name_26487_001	もうか
+Pkm_Skill_Desc_26488_001	相手のポケモンにダメージを与えると怒りのボルテージが上がる。\n怒りのボルテージが最大になると、激昂してわざの待ち時間が短くなる。\n激昂中は特攻が上がり、わざが強化される。\n怒りがおさまると、一定時間ボルテージは上がらなくなる。
+Pkm_Skill_Desc_26489_001	3回目の通常攻撃は強化攻撃となり、炎を吐いて範囲内の相手のポケモンにダメージを与える。
+Pkm_Skill_Name_26490_001	ひのこ
+Pkm_Skill_Desc_26491_001	周りにいる相手のポケモン最大{0}匹に向かって小さな炎を発射して攻撃する。\n激昂していると、攻撃する対象が最大{1}匹になり、命中した相手のポケモンをやけど状態にする。
+Pkm_Skill_Name_26492_001	たいあたり
+Pkm_Skill_Desc_26493_001	相手に向かって全身でぶつかって攻撃し、ダメージと減速効果を与え、\n自分はシールド効果を獲得する。\nわざを使用したあと、次の通常攻撃が強化攻撃になる。\n激昂していると、命中した相手のポケモンを行動不能にする。
+Pkm_Skill_Name_26494_001	ふんか
+Pkm_Skill_Desc_26495_001	怒りを爆発させて上空へ向けて炎を{0}回噴き上げる。\n噴き上げた炎は、周りにいる相手のポケモンめがけて\n落下し、ダメージを与える。\n激昂していると、炎を噴き上げる回数が{1}回\n増加する。
+Pkm_Skill_Name_26497_001	ふんか+
+Pkm_Skill_Desc_26498_001	アップグレード後は、\nこのわざで与えるダメージが増加する。
+Pkm_Skill_Name_26496_001	かえんぐるま
+Pkm_Skill_Desc_26499_001	炎をまとって突進し、命中した相手のポケモンにダメージを与えて、行動不能にする。同時に自分はシールド効果を獲得し、次の通常攻撃は強化攻撃になる。\n相手のポケモンに命中すると、跳び上がったあと勢いよく落下して、周囲にダメージと減速効果を与える。\n激昂していると、落下したときに相手のポケモンをふきとばすようになる。
+Pkm_Skill_Name_26500_001	かえんぐるま+
+Pkm_Skill_Desc_26501_001	アップグレード後は、\nこのわざで獲得するシールド効果が強くなる。
+Pkm_Skill_Name_26502_001	ユナイトわざ：爆炎ヒートヘイズ
+Pkm_Skill_Desc_26503_001	燃えさかる体毛をこすり合わせ爆風を起こし、周りにいる相手のポケモンにダメージを与えてつきとばす。\nその後、周囲を灼熱の炎で燃やし、相手のポケモンに継続ダメージを与える。\nまた、立ち上る陽炎に姿を溶かし、灼熱の炎の外にいるポケモンから狙われなくなる。
+OpsEvents_Event_Title_26593_001	ジョウトのぼうけん引換所
+OpsEvents_Event_Title_26594_001	ジョウトのぼうけん引換所
+OpsEvents_Event_Desc_26595_001	1.[Name:PokemonName Idx="1" ]のジョウトのぼうけんチャレンジに参加して\nジョウトのぼうけんコイン（[Name:PokemonName Idx="2" ]）を獲得すると、\nジョウトのぼうけん引換所で報酬と引き換えられます。\n\n2.ジョウトのぼうけんコイン（[Name:PokemonName Idx="3" ]）には有効期限があり、\n期限を過ぎると自動でエオスチケットに変換されます。
+OpsEvents_Event_Title_26597_001	{0}個のジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を使って\n{1}と引き換えますか？
+OpsEvents_Event_Title_26598_001	[Name:PokemonName Idx="1" ]のジョウトのぼうけんチャレンジを進めると獲得でき、ジョウトのぼうけん引換所で報酬と引き換えられます。
+OpsEvents_Event_Name_26599_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_26600_001	[Name:PokemonName Idx="1" ]のジョウトのぼうけん\n応援ログインボーナス
+OpsEvents_Event_Title_26601_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）\n収集チャレンジ
+OpsEvents_Event_Title_26602_001	がんばってジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を\n集めよう！
+OpsEvents_Event_Title_26603_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を{0}個獲得する
+OpsEvents_Event_Title_26604_001	イベント期間中にマップを進んで、\nジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を集めよう！\n\n1.イベント期間中にログインすると、サイコロを\n毎日{0}個ずつ獲得できます。サイコロを使用すると、\n出た目と同じ数だけマスを進むことができます。\nログインで獲得したサイコロは1つまでしか所持できません。\n\n2.サイコロの出目が悪かった場合、エオスチケットを使用して\nサイコロを振り直すことができます。\n振り直した場合、出目は前回より必ず大きくなります。\nサイコロごとに{1}回まで振り直すことができます。\n\n3.マスに止まると、マス目ミッションが発生します。\n次のサイコロを振るには止まっているマスの\nマス目ミッションのいずれか1つを\nクリアする必要があります。\nまた、{2}ジェムを使用することで、\nマス目ミッションをクリアすることもできます。\n\n4.各マップのゴールで獲得できるジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）\n{3}ジョウトのぼうけんコイン（[Name:PokemonName Idx="2" ]）{4}%\n{5}ジョウトのぼうけんコイン（[Name:PokemonName Idx="3" ]）{6}%\n\n5.ラッキーマスに止まると、\nランダムで{7}～{8}マスを進むことができます。\n\n6.サイコロを複数持っている場合は､\nログインで獲得したサイコロから優先的に消費されます｡\n\n7.毎日のログイン以外に、応援ログインボーナスとコイン収集チャレンジに参加することで、サイコロを最大{9}個獲得できます。
+OpsEvents_Event_Title_26605_001	イベントに参加して[Name:PokemonName Idx="1" ]や\n素敵な報酬を獲得しよう！
+OpsEvents_Item_Name_27067_001	{0}-{1}%ジェム割引クーポン
+OpsEvents_Item_Desc_27068_001	ジェムを使って{0}ホロウェアを購入するとき、{1}%割引の価格で購入できます。\n1商品につき、1枚だけ使えます。\n他の割引と合わせて使うことはできません。\n期限を過ぎると使用できなくなり、{2}エオスチケットに変換されてメールで送られます。
+Trainer_Photo_Name_27111_001	シール（オーロラスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27112_001	フレーム（オーロラスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27113_001	背景（オーロラスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27114_001	フレーム（オーロラセット）（[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27115_001	背景（オーロラセット）（[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27116_001	シール（ダークマジシャンスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27117_001	フレーム（ダークマジシャンスタイル[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27118_001	背景（ダークマジシャンスタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27121_001	レンタルホロウェア\nオーロラスタイル[Name:PokemonName Idx="1" ]（{0}日間）
+OpsEvents_Item_Name_27122_001	レンタルホロウェア\nダークマジシャンスタイル[Name:PokemonName Idx="1" ]（{0}日間）
+OpsEvents_Item_Name_27123_001	レンタルファッション-オーロラセット（[Name:PokemonName Idx="1" ]）（{0}日間）
+OpsEvents_Item_Name_27125_001	オーロラスタイル[Name:PokemonName Idx="1" ]を{0}日間レンタルすることができる。
+OpsEvents_Item_Name_27126_001	ダークマジシャンスタイル[Name:PokemonName Idx="1" ]を{0}日間レンタルすることができる。
+OpsEvents_Item_Desc_27127_001	オーロラセット（[Name:PokemonName Idx="1" ]）を{0}日間レンタルすることができる。
+OpsEvents_Button_Name_27129_001	ボタン着せ替えパック（スマートフォン版専用）\nオーロラスタイル[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_27130_001	ボタン着せ替えパック（スマートフォン版専用）\nダークマジシャンスタイル[Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_27131_Common_001	[Name:PokemonName Idx="1" ]のホロウェアに{0}日間エフェクトを付与できます。\nこのホロウェアエフェクトスプレーは[Name:PokemonName Idx="2" ]のホロウェアにのみエフェクトを付与できますので、ご注意ください。
+OpsEvents_Item_Name_27140_001	バトルアナウンス（おとぎスタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27141_001	バトルアナウンス（ネオストリートスタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27142_001	バトルアナウンス（パフォーマースタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27143_001	バトルアナウンス（ミラクルスタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27144_001	バトルアナウンス（うたひめスタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27145_001	バトルアナウンス（おとぎスタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27146_001	バトルアナウンス（うちゅうスタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27147_001	バトルアナウンス（ヒーロースタイル[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27148_001	バトルアナウンス（コミック）
+OpsEvents_Item_Name_27149_001	バトルアナウンス（しんしゅん）
+OpsEvents_Item_Name_27150_001	バトルアナウンス（スイート）
+OpsEvents_Item_Name_27151_001	バトルアナウンス（しんしゅんおまつりスタイル[Name:PokemonName Idx="1" ]）
+Pkm_Item_Desc_27156_001	ポケモンのユナイトライセンスの絵柄を変更できるアイテムです。
+System_Mode_Tips_27170_001	チームメイトのロビーに入室できなかったため、新たにロビーを開設しました。
+Pkm_Skill_Effect_27176_001	デフォルトエフェクト\nこもれびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_27179_001	わざエフェクト\nこもれびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_27180_001	わざエフェクト拡張パック\nこもれびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Trainer_Item_Name_27181_001	ホーム背景（オーロラスタイル）2
+Trainer_Item_Name_27182_001	ホーム背景（パフォーマースタイル）
+Trainer_Item_Name_27183_001	ホーム背景（ダークマジシャンスタイル）
+OpsEvents_Event_Title_27194_001	[Name:PokemonName Idx="1" ]のジョウトの\nぼうけんチャレンジ
+OpsEvents_Event_Title_27195_001	[Name:PokemonName Idx="1" ]のジョウトの\nぼうけんチャレンジ
+OpsEvents_Event_Title_27196_001	ジョウトのぼうけん引換所
+OpsEvents_Event_Title_27197_001	ジョウトのぼうけん引換所
+OpsEvents_Event_Desc_27198_001	1.[Name:PokemonName Idx="1" ]のジョウトのぼうけんチャレンジに参加して\nジョウトのぼうけんコイン（[Name:PokemonName Idx="2" ]）を獲得すると、\nジョウトのぼうけん引換所で報酬と引き換えられます。\n\n2.ジョウトのぼうけんコイン（[Name:PokemonName Idx="3" ]）には有効期限があり、\n期限を過ぎると自動でエオスチケットに変換されます。
+OpsEvents_Event_Tips_27199_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）が足りないため、\n引き換えられません。
+OpsEvents_Event_Title_27200_001	{0}個のジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を使って\n{1}と引き換えますか？
+OpsEvents_Event_Title_27201_001	[Name:PokemonName Idx="1" ]のジョウトのぼうけんチャレンジを進めると獲得でき、ジョウトのぼうけん引換所で報酬と引き換えられます。
+OpsEvents_Event_Name_27202_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_27203_001	[Name:PokemonName Idx="1" ]のジョウトのぼうけん\n応援ログインボーナス
+OpsEvents_Event_Title_27204_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）\n収集チャレンジ
+OpsEvents_Event_Title_27205_001	がんばってジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を\n集めよう！
+OpsEvents_Event_Title_27206_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を{0}個獲得する
+OpsEvents_Event_Title_27208_001	イベントに参加して[Name:PokemonName Idx="1" ]や素敵な報酬を獲得しよう！
+OpsEvents_Event_Title_27215_001	ジョウトのぼうけん引換所
+OpsEvents_Event_Title_27216_001	ジョウトのぼうけん引換所
+OpsEvents_Event_Desc_27217_001	1.[Name:PokemonName Idx="1" ]のジョウトのぼうけんチャレンジに参加して\nジョウトのぼうけんコイン（[Name:PokemonName Idx="2" ]）を獲得すると、\nジョウトのぼうけん引換所で報酬と引き換えられます。\n\n2.ジョウトのぼうけんコイン（[Name:PokemonName Idx="3" ]）には有効期限があり、\n期限を過ぎると自動でエオスチケットに変換されます。
+OpsEvents_Event_Tips_27218_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）が\n足りないため、引き換えられません。
+OpsEvents_Event_Tips_27219_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）が\n足りないため、引き換えられません。
+OpsEvents_Event_Title_27220_001	{0}個のジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を使って\n{1}と引き換えますか？
+OpsEvents_Event_Title_27221_001	[Name:PokemonName Idx="1" ]のジョウトのぼうけんチャレンジを進めると獲得でき、ジョウトのぼうけん引換所で報酬と引き換えられます。
+OpsEvents_Event_Name_27222_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）
+OpsEvents_Event_Title_27223_001	[Name:PokemonName Idx="1" ]のジョウトのぼうけん\n応援ログインボーナス
+OpsEvents_Event_Title_27224_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）\n収集チャレンジ
+OpsEvents_Event_Title_27225_001	がんばってジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を\n集めよう！
+OpsEvents_Event_Title_27226_001	ジョウトのぼうけんコイン（[Name:PokemonName Idx="1" ]）を{0}個獲得する
+OpsEvents_Event_Title_27228_001	イベントに参加して[Name:PokemonName Idx="1" ]や\n素敵な報酬を獲得しよう！
+OpsEvents_Event_Title_27231_001	おちゃかいスタイル\n[Name:PokemonName Idx="1" ]コレクション
+OpsEvents_Event_Title_27232_001	おちゃかいスタイル[Name:PokemonName Idx="1" ]コレクション登場！\n豪華な賞品を手に入れよう！
+OpsEvents_Event_Title_27233_001	バトルパスシーズン32のスペシャル報酬！
+Trainer_Suit_Name_27249_001	オーロラセット（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27250_001	オーロラセット（[Name:PokemonName Idx="1" ]）：\nカラーコンタクト
+Trainer_Suit_Name_27251_001	オーロラセット（[Name:PokemonName Idx="1" ]）：\n上下
+Trainer_Suit_Name_27252_001	ダークマジシャンセット（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27253_001	ダークマジシャンセット（[Name:PokemonName Idx="1" ]）：\nカラーコンタクト
+Trainer_Suit_Name_27254_001	ダークマジシャンセット（[Name:PokemonName Idx="1" ]）：\n上下
+Trainer_Suit_Name_27255_001	パーティドレスセット（レッド）
+Trainer_Suit_Name_27256_001	パーティドレスセット（レッド）：\n上下
+Trainer_Suit_Name_27257_001	クロノギアセット([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27258_001	クロノギアセット（[Name:PokemonName Idx="1" ]）：\nカラーコンタクト
+Trainer_Suit_Name_27259_001	クロノギアセット（[Name:PokemonName Idx="1" ]）：\n上下
+Trainer_Suit_Name_27260_001	さすらいセット（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27261_001	さすらいセット（[Name:PokemonName Idx="1" ]）：\nカラーコンタクト
+Trainer_Suit_Name_27262_001	さすらいセット（[Name:PokemonName Idx="1" ]）：\n上下
+Trainer_Suit_Name_27263_001	かんこうきゃくセット
+Trainer_Suit_Name_27264_001	かんこうきゃくセット：\nカラーコンタクト
+Trainer_Suit_Name_27265_001	かんこうきゃくセット：\n上下
+Trainer_Suit_Name_27267_001	リコセット
+Trainer_Suit_Name_27268_001	ロイセット
+Trainer_Item_Name_27269_001	ヘアカラー\n（ブルーグリーン）
+Trainer_Item_Name_27270_001	カラーコンタクト\n（ライムグリーン）
+Trainer_Item_Name_27271_001	ヘアカラー\n(ビリジアングリーン)
+Trainer_Item_Name_27272_001	ヘアカラー\n（ショッキングピンク）
+Trainer_Item_Name_27273_001	カラーコンタクト\n（スカーレット）
+OpsEvents_Banner_Title_27275_001	ダークロードスタイル
+Pkm_Avatar_Name_27287_001	ネオガーディアンスタイル\n[Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27288_001	ネオガーディアンスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
+Pkm_Avatar_Name_27291_001	しんしゅんおまつりスタイル
+Pkm_Avatar_Name_27292_001	ネオガーディアンスタイル
+Pkm_Avatar_Name_27293_001	しんせいスタイル
+Pkm_Avatar_Name_27294_001	ポカポカスタイル
+Pkm_Avatar_Name_27295_001	ダンサースタイル
+Pkm_Avatar_Name_27296_001	せんちょうスタイル
+Trainer_Item_Name_27297_001	ヘアカラー\n（朱色）
+Trainer_Item_Name_27298_001	カラーコンタクト\n（からし色）
+Trainer_Item_Name_27299_001	カラーコンタクト\n（ウェーブグリーン）
+Trainer_Item_Name_27300_001	カラーコンタクト\n（スターハート）
+Trainer_Item_Name_27301_001	カラーコンタクト\n（グレースノー）
+Trainer_Item_Name_27308_001	カラーコンタクト\n（ポケモンユナイト5周年記念）
+Trainer_Item_Name_27309_001	カラーコンタクト\n（シアーグリーン）
+Trainer_Suit_Name_27310_001	おまつりセット（[Name:PokemonName Idx="1" ]）
+Trainer_Suit_Name_27313_001	おまつりセット（[Name:PokemonName Idx="1" ]）：\nカラーコンタクト
+Trainer_Suit_Name_27314_001	おまつりセット（[Name:PokemonName Idx="1" ]）：\n上下
+System_BossRush_Guide_Tips_11529_002	「挑戦！！ボスラッシュ」には初級、中級、超級の3つの難易度があります。\n難易度が高くなると、ボスポケモンが強くなり、獲得できるポイントも増えます。\n注意：\n上記の難易度はクイックバトルにのみ存在します。
+System_Game_Mode_Desc_12213_002	挑戦できる難易度は全部で4つで、低い難易度に挑戦して成功すると、次の難易度を解放できます。\n挑戦するトレーナーの組み合わせは難易度によって変わります。\n注意：\n上記の難易度はクイックバトルにのみ存在します。
+System_BossRush_Guide_Tips_11519_002	ユナイトサークルのメンバーとチームを組んで挑戦すると、\nボスポケモンに与えたダメージに応じてサークルポイントを獲得できます。\n時間に余裕をもってボスを3匹KOすると、余った時間はサークルポイントに変換されて加算されます。\nサークルのメンバーと協力して挑戦しよう！\n注意：\n上記のサークルポイント関連の内容はクイックバトルにのみ存在します。
+HelpSystem_TextContent_28_003	ランキングには5種類あります。\n\n1.ランクボード：ランクマッチのランキング。\n同じランクのプレイヤーはランクポイントの多いほうが上に\nなります。\n\n2.ポケモン別ランキング：ポケモンごとの勝率ランキング。\n同率の場合は、勝利数の多いほうが上になります。\n\n3.いいねランキング：バトルで獲得した「いいね」の累計数\nランキング。\n\n4.スコアランキング：ランクマッチ1試合のうちに獲得した\n累計スコアが高いプレイヤーのランキング。\n※スコアの集計対象はランクマッチのみです。\n\n5.連勝ランキング：バトルの連勝が長く続いているプレイヤーの\nランキング。\nカジュアルバトル、ランクマッチ、クイックバトルそれぞれが\n個別に集計されます。
+System_Event_Title_25307_003	ユナイトライセンスを所持していた場合、\n上限を超えたポケモンのライセンスポイントは\n共通のライセンスポイントに変換されます。
+Pkm_Skill_Effect_27720_001	デフォルトエフェクト\nみやびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_27721_001	わざエフェクト\nみやびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Pkm_Skill_Effect_27722_001	わざエフェクト拡張パック\nみやびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+OpsSystem_Notify_Desc_27728_001	ジョウト地方のポケモンたちでバトル！
+OpsSystem_Notify_Desc_27729_001	次に参戦するポケモンたち！
+System_Mode_Name_27138_002	エオスシューターショップでエオスシューターの購入に使用できます。
+Pkm_Skill_Desc_26508_002	{0}回目の通常攻撃は強化攻撃となり、与えるダメージが増加する。\n強化攻撃を相手のポケモンに命中させると、\n1回だけすぐにわざを使用できるようになる。\nすぐにわざを使用するとユナイトわざゲージが少したまる。
+Battle_Mode_Tips_Decs_21999_002	マップ{0}の期間が終わりました。再起動すると次のマップに切り替わります。
+OpsEvents_Event_Title_27808_001	ジョウトフェスティバル
+OpsEvents_Event_Title_27809_001	ジョウトフェスティバルが\n始まります！
+OpsEvents_Event_Title_27810_001	ジョウトフェスティバル
+OpsEvents_Event_Title_27811_001	ミッションをクリアして、\n報酬を手に入れよう！
+OpsEvents_Event_Title_27812_001	ジョウトフェスティバル
+OpsEvents_Task_Desc_27813_001	ジョウトフェスティバルで{0}回対戦しよう
+OpsEvents_Task_Desc_27814_001	ジョウトフェスティバルで累計{0}回勝利しよう
+OpsEvents_Task_Desc_27815_Common_001	ランクマッチで[Name:PokemonName Idx="1" ]を使って{0}回勝利しよう
+OpsSystem_TabName_Tab_27807_001	常設のプライズマシーンが登場！豪華賞品をゲット！
+System_Notify_Tips_23850_002	2026年9月末を目途に、Facebookとの連携機能を停止する予定です。Facebook以外のプラットフォームでアカウント連携を行っていない場合、ログインができなくなる可能性がございますので、必ず他のプラットフォームとアカウント連携を行ってください。
+Trainer_Item_Name_27832_001	カラーコンタクト\n（ライムグリーン）
+Trainer_Item_Name_27833_001	ヘアカラー\n（ショッキングピンク）
+Pkm_Skill_Desc_23683_004	指定した方向へ電撃をまとったパンチを繰り出して、相手のポケモンにダメージ与え、まひ状態にする。かくとうモード：わざの届く距離が短くなり、まひを与えなくなるが、ダメージが増加する。
+OpsEvents_Event_Name_27848_001	ジョウトスペシャルショップ
+Map_Title_Title_27849_001	ジョウトフェスティバル
+OpsSystem_Avatar_Name_26963_001	こもれびスタイル\n[Name:PokemonName Idx="1" ]
+Trainner_AvatarFrame_Desc_26966_001	こもれびスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
+System_Rule_Tips_27765_001	このユナイトライセンスは\n現在使用禁止になっています。
+System_Tab_Name_27699_001	オールスタードラフト
+System_Banner_Name_27700_001	ポケモンの使用禁止状況
+System_Rule_Tips_27701_001	ホストがオールスタードラフトモードでの使用禁止ポケモンを手動で変更しました。確認しましょう！
+System_Rule_Tips_27702_001	短期間に連続して使用禁止ポケモンの設定を保存することはできません。{0}秒後にもう一度お試しください。
+System_Rule_Tips_27703_001	使用可能なユナイトライセンスの数が足りないトレーナーがいるため、ユナイトバトルを開始することができません。
+System_Rule_Name_27704_001	確認する
+System_Rule_Name_27705_001	確認可能
+NPCDialog_Text_9187_003	ゴール！\nすごいな<color=#ff7c00>トレーナー</color>、才能あるよ！\nようし、このまま<color=#ff7c00>本格的なゴール練習</color>に進もう！
+Tutorial_NPCDialog_10001_1_003	それじゃあ、トレーナー、さっそくぼくと一緒に練習してみよう。\n研究所の[Name:PokemonName Idx="1" ]を連れていくよ！
+Tutorial_NPCDialog_10000_6_003	おまかせください、リン博士！\nはじめまして、トレーナー！ぼくからユナイトバトルの紹介をするね。
+Pkm_Skill_Desc_26507_002	通常攻撃かわざで相手のポケモンにダメージを与えると、相手のポケモンを「やけど」状態にし、かえんカウンタを付与する。\nかえんカウンタは最大{0}回まで重ね掛けが可能。

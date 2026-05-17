@@ -1,0 +1,25 @@
+SystemHelp_MapHelp_QuickBattles_003	퀵 배틀의 각 맵은 각각 룰이 다르며\n맵은 매일 변경됩니다.\n어떤 맵에서든 랜덤매치, CPU전의 2가지 모드를\n즐길 수 있습니다.\n\n1. 랜덤매치\n실력이 비슷한 플레이어들을 시스템이 랜덤으로 매칭합니다.\n자신의 팀에 친구를 초대할 수도 있습니다.\n\n2. CPU전\n트레이너로 구성된 팀과 배틀합니다.\n혼자서 매칭을 시작하거나 로비에서 친구를 초대해서\n배틀을 시작할 수도 있습니다.
+Pkm_SkillDes_8_Cramorant_002	폭풍을 일으켜 공격하고 휩쓸린 상대편 포켓몬에게 데미지를 주고 날려버린다.\n잠시 동안 공격 속도가 오른다.
+Pkm_Skill_Guide_Desc_19095_002	<color=red>진화</color>할 때 선택한 아래 기술을 배울 수 있습니다.
+HeroSelection_SkillRcmd_002	<color=red>레벨 {0}</color>[Kor:Particle char="i_ga" ] 되었을 때 선택한 아래 기술을 배울 수 있습니다.
+System_Notify_Tips_27401_001	단말기에 GMS가 없습니다. 단말기에 GMS를 설치하고 최신 버전으로 업데이트되어 있는지 확인해 주십시오.
+System_Notify_Tips_27402_001	단말기의 GMS 버전이 오래되었습니다. GMS를 최신 버전으로 업데이트해 주십시오.
+System_Notify_Tips_27403_001	단말기의 GMS가 활성화되지 않았습니다. GMS를 다시 실행해 주십시오.
+System_Notify_Tips_27405_001	단말기의 GMS 버전이 올바르지 않습니다. GMS를 최신 버전으로 업데이트해 주십시오.
+System_Notify_Tips_27406_001	단말기의 GMS를 업데이트 중입니다. GMS의 업데이트가 완료된 이후에 다시 로그인해 주십시오.
+Pkm_Title_Desc_27436_001	곧 라이선스 저니에 등장!
+OpsEvents_Event_Title_27755_001	조작을 선택해 주십시오
+Trainer_Suit_Name_27912_001	유나이트마스터세트
+Trainer_Suit_Name_27913_001	유나이트마스터세트:\n헤어 액세서리
+Trainer_Suit_Name_27914_001	유나이트마스터세트:\n상의&보텀스
+Trainer_Suit_Name_27915_001	유나이트마스터세트:\n액세서리
+Trainer_Suit_Name_27916_001	유나이트마스터세트:\n슈즈
+Pkm_Skill_Desc_25078_002	지정한 상대편 포켓몬에게 돈을 던져\n데미지와 감속 효과를 준다.\n명중한 상대편 포켓몬의 가까이에 돈이 떨어진다.\n기술은 최대 {0}번까지 충전할 수 있다.\n돈을 주우면 이 기술의 충전할 수 있는 횟수가\n늘어날 때까지의 시간이 짧아진다.
+Pkm_Avatar_Name_27987_001	네오스트리트스타일:\n[Name:PokemonName Idx="1" ](X)
+Pkm_Avatar_Name_27988_001	네오스트리트스타일:\n[Name:PokemonName Idx="1" ](Y)
+Trainer_Suit_Name_27990_001	파티드레스세트(레드):\n헤어 액세서리
+Trainer_Suit_Name_27991_001	파티드레스세트(레드):\n컬러 콘택트
+Pkm_Item_Name_28000_Common_001	[Name:PokemonName Idx="1" ] 기념 라이선스 아트{0}
+System_Help_Desc_25260_003	맵: [Name:MapName Idx="1" ]([Name:PokemonName Idx="2" ])\n사용 서버: AS02 서버\n참가 제한: 대회에는 5명 팀, 2~3명 팀, 1명 팀의 3가지 형식으로 참가할 수 있습니다.\n추가 정보: 드래프트 모드, 지닌물건 Lv 40 고정, 유나이트 라이선스 전부 개방, 포켓몬 서포트 메달 사용 불가.\n대회 상위 랭킹은 SNS에서 추후 발표 예정입니다.
+Pkm_Skill_Desc_28021_001	HP가 절반 이하일 때 기술 대기 시간이 짧아진다.
+Pkm_Skill_Desc_26499_002	불꽃을 두르고 돌진하여 명중한 상대편 포켓몬에게 데미지를 주고 행동 불가로 만든다. 동시에 자신은 실드 효과를 얻고 다음 일반 공격은 강화 공격이 된다.\n상대편 포켓몬이나 벽에 명중하면 뛰어오른 후 기세 좋게 낙하하여 주변에 데미지와 감속 효과를 준다.\n격앙된 상태일 경우 낙하했을 때 상대편 포켓몬을 날려버린다.

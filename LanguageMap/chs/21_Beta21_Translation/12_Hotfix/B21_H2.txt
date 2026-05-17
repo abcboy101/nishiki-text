@@ -97,7 +97,7 @@ Login_Global_btnNsPTCS_002	通过宝可梦训练家中央站继承数据
 Login_Global_PTCS_002	宝可梦训练家中央站
 System_Account_Delete_Tips_11494_002	・执行此操作将删除《宝可梦大集结》的帐号。关联《宝可梦大集结》的第三方帐号不会被删除。\n・《宝可梦大集结》的帐号一旦删除，至今为止的游玩记录、所持有的道具和宝石等所有数据都会消失。\n・通过关联第三方帐号共享了保存数据的其他设备上也将无法游玩。\n・若您关联了Nintendo Account或宝可梦训练家中央站账号来游玩Nintendo[Grm:nbsp ]Switch版的《宝可梦大集结》，那么Nintendo[Grm:nbsp ]Switch版《宝可梦大集结》中也将无法使用保存数据。\n・一旦删除，《宝可梦大集结》的帐号和数据将无法复原。\n・“UNITE会员”不会自动解约。\n・解约手续需另外向支付平台进行办理，敬请注意。若您是从Nintendo[Grm:nbsp ]Switch版《宝可梦大集结》加入“UNITE会员”，则需在Nintendo eShop办理解约。
 System_Championship_Tips_13134_002	参加赛事需要关联宝可梦训练家中央站帐号。
-Login_HelpTips_Content_002	关于账号登录：\n在游玩Nintendo[Grm:nbsp ]Switch版《宝可梦大集结》时，保存数据会保存至与Nintendo[Grm:nbsp ]Switch主机的用户完成关联的Nintendo Account。\n\n另外，《宝可梦大集结》的数据可随意与宝可梦训练家中央站账号关联。\n\n当想要继承以前游玩的数据继续玩《宝可梦大集结》时，请使用与Nintendo[Grm:nbsp ]Switch主机相关联的Nintendo Account，或使用宝可梦训练家中央站账号。\n\n在登录画面无法前进时：\n请确认Nintendo[Grm:nbsp ]Switch主机的网络环境是否正常。\n\n无法开始游戏时：\n请确认Nintendo Account是否已与Nintendo[Grm:nbsp ]Switch主机完成关联。
+Login_HelpTips_Content_002	关于账号登录：\n在游玩Nintendo[Grm:nbsp ]Switch版《宝可梦大集结》时，保存数据会保存至与Nintendo[Grm:nbsp ]Switch主机的用户完成关联的Nintendo\nAccount。\n\n另外，《宝可梦大集结》的数据可随意与宝可梦训练家中央站账号关联。\n\n当想要继承以前游玩的数据继续玩《宝可梦大集结》时，\n请使用与Nintendo[Grm:nbsp ]Switch主机相关联的Nintendo[Grm:nbsp ]Account，或使用宝可梦训练家中央站账号。\n\n在登录画面无法前进时：\n请确认Nintendo[Grm:nbsp ]Switch主机的网络环境是否正常。\n\n无法开始游戏时：\n请确认Nintendo[Grm:nbsp ]Account是否已与Nintendo[Grm:nbsp ]Switch主机完成关联。
 Login_HelpTips_Content_Mobile_002	关于账号登录：\n《宝可梦大集结》可以关联多种平台。\n只要关联同一个平台，即使在不同的设备上也能使用同一个保存数据进行游戏。\n\n如果已经游玩了Nintendo[Grm:nbsp ]Switch版《宝可梦大集结》，并希望在智能手机版也使用相同的保存数据时，请在第一次游玩智能手机版时与已关联的Nintendo Account完成关联。\n\n另外，只要在Nintendo[Grm:nbsp ]Switch版和智能手机版都关联同一个宝可梦训练家中央站账号，就能使用同一个保存数据。\n\n如果希望将已开始游玩的智能手机版的保存数据关联到\nNintendo[Grm:nbsp ]Switch版，请先关联Nintendo[Grm:nbsp ]Account或宝可梦训练家中央站账号后，再启动Nintendo[Grm:nbsp ]Switch版。
 Global_RelateAccountWidget_UsePTCS_Tips_002	请在监护人的协助下，使用宝可梦训练家中央站账号。
 Global_RelatePTCSWidget_AgeDiff_MenuDecText_002	账号信息有误，请登录自己的账号。如果需要新建宝可梦训练家中央站账号或是需要协助登录，请寻求监护人的帮助。
@@ -117,27 +117,27 @@ Trainer_Suit_Name_26341_001	新潮街头套装（[Name:PokemonName Idx="1" ]）�
 Trainer_Suit_Name_26355_001	[Name:PokemonName Idx="1" ]套装2（黄色）
 Trainer_Suit_Name_26356_001	[Name:PokemonName Idx="1" ]套装2（黄色）：发饰
 Trainer_Suit_Name_26357_001	[Name:PokemonName Idx="1" ]套装2（黄色）：上下组合
-Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ]套装2（黄色）：双肩包
+Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ]套装2（黄色）：背饰
 Trainer_Suit_Name_26359_001	[Name:PokemonName Idx="1" ]套装2（黄色）：袜子
 Trainer_Suit_Name_26360_001	[Name:PokemonName Idx="1" ]套装2（黄色）：饰品
 Trainer_Suit_Name_26361_001	[Name:PokemonName Idx="1" ]套装2（黄色）：鞋子
 Trainer_Suit_Name_26362_001	[Name:PokemonName Idx="1" ]套装2（蓝色）
 Trainer_Suit_Name_26363_001	[Name:PokemonName Idx="1" ]套装2（蓝色）：发饰
-Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ]套装2（蓝色）：双肩包
+Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ]套装2（蓝色）：背饰
 Trainer_Suit_Name_26365_001	[Name:PokemonName Idx="1" ]套装2（蓝色）：袜子
 Trainer_Suit_Name_26366_001	[Name:PokemonName Idx="1" ]套装2（蓝色）：饰品
 Trainer_Suit_Name_26367_001	[Name:PokemonName Idx="1" ]套装2（蓝色）：鞋子
 Trainer_Suit_Name_26368_001	[Name:PokemonName Idx="1" ]套装2（粉色）
 Trainer_Suit_Name_26369_001	[Name:PokemonName Idx="1" ]套装2（粉色）：发饰
 Trainer_Suit_Name_26370_001	[Name:PokemonName Idx="1" ]套装2（粉色）：上下组合
-Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ]套装2（粉色）：双肩包
+Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ]套装2（粉色）：背饰
 Trainer_Suit_Name_26372_001	[Name:PokemonName Idx="1" ]套装2（粉色）：袜子
 Trainer_Suit_Name_26373_001	[Name:PokemonName Idx="1" ]套装2（粉色）：饰品
 Trainer_Suit_Name_26374_001	[Name:PokemonName Idx="1" ]套装2（粉色）：鞋子
 Trainer_Suit_Name_26375_001	[Name:PokemonName Idx="1" ]套装2（白色）
 Trainer_Suit_Name_26376_001	[Name:PokemonName Idx="1" ]套装2（白色）：发饰
 Trainer_Suit_Name_26377_001	[Name:PokemonName Idx="1" ]套装2（白色）：上下组合
-Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ]套装2（白色）：双肩包
+Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ]套装2（白色）：背饰
 Trainer_Suit_Name_26379_001	[Name:PokemonName Idx="1" ]套装2（白色）：袜子
 Trainer_Suit_Name_26380_001	[Name:PokemonName Idx="1" ]套装2（白色）：饰品
 Trainer_Suit_Name_26381_001	[Name:PokemonName Idx="1" ]套装2（白色）：鞋子

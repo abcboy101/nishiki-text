@@ -117,27 +117,27 @@ Trainer_Suit_Name_26341_001	Neo Street Set ([Name:PokemonName Idx="1" ]): Top an
 Trainer_Suit_Name_26355_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow)
 Trainer_Suit_Name_26356_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow): Headwear
 Trainer_Suit_Name_26357_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow): Top and Bottom
-Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow): Backpack
+Trainer_Suit_Name_26358_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow): Back Item
 Trainer_Suit_Name_26359_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow): Socks
 Trainer_Suit_Name_26360_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow): Accessory
 Trainer_Suit_Name_26361_001	[Name:PokemonName Idx="1" ] Set 2 (Yellow): Shoes
 Trainer_Suit_Name_26362_001	[Name:PokemonName Idx="1" ] Set 2 (Blue)
 Trainer_Suit_Name_26363_001	[Name:PokemonName Idx="1" ] Set 2 (Blue): Headwear
-Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ] Set 2 (Blue): Backpack
+Trainer_Suit_Name_26364_001	[Name:PokemonName Idx="1" ] Set 2 (Blue): Back Item
 Trainer_Suit_Name_26365_001	[Name:PokemonName Idx="1" ] Set 2 (Blue): Socks
 Trainer_Suit_Name_26366_001	[Name:PokemonName Idx="1" ] Set 2 (Blue): Accessory
 Trainer_Suit_Name_26367_001	[Name:PokemonName Idx="1" ] Set 2 (Blue): Shoes
 Trainer_Suit_Name_26368_001	[Name:PokemonName Idx="1" ] Set 2 (Pink)
 Trainer_Suit_Name_26369_001	[Name:PokemonName Idx="1" ] Set 2 (Pink): Headwear
 Trainer_Suit_Name_26370_001	[Name:PokemonName Idx="1" ] Set 2 (Pink): Top and Bottom
-Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ] Set 2 (Pink): Backpack
+Trainer_Suit_Name_26371_001	[Name:PokemonName Idx="1" ] Set 2 (Pink): Back Item
 Trainer_Suit_Name_26372_001	[Name:PokemonName Idx="1" ] Set 2 (Pink): Socks
 Trainer_Suit_Name_26373_001	[Name:PokemonName Idx="1" ] Set 2 (Pink): Accessory
 Trainer_Suit_Name_26374_001	[Name:PokemonName Idx="1" ] Set 2 (Pink): Shoes
 Trainer_Suit_Name_26375_001	[Name:PokemonName Idx="1" ] Set 2 (White)
 Trainer_Suit_Name_26376_001	[Name:PokemonName Idx="1" ] Set 2 (White): Headwear
 Trainer_Suit_Name_26377_001	[Name:PokemonName Idx="1" ] Set 2 (White): Top and Bottom
-Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ] Set 2 (White): Backpack
+Trainer_Suit_Name_26378_001	[Name:PokemonName Idx="1" ] Set 2 (White): Back Item
 Trainer_Suit_Name_26379_001	[Name:PokemonName Idx="1" ] Set 2 (White): Socks
 Trainer_Suit_Name_26380_001	[Name:PokemonName Idx="1" ] Set 2 (White): Accessory
 Trainer_Suit_Name_26381_001	[Name:PokemonName Idx="1" ] Set 2 (White): Shoes
@@ -150,7 +150,7 @@ OpsEvents_Task_Desc_26695_001	Complete Special Kanto Battle {0} [Grm:Qty S="time
 OpsEvents_Event_Title_26696_001	PokéPark KANTO Grand Opening Commemorative Event
 Trainer_Suit_Name_26705_001	[Name:PokemonName Idx="1" ] Set 2 (Blue): Top and Bottom
 System_Title_Title_26706_001	Set Goal
-System_Title_Title_26707_001	Already Set
+System_Title_Title_26707_001	Goal Set
 Trainer_Photo_Name_26725_001	Sticker (Fairy-Tale Set ([Name:PokemonName Idx="1" ]))
 Trainer_Photo_Name_26726_001	Frame (Fairy-Tale Set ([Name:PokemonName Idx="1" ]))
 Trainer_Photo_Name_26728_001	Background (Fairy-Tale Set ([Name:PokemonName Idx="1" ]))
@@ -167,5 +167,5 @@ System_Event_Title_25307_002	Excess license points for a Pokémon will be conver
 System_Event_Title_25308_002	You have exceeded the maximum number of license points for this Pokémon by {0}.\nA total of {1} will be converted into universal license points.
 HeldItem_Desc_ExpShare_003	While the Pokémon has the fewest Exp. Points on its team, it gains {1@SkillEffect1Para2} more Exp. Points per second.
 HeldItem_Desc_ExpShare_Simple_002	Increases the Pokémon’s passive Exp. Point gain while it has the fewest Exp. Points on its team.
-Pkm_Skill_Desc_25021_002	Has the user ready its tough leek-leaf shield while the move button is held down. When it readies its shield, all attacks are parried and nullified for a short amount of time, and damage received is reduced thereafter. When the move button is released, the user dashes in the designated direction, dealing damage. If the leek-leaf shield blocks an attack, the second stage of this move will be boosted, dealing additional damage, applying a slowing effect and granting the user a shield. If the user successfully parries an attack, the delay for the second stage of this move is reduced.
+Pkm_Skill_Desc_25021_002	Has the user ready its tough leek-leaf shield while the move button is held down. While the shield is readied, all attacks are parried and nullified, and damage received is reduced. When the move button is released, the user dashes in the designated direction, dealing damage. If the leek-leaf shield blocks an attack, this move’s second stage will be boosted, dealing additional damage, applying a slowing effect, and granting the user a shield. If the user successfully parries an attack, the second stage’s delay will be reduced.
 Pkm_UniteLicense_Name_27161_001	Galarian Farfetch’d

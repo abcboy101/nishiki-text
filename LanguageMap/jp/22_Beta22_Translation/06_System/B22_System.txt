@@ -1,0 +1,91 @@
+System_Mode_Content_26199_001	妨害 No.{0}
+System_Mode_Content_26200_001	走った距離 No.{0}
+System_Mode_Content_26201_001	ユナイトわざ No.{0}
+System_Mode_Content_26202_001	バトルアイテム No.{0}
+System_Mode_Content_26203_001	通常攻撃 No.{0}
+System_Mode_Content_26204_001	わざ使用回数 No.{0}
+System_Mode_Content_26205_001	シールド獲得 No.{0}
+System_Mode_Content_26206_001	こんらん No.{0}
+System_Mode_Content_26245_001	経験値 No.{0}
+System_Mode_Content_26244_001	さくてき No.{0}
+System_Mode_Content_26247_001	エナジー No.{0}
+System_Mode_Content_26248_001	草むら No.{0}
+System_Mode_Content_26249_001	いすわり No.{0}
+System_Mode_Content_26250_001	ぶんどり No.{0}
+System_Mode_Content_26251_001	なかよし No.{0}
+System_Mode_Content_26252_001	レジ No.{0}
+System_Mode_Content_26253_001	攻めっけ No.{0}
+System_Achievements_Desc_26296_001	ユナイトわざで相手のゴールエリアを{0}回故障させよう。
+System_Achievements_Desc_26299_001	ユナイトわざで味方のゴールエリアを{0}回守ろう。
+System_Achievements_Desc_26305_001	累計{1}回のバトルでユナイトわざを使って相手からのダメージを{0}回軽減しよう。
+System_Achievements_Desc_26388_001	バトル中に累計{0}回いかり状態になる
+System_Mode_Title_26541_001	ソロモード
+System_Mode_Title_26542_001	カジュアル
+System_Mode_Title_26543_001	チャレンジ
+System_Mode_Name_26545_001	{0}-{1}
+System_Mode_Name_26549_001	ミッション
+System_Mode_Name_26550_001	カジュアル
+System_Mode_Name_26551_001	チャレンジ
+System_Mode_Name_26552_001	エオスシューター
+System_Mode_Tips_26556_001	ステージが解放されていません
+System_Mode_Name_26560_001	特防強化 Lv.{0}
+System_Mode_Name_26561_001	防御強化 Lv.{0}
+System_Mode_Name_26562_001	ダメージ強化 LV.{0}
+System_Mode_Desc_26568_001	ポケモンの防御が少し上がる｡
+System_Mode_Desc_26569_001	ポケモンの防御が上がる｡
+System_Mode_Desc_26570_001	ポケモンの防御が大きく上がる｡
+System_Mode_Desc_26571_001	ポケモンの防御がすごく上がる｡
+System_Mode_Desc_26582_001	今週のチャレンジ報酬
+System_Mode_Desc_26583_001	クリア条件：
+System_Mode_Desc_26584_001	勝利報酬：
+System_Mode_Tips_26585_001	今週獲得できるチャレンジ報酬はすでに上限に達しています。チャレンジを続けますか？
+System_Mode_Tips_26586_001	おすすめ戦力：
+System_Mode_Tips_26629_001	現在の戦力：
+System_Mode_Tips_26630_001	使用可能なポケモン：
+System_Mode_Tips_26631_001	ALL
+System_Mode_Tips_26632_001	バトルに異常が検出されたため、ミッションのクリアおよび報酬の獲得ができません。
+System_Mode_Desc_26661_001	攻撃{0}%アップ
+System_Mode_Desc_26662_001	特攻{0}%アップ
+System_Mode_Desc_26663_001	防御{0}アップ
+System_Mode_Desc_26664_001	特防{0}アップ
+System_Mode_Desc_26665_001	ダメージ{0}%アップ
+System_Mode_Desc_26666_001	最大HP{0}%アップ
+System_Mode_Desc_26667_001	攻撃速度{0}%アップ
+System_Mode_Desc_26668_001	待ち時間{0}%短縮
+System_Mode_Desc_26669_001	移動速度{0}アップ
+System_Mode_Desc_26670_001	急所率{0}%アップ
+System_Mode_Desc_26671_001	ドレイン効果{0}%アップ
+System_Mode_Title_26698_001	バトルモード選択
+System_Mode_Tips_26700_001	ステージを選択してください
+System_Mode_Desc_26702_001	味方チーム：
+System_Button_Name_26703_001	ステージ選択に戻る
+System_Achievements_Desc_8077_003	マップに落ちているきのみを累計{0}個拾おう
+System_Mode_Name_26578_001	エオスシューターポイント
+System_Mode_Name_26553_001	エオスシューターショップ
+System_Mode_Tips_26580_001	ポイントが不足しています
+System_Mode_Name_26581_001	エオスシューターショップで獲得できます
+Battle_Mode_Content_26905_001	このステージはチュートリアルステージです。バトルをスタートしますか？
+Tutorial_Task_Desc_26932_001	{0}または{1}のポケモンでバトルに勝利しよう
+Tutorial_Task_Desc_26933_001	{0}匹のポケモンでバトルに勝利しよう
+Tutorial_Task_Desc_26934_001	{0}でバトルに勝利しよう
+Tutorial_Task_Desc_26939_001	相手のポケモンを連続{0}回KOしよう
+Tutorial_Task_Desc_26941_001	合計{0}以上のダメージを受ける
+Tutorial_Task_Desc_26942_001	合計{0}以上のHPを回復する
+Tutorial_Task_Desc_26943_001	1バトルのあいだに{0}回ゴールを決めよう
+Tutorial_Task_Desc_26944_001	きのみを累計{0}個拾おう
+Tutorial_Task_Desc_26945_001	1バトルのあいだに{0}回マルマインボールを打ち返そう
+Tutorial_Task_Desc_26947_001	1バトルのあいだに[Name:PokemonName Idx="1" ]を{0}回拾おう
+Tutorial_Task_Desc_26948_001	バトルに勝利しよう
+Trainer_Suit_Name_26952_001	ユナイトランカーセット\n（シリーズ35）
+Trainer_Suit_Name_26953_001	ユナイトランカーセット\n（シリーズ35）：ヘアアクセサリー
+Trainer_Suit_Name_26954_001	ユナイトランカーセット\n（シリーズ35）：上下
+Trainer_Suit_Name_26955_001	ユナイトランカーセット\n（シリーズ35）：アクセサリー
+Trainer_Suit_Name_26956_001	ユナイトランカーセット\n（シリーズ35）：シューズ
+Trainer_Item_Name_26957_001	フレーム（シリーズ35）
+Trainer_Item_Name_26958_001	背景（シリーズ35）
+Trainer_Item_Name_26959_001	シール（シリーズ35）
+System_Mode_Name_26975_001	カジュアル{0}-{1}
+System_Mode_Name_26976_001	チャレンジ{0}-{1}
+Tutorial_Task_Desc_26940_001	相手のポケモンに合計{0}以上のダメージを与えよう
+Tutorial_Task_Desc_26981_001	バトル中に自分のポケモンのレベルが{0}に達する
+Tutorial_Task_Desc_26984_001	バトル中に{1}を累計{0}回使おう

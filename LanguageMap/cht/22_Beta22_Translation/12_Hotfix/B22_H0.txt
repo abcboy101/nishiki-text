@@ -1,0 +1,100 @@
+Pkm_SkillDes_10_Squirtle_002	乘上海浪進行突擊，擊退接觸到的對方寶可夢，並使其無法動彈。\n在使用招式的期間內，自身不會被妨礙。\n此外，招式命中時會獲得護盾效果，且招式結束時可跳向指定方向。
+Pkm_SkillDes_11_Squirtle_002	強化內容：獲得的護盾效果增強。
+System_Mode_Title_27023_001	單人遊玩
+OpsEvents_Event_Title_27024_001	特別的寶石折扣\n（首購限定）
+System_Mode_Tips_27039_001	因於對戰敗北，無法完成任務
+Trainer_Suit_Name_27045_001	特別帽（PUACL2026）
+Trainer_Suit_Name_27046_001	特別T恤（PUACL2026）
+Trainer_Item_Name_27047_001	有色隱形眼鏡（愛心紫色）
+Trainer_Item_Name_27048_001	有色隱形眼鏡（點點金色）
+Trainer_Item_Name_27049_001	有色隱形眼鏡（褶邊綠色）
+System_Notify_Tips_27050_001	資料下載失敗。請檢查連線狀況，或重新啟動遊戲後再次嘗試。
+System_Notify_Tips_27051_001	裝置的儲存空間不足。請清理出空間後重新啟動遊戲。
+System_Notify_Tips_27052_001	遊戲更新失敗。請重新啟動遊戲後再次嘗試。
+System_Mode_Tips_27054_001	挑戰模式已開放
+Tutorial_Task_Desc_27055_001	累計拾取{0}個龍火果
+Tutorial_Task_Desc_27056_001	打倒第{0}隻頭目
+Tutorial_Task_Desc_27056_002	打倒第1隻頭目
+Tutorial_Task_Desc_27056_003	打倒第2隻頭目
+Tutorial_Task_Desc_27056_004	打倒第3隻頭目
+Tutorial_Task_Desc_27057_001	替換為野生寶可夢{0}次
+Tutorial_Task_Desc_27059_001	用蟲電寶充電{0}點
+Tutorial_Task_Desc_26982_001	用[Name:PokemonType Idx="1" ]或[Name:PokemonType Idx="2" ]的寶可夢贏得對戰
+Tutorial_Task_Desc_26934_001	用[Name:PokemonType Idx="1" ]的寶可夢贏得對戰
+Tutorial_Task_Desc_26983_Common_001	用[Name:PokemonName Idx="1" ]贏得對戰
+Tutorial_Task_Desc_27060_001	打倒{0}隻名字以「雷吉」開頭的寶可夢
+OpsEvents_Item_Name_27110_001	對戰廣播（新潮守護者風格[Name:PokemonName Idx="1" ]）
+System_Mode_Tips_27070_001	無法同時進入多個大廳。確定要退出大廳嗎？
+System_Mode_Name_27138_001	可用來在億奧斯發射器商店購買億奧斯發射器。
+System_Mode_Desc_26544_001	New
+System_Title_Name_26925_001	訓練家%s
+System_Mode_Tips_26699_001	「挑戰」會在完成「休閒」關卡{0}-{1}後開放
+Error_Code_Tips_27164_001	沒有找到道具。請稍待片刻後再次嘗試。
+Error_Code_Tips_27165_001	已超過道具的購買數上限。
+Error_Code_Tips_27166_001	請先購買低一個等級的億奧斯發射器的強化道具。
+Error_Code_Tips_27168_001	完成「休閒」1-4後開放
+System_Mode_Tips_27169_001	需要完成1個以上的任務才能獲得報酬
+Map_Rule_Desc_27171_001	遊玩「[Name:MapName Idx="1" ]」即可獲得活動點數。活動點數可用來交換報酬和億奧斯發射器的強化道具。\n已獲得的強化道具會在對戰開始後立即生效，在對戰中也可以確認。
+Pkm_Skill_Desc_27173_001	自身的防禦和特防提高
+Pkm_Skill_Desc_27174_001	自身的普通攻擊速度提高
+Pkm_Skill_Desc_27175_001	自身的HP會持續回復
+Error_Code_Tips_27191_001	{2}會在完成「休閒」{0}-{1}後開放
+Battle_TD_Item_Help_Desc_15508_002	可確認億奧斯發射器的強化效果。\n億奧斯發射器的強化效果可在億奧斯發射器商店消耗點數來購買。\n當獲得了不同等級的相同強化效果，只有等級較高的強化效果會生效。\n億奧斯發射器的強化效果會同時適用於自身和我方寶可夢。\n億奧斯發射器的效果只會在「單人模式」中發動。
+Battle_Mode_Content_26825_001	可消耗億奧斯發射器點數購買億奧斯發射器的強化效果。\n點數可透過完成「單人模式」獲得。\n\n當獲得了不同等級的相同強化效果，只有等級較高的強化效果會生效。\n億奧斯發射器的強化效果會同時適用於自身和我方寶可夢。\n億奧斯發射器的效果只會在「單人模式」中發動。
+Battle_Mode_Desc_26805_001	新模式「單人模式」登場！\n每個關卡會有指定任務，完成任務即可獲得報酬。\n完成每個關卡後，相鄰關卡就會開放。\n\n參加「單人模式」，就能獲得億奧斯發射器點數。在億奧斯發射器商店消耗點數，就能購買億奧斯發射器的強化效果。\n當獲得了不同等級的相同強化效果，只有等級較高的強化效果會生效。\n億奧斯發射器的強化效果會同時適用於自身和我方寶可夢。\n億奧斯發射器的效果只會在「單人模式」中發動。\n\n「挑戰」會在完成一定數量的「休閒」關卡後開放。
+OpsEvents_Event_Title_27317_001	PUACL2026FINALS觀戰活動
+OpsEvents_Event_Title_27318_001	觀看PUACL2026FINALS，獲得特別的報酬吧！
+OpsEvents_Event_Title_27319_001	Day1：3月28日08:30～20:30 (UTC+8)
+OpsEvents_Event_Title_27320_001	Day2：3月29日08:30～20:30 (UTC+8)
+OpsEvents_Event_Title_27321_001	觀看PUACL2026FINALS吧！
+OpsEvents_Event_Title_27322_001	觀看PUACL2026FINALS的比賽，就能獲得特別的報酬喔！
+System_Mode_Desc_27323_001	強化自身和隊伍吧
+System_Mode_Desc_27324_001	獲得億奧斯發射器的強化效果，就能讓隊伍整體的戰力提升。
+System_Mode_Desc_27326_001	攜帶持有物提升等級，就能讓自身的戰力提升。
+System_Notify_Tips_27397_001	登錄您的訓練家名字吧！
+System_Notify_Tips_27398_001	使用這個道具登錄訓練家名字吧
+Pkm_Skill_Desc_26508_001	第{0}次普通攻擊為強化普通攻擊，造成的傷害增加。\n用強化普通攻擊命中對方寶可夢時，會變得能立即使用1次招式，且集結招式計量槽會小幅累積。
+Pkm_Skill_Desc_26512_001	朝指定方向射出火焰，對對方寶可夢造成傷害。\n根據對方寶可夢被賦予的火焰的指示物數量，此傷害會隨之增加。\n這個招式命中對方寶可夢時，對方寶可夢被賦予的火焰的指示物將會重置。
+Pkm_Skill_Desc_26515_001	大大地伸展雙翼，朝指定方向猛衝，對對方寶可夢造成傷害。\n命中對方寶可夢時，根據命中的對方寶可夢數量，自身的防禦和特防在短時間內會隨之提高。
+Pkm_Skill_Desc_26516_001	強化內容：這個招式命中對方對伍的寶可夢時，獲得護盾效果。
+Pkm_Skill_Desc_26519_001	朝指定方向刮出熱風，對對方寶可夢造成傷害，且在短時間內自身的HP會持續回復。\n根據對方寶可夢被賦予的火焰的指示物數量，此傷害會隨之增加。\n這個招式命中對方寶可夢時，對方寶可夢被賦予的火焰的指示物將會重置。
+Pkm_Skill_Desc_26520_001	強化內容：這個招式命中對方隊伍的寶可夢時，這個招式的等待時間會縮短。
+Pkm_Skill_Desc_26523_001	飛至高空，朝指定範圍放出大火球，對對方寶可夢造成傷害，並賦予火焰的指示物至最大值。\n使用這個招式後，可進行得分的對方得分區周圍的樣子會進入視野。
+Tutorial_Task_Desc_3_002	打倒1次對方寶可夢吧
+Pkm_Skill_Desc_26461_001	以自身為中心引發猛烈的狂風暴雪，對對方寶可夢造成傷害。\n此外，若命中我方隊伍的得分區，則會讓得分區結冰，使對方隊伍的寶可夢無法得分。\n包住得分區的冰會在受到來自對方隊伍的寶可夢一定程度的傷害後被破壞。
+System_Achievements_Desc_27430_001	用「熱風」或「熱風+」命中火焰的指示物被賦予至最大值的對方隊伍的寶可夢（累計{0}次）
+System_Achievements_Title_27431_001	熱風見習生
+System_Achievements_Title_27432_001	熱風專家
+System_Achievements_Title_27433_001	熱風大師
+OpsEvents_Event_Title_27434_001	【重要】關於寶可夢招式選擇方式的變更
+Tutorial_Task_Desc_2_002	進行1次得分吧
+Trainer_Item_Name_26785_001	染髮劑（銀色）
+Battle_TD_Open_Notice_15481_002	「30週年紀念超危機驚襲大防衛！」舉辦！在野生寶可夢的攻擊之下守護[Name:PokemonName Idx="1" ]吧！
+OpsEvents_Event_Title_27508_001	觀看比賽
+Trainner_Suit_Decs_20796_002	[Name:PokemonName Idx="1" ]套裝2：背飾
+Pkm_Skill_Desc_26533_001	強化內容：造成傷害的間隔和賦予冷凍的進度條的間隔縮短。
+Battle_Electrode_Announcement_Desc_009	移動速度提高，且招式的等待時間縮短。
+System_Notify_Tips_27560_001	那麼首先就試著一個人對戰看看吧。
+System_Notify_Tips_27561_001	在這個模式中，隊友和對手全都是CPU。\n多方嘗試各種寶可夢和對戰風格，努力完成關卡吧。\n完成後將能獲得關卡寶可夢的租用參賽證和參賽證點數！
+System_Notify_Tips_27562_001	這裡可以確認關卡的對手和隊友。試著配合關卡內容來選擇自己的寶可夢吧。
+System_Notify_Tips_27563_001	在參賽證之旅可獲得寶可夢的集結參賽證。\n透過單人模式和對戰通行證等管道收集參賽證點數，開放各層級的集結參賽證吧。\n兌換選擇的集結參賽證後，在該層級未選擇的集結參賽證，今後有可能會出現在參賽證點數相同的層級欄位。
+System_Notify_Tips_27564_001	完成單人模式的關卡後，就能獲得億奧斯發射器點數，並可使用點數來強化我方全員的能力。\n透過剛才的對戰，你已經獲得了一些點數了。快用來兌換目前所需的強化效果吧！
+OpsEvents_Event_Title_27690_001	頑皮雷彈排球世界巡迴賽
+OpsEvents_Event_Title_27691_001	世界巡迴賽確定舉辦！
+OpsEvents_Event_Title_27692_001	到網站上確認詳細資訊，報名參加大賽吧！
+OpsEvents_Event_Title_27693_001	頑皮雷彈排球員的特訓
+OpsEvents_Event_Title_27694_001	頑皮雷彈排球員的特訓
+OpsEvents_Event_Title_27695_001	頑皮雷彈排球員的101勝挑戰
+OpsEvents_Event_Title_27696_001	頑皮雷彈排球員的101勝挑戰
+OpsSystem_Notify_Desc_27706_001	單人遊玩的「單人模式」登場
+OpsSystem_Notify_Desc_27707_001	排位賽出現「固拉多」
+OpsEvents_Banner_Title_27709_001	Pokémon Day紀念\n參賽證點數增量中！
+Tutorial_Dialog_Text_60004_002	參加排位賽吧
+System_Mode_Title_27837_001	不支援的語言。
+System_Mode_Title_27838_001	不支援的語言。
+System_Help_Desc_27839_001	不支援的語言。
+System_Help_Desc_27842_001	不支援的語言。
+System_Mail_Title_27843_001	不支援的語言。
+System_Mail_Title_27844_001	不支援的語言。
+System_Mail_Desc_27845_001	不支援的語言。
+System_Mail_Desc_27846_001	不支援的語言。

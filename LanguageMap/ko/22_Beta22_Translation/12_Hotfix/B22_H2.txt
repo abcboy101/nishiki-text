@@ -1,0 +1,201 @@
+Pkm_Skill_Name_26442_001	급류
+Pkm_Skill_Desc_26475_001	HP가 절반 이하일 때 기술 대기 시간이 짧아진다.
+Pkm_Skill_Name_26476_001	일반 공격
+Pkm_Skill_Desc_26477_001	손톱으로 할퀴어서 상대편 포켓몬을 공격한다.
+Pkm_Skill_Name_26451_001	물기
+Pkm_Skill_Desc_26480_001	다음 일반 공격이 강화 공격이 되며 상대편 포켓몬을 물어서 데미지와 감속 효과를 준다.
+Pkm_Skill_Name_26459_001	할퀴기
+Pkm_Skill_Desc_26481_001	지정한 방향으로 빠르게 대시하고 손톱으로 공격하여\n상대편 포켓몬에게 데미지를 주고 행동 불가로 만든다.
+Pkm_Skill_Name_26471_001	깨물어부수기
+Pkm_BattlePass_Desc_26482_001	기술을 사용하면 추가 효과를 지닌 엄니를 준비한다.\n다시 사용하면 3종류의 효과 중에서 1개를 선택해 다음 일반 공격으로 선택한 효과를 추가로 주고, 그 뒤 잠시 동안 공격 속도가 오른다.\n탐식의 엄니: 일반 공격이 명중하면 HP가 회복된다.\n파괴의 엄니: 일반 공격이 명중한 상대편 포켓몬의 방어를 떨어뜨린다.\n집념의 엄니: 일반 공격이 명중한 상대편 포켓몬에게 감속 효과를 준다.
+Pkm_Skill_Name_26537_001	깨물어부수기+
+Pkm_Skill_Desc_26485_001	업그레이드 후에는\n이 기술로 주는 데미지가 증가한다.
+Pkm_Skill_Name_26473_001	폭포오르기
+Pkm_Skill_Desc_26483_001	지정한 방향으로 돌진하여 명중한 상대편 포켓몬에게 데미지를 주고 실드 효과를 얻는다. \n상대편 포켓몬에게 명중했을 때 돌진한 거리가 일정 거리 이하라면 상대편 포켓몬을 행동 불가로 만들고 일정 거리 이상이라면 상대편 포켓몬을 날려버린다.
+Pkm_Skill_Name_26538_001	폭포오르기+
+Pkm_Skill_Desc_26486_001	업그레이드 후에는\n돌진한 거리와 상관없이 상대편 포켓몬을 날려버린다.
+Pkm_Skill_Name_26474_001	유나이트 기술: 큰턱크래시바이트
+Pkm_Skill_Desc_26484_001	크게 위협하여 짧은 시간 동안 기술 대기 시간이 짧아진다.\n다시 유나이트 기술을 사용하면 지정한 상대 팀의 포켓몬에게 달려들고 강하게 물어서 데미지를 준다.\n이 데미지는 상대 팀의 포켓몬에게 부여된 "깨물어부수기"의 추가 효과의 수에 따라 증가한다.
+Pkm_Skill_Name_26487_001	맹화
+Pkm_Skill_Desc_26488_001	상대편 포켓몬에게 데미지를 주면 분노 볼티지가 오른다.\n분노 볼티지가 최대가 되면 격앙되어 기술 대기 시간이 짧아진다.\n격앙 중에는 특수공격이 오르며 기술이 강화된다.\n분노가 진정되면 일정 시간 동안 볼티지가 오르지 않는다.
+Pkm_Skill_Desc_26489_001	3번째 일반 공격은 강화 공격이 되며 불꽃을 토해 내어 범위 안 있는 상대편 포켓몬에게 데미지를 준다.
+Pkm_Skill_Name_26490_001	불꽃세례
+Pkm_Skill_Desc_26491_001	주변에 있는 최대 {0}마리의 상대편 포켓몬을 향해 작은 불꽃을 발사하여 공격한다.\n격앙된 상태일 경우 공격 대상이 최대 {1}마리가 되며 명중한 상대편 포켓몬을 화상 상태로 만든다.
+Pkm_Skill_Name_26492_001	몸통박치기
+Pkm_Skill_Desc_26493_001	상대를 향해서 몸 전체를 부딪쳐 공격하여 데미지와 감속 효과를 주고 자신은 실드 효과를 얻는다.\n기술을 사용한 뒤, 다음 일반 공격이 강화 공격이 된다.\n격앙된 상태일 경우 명중한 상대편 포켓몬을 행동 불가로 만든다.
+Pkm_Skill_Name_26494_001	분화
+Pkm_Skill_Desc_26495_001	분노를 폭발시켜 하늘을 향해 불꽃을 {0}번 뿜어낸다. 뿜어낸 불꽃은 주변에 있는 상대편 포켓몬을 향해 낙하해 데미지를 준다.\n격양된 상태일 경우 불꽃을 뿜어내는 횟수가 {1}번 증가한다.
+Pkm_Skill_Name_26497_001	분화+
+Pkm_Skill_Desc_26498_001	업그레이드 후에는\n이 기술로 주는 데미지가 증가한다.
+Pkm_Skill_Name_26496_001	화염바퀴
+Pkm_Skill_Desc_26499_001	불꽃을 두르고 돌진하여 명중한 상대편 포켓몬에게 데미지를 주고 행동 불가로 만든다. 동시에 자신은 실드 효과를 얻고 다음 일반 공격은 강화 공격이 된다.\n상대편 포켓몬에게 명중하면 뛰어오른 후 기세 좋게 낙하하여 주변에 데미지와 감속 효과를 준다.\n격앙된 상태일 경우 낙하했을 때 상대편 포켓몬을 날려버린다.
+Pkm_Skill_Name_26500_001	화염바퀴+
+Pkm_Skill_Desc_26501_001	업그레이드 후에는\n이 기술로 얻는 실드 효과가 강해진다.
+Pkm_Skill_Name_26502_001	유나이트 기술: 폭염히트헤이즈
+Pkm_Skill_Desc_26503_001	활활 타오르는 털을 문질러 폭풍을 일으켜서\n주변에 있는 상대편 포켓몬에게 데미지를 주고 밀쳐낸다.\n그 뒤 주변을 작열하는 불꽃으로 태워 상대편 포켓몬에게 지속 데미지를 준다.\n또한 피어오르는 아지랑이에 모습을 숨기고\n작열하는 불꽃의 밖에 있는 포켓몬에게 조준당하지 않는다.
+OpsEvents_Event_Title_26593_001	성도 모험 교환소
+OpsEvents_Event_Title_26594_001	성도 모험 교환소
+OpsEvents_Event_Desc_26595_001	1. [Name:PokemonName Idx="1" ]의 성도 모험 챌린지에 참가하고\n성도 모험 코인([Name:PokemonName Idx="2" ])을 획득하면\n성도 모험 교환소에서 보상으로 교환할 수 있습니다.\n\n2. 성도 모험 코인([Name:PokemonName Idx="3" ])은 유효 기한이 있으며\n기한이 지나면 자동으로 에오스 티켓으로 교환됩니다.
+OpsEvents_Event_Title_26597_001	성도 모험 코인([Name:PokemonName Idx="1" ])을 {0}개 사용해서 {1}[Kor:Particle char="gwa_wa" ] 교환하겠습니까?
+OpsEvents_Event_Title_26598_001	[Name:PokemonName Idx="1" ]의 성도 모험 챌린지를 진행하면 얻을 수 있으며 성도 모험 교환소에서 보상과 교환할 수 있습니다.
+OpsEvents_Event_Name_26599_001	성도 모험 코인([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26600_001	[Name:PokemonName Idx="1" ]의 성도 모험\n응원 로그인 보너스
+OpsEvents_Event_Title_26601_001	성도 모험 코인([Name:PokemonName Idx="1" ]) 수집 챌린지
+OpsEvents_Event_Title_26602_001	힘내서 성도 모험 코인([Name:PokemonName Idx="1" ])을 모으자!
+OpsEvents_Event_Title_26603_001	성도 모험 코인([Name:PokemonName Idx="1" ])을 {0}개 획득한다
+OpsEvents_Event_Title_26604_001	이벤트 기간 중에 맵을 나아가\n성도 모험 코인([Name:PokemonName Idx="1" ])을 모으자!\n\n1. 이벤트 기간 중에 로그인하면 주사위를\n매일 {0}개씩 획득할 수 있습니다.\n주사위를 사용하면 나온 눈과 같은 수만큼 칸을 진행할 수 있습니다.\n로그인으로 획득한 주사위는 1개까지 보유할 수 있습니다.\n\n2. 주사위에서 나온 눈이 나쁜 경우 에오스 티켓을 사용하여 주사위를 다시 굴릴 수 있습니다.\n다시 굴린 경우, 나오는 눈은 반드시 이전보다 큰 숫자가 나옵니다.\n주사위마다 {1}번까지 다시 굴릴 수 있습니다.\n\n3. 멈춘 칸에서 주사위 미션이 발생합니다. 다음 주사위를 던지기 위해서는 멈춘 칸의 주사위 미션 중 1개를 클리어해야 합니다. 또한 에오스 젬 {2}개를 사용하면 주사위 미션을 클리어할 수 있습니다.\n\n4. 각 맵의 골에서 획득할 수 있는 성도 모험 코인([Name:PokemonName Idx="1" ])\n성도 모험 코인([Name:PokemonName Idx="2" ]) {3}개: {4}%\n성도 모험 코인([Name:PokemonName Idx="3" ]) {5}개: {6}%\n\n5. 럭키 칸에 멈추면 랜덤으로 나오는 {7}~{8}만큼 앞으로 진행할 수 있습니다.\n\n6. 주사위를 여러 개 가지고 있는 경우에는\n로그인으로 획득한 주사위부터 우선적으로 소모됩니다.\n\n7. 매일 로그인 이외에 응원 로그인 보너스와 코인 수집 챌린지에 참가하면 주사위를 최대 {9}개 획득할 수 있습니다.
+OpsEvents_Event_Title_26605_001	이벤트에 참가하고 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 다양한 보상을 획득하자!
+OpsEvents_Item_Name_27067_001	{0}-{1}% 에오스 젬 할인 쿠폰
+OpsEvents_Item_Desc_27068_001	에오스 젬을 사용해서 홀로웨어 {0}[Kor:Particle char="eul_reul" ] 구입할 때, {1}% 할인된 가격으로 구입할 수 있습니다.\n상품 1개당 1장만 사용할 수 있습니다.\n기한이 지나면 사용할 수 없게 되며 에오스 티켓 {2}장으로 교환되어 메일로 전달됩니다.
+Trainer_Photo_Name_27111_001	실(오로라스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27112_001	프레임(오로라스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27113_001	배경(오로라스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27114_001	프레임(오로라세트)([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27115_001	배경(오로라세트)([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27116_001	실(다크매지션스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27117_001	프레임(다크매지션스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27118_001	배경(다크매지션스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27121_001	렌탈 홀로웨어\n오로라스타일: [Name:PokemonName Idx="1" ]({0}일간)
+OpsEvents_Item_Name_27122_001	렌탈 홀로웨어\n다크매지션스타일: [Name:PokemonName Idx="1" ]({0}일간)
+OpsEvents_Item_Name_27123_001	렌탈 패션: 오로라세트([Name:PokemonName Idx="1" ])({0}일간)
+OpsEvents_Item_Name_27125_001	오로라스타일([Name:PokemonName Idx="1" ])을 {0}일간 렌탈할 수 있다.
+OpsEvents_Item_Name_27126_001	다크매지션스타일([Name:PokemonName Idx="1" ])을 {0}일간 렌탈할 수 있다.
+OpsEvents_Item_Desc_27127_001	오로라세트([Name:PokemonName Idx="1" ])를 {0}일간 렌탈할 수 있다.
+OpsEvents_Button_Name_27129_001	버튼 바꾸기 팩(스마트폰 버전 전용)\n오로라스타일: [Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_27130_001	버튼 바꾸기 팩(스마트폰 버전 전용)\n다크매지션스타일: [Name:PokemonName Idx="1" ]
+OpsEvents_Item_Desc_27131_Common_001	[Name:PokemonName Idx="1" ]의 홀로웨어에 {0}일 동안 이펙트를 부여할 수 있습니다.\n이 홀로웨어 이펙트 스프레이는 [Name:PokemonName Idx="2" ]의 홀로웨어에만 이펙트를 부여할 수 있으니 주의해 주십시오.
+OpsEvents_Item_Name_27140_001	배틀 내레이션(동화스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27141_001	배틀 내레이션(네오스트리트스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27142_001	배틀 내레이션(퍼포머스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27143_001	배틀 내레이션(미라클스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27144_001	배틀 내레이션(가희스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27145_001	배틀 내레이션(동화스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27146_001	배틀 내레이션(우주스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27147_001	배틀 내레이션(영웅스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27148_001	배틀 내레이션(코믹)
+OpsEvents_Item_Name_27149_001	배틀 내레이션(신년)
+OpsEvents_Item_Name_27150_001	배틀 내레이션(스위트)
+OpsEvents_Item_Name_27151_001	배틀 내레이션(신년축제스타일: [Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_27156_001	포켓몬의 유나이트 라이선스 이미지를 변경할 수 있는 아이템입니다.
+System_Mode_Tips_27170_001	팀원의 로비에 들어가지 못하여 새로운 로비를 만들었습니다.
+Pkm_Skill_Effect_27176_001	기본 이펙트\n햇살스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_27179_001	기술 이펙트\n햇살스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_27180_001	기술 이펙트 확장팩\n햇살스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Trainer_Item_Name_27181_001	홈 배경(오로라스타일)2
+Trainer_Item_Name_27182_001	홈 배경(퍼포머스타일)
+Trainer_Item_Name_27183_001	홈 배경(다크매지션스타일)
+OpsEvents_Event_Title_27194_001	[Name:PokemonName Idx="1" ]의 성도 모험 챌린지
+OpsEvents_Event_Title_27195_001	[Name:PokemonName Idx="1" ]의 성도 모험 챌린지
+OpsEvents_Event_Title_27196_001	성도 모험 교환소
+OpsEvents_Event_Title_27197_001	성도 모험 교환소
+OpsEvents_Event_Desc_27198_001	1. [Name:PokemonName Idx="1" ]의 성도 모험 챌린지에 참가하고\n성도 모험 코인([Name:PokemonName Idx="2" ])을 획득하면\n성도 모험 교환소에서 보상으로 교환할 수 있습니다.\n\n2. 성도 모험 코인([Name:PokemonName Idx="3" ])은 유효 기한이 있으며\n기한이 지나면 자동으로 에오스 티켓으로 교환됩니다.
+OpsEvents_Event_Tips_27199_001	성도 모험 코인([Name:PokemonName Idx="1" ])이 부족하여\n교환할 수 없습니다.
+OpsEvents_Event_Title_27200_001	성도 모험 코인([Name:PokemonName Idx="1" ])을 {0}개 사용해서 {1}[Kor:Particle char="gwa_wa" ] 교환하겠습니까?
+OpsEvents_Event_Title_27201_001	[Name:PokemonName Idx="1" ]의 성도 모험 챌린지를 진행하면 얻을 수 있으며 성도 모험 교환소에서 보상과 교환할 수 있습니다.
+OpsEvents_Event_Name_27202_001	성도 모험 코인([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27203_001	[Name:PokemonName Idx="1" ]의 성도 모험\n응원 로그인 보너스
+OpsEvents_Event_Title_27204_001	성도 모험 코인([Name:PokemonName Idx="1" ]) 수집 챌린지
+OpsEvents_Event_Title_27205_001	힘내서 성도 모험 코인([Name:PokemonName Idx="1" ])을 모으자!
+OpsEvents_Event_Title_27206_001	성도 모험 코인([Name:PokemonName Idx="1" ])을 {0}개 획득한다
+OpsEvents_Event_Title_27208_001	이벤트에 참가하고 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 다양한 보상을 획득하자!
+OpsEvents_Event_Title_27215_001	성도 모험 교환소
+OpsEvents_Event_Title_27216_001	성도 모험 교환소
+OpsEvents_Event_Desc_27217_001	1. [Name:PokemonName Idx="1" ]의 성도 모험 챌린지에 참가하고\n성도 모험 코인([Name:PokemonName Idx="2" ])을 획득하면\n성도 모험 교환소에서 보상으로 교환할 수 있습니다.\n\n2. 성도 모험 코인([Name:PokemonName Idx="3" ])은 유효 기한이 있으며\n기한이 지나면 자동으로 에오스 티켓으로 교환됩니다.
+OpsEvents_Event_Tips_27218_001	성도 모험 코인([Name:PokemonName Idx="1" ])이 부족하여\n교환할 수 없습니다.
+OpsEvents_Event_Tips_27219_001	성도 모험 코인([Name:PokemonName Idx="1" ])이 부족하여\n교환할 수 없습니다.
+OpsEvents_Event_Title_27220_001	성도 모험 코인([Name:PokemonName Idx="1" ])을 {0}개 사용해서 {1}[Kor:Particle char="gwa_wa" ] 교환하겠습니까?
+OpsEvents_Event_Title_27221_001	[Name:PokemonName Idx="1" ]의 성도 모험 챌린지를 진행하면 얻을 수 있으며 성도 모험 교환소에서 보상과 교환할 수 있습니다.
+OpsEvents_Event_Name_27222_001	성도 모험 코인([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27223_001	[Name:PokemonName Idx="1" ]의 성도 모험\n응원 로그인 보너스
+OpsEvents_Event_Title_27224_001	성도 모험 코인([Name:PokemonName Idx="1" ]) 수집 챌린지
+OpsEvents_Event_Title_27225_001	힘내서 성도 모험 코인([Name:PokemonName Idx="1" ])을 모으자!
+OpsEvents_Event_Title_27226_001	성도 모험 코인([Name:PokemonName Idx="1" ])을 {0}개 획득한다
+OpsEvents_Event_Title_27228_001	이벤트에 참가하고 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 다양한 보상을 획득하자!
+OpsEvents_Event_Title_27231_001	다과회스타일:\n[Name:PokemonName Idx="1" ] 컬렉션
+OpsEvents_Event_Title_27232_001	다과회스타일: [Name:PokemonName Idx="1" ] 컬렉션 등장!\n호화로운 상품을 획득하자!
+OpsEvents_Event_Title_27233_001	배틀 패스 제32시즌 스페셜 보상!
+Trainer_Suit_Name_27249_001	오로라세트([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27250_001	오로라세트([Name:PokemonName Idx="1" ]):\n컬러 콘택트
+Trainer_Suit_Name_27251_001	오로라세트([Name:PokemonName Idx="1" ]):\n상의&보텀스
+Trainer_Suit_Name_27252_001	다크매지션세트([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27253_001	다크매지션세트([Name:PokemonName Idx="1" ]):\n컬러 콘택트
+Trainer_Suit_Name_27254_001	다크매지션세트([Name:PokemonName Idx="1" ]):\n상의&보텀스
+Trainer_Suit_Name_27255_001	파티드레스세트(레드)
+Trainer_Suit_Name_27256_001	파티드레스세트(레드):\n상의&보텀스
+Trainer_Suit_Name_27257_001	크로노기어세트([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27258_001	크로노기어세트([Name:PokemonName Idx="1" ]):\n컬러 콘택트
+Trainer_Suit_Name_27259_001	크로노기어세트([Name:PokemonName Idx="1" ]):\n상의&보텀스
+Trainer_Suit_Name_27260_001	방랑자세트([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27261_001	방랑자세트([Name:PokemonName Idx="1" ]):\n컬러 콘택트
+Trainer_Suit_Name_27262_001	방랑자세트([Name:PokemonName Idx="1" ]):\n상의&보텀스
+Trainer_Suit_Name_27263_001	관광객세트
+Trainer_Suit_Name_27264_001	관광객세트:\n컬러 콘택트
+Trainer_Suit_Name_27265_001	관광객세트:\n상의&보텀스
+Trainer_Suit_Name_27267_001	리코세트
+Trainer_Suit_Name_27268_001	로드세트
+Trainer_Item_Name_27269_001	헤어 컬러\n(블루그린)
+Trainer_Item_Name_27270_001	컬러 콘택트\n(라임그린)
+Trainer_Item_Name_27271_001	헤어 컬러\n(비리디언그린)
+Trainer_Item_Name_27272_001	헤어 컬러\n(쇼킹핑크)
+Trainer_Item_Name_27273_001	컬러 콘택트\n(스칼렛)
+OpsEvents_Banner_Title_27275_001	다크로드스타일
+Pkm_Avatar_Name_27287_001	네오가디언스타일:\n[Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27288_001	네오가디언스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
+Pkm_Avatar_Name_27291_001	신년축제스타일
+Pkm_Avatar_Name_27292_001	네오가디언스타일
+Pkm_Avatar_Name_27293_001	신성스타일
+Pkm_Avatar_Name_27294_001	따끈따끈스타일
+Pkm_Avatar_Name_27295_001	댄서스타일
+Pkm_Avatar_Name_27296_001	선장스타일
+Trainer_Item_Name_27297_001	헤어 컬러\n(주색)
+Trainer_Item_Name_27298_001	컬러 콘택트\n(겨자색)
+Trainer_Item_Name_27299_001	컬러 콘택트\n(웨이브그린)
+Trainer_Item_Name_27300_001	컬러 콘택트\n(스타하트)
+Trainer_Item_Name_27301_001	컬러 콘택트\n(그레이스노우)
+Trainer_Item_Name_27308_001	컬러 콘택트\n(포켓몬 유나이트 5주년 기념)
+Trainer_Item_Name_27309_001	컬러 콘택트\n(시어그린)
+Trainer_Suit_Name_27310_001	축제세트([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_27313_001	축제세트([Name:PokemonName Idx="1" ]):\n컬러 콘택트
+Trainer_Suit_Name_27314_001	축제세트([Name:PokemonName Idx="1" ]):\n상의&보텀스
+System_BossRush_Guide_Tips_11529_002	"도전!! 보스러시"에는 초급, 중급, 특급의 3가지 난이도가 있습니다.\n난이도가 높아지면 보스 포켓몬이 강해지고 획득할 수 있는 포인트가 늘어납니다.\n\n주의:\n상기한 난이도는 퀵 배틀에만 존재합니다.
+System_Game_Mode_Desc_12213_002	도전할 수 있는 난이도는 총 4개이며 낮은 난이도에 도전해서 성공하면 다음 난이도를 개방할 수 있습니다.\n도전하는 트레이너의 조합은 난이도에 따라 달라집니다.\n\n주의:\n상기한 난이도는 퀵 배틀에만 존재합니다.
+System_BossRush_Guide_Tips_11519_002	유나이트 서클의 멤버와 팀을 맺고 도전하면 보스 포켓몬에게 주는 데미지에 따라\n서클 포인트를 획득할 수 있습니다.\n시간을 남기고 보스 3마리를 KO 시키면 남은 시간은 서클 포인트로 교환되어 가산됩니다.\n서클의 멤버와 협력해서 도전해 봅시다!\n\n주의:\n상기한 서클 포인트 관련 내용은 퀵 배틀에만 존재합니다.
+HelpSystem_TextContent_28_003	랭킹에는 5종류가 있습니다.\n1. 랭크 보드: 랭크매치의 랭크를 기반으로 한 랭킹입니다.\n같은 랭크인 플레이어라면 랭크 포인트가 많은 플레이어가 위로 옵니다.\n2. 포켓몬별 랭킹: 포켓몬별 승률 랭킹입니다.\n동률인 경우에는 승리 수가 많은 플레이어가 위로 옵니다.\n3. 좋아요 랭킹: 배틀에서 획득한 "좋아요"의 합계 랭킹입니다.\n4. 스코어 랭킹: 랭크매치 1개의 시합에서\n획득한 합계 스코어가 높은 플레이어의 랭킹입니다.\n※랭크매치에서만 스코어가 집계됩니다.\n5. 연승 랭킹: 배틀에서 연승을 오래 유지한 플레이어의\n랭킹입니다. 캐주얼 배틀, 랭크매치, 퀵 배틀이\n각각 개별로 집계됩니다.
+System_Event_Title_25307_003	유나이트 라이선스를 보유 중인 경우에는\n상한을 초과한 포켓몬의 라이선스 포인트는\n공통 라이선스 포인트로 전환됩니다.
+Pkm_Skill_Effect_27720_001	기본 이펙트\n우아스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_27721_001	기술 이펙트\n우아스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Pkm_Skill_Effect_27722_001	기술 이펙트 확장팩\n우아스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+OpsSystem_Notify_Desc_27728_001	성도지방의 포켓몬들로 배틀!
+OpsSystem_Notify_Desc_27729_001	다음에 참전하는 포켓몬들!
+System_Mode_Name_27138_002	에오스 슈터 숍에서 에오스 슈터 구입에 사용할 수 있습니다.
+Pkm_Skill_Desc_26508_002	{0}번째 일반 공격은 강화 공격이 되며 주는 데미지가 증가한다.\n강화 공격을 상대편 포켓몬에게 명중시키면\n1번만 바로 기술을 사용할 수 있게 된다.\n바로 기술을 사용하면 유나이트 기술 게이지가 조금 모인다.
+Battle_Mode_Tips_Decs_21999_002	{0} 맵의 기간이 종료되었습니다.\n재시작하면 다음 맵으로 변경됩니다.
+OpsEvents_Event_Title_27808_001	성도 페스티벌
+OpsEvents_Event_Title_27809_001	성도 페스티벌이 시작됩니다!
+OpsEvents_Event_Title_27810_001	성도 페스티벌
+OpsEvents_Event_Title_27811_001	미션을 클리어하고 보상을 획득하자!
+OpsEvents_Event_Title_27812_001	성도 페스티벌
+OpsEvents_Task_Desc_27813_001	성도 페스티벌에서 {0}번 대전하자
+OpsEvents_Task_Desc_27814_001	성도 페스티벌에서 합계 {0}번 승리하자
+OpsEvents_Task_Desc_27815_Common_001	랭크매치에서 [Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] 사용해서 {0}번 승리하자
+OpsSystem_TabName_Tab_27807_001	상설 프라이즈머신 등장! 호화로운 상품을 획득!
+System_Notify_Tips_23850_002	2026년 9월 말 전후로 Facebook과의 연동 기능을 정지할 예정입니다. Facebook 이외의 플랫폼에 어카운트를 연동하지 않은 경우 로그인할 수 없게 될 가능성이 있으므로, 반드시 다른 플랫폼과 어카운트를 연동해 주십시오.
+Trainer_Item_Name_27832_001	컬러 콘택트\n(라임그린)
+Trainer_Item_Name_27833_001	헤어 컬러\n(쇼킹핑크)
+Pkm_Skill_Desc_23683_004	지정한 방향으로 전격을 담은 펀치를 날려\n상대편 포켓몬에게 데미지를 주고 마비 상태로 만든다.\n격투 모드: 사정거리가 짧아지고 마비 상태로 만들지 않게 되지만 데미지가 증가한다.
+OpsEvents_Event_Name_27848_001	성도 스페셜 숍
+Map_Title_Title_27849_001	성도 페스티벌
+OpsSystem_Avatar_Name_26963_001	햇살스타일:\n[Name:PokemonName Idx="1" ]
+Trainner_AvatarFrame_Desc_26966_001	햇살스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
+System_Rule_Tips_27765_001	이 유나이트 라이선스는 현재 사용 금지입니다.
+System_Tab_Name_27699_001	올스타 드래프트
+System_Banner_Name_27700_001	포켓몬 사용 금지 상황
+System_Rule_Tips_27701_001	호스트가 올스타 드래프트 모드에서\n사용 금지 포켓몬을 수동으로 변경했습니다.\n확인해 봅시다!
+System_Rule_Tips_27702_001	짧은 시간 내에 연속해서 사용 금지 포켓몬 설정을 저장할 수 없습니다.\n{0}초 뒤에 다시 시도해 주십시오.
+System_Rule_Tips_27703_001	사용 가능한 유나이트 라이선스의 수가 부족한 트레이너가 있어\n유나이트배틀을 시작할 수 없습니다.
+System_Rule_Name_27704_001	확인하기
+System_Rule_Name_27705_001	확인 가능
+NPCDialog_Text_9187_003	골!\n굉장해. <color=#ff7c00>트레이너</color>, 너 재능 있는데?\n좋아, 그럼 이제 <color=#ff7c00>본격적으로 골 연습</color>을 하러 가자!
+Tutorial_NPCDialog_10001_1_003	그럼 트레이너, 바로 나와 함께 연습하러 가 볼까!\n가는 김에 연구소의 [Name:PokemonName Idx="1" ]도 함께 데려가자!
+Tutorial_NPCDialog_10000_6_003	이 뒤는 저에게 맡겨 주세요, 인박사님!\n만나서 반가워, 트레이너! 유나이트배틀에 대해 내가 소개해 줄게.
+Pkm_Skill_Desc_26507_002	일반 공격이나 기술로 상대편 포켓몬에게 데미지를 주면 상대편 포켓몬을 "화상" 상태로 만들고 화염 카운터를 부여한다.\n화염 카운터는 최대 {0}번까지 중첩할 수 있다.

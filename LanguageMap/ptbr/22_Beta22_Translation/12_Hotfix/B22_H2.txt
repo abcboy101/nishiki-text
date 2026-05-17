@@ -1,0 +1,201 @@
+Pkm_Skill_Name_26442_001	Dilúvio
+Pkm_Skill_Desc_26475_001	As recargas dos movimentos são reduzidas quando o Pokémon estiver com metade dos PS ou menos.
+Pkm_Skill_Name_26476_001	Ataque básico
+Pkm_Skill_Desc_26477_001	Rasga os Pokémon oponentes com as garras, causando dano a eles.
+Pkm_Skill_Name_26451_001	Mordida
+Pkm_Skill_Desc_26480_001	Morde com as presas afiadas, causando dano e aplicando um efeito de lentidão a Pokémon oponentes. O ataque básico seguinte torna-se um ataque potenciado.
+Pkm_Skill_Name_26459_001	Arranhão
+Pkm_Skill_Desc_26481_001	Avança na direção designada e rasga Pokémon oponentes com suas garras afiadas, causando dano e os deixando incapazes de agir.
+Pkm_Skill_Name_26471_001	Mastigada
+Pkm_BattlePass_Desc_26482_001	Alterna entre presas que têm efeitos variados.\nUsar este movimento novamente seleciona um entre três efeitos, aplica-o no próximo ataque básico e aumenta a velocidade de ataque básico por um curto período.\nPresas gulosas: quando um ataque básico acerta, recupera PS.\nPresas destrutivas: quando um ataque básico acerta um Pokémon oponente, a Defesa daquele Pokémon diminui.\nPresas obstrutivas: quando um ataque básico acerta um Pokémon oponente, ele recebe um efeito de lentidão.
+Pkm_Skill_Name_26537_001	Mastigada+
+Pkm_Skill_Desc_26485_001	Melhoria: aumenta o dano causado por este movimento.
+Pkm_Skill_Name_26473_001	Cachoeira
+Pkm_Skill_Desc_26483_001	Avança com violência na direção designada, causando dano a Pokémon oponentes e recebendo um efeito de escudo.\nQuando este movimento acerta Pokémon oponentes, seus efeitos variam conforme a distância percorrida. Se a distância for menor que a determinada, os Pokémon ficam incapazes de agir. Se a distância percorrida for maior, os Pokémon são lançados longe.
+Pkm_Skill_Name_26538_001	Cachoeira+
+Pkm_Skill_Desc_26486_001	Melhoria: lança Pokémon oponentes longe, independentemente da distância percorrida.
+Pkm_Skill_Name_26474_001	Movimento Unite: Mordida da Presa Grande
+Pkm_Skill_Desc_26484_001	Dá um rugido assustador que reduz as recargas de movimento por um curto período.\nAo usar este Movimento Unite novamente, ataca e crava os dentes no Pokémon designado da equipe oponente, causando dano.\nA quantidade de dano causado a Pokémon da equipe oponente tem como base o número de efeitos adicionais aplicados por Mastigada.
+Pkm_Skill_Name_26487_001	Incêndio
+Pkm_Skill_Desc_26488_001	Quando o Pokémon com esta Habilidade causa dano a Pokémon oponentes, sua fúria aumenta.\nQuando o Pokémon atinge fúria máxima, seu Atq. Esp. também aumenta, seus movimentos se tornam potenciados e os períodos de recarga são reduzidos.\nEm seguida, a fúria não aumenta por um determinado período.
+Pkm_Skill_Desc_26489_001	Torna-se um ataque potenciado a cada terceiro ataque, cuspindo fogo e causando dano a Pokémon oponentes próximos.
+Pkm_Skill_Name_26490_001	Brasa
+Pkm_Skill_Desc_26491_001	Dispara pequenas chamas contra até {0} Pokémon oponentes.\nQuando alcança a fúria máxima, este movimento mira em até {1} Pokémon oponentes e os queima ao acertá‑los.
+Pkm_Skill_Name_26492_001	Investida
+Pkm_Skill_Desc_26493_001	Dá um encontrão nos Pokémon oponentes designados, causando dano e aplicando um efeito de lentidão neles, além de ganhar um efeito de escudo.\nApós este movimento ser usado, o ataque básico seguinte torna-se um ataque potenciado.\nQuando alcança a fúria máxima, os Pokémon oponentes que acertar ficam incapazes de agir.
+Pkm_Skill_Name_26494_001	Erupção
+Pkm_Skill_Desc_26495_001	Lança chamas para o alto {0} [Grm:Qty S="vez" P="vezes" ] em uma fúria explosiva. As chamas caem sobre Pokémon oponentes próximos, causando dano.\nQuando alcança a fúria máxima, o número de chamas aumenta em {1}.
+Pkm_Skill_Name_26497_001	Erupção+
+Pkm_Skill_Desc_26498_001	Melhoria: aumenta o dano causado por este movimento.
+Pkm_Skill_Name_26496_001	Roda de Fogo
+Pkm_Skill_Desc_26499_001	Se envolve em chamas e avança, causando dano aos Pokémon oponentes que acertar e os deixando incapazes de agir. Além disso, recebe um efeito de escudo, e o ataque básico seguinte torna-se um ataque potenciado.\nAo acertar um Pokémon oponente, ele salta e cai com violência, causando dano e aplicando um efeito de lentidão aos Pokémon oponentes próximos.\nQuando alcança a fúria máxima, os Pokémon oponentes atingidos ao pousar são lançados longe.
+Pkm_Skill_Name_26500_001	Roda de Fogo+
+Pkm_Skill_Desc_26501_001	Melhoria: fortalece o efeito de escudo concedido por este movimento.
+Pkm_Skill_Name_26502_001	Movimento Unite: Bruma de Calor Explosiva
+Pkm_Skill_Desc_26503_001	Esfrega o pelo incandescente e cria uma onda de choque, causando dano aos Pokémon oponentes próximos e os empurrando para longe.\nEm seguida, a área ao seu redor é envolta em chamas, causando dano gradual aos Pokémon oponentes.\nAo se camuflar entre as chamas ardentes, torna-se difícil de encontrar, impedindo que os Pokémon oponentes consigam marcá-lo como alvo.
+OpsEvents_Event_Title_26593_001	Troca da Aventura em Johto
+OpsEvents_Event_Title_26594_001	Troca da Aventura em Johto
+OpsEvents_Event_Desc_26595_001	1. Ao participar do Desafio Aventura em Johto de [Name:PokemonName Idx="1" ], você pode obter Moedas da Aventura em Johto de [Name:PokemonName Idx="2" ] e trocá-las por recompensas na Troca da Aventura em Johto.\n\n2. As Moedas da Aventura em Johto de [Name:PokemonName Idx="3" ] são válidas apenas por um determinado período. Quando expirarem, serão convertidas automaticamente em Cupons Aeos.
+OpsEvents_Event_Title_26597_001	Trocar {0} [Grm:Qty S="Moeda" P="Moedas" ] da Aventura em Johto de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Title_26598_001	Você pode obter ao progredir pelo Desafio Aventura em Johto de [Name:PokemonName Idx="1" ] e trocar por recompensas na Troca da Aventura em Johto.
+OpsEvents_Event_Name_26599_001	Moeda da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26600_001	Aventura em Johto de [Name:PokemonName Idx="1" ] - Bônus de Início de Sessão
+OpsEvents_Event_Title_26601_001	Desafio Coleta de Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26602_001	Tente coletar Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_26603_001	Obtenha {0} Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_26604_001	Avance pelos mapas durante o evento e colete Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]!\n\n1. Quando você iniciar sessão durante o evento, pode obter até {0} [Grm:Qty S="dado" P="dados" ] por dia. Você pode rolar um dado para avançar o número de quadrados que tirar.\nVocê pode ter apenas um dado obtido por início de sessão por vez.\n\n2. Se não estiver contente com o número que tirou, você pode usar Cupons Aeos para rolar o dado de novo, com a garantia de tirar um número maior.\nVocê pode rolar cada dado de novo até {1} [Grm:Qty S="vez" P="vezes" Idx="1" ].\n\n3. Quando parar em um quadrado, você desbloqueia as missões contidas nele. Você não pode rolar o dado de novo até ter concluído uma das missões do quadrado onde estiver. Também é possível usar {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos para concluir as missões.\n\n4. O número de Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ] que você pode obter até chegar ao fim de cada mapa é aleatório:\n{3} Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]: {4}%\n{5} Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]: {6}%\n\n5. Parar em um quadrado da sorte vai permitir a você avançar {7}–{8} quadrados aleatoriamente.\n\n6. Se tiver mais de um dado, você vai rolar primeiro o que tiver recebido ao iniciar sessão.\n\n7. Além de obter dados ao iniciar sessão todos os dias, você pode conseguir até {9} [Grm:Qty S="dado" P="dados" Idx="9" ] adicionais no Bônus de Início de Sessão e no Desafio Coleta de Moedas!
+OpsEvents_Event_Title_26605_001	Você pode participar do evento para obter a Licença Unite de [Name:PokemonName Idx="1" ] e outras recompensas fabulosas!
+OpsEvents_Item_Name_27067_001	Cupom de Desconto de {1}% em Gemas Aeos ({0})
+OpsEvents_Item_Desc_27068_001	Ao trocar Gemas Aeos por Holowear ({0}), você pode obter um desconto de {1}%.\nVocê pode usar apenas um cupom por item.\nEste cupom não acumula com outros descontos.\nAssim que este cupom expirar, ele será convertido em {2} [Grm:Qty S="Cupom" P="Cupons" Idx="2" ] Aeos, com entrega no seu correio.
+Trainer_Photo_Name_27111_001	Adesivo ([Name:PokemonName Idx="1" ]: Estilo Aurora)
+Trainer_Photo_Name_27112_001	Moldura ([Name:PokemonName Idx="1" ]: Estilo Aurora)
+Trainer_Photo_Name_27113_001	Plano de Fundo ([Name:PokemonName Idx="1" ]: Estilo Aurora)
+Trainer_Photo_Name_27114_001	Moldura (Conjunto Aurora de [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27115_001	Plano de Fundo (Conjunto Aurora de [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27116_001	Adesivo ([Name:PokemonName Idx="1" ]: Estilo Mágico das Sombras)
+Trainer_Photo_Name_27117_001	Moldura ([Name:PokemonName Idx="1" ]: Estilo Mágico das Sombras)
+Trainer_Photo_Name_27118_001	Plano de Fundo ([Name:PokemonName Idx="1" ]: Estilo Mágico das Sombras)
+OpsEvents_Item_Name_27121_001	[Name:PokemonName Idx="1" ]: Estilo Aurora (aluguel de Holowear de {0} dia[Grm:Qty P="s" ])
+OpsEvents_Item_Name_27122_001	[Name:PokemonName Idx="1" ]: Estilo Mágico das Sombras (aluguel de Holowear de {0} dia[Grm:Qty P="s" ])
+OpsEvents_Item_Name_27123_001	Conjunto Aurora de [Name:PokemonName Idx="1" ] (aluguel de {0} dia[Grm:Qty P="s" ])
+OpsEvents_Item_Name_27125_001	Você pode obter [Name:PokemonName Idx="1" ]: Estilo Aurora como um aluguel de Holowear por {0} dia[Grm:Qty P="s" ].
+OpsEvents_Item_Name_27126_001	Você pode obter [Name:PokemonName Idx="1" ]: Estilo Mágico das Sombras como um aluguel de Holowear por {0} dia[Grm:Qty P="s" ].
+OpsEvents_Item_Desc_27127_001	Você pode obter o Conjunto Aurora de [Name:PokemonName Idx="1" ] com um aluguel de {0} dia[Grm:Qty P="s" ].
+OpsEvents_Button_Name_27129_001	Pacote de Personalização de Botões de [Name:PokemonName Idx="1" ]: Estilo Aurora (exclusivo da versão para dispositivos móveis)
+OpsEvents_Button_Name_27130_001	Pacote de Personalização de Botões  [Name:PokemonName Idx="1" ]: Estilo Mágico das Sombras (exclusivo para dispositivos móveis)
+OpsEvents_Item_Desc_27131_Common_001	Você pode adicionar um efeito a Holowear de [Name:PokemonName Idx="1" ] por {0} [Grm:Qty S="dia" P="dias" ].\nObserve que este spray de efeito de Holowear pode ser aplicado apenas a Holowear de [Name:PokemonName Idx="2" ].
+OpsEvents_Item_Name_27140_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Conto de Fadas)
+OpsEvents_Item_Name_27141_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Neo-Street)
+OpsEvents_Item_Name_27142_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Artístico)
+OpsEvents_Item_Name_27143_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Milagre)
+OpsEvents_Item_Name_27144_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Poetisa)
+OpsEvents_Item_Name_27145_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Conto de Fadas)
+OpsEvents_Item_Name_27146_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Espacial)
+OpsEvents_Item_Name_27147_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Supertraje)
+OpsEvents_Item_Name_27148_001	Notificação de Batalha (Quadrinhos)
+OpsEvents_Item_Name_27149_001	Notificação de Batalha (Ano-novo)
+OpsEvents_Item_Name_27150_001	Notificação de Batalha (Doce)
+OpsEvents_Item_Name_27151_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Festival de Ano-novo)
+Pkm_Item_Desc_27156_001	Este item altera a arte em uma Licença Unite de Pokémon.
+System_Mode_Tips_27170_001	Não foi possível entrar no lobby da equipe. Um novo lobby foi criado.
+Pkm_Skill_Effect_27176_001	Efeito Padrão\n[Name:PokemonName Idx="1" ]: Estilo Dríade - Movimento {0}
+Pkm_Skill_Effect_27179_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Dríade - Movimento {0}
+Pkm_Skill_Effect_27180_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Dríade - Movimento {0}
+Trainer_Item_Name_27181_001	Plano de Fundo do Menu Principal (Estilo Aurora) 2
+Trainer_Item_Name_27182_001	Plano de Fundo do Menu Principal (Estilo Artístico)
+Trainer_Item_Name_27183_001	Plano de Fundo do Menu Principal (Estilo Mágico das Sombras)
+OpsEvents_Event_Title_27194_001	Desafio Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27195_001	Desafio Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27196_001	Troca da Aventura em Johto
+OpsEvents_Event_Title_27197_001	Troca da Aventura em Johto
+OpsEvents_Event_Desc_27198_001	1. Ao participar do Desafio Aventura em Johto de [Name:PokemonName Idx="1" ], você pode obter Moedas da Aventura em Johto de [Name:PokemonName Idx="2" ] e trocá-las por recompensas na Troca da Aventura em Johto.\n\n2. As Moedas da Aventura em Johto de [Name:PokemonName Idx="3" ] são válidas apenas por um determinado período. Assim que expirarem, elas serão convertidas automaticamente em Cupons Aeos.
+OpsEvents_Event_Tips_27199_001	Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ] insuficientes. Não é possível trocar.
+OpsEvents_Event_Title_27200_001	Trocar {0} [Grm:Qty S="Moeda" P="Moedas" ] da Aventura em Johto de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Title_27201_001	Você pode obter ao progredir pelo Desafio Aventura em Johto de [Name:PokemonName Idx="1" ] e trocar por recompensas na Troca da Aventura em Johto.
+OpsEvents_Event_Name_27202_001	Moeda da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27203_001	Moeda da Aventura em Johto de [Name:PokemonName Idx="1" ] - Bônus de Início de Sessão
+OpsEvents_Event_Title_27204_001	Desafio Coleta de Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27205_001	Tente coletar Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_27206_001	Obtenha {0} Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27208_001	Você pode participar do evento para obter a Licença Unite de [Name:PokemonName Idx="1" ] e outras recompensas fabulosas!
+OpsEvents_Event_Title_27215_001	Troca da Aventura em Johto
+OpsEvents_Event_Title_27216_001	Troca da Aventura em Johto
+OpsEvents_Event_Desc_27217_001	1. Ao participar do Desafio Aventura em Johto de [Name:PokemonName Idx="1" ], você pode obter Moedas da Aventura em Johto de [Name:PokemonName Idx="2" ] e trocá-las por recompensas na Troca da Aventura em Johto.\n\n2. As Moedas da Aventura em Johto de [Name:PokemonName Idx="3" ] são válidas apenas por um determinado período. Assim que expirarem, elas serão convertidas automaticamente em Cupons Aeos.
+OpsEvents_Event_Tips_27218_001	Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ] insuficientes. Não é possível trocar.
+OpsEvents_Event_Tips_27219_001	Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ] insuficientes. Não é possível trocar.
+OpsEvents_Event_Title_27220_001	Trocar {0} [Grm:Qty S="Moeda" P="Moedas" ] da Aventura em Johto de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Title_27221_001	Você pode obter ao progredir pelo Desafio Aventura em Johto de [Name:PokemonName Idx="1" ] e trocar por recompensas na Troca da Aventura em Johto.
+OpsEvents_Event_Name_27222_001	Moeda da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27223_001	Moeda da Aventura em Johto de [Name:PokemonName Idx="1" ] - Bônus de Início de Sessão
+OpsEvents_Event_Title_27224_001	Desafio Coleta de Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27225_001	Tente coletar Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27226_001	Obtenha {0} Moedas da Aventura em Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_27228_001	Você pode participar do evento para obter a Licença Unite de [Name:PokemonName Idx="1" ] e outras recompensas fabulosas!
+OpsEvents_Event_Title_27231_001	Coleção [Name:PokemonName Idx="1" ]: Estilo Festa do Chá
+OpsEvents_Event_Title_27232_001	A coleção [Name:PokemonName Idx="1" ]: Estilo Festa do Chá já está disponível! Você pode ganhar prêmios incríveis!
+OpsEvents_Event_Title_27233_001	Recompensas especiais do Passe de Batalha da Temporada 32!
+Trainer_Suit_Name_27249_001	Conjunto Aurora de [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27250_001	Conjunto Aurora de [Name:PokemonName Idx="1" ]: lentes de contato coloridas
+Trainer_Suit_Name_27251_001	Conjunto Aurora de [Name:PokemonName Idx="1" ]: partes superior e inferior
+Trainer_Suit_Name_27252_001	Conjunto Mágico das Sombras de [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27253_001	Conjunto Mágico das Sombras de [Name:PokemonName Idx="1" ]: lentes de contato coloridas
+Trainer_Suit_Name_27254_001	Conjunto Mágico das Sombras de [Name:PokemonName Idx="1" ]: partes superior e inferior
+Trainer_Suit_Name_27255_001	Conjunto Vestido de Festa (vermelho)
+Trainer_Suit_Name_27256_001	Conjunto Vestido de Festa (vermelho): partes superior e inferior
+Trainer_Suit_Name_27257_001	Conjunto Steampunk de [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27258_001	Conjunto Steampunk de [Name:PokemonName Idx="1" ]: lentes de contato coloridas
+Trainer_Suit_Name_27259_001	Conjunto Steampunk de [Name:PokemonName Idx="1" ]: partes superior e inferior
+Trainer_Suit_Name_27260_001	Conjunto Andarilho de [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27261_001	Conjunto Andarilho de [Name:PokemonName Idx="1" ]: lentes de contato coloridas
+Trainer_Suit_Name_27262_001	Conjunto Andarilho de [Name:PokemonName Idx="1" ]: partes superior e inferior
+Trainer_Suit_Name_27263_001	Conjunto Turista
+Trainer_Suit_Name_27264_001	Conjunto Turista: lentes de contato coloridas
+Trainer_Suit_Name_27265_001	Conjunto Turista: partes superior e inferior
+Trainer_Suit_Name_27267_001	Conjunto Liko
+Trainer_Suit_Name_27268_001	Conjunto Roy
+Trainer_Item_Name_27269_001	Cor de cabelo (turquesa)
+Trainer_Item_Name_27270_001	Lentes de contato coloridas (verde-limão)
+Trainer_Item_Name_27271_001	Cor de cabelo (verde-viridiano)
+Trainer_Item_Name_27272_001	Cor de cabelo (rosa-choque)
+Trainer_Item_Name_27273_001	Lentes de contato coloridas (escarlate)
+OpsEvents_Banner_Title_27275_001	Estilo Senhor das Sombras
+Pkm_Avatar_Name_27287_001	[Name:PokemonName Idx="1" ]: Estilo Neo-Guardião
+Pkm_Item_Desc_27288_001	Incluído em [Name:PokemonName Idx="1" ]: Estilo Neo-Guardião
+Pkm_Avatar_Name_27291_001	Estilo Festival de Ano-novo
+Pkm_Avatar_Name_27292_001	Estilo Neo-Guardião
+Pkm_Avatar_Name_27293_001	Estilo Sagrado
+Pkm_Avatar_Name_27294_001	Estilo Quentinho
+Pkm_Avatar_Name_27295_001	Estilo Dançante
+Pkm_Avatar_Name_27296_001	Estilo Capitão
+Trainer_Item_Name_27297_001	Cor de cabelo (cinábrio)
+Trainer_Item_Name_27298_001	Lentes de contato coloridas (mostarda)
+Trainer_Item_Name_27299_001	Lentes de contato coloridas (azul-oceano)
+Trainer_Item_Name_27300_001	Lentes de contato coloridas (coração e estrela)
+Trainer_Item_Name_27301_001	Lentes de contato coloridas (azul-neve)
+Trainer_Item_Name_27308_001	Lentes de contato coloridas (5º Aniversário de Pokémon[Grm:nbsp ]UNITE)
+Trainer_Item_Name_27309_001	Lentes de contato coloridas (azul-puro)
+Trainer_Suit_Name_27310_001	Conjunto Festival de [Name:PokemonName Idx="1" ]
+Trainer_Suit_Name_27313_001	Conjunto Festival de [Name:PokemonName Idx="1" ]: lentes de contato coloridas
+Trainer_Suit_Name_27314_001	Conjunto Festival de [Name:PokemonName Idx="1" ]: partes superior e inferior
+System_BossRush_Guide_Tips_11529_002	O Desafio do Chefão tem três níveis de dificuldade: Casual, Intermediário e Radical.\nConforme a dificuldade aumenta, o Chefão Pokémon que você enfrentará será mais forte e você ganhará mais pontos.\nNota: os níveis de dificuldade listados acima estão disponíveis apenas nas batalhas rápidas.
+System_Game_Mode_Desc_12213_002	São quatro níveis de dificuldade no total. Você desbloqueia cada nível de dificuldade após completar o nível anterior.\nA combinação de Treinadores que você enfrentará dependerá do nível de dificuldade.\nNota: os níveis de dificuldade listados acima estão disponíveis apenas nas batalhas rápidas.
+System_BossRush_Guide_Tips_11519_002	Ao formar uma equipe com membros do seu esquadrão Unite para encarar esse desafio, você pode ganhar pontos com base na quantidade de dano causado Chefão Pokémon.\nSe derrotar três chefões Pokémon dentro do prazo, qualquer tempo restante será transformado em pontos para o seu esquadrão.\nTrabalhe junto com os membros do seu esquadrão para acabar com eles!\nNota: os níveis de dificuldade listados acima estão disponíveis apenas nas batalhas rápidas.
+HelpSystem_TextContent_28_003	Existem cinco categorias de classificação.\n\n1. Placar de classificações: os jogadores são classificados com base em seu ranque nas partidas ranqueadas. Os jogadores com o mesmo ranque são ordenados do maior para o menor com base em seu número de Pontos de Ranque.\n\n2. Classificações por Pokémon: os jogadores são classificados com base na porcentagem de vitórias com cada Pokémon. Os jogadores com a mesma porcentagem de vitórias são ordenados do maior para o menor com base no número de vitórias.\n\n3. Classificações de recomendação: os jogadores são classificados com base no número total de elogios "Bom trabalho!" que receberam durante as batalhas.\n\n4. Classificações de pontuação: os jogadores são classificados com base em sua pontuação total mais alta em qualquer partida ranqueada. (Apenas pontuações de partidas ranqueadas são consideradas.)\n\n5. Classificação da sequência de vitórias: os jogadores são classificados com base na duração da sua sequência de vitórias. As classificações de sequência de vitórias são calculadas separadamente para batalhas casuais, batalhas rápidas e partidas ranqueadas.
+System_Event_Title_25307_003	Os Pontos de Licença em excesso para este Pokémon serão convertidos em Pontos de Licença universais.
+Pkm_Skill_Effect_27720_001	Efeito Padrão\n[Name:PokemonName Idx="1" ]: Estilo Gracioso - Movimento {0}
+Pkm_Skill_Effect_27721_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Gracioso - Movimento {0}
+Pkm_Skill_Effect_27722_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Gracioso - Movimento {0}
+OpsSystem_Notify_Desc_27728_001	Entre na batalha contra os Pokémon da região de Johto!
+OpsSystem_Notify_Desc_27729_001	O próximo Pokémon a se juntar à batalha!
+System_Mode_Name_27138_002	Pode ser usado para obter efeitos de Disparadores Aeos + na Loja de Disparadores Aeos.
+Pkm_Skill_Desc_26508_002	Torna-se um ataque potenciado a cada {0} ataques, causando mais dano quando acerta.\nApós atingir Pokémon oponentes com um ataque potenciado, pode usar um movimento de imediato.\nQuando um movimento é usado de imediato, o medidor do Movimento Unite carrega ligeiramente.
+Battle_Mode_Tips_Decs_21999_002	A duração de {0} terminou. Reinicie o jogo para ver o mapa seguinte.
+OpsEvents_Event_Title_27808_001	Festival Johto
+OpsEvents_Event_Title_27809_001	Começou o Festival Johto!
+OpsEvents_Event_Title_27810_001	Festival Johto
+OpsEvents_Event_Title_27811_001	Você pode completar as missões para ganhar recompensas!
+OpsEvents_Event_Title_27812_001	Festival Johto
+OpsEvents_Task_Desc_27813_001	Conclua batalhas no Festival Johto {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_Task_Desc_27814_001	Vença um total de {0} [Grm:Qty S="batalha" P="batalhas" ] no Festival Johto 
+OpsEvents_Task_Desc_27815_Common_001	Vença uma partida ranqueada com [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ]
+OpsSystem_TabName_Tab_27807_001	A Máquina de Prêmios permanente está disponível! Você pode ganhar prêmios incríveis!
+System_Notify_Tips_23850_002	A partir de setembro de 2026, não será mais possível vincular sua conta ao Facebook. Se não tiver vinculado sua conta a outra plataforma além do Facebook, talvez você não consiga iniciar sessão. Certifique-se de vincular sua conta a outra plataforma.
+Trainer_Item_Name_27832_001	Lentes de contato coloridas (verde-limão)
+Trainer_Item_Name_27833_001	Cor de cabelo (rosa-choque)
+Pkm_Skill_Desc_23683_004	Desfere um soco eletrificado na direção designada, causando dano e paralisando os Pokémon oponentes atingidos.\nModo Lutador: este movimento tem um alcance mais curto e não paralisa, mas causa mais dano.
+OpsEvents_Event_Name_27848_001	Loja Especial de Johto
+Map_Title_Title_27849_001	Festival de Johto
+OpsSystem_Avatar_Name_26963_001	[Name:PokemonName Idx="1" ]: Estilo Dríade
+Trainner_AvatarFrame_Desc_26966_001	Incluído em [Name:PokemonName Idx="1" ]: Estilo Dríade
+System_Rule_Tips_27765_001	Esta Licença Unite está banida.
+System_Tab_Name_27699_001	Seleção Preliminar Elite
+System_Banner_Name_27700_001	Pokémon banidos
+System_Rule_Tips_27701_001	O administrador alterou manualmente a lista de Pokémon banidos. Dê uma olhada!
+System_Rule_Tips_27702_001	Não é possível salvar várias vezes a lista de Pokémon banidos em um curto período.\nTente novamente em {0} [Grm:Qty S="segundo" P="segundos" ].
+System_Rule_Tips_27703_001	Alguns Treinadores não têm Licenças Unite em número suficiente. Impossível iniciar a Batalha Unite.
+System_Rule_Name_27704_001	Verificar
+System_Rule_Name_27705_001	Verificável
+NPCDialog_Text_9187_003	Goool!\nMandou bem, <color=#ff7c00>[Grm:Gen M="Treinador" F="Treinadora" ]</color>! Você tem talento!\nAgora vamos para o <color=#ff7c00>treinamento de marcar gols</color>!
+Tutorial_NPCDialog_10001_1_003	Muito bem, [Grm:Gen M="Treinador" F="Treinadora" ], que tal praticar um pouco com [Name:PokemonName Idx="1" ] do centro de pesquisas?
+Tutorial_NPCDialog_10000_6_003	Pode deixar, Professora Fórus!\nMuito prazer, [Grm:Gen M="Treinador" F="Treinadora" ]. Se você precisa de alguma explicação sobre as Batalhas Unite, eu sou a pessoa certa para perguntar!
+Pkm_Skill_Desc_26507_002	Quando um ataque básico ou um movimento causa dano a Pokémon oponentes, eles ficam queimados e o contador de queimadura deles aumenta.\nContadores de queimadura podem se acumular até {0} vezes.

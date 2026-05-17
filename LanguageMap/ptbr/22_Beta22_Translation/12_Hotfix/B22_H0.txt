@@ -1,0 +1,100 @@
+Pkm_SkillDes_10_Squirtle_002	Avança em uma onda, empurrando Pokémon oponentes e deixando-os incapazes de agir. O Pokémon fica imune a interferências ao usar este movimento e recebe um efeito de escudo quando acertar. Pode saltar em uma direção designada assim que o movimento terminar.
+Pkm_SkillDes_11_Squirtle_002	Melhoria: fortalece o efeito do escudo que este movimento concede.
+System_Mode_Title_27023_001	Jogar Solo
+OpsEvents_Event_Title_27024_001	Desconto especial em Gemas Aeos (exclusivo da primeira compra)
+System_Mode_Tips_27039_001	Batalha perdida. Não foi possível concluir a missão.
+Trainer_Suit_Name_27045_001	Boné especial (PUACL 2026)
+Trainer_Suit_Name_27046_001	Camiseta especial (PUACL 2026)
+Trainer_Item_Name_27047_001	Lentes de contato coloridas (coração roxo)
+Trainer_Item_Name_27048_001	Lentes de contato coloridas (pontos dourados)
+Trainer_Item_Name_27049_001	Lentes de contato coloridas (matão verde)
+System_Notify_Tips_27050_001	Erro de download. Verifique sua conexão, reinicie o aplicativo e tente novamente.
+System_Notify_Tips_27051_001	Espaço insuficiente. Libere espaço no armazenamento do seu dispositivo e reinicie o aplicativo.
+System_Notify_Tips_27052_001	Falha ao atualizar o jogo. Reinicie o aplicativo e tente novamente.
+System_Mode_Tips_27054_001	Modo Difícil foi desbloqueado.
+Tutorial_Task_Desc_27055_001	Pegue {0} [Grm:Qty S="Fruta" P="Frutas" ] Petaya
+Tutorial_Task_Desc_27056_001	Nocauteie o chefão nº {0}
+Tutorial_Task_Desc_27056_002	Nocauteie o primeiro chefão
+Tutorial_Task_Desc_27056_003	Nocauteie o segundo chefão
+Tutorial_Task_Desc_27056_004	Nocauteie o terceiro chefão
+Tutorial_Task_Desc_27057_001	Troque para Pokémon selvagens {0} [Grm:Qty S="vez" P="vezes" ]
+Tutorial_Task_Desc_27059_001	Consiga {0} [Grm:Qty S="ponto" P="pontos" ] ao carregar Charjabug
+Tutorial_Task_Desc_26982_001	Vença batalhas como um Pokémon [Name:PokemonType Idx="1" ] ou [Name:PokemonType Idx="2" ]
+Tutorial_Task_Desc_26934_001	Vença batalhas como um Pokémon [Name:PokemonType Idx="1" ]
+Tutorial_Task_Desc_26983_Common_001	Vença batalhas como [Name:PokemonName Idx="1" ]
+Tutorial_Task_Desc_27060_001	Derrote {0} [Grm:Qty S="Gigante Lendário" P="Gigantes Lendários" ]
+OpsEvents_Item_Name_27110_001	Notificação de Batalha ([Name:PokemonName Idx="1" ]: Estilo Neo-Guardião)
+System_Mode_Tips_27070_001	Você não pode entrar em vários lobbies ao mesmo tempo. Sair deste lobby?
+System_Mode_Name_27138_001	Pode ser usado para obter efeitos de Disparadores Aeos + na Loja de Disparadores Aeos.
+System_Mode_Desc_26544_001	Novo
+System_Title_Name_26925_001	Treinador_%s
+System_Mode_Tips_26699_001	O Modo Difícil é desbloqueado quando você conclui a fase {0}-{1} no Modo Fácil.
+Error_Code_Tips_27164_001	Nenhum item encontrado. Tente de novo mais tarde.
+Error_Code_Tips_27165_001	Excedeu o número máximo de vezes que pode obter este item por meio de trocas.
+Error_Code_Tips_27166_001	Obtenha primeiro o efeito de reforço Disparador Aeos que seja um nível abaixo.
+Error_Code_Tips_27168_001	Desbloqueia quando concluir a fase 1-4 no Modo Fácil
+System_Mode_Tips_27169_001	Você não pode obter recompensas se não concluir pelo menos\numa missão.
+Map_Rule_Desc_27171_001	Você pode obter pontos de evento ao jogar [Name:MapName Idx="1" ].\nÉ possível trocar pontos de evento por recompensas e Disparadores Aeos +.\nOs reforços que obtiver são aplicados logo após a batalha começar. Você pode ainda conferi-los durante a batalha.
+Pkm_Skill_Desc_27173_001	Aumento na Defesa e na Defesa Especial.
+Pkm_Skill_Desc_27174_001	Aumento na velocidade do ataque básico.
+Pkm_Skill_Desc_27175_001	Os PS do seu Pokémon serão recuperados continuamente.
+Error_Code_Tips_27191_001	Conclua a fase {0}-{1} em Fácil para desbloquear {2}
+Battle_TD_Item_Help_Desc_15508_002	Você pode conferir os efeitos dos Disparadores Aeos +.\nÉ possível obter tais reforços em troca de pontos do evento na Loja de pontos do evento.\nSe você obtiver diversos reforços do mesmo tipo, somente o que tiver o nível mais alto será aplicado.\nOs efeitos dos reforços serão ativados apenas na Marcha Maluca.
+Battle_Mode_Content_26825_001	Ao participar do Modo Solo, você pode obter pontos de Disparador Aeos, que pode trocar por efeitos dos Disparadores Aeos + na Loja de Disparadores Aeos.\nSe você adquirir vários efeitos de reforços do mesmo tipo, somente o que tiver o nível mais alto será aplicado.\nOs efeitos dos Disparadores Aeos + serão aplicados ao mesmo tempo ao seu Pokémon e a Pokémon aliados.\nEsses efeitos serão ativados apenas no Modo Solo.
+Battle_Mode_Desc_26805_001	Chegou um novo modo de jogo, o Modo Solo!\nCada fase inclui missões específicas e recompensas obtidas ao concluí‑las.\nComplete uma fase para desbloquear a seguinte.\n\nAo participar do Modo Solo, você pode obter pontos de Disparador Aeos, que podem ser trocados por efeitos dos Disparadores Aeos+ na Loja de Disparadores Aeos.\nSe você adquirir vários reforços do mesmo tipo, apenas aquele com o nível mais alto será aplicado.\nOs efeitos dos Disparadores Aeos + são ativados simultaneamente no seu Pokémon e nos Pokémon aliados.\nEstes efeitos só estarão ativos no Modo Solo.\n\nO Modo Difícil será desbloqueado após a conclusão de um determinado número de fases no Modo Fácil.
+OpsEvents_Event_Title_27317_001	Evento de Espectador do PUACL 2026
+OpsEvents_Event_Title_27318_001	Você pode assistir às FINAIS DO PUACL 2026 e receber recompensas especiais!
+OpsEvents_Event_Title_27319_001	Dia 1: das 0h30 (UTC) às 12h30 (UTC) de 28/03/2026
+OpsEvents_Event_Title_27320_001	Dia 2: das 0h30 (UTC) às 12h30 (UTC) de 29/03/2026
+OpsEvents_Event_Title_27321_001	Seja espectador das FINAIS DO PUACL 2026!
+OpsEvents_Event_Title_27322_001	Você pode assistir às batalhas das FINAIS DO PUACL 2026 e receber recompensas especiais!
+System_Mode_Desc_27323_001	Fortaleça sua equipe!
+System_Mode_Desc_27324_001	Você pode obter efeitos de Disparadores Aeos + para ampliar o poder de combate da sua equipe.
+System_Mode_Desc_27326_001	Você pode ampliar o poder de combate da sua equipe ao dar itens de segurar ao seu Pokémon e ao aumentar o nível desses itens.
+System_Notify_Tips_27397_001	Insira seu nome de Treinador.
+System_Notify_Tips_27398_001	Use este item para alterar seu nome de Treinador!
+Pkm_Skill_Desc_26508_001	Torna-se um ataque potenciado a cada {0} ataques, causando mais dano quando acertar.\nApós atingir um Pokémon oponente com um ataque potenciado, o usuário pode utilizar um movimento de imediato e o medidor do Movimento Unite carrega ligeiramente.
+Pkm_Skill_Desc_26512_001	O usuário lança um orbe flamejante na direção designada, causando dano a Pokémon oponentes.\nQuanto maior estiver o contador de queimadura dos Pokémon oponentes que acertar, mais dano causa.\nQuando este movimento acerta um Pokémon oponente, o contador de queimadura desse Pokémon reinicia.
+Pkm_Skill_Desc_26515_001	Abre suas asas e ataca avançando com força na direção designada, causando dano a Pokémon oponentes.\nQuando este movimento acertar os Pokémon oponentes, por um curto período, quanto mais Pokémon da equipe oponente acertar, mais a Defesa e a Defesa Especial do usuário aumentam.
+Pkm_Skill_Desc_26516_001	Melhoria: concede um efeito de escudo ao usuário quando este movimento acerta um Pokémon da equipe oponente.
+Pkm_Skill_Desc_26519_001	Exala um bafo quente na direção designada, causando dano a Pokémon oponentes e recuperando gradualmente os PS por um curto período.\nQuanto maior estiver o contador de queimadura do Pokémon oponente que for atingido, mais ele sofre.\nQuando este movimento acertar um Pokémon oponente, o contador de queimadura dele reinicia.
+Pkm_Skill_Desc_26520_001	Melhoria: reduz a recarga deste movimento quando causa dano aos Pokémon da equipe oponente.
+Pkm_Skill_Desc_26523_001	O Pokémon alça voo e lança um orbe de fogo incandescente em direção à área designada, causando dano aos Pokémon oponentes e maximizando o contador de queimadura deles.\nApós este movimento ser usado, a área em torno das áreas do gol marcáveis dos oponentes ficará visível para o Pokémon.
+Tutorial_Task_Desc_3_002	Nocauteie um Pokémon oponente
+Pkm_Skill_Desc_26461_001	Invoca uma nevasca feroz ao redor de si, causando dano a Pokémon oponentes.\nSe este movimento acertar uma das áreas do gol da sua equipe, essa área congela e os Pokémon da equipe oponente não poderão marcar gols nela.\nO gelo que cobrir a área do gol vai desaparecer após essa área sofrer uma certa quantidade de dano causado pelos Pokémon da equipe oponente.
+System_Achievements_Desc_27430_001	Acerte os Pokémon da equipe oponente com contadores de queimadura maximizados com Onda de Calor ou Onda de Calor+ ({0} [Grm:Qty S="vez" P="vezes" ] no total) 
+System_Achievements_Title_27431_001	Onda de Calor - Novato
+System_Achievements_Title_27432_001	Onda de Calor - Expert
+System_Achievements_Title_27433_001	Onda de Calor - Mestre
+OpsEvents_Event_Title_27434_001	Notificação importante: mudanças no aprendizado de movimentos dos Pokémon
+Tutorial_Task_Desc_2_002	Marque um gol
+Trainer_Item_Name_26785_001	Cor de cabelo (prata)
+Battle_TD_Open_Notice_15481_002	Chegou a Supermarcha Maluca 30 Anos de Pokémon, um novo tipo de batalha JxA! Proteja [Name:PokemonName Idx="1" ] dos ataques de Pokémon selvagens!
+OpsEvents_Event_Title_27508_001	Assistir
+Trainner_Suit_Decs_20796_002	Conjunto [Name:PokemonName Idx="1" ] 2: mochila
+Pkm_Skill_Desc_26533_001	Melhoria: aumenta o dano causado e a quantidade de contadores de congelamento que são aplicados a Pokémon oponentes.
+Battle_Electrode_Announcement_Desc_009	Aumenta a velocidade de movimento e reduz as recargas de movimento.
+System_Notify_Tips_27560_001	Vamos experimentar o Modo Solo!
+System_Notify_Tips_27561_001	Neste modo, todos os companheiros de equipe e os oponentes são IAs.\nVocê pode experimentar diferentes Pokémon e estilos de batalha enquanto conclui a fase!\nAo concluí-la, você pode obter Pontos de Licença e licenças limitadas para os Pokémon que apareceram na fase!
+System_Notify_Tips_27562_001	Aqui você pode conferir os detalhes sobre os seus oponentes e companheiros de equipe nesta fase. Selecione um Pokémon para esta fase!
+System_Notify_Tips_27563_001	É possível obter Licenças Unite por meio das Jornadas de Licença.\nGanhe Pontos de Licença por meio do Modo Solo, Passes de Batalha etc. para desbloquear uma Licença Unite a cada fase da Jornada de Licença.\nApós você ter feito a troca pela Licença Unite selecionada, as Licenças Unite que não foram selecionadas nesta fase e exigem o mesmo número de Pontos de Licença para desbloquear vão aparecer em fases posteriores que tenham o mesmo requisito de Pontos de Licença.
+System_Notify_Tips_27564_001	Quando você conclui fases no Modo Solo, pode obter pontos de Disparador Aeos e usá-los para aumentar o poder de combate da sua equipe.\nVocê acabou de receber alguns pela batalha, vamos trocá-los por efeitos de reforço!
+OpsEvents_Event_Title_27690_001	Turnê Mundial Vôlei de Electrode
+OpsEvents_Event_Title_27691_001	Turnê Mundial confirmada!
+OpsEvents_Event_Title_27692_001	Você pode conferir as informações no site e se inscrever no torneio!
+OpsEvents_Event_Title_27693_001	Treinamento Especial de Vôlei de Electrode
+OpsEvents_Event_Title_27694_001	Treinamento Especial de Vôlei de Electrode
+OpsEvents_Event_Title_27695_001	Desafio 101 Vitórias de Vôlei de Electrode
+OpsEvents_Event_Title_27696_001	Desafio 101 Vitórias de Vôlei de Electrode
+OpsSystem_Notify_Desc_27706_001	Modo Solo já disponível!
+OpsSystem_Notify_Desc_27707_001	Groudon estreia nas Partidas Ranqueadas!
+OpsEvents_Banner_Title_27709_001	Comemoração do Dia de Pokémon!\nVocê pode ganhar mais Pontos de Licença!
+Tutorial_Dialog_Text_60004_002	Participe de uma partida ranqueada
+System_Mode_Title_27837_001	Não se aplica a esta região.
+System_Mode_Title_27838_001	Não se aplica a esta região.
+System_Help_Desc_27839_001	Não se aplica a esta região.
+System_Help_Desc_27842_001	Não se aplica a esta região.
+System_Mail_Title_27843_001	Não se aplica a esta região.
+System_Mail_Title_27844_001	Não se aplica a esta região.
+System_Mail_Desc_27845_001	Não se aplica a esta região.
+System_Mail_Desc_27846_001	Não se aplica a esta região.
