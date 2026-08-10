@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	신성스타일
 Pkm_Avatar_Name_27294_001	따끈따끈스타일
 Pkm_Avatar_Name_27295_001	댄서스타일
 Pkm_Avatar_Name_27296_001	선장스타일
-Trainer_Item_Name_27297_001	헤어 컬러\n(주색)
-Trainer_Item_Name_27298_001	컬러 콘택트\n(겨자색)
 Trainer_Item_Name_27299_001	컬러 콘택트\n(웨이브그린)
 Trainer_Item_Name_27300_001	컬러 콘택트\n(스타하트)
 Trainer_Item_Name_27301_001	컬러 콘택트\n(그레이스노우)
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	기술 이펙트\n우아스타일: [Name:PokemonName 
 Pkm_Skill_Effect_27722_001	기술 이펙트 확장팩\n우아스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
 OpsSystem_Notify_Desc_27728_001	성도지방의 포켓몬들로 배틀!
 OpsSystem_Notify_Desc_27729_001	다음에 참전하는 포켓몬들!
-System_Mode_Name_27138_002	에오스 슈터 숍에서 에오스 슈터 구입에 사용할 수 있습니다.
 Pkm_Skill_Desc_26508_002	{0}번째 일반 공격은 강화 공격이 되며 주는 데미지가 증가한다.\n강화 공격을 상대편 포켓몬에게 명중시키면\n1번만 바로 기술을 사용할 수 있게 된다.\n바로 기술을 사용하면 유나이트 기술 게이지가 조금 모인다.
 Battle_Mode_Tips_Decs_21999_002	{0} 맵의 기간이 종료되었습니다.\n재시작하면 다음 맵으로 변경됩니다.
 OpsEvents_Event_Title_27808_001	성도 페스티벌
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	골!\n굉장해. <color=#ff7c00>트레이너</color>, �
 Tutorial_NPCDialog_10001_1_003	그럼 트레이너, 바로 나와 함께 연습하러 가 볼까!\n가는 김에 연구소의 [Name:PokemonName Idx="1" ]도 함께 데려가자!
 Tutorial_NPCDialog_10000_6_003	이 뒤는 저에게 맡겨 주세요, 인박사님!\n만나서 반가워, 트레이너! 유나이트배틀에 대해 내가 소개해 줄게.
 Pkm_Skill_Desc_26507_002	일반 공격이나 기술로 상대편 포켓몬에게 데미지를 주면 상대편 포켓몬을 "화상" 상태로 만들고 화염 카운터를 부여한다.\n화염 카운터는 최대 {0}번까지 중첩할 수 있다.
+Pkm_Avatar_Name_27277_Common_001	[Name:ItemName Idx="1" ]:\n[Name:PokemonName Idx="2" ]
+Pkm_Item_Desc_27278_Common_001	[Name:ItemName Idx="1" ]: [Name:PokemonName Idx="2" ]에\n포함됩니다

@@ -18,7 +18,7 @@ System_Mode_Content_26253_001	싸움꾼 No.{0}
 System_Achievements_Desc_26296_001	유나이트 기술로 상대편 골 에리어를 {0}번 손상시키자.
 System_Achievements_Desc_26299_001	유나이트 기술로 같은 편 골 에리어를 {0}번 지키자.
 System_Achievements_Desc_26305_001	합계 {1}번의 배틀에서 유나이트 기술을 사용해 상대에게 받는 데미지를 {0}번 감소시키자.
-System_Achievements_Desc_26388_001	배틀 중에 합계 {0}번 분노 상태가 된다
+System_Achievements_Desc_26388_001	배틀 중에 합계 {0}번 격앙된 상태가 된다
 System_Mode_Title_26541_001	솔로 모드
 System_Mode_Title_26542_001	캐주얼
 System_Mode_Title_26543_001	챌린지
@@ -46,8 +46,8 @@ System_Mode_Tips_26631_001	ALL
 System_Mode_Tips_26632_001	배틀에 오류가 검출되어 미션 클리어 및 보상 획득을 할 수 없습니다.
 System_Mode_Desc_26661_001	공격 {0}% 증가
 System_Mode_Desc_26662_001	특수공격 {0}% 증가
-System_Mode_Desc_26663_001	방어 {0}% 증가
-System_Mode_Desc_26664_001	특수방어 {0}% 증가
+System_Mode_Desc_26663_001	방어 {0} 증가
+System_Mode_Desc_26664_001	특수방어 {0} 증가
 System_Mode_Desc_26665_001	데미지 {0}% 증가
 System_Mode_Desc_26666_001	최대 HP {0}% 증가
 System_Mode_Desc_26667_001	공격 속도 {0}% 증가

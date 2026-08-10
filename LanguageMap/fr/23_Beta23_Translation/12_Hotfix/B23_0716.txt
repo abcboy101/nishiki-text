@@ -1,0 +1,116 @@
+Pkm_Title_Desc_27436_002	Vous pouvez désormais obtenir cet objet en réduction avec des Gemmes Æos[Grm:nbsp ]!
+OpsEvents_Event_Title_28277_001	Vous pouvez obtenir le permis Unité pour [Name:PokemonName Idx="2" ] et d'autres récompenses en participant au défi de [Name:PokemonName Idx="1" ] dévoreur de soleil[Grm:nbsp ]!
+OpsEvents_Event_Title_28278_001	Avancez sur les cartes pendant l'évènement et récupérez des pièces solaires de [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} dé[Grm:Qty P="s" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez relancer le dé en utilisant des Tickets Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case. Vous ne pourrez pas lancer votre prochain dé avant d'avoir terminé l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément terminer des missions de case en utilisant {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. Le nombre de pièces solaires de [Name:PokemonName Idx="2" ] que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} pièce[Grm:Qty P="s" Idx="3" ] solaire[Grm:Qty P="s" Idx="3" ] de [Name:PokemonName Idx="3" ][Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} pièce[Grm:Qty P="s" Idx="5" ] solaire[Grm:Qty P="s" Idx="5" ] de [Name:PokemonName Idx="4" ][Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.\n\n7. En plus du dé que vous obtenez en vous connectant tous les jours, vous pouvez également obtenir jusqu'à {9} dé[Grm:Qty P="s" Idx="9" ] supplémentaire[Grm:Qty P="s" Idx="9" ] grâce au bonus de connexion de soutien et au défi de récolte de pièces[Grm:nbsp ]!
+OpsEvents_Event_Title_28279_001	Obtenir {0} pièce[Grm:Qty P="s" ] solaire[Grm:Qty P="s" ] de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28280_001	Tentez de récolter des pièces solaires de [Name:PokemonName Idx="1" ][Grm:nbsp ]!
+OpsEvents_Event_Title_28281_001	Défi de récolte de pièces solaires de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28282_001	Bonus de connexion de soutien[Grm:nbsp ]: défi de [Name:PokemonName Idx="1" ] dévoreur de soleil
+OpsEvents_Event_Name_28283_001	Pièce solaire de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28284_001	À obtenir en avançant dans le défi de [Name:PokemonName Idx="1" ] dévoreur de soleil. À échanger contre des récompenses dans l'échange solaire de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Title_28285_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] solaire[Grm:Qty P="s" ] de [Name:PokemonName Idx="1" ] contre l'article {1}[Grm:nbsp ]?
+OpsEvents_Event_Tips_28286_001	Pièces solaires de [Name:PokemonName Idx="1" ] insuffisantes. Échange impossible.
+OpsEvents_Event_Desc_28287_001	1. En participant au défi de [Name:PokemonName Idx="1" ] dévoreur de soleil, vous pouvez obtenir des pièces solaires de [Name:PokemonName Idx="2" ] à échanger contre des récompenses dans l'échange solaire de [Name:PokemonName Idx="3" ].\n\n2. Les pièces solaires de [Name:PokemonName Idx="4" ] ne sont valides que pendant une certaine durée. Une fois expirées, elles disparaîtront automatiquement.
+OpsEvents_Event_Title_28288_001	Échange solaire de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28289_001	Échange solaire de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28292_001	[Name:PokemonName Idx="1" ] est disponible[Grm:nbsp ]!
+OpsEvents_Event_Tab_28306_001	Recherche sur [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28307_001	[Name:PokemonName Idx="1" ][Grm:nbsp ]: tête
+OpsEvents_Event_Tab_28308_001	[Name:PokemonName Idx="1" ][Grm:nbsp ]: patte avant gauche
+OpsEvents_Event_Tab_28309_001	[Name:PokemonName Idx="1" ][Grm:nbsp ]: patte avant droite
+OpsEvents_Event_Tab_28310_001	[Name:PokemonName Idx="1" ][Grm:nbsp ]: patte arrière gauche
+OpsEvents_Event_Tab_28311_001	[Name:PokemonName Idx="1" ][Grm:nbsp ]: patte arrière droite
+OpsEvents_Event_Tab_28312_001	[Name:PokemonName Idx="1" ][Grm:nbsp ]: cou
+OpsEvents_Event_Tab_28313_001	[Name:PokemonName Idx="1" ][Grm:nbsp ]: queue
+OpsEvents_Event_Desc_28314_001	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de 5[Grm:nbsp ]%, 10[Grm:nbsp ]%, 15[Grm:nbsp ]% ou 20[Grm:nbsp ]% (toutes ces valeurs ont le même taux de probabilité correspondant à 25[Grm:nbsp ]%).\n\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n\n3. Il y a trois types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {1} Gemme[Grm:Qty P="s" Idx="1" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos pour les terminer instantanément.\n\n4. Vous pouvez obtenir des pièces de recherche en remplissant la jauge de recherche[Grm:nbsp ]! Celles-ci peuvent ensuite être échangées afin d'obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Event_Desc_28315_001	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de {0}[Grm:nbsp ]%, {1}[Grm:nbsp ]%, {2}[Grm:nbsp ]% ou {3}[Grm:nbsp ]% (toutes ces valeurs ont le même taux de probabilité correspondant à {4}[Grm:nbsp ]%).\n\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n\n3. Il y a trois types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {5} Gemme[Grm:Qty P="s" Idx="5" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {6} Gemme[Grm:Qty P="s" Idx="6" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {7} Gemme[Grm:Qty P="s" Idx="7" ] Æos pour les terminer instantanément.\n\n4. Vous pouvez obtenir des pièces de recherche en remplissant la jauge de recherche[Grm:nbsp ]! Celles-ci peuvent ensuite être échangées afin d'obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Event_Tab_28316_001	Continuer la recherche sur [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Pkm_28377_001	Vous pouvez suivre un entraînement spécial avec [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des sessions d'entraînement spécial.\nSuivre un entraînement spécial remplit la jauge d'entraînement spécial de {0} à {1}. Chaque valeur a la même probabilité d'obtention.\n2. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées chaque {3} à {4} UTC. Vous pouvez utiliser {5} Gemme[Grm:Qty P="s" Idx="5" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {6} Gemme[Grm:Qty P="s" Idx="6" ] Æos pour les terminer instantanément.\n3. Vous pouvez obtenir des récompenses en remplissant la jauge d'entraînement spécial[Grm:nbsp ]! Remplissez la jauge d'entraînement spécial à 100[Grm:nbsp ]% pour obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Event_Pkm_28378_001	Entraînement spécial
+OpsEvents_Event_Pkm_28388_001	Voulez-vous utiliser {0} Gemme[Grm:Qty P="s" ] Æos pour suivre un entraînement spécial[Grm:nbsp ]? L'entraînement spécial remplit la jauge d'un coup.
+OpsEvents_Event_Tab_28392_001	Vous pouvez obtenir des sessions d'entraînement spécial en complétant des missions[Grm:nbsp ]!
+OpsEvents_Event_Tab_28393_001	Entraînements spéciaux disponibles
+OpsEvents_Event_Tab_28394_001	Entraînement spécial
+OpsEvents_Event_Tab_28395_001	Vous pouvez augmenter la jauge en suivant un entraînement spécial[Grm:nbsp ]!
+OpsEvents_Event_Tips_28467_001	Boîte de permis Unité
+OpsEvents_Event_Tips_28396_001	Vous permet d'obtenir un permis Unité actuellement disponible qui coûte au moins 575 Gemmes Æos.
+System_Item_Name_28415_001	Arrière-plan d'équipe (magnifique)
+Trainer_Photo_Name_28417_001	Arrière-plan (magnifique)
+Trainer_Photo_Name_28418_001	Cadre (magnifique)
+Trainer_Photo_Name_28419_001	Autocollant (magnifique)[Grm:nbsp ]2
+Trainer_Photo_Name_28421_001	Autocollant (magnifique)[Grm:nbsp ]1
+Trainer_AvatarFrame_Name_28422_001	Cadre d'avatar (magnifique)[Grm:nbsp ]3
+Trainer_AvatarFrame_Name_28423_001	Cadre d'avatar (magnifique)[Grm:nbsp ]2
+Trainer_AvatarFrame_Name_28424_001	Cadre d'avatar (magnifique)[Grm:nbsp ]1
+Trainer_Item_Name_28425_001	Icône (magnifique)
+Trainer_Item_Name_28083_001	Lentilles de couleur (rubis)
+Banner_Title_Name_28065_001	Style illusionniste (cramoisi)
+Pkm_Item_Desc_28073_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] illusionniste (cramoisi)
+Pkm_Avatar_Name_28429_001	[Name:PokemonName Idx="1" ] illusioniste (cramoisi)
+Pkm_Avatar_Name_28431_001	[Name:PokemonName Idx="1" ] seigneur ténébreux (indigo)
+Pkm_Item_Desc_28433_001	Fait partie de l'ensemble [Name:PokemonName Idx="1" ] seigneur ténébreux (indigo).
+Banner_Title_Name_28434_001	Style seigneur ténébreux (indigo)
+Trainer_Item_Name_28435_001	Lentilles de couleur (rose floral)
+Trainer_Item_Name_28436_001	Lentilles de couleur (vert olive étoilé)
+Trainer_Item_Name_28437_001	Lentilles de couleur (noisette avec des cœurs)
+Trainer_Item_Name_28438_001	Lentilles de couleur (bleu fantastique)
+Trainer_Item_Name_28439_001	Lentilles de couleur (ambre)
+Trainer_Item_Name_28440_001	Lentilles de couleur (vert jade)
+OpsEvents_Event_Tips_28444_001	Boîte de permis Unité
+System_Banner_Title_28445_001	Festival d'anniversaire en cours[Grm:nbsp ]!
+OpsEvents_Button_Name_28446_001	Boîte de personnalisation des boutons (festival) (exclusivité version mobile)
+OpsEvents_Item_Name_28447_001	Notifications de combat (festival)
+OpsEvents_Event_Title_28448_001	Évènement pour [Name:PokemonName Idx="1" ] seigneur ténébreux (Y, rose de velours)
+OpsEvents_Event_Title_28449_001	Si vous possédez [Name:PokemonName Idx="1" ] seigneur ténébreux (X, rose de velours), vous pouvez obtenir [Name:PokemonName Idx="2" ] seigneur ténébreux (Y, rose de velours) sans frais.
+OpsEvents_Event_Title_28450_001	Vous pouvez obtenir [Name:PokemonName Idx="1" ] seigneur ténébreux (Y, rose de velours) sans frais[Grm:nbsp ]!
+OpsEvents_Event_Title_28451_001	Vous pouvez obtenir une incroyable récompense si vous possédez [Name:PokemonName Idx="1" ] seigneur ténébreux (X, rose de velours).
+OpsEvents_Event_Title_28452_001	Collection magnifique
+OpsEvents_Event_Title_28453_001	La collection magnifique est disponible[Grm:nbsp ]! Vous pouvez obtenir de beaux cadeaux[Grm:nbsp ]!
+OpsEvents_Event_Title_28454_001	Vous pouvez obtenir la collection magnifique[Grm:nbsp ]!
+OpsEvents_Banner_Desc_28455_001	Vous pouvez obtenir d'incroyables récompenses[Grm:nbsp ]!
+OpsEvents_Event_Tips_28456_001	Boîte d'objets tenus
+OpsEvents_Event_Tips_28457_001	Boîte de Médailles (or) au choix
+OpsEvents_Event_Tips_28458_001	Contient un lot de 10 Médailles en or au choix parmi {0} lots possibles.
+OpsEvents_Event_Tips_28459_001	Vous permet d'obtenir un permis Unité actuellement disponible qui coûte au moins {0} Gemmes Æos.
+OpsEvents_Event_Tips_28460_001	Vous permet d'obtenir un permis Unité actuellement disponible qui coûte au moins 575 Gemmes Æos.
+OpsEvents_Event_Tips_28461_001	Vous permet d'obtenir 3 objets tenus actuellement disponibles qui coûtent au moins 375 Gemmes Æos.
+OpsEvents_Event_Tips_28462_001	Vous pouvez choisir une Boîte de Médailles (or) contenant 10 Médailles de renfort en or[Grm:nbsp ]!
+Trainer_Suit_Name_28463_001	Uniforme (Mondiaux 2026)
+Trainer_Suit_Name_28464_001	Uniforme (Mondiaux 2026) SP
+OpsEvents_Event_Tips_28526_001	Vous pouvez choisir {0} Médaille[Grm:Qty P="s" ] de renfort en or dans cette boîte.
+OpsEvents_Event_Tips_28527_001	Vous permet d'obtenir {0} objet[Grm:Qty P="s" ] tenu[Grm:Qty P="s" ] au choix dans cette boîte.
+OpsEvents_Event_Tips_28528_001	Vous permet d'obtenir {0} permis Unité au choix dans cette boîte quand vous l'utilisez.\nVous pouvez uniquement choisir des permis Unité qui étaient disponibles le 24/04/2026 ou avant cette date.
+OpsEvents_Event_Tips_28529_001	Boîte de Médailles (or)
+OpsEvents_Event_Tips_28530_001	Boîte de Médailles (or) (Attaque)
+OpsEvents_Event_Tips_28531_001	Boîte de Médailles (or) (Atq. Spé.)
+OpsEvents_Event_Tips_28532_001	Boîte de Médailles (or) (Défense)
+OpsEvents_Event_Tips_28533_001	Boîte de Médailles (or) (Vitesse d'attaque de base)
+OpsEvents_Event_Tips_28534_001	Boîte multiple
+OpsEvents_Event_Tips_28535_001	La boîte multiple inclut une Boîte de permis Unité, une Boîte de Médailles (or), trois Boîtes d'objets tenus et 10[Grm:nbsp ]000 Amplificateurs[Grm:nbsp ]!\nVous pouvez uniquement choisir des permis Unité et des Médailles de renfort qui étaient disponibles le[Grm:nbsp ]24/04/2026 ou avant cette date.
+OpsEvents_Event_Title_28540_001	Vous pouvez obtenir d'incroyables récompenses sans frais[Grm:nbsp ]!
+OpsEvents_Event_Title_28541_001	Vous pouvez obtenir une incroyable récompense si vous possédez l'arrière-plan d'équipe (magnifique).
+OpsEvents_Event_Title_28542_001	Si vous possédez l'arrière-plan d'équipe (magnifique), vous pouvez obtenir le cadre d'avatar (magnifique)[Grm:nbsp ]3.
+OpsEvents_Event_Title_28543_001	Si vous possédez l'arrière-plan d'équipe (magnifique), vous pouvez obtenir le cadre d'avatar (magnifique)[Grm:nbsp ]2.
+OpsEvents_Banner_Title_28546_001	Festival d'anniversaire
+OpsEvents_Banner_Title_28547_001	Plusieurs Pokémon identiques dans une équipe[Grm:nbsp ]?!\nFestival d'anniversaire en cours[Grm:nbsp ]!
+Map_Title_Title_28548_001	Festival d'anniversaire
+OpsEvents_Button_Desc_28549_001	Cet objet peut être obtenu et utilisé uniquement depuis la version mobile du jeu. Vous devez porter un Holo-costume pour l'utiliser.
+OpsEvents_Button_Desc_28550_001	Vous ne pouvez pas obtenir cet objet car vous ne possédez pas d'Holo-costume.
+Pkm_Skill_Desc_27540_002	Quand le Pokémon inflige des dégâts à des Pokémon adverses grâce à une attaque renforcée, une capacité ou une capacité Unité, la charge de destruction des Pokémon touchés augmente.\nPlus les Pokémon touchés ont accumulé de charges de destruction, plus ils subissent de dégâts.\nQuand des Pokémon de l'équipe adverse avec une charge de destruction maximale subissent des dégâts infligés par les attaques renforcées, les capacités ou les capacités Unité de ce Pokémon, ils sont instantanément mis K.O. si leurs PV tombent en dessous d'un certain pourcentage.\nQuand ce Pokémon met instantanément un Pokémon de l'équipe adverse K.O., ses PV sont soignés. Si les PV du Pokémon dépassent ses PV max, un certain pourcentage est converti en un bouclier.
+Pkm_Skill_Desc_27640_001	Amélioration[Grm:nbsp ]: cette capacité augmente encore plus l'Attaque Spéciale.
+Pkm_Skill_Desc_27632_001	Après l'utilisation de {0} attaque[Grm:Qty P="s" ] de base, d'une capacité ou d'une capacité Unité, la prochaine attaque de base est renforcée et le lanceur crache des flammes, ce qui inflige des dégâts aux Pokémon adverses.\nQuand les flammes touchent un Pokémon adverse, elles explosent et infligent des dégâts aux Pokémon adverses proches.\nQuand une attaque renforcée touche un adversaire, la jauge Unité se charge légèrement.
+Pkm_Skill_Desc_27647_001	Augmente l'Attaque Spéciale.
+Pkm_Skill_Desc_27527_001	Le lanceur libère une sphère d'énergie dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et les marque.\nQuand le lanceur attaque les Pokémon adverses marqués, la marque disparaît, ce qui inflige des dégâts supplémentaires et soigne les PV du lanceur une fois.
+Pkm_Skill_Desc_27464_002	Le lanceur pousse un cri enchanteur dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés. Lorsque cette capacité touche une cible, le lanceur émet une onde sonore supplémentaire vers les Pokémon adverses qui se trouvent derrière les Pokémon touchés, ce qui leur inflige plus de dégâts.
+Pkm_Skill_Desc_27638_001	Le lanceur charge dans la direction indiquée et reçoit un bouclier.\nL'Attaque Spéciale augmente pendant une courte durée.
+Trainer_Item_Name_27297_001	Couleur de cheveux (moutarde)
+Trainer_Item_Name_27298_001	Lentilles de couleur (cinabre)
+System_Skill_Tips_28606_001	Quand une capacité Unité est utilisée en combat, le lanceur alterne entre le style coup de poing et le style coup de pied.
+System_Skill_Tips_28608_001	Quand une capacité Unité est utilisée en combat, les capacités du lanceur se transforment en Furie Dimension et Rafale Psy.
+Pkm_Skill_Desc_27499_002	Le lanceur danse, ce qui attire les Pokémon de l'équipe adverse, leur inflige des dégâts et les empêche d'agir.\nCette capacité octroie un bouclier au lanceur. À chaque fois que cette capacité touche un Pokémon de l'équipe adverse, les ondes positives et l'effet de ce bouclier augmentent.\nQuand cette capacité fait en sorte que les ondes positives atteignent leur maximum, Tourbillon Aquatique inflige davantage de dégâts et octroie un bouclier au lanceur.
+System_Mode_Name_27138_002	S'utilise dans la boutique du transmetteur Æos pour obtenir des effets de boost du transmetteur Æos.
+SkillBranch_002	<color=#fff259>Permis Unité requis.</color>
+OpsEvents_Banner_Title_28544_002	Célébration du 5e[Grm:nbsp ]anniversaire[Grm:nbsp ]!\nVous pouvez obtenir d'incroyables Holo-costumes grâce au Pass de combat[Grm:nbsp ]!
+OpsEvents_Banner_Title_28616_001	Pokémon légendaire[Grm:nbsp ]: assaut
+OpsEvents_Event_Desc_28619_001	Contient une Boîte de permis Unité sélectionnés, une Boîte de Médailles, trois Boîtes d'objets tenus et 10[Grm:nbsp ]000 Amplificateurs[Grm:nbsp ]!
+OpsEvents_Event_Desc_24386_002	Voulez-vous utiliser {0} Gemmes Æos pour suivre un entraînement super-spécial[Grm:nbsp ]? L'entraînement super-spécial remplit la jauge d'un coup.
+OpsEvents_Event_Pkm_28377_002	Vous pouvez suivre un entraînement spécial avec [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des sessions d'entraînement spécial.\nSuivre un entraînement spécial remplit la jauge d'entraînement spécial de {0} à {1}. Chaque valeur a la même probabilité d'obtention.\n2. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées chaque lundi à 00:00 UTC. Vous pouvez utiliser {3} Gemme[Grm:Qty P="s" Idx="3" ] Æos pour les terminer instantanément.\nVous pouvez compléter les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {4} Gemme[Grm:Qty P="s" Idx="4" ] Æos pour les terminer instantanément.\n3. Vous pouvez obtenir des récompenses en remplissant la jauge d'entraînement spécial[Grm:nbsp ]! Remplissez la jauge d'entraînement spécial à 100[Grm:nbsp ]% pour obtenir le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!

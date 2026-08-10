@@ -1,0 +1,41 @@
+System_Item_Desc_27154_001	When you use a move route unlock kit, you can teach [Name:PokemonName Idx="1" ] a new move route.
+System_Item_Name_27153_001	[Name:PokemonName Idx="1" ] Move Route Unlock Kit
+System_Item_Tips_27158_001	Use <color=#ff7c00>{1}</color> to teach <color=#ff7c00>{2}</color> new moves?
+System_UniteLicense_Pkm_27159_001	Teach new moves
+System_Notify_Tips_27160_001	The corresponding move route unlock kit does not exist
+System_Notify_Tips_27162_001	The corresponding move route unlock kit will be available soon! Please wait for future updates.
+System_Event_Title_27184_001	Rules:
+System_Event_Title_27187_001	During this event, <color=#ff9966>only designated Pokémon</color> can be used in battle.
+System_Event_Title_27188_001	During this event, <color=#ff9966>designated Pokémon</color> cannot be used in battle.
+System_Event_Title_27189_001	Eligible Pokémon
+System_Event_Title_27190_001	Pokémon that cannot be used
+System_Achievements_Desc_27429_001	In battle, hit more than 3 Pokémon from the opposing team at the same time with Spinning Edge {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievements_Desc_27512_001	Immediately knock out {0} Pokémon from the opposing team with the effects of Dark Aura
+System_Rule_Name_27570_001	Privacy Settings
+System_Rule_Desc_27571_001	Display a Unite Set on your Trainer before and during battle
+System_Rule_Desc_27572_001	Make your Trainer name anonymous before and during battle
+System_Help_Desc_27573_001	You can change what players who are not in your lobby see for your Trainer name and outfit when they appear on the matchmaking, battle prep, and results screens—as well as during battle.\nWhen these options are enabled, you will not be able to flip over your or other Trainers’ Unite snapshots.\n\nThese privacy settings can be applied to all matchmaking other than tournaments (in-game or otherwise).
+System_Rule_Name_27575_001	There are Trainers who have enabled privacy settings. You cannot flip over this Unite snapshot.
+System_Rule_Tips_27576_001	Your battle opponents may sometimes be AI.
+System_Rule_Name_27582_001	Trainer 1
+System_Rule_Name_27583_001	Trainer 2
+System_Rule_Name_27584_001	Trainer 3
+System_Rule_Name_27585_001	Trainer 4
+System_Rule_Name_27586_001	Trainer 5
+System_Rule_Name_27587_001	Trainer 6
+System_Rule_Name_27588_001	Trainer 7
+System_Rule_Name_27589_001	Trainer 8
+System_Rule_Name_27590_001	Trainer 9
+System_Rule_Name_27591_001	Trainer 10
+System_Notify_Title_27610_001	You have been suspected of idling during battle. Please actively participate.
+Pkm_Skill_Tips_27611_001	Unlock new move route
+System_Notify_Tips_27157_001	Move Route Unlock Kit
+System_Achievements_Desc_27613_001	In a single battle, while in Radiant Sun phase, deal a total of {0}+ damage that ignores opposing Pokémon’s Defense and shields ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Achievements_Desc_27621_001	In a single battle, hit opposing Pokémon with a Unite Move that unleashes the maximum number of slashes {0} or more times ({1} [Grm:Qty S="battle" P="battles" ] total)
+System_Achievements_Desc_27648_001	Hit Pokémon from the opposing team with moves that allow sounds or sound waves to travel farther {0} [Grm:Qty S="time" P="times" ]
+System_Achievements_Title_27649_001	Singer - Beginner
+System_Achievements_Title_27650_001	Singer - Expert
+System_Achievements_Title_27668_001	Singer - Master
+System_Achievements_Desc_27651_001	In a single battle, use attacks boosted by Reshiram’s Ability to deplete opposing Pokémon’s shields {0} or more times ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+System_Rule_Tips_27745_001	(AI)
+System_Event_Title_27771_001	Check which Unite licenses can be used.

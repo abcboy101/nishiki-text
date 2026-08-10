@@ -35,16 +35,16 @@ Pkm_Skill_Effect_26125_001	Paket Ekspansi Tampilan Jurus\nWujud Liburan (Biru) E
 Pkm_Skill_Effect_26126_001	Tampilan Dasar\nWujud Kesatria [Name:PokemonName Idx="1" ] - Jurus {0}
 Pkm_Skill_Effect_26127_001	Tampilan Jurus\nWujud Kesatria [Name:PokemonName Idx="1" ] - Jurus {0}
 Pkm_Skill_Effect_26128_001	Paket Ekspansi Tampilan Jurus\nWujud Kesatria [Name:PokemonName Idx="1" ] - Jurus {0}
-OpsEvents_Button_Name_26129_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Dongeng (X) [Name:PokemonName Idx="1" ]
-OpsEvents_Button_Name_26131_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Dongeng (Y) [Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_26129_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Dongeng [Name:PokemonName Idx="1" ] (X)
+OpsEvents_Button_Name_26131_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Dongeng [Name:PokemonName Idx="1" ] (Y)
 OpsEvents_Button_Name_26133_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Chronogear [Name:PokemonName Idx="1" ]
-OpsEvents_Button_Desc_26135_001	Paket tombol berias (khusus Smartphone) Wujud Dongeng (X) [Name:PokemonName Idx="1" ] hanya dijual dan dapat digunakan untuk versi Smartphone. Untuk menggunakannya, perlu memiliki Holowear tertentu dengan set yang sama.
-OpsEvents_Button_Desc_26136_001	Paket tombol berias (khusus Smartphone) Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] hanya dijual dan dapat digunakan untuk versi Smartphone. Untuk menggunakannya, perlu memiliki Holowear tertentu dengan set yang sama.
+OpsEvents_Button_Desc_26135_001	Paket tombol berias (khusus Smartphone) Wujud Dongeng [Name:PokemonName Idx="1" ] (X) hanya dijual dan dapat digunakan untuk versi Smartphone. Untuk menggunakannya, perlu memiliki Holowear tertentu dengan set yang sama.
+OpsEvents_Button_Desc_26136_001	Paket tombol berias (khusus Smartphone) Wujud Dongeng [Name:PokemonName Idx="1" ] (Y) hanya dijual dan dapat digunakan untuk versi Smartphone. Untuk menggunakannya, perlu memiliki Holowear tertentu dengan set yang sama.
 OpsEvents_Button_Desc_26137_001	Paket tombol berias (khusus Smartphone) Wujud Chronogear [Name:PokemonName Idx="1" ] hanya dijual dan dapat digunakan untuk versi Smartphone. Untuk menggunakannya, perlu memiliki Holowear tertentu dengan set yang sama.
 OpsEvents_Event_Title_26138_001	Event Perolehan Paket Tombol Berias
-OpsEvents_Event_Title_26139_001	Jika kamu memiliki Paket Tombol Berias Wujud Dongeng (X) [Name:PokemonName Idx="1" ], kamu bisa mendapatkan Paket Tombol Berias Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] secara gratis.
-OpsEvents_Event_Title_26140_001	Kamu bisa mendapatkan Paket Tombol Berias Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] secara gratis!
-OpsEvents_Event_Title_26141_001	Bisa didapatkan jika kamu memiliki Paket Tombol Berias Wujud Dongeng (X) [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Title_26139_001	Jika kamu memiliki Paket Tombol Berias Wujud Dongeng [Name:PokemonName Idx="1" ] (X), kamu bisa mendapatkan Paket Tombol Berias Wujud Dongeng [Name:PokemonName Idx="1" ] (Y) secara gratis.
+OpsEvents_Event_Title_26140_001	Kamu bisa mendapatkan Paket Tombol Berias Wujud Dongeng [Name:PokemonName Idx="1" ] (Y) secara gratis!
+OpsEvents_Event_Title_26141_001	Bisa didapatkan jika kamu memiliki Paket Tombol Berias Wujud Dongeng [Name:PokemonName Idx="1" ] (X).
 OpsEvents_Item_Name_26148_001	Busana Rental Setelan Chronogear [Name:PokemonName Idx="1" ] ({0} hari)
 OpsEvents_Item_Desc_26149_001	Setelan Chronogear [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
 OpsEvents_Item_Name_26150_001	Busana Rental Setelan Neo Street [Name:PokemonName Idx="1" ] ({0} hari)

@@ -1,5 +1,5 @@
 Pkm_Skill_Name_23671_001	Tinju Besi
-Pkm_Skill_Desc_23674_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Meningkatkan kerusakan yang disebabkan dan menyerang dengan menerjang ke Pokémon lawan.
+Pkm_Skill_Desc_23674_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3. Meningkatkan kerusakan yang disebabkan dan menyerang dengan menerjang ke Pokémon lawan.
 Pkm_Skill_Name_23676_001	Pipi Berlistrik
 Pkm_Skill_Desc_23677_001	Mengusapkan pipi bermuatan listrik ke Pokémon lawan yang ditunjuk, menyebabkan kerusakan dan kondisi lumpuh.
 Pkm_Skill_Name_23678_001	Mencakar
@@ -50,8 +50,8 @@ Pkm_Skill_Name_23730_001	Jurus UNITE: Jeratan Rantai Laut
 Pkm_Skill_Desc_23722_001	Meluncurkan jangkar ke Pokémon tim lawan yang ditunjuk, membelitkan rantai yang panjang, lalu menyebabkan kerusakan dan membuatnya tak berkutik. Selanjutnya, menyerbu ke tempat Pokémon tim lawan yang dibelit rantai, menyebabkan kerusakan, dan membuatnya tak berkutik.\nSaat itu, menyebabkan kerusakan ke Pokémon tim lawan yang terkena jangkar atau serbuan, dan mendorongnya.\nMenyerap sebagian kerusakan yang disebabkan saat sedang menggunakan Jurus UNITE dan memulihkan HP.
 Pkm_Skill_Name_23672_001	Arus Deras
 Pkm_Skill_Desc_23675_001	Jika menyebabkan kerusakan pada Pokémon lawan dan setelah beberapa saat tertentu, parameter Arus Deras meningkat. (Maks. 100).\nKetika menggunakan jurus, jika parameter Arus Deras terkumpul melebihi batas tertentu, dapat memperkuat jurus dengan mengonsumsi parameter Arus Deras. Jika HP turun di bawah persentase tertentu, jumlah peningkatan parameter akan semakin banyak.
-Pkm_Skill_Desc_23684_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga dan kerusakan yang disebabkan meningkat.
-Pkm_Skill_Desc_23686_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga, kerusakan yang disebabkan meningkat, dan parameter Arus Deras meningkat dengan drastis.
+Pkm_Skill_Desc_23684_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3 dan kerusakan yang disebabkan meningkat.
+Pkm_Skill_Desc_23686_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3, kerusakan yang disebabkan meningkat, dan parameter Arus Deras meningkat dengan drastis.
 Pkm_Skill_Name_23687_001	Pistol Air
 Pkm_Skill_Desc_23688_001	Menembakkan air ke arah yang ditunjuk, dan menyebabkan kerusakan ke Pokémon lawan. Jika jurus diperkuat dengan Ability, kerusakan yang disebabkan meningkat. (Konsumsi Parameter Arus Deras: {0})
 Pkm_Skill_Name_23689_001	Mematuk
@@ -74,8 +74,8 @@ Pkm_Skill_Name_23613_001	Antisipasi
 Pkm_Skill_Desc_23612_001	Meniadakan kerusakan dari Pokémon tim lawan dan memulihkan HP sendiri. Begitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
 Pkm_Skill_Name_23614_001	Menyimpan Air
 Pkm_Skill_Desc_23615_001	Memperoleh perisai air setiap jangka waktu tertentu. Ketika menerima kerusakan dari lawan saat memiliki perisai air, kerusakan tersebut akan ditiadakan, dan HP sendiri akan pulih. Begitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini. Ketika mengenakan jurus atau Peningkatan Serangan ke Pokémon tim lawan, masa tunggu Ability ini makin singkat.
-Pkm_Skill_Desc_23867_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga dan kerusakan yang disebabkan meningkat.
-Pkm_Skill_Desc_23616_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga dan kerusakan yang disebabkan meningkat.
+Pkm_Skill_Desc_23867_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3 dan kerusakan yang disebabkan meningkat.
+Pkm_Skill_Desc_23616_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3 dan kerusakan yang disebabkan meningkat.
 Pkm_Skill_Name_23617_001	Speed Star
 Pkm_Skill_Desc_23618_001	Menerbangkan bintang ke arah yang ditunjuk, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan.
 Pkm_Skill_Name_23620_001	Serudukan

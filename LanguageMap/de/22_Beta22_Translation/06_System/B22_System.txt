@@ -18,7 +18,7 @@ System_Mode_Content_26253_001	Raufbold: Nr. {0}
 System_Achievements_Desc_26296_001	Setze insgesamt {0}-mal eine Unite-Attacke ein, um die Abwehr einer gegnerischen Punktezone zu schwächen.
 System_Achievements_Desc_26299_001	Setze insgesamt {0}-mal eine Unite-Attacke ein, um eine verbündete Punktezone zu verteidigen.
 System_Achievements_Desc_26305_001	Setze in insgesamt {1} [Grm:Qty S="Kampf" P="Kämpfen" Idx="1" ] jeweils {0}-mal eine Unite-Attacke ein, um den von Gegnern zugefügten Schaden zu verringern.
-System_Achievements_Desc_26388_001	Verfalle {0}-mal in einen Wutzustand.
+System_Achievements_Desc_26388_001	Erreiche in Kämpfen insgesamt {0}-mal den maximalen Wutstand.
 System_Mode_Title_26541_001	Solo-Modus
 System_Mode_Title_26542_001	Leicht
 System_Mode_Title_26543_001	Schwer
@@ -46,8 +46,8 @@ System_Mode_Tips_26631_001	ALLE
 System_Mode_Tips_26632_001	Abschlussbelohnungen können nicht in Empfang genommen werden, da unangemessenes Verhalten im Kampf festgestellt wurde.
 System_Mode_Desc_26661_001	Angriffs-Wert wird um {0}[Grm:nbsp ]% erhöht.
 System_Mode_Desc_26662_001	Sp.-Ang.-Wert wird um {0}[Grm:nbsp ]% erhöht.
-System_Mode_Desc_26663_001	Verteidigungs-Wert wird um {0}[Grm:nbsp ]% erhöht.
-System_Mode_Desc_26664_001	Sp.-Vert.-Wert wird um {0}[Grm:nbsp ]% erhöht.
+System_Mode_Desc_26663_001	Verteidigungs-Wert wird um {0} erhöht.
+System_Mode_Desc_26664_001	Sp.-Vert.-Wert wird um {0} erhöht.
 System_Mode_Desc_26665_001	Schadens-Wert wird um {0}[Grm:nbsp ]% erhöht.
 System_Mode_Desc_26666_001	Maximale KP werden um {0}[Grm:nbsp ]% erhöht.
 System_Mode_Desc_26667_001	Standardangriffstempo wird um {0}[Grm:nbsp ]% erhöht.

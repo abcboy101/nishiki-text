@@ -1,5 +1,5 @@
 Pkm_Skill_Charizard_UniteSkill_001	Menangkap, mengangkat, kemudian membanting Pokémon lawan dari udara. Setelah itu, dapat bergerak secara bebas melewati penghalang untuk sementara. Saat Jurus UNITE ini digunakan, jumlah kerusakan yang disebabkan oleh Serangan Dasar naik dan membuat Pokémon lawan terbakar. Selain itu, HP akan pulih saat menyebabkan kerusakan ke Pokémon lawan.
-Pkm_Skill_Ninetales_Skill1_001	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan. Pada badai salju pertama, menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat. Pada badai salju kedua, selain menyebabkan kerusakan, juga mendorong Pokémon lawan pada area terdampak. Selain itu, jika badai salju kedua mengenai penghalang, dapat terus-menerus menyebabkan kerusakan ke Pokémon lawan di sekitar titik tersebut.
+Pkm_Skill_Ninetales_Skill1_001	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan. Pada badai salju pertama, menyebabkan kerusakan dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat. Pada badai salju ke-2, selain menyebabkan kerusakan, juga mendorong Pokémon lawan pada area terdampak. Selain itu, jika badai salju kedua mengenai penghalang, dapat terus-menerus menyebabkan kerusakan ke Pokémon lawan di sekitar titik tersebut.
 Pkm_SkillBuff_Eevee_Unite_001	Efek Harmoni Peri: Mengubah sejumlah perbandingan dari kerusakan yang disebabkan menjadi HP untuk diri sendiri.
 Pkm_SkillBuff_Eevee5_001	Efek Magical Flame: Menurunkan Serangan Khusus.
 Pkm_SkillBuff_Eevee6_001	Efek Hyper Voice: Menurunkan Pertahanan Khusus.
@@ -28,12 +28,12 @@ Pkm_SkillDesc_Mamoswine4_001	Menggunakan taring infus dingin untuk menangkap dan
 Pkm_SkillDesc_Mamoswine4_Plus_001	Peningkatan: Memperluas area pembekuan saat membanting Pokémon lawan.
 Pkm_SkillDesc_Mamoswine5_001	Menyerbu dengan kencang ke arah yang ditunjuk, menyebabkan kerusakan, dan mendorong Pokémon lawan yang terkena. Kemudian menyerang dengan mengentakkan kaki ke tanah, menyebabkan kerusakan, dan membuat Pokémon lawan yang berada di area terdampak tidak dapat berkutik untuk sesaat. Kerusakan yang disebabkan naik jika serangan entakkan kaki berhasil mengenai Pokémon lawan yang beku.
 Pkm_SkillDesc_Mamoswine5_Plus_001	Peningkatan: Menaikkan kecepatan serbuan serta memperpanjang durasi Pokémon lawan tidak dapat berkutik.
-Pkm_SkillDesc_NormalAttack_Eevee1_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Kerusakan yang disebabkan naik saat serangan berhasil mengenai lawan.
-Pkm_SkillDesc_NormalAttack_Eevee2_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Kerusakan yang disebabkan dan Kecepatan Gerakan naik saat serangan berhasil mengenai lawan.
+Pkm_SkillDesc_NormalAttack_Eevee1_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3. Kerusakan yang disebabkan naik saat serangan mengenai sasaran.
+Pkm_SkillDesc_NormalAttack_Eevee2_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3. Kerusakan yang disebabkan dan Kecepatan Gerakan naik saat serangan berhasil mengenai lawan.
 Pkm_SkillDesc_Passive_Eevee1_001	Menaikkan Serangan Khusus untuk sesaat setiap kali menyebabkan atau menerima kerusakan.
 Pkm_SkillDesc_Passive_Eevee2_001	Menaikkan Serangan Khusus dan Pertahanan Khusus untuk sesaat setiap kali menyebabkan atau menerima kerusakan.
 Pkm_SkillDesc_Passive_Mamoswine1_001	Menaikkan Pertahanan dan Pertahanan Khusus untuk sesaat setiap kali menyebabkan kerusakan (maksimal tiga kali). Ketika menggunakan Beling Es, Menjatuhkan Pilar Es, atau Taring Es, akan terjadi Peningkatan Serangan pada Serangan Dasar berikutnya. Selain itu, kecepatan mencetak gol Pokémon lawan menurun jika salah satu dari jurus ini berhasil menciptakan zona efek beku di dalam zona gol teman.
-Pkm_SkillDesc_Passive_Mamoswine6_001	Terjadi Peningkatan Serangan di setiap Serangan Dasar ketiga. Menyebabkan kerusakan dan membekukan Pokémon lawan ketika terkena. Selain itu, menaikkan kerusakan yang disebabkan untuk sesaat ke Pokémon lawan yang telah dibekukan dengan salah satu jurusnya.
+Pkm_SkillDesc_Passive_Mamoswine6_001	Terjadi Peningkatan Serangan di setiap Serangan Dasar ke-3. Menyebabkan kerusakan dan membekukan Pokémon lawan ketika terkena. Selain itu, menaikkan kerusakan yang disebabkan untuk sesaat ke Pokémon lawan yang telah dibekukan dengan salah satu jurusnya.
 Pkm_SkillDesc_Tackle_001	Berlari kencang ke arah yang ditunjuk, menghempaskan, dan menyebabkan kerusakan ke Pokémon lawan yang terkena jurus.
 Pkm_SkillName_Eevee3_001	Speed Star
 Pkm_SkillName_Eevee4_001	Mata Memelas

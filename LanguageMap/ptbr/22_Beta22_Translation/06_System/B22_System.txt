@@ -18,7 +18,7 @@ System_Mode_Content_26253_001	N°{0} em tenacidade
 System_Achievements_Desc_26296_001	Use um Movimento Unite para deixar uma área do gol do oponente indefesa ({0} [Grm:Qty S="vez" P="vezes" ] no total)
 System_Achievements_Desc_26299_001	Use um Movimento Unite para defender uma área do gol aliada ({0} [Grm:Qty S="vez" P="vezes" ] no total)
 System_Achievements_Desc_26305_001	Use um Movimento Unite para reduzir o dano causado por oponentes {0} [Grm:Qty S="vez" P="vezes" ] ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
-System_Achievements_Desc_26388_001	Entre no Modo Ira {0} [Grm:Qty S="vez" P="vezes" ]
+System_Achievements_Desc_26388_001	Alcance a fúria máxima {0} [Grm:Qty S="vez" P="vezes" ] durante a batalha.
 System_Mode_Title_26541_001	Modo Solo
 System_Mode_Title_26542_001	Fácil
 System_Mode_Title_26543_001	Difícil
@@ -46,8 +46,8 @@ System_Mode_Tips_26631_001	TODOS
 System_Mode_Tips_26632_001	Você não pode resgatar recompensas por conclusão devido à conduta inadequada detectada durante a batalha.
 System_Mode_Desc_26661_001	Aumenta o ataque em {0}%.
 System_Mode_Desc_26662_001	Aumenta o Ataque Especial em {0}%.
-System_Mode_Desc_26663_001	Aumenta a Defesa em {0}%.
-System_Mode_Desc_26664_001	Aumenta a Defesa Especial em {0}%.
+System_Mode_Desc_26663_001	Aumenta a Defesa em {0}.
+System_Mode_Desc_26664_001	Aumenta a Defesa Especial em {0}.
 System_Mode_Desc_26665_001	Aumenta o dano em {0}%.
 System_Mode_Desc_26666_001	Os PS máximos aumentam em {0}%.
 System_Mode_Desc_26667_001	Aumenta a velocidade do ataque básico em {0}%.

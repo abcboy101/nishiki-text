@@ -3,15 +3,15 @@ Pkm_Skill_Desc_26475_001	As recargas dos movimentos são reduzidas quando o Pok�
 Pkm_Skill_Name_26476_001	Ataque básico
 Pkm_Skill_Desc_26477_001	Rasga os Pokémon oponentes com as garras, causando dano a eles.
 Pkm_Skill_Name_26451_001	Mordida
-Pkm_Skill_Desc_26480_001	Morde com as presas afiadas, causando dano e aplicando um efeito de lentidão a Pokémon oponentes. O ataque básico seguinte torna-se um ataque potenciado.
+Pkm_Skill_Desc_26480_001	Morde com as presas afiadas, causando dano e aplicando um efeito de lentidão a Pokémon oponentes. O ataque básico seguinte também torna-se um ataque potenciado.
 Pkm_Skill_Name_26459_001	Arranhão
 Pkm_Skill_Desc_26481_001	Avança na direção designada e rasga Pokémon oponentes com suas garras afiadas, causando dano e os deixando incapazes de agir.
 Pkm_Skill_Name_26471_001	Mastigada
-Pkm_BattlePass_Desc_26482_001	Alterna entre presas que têm efeitos variados.\nUsar este movimento novamente seleciona um entre três efeitos, aplica-o no próximo ataque básico e aumenta a velocidade de ataque básico por um curto período.\nPresas gulosas: quando um ataque básico acerta, recupera PS.\nPresas destrutivas: quando um ataque básico acerta um Pokémon oponente, a Defesa daquele Pokémon diminui.\nPresas obstrutivas: quando um ataque básico acerta um Pokémon oponente, ele recebe um efeito de lentidão.
+Pkm_BattlePass_Desc_26482_001	Alterna entre presas que têm efeitos variados.\nUsar este movimento novamente seleciona um entre três efeitos, aplica-o no próximo ataque básico e aumenta a velocidade de ataque básico por um curto período.\nPresas gulosas: quando um ataque básico atinge o alvo, o PS é recuperado.\nPresas destrutivas: quando um ataque básico acerta um Pokémon oponente, a Defesa daquele Pokémon diminui.\nPresas obstrutivas: quando um ataque básico acerta um Pokémon oponente, ele recebe um efeito de lentidão.
 Pkm_Skill_Name_26537_001	Mastigada+
 Pkm_Skill_Desc_26485_001	Melhoria: aumenta o dano causado por este movimento.
 Pkm_Skill_Name_26473_001	Cachoeira
-Pkm_Skill_Desc_26483_001	Avança com violência na direção designada, causando dano a Pokémon oponentes e recebendo um efeito de escudo.\nQuando este movimento acerta Pokémon oponentes, seus efeitos variam conforme a distância percorrida. Se a distância for menor que a determinada, os Pokémon ficam incapazes de agir. Se a distância percorrida for maior, os Pokémon são lançados longe.
+Pkm_Skill_Desc_26483_001	Avança com violência na direção designada, causando dano a Pokémon oponentes e recebendo um efeito de escudo.\nQuando este movimento acerta Pokémon oponentes, os efeitos variam conforme a distância avançada. Se for menor que determinada distância, os Pokémon ficarão incapazes de agir. Se for maior, os Pokémon serão lançados longe.
 Pkm_Skill_Name_26538_001	Cachoeira+
 Pkm_Skill_Desc_26486_001	Melhoria: lança Pokémon oponentes longe, independentemente da distância percorrida.
 Pkm_Skill_Name_26474_001	Movimento Unite: Mordida da Presa Grande
@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	Estilo Sagrado
 Pkm_Avatar_Name_27294_001	Estilo Quentinho
 Pkm_Avatar_Name_27295_001	Estilo Dançante
 Pkm_Avatar_Name_27296_001	Estilo Capitão
-Trainer_Item_Name_27297_001	Cor de cabelo (cinábrio)
-Trainer_Item_Name_27298_001	Lentes de contato coloridas (mostarda)
 Trainer_Item_Name_27299_001	Lentes de contato coloridas (azul-oceano)
 Trainer_Item_Name_27300_001	Lentes de contato coloridas (coração e estrela)
 Trainer_Item_Name_27301_001	Lentes de contato coloridas (azul-neve)
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Est
 Pkm_Skill_Effect_27722_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Gracioso - Movimento {0}
 OpsSystem_Notify_Desc_27728_001	Entre na batalha contra os Pokémon da região de Johto!
 OpsSystem_Notify_Desc_27729_001	O próximo Pokémon a se juntar à batalha!
-System_Mode_Name_27138_002	Pode ser usado para obter efeitos de Disparadores Aeos + na Loja de Disparadores Aeos.
 Pkm_Skill_Desc_26508_002	Torna-se um ataque potenciado a cada {0} ataques, causando mais dano quando acerta.\nApós atingir Pokémon oponentes com um ataque potenciado, pode usar um movimento de imediato.\nQuando um movimento é usado de imediato, o medidor do Movimento Unite carrega ligeiramente.
 Battle_Mode_Tips_Decs_21999_002	A duração de {0} terminou. Reinicie o jogo para ver o mapa seguinte.
 OpsEvents_Event_Title_27808_001	Festival Johto
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	Goool!\nMandou bem, <color=#ff7c00>[Grm:Gen M="Treinador
 Tutorial_NPCDialog_10001_1_003	Muito bem, [Grm:Gen M="Treinador" F="Treinadora" ], que tal praticar um pouco com [Name:PokemonName Idx="1" ] do centro de pesquisas?
 Tutorial_NPCDialog_10000_6_003	Pode deixar, Professora Fórus!\nMuito prazer, [Grm:Gen M="Treinador" F="Treinadora" ]. Se você precisa de alguma explicação sobre as Batalhas Unite, eu sou a pessoa certa para perguntar!
 Pkm_Skill_Desc_26507_002	Quando um ataque básico ou um movimento causa dano a Pokémon oponentes, eles ficam queimados e o contador de queimadura deles aumenta.\nContadores de queimadura podem se acumular até {0} vezes.
+Pkm_Avatar_Name_27277_Common_001	[Name:PokemonName Idx="2" ]: [Name:ItemName Idx="1" ]
+Pkm_Item_Desc_27278_Common_001	Incluso com [Name:PokemonName Idx="2" ]: [Name:ItemName Idx="1" ]

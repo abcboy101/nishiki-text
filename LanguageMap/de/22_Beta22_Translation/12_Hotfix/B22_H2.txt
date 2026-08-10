@@ -128,9 +128,9 @@ Trainer_Suit_Name_27259_001	Steampunk-Outfit ([Name:PokemonName Idx="1" ])
 Trainer_Suit_Name_27260_001	Wanderschaft-Set ([Name:PokemonName Idx="1" ])
 Trainer_Suit_Name_27261_001	Farbige Wanderschaft-Kontaktlinsen ([Name:PokemonName Idx="1" ])
 Trainer_Suit_Name_27262_001	Wanderschaft-Outfit ([Name:PokemonName Idx="1" ])
-Trainer_Suit_Name_27263_001	Tourismus-Set
-Trainer_Suit_Name_27264_001	Farbige Tourismus-Kontaktlinsen
-Trainer_Suit_Name_27265_001	Tourismus-Outfit
+Trainer_Suit_Name_27263_001	Ausflug-Set
+Trainer_Suit_Name_27264_001	Farbige Ausflug-Kontaktlinsen
+Trainer_Suit_Name_27265_001	Ausflug-Outfit
 Trainer_Suit_Name_27267_001	Liko-Set
 Trainer_Suit_Name_27268_001	Rory-Set
 Trainer_Item_Name_27269_001	Haarfarbe (blaugrün)
@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	Erhabenheit
 Pkm_Avatar_Name_27294_001	Winterwärme
 Pkm_Avatar_Name_27295_001	Tanz
 Pkm_Avatar_Name_27296_001	Pirat
-Trainer_Item_Name_27297_001	Haarfarbe (ziegelrot)
-Trainer_Item_Name_27298_001	Farbige Kontaktlinsen (senfgelb)
 Trainer_Item_Name_27299_001	Farbige Kontaktlinsen (kristallblau)
 Trainer_Item_Name_27300_001	Farbige Kontaktlinsen (fuchsiafarbener Stern)
 Trainer_Item_Name_27301_001	Farbige Kontaktlinsen (mitternachtsblau)
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	Attacken-Effekt\nAnmut ([Name:PokemonName Idx="1" ]):
 Pkm_Skill_Effect_27722_001	Attacken-Spezialeffekt-Paket\nAnmut ([Name:PokemonName Idx="1" ]): Attacke {0}
 OpsSystem_Notify_Desc_27728_001	Du kannst mit Pokémon aus der Johto-Region kämpfen!
 OpsSystem_Notify_Desc_27729_001	Die nächsten Pokémon stürzen sich ins Kampfgetümmel!
-System_Mode_Name_27138_002	Kann im Aeos-Administrator-Laden eingetauscht werden, um Booster-Effekte zu erhalten.
 Pkm_Skill_Desc_26508_002	Jeder {0}. Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt, wenn er trifft.\nWenn ein verstärkter Angriff gegnerische Pokémon trifft, kann der Anwender sofort eine Attacke einsetzen. Wird eine Attacke sofort eingesetzt, wird die Unite-Attackenleiste leicht gefüllt.
 Battle_Mode_Tips_Decs_21999_002	Der Verfügbarkeitszeitraum der Karte „{0}“ ist abgelaufen. Bitte starte das Spiel neu, um die nächste Karte zu sehen.
 OpsEvents_Event_Title_27808_001	Johto-Festival
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	Treffer!\nDu hast echt was auf dem Kasten, <color=#ff7c0
 Tutorial_NPCDialog_10001_1_003	Also gut, Trainer! Lass mich dir gleich mal die Grundlagen erklären! Dabei wird uns das [Name:PokemonName Idx="1" ] aus dem Forschungsinstitut helfen.
 Tutorial_NPCDialog_10000_6_003	Natürlich, Professorin. Überlassen Sie das nur mir! Schön, dich kennenzulernen, Trainer. Dann erklär ich dir mal, wie genau Unite-Kämpfe funktionieren!
 Pkm_Skill_Desc_26507_002	Wenn ein Standardangriff oder eine Attacke gegnerischen Pokémon Schaden zufügt, erleiden sie Verbrennungen und ihr Brand-Zähler wird gefüllt.\nDieser Effekt lässt sich bis zu {0}-mal ansammeln.
+Pkm_Avatar_Name_27277_Common_001	[Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])
+Pkm_Item_Desc_27278_Common_001	In der [Name:ItemName Idx="1" ]-Holowear für [Name:PokemonName Idx="2" ] beinhaltet

@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	神聖風格
 Pkm_Avatar_Name_27294_001	暖呼呼風格
 Pkm_Avatar_Name_27295_001	舞者風格
 Pkm_Avatar_Name_27296_001	船長風格
-Trainer_Item_Name_27297_001	染髮劑（朱紅色）
-Trainer_Item_Name_27298_001	有色隱形眼鏡（黃芥末色）
 Trainer_Item_Name_27299_001	有色隱形眼鏡（水波綠色）
 Trainer_Item_Name_27300_001	有色隱形眼鏡（星心）
 Trainer_Item_Name_27301_001	有色隱形眼鏡（灰雪色）
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	招式特效\n風雅風格[Name:PokemonName Idx="1" ]
 Pkm_Skill_Effect_27722_001	招式特效擴充包\n風雅風格[Name:PokemonName Idx="1" ]-招式{0}
 OpsSystem_Notify_Desc_27728_001	用城都地區的寶可夢們來對戰！
 OpsSystem_Notify_Desc_27729_001	即將參戰的寶可夢們！
-System_Mode_Name_27138_002	可用來在億奧斯發射器商店購買億奧斯發射器。
 Pkm_Skill_Desc_26508_002	第{0}次普通攻擊為強化普通攻擊，造成的傷害增加。\n用強化普通攻擊命中對方寶可夢時，會變得能立即使用1次招式。\n立即使用招式後，集結招式計量槽會小幅累積。
 Battle_Mode_Tips_Decs_21999_002	地圖「{0}」的期間已結束。重新啟動後，會切換為下一張地圖。
 OpsEvents_Event_Title_27808_001	城都慶典
@@ -182,7 +179,7 @@ OpsSystem_TabName_Tab_27807_001	常設獎品機登場！快來獲得豪華獎品
 System_Notify_Tips_23850_002	和Facebook連動的功能預定於2026年9月底停止。若尚未透過Facebook以外的平台連動帳號，屆時可能無法登入遊戲，請務必和其他平台的帳號完成連動。
 Trainer_Item_Name_27832_001	有色隱形眼鏡（淺綠）
 Trainer_Item_Name_27833_001	染髮劑（豔粉色）
-Pkm_Skill_Desc_23683_004	朝指定方向使出帶有電流的拳頭，對對方寶可夢造成傷害，並使其陷入麻痺狀態。格鬥模式：招式能到達的距離會變短，且不再賦予麻痺狀態，但造成的傷害會增加。
+Pkm_Skill_Desc_23683_004	朝指定方向使出帶有電流的拳頭，對對方寶可夢造成傷害，並使其陷入麻痺狀態。\n格鬥模式：招式能到達的距離會變短，且不再賦予麻痺狀態，但造成的傷害會增加。
 OpsEvents_Event_Name_27848_001	城都特別商店
 Map_Title_Title_27849_001	城都慶典
 OpsSystem_Avatar_Name_26963_001	林間隙光風格[Name:PokemonName Idx="1" ]
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	得分成功！\n<color=#ff7c00>訓練家</color>，你�
 Tutorial_NPCDialog_10001_1_003	那麼，訓練家，先跟我和研究所的[Name:PokemonName Idx="1" ]一起去練習吧！
 Tutorial_NPCDialog_10000_6_003	沒問題，琳恩博士！\n你好，訓練家。接下來就由我來介紹集結對戰。
 Pkm_Skill_Desc_26507_002	用普通攻擊或招式對對方寶可夢造成傷害時，會使對方寶可夢陷入「灼傷」狀態，並賦予火焰的指示物。\n火焰的指示物最多可疊加{0}次。
+Pkm_Avatar_Name_27277_Common_001	[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]
+Pkm_Item_Desc_27278_Common_001	隨[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]獲得

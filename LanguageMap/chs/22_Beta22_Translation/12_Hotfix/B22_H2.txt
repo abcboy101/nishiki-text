@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	神圣风格
 Pkm_Avatar_Name_27294_001	暖呼呼风格
 Pkm_Avatar_Name_27295_001	舞者风格
 Pkm_Avatar_Name_27296_001	船长风格
-Trainer_Item_Name_27297_001	染发剂（朱色）
-Trainer_Item_Name_27298_001	有色隐形眼镜（芥黄色）
 Trainer_Item_Name_27299_001	有色隐形眼镜（水波绿色）
 Trainer_Item_Name_27300_001	有色隐形眼镜（星心）
 Trainer_Item_Name_27301_001	有色隐形眼镜（灰雪色）
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	招式特效\n风雅风格[Name:PokemonName Idx="1" ]
 Pkm_Skill_Effect_27722_001	招式特效扩充包\n风雅风格[Name:PokemonName Idx="1" ]-招式{0}
 OpsSystem_Notify_Desc_27728_001	用城都地区的宝可梦来对战！
 OpsSystem_Notify_Desc_27729_001	下一次参战的宝可梦们！
-System_Mode_Name_27138_002	可在亿奥斯发射器商店用于购买亿奥斯发射器。
 Pkm_Skill_Desc_26508_002	第{0}次普通攻击为强化普通攻击，增加造成的伤害。\n强化普通攻击命中对方宝可梦后，会变得能立即使用1次招式。\n立即使用招式后会小幅累积集结招式计量槽。
 Battle_Mode_Tips_Decs_21999_002	地图{0}的期间已结束。重启后将切换为下一张地图。
 OpsEvents_Event_Title_27808_001	城都庆典
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	成功得分！<color=#ff7c00>训练家</color>，你真
 Tutorial_NPCDialog_10001_1_003	那么训练家，先跟我和研究所的[Name:PokemonName Idx="1" ]一起去练习一下吧！
 Tutorial_NPCDialog_10000_6_003	没问题，琳恩博士！\n你好，训练家！那就由我来介绍一下集结对战吧。
 Pkm_Skill_Desc_26507_002	用普通攻击或招式对对方宝可梦造成伤害时，会使对方宝可梦陷入“灼伤”状态，并赋予其火焰指示物。\n火焰指示物最多可叠加{0}次。
+Pkm_Avatar_Name_27277_Common_001	[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]
+Pkm_Item_Desc_27278_Common_001	随[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]获得

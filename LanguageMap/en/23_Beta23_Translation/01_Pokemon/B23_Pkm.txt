@@ -1,0 +1,65 @@
+Pkm_Skill_Name_27460_001	Blaze
+Pkm_Skill_Desc_27461_001	Whenever a set amount of time passes, the next move used partially ignores opposing Pokémon’s Sp. Def.
+Pkm_Skill_Desc_27716_001	Becomes a boosted attack with every third attack, dealing damage to nearby opposing Pokémon when it hits.
+Pkm_Skill_Name_27463_001	Disarming Voice
+Pkm_Skill_Desc_27464_001	Has the user let out a charming cry in the designated direction, dealing damage to opposing Pokémon it hits. When this move hits, the user sends an additional sound wave toward opposing Pokémon behind the Pokémon hit, dealing damage.
+Pkm_Skill_Name_27465_001	Roar
+Pkm_Skill_Desc_27466_001	Has the user let out a mighty roar, dealing damage and applying a fear effect to opposing Pokémon.\nWhen this move hits opposing Pokémon, the roar travels farther.
+Pkm_Skill_Name_27467_001	Hyper Voice
+Pkm_Skill_Desc_27469_001	Has the user unleash horribly loud vibrations in the designated direction, dealing damage to opposing Pokémon it hits.\nWhen this move hits opposing Pokémon, the vibrations travel farther.
+Pkm_Skill_Name_27470_001	Hyper Voice+
+Pkm_Skill_Desc_27471_001	Upgrade: Increases the damage dealt by this move.
+Pkm_Skill_Name_27472_001	Snarl
+Pkm_Skill_Desc_27473_001	Has the user snarl incessantly, dealing damage and applying a fear effect to nearby opposing Pokémon.\nFor a short time, opposing Pokémon hit by this move deal less damage to the user.\nWhen this move hits opposing Pokémon, the snarl travels farther.
+Pkm_Skill_Name_27474_001	Snarl+
+Pkm_Skill_Desc_27476_001	Upgrade: Opposing Pokémon hit by this move deal even less damage to the user.
+Pkm_Skill_Name_27477_001	Has the user vitalize nearby ally Pokémon with its gallant singing, increasing the damage ally Pokémon deal to Pokémon from the opposing team for a short time.\nAfterward, the user unleashes a fiery bird in the designated direction, dealing damage to opposing Pokémon.
+Pkm_Skill_Desc_27478_001	Unite Move: Rousing Symphony
+Pkm_Skill_Desc_27479_001	Damage dealt to Skeledirge decreased.
+Pkm_Skill_Name_27480_001	Moxie
+Pkm_Skill_Desc_27481_001	When this Pokémon’s basic attacks and moves hit opposing Pokémon, vibes increase, which increases Attack.\nVibes can increase to a maximum of {0}, and they lower over time.
+Pkm_Skill_Desc_27482_001	Becomes a boosted attack with every third attack, the user stepping in for a kick.
+Pkm_Skill_Name_27483_001	Pound
+Pkm_Skill_Desc_27484_001	Has the user deal damage and decrease opposing Pokémon’s movement speed.
+Pkm_Skill_Name_27485_001	Wing Attack
+Pkm_Skill_Desc_27486_001	Has the user lunge in the designated direction, dealing damage to opposing Pokémon in the area of effect.\nWhen this move deals damage to opposing Pokémon, the user receives a shield effect.
+Pkm_Skill_Name_27487_001	Low Sweep
+Pkm_Skill_Desc_27488_001	Has the user unleash three swift kicks in the designated direction, dealing damage and decreasing opposing Pokémon’s movement speed.\nWhen this move causes vibes to reach max, Spinning Edge deals increased damage.
+Pkm_Skill_Name_27489_001	Low Sweep+
+Pkm_Skill_Desc_27490_001	Upgrade: Increases the damage dealt by this move and further increases the damage dealt by Spinning Edge when boosted.
+Pkm_Skill_Name_27492_001	Liquidation
+Pkm_Skill_Desc_27495_001	Has the user charge in the designated direction, dealing damage and decreasing the Defense of opposing Pokémon it hits, and restoring the user’s HP.\nA maximum of {0} uses can be kept in reserve for this move.\nWhen this move causes vibes to reach max, Spinning Edge grants the user a shield effect.
+Pkm_Skill_Name_27496_001	Liquidation+
+Pkm_Skill_Desc_27497_001	Upgrade: Increases the amount of HP restored by this move and strengthens the shield effect granted by Spinning Edge when boosted.
+Pkm_Skill_Name_27498_001	Unite Move: Carnival Splash
+Pkm_Skill_Desc_27499_001	Has the user dance in place, pulling in opposing Pokémon, dealing damage, and leaving them unable to act.\nThis move grants the user a shield effect. With each opposing Pokémon this move hits, vibes and this shield effect will increase.\nWhen this move causes vibes to reach max, Spinning Edge deals increased damage and grants the user a shield effect.
+Pkm_Skill_Desc_27500_001	Increased Vibes Effect: Attack increased.
+Pkm_Skill_Desc_27501_001	Moxie Effect: Movement speed increased.
+Pkm_Skill_Name_27539_001	Dark Aura
+Pkm_Skill_Desc_27544_001	Becomes a boosted attack with every third attack, dealing damage to nearby opposing Pokémon and increasing those Pokémon’s destruction counter when it hits.
+Pkm_Skill_Name_27545_001	Gust
+Pkm_Skill_Desc_27546_001	Has the user attack with a gust of wind from its wings, dealing damage to opposing Pokémon.\nAfter traveling a set distance, the gust leaves behind a breeze, dealing damage over time to opposing Pokémon in the area of effect.
+Pkm_Skill_Name_27547_001	Lash Out
+Pkm_Skill_Name_27550_001	Oblivion Wing
+Pkm_Skill_Name_27556_001	Oblivion Wing+
+Pkm_Skill_Desc_27557_001	Upgrade: Increases the damage dealt by this move.
+Pkm_Skill_Name_27552_001	Dark Pulse
+Pkm_Skill_Name_27558_001	Dark Pulse+
+Pkm_Skill_Desc_27559_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Name_27554_001	Unite Move: Lumière of Demise
+Pkm_Skill_Name_27457_001	Pressure
+Pkm_Skill_Desc_27458_001	Whenever one of the Pokémon’s moves hits opposing Pokémon, pressure increases (up to {0} [Grm:Qty S="time" P="times" ] maximum).\nThe Pokémon’s next basic attack consumes all built-up pressure, dealing additional damage to opposing Pokémon based on the amount of pressure consumed and restoring its own HP.
+Pkm_Skill_Desc_27491_001	After a set amount of time passes, the next basic attack changes depending on its target. If the target is a wild Pokémon, the basic attack deals increased damage. If the target is a Pokémon from the opposing team, the basic attack becomes a boosted attack, dealing damage to the Pokémon it hits and leaving them unable to act.
+Pkm_Skill_Name_27493_001	Aqua Ring
+Pkm_Skill_Desc_27494_001	Has the user summon a ring of water around itself, dealing damage to opposing Pokémon in the area of effect, then continually restoring the user’s HP for a short time.
+Pkm_Skill_Name_27510_001	Slash
+Pkm_Skill_Desc_27524_001	Has the user dash in the designated direction and slash with its claws, dealing damage to opposing Pokémon it hits.
+Pkm_Skill_Name_27525_001	Aura Sphere
+Pkm_Skill_Name_27528_001	Aura Sphere+
+Pkm_Skill_Name_27532_001	Dragon Claw
+Pkm_Skill_Desc_27533_001	Has the user bend space to teleport to the designated location before slashing with its sharp claws when it reappears, dealing damage. This move can then be used again.\nThis move’s follow-up attack has the user slash forward, dealing damage. The lower the opposing Pokémon’s remaining HP, the more damage the attack deals.
+Pkm_Skill_Name_27534_001	Dragon Claw+
+Pkm_Skill_Desc_27536_001	Has the user disappear into a spacial rift. When this move is used again, the user reappears in the designated area to unleash {0} multilayered [Grm:Qty S="slash that slices" P="slashes that slice" ] up opposing Pokémon and space itself, dealing damage.\nThe more times the user deals damage to opposing Pokémon before using this Unite Move, the more slashes it unleashes, up to a maximum of {1}.\nIf the maximum number of slashes are unleashed, all of the user’s other move cooldowns are reset.
+Pkm_Skill_Desc_27537_001	Pressure Effect: The Pokémon’s next basic attack deals additional damage and restores HP.
+Pkm_Skill_Desc_27538_001	Unite Move Effect: Number of slashes increased.
+Pkm_Skill_Desc_27802_001	When the user’s basic attacks and moves hit opposing Pokémon, vibes increase, which increases Attack.\nVibes can increase to a maximum of {0}, and they lower over time.\nWhen vibes reach max, the next basic attack becomes Spinning Edge.\nEach time Spinning Edge hits opposing Pokémon, the user’s movement speed increases. This effect can stack up to 3 times.

@@ -1,0 +1,116 @@
+Pkm_Title_Desc_27436_002	¡Ya puedes adquirir este artículo en oferta usando gemas Æos!
+OpsEvents_Event_Title_28277_001	¡Puedes participar en el desafío del sol nutriente de [Name:PokemonName Idx="1" ] para obtener la licencia Unite de [Name:PokemonName Idx="2" ] y otras recompensas!
+OpsEvents_Event_Title_28278_001	Durante el evento, ¡avanza por el mapa y reúne monedas solares de [Name:PokemonName Idx="1" ]!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando cupones Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas solares de [Name:PokemonName Idx="2" ] que consigas al final de cada mapa es aleatoria:\n{3} moneda[Grm:Qty P="s" Idx="3" ] solar[Grm:Qty P="es" Idx="3" ] de [Name:PokemonName Idx="3" ]: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] solar[Grm:Qty P="es" Idx="5" ] de [Name:PokemonName Idx="4" ]: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} [Grm:Qty S="dado adicional" P="dados adicionales" Idx="9" ] en el premio de apoyo por iniciar sesión y en el desafío de recolección de monedas.
+OpsEvents_Event_Title_28279_001	Obtén {0} moneda[Grm:Qty P="s" ] solar[Grm:Qty P="es" ] de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28280_001	¡Intenta reunir monedas solares de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_28281_001	Desafío de recolección de monedas solares de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28282_001	Premio de apoyo por iniciar sesión: desafío del sol nutriente de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Name_28283_001	Moneda solar de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28284_001	Se puede conseguir al avanzar en el desafío del sol nutriente de [Name:PokemonName Idx="1" ] y puede canjearse por recompensas en el canje solar de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Title_28285_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] solar[Grm:Qty P="es" ] de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Tips_28286_001	No puedes canjearlo porque no tienes suficientes monedas solares de [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Desc_28287_001	1. Al participar en el desafío del sol nutriente de [Name:PokemonName Idx="1" ], puedes obtener monedas solares de [Name:PokemonName Idx="2" ], que se pueden canjear por recompensas en el canje solar de [Name:PokemonName Idx="3" ].\n\n2. Las monedas solares de [Name:PokemonName Idx="4" ] solo son válidas durante cierto tiempo. Una vez que caduquen, desaparecerán automáticamente.
+OpsEvents_Event_Title_28288_001	Canje solar de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28289_001	Canje solar de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28292_001	¡[Name:PokemonName Idx="1" ] ya disponible!
+OpsEvents_Event_Tab_28306_001	Estudio de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28307_001	Cabeza de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28308_001	Brazo izquierdo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28309_001	Brazo derecho de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28310_001	Pata izquierda de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28311_001	Pata derecha de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28312_001	Cuello de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28313_001	Cola de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_28314_001	¡Ahora puedes estudiar a [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir informes. Usa los informes para llenar el medidor de estudio un 5[Grm:nbsp ]%, un 10[Grm:nbsp ]%, un 15[Grm:nbsp ]% o un 20[Grm:nbsp ]% (todas las cantidades tienen la misma probabilidad de un 25[Grm:nbsp ]%).\n\n2. El siguiente estudio se desbloquea al llenar el medidor de estudio.\n\n3. Existen tres tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {0} gema[Grm:Qty P="s" ] Æos.\nLas misiones semanales se reinician cada lunes a las 00:00 UTC y las puedes completar al instante usando {1} gema[Grm:Qty P="s" Idx="1" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. Puedes recibir monedas de estudio al llenar el medidor de estudio. Estas se pueden canjear por la licencia Unite de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Desc_28315_001	¡Ahora puedes estudiar a [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir informes. Usa los informes para llenar el medidor de estudio un {0}[Grm:nbsp ]%, un {1}[Grm:nbsp ]%, un {2}[Grm:nbsp ]% o un {3}[Grm:nbsp ]%. Cada cantidad tiene una probabilidad del {4}[Grm:nbsp ]%.\n\n2. El siguiente estudio se desbloquea al llenar el medidor de estudio.\n\n3. Existen tres tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {5} gema[Grm:Qty P="s" Idx="5" ] Æos.\nLas misiones semanales se reinician cada lunes a las 00:00 UTC y las puedes completar al instante usando {6} gema[Grm:Qty P="s" Idx="6" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {7} gema[Grm:Qty P="s" Idx="7" ] Æos.\n\n4. Puedes recibir monedas de estudio al llenar el medidor de estudio. Estas se pueden canjear por la licencia Unite de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Tab_28316_001	Seguir estudiando a [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Pkm_28377_001	¡Puedes someterte a un entrenamiento intensivo con [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir sesiones de entrenamiento intensivo. Completa entrenamientos intensivos para llenar el medidor de entrenamiento intensivo entre {0} y {1} punto[Grm:Qty P="s" Idx="1" ] (todas las cantidades tienen la misma probabilidad).\n\n2. Existen varios tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\nLas misiones semanales se reinician cada {3} a las {4} UTC y las puedes completar al instante usando {5} gema[Grm:Qty P="s" Idx="5" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {6} gema[Grm:Qty P="s" Idx="6" ] Æos.\n\n3. Puedes recibir recompensas al llenar el medidor de entrenamiento intensivo. ¡Llénalo entero para obtener la licencia Unite de [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Pkm_28378_001	Entrenamiento intensivo
+OpsEvents_Event_Pkm_28388_001	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para completar un entrenamiento intensivo? El entrenamiento intensivo llena el medidor al instante.
+OpsEvents_Event_Tab_28392_001	¡Puedes completar misiones para conseguir sesiones de entrenamiento intensivo!
+OpsEvents_Event_Tab_28393_001	Sesiones de entrenamiento intensivo
+OpsEvents_Event_Tab_28394_001	Entrenamiento intensivo
+OpsEvents_Event_Tab_28395_001	¡Completa entrenamientos intensivos para llenar el medidor!
+OpsEvents_Event_Tips_28467_001	Caja de licencias Unite
+OpsEvents_Event_Tips_28396_001	Te permite adquirir una licencia Unite que esté disponible actualmente y que cueste al menos 575 gemas Æos.
+System_Item_Name_28415_001	Fondo de equipo Preciosidad
+Trainer_Photo_Name_28417_001	Fondo Preciosidad
+Trainer_Photo_Name_28418_001	Borde Preciosidad
+Trainer_Photo_Name_28419_001	Sello Preciosidad 2
+Trainer_Photo_Name_28421_001	Sello Preciosidad 1
+Trainer_AvatarFrame_Name_28422_001	Marco Preciosidad 3
+Trainer_AvatarFrame_Name_28423_001	Marco Preciosidad 2
+Trainer_AvatarFrame_Name_28424_001	Marco Preciosidad 1
+Trainer_Item_Name_28425_001	Icono Preciosidad
+Trainer_Item_Name_28083_001	Lentillas rojo rubí
+Banner_Title_Name_28065_001	Ilusionista (Rojo carmesí)
+Pkm_Item_Desc_28073_001	Incluido con [Name:PokemonName Idx="1" ] Ilusionista (Rojo carmesí).
+Pkm_Avatar_Name_28429_001	[Name:PokemonName Idx="1" ] Ilusionista (Rojo carmesí)
+Pkm_Avatar_Name_28431_001	[Name:PokemonName Idx="1" ] Jerarca de las Sombras (Añil)
+Pkm_Item_Desc_28433_001	Incluido con [Name:PokemonName Idx="1" ] Jerarca de las Sombras (Añil).
+Banner_Title_Name_28434_001	Jerarca de las Sombras (Añil)
+Trainer_Item_Name_28435_001	Lentillas rosa floral
+Trainer_Item_Name_28436_001	Lentillas verde oliva con estrellas
+Trainer_Item_Name_28437_001	Lentillas marrones con corazones
+Trainer_Item_Name_28438_001	Lentillas azul calipso
+Trainer_Item_Name_28439_001	Lentillas ámbar dorado
+Trainer_Item_Name_28440_001	Lentillas verde persa
+OpsEvents_Event_Tips_28444_001	Caja de licencias Unite
+System_Banner_Title_28445_001	¡Celebración del aniversario en curso!
+OpsEvents_Button_Name_28446_001	Paquete de personalización de botones (exclusivo de la versión móvil) Matsuri
+OpsEvents_Item_Name_28447_001	Notificaciones de combate Matsuri
+OpsEvents_Event_Title_28448_001	Evento [Name:PokemonName Idx="1" ] Jerarca de las Sombras (Y) (Burdeos)
+OpsEvents_Event_Title_28449_001	Si tienes en tu posesión el holoatuendo [Name:PokemonName Idx="1" ] Jerarca de las Sombras (X) (Burdeos), puedes recibir sin coste a [Name:PokemonName Idx="2" ] Jerarca de las Sombras (Y) (Burdeos).
+OpsEvents_Event_Title_28450_001	¡Puedes recibir a [Name:PokemonName Idx="1" ] Jerarca de las Sombras (Y) (Burdeos) sin coste!
+OpsEvents_Event_Title_28451_001	Puedes conseguir una gran recompensa si tienes a [Name:PokemonName Idx="1" ] Jerarca de las Sombras (X) (Burdeos).
+OpsEvents_Event_Title_28452_001	Colección Preciosidad
+OpsEvents_Event_Title_28453_001	¡Colección Preciosidad ya disponible! ¡Puedes conseguir grandes premios!
+OpsEvents_Event_Title_28454_001	¡Puedes conseguir la colección Preciosidad!
+OpsEvents_Banner_Desc_28455_001	¡Puedes conseguir recompensas increíbles!
+OpsEvents_Event_Tips_28456_001	Caja de objetos equipados
+OpsEvents_Event_Tips_28457_001	Caja de medallas potenciadoras de oro
+OpsEvents_Event_Tips_28458_001	Contiene un lote de 10 medallas potenciadoras de oro que puedes elegir de entre {0} posibles lotes.
+OpsEvents_Event_Tips_28459_001	Te permite adquirir una licencia Unite que esté disponible actualmente y que cueste al menos {0} gemas Æos.
+OpsEvents_Event_Tips_28460_001	Te permite adquirir una licencia Unite que esté disponible actualmente y que cueste al menos 575 gemas Æos.
+OpsEvents_Event_Tips_28461_001	Te permite adquirir 3 objetos equipados que estén disponibles actualmente y que cuesten hasta 375 gemas Æos.
+OpsEvents_Event_Tips_28462_001	¡Puedes elegir una caja de medallas potenciadoras de oro con 10 medallas en su interior!
+Trainer_Suit_Name_28463_001	Uniforme (Mundial 2026)
+Trainer_Suit_Name_28464_001	Uniforme (Mundial 2026) SP
+OpsEvents_Event_Tips_28526_001	Te permite elegir {0} medalla[Grm:Qty P="s" ] potenciadora[Grm:Qty P="s" ] de oro de las que hay en la caja.
+OpsEvents_Event_Tips_28527_001	Te permite elegir {0} objeto[Grm:Qty P="s" ] equipado[Grm:Qty P="s" ] de los que hay en la caja.
+OpsEvents_Event_Tips_28528_001	Te permite elegir {0} licencia[Grm:Qty P="s" ] Unite de las que hay en la caja. Solo puedes seleccionar licencias Unite que estuvieran disponibles el 24/04/2026 o antes.
+OpsEvents_Event_Tips_28529_001	Caja de medalla potenciadora de oro
+OpsEvents_Event_Tips_28530_001	Caja de medalla potenciadora de oro (Ataque)
+OpsEvents_Event_Tips_28531_001	Caja de medalla potenciadora de oro (Ataque Especial)
+OpsEvents_Event_Tips_28532_001	Caja de medalla potenciadora de oro (Defensa)
+OpsEvents_Event_Tips_28533_001	Caja de medalla potenciadora de oro (velocidad de ataque)
+OpsEvents_Event_Tips_28534_001	Lote de compra en lote
+OpsEvents_Event_Tips_28535_001	El lote de compra en lote incluye una caja de licencias Unite, una caja de medallas potenciadoras de oro, tres cajas de objetos equipados y 10[Grm:nbsp ]000 fichas potenciadoras. Solo puedes seleccionar licencias Unite y medallas potenciadoras que estuvieran disponibles el 24/04/2026 o antes.
+OpsEvents_Event_Title_28540_001	¡Puedes conseguir recompensas increíbles sin coste!
+OpsEvents_Event_Title_28541_001	Puedes conseguir una gran recompensa si tienes el fondo de equipo Preciosidad.
+OpsEvents_Event_Title_28542_001	Puedes conseguir el marco Preciosidad 3 si tienes el fondo de equipo Preciosidad.
+OpsEvents_Event_Title_28543_001	Puedes conseguir el marco Preciosidad 2 si tienes el fondo de equipo Preciosidad.
+OpsEvents_Banner_Title_28546_001	Celebración del aniversario
+OpsEvents_Banner_Title_28547_001	¡¿Más de un mismo Pokémon en un equipo?!\n¡Celebración del aniversario en curso!
+Map_Title_Title_28548_001	Celebración del aniversario
+OpsEvents_Button_Desc_28549_001	Este artículo solamente se puede conseguir y utilizar en la versión para dispositivos móviles. Además, debes tener un holoatuendo equipado.
+OpsEvents_Button_Desc_28550_001	No puedes adquirir este artículo porque no tienes ningún holoatuendo en tu posesión.
+Pkm_Skill_Desc_27540_002	Cada vez que inflige daño a algún Pokémon rival con un ataque potenciado, un movimiento o el movimiento Unite, el medidor de destrucción de dicho Pokémon aumenta. Los rivales reciben más daño cuanto más lleno esté su medidor y, si sus PS se reducen por debajo de cierto porcentaje cuando el medidor está al máximo, caen derrotados instantáneamente al recibir daño de los ataques potenciados, los movimientos o el movimiento Unite del usuario. Cuando derrota de esta manera a un Pokémon del equipo rival, recupera sus propios PS y, si supera sus PS máximos, recibe un porcentaje determinado en forma de escudo.
+Pkm_Skill_Desc_27640_001	Tras la mejora, el Ataque Especial aumenta aún más.
+Pkm_Skill_Desc_27632_001	Tras usar un movimiento, el movimiento Unite o {0} ataque[Grm:Qty P="s" ] básico[Grm:Qty P="s" ], el siguiente ataque básico es un ataque potenciado con el que escupe fuego explosivo, inflige daño a los rivales y, si acierta, también daña a los rivales cercanos y carga ligeramente el medidor Unite.
+Pkm_Skill_Desc_27647_001	Ataque Especial[Grm:nbsp ]↑\n
+Pkm_Skill_Desc_27527_001	Lanza un proyectil de poder aural en la dirección seleccionada que inflige daño y marca a los rivales a los que golpee. Al atacar a rivales marcados, la marca desaparece y les inflige daño adicional, además de recuperar sus propios PS.
+Pkm_Skill_Desc_27464_002	Emite un grito fascinante en la dirección seleccionada que inflige daño a los rivales en su trayectoria y, si acierta, genera una segunda onda sonora que inflige daño adicional a los rivales que haya detrás del objetivo.
+Pkm_Skill_Desc_27638_001	Se desplaza en la dirección seleccionada y erige un escudo, además de aumentar temporalmente su Ataque Especial.
+Trainer_Item_Name_27297_001	Color de pelo amarillo mostaza
+Trainer_Item_Name_27298_001	Lentillas cinabrias
+System_Skill_Tips_28606_001	Al usar el movimiento Unite, alterna entre el estilo puñetazo y el estilo patada.
+System_Skill_Tips_28608_001	Al usar el movimiento Unite, sus movimientos cambian a Cerco Dimensión y Psicorrayo.
+Pkm_Skill_Desc_27499_002	Baila y crea una corriente que arrastra hacia sí a los Pokémon del equipo rival, lo que les inflige daño y los incapacita, además de erigir un escudo. Las buenas vibras y la potencia del escudo aumentan con cada Pokémon del equipo rival al que golpea y, si este movimiento hace que las buenas vibras aumenten al máximo, Danza Giratoria inflige daño adicional y otorga un escudo.
+System_Mode_Name_27138_002	Se puede usar en la tienda de mejoras Æos para obtener efectos de mejoras Æos.
+SkillBranch_002	<color=#fff259>Requiere una licencia Unite.</color>
+OpsEvents_Banner_Title_28544_002	¡Conmemoramos el quinto aniversario!\n¡Puedes conseguir holoatuendos increíbles con el pase de combate!
+OpsEvents_Banner_Title_28616_001	La arremetida del Pokémon legendario
+OpsEvents_Event_Desc_28619_001	Incluye una caja de licencias Unite concreta, una caja de medallas potenciadoras, tres cajas de objetos equipados y 10[Grm:nbsp ]000 fichas potenciadoras.
+OpsEvents_Event_Desc_24386_002	¿Quieres usar {0} gema[Grm:Qty P="s" ] Æos para completar un entrenamiento superintensivo? El entrenamiento superintensivo llena el medidor al instante.
+OpsEvents_Event_Pkm_28377_002	¡Puedes someterte a un entrenamiento intensivo con [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir sesiones de entrenamiento intensivo. Completa entrenamientos intensivos para llenar el medidor de entrenamiento intensivo entre {0} y {1} punto[Grm:Qty P="s" Idx="1" ] (todas las cantidades tienen la misma probabilidad).\n\n2. Existen varios tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\nLas misiones semanales se reinician cada lunes a las 00:00 UTC y las puedes completar al instante usando {3} gema[Grm:Qty P="s" Idx="3" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {4} gema[Grm:Qty P="s" Idx="4" ] Æos.\n\n3. Puedes recibir recompensas al llenar el medidor de entrenamiento intensivo. ¡Llénalo entero para obtener la licencia Unite de [Name:PokemonName Idx="2" ]!

@@ -71,8 +71,8 @@ Pkm_Skill_Effect_25811_001	Tampilan Dasar\nWujud Hangat [Name:PokemonName Idx="1
 OpsEvents_Event_Title_25812_001	Koleksi Wujud\nHangat [Name:PokemonName Idx="1" ]
 OpsEvents_Event_Title_25813_001	Koleksi Wujud Hangat [Name:PokemonName Idx="1" ] hadir!\nAyo dapatkan hadiah mewahnya!
 OpsEvents_Event_Title_25814_001	Hadiah Spesial Tiket Pertarungan Musim 28!
-OpsEvents_Event_Title_25815_001	Kamu bisa mendapatkan hadiah jika memiliki:\nPaket Ekspansi Tampilan Jurus\nWujud Tuan Kegelapan (X) [Name:PokemonName Idx="1" ] - Jurus 1
-OpsEvents_Event_Title_25816_001	Kamu bisa mendapatkan hadiah jika memiliki:\nPaket Ekspansi Tampilan Jurus\nWujud Tuan Kegelapan (X) [Name:PokemonName Idx="1" ] - Jurus 2
+OpsEvents_Event_Title_25815_001	Kamu bisa mendapatkan hadiah jika memiliki:\nPaket Ekspansi Tampilan Jurus\nWujud Tuan Kegelapan [Name:PokemonName Idx="1" ] (X) - Jurus 1
+OpsEvents_Event_Title_25816_001	Kamu bisa mendapatkan hadiah jika memiliki:\nPaket Ekspansi Tampilan Jurus\nWujud Tuan Kegelapan [Name:PokemonName Idx="1" ] (X) - Jurus 2
 Pkm_Avatar_Name_25817_001	Wujud Oasis\n[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Title_25818_001	Wujud Oasis
 Pkm_Avatar_Desc_25819_001	Disertai dengan Wujud Oasis [Name:PokemonName Idx="1" ]
@@ -82,14 +82,14 @@ Pkm_Avatar_Desc_25822_001	Disertai dengan Wujud Penjaga Neo [Name:PokemonName Id
 Trainer_Suit_Name_25823_001	Setelan Penjaga Neo [Name:PokemonName Idx="1" ]
 Trainer_Suit_Name_25824_001	Setelan Penjaga Neo [Name:PokemonName Idx="1" ]: Lensa Kontak Berwarna
 Trainer_Suit_Name_25825_001	Setelan Penjaga Neo [Name:PokemonName Idx="1" ]: Atasan dan Bawahan
-OpsEvents_Event_Title_25841_001	Acara Perolehan Wujud Dongeng (Y) [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_25842_001	Jika memiliki Wujud Dongeng (X) [Name:PokemonName Idx="1" ], kamu dapat memperoleh Wujud Dongeng (Y) [Name:PokemonName Idx="2" ] secara gratis.
-OpsEvents_Event_Title_25843_001	Dapatkan Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] secara gratis!
-OpsEvents_Event_Title_25844_001	Bisa didapatkan jika kamu memiliki Wujud Dongeng (X) [Name:PokemonName Idx="1" ].
-OpsEvents_Item_Name_25861_001	Holowear Rental Wujud Dongeng (X) [Name:PokemonName Idx="1" ] ({0} hari)
-OpsEvents_Item_Name_25862_001	Holowear Rental Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] ({0} hari)
-OpsEvents_Item_Name_25871_001	Wujud Dongeng (X) [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
-OpsEvents_Item_Name_25872_001	Wujud Dongeng (Y) [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+OpsEvents_Event_Title_25841_001	Acara Perolehan Wujud Dongeng [Name:PokemonName Idx="1" ] (Y)
+OpsEvents_Event_Title_25842_001	Jika memiliki Wujud Dongeng [Name:PokemonName Idx="1" ] (X), kamu dapat memperoleh Wujud Dongeng [Name:PokemonName Idx="2" ] (Y) secara gratis.
+OpsEvents_Event_Title_25843_001	Dapatkan Wujud Dongeng [Name:PokemonName Idx="1" ] (Y) secara gratis!
+OpsEvents_Event_Title_25844_001	Bisa didapatkan jika kamu memiliki Wujud Dongeng [Name:PokemonName Idx="1" ] (X).
+OpsEvents_Item_Name_25861_001	Holowear Rental Wujud Dongeng [Name:PokemonName Idx="1" ] (X) ({0} hari)
+OpsEvents_Item_Name_25862_001	Holowear Rental Wujud Dongeng [Name:PokemonName Idx="1" ] (Y) ({0} hari)
+OpsEvents_Item_Name_25871_001	Wujud Dongeng [Name:PokemonName Idx="1" ] (X) dapat dirental selama {0} hari.
+OpsEvents_Item_Name_25872_001	Wujud Dongeng [Name:PokemonName Idx="1" ] (Y) dapat dirental selama {0} hari.
 OpsEvents_Title_Name_25879_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 12-12-2025 07.00 WIB s.d. 15-12-2025 06.59 WIB, serta Sabtu & Minggu setelahnya!
 OpsEvents_Title_Name_25880_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 12-12-2025 07.00 WIB s.d. 15-12-2025 06.59 WIB, serta Sabtu & Minggu setelahnya.\nPeluang perolehan tiap kelas Peti Harta sebagai berikut:\nPeti Harta (Kelas 4): {0}%\nPeti Harta (Kelas 3): {1}%\nPeti Harta (Kelas 2): {2}%\nPeti Harta (Kelas 1): {3}%\nPeluang perolehan seperti biasa di luar waktu yang tertera di atas.
 OpsEvents_Title_Name_25885_001	Selama periode acara, peluang perolehan Peti Harta (Kelas 3) dan Peti Harta (Kelas 4) meningkat drastis mulai 18-12-2025 07.00 WIB s.d. 22-12-2025 06.59 WIB, serta Sabtu & Minggu setelahnya!
@@ -224,7 +224,7 @@ System_Mode_Content_26101_Common_001	Pembuat KO [Name:PokemonName Idx="1" ]
 System_Mode_Content_26207_001	Peracun No. {0}
 System_Mode_Content_26208_001	Pembeku No. {0}
 System_Mode_Content_26209_001	Pembakar No. {0}
-System_Achievements_Desc_25090_001	Dalam pertarungan tunggal, dapatkan item pertarungan dengan Memungut {0} kali atau lebih (Total {1} pertarungan).
+System_Achievements_Desc_25090_001	Dalam 1 pertarungan, dapatkan item pertarungan dengan Memungut {0} kali atau lebih (Total {1} pertarungan).
 OpsEvents_Event_Desc_26257_001	Tukarkan {0} Koin Aeos dengan {1}?
 OpsEvents_Event_Desc_26258_001	Tidak dapat ditukarkan karena Koin Aeos tidak cukup.
 OpsEvents_Event_Desc_26260_001	Penukaran Koin Aeos

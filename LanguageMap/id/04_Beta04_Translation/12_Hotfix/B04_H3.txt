@@ -16,7 +16,7 @@ Pkm_SkillName_8172_001	Aura Naga+
 Pkm_SkillName_8173_001	Dragon Tail+
 Pkm_SkillDesc_8175_001	Meniadakan efek terhempas dan terdorong untuk satu kali. Begitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali Ability ini.
 Pkm_SkillDesc_8176_001	Efek Heavy Metal: Efek Heavy Metal tidak terpicu selama masa tunggunya.
-Pkm_SkillDesc_8177_001	Memancarkan cahaya tajam dari mulut dan menyebabkan kerusakan kepada Pokémon lawan yang terkena. Terjadi Peningkatan Serangan pada Serangan Dasar ketiga, kemudian menembakkan sinar panjang yang dapat menyebabkan kerusakan besar ketika berhasil mengenai Pokémon lawan.
+Pkm_SkillDesc_8177_001	Memancarkan cahaya tajam dari mulut dan menyebabkan kerusakan kepada Pokémon lawan yang terkena. Terjadi Peningkatan Serangan pada Serangan Dasar ke-3, kemudian menembakkan sinar panjang yang dapat menyebabkan kerusakan besar ketika berhasil mengenai Pokémon lawan.
 Pkm_SkillDesc_8179_001	Menghancurkan tanah di area yang ditunjuk, menyebabkan kerusakan, dan mengurangi Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat.\nUntuk sesaat setelahnya, jika menggunakan Serangan Dasar atau terjadi Peningkatan Serangan, cahaya yang ada di dalam tubuh berkumpul menjadi satu, dan dapat ditembakkan. Jangkauannya menjadi lebih panjang dan menyebabkan kerusakan pada semua Pokémon lawan yang terkena serangan ini.\nKerusakan yang disebabkan setelah Peningkatan Serangan jauh lebih besar daripada Serangan Dasar. Selain itu, memiliki efek pengurangan Kecepatan Gerakan Pokémon lawan untuk sesaat.
 Pkm_SkillDesc_8180_001	Peningkatan: Pokémon lawan yang berada di tanah yang rusak tidak dapat berkutik untuk sesaat.
 Pkm_SkillDesc_8181_001	Menyebabkan kerusakan ke Pokémon lawan setelah mengisi kekuatan.\nSelama pengisian, Kecepatan Gerakan akan menurun. Namun, makin lama pengisian dilakukan, area terdampak jurus meluas, kerusakan yang disebabkan pun meningkat.\nJika mempelajari jurus ini, dapat memberikan penanda kerusakan kepada Pokémon lawan setiap kali berhasil menyebabkan kerusakan ke Pokémon tersebut.\nLalu, saat menggunakan jurus "Aura Naga", dapat menyebabkan kerusakan tambahan sesuai dengan jumlah penanda kerusakan yang diberikan setiap kali jurus berhasil mengenai lawan.\nSemua penanda kerusakan akan hilang saat lawan terkena jurus, ditambah lagi, masa tunggu jurus ini akan berkurang jika berhasil membuat Pokémon lawan KO.\nSetelah itu, jika Serangan Dasar berhasil mengenai Pokémon lawan hingga tiga kali, kerusakan tambahan akan diberikan setiap kali serangan mengenai lawan, dan masa tunggu jurus jadi makin singkat.
@@ -30,7 +30,7 @@ System_Achievement_Task_Desc_9391_001	Bekukan Pokémon tim lawan dengan jurus Me
 System_Achievement_Title_9392_001	Menurunkan Salju - Pemula
 System_Achievement_Title_9393_001	Menurunkan Salju - Eksper
 System_Achievement_Title_9394_001	Menurunkan Salju - Master
-System_Achievement_Task_Desc_9395_001	Dalam pertarungan tunggal, pulihkan HP dengan Ability Tidak Sensitif dengan total {0} HP atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9395_001	Dalam 1 pertarungan, pulihkan HP dengan Ability Tidak Sensitif dengan total {0} HP atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9396_001	Tidak Sensitif - Pemula
 System_Achievement_Title_9397_001	Tidak Sensitif - Eksper
 System_Achievement_Title_9398_001	Tidak Sensitif - Master
@@ -38,27 +38,27 @@ System_Achievement_Task_Desc_9399_001	Buat {0} atau lebih Pokémon tim lawan KO 
 System_Achievement_Title_9400_001	Peningkatan Serangan - Pemula
 System_Achievement_Title_9401_001	Peningkatan Serangan - Eksper
 System_Achievement_Title_9402_001	Peningkatan Serangan - Master
-System_Achievement_Task_Desc_9403_001	Dalam pertarungan tunggal, kenakan Serangan Dasar ke Pokémon lawan yang telah terbakar dengan jurus Semburan Api {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9403_001	Dalam 1 pertarungan, kenakan Serangan Dasar ke Pokémon lawan yang telah terbakar dengan jurus Semburan Api {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9404_001	Pembakar - Pemula
 System_Achievement_Title_9405_001	Pembakar -  Eksper
 System_Achievement_Title_9406_001	Pembakar - Master
-System_Achievement_Task_Desc_9407_001	Dalam pertarungan tunggal, berikan kerusakan tambahan ke Pokémon lawan dengan jurus Kobar Api {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9407_001	Dalam 1 pertarungan, berikan kerusakan tambahan ke Pokémon lawan dengan jurus Kobar Api {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9408_001	Kobar Api - Pemula
 System_Achievement_Title_9409_001	Kobar Api - Eksper
 System_Achievement_Title_9410_001	Kobar Api - Master
-System_Achievement_Task_Desc_9411_001	Gunakan jurus Mengejar atau Mengejar+ untuk menyerang Pokémon lawan dari belakang. Persingkat masa tunggu jurus {0} kali atau lebih dalam pertarungan tunggal (Total {1} pertarungan)
+System_Achievement_Task_Desc_9411_001	Gunakan jurus Mengejar atau Mengejar+ untuk menyerang Pokémon lawan dari belakang. Persingkat masa tunggu jurus {0} kali atau lebih dalam 1 pertarungan (Total {1} pertarungan)
 System_Achievement_Title_9412_001	Mengejar - Pemula
 System_Achievement_Title_9413_001	Mengejar - Eksper
 System_Achievement_Title_9414_001	Mengejar - Master
-System_Achievement_Task_Desc_9415_001	Dalam pertarungan tunggal, lindungi Pokémon teman dengan Bola Kapas dari jurus Cotton Guard atau Cotton Guard+ {0} kali atau lebih (Total {0} pertarungan)
+System_Achievement_Task_Desc_9415_001	Dalam 1 pertarungan, lindungi Pokémon teman dengan Bola Kapas dari jurus Cotton Guard atau Cotton Guard+ {0} kali atau lebih (Total {0} pertarungan)
 System_Achievement_Title_9416_001	Cotton Guard - Pemula
 System_Achievement_Title_9417_001	Cotton Guard - Eksper
 System_Achievement_Title_9418_001	Cotton Guard - Master
-System_Achievement_Task_Desc_9419_001	Dalam pertarungan tunggal, kenakan jurus Sendawa atau Sendawa+ ke Pokémon lawan ketika sedang berlari dengan jurus Kepingin atau Kepingin+ {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9419_001	Dalam 1 pertarungan, kenakan jurus Sendawa atau Sendawa+ ke Pokémon lawan ketika sedang berlari dengan jurus Kepingin atau Kepingin+ {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9420_001	Sendawa - Pemula
 System_Achievement_Title_9421_001	Sendawa - Eksper
 System_Achievement_Title_9422_001	Sendawa - Master
-System_Achievement_Task_Desc_9423_001	Serang Pokémon lawan yang berada dalam kondisi abnormal dengan jurus Mata Kutukan atau Mata Kutukan+, lalu persingkat masa tunggu jurus {0} kali atau lebih dalam pertarungan tunggal (Total {1} pertarungan)
+System_Achievement_Task_Desc_9423_001	Serang Pokémon lawan yang berada dalam kondisi abnormal dengan jurus Mata Kutukan atau Mata Kutukan+, lalu persingkat masa tunggu jurus {0} kali atau lebih dalam 1 pertarungan (Total {1} pertarungan)
 System_Achievement_Title_9424_001	Mata Kutukan - Pemula
 System_Achievement_Title_9425_001	Mata Kutukan - Eksper
 System_Achievement_Title_9426_001	Mata Kutukan - Master
@@ -66,11 +66,11 @@ System_Achievement_Task_Desc_9427_001	Kenakan jurus Menjahit Bayangan atau Menja
 System_Achievement_Title_9428_001	Menjahit Bayangan - Pemula
 System_Achievement_Title_9429_001	Menjahit Bayangan - Eksper
 System_Achievement_Title_9430_001	Menjahit Bayangan - Master
-System_Achievement_Task_Desc_9431_001	Dalam pertarungan tunggal, buat Pokémon lawan KO saat dalam kondisi mengamuk menggunakan Kemarahan Tak Terkendali atau Kemarahan Tak Terkendali+ dengan total {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9431_001	Dalam 1 pertarungan, buat Pokémon lawan KO saat dalam kondisi mengamuk menggunakan Kemarahan Tak Terkendali atau Kemarahan Tak Terkendali+ dengan total {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9432_001	Kemarahan Tak Terkendali - Pemula
 System_Achievement_Title_9433_001	Kemarahan Tak Terkendali - Eksper
 System_Achievement_Title_9434_001	Kemarahan Tak Terkendali - Master
-System_Achievement_Task_Desc_9435_001	Dalam pertarungan tunggal, kenakan jurus Giga Drain atau Giga Drain+ ke Pokémon lawan {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9435_001	Dalam 1 pertarungan, kenakan jurus Giga Drain atau Giga Drain+ ke Pokémon lawan {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9436_001	Giga Drain - Pemula
 System_Achievement_Title_9437_001	Giga Drain - Eksper
 System_Achievement_Title_9438_001	Giga Drain - Master
@@ -84,7 +84,7 @@ System_Achievement_Task_Desc_9443_001	Buat {0} atau lebih Pokémon lawan tertidu
 System_Achievement_Title_9444_001	Menyanyi - Pemula
 System_Achievement_Title_9445_001	Menyanyi - Eksper
 System_Achievement_Title_9446_001	Menyanyi - Master
-System_Achievement_Task_Desc_9447_001	Buat ledakan dari jurus Penglihatan Masa Depan atau Penglihatan Masa Depan+ mengenai Pokémon lawan. Persingkat masa tunggu jurus {0} kali atau lebih dalam pertarungan tunggal (Total {1} pertarungan)
+System_Achievement_Task_Desc_9447_001	Buat ledakan dari jurus Penglihatan Masa Depan atau Penglihatan Masa Depan+ mengenai Pokémon lawan. Persingkat masa tunggu jurus {0} kali atau lebih dalam 1 pertarungan (Total {1} pertarungan)
 System_Achievement_Title_9448_001	Penglihatan Masa Depan - Pemula
 System_Achievement_Title_9449_001	Penglihatan Masa Depan - Eksper
 System_Achievement_Title_9450_001	Penglihatan Masa Depan - Master
@@ -92,15 +92,15 @@ System_Achievement_Task_Desc_9451_001	Hempaskan {0} atau lebih Pokémon tim lawa
 System_Achievement_Title_9452_001	Pompa Air - Pemula
 System_Achievement_Title_9453_001	Pompa Air - Eksper
 System_Achievement_Title_9454_001	Pompa Air - Master
-System_Achievement_Task_Desc_9455_001	Dalam pertarungan tunggal, buat Pokémon lawan terhempas mencapai penghalang dengan jurus Gunting-X atau Gunting-X+ {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9455_001	Dalam 1 pertarungan, buat Pokémon lawan terhempas mencapai penghalang dengan jurus Gunting-X atau Gunting-X+ {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9456_001	Gunting-X - Pemula
 System_Achievement_Title_9457_001	Gunting-X - Eksper
 System_Achievement_Title_9458_001	Gunting-X - Master
-System_Achievement_Task_Desc_9459_001	Dalam pertarungan tunggal, buat {0} atau lebih Pokémon lawan KO dengan jurus Berselancar atau Berselancar+ (Total {1} pertarungan)
+System_Achievement_Task_Desc_9459_001	Dalam 1 pertarungan, buat {0} atau lebih Pokémon lawan KO dengan jurus Berselancar atau Berselancar+ (Total {1} pertarungan)
 System_Achievement_Title_9460_Common_001	Berselancar - Pemula （[Name:PokemonName Idx="1" ]）
 System_Achievement_Title_9461_Common_001	Berselancar - Eksper （[Name:PokemonName Idx="1" ]）
 System_Achievement_Title_9462_Common_001	Berselancar - Master （[Name:PokemonName Idx="1" ]）
-System_Achievement_Task_Desc_9463_001	Buat jurus Hyper Voice atau Hyper Voice+ mengenai Pokémon lawan dari jarak jauh, lalu berikan total {0} atau lebih kerusakan dalam pertarungan tunggal (Total {1} pertarungan)
+System_Achievement_Task_Desc_9463_001	Buat jurus Hyper Voice atau Hyper Voice+ mengenai Pokémon lawan dari jarak jauh, lalu berikan total {0} atau lebih kerusakan dalam 1 pertarungan (Total {1} pertarungan)
 System_Achievement_Title_9464_001	Hyper Voice - Pemula
 System_Achievement_Title_9465_001	Hyper Voice - Eksper
 System_Achievement_Title_9466_001	Hyper Voice - Master
@@ -108,7 +108,7 @@ System_Achievement_Task_Desc_9467_001	Kenakan jurus Pukulan Peledak atau Pukulan
 System_Achievement_Title_9468_001	Pukulan Peledak - Pemula
 System_Achievement_Title_9469_001	Pukulan Peledak - Eksper
 System_Achievement_Title_9470_001	Pukulan Peledak - Master
-System_Achievement_Task_Desc_9471_001	Dalam pertarungan tunggal, tarik {0} atau lebih Pokémon lawan dengan jurus Pelepasan Listrik atau Pelepasan Listrik+ (Total {1} pertarungan)
+System_Achievement_Task_Desc_9471_001	Dalam 1 pertarungan, tarik {0} atau lebih Pokémon lawan dengan jurus Pelepasan Listrik atau Pelepasan Listrik+ (Total {1} pertarungan)
 System_Achievement_Title_9472_001	Pelepasan Listrik - Pemula
 System_Achievement_Title_9473_001	Pelepasan Listrik - Ultra
 System_Achievement_Title_9474_001	Pelepasan Listrik - Master
@@ -116,15 +116,15 @@ System_Achievement_Task_Desc_9475_001	Hempaskan {0} atau lebih Pokémon tim lawa
 System_Achievement_Title_9476_001	Heavy Bomber - Pemula
 System_Achievement_Title_9477_001	Heavy Bomber - Eksper
 System_Achievement_Title_9478_001	Heavy Bomber - Master
-System_Achievement_Task_Desc_9479_001	Dalam pertarungan tunggal, buat serangan dari Peningkatan Serangan mengenai Pokémon lawan yang terkena jurus Brave Bird atau Brave Bird+. Persingkat masa tunggu jurus Jungkiran Walet, Jungkiran Walet+ atau Muatan Api, Muatan Api+ {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9479_001	Dalam 1 pertarungan, buat serangan dari Peningkatan Serangan mengenai Pokémon lawan yang terkena jurus Brave Bird atau Brave Bird+. Persingkat masa tunggu jurus Jungkiran Walet, Jungkiran Walet+ atau Muatan Api, Muatan Api+ {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9480_001	Brave Bird - Pemula
 System_Achievement_Title_9481_001	Brave Bird - Eksper
 System_Achievement_Title_9482_001	Brave Bird - Master
-System_Achievement_Task_Desc_9483_001	Dalam pertarungan tunggal, buat jurus Kecepatan Ekstrem atau Kecepatan Ekstrem+ mengenai Pokémon lawan yang menjadi target Kecepatan Ekstrem. Reset masa tunggu jurus {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9483_001	Dalam 1 pertarungan, buat jurus Kecepatan Ekstrem atau Kecepatan Ekstrem+ mengenai Pokémon lawan yang menjadi target Kecepatan Ekstrem. Reset masa tunggu jurus {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9484_001	Kecepatan Ekstrem - Pemula
 System_Achievement_Title_9485_001	Kecepatan Ekstrem - Eksper
 System_Achievement_Title_9486_001	Kecepatan Ekstrem - Master
-System_Achievement_Task_Desc_9487_001	Dalam pertarungan tunggal, buat Pokémon lawan KO dengan jurus Electro Ball atau Electro Ball+ dengan total {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9487_001	Dalam 1 pertarungan, buat Pokémon lawan KO dengan jurus Electro Ball atau Electro Ball+ dengan total {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9488_001	Electro Ball - Pemula
 System_Achievement_Title_9489_001	Electro Ball - Eksper
 System_Achievement_Title_9490_001	Electro Ball - Master
@@ -136,11 +136,11 @@ System_Achievement_Task_Desc_9495_001	Hempaskan {0} atau lebih Pokémon tim lawa
 System_Achievement_Title_9496_001	Bom Telur - Pemula
 System_Achievement_Title_9497_001	Bom Telur - Eksper
 System_Achievement_Title_9498_001	Bom Telur - Master
-System_Achievement_Task_Desc_9499_001	Dalam pertarungan tunggal, hancurkan pilar es yang terjatuh dengan jurus Menjatuhkan Pilar Es atau Menjatuhkan Pilar Es+, dan bekukan Pokémon tim lawan {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9499_001	Dalam 1 pertarungan, hancurkan pilar es yang terjatuh dengan jurus Menjatuhkan Pilar Es atau Menjatuhkan Pilar Es+, dan bekukan Pokémon tim lawan {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Title_9500_001	Menjatuhkan Pilar Es - Pemula
 System_Achievement_Title_9501_001	Menjatuhkan Pilar Es - Eksper
 System_Achievement_Title_9502_001	Menjatuhkan Pilar Es - Master
-System_Achievement_Task_Desc_9503_001	Dalam pertarungan tunggal, kenakan jurus Berselancar atau Berselancar+ ke Pokémon lawan dengan total {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_9503_001	Dalam 1 pertarungan, kenakan jurus Berselancar atau Berselancar+ ke Pokémon lawan dengan total {0} kali atau lebih (Total {1} pertarungan)
 OpsEvents_Banner_Title_9507_001	Acara "Panggung Aksi UNITE" dimulai
 OpsEvents_Banner_Desc_9508_001	Selesaikan misi dan dapatkan Holowear!
 OpsEvents_Banner_Title_9509_001	Acara "Panggilan Tirai" dimulai

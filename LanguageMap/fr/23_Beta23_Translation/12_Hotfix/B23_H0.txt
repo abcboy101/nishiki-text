@@ -1,0 +1,90 @@
+PokemonAvatarOverview_002	Apparence avant évolution
+Pkm_Suit_Preview_Desc_12619_002	Aperçu
+System_Achievements_Desc_8075_002	Collaborer pour donner le coup de grâce à [Name:PokemonName Idx="1" ] {0} fois
+Tutorial_Task_Desc_27056_005	Collaborer pour mettre le premier boss K.O.
+Tutorial_Task_Desc_27056_006	Collaborer pour mettre le deuxième boss K.O.
+Tutorial_Task_Desc_27056_007	Collaborer pour mettre le troisième boss K.O.
+Pkm_Skill_Desc_27553_001	Le lanceur projette un orbe malveillant dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et les rend incapables d'agir.\nQuand l'orbe parcourt une certaine distance ou que cette capacité touche un Pokémon adverse, l'orbe explose, ce qui inflige des dégâts sur la durée et applique un effet ralentissant aux Pokémon adverses dans la zone d'effet.
+System_PkmPreview_Help_Content_7348_005	Le Bureau des Combats Unité offre des permis Unité d'essai sans frais, pour certains Pokémon, à tous les Dresseurs pour les parties amicales, rapides et en mode solo <color=#ff6e18>(ces permis ne sont pas utilisables dans les parties classées)</color>.\n\nLes permis Unité disponibles de cette façon changent <color=#ff6e18>tous les lundis à 00:00 UTC</color>.\n\nLes permis Unité d'essai ont une icône d'horloge en haut à gauche dans la liste des Pokémon ou ailleurs (cette icône n'apparaîtra pas si le joueur possède déjà le permis Unité en question, même durant les semaines où il est disponible sans frais).
+HeldItem_BuffDesc_6384_002	Les prochains dégâts infligés infligent des dégâts supplémentaires.
+OpsEvents_Event_Desc_27984_001	Carte d'amélioration (durée limitée)
+OpsEvents_Event_Desc_27985_001	Améliorer le coffre au trésor
+OpsEvents_Event_Desc_27986_001	Voulez-vous utiliser l'objet suivant pour l'améliorer[Grm:nbsp ]: {0}[Grm:nbsp ]?
+Trainer_Photo_Name_27995_001	Autocollant ([Name:PokemonName Idx="1" ] royal)
+Trainer_Photo_Name_27996_001	Cadre ([Name:PokemonName Idx="1" ] royal)
+Trainer_Photo_Name_27997_001	Arrière-plan ([Name:PokemonName Idx="1" ] royal)
+OpsEvents_Event_Tips_27998_001	Actif pendant[Grm:nbsp ]: {0}[Grm:nbsp ]h {1}[Grm:nbsp ]m
+OpsEvents_Item_Name_28002_001	Arrière-plan du menu principal (5e anniversaire)
+Trainer_Item_Name_28012_001	Arrière-plan du menu principal (justicier)
+Trainer_Item_Name_28013_001	Arrière-plan du menu principal (justicier) 2
+Trainer_Item_Name_28014_001	Arrière-plan du menu principal (groupe de musique)
+Trainer_Item_Name_28023_001	Couleur de cheveux (blanc clair de lune)
+Trainer_Item_Name_28024_001	Lentilles de couleur (rose dramatique)
+System_Game_Mode_28025_001	Friede
+System_Game_Mode_28026_001	Dot
+System_Game_Mode_28027_001	Liko
+System_Game_Mode_28028_001	Rhod
+System_Game_Mode_28029_001	Ult
+System_Mode_Name_28030_001	Évènement des Électacleurs Volants
+Pkm_Skill_Desc_28038_001	Réduit les dégâts subis par le Pokémon.
+Pkm_Skill_Desc_28039_001	Les Pokémon adverses ne peuvent pas réduire l'Attaque de ce Pokémon.
+Trainer_Item_Name_28040_001	Tenue de Rhod[Grm:nbsp ]: lentilles de couleur
+Trainer_Item_Name_28041_001	Tenue de Liko[Grm:nbsp ]: lentilles de couleur
+OpsEvents_Title_Desc_28042_001	Collecter des données
+OpsEvents_Title_Desc_28049_001	Terminé
+OpsEvents_Title_Desc_28050_001	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de {0}[Grm:nbsp ]%, {1}[Grm:nbsp ]% ou {2}[Grm:nbsp ]% (ces valeurs ont respectivement {3}[Grm:nbsp ]%, {4}[Grm:nbsp ]% et {5}[Grm:nbsp ]% de taux de probabilité).\n\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n\n3. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {6} Gemme[Grm:Qty P="s" Idx="6" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {7} Gemme[Grm:Qty P="s" Idx="7" ] Æos pour les terminer instantanément.\nVous pouvez terminer les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {8} Gemme[Grm:Qty P="s" Idx="8" ] Æos pour les terminer instantanément.\n\n4. En remplissant la jauge de recherche, vous pouvez obtenir des récompenses telles que le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+OpsEvents_Title_Desc_28052_001	Vous pouvez effectuer des recherches sur [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n1. Durant l'évènement, vous pouvez vous connecter tous les jours et terminer des missions pour obtenir des thèses. Utiliser des thèses remplit la jauge de recherche de {0}[Grm:nbsp ]% ou {1}[Grm:nbsp ]% (ces valeurs ont respectivement {2}[Grm:nbsp ]% et {3}[Grm:nbsp ]% de taux de probabilité).\n\n2. La session de recherche suivante sera débloquée quand la jauge de recherche atteindra 100[Grm:nbsp ]%.\n\n3. Il y a plusieurs types de missions[Grm:nbsp ]: quotidiennes, hebdomadaires et spéciales.\nLes missions quotidiennes sont réinitialisées chaque jour à 00:00 UTC. Vous pouvez utiliser {4} Gemme[Grm:Qty P="s" Idx="4" ] Æos pour les terminer instantanément.\nLes missions hebdomadaires sont réinitialisées tous les lundis à 00:00 UTC. Vous pouvez utiliser {5} Gemme[Grm:Qty P="s" Idx="5" ] Æos pour les terminer instantanément.\nVous pouvez terminer les missions spéciales à tout moment durant l'évènement. Vous pouvez utiliser {6} Gemme[Grm:Qty P="s" Idx="6" ] Æos pour les terminer instantanément.\n\n4. En remplissant la jauge de recherche, vous pouvez obtenir des récompenses telles que le permis Unité pour [Name:PokemonName Idx="2" ][Grm:nbsp ]!
+Banner_Title_Name_28063_001	Style délicat (vert métallique)
+System_Game_Mode_28088_001	Vos adversaires sont cinq puissants Dresseurs et leur Pokémon[Grm:nbsp ]:\nLiko et [Name:PokemonName Idx="1" ]\nRhod et [Name:PokemonName Idx="2" ]\nDot et [Name:PokemonName Idx="3" ]\nUlt et [Name:PokemonName Idx="4" ]\nFriede et [Name:PokemonName Idx="5" ]
+System_Help_Desc_28033_001	Durée de l'évènement des Électacleurs Volants[Grm:nbsp ]: du[Grm:nbsp ]{2}/{1}/{0} au[Grm:nbsp ]{5}/{4}/{3}\nVous pouvez y participer pour obtenir des récompenses[Grm:nbsp ]!
+System_Mode_Name_28091_001	Pass Boost
+OpsEvents_Title_Desc_28094_001	Recherche de la thèse 1
+OpsEvents_Title_Desc_28095_001	Recherche de la thèse 2
+OpsEvents_Title_Desc_28096_001	Recherche de la thèse 3
+OpsEvents_Title_Desc_28097_001	Recherche de la thèse 4
+OpsEvents_Title_Desc_28098_001	Vous devez d'abord terminer les autres thèses.
+System_Notify_Desc_28103_001	Notification importante à propos de l'arrêt de l'association de votre compte à Facebook.\n\nÀ partir du mercredi 30 septembre 2026, il ne sera plus possible d'associer votre compte Pokémon[Grm:nbsp ]UNITE à Facebook et d'utiliser votre compte Facebook pour vous connecter. Ainsi, vous ne pourrez plus vous connecter à Pokémon[Grm:nbsp ]UNITE en utilisant votre compte Facebook.\n\nÀ partir de la date indiquée, veuillez suivre les étapes suivantes pour associer votre compte à une autre plateforme[Grm:nbsp ]: \n\n1. Allez dans les paramètres et sélectionnez «[Grm:nbsp ]Paramètres du compte[Grm:nbsp ]».\n\n2. Associez votre compte Pokémon[Grm:nbsp ]UNITE à l'une des options suivantes : Apple, Google, Cercle des Dresseurs Pokémon ou compte Nintendo.\n\n3. Après avoir associé votre compte, allez à l'écran titre et sélectionnez «[Grm:nbsp ]Déconnexion[Grm:nbsp ]».\n\n4. Connectez-vous en utilisant la nouvelle méthode de connexion choisie à l'étape 2.
+OpsEvents_Event_Title_28141_001	Bonus de connexion spécial des Électacleurs Volants
+Trainer_Suit_Name_28017_001	Tenue de festival ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: accessoire (tête)
+Trainer_Suit_Name_28018_001	Tenue de festival ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: accessoire (divers)
+Trainer_Suit_Name_28019_001	Tenue de festival ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: chaussures
+Pkm_Skill_Desc_27531_001	Amélioration[Grm:nbsp ]: applique également un effet ralentissant quand un adversaire est touché.
+Pkm_Skill_Desc_27535_001	Amélioration[Grm:nbsp ]: augmente la Défense et la Défense Spéciale en fonction du nombre de Pokémon touchés par l'attaque initiale de cette capacité (jusqu'à {0} Pokémon).
+Pkm_Skill_Desc_28150_001	Draco-Griffe[Grm:nbsp ]+[Grm:nbsp ]: augmente la Défense et la Défense Spéciale pendant une courte durée en fonction du nombre de Pokémon touchés par l'attaque initiale de cette capacité. Cet effet peut être accumulé jusqu'à 3 fois.
+Pkm_Skill_Desc_27527_002	Le lanceur libère une sphère d'énergie dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés et les marque.\nQuand le lanceur attaque les Pokémon adverses marqués, la marque disparaît, ce qui inflige des dégâts supplémentaires et soigne les PV du lanceur une fois.
+Pkm_Skill_Desc_27473_002	Le lanceur aboie sans arrêt, ce qui inflige des dégâts et applique un effet de peur aux Pokémon adverses.\nPendant une courte durée, les Pokémon adverses touchés par cette capacité infligent moins de dégâts au lanceur.\nQuand cette capacité touche des Pokémon adverses, les aboiements se répandent plus loin.
+Pkm_Skill_Name_27477_002	Le lanceur revigore les Pokémon alliés proches avec son chant vaillant, ce qui augmente les dégâts infligés aux Pokémon de l'équipe adverse par les Pokémon alliés pendant une courte durée.\nEnsuite, le lanceur libère un oiseau de feu dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses.
+Pkm_Avatar_Name_27626_001	Capitaine [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27627_001	Fait partie de l'ensemble Capitaine [Name:PokemonName Idx="1" ].
+Pkm_Avatar_Name_28165_001	Style Capitaine Pikachu
+OpsEvents_Banner_Desc_15465_002	Vous pouvez obtenir des Holo-costumes de luxe[Grm:nbsp ]!
+OpsEvents_Event_Title_28177_001	Boutique bonnes affaires du 5e anniversaire
+Pkm_Skill_Desc_26480_002	Le lanceur mord avec ses canines tranchantes, ce qui inflige des dégâts et applique un effet ralentissant aux Pokémon adverses. De plus, la prochaine attaque de base est renforcée.
+Pkm_BattlePass_Desc_26482_002	Les crocs du lanceur ont trois effets distincts, et l'effet déclenché varie d'une utilisation à l'autre.\nUtiliser cette capacité une deuxième fois choisit l'un des trois effets et l'applique à la prochaine attaque de base. De plus, la vitesse d'attaque de base est augmentée pendant une courte durée.\nCrocs destructeurs (jaune)[Grm:nbsp ]: quand une attaque de base touche un Pokémon adverse, la Défense de ce dernier baisse.\nCrocs gloutons (rouge)[Grm:nbsp ]: quand une attaque de base touche une cible, les PV du lanceur sont soignés.\nCrocs pinceurs (violet)[Grm:nbsp ]: quand une attaque de base touche un Pokémon adverse, cela applique un effet ralentissant.
+Pkm_Skill_Desc_26483_002	Le lanceur obtient un effet de bouclier, puis charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses.\nQuand cette capacité touche des Pokémon adverses, son effet diffère en fonction de la distance parcourue en chargeant. Si elle est inférieure à une certaine distance, ces Pokémon ne pourront plus agir. Si elle dépasse une certaine distance, ces Pokémon seront projetés dans les airs.
+OpsSystem_TabName_Tab_27841_001	1. Vous pouvez échanger des Gemmes Æos contre un Pass Boost du mode solo (30 jours).\n\n2. Quand vous obtenez un Pass Boost du mode solo, vous bénéficiez des bonus suivants[Grm:nbsp ]:\n• Récompenses des défis de la semaine du mode solo ×[Grm:nbsp ]2\n• Débloque des effets de boost du transmetteur Æos (disponibles dans la boutique)\n• Vous pouvez obtenir des cartes de double récompense pour les défis de la semaine\n• Nombre maximum de récompenses des défis de la semaine +[Grm:nbsp ]10\n\n3. Si les bonus du Pass Boost expirent, vous pouvez les restaurer en obtenant le Pass Boost à nouveau.
+OpsSystem_TabName_Tab_27603_001	Échanger contre un Pass Boost du mode solo (30 jours)[Grm:nbsp ]? Les bonus associés seront immédiatement appliqués et dureront 30 jours.
+OpsSystem_TabName_Tab_27596_001	Pass Boost du mode solo (30 jours)
+OpsSystem_TabName_Tab_27601_001	Vous pouvez obtenir des cartes de double récompense pour les défis de la semaine.\n(Des Gemmes Æos supplémentaires sont nécessaires pour obtenir cet article)
+OpsEvents_Banner_Title_28196_001	Bonus de Gemmes Æos de la collaboration des Électacleurs Volants
+OpsEvents_Banner_Desc_28197_001	Pendant la durée de l'évènement, vous pouvez obtenir un Holo-costume Capitaine Pikachu en achetant n'importe quelle quantité de Gemmes Æos[Grm:nbsp ]!
+OpsEvents_Banner_Title_28198_001	Collaboration des Électacleurs Volants en cours[Grm:nbsp ]!
+OpsEvents_Banner_Desc_28199_001	Vous pouvez obtenir des Holo-costumes et des articles de mode avec la collaboration des Électacleurs Volants[Grm:nbsp ]!
+Pkm_Skill_Name_27757_001	Capacité Unité[Grm:nbsp ]: Lames Multidimensionnelles
+OpsEvents_Event_Title_28231_001	Pokémon Japan Championships 2026[Grm:nbsp ]: Pokémon[Grm:nbsp ]UNITE Division
+OpsEvents_Event_Title_28232_001	Les Pokémon «[Grm:nbsp ]Japan Championships 2026[Grm:nbsp ]: Pokémon[Grm:nbsp ]UNITE Division[Grm:nbsp ]» commencent[Grm:nbsp ]!
+System_Mode_Name_27730_001	Boost taux de critiques niv. {0}
+OpsSystem_TabName_Tab_27598_001	Pass Boost exclusif du transmetteur Æos
+Pkm_Skill_Desc_27540_001	Quand le Pokémon inflige des dégâts à des Pokémon adverses grâce à une attaque renforcée, une capacité ou une capacité Unité, la charge de destruction des Pokémon touchés augmente.\nPlus les Pokémon touchés ont accumulé de charges de destruction, plus ils subissent de dégâts.\nQuand la charge de destruction des Pokémon de l'équipe adverse est au maximum et qu'ils subissent les dégâts infligés par les capacités de ce Pokémon, ils sont instantanément mis K.O. si leurs PV tombent en dessous d'un certain pourcentage.\nQuand ce Pokémon met instantanément un Pokémon de l'équipe adverse K.O., ses PV sont soignés. Si les PV du Pokémon dépassent ses PV max, un certain pourcentage est converti en un bouclier.
+Pkm_Skill_Desc_27551_001	Le lanceur émet un rayon destructeur dans la direction indiquée, ce qui soigne les PV du lanceur en fonction des dégâts infligés. Si les PV du Pokémon dépassent ses PV max, un certain pourcentage est converti en un bouclier.
+OpsEvents_Event_Title_28349_001	Notification importante à propos de l'arrêt de l'association de votre compte à Facebook
+Pkm_Skill_Desc_27549_001	Le lanceur attaque dans la direction indiquée, ce qui inflige des dégâts sur la durée aux Pokémon adverses. Le dernier coup inflige des dégâts aux Pokémon adverses touchés et les empêche d'agir.
+Pkm_Skill_Desc_27555_001	Le lanceur attaque en tirant un puissant rayon de lumière à l'endroit indiqué, ce qui inflige des dégâts continus aux Pokémon adverses dans la zone d'effet du rayon.\nPlus le rayon est tiré longtemps, plus sa zone d'effet est grande. Ensuite, il provoque une explosion, ce qui inflige plus de dégâts aux Pokémon adverses.\nPendant que le lanceur tire le rayon, il est résistant aux contrôles de foule.
+Pkm_Skill_Desc_27479_002	Aboiement[Grm:nbsp ]: réduit les dégâts infligés à Flâmigator.
+OpsEvents_Event_Title_27864_002	La série animée Pokémon est disponible en ligne[Grm:nbsp ]!
+OpsEvents_Banner_Title_28544_001	Célébration du 5e[Grm:nbsp ]anniversaire[Grm:nbsp ]!\nDes Holo-costumes avec une étiquette orange seront disponibles avec le Pass de combat[Grm:nbsp ]!
+OpsEvents_Event_Title_28572_001	Bonus de connexions cumulées du 5e anniversaire
+OpsEvents_Event_Title_28573_001	Vous pouvez obtenir divers permis Unité et Holo-costumes en vous connectant pendant 10[Grm:nbsp ]jours consécutifs[Grm:nbsp ]!
+OpsEvents_Event_Title_28574_001	Bonus de connexion de 10 jours[Grm:nbsp ]: [Name:PokemonType Idx="1" ]
+OpsEvents_Item_Name_28579_001	Boîte de permis Unité[Grm:nbsp ]: [Name:PokemonType Idx="1" ]
+OpsEvents_Item_Name_28580_001	Boîte d'Holo-costumes[Grm:nbsp ]: [Name:PokemonType Idx="1" ]

@@ -18,7 +18,7 @@ System_Mode_Content_26253_001	N° {0} attaccabrighe
 System_Achievements_Desc_26296_001	Usa una mossa Unite per rendere vulnerabile un'area goal avversaria (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
 System_Achievements_Desc_26299_001	Usa una mossa Unite per difendere un'area goal alleata (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
 System_Achievements_Desc_26305_001	Usa una mossa Unite per ridurre {0} volt[Grm:Qty S="a" P="e" ] i danni inflitti dagli avversari (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
-System_Achievements_Desc_26388_001	Attiva la rabbia {0} volt[Grm:Qty S="a" P="e" ].
+System_Achievements_Desc_26388_001	Raggiungi l'apice della rabbia (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
 System_Mode_Title_26541_001	Modalità giocatore singolo
 System_Mode_Title_26542_001	Facile
 System_Mode_Title_26543_001	Difficile
@@ -46,8 +46,8 @@ System_Mode_Tips_26631_001	TUTTI
 System_Mode_Tips_26632_001	Non puoi ricevere le ricompense per il completamento perché sono stati rilevati comportamenti inappropriati durante la lotta.\n
 System_Mode_Desc_26661_001	Aumenta l'Attacco (+{0}%).
 System_Mode_Desc_26662_001	Aumenta l'Attacco Speciale (+{0}%).
-System_Mode_Desc_26663_001	Aumenta la Difesa (+{0}%).
-System_Mode_Desc_26664_001	Aumenta la Difesa Speciale (+{0}%).
+System_Mode_Desc_26663_001	Aumenta la Difesa. (+{0})
+System_Mode_Desc_26664_001	Aumenta la Difesa Speciale. (+{0})
 System_Mode_Desc_26665_001	Aumenta i danni (+{0}%).
 System_Mode_Desc_26666_001	Aumenta i PS massimi (+{0}%).
 System_Mode_Desc_26667_001	Aumenta la velocità degli attacchi base (+{0}%).

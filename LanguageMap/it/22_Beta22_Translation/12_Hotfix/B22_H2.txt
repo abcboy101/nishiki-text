@@ -11,7 +11,7 @@ Pkm_BattlePass_Desc_26482_001	Il Pokémon cambia a rotazione l'effetto delle sue
 Pkm_Skill_Name_26537_001	Sgranocchio[Grm:nbsp ]+
 Pkm_Skill_Desc_26485_001	Potenziata: aumenta i danni inflitti dalla mossa.
 Pkm_Skill_Name_26473_001	Cascata
-Pkm_Skill_Desc_26483_001	Il Pokémon si lancia alla carica a grande velocità nella direzione indicata, infliggendo danni agli avversari e proteggendosi con uno scudo.\nQuando la mossa colpisce degli avversari, il suo effetto varia a seconda della distanza percorsa. Se la distanza è inferiore a un certo numero, rende i Pokémon avversari incapaci di agire. Se la distanza è superiore a un certo numero, i Pokémon avversari saranno lanciati in aria.
+Pkm_Skill_Desc_26483_001	Il Pokémon si lancia alla carica a grande velocità nella direzione indicata, infliggendo danni agli avversari e proteggendosi con uno scudo.\nQuando la mossa colpisce degli avversari, il suo effetto varia a seconda della distanza percorsa. Se la distanza è inferiore a una certa soglia, rende gli avversari incapaci di agire. Se la distanza è superiore a una certa soglia, gli avversari saranno lanciati in aria.
 Pkm_Skill_Name_26538_001	Cascata[Grm:nbsp ]+
 Pkm_Skill_Desc_26486_001	Potenziata: lancia in aria gli avversari indipendentemente dalla distanza percorsa.
 Pkm_Skill_Name_26474_001	Mossa Unite: Morsa Sgranocchiante
@@ -128,9 +128,9 @@ Trainer_Suit_Name_27259_001	Set steampunk ([Name:PokemonName Idx="1" ]): complet
 Trainer_Suit_Name_27260_001	Set giramondo ([Name:PokemonName Idx="1" ])
 Trainer_Suit_Name_27261_001	Set giramondo ([Name:PokemonName Idx="1" ]): lenti a contatto colorate
 Trainer_Suit_Name_27262_001	Set giramondo ([Name:PokemonName Idx="1" ]): completo
-Trainer_Suit_Name_27263_001	Set turista
-Trainer_Suit_Name_27264_001	Set turista: lenti a contatto colorate
-Trainer_Suit_Name_27265_001	Set turista: completo
+Trainer_Suit_Name_27263_001	Set vacanziere
+Trainer_Suit_Name_27264_001	Set vacanziere: lenti a contatto colorate
+Trainer_Suit_Name_27265_001	Set vacanziere: completo
 Trainer_Suit_Name_27267_001	Set Liko
 Trainer_Suit_Name_27268_001	Set Roy
 Trainer_Item_Name_27269_001	Colore capelli (turchese)
@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	Stile mistico
 Pkm_Avatar_Name_27294_001	Stile calduccio
 Pkm_Avatar_Name_27295_001	Stile danza
 Pkm_Avatar_Name_27296_001	Stile pirata
-Trainer_Item_Name_27297_001	Colore capelli (rosso cinabro)
-Trainer_Item_Name_27298_001	Lenti a contatto colorate (senape)
 Trainer_Item_Name_27299_001	Lenti a contatto colorate (blu onda)
 Trainer_Item_Name_27300_001	Lenti a contatto colorate (cuor di stella)
 Trainer_Item_Name_27301_001	Lenti a contatto colorate (blu neve)
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	Effetto speciale\nStile aggraziato ([Name:PokemonName
 Pkm_Skill_Effect_27722_001	Pacco effetti speciali\nStile aggraziato ([Name:PokemonName Idx="1" ]): mossa {0}
 OpsSystem_Notify_Desc_27728_001	Lotta con Pokémon della regione di Johto!
 OpsSystem_Notify_Desc_27729_001	I prossimi Pokémon a unirsi alla mischia!
-System_Mode_Name_27138_002	Si può utilizzare nel negozio del trasmettitore Heos per ottenere potenziamenti del trasmettitore Heos.
 Pkm_Skill_Desc_26508_002	Ogni {0} attacchi base diventa un attacco potenziato che infligge più danni.\nQuando un attacco potenziato colpisce degli avversari, il Pokémon può usare subito un'altra mossa.\nQuando il Pokémon usa subito un'altra mossa, il suo indicatore Unite si carica leggermente.
 Battle_Mode_Tips_Decs_21999_002	{0} non è più disponibile. Riavvia il gioco per vedere la mappa successiva.
 OpsEvents_Event_Title_27808_001	Festa di Johto
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	<color=#ff7c00>Gooooal</color>! Incredibile! <color=#ff7
 Tutorial_NPCDialog_10001_1_003	Allora, [Grm:Gen M="Allenatore" F="Allenatrice" ], ti allenerai con me e con [Name:PokemonName Idx="1" ] dell'Istituto di Ricerca Heos!
 Tutorial_NPCDialog_10000_6_003	Lasci fare a me, Professoressa Phos! \nPiacere di conoscerti, [Grm:Gen M="Allenatore" F="Allenatrice" ]. Ti dirò tutto ciò che c'è da sapere sulle Lotte Unite!
 Pkm_Skill_Desc_26507_002	Quando un attacco base o una mossa infligge danni agli avversari, li scotta e carica il loro contatore scottatura.\nIl contatore scottatura può accumularsi fino a {0} volt[Grm:Qty S="a" P="e" ].
+Pkm_Avatar_Name_27277_Common_001	[Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])
+Pkm_Item_Desc_27278_Common_001	Inclusa con [Name:ItemName Idx="1" ] ([Name:PokemonName Idx="2" ])

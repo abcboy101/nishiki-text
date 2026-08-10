@@ -1,0 +1,116 @@
+Pkm_Title_Desc_27436_002	You can now obtain this item with Aeos gems at a discount!
+OpsEvents_Event_Title_28277_001	You can participate in [Name:PokemonName Idx="1" ]’s Sun‐Devouring Challenge to obtain [Name:PokemonName Idx="2" ]’s Unite license and other rewards!
+OpsEvents_Event_Title_28278_001	During the event, progress through the maps and collect [Name:PokemonName Idx="1" ]’s sun coins!\n\n1. When you log in during the event, you can obtain up to {0} [Grm:Qty S="die" P="dice" ] per day. You can roll a die to advance the number of squares rolled.\nYou can only own one die obtained by logging in at a time.\n\n2. If you are not happy with the number you rolled, you can reroll the die by using Aeos tickets. If you roll again, you will get a number higher than the previous one.\nYou can reroll each die a maximum of {1} [Grm:Qty S="time" P="times" Idx="1" ].\n\n3. When you land on a square, you will unlock tile missions. You cannot roll the die again until you have completed one of the tile missions of the square you are currently on. You can also complete tile missions by using {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ].\n\n4. The number of [Name:PokemonName Idx="2" ]’s sun coins you can obtain from reaching the end of each map is random:\n{3} [Name:PokemonName Idx="3" ]’s sun [Grm:Qty S="coin" P="coins" Idx="3" ]: {4}%\n{5} [Name:PokemonName Idx="4" ]’s sun [Grm:Qty S="coin" P="coins" Idx="5" ]: {6}%\n\n5. Landing on a lucky square will allow you to advance {7}–{8} squares randomly.\n\n6. If you have more than one die, you will roll the die obtained by logging in first.\n\n7. Besides obtaining dice by logging in every day, you can also obtain up to {9} additional [Grm:Qty S="die" P="dice" Idx="9" ] from the Support Log-In Bonus and Coin Collection Challenge!
+OpsEvents_Event_Title_28279_001	Obtain {0} [Name:PokemonName Idx="1" ]’s sun [Grm:Qty S="coin" P="coins" ]
+OpsEvents_Event_Title_28280_001	Try to collect [Name:PokemonName Idx="1" ]’s sun coins!
+OpsEvents_Event_Title_28281_001	[Name:PokemonName Idx="1" ]’s Sun Coin Collection Challenge
+OpsEvents_Event_Title_28282_001	[Name:PokemonName Idx="1" ]’s Sun‐Devouring Challenge — Support Log-In Bonus\n
+OpsEvents_Event_Name_28283_001	[Name:PokemonName Idx="1" ]’s Sun Coin
+OpsEvents_Event_Title_28284_001	Can be obtained by progressing through [Name:PokemonName Idx="1" ]’s Sun‐Devouring Challenge, and can be exchanged for rewards at the [Name:PokemonName Idx="2" ]’s Sun Exchange.
+OpsEvents_Event_Title_28285_001	Exchange {0} [Name:PokemonName Idx="1" ]’s sun [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Tips_28286_001	Insufficient number of [Name:PokemonName Idx="1" ]’s sun coins. Cannot exchange.
+OpsEvents_Event_Desc_28287_001	1. By participating in [Name:PokemonName Idx="1" ]’s Sun‐Devouring Challenge, you can obtain [Name:PokemonName Idx="2" ]’s sun coins, which can be exchanged for rewards at the [Name:PokemonName Idx="3" ]’s Sun Exchange.\n\n2. [Name:PokemonName Idx="4" ]’s sun coins are only valid for a certain time. Once they have expired, they automatically disappear.
+OpsEvents_Event_Title_28288_001	[Name:PokemonName Idx="1" ]’s Sun Exchange
+OpsEvents_Event_Title_28289_001	[Name:PokemonName Idx="1" ]’s Sun Exchange
+OpsEvents_Event_Title_28292_001	[Name:PokemonName Idx="1" ] Now Available!
+OpsEvents_Event_Tab_28306_001	[Name:PokemonName Idx="1" ] Research
+OpsEvents_Event_Tab_28307_001	[Name:PokemonName Idx="1" ]’s Head
+OpsEvents_Event_Tab_28308_001	[Name:PokemonName Idx="1" ]’s Left Arm
+OpsEvents_Event_Tab_28309_001	[Name:PokemonName Idx="1" ]’s Right Arm
+OpsEvents_Event_Tab_28310_001	[Name:PokemonName Idx="1" ]’s Left Leg
+OpsEvents_Event_Tab_28311_001	[Name:PokemonName Idx="1" ]’s Right Leg
+OpsEvents_Event_Tab_28312_001	[Name:PokemonName Idx="1" ]’s Neck
+OpsEvents_Event_Tab_28313_001	[Name:PokemonName Idx="1" ]’s Tail
+OpsEvents_Event_Desc_28314_001	You can conduct research on [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get theses. Use theses to increase the Research Gauge by 5%, 10%, 15%, or 20%. All values have an equal chance of 25%.\n\n2. The next research will be unlocked once the Research Gauge reaches 100%.\n\n3. There are three types of mission: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {0} Aeos [Grm:Qty S="gem" P="gems" ] to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use {1} Aeos [Grm:Qty S="gem" P="gems" Idx="1" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ] to clear them instantly.\n\n4. You can obtain research coins as the Research Gauge fills, which can be exchanged for [Name:PokemonName Idx="2" ]’s Unite license.
+OpsEvents_Event_Desc_28315_001	You can conduct research on [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get theses. Use theses to increase the Research Gauge by {0}%, {1}%, {2}%, or {3}%. All values have an equal chance of {4}%.\n\n2. The next research will be unlocked once the Research Gauge reaches 100%.\n\n3. There are three types of mission: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {5} Aeos [Grm:Qty S="gem" P="gems" Idx="5" ] to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use {6} Aeos [Grm:Qty S="gem" P="gems" Idx="6" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {7} Aeos [Grm:Qty S="gem" P="gems" Idx="7" ] to clear them instantly.\n\n4. You can obtain research coins as the Research Gauge fills, which can be exchanged for [Name:PokemonName Idx="2" ]’s Unite license.
+OpsEvents_Event_Tab_28316_001	Continuing research on [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Pkm_28377_001	You can undergo special training with [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get special training chances. Undergo special training to increase the Special Training Gauge by {0}–{1}. All values have an equal chance.\n2. There are multiple mission types: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ] to clear them instantly.\nWeekly missions are reset every {3} at {4} UTC. You can use {5} Aeos [Grm:Qty S="gem" P="gems" Idx="5" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {6} Aeos [Grm:Qty S="gem" P="gems" Idx="6" ] to clear them instantly.\n3. You can obtain rewards by increasing the Special Training Gauge! Increase the Special Training Gauge to 100% to obtain the Unite license for [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Pkm_28378_001	Special Training
+OpsEvents_Event_Pkm_28388_001	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to undergo special training? Special training instantly fills the gauge.
+OpsEvents_Event_Tab_28392_001	You can complete missions to get special training chances!
+OpsEvents_Event_Tab_28393_001	Special Training Chances
+OpsEvents_Event_Tab_28394_001	Special Training
+OpsEvents_Event_Tab_28395_001	You can increase the gauge by undergoing special training!
+OpsEvents_Event_Tips_28467_001	Unite License Selection Box
+OpsEvents_Event_Tips_28396_001	Allows you to obtain a currently available Unite license that costs 575 Aeos gems or more.
+System_Item_Name_28415_001	Pre-Battle Background (Gorgeous)
+Trainer_Photo_Name_28417_001	Background (Gorgeous)
+Trainer_Photo_Name_28418_001	Frame (Gorgeous)
+Trainer_Photo_Name_28419_001	Sticker (Gorgeous) 2
+Trainer_Photo_Name_28421_001	Sticker (Gorgeous) 1
+Trainer_AvatarFrame_Name_28422_001	Portrait Frame (Gorgeous) 3
+Trainer_AvatarFrame_Name_28423_001	Portrait Frame (Gorgeous) 2
+Trainer_AvatarFrame_Name_28424_001	Portrait Frame (Gorgeous) 1
+Trainer_Item_Name_28425_001	Icon (Gorgeous)
+Trainer_Item_Name_28083_001	Colored Contact Lenses (Dark Ruby)
+Banner_Title_Name_28065_001	Magician Style (Crimson Red)
+Pkm_Item_Desc_28073_001	Included with Magician Style (Crimson Red): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28429_001	Magician Style (Crimson Red): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28431_001	Dark Lord Style (Indigo): [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28433_001	Included with Dark Lord Style (Indigo): [Name:PokemonName Idx="1" ]
+Banner_Title_Name_28434_001	Dark Lord Style (Indigo)
+Trainer_Item_Name_28435_001	Colored Contact Lenses (Floral Pink)
+Trainer_Item_Name_28436_001	Colored Contact Lenses (Star Olive)
+Trainer_Item_Name_28437_001	Colored Contact Lenses (Heart Brown)
+Trainer_Item_Name_28438_001	Colored Contact Lenses (Fantasy Blue)
+Trainer_Item_Name_28439_001	Colored Contact Lenses (Golden Amber)
+Trainer_Item_Name_28440_001	Colored Contact Lenses (Jade Green)
+OpsEvents_Event_Tips_28444_001	Unite License Selection Box
+System_Banner_Title_28445_001	Anniversary Celebration underway!
+OpsEvents_Button_Name_28446_001	Festival Button Customization Pack (Mobile Version Exclusive)
+OpsEvents_Item_Name_28447_001	Battle Notification (Festival)
+OpsEvents_Event_Title_28448_001	Dark Lord Style (Y, Velvet Rose): [Name:PokemonName Idx="1" ] Event
+OpsEvents_Event_Title_28449_001	If you own Dark Lord Style (X, Velvet Rose): [Name:PokemonName Idx="1" ], you can obtain Dark Lord Style (Y, Velvet Rose): [Name:PokemonName Idx="2" ] at no cost.
+OpsEvents_Event_Title_28450_001	You can obtain Dark Lord Style (Y, Velvet Rose): [Name:PokemonName Idx="1" ] at no cost!
+OpsEvents_Event_Title_28451_001	You can earn a fabulous reward if you own Dark Lord Style (X, Velvet Rose): [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Title_28452_001	Gorgeous Collection
+OpsEvents_Event_Title_28453_001	Gorgeous collection available now! You can earn fabulous prizes!
+OpsEvents_Event_Title_28454_001	You can obtain the Gorgeous collection!
+OpsEvents_Banner_Desc_28455_001	You can get fabulous rewards!
+OpsEvents_Event_Tips_28456_001	Held Item Selection Box
+OpsEvents_Event_Tips_28457_001	Gold Emblem Selection Box
+OpsEvents_Event_Tips_28458_001	Upon opening the box, you can choose and obtain one set of 10 gold boost emblems out of {0} possible sets.
+OpsEvents_Event_Tips_28459_001	Allows you to obtain a currently available Unite license that costs {0} Aeos gems or more.
+OpsEvents_Event_Tips_28460_001	Allows you to obtain a currently available Unite license that costs 575 Aeos gems or more.
+OpsEvents_Event_Tips_28461_001	Allows you to obtain 3 currently available held items that cost 375 Aeos gems or less.
+OpsEvents_Event_Tips_28462_001	You can choose one Gold Emblem Box, containing 10 gold boost emblems!
+Trainer_Suit_Name_28463_001	Uniform (Worlds 2026)
+Trainer_Suit_Name_28464_001	Uniform (Worlds 2026) SP
+OpsEvents_Event_Tips_28526_001	Allows you to choose and obtain {0} gold boost [Grm:Qty S="emblem" P="emblems" ] from the box.
+OpsEvents_Event_Tips_28527_001	Allows you to obtain {0} held [Grm:Qty S="item" P="items" ] of your choosing from the box.
+OpsEvents_Event_Tips_28528_001	When used, allows you to obtain {0} Unite [Grm:Qty S="license" P="licenses" ] of your choosing from the box.\nYou can only select Unite licenses for Pokémon that were available on or before 2026-04-24.
+OpsEvents_Event_Tips_28529_001	Gold Emblem Box
+OpsEvents_Event_Tips_28530_001	Gold Emblem Box (Attack)
+OpsEvents_Event_Tips_28531_001	Gold Emblem Box (Sp. Atk)
+OpsEvents_Event_Tips_28532_001	Gold Emblem Box (Defense)
+OpsEvents_Event_Tips_28533_001	Gold Emblem Box (Basic Attack Speed)
+OpsEvents_Event_Tips_28534_001	Bulk Pack
+OpsEvents_Event_Tips_28535_001	The bulk pack will include a Unite License Selection Box, a Gold Emblem Box, three Held Item Selection Boxes, and 10,000 item enhancers!\nYou can only select Unite licenses and boost emblems that were available on or before 2026-04-24.
+OpsEvents_Event_Title_28540_001	You can get fabulous rewards at no cost!
+OpsEvents_Event_Title_28541_001	You can earn a fabulous reward if you own Pre-Battle Background (Gorgeous).
+OpsEvents_Event_Title_28542_001	If you own Pre-Battle Background (Gorgeous), you can obtain Portrait Frame (Gorgeous) 3.
+OpsEvents_Event_Title_28543_001	If you own Pre-Battle Background (Gorgeous), you can obtain Portrait Frame (Gorgeous) 2.
+OpsEvents_Banner_Title_28546_001	Anniversary Celebration
+OpsEvents_Banner_Title_28547_001	More than one of the same Pokémon on a team?!\nAnniversary Celebration underway!
+Map_Title_Title_28548_001	Anniversary Celebration
+OpsEvents_Button_Desc_28549_001	This item can only be obtained and used on the mobile version. You must have Holowear equipped to use it.
+OpsEvents_Button_Desc_28550_001	You cannot obtain this item because you do not own any Holowear.
+Pkm_Skill_Desc_27540_002	When the Pokémon deals damage to opposing Pokémon with a boosted attack, a move, or its Unite Move, the hit Pokémon’s destruction counter increases.\nThe higher the hit Pokémon’s destruction counter, the more damage it receives.\nWhen Pokémon from the opposing team have a maxed-out destruction counter and take damage from this Pokémon’s boosted attacks, moves, or Unite Move, they are immediately knocked out if their HP drops below a certain percentage.\nWhen this Pokémon immediately knocks out a Pokémon from the opposing team, its own HP is restored. If the Pokémon exceeds its max HP, a set percentage is converted into a shield effect.
+Pkm_Skill_Desc_27640_001	Upgrade: This move further increases Sp. Atk.
+Pkm_Skill_Desc_27632_001	After every move, Unite Move, or {0} basic [Grm:Qty S="attack" P="attacks" ], the next basic attack becomes a boosted attack, breathing flames and dealing damage to opposing Pokémon.\nWhen the flames hit an opposing Pokémon, they explode, dealing damage to nearby opposing Pokémon.\nWhen a boosted attack hits, the Unite Move gauge charges slightly.
+Pkm_Skill_Desc_27647_001	Sp. Atk increased.
+Pkm_Skill_Desc_27527_001	Has the user let loose a pulse of aura power in the designated direction, dealing damage and marking opposing Pokémon it hits.\nWhen the user attacks marked opposing Pokémon, the mark is consumed, dealing additional damage.\nConsuming a mark restores the user’s HP once.
+Pkm_Skill_Desc_27464_002	Has the user let out a charming cry in the designated direction, dealing damage to opposing Pokémon it hits. When this move hits, the user sends an additional sound wave toward opposing Pokémon behind the Pokémon hit, dealing increased damage.
+Pkm_Skill_Desc_27638_001	Has the user move in the designated direction and gain a shield effect.\nSp. Atk increases for a short time.
+Trainer_Item_Name_27297_001	Hair Color (Mustard)
+Trainer_Item_Name_27298_001	Colored Contact Lenses (Cinnabar)
+System_Skill_Tips_28606_001	Using a Unite Move in battle will have the user switch between punch style and kick style.
+System_Skill_Tips_28608_001	Using a Unite Move in battle will have the user’s moves change to Hyperspace Fury and Psybeam.
+Pkm_Skill_Desc_27499_002	Has the user dance in place, pulling in Pokémon from the opposing team, dealing damage, and leaving them unable to act.\nThis move grants the user a shield effect. With each Pokémon from the opposing team this move hits, vibes and this shield effect will increase.\nWhen this move causes vibes to reach max, Spinning Edge deals increased damage and grants the user a shield effect.
+System_Mode_Name_27138_002	Can be used at the Aeos Shooter Shop to obtain boost effects.
+SkillBranch_002	<color=#fff259>You must first obtain the Pokémon’s Unite license.</color>
+OpsEvents_Banner_Title_28544_002	5th Anniversary commemoration!\nYou can obtain fabulous Holowear via the battle pass!
+OpsEvents_Banner_Title_28616_001	Legendary Pokémon — Onslaught
+OpsEvents_Event_Desc_28619_001	Includes a curated Unite License Selection Box, an Emblem Box, three Held Item Selection Boxes, and 10,000 item enhancers!
+OpsEvents_Event_Desc_24386_002	Use {0} Aeos [Grm:Qty S="gem" P="gems" ] to undergo super special training? Super special training instantly fills the gauge.
+OpsEvents_Event_Pkm_28377_002	You can undergo special training with [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get special training chances. Undergo special training to increase the Special Training Gauge by {0}–{1}. All values have an equal chance.\n2. There are multiple mission types: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {2} Aeos [Grm:Qty S="gem" P="gems" Idx="2" ] to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use {3} Aeos [Grm:Qty S="gem" P="gems" Idx="3" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {4} Aeos [Grm:Qty S="gem" P="gems" Idx="4" ] to clear them instantly.\n3. You can obtain rewards by increasing the Special Training Gauge! Increase the Special Training Gauge to 100% to obtain the Unite license for [Name:PokemonName Idx="2" ]!

@@ -11,11 +11,11 @@ System_Achievement_Task_Desc_10333_001	Buat serangan kedua dari jurus Wood Hamme
 System_Achievement_Name_10334_001	Wood Hammer - Pemula
 System_Achievement_Name_10335_001	Wood Hammer - Eksper
 System_Achievement_Name_10336_001	Wood Hammer - Master
-System_Achievement_Task_Desc_10337_001	Dalam pertarungan tunggal, kenakan jurus Aqua Tail, Aqua Tail+, atau Peningkatan Serangan ke Pokémon lawan dari jarak jauh {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_10337_001	Dalam 1 pertarungan, kenakan jurus Aqua Tail, Aqua Tail+, atau Peningkatan Serangan ke Pokémon lawan dari jarak jauh {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Name_10338_001	Aqua Tail - Pemula
 System_Achievement_Name_10339_001	Aqua Tail - Eksper
 System_Achievement_Name_10340_001	Aqua Tail - Master
-System_Achievement_Task_Desc_10341_001	Dalam pertarungan tunggal, buat Pokémon lawan KO dengan jurus Aura Naga atau Aura Naga+ {0} kali atau lebih (Total {1} pertarungan)
+System_Achievement_Task_Desc_10341_001	Dalam 1 pertarungan, buat Pokémon lawan KO dengan jurus Aura Naga atau Aura Naga+ {0} kali atau lebih (Total {1} pertarungan)
 System_Achievement_Name_10342_001	Aura Naga - Pemula
 System_Achievement_Name_10343_001	Aura Naga - Eksper
 System_Achievement_Name_10344_001	Aura Naga - Master
@@ -113,7 +113,7 @@ Pkm_SkillDes_12_Squirtle_003	Menyebabkan kerusakan secara berkelanjutkan kepada 
 Pkm_SkillDes_3_Dwebble_002	Membelah tanah ke area yang ditunjuk, menyebabkan kerusakan kepada Pokémon lawan di area terdampak sambil menciptakan penghalang dari batu besar. Jurus akan mengurangi Kecepatan Gerakan Pokémon lawan yang terkena untuk sesaat. Penghalang akan menghilang jika jurus ini digunakan sekali lagi.
 Pkm_Skill_Desc_11760_001	Peningkatan: Efek Penurunan Kecepatan Gerakan Pokémon lawan akan menguat ketika lawan terkena jurus ini.
 Battle_Map_Help_Main_SubDesc4_6_002	Dapat mencegah kondisi sebagai berikut:\nPenurunan Kecepatan Gerakan, lumpuh, tidak dapat bergerak, tidak berkutik, tertidur, membeku, terdorong, terhempas, dan gelap.
-Pkm_Skill_Ninetales_Skill1_002	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan.\nPada badai salju pertama, menyebabkan kerusakan dan menurunkan Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat.\nPada badai salju kedua, selain menyebabkan kerusakan, juga mendorong Pokémon lawan pada area terdampak.\nJika badai salju kedua mengenai penghalang, dapat terus-menerus menyebabkan kerusakan dan menurunkan Kecepatan Gerakan untuk sesaat ke Pokémon lawan yang berada di sekitar titik tersebut.
+Pkm_Skill_Ninetales_Skill1_002	Menyerang dengan mengembuskan dua badai salju kencang ke arah depan.\nPada badai salju pertama, menyebabkan kerusakan dan menurunkan Kecepatan Gerakan Pokémon lawan di area terdampak untuk sesaat.\nPada badai salju ke-2, selain menyebabkan kerusakan, juga mendorong Pokémon lawan pada area terdampak.\nJika badai salju ke-2 mengenai penghalang, dapat terus-menerus menyebabkan kerusakan dan menurunkan Kecepatan Gerakan untuk sesaat ke Pokémon lawan yang berada di sekitar titik tersebut.
 System_Share_SuitOwned_8973_003	Item Busana ke-<color=#ff00ba><size=60>{0}</size></color>
 System_Subscription_Btn_9342_002	Detail
 System_Subscription_Outlook_Desc_9346_002	Merupakan keuntungan Keanggotaan UNITE

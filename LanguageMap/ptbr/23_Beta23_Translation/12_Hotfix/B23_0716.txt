@@ -1,0 +1,116 @@
+Pkm_Title_Desc_27436_002	Agora você pode obter este item usando Gemas Aeos com desconto!
+OpsEvents_Event_Title_28277_001	Você pode participar do Desafio Devorador Solar de [Name:PokemonName Idx="1" ] para obter a Licença Unite de [Name:PokemonName Idx="2" ] e outras recompensas!
+OpsEvents_Event_Title_28278_001	Avance pelos mapas durante o evento e colete Moedas Solares de [Name:PokemonName Idx="1" ]!\n\n1. Quando você iniciar uma sessão durante o evento, poderá obter até {0} [Grm:Qty S="dado" P="dados" ] por dia. Você pode rolar um dado para avançar o número de quadrados que tirar. Você só pode ter um dado obtido por início de sessão por vez.\n\n2. Se não estiver contente com o número que tirou, você poderá usar Cupons Aeos para rolar o dado de novo, com a garantia de tirar um número maior. Você poderá rolar cada dado até {1} [Grm:Qty S="vez" P="vezes" Idx="1" ].\n\n3. Quando você para em um quadrado, desbloqueia as missões contidas nele. Você não pode rolar o dado de novo até ter concluído uma das missões do quadrado onde está. Também é possível usar {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos para concluir as missões.\n\n4. O número de Moedas Solares de [Name:PokemonName Idx="2" ] que você pode obter chegando ao fim de cada mapa é aleatório:\n{3} [Grm:Qty S="Moeda Solar" P="Moedas Solares" Idx="3" ] de [Name:PokemonName Idx="3" ]: {4}%\n{5} [Grm:Qty S="Moeda Solar" P="Moedas Solares" Idx="5" ] de [Name:PokemonName Idx="4" ]: {6}%\n\n5. Parar em um quadrado da sorte vai permitir que você avance {7}–{8} quadrados aleatoriamente.\n\n6. Se você tiver mais de um dado, irá rolar primeiro o que tiver recebido ao iniciar uma sessão.\n\n7. Além de obter dados ao iniciar uma sessão todos os dias, você pode conseguir até {9} [Grm:Qty S="dado" P="dados" Idx="9" ] adicionais no Bônus de Início de Sessão e do Desafio Coleta de Moedas!
+OpsEvents_Event_Title_28279_001	Obtenha {0} [Grm:Qty S="Moeda Solar" P="Moedas Solares" ] de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28280_001	Tente coletar Moedas Solares de [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_28281_001	Desafio Coleta de Moedas Solares de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28282_001	Desafio Devorador Solar de [Name:PokemonName Idx="1" ] — Bônus de Início de Sessão
+OpsEvents_Event_Name_28283_001	Moeda Solar de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28284_001	Pode ser obtida progredindo pelo Desafio Devorador Solar de [Name:PokemonName Idx="1" ] e trocada por recompensas na Troca Solar de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Title_28285_001	Trocar {0} [Grm:Qty S="Moeda Solar" P="Moedas Solares" ] de [Name:PokemonName Idx="1" ] por {1}?
+OpsEvents_Event_Tips_28286_001	Número insuficiente de Moedas Solares de [Name:PokemonName Idx="1" ]. Não é possível trocar.
+OpsEvents_Event_Desc_28287_001	1. Ao participar do Desafio Devorador Solar de [Name:PokemonName Idx="1" ], você poderá obter Moedas Solares de [Name:PokemonName Idx="2" ] e trocá-las por recompensas na Troca Solar de [Name:PokemonName Idx="3" ].\n\n2. As moedas solares de [Name:PokemonName Idx="4" ] são válidas apenas por um determinado período. Assim que expirarem, elas desaparecerão automaticamente.
+OpsEvents_Event_Title_28288_001	Troca Solar de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28289_001	Troca Solar de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28292_001	[Name:PokemonName Idx="1" ] já disponível!
+OpsEvents_Event_Tab_28306_001	Pesquisa de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Tab_28307_001	Cabeça de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Tab_28308_001	Braço esquerdo de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Tab_28309_001	Braço direito de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Tab_28310_001	Perna esquerda de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Tab_28311_001	Perna direita de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28312_001	Pescoço de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Tab_28313_001	Cauda de [Name:PokemonName Idx="1" ] 
+OpsEvents_Event_Desc_28314_001	Você pode fazer pesquisas sobre o Pokémon [Name:PokemonName Idx="1" ]!\n\n1. Durante o evento, você pode iniciar uma sessão todos os dias e concluir missões para receber teses. Use-as para aumentar o Medidor de Pesquisa em 5%, 10%, 15% ou 20%. Todos os valores têm a mesma chance de 25% de acontecer.\n\n2. A pesquisa seguinte será desbloqueada assim que o Medidor de Pesquisa chegar a 100%.\n\n3. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são redefinidas todos os dias à 0h UTC. Você pode usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para concluí-las instantaneamente.\nAs missões semanais são redefinidas toda segunda-feira à 0h UTC. Você pode usar {1} [Grm:Qty S="Gema" P="Gemas" Idx="1" ]  Aeos para concluí-las instantaneamente.\nVocê pode aceitar as missões especiais a qualquer momento durante o evento e usar {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos para concluí-las instantaneamente.\n\n4. Você poderá obter Moedas de Pesquisa conforme o Medidor de Pesquisa for preenchido e trocá-las pela Licença Unite de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Desc_28315_001	Você pode fazer pesquisas sobre o Pokémon [Name:PokemonName Idx="1" ]!\n\n1. Durante o evento, você pode iniciar uma sessão todos os dias e concluir missões para receber teses. Use-as para aumentar o Medidor de Pesquisa em {0}%, {1}%, {2}% ou {3}%. Todos os valores têm a mesma chance de {4}% de acontecer.\n\n2. A pesquisa seguinte será desbloqueada assim que o Medidor de Pesquisa chegar a 100%.\n\n3. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são redefinidas todos os dias à 0h UTC. Você pode usar {5} [Grm:Qty S="Gema" P="Gemas" Idx="5" ] Aeos para concluí-las instantaneamente.\nAs missões semanais são redefinidas toda segunda-feira à 0h UTC. Você pode usar {6} [Grm:Qty S="Gema" P="Gemas" Idx="6" ]  Aeos para concluí-las instantaneamente.\nVocê pode aceitar as missões especiais a qualquer momento durante o evento e usar {7} [Grm:Qty S="Gema" P="Gemas" Idx="7" ] Aeos para concluí-las instantaneamente.\n\n4. Você poderá obter Moedas de Pesquisa conforme o Medidor de Pesquisa for preenchido e trocá-las pela Licença Unite de [Name:PokemonName Idx="2" ].\n
+OpsEvents_Event_Tab_28316_001	Continuar a pesquisa sobre o Pokémon [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Pkm_28377_001	Você pode fazer um treinamento especial com [Name:PokemonName Idx="1" ]!\n1. Durante o evento, você pode iniciar uma sessão todos os dias e cumprir missões para obter chances de treinamento especial. Faça treinamentos especiais para aumentar o Medidor de Treinamento Especial em {0}–{1}. Todos os valores têm chances iguais de acontecerem.\n2. Há três tipos de missão: diária, semanal e especial.\nAs missões diárias são redefinidas todos os dias à 0h UTC. Você pode usar {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos para cumpri-las instantaneamente.\nAs missões semanais são renovadas toda {3} às {4} UTC. Você pode usar {5} [Grm:Qty S="Gema" P="Gemas" Idx="5" ] Aeos para cumpri-las instantaneamente.\nAs missões especiais podem ser aceitas a qualquer momento durante o evento. Você pode usar {6} [Grm:Qty S="Gema" P="Gemas" Idx="6" ] Aeos para cumpri-las instantaneamente.\n3. Você pode obter recompensas ao aumentar o Medidor de Treinamento Especial! Aumente o Medidor de Treinamento Especial até 100% para obter a Licença Unite para [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Pkm_28378_001	Treinamento especial
+OpsEvents_Event_Pkm_28388_001	Usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para fazer o treinamento especial? O treinamento especial preenche o medidor instantaneamente.
+OpsEvents_Event_Tab_28392_001	Você pode concluir missões para ter chance de fazer um treinamento especial!
+OpsEvents_Event_Tab_28393_001	Chances de treinamento especial
+OpsEvents_Event_Tab_28394_001	Treinamento especial
+OpsEvents_Event_Tab_28395_001	Você pode aumentar o medidor ao fazer um treinamento especial!
+OpsEvents_Event_Tips_28467_001	Caixa de Seleção de Licença Unite
+OpsEvents_Event_Tips_28396_001	Permite a você obter uma Licença Unite disponível que custe 575 Gemas Aeos ou mais.
+System_Item_Name_28415_001	Plano de Fundo Pré-batalha (Magnífico)
+Trainer_Photo_Name_28417_001	Plano de Fundo (Magnífico)
+Trainer_Photo_Name_28418_001	Moldura (Magnífico)
+Trainer_Photo_Name_28419_001	Adesivo 2 (Magnífico)
+Trainer_Photo_Name_28421_001	Adesivo 1 (Magnífico)
+Trainer_AvatarFrame_Name_28422_001	Moldura 3 (Magnífico)
+Trainer_AvatarFrame_Name_28423_001	Moldura 2 (Magnífico)
+Trainer_AvatarFrame_Name_28424_001	Moldura 1 (Magnífico)
+Trainer_Item_Name_28425_001	Ícone (Magnífico)
+Trainer_Item_Name_28083_001	Lentes de contato coloridas (rubi-escuro)
+Banner_Title_Name_28065_001	Estilo Mágico (carmesim)
+Pkm_Item_Desc_28073_001	Incluído em [Name:PokemonName Idx="1" ]: Estilo Mágico (carmesim)
+Pkm_Avatar_Name_28429_001	[Name:PokemonName Idx="1" ]: Estilo Mágico (carmesim)
+Pkm_Avatar_Name_28431_001	[Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (anil)
+Pkm_Item_Desc_28433_001	Incluído em [Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (anil)
+Banner_Title_Name_28434_001	Estilo Senhor das Sombras (anil)
+Trainer_Item_Name_28435_001	Lentes de contato coloridas (rosa-floral)
+Trainer_Item_Name_28436_001	Lentes de contato coloridas (oliva-estelar)
+Trainer_Item_Name_28437_001	Lentes de contato coloridas (marrom-coração)
+Trainer_Item_Name_28438_001	Lentes de contato coloridas (azul-fantasia)
+Trainer_Item_Name_28439_001	Lentes de contato coloridas (âmbar)
+Trainer_Item_Name_28440_001	Lentes de contato coloridas (verde-jade)
+OpsEvents_Event_Tips_28444_001	Caixa de Seleção de Licença Unite
+System_Banner_Title_28445_001	Comemoração de Aniversário em andamento!
+OpsEvents_Button_Name_28446_001	Pacote de Personalização de Botões do Festival (exclusivo da versão para dispositivos móveis)
+OpsEvents_Item_Name_28447_001	Notificação de Batalha (Festival)
+OpsEvents_Event_Title_28448_001	Evento [Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (Y, rosa-veludo)
+OpsEvents_Event_Title_28449_001	Se você possui [Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (X, rosa-veludo), pode obter [Name:PokemonName Idx="2" ]: Estilo Senhor das Sombras (Y, rosa-veludo) sem custo algum.
+OpsEvents_Event_Title_28450_001	Ganhe [Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (Y, rosa-veludo)!
+OpsEvents_Event_Title_28451_001	Você poderá ganhar uma recompensa fabulosa se possuir [Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (X, rosa-veludo).
+OpsEvents_Event_Title_28452_001	Coleção Magnífico
+OpsEvents_Event_Title_28453_001	Já está disponível a Coleção Magnífico! Você pode ganhar prêmios fabulosos!
+OpsEvents_Event_Title_28454_001	Você pode obter a Coleção Magnífico!
+OpsEvents_Banner_Desc_28455_001	Você pode ganhar recompensas fabulosas!
+OpsEvents_Event_Tips_28456_001	Caixa de Seleção de item de segurar
+OpsEvents_Event_Tips_28457_001	Caixa de Seleção de Emblema Ouro
+OpsEvents_Event_Tips_28458_001	Ao abrir a caixa, você pode escolher e obter um conjunto de 10 emblemas + de ouro dentre {0} conjuntos possíveis.
+OpsEvents_Event_Tips_28459_001	Permite a você obter uma Licença Unite disponível que custe {0} Gemas Aeos ou mais.
+OpsEvents_Event_Tips_28460_001	Permite a você obter uma Licença Unite disponível que custe 575 Gemas Aeos ou mais.
+OpsEvents_Event_Tips_28461_001	Permite a você obter 3 itens de segurar disponíveis que custem 375 Gemas Aeos ou menos.
+OpsEvents_Event_Tips_28462_001	Você pode escolher uma Caixa de Emblema Ouro, que contém 10 emblemas + de ouro!
+Trainer_Suit_Name_28463_001	Uniforme (Campeonato Mundial 2026)
+Trainer_Suit_Name_28464_001	Uniforme (Campeonato Mundial 2026) SP
+OpsEvents_Event_Tips_28526_001	Permite escolher e obter {0} [Grm:Qty S="emblema" P="emblemas" ] + de ouro da caixa.
+OpsEvents_Event_Tips_28527_001	Permite a você obter por meio da caixa {0} [Grm:Qty S="item" P="itens" ] de segurar de sua escolha.
+OpsEvents_Event_Tips_28528_001	Use para escolher e obter {0} [Grm:Qty S="Licença" P="Licenças" ] Unite da caixa.\nVocê só pode selecionar Licenças Unite para Pokémon já disponibilizados na loja antes de 24/04/2026.
+OpsEvents_Event_Tips_28529_001	Caixa de Emblema Ouro
+OpsEvents_Event_Tips_28530_001	Caixa de Emblema Ouro (Ataque)
+OpsEvents_Event_Tips_28531_001	Caixa de Emblema Ouro (Atq. Esp.)
+OpsEvents_Event_Tips_28532_001	Caixa de Emblema Ouro (Defesa)
+OpsEvents_Event_Tips_28533_001	Caixa de Emblema Ouro (Velocidade do Ataque Básico)
+OpsEvents_Event_Tips_28534_001	Pacote de Compra por Atacado
+OpsEvents_Event_Tips_28535_001	O pacote de ofertas incluirá uma Caixa de Seleção de Licença Unite, uma Caixa de Emblema Ouro, três Caixas de Seleção de Item de Segurar e 10.000 melhoradores de itens!\nVocê só pode selecionar Licenças Unite e emblemas + já disponibilizados antes de 24/04/2026.
+OpsEvents_Event_Title_28540_001	Você pode ganhar recompensas fabulosas sem custo algum!
+OpsEvents_Event_Title_28541_001	Você poderá ganhar uma recompensa fabulosa se possuir o Plano de Fundo Pré-batalha (Magnífico).
+OpsEvents_Event_Title_28542_001	Se você possui o Plano de Fundo Pré-batalha (Magnífico), pode obter a Moldura 3 (Magnífico).
+OpsEvents_Event_Title_28543_001	Se você possui o Plano de Fundo Pré-batalha (Magnífico), pode obter a Moldura 2 (Magnífico).
+OpsEvents_Banner_Title_28546_001	Comemoração de Aniversário
+OpsEvents_Banner_Title_28547_001	Mais de um do mesmo Pokémon na equipe?!\nComemoração de Aniversário em andamento!
+Map_Title_Title_28548_001	Comemoração de Aniversário
+OpsEvents_Button_Desc_28549_001	Este item pode ser obtido e usado somente na versão para dispositivos móveis. Você precisa ter Holowear equipado para usá-lo.
+OpsEvents_Button_Desc_28550_001	Você não pode obter este item porque não possui nenhum Holowear.
+Pkm_Skill_Desc_27540_002	Quando o Pokémon causa dano a Pokémon oponentes com um ataque potenciado, um movimento ou o Movimento Unite dele, o contador de destruição desses Pokémon aumenta.\nQuanto mais alto estiver o contador de destruição dos Pokémon atingidos, mais dano eles sofrerão.\nQuando os Pokémon da equipe oponente tiverem um contador de destruição maximizado e sofrerem dano por ataques potenciados, movimentos ou Movimentos Unite deste Pokémon, eles serão nocauteados instantaneamente se os PS deles ficarem abaixo de determinada porcentagem.\nQuando este Pokémon nocautear instantaneamente um Pokémon da equipe oponente, os PS dele serão recuperados. Se o Pokémon exceder os PS máximos dele, determinada porcentagem será convertida em um efeito de escudo.
+Pkm_Skill_Desc_27640_001	Melhoria: este movimento aumenta ainda mais o Ataque Especial.
+Pkm_Skill_Desc_27632_001	Após qualquer movimento, Movimento Unite ou {0} [Grm:Qty S="ataque básico" P="ataques básicos" ], o ataque básico seguinte torna-se um ataque potenciado, soprando chamas e causando dano a Pokémon oponentes.\nQuando as chamas acertam um Pokémon oponente, elas explodem e causam dano a Pokémon oponentes próximos.\nQuando um ataque potenciado acerta o alvo, o medidor do Movimento Unite carrega ligeiramente.
+Pkm_Skill_Desc_27647_001	Aumenta o Ataque Especial.
+Pkm_Skill_Desc_27527_001	Solta um pulso de aura na direção designada, causando dano e marcando os Pokémon oponentes que acertar.\nQuando o usuário ataca os Pokémon oponentes marcados, a marca é consumida e o alvo sofre dano adicional.\nConsumir uma marca também recupera os PS do usuário uma vez.
+Pkm_Skill_Desc_27464_002	Um grito fascinante é lançado na direção designada, causando dano aos Pokémon oponentes atingidos. Ao acertar um alvo, o movimento envia uma onda sonora adicional na direção de um Pokémon oponente atrás do alvo, causando dano aumentado.
+Pkm_Skill_Desc_27638_001	Move-se na direção designada e obtém um efeito de escudo. \nO Ataque Especial aumenta por um curto período.
+Trainer_Item_Name_27297_001	Cor de cabelo (mostarda)
+Trainer_Item_Name_27298_001	Lentes de contato coloridas (cinabre)
+System_Skill_Tips_28606_001	Use um Movimento Unite em batalha para alternar entre os estilos punho e chute.
+System_Skill_Tips_28608_001	Use um Movimento Unite em batalha para mudar os movimentos para Fúria de Hiperespaço e Feixe Psíquico.
+Pkm_Skill_Desc_27499_002	Dança e puxa Pokémon da equipe oponente, causando dano e os deixando incapazes de agir.\nEste movimento concede um efeito de escudo, que aumenta a cada Pokémon oponente que o movimento acerta.\nQuando as vibrações causadas pelo movimento chegam ao máximo, Lâmina Giratória causa ainda mais dano e concede um efeito de escudo. 
+System_Mode_Name_27138_002	Pode ser usado para obter efeitos de Disparadores Aeos + na Loja de Disparadores Aeos.
+SkillBranch_002	<color=#fff259>Primeiro você precisa obter a Licença Unite do Pokémon.</color>
+OpsEvents_Banner_Title_28544_002	Comemoração do 5º Aniversário!\nVocê pode obter Holowear fabulosos no Passe de Batalha!
+OpsEvents_Banner_Title_28616_001	Pokémon Lendário — Ofensiva
+OpsEvents_Event_Desc_28619_001	Inclui uma Caixa de Seleção de Licença Unite cuidadosamente selecionada, uma Caixa de Emblemas, três Caixas de Seleção de Item de Segurar e 10.000 melhoradores de itens!
+OpsEvents_Event_Desc_24386_002	Usar {0} [Grm:Qty S="Gema" P="Gemas" ] Aeos para fazer um treinamento superespecial? O treinamento superespecial preenche o medidor instantaneamente.
+OpsEvents_Event_Pkm_28377_002	Você pode fazer um treinamento especial com [Name:PokemonName Idx="1" ]!\n1. Durante o evento, você pode iniciar uma sessão todos os dias e cumprir missões para obter chances de treinamento especial. Faça treinamentos especiais para aumentar o Medidor de Treinamento Especial em {0}–{1}. Todos os valores têm chances iguais.\n2. Há três tipos de missão: diária, semanal e especial.\nAs missões diárias são redefinidas todos os dias à 0h UTC. Você pode usar {2} [Grm:Qty S="Gema" P="Gemas" Idx="2" ] Aeos para cumpri-las instantaneamente.\nAs missões semanais são renovadas toda segunda-feira à 0h UTC. Você pode usar {3} [Grm:Qty S="Gema" P="Gemas" Idx="3" ] Aeos para cumpri-las instantaneamente.\nAs missões especiais podem ser aceitas a qualquer momento durante o evento. Você pode usar {4} [Grm:Qty S="Gema" P="Gemas" Idx="4" ] Aeos para cumpri-las instantaneamente.\n3. Você pode obter recompensas ao aumentar o Medidor de Treinamento Especial! Aumente o Medidor de Treinamento Especial até 100% para obter a Licença Unite para [Name:PokemonName Idx="2" ]!

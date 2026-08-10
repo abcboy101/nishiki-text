@@ -1,0 +1,176 @@
+OpsSystem_TabName_Tab_27019_001	특정 홀로웨어에 적용
+OpsSystem_TabName_Tab_27020_001	모든 홀로웨어에 적용
+OpsSystem_TabName_Tab_27026_001	버튼
+Trainer_AvatarFrame_Name_27069_001	레전드컵 랭크 아이콘 프레임(시리즈38)
+Trainer_Photo_Name_27119_001	프레임(다크매지션세트: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27120_001	배경(다크매지션세트: [Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27124_001	렌탈 패션: 다크매지션세트([Name:PokemonName Idx="1" ])({0}일간)
+OpsEvents_Item_Desc_27128_001	다크매지션세트([Name:PokemonName Idx="1" ])를 {0}일간 렌탈할 수 있다.
+OpsEvents_Button_Desc_27139_001	이 상품은 스마트폰 버전에서만 판매하고 있으며 스마트폰 버전에서만 적용할 수 있습니다.
+Trainer_Item_Name_27152_001	홈 배경(5th 애니버서리 페스티벌)
+OpsSystem_TabName_Tab_27375_001	유나이트 프리미엄 프로그램
+OpsSystem_TabName_Tab_27376_001	유나이트 프리미엄 프로그램 특전
+OpsSystem_TabName_Tab_27377_001	이전 스테이지
+OpsSystem_TabName_Tab_27378_001	다음 스테이지
+OpsSystem_TabName_Tab_27379_001	유나이트 프리미엄 프로그램 특전 설명
+OpsSystem_TabName_Tab_27380_001	1. 기간 중에 소모한 에오스 젬 1개당 유나이트 프리미엄 포인트가 1포인트 부여됩니다. 포인트의 획득은 유나이트 프리미엄 프로그램 개시 후에 자동으로 진행됩니다.\n\n2. 지정된 스테이지에 도달하면 대응하는 스테이지 보상과 특전을 받을 수 있습니다.\n\n3. 에오스 젬을 새로 소비하지 않고 있을 경우에는 30일마다 스테이지가 0까지 1단계씩 내려갑니다.\n\n4. 스테이지가 내려간 후에 다시 에오스 젬을 소모하면 그때까지 도달한 적 있는 가장 높은 스테이지까지 바로 돌아갑니다.\n\n5. 스테이지 설명\n스테이지1: 합계 획득 유나이트 프리미엄 포인트*60\n스테이지2: 합계 획득 유나이트 프리미엄 포인트*480\n스테이지3: 합계 획득 유나이트 프리미엄 포인트*2000\n스테이지4: 합계 획득 유나이트 프리미엄 포인트*5000\n스테이지5: 합계 획득 유나이트 프리미엄 포인트*10000\n스테이지6: 합계 획득 유나이트 프리미엄 포인트*25000\n스테이지7: 합계 획득 유나이트 프리미엄 포인트*50000
+OpsSystem_TabName_Tab_27381_001	스테이지 {0} 주요 보상
+OpsSystem_TabName_Tab_27382_001	특전 설정
+OpsSystem_TabName_Tab_27383_001	자신의 스테이지
+OpsSystem_TabName_Tab_27384_001	스테이지 {0}
+OpsSystem_TabName_Tab_27385_001	금액과 관계없이 에오스 젬을 소모하면 그때까지 도달한 적 있는 가장 높은 스테이지까지 돌아갑니다.
+OpsSystem_TabName_Tab_27386_001	현재 스테이지
+OpsSystem_TabName_Tab_27387_001	앞으로 <color=#fff259>{0}유나이트 프리미엄 포인트</color>면 <color=#fff259>스테이지 {1}</color>[Kor:Particle char="eu_" ]로 진행할 수 있습니다.
+OpsSystem_TabName_Tab_27388_001	스테이지 업
+OpsSystem_TabName_Tab_27389_001	유나이트 프리미엄 프로그램 특전 설정
+OpsSystem_TabName_Tab_27390_001	채팅 문자 색
+OpsSystem_TabName_Tab_27391_001	ON
+OpsSystem_TabName_Tab_27392_001	OFF
+OpsSystem_TabName_Tab_27393_001	입실 이펙트
+OpsSystem_TabName_Tab_27394_001	유나이트 프리미엄 프로그램 마크
+OpsSystem_TabName_Tab_27395_001	최고 스테이지에 도달했습니다
+OpsSystem_TabName_Tab_27396_001	유나이트 프리미엄 프로그램 특전에서 획득할 수 있습니다
+OpsEvents_Event_Title_27404_001	애니버서리 기념 최대 100번 무료! 프라이즈머신 찬스!
+OpsSystem_TabName_Tab_27440_001	일괄 구입 세일
+OpsSystem_TabName_Tab_27441_001	구입 성공
+OpsSystem_TabName_Tab_27442_001	아이템을 선택하지 않았습니다
+OpsSystem_TabName_Tab_27443_001	선택 중인 상품이 3개 미만입니다. 상품을 추가하면 할인율이 더욱 커집니다
+OpsSystem_TabName_Tab_27444_001	현재의 할인율
+OpsSystem_TabName_Tab_27445_001	{0} 할인 상품
+OpsSystem_TabName_Tab_27446_001	세일 상품
+OpsSystem_TabName_Tab_27447_001	선택 대기
+OpsSystem_TabName_Tab_27448_001	총 할인 금액
+OpsSystem_TabName_Tab_27449_001	상품을 선택해 주십시오
+OpsSystem_TabName_Tab_27451_001	이미 {0}[Kor:Particle char="eul_reul" ] 보유 중입니다\n중복 구입하면 {1}[Kor:Particle char="eu_" ]로 교환됩니다\n이 아이템을 선택하겠습니까?
+OpsSystem_TabName_Tab_27452_001	선택 상한에 도달했습니다
+OpsSystem_TabName_Tab_27453_001	일괄 구입 세일 설명
+OpsSystem_TabName_Tab_27454_001	보유 중
+OpsSystem_TabName_Tab_27455_001	구입 완료
+OpsSystem_TabName_Tab_27456_001	1. 이벤트 화면에는 3개의 다른 할인 에리어가 있어 대응하는 에리어 안의 상품을 구입할 때 그 에리어의 할인 가격으로 구입할 수 있습니다.\n\n2. 1번의 구입당 최대 3개의 상품을 선택할 수 있습니다. 1번의 구입으로 최대 60％까지 할인됩니다.\n\n3. 이벤트 기간 중 각 상품은 1번만 구입할 수 있습니다. 구입 시에는 상세히 확인한 뒤 선택해 주십시오.
+OpsSystem_TabName_Tab_27503_001	1번의 구입으로 최대 {0}% 할인
+OpsSystem_TabName_Tab_27450_001	선택한 상품이 많을수록 할인율이 업!
+OpsEvents_Event_Title_27511_001	시청하기
+OpsSystem_TabName_Tab_27518_001	최대 할인
+OpsSystem_TabName_Tab_27519_001	{0}%
+OpsSystem_TabName_Tab_27520_001	확인
+OpsSystem_TabName_Tab_27521_001	결정
+OpsSystem_TabName_Tab_27522_001	취소
+OpsEvents_Event_Title_27579_001	리코와 로드의 패션 아이템\n획득 찬스!
+OpsEvents_Event_Title_27580_001	리코와 로드의 패션 아이템을 획득하자!
+OpsEvents_Event_Title_27581_001	스페셜 컬렉션
+OpsSystem_TabName_Tab_27592_001	유나이트 프리미엄 프로그램 특전 채팅 문자 색
+OpsSystem_TabName_Tab_27593_001	유나이트 프리미엄 프로그램 특전 채팅 문자 색
+OpsSystem_TabName_Tab_27594_001	유나이트 프리미엄 프로그램 특전 입실 이펙트
+OpsSystem_TabName_Tab_27595_001	유나이트 프리미엄 프로그램 특전 입실 이펙트
+OpsSystem_TabName_Tab_27597_001	부스트 패스 특전
+OpsSystem_TabName_Tab_27599_001	솔로 모드의 주간 챌린지 보상이 2배\n※첫 클리어 보상은 포함되지 않습니다
+OpsSystem_TabName_Tab_27600_001	에오스 슈터에서 특별한 파워업 효과 개방
+OpsSystem_TabName_Tab_27602_001	주간 챌린지 보상 획득 상한 추가
+OpsSystem_TabName_Tab_27604_001	부스트 패스 특전
+OpsSystem_TabName_Tab_27605_001	남은 시간: 
+OpsSystem_TabName_Tab_27606_001	부스트 패스 특전({0}/{1})
+OpsSystem_TabName_Tab_27607_001	추가 보상
+OpsSystem_TabName_Tab_27608_001	"{0}"[Kor:Particle char="eul_reul" ] 사용해서 아래 보상을 획득하겠습니까?
+OpsEvents_Event_Title_27609_001	5th 애니버서리
+Pkm_Avatar_Name_27628_001	모험스타일
+Trainer_AvatarFrame_Name_27629_001	레전드컵 랭크 아이콘 프레임(시리즈39)
+OpsEvents_Event_Desc_27653_001	1. 상품을 노린다:\n사용 가능한 볼이 있을 때 상품을 노리고 볼을 던집니다.\n볼은 반드시 상품에 명중하며 게이지가 일정량 증가합니다.\n또한 이미 보유 중인 일부 아이템(홀로웨어 등)은\n상품에 있어도 노릴 수 없습니다.\n\n2. 볼 획득 방법:\n볼을 던지면 그 볼은 {0}시간의 대기 시간에 들어가며\n대기 시간이 끝날 때까지는 사용할 수 없게 됩니다.\n사용 가능한 볼이 없는 경우, 볼 대기 시간 단축 카드를 소비해서\n남은 대기 시간을 단축할 수 있습니다.\n대기 시간을 단축하기 위해서는\n{1}시간마다 카드 {2}장이 필요합니다.\n{3}시간 미만인 경우에는 {4}시간으로 계산합니다.\n카드를 사용해서 대기 시간을 단축할 수 있는\n횟수는 하루에 {5}번까지입니다.\n\n3. 상품 획득 방법:\n상품마다 게이지가 존재하며 볼을 던져 상품을 맞추면\n게이지가 최소 {6} 증가합니다.\n게이지가 MAX에 도달하면 상품을 획득할 수 있습니다.\n같은 상품은 하루에 {7}번까지 획득할 수 있습니다.\n\n4. 상품 갱신:\n상품은 매일 자동으로 갱신되며 게이지는 상품이 갱신될 때 초기화됩니다.
+OpsEvents_Event_Title_27659_001	볼 대기 시간 단축 카드
+OpsEvents_Event_Desc_27660_001	1. 상품을 노린다:\n사용 가능한 볼이 있을 때 상품을 노리고 볼을 던집니다.\n볼은 반드시 상품에 명중하며 게이지가 일정량 증가합니다.\n또한 이미 보유 중인 일부 아이템(홀로웨어 등)은\n상품에 있어도 노릴 수 없습니다.\n\n2. 볼 획득 방법:\n볼을 던지면 그 볼은 {0}시간의 대기 시간에 들어가며\n대기 시간이 끝날 때까지는 사용할 수 없게 됩니다.\n사용 가능한 볼이 없는 경우, 볼 대기 시간 단축 카드를 소비해서\n남은 대기 시간을 단축할 수 있습니다.\n대기 시간을 단축하기 위해서는\n{1}시간마다 카드 {2}장이 필요합니다.\n{3}시간 미만인 경우에는 {4}시간으로 계산합니다.\n카드를 사용해서 대기 시간을 단축할 수 있는\n횟수는 하루에 {5}번까지입니다.\n\n3. 상품 획득 방법:\n상품마다 게이지가 존재하며 볼을 던져 상품을 맞추면\n게이지가 최소 {6} 증가합니다.\n게이지가 MAX에 도달하면 상품을 획득할 수 있습니다.\n같은 상품은 하루에 {7}번까지 획득할 수 있습니다.\n\n4. 상품 갱신:\n상품은 매일 자동으로 갱신되며 게이지는 상품이 갱신될 때 초기화됩니다.
+OpsEvents_Event_Title_27661_001	볼 대기 시간 단축 카드(유효 기한 있음)
+OpsEvents_Event_Title_27662_001	볼 대기 시간 단축 카드
+OpsEvents_Event_Title_27663_001	{0}[Kor:Particle char="i_ga" ] 부족합니다\n{1}×{2}[Kor:Particle char="eul_reul" ] 사용해서 부족한 만큼을 추가하겠습니까?
+OpsEvents_Event_Title_27664_001	{0}[Kor:Particle char="i_ga" ] 부족합니다\n{1}×{2}[Kor:Particle char="gwa_wa" ] {3}×{4}[Kor:Particle char="eul_reul" ] 사용해서 부족한 만큼을 추가하겠습니까?
+OpsEvents_Event_Desc_27669_001	업그레이드 카드(유효 기한 있음)
+Trainer_Photo_Name_27671_001	실(크로노기어스타일: [Name:PokemonName Idx="1" ])2
+Trainer_Photo_Name_27672_001	실(크로노기어스타일: [Name:PokemonName Idx="1" ])3
+OpsEvents_Event_Title_27677_001	배틀 패스 제33시즌 스페셜 보상!
+OpsEvents_Button_Name_27686_001	버튼 바꾸기 팩(스마트폰 버전 전용)\n크로노기어스타일: [Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_27687_001	버튼 바꾸기 팩(스마트폰 버전 전용)\n네오스트리트스타일
+OpsEvents_Item_Name_27688_001	배틀 내레이션(네오스트리트스타일)
+OpsEvents_Item_Name_27689_001	배틀 내레이션(크로노기어스타일: [Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_27710_001	마린스타일(골드): [Name:PokemonName Idx="1" ]에\n포함됩니다
+Pkm_Item_Desc_27711_001	에오스극장스타일(골드): [Name:PokemonName Idx="1" ]에\n포함됩니다
+Pkm_Avatar_Name_27712_001	마린스타일(골드):\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_27713_001	에오스극장스타일(골드):\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_27714_001	마린스타일(골드)
+Pkm_Avatar_Name_27715_001	에오스극장스타일(골드)
+OpsSystem_TabName_Tab_27772_001	보상 2배 카드
+OpsSystem_TabName_Tab_27773_001	솔로 모드에서 승리한 뒤에 챌린지 보상을 2배 획득할 수 있습니다.
+OpsEvents_Event_Title_27780_001	특별한 이벤트 개최 중!
+OpsEvents_Event_Title_27781_001	라이징 볼트태클즈\n스페셜 이벤트
+OpsEvents_Event_Title_27782_001	스페셜 미션
+OpsEvents_Event_Title_27783_001	라이징 볼트태클즈\n스페셜 미션
+OpsEvents_Event_Title_27785_001	스페셜 컬래버레이션
+OpsSystem_TabName_Tab_27806_001	구입
+OpsSystem_TabName_Tab_27834_001	에오스 젬을 소모하면 포인트를 획득할 수 있습니다
+Pkm_Avatar_Name_27835_001	쿡스타일(레드):\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_27836_001	쿡스타일(레드)
+OpsSystem_TabName_Tab_27840_001	패스 특전
+OpsEvents_Event_Title_27860_001	전설의 포켓몬 이벨타르 습격
+OpsEvents_Event_Title_27862_001	라이징 볼트태클즈 스페셜 이벤트에서 특별한 보상을 획득하자!
+OpsEvents_Event_Title_27863_001	「TV 애니메이션 포켓몬스터」 방영 중!
+OpsEvents_Event_Title_27864_001	「TV 애니메이션 포켓몬스터」 방영 중!
+OpsEvents_Event_Title_27868_001	5th 애니버서리
+OpsEvents_Event_Title_27869_001	5th 애니버서리
+OpsEvents_Event_Title_27870_001	5th Year 레코드를 작성한다
+OpsEvents_Event_Title_27871_001	5th Year 레코드를 작성, 공유하고 보상을 획득한다
+OpsEvents_Event_Title_27872_001	5th Year 레코드를 저장하고 보상을 획득한다.
+OpsEvents_Event_Title_27873_001	5th Year 레코드를 작성, 저장하고 보상을 획득한다.
+OpsEvents_Event_Title_27874_001	Pokémon UNITE 5th Year 레코드
+OpsEvents_Event_Title_27875_001	마음에 드는 선물을 고르자!
+OpsEvents_Event_Title_27876_001	5주년 기념 스페셜 선물
+OpsEvents_Event_Title_27877_001	5주년 기념 로그인 보너스
+OpsEvents_Event_Title_27879_001	[Name:PokemonName Idx="1" ]의 모험 챌린지에 참가하고\n[Name:PokemonName Idx="2" ] 유나이트 라이선스나 다른 보상을 획득하자!
+OpsEvents_Event_Title_27880_001	이벤트 기간 중에 맵을 나아가\n[Name:PokemonName Idx="1" ]의 모험 코인을 모으자!\n\n1. 이벤트 기간 중에 로그인하면 주사위를\n매일 {0}개씩 획득할 수 있습니다.\n주사위를 사용하면 나온 눈과 같은 수만큼 칸을 진행할 수 있습니다.\n로그인으로 획득한 주사위는 1개까지 보유할 수 있습니다.\n\n2. 주사위에서 나온 눈이 나쁜 경우 에오스 티켓을 사용하여 주사위를 다시 굴릴 수 있습니다.\n다시 굴린 경우, 나오는 눈은 반드시 이전보다 큰 숫자가 나옵니다.\n주사위마다 {1}번까지 다시 굴릴 수 있습니다.\n\n3. 멈춘 칸에서 주사위 미션이 발생합니다.\n다음 주사위를 던지기 위해서는 멈춘 칸의\n주사위 미션 중 1개를 클리어해야 합니다.\n또한 에오스 젬 {2}개를 사용하면\n주사위 미션을 클리어할 수 있습니다.\n\n4. 각 맵의 골에서 획득할 수 있는 [Name:PokemonName Idx="2" ]의 모험 코인\n[Name:PokemonName Idx="3" ]의 모험 코인 {3}개: {4}%\n[Name:PokemonName Idx="4" ]의 모험 코인 {5}개: {6}%\n\n5. 럭키 칸에 멈추면 랜덤으로 나오는 {7}~{8}만큼 앞으로 진행할 수 있습니다.\n\n6. 주사위를 여러 개 가지고 있는 경우에는\n로그인으로 획득한 주사위부터 우선적으로 소모됩니다.\n\n7. 매일 로그인 이외에 응원 로그인 보너스와 코인 수집 챌린지에 참가하면 주사위를 최대 {9}개 획득할 수 있습니다.
+OpsEvents_Event_Title_27881_001	[Name:PokemonName Idx="1" ]의 모험 코인을 {0}개 획득한다
+OpsEvents_Event_Title_27882_001	힘내서 [Name:PokemonName Idx="1" ]의 모험 코인을 모으자!
+OpsEvents_Event_Title_27883_001	[Name:PokemonName Idx="1" ]의 모험 코인 수집 챌린지
+OpsEvents_Event_Title_27884_001	[Name:PokemonName Idx="1" ]의 모험\n응원 로그인 보너스
+OpsEvents_Event_Name_27885_001	[Name:PokemonName Idx="1" ]의 모험 코인
+OpsEvents_Event_Title_27886_001	[Name:PokemonName Idx="1" ]의 모험 챌린지를 진행하면 얻을 수 있으며 [Name:PokemonName Idx="2" ]의 모험 교환소에서 보상과 교환할 수 있습니다.
+OpsEvents_Event_Title_27887_001	[Name:PokemonName Idx="1" ]의 모험 코인을 {0}개 사용해서 {1}[Kor:Particle char="gwa_wa" ] 교환하겠습니까?
+OpsEvents_Event_Tips_27888_001	[Name:PokemonName Idx="1" ]의 모험 코인이 부족하여\n교환할 수 없습니다.
+OpsEvents_Event_Desc_27889_001	1. [Name:PokemonName Idx="1" ]의 모험 챌린지에 참가하고 [Name:PokemonName Idx="2" ]의 모험 코인을 획득하면 [Name:PokemonName Idx="3" ]의 모험 교환소에서 보상으로 교환할 수 있습니다.\n\n2. [Name:PokemonName Idx="4" ]의 모험 코인에는 유효 기한이 있으며 기한이 지나면 자동으로 사라집니다.
+OpsEvents_Event_Title_27890_001	[Name:PokemonName Idx="1" ]의 모험 교환소
+OpsEvents_Event_Title_27891_001	[Name:PokemonName Idx="1" ]의 모험 교환소
+OpsEvents_Event_Title_27892_001	[Name:PokemonName Idx="1" ]의 모험 챌린지
+OpsEvents_Event_Title_27893_001	[Name:PokemonName Idx="1" ]의 모험 챌린지
+OpsEvents_Event_Title_27895_001	[Name:PokemonName Idx="1" ]의 모험 챌린지에 참가하고\n[Name:PokemonName Idx="2" ] 유나이트 라이선스나 다른 보상을 획득하자!
+OpsEvents_Event_Title_27896_001	이벤트 기간 중에 맵을 나아가\n[Name:PokemonName Idx="1" ]의 모험 코인을 모으자!\n\n1. 이벤트 기간 중에 로그인하면 주사위를\n매일 {0}개씩 획득할 수 있습니다.\n주사위를 사용하면 나온 눈과 같은 수만큼 칸을 진행할 수 있습니다.\n로그인으로 획득한 주사위는 1개까지 보유할 수 있습니다.\n\n2. 주사위에서 나온 눈이 나쁜 경우 에오스 티켓을 사용하여 주사위를 다시 굴릴 수 있습니다.\n다시 굴린 경우, 나오는 눈은 반드시 이전보다 큰 숫자가 나옵니다.\n주사위마다 {1}번까지 다시 굴릴 수 있습니다.\n\n3. 멈춘 칸에서 주사위 미션이 발생합니다.\n다음 주사위를 던지기 위해서는 멈춘 칸의\n주사위 미션 중 1개를 클리어해야 합니다.\n또한 에오스 젬 {2}개를 사용하면\n주사위 미션을 클리어할 수 있습니다.\n\n4. 각 맵의 골에서 획득할 수 있는 [Name:PokemonName Idx="2" ]의 모험 코인\n[Name:PokemonName Idx="3" ]의 모험 코인 {3}개: {4}%\n[Name:PokemonName Idx="4" ]의 모험 코인 {5}개: {6}%\n\n5. 럭키 칸에 멈추면 랜덤으로 나오는 {7}~{8}만큼 앞으로 진행할 수 있습니다.\n\n6. 주사위를 여러 개 가지고 있는 경우에는\n로그인으로 획득한 주사위부터 우선적으로 소모됩니다.\n\n7. 매일 로그인 이외에 응원 로그인 보너스와 코인 수집 챌린지에 참가하면 주사위를 최대 {9}개 획득할 수 있습니다.
+OpsEvents_Event_Title_27897_001	[Name:PokemonName Idx="1" ]의 모험 코인을 {0}개 획득한다
+OpsEvents_Event_Title_27898_001	힘내서 [Name:PokemonName Idx="1" ]의 모험 코인을 모으자!
+OpsEvents_Event_Title_27899_001	[Name:PokemonName Idx="1" ]의 모험 코인 수집 챌린지
+OpsEvents_Event_Title_27900_001	[Name:PokemonName Idx="1" ]의 모험\n응원 로그인 보너스
+OpsEvents_Event_Name_27901_001	[Name:PokemonName Idx="1" ]의 모험 코인
+OpsEvents_Event_Title_27902_001	[Name:PokemonName Idx="1" ]의 모험 챌린지를 진행하면 얻을 수 있으며 [Name:PokemonName Idx="2" ]의 모험 교환소에서 보상과 교환할 수 있습니다.
+OpsEvents_Event_Title_27903_001	[Name:PokemonName Idx="1" ]의 모험 코인을 {0}개 사용해서 {1}[Kor:Particle char="gwa_wa" ] 교환하겠습니까?
+OpsEvents_Event_Tips_27904_001	[Name:PokemonName Idx="1" ]의 모험 코인이 부족하여\n교환할 수 없습니다.
+OpsEvents_Event_Desc_27905_001	1. [Name:PokemonName Idx="1" ]의 모험 챌린지에 참가하고 [Name:PokemonName Idx="2" ]의 모험 코인을 획득하면 [Name:PokemonName Idx="3" ]의 모험 교환소에서 보상으로 교환할 수 있습니다.\n\n2. [Name:PokemonName Idx="4" ]의 모험 코인에는 유효 기한이 있으며 기한이 지나면 자동으로 사라집니다.
+OpsEvents_Event_Title_27906_001	[Name:PokemonName Idx="1" ]의 모험 교환소
+OpsEvents_Event_Title_27907_001	[Name:PokemonName Idx="1" ]의 모험 교환소
+OpsEvents_Event_Title_27908_001	[Name:PokemonName Idx="1" ]의 모험 챌린지
+OpsEvents_Event_Title_27909_001	[Name:PokemonName Idx="1" ]의 모험 챌린지
+OpsSystem_TabName_Tab_27920_001	먼저 부스트 패스를 구입해 주십시오
+OpsSystem_TabName_Tab_27921_001	특전의 유효 기간이 남아 있습니다. 기한이 종료된 후에 다시 구입할 수 있습니다.
+OpsSystem_TabName_Tab_27922_001	필요한 에오스 젬이 부족합니다.
+OpsSystem_TabName_Tab_27923_001	구입 실패
+OpsSystem_TabName_Tab_27924_001	이번 플레이에서는\n보상 2배 카드를 사용할 수 없습니다.
+Trainer_Item_Name_27928_001	아이콘(유나이트 프리미엄 프로그램)
+Trainer_AvatarFrame_Name_27929_001	아이콘 프레임(유나이트 프리미엄 프로그램 스테이지1)
+Trainer_AvatarFrame_Name_27930_001	아이콘 프레임(유나이트 프리미엄 프로그램 스테이지2)
+Trainer_AvatarFrame_Name_27931_001	아이콘 프레임(유나이트 프리미엄 프로그램 스테이지3)
+Trainer_Photo_Name_27933_001	실(유나이트 프리미엄 프로그램 스테이지1)
+Trainer_Photo_Name_27934_001	실(유나이트 프리미엄 프로그램 스테이지2)
+Trainer_Photo_Name_27935_001	프레임(유나이트 프리미엄 프로그램)
+Trainer_Photo_Name_27936_001	배경(유나이트 프리미엄 프로그램)
+System_Item_Name_27937_001	팀 어필(유나이트 프리미엄 프로그램)
+OpsEvents_Event_Tips_27927_001	아이템이 부족합니다.
+OpsSystem_TabName_Tab_27964_001	선택 취소
+OpsEvents_Title_Title_27971_001	전설의 포켓몬 이벨타르 리포트
+OpsEvents_Title_Title_27970_001	5주년 기념 이벤트\n전설의 포켓몬 습격 페스티벌
+OpsEvents_Title_Desc_27973_001	리포트1
+OpsEvents_Title_Desc_27974_001	리포트2
+OpsEvents_Title_Desc_27975_001	리포트3
+OpsEvents_Title_Desc_27976_001	리포트4
+OpsEvents_Title_Desc_27977_001	리포트5

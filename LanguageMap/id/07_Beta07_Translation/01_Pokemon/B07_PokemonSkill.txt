@@ -6,7 +6,7 @@ Pkm_Skill_Name_11788_001	Gerakan Cepat+
 Pkm_Skill_Name_11789_001	Tendangan Meloncat
 Pkm_Skill_Name_11790_001	Tendangan Meloncat+
 Pkm_Skill_Desc_11791_001	Kecepatan Gerakan naik saat Pokémon lawan berada di sekitar.\nBarometer Berpacu akan terus bertambah saat bergerak, dan Kecepatan Gerakan akan naik lalu mulai berlari jika Barometer Berpacu terisi penuh.\nJika Kecepatan Gerakan menurun di tingkat kecepatan tertentu, Barometer Berpacu akan berkurang secara drastis.\nSaat menjadi Doduo, membagi Energi Aeos yang dimiliki menjadi 1/2 dan dimasukkan satu persatu ketika mencetak gol.\nSaat berevolusi menjadi Dodrio, membagi Energi Aeos yang dimiliki menjadi 1/3 dan dimasukkan satu persatu ketika mencetak gol.
-Pkm_Skill_Desc_11792_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga, dan melakukan serangan beruntun dengan tiga kepala.\nSaat Barometer Berpacu terisi penuh, Serangan Dasar akan mengonsumsi semua isi barometer dan menyerang dengan menyerbu ke arah yang dituju.\nJika berhasil mengenai lawan, masa tunggu semua jurus akan dipersingkat.
+Pkm_Skill_Desc_11792_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3, dan melakukan serangan beruntun dengan tiga kepala.\nSaat Barometer Berpacu terisi penuh, Serangan Dasar akan mengonsumsi semua isi barometer dan menyerang dengan menyerbu ke arah yang dituju.\nJika berhasil mengenai lawan, masa tunggu semua jurus akan dipersingkat.
 Pkm_Skill_Desc_11792_002	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-{0}, jumlah kerusakan yang disebabkan saat terkena serangan naik.\nJika menggunakan Serangan Dasar dalam kondisi terpacu, menyerang dengan menyerbu ke arah yang dituju dan menyebabkan kerusakan ke Pokémon lawan di depan dengan paruhnya.\nAkan tetapi, serangan ini tidak akan mengenai titik kritis.\nJika serangan ini mengenai lawan, masa tunggu semua jurus dipersingkat.\nSemua Barometer Berpacu akan dikonsumsi jika menggunakan jurus ini.
 Pkm_Skill_Desc_11793_001	Menyerang dengan paruh ke arah yang dituju.\nSaat Barometer Berpacu terisi penuh, menyerang dengan paruh sambil menyerbu ke arah yang dituju.\nSetelah menggunakan jurus ini, Barometer Berpacu langsung direset.
 Pkm_Skill_Desc_11794_001	Menyerang dengan paruh dan menyebabkan kerusakan ke area berbentuk kipas di depan.\nMemberikan salah satu efek dari “Efek penurunan Serangan dan efek menerima kerusakan dalam jangka waktu tertentu”, “Efek penurunan Kecepatan Serangan”, atau “Efek penurunan Kecepatan Gerakan” secara acak ke Pokémon lawan.\nSaat Barometer Berpacu terisi penuh, menyebabkan kerusakan dengan menembakkan peluru merah, biru, dan kuning ke arah yang ditunjuk. Memberikan efek sesuai dengan warna peluru yang mengenai Pokémon lawan.\nMeskipun dua peluru atau lebih mengenai lawan yang sama, efek yang diberikan tidak akan tergantikan atau berangkap.\nSetelah menggunakan jurus ini, dapat menyebabkan kerusakan tambahan dengan Serangan Dasar berikutnya, dan HP diri sendiri akan pulih.\nPenggunaan jurus dapat disimpan maks 2 kali.
@@ -48,7 +48,7 @@ Pkm_Skill_Name_12369_001	Gravitasi+
 Pkm_Skill_Name_12370_001	Ikuti Aku
 Pkm_Skill_Name_12371_001	Ikuti Aku+
 Pkm_Skill_Desc_12372_001	Saat memulihkan HP Pokémon teman, mendapatkan efek perisai untuk diri sendiri sesuai dengan jumlah HP yang dipulihkan.
-Pkm_Skill_Desc_12373_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Jumlah kerusakan yang disebabkan naik.
+Pkm_Skill_Desc_12373_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3. Jumlah kerusakan yang disebabkan naik.
 Pkm_Skill_Desc_12374_001	Segera memulihkan HP diri sendiri dan Pokémon teman terdekat.
 Pkm_Skill_Desc_12375_001	Memulihkan HP diri sendiri dan Pokémon teman terdekat secara berkelanjutan untuk sesaat.\nKecepatan Gerakan Clefable naik saat jurus ini sedang aktif.
 Pkm_Skill_Desc_12376_001	Peningkatan: Memperluas area terdampak dan durasi efek jurus diperpanjang.
@@ -69,11 +69,11 @@ Pkm_Skill_Name_12433_001	Pukulan Peluru
 Pkm_Skill_Name_12434_001	Pukulan Peluru+
 Pkm_Skill_Name_12435_001	Tarian Pedang
 Pkm_Skill_Name_12436_001	Tarian Pedang+
-Pkm_Skill_Desc_12437_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Peningkatan Serangan menyebabkan kerusakan tambahan dan Kecepatan Gerakan akan meningkat untuk sesaat.
-Pkm_Skill_Desc_12438_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ketiga. Peningkatan Serangan memberikan efek penurunan Kecepatan ke Pokémon lawan dan kekuatan Pertahanan sendiri akan naik untuk sesaat.\nEfek kenaikan kekuatan Pertahanan dapat ditumpuk.
-Pkm_Skill_Desc_12439_001	Melepaskan Serangan Dasar dua kali berturut-turut setelah menggunakan jurus ini.\nKerusakan Serangan Dasar kedua akan menurun.
+Pkm_Skill_Desc_12437_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3. Peningkatan Serangan menyebabkan kerusakan tambahan dan Kecepatan Gerakan akan meningkat untuk sesaat.
+Pkm_Skill_Desc_12438_001	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3. Peningkatan Serangan memberikan efek penurunan Kecepatan ke Pokémon lawan dan kekuatan Pertahanan sendiri akan naik untuk sesaat.\nEfek kenaikan kekuatan Pertahanan dapat ditumpuk.
+Pkm_Skill_Desc_12439_001	Melepaskan Serangan Dasar dua kali berturut-turut setelah menggunakan jurus ini.\nKerusakan Serangan Dasar ke-2 akan menurun.
 Pkm_Skill_Desc_12439_002	Melepaskan Serangan Dasar dua kali berturut-turut setelah menggunakan jurus ini.
-Pkm_Skill_Desc_12440_001	Menyebabkan kerusakan ke area terdampak yang berbentuk kipas di depan dengan menebas sebanyak dua kali berturut-turut.\nKerusakan yang disebabkan tebasan kedua lebih besar daripada tebasan pertama.
+Pkm_Skill_Desc_12440_001	Menyebabkan kerusakan ke area terdampak yang berbentuk kipas di depan dengan menebas sebanyak dua kali berturut-turut.\nKerusakan yang disebabkan tebasan ke-2 lebih besar daripada tebasan pertama.
 Pkm_Skill_Desc_12441_001	Berpacu ke depan dan menyebabkan kerusakan ke Pokémon lawan yang bersentuhan di tengah jalan.
 Pkm_Skill_Desc_12442_001	Menyebabkan kerusakan dengan menebas ke depan dua kali ke area terdampak yang berbentuk silang.\nMemulihkan HP saat menyebabkan kerusakan ke Pokémon lawan pada pusat area terdampak berbentuk silang.\nJurus ini dapat digunakan sekali lagi dalam jangka waktu tertentu setelah jurus mengenai Pokémon lawan.\nSaat menggunakan jurus ini sekali lagi, menyebabkan kerusakan sambil berpacu ke arah yang ditunjuk.\nMakin sedikit jumlah HP lawan, makin besar kerusakan yang disebabkan saat berpacu.
 Pkm_Skill_Desc_12443_001	Peningkatan: Kerusakan yang disebabkan meningkat.

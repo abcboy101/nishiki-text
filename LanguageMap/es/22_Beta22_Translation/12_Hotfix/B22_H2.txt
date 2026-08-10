@@ -128,9 +128,9 @@ Trainer_Suit_Name_27259_001	Conjunto Steampunk [Name:PokemonName Idx="1" ]: cuer
 Trainer_Suit_Name_27260_001	Conjunto Bandolero [Name:PokemonName Idx="1" ]
 Trainer_Suit_Name_27261_001	Conjunto Bandolero [Name:PokemonName Idx="1" ]: lentillas de colores
 Trainer_Suit_Name_27262_001	Conjunto Bandolero [Name:PokemonName Idx="1" ]: cuerpo entero
-Trainer_Suit_Name_27263_001	Conjunto Turista
-Trainer_Suit_Name_27264_001	Conjunto Turista: lentillas de colores
-Trainer_Suit_Name_27265_001	Conjunto Turista: cuerpo entero
+Trainer_Suit_Name_27263_001	Conjunto Veraneante
+Trainer_Suit_Name_27264_001	Conjunto Veraneante: lentillas de colores
+Trainer_Suit_Name_27265_001	Conjunto Veraneante: cuerpo entero
 Trainer_Suit_Name_27267_001	Conjunto Liko
 Trainer_Suit_Name_27268_001	Conjunto Rod
 Trainer_Item_Name_27269_001	Color de pelo turquesa
@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	Divino
 Pkm_Avatar_Name_27294_001	Invernal
 Pkm_Avatar_Name_27295_001	Danzante
 Pkm_Avatar_Name_27296_001	Capitán
-Trainer_Item_Name_27297_001	Color de pelo cinabrio
-Trainer_Item_Name_27298_001	Lentillas amarillo mostaza
 Trainer_Item_Name_27299_001	Lentillas azul ola
 Trainer_Item_Name_27300_001	Lentillas con estrella
 Trainer_Item_Name_27301_001	Lentillas azul turquí
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] S
 Pkm_Skill_Effect_27722_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Sofisticado: Movimiento {0}
 OpsSystem_Notify_Desc_27728_001	¡Participa en combates con Pokémon de la región de Johto!
 OpsSystem_Notify_Desc_27729_001	¡Los próximos Pokémon en unirse a los combates!
-System_Mode_Name_27138_002	Se puede usar en la tienda de mejoras Æos para obtener efectos de mejoras Æos.
 Pkm_Skill_Desc_26508_002	El ataque básico se convierte en un ataque potenciado que inflige daño adicional cada {0} ataques consecutivos. Si golpea con un ataque potenciado a un Pokémon rival, puede usar un movimiento al instante, y, al usarlo, el medidor Unite se carga ligeramente.
 Battle_Mode_Tips_Decs_21999_002	El mapa por tiempo limitado {0} ya no está disponible. Reinicia el juego para ver el mapa siguiente.
 OpsEvents_Event_Title_27808_001	Festival de Johto
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	¡Bonito tanto! ¡<color=#ff7c00>Entrenador[Grm:Gen F="a
 Tutorial_NPCDialog_10001_1_003	¡Pues prepárate para practicar conmigo y con este [Name:PokemonName Idx="1" ] del Instituto Æos!
 Tutorial_NPCDialog_10000_6_003	¡Déjelo en mis manos, Profesora Ósfora! Encantado de conocerte.\nNecesitas que te echen un cable con los Combates Unite, ¿verdad, Entrenador[Grm:Gen F="a" ]?
 Pkm_Skill_Desc_26507_002	Cuando inflige daño a los rivales con un ataque básico o un movimiento, les provoca quemaduras y aumenta su contador de quemadura, que puede acumularse un máximo de {0} ve[Grm:Qty S="z" P="ces" ].
+Pkm_Avatar_Name_27277_Common_001	[Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+Pkm_Item_Desc_27278_Common_001	Incluido con [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ].

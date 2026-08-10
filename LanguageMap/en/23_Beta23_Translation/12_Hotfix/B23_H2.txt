@@ -1,0 +1,94 @@
+Pkm_Skill_Name_27350_001	Unaware
+Pkm_Skill_Desc_27353_001	When this Pokémon is attacked by opposing Pokémon, some of the opposing Pokémon’s Attack and Sp. Atk is ignored.
+Pkm_Skill_Name_27351_001	Sturdy
+Pkm_Skill_Desc_27354_001	The damage this Pokémon receives is reduced.\nWhen this Pokémon receives damage that would knock it out, 1 HP will remain and it becomes invincible for a short time.\nThis effect goes on cooldown after it’s triggered.
+Pkm_Skill_Name_27352_001	Full Metal Body
+Pkm_Skill_Desc_27355_001	This Pokémon’s Attack does not decrease when affected by opposing Pokémon’s moves and Abilities.
+Pkm_Skill_Desc_27349_001	Has the user attack opposing Pokémon by slashing its sharp claws, increasing critical-hit rate each time a basic attack hits. This effect can stack up to 5 times.\nThe user gains boost counters from using its moves. If the user has two or more boost counters, their basic attack becomes a boosted attack, dealing critical-hit damage to opposing Pokémon in the area of effect in front of itself.\nTwo boost counters are consumed when a boosted attack is used.
+Pkm_Skill_Name_27356_001	Teleport
+Pkm_Skill_Name_27357_001	Cosmic Power
+Pkm_Skill_Desc_27362_001	Has the user absorb mystical power from space, increasing Defense and Sp. Def for a short time. The user’s next basic attack also becomes a boosted attack.
+Pkm_Skill_Name_27358_001	Iron Head
+Pkm_Skill_Desc_27363_001	Has the user charge in the designated direction, dealing damage and shoving opposing Pokémon with its steel-hard head.\nIf this move is used again, the user leaps toward opposing Pokémon in front of itself, leaving them unable to act and dealing damage multiple times while restoring the user’s HP.
+Pkm_Skill_Name_27367_001	Iron Head+
+Pkm_Skill_Desc_27369_001	Upgrade: Increases the duration opposing Pokémon are left unable to act.
+Pkm_Skill_Name_27359_001	Psyshock
+Pkm_Skill_Name_27368_001	Psyshock+
+Pkm_Skill_Desc_27370_001	Upgrade: Increases the amount of HP restored by this move.
+Pkm_Skill_Name_27360_001	Unite Move: Shining Meteor Crush
+Pkm_Skill_Desc_27366_001	Has the user unleash immense power and enter Radiant Sun phase, then jump up high and charge toward the designated Pokémon from the opposing team, dealing damage and ignoring the Defense and shield of opposing Pokémon in the area of effect.\nWhile in Radiant Sun phase, the user is able to see nearby Pokémon that are in stealth or hiding in tall grass. The user’s moves, basic attacks, and boosted attacks also ignore opposing Pokémon’s Defense and shield.\nWhen nearby ally Pokémon get knocked out, the Unite Move gauge charges.
+Pkm_Skill_Desc_27371_001	The damage this Pokémon receives is reduced.\nWhen this Pokémon receives damage that would knock it out, 1 HP will remain and the user will become invincible for a short time.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_27372_001	This Ability has a cooldown before it can trigger again.
+Pkm_Skill_Desc_27373_001	The user’s critical-hit rate increases each time it hits with a basic attack.\nThis effect can stack up to 5 times.
+Pkm_Skill_Name_27630_001	Turboblaze
+Pkm_Skill_Desc_27631_001	Has the user attack with a blazing fireball, dealing damage to opposing Pokémon and destroying a set amount of the opposing Pokémon’s shield.
+Pkm_Skill_Name_27633_001	Tailwind
+Pkm_Skill_Desc_27634_001	Has the user whip up a turbulent whirlwind and ride it in the designated direction.
+Pkm_Skill_Name_27635_001	Dragon Breath
+Pkm_Skill_Desc_27636_001	Has the user exhale a mighty gust of breath in the designated direction, dealing damage to opposing Pokémon and paralyzing them.
+Pkm_Skill_Name_27637_001	Dragon Dance
+Pkm_Skill_Name_27639_001	Dragon Dance+
+Pkm_Skill_Name_27641_001	Blue Flare
+Pkm_Skill_Desc_27642_001	Has the user attack in the designated direction by engulfing the target in intense, beautiful blue flames, dealing damage to opposing Pokémon in the area of effect and decreasing their movement speed and basic attack speed for a short time.\nOpposing Pokémon caught in the flames also take damage over time for a short time.
+Pkm_Skill_Name_27643_001	Blue Flare+
+Pkm_Skill_Desc_27644_001	Upgrade: Strengthens the decrease in movement speed and basic attack speed.
+Pkm_Skill_Name_27645_001	Unite Move: Flames That Bring Lightning
+Pkm_Skill_Desc_27646_001	Has the user strike in the designated direction with a massive flame, dealing damage to opposing Pokémon it hits.\nEvery {0} [Grm:Qty S="time" P="times" ] this Unite Move is used, its next use will have the user strike with even mightier flames, dealing damage to opposing Pokémon in the area of effect and leaving them unable to act. [Name:PokemonName Idx="1" ] will then rush to assist the user by attacking opposing Pokémon from outside the arena.\nA maximum of {1} [Grm:Qty S="use" P="uses" Idx="1" ] can be kept in reserve for this move.
+Pkm_Avatar_Name_28055_001	Dainty Style (Metallic Green): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28056_001	Dark Lord Style (X, Velvet Rose): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28057_001	Dark Lord Style (Y, Velvet Rose): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28058_001	Elegant Style (X, Sky Blue): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28059_001	Elegant Style (Y, Sky Blue): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28060_001	Ninja Style (Black): [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28061_001	Punk Style: [Name:PokemonName Idx="1" ]
+Banner_Title_Name_28064_001	Dark Lord Style (Velvet Rose)
+Banner_Title_Name_28067_001	Ninja Style (Black)
+Banner_Title_Name_28068_001	Punk Style
+Pkm_Item_Desc_28070_001	Included with Dainty Style (Metallic Green): [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28071_001	Included with Dark Lord Style (X, Velvet Rose): [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28072_001	Included with Dark Lord Style (Y, Velvet Rose): [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28074_001	Included with Elegant Style (X, Sky Blue): [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28075_001	Included with Elegant Style (Y, Sky Blue): [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28076_001	Included with Ninja Style (Black): [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28077_001	Included with Punk Style: [Name:PokemonName Idx="1" ]
+Trainer_Item_Name_28078_001	Hair Color (Midnight)
+Trainer_Item_Name_28079_001	Hair Color (Khaki)
+Trainer_Item_Name_28080_001	Colored Contact Lenses (Neon Green)
+Trainer_Item_Name_28081_001	Colored Contact Lenses (Coral Pink)
+Trainer_Item_Name_28082_001	Colored Contact Lenses (Neon Blue)
+Trainer_Item_Name_28084_001	Colored Contact Lenses (Ice Crystal)
+Trainer_Item_Name_28085_001	Hair Color (Neon Lime)
+OpsEvents_Event_Title_28104_001	Festival Style: [Name:PokemonName Idx="1" ] Collection
+OpsEvents_Event_Title_28105_001	Festival Style: [Name:PokemonName Idx="1" ] collection available now! You can earn fabulous prizes!
+OpsEvents_Event_Title_28106_001	Battle Pass Season 34 Special Rewards!
+Trainer_AvatarFrame_Name_28200_001	Legend Rank Portrait Frame (Season 40)
+Trainer_AvatarFrame_Name_28201_001	Legend Rank Portrait Frame (Season 41)
+System_Achievements_Desc_28202_001	Current Season Points: {0}/{1}
+System_Skill_Tips_28205_001	Using a Unite Move causes Move 1 and Move 2 to change.
+System_Skill_Tips_28206_001	Using a Unite Move causes Move 1 and Move 2 to change.
+Trainer_Photo_Name_28207_001	Sticker (Miracle Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_28208_001	Frame (Miracle Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_28209_001	Background (Miracle Style: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_28210_001	Frame (Sightseer Set)
+Trainer_Photo_Name_28211_001	Background (Sightseer Set)
+Trainer_Photo_Name_28212_001	Frame (Party Dress Set, Red)
+Trainer_Photo_Name_28213_001	Background (Party Dress Set, Red)
+OpsEvents_Item_Name_28214_001	Miracle Style: [Name:PokemonName Idx="1" ] ({0}-Day Holowear Rental)
+OpsEvents_Item_Name_28215_001	Sightseer Set ({0}-Day Fashion Rental)
+OpsEvents_Item_Name_28216_001	Party Dress Set (Red, {0}-Day Fashion Rental)
+OpsEvents_Item_Name_28217_001	You can obtain Miracle Style: [Name:PokemonName Idx="1" ] as a {0}-day Holowear rental.
+OpsEvents_Item_Desc_28218_001	You can obtain Sightseer Set as a {0}-day fashion rental.
+OpsEvents_Item_Desc_28219_001	You can obtain Party Dress Set (Red) as a {0}-day fashion rental.
+OpsEvents_Button_Name_28220_001	Regal Style: [Name:PokemonName Idx="1" ] Button Customization Pack (Mobile Version Exclusive)
+OpsEvents_Button_Name_28221_001	Wanderer Style: [Name:PokemonName Idx="1" ] Button Customization Pack (Mobile Version Exclusive)
+OpsEvents_Button_Name_28222_001	Miracle Style: [Name:PokemonName Idx="1" ] Button Customization Pack (Mobile Version Exclusive)
+Trainer_Item_Name_28226_001	Main Menu Background (Ghost Style)
+Trainer_Item_Name_28227_001	Main Menu Background (Dancer Style)
+Trainer_Item_Name_28228_001	Main Menu Background (Tourist Style)
+OpsEvents_Event_Title_28229_001	Holowear Collection
+OpsEvents_Event_Title_28230_001	Holowear collection available now! You can earn fabulous prizes!
+System_Mode_Name_27138_003	Can be used at the Aeos Shooter Shop to obtain boost effects.
+Pkm_Skill_Desc_23594_002	Unleashes a combo attack, dealing multiple blows to opposing Pokémon. When this move hits, it restores a certain amount of the user’s HP. While using this move, the user becomes immune to hindrances.\nWhen the user Mega Evolves, it can deal more consecutive blows and change direction when attacking. If this move is used again, or if Power-Up Punch is used, this move can be canceled. This move’s cooldown is reduced every time the user’s moves hit Pokémon from the opposing team.
+System_Event_Title_25320_002	Exclusive license points for specific Pokémon. Can be used during a License Journey to unlock the specified Pokémon’s Unite license.
+System_Event_Title_25308_003	You have exceeded the maximum number of license points for this Pokémon by {0}.\nA total of {1} will be converted into universal license points.
+System_Event_Title_25307_004	If you already own a Pokémon’s Unite license, excess exclusive license points for that Pokémon will be converted into universal license points.

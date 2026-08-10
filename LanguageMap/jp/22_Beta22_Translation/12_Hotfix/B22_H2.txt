@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	しんせいスタイル
 Pkm_Avatar_Name_27294_001	ポカポカスタイル
 Pkm_Avatar_Name_27295_001	ダンサースタイル
 Pkm_Avatar_Name_27296_001	せんちょうスタイル
-Trainer_Item_Name_27297_001	ヘアカラー\n（朱色）
-Trainer_Item_Name_27298_001	カラーコンタクト\n（からし色）
 Trainer_Item_Name_27299_001	カラーコンタクト\n（ウェーブグリーン）
 Trainer_Item_Name_27300_001	カラーコンタクト\n（スターハート）
 Trainer_Item_Name_27301_001	カラーコンタクト\n（グレースノー）
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	わざエフェクト\nみやびスタイル[Name:Pok
 Pkm_Skill_Effect_27722_001	わざエフェクト拡張パック\nみやびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
 OpsSystem_Notify_Desc_27728_001	ジョウト地方のポケモンたちでバトル！
 OpsSystem_Notify_Desc_27729_001	次に参戦するポケモンたち！
-System_Mode_Name_27138_002	エオスシューターショップでエオスシューターの購入に使用できます。
 Pkm_Skill_Desc_26508_002	{0}回目の通常攻撃は強化攻撃となり、与えるダメージが増加する。\n強化攻撃を相手のポケモンに命中させると、\n1回だけすぐにわざを使用できるようになる。\nすぐにわざを使用するとユナイトわざゲージが少したまる。
 Battle_Mode_Tips_Decs_21999_002	マップ{0}の期間が終わりました。再起動すると次のマップに切り替わります。
 OpsEvents_Event_Title_27808_001	ジョウトフェスティバル
@@ -182,7 +179,7 @@ OpsSystem_TabName_Tab_27807_001	常設のプライズマシーンが登場！豪
 System_Notify_Tips_23850_002	2026年9月末を目途に、Facebookとの連携機能を停止する予定です。Facebook以外のプラットフォームでアカウント連携を行っていない場合、ログインができなくなる可能性がございますので、必ず他のプラットフォームとアカウント連携を行ってください。
 Trainer_Item_Name_27832_001	カラーコンタクト\n（ライムグリーン）
 Trainer_Item_Name_27833_001	ヘアカラー\n（ショッキングピンク）
-Pkm_Skill_Desc_23683_004	指定した方向へ電撃をまとったパンチを繰り出して、相手のポケモンにダメージ与え、まひ状態にする。かくとうモード：わざの届く距離が短くなり、まひを与えなくなるが、ダメージが増加する。
+Pkm_Skill_Desc_23683_004	指定した方向へ電撃をまとったパンチを繰り出して、相手のポケモンにダメージ与え、まひ状態にする。\nかくとうモード：わざの届く距離が短くなり、まひを与えなくなるが、ダメージが増加する。
 OpsEvents_Event_Name_27848_001	ジョウトスペシャルショップ
 Map_Title_Title_27849_001	ジョウトフェスティバル
 OpsSystem_Avatar_Name_26963_001	こもれびスタイル\n[Name:PokemonName Idx="1" ]
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	ゴール！\nすごいな<color=#ff7c00>トレーナー
 Tutorial_NPCDialog_10001_1_003	それじゃあ、トレーナー、さっそくぼくと一緒に練習してみよう。\n研究所の[Name:PokemonName Idx="1" ]を連れていくよ！
 Tutorial_NPCDialog_10000_6_003	おまかせください、リン博士！\nはじめまして、トレーナー！ぼくからユナイトバトルの紹介をするね。
 Pkm_Skill_Desc_26507_002	通常攻撃かわざで相手のポケモンにダメージを与えると、相手のポケモンを「やけど」状態にし、かえんカウンタを付与する。\nかえんカウンタは最大{0}回まで重ね掛けが可能。
+Pkm_Avatar_Name_27277_Common_001	[Name:ItemName Idx="1" ]\n[Name:PokemonName Idx="2" ]
+Pkm_Item_Desc_27278_Common_001	[Name:ItemName Idx="1" ]-[Name:PokemonName Idx="2" ]に\n含まれます

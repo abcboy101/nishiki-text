@@ -1,0 +1,90 @@
+PokemonAvatarOverview_002	모습 변화
+Pkm_Suit_Preview_Desc_12619_002	테스트한다
+System_Achievements_Desc_8075_002	협력하여 [Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] 마무리하는 데미지를 주고 합계 {0}번 쓰러뜨리자
+Tutorial_Task_Desc_27056_005	1번째 보스를 협력해서 KO 시키자
+Tutorial_Task_Desc_27056_006	2번째 보스를 협력해서 KO 시키자
+Tutorial_Task_Desc_27056_007	3번째 보스를 협력해서 KO 시키자
+Pkm_Skill_Desc_27553_001	지정한 방향에 악의로 가득한 오라의 구체를 쏘아 명중한 상대편 포켓몬에게 데미지를 주고 행동 불가로 만든다.\n기술이 상대편 포켓몬에게 명중하거나 일정 거리를 날아가면 오라의 구체가 터지며 범위 안에 있는 상대편 포켓몬에게 지속 데미지와 감속 효과를 준다.
+System_PkmPreview_Help_Content_7348_005	유나이트배틀 사무국에서는 캐주얼 배틀과 퀵 배틀, 솔로 모드를 대상으로 일부 포켓몬의 유나이트 라이선스를 모든 트레이너에게 무료로 개방하고 있습니다.\n<color=#ff6e18>※랭크매치는 무료 개방 대상이 아닙니다.</color>\n\n무료 개방된 유나이트 라이선스는 주마다 바뀌며\n<color=#ff6e18>매주 월요일 09:00(KST)</color>에 갱신됩니다.\n\n무료 개방 중인 포켓몬은 포켓몬 일람 등에서 보면\n왼쪽 위에 시계 마크가 붙어 있습니다.\n※이미 가지고 있는 유나이트 라이선스인 경우에는\n무료 개방의 대상이 된 주에도 시계 마크가 표시되지 않습니다.
+HeldItem_BuffDesc_6384_002	다음에 데미지를 줄 때 추가 데미지를 준다.
+OpsEvents_Event_Desc_27984_001	업그레이드 카드(유효 기한 있음)
+OpsEvents_Event_Desc_27985_001	보물상자 업그레이드
+OpsEvents_Event_Desc_27986_001	{0}[Kor:Particle char="eul_reul" ] 소모하여 업그레이드 하겠습니까?
+Trainer_Photo_Name_27995_001	실(킹스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27996_001	프레임(킹스타일: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27997_001	배경(킹스타일: [Name:PokemonName Idx="1" ])
+OpsEvents_Event_Tips_27998_001	유효 기간: {0}시간 {1}분
+OpsEvents_Item_Name_28002_001	홈 배경(5주년 기념)
+Trainer_Item_Name_28012_001	홈 배경(영웅스타일)
+Trainer_Item_Name_28013_001	홈 배경(영웅스타일)2
+Trainer_Item_Name_28014_001	홈 배경(밴드스타일)
+Trainer_Item_Name_28023_001	헤어 컬러\n(문라이트화이트)
+Trainer_Item_Name_28024_001	컬러 콘택트\n(드라마틱레드)
+System_Game_Mode_28025_001	프리드
+System_Game_Mode_28026_001	도트
+System_Game_Mode_28027_001	리코
+System_Game_Mode_28028_001	로드
+System_Game_Mode_28029_001	울트
+System_Mode_Name_28030_001	라이징 볼트태클즈 이벤트
+Pkm_Skill_Desc_28038_001	자신이 받는 데미지가 감소한다.
+Pkm_Skill_Desc_28039_001	상대편 포켓몬이 공격을 떨어뜨릴 수 없다.
+Trainer_Item_Name_28040_001	로드세트:\n컬러 콘택트
+Trainer_Item_Name_28041_001	리코세트:\n컬러 콘택트
+OpsEvents_Title_Desc_28042_001	데이터 수집
+OpsEvents_Title_Desc_28049_001	클리어 완료
+OpsEvents_Title_Desc_28050_001	이벤트 기간 중에 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 관련된 정보를 리서치하자!\n\n1. 이벤트 기간 중에 매일 로그인 혹은 미션을 클리어하면 리포트를 얻을 수 있습니다. 리포트를 사용하면 리서치 게이지가 {0}%, {1}%, {2}% 중 하나만큼 늘어납니다. 각각의 수치가 나올 확률은 {3}%, {4}%, {5}%입니다.\n\n2. 리서치 게이지가 100%가 되면 다음 리서치를 개방할 수 있습니다.\n\n3. 미션은 "일일", "주간", "스페셜" 3종류로 나눠집니다.\n일일 미션은 매일 9:00(KST)에 초기화되며 에오스 젬 {6}개를 사용하면 바로 클리어할 수 있습니다.\n주간 미션은 매주 월요일 9:00(KST)에 초기화되며 에오스 젬 {7}개를 사용하면 바로 클리어할 수 있습니다.\n스페셜 미션은 이벤트 기간 중이라면 언제든 도전할 수 있으며 에오스 젬 {8}개를 사용하면 바로 클리어할 수 있습니다.\n\n4. 리서치 게이지가 진행될 때마다 [Name:PokemonName Idx="2" ] 유나이트 라이선스 등의 보상을 획득할 수 있습니다.
+OpsEvents_Title_Desc_28052_001	이벤트 기간 중에 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 관련된 정보를 리서치하자!\n\n1. 이벤트 기간 중에 매일 로그인 혹은 미션을 클리어하면 리포트를 얻을 수 있습니다. 리포트를 사용하면 리서치 게이지가 {0}%, {1}% 중 하나만큼 늘어납니다. 각각의 수치가 나올 확률은 {2}%, {3}%입니다.\n\n2. 리서치 게이지가 100%가 되면 다음 리서치를 개방할 수 있습니다.\n\n3. 미션은 "일일", "주간", "스페셜" 3종류로 나눠집니다.\n일일 미션은 매일 9:00(KST)에 초기화되며 에오스 젬 {4}개를 사용하면 바로 클리어할 수 있습니다.\n주간 미션은 매주 월요일 9:00(KST)에 초기화되며 에오스 젬 {5}개를 사용하면 바로 클리어할 수 있습니다.\n스페셜 미션은 이벤트 기간 중이라면 언제든 도전할 수 있으며 에오스 젬 {6}개를 사용하면 바로 클리어할 수 있습니다.\n\n4. 리서치 게이지가 진행될 때마다 [Name:PokemonName Idx="2" ] 유나이트 라이선스 등의 보상을 획득할 수 있습니다.
+Banner_Title_Name_28063_001	아기씨스타일(메탈그린)
+System_Game_Mode_28088_001	도전 상대는 5팀의 강한 트레이너와 포켓몬입니다.\n리코와 [Name:PokemonName Idx="1" ], 로드와 [Name:PokemonName Idx="2" ], 도트와 [Name:PokemonName Idx="3" ], 울트와 [Name:PokemonName Idx="4" ], 프리드와 [Name:PokemonName Idx="5" ]입니다.
+System_Help_Desc_28033_001	라이징 볼트태클즈 이벤트 개최 기간:\n{0}년 {1}월 {2}일~{3}년 {4}월 {5}일\n이벤트에 참가하고 보상을 획득하자!
+System_Mode_Name_28091_001	부스트 패스
+OpsEvents_Title_Desc_28094_001	리포트1 리서치
+OpsEvents_Title_Desc_28095_001	리포트2 리서치
+OpsEvents_Title_Desc_28096_001	리포트3 리서치
+OpsEvents_Title_Desc_28097_001	리포트4 리서치
+OpsEvents_Title_Desc_28098_001	먼저 다른 리포트를 수집해 주십시오
+System_Notify_Desc_28103_001	【중요】 Facebook 어카운트 연동 정지에 대하여\n\n2026년 9월 30일(수)부터 Facebook 어카운트와의 연동 기능 및 Facebook 어카운트를 통한 로그인을 정지합니다.\nFacebook 연동만을 이용 중이신 고객님께서는 9월 30일(수) 이후에 게임에 로그인할 수 없습니다.\n\n상기한 기간까지 아래 순서로 다른 어카운트 연동 방법을 진행해 주십시오.\n1. "설정 ＞ 어카운트 설정"을 열기\n\n2. Apple, Google, Pokémon Trainer Club, 닌텐도 어카운트 중 연동을 진행\n\n3. 연동 완료 후, "타이틀 화면 ＞ 로그아웃"을 선택\n\n4. 순서2에서 새로 연동한 어카운트로 다시 로그인
+OpsEvents_Event_Title_28141_001	라이징 볼트태클즈 특별 로그인 보너스
+Trainer_Suit_Name_28017_001	축제세트([Name:PokemonName Idx="1" ]):\n헤어 액세서리
+Trainer_Suit_Name_28018_001	축제세트([Name:PokemonName Idx="1" ]):\n액세서리
+Trainer_Suit_Name_28019_001	축제세트([Name:PokemonName Idx="1" ]):\n슈즈
+Pkm_Skill_Desc_27531_001	업그레이드 후에는\n명중했을 때 감속 효과를 준다.
+Pkm_Skill_Desc_27535_001	업그레이드 후에는\n기술의 1단계가 명중한 상대편 포켓몬의 수에 따라 방어와 특수방어가 오른다.(최대 {0}번)
+Pkm_Skill_Desc_28150_001	드래곤클로+ 효과:\n기술의 1단계가 명중한 상대편 포켓몬의 수에 따라 잠시 동안 방어와 특수방어가 오른다.(최대 3번까지 중첩할 수 있다)
+Pkm_Skill_Desc_27527_002	지정한 방향으로 파동의 힘을 쏜다. 명중한 상대편 포켓몬에게 데미지를 주고 마크를 부여한다.\n상대편 포켓몬을 공격할 때\n마크를 소모하고 추가 데미지를 준다.\n마크를 소모했을 때 1번만 자신의 HP를 회복한다.
+Pkm_Skill_Desc_27473_002	호되게 호통을 치는 소리로\n자신의 주변에 있는 상대편 포켓몬에게\n데미지를 주고 공포 상태로 만든다.\n이 기술이 명중한 상대편 포켓몬은\n라우드본에게 주는 데미지가 잠시 동안 감소한다.\n또한 상대편 포켓몬에게 명중하면\n호통을 치는 소리가 더 멀리까지 닿는다.
+Pkm_Skill_Name_27477_002	용맹한 노랫소리로 자신의 주변에 있는 같은 편을 북돋우며 같은 팀의 포켓몬이 상대 팀의 포켓몬에게 주는 데미지가 짧은 시간 동안 증가한다.\n그 뒤 지정한 방향으로 커다란 불꽃 새를 날려 상대편 포켓몬에게 데미지를 준다.
+Pkm_Avatar_Name_27626_001	캡틴스타일:\n[Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27627_001	캡틴스타일: [Name:PokemonName Idx="1" ]에\n포함됩니다
+Pkm_Avatar_Name_28165_001	캡틴스타일
+OpsEvents_Banner_Desc_15465_002	프리미엄 홀로웨어 획득 찬스!
+OpsEvents_Event_Title_28177_001	5주년 특별 할인 숍
+Pkm_Skill_Desc_26480_002	다음 일반 공격이 강화된 일반 공격이 되며 상대편 포켓몬을 물어서 데미지와 감속 효과를 준다.
+Pkm_BattlePass_Desc_26482_002	기술을 사용하면 추가 효과를 지닌 엄니를 준비한다.\n다시 사용하면 3종류의 효과 중에서 1개를 선택해 다음 일반 공격으로 선택한 효과를 추가로 주고,\n그 뒤 잠시 동안 공격 속도가 오른다.\n파괴의 엄니(노랑): 일반 공격이 명중한\n상대편 포켓몬의 방어를 떨어뜨린다.\n탐식의 엄니(빨강): 일반 공격이 명중하면\nHP가 회복된다.\n집념의 엄니(보라): 일반 공격이 명중한\n상대편 포켓몬에게 감속 효과를 준다.
+Pkm_Skill_Desc_26483_002	실드 효과를 얻고 지정한 방향으로 돌진하여 명중한 상대편 포켓몬에게 데미지를 준다.\n상대편 포켓몬에게 명중했을 때 돌진한 거리가 일정 거리 이하라면 상대편 포켓몬을 행동 불가로 만들고 일정 거리 이상이라면 상대편 포켓몬을 날려버린다.
+OpsSystem_TabName_Tab_27841_001	1. 에오스 젬을 소모해서 솔로 모드 부스트 패스(30일간)를 구입할 수 있습니다.\n\n2. 패스 구입 후 아래 특전을 받을 수 있습니다.\n　①솔로 모드의 주간 챌린지 보상이 2배로 증가(최대 5번까지)\n　②에오스 슈터에서의 특별한 파워업 효과가 숍에서 개방\n　③주간 챌린지 "보상 2배 카드" 구입 가능\n　④주간 챌린지 보상 획득 상한 10번 추가\n\n3. 패스의 효과가 종료된 뒤에도 다시 구입하면 효과를 유지할 수 있습니다.
+OpsSystem_TabName_Tab_27603_001	솔로 모드 부스트 패스(30일간)를 구입하겠습니까?\n특전이 바로 적용되며 30일 동안 유지됩니다.
+OpsSystem_TabName_Tab_27596_001	솔로 모드 부스트 패스(30일간)
+OpsSystem_TabName_Tab_27601_001	주간 챌린지 "보상 2배 카드" 구입 가능\n※구입하려면 추가 에오스 젬이 필요합니다.
+OpsEvents_Banner_Title_28196_001	라이징 볼트태클즈 컬래버레이션 기념\n에오스 젬 구입 특전
+OpsEvents_Banner_Desc_28197_001	이벤트 기간 중에 금액과 관계없이 에오스 젬을 구입하면 "캡틴스타일: 피카츄" 홀로웨어를 반드시 받을 수 있습니다!
+OpsEvents_Banner_Title_28198_001	라이징 볼트태클즈 컬래버레이션 개최 중!
+OpsEvents_Banner_Desc_28199_001	라이징 볼트태클즈 컬래버레이션 홀로웨어나 패션 아이템을 획득하자!
+Pkm_Skill_Name_27757_001	유나이트 기술: 경계단절
+OpsEvents_Event_Title_28231_001	「PJCS2026」\nPokémon UNITE 부문
+OpsEvents_Event_Title_28232_001	「PJCS2026」 「Pokémon UNITE」 부문 개최!
+System_Mode_Name_27730_001	급소율 강화 Lv.{0}
+OpsSystem_TabName_Tab_27598_001	부스트 패스 전용 에오스 슈터
+Pkm_Skill_Desc_27540_001	강화 공격, 기술, 유나이트 기술로 상대편 포켓몬에게 데미지를 주면 파괴 카운터를 부여한다. 상대편 포켓몬은 부여된 파괴 카운터의 수에 따라 받는 데미지가 증가하고 파괴 카운터가 최대로 부여된 상대 팀의 포켓몬은 이벨타르의 기술로 데미지를 받아 남은 HP가 일정 비율 이하가 되면 즉시 KO 당한다. 상대 팀의 포켓몬을 즉시 KO 하면 이벨타르는 HP를 회복하고 최대 HP를 초과한 회복량은 일정 비율로 실드 효과로 전환된다.
+Pkm_Skill_Desc_27551_001	지정한 방향으로 파괴의 충동을 쏘아 입힌 데미지에 따라 자신의 HP를 회복한다. 최대 HP를 초과한 회복량은 일정 비율로 실드 효과로 전환된다.
+OpsEvents_Event_Title_28349_001	【중요】 Facebook 어카운트 연동 정지에 대한 안내
+Pkm_Skill_Desc_27549_001	지정한 범위에 공격해서 범위 안에 있는 상대에게 연속적으로 데미지를 준다.\n마지막 일격은 데미지를 주고 행동 불가로 만든다.
+Pkm_Skill_Desc_27555_001	지정한 장소에 강렬한 광선을 계속해서 쏘아\n충격파로 범위 안에 있는 상대편 포켓몬에게 데미지를 계속 준다.\n광선을 계속해서 쏠수록 충격파의 범위가 넓어지고\n마지막에 커다란 폭발을 일으켜 상대편 포켓몬에게 큰 데미지를 준다.\n광선을 쏘는 동안은 방해 내성을 얻는다.
+Pkm_Skill_Desc_27479_002	바크아웃 효과:\n라우드본에게 주는 데미지가 감소한다
+OpsEvents_Event_Title_27864_002	「TV 애니메이션 포켓몬스터」 방영 중!
+OpsEvents_Banner_Title_28544_001	5주년 기념!\n배틀 패스에 오렌지 태그 홀로웨어 등장!
+OpsEvents_Event_Title_28572_001	5주년 기념 합계 로그인 보너스
+OpsEvents_Event_Title_28573_001	10일간 로그인하고 다양한 유나이트 라이선스와 홀로웨어를 획득!
+OpsEvents_Event_Title_28574_001	[Name:PokemonType Idx="1" ] 10일간 합계 로그인
+OpsEvents_Item_Name_28579_001	[Name:PokemonType Idx="1" ] 유나이트 라이선스 셀렉트 박스
+OpsEvents_Item_Name_28580_001	[Name:PokemonType Idx="1" ] 홀로웨어 셀렉트 박스

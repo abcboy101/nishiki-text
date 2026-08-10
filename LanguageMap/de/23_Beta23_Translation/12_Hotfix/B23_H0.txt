@@ -1,0 +1,90 @@
+PokemonAvatarOverview_002	Entwicklungs-Vorschau
+Pkm_Suit_Preview_Desc_12619_002	Anprobe
+System_Achievements_Desc_8075_002	Führt insgesamt {0}-mal den Angriff aus, der [Name:PokemonName Idx="1" ] besiegt.
+Tutorial_Task_Desc_27056_005	Arbeitet zusammen, um den ersten Boss zu besiegen.
+Tutorial_Task_Desc_27056_006	Arbeitet zusammen, um den zweiten Boss zu besiegen.
+Tutorial_Task_Desc_27056_007	Arbeitet zusammen, um den dritten Boss zu besiegen.
+Pkm_Skill_Desc_27553_001	Der Anwender feuert eine geballte Ladung Boshaftigkeit in die ausgewählte Richtung ab, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird. Außerdem werden diese handlungsunfähig.\nDie Ladung explodiert, nachdem sie eine bestimmte Strecke zurückgelegt hat oder diese Attacke gegnerische Pokémon trifft, wodurch Schaden über Zeit zugefügt und auf gegnerische Pokémon ein verlangsamender Effekt angewandt wird.
+System_PkmPreview_Help_Content_7348_005	Das Unite-Kampfbüro stellt allen Trainern für einige Pokémon kostenlose Unite-Lizenzen für Zwanglose Kämpfe, Schnelle Kämpfe und den Solo-Modus bereit.\n<color=#ff6e18>Hinweis: Diese können nicht in Rangkämpfen verwendet werden.</color>\n\nDiese Auswahl an kostenlos verfügbaren Unite-Lizenzen ändert sich wöchentlich <color=#ff6e18>jeden Montag um 00:00 Uhr (UTC)</color>.\n\nWelche Pokémon gerade kostenlos zur Verfügung stehen, erkennst du daran, dass sie in der Übersicht links oben mit einem Uhr-Symbol versehen sind.\nHinweis: Bei Pokémon, deren Unite-Lizenzen du bereits besitzt, wird dieses Symbol nicht angezeigt. Dies gilt auch für jene Wochen, in denen die entsprechenden Unite-Lizenzen kostenlos verfügbar sind.
+HeldItem_BuffDesc_6384_002	Der nächste verursachte Schaden fügt zusätzlichen Schaden zu.
+OpsEvents_Event_Desc_27984_001	Verbesserungs-Karte (Zeitlich begrenzt)
+OpsEvents_Event_Desc_27985_001	Schatztruhe verbessern
+OpsEvents_Event_Desc_27986_001	Möchtest du Folgendes zum Verbessern verwenden: {0}?
+Trainer_Photo_Name_27995_001	Sticker (Königshaus) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27996_001	Rahmen (Königshaus) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27997_001	Hintergrund (Königshaus) ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Tips_27998_001	Aktiv für {0} Std. {1} Min.
+OpsEvents_Item_Name_28002_001	Hauptmenü-Hintergrund (Fünfjähriges Jubiläum)
+Trainer_Item_Name_28012_001	Hauptmenü-Hintergrund (Heldentum)
+Trainer_Item_Name_28013_001	Hauptmenü-Hintergrund (Heldentum) 2
+Trainer_Item_Name_28014_001	Hauptmenü-Hintergrund (Band)
+Trainer_Item_Name_28023_001	Haarfarbe (mondweiß)
+Trainer_Item_Name_28024_001	Farbige Kontaktlinsen (purpur)
+System_Game_Mode_28025_001	Friedel
+System_Game_Mode_28026_001	Dot
+System_Game_Mode_28027_001	Liko
+System_Game_Mode_28028_001	Rory
+System_Game_Mode_28029_001	Ulf
+System_Mode_Name_28030_001	Volttackle-Aeronauten-Event
+Pkm_Skill_Desc_28038_001	Der erlittene Schaden des Pokémon wird verringert.
+Pkm_Skill_Desc_28039_001	Gegnerische Pokémon können den Angriff dieses Pokémon nicht verringern.
+Trainer_Item_Name_28040_001	Farbige Kontaktlinsen (Rory-Set)
+Trainer_Item_Name_28041_001	Farbige Kontaktlinsen (Liko-Set)
+OpsEvents_Title_Desc_28042_001	Daten sammeln
+OpsEvents_Title_Desc_28049_001	Abgeschlossen
+OpsEvents_Title_Desc_28050_001	Du kannst Forschung zu [Name:PokemonName Idx="1" ] betreiben!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Forschungsberichte zu erhalten. Nutze diese Berichte, um die Forschungs-Leiste um {0}[Grm:nbsp ]%, {1}[Grm:nbsp ]%, oder {2}[Grm:nbsp ]% zu füllen. Die Füllmengen verfügen jeweils über einen Wahrscheinlichkeitswert von {3}[Grm:nbsp ]%, {4}[Grm:nbsp ]% und {5}[Grm:nbsp ]%.\n\n2. Die nächste Forschung wird freigeschaltet, sobald die Forschungs-Leiste 100[Grm:nbsp ]% erreicht hat.\n\n3. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {6} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="6" ] einsetzen, um sie direkt abzuschließen. Wochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {7} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="7" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {8} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="8" ] einsetzen, um sie direkt abzuschließen.\n\n4. Durch das Füllen der Forschungs-Leiste kannst du Belohnungen wie die Unite-Lizenz für [Name:PokemonName Idx="2" ] erhalten.
+OpsEvents_Title_Desc_28052_001	Du kannst Forschung zu [Name:PokemonName Idx="1" ] betreiben!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Forschungsberichte zu erhalten. Nutze diese Berichte, um die Forschungs-Leiste um {0}[Grm:nbsp ]% oder {1}[Grm:nbsp ]% zu füllen. Die Füllmengen verfügen jeweils über einen Wahrscheinlichkeitswert von {2}[Grm:nbsp ]% und {3}[Grm:nbsp ]%.\n\n2. Die nächste Forschung wird freigeschaltet, sobald die Forschungs-Leiste 100[Grm:nbsp ]% erreicht hat.\n\n3. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {4} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="4" ] einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {5} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="5" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {6} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="6" ] einsetzen, um sie direkt abzuschließen.\n\n4. Durch das Füllen der Forschungs-Leiste kannst du Belohnungen wie die Unite-Lizenz für [Name:PokemonName Idx="2" ] erhalten.
+Banner_Title_Name_28063_001	Zierlichkeit (metallgrün)
+System_Game_Mode_28088_001	In dieser Herausforderung kämpfst du gegen fünf starke Trainer und ihre Pokémon:\nLiko und [Name:PokemonName Idx="1" ]\nRory und [Name:PokemonName Idx="2" ]\nDot und [Name:PokemonName Idx="3" ]\nUlf und [Name:PokemonName Idx="4" ]\nFriedel und [Name:PokemonName Idx="5" ]
+System_Help_Desc_28033_001	Volttackle-Aeronauten-Event-Zeitraum: Vom {2}/{1}/{0} bis zum {5}/{4}/{3}\nDu kannst am Event teilnehmen, um Belohnungen zu erhalten!
+System_Mode_Name_28091_001	Boost-Pass
+OpsEvents_Title_Desc_28094_001	Forschungsbericht 1
+OpsEvents_Title_Desc_28095_001	Forschungsbericht 2
+OpsEvents_Title_Desc_28096_001	Forschungsbericht 3
+OpsEvents_Title_Desc_28097_001	Forschungsbericht 4
+OpsEvents_Title_Desc_28098_001	Schließe zunächst die anderen Forschungsberichte ab
+System_Notify_Desc_28103_001	Wichtige Benachrichtigung: Einstellung der Verknüpfung mit Facebook-Konten\n\nAb Mittwoch, dem 30. September 2026, wird die Option, dein Pokémon[Grm:nbsp ]UNITE-Konto mit deinem Facebook-Konto zu verknüpfen und dich über dein Facebook-Konto anzumelden, eingestellt. Nachdem diese Option eingestellt wurde, kannst du dich nicht mehr mit deinem Facebook-Konto bei Pokémon[Grm:nbsp ]UNITE anmelden.\n\nBitte folge bis zum oben genannten Datum den folgenden Schritten, um dein Konto mit einer anderen Plattform zu verknüpfen:\n\n1. Gehe zu den Einstellungen und wähle „Konto“.\n\n2. Verknüpfe dein Pokémon[Grm:nbsp ]UNITE-Konto mit einer der folgenden Optionen: Apple, Google, Pokémon-Trainer-Central oder deinem Nintendo-Account.\n\n3. Nachdem du dein Konto verknüpft hast, gehe zum Titelbildschirm und wähle „Abmelden“.\n\n4. Melde dich mit deiner in Schritt 2 gewählten Methode an.
+OpsEvents_Event_Title_28141_001	Spezial-Anmeldebonus: Volttackle-Aeronauten
+Trainer_Suit_Name_28017_001	Festival-Kopfbedeckung ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_28018_001	Festival-Schmuck ([Name:PokemonName Idx="1" ])
+Trainer_Suit_Name_28019_001	Festival-Schuhe ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_27531_001	Verbesserung: Wenn die Attacke trifft, wird ein verlangsamender Effekt angewandt.
+Pkm_Skill_Desc_27535_001	Verbesserung: Die Vert. und Sp.-Vert. werden basierend auf der Anzahl der durch den Erstangriff dieser Attacke getroffenen Pokémon erhöht (bis zu {0} Pokémon).
+Pkm_Skill_Desc_28150_001	Drachenklaue+: Die Vert. und Sp.-Vert. werden basierend auf der Anzahl der durch den Erstangriff dieser Attacke getroffenen Pokémon für kurze Zeit erhöht. Dieser Effekt lässt sich bis zu dreimal ansammeln.
+Pkm_Skill_Desc_27527_002	Der Anwender entfesselt einen kraftvollen Stoß aus Aura-Energie in die ausgewählte Richtung, der getroffenen gegnerischen Pokémon Schaden zufügt und sie markiert.\nGreift der Anwender markierte gegnerische Pokémon an, wird die Markierung verbraucht, wodurch zusätzlicher Schaden verursacht wird.\nDurch das Verbrauchen einer Markierung werden die KP des Anwenders einmalig regeneriert.
+Pkm_Skill_Desc_27473_002	Der Anwender knurrt unaufhörlich, wodurch gegnerischen Pokémon im Umkreis Schaden zugefügt wird. Außerdem werden diese verängstigt.\nGetroffene gegnerische Pokémon fügen dem Anwender für kurze Zeit weniger Schaden zu.\nWenn die Attacke gegnerische Pokémon trifft, vergrößert sich die Reichweite des Knurrens.
+Pkm_Skill_Name_27477_002	Der Anwender kräftigt mit seinem beherzten Gesang verbündete Pokémon im Umkreis und erhöht für kurze Zeit den Schaden, der Pokémon des gegnerischen Teams von verbündeten Pokémon zugefügt wird.\nAnschließend lässt der Anwender einen feurigen Vogel in die ausgewählte Richtung fliegen, der gegnerischen Pokémon Schaden zufügt.
+Pkm_Avatar_Name_27626_001	Flugkapitän ([Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_27627_001	In der Flugkapitäns-Holowear für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Avatar_Name_28165_001	Flugkapitän Pikachu
+OpsEvents_Banner_Desc_15465_002	Du kannst Luxus-Holowear erhalten!
+OpsEvents_Event_Title_28177_001	Sonderangebotsladen zum fünfjährigen Jubiläum
+Pkm_Skill_Desc_26480_002	Der Anwender beißt mit äußerst spitzen Zähnen zu, wodurch gegnerischen Pokémon Schaden zugefügt und ein verlangsamender Effekt auf sie angewandt wird. Außerdem wird der nächste Standardangriff des Anwenders verstärkt.
+Pkm_BattlePass_Desc_26482_002	Der Anwender wechselt zwischen den Effekten seiner Reißzähne.\nBei erneutem Einsatz dieser Attacke wird einer der drei verfügbaren Effekte auf den nächsten Standardangriff angewandt.\nZermalmende Reißzähne (gelb): Wenn ein Standardangriff ein gegnerisches Pokémon trifft, wird dessen Verteidigung verringert.\nGierige Reißzähne (rot): Wenn ein Standardangriff trifft, werden die KP des Anwenders regeneriert.\nSchneidende Reißzähne (lila): Wenn ein Standardangriff ein gegnerisches Pokémon trifft, wird ein verlangsamender Effekt auf dieses angewandt.
+Pkm_Skill_Desc_26483_002	Dem Anwender wird ein Schild gewährt und er stürzt sich mit viel Schwung in die ausgewählte Richtung, wodurch gegnerischen Pokémon Schaden zugefügt wird.\nWenn die Attacke gegnerische Pokémon trifft, ist ihr Effekt abhängig von der Distanz, die der Anwender zurückgelegt hat. Wenn die Distanz einen bestimmten Wert überschreitet, werden die Pokémon hochgeschleudert.
+OpsSystem_TabName_Tab_27841_001	1. Du kannst deine Aeos-Juwelen eintauschen, um einen Solo-Modus-Boost-Pass (30 Tage) zu erhalten.\n\n2. Mit einem Solo-Modus-Boost-Pass kannst du folgende Boni erhalten:\n• Wöchentliche Herausforderungs-Belohnungen im Solo-Modus ×2 (bis zu 5-mal)\n• Besondere Aeos-Administrator-Booster, die im Shop erhältlich sind, werden freigeschaltet\n• Du kannst zweifache Belohnungskarten für wöchentliche Herausforderungen erhalten\n• Maximale Anzahl wöchentlicher Herausforderungs-Belohnungen +10\n\n3. Sind die Boni des Boost-Passes verfallen, kannst du den Boost-Pass erneut erhalten, um die Boni wiederherzustellen.
+OpsSystem_TabName_Tab_27603_001	Möchtest du einen Solo-Modus-Boost-Pass (30 Tage) eintauschen? Die entsprechenden Boni können sofort in Anspruch genommen werden und gelten für 30 Tage.
+OpsSystem_TabName_Tab_27596_001	Solo-Modus-Boost-Pass (30 Tage)
+OpsSystem_TabName_Tab_27601_001	Du kannst zweifache Belohnungskarten für wöchentliche Herausforderungen erhalten\n(Es werden zusätzliche Aeos-Juwelen benötigt, um diesen Artikel zu erhalten.)
+OpsEvents_Banner_Title_28196_001	Aeos-Juwelen-Bonus zur Volttackle-Aeronauten-Kollaboration
+OpsEvents_Banner_Desc_28197_001	Während des Events kannst du eine beliebige Anzahl an Aeos-Juwelen kaufen, um die Flugkapitäns-Holowear für Pikachu zu erhalten.
+OpsEvents_Banner_Title_28198_001	Die Volttackle-Aeronauten-Kollaboration läuft!
+OpsEvents_Banner_Desc_28199_001	Du kannst Holowear und Modeartikel aus der Volttackle-Aeronauten-Kollaboration erhalten!
+Pkm_Skill_Name_27757_001	Unite-Attacke: Dimensionsspalter
+OpsEvents_Event_Title_28231_001	Pokémon Japan Championships 2026: Pokémon[Grm:nbsp ]UNITE Division
+OpsEvents_Event_Title_28232_001	Pokémon Japan Championships 2026: Pokémon[Grm:nbsp ]UNITE Division beginnen!
+System_Mode_Name_27730_001	Volltrefferquoten-Booster Lv.[Grm:nbsp ]{0}
+OpsSystem_TabName_Tab_27598_001	Aeos-Administrator (Für den Boost-Pass)
+Pkm_Skill_Desc_27540_001	Wenn das Pokémon einem gegnerischen Pokémon mit einem verstärkten Angriff, einer Attacke oder seiner Unite-Attacke Schaden zufügt, wird dessen Vernichtungs-Zähler gefüllt.\nJe voller der Vernichtungs-Zähler des getroffenen Pokémon, desto höher fällt sein erlittener Schaden aus.\nPokémon des gegnerischen Teams, deren Vernichtungs-Zähler vollständig gefüllt ist, werden sofort besiegt, wenn sie durch Attacken dieses Pokémon Schaden erleiden und ihre KP dabei unter einen bestimmten prozentualen Wert fallen.\nWenn dieses Pokémon ein Pokémon des gegnerischen Teams sofort besiegt, werden seine eigenen KP regeneriert. Falls dabei der maximale KP-Wert des Pokémon überschritten wird, wird ein bestimmter Prozentsatz in einen Schild umgewandelt.
+Pkm_Skill_Desc_27551_001	Der Anwender entfesselt einen zerstörerischen Strahl in die ausgewählte Richtung und regeneriert dabei KP. Die Menge an KP, die regeneriert wird, basiert auf dem durch diesen Angriff verursachten Schaden. Falls dabei der maximale KP-Wert des Pokémon überschritten wird, wird ein bestimmter Prozentsatz in einen Schild umgewandelt.
+OpsEvents_Event_Title_28349_001	Wichtige Benachrichtigung: Einstellung der Verknüpfung mit Facebook-Konten
+Pkm_Skill_Desc_27549_001	Der Anwender entlädt seinen Frust an der ausgewählten Stelle, wodurch gegnerischen Pokémon Schaden über Zeit zugefügt wird. Durch den letzten Treffer wird gegnerischen Pokémon Schaden zugefügt und sie werden handlungsunfähig.
+Pkm_Skill_Desc_27555_001	Der Anwender feuert einen mächtigen Lichtstrahl auf den ausgewählten Ort ab, der gegnerischen Pokémon innerhalb der Wirkungsfläche des Strahls fortlaufenden Schaden zufügt.\nJe länger der Strahl abgefeuert wird, desto größer wird seine Wirkungsfläche. Anschließend löst er eine Explosion aus, die gegnerischen Pokémon zusätzlichen Schaden zufügt.\nSolange der Strahl abgefeuert wird, ist der Anwender resistent gegen Störungen.
+Pkm_Skill_Desc_27479_002	Standpauke: Schaden, der Skelokrok zugefügt wird, wird verringert.
+OpsEvents_Event_Title_27864_002	Die Pokémon-\nZeichentrickserie ist derzeit online verfügbar!
+OpsEvents_Banner_Title_28544_001	Feier zum fünfjährigen Jubiläum!\nDu kannst Holowear, welche mit einem orangefarbenen Etikett versehen ist, im Kampfpass erhalten!
+OpsEvents_Event_Title_28572_001	Anmelde-Anhäufungs-\nbonus zum fünfjährigen\nJubiläum
+OpsEvents_Event_Title_28573_001	Du kannst verschiedene Unite-Lizenzen und Holowear erhalten, wenn du dich 10 Tage lang anmeldest!
+OpsEvents_Event_Title_28574_001	Anmeldebonus für 10[Grm:nbsp ]Tage ([Name:PokemonType Idx="1" ])
+OpsEvents_Item_Name_28579_001	Unite-Lizenz-Box ([Name:PokemonType Idx="1" ])
+OpsEvents_Item_Name_28580_001	Holowear-Box ([Name:PokemonType Idx="1" ])

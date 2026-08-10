@@ -1,0 +1,94 @@
+Pkm_Skill_Name_27350_001	Bebal
+Pkm_Skill_Desc_27353_001	Mengabaikan sebagian Serangan dan Serangan Khusus Pokémon lawan saat diserang Pokémon lawan.
+Pkm_Skill_Name_27351_001	Kukuh
+Pkm_Skill_Desc_27354_001	Mengurangi kerusakan yang diterima diri sendiri.\nSelain itu, saat menerima kerusakan yang membuat diri sendiri pingsan, HP akan tersisa 1, dan menjadi kebal untuk sesaat.\nBegitu aktif, memerlukan sejumlah waktu untuk mengaktifkan kembali efek ini.
+Pkm_Skill_Name_27352_001	Metal Protect
+Pkm_Skill_Desc_27355_001	Serangan tidak akan turun meskipun menerima efek Jurus atau Ability Pokémon lawan.
+Pkm_Skill_Desc_27349_001	Menyerang dan mencakar lawan dengan cakarnya, Rasio Kritis sendiri naik setiap kali Serangan Dasar mengenai sasaran. Efek ini dapat ditumpuk sampai 5 kali.\nKetika menggunakan jurus, Penghitung Penguat akan terisi, dan jika Penghitung Penguat terisi 2 atau lebih, terjadi Peningkatan Serangan pada Serangan Dasar, kemudian menyebabkan kerusakan kritis ke Pokémon lawan di area terdampak di depan.\nMengonsumsi 2 Penghitung Penguat setiap Peningkatan Serangan aktif.
+Pkm_Skill_Name_27356_001	Teleportasi
+Pkm_Skill_Name_27357_001	Cosmic Power
+Pkm_Skill_Desc_27362_001	Menyerap kekuatan mistis dari luar angkasa, Pertahanan dan Pertahanan Khusus naik untuk sesaat. Selain itu, terjadi Peningkatan Serangan pada Serangan Dasar selanjutnya.
+Pkm_Skill_Name_27358_001	Iron Head
+Pkm_Skill_Desc_27363_001	Menerjang ke arah yang ditunjuk, menyebabkan kerusakan pada Pokémon lawan dengan kepala yang keras, dan mendorongnya. Jika menggunakan jurus ini sekali lagi, menerkam Pokémon lawan yang ada di depan dan membuatnya tidak berkutik, lalu menyebabkan beberapa kali kerusakan serta memulihkan HP sendiri.
+Pkm_Skill_Name_27367_001	Iron Head+
+Pkm_Skill_Desc_27369_001	Peningkatan: Durasi efek tidak berkutik yang disebabkan ke Pokémon lawan makin panjang.
+Pkm_Skill_Name_27359_001	Psyshock
+Pkm_Skill_Name_27368_001	Psyshock+
+Pkm_Skill_Desc_27370_001	Peningkatan: Jumlah HP yang pulih meningkat.
+Pkm_Skill_Name_27360_001	Jurus UNITE: Meteor Bersinar Penghancur
+Pkm_Skill_Desc_27366_001	Melepaskan kekuatan yang besar dan berganti ke Fase Matahari Terik, lalu menerjang setelah melompat tinggi menuju Pokémon tim lawan yang ditunjuk. Menyebabkan kerusakan dengan mengabaikan Pertahanan dan perisai Pokémon lawan yang ada di area terdampak.\nSelama Fase Matahari Terik, dapat mendeteksi Pokémon yang sedang dalam kondisi tersembunyi di sekitar atau yang sedang bersembunyi di Rerumputan, lalu jurus, Serangan Dasar, dan Peningkatan Serangan menyebabkan kerusakan dengan mengabaikan Pertahanan dan perisai Pokémon lawan.\nJika Pokémon tim sendiri yang ada di sekitar diri sendiri dibuat KO, parameter Jurus UNITE akan terisi.
+Pkm_Skill_Desc_27371_001	Mengurangi kerusakan yang diterima diri sendiri.\nSelain itu, saat menerima kerusakan yang membuat diri sendiri pingsan, HP akan tersisa 1, dan menjadi kebal untuk sesaat.\nBegitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali efek ini.
+Pkm_Skill_Desc_27372_001	Masa tunggu diperlukan sebelum efek Ability aktif.
+Pkm_Skill_Desc_27373_001	Rasio Kritis naik setiap kali Serangan Dasar mengenai sasaran. Efek ini dapat ditumpuk sampai 5 kali.
+Pkm_Skill_Name_27630_001	Turboblaze
+Pkm_Skill_Desc_27631_001	Menyerang dengan proyektil yang membara, menyebabkan kerusakan ke Pokémon lawan, dan menghancurkan perisai Pokémon lawan sejumlah persentase tertentu.
+Pkm_Skill_Name_27633_001	Angin Buritan
+Pkm_Skill_Desc_27634_001	Berpindah ke arah yang ditunjuk dengan menaiki angin yang berembus kencang.
+Pkm_Skill_Name_27635_001	Napas Naga
+Pkm_Skill_Desc_27636_001	Mengembuskan napas yang dahsyat ke arah yang ditunjuk, menyebabkan kerusakan, dan melumpuhkan Pokémon lawan.
+Pkm_Skill_Name_27637_001	Tarian Naga
+Pkm_Skill_Name_27639_001	Tarian Naga+
+Pkm_Skill_Name_27641_001	Api Biru
+Pkm_Skill_Desc_27642_001	Menyerang dengan mengembuskan api biru ke arah yang ditunjuk dan menyelimuti lawan.\nMenyebabkan kerusakan ke Pokémon lawan di area terdampak dan menurunkan Kecepatan Gerakan serta Kecepatan Serangan untuk sesaat.\nSelain itu, Pokémon lawan yang diselimuti api biru menerima kerusakan berkelanjutan untuk sesaat.
+Pkm_Skill_Name_27643_001	Api Biru+
+Pkm_Skill_Desc_27644_001	Peningkatan: Efek menurunkan Kecepatan Gerakan dan Kecepatan Serangan meningkat.
+Pkm_Skill_Name_27645_001	Jurus UNITE: Inferno Pengundang Petir
+Pkm_Skill_Desc_27646_001	Menghantamkan api raksasa ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan.\nSetelah aktif {0} kali, menyerang dengan api yang makin kuat pada 1 penggunaan berikutnya, menyebabkan kerusakan ke Pokémon lawan di area terdampak, dan membuatnya tidak berkutik. Setelah itu, [Name:PokemonName Idx="1" ] datang untuk membantu dari luar arena dan menyerang Pokémon lawan. Maksimum {1} kali penggunaan dapat disimpan untuk jurus ini.
+Pkm_Avatar_Name_28055_001	Wujud Nona (Hijau Metal)\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28056_001	Wujud Tuan Kegelapan (Velvet Rose)\n[Name:PokemonName Idx="1" ] (X)
+Pkm_Avatar_Name_28057_001	Wujud Tuan Kegelapan (Velvet Rose)\n[Name:PokemonName Idx="1" ] (Y)
+Pkm_Avatar_Name_28058_001	Wujud Elegan (Biru Angkasa)\n[Name:PokemonName Idx="1" ] (X)
+Pkm_Avatar_Name_28059_001	Wujud Elegan (Biru Angkasa)\n[Name:PokemonName Idx="1" ] (Y)
+Pkm_Avatar_Name_28060_001	Wujud Shinobi (Hitam)\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28061_001	Wujud Punk\n[Name:PokemonName Idx="1" ]
+Banner_Title_Name_28064_001	Wujud Tuan Kegelapan (Velvet Rose)
+Banner_Title_Name_28067_001	Wujud Shinobi (Hitam)
+Banner_Title_Name_28068_001	Wujud Punk
+Pkm_Item_Desc_28070_001	Disertai dengan Wujud Nona (Hijau Metal) [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28071_001	Disertai dengan Wujud Tuan Kegelapan (Velvet Rose) [Name:PokemonName Idx="1" ] (X)
+Pkm_Item_Desc_28072_001	Disertai dengan Wujud Tuan Kegelapan (Velvet Rose) [Name:PokemonName Idx="1" ] (Y)
+Pkm_Item_Desc_28074_001	Disertai dengan Wujud Elegan (Biru Angkasa) [Name:PokemonName Idx="1" ] (X)
+Pkm_Item_Desc_28075_001	Disertai dengan Wujud Elegan (Biru Angkasa) [Name:PokemonName Idx="1" ] (Y)
+Pkm_Item_Desc_28076_001	Disertai dengan Wujud Shinobi (Hitam) [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_28077_001	Disertai dengan Wujud Punk [Name:PokemonName Idx="1" ]
+Trainer_Item_Name_28078_001	Warna Rambut (Tengah Malam)
+Trainer_Item_Name_28079_001	Warna Rambut (Khaki)
+Trainer_Item_Name_28080_001	Lensa Kontak Berwarna (Hijau Neon)
+Trainer_Item_Name_28081_001	Lensa Kontak Berwarna (Pink Koral)
+Trainer_Item_Name_28082_001	Lensa Kontak Berwarna (Biru Neon)
+Trainer_Item_Name_28084_001	Lensa Kontak Berwarna (Kristal Es)
+Trainer_Item_Name_28085_001	Warna Rambut (Limau Neon)
+OpsEvents_Event_Title_28104_001	Koleksi Wujud\nFestival [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28105_001	Koleksi Wujud Festival [Name:PokemonName Idx="1" ] hadir! Ayo dapatkan hadiah mewahnya!
+OpsEvents_Event_Title_28106_001	Hadiah Spesial Tiket Pertarungan Musim 34!
+Trainer_AvatarFrame_Name_28200_001	Bingkai Foto Peringkat Legenda (Serial 40)
+Trainer_AvatarFrame_Name_28201_001	Bingkai Foto Peringkat Legenda (Serial 41)
+System_Achievements_Desc_28202_001	Poin Serial Kali Ini: {0}/{1}
+System_Skill_Tips_28205_001	Jurus 1 dan Jurus 2 akan berubah saat menggunakan Jurus UNITE.
+System_Skill_Tips_28206_001	Jurus 1 dan Jurus 2 akan berubah saat menggunakan Jurus UNITE.
+Trainer_Photo_Name_28207_001	Stiker (Wujud Keajaiban [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_28208_001	Bingkai (Wujud Keajaiban [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_28209_001	Latar Belakang (Wujud Keajaiban [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_28210_001	Bingkai (Setelan Wisatawan)
+Trainer_Photo_Name_28211_001	Latar Belakang (Setelan Wisatawan)
+Trainer_Photo_Name_28212_001	Bingkai (Setelan Gaun Pesta) (Merah)
+Trainer_Photo_Name_28213_001	Latar Belakang (Setelan Gaun Pesta) (Merah)
+OpsEvents_Item_Name_28214_001	Holowear Rental Wujud Keajaiban [Name:PokemonName Idx="1" ] ({0} hari)
+OpsEvents_Item_Name_28215_001	Busana Rental Setelan Wisatawan ({0} hari)
+OpsEvents_Item_Name_28216_001	Busana Rental Setelan Gaun Pesta (Merah) ({0} hari)
+OpsEvents_Item_Name_28217_001	Wujud Keajaiban [Name:PokemonName Idx="1" ] dapat dirental selama {0} hari.
+OpsEvents_Item_Desc_28218_001	Setelan Wisatawan dapat dirental selama {0} hari.
+OpsEvents_Item_Desc_28219_001	Setelan Gaun Pesta (Merah) dapat dirental selama {0} hari.
+OpsEvents_Button_Name_28220_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Raja [Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_28221_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Pengembara [Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_28222_001	Paket Tombol Berias (Khusus Smartphone)\nWujud Keajaiban [Name:PokemonName Idx="1" ]
+Trainer_Item_Name_28226_001	Latar Belakang Utama (Wujud Hantu)
+Trainer_Item_Name_28227_001	Latar Belakang Utama (Wujud Penari)
+Trainer_Item_Name_28228_001	Latar Belakang Utama (Wujud Turis)
+OpsEvents_Event_Title_28229_001	Koleksi Holowear
+OpsEvents_Event_Title_28230_001	Hadir Koleksi Holowear!\nDapatkan hadiah mewahnya!
+System_Mode_Name_27138_003	Bisa digunakan untuk pembelian efek penguat di Toko Penembak Aeos.
+Pkm_Skill_Desc_23594_002	Melepaskan serangan beruntun dan menyebabkan kerusakan berkala ke Pokémon lawan. Sejumlah HP diri sendiri akan pulih jika jurus mengenai sasaran. Menjadi kebal terhadap rintangan selama penggunaan jurus.\nKetika Berevolusi Mega, jumlah serangan beruntun bertambah, dan menjadi dapat mengganti arah hadapannya di tengah serangan.\nJurus ini bisa dihentikan dengan menggunakan jurus ini sekali lagi atau menggunakan Pukulan Penambah Kekuatan. Masa tunggu jurus ini makin singkat setiap kali jurus Lucario mengenai Pokémon tim lawan.
+System_Event_Title_25320_002	Poin Lisensi eksklusif untuk Pokémon tertentu. Bisa digunakan untuk membuka Lisensi UNITE Pokémon khusus di Perjalanan Lisensi.
+System_Event_Title_25308_003	Poin Lisensi Pokémon telah melampaui batas sebanyak {0} poin. Total {1} poin telah dikonversi menjadi Poin Lisensi universal.
+System_Event_Title_25307_004	Jika telah memiliki Lisensi UNITE, Poin Lisensi eksklusif Pokémon yang melampaui batas akan dikonversi menjadi Poin Lisensi universal.

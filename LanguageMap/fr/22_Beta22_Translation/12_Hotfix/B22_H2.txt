@@ -35,15 +35,15 @@ Pkm_Skill_Name_26502_001	Capacité Unité[Grm:nbsp ]: Débordement Embrasé
 Pkm_Skill_Desc_26503_001	Le lanceur crée une onde de choc en frottant sa fourrure incandescente, ce qui inflige des dégâts aux Pokémon adverses proches et les repousse. La zone alentour s'incendie, ce qui inflige des dégâts sur la durée aux Pokémon adverses.\nLe lanceur se fond dans la zone incendiée et devient difficile à voir, et les Pokémon adverses qui se trouvent en dehors de cette zone sont incapables de le cibler.
 OpsEvents_Event_Title_26593_001	Échange des aventures à Johto
 OpsEvents_Event_Title_26594_001	Échange des aventures à Johto
-OpsEvents_Event_Desc_26595_001	1. En participant au défi des aventures à Johto de [Name:PokemonName Idx="1" ], vous pouvez obtenir des pièces des aventures à Johto de [Name:PokemonName Idx="2" ] à échanger contre des récompenses dans l'échange des aventures à Johto.\n\n2. Les pièces des aventures à Johto de [Name:PokemonName Idx="3" ] ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
-OpsEvents_Event_Title_26597_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] des aventures à Johto de [Name:PokemonName Idx="1" ] contre l'article {1}[Grm:nbsp ]?
-OpsEvents_Event_Title_26598_001	À obtenir en avançant dans le défi des aventures à Johto de [Name:PokemonName Idx="1" ]. À échanger contre des récompenses dans l'échange des aventures à Johto.
-OpsEvents_Event_Name_26599_001	Pièce des aventures à Johto de [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_26600_001	Bonus de connexion de soutien[Grm:nbsp ]: aventures à Johto de [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_26601_001	Défi de récolte de pièces des aventures à Johto de [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_26602_001	Tentez de récolter des pièces des aventures à Johto de [Name:PokemonName Idx="1" ][Grm:nbsp ]!
-OpsEvents_Event_Title_26603_001	Obtenir {0} pièce[Grm:Qty P="s" ] des aventures à Johto de [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_26604_001	Avancez sur les cartes pendant l'évènement et récupérez des pièces des aventures à Johto de [Name:PokemonName Idx="1" ][Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} dé[Grm:Qty P="s" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez relancer le dé en utilisant des Tickets Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément compléter des missions de case en utilisant {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. Le nombre de pièces des aventures à Johto de [Name:PokemonName Idx="1" ] que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} pièce[Grm:Qty P="s" Idx="3" ] des aventures à Johto[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} pièce[Grm:Qty P="s" Idx="5" ] des aventures à Johto[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.\n\n7. En plus du dé que vous obtenez en vous connectant tous les jours, vous pouvez également obtenir jusqu'à {9} dé[Grm:Qty P="s" Idx="9" ] supplémentaire[Grm:Qty P="s" Idx="9" ] grâce au bonus de connexion de soutien et au défi de récolte de pièces[Grm:nbsp ]!
+OpsEvents_Event_Desc_26595_001	1. En participant au défi des aventures à Johto ([Name:PokemonName Idx="1" ]), vous pouvez obtenir des pièces des aventures à Johto ([Name:PokemonName Idx="2" ]) à échanger contre des récompenses dans l'échange des aventures à Johto.\n\n2. Les pièces des aventures à Johto ([Name:PokemonName Idx="3" ]) ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
+OpsEvents_Event_Title_26597_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] des aventures à Johto ([Name:PokemonName Idx="1" ]) contre l'article {1}[Grm:nbsp ]?
+OpsEvents_Event_Title_26598_001	À obtenir en avançant dans le défi des aventures à Johto ([Name:PokemonName Idx="1" ]). À échanger contre des récompenses dans l'échange des aventures à Johto.
+OpsEvents_Event_Name_26599_001	Pièce des aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26600_001	Bonus de connexion de soutien[Grm:nbsp ]: aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26601_001	Défi de récolte de pièces des aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26602_001	Tentez de récolter des pièces des aventures à Johto ([Name:PokemonName Idx="1" ])[Grm:nbsp ]!
+OpsEvents_Event_Title_26603_001	Obtenir {0} pièce[Grm:Qty P="s" ] des aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_26604_001	Avancez sur les cartes pendant l'évènement et récupérez des pièces des aventures à Johto ([Name:PokemonName Idx="1" ])[Grm:nbsp ]!\n\n1. En vous connectant pendant l'évènement, vous pouvez recevoir jusqu'à {0} dé[Grm:Qty P="s" ] par jour. Vous pouvez lancer un dé pour avancer du même nombre de cases que le chiffre obtenu.\nVous ne pouvez posséder qu'un seul dé obtenu en vous connectant à la fois.\n\n2. Si le chiffre obtenu en lançant un dé ne vous plaît pas, vous pouvez relancer le dé en utilisant des Tickets Æos. Si vous relancez le dé, vous obtiendrez un chiffre plus élevé qu'au premier lancer.\nChaque dé peut être relancé un maximum de {1} fois.\n\n3. Quand vous atterrissez sur une case, vous débloquez des missions de case. Vous ne pourrez pas lancer votre prochain dé avant d'avoir complété l'une des missions de case de votre emplacement actuel. Vous pouvez aussi instantanément compléter des missions de case en utilisant {2} Gemme[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. Le nombre de pièces des aventures à Johto ([Name:PokemonName Idx="1" ]) que vous pouvez obtenir à la fin de chaque carte est aléatoire[Grm:nbsp ]:\n{3} pièce[Grm:Qty P="s" Idx="3" ] des aventures à Johto[Grm:nbsp ]: {4}[Grm:nbsp ]%\n{5} pièce[Grm:Qty P="s" Idx="5" ] des aventures à Johto[Grm:nbsp ]: {6}[Grm:nbsp ]%\n\n5. Si vous atterrissez sur une case bonus, vous pouvez avancer de {7} à {8} cases de façon aléatoire.\n\n6. Si vous possédez plusieurs dés, celui que vous obtenez en vous connectant sera lancé en premier.\n\n7. En plus du dé que vous obtenez en vous connectant tous les jours, vous pouvez également obtenir jusqu'à {9} dé[Grm:Qty P="s" Idx="9" ] supplémentaire[Grm:Qty P="s" Idx="9" ] grâce au bonus de connexion de soutien et au défi de récolte de pièces[Grm:nbsp ]!
 OpsEvents_Event_Title_26605_001	Vous pouvez participer à l'évènement afin d'obtenir le permis Unité pour [Name:PokemonName Idx="1" ] et d'autres récompenses incroyables[Grm:nbsp ]!
 OpsEvents_Item_Name_27067_001	Bon de réduction Gemmes Æos ({1}[Grm:nbsp ]%) - {0}
 OpsEvents_Item_Desc_27068_001	Lorsque vous échangez des Gemmes Æos contre l'Holo-costume {0}, vous pouvez obtenir une réduction de {1}[Grm:nbsp ]%.\nVous ne pouvez utiliser qu'un bon par article.\nCe bon ne peut pas être utilisé avec d'autres réductions.\nUne fois expiré, ce bon sera converti en {2} Ticket[Grm:Qty P="s" Idx="2" ] Æos, qui vous ser[Grm:Qty S="a" P="ont" Idx="2" ] envoyé[Grm:Qty P="s" Idx="2" ] via le menu «[Grm:nbsp ]Messages[Grm:nbsp ]».
@@ -88,28 +88,28 @@ OpsEvents_Event_Title_27194_001	Défi des aventures à Johto ([Name:PokemonName 
 OpsEvents_Event_Title_27195_001	Défi des aventures à Johto ([Name:PokemonName Idx="1" ])
 OpsEvents_Event_Title_27196_001	Échange des aventures à Johto
 OpsEvents_Event_Title_27197_001	Échange des aventures à Johto
-OpsEvents_Event_Desc_27198_001	1. En participant au défi des aventures à Johto d'[Name:PokemonName Idx="1" ], vous pouvez obtenir des pièces des aventures à Johto d'[Name:PokemonName Idx="2" ] à échanger contre des récompenses dans l'échange des aventures à Johto.\n\n2. Les pièces des aventures à Johto d'[Name:PokemonName Idx="3" ] ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
-OpsEvents_Event_Tips_27199_001	Pièces des aventures à Johto d'[Name:PokemonName Idx="1" ] insuffisantes. Échange impossible.
-OpsEvents_Event_Title_27200_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] des aventures à Johto d'[Name:PokemonName Idx="1" ] contre l'article {1}[Grm:nbsp ]?
-OpsEvents_Event_Title_27201_001	À obtenir en avançant dans le défi des aventures à Johto d'[Name:PokemonName Idx="1" ]. À échanger contre des récompenses dans l'échange des aventures à Johto.
-OpsEvents_Event_Name_27202_001	Pièce des aventures à Johto d'[Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_27203_001	Bonus de connexion de soutien[Grm:nbsp ]: aventures à Johto d'[Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_27204_001	Défi de récolte de pièces des aventures à Johto d'[Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_27205_001	Tentez de récolter des pièces des aventures à Johto d'[Name:PokemonName Idx="1" ][Grm:nbsp ]!
-OpsEvents_Event_Title_27206_001	Obtenir {0} pièce[Grm:Qty P="s" ] des aventures à Johto d'[Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_27198_001	1. En participant au défi des aventures à Johto ([Name:PokemonName Idx="1" ]), vous pouvez obtenir des pièces des aventures à Johto ([Name:PokemonName Idx="2" ]) à échanger contre des récompenses dans l'échange des aventures à Johto.\n\n2. Les pièces des aventures à Johto ([Name:PokemonName Idx="3" ]) ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
+OpsEvents_Event_Tips_27199_001	Pièces des aventures à Johto ([Name:PokemonName Idx="1" ]) insuffisantes. Échange impossible.
+OpsEvents_Event_Title_27200_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] des aventures à Johto ([Name:PokemonName Idx="1" ]) contre l'article {1}[Grm:nbsp ]?
+OpsEvents_Event_Title_27201_001	À obtenir en avançant dans le défi des aventures à Johto ([Name:PokemonName Idx="1" ]). À échanger contre des récompenses dans l'échange des aventures à Johto.
+OpsEvents_Event_Name_27202_001	Pièce des aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27203_001	Bonus de connexion de soutien[Grm:nbsp ]: aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27204_001	Défi de récolte de pièces des aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27205_001	Tentez de récolter des pièces des aventures à Johto ([Name:PokemonName Idx="1" ])[Grm:nbsp ]!
+OpsEvents_Event_Title_27206_001	Obtenir {0} pièce[Grm:Qty P="s" ] des aventures à Johto ([Name:PokemonName Idx="1" ])
 OpsEvents_Event_Title_27208_001	Vous pouvez participer à l'évènement afin d'obtenir le permis Unité pour [Name:PokemonName Idx="1" ] et d'autres récompenses incroyables[Grm:nbsp ]!
 OpsEvents_Event_Title_27215_001	Échange des aventures à Johto
 OpsEvents_Event_Title_27216_001	Échange des aventures à Johto
-OpsEvents_Event_Desc_27217_001	1. En participant au défi des aventures à Johto de [Name:PokemonName Idx="1" ], vous pouvez obtenir des pièces des aventures à Johto de [Name:PokemonName Idx="2" ] à échanger contre des récompenses dans l'échange des aventures à Johto.\n\n2. Les pièces des aventures à Johto de [Name:PokemonName Idx="3" ] ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
-OpsEvents_Event_Tips_27218_001	Pièces des aventures à Johto de [Name:PokemonName Idx="1" ] insuffisantes. Échange impossible.
-OpsEvents_Event_Tips_27219_001	Pièces des aventures à Johto de [Name:PokemonName Idx="1" ] insuffisantes. Échange impossible.
-OpsEvents_Event_Title_27220_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] des aventures à Johto de [Name:PokemonName Idx="1" ] contre l'article {1}[Grm:nbsp ]?
-OpsEvents_Event_Title_27221_001	À obtenir en avançant dans le défi des aventures à Johto de [Name:PokemonName Idx="1" ]. À échanger contre des récompenses dans l'échange des aventures à Johto.
-OpsEvents_Event_Name_27222_001	Pièce des aventures à Johto de [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_27223_001	Bonus de connexion de soutien[Grm:nbsp ]: aventures à Johto de [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_27224_001	Défi de récolte de pièces des aventures à Johto de [Name:PokemonName Idx="1" ]
-OpsEvents_Event_Title_27225_001	Tentez de récolter des pièces des aventures à Johto de [Name:PokemonName Idx="1" ][Grm:nbsp ]!
-OpsEvents_Event_Title_27226_001	Obtenir {0} pièce[Grm:Qty P="s" ] des aventures à Johto de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_27217_001	1. En participant au défi des aventures à Johto ([Name:PokemonName Idx="1" ]), vous pouvez obtenir des pièces des aventures à Johto ([Name:PokemonName Idx="2" ]) à échanger contre des récompenses dans l'échange des aventures à Johto.\n\n2. Les pièces des aventures à Johto ([Name:PokemonName Idx="3" ]) ne sont valides que pendant une certaine durée. Une fois expirées, elles seront automatiquement converties en Tickets Æos.
+OpsEvents_Event_Tips_27218_001	Pièces des aventures à Johto ([Name:PokemonName Idx="1" ]) insuffisantes. Échange impossible.
+OpsEvents_Event_Tips_27219_001	Pièces des aventures à Johto ([Name:PokemonName Idx="1" ]) insuffisantes. Échange impossible.
+OpsEvents_Event_Title_27220_001	Voulez-vous échanger {0} pièce[Grm:Qty P="s" ] des aventures à Johto ([Name:PokemonName Idx="1" ]) contre l'article {1}[Grm:nbsp ]?
+OpsEvents_Event_Title_27221_001	À obtenir en avançant dans le défi des aventures à Johto ([Name:PokemonName Idx="1" ]). À échanger contre des récompenses dans l'échange des aventures à Johto.
+OpsEvents_Event_Name_27222_001	Pièce des aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27223_001	Bonus de connexion de soutien[Grm:nbsp ]: aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27224_001	Défi de récolte de pièces des aventures à Johto ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_27225_001	Tentez de récolter des pièces des aventures à Johto ([Name:PokemonName Idx="1" ])[Grm:nbsp ]!
+OpsEvents_Event_Title_27226_001	Obtenir {0} pièce[Grm:Qty P="s" ] des aventures à Johto ([Name:PokemonName Idx="1" ])
 OpsEvents_Event_Title_27228_001	Vous pouvez participer à l'évènement afin d'obtenir le permis Unité pour [Name:PokemonName Idx="1" ] et d'autres récompenses incroyables[Grm:nbsp ]!
 OpsEvents_Event_Title_27231_001	Collection [Name:PokemonName Idx="1" ] pause goûter
 OpsEvents_Event_Title_27232_001	La collection [Name:PokemonName Idx="1" ] pause goûter est disponible[Grm:nbsp ]! Vous pouvez obtenir de beaux cadeaux[Grm:nbsp ]!
@@ -128,9 +128,9 @@ Trainer_Suit_Name_27259_001	Tenue steampunk ([Name:PokemonName Idx="1" ])[Grm:nb
 Trainer_Suit_Name_27260_001	Tenue de vagabondage ([Name:PokemonName Idx="1" ])
 Trainer_Suit_Name_27261_001	Tenue de vagabondage ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: lentilles de couleur
 Trainer_Suit_Name_27262_001	Tenue de vagabondage ([Name:PokemonName Idx="1" ])[Grm:nbsp ]: haut et bas
-Trainer_Suit_Name_27263_001	Tenue de touriste
-Trainer_Suit_Name_27264_001	Tenue de touriste[Grm:nbsp ]: lentilles de couleur
-Trainer_Suit_Name_27265_001	Tenue de touriste[Grm:nbsp ]: haut et bas
+Trainer_Suit_Name_27263_001	Tenue d'excursion
+Trainer_Suit_Name_27264_001	Tenue d'excursion[Grm:nbsp ]: lentilles de couleur
+Trainer_Suit_Name_27265_001	Tenue d'excursion[Grm:nbsp ]: haut et bas
 Trainer_Suit_Name_27267_001	Tenue de Liko
 Trainer_Suit_Name_27268_001	Tenue de Rhod
 Trainer_Item_Name_27269_001	Couleur de cheveux (turquoise)
@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	Style auguste
 Pkm_Avatar_Name_27294_001	Style au chaud
 Pkm_Avatar_Name_27295_001	Style danse
 Pkm_Avatar_Name_27296_001	Style pirate
-Trainer_Item_Name_27297_001	Couleur de cheveux (cinabre)
-Trainer_Item_Name_27298_001	Lentilles de couleur (moutarde)
 Trainer_Item_Name_27299_001	Lentilles de couleur (bleu vague)
 Trainer_Item_Name_27300_001	Lentilles de couleur (étoile cœur)
 Trainer_Item_Name_27301_001	Lentilles de couleur (bleu neige)
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	Effet spécial\n[Name:PokemonName Idx="1" ] gracieux[
 Pkm_Skill_Effect_27722_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] gracieux[Grm:nbsp ]: capacité {0}
 OpsSystem_Notify_Desc_27728_001	Combattez avec des Pokémon de la région de Johto[Grm:nbsp ]!
 OpsSystem_Notify_Desc_27729_001	Les prochains Pokémon à rejoindre la mêlée[Grm:nbsp ]!
-System_Mode_Name_27138_002	S'utilise dans la boutique du transmetteur Æos pour obtenir des effets de boost du transmetteur Æos.
 Pkm_Skill_Desc_26508_002	L'attaque de base est renforcée toutes les {0} attaques, ce qui inflige plus de dégâts quand elle touche un adversaire.\nQuand une attaque renforcée touche des Pokémon adverses, le lanceur peut instantanément utiliser une autre capacité, et en l'utilisant, la jauge Unité se charge légèrement.
 Battle_Mode_Tips_Decs_21999_002	La carte à durée limitée {0} n'est plus disponible. Veuillez redémarrer le jeu pour voir la carte suivante.
 OpsEvents_Event_Title_27808_001	Festival de Johto
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	<color=#ff7c00>Bien joué</color>[Grm:nbsp ]! Tu as du t
 Tutorial_NPCDialog_10001_1_003	Bon, c'est parti pour un peu de pratique[Grm:nbsp ]! On va s'exercer ensemble avec le [Name:PokemonName Idx="1" ] du centre de recherche[Grm:nbsp ]!
 Tutorial_NPCDialog_10000_6_003	Laissez-moi faire, Professeure Phora[Grm:nbsp ]!\nEnchanté[Grm:nbsp ]! Écoute bien mes explications, et les Combats Unité n'auront plus de secrets pour toi[Grm:nbsp ]!
 Pkm_Skill_Desc_26507_002	Quand une attaque de base ou une capacité inflige des dégâts à des Pokémon adverses, elle les brûle et une charge de brûlure leur est appliquée.\nLa charge de brûlure peut être accumulée jusqu'à {0} fois.
+Pkm_Avatar_Name_27277_Common_001	[Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ]
+Pkm_Item_Desc_27278_Common_001	Fait partie de l'ensemble [Name:PokemonName Idx="2" ] [Name:ItemName Idx="1" ].

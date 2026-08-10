@@ -1,0 +1,90 @@
+PokemonAvatarOverview_002	Aparência pré-evolução
+Pkm_Suit_Preview_Desc_12619_002	Prévia
+System_Achievements_Desc_8075_002	Trabalhem juntos para dar o golpe final em [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="vezes" ]
+Tutorial_Task_Desc_27056_005	Trabalhem juntos para nocautear o primeiro chefão
+Tutorial_Task_Desc_27056_006	Trabalhem juntos para nocautear o segundo chefão
+Tutorial_Task_Desc_27056_007	Trabalhem juntos para nocautear o terceiro chefão
+Pkm_Skill_Desc_27553_001	Lança um orbe malicioso na direção designada, causando dano aos Pokémon oponentes que acerta e os deixando incapazes de agir.\nApós o orbe percorrer uma determinada distância, ou se este movimento acertar Pokémon oponentes, o orbe explode, causando dano ao longo do tempo e aplicando um efeito de lentidão a Pokémon oponentes dentro da área de efeito.
+System_PkmPreview_Help_Content_7348_005	O Comitê de Batalha Unite oferece Licenças Unite de teste de determinados Pokémon a todos os Treinadores, para serem usadas em batalhas casuais, batalhas rápidas e no Modo Solo. <color=#ff6e18>(Essas licenças não estão disponíveis para uso em partidas ranqueadas.)</color>\n\nAs Licenças Unite disponibilizadas dessa maneira mudam semanalmente e são atualizadas <color=#ff6e18>toda segunda-feira à 0h UTC</color>.\n\nOs Pokémon de Licenças Unite de teste exibem um ícone de relógio no canto superior esquerdo quando são visualizados na lista de Pokémon ou em outro lugar. (O ícone de relógio não será exibido se o jogador já tiver a Licença Unite em questão, mesmo nas semanas em que ela estiver disponível sem custo.)
+HeldItem_BuffDesc_6384_002	O próximo dano causado provocará dano adicional.
+OpsEvents_Event_Desc_27984_001	Carta de Melhoria (tempo limitado)
+OpsEvents_Event_Desc_27985_001	Melhorar baú de tesouro
+OpsEvents_Event_Desc_27986_001	Usar {0} para melhorar?
+Trainer_Photo_Name_27995_001	Adesivo ([Name:PokemonName Idx="1" ]: Estilo Régio)
+Trainer_Photo_Name_27996_001	Moldura ([Name:PokemonName Idx="1" ]: Estilo Régio)
+Trainer_Photo_Name_27997_001	Plano de Fundo ([Name:PokemonName Idx="1" ]: Estilo Régio)
+OpsEvents_Event_Tips_27998_001	Ativo por {0}h {1}min.
+OpsEvents_Item_Name_28002_001	Plano de Fundo do Menu Principal (5º Aniversário)
+Trainer_Item_Name_28012_001	Plano de Fundo do Menu Principal (Estilo Supertraje)
+Trainer_Item_Name_28013_001	Plano de Fundo do Menu Principal (Estilo Supertraje) 2
+Trainer_Item_Name_28014_001	Plano de Fundo do Menu Principal (Estilo Banda)
+Trainer_Item_Name_28023_001	Cor de cabelo (branco-luar)
+Trainer_Item_Name_28024_001	Lentes de contato coloridas (rosa-radical)
+System_Game_Mode_28025_001	Friede
+System_Game_Mode_28026_001	Dot
+System_Game_Mode_28027_001	Liko
+System_Game_Mode_28028_001	Rain
+System_Game_Mode_28029_001	Ult
+System_Mode_Name_28030_001	Evento dos Trovonautas
+Pkm_Skill_Desc_28038_001	O dano sofrido pelo Pokémon é reduzido.
+Pkm_Skill_Desc_28039_001	Pokémon oponentes não podem reduzir o Ataque deste Pokémon.
+Trainer_Item_Name_28040_001	Conjunto Rain: lentes de contato coloridas
+Trainer_Item_Name_28041_001	Conjunto Liko: lentes de contato coloridas
+OpsEvents_Title_Desc_28042_001	Reunir dados
+OpsEvents_Title_Desc_28049_001	Concluído
+OpsEvents_Title_Desc_28050_001	Você pode fazer pesquisas sobre o Pokémon [Name:PokemonName Idx="1" ]!\n1. Durante o evento, você pode iniciar uma sessão todos os dias e concluir missões para receber teses. Use-as para aumentar o Medidor de Pesquisa em {0}%, {1}% ou {2}%. Esses valores têm respectivamente {3}%, {4}% e {5}% de chance de acontecer.\n\n2. A pesquisa seguinte será desbloqueada assim que o Medidor de Pesquisa chegar a 100%.\n\n3. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são redefinidas todos os dias à 0h UTC. Você pode usar {6} [Grm:Qty S="Gema" P="Gemas" Idx="6" ] Aeos para concluí-las instantaneamente. \nAs missões semanais são redefinidas toda segunda-feira à 0h UTC. Você pode usar {7} [Grm:Qty S="Gema" P="Gemas" Idx="7" ] Aeos para concluí-las instantaneamente.\nVocê pode aceitar as missões especiais a qualquer momento durante o evento e usar {8} [Grm:Qty S="Gema" P="Gemas" Idx="8" ] Aeos para concluí-las instantaneamente.\n\n4. Conforme o Medidor de Pesquisa for preenchido, você pode obter recompensas, tais como a Licença Unite do Pokemón [Name:PokemonName Idx="2" ].
+OpsEvents_Title_Desc_28052_001	Você pode fazer pesquisas sobre [Name:PokemonName Idx="1" ]!\n1. Durante o evento, você pode iniciar uma sessão todos os dias e concluir missões para receber teses. Use-as para aumentar o Medidor de Pesquisa em {0}% ou {1}%. Esses valores têm respectivamente {2}% e {3}% de chance de acontecer.\n\n2. A pesquisa seguinte será desbloqueada assim que o Medidor de Pesquisa chegar a 100%.\n\n3. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são redefinidas todos os dias à 0h UTC. Você pode usar {4} [Grm:Qty S="Gema" P="Gemas" Idx="4" ] Aeos para concluí-las instantaneamente. \nAs missões semanais são redefinidas toda segunda-feira à 0h UTC. Você pode usar {5} [Grm:Qty S="Gema" P="Gemas" Idx="5" ] Aeos para concluí-las instantaneamente.\nVocê pode aceitar as missões especiais a qualquer momento durante o evento e usar {6} [Grm:Qty S="Gema" P="Gemas" Idx="6" ] Aeos para concluí-las instantaneamente.\n\n4. Conforme o Medidor de Pesquisa for preenchido, você pode obter recompensas, tais como a Licença Unite de [Name:PokemonName Idx="2" ].
+Banner_Title_Name_28063_001	Estilo Dama (verde-metálico)
+System_Game_Mode_28088_001	Os oponentes do desafio são cinco Treinadores fortes e seus Pokémon:\nLiko e [Name:PokemonName Idx="1" ]\nRain e [Name:PokemonName Idx="2" ]\nDot e [Name:PokemonName Idx="3" ]\nUlt e [Name:PokemonName Idx="4" ]\nFriede e [Name:PokemonName Idx="5" ]
+System_Help_Desc_28033_001	Período do Evento dos Trovonautas: de {0}-{1}-{2} a {3}-{4}-{5}\nVocê pode participar do evento para receber recompensas!
+System_Mode_Name_28091_001	Passe Potenciado
+OpsEvents_Title_Desc_28094_001	Pesquisa da Tese 1
+OpsEvents_Title_Desc_28095_001	Pesquisa da Tese 2
+OpsEvents_Title_Desc_28096_001	Pesquisa da Tese 3
+OpsEvents_Title_Desc_28097_001	Pesquisa da Tese 4
+OpsEvents_Title_Desc_28098_001	Conclua as outras teses primeiro
+System_Notify_Desc_28103_001	Aviso Importante: sobre o fim do vínculo com as contas no Facebook\n\nA partir do dia 30 de setembro de 2026 (quarta-feira), vamos descontinuar a opção de vincular sua conta no Pokémon[Grm:nbsp ]UNITE à sua conta no Facebook para usá-la no início de uma sessão. Após essa medida entrar em vigor, você não poderá mais usar sua conta no Facebook para iniciar uma sessão no Pokémon[Grm:nbsp ]UNITE.\n\nSiga os passos a seguir para vincular sua conta a outra plataforma antes dessa data.\n\n1. Vá até Configurações e selecione Configurações de Conta.\n\n2. Vincule sua conta no Pokémon[Grm:nbsp ]UNITE a uma destas plataformas: Apple, Google, Central de Treinadores de Pokémon ou conta Nintendo.\n\n3. Após vincular sua conta, vá até a tela inicial e selecione Sair.\n\n4. Inicie uma sessão usando o novo método vinculado no passo 2.
+OpsEvents_Event_Title_28141_001	Bônus Especial de Início de Sessão dos Trovonautas
+Trainer_Suit_Name_28017_001	Conjunto Festival ([Name:PokemonName Idx="1" ]): cabeça
+Trainer_Suit_Name_28018_001	Conjunto Festival ([Name:PokemonName Idx="1" ]): acessório
+Trainer_Suit_Name_28019_001	Conjunto Festival ([Name:PokemonName Idx="1" ]): calçados
+Pkm_Skill_Desc_27531_001	Melhoria: também aplica um efeito de lentidão quando atinge o alvo.
+Pkm_Skill_Desc_27535_001	Melhoria: aumenta a Defesa e a Defesa Especial com base no número de Pokémon atingidos pelo ataque inicial deste movimento (até {0} Pokémon).
+Pkm_Skill_Desc_28150_001	Efeito Garra de Dragão+: aumenta a Defesa e a Defesa Especial por um curto período com base no número de Pokémon que o ataque inicial deste movimento acertar. Este efeito pode acumular até 3 vezes.
+Pkm_Skill_Desc_27527_002	Um pulso de aura é lançado na direção designada, causando dano e marcando Pokémon oponentes atingidos.\nAo atacar Pokémon oponentes marcados, a marca é consumida e o alvo sofre dano adicional.\nConsumir uma marca também recupera PS uma vez.
+Pkm_Skill_Desc_27473_002	Solta um rosnado contínuo, causando dano aos Pokémon oponentes próximos e aplicando neles um efeito de medo.\nPor um curto período, os Pokémon oponentes que este movimento acertar causam menos dano.\nQuando este movimento acerta Pokémon oponentes, o rosnado chega ainda mais longe.
+Pkm_Skill_Name_27477_002	Um canto gracioso fortalece Pokémon aliados próximos, aumentando o dano causado por esses Pokémon aliados aos Pokémon da equipe oponente por um curto período.\nEm seguida, um pássaro flamejante é lançado na direção designada, causando dano a Pokémon oponentes.
+Pkm_Avatar_Name_27626_001	Estilo Capitão [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27627_001	Incluído no Estilo Capitão [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28165_001	Estilo Capitão Pikachu
+OpsEvents_Banner_Desc_15465_002	Você pode obter Holowear deluxe!
+OpsEvents_Event_Title_28177_001	Loja de Ofertas do 5º Aniversário
+Pkm_Skill_Desc_26480_002	Morde com as presas afiadas, causando dano e aplicando um efeito de lentidão a Pokémon oponentes. O ataque básico seguinte torna-se um ataque potenciado.
+Pkm_BattlePass_Desc_26482_002	Alterna entre presas que têm efeitos variados.\nUsar este movimento novamente seleciona um entre três efeitos, aplica-o no próximo ataque básico e aumenta a velocidade de ataque básico por um curto período.\nPresas destrutivas (amarelo): quando um ataque básico acerta um Pokémon oponente, a Defesa desse Pokémon diminui.\nPresas gulosas (vermelho): quando um ataque básico acerta, o usuário recupera PS.\nPresas obstrutivas (roxo): quando um ataque básico acerta um Pokémon oponente, ele recebe um efeito de lentidão.
+Pkm_Skill_Desc_26483_002	Concede um efeito de escudo e, em seguida, avança com violência na direção designada, causando dano a Pokémon oponentes.\nQuando este movimento acerta Pokémon oponentes, seus efeitos variam conforme a distância do avanço. Se a distância for menor que um determinado valor, os Pokémon ficam incapazes de agir. Se a distância for maior, os Pokémon são lançados.
+OpsSystem_TabName_Tab_27841_001	1. Você pode trocar Gemas Aeos por um Passe Potenciado do Modo Solo (30 dias).\n\n2. Quando obtiver um Passe Potenciado do Modo Solo, você pode receber os seguintes benefícios:\n• Recompensas do desafio semanal no Modo Solo ×2 (5 vezes no máximo)\n• Desbloqueia efeitos potenciados especiais do Disparador Aeos (disponíveis na loja)\n• Você pode obter cartas de recompensas em dobro nos desafios semanais\n• Número máximo de recompensas que pode obter no desafio semanal +10\n\n3. Se os benefícios do passe potenciado expirarem, você pode obtê-lo outra vez para recuperá-los.
+OpsSystem_TabName_Tab_27603_001	Trocar por um Passe Potenciado do Modo Solo (30 dias)? Os benefícios são aplicados imediatamente e duram por 30 dias.
+OpsSystem_TabName_Tab_27596_001	Passe Potenciado do Modo Solo (30 dias)
+OpsSystem_TabName_Tab_27601_001	É possível obter cartas de recompensa em dobro nos desafios semanais.\n(São necessárias Gemas Aeos adicionais para obter este item).
+OpsEvents_Banner_Title_28196_001	Bônus de Gemas Aeos da Colaboração dos Trovonautas
+OpsEvents_Banner_Desc_28197_001	Durante o evento, você pode comprar qualquer quantidade de Gemas Aeos para obter o Holowear do Capitão Pikachu!
+OpsEvents_Banner_Title_28198_001	Está acontecendo a Colaboração dos Trovonautas!
+OpsEvents_Banner_Desc_28199_001	Você pode obter Holowear e itens fashion da Colaboração dos Trovonautas!
+Pkm_Skill_Name_27757_001	Movimento Unite: Laceração Multidimensional
+OpsEvents_Event_Title_28231_001	Campeonato Pokémon Japão 2026: Divisão Pokémon[Grm:nbsp ]UNITE
+OpsEvents_Event_Title_28232_001	Começou o Campeonato Pokémon Japão 2026: Divisão Pokémon[Grm:nbsp ]UNITE!
+System_Mode_Name_27730_001	Reforço da taxa crítica Nv. {0}
+OpsSystem_TabName_Tab_27598_001	Disparador Aeos Exclusivo do Passe Potenciado
+Pkm_Skill_Desc_27540_001	Quando o Pokémon causa dano a Pokémon oponentes com um ataque potenciado, um movimento ou o Movimento Unite dele, o contador de destruição desses Pokémon aumenta.\nQuanto mais alto estiver o contador de destruição dos Pokémon atingidos, mais dano eles sofrem.\nQuando os Pokémon da equipe oponente tiverem o contador de destruição maximizado e sofrerem dano pelos movimentos do Pokémon, eles serão nocauteados instantaneamente se seus PS estiverem abaixo de determinada porcentagem.\nQuando o Pokémon nocautear instantaneamente um Pokémon da equipe oponente, seus próprios PS serão recuperados. Se o Pokémon exceder seus PS máximos, determinada porcentagem será convertida em um efeito de escudo.
+Pkm_Skill_Desc_27551_001	Lança um raio destrutivo na direção designada, recuperando seus PS com base no dano causado. Se o Pokémon exceder seus PS máximos, determinada porcentagem é convertida em um efeito de escudo.
+OpsEvents_Event_Title_28349_001	Notificação Importante: Fim do Recurso de Vinculação da Conta do Facebook
+Pkm_Skill_Desc_27549_001	Ataca na área designada, causando dano a Pokémon oponentes ao longo do tempo. O último golpe causa dano e deixa os Pokémon oponentes incapazes de agir.
+Pkm_Skill_Desc_27555_001	Dispara um feixe de luz intenso no local designado, causando dano contínuo aos Pokémon oponentes que estiverem na área de efeito do feixe.\nQuanto mais tempo durar o disparo, maior será a área de efeito. Depois disso, cria uma explosão que causa muito dano a Pokémon oponentes.\nFica resistente a interferências enquanto dispara o feixe.
+Pkm_Skill_Desc_27479_002	Efeito Rosnado: o dano causado a Skeledirge é menor.
+OpsEvents_Event_Title_27864_002	A animação original de Pokémon está disponível online!
+OpsEvents_Banner_Title_28544_001	Comemoração do 5º Aniversário!\nOs Holowear com marcador laranja estarão disponíveis no Passe de Batalha!
+OpsEvents_Event_Title_28572_001	Bônus de Início de Sessão Cumulativo Comemorativo do 5º Aniversário
+OpsEvents_Event_Title_28573_001	Você pode obter várias Licenças Unite e Holowear ao iniciar uma sessão por 10 dias!
+OpsEvents_Event_Title_28574_001	Bônus de Início de Sessão de 10 Dias de [Name:PokemonType Idx="1" ]
+OpsEvents_Item_Name_28579_001	Caixa de Licença Unite de [Name:PokemonType Idx="1" ]
+OpsEvents_Item_Name_28580_001	Caixa de seleção de Holowear de [Name:PokemonType Idx="1" ]

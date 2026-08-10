@@ -1,0 +1,90 @@
+PokemonAvatarOverview_002	Aspetto prima dell'evoluzione
+Pkm_Suit_Preview_Desc_12619_002	Anteprima
+System_Achievements_Desc_8075_002	Collabora per sferrare il colpo finale a [Name:PokemonName Idx="1" ] per {0} volt[Grm:Qty S="a" P="e" ].
+Tutorial_Task_Desc_27056_005	Collabora per mandare KO il primo boss.
+Tutorial_Task_Desc_27056_006	Collabora per mandare KO il secondo boss.
+Tutorial_Task_Desc_27056_007	Collabora per mandare KO il terzo boss.
+Pkm_Skill_Desc_27553_001	Il Pokémon emana nella direzione indicata una sfera impregnata di oscuri pensieri che infligge danni agli avversari colpiti e li rende incapaci di agire. Quando la sfera percorre una certa distanza, o se la mossa colpisce degli avversari, la sfera esplode, infliggendo danni continui agli avversari nell'area d'effetto e rallentandoli.
+System_PkmPreview_Help_Content_7348_005	L'Associazione Lotta Unite offre a tutti gli Allenatori alcune licenze Unite di prova, utilizzabili nelle lotte amichevoli, nelle lotte rapide e in modalità giocatore singolo.\n<color=#ff6e18>Nota: queste licenze Unite non sono utilizzabili nelle lotte competitive.</color>\n\nLe licenze Unite rese disponibili in questo modo cambiano ogni settimana. L'aggiornamento viene effettuato <color=#ff6e18>ogni lunedì alle ore 00:00 UTC</color>.\n\nI Pokémon per i quali sono disponibili licenze Unite di prova sono marcati da un simbolo a forma di orologio in alto a sinistra sulla rispettiva icona nella lista.\nNota: per i Pokémon di cui possiedi già la licenza Unite non verrà mostrato il simbolo a forma di orologio, neanche durante le settimane nelle quali la loro licenza è temporaneamente disponibile senza costo.
+HeldItem_BuffDesc_6384_002	I danni successivi infliggono danni aggiuntivi.
+OpsEvents_Event_Desc_27984_001	Tessera potenziamento (limitata)
+OpsEvents_Event_Desc_27985_001	Potenzia il cofanetto del tesoro
+OpsEvents_Event_Desc_27986_001	Vuoi potenziarlo usando il seguente strumento? {0}
+Trainer_Photo_Name_27995_001	Adesivo (Stile regale: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27996_001	Cornice (Stile regale: [Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27997_001	Sfondo (Stile regale: [Name:PokemonName Idx="1" ])
+OpsEvents_Event_Tips_27998_001	Durata: {0} h {1} m
+OpsEvents_Item_Name_28002_001	Sfondo menu principale (quinto anniversario)
+Trainer_Item_Name_28012_001	Sfondo menu principale (Stile eroe)
+Trainer_Item_Name_28013_001	Sfondo menu principale (Stile eroe) 2
+Trainer_Item_Name_28014_001	Sfondo menu principale (Stile band)
+Trainer_Item_Name_28023_001	Colore capelli (bianco luna)
+Trainer_Item_Name_28024_001	Lenti a contatto colorate (viola erica)
+System_Game_Mode_28025_001	Friede
+System_Game_Mode_28026_001	Dot
+System_Game_Mode_28027_001	Liko
+System_Game_Mode_28028_001	Roy
+System_Game_Mode_28029_001	Ult
+System_Mode_Name_28030_001	Evento I Locomonauti
+Pkm_Skill_Desc_28038_001	Il Pokémon subisce meno danni.
+Pkm_Skill_Desc_28039_001	Gli avversari non possono ridurre l'Attacco del Pokémon.
+Trainer_Item_Name_28040_001	Set Roy: lenti a contatto colorate
+Trainer_Item_Name_28041_001	Set Liko: lenti a contatto colorate
+OpsEvents_Title_Desc_28042_001	Raccogli dati
+OpsEvents_Title_Desc_28049_001	Completato
+OpsEvents_Title_Desc_28050_001	Puoi svolgere una ricerca su [Name:PokemonName Idx="1" ]!\n1. Durante l'evento, puoi effettuare l'accesso ogni giorno e completare le missioni per ottenere dei resoconti. Usa i resoconti per caricare la barra di ricerca di una percentuale tra {0}%, {1}% e {2}% (ogni valore ha una probabilità di accadere pari a {3}%, {4}% e {5}%, rispettivamente).\n\n2. La ricerca successiva si sbloccherà una volta riempita completamente la barra di ricerca.\n\n3. Ci sono tre tipi di missioni: giornaliere, settimanali e speciali.\nLe missioni giornaliere si ripristinano ogni giorno alle ore 00:00 UTC. Puoi usare {6} gemm[Grm:Qty S="a" P="e" Idx="6" ] Heos per completarle istantaneamente.\nLe missioni settimanali si ripristinano ogni lunedì alle ore 00:00 UTC. Puoi usare {7} gemm[Grm:Qty S="a" P="e" Idx="7" ] Heos per completarle istantaneamente.\nLe missioni speciali si possono intraprendere quando si desidera durante l'evento. Puoi usare {8} gemm[Grm:Qty S="a" P="e" Idx="8" ] Heos per completarle istantaneamente.\n\n4. Mentre riempi la barra di ricerca puoi ottenere ricompense, come la licenza Unite di [Name:PokemonName Idx="2" ].
+OpsEvents_Title_Desc_28052_001	Puoi svolgere una ricerca su [Name:PokemonName Idx="1" ]!\n1. Durante l'evento, puoi effettuare l'accesso ogni giorno e completare le missioni per ottenere dei resoconti. Usa i resoconti per caricare la barra di ricerca di {0}% o di {1}% (ogni valore ha una probabilità di accadere pari a {2}% e {3}%, rispettivamente).\n\n2. La ricerca successiva si sbloccherà una volta riempita completamente la barra di ricerca.\n\n3. Ci sono tre tipi di missioni: giornaliere, settimanali e speciali.\nLe missioni giornaliere si ripristinano ogni giorno alle ore 00:00 UTC. Puoi usare {4} gemm[Grm:Qty S="a" P="e" Idx="4" ] Heos per completarle istantaneamente.\nLe missioni settimanali si ripristinano ogni lunedì alle ore 00:00 UTC. Puoi usare {5} gemm[Grm:Qty S="a" P="e" Idx="5" ] Heos per completarle istantaneamente.\nLe missioni speciali si possono intraprendere quando si desidera durante l'evento. Puoi usare {6} gemm[Grm:Qty S="a" P="e" Idx="6" ] Heos per completarle istantaneamente.\n\n4. Mentre riempi la barra di ricerca puoi ottenere ricompense, come la licenza Unite di [Name:PokemonName Idx="2" ].
+Banner_Title_Name_28063_001	Stile grazioso (verde metallizzato)
+System_Game_Mode_28088_001	Gli avversari in questa sfida sono cinque Allenatori esperti con i loro Pokémon:\nLiko e [Name:PokemonName Idx="1" ]\nRoy e [Name:PokemonName Idx="2" ]\nDot e [Name:PokemonName Idx="3" ]\nUlt e [Name:PokemonName Idx="4" ]\nFriede e [Name:PokemonName Idx="5" ]
+System_Help_Desc_28033_001	Durata evento I Locomonauti: dal giorno {2}/{1}/{0} al giorno {5}/{4}/{3}\nPuoi partecipare all'evento per ottenere ricompense!
+System_Mode_Name_28091_001	Pass bonus
+OpsEvents_Title_Desc_28094_001	Ricerca resoconto 1
+OpsEvents_Title_Desc_28095_001	Ricerca resoconto 2
+OpsEvents_Title_Desc_28096_001	Ricerca resoconto 3
+OpsEvents_Title_Desc_28097_001	Ricerca resoconto 4
+OpsEvents_Title_Desc_28098_001	Completa prima gli altri resoconti
+System_Notify_Desc_28103_001	Avviso importante: termine della funzione di collegamento tramite account Facebook\n\nA partire da mercoledì 30 settembre 2026, non sarà più disponibile l'opzione che permette di collegare l'account di Pokémon[Grm:nbsp ]UNITE con l'account Facebook ed effettuare l'accesso con quest'ultimo. A seguito di ciò, non potrai più effettuare l'accesso a Pokémon[Grm:nbsp ]UNITE utilizzando l'account Facebook.\n\nEntro la data indicata sopra, segui questi passaggi per collegare il tuo account a un'altra piattaforma.\n\n1. Vai su Impostazioni e seleziona Impostazioni Account.\n\n2. Collega l'account Pokémon[Grm:nbsp ]UNITE a uno dei seguenti account: Apple, Google, Centro Allenatori di Pokémon o Nintendo.\n\n3. Dopo aver collegato l'account, vai alla schermata del titolo e seleziona Logout.\n\n4. Accedi usando il nuovo account collegato nel secondo passaggio.
+OpsEvents_Event_Title_28141_001	Bonus di accesso speciale I Locomonauti
+Trainer_Suit_Name_28017_001	Set festival ([Name:PokemonName Idx="1" ]): accessorio capelli
+Trainer_Suit_Name_28018_001	Set festival ([Name:PokemonName Idx="1" ]): accessorio
+Trainer_Suit_Name_28019_001	Set festival ([Name:PokemonName Idx="1" ]): scarpe
+Pkm_Skill_Desc_27531_001	Potenziata: la mossa rallenta gli avversari quando li colpisce.
+Pkm_Skill_Desc_27535_001	Potenziata: aumenta la Difesa e la Difesa Speciale in base al numero di avversari colpiti dall'attacco iniziale di questa mossa (fino a {0} Pokémon).
+Pkm_Skill_Desc_28150_001	Effetto Dragartigli[Grm:nbsp ]+: aumenta per un po' la Difesa e la Difesa Speciale in base al numero di avversari colpiti dall'attacco iniziale di questa mossa. Questo effetto può accumularsi fino a un massimo di 3 volte.
+Pkm_Skill_Desc_27527_002	Il Pokémon rilascia nella direzione indicata l'aura dal profondo del corpo, che infligge danni agli avversari colpiti e li contrassegna.\nQuando il Pokémon attacca avversari contrassegnati, il contrassegno viene rimosso, infliggendo danni aggiuntivi.\nRimuovere il contrassegno fa recuperare PS al Pokémon.
+Pkm_Skill_Desc_27473_002	Il Pokémon si mette a urlare, infliggendo danni agli avversari nei dintorni e causandogli uno stato di paura.\nPer un po', gli avversari colpiti da questa mossa infliggono meno danni al Pokémon.\nSe la mossa va a segno, l'urlo raggiunge una distanza maggiore.
+Pkm_Skill_Name_27477_002	Il Pokémon rinvigorisce gli alleati nei dintorni con il suo canto valoroso che aumenta per un po' i danni che infliggono ai Pokémon della squadra avversaria.\nDopodiché, il Pokémon lancia nella direzione indicata un uccello di fuoco che infligge danni agli avversari.
+Pkm_Avatar_Name_27626_001	Stile Capitan [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27627_001	Inclusa con Stile Capitan [Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28165_001	Stile Capitan Pikachu
+OpsEvents_Banner_Desc_15465_002	Puoi ottenere Holowear deluxe!
+OpsEvents_Event_Title_28177_001	Negozio delle occasioni per il quinto anniversario
+Pkm_Skill_Desc_26480_002	Il Pokémon morde con denti affilatissimi, infliggendo danni agli avversari e rallentandoli. Inoltre, l'attacco base successivo è potenziato.
+Pkm_BattlePass_Desc_26482_002	Il Pokémon cambia a rotazione l'effetto delle sue fauci.\nUsare nuovamente la mossa seleziona un effetto tra i tre a disposizione, lo applica al successivo attacco base e aumenta la velocità degli attacchi base per un po'.\nFauci laceranti (gialle): quando l'attacco base va a segno, riduce la Difesa dell'avversario.\nFauci fameliche (rosse): quando l'attacco base va a segno, il Pokémon recupera PS.\nFauci azzannanti (viola): quando l'attacco base va a segno, rallenta l'avversario.
+Pkm_Skill_Desc_26483_002	Il Pokémon si protegge con uno scudo per poi lanciarsi alla carica a grande velocità nella direzione indicata, infliggendo danni agli avversari.\nQuando la mossa colpisce degli avversari, il suo effetto varia a seconda della distanza percorsa. Se la distanza è inferiore a una certa soglia, rende i Pokémon avversari incapaci di agire. Se la distanza è superiore a una certa soglia, i Pokémon avversari saranno lanciati in aria.
+OpsSystem_TabName_Tab_27841_001	1. È possibile scambiare le gemme Heos con un pass bonus modalità giocatore singolo (30 giorni).\n\n2. Ottenendo un pass bonus modalità giocatore singolo, potrai ricevere i seguenti benefit:\n• Doppie ricompense ottenibili per le sfide della settimana in modalità giocatore singolo (per un massimo di 5 volte)\n• Sblocco degli effetti speciali dei potenziamenti del trasmettitore Heos (disponibili nel negozio)\n• Tessere ricompense doppie ottenibili per le sfide della settimana\n• Numero massimo di ricompense ottenibili per la sfida della settimana: +10\n\n3. Se i benefit del pass bonus scadono, potrai ripristinarli ottenendo nuovamente un pass bonus.
+OpsSystem_TabName_Tab_27603_001	Vuoi ottenere un pass bonus modalità giocatore singolo (30 giorni)? I relativi benefit saranno applicati immediatamente e dureranno per 30 giorni.
+OpsSystem_TabName_Tab_27596_001	Pass bonus modalità giocatore singolo (30 giorni)
+OpsSystem_TabName_Tab_27601_001	Tessere ricompense doppie ottenibili per le sfide della settimana\n(Sono necessarie altre gemme Heos per ottenere questo strumento)
+OpsEvents_Banner_Title_28196_001	Bonus gemme Heos collaborazione I Locomonauti
+OpsEvents_Banner_Desc_28197_001	Durante l'evento, puoi acquistare gemme Heos per ottenere l'Holowear di Capitan Pikachu!
+OpsEvents_Banner_Title_28198_001	Collaborazione I Locomonauti in corso!
+OpsEvents_Banner_Desc_28199_001	Puoi ottenere Holowear e articoli di moda nella collaborazione I Locomonauti!
+Pkm_Skill_Name_27757_001	Mossa Unite: Distorsione Squarciaspazio
+OpsEvents_Event_Title_28231_001	Pokémon Japan Championships 2026: Pokémon[Grm:nbsp ]UNITE Division
+OpsEvents_Event_Title_28232_001	Pokémon Japan Championships 2026: Pokémon[Grm:nbsp ]UNITE Division begins!
+System_Mode_Name_27730_001	Aumento probabilità brutti colpi L. {0}
+OpsSystem_TabName_Tab_27598_001	Trasmettitore Heos esclusivo del pass bonus
+Pkm_Skill_Desc_27540_001	Quando il Pokémon infligge danni agli avversari con un attacco potenziato, una mossa o la mossa Unite, il contatore distruzione degli avversari colpiti si carica.\nPiù è carico il contatore distruzione dell'avversario colpito, più danni subisce.\nQuando il contatore distruzione dei Pokémon della squadra avversaria è carico al massimo, i danni inflitti dalle mosse del Pokémon li mandano immediatamente KO se i loro PS scendono al di sotto di una certa percentuale.\nQuando il Pokémon manda immediatamente KO un Pokémon della squadra avversaria, recupera PS. Se i PS recuperati dal Pokémon superano i suoi PS massimi, una certa percentuale viene convertita in uno scudo.
+Pkm_Skill_Desc_27551_001	Il Pokémon rilascia nella direzione indicata un impulso distruttivo che gli fa recuperare PS in base al danno inflitto. Se i PS recuperati dal Pokémon superano i suoi PS massimi, una certa percentuale viene convertita in uno scudo.
+OpsEvents_Event_Title_28349_001	Avviso importante: termine della funzione di collegamento tramite account Facebook
+Pkm_Skill_Desc_27549_001	Il Pokémon attacca con tutta la propria ira nella zona indicata e infligge danni continui agli avversari nell'area d'effetto. L'ultimo colpo infligge danni e rende gli avversari incapaci di agire.
+Pkm_Skill_Desc_27555_001	Il Pokémon emette nella zona indicata un potente raggio di luce che infligge danni continui agli avversari nell'area d'effetto del raggio.\nPiù a lungo viene emesso il raggio, maggiore sarà l'area d'effetto. Dopodiché, genera un'esplosione che infligge danni aggiuntivi agli avversari.\nMentre emette il raggio, il Pokémon diventa resistente agli ostacoli.
+Pkm_Skill_Desc_27479_002	Effetto Urlorabbia: i danni inflitti a Skeledirge sono ridotti.
+OpsEvents_Event_Title_27864_002	La serie animata Pokémon è disponibile online!
+OpsEvents_Banner_Title_28544_001	Festeggiamento per il quinto anniversario!\nGli Holowear con etichetta arancione saranno disponibili nel pass di lotta!
+OpsEvents_Event_Title_28572_001	Bonus di accesso cumulativo per il quinto anniversario
+OpsEvents_Event_Title_28573_001	Puoi ottenere varie licenze Unite e Holowear effettuando l'accesso per 10 giorni!
+OpsEvents_Event_Title_28574_001	Bonus di accesso per 10 giorni ([Name:PokemonType Idx="1" ])
+OpsEvents_Item_Name_28579_001	Box assortito licenze Unite ([Name:PokemonType Idx="1" ])
+OpsEvents_Item_Name_28580_001	Box assortito Holowear ([Name:PokemonType Idx="1" ])

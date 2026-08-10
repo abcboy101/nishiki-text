@@ -47,6 +47,7 @@ B03_NS_Only.msbt
 B02_H3.msbt
 B19_Battle.msbt
 B01_H4.msbt
+B18_H3.msbt
 B09_ActivityBase.msbt
 B16_H3.msbt
 B01_ToB02.msbt
@@ -66,6 +67,8 @@ B04_BattleSignalCommunicate.msbt
 B01_NPCDialog.msbt
 B06_System_Badge.msbt
 B22_OpsEvent.msbt
+B19_H3.msbt
+B23_0716.msbt
 B19_H0.msbt
 ProgramCodeOnly.msbt
 B05_H3.msbt
@@ -76,6 +79,7 @@ B17_H2.msbt
 B13_ActivityBase.msbt
 B15_H1.msbt
 B21_ActivityBase.msbt
+B23_OpsEvent.msbt
 B01_System_Mail_Text.msbt
 B18_0319.msbt
 B10_H5_System.msbt
@@ -146,9 +150,10 @@ B05_Items.msbt
 B01_System_WatchBattle.msbt
 B07_H3.msbt
 B01_FashChatText.msbt
+B19_H2.msbt
 B01_BattleSignalCommunicate.msbt
 B12_H2.msbt
-B19_H3.msbt
+B23_H2.msbt
 B01_AvatarSuit.msbt
 B18_H0.msbt
 MSTag_MapName.msbt
@@ -158,7 +163,7 @@ B20_H1.msbt
 B02_ActivityBase.msbt
 B04_NX_Only.msbt
 B04_H2.msbt
-B18_H3.msbt
+B23_Pkm.msbt
 B01_BattlePass.msbt
 B07_PokemonSkill.msbt
 B02_NS_Only.msbt
@@ -169,6 +174,7 @@ B01_GuideDialog.msbt
 B06_Tutorial.msbt
 B05_Subscription.msbt
 B17_H0.msbt
+B24_H0.msbt
 B06_H3.msbt
 B13_H0.msbt
 B10_H5_Pkm_Skill.msbt
@@ -200,9 +206,10 @@ B18_AeosTech.msbt
 B01_RankedMatch.msbt
 B06_Battle_General.msbt
 B09_H3.msbt
-B19_H1.msbt
+B23_H0.msbt
 MSTag_ItemName.msbt
 B17_H1.msbt
+B23_System.msbt
 B15_PokemonSkill.msbt
 B01_System_Account.msbt
 B08_Gifts.msbt
@@ -248,6 +255,7 @@ B05_System_General.msbt
 B10_H5_WCS.msbt
 B01_H5.msbt
 B01_Character.msbt
+B19_H1.msbt
 B09_TrainnerOutlook.msbt
 B01_HeldItemLevelUpDesign.msbt
 B12_ActivityBase.msbt
@@ -259,7 +267,7 @@ B20_H4.msbt
 B03_PokemonSkill.msbt
 B01_Avatar.msbt
 B04_ActivityBase.msbt
-B19_H2.msbt
+B23_H3.msbt
 B02_H1.msbt
 B20_H0.msbt
 B16_H4.msbt

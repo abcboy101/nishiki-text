@@ -18,7 +18,7 @@ System_Mode_Content_26253_001	#{0} Brawler
 System_Achievements_Desc_26296_001	Use a Unite Move to make an opposing goal zone defenseless ({0} [Grm:Qty S="time" P="times" ] total)
 System_Achievements_Desc_26299_001	Use a Unite Move to defend an ally goal zone ({0} [Grm:Qty S="time" P="times" ] total)
 System_Achievements_Desc_26305_001	Use a Unite Move to reduce damage from opponents {0} [Grm:Qty S="time" P="times" ] ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
-System_Achievements_Desc_26388_001	Enter rage mode {0} [Grm:Qty S="time" P="times" ]
+System_Achievements_Desc_26388_001	Reach peak rage a total of {0} [Grm:Qty S="time" P="times" ] during battle.
 System_Mode_Title_26541_001	Solo Mode
 System_Mode_Title_26542_001	Easy
 System_Mode_Title_26543_001	Hard
@@ -46,8 +46,8 @@ System_Mode_Tips_26631_001	ALL
 System_Mode_Tips_26632_001	You cannot claim completion rewards because inappropriate conduct was detected during the battle.
 System_Mode_Desc_26661_001	Attack increases by {0}%.
 System_Mode_Desc_26662_001	Sp. Atk increases by {0}%.
-System_Mode_Desc_26663_001	Defense increases by {0}%.
-System_Mode_Desc_26664_001	Sp. Def increases by {0}%.
+System_Mode_Desc_26663_001	Defense increases by {0}.
+System_Mode_Desc_26664_001	Sp. Def increases by {0}.
 System_Mode_Desc_26665_001	Damage increases by {0}%.
 System_Mode_Desc_26666_001	Max HP increases by {0}%.
 System_Mode_Desc_26667_001	Basic attack speed increases by {0}%.

@@ -1,0 +1,176 @@
+OpsSystem_TabName_Tab_27019_001	Bestimmte Holowear
+OpsSystem_TabName_Tab_27020_001	Jede Holowear
+OpsSystem_TabName_Tab_27026_001	Knöpfe
+Trainer_AvatarFrame_Name_27069_001	Legenden-Rang-\nIcon-Rahmen (Saison 38)
+Trainer_Photo_Name_27119_001	Rahmen (Hokuspokus-Set) ([Name:PokemonName Idx="1" ])
+Trainer_Photo_Name_27120_001	Hintergrund (Hokuspokus-Set) ([Name:PokemonName Idx="1" ])
+OpsEvents_Item_Name_27124_001	Hokuspokus-Set ([Name:PokemonName Idx="1" ]) (Modeartikel für {0} [Grm:Qty S="Tag" P="Tage" ] ausleihbar)
+OpsEvents_Item_Desc_27128_001	Du kannst dir das Modeartikel-Set „Hokuspokus-Set ([Name:PokemonName Idx="1" ])“ für {0} [Grm:Qty S="Tag" P="Tage" ] leihen.
+OpsEvents_Button_Desc_27139_001	Dieser Artikel kann ausschließlich in der Mobilgerät-Version erhalten und angewandt werden.
+Trainer_Item_Name_27152_001	Hauptmenü-Hintergrund (Fünftes Jubiläumsfest)
+OpsSystem_TabName_Tab_27375_001	Unite-Premium-Programm
+OpsSystem_TabName_Tab_27376_001	Boni des Unite-Premium-Programms
+OpsSystem_TabName_Tab_27377_001	Vorherige Stufe
+OpsSystem_TabName_Tab_27378_001	Nächste Stufe
+OpsSystem_TabName_Tab_27379_001	Boni des Unite-Premium-Programms
+OpsSystem_TabName_Tab_27380_001	1. Jedes Mal, wenn du während des Events ein Aeos-Juwel verwendest, kannst du einen Unite-Premium-Punkt verdienen. Die Punkte werden automatisch zu Beginn des Unite-Premium-Programms gewährt.\n2. Sobald du eine Stufe erreichst, kannst du die entsprechenden Belohnungen und Boni erhalten.\n3. Wenn du in letzter Zeit keine Aeos-Juwelen verwendet hast, wird deine Stufe alle 30 Tage um eins reduziert, bis du Stufe 0 erreichst.\n4. Wenn du heruntergestuft wurdest, kannst du erneut Aeos-Juwelen verwenden, um zurück zu der höchsten Stufe zu gelangen, die du bereits erreicht hattest.\n5. Im Folgenden findest du die insgesamt benötigte Anzahl an Unite-Premium-Punkten zum Erreichen der jeweiligen Stufen:\nStufe 1: 60 Punkte\nStufe 2: 480 Punkte\nStufe 3: 2 000 Punkte\nStufe 4: 5 000 Punkte\nStufe 5: 10 000 Punkte\nStufe 6: 25 000 Punkte\nStufe 7: 50 000 Punkte
+OpsSystem_TabName_Tab_27381_001	Boni für Stufe {0}
+OpsSystem_TabName_Tab_27382_001	Bonus-Einstellungen
+OpsSystem_TabName_Tab_27383_001	Aktuelle Stufe
+OpsSystem_TabName_Tab_27384_001	Stufe {0}
+OpsSystem_TabName_Tab_27385_001	Du kannst beliebig viele Aeos-Juwelen verwenden, um zur höchsten bisher erreichten Stufe zurückzukehren.
+OpsSystem_TabName_Tab_27386_001	Aktuelle Stufe
+OpsSystem_TabName_Tab_27387_001	<color=#fff259>Unite-Premium-Punkte</color> bis zum Erreichen von <color=#fff259>Stufe {1}</color>: <color=#fff259>{0}</color>
+OpsSystem_TabName_Tab_27388_001	Stufenerhöhung
+OpsSystem_TabName_Tab_27389_001	Bonus-Einstellungen des Unite-Premium-Programms
+OpsSystem_TabName_Tab_27390_001	Chat-Schriftfarbe
+OpsSystem_TabName_Tab_27391_001	Ein
+OpsSystem_TabName_Tab_27392_001	Aus
+OpsSystem_TabName_Tab_27393_001	Beitrittseffekt
+OpsSystem_TabName_Tab_27394_001	Unite-Premium-Programm-Abzeichen
+OpsSystem_TabName_Tab_27395_001	Finale Stufe erreicht
+OpsSystem_TabName_Tab_27396_001	Kann als Bonus des Unite-Premium-Programms erhalten werden.
+OpsEvents_Event_Title_27404_001	Preiswerfen-Event zum Jubiläum
+OpsSystem_TabName_Tab_27440_001	Großeinkauf-Aktion
+OpsSystem_TabName_Tab_27441_001	Erfolgreich erhalten
+OpsSystem_TabName_Tab_27442_001	Nicht ausgewählt
+OpsSystem_TabName_Tab_27443_001	Weniger als drei Items ausgewählt. Wenn du mehr Items auswählst, erhältst du eine größere Ermäßigung.
+OpsSystem_TabName_Tab_27444_001	Aktuelle Ermäßigung
+OpsSystem_TabName_Tab_27445_001	Items mit {0} Ermäßigung
+OpsSystem_TabName_Tab_27446_001	Items im Angebot
+OpsSystem_TabName_Tab_27447_001	Nichts ausgewählt
+OpsSystem_TabName_Tab_27448_001	Gesamtersparnis
+OpsSystem_TabName_Tab_27449_001	Bitte wähle ein Item aus.
+OpsSystem_TabName_Tab_27451_001	Das folgende Item befindet sich bereits in deinem Besitz: {0}.\nDuplikate werden in Folgendes umgewandelt: {1}.\nMöchtest du dieses Item trotzdem auswählen?
+OpsSystem_TabName_Tab_27452_001	Maximale Anzahl an Items ausgewählt
+OpsSystem_TabName_Tab_27453_001	Details zur Großeinkauf-Aktion
+OpsSystem_TabName_Tab_27454_001	Im Besitz
+OpsSystem_TabName_Tab_27455_001	Erhalten
+OpsSystem_TabName_Tab_27456_001	1. Im Event-Bildschirm findest du drei separate Angebotsbereiche. Wenn du ein Item aus einem Angebotsbereich erhältst, wird die entsprechende Ermäßigung angewendet.\n\n2. Du kannst bis zu drei Items gleichzeitig wählen und eine maximal Ermäßigung von 60[Grm:nbsp ]% erhalten.\n\n3. Während des Events kann jedes Item nur einmal erhalten werden. Bitte triff deine Wahl mit Bedacht.
+OpsSystem_TabName_Tab_27503_001	Bis zu {0}[Grm:nbsp ]% Ermäßigung auf jeden Tausch
+OpsSystem_TabName_Tab_27450_001	Je mehr du auf einmal erwirbst, desto größer die Ermäßigung!
+OpsEvents_Event_Title_27511_001	Ansehen
+OpsSystem_TabName_Tab_27518_001	Maximale Ermäßigung
+OpsSystem_TabName_Tab_27519_001	-{0}[Grm:nbsp ]%
+OpsSystem_TabName_Tab_27520_001	Ansehen
+OpsSystem_TabName_Tab_27521_001	Bestätigen
+OpsSystem_TabName_Tab_27522_001	Abbrechen
+OpsEvents_Event_Title_27579_001	Du kannst Modeartikel im Stil von Liko und Rory erhalten!
+OpsEvents_Event_Title_27580_001	Du kannst Modeartikel im Stil von Liko und Rory erhalten!
+OpsEvents_Event_Title_27581_001	Besondere Kollektion
+OpsSystem_TabName_Tab_27592_001	Chat-Schriftfarbe (Unite-Premium-Programm)
+OpsSystem_TabName_Tab_27593_001	Chat-Schriftfarbe (Unite-Premium-Programm)
+OpsSystem_TabName_Tab_27594_001	Beitrittseffekt (Unite-Premium-Programm)
+OpsSystem_TabName_Tab_27595_001	Beitrittseffekt (Unite-Premium-Programm)
+OpsSystem_TabName_Tab_27597_001	Boni des Boost-Passes
+OpsSystem_TabName_Tab_27599_001	Wöchentliche Herausforderungs-Belohnungen im Solo-Modus ×2\n(Belohnungen für den erstmaligen Abschluss sind nicht enthalten.)
+OpsSystem_TabName_Tab_27600_001	Besondere Effekte von Aeos-Administrator-Boostern werden freigeschaltet
+OpsSystem_TabName_Tab_27602_001	Die maximale Anzahl wöchentlicher Herausforderungs-Belohnungen wird erhöht
+OpsSystem_TabName_Tab_27604_001	Boni des Boost-Passes
+OpsSystem_TabName_Tab_27605_001	Noch:
+OpsSystem_TabName_Tab_27606_001	Boni des Boost-Passes ({0}/{1})
+OpsSystem_TabName_Tab_27607_001	Zusatz-\nBelohnungen
+OpsSystem_TabName_Tab_27608_001	Möchtest du Folgendes verwenden, um die angezeigten Belohnungen zu erhalten: {0}?
+OpsEvents_Event_Title_27609_001	Fünfjähriges Jubiläum
+Pkm_Avatar_Name_27628_001	Erkundung
+Trainer_AvatarFrame_Name_27629_001	Legenden-Rang-\nIcon-Rahmen (Saison 39)
+OpsEvents_Event_Desc_27653_001	1. Auf Preise zielen\nWenn du Pokébälle zur Verfügung hast, kannst du auf Preise zielen und diese werfen. Pokébälle treffen stets ihr Ziel und füllen so die entsprechende Preisleiste um eine bestimmte Menge.\nJedoch ist zu beachten, dass du nicht auf Preise (wie Holowear usw.) zielen kannst, die du bereits besitzt.\n\n2. Pokébälle werfen\nNachdem du einen Pokéball wirfst, muss dieser sich für eine Dauer von {0} [Grm:Qty S="Stunde" P="Stunden" ] wieder aufladen und kann vor Ende dieser Wartezeit nicht erneut verwendet werden. Wenn du keine Pokébälle mehr zur Verfügung hast, kannst du die Wartezeit mithilfe von Pokéball-Auflade-Karten verkürzen.\n\nUm die Wartezeit um {1} [Grm:Qty S="Stunde" P="Stunden" Idx="1" ] zu verkürzen, [Grm:Qty S="wird" P="werden" Idx="2" ] {2} Pokéball-Auflade-[Grm:Qty S="Karte" P="Karten" Idx="2" ] benötigt. [Grm:Qty S="Verbleibt" P="Verbleiben" Idx="3" ] weniger als {3} [Grm:Qty S="Stunde" P="Stunden" Idx="3" ] bis zur nächsten Aufladung, wird diese Zeit als eine Dauer von {4} [Grm:Qty S="Stunde" P="Stunden" Idx="4" ] berechnet.\nMithilfe von Pokéball-Auflade-Karten ist es möglich, täglich bis zu {5} [Grm:Qty S="Wartezeit-Verkürzung" P="Wartezeit-Verkürzungen" Idx="5" ] für Pokébälle vorzunehmen.\n\n3. Erhalt von Preisen\nJeder Preis besitzt eine Preisleiste, die um mindestens {6} [Grm:Qty S="Einheit" P="Einheiten" Idx="6" ] gefüllt wird, wenn du den zugehörigen Preis mit einem Pokéball triffst. Sobald die Preisleiste vollständig gefüllt ist, kannst du den entsprechenden Preis erhalten. Du kannst täglich bis zu {7} [Grm:Qty S="Exemplar" P="Exemplare" Idx="7" ] desselben Preises erhalten.\n\n4. Aktualisierung der Preise\nDie Preise werden täglich aktualisiert und die Preisleisten werden im Rahmen dieser Aktualisierung zurückgesetzt.
+OpsEvents_Event_Title_27659_001	Pokéball-Auflade-Karte
+OpsEvents_Event_Desc_27660_001	1. Auf Preise zielen\nWenn du Pokébälle zur Verfügung hast, kannst du auf Preise zielen und diese werfen. Pokébälle treffen stets ihr Ziel und füllen so die entsprechende Preisleiste um eine bestimmte Menge.\nJedoch ist zu beachten, dass du nicht auf Preise (wie Holowear usw.) zielen kannst, die du bereits besitzt.\n\n2. Pokébälle werfen\nNachdem du einen Pokéball wirfst, muss dieser sich für eine Dauer von {0} [Grm:Qty S="Stunde" P="Stunden" ] wieder aufladen und kann vor Ende dieser Wartezeit nicht erneut verwendet werden. Wenn du keine Pokébälle mehr zur Verfügung hast, kannst du die Wartezeit mithilfe von Pokéball-Auflade-Karten verkürzen.\n\nUm die Wartezeit um {1} [Grm:Qty S="Stunde" P="Stunden" Idx="1" ] zu verkürzen, [Grm:Qty S="wird" P="werden" Idx="2" ] {2} Pokéball-Auflade-[Grm:Qty S="Karte" P="Karten" Idx="2" ] benötigt. [Grm:Qty S="Verbleibt" P="Verbleiben" Idx="3" ] weniger als {3} [Grm:Qty S="Stunde" P="Stunden" Idx="3" ] bis zur nächsten Aufladung, wird diese Zeit als eine Dauer von {4} [Grm:Qty S="Stunde" P="Stunden" Idx="4" ] berechnet.\nMithilfe von Pokéball-Auflade-Karten ist es möglich, täglich bis zu {5} [Grm:Qty S="Wartezeit-Verkürzung" P="Wartezeit-Verkürzungen" Idx="5" ] für Pokébälle vorzunehmen.\n\n3. Erhalt von Preisen\nJeder Preis besitzt eine Preisleiste, die um mindestens {6} [Grm:Qty S="Einheit" P="Einheiten" Idx="6" ] gefüllt wird, wenn du den zugehörigen Preis mit einem Pokéball triffst. Sobald die Preisleiste vollständig gefüllt ist, kannst du den entsprechenden Preis erhalten. Du kannst täglich bis zu {7} [Grm:Qty S="Exemplar" P="Exemplare" Idx="7" ] desselben Preises erhalten.\n\n4. Aktualisierung der Preise\nDie Preise werden täglich aktualisiert und die Preisleisten werden im Rahmen dieser Aktualisierung zurückgesetzt.
+OpsEvents_Event_Title_27661_001	Pokéball-Auflade-Karte (Zeitlich begrenzt)
+OpsEvents_Event_Title_27662_001	Pokéball-Auflade-Karte
+OpsEvents_Event_Title_27663_001	Du hast nicht genügend {0}.\nMöchtest du den unzureichenden Betrag folgendermaßen ausgleichen: {1} ×{2}?
+OpsEvents_Event_Title_27664_001	Du hast nicht genügend {0}.\nMöchtest du den unzureichenden Betrag folgendermaßen ausgleichen: {1} ×{2} und {3} ×{4}?
+OpsEvents_Event_Desc_27669_001	Verbesserungs-Karte (Zeitlich begrenzt)
+Trainer_Photo_Name_27671_001	Sticker (Steampunk) ([Name:PokemonName Idx="1" ]) 2
+Trainer_Photo_Name_27672_001	Sticker (Steampunk) ([Name:PokemonName Idx="1" ]) 3
+OpsEvents_Event_Title_27677_001	Kampfpass Saison 33: Spezialbelohnungen!
+OpsEvents_Button_Name_27686_001	Steampunk-Knöpfe-Anpassungs-Set ([Name:PokemonName Idx="1" ]) für die Mobilgerät-Version
+OpsEvents_Button_Name_27687_001	Streetwear-Knöpfe-Anpassungs-Set für die Mobilgerät-Version
+OpsEvents_Item_Name_27688_001	Kampfmitteilungen (Streetwear)
+OpsEvents_Item_Name_27689_001	Kampfmitteilungen (Steampunk) ([Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_27710_001	In der Nautik-Holowear (gold) für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Item_Desc_27711_001	In der Kabuki-Holowear (gold) für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Avatar_Name_27712_001	Nautik (gold) ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Name_27713_001	Kabuki (gold) ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Name_27714_001	Nautik (gold)
+Pkm_Avatar_Name_27715_001	Kabuki (gold)
+OpsSystem_TabName_Tab_27772_001	Zweifache Belohnungskarte
+OpsSystem_TabName_Tab_27773_001	Wenn du eine Stufe im Solo-Modus erfolgreich abschließt, erhältst du doppelt so viele Belohnungen.
+OpsEvents_Event_Title_27780_001	Das Spezial-Event läuft!
+OpsEvents_Event_Title_27781_001	Spezial-Event: Volttackle-Aeronauten
+OpsEvents_Event_Title_27782_001	Spezial-Missionen
+OpsEvents_Event_Title_27783_001	Spezial-Missionen zu den Volttackle-Aeronauten
+OpsEvents_Event_Title_27785_001	Sonderkollaboration
+OpsSystem_TabName_Tab_27806_001	Erhalten
+OpsSystem_TabName_Tab_27834_001	Du kannst Punkte verdienen, indem du Aeos-Juwelen verwendest.
+Pkm_Avatar_Name_27835_001	Küche (rot) ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Name_27836_001	Küche (rot)
+OpsSystem_TabName_Tab_27840_001	Boni des Boost-Passes
+OpsEvents_Event_Title_27860_001	Legendäre Pokémon: Yveltal-Ansturm
+OpsEvents_Event_Title_27862_001	Während des Volttackle-Aeronauten-Events kannst du besondere Belohnungen erhalten!
+OpsEvents_Event_Title_27863_001	Die Pokémon-Zeichentrickserie ist derzeit online verfügbar!
+OpsEvents_Event_Title_27864_001	Die Pokémon-\nZeichentrickserie ist derzeit online verfügbar!
+OpsEvents_Event_Title_27868_001	Fünfjähriges Jubiläum
+OpsEvents_Event_Title_27869_001	Fünfjähriges Jubiläum
+OpsEvents_Event_Title_27870_001	Erstelle deinen Rückblick für Jahr[Grm:nbsp ]5
+OpsEvents_Event_Title_27871_001	Erstelle und teile deinen Rückblick für Pokémon[Grm:nbsp ]UNITE: Jahr[Grm:nbsp ]5, um deine Belohnung zu erhalten.
+OpsEvents_Event_Title_27872_001	Speichere deinen Rückblick für Pokémon[Grm:nbsp ]UNITE: Jahr[Grm:nbsp ]5, um deine Belohnung zu erhalten.
+OpsEvents_Event_Title_27873_001	Erstelle und speichere deinen Rückblick für Pokémon[Grm:nbsp ]UNITE: Jahr[Grm:nbsp ]5, um deine Belohnung zu erhalten.
+OpsEvents_Event_Title_27874_001	Pokémon[Grm:nbsp ]UNITE: Jahr[Grm:nbsp ]5
+OpsEvents_Event_Title_27875_001	Du kannst ein Geschenk auswählen!
+OpsEvents_Event_Title_27876_001	Fünfjähriges Jubiläum: Spezialgeschenk
+OpsEvents_Event_Title_27877_001	Anmeldebonus zum fünfjährigen Jubiläum
+OpsEvents_Event_Title_27879_001	Du kannst an [Name:PokemonName Idx="1" ]s Abenteuer-Herausforderung teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="2" ] und andere Belohnungen zu erhalten!
+OpsEvents_Event_Title_27880_001	Spiele dich während des Events durch die Karten, um [Name:PokemonName Idx="1" ]-Abenteuer-Münzen zu sammeln!\n\n1. Wenn du dich während des Events anmeldest, kannst du täglich bis zu {0} Würfel erhalten. Du kannst einen Würfel werfen und darfst um so viele Felder vorrücken, wie der Würfel Augen zeigt.\nEs kann sich jeweils nur ein Würfel, den du beim Anmelden erhalten hast, in deinem Besitz befinden.\n\n2. Wenn du mit deiner gewürfelten Augenzahl nicht zufrieden bist, kannst du Aeos-Tickets einsetzen, um erneut zu würfeln. Wenn du erneut würfelst, wird die Augenzahl höher sein als bei deinem letzten Wurf.\nDu kannst jeden Würfel bis zu {1}-mal erneut werfen.\n\n3. Sobald du auf einem Feld landest, werden Spielbrett-Missionen freigeschaltet. Du kannst den nächsten Würfel erst werfen, nachdem du eine der Spielbrett-Missionen des Felds abgeschlossen hast, auf dem du dich gerade befindest. Zudem kannst du eine Mission sofort abschließen, indem du {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzt.\n\n4. Die Anzahl an [Name:PokemonName Idx="2" ]-Abenteuer-Münzen, die du beim Abschluss einer Karte jeweils erhalten kannst, wird zufällig festgelegt:\n{3} [Name:PokemonName Idx="3" ]-Abenteuer-Münzen: {4} %\n{5} [Name:PokemonName Idx="4" ]-Abenteuer-Münzen: {6} %\n\n5. Wenn du auf einem Bonusfeld landest, darfst du zwischen {7} und {8} Felder vorrücken. Die Anzahl an Feldern, um die du vorrücken darfst, wird nach dem Zufallsprinzip festgelegt.\n\n6. Wenn du mehrere Würfel besitzt, wird der Würfel, den du beim Anmelden erhalten hast, zuerst aufgebraucht.\n\n7. Neben dem Erhalt von Würfeln durch tägliches Anmelden ist es dir außerdem möglich, bis zu {9} [Grm:Qty S="zusätzlichen" P="zusätzliche" Idx="9" ] Würfel im Rahmen des Unterstützungs-Anmeldebonus und der Herausforderung zum Sammeln von Münzen zu erhalten!
+OpsEvents_Event_Title_27881_001	Erhalte {0} [Name:PokemonName Idx="1" ]-Abenteuer-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Title_27882_001	Versuche, [Name:PokemonName Idx="1" ]-Abenteuer-Münzen zu sammeln!
+OpsEvents_Event_Title_27883_001	Herausforderung zum\nSammeln von [Name:PokemonName Idx="1" ]-\nAbenteuer-Münzen
+OpsEvents_Event_Title_27884_001	[Name:PokemonName Idx="1" ]s\nAbenteuer-Unterstütz.-\nAnmeldebonus
+OpsEvents_Event_Name_27885_001	[Name:PokemonName Idx="1" ]-Abenteuer-Münze
+OpsEvents_Event_Title_27886_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Abenteuer-Herausforderung erhalten und im [Name:PokemonName Idx="2" ]-Abenteuer-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Title_27887_001	{0} [Name:PokemonName Idx="1" ]-Abenteuer-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Tips_27888_001	Du besitzt nicht genug [Name:PokemonName Idx="1" ]-Abenteuer-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Desc_27889_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Abenteuer-Herausforderung kannst du [Name:PokemonName Idx="2" ]-Abenteuer-Münzen erhalten, welche im [Name:PokemonName Idx="3" ]-Abenteuer-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. [Name:PokemonName Idx="4" ]-Abenteuer-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit verschwinden sie automatisch.
+OpsEvents_Event_Title_27890_001	[Name:PokemonName Idx="1" ]-Abenteuer-\nTausch
+OpsEvents_Event_Title_27891_001	[Name:PokemonName Idx="1" ]-Abenteuer-\nTausch
+OpsEvents_Event_Title_27892_001	[Name:PokemonName Idx="1" ]s Abenteuer-\nHerausforderung
+OpsEvents_Event_Title_27893_001	[Name:PokemonName Idx="1" ]s Abenteuer-\nHerausforderung
+OpsEvents_Event_Title_27895_001	Du kannst an [Name:PokemonName Idx="1" ]s Abenteuer-Herausforderung teilnehmen, um die Unite-Lizenz für [Name:PokemonName Idx="2" ] und andere Belohnungen zu erhalten!
+OpsEvents_Event_Title_27896_001	Spiele dich während des Events durch die Karten, um [Name:PokemonName Idx="1" ]-Abenteuer-Münzen zu sammeln!\n\n1. Wenn du dich während des Events anmeldest, kannst du täglich bis zu {0} Würfel erhalten. Du kannst einen Würfel werfen und darfst um so viele Felder vorrücken, wie der Würfel Augen zeigt.\nEs kann sich jeweils nur ein Würfel, den du beim Anmelden erhalten hast, in deinem Besitz befinden.\n\n2. Wenn du mit deiner gewürfelten Augenzahl nicht zufrieden bist, kannst du Aeos-Tickets einsetzen, um erneut zu würfeln. Wenn du erneut würfelst, wird die Augenzahl höher sein als bei deinem letzten Wurf.\nDu kannst jeden Würfel bis zu {1}-mal erneut werfen.\n\n3. Sobald du auf einem Feld landest, werden Spielbrett-Missionen freigeschaltet. Du kannst den nächsten Würfel erst werfen, nachdem du eine der Spielbrett-Missionen des Felds abgeschlossen hast, auf dem du dich gerade befindest. Zudem kannst du eine Mission sofort abschließen, indem du {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzt.\n\n4. Die Anzahl an [Name:PokemonName Idx="2" ]-Abenteuer-Münzen, die du beim Abschluss einer Karte jeweils erhalten kannst, wird zufällig festgelegt:\n{3} [Name:PokemonName Idx="3" ]-Abenteuer-Münzen: {4} %\n{5} [Name:PokemonName Idx="4" ]-Abenteuer-Münzen: {6} %\n\n5. Wenn du auf einem Bonusfeld landest, darfst du zwischen {7} und {8} Felder vorrücken. Die Anzahl an Feldern, um die du vorrücken darfst, wird nach dem Zufallsprinzip festgelegt.\n\n6. Wenn du mehrere Würfel besitzt, wird der Würfel, den du beim Anmelden erhalten hast, zuerst aufgebraucht.\n\n7. Neben dem Erhalt von Würfeln durch tägliches Anmelden ist es dir außerdem möglich, bis zu {9} [Grm:Qty S="zusätzlichen" P="zusätzliche" Idx="9" ] Würfel im Rahmen des Unterstützungs-Anmeldebonus und der Herausforderung zum Sammeln von Münzen zu erhalten!
+OpsEvents_Event_Title_27897_001	Erhalte {0} [Name:PokemonName Idx="1" ]-Abenteuer-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Title_27898_001	Versuche, [Name:PokemonName Idx="1" ]-Abenteuer-Münzen zu sammeln!
+OpsEvents_Event_Title_27899_001	Herausforderung zum Sammeln von [Name:PokemonName Idx="1" ]-\nAbenteuer-Münzen
+OpsEvents_Event_Title_27900_001	[Name:PokemonName Idx="1" ]s\nAbenteuer-Unterstütz.-\nAnmeldebonus
+OpsEvents_Event_Name_27901_001	[Name:PokemonName Idx="1" ]-Abenteuer-Münze
+OpsEvents_Event_Title_27902_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Abenteuer-Herausforderung erhalten und im [Name:PokemonName Idx="2" ]-Abenteuer-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Title_27903_001	{0} [Name:PokemonName Idx="1" ]-Abenteuer-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Tips_27904_001	Du besitzt nicht genug [Name:PokemonName Idx="1" ]-Abenteuer-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Desc_27905_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Abenteuer-Herausforderung kannst du [Name:PokemonName Idx="2" ]-Abenteuer-Münzen erhalten, welche im [Name:PokemonName Idx="3" ]-Abenteuer-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. [Name:PokemonName Idx="4" ]-Abenteuer-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit verschwinden sie automatisch.
+OpsEvents_Event_Title_27906_001	[Name:PokemonName Idx="1" ]-Abenteuer-\nTausch
+OpsEvents_Event_Title_27907_001	[Name:PokemonName Idx="1" ]-Abenteuer-\nTausch
+OpsEvents_Event_Title_27908_001	[Name:PokemonName Idx="1" ]s Abenteuer-\nHerausforderung
+OpsEvents_Event_Title_27909_001	[Name:PokemonName Idx="1" ]s Abenteuer-\nHerausforderung
+OpsSystem_TabName_Tab_27920_001	Boost-Pass benötigt.
+OpsSystem_TabName_Tab_27921_001	Die Boni sind derzeit aktiviert. Nach dem Ende ihrer Gültigkeit kannst du sie erneut erhalten.
+OpsSystem_TabName_Tab_27922_001	Nicht genug Aeos-Juwelen.
+OpsSystem_TabName_Tab_27923_001	Tausch fehlgeschlagen
+OpsSystem_TabName_Tab_27924_001	Die zweifache Belohnungskarte kann hier nicht eingesetzt werden.
+Trainer_Item_Name_27928_001	Icon (Unite-Premium-Programm)
+Trainer_AvatarFrame_Name_27929_001	Icon-Rahmen (Unite-Premium-Programm Stufe 1)
+Trainer_AvatarFrame_Name_27930_001	Icon-Rahmen (Unite-Premium-Programm Stufe 2)
+Trainer_AvatarFrame_Name_27931_001	Icon-Rahmen (Unite-Premium-Programm Stufe 3)
+Trainer_Photo_Name_27933_001	Sticker (Unite-Premium-Programm Stufe 1)
+Trainer_Photo_Name_27934_001	Sticker (Unite-Premium-Programm Stufe 2)
+Trainer_Photo_Name_27935_001	Rahmen (Unite-Premium-Programm)
+Trainer_Photo_Name_27936_001	Hintergrund (Unite-Premium-Programm)
+System_Item_Name_27937_001	Team-Hintergrund (Unite-Premium-Programm)
+OpsEvents_Event_Tips_27927_001	Du besitzt nicht genügend Items.
+OpsSystem_TabName_Tab_27964_001	Auswahl abbrechen
+OpsEvents_Title_Title_27971_001	Legendäre Pokémon: Yveltal-Forschung
+OpsEvents_Title_Title_27970_001	Event zum fünfjährigen Jubiläum: Ansturm der Legendären Pokémon
+OpsEvents_Title_Desc_27973_001	Bericht 1
+OpsEvents_Title_Desc_27974_001	Bericht 2
+OpsEvents_Title_Desc_27975_001	Bericht 3
+OpsEvents_Title_Desc_27976_001	Bericht 4
+OpsEvents_Title_Desc_27977_001	Bericht 5

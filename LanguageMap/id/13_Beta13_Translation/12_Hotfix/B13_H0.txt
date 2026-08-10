@@ -1,8 +1,8 @@
 System_Shop_Purchase_Tips_19229_001	Pilih Kupon
 OpsEvents_Task_Desc_19230_Common_001	Ikut serta {0} kali pada [Name:ModeName Idx="1" ] dengan [Name:PokemonName Idx="2" ] (X)
 OpsEvents_Task_Desc_19231_Common_001	Buat {0} Pokémon lawan KO pada [Name:ModeName Idx="1" ] saat sisa HP diri sendiri 10% atau kurang
-OpsEvents_TaskDesc_Template_7706_Common_002	Cetak skor {0} poin atau lebih dalam pertarungan tunggal pada [Name:ModeName Idx="1" ]
-OpsEvents_Task_Desc_19233_Common_001	Gunakan Jurus UNITE {0} kali pada [Name:ModeName Idx="1" ] dalam pertarungan tunggal
+OpsEvents_TaskDesc_Template_7706_Common_002	Cetak skor {0} poin atau lebih dalam 1 pertarungan pada [Name:ModeName Idx="1" ]
+OpsEvents_Task_Desc_19233_Common_001	Gunakan Jurus UNITE {0} kali pada [Name:ModeName Idx="1" ] dalam 1 pertarungan
 OpsEvents_Task_Desc_19235_Common_001	Buat [Name:PokemonName Idx="2" ], [Name:PokemonName Idx="3" ], atau [Name:PokemonName Idx="4" ] KO {0} kali pada [Name:ModeName Idx="1" ]
 OpsEvents_TaskDesc_Template_7800_Common_002	Buat [Name:PokemonName Idx="2" ] KO {0} kali pada [Name:ModeName Idx="1" ]
 OpsEvents_TaskDesc_Template_8467_Common_002	Buat {0} Pokémon lawan KO pada [Name:ModeName Idx="1" ]
@@ -26,7 +26,7 @@ OpsEvents_TaskDesc_Template_8704_Common_002	Menang {0} kali dengan Pokémon [Nam
 OpsEvents_Task_Desc_19260_Common_001	Cetak gol dengan skor {0} poin atau lebih menggunakan [Name:PokemonName Idx="2" ] pada [Name:ModeName Idx="1" ]
 OpsEvents_Task_Desc_19272_Common_001	Buat KO {0} Pokémon lawan dengan Jurus UNITE pada [Name:ModeName Idx="1" ]
 OpsEvents_Task_Desc_19273_Common_001	Menang {0} kali dengan membawa item pegangan pada [Name:ModeName Idx="1" ]
-OpsEvents_TaskDesc_Template_8700_Common_002	Gunakan item pertarungan {0} kali dalam pertarungan tunggal pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8700_Common_002	Gunakan item pertarungan {0} kali dalam 1 pertarungan pada [Name:ModeName Idx="1" ]
 OpsEvents_Event_Tips_19275_001	Hadiah Spesial Tiket Pertarungan Musim 12!
 OpsEvents_Event_Tips_19276_001	Hadiah Spesial Tiket Pertarungan Musim 10!
 OpsEvents_Task_Desc_19277_Common_001	Ikut serta {0} kali dengan menggunakan item pertarungan pada [Name:ModeName Idx="1" ]

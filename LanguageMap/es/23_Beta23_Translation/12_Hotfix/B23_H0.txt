@@ -1,0 +1,90 @@
+PokemonAvatarOverview_002	Progresión del Pokémon
+Pkm_Suit_Preview_Desc_12619_002	Vista previa
+System_Achievements_Desc_8075_002	Colabora con tu equipo para asestar el golpe de gracia a [Name:PokemonName Idx="1" ] {0} [Grm:Qty S="vez" P="veces" ]
+Tutorial_Task_Desc_27056_005	Colabora con tu equipo para derrotar al primer jefe
+Tutorial_Task_Desc_27056_006	Colabora con tu equipo para derrotar al segundo jefe
+Tutorial_Task_Desc_27056_007	Colabora con tu equipo para derrotar al tercer jefe
+Pkm_Skill_Desc_27553_001	Lanza un orbe malicioso en la dirección seleccionada que inflige daño a los Pokémon rivales a los que golpea y los incapacita. El orbe explota tras recorrer cierta distancia o si golpea a algún rival, lo que inflige daño continuo a los rivales en el área de efecto y reduce su velocidad de desplazamiento.
+System_PkmPreview_Help_Content_7348_005	El CCU pone a disposición de todos los Entrenadores ciertas licencias Unite de prueba para participar en combates casuales, combates rápidos y el modo en solitario. <color=#ff6e18>Estas licencias no pueden utilizarse en los combates clasificatorios.</color>\n\nLas licencias Unite de prueba cambian semanalmente <color=#ff6e18>cada lunes a las 00:00 UTC</color>.\n\nLos Pokémon de dichas licencias aparecen marcados con el icono de un reloj en la parte superior izquierda en la lista y otras secciones. Si ya se cuenta con la licencia Unite de ese Pokémon, el icono no se mostrará, incluso durante las semanas que esté disponible sin coste.
+HeldItem_BuffDesc_6384_002	Daño del siguiente ataque[Grm:nbsp ]↑
+OpsEvents_Event_Desc_27984_001	Tarjeta de mejora (tiempo limitado)
+OpsEvents_Event_Desc_27985_001	Mejorar cofre del tesoro
+OpsEvents_Event_Desc_27986_001	¿Quieres usar este objeto para mejorar el cofre del tesoro?\n{0}
+Trainer_Photo_Name_27995_001	Sello [Name:PokemonName Idx="1" ] Real
+Trainer_Photo_Name_27996_001	Borde [Name:PokemonName Idx="1" ] Real
+Trainer_Photo_Name_27997_001	Fondo [Name:PokemonName Idx="1" ] Real
+OpsEvents_Event_Tips_27998_001	Duración: {0}[Grm:nbsp ]h {1}[Grm:nbsp ]min
+OpsEvents_Item_Name_28002_001	Fondo de pantalla de inicio Quinto aniversario
+Trainer_Item_Name_28012_001	Fondo de pantalla de inicio Superhéroe
+Trainer_Item_Name_28013_001	Fondo de pantalla de inicio Superhéroe[Grm:nbsp ]2
+Trainer_Item_Name_28014_001	Fondo de pantalla de inicio Banda
+Trainer_Item_Name_28023_001	Color de pelo gris ceniza
+Trainer_Item_Name_28024_001	Lentillas rosa frambuesa
+System_Game_Mode_28025_001	Friede
+System_Game_Mode_28026_001	Doti
+System_Game_Mode_28027_001	Liko
+System_Game_Mode_28028_001	Rod
+System_Game_Mode_28029_001	Unai
+System_Mode_Name_28030_001	Evento de Aeronautas del Placaje Eléctrico
+Pkm_Skill_Desc_28038_001	Reduce el daño recibido.
+Pkm_Skill_Desc_28039_001	Los rivales no pueden reducir el Ataque.
+Trainer_Item_Name_28040_001	Conjunto Rod: lentillas de colores
+Trainer_Item_Name_28041_001	Conjunto Liko: lentillas de colores
+OpsEvents_Title_Desc_28042_001	Recopilar información
+OpsEvents_Title_Desc_28049_001	Completado
+OpsEvents_Title_Desc_28050_001	¡Ahora puedes estudiar a [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir informes. Usa los informes para llenar el medidor de estudio un {0}[Grm:nbsp ]%, un {1}[Grm:nbsp ]% o un {2}[Grm:nbsp ]%. Cada cantidad tiene una probabilidad del {3}[Grm:nbsp ]%, del {4}[Grm:nbsp ]% y del {5}[Grm:nbsp ]%, respectivamente.\n\n2. El siguiente estudio se desbloquea al llenar el medidor de estudio.\n\n3. Existen tres tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {6} gema[Grm:Qty P="s" Idx="6" ] Æos.\nLas misiones semanales se reinician cada lunes a las 00:00 UTC y las puedes completar al instante usando {7} gema[Grm:Qty P="s" Idx="7" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {8} gema[Grm:Qty P="s" Idx="8" ] Æos.\n\n4. Puedes recibir recompensas, como la licencia Unite de [Name:PokemonName Idx="2" ], al llenar el medidor de estudio.
+OpsEvents_Title_Desc_28052_001	¡Ahora puedes estudiar a [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir informes. Usa los informes para llenar el medidor de estudio un {0}[Grm:nbsp ]% o un {1}[Grm:nbsp ]%. Cada cantidad tiene una probabilidad del {2}[Grm:nbsp ]% y del {3}[Grm:nbsp ]%, respectivamente.\n\n2. El siguiente estudio se desbloquea al llenar el medidor de estudio.\n\n3. Existen tres tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {4} gema[Grm:Qty P="s" Idx="4" ] Æos.\nLas misiones semanales se reinician cada lunes a las 00:00 UTC y las puedes completar al instante usando {5} gema[Grm:Qty P="s" Idx="5" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {6} gema[Grm:Qty P="s" Idx="6" ] Æos.\n\n4. Puedes recibir recompensas, como la licencia Unite de [Name:PokemonName Idx="2" ], al llenar el medidor de estudio.
+Banner_Title_Name_28063_001	Primoroso (Verde metálico)
+System_Game_Mode_28088_001	Los oponentes insignes son estos cinco poderosos Entrenadores y sus Pokémon:\nLiko y [Name:PokemonName Idx="1" ], Rod y [Name:PokemonName Idx="2" ], Doti y [Name:PokemonName Idx="3" ], Unai y [Name:PokemonName Idx="4" ], y Friede y [Name:PokemonName Idx="5" ].
+System_Help_Desc_28033_001	Duración del evento de Aeronautas del Placaje Eléctrico:\nDel {2}/{1}/{0} al {5}/{4}/{3}\n¡Puedes participar para conseguir recompensas!
+System_Mode_Name_28091_001	Pase potenciador
+OpsEvents_Title_Desc_28094_001	Estudio del 1.er informe
+OpsEvents_Title_Desc_28095_001	Estudio del 2.º informe
+OpsEvents_Title_Desc_28096_001	Estudio del 3.er informe
+OpsEvents_Title_Desc_28097_001	Estudio del 4.º informe
+OpsEvents_Title_Desc_28098_001	Primero completa el resto de los informes.
+System_Notify_Desc_28103_001	Aviso importante sobre el cese de la función de vincular datos a una cuenta de Facebook\n\nA partir del miércoles, 30 de septiembre de 2026, la opción de vincular tu cuenta de Pokémon[Grm:nbsp ]UNITE a una cuenta de Facebook e iniciar sesión con dicha cuenta de Facebook dejará de estar disponible, tras lo cual no podrás iniciar sesión en Pokémon[Grm:nbsp ]UNITE con una cuenta de Facebook.\n\nAntes de la fecha indicada, asegúrate de seguir los siguientes pasos para vincular tu cuenta a otra plataforma:\n\n1. Ve a Ajustes y selecciona Ajustes de la cuenta.\n\n2. Vincula tu cuenta de Pokémon[Grm:nbsp ]UNITE a uno de los siguientes métodos: Apple, Google, Central de Entrenadores Pokémon o cuenta Nintendo.\n\n3. Después de vincularla, ve a la pantalla de título y selecciona Cerrar sesión.\n\n4. Vuelve a iniciar sesión con el método que hayas vinculado en el segundo paso.
+OpsEvents_Event_Title_28141_001	Premio especial de Aeronautas del Placaje Eléctrico por iniciar sesión
+Trainer_Suit_Name_28017_001	Conjunto Matsuri [Name:PokemonName Idx="1" ]: cabeza
+Trainer_Suit_Name_28018_001	Conjunto Matsuri [Name:PokemonName Idx="1" ]: accesorio
+Trainer_Suit_Name_28019_001	Conjunto Matsuri [Name:PokemonName Idx="1" ]: calzado
+Pkm_Skill_Desc_27531_001	Tras la mejora, también reduce la velocidad de desplazamiento de los rivales al acertar.
+Pkm_Skill_Desc_27535_001	Tras la mejora, aumenta la Defensa y la Defensa Especial en función del número de Pokémon golpeados por el ataque inicial de este movimiento, hasta un máximo de {0} Pokémon.
+Pkm_Skill_Desc_28150_001	Garra Dragón[Grm:nbsp ]+: Defensa y Def. Esp.[Grm:nbsp ]↑ en función de los rivales golpeados (máx. 3 veces)
+Pkm_Skill_Desc_27527_002	Lanza un proyectil de poder aural en la dirección seleccionada que inflige daño y marca a los rivales a los que golpee. Al atacar a rivales marcados, la marca desaparece y les inflige daño adicional, además de recuperar sus propios PS.
+Pkm_Skill_Desc_27473_002	Pega un alarido incesante que inflige daño a los rivales cercanos y les provoca miedo. Además, recibe menos daño de sus ataques temporalmente y, si golpea a algún rival, el alcance del alarido es mayor.
+Pkm_Skill_Name_27477_002	Inspira a los aliados cercanos con su dulce canto, lo que aumenta temporalmente el daño que estos infligen a los Pokémon del equipo rival. A continuación, arroja un pájaro flamígero en la dirección seleccionada que daña a los rivales en su trayectoria.
+Pkm_Avatar_Name_27626_001	Capitán [Name:PokemonName Idx="1" ]
+Pkm_Item_Desc_27627_001	Incluido con Capitán [Name:PokemonName Idx="1" ].
+Pkm_Avatar_Name_28165_001	Capitán Pikachu
+OpsEvents_Banner_Desc_15465_002	¡Puedes obtener holoatuendos de lujo!
+OpsEvents_Event_Title_28177_001	Tienda de ofertas del quinto aniversario
+Pkm_Skill_Desc_26480_002	Muerde con los colmillos afilados, lo que inflige daño y aplica un efecto de reducción de la velocidad de desplazamiento a los rivales. Además, potencia el siguiente ataque básico.
+Pkm_BattlePass_Desc_26482_002	Dispone de varios colmillos con distintos efectos. Si se reactiva el movimiento, selecciona uno de los tres efectos, lo aplica al siguiente ataque básico y, después, aumenta temporalmente la velocidad de ataque.\nColmillos rompedores (amarillos): Si un ataque básico alcanza a un Pokémon rival, reduce su Defensa.\nColmillos codiciosos (rojos): Si un ataque básico acierta, recupera PS.\nColmillos constringentes (morados): Si un ataque básico alcanza a un Pokémon rival, reduce su velocidad de desplazamiento.
+Pkm_Skill_Desc_26483_002	Erige un escudo y se abalanza en la dirección seleccionada, lo que inflige daño a los Pokémon rivales a los que golpea, además de causarles un efecto adicional según la distancia recorrida. Si la distancia es poca, los incapacita. Si la distancia es mayor, los lanza por los aires.
+OpsSystem_TabName_Tab_27841_001	1. Puedes canjear gemas Æos por un pase potenciador del modo en solitario (30 días).\n\n2. Al hacerte con un pase potenciador del modo en solitario, recibirás las siguientes bonificaciones:\n• El doble de recompensas de desafíos semanales del modo en solitario (máx. 5 veces)\n• Se desbloquean efectos de mejoras Æos especiales (disponibles en la tienda)\n• Puedes conseguir tarjetas de recompensas dobles para los desafíos semanales\n• La cantidad máxima de recompensas de desafíos semanales aumenta en 10\n\n3. Cuando estas bonificaciones caduquen, puedes adquirir otro pase potenciador del modo en solitario para reactivarlas.
+OpsSystem_TabName_Tab_27603_001	¿Quieres adquirir un pase potenciador del modo en solitario (30 días)? Las bonificaciones se aplicarán de inmediato y durarán 30 días.
+OpsSystem_TabName_Tab_27596_001	Pase potenciador del modo en solitario (30 días)
+OpsSystem_TabName_Tab_27601_001	Puedes conseguir tarjetas de recompensas dobles para los desafíos semanales (se necesitan gemas Æos adicionales para obtener este objeto).
+OpsEvents_Banner_Title_28196_001	Bonificación gemas Æos colaboración Aeronautas del Placaje Eléctrico
+OpsEvents_Banner_Desc_28197_001	Durante el evento, podrás obtener el holoatuendo Capitán Pikachu al comprar gemas Æos.
+OpsEvents_Banner_Title_28198_001	¡Colaboración Aeronautas del Placaje Eléctrico en curso!
+OpsEvents_Banner_Desc_28199_001	¡Puedes obtener holoatuendos y artículos de moda de la colaboración Aeronautas del Placaje Eléctrico!
+Pkm_Skill_Name_27757_001	Movimiento Unite: Tajo Multidimensional
+OpsEvents_Event_Title_28231_001	Pokémon Japan Championships 2026: Pokémon[Grm:nbsp ]UNITE Division
+OpsEvents_Event_Title_28232_001	¡Comienza Pokémon Japan Championships 2026: Pokémon[Grm:nbsp ]UNITE Division!
+System_Mode_Name_27730_001	Índice de golpe crítico[Grm:nbsp ]↑ (Nv.[Grm:nbsp ]{0})
+OpsSystem_TabName_Tab_27598_001	Mejora Æos exclusiva del pase potenciador
+Pkm_Skill_Desc_27540_001	Cada vez que inflige daño a algún Pokémon rival con un ataque potenciado, un movimiento o el movimiento Unite, el medidor de destrucción de dicho Pokémon aumenta. Los rivales reciben más daño cuanto más lleno esté su medidor y, si sus PS se reducen por debajo de cierto porcentaje cuando el medidor está al máximo, caen derrotados instantáneamente al recibir daño de los movimientos del usuario. Cuando derrota de esta manera a un Pokémon del equipo rival, recupera sus propios PS y, si supera sus PS máximos, recibe un porcentaje determinado en forma de escudo.
+Pkm_Skill_Desc_27551_001	Emite un rayo destructor en la dirección seleccionada que restablece una cantidad de PS proporcional al daño infligido y, si supera sus PS máximos, recibe un porcentaje determinado en forma de escudo.
+OpsEvents_Event_Title_28349_001	Aviso importante sobre el cese de la función de vincular datos a una cuenta de Facebook
+Pkm_Skill_Desc_27549_001	Desata su frustración creando una zona de oscuridad en la ubicación seleccionada que inflige daño continuo a los rivales y cuyo último golpe incapacita al rival.
+Pkm_Skill_Desc_27555_001	Exhala un violento rayo de energía en la ubicación seleccionada que inflige daño continuo a los Pokémon rivales en el área de efecto para, después, detonar una explosión que inflige daño adicional. Cuanto más tiempo se mantiene el rayo, mayor es el área de efecto y, mientras lo lanza, adquiere resiliencia a las restricciones.
+Pkm_Skill_Desc_27479_002	Alarido: Daño recibido por Skeledirge[Grm:nbsp ]↓
+OpsEvents_Event_Title_27864_002	¡La serie animada de Pokémon está disponible para ver en línea!
+OpsEvents_Banner_Title_28544_001	¡Conmemoramos el quinto aniversario!\n¡Habrá holoatuendos con distintivo naranja disponibles en el pase de combate!
+OpsEvents_Event_Title_28572_001	Premio por iniciar sesión por acumulación del 5.º aniversario
+OpsEvents_Event_Title_28573_001	¡Puedes obtener licencias Unite y holoatuendos si inicias sesión 10 días!
+OpsEvents_Event_Title_28574_001	Premio por iniciar sesión 10 días (Pokémon [Name:PokemonType Idx="1" ])
+OpsEvents_Item_Name_28579_001	Caja de licencias Unite (Pokémon [Name:PokemonType Idx="1" ])
+OpsEvents_Item_Name_28580_001	Caja de holoatuendos (Pokémon [Name:PokemonType Idx="1" ])

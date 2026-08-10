@@ -18,7 +18,7 @@ System_Mode_Content_26253_001	N.º[Grm:nbsp ]{0} en ofensiva
 System_Achievements_Desc_26296_001	Deja vulnerable una base enemiga utilizando un movimiento Unite ({0} ve[Grm:Qty S="z" P="ces" ])
 System_Achievements_Desc_26299_001	Defiende una base aliada utilizando un movimiento Unite ({0} ve[Grm:Qty S="z" P="ces" ])
 System_Achievements_Desc_26305_001	Usa un movimiento Unite {0} ve[Grm:Qty S="z" P="ces" ] en un mismo combate para reducir el daño que infligen los rivales (en {1} combate[Grm:Qty P="s" Idx="1" ])
-System_Achievements_Desc_26388_001	Entra en modo furia {0} ve[Grm:Qty S="z" P="ces" ]
+System_Achievements_Desc_26388_001	Haz que la furia llegue al máximo {0} ve[Grm:Qty S="z" P="ces" ]
 System_Mode_Title_26541_001	Modo en solitario
 System_Mode_Title_26542_001	Fácil
 System_Mode_Title_26543_001	Difícil
@@ -46,8 +46,8 @@ System_Mode_Tips_26631_001	TODOS
 System_Mode_Tips_26632_001	No puedes recibir la recompensa por compleción porque se ha detectado conducta problemática durante el combate.
 System_Mode_Desc_26661_001	Aumenta el Ataque en un[Grm:nbsp ]{0}[Grm:nbsp ]%.
 System_Mode_Desc_26662_001	Aumenta el Ataque Especial en un[Grm:nbsp ]{0}[Grm:nbsp ]%.
-System_Mode_Desc_26663_001	Aumenta la Defensa en un[Grm:nbsp ]{0}[Grm:nbsp ]%.
-System_Mode_Desc_26664_001	Aumenta la Defensa Especial en un[Grm:nbsp ]{0}[Grm:nbsp ]%.
+System_Mode_Desc_26663_001	Aumenta la Defensa en {0}.
+System_Mode_Desc_26664_001	Aumenta la Defensa Especial en {0}.
 System_Mode_Desc_26665_001	Aumenta el daño en un[Grm:nbsp ]{0}[Grm:nbsp ]%.
 System_Mode_Desc_26666_001	Aumenta los PS máximos en un[Grm:nbsp ]{0}[Grm:nbsp ]%.
 System_Mode_Desc_26667_001	Aumenta la velocidad de ataque en un[Grm:nbsp ]{0}[Grm:nbsp ]%.

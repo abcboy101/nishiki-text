@@ -147,8 +147,6 @@ Pkm_Avatar_Name_27293_001	Wujud Suci
 Pkm_Avatar_Name_27294_001	Wujud Hangat
 Pkm_Avatar_Name_27295_001	Wujud Penari
 Pkm_Avatar_Name_27296_001	Wujud Kapten
-Trainer_Item_Name_27297_001	Warna Rambut (Merah Vermilion)
-Trainer_Item_Name_27298_001	Lensa Kontak Berwarna (Kuning Moster)
 Trainer_Item_Name_27299_001	Lensa Kontak Berwarna (Hijau Ombak)
 Trainer_Item_Name_27300_001	Lensa Kontak Berwarna (Hati Bintang)
 Trainer_Item_Name_27301_001	Lensa Kontak Berwarna (Salju Abu-Abu)
@@ -167,7 +165,6 @@ Pkm_Skill_Effect_27721_001	Tampilan Jurus\nWujud Anggun [Name:PokemonName Idx="1
 Pkm_Skill_Effect_27722_001	Paket Ekspansi Tampilan Jurus\nWujud Anggun [Name:PokemonName Idx="1" ] - Jurus {0}
 OpsSystem_Notify_Desc_27728_001	Pertarungan Para Pokémon Daerah Johto!
 OpsSystem_Notify_Desc_27729_001	Para Pokémon yang bertarung berikutnya!
-System_Mode_Name_27138_002	Bisa digunakan untuk pembelian Penembak Aeos di Toko Penembak Aeos.
 Pkm_Skill_Desc_26508_002	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-{0} dan kerusakan yang disebabkan meningkat. Ketika mengenakan Peningkatan Serangan ke Pokémon lawan, jurus menjadi dapat segera digunakan hanya untuk 1 kali. Ketika langsung menggunakan jurus tersebut, parameter Jurus UNITE akan terisi sedikit.
 Battle_Mode_Tips_Decs_21999_002	Periode peta {0} telah selesai. Peta akan beralih ke peta berikutnya ketika direstart.
 OpsEvents_Event_Title_27808_001	Festival Johto
@@ -199,3 +196,5 @@ NPCDialog_Text_9187_003	Goool!\nHebat sekali, <color=#ff7c00>Pelatih</color>! Ka
 Tutorial_NPCDialog_10001_1_003	Pelatih, kalau begitu kita langsung mulai saja latihannya bersama [Name:PokemonName Idx="1" ] dari lembaga penelitian kami!
 Tutorial_NPCDialog_10000_6_003	Serahkan padaku, Profesor Phorus!\nSalam kenal, Pelatih! Jika kamu penasaran dengan Pertarungan UNITE, aku akan dengan senang hati menjelaskannya!
 Pkm_Skill_Desc_26507_002	Ketika menyebabkan kerusakan pada Pokémon lawan dengan jurus atau Serangan Dasar, akan menyebabkan luka bakar pada Pokémon lawan dan memberikan Penghitung Api.\nPenghitung Api bisa ditumpuk hingga maksimal {0} kali.
+Pkm_Avatar_Name_27277_Common_001	[Name:ItemName Idx="1" ]\n[Name:PokemonName Idx="2" ]
+Pkm_Item_Desc_27278_Common_001	Disertai dengan [Name:ItemName Idx="1" ] [Name:PokemonName Idx="2" ]

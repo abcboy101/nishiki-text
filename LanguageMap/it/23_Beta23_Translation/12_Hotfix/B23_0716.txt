@@ -1,0 +1,116 @@
+Pkm_Title_Desc_27436_002	Adesso puoi ottenere questo strumento usando gemme Heos con uno sconto!
+OpsEvents_Event_Title_28277_001	Puoi partecipare alla Sfida divorasole di [Name:PokemonName Idx="1" ] per ottenere la licenza Unite di [Name:PokemonName Idx="2" ] e altre ricompense!
+OpsEvents_Event_Title_28278_001	Avanza nelle mappe durante l'evento e ottieni gettoni solari di [Name:PokemonName Idx="1" ]!\n\n1. Effettuando l'accesso durante il periodo dell'evento, potrai ottenere fino a {0} dad[Grm:Qty S="o" P="i" ] al giorno. Puoi lanciare un dado per avanzare di un numero di caselle pari al numero uscito.\nPuoi possedere soltanto un dado ottenuto tramite l'accesso per volta.\n\n2. Se non ti soddisfa il numero uscito, puoi tirare di nuovo il dado usando dei coupon Heos. Se lo farai, il risultato sarà un numero maggiore del precedente.\nPuoi lanciare nuovamente ciascun dado un massimo di {1} volt[Grm:Qty S="a" P="e" Idx="1" ].\n\n3. Ogni volta che raggiungerai una casella, sbloccherai missioni casella. Potrai lanciare un altro dado solo una volta completata una delle missioni della casella in cui ti trovi. Puoi anche completare immediatamente le missioni casella usando {2} gemm[Grm:Qty S="a" P="e" Idx="2" ] Heos.\n\n4. Puoi ottenere un numero casuale di gettoni solari di [Name:PokemonName Idx="2" ] completando ogni mappa:\n{3} getton[Grm:Qty S="e" P="i" Idx="3" ] solari di [Name:PokemonName Idx="3" ]: {4}%\n{5} getton[Grm:Qty S="e" P="i" Idx="5" ] solari di [Name:PokemonName Idx="4" ]: {6}%\n\n5. Se raggiungi una casella bonus, potrai avanzare ulteriormente di un numero di caselle casuale compreso tra {7} e {8}.\n\n6. Se hai più di un dado, lancerai per primo quello ottenuto effettuando l'accesso.\n\n7. Oltre ad accedere giornalmente, puoi ottenere fino a {9} ulterior[Grm:Qty S="e dado" P="i dadi" Idx="9" ] dal bonus accesso di supporto e dalla sfida di raccolta dei gettoni!
+OpsEvents_Event_Title_28279_001	Ottieni {0} getton[Grm:Qty S="e" P="i" ] solari di [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Title_28280_001	Prova ad accumulare gettoni solari di [Name:PokemonName Idx="1" ]!
+OpsEvents_Event_Title_28281_001	Sfida di raccolta dei gettoni solari di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28282_001	Sfida divorasole di [Name:PokemonName Idx="1" ] - Bonus accesso di supporto
+OpsEvents_Event_Name_28283_001	Gettone solare di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28284_001	Si possono ottenere avanzando nella Sfida divorasole di [Name:PokemonName Idx="1" ] e si possono scambiare con delle ricompense nello scambio solare di [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Title_28285_001	Vuoi scambiare {0} getton[Grm:Qty S="e" P="i" ] solar[Grm:Qty S="e" P="i" ] di [Name:PokemonName Idx="1" ] con il seguente strumento? {1}
+OpsEvents_Event_Tips_28286_001	Non puoi effettuare lo scambio perché non hai abbastanza gettoni solari di [Name:PokemonName Idx="1" ].
+OpsEvents_Event_Desc_28287_001	1. Partecipando alla Sfida divorasole di [Name:PokemonName Idx="1" ], puoi ottenere gettoni solari di [Name:PokemonName Idx="2" ], che puoi scambiare con delle ricompense nello scambio solare di [Name:PokemonName Idx="3" ].\n\n2. I gettoni solari di [Name:PokemonName Idx="4" ] sono validi solo per un certo periodo. Una volta scaduti, scompariranno automaticamente.
+OpsEvents_Event_Title_28288_001	Scambio solare di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28289_001	Scambio solare di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Title_28292_001	[Name:PokemonName Idx="1" ] ora disponibile!
+OpsEvents_Event_Tab_28306_001	Ricerca su [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28307_001	Testa di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28308_001	Braccio sinistro di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28309_001	Braccio destro di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28310_001	Gamba sinistra di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28311_001	Gamba destra di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28312_001	Collo di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28313_001	Coda di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_28314_001	Puoi svolgere una ricerca su [Name:PokemonName Idx="1" ]!\n1. Durante l'evento, puoi effettuare l'accesso ogni giorno e completare le missioni per ottenere dei resoconti. Usa i resoconti per caricare la barra di ricerca di una percentuale tra 5%, 10%, 15% e 20% (la probabilità è pari al 25% per ogni valore).\n\n2. La ricerca successiva si sbloccherà una volta riempita completamente la barra di ricerca.\n\n3. Ci sono tre tipi di missioni: giornaliere, settimanali e speciali.\nLe missioni giornaliere si ripristinano ogni giorno alle ore 00:00 UTC. Puoi usare {0} gemm[Grm:Qty S="a" P="e" ] Heos per completarle istantaneamente.\nLe missioni settimanali si ripristinano ogni lunedì alle ore 00:00 UTC. Puoi usare {1} gemm[Grm:Qty S="a" P="e" Idx="1" ] Heos per completarle istantaneamente.\nLe missioni speciali si possono intraprendere quando si desidera durante l'evento. Puoi usare {2} gemm[Grm:Qty S="a" P="e" Idx="2" ] Heos per completarle istantaneamente.\n\n4. Mentre riempi la barra di ricerca puoi ottenere gettoni ricerca, che puoi scambiare con la licenza Unite di [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Desc_28315_001	Puoi svolgere una ricerca su [Name:PokemonName Idx="1" ]!\n1. Durante l'evento, puoi effettuare l'accesso ogni giorno e completare le missioni per ottenere dei resoconti. Usa i resoconti per caricare la barra di ricerca di una percentuale tra {0}%, {1}%, {2}% e {3}% (la probabilità per ogni valore è la stessa: {4}%).\n\n2. La ricerca successiva si sbloccherà una volta riempita completamente la barra di ricerca.\n\n3. Ci sono tre tipi di missioni: giornaliere, settimanali e speciali.\nLe missioni giornaliere si ripristinano ogni giorno alle ore 00:00 UTC. Puoi usare {5} gemm[Grm:Qty S="a" P="e" Idx="5" ] Heos per completarle istantaneamente.\nLe missioni settimanali si ripristinano ogni lunedì alle ore 00:00 UTC. Puoi usare {6} gemm[Grm:Qty S="a" P="e" Idx="6" ] Heos per completarle istantaneamente.\nLe missioni speciali si possono intraprendere quando si desidera durante l'evento. Puoi usare {7} gemm[Grm:Qty S="a" P="e" Idx="2" ] Heos per completarle istantaneamente.\n\n4. Mentre riempi la barra di ricerca puoi ottenere gettoni ricerca, che puoi scambiare con la licenza Unite di [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Tab_28316_001	Riprendi la ricerca su [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Pkm_28377_001	Puoi sottoporti ad allenamenti speciali con [Name:PokemonName Idx="1" ]!\n1. Durante l'evento, puoi effettuare l'accesso ogni giorno e completare le missioni per avere l'occasione di partecipare ad allenamenti speciali. Sottoponiti ad allenamenti speciali per caricare la barra Allenamento speciale di un valore compreso tra {0} e {1} (la probabilità è uguale per ogni valore).\n2. Ci sono vari tipi di missione: giornaliere, settimanali e speciali.\nLe missioni giornaliere si ripristinano ogni giorno alle ore 00:00 UTC. Puoi usare {2} gemm[Grm:Qty S="a" P="e" Idx="2" ] Heos per completarle istantaneamente.\nLe missioni settimanali si ripristinano ogni {3} alle ore {4} UTC. Puoi usare {5} gemm[Grm:Qty S="a" P="e" Idx="5" ] Heos per completarle istantaneamente.\nLe missioni speciali si possono intraprendere quando si desidera durante l'evento. Puoi usare {6} gemm[Grm:Qty S="a" P="e" Idx="6" ] Heos per completarle istantaneamente.\n3. Puoi ottenere ricompense per aver caricato la barra Allenamento speciale! Carica del tutto la barra Allenamento speciale per ottenere la licenza Unite di [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Pkm_28378_001	Allenamento speciale
+OpsEvents_Event_Pkm_28388_001	Vuoi usare {0} gemm[Grm:Qty S="a" P="e" ] Heos per sottoporti a un allenamento speciale? Gli allenamenti speciali riempiono istantaneamente la barra.
+OpsEvents_Event_Tab_28392_001	Puoi completare le missioni per avere l'occasione di partecipare ad allenamenti speciali!
+OpsEvents_Event_Tab_28393_001	Allenamenti speciali disponibili
+OpsEvents_Event_Tab_28394_001	Allenamento speciale
+OpsEvents_Event_Tab_28395_001	Puoi caricare la barra sottoponendoti ad allenamenti speciali!
+OpsEvents_Event_Tips_28467_001	Box assortito licenze Unite
+OpsEvents_Event_Tips_28396_001	Permette di ottenere una licenza Unite dal costo di almeno 575 gemme Heos tra quelle al momento disponibili.
+System_Item_Name_28415_001	Sfondo squadra (sgargiante)
+Trainer_Photo_Name_28417_001	Sfondo (sgargiante)
+Trainer_Photo_Name_28418_001	Cornice (sgargiante)
+Trainer_Photo_Name_28419_001	Adesivo (sgargiante) 2
+Trainer_Photo_Name_28421_001	Adesivo (sgargiante) 1
+Trainer_AvatarFrame_Name_28422_001	Cornice icona (sgargiante) 3
+Trainer_AvatarFrame_Name_28423_001	Cornice icona (sgargiante) 2
+Trainer_AvatarFrame_Name_28424_001	Cornice icona (sgargiante) 1
+Trainer_Item_Name_28425_001	Icona (sgargiante)
+Trainer_Item_Name_28083_001	Lenti a contatto colorate (rosso rubino)
+Banner_Title_Name_28065_001	Stile prestigiatore (rosso cremisi)
+Pkm_Item_Desc_28073_001	Inclusa con Stile prestigiatore rosso cremisi ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Name_28429_001	Stile prestigiatore rosso cremisi ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Name_28431_001	Stile oscuro signore indaco ([Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_28433_001	Inclusa con Stile oscuro signore indaco ([Name:PokemonName Idx="1" ])
+Banner_Title_Name_28434_001	Stile oscuro signore (indaco)
+Trainer_Item_Name_28435_001	Lenti a contatto colorate (rosa fiorito)
+Trainer_Item_Name_28436_001	Lenti a contatto colorate (verde oliva stellato)
+Trainer_Item_Name_28437_001	Lenti a contatto colorate (cuoricini ramati)
+Trainer_Item_Name_28438_001	Lenti a contatto colorate (blu fantastico)
+Trainer_Item_Name_28439_001	Lenti a contatto colorate (ambra dorata)
+Trainer_Item_Name_28440_001	Lenti a contatto colorate (verde giada)
+OpsEvents_Event_Tips_28444_001	Box assortito licenze Unite
+System_Banner_Title_28445_001	Festa per l'anniversario in corso!
+OpsEvents_Button_Name_28446_001	Pacco personalizzazione pulsanti (esclusiva per dispositivi mobili) - Festival
+OpsEvents_Item_Name_28447_001	Messaggio lotta (festival)
+OpsEvents_Event_Title_28448_001	Stile oscuro signore Y rosso velluto (evento [Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_28449_001	Se possiedi Stile oscuro signore X rosso velluto ([Name:PokemonName Idx="1" ]), puoi ottenere Stile oscuro signore Y rosso velluto ([Name:PokemonName Idx="2" ]) senza costo.
+OpsEvents_Event_Title_28450_001	Puoi ottenere Stile oscuro signore Y rosso velluto ([Name:PokemonName Idx="1" ]) senza costo!
+OpsEvents_Event_Title_28451_001	Se possiedi Stile oscuro signore X rosso velluto ([Name:PokemonName Idx="1" ]), puoi ottenere una fantastica ricompensa.
+OpsEvents_Event_Title_28452_001	Collezione sgargiante
+OpsEvents_Event_Title_28453_001	È ora disponibile la collezione sgargiante! Puoi ottenere fantastiche ricompense!
+OpsEvents_Event_Title_28454_001	Puoi ottenere la collezione sgargiante!
+OpsEvents_Banner_Desc_28455_001	Puoi ottenere fantastiche ricompense!
+OpsEvents_Event_Tips_28456_001	Box assortito strumenti assegnabili
+OpsEvents_Event_Tips_28457_001	Box assortito medaglie d'oro
+OpsEvents_Event_Tips_28458_001	Aprendo il box, puoi scegliere e ottenere una serie da 10 Medaglie rinforzo d'oro tra {0} serie possibil[Grm:Qty S="e" P="i" ].
+OpsEvents_Event_Tips_28459_001	Permette di ottenere una licenza Unite dal costo di almeno {0} gemm[Grm:Qty S="a" P="e" ] Heos tra quelle al momento disponibili.
+OpsEvents_Event_Tips_28460_001	Permette di ottenere una licenza Unite dal costo di almeno 575 gemme Heos tra quelle al momento disponibili.
+OpsEvents_Event_Tips_28461_001	Permette di ottenere 3 strumenti assegnabili dal costo di 375 gemme Heos o meno tra quelli al momento disponibili.
+OpsEvents_Event_Tips_28462_001	Puoi scegliere un Box medaglie d'oro contenente 10 Medaglie rinforzo d'oro!
+Trainer_Suit_Name_28463_001	Uniforme (Mondiali 2026)
+Trainer_Suit_Name_28464_001	Uniforme (Mondiali 2026) SP
+OpsEvents_Event_Tips_28526_001	Permette di scegliere e ottenere {0} Medagli[Grm:Qty S="a" P="e" ] rinforzo d'oro dal box.
+OpsEvents_Event_Tips_28527_001	Potrai scegliere {0} strument[Grm:Qty S="o" P="i" ] assegnabil[Grm:Qty S="e" P="i" ] dal box.
+OpsEvents_Event_Tips_28528_001	Dopo il suo utilizzo, potrai scegliere {0} licenz[Grm:Qty S="a" P="e" ] Unite dal box.\nPuoi selezionare solo licenze Unite disponibili nel negozio entro il 24/04/2026.
+OpsEvents_Event_Tips_28529_001	Box medaglie d'oro
+OpsEvents_Event_Tips_28530_001	Box medaglie d'oro (Attacco)
+OpsEvents_Event_Tips_28531_001	Box medaglie d'oro (Attacco Speciale)
+OpsEvents_Event_Tips_28532_001	Box medaglie d'oro (Difesa)
+OpsEvents_Event_Tips_28533_001	Box medaglie d'oro (Velocità di attacco)
+OpsEvents_Event_Tips_28534_001	Pacco acquisto in blocco
+OpsEvents_Event_Tips_28535_001	Il pacco acquisti in blocco include un Box assortito licenze Unite, un Box medaglie d'oro, tre Box assortiti strumenti assegnabili e 10.000 Potenziastrumenti!\nPuoi selezionare solo licenze Unite e Medaglie rinforzo disponibili nel negozio entro il 24/04/2026.
+OpsEvents_Event_Title_28540_001	Puoi ottenere fantastiche ricompense senza costo!
+OpsEvents_Event_Title_28541_001	Se possiedi lo sfondo squadra (sgargiante), puoi ottenere una fantastica ricompensa.
+OpsEvents_Event_Title_28542_001	Se possiedi lo sfondo squadra (sgargiante), puoi ottenere la cornice icona (sgargiante) 3.
+OpsEvents_Event_Title_28543_001	Se possiedi lo sfondo squadra (sgargiante), puoi ottenere la cornice icona (sgargiante) 2.
+OpsEvents_Banner_Title_28546_001	Festa per l'anniversario
+OpsEvents_Banner_Title_28547_001	Più di un Pokémon uguale in squadra?!\nLa festa per l'anniversario è in corso!
+Map_Title_Title_28548_001	Festa per l'anniversario
+OpsEvents_Button_Desc_28549_001	Questo strumento si può ottenere e utilizzare soltanto nella versione per dispositivi mobili. Devi aver selezionato un Holowear per usarlo.
+OpsEvents_Button_Desc_28550_001	Non puoi ottenere questo strumento perché non possiedi alcun Holowear.
+Pkm_Skill_Desc_27540_002	Quando il Pokémon infligge danni agli avversari con un attacco potenziato, una mossa o la mossa Unite, il contatore distruzione degli avversari colpiti si carica.\nPiù è carico il contatore distruzione dell'avversario colpito, più danni subisce.\nQuando il contatore distruzione dei Pokémon della squadra avversaria è carico al massimo, i danni inflitti dagli attacchi potenziati, dalle mosse o dalla mossa Unite del Pokémon li mandano immediatamente KO se i loro PS scendono al di sotto di una certa percentuale.\nQuando il Pokémon manda immediatamente KO un Pokémon della squadra avversaria, recupera PS. Se i PS recuperati dal Pokémon superano i suoi PS massimi, una certa percentuale viene convertita in uno scudo.
+Pkm_Skill_Desc_27640_001	Potenziata: aumenta ulteriormente l'Attacco Speciale.
+Pkm_Skill_Desc_27632_001	Dopo ogni {0} attacc[Grm:Qty S="o" P="hi" ] base, mossa Unite o qualsiasi mossa, l'attacco base successivo diventa un attacco potenziato le cui fiamme infliggono danni agli avversari.\nQuando le fiamme colpiscono un avversario, esplodono e infliggono danni agli avversari nei dintorni.\nQuando un attacco potenziato va a segno, l'indicatore Unite si carica leggermente.
+Pkm_Skill_Desc_27647_001	L'Attacco Speciale aumenta.
+Pkm_Skill_Desc_27527_001	Il Pokémon rilascia nella direzione indicata l'aura dal profondo del corpo, che infligge danni agli avversari colpiti e li contrassegna.\nQuando il Pokémon attacca avversari contrassegnati, il contrassegno viene rimosso, infliggendo danni aggiuntivi.\nRimuovere il contrassegno fa recuperare PS al Pokémon.
+Pkm_Skill_Desc_27464_002	Il Pokémon emette nella direzione indicata una voce suadente che infligge danni agli avversari. Quando la mossa va a segno, il Pokémon emette un'onda sonora aggiuntiva verso gli avversari che si trovano dietro al Pokémon colpito, infliggendogli più danni.
+Pkm_Skill_Desc_27638_001	Il Pokémon si sposta nella direzione indicata e viene protetto da uno scudo.\nL'Attacco Speciale aumenta per un po'.
+Trainer_Item_Name_27297_001	Colore capelli (senape)
+Trainer_Item_Name_27298_001	Lenti a contatto colorate (rosso cinabro)
+System_Skill_Tips_28606_001	Usare una mossa Unite durante la lotta farà passare il Pokémon dallo stile pugno allo stile calcio, o viceversa.
+System_Skill_Tips_28608_001	Usare una mossa Unite durante la lotta farà diventare le mosse del Pokémon Urtodimensionale e Psicoraggio.
+Pkm_Skill_Desc_27499_002	Il Pokémon danza sul posto, attirando verso di sé i Pokémon della squadra avversaria, infliggendogli danni e rendendoli incapaci di agire.\nIl Pokémon viene protetto da uno scudo. Per ogni Pokémon della squadra avversaria colpito dalla mossa, il livello di brio e l'effetto dello scudo aumentano.\nQuando il livello di brio raggiunge il massimo grazie a questa mossa, Idropiroetta infligge più danni e protegge il Pokémon con uno scudo.
+System_Mode_Name_27138_002	Si può utilizzare nel negozio del trasmettitore Heos per ottenere potenziamenti.
+SkillBranch_002	<color=#fff259>Devi prima ottenere la relativa licenza Unite.</color>
+OpsEvents_Banner_Title_28544_002	Festeggiamento per il quinto anniversario!\nPotrai ottenere fantastici Holowear con il pass di lotta!
+OpsEvents_Banner_Title_28616_001	Pokémon leggendario - L'assalto
+OpsEvents_Event_Desc_28619_001	Include un Box assortito licenze Unite selezionate, un box medaglie, tre Box assortiti strumenti assegnabili e 10.000 Potenziastrumenti!
+OpsEvents_Event_Desc_24386_002	Vuoi usare {0} gemm[Grm:Qty S="a" P="e" ] Heos per sottoporti a un allenamento superspeciale? Gli allenamenti superspeciali riempiono istantaneamente la barra.
+OpsEvents_Event_Pkm_28377_002	Puoi sottoporti ad allenamenti speciali con [Name:PokemonName Idx="1" ]!\n1. Durante l'evento, puoi effettuare l'accesso ogni giorno e completare le missioni per avere l'occasione di partecipare ad allenamenti speciali. Sottoponiti ad allenamenti speciali per caricare la barra Allenamento speciale di un valore compreso tra {0} e {1} (la probabilità è uguale per ogni valore).\n2. Ci sono vari tipi di missione: giornaliere, settimanali e speciali.\nLe missioni giornaliere si ripristinano ogni giorno alle ore 00:00 UTC. Puoi usare {2} gemm[Grm:Qty S="a" P="e" Idx="2" ] Heos per completarle istantaneamente.\nLe missioni settimanali si ripristinano ogni lunedì alle 00:00 UTC. Puoi usare {3} gemm[Grm:Qty S="a" P="e" Idx="3" ] Heos per completarle istantaneamente.\nLe missioni speciali si possono intraprendere quando si desidera durante l'evento. Puoi usare {4} gemm[Grm:Qty S="a" P="e" Idx="4" ] Heos per completarle istantaneamente.\n3. Puoi ottenere ricompense per aver caricato la barra Allenamento speciale! Carica del tutto la barra Allenamento speciale per ottenere la licenza Unite di [Name:PokemonName Idx="2" ]!

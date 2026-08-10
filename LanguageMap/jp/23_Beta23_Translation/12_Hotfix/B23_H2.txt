@@ -1,0 +1,94 @@
+Pkm_Skill_Name_27350_001	てんねん
+Pkm_Skill_Desc_27353_001	相手のポケモンから攻撃されたとき、相手のポケモンの攻撃と特攻の一部を無視する。
+Pkm_Skill_Name_27351_001	がんじょう
+Pkm_Skill_Desc_27354_001	自分が受けるダメージを軽減する。\nまた、自分がひんしとなるダメージを受けたときHPが1残り、少しのあいだまもり状態になる。\nいちどこの効果が発動すると、次に発動するまで一定の待ち時間が必要。
+Pkm_Skill_Name_27352_001	メタルプロテクト
+Pkm_Skill_Desc_27355_001	相手のポケモンのわざやとくせいの効果を受けても攻撃が下がらない。
+Pkm_Skill_Desc_27349_001	爪で相手をひっかいて攻撃し、通常攻撃が命中するたびに自分の急所率が上がる。この効果は5回まで重ねがけが可能。\nわざを使用すると強化カウンタがたまり、強化カウンタが2つ以上たまっていると通常攻撃は強化攻撃となり、前方の範囲内にいる相手のポケモンに急所ダメージを与える。\n強化攻撃は、発動するたびに\n強化カウンタを2つ消費する。
+Pkm_Skill_Name_27356_001	テレポート
+Pkm_Skill_Name_27357_001	コスモパワー
+Pkm_Skill_Desc_27362_001	宇宙から神秘の力を取り込み、少しのあいだ防御と特防が上がる。また、次の通常攻撃が強化攻撃になる。
+Pkm_Skill_Name_27358_001	アイアンヘッド
+Pkm_Skill_Desc_27363_001	指定した方向に突進し、硬い頭で相手のポケモンにダメージを与えて、つきとばす。\nもういちどわざを使うと、正面にいる相手のポケモンにとびかかって行動不能にし、複数回ダメージを与えて自分のHPを回復する。
+Pkm_Skill_Name_27367_001	アイアンヘッド+
+Pkm_Skill_Desc_27369_001	アップグレード後は、相手のポケモンを行動不能にする時間が長くなる。
+Pkm_Skill_Name_27359_001	サイコショック
+Pkm_Skill_Name_27368_001	サイコショック+
+Pkm_Skill_Desc_27370_001	アップグレード後は、HP回復量が増加する。
+Pkm_Skill_Name_27360_001	ユナイトわざ：シャイニングメテオクラッシャー
+Pkm_Skill_Desc_27366_001	強大なパワーを解放してライジングフェーズへと変化し、指定した相手チームのポケモンめがけて大きく飛び上がってから突進して、範囲内にいる相手のポケモンの防御やシールドを無視してダメージを与える。\nライジングフェーズ中は、周囲のステルス状態や草むらに隠れているポケモンを見つけられるようになり、わざや通常攻撃、強化攻撃が相手のポケモンの防御やシールド効果を無視してダメージを与える。\n自分の周囲にいる味方チームのポケモンがKOされると、ユナイトわざゲージがたまる。
+Pkm_Skill_Desc_27371_001	自分の受けるダメージを軽減する。\nまた、自分がひんしとなるダメージを受けたときHPが1残り、少しのあいだまもり状態になる。\nこの効果が発動すると、次に発動するまで一定の待ち時間が必要。
+Pkm_Skill_Desc_27372_001	とくせいの効果発動まで待ち時間が必要。
+Pkm_Skill_Desc_27373_001	通常攻撃が命中するたびに自分の急所率が上がる。\nこの効果は5回まで重ねがけが可能。
+Pkm_Skill_Name_27630_001	ターボブレイズ
+Pkm_Skill_Desc_27631_001	灼熱の弾で攻撃し、相手のポケモンにダメージを与え、\n相手のポケモンのシールドを一定割合破壊する。
+Pkm_Skill_Name_27633_001	おいかぜ
+Pkm_Skill_Desc_27634_001	激しく吹きあれる風にのって指定した方向に\n移動する。
+Pkm_Skill_Name_27635_001	りゅうのいぶき
+Pkm_Skill_Desc_27636_001	指定した方向にものすごい息を吐いて、\n相手のポケモンにダメージを与えて、\nまひ状態にする。
+Pkm_Skill_Name_27637_001	りゅうのまい
+Pkm_Skill_Name_27639_001	りゅうのまい+
+Pkm_Skill_Name_27641_001	あおいほのお
+Pkm_Skill_Desc_27642_001	指定した方向に青い炎を吐き出し、相手を包み込んで攻撃する。\n範囲内にいる相手のポケモンにダメージを与え、少しのあいだ移動速度と攻撃速度を下げる。\nまた、青い炎に包み込まれた相手のポケモンは、少しのあいだ継続ダメージを受ける。
+Pkm_Skill_Name_27643_001	あおいほのお+
+Pkm_Skill_Desc_27644_001	アップグレード後は、\n移動速度と攻撃速度を下げる効果が強くなる。
+Pkm_Skill_Name_27645_001	ユナイトわざ：烈火招雷
+Pkm_Skill_Desc_27646_001	指定した方向に巨大な炎をたたきつけ、相手のポケモンにダメージを与える。\n{0}回発動後、次の1回より強力な炎で攻撃し範囲内の相手のポケモンにダメージを与え行動不能にし、その後[Name:PokemonName Idx="1" ]が場外から支援に駆け付け相手のポケモンを攻撃する。\nわざの最大保有回数は{1}回。
+Pkm_Avatar_Name_28055_001	おじょうさまスタイル（メタルグリーン）\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28056_001	ダークロードスタイル（ベルベットローズ）\n[Name:PokemonName Idx="1" ]（X）
+Pkm_Avatar_Name_28057_001	ダークロードスタイル（ベルベットローズ）\n[Name:PokemonName Idx="1" ]（Y）
+Pkm_Avatar_Name_28058_001	エレガントスタイル（スカイブルー）\n[Name:PokemonName Idx="1" ]（X）
+Pkm_Avatar_Name_28059_001	エレガントスタイル（スカイブルー）\n[Name:PokemonName Idx="1" ]（Y）
+Pkm_Avatar_Name_28060_001	しのびスタイル（黒）\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_28061_001	パンクスタイル\n[Name:PokemonName Idx="1" ]
+Banner_Title_Name_28064_001	ダークロードスタイル（ベルベットローズ）
+Banner_Title_Name_28067_001	しのびスタイル（黒）
+Banner_Title_Name_28068_001	パンクスタイル
+Pkm_Item_Desc_28070_001	おじょうさまスタイル（メタルグリーン）-[Name:PokemonName Idx="1" ]に\n含まれます
+Pkm_Item_Desc_28071_001	ダークロードスタイル（ベルベットローズ）-[Name:PokemonName Idx="1" ]（X）に\n含まれます
+Pkm_Item_Desc_28072_001	ダークロードスタイル（ベルベットローズ）-[Name:PokemonName Idx="1" ]（Y）に\n含まれます
+Pkm_Item_Desc_28074_001	エレガントスタイル（スカイブルー）-[Name:PokemonName Idx="1" ]（X）に\n含まれます
+Pkm_Item_Desc_28075_001	エレガントスタイル（スカイブルー）-[Name:PokemonName Idx="1" ]（Y）に\n含まれます
+Pkm_Item_Desc_28076_001	しのびスタイル（黒）-[Name:PokemonName Idx="1" ]に\n含まれます
+Pkm_Item_Desc_28077_001	パンクスタイル-[Name:PokemonName Idx="1" ]に\n含まれます
+Trainer_Item_Name_28078_001	ヘアカラー\n（ミッドナイト）
+Trainer_Item_Name_28079_001	ヘアカラー\n（カーキ）
+Trainer_Item_Name_28080_001	カラーコンタクト\n（ネオングリーン）
+Trainer_Item_Name_28081_001	カラーコンタクト\n（コーラルピンク）
+Trainer_Item_Name_28082_001	カラーコンタクト\n（ネオンブルー）
+Trainer_Item_Name_28084_001	カラーコンタクト\n（アイスクリスタル）
+Trainer_Item_Name_28085_001	ヘアカラー\n（ネオンライム）
+OpsEvents_Event_Title_28104_001	おまつりスタイル\n[Name:PokemonName Idx="1" ]コレクション
+OpsEvents_Event_Title_28105_001	おまつりスタイル[Name:PokemonName Idx="1" ]コレクション登場！\n豪華な賞品を手に入れよう！
+OpsEvents_Event_Title_28106_001	バトルパスシーズン34のスペシャル報酬！
+Trainer_AvatarFrame_Name_28200_001	レジェンドランクアイコンフレーム（シリーズ40）
+Trainer_AvatarFrame_Name_28201_001	レジェンドランクアイコンフレーム（シリーズ41）
+System_Achievements_Desc_28202_001	今回のシリーズポイント：{0}/{1}
+System_Skill_Tips_28205_001	ユナイトわざを使うと、わざ1とわざ2が変化する
+System_Skill_Tips_28206_001	ユナイトわざを使うと、わざ1とわざ2が変化する
+Trainer_Photo_Name_28207_001	シール（ミラクルスタイル-[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_28208_001	フレーム（ミラクルスタイル-[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_28209_001	背景（ミラクルスタイル-[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_28210_001	フレーム（かんこうきゃくセット）
+Trainer_Photo_Name_28211_001	背景（かんこうきゃくセット）
+Trainer_Photo_Name_28212_001	フレーム（パーティドレスセット）（レッド）
+Trainer_Photo_Name_28213_001	背景（パーティドレスセット）（レッド）
+OpsEvents_Item_Name_28214_001	レンタルホロウェア-ミラクルスタイル[Name:PokemonName Idx="1" ]（{0}日間）
+OpsEvents_Item_Name_28215_001	レンタルファッション-かんこうきゃくセット（{0}日間）
+OpsEvents_Item_Name_28216_001	レンタルファッション-パーティドレスセット（レッド）（{0}日間）
+OpsEvents_Item_Name_28217_001	ミラクルスタイル[Name:PokemonName Idx="1" ]を{0}日間レンタルすることができる。
+OpsEvents_Item_Desc_28218_001	かんこうきゃくセットを{0}日間レンタルすることができる。
+OpsEvents_Item_Desc_28219_001	パーティドレスセット（レッド）を{0}日間レンタルすることができる。
+OpsEvents_Button_Name_28220_001	ボタン着せ替えパック（スマートフォン版専用）\nキングスタイル[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_28221_001	ボタン着せ替えパック（スマートフォン版専用）\nさすらいスタイル[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_28222_001	ボタン着せ替えパック（スマートフォン版専用）\nミラクルスタイル[Name:PokemonName Idx="1" ]
+Trainer_Item_Name_28226_001	ホーム背景（あやかしスタイル）
+Trainer_Item_Name_28227_001	ホーム背景（ダンサースタイル）
+Trainer_Item_Name_28228_001	ホーム背景（ツーリストスタイル）
+OpsEvents_Event_Title_28229_001	ホロウェアコレクション
+OpsEvents_Event_Title_28230_001	ホロウェアコレクションが登場！\n豪華報酬を獲得しよう！
+System_Mode_Name_27138_003	エオスシューターショップでパワーアップ効果の購入に使用できます。
+Pkm_Skill_Desc_23594_002	連続攻撃で立て続けに相手のポケモンに\nダメージを与える。わざが命中すると、\n自分のHPが一定量回復する。\nわざを使っているあいだは妨害されない。\nメガシンカすると、連続で攻撃する回数が増え、\n攻撃中に向きを変えることが出来るようになる。\nわざを再度使用するか、「グロウパンチ」を使用すると\n中断できる。このわざの待ち時間は、\nルカリオのわざが相手チームのポケモンに命中するたびに短くなる。
+System_Event_Title_25320_002	特定のポケモンの専用ライセンスポイント。ライセンスジャーニーにて対象のポケモンのユナイトライセンスの解放に使用できます。
+System_Event_Title_25308_003	ポケモンのライセンスポイントが\n{0}個上限を超えました。\n累計{1}個が共通のライセンスポイントに\n変換されています。
+System_Event_Title_25307_004	ユナイトライセンスを所持していた場合、\n上限を超えたポケモンの専用ライセンスポイントは、共通のライセンスポイントに\n変換されます。

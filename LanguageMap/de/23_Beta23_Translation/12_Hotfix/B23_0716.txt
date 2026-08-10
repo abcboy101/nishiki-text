@@ -1,0 +1,116 @@
+Pkm_Title_Desc_27436_002	Du kannst dieses Item jetzt mit Aeos-Juwelen zum ermäßigten Preis erhalten!
+OpsEvents_Event_Title_28277_001	Du kannst an [Name:PokemonName Idx="1" ]s\nHerausforderung teilnehmen, um\ndie Unite-Lizenz für [Name:PokemonName Idx="2" ]\nund andere Belohnungen zu erhalten!
+OpsEvents_Event_Title_28278_001	Spiele dich während des Events durch die Karten, um [Name:PokemonName Idx="1" ]-Sonnen-Münzen zu sammeln!\n\n1. Wenn du dich während des Events anmeldest, kannst du täglich bis zu {0} Würfel erhalten. Du kannst einen Würfel werfen und darfst um so viele Felder vorrücken, wie der Würfel Augen zeigt.\nEs kann sich jeweils nur ein Würfel, den du beim Anmelden erhalten hast, in deinem Besitz befinden.\n\n2. Wenn du mit deiner gewürfelten Augenzahl nicht zufrieden bist, kannst du Aeos-Tickets einsetzen, um erneut zu würfeln. Wenn du erneut würfelst, wird die Augenzahl höher sein als bei deinem letzten Wurf.\nDu kannst jeden Würfel bis zu {1}-mal erneut werfen.\n\n3. Sobald du auf einem Feld landest, werden Spielbrett-Missionen freigeschaltet. Du kannst den nächsten Würfel erst werfen, nachdem du eine der Spielbrett-Missionen des Felds abgeschlossen hast, auf dem du dich gerade befindest. Zudem kannst du eine Mission sofort abschließen, indem du {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzt.\n\n4. Die Anzahl an [Name:PokemonName Idx="2" ]-Sonnen-Münzen, die du beim Abschluss einer Karte jeweils erhalten kannst, wird zufällig festgelegt:\n{3} [Name:PokemonName Idx="3" ]-Sonnen-[Grm:Qty S="Münze" P="Münzen" Idx="3" ]: {4} %\n{5} [Name:PokemonName Idx="4" ]-Sonnen-[Grm:Qty S="Münze" P="Münzen" Idx="5" ]: {6} %\n\n5. Wenn du auf einem Bonusfeld landest, darfst du zwischen {7} und {8} Felder vorrücken. Die Anzahl an Feldern, um die du vorrücken darfst, wird nach dem Zufallsprinzip festgelegt.\n\n6. Wenn du mehrere Würfel besitzt, wird der Würfel, den du beim Anmelden erhalten hast, zuerst aufgebraucht.\n\n7. Neben dem Erhalt von Würfeln durch tägliches Anmelden ist es dir außerdem möglich, bis zu {9} [Grm:Qty S="zusätzlichen" P="zusätzliche" Idx="9" ] Würfel im Rahmen des Unterstützungs-Anmeldebonus und der Herausforderung zum Sammeln von Münzen zu erhalten!
+OpsEvents_Event_Title_28279_001	Erhalte {0} [Name:PokemonName Idx="1" ]-Sonnen-[Grm:Qty S="Münze" P="Münzen" ]
+OpsEvents_Event_Title_28280_001	Versuche, [Name:PokemonName Idx="1" ]-Sonnen-Münzen zu sammeln!
+OpsEvents_Event_Title_28281_001	Herausforderung zum Sammeln von [Name:PokemonName Idx="1" ]-Sonnen-Münzen
+OpsEvents_Event_Title_28282_001	[Name:PokemonName Idx="1" ]s \nSonnenverschlingungs-\nUnterst.-Anmeldebonus
+OpsEvents_Event_Name_28283_001	[Name:PokemonName Idx="1" ]-Sonnen-Münze
+OpsEvents_Event_Title_28284_001	Kann durch das Voranschreiten in [Name:PokemonName Idx="1" ]s Sonnenverschlingungs-Herausforderung erhalten und im [Name:PokemonName Idx="2" ]-Sonnen-Tausch gegen Belohnungen eingetauscht werden.
+OpsEvents_Event_Title_28285_001	{0} [Name:PokemonName Idx="1" ]-Sonnen-[Grm:Qty S="Münze" P="Münzen" ] gegen {1} eintauschen?
+OpsEvents_Event_Tips_28286_001	Du besitzt nicht genug [Name:PokemonName Idx="1" ]-Sonnen-Münzen, um den Tausch abzuschließen.
+OpsEvents_Event_Desc_28287_001	1. Durch die Teilnahme an [Name:PokemonName Idx="1" ]s Sonnenverschlingungs-Herausforderung kannst du [Name:PokemonName Idx="2" ]-Sonnen-Münzen erhalten, welche im [Name:PokemonName Idx="3" ]-Sonnen-Tausch gegen Belohnungen eingetauscht werden können.\n\n2. [Name:PokemonName Idx="4" ]-Sonnen-Münzen sind nur für eine bestimmte Zeit gültig. Nach dem Ablauf ihrer Gültigkeit verschwinden sie automatisch.
+OpsEvents_Event_Title_28288_001	[Name:PokemonName Idx="1" ]-Sonnen-\nTausch
+OpsEvents_Event_Title_28289_001	[Name:PokemonName Idx="1" ]-Sonnen-Tausch
+OpsEvents_Event_Title_28292_001	[Name:PokemonName Idx="1" ] jetzt verfügbar!
+OpsEvents_Event_Tab_28306_001	Forschung: [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28307_001	Kopf von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28308_001	Linker Arm von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28309_001	Rechter Arm von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28310_001	Linkes Bein von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28311_001	Rechtes Bein von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28312_001	Hals von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28313_001	Schweif von [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Desc_28314_001	Du kannst Forschung zu [Name:PokemonName Idx="1" ] betreiben!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Forschungsberichte zu erhalten. Nutze diese Berichte, um die Forschungs-Leiste um 5[Grm:nbsp ]%, 10[Grm:nbsp ]%, 15[Grm:nbsp ]% oder 20[Grm:nbsp ]% zu füllen. Alle möglichen Füllmengen verfügen über den gleichen Wahrscheinlichkeitswert von 25[Grm:nbsp ]%.\n\n2. Die nächste Forschung wird freigeschaltet, sobald die Forschungs-Leiste 100[Grm:nbsp ]% erreicht hat.\n\n3. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {0} Aeos-[Grm:Qty S="Juwel" P="Juwelen" ] einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {1} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="1" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzen, um sie direkt abzuschließen.\n\n4. Durch das Füllen der Forschungs-Leiste kannst du Forschungs-Münzen erhalten, welche gegen die Unite-Lizenz für [Name:PokemonName Idx="2" ] eingetauscht werden können.
+OpsEvents_Event_Desc_28315_001	Du kannst Forschung zu [Name:PokemonName Idx="1" ] betreiben!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Forschungsberichte zu erhalten. Nutze diese Berichte, um die Forschungs-Leiste um {0}[Grm:nbsp ]%, {1}[Grm:nbsp ]%, {2}[Grm:nbsp ]% oder {3}[Grm:nbsp ]% zu füllen. Alle möglichen Füllmengen verfügen über den gleichen Wahrscheinlichkeitswert von {4}[Grm:nbsp ]%.\n\n2. Die nächste Forschung wird freigeschaltet, sobald die Forschungs-Leiste 100[Grm:nbsp ]% erreicht hat.\n\n3. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {5} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="5" ] einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {6} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="6" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {7} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="7" ] einsetzen, um sie direkt abzuschließen.\n\n4. Durch das Füllen der Forschungs-Leiste kannst du Forschungs-Münzen erhalten, welche gegen die Unite-Lizenz für [Name:PokemonName Idx="2" ] eingetauscht werden können.
+OpsEvents_Event_Tab_28316_001	Forschung zu [Name:PokemonName Idx="1" ] fortsetzen
+OpsEvents_Event_Pkm_28377_001	Du kannst ein Sondertraining mit [Name:PokemonName Idx="1" ] absolvieren!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Sondertrainings-Chancen zu erhalten. Absolviere das Sondertraining, um die Sondertrainings-Leiste um {0} bis {1} zu füllen. Alle möglichen Füllmengen verfügen über den gleichen Wahrscheinlichkeitswert.\n2. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden {3} um {4} Uhr (UTC) zurückgesetzt. Du kannst {5} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="5" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {6} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="6" ] einsetzen, um sie direkt abzuschließen.\n3. Durch das Füllen der Sondertrainings-Leiste kannst du Belohnungen erhalten. Erreicht die Leiste 100 %, erhältst du die Unite-Lizenz für [Name:PokemonName Idx="2" ]!
+OpsEvents_Event_Pkm_28378_001	Sondertraining
+OpsEvents_Event_Pkm_28388_001	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] verwenden, um ein Sondertraining zu absolvieren? Ein Sondertraining füllt die Leiste direkt vollständig auf.
+OpsEvents_Event_Tab_28392_001	Du kannst Missionen abschließen, um Sondertrainings-Chancen zu erhalten!
+OpsEvents_Event_Tab_28393_001	Sondertrainings-Chancen
+OpsEvents_Event_Tab_28394_001	Sondertraining
+OpsEvents_Event_Tab_28395_001	Du kannst die Leiste füllen, indem du ein Sondertraining absolvierst!
+OpsEvents_Event_Tips_28467_001	Unite-Lizenz-Box
+OpsEvents_Event_Tips_28396_001	Du kannst eine derzeit verfügbare Unite-Lizenz, die mindestens 575 Aeos-Juwelen kostet, erhalten.
+System_Item_Name_28415_001	Team-Hintergrund (Schönheit)
+Trainer_Photo_Name_28417_001	Hintergrund (Schönheit)
+Trainer_Photo_Name_28418_001	Rahmen (Schönheit)
+Trainer_Photo_Name_28419_001	Sticker (Schönheit) 2
+Trainer_Photo_Name_28421_001	Sticker (Schönheit) 1
+Trainer_AvatarFrame_Name_28422_001	Icon-Rahmen (Schönheit) 3
+Trainer_AvatarFrame_Name_28423_001	Icon-Rahmen (Schönheit) 2
+Trainer_AvatarFrame_Name_28424_001	Icon-Rahmen (Schönheit) 1
+Trainer_Item_Name_28425_001	Icon (Schönheit)
+Trainer_Item_Name_28083_001	Farbige Kontaktlinsen (rubinrot)
+Banner_Title_Name_28065_001	Magie (signalrot)
+Pkm_Item_Desc_28073_001	In der Magie-Holowear (signalrot) für [Name:PokemonName Idx="1" ] beinhaltet
+Pkm_Avatar_Name_28429_001	Magie (signalrot) ([Name:PokemonName Idx="1" ])
+Pkm_Avatar_Name_28431_001	Lordschaft (kobaltblau) ([Name:PokemonName Idx="1" ])
+Pkm_Item_Desc_28433_001	In der Lordschaft-Holowear (kobaltblau) für [Name:PokemonName Idx="1" ] beinhaltet
+Banner_Title_Name_28434_001	Lordschaft (kobaltblau)
+Trainer_Item_Name_28435_001	Farbige Kontaktlinsen (kirschblütenrosa)
+Trainer_Item_Name_28436_001	Farbige Kontaktlinsen (olivgrüner Stern)
+Trainer_Item_Name_28437_001	Farbige Kontaktlinsen (braune Herzchen)
+Trainer_Item_Name_28438_001	Farbige Kontaktlinsen (leuchtblau)
+Trainer_Item_Name_28439_001	Farbige Kontaktlinsen (goldgelb)
+Trainer_Item_Name_28440_001	Farbige Kontaktlinsen (mintgrün)
+OpsEvents_Event_Tips_28444_001	Unite-Lizenz-Box
+System_Banner_Title_28445_001	Das Jubiläumsfest läuft!
+OpsEvents_Button_Name_28446_001	Festival-Knöpfe-Anpassungs-Set für die Mobilgerät-Version
+OpsEvents_Item_Name_28447_001	Kampfmitteilungen (Festival)
+OpsEvents_Event_Title_28448_001	Lordschaft-Event (Y, samtrot) ([Name:PokemonName Idx="1" ])
+OpsEvents_Event_Title_28449_001	Wenn du die Holowear „Lordschaft (X, samtrot)“ für [Name:PokemonName Idx="1" ] besitzt, kannst du die Holowear „Lordschaft (Y, samtrot)“ für [Name:PokemonName Idx="2" ] kostenlos erhalten.
+OpsEvents_Event_Title_28450_001	[Name:PokemonName Idx="1" ]s Holowear „Lordschaft[Grm:nbsp ](Y, samtrot)“ kostenlos erhältlich!
+OpsEvents_Event_Title_28451_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt: Lordschaft (X, samtrot) ([Name:PokemonName Idx="1" ]).
+OpsEvents_Event_Title_28452_001	Schönheit-Kollektion
+OpsEvents_Event_Title_28453_001	Schönheit-Kollektion jetzt verfügbar! Du kannst fantastische Preise erhalten!
+OpsEvents_Event_Title_28454_001	Du kannst die Schönheit-Kollektion erhalten!
+OpsEvents_Banner_Desc_28455_001	Du kannst fantastische Belohnungen erhalten!
+OpsEvents_Event_Tips_28456_001	Getragene-Items-Box
+OpsEvents_Event_Tips_28457_001	Stärkungsmedaillen-Box (Gold) 
+OpsEvents_Event_Tips_28458_001	Wenn du sie öffnest, kannst du aus {0} möglichen Sets ein Set deiner Wahl mit zehn Gold-Stärkungsmedaillen erhalten.
+OpsEvents_Event_Tips_28459_001	Du kannst eine derzeit verfügbare Unite-Lizenz, die mindestens {0} Aeos-Juwelen kostet, erhalten.
+OpsEvents_Event_Tips_28460_001	Du kannst eine derzeit verfügbare Unite-Lizenz, die mindestens 575 Aeos-Juwelen kostet, erhalten.
+OpsEvents_Event_Tips_28461_001	Du kannst drei derzeit verfügbare getragene Items, die maximal 375 Aeos-Juwelen kosten, erhalten.
+OpsEvents_Event_Tips_28462_001	Du kannst eine Stärkungsmedaillen-Box (Gold) auswählen, welche zehn Gold-Medaillen enthält!
+Trainer_Suit_Name_28463_001	Uniform (Weltmeisterschaft 2026)
+Trainer_Suit_Name_28464_001	Uniform (Weltmeisterschaft 2026) SP
+OpsEvents_Event_Tips_28526_001	Du kannst {0} [Grm:Qty S="Gold-Stärkungsmedaille" P="Gold-Stärkungsmedaillen" ] aus der Box auswählen.
+OpsEvents_Event_Tips_28527_001	Du kannst {0} [Grm:Qty S="getragenes Item" P="getragene Items" ] aus der Box auswählen.
+OpsEvents_Event_Tips_28528_001	Bei Verwendung kannst du {0} [Grm:Qty S="Unite-Lizenz" P="Unite-Lizenzen" ] aus der Box auswählen.\nEs können nur Unite-Lizenzen für Pokémon gewählt werden, die am oder vor dem 24.04.2026 verfügbar wurden.
+OpsEvents_Event_Tips_28529_001	Stärkungsmedaillen-Box (Gold)
+OpsEvents_Event_Tips_28530_001	Stärkungsmedaillen-Box (Gold) (Angriff)
+OpsEvents_Event_Tips_28531_001	Stärkungsmedaillen-Box (Gold) (Spezial-Angriff)
+OpsEvents_Event_Tips_28532_001	Stärkungsmedaillen-Box (Gold) (Verteidigung)
+OpsEvents_Event_Tips_28533_001	Stärkungsmedaillen-Box (Gold) (Standardangriffstempo)
+OpsEvents_Event_Tips_28534_001	Großeinkauf-Paket
+OpsEvents_Event_Tips_28535_001	Dieses Großeinkauf-Paket wird eine Unite-Lizenz-Box, eine Stärkungsmedaillen-Box (Gold), drei Getragene-Items-Boxen und 10 000 Item-Verstärker beinhalten!\nEs können nur Unite-Lizenzen und Stärkungsmedaillen gewählt werden, die am oder vor dem 24.04.2026 verfügbar wurden.
+OpsEvents_Event_Title_28540_001	Du kannst tolle kostenlosen Belohnungen erhalten!
+OpsEvents_Event_Title_28541_001	Du kannst eine fantastische Belohnung erhalten, wenn du Folgendes besitzt: Team-Hintergrund (Schönheit)
+OpsEvents_Event_Title_28542_001	Wenn du den Team-Hintergrund (Schönheit) besitzt, kannst du den Icon-Rahmen (Schönheit) 3 erhalten!
+OpsEvents_Event_Title_28543_001	Wenn du den Team-Hintergrund (Schönheit) besitzt, kannst du den Icon-Rahmen (Schönheit) 2 erhalten!
+OpsEvents_Banner_Title_28546_001	Jubiläumsfest
+OpsEvents_Banner_Title_28547_001	Du hast ein und dasselbe Pokémon mehrfach im Team?!\nDas Jubiläumsfest läuft!
+Map_Title_Title_28548_001	Jubiläumsfest
+OpsEvents_Button_Desc_28549_001	Dieser Artikel kann ausschließlich in der Mobilgerät-Version erhalten und angewandt werden und ist nur dann anwendbar, wenn sich die zugehörige Holowear in deinem Besitz befindet.
+OpsEvents_Button_Desc_28550_001	Du kannst dieses Item nicht erhalten, da sich keine Holowear in deinem Besitz befindet.
+Pkm_Skill_Desc_27540_002	Wenn das Pokémon einem gegnerischen Pokémon mit einem verstärkten Angriff, einer Attacke oder seiner Unite-Attacke Schaden zufügt, wird dessen Vernichtungs-Zähler gefüllt.\nJe voller der Vernichtungs-Zähler des getroffenen Pokémon, desto höher fällt sein erlittener Schaden aus.\nPokémon des gegnerischen Teams, deren Vernichtungs-Zähler vollständig gefüllt ist, werden sofort besiegt, wenn sie durch verstärkte Angriffe, Attacken, oder die Unite-Attacke dieses Pokémon Schaden erleiden und ihre KP dabei unter einen bestimmten prozentualen Wert fallen.\nWenn dieses Pokémon ein Pokémon des gegnerischen Teams sofort besiegt, werden seine eigenen KP regeneriert. Falls dabei der maximale KP-Wert des Pokémon überschritten wird, wird ein bestimmter Prozentsatz in einen Schild umgewandelt.
+Pkm_Skill_Desc_27640_001	Verbesserung: Durch diese Attacke wird der Sp.-Ang. noch weiter erhöht.
+Pkm_Skill_Desc_27632_001	Der nächste Standardangriff des Anwenders wird nach jeder Attacke, Unite-Attacke oder nach {0} [Grm:Qty S="Standardangriff" P="Standardangriffen" ] zu einem verstärkten Angriff, bei dem der Anwender Flammen speit, die gegnerischen Pokémon Schaden zufügen.\nWenn die Flammen ein gegnerisches Pokémon treffen, explodieren sie, wodurch gegnerischen Pokémon im Umkreis Schaden zugefügt wird.\nWenn ein verstärkter Angriff trifft, wird die Unite-Attackenleiste leicht gefüllt.
+Pkm_Skill_Desc_27647_001	Der Sp.-Ang. wird erhöht.
+Pkm_Skill_Desc_27527_001	Der Anwender entfesselt einen kraftvollen Stoß aus Aura-Energie in die ausgewählte Richtung, der getroffenen gegnerischen Pokémon Schaden zufügt und sie markiert.\nGreift der Anwender markierte gegnerische Pokémon an, wird die Markierung verbraucht, wodurch zusätzlicher Schaden verursacht wird.\nDurch das Verbrauchen einer Markierung werden die KP des Anwenders einmalig regeneriert.
+Pkm_Skill_Desc_27464_002	Der Anwender stößt einen bezirzenden Ruf in die ausgewählte Richtung aus, der getroffenen gegnerischen Pokémon Schaden zufügt. Wenn die Attacke trifft, sendet der Anwender eine zusätzliche Schallwelle in die Richtung gegnerischer Pokémon aus, die sich hinter den getroffenen Pokémon befinden, und fügt ihnen zusätzlichen Schaden zu.
+Pkm_Skill_Desc_27638_001	Der Anwender bewegt sich in die ausgewählte Richtung und ihm wird ein Schild gewährt.\nDer Spezial-Angriffs-Wert wird für kurze Zeit erhöht.
+Trainer_Item_Name_27297_001	Haarfarbe (senfgelb)
+Trainer_Item_Name_27298_001	Farbige Kontaktlinsen (ziegelrot)
+System_Skill_Tips_28606_001	Durch den Einsatz einer Unite-Attacke im Kampf wechselt der Anwender zwischen Schlagendem Stil und Tretendem Stil.
+System_Skill_Tips_28608_001	Durch den Einsatz einer Unite-Attacke im Kampf werden die Attacken des Anwenders zu Dimensionswahn und Psystrahl.
+Pkm_Skill_Desc_27499_002	Der Anwender tanzt auf der Stelle, wodurch Pokémon des gegnerischen Teams angezogen werden, Schaden erleiden und handlungsunfähig werden.\nDiese Attacke gewährt dem Anwender einen Schild. Mit jedem Pokémon des gegnerischen Teams, das von dieser Attacke getroffen wird, steigt die Stimmung und die Wirksamkeit des Schilds wird erhöht.\nWenn die Stimmung durch diese Attacke ihr Höchstmaß erreicht, fügt Wirbeltanz zusätzlichen Schaden zu und dem Anwender wird ein Schild gewährt.
+System_Mode_Name_27138_002	Kann im Aeos-Administrator-Laden eingetauscht werden, um Booster-Effekte zu erhalten.
+SkillBranch_002	<color=#fff259>Dafür wird eine Unite-Lizenz benötigt.</color>
+OpsEvents_Banner_Title_28544_002	Feier zum fünfjährigen Jubiläum!\nDu kannst fantastische Holowear im Kampfpass erhalten!
+OpsEvents_Banner_Title_28616_001	Ansturm der Legendären Pokémon
+OpsEvents_Event_Desc_28619_001	Beinhaltet eine speziell zusammengestellte Unite-Lizenz-Box, eine Stärkungsmedaillen-Box, drei Getragene-Items-Boxen und 10 000 Item-Verstärker!
+OpsEvents_Event_Desc_24386_002	Möchtest du {0} [Grm:Qty S="Aeos-Juwel" P="Aeos-Juwelen" ] verwenden, um ein Sondertraining zu absolvieren? Ein Super-Sondertraining füllt die Leiste direkt vollständig auf.
+OpsEvents_Event_Pkm_28377_002	Du kannst ein Sondertraining mit [Name:PokemonName Idx="1" ] absolvieren!\n1. Du kannst dich während des Events täglich anmelden und Missionen abschließen, um Sondertrainings-Chancen zu erhalten. Absolviere das Sondertraining, um die Sondertrainings-Leiste um {0} bis {1} zu füllen. Alle möglichen Füllmengen verfügen über den gleichen Wahrscheinlichkeitswert.\n2. Es gibt Tages-, Wochen- und Spezial-Missionen.\nTages-Missionen werden jeden Tag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {2} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="2" ] einsetzen, um sie direkt abzuschließen.\nWochen-Missionen werden jeden Montag um 00:00 Uhr (UTC) zurückgesetzt. Du kannst {3} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="3" ] einsetzen, um sie direkt abzuschließen.\nAn Spezial-Missionen kannst du dich während des Events zu jeder Zeit versuchen. Du kannst {4} Aeos-[Grm:Qty S="Juwel" P="Juwelen" Idx="4" ] einsetzen, um sie direkt abzuschließen.\n3. Durch das Füllen der Sondertrainings-Leiste kannst du Belohnungen erhalten. Erreicht die Leiste 100 %, erhältst du die Unite-Lizenz für [Name:PokemonName Idx="2" ]!

@@ -105,7 +105,7 @@ OpsEvents_Desc_8890_001	Has iniciado sesión {0} día[Grm:Qty P="s" ]
 OpsEvents_ItemName_8891_001	Caja de artículos de moda
 OpsEvents_ItemDesc_8891_001	Elige {0} de estos conjuntos: [Name:PokemonName Idx="1" ], Ilusionista, Bombero y Vigilante.
 OpsEvents_ItemName_8893_001	Caja de licencias Unite
-OpsEvents_ItemDesc_8893_001	Puedes elegir {0} de las licencias Unite que hay en el interior de la caja.
+OpsEvents_ItemDesc_8893_001	Te permite elegir {0} licencia[Grm:Qty P="s" ] Unite de las que hay en la caja.
 OpsEvents_ItemName_8896_001	Caja de artículos de moda de préstamo
 OpsEvents_ItemDesc_8896_001	Puedes elegir {4} de estos conjuntos: [Name:PokemonName Idx="1" ] ({0} día[Grm:Qty P="s" ]), Ilusionista ({1} día[Grm:Qty P="s" Idx="1" ]), Bombero ({2} día[Grm:Qty P="s" Idx="2" ]) y Vigilante ({3} día[Grm:Qty P="s" Idx="3" ]).
 OpsEvents_ItemName_8898_001	Caja de licencias temporales

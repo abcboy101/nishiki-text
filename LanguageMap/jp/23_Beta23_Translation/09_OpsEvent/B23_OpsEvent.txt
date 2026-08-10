@@ -1,0 +1,176 @@
+OpsSystem_TabName_Tab_27019_001	特定のホロウェアに適用
+OpsSystem_TabName_Tab_27020_001	すべてのホロウェアに適用
+OpsSystem_TabName_Tab_27026_001	ボタン
+Trainer_AvatarFrame_Name_27069_001	レジェンドランクアイコンフレーム（シリーズ38）
+Trainer_Photo_Name_27119_001	フレーム（ダークマジシャンセット[Name:PokemonName Idx="1" ]）
+Trainer_Photo_Name_27120_001	背景（ダークマジシャンセット[Name:PokemonName Idx="1" ]）
+OpsEvents_Item_Name_27124_001	レンタルファッション-ダークマジシャンセット（[Name:PokemonName Idx="1" ]）（{0}日間）
+OpsEvents_Item_Desc_27128_001	ダークマジシャンセット（[Name:PokemonName Idx="1" ]）を{0}日間レンタルすることができる。
+OpsEvents_Button_Desc_27139_001	この商品はスマートフォン版のみで販売されており、スマートフォン版のみで適用できます。
+Trainer_Item_Name_27152_001	ホーム背景（5thアニバーサリーフェス）
+OpsSystem_TabName_Tab_27375_001	ユナイトプレミアムプログラム
+OpsSystem_TabName_Tab_27376_001	ユナイトプレミアムプログラム特典
+OpsSystem_TabName_Tab_27377_001	前のステージ
+OpsSystem_TabName_Tab_27378_001	次のステージ
+OpsSystem_TabName_Tab_27379_001	ユナイトプレミアムプログラム特典説明
+OpsSystem_TabName_Tab_27380_001	1.期間中に消費したジェム1個につき、ユナイトプレミアムポイントが1ポイント付与されます。ポイントの獲得はユナイトプレミアムプログラム開始後、自動的に行われます。\n\n2.指定されたステージに到達すると、対応するステージ報酬や特典を受け取ることができます。\n\n3.新たにジェムが消費されていない場合は、30日ごとにステージが0まで1段階ずつ低下します。\n\n4.ステージの低下が発生したあと、再びジェムを消費すると、それまでに到達したことのある最も高いステージまですぐに戻ります。\n\n5.ステージ説明\nステージ1：累計獲得ユナイトプレミアムポイント*60\nステージ2：累計獲得ユナイトプレミアムポイント*480\nステージ3：累計獲得ユナイトプレミアムポイント*2000\nステージ4：累計獲得ユナイトプレミアムポイント*5000\nステージ5：累計獲得ユナイトプレミアムポイント*10000\nステージ6：累計獲得ユナイトプレミアムポイント*25000\nステージ7：累計獲得ユナイトプレミアムポイント*50000
+OpsSystem_TabName_Tab_27381_001	ステージ{0}の目玉報酬
+OpsSystem_TabName_Tab_27382_001	特典設定
+OpsSystem_TabName_Tab_27383_001	自分のステージ
+OpsSystem_TabName_Tab_27384_001	ステージ{0}
+OpsSystem_TabName_Tab_27385_001	任意の金額のジェムを消費することで、これまでに到達したことのある一番高いステージまで戻ります。
+OpsSystem_TabName_Tab_27386_001	現在のステージ
+OpsSystem_TabName_Tab_27387_001	あと<color=#fff259>{0}ユナイトプレミアムポイント</color>で、<color=#fff259>ステージ{1}</color>にステージアップできます。
+OpsSystem_TabName_Tab_27388_001	ステージアップ
+OpsSystem_TabName_Tab_27389_001	ユナイトプレミアムプログラム特典設定
+OpsSystem_TabName_Tab_27390_001	チャット文字色
+OpsSystem_TabName_Tab_27391_001	オン
+OpsSystem_TabName_Tab_27392_001	オフ
+OpsSystem_TabName_Tab_27393_001	入室エフェクト
+OpsSystem_TabName_Tab_27394_001	ユナイトプレミアムプログラムマーク
+OpsSystem_TabName_Tab_27395_001	最高ステージまで到達しました\n
+OpsSystem_TabName_Tab_27396_001	ユナイトプレミアムプログラムの特典で獲得できます
+OpsEvents_Event_Title_27404_001	アニバーサリー記念　最大100回無料！プライズマシーンチャンス！
+OpsSystem_TabName_Tab_27440_001	まとめ買いセール
+OpsSystem_TabName_Tab_27441_001	購入成功
+OpsSystem_TabName_Tab_27442_001	アイテムを選択していません
+OpsSystem_TabName_Tab_27443_001	選択中の商品が3点未満です。商品を追加すると、割引率がより大きくなります
+OpsSystem_TabName_Tab_27444_001	現在の割引率
+OpsSystem_TabName_Tab_27445_001	{0}割引商品
+OpsSystem_TabName_Tab_27446_001	セール商品
+OpsSystem_TabName_Tab_27447_001	選択待ち
+OpsSystem_TabName_Tab_27448_001	合計割引額
+OpsSystem_TabName_Tab_27449_001	商品を選択してください
+OpsSystem_TabName_Tab_27451_001	すでに{0}を所持しています\n重複購入すると{1}に変換されます\nこのアイテムを選択しますか？
+OpsSystem_TabName_Tab_27452_001	選択上限に達しました
+OpsSystem_TabName_Tab_27453_001	まとめ買いセール説明
+OpsSystem_TabName_Tab_27454_001	所持中
+OpsSystem_TabName_Tab_27455_001	購入済み
+OpsSystem_TabName_Tab_27456_001	1.イベント画面には3つの異なる割引エリアがあり、対応するエリア内の商品を購入するとき、そのエリアの割引価格で購入できます。\n\n2.1回の購入につき、最大3つの商品を選択できます。1回の購入で最大60％まで割引されます。\n\n3.イベント期間中、各商品は1回だけ購入可能です。購入の際は商品をよくご確認のうえお選びください。
+OpsSystem_TabName_Tab_27503_001	1回の購入で最大{0}%引き
+OpsSystem_TabName_Tab_27450_001	選ぶ商品が多いほど、割引率がアップ！
+OpsEvents_Event_Title_27511_001	視聴する
+OpsSystem_TabName_Tab_27518_001	最大割引
+OpsSystem_TabName_Tab_27519_001	{0}%
+OpsSystem_TabName_Tab_27520_001	確認
+OpsSystem_TabName_Tab_27521_001	決定
+OpsSystem_TabName_Tab_27522_001	キャンセル
+OpsEvents_Event_Title_27579_001	リコとロイのファッションアイテム\nゲットのチャンス！
+OpsEvents_Event_Title_27580_001	リコとロイのファッションアイテムを獲得しよう！
+OpsEvents_Event_Title_27581_001	スペシャルコレクション
+OpsSystem_TabName_Tab_27592_001	ユナイトプレミアムプログラム特典チャット文字色
+OpsSystem_TabName_Tab_27593_001	ユナイトプレミアムプログラム特典チャット文字色
+OpsSystem_TabName_Tab_27594_001	ユナイトプレミアムプログラム特典入室エフェクト
+OpsSystem_TabName_Tab_27595_001	ユナイトプレミアムプログラム特典入室エフェクト
+OpsSystem_TabName_Tab_27597_001	ブーストパス特典
+OpsSystem_TabName_Tab_27599_001	ソロモードのウィークリーチャレンジ報酬が2倍\n※初回クリア報酬は含みません
+OpsSystem_TabName_Tab_27600_001	エオスシューターで特別なパワーアップ効果が解放
+OpsSystem_TabName_Tab_27602_001	ウィークリーチャレンジ報酬の獲得上限追加
+OpsSystem_TabName_Tab_27604_001	ブーストパス特典
+OpsSystem_TabName_Tab_27605_001	残り時間：
+OpsSystem_TabName_Tab_27606_001	ブーストパス特典（{0}/{1}）
+OpsSystem_TabName_Tab_27607_001	追加報酬
+OpsSystem_TabName_Tab_27608_001	"{0}"を使用して以下の報酬を獲得しますか？
+OpsEvents_Event_Title_27609_001	5thアニバーサリー
+Pkm_Avatar_Name_27628_001	ぼうけんスタイル
+Trainer_AvatarFrame_Name_27629_001	レジェンドランクアイコンフレーム（シリーズ39）
+OpsEvents_Event_Desc_27653_001	1.賞品を狙う：\n使用可能なボールがある状態で、賞品を狙って\nボールを投げます。ボールは必ず賞品にヒットして、\nゲージがいくつか増えます。\nなお、すでに所持している一部のアイテム\n（ホロウェアなど）は賞品であっても狙うことができません。\n\n2.ボールの獲得方法：\nボールを投げると、そのボールは{0}時間の待ち時間に入り、\n待ち時間が終わるまでは使用できなくなります。\n使用可能なボールがない場合、ボール待ち時間短縮カードを\n消費して残りの待ち時間を短縮することができます。\n待ち時間を短縮するには、\n{1}時間ごとに{2}枚のカードが必要です。\n{3}時間未満の場合は{4}時間として計算されます。\nカードを使って待ち時間を短縮できるのは\n1日{5}回までです。\n\n3.賞品の獲得方法：\n賞品ごとにゲージがあり、ボールを投げて\n賞品にヒットするとゲージが最低{6}増えます。\nゲージがMAXに達すると、賞品を獲得できます。\n同じ賞品は1日{7}回まで獲得できます。\n\n4.賞品の更新：\n賞品更新は毎日行われ、\nゲージは賞品更新時にリセットされます。
+OpsEvents_Event_Title_27659_001	ボール待ち時間短縮カード
+OpsEvents_Event_Desc_27660_001	1.賞品を狙う：\n使用可能なボールがある状態で、賞品を狙って\nボールを投げます。ボールは必ず賞品にヒットして、\nゲージがいくつか増えます。\nなお、すでに所持している一部のアイテム\n（ホロウェアなど）は賞品であっても狙うことができません。\n\n2.ボールの獲得方法：\nボールを投げると、そのボールは{0}時間の待ち時間に入り、\n待ち時間が終わるまでは使用できなくなります。\n使用可能なボールがない場合、ボール待ち時間短縮カードを\n消費して残りの待ち時間を短縮することができます。\n待ち時間を短縮するには、\n{1}時間ごとに{2}枚のカードが必要です。\n{3}時間未満の場合は{4}時間として計算されます。\nカードを使って待ち時間を短縮できるのは\n1日{5}回までです。\n\n3.賞品の獲得方法：\n賞品ごとにゲージがあり、ボールを投げて\n賞品にヒットするとゲージが最低{6}増えます。\nゲージがMAXに達すると、賞品を獲得できます。\n同じ賞品は1日{7}回まで獲得できます。\n\n4.賞品の更新：\n賞品更新は毎日行われ、\nゲージは賞品更新時にリセットされます。
+OpsEvents_Event_Title_27661_001	ボール待ち時間短縮カード（有効期限あり）
+OpsEvents_Event_Title_27662_001	ボール待ち時間短縮カード
+OpsEvents_Event_Title_27663_001	{0}が不足しています\n{1}×{2}を使って不足分を補いますか？
+OpsEvents_Event_Title_27664_001	{0}が不足しています\n{1}×{2}と{3}×{4}を使って不足分を補いますか？
+OpsEvents_Event_Desc_27669_001	アップグレードカード（有効期限あり）
+Trainer_Photo_Name_27671_001	シール（クロノギアスタイル-[Name:PokemonName Idx="1" ]）2
+Trainer_Photo_Name_27672_001	シール（クロノギアスタイル-[Name:PokemonName Idx="1" ]）3
+OpsEvents_Event_Title_27677_001	バトルパスシーズン33のスペシャル報酬！
+OpsEvents_Button_Name_27686_001	ボタン着せ替えパック（スマートフォン版専用）\nクロノギアスタイル[Name:PokemonName Idx="1" ]
+OpsEvents_Button_Name_27687_001	ボタン着せ替えパック（スマートフォン版専用）\nネオストリートスタイル
+OpsEvents_Item_Name_27688_001	バトルアナウンス（ネオストリートスタイル）
+OpsEvents_Item_Name_27689_001	バトルアナウンス（クロノギアスタイル[Name:PokemonName Idx="1" ]）
+Pkm_Item_Desc_27710_001	マリンスタイル（ゴールド）-[Name:PokemonName Idx="1" ]に\n含まれます
+Pkm_Item_Desc_27711_001	エオスざスタイル（ゴールド）-[Name:PokemonName Idx="1" ]に\n含まれます
+Pkm_Avatar_Name_27712_001	マリンスタイル（ゴールド）\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_27713_001	エオスざスタイル（ゴールド）\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_27714_001	マリンスタイル（ゴールド）
+Pkm_Avatar_Name_27715_001	エオスざスタイル（ゴールド）
+OpsSystem_TabName_Tab_27772_001	報酬2倍カード
+OpsSystem_TabName_Tab_27773_001	ソロモードで勝利したあと、チャレンジ報酬が2倍獲得できるようになります。
+OpsEvents_Event_Title_27780_001	特別なイベント開催中！
+OpsEvents_Event_Title_27781_001	ライジングボルテッカーズ\nスペシャルイベント
+OpsEvents_Event_Title_27782_001	スペシャルミッション
+OpsEvents_Event_Title_27783_001	ライジングボルテッカーズ\nスペシャルミッション
+OpsEvents_Event_Title_27785_001	スペシャルコラボ
+OpsSystem_TabName_Tab_27806_001	購入
+OpsSystem_TabName_Tab_27834_001	ジェムを消費するとポイントを獲得できます
+Pkm_Avatar_Name_27835_001	コックスタイル（レッド）\n[Name:PokemonName Idx="1" ]
+Pkm_Avatar_Name_27836_001	コックスタイル（レッド）
+OpsSystem_TabName_Tab_27840_001	パス特典
+OpsEvents_Event_Title_27860_001	伝説のポケモン イベルタル襲来
+OpsEvents_Event_Title_27862_001	ライジングボルテッカーズイベントで\n特別な報酬を獲得しよう！
+OpsEvents_Event_Title_27863_001	アニポケでコラボエピソード放送！
+OpsEvents_Event_Title_27864_001	アニポケでコラボエピソードが放送！\n6月19日(金)テレ東系にて\nよる6時55分～おたのしみに\n※一部地域では放送日時が異なります
+OpsEvents_Event_Title_27868_001	5thアニバーサリー
+OpsEvents_Event_Title_27869_001	5thアニバーサリー
+OpsEvents_Event_Title_27870_001	5thイヤーレコードを作成する
+OpsEvents_Event_Title_27871_001	5thイヤーレコードを作成・シェアして報酬を獲得する
+OpsEvents_Event_Title_27872_001	5thイヤーレコードを保存して報酬を獲得する。
+OpsEvents_Event_Title_27873_001	5thイヤーレコードを作成・保存して報酬を獲得する。
+OpsEvents_Event_Title_27874_001	Pokémon UNITE 5thイヤーレコード
+OpsEvents_Event_Title_27875_001	お気に入りのプレゼントを選ぼう！
+OpsEvents_Event_Title_27876_001	5周年記念スペシャル\nプレゼント
+OpsEvents_Event_Title_27877_001	5周年記念ログインボーナス
+OpsEvents_Event_Title_27879_001	[Name:PokemonName Idx="1" ]のぼうけんチャレンジに参加して、\n[Name:PokemonName Idx="2" ]のユナイトライセンスや他の報酬を獲得しよう！\n
+OpsEvents_Event_Title_27880_001	イベント期間中にマップを進んで、\n[Name:PokemonName Idx="1" ]のぼうけんコインを集めよう！\n\n1.イベント期間中にログインすると、サイコロを\n毎日{0}個ずつ獲得できます。サイコロを使用すると、\n出た目と同じ数だけマスを進むことができます。\nログインで獲得したサイコロは1つまでしか所持できません。\n\n2.サイコロの出目が悪かった場合、エオスチケットを使用して\nサイコロを振り直すことができます。\n振り直した場合、出目は前回より必ず大きくなります。\nサイコロごとに{1}回まで振り直すことができます。\n\n3.マスに止まると、マス目ミッションが発生します。\n次のサイコロを振るには止まっているマスの\nマス目ミッションのいずれか1つを\nクリアする必要があります。\nまた、{2}ジェムを使用することで、\nマス目ミッションをクリアすることもできます。\n\n4.各マップのゴールで獲得できる[Name:PokemonName Idx="2" ]のぼうけんコイン\n{3}[Name:PokemonName Idx="3" ]のぼうけんコイン{4}%\n{5}[Name:PokemonName Idx="4" ]のぼうけんコイン{6}%\n\n5.ラッキーマスに止まると、\nランダムで{7}～{8}マスを進むことができます。\n\n6.サイコロを複数持っている場合は､\nログインで獲得したサイコロから優先的に消費されます｡\n\n7.毎日のログイン以外に、応援ログインボーナスとコイン収集チャレンジに参加することで、サイコロを最大{9}個獲得できます。
+OpsEvents_Event_Title_27881_001	[Name:PokemonName Idx="1" ]のぼうけんコインを{0}個獲得する
+OpsEvents_Event_Title_27882_001	がんばって[Name:PokemonName Idx="1" ]の\nぼうけんコインを集めよう！
+OpsEvents_Event_Title_27883_001	[Name:PokemonName Idx="1" ]の\nぼうけんコイン\n収集チャレンジ
+OpsEvents_Event_Title_27884_001	[Name:PokemonName Idx="1" ]のぼうけん\n応援ログインボーナス
+OpsEvents_Event_Name_27885_001	[Name:PokemonName Idx="1" ]のぼうけんコイン
+OpsEvents_Event_Title_27886_001	[Name:PokemonName Idx="1" ]のぼうけんチャレンジを進めると獲得でき、[Name:PokemonName Idx="2" ]のぼうけん引換所で報酬と引き換えられます。
+OpsEvents_Event_Title_27887_001	{0}個の[Name:PokemonName Idx="1" ]のぼうけんコインを使って\n{1}と引き換えますか？
+OpsEvents_Event_Tips_27888_001	[Name:PokemonName Idx="1" ]のぼうけんコインが\n足りないため、引き換えられません。
+OpsEvents_Event_Desc_27889_001	1.[Name:PokemonName Idx="1" ]のぼうけんチャレンジに参加して[Name:PokemonName Idx="2" ]のぼうけんコインを獲得すると、[Name:PokemonName Idx="3" ]のぼうけん引換所で報酬と引き換えられます。\n\n2.[Name:PokemonName Idx="4" ]のぼうけんコインには有効期限があり、期限を過ぎると自動的に消去されます。
+OpsEvents_Event_Title_27890_001	[Name:PokemonName Idx="1" ]のぼうけん引換所
+OpsEvents_Event_Title_27891_001	[Name:PokemonName Idx="1" ]の\nぼうけん引換所
+OpsEvents_Event_Title_27892_001	[Name:PokemonName Idx="1" ]の\nぼうけんチャレンジ
+OpsEvents_Event_Title_27893_001	[Name:PokemonName Idx="1" ]の\nぼうけんチャレンジ
+OpsEvents_Event_Title_27895_001	[Name:PokemonName Idx="1" ]のぼうけんチャレンジに参加して、\n[Name:PokemonName Idx="2" ]のユナイトライセンスや他の報酬を獲得しよう！\n
+OpsEvents_Event_Title_27896_001	イベント期間中にマップを進んで、\n[Name:PokemonName Idx="1" ]のぼうけんコインを集めよう！\n\n1.イベント期間中にログインすると、サイコロを\n毎日{0}個ずつ獲得できます。サイコロを使用すると、\n出た目と同じ数だけマスを進むことができます。\nログインで獲得したサイコロは1つまでしか所持できません。\n\n2.サイコロの出目が悪かった場合、エオスチケットを使用して\nサイコロを振り直すことができます。\n振り直した場合、出目は前回より必ず大きくなります。\nサイコロごとに{1}回まで振り直すことができます。\n\n3.マスに止まると、マス目ミッションが発生します。\n次のサイコロを振るには止まっているマスの\nマス目ミッションのいずれか1つを\nクリアする必要があります。\nまた、{2}ジェムを使用することで、\nマス目ミッションをクリアすることもできます。\n\n4.各マップのゴールで獲得できる[Name:PokemonName Idx="2" ]のぼうけんコイン\n{3}[Name:PokemonName Idx="3" ]のぼうけんコイン{4}%\n{5}[Name:PokemonName Idx="4" ]のぼうけんコイン{6}%\n\n5.ラッキーマスに止まると、\nランダムで{7}～{8}マスを進むことができます。\n\n6.サイコロを複数持っている場合は､\nログインで獲得したサイコロから優先的に消費されます｡\n\n7.毎日のログイン以外に、応援ログインボーナスとコイン収集チャレンジに参加することで、サイコロを最大{9}個獲得できます。
+OpsEvents_Event_Title_27897_001	[Name:PokemonName Idx="1" ]のぼうけんコインを{0}個獲得する
+OpsEvents_Event_Title_27898_001	がんばって[Name:PokemonName Idx="1" ]の\nぼうけんコインを集めよう！
+OpsEvents_Event_Title_27899_001	[Name:PokemonName Idx="1" ]の\nぼうけんコイン\n収集チャレンジ
+OpsEvents_Event_Title_27900_001	[Name:PokemonName Idx="1" ]のぼうけん\n応援ログインボーナス
+OpsEvents_Event_Name_27901_001	[Name:PokemonName Idx="1" ]のぼうけんコイン
+OpsEvents_Event_Title_27902_001	[Name:PokemonName Idx="1" ]のぼうけんチャレンジを進めると獲得でき、[Name:PokemonName Idx="2" ]のぼうけん引換所で報酬と引き換えられます。
+OpsEvents_Event_Title_27903_001	{0}個の[Name:PokemonName Idx="1" ]のぼうけんコインを使って\n{1}と引き換えますか？
+OpsEvents_Event_Tips_27904_001	[Name:PokemonName Idx="1" ]のぼうけんコインが\n足りないため、引き換えられません。
+OpsEvents_Event_Desc_27905_001	1.[Name:PokemonName Idx="1" ]のぼうけんチャレンジに参加して[Name:PokemonName Idx="2" ]のぼうけんコインを獲得すると、[Name:PokemonName Idx="3" ]のぼうけん引換所で報酬と引き換えられます。\n\n2.[Name:PokemonName Idx="4" ]のぼうけんコインには有効期限があり、期限を過ぎると自動的に消去されます。
+OpsEvents_Event_Title_27906_001	[Name:PokemonName Idx="1" ]のぼうけん引換所
+OpsEvents_Event_Title_27907_001	[Name:PokemonName Idx="1" ]の\nぼうけん引換所
+OpsEvents_Event_Title_27908_001	[Name:PokemonName Idx="1" ]の\nぼうけんチャレンジ
+OpsEvents_Event_Title_27909_001	[Name:PokemonName Idx="1" ]の\nぼうけんチャレンジ
+OpsSystem_TabName_Tab_27920_001	先にブーストパスを購入してください
+OpsSystem_TabName_Tab_27921_001	特典の有効期間内です。期限終了後に改めてご購入いただけます。
+OpsSystem_TabName_Tab_27922_001	必要なジェムが足りません。
+OpsSystem_TabName_Tab_27923_001	購入失敗
+OpsSystem_TabName_Tab_27924_001	今回のプレイでは報酬2倍カードは使用できません。
+Trainer_Item_Name_27928_001	アイコン（ユナイトプレミアムプログラム）
+Trainer_AvatarFrame_Name_27929_001	アイコンフレーム（ユナイトプレミアムプログラムステージ1）
+Trainer_AvatarFrame_Name_27930_001	アイコンフレーム（ユナイトプレミアムプログラムステージ2）
+Trainer_AvatarFrame_Name_27931_001	アイコンフレーム（ユナイトプレミアムプログラムステージ3）
+Trainer_Photo_Name_27933_001	シール（ユナイトプレミアムプログラムステージ1）
+Trainer_Photo_Name_27934_001	シール（ユナイトプレミアムプログラムステージ2）
+Trainer_Photo_Name_27935_001	フレーム（ユナイトプレミアムプログラム）
+Trainer_Photo_Name_27936_001	背景（ユナイトプレミアムプログラム）
+System_Item_Name_27937_001	チームアピール（ユナイトプレミアムプログラム）
+OpsEvents_Event_Tips_27927_001	アイテムが足りません。
+OpsSystem_TabName_Tab_27964_001	選択を取り消し
+OpsEvents_Title_Title_27971_001	伝説のポケモン イベルタルレポート
+OpsEvents_Title_Title_27970_001	5周年記念イベント\n伝説のポケモン襲来フェス
+OpsEvents_Title_Desc_27973_001	レポート1
+OpsEvents_Title_Desc_27974_001	レポート2
+OpsEvents_Title_Desc_27975_001	レポート3
+OpsEvents_Title_Desc_27976_001	レポート4
+OpsEvents_Title_Desc_27977_001	レポート5

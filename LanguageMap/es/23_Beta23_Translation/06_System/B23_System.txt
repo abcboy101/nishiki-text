@@ -1,0 +1,41 @@
+System_Item_Desc_27154_001	Puedes enseñarle un nuevo set de movimientos a [Name:PokemonName Idx="1" ] usando un kit de set de movimientos.
+System_Item_Name_27153_001	Kit de set de movimientos ([Name:PokemonName Idx="1" ])
+System_Item_Tips_27158_001	¿Quieres usar el siguiente objeto para enseñarle movimientos nuevos a <color=#ff7c00>{2}</color>?\n<color=#ff7c00>{1}</color>
+System_UniteLicense_Pkm_27159_001	Enseñar movimientos nuevos
+System_Notify_Tips_27160_001	El kit de set de movimientos correspondiente no existe.
+System_Notify_Tips_27162_001	El kit de set de movimientos correspondiente estará disponible pronto. Espera a actualizaciones futuras.
+System_Event_Title_27184_001	Reglas
+System_Event_Title_27187_001	Durante este evento, solo están permitidos en combate <color=#ff9966>los Pokémon indicados</color>.
+System_Event_Title_27188_001	Durante este evento, no están permitidos en combate los <color=#ff9966>Pokémon indicados</color>.
+System_Event_Title_27189_001	Pokémon permitidos
+System_Event_Title_27190_001	Pokémon no permitidos
+System_Achievements_Desc_27429_001	Golpea {0} [Grm:Qty S="vez" P="veces" ] o más en un mismo combate a 3 Pokémon del equipo rival o más al mismo tiempo utilizando Danza Giratoria (en {1} [Grm:Qty S="combate" P="combates" Idx="1" ])
+System_Achievements_Desc_27512_001	Derrota a {0} Pokémon del equipo rival usando el efecto de Aura Oscura
+System_Rule_Name_27570_001	Ajustes de privacidad
+System_Rule_Desc_27571_001	Mostrar tu Entrenador[Grm:Gen F="a" ] con Indumentaria Unite o Uniforme Unite antes del combate y durante el mismo
+System_Rule_Desc_27572_001	Ocultar tu nombre de Entrenador[Grm:Gen F="a" ] antes del combate y durante el mismo
+System_Help_Desc_27573_001	Puedes cambiar el atuendo y el nombre de Entrenador[Grm:Gen F="a" ] que los jugadores que no están en la misma antesala que tú ven en la pantalla de emparejamiento, en la de preparativos, en la de resultados y durante el combate.\n\nCuando estos ajustes estén activados, no podrás girar ni tu foto Unite ni las de otros Entrenadores.\n\nEstos ajustes de privacidad se pueden aplicar a todos los emparejamientos que no sean torneos ni torneos del juego.
+System_Rule_Name_27575_001	No puedes girar esta foto Unite porque uno o más Entrenadores tienen activados los ajustes de privacidad.
+System_Rule_Tips_27576_001	En ocasiones, tus rivales podrían estar controlados por IA.
+System_Rule_Name_27582_001	Entrenador[Grm:Gen F="a" ] 1
+System_Rule_Name_27583_001	Entrenador[Grm:Gen F="a" ] 2
+System_Rule_Name_27584_001	Entrenador[Grm:Gen F="a" ] 3
+System_Rule_Name_27585_001	Entrenador[Grm:Gen F="a" ] 4
+System_Rule_Name_27586_001	Entrenador[Grm:Gen F="a" ] 5
+System_Rule_Name_27587_001	Entrenador[Grm:Gen F="a" ] 6
+System_Rule_Name_27588_001	Entrenador[Grm:Gen F="a" ] 7
+System_Rule_Name_27589_001	Entrenador[Grm:Gen F="a" ] 8
+System_Rule_Name_27590_001	Entrenador[Grm:Gen F="a" ] 9
+System_Rule_Name_27591_001	Entrenador[Grm:Gen F="a" ] 10
+System_Notify_Title_27610_001	Hemos detectado participación pasiva por tu parte. ¡Por favor, participa activamente en los combates!
+Pkm_Skill_Tips_27611_001	Desbloquear nuevo set de movimientos
+System_Notify_Tips_27157_001	Kit de set de movimientos
+System_Achievements_Desc_27613_001	Durante la fase de Sol Radiante, inflige en un solo combate un total de {0} puntos de daño o más que ignoren la Defensa y los escudos (en {1} combate[Grm:Qty P="s" Idx="1" ])
+System_Achievements_Desc_27621_001	Golpea a Pokémon del equipo rival {0} [Grm:Qty S="vez" P="veces" ] o más en un mismo combate con un movimiento Unite que aseste el número máximo de cortes (en {1} combate[Grm:Qty P="s" Idx="1" ])
+System_Achievements_Desc_27648_001	Golpea a Pokémon del equipo rival con movimientos cuyo alcance se haga mayor {0} [Grm:Qty S="vez" P="veces" ]
+System_Achievements_Title_27649_001	Dando el cante (Principiante)
+System_Achievements_Title_27650_001	Dando el cante (Experto)
+System_Achievements_Title_27668_001	Dando el cante (Maestro)
+System_Achievements_Desc_27651_001	Suprime los escudos de los Pokémon rivales con ataques potenciados por la habilidad de Reshiram {0} [Grm:Qty S="vez" P="veces" ] o más en un mismo combate (en {1} combate[Grm:Qty P="s" ])\n
+System_Rule_Tips_27745_001	(IA)
+System_Event_Title_27771_001	Echa un vistazo a las licencias Unite permitidas.

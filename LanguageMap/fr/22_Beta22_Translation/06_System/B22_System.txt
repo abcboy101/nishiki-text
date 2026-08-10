@@ -18,7 +18,7 @@ System_Mode_Content_26253_001	Nº[Grm:nbsp ]{0} en offense
 System_Achievements_Desc_26296_001	Utiliser une capacité Unité pour affaiblir un objectif ennemi (Total[Grm:nbsp ]: {0} fois)
 System_Achievements_Desc_26299_001	Utiliser une capacité Unité pour défendre un objectif allié (Total[Grm:nbsp ]: {0} fois)
 System_Achievements_Desc_26305_001	Utiliser une capacité Unité pour réduire les dégâts infligés par les ennemis au cours de {1} partie[Grm:Qty P="s" Idx="1" ] (Total[Grm:nbsp ]: {0} fois)
-System_Achievements_Desc_26388_001	Entrer en mode furie {0} fois
+System_Achievements_Desc_26388_001	Atteindre le paroxysme de la colère (Total[Grm:nbsp ]: {0} fois)
 System_Mode_Title_26541_001	Mode solo
 System_Mode_Title_26542_001	Facile
 System_Mode_Title_26543_001	Difficile
@@ -46,8 +46,8 @@ System_Mode_Tips_26631_001	TOUS
 System_Mode_Tips_26632_001	Vous ne pouvez pas recevoir de récompenses de réussite, car une conduite inappropriée a été détectée pendant le combat.
 System_Mode_Desc_26661_001	Augmente l'Attaque de {0}[Grm:nbsp ]%.
 System_Mode_Desc_26662_001	Augmente l'Atq. Spé. de {0}[Grm:nbsp ]%.
-System_Mode_Desc_26663_001	Augmente la Défense de {0}[Grm:nbsp ]%.
-System_Mode_Desc_26664_001	Augmente la Déf. Spé. de {0}[Grm:nbsp ]%.
+System_Mode_Desc_26663_001	Augmente la Défense de {0}.
+System_Mode_Desc_26664_001	Augmente la Déf. Spé. de {0}.
 System_Mode_Desc_26665_001	Augmente les dégâts de {0}[Grm:nbsp ]%.
 System_Mode_Desc_26666_001	Augmente les PV max de {0}[Grm:nbsp ]%.
 System_Mode_Desc_26667_001	Augmente la vitesse d'attaque de base de {0}[Grm:nbsp ]%.

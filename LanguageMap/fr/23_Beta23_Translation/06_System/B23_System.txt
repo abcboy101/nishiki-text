@@ -1,0 +1,41 @@
+System_Item_Desc_27154_001	Lorsque vous utilisez une Capsule synergique, vous pouvez enseigner une nouvelle synergie à [Name:PokemonName Idx="1" ].
+System_Item_Name_27153_001	Capsule synergique ([Name:PokemonName Idx="1" ])
+System_Item_Tips_27158_001	Voulez-vous utiliser l'objet suivant pour enseigner de nouvelles capacités à <color=#ff7c00>{2}</color>[Grm:nbsp ]: <color=#ff7c00>{1}</color>[Grm:nbsp ]?
+System_UniteLicense_Pkm_27159_001	Enseigner de nouvelles capacités
+System_Notify_Tips_27160_001	La Capsule synergique correspondante n'existe pas.
+System_Notify_Tips_27162_001	La Capsule synergique correspondante sera bientôt disponible[Grm:nbsp ]! Veuillez attendre les prochaines mises à jour.
+System_Event_Title_27184_001	Règles[Grm:nbsp ]:
+System_Event_Title_27187_001	Durant cet évènement, seuls les <color=#ff9966>Pokémon indiqués</color> pourront participer aux combats.
+System_Event_Title_27188_001	Durant cet évènement, les <color=#ff9966>Pokémon indiqués</color> ne pourront pas participer aux combats.
+System_Event_Title_27189_001	Pokémon autorisés
+System_Event_Title_27190_001	Pokémon non autorisés
+System_Achievements_Desc_27429_001	En combat, toucher plus de 3 Pokémon de l'équipe adverse en même temps avec Tourbillon Aquatique au moins {0} fois (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievements_Desc_27512_001	Mettre instantanément K.O. {0} Pokémon de l'équipe adverse avec les effets d'Aura Ténébreuse
+System_Rule_Name_27570_001	Paramètres de confidentialité
+System_Rule_Desc_27571_001	Faire porter une tenue Unité à votre Dresseu[Grm:Gen M="r" F="se" ] avant et pendant les combats
+System_Rule_Desc_27572_001	Masquer le nom de votre Dresseu[Grm:Gen M="r" F="se" ] avant et pendant les combats
+System_Help_Desc_27573_001	Vous pouvez modifier les informations que peuvent voir les joueurs et joueuses qui ne sont pas dans votre salon, telles que le nom et la tenue de votre Dresseu[Grm:Gen M="r" F="se" ] lorsque [Grm:Gen M="celui-ci" F="celle-ci" ] apparaît dans la recherche de joueurs, sur l'écran de préparation, l'écran des résultats et lors des combats.\nLorsque ces options sont activées, vous ne pouvez pas retourner votre photo Unité ou celle d'autres Dresseurs ou Dresseuses.\n\nCes paramètres de confidentialité peuvent être appliqués à toutes les recherches de joueurs, à l'exception des tournois (en jeu ou hors jeu).
+System_Rule_Name_27575_001	Des Dresseurs ou Dresseuses ont activé leurs paramètres de confidentialité. Vous ne pouvez pas retourner cette photo Unité.
+System_Rule_Tips_27576_001	Vos adversaires peuvent parfois être de l'IA.
+System_Rule_Name_27582_001	Dresseu[Grm:Gen M="r" F="se" ] 1
+System_Rule_Name_27583_001	Dresseu[Grm:Gen M="r" F="se" ] 2
+System_Rule_Name_27584_001	Dresseu[Grm:Gen M="r" F="se" ] 3
+System_Rule_Name_27585_001	Dresseu[Grm:Gen M="r" F="se" ] 4
+System_Rule_Name_27586_001	Dresseu[Grm:Gen M="r" F="se" ] 5
+System_Rule_Name_27587_001	Dresseu[Grm:Gen M="r" F="se" ] 6
+System_Rule_Name_27588_001	Dresseu[Grm:Gen M="r" F="se" ] 7
+System_Rule_Name_27589_001	Dresseu[Grm:Gen M="r" F="se" ] 8
+System_Rule_Name_27590_001	Dresseu[Grm:Gen M="r" F="se" ] 9
+System_Rule_Name_27591_001	Dresseu[Grm:Gen M="r" F="se" ] 10
+System_Notify_Title_27610_001	Nous avons détecté de l'inactivité lors du combat. Merci de participer activement.
+Pkm_Skill_Tips_27611_001	Débloquer une nouvelle synergie
+System_Notify_Tips_27157_001	Capsule synergique
+System_Achievements_Desc_27613_001	En Phase Soleil Levant, infliger un total de {0}+ dégât[Grm:Qty P="s" ] en ignorant la Défense et les boucliers des Pokémon adverses au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievements_Desc_27621_001	Toucher des Pokémon adverses avec une capacité Unité qui effectue le nombre maximum de lacérations au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Achievements_Desc_27648_001	Toucher des Pokémon de l'équipe adverse avec des capacités permettant de projeter des sons ou des ondes sonores plus loin (Total[Grm:nbsp ]: {0} fois)
+System_Achievements_Title_27649_001	Chanteur (Débutant)
+System_Achievements_Title_27650_001	Chanteur (Intermédiaire)
+System_Achievements_Title_27668_001	Chanteur (Avancé)
+System_Achievements_Desc_27651_001	Endommager les boucliers des Pokémon adverses en utilisant des attaques renforcées par le talent de Reshiram au moins {0} fois au cours d'une partie (Total[Grm:nbsp ]: {1} partie[Grm:Qty P="s" Idx="1" ])
+System_Rule_Tips_27745_001	 (IA)
+System_Event_Title_27771_001	Voir quels permis Unité peuvent être utilisés.
