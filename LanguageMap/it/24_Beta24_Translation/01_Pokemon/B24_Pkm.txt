@@ -1,0 +1,66 @@
+Pkm_Skill_Title_28234_001	Punk Rock
+Pkm_Skill_Name_28237_001	Attacco base
+Pkm_Skill_Name_28238_001	Sottocarica
+Pkm_Skill_Desc_28239_001	Il Pokémon si carica di elettricità, aumentando la velocità di movimento per un po'. Inoltre, il successivo attacco base del Pokémon infligge più danni.\nSe questo attacco base va a segno, la velocità di movimento dell'avversario diminuisce per un po'.
+Pkm_Skill_Name_28240_001	Ruggito
+Pkm_Skill_Desc_28241_001	Il Pokémon emette verso l'avversario indicato un ruggito che infligge danni e ne riduce per un po' la velocità di movimento.
+Pkm_Skill_Name_28242_001	Cambiomarcia
+Pkm_Skill_Desc_28243_001	Il Pokémon cambia melodia e ottiene effetti aggiuntivi in base a essa.\n\nMelodia velenosa:\nLa velocità dell'attacco base aumenta di molto per un certo numero di attacchi base successivi.\n\nMelodia elettrica:\nLa velocità di movimento aumenta di molto, per poi tornare gradualmente a un livello normale.
+Pkm_Skill_Name_28244_001	Cambiomarcia[Grm:nbsp ]+
+Trainer_UniteLicense_Desc_28245_001	Potenziata: dopo l'utilizzo della mossa, l'attacco base successivo diventa un attacco potenziato.
+Pkm_BattlePass_Name_28246_001	Overdrive
+Pkm_Skill_Desc_28247_001	Il Pokémon emette suoni simili a quelli di una chitarra che infliggono danni agli avversari. A seconda della melodia eseguita, si applicano effetti aggiuntivi diversi.\n\nMelodia velenosa:\nIl Pokémon emette una sfera di veleno esplosivo nella direzione indicata che infligge danni al bersaglio e agli avversari nelle vicinanze, avvelenandoli.\n\nMelodia elettrica:\nGli avversari ai quali il Pokémon ha inflitto danni di recente non possono agire per un po' e una scossa elettrica colpisce gli avversari nelle vicinanze.\nSe il Pokémon colpisce un avversario elettrificato con un attacco base o del veleno esplosivo, il feedback della scossa elettrica infligge per una volta danni aggiuntivi a tutti gli avversari elettrificati.
+Pkm_Skill_Name_28268_001	Overdrive[Grm:nbsp ]+
+Pkm_Skill_Desc_28269_001	Potenziata: quando la mossa va a segno, il Pokémon ottiene gli effetti di Punk Rock.
+Pkm_Skill_Name_28270_001	Mossa Unite: Riverbero Ribelle
+Pkm_Skill_Name_28248_001	Presagio
+Pkm_Skill_Desc_28249_001	Se i Pokémon della squadra avversaria si trovano entro una certa distanza da questo Pokémon, la sua velocità di movimento aumenta per un po'.\nTra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Name_28250_001	Piedisvelti
+Pkm_Skill_Name_28252_001	Comete
+Pkm_Skill_Desc_28253_001	Il Pokémon attacca gli avversari con dei raggi di luce a forma di stella, infliggendo danni.
+Pkm_Skill_Name_28254_001	Attacco Rapido
+Pkm_Skill_Desc_28255_001	Il Pokémon si lancia nella direzione indicata, infliggendo danni agli avversari sul suo cammino.\nL'attacco base successivo diventa un attacco potenziato.
+Pkm_Skill_Desc_28256_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni.
+Pkm_Skill_Desc_28257_001	Ogni terzo attacco base diventa un attacco potenziato, con cui il Pokémon si avvicina rapidamente all'avversario infliggendogli danni e applicando {0} contator[Grm:Qty S="e" P="i" ] saetta.
+Pkm_Skill_Name_28258_001	Missilspillo
+Pkm_Skill_Desc_28259_001	Il Pokémon scaglia nugoli di pelo elettrizzato, che infliggono danni agli avversari colpiti e applicano loro {0} contator[Grm:Qty S="e" P="i" ] saetta, paralizzandoli per un po'.
+Pkm_Skill_Desc_28260_001	Potenziata: riduce ulteriormente la velocità di movimento e la velocità di attacco dei Pokémon avversari paralizzati.
+Pkm_Skill_Name_28261_001	Invertivolt
+Pkm_Skill_Desc_28262_001	Il Pokémon si lancia verso gli avversari indicati, infliggendo danni e applicando {0} contator[Grm:Qty S="e" P="i" ] saetta agli avversari sul suo cammino.\nSe la mossa va a segno, l'attacco base successivo del Pokémon diventa un attacco potenziato ed è possibile effettuare un secondo attacco.\nIl secondo attacco fa sì che il Pokémon si lanci nella direzione indicata, infliggendo danni e applicando {1} contator[Grm:Qty S="e" P="i" Idx="1" ] saetta agli avversari sul suo cammino.\nSe il secondo attacco va a segno, l'attacco base successivo diventa un attacco potenziato.
+Pkm_Skill_Desc_28263_001	Potenziata: il tempo di ricarica della mossa viene ridotto.
+Pkm_Skill_Name_28264_001	Mossa Unite: Scarica Ionizzata Quintupla
+Pkm_Skill_Desc_28265_001	Il Pokémon si avvolge di elettricità ed esegue una serie di scatti fulminei, infliggendo danni agli avversari che si trovano nell'area d'effetto di fronte a sé e paralizzandoli.\nIl Pokémon esegue un totale di 5 scatti. Ognuno dei primi 4 infligge danni e applica {0} contator[Grm:Qty S="e" P="i" ] saetta agli avversari colpiti. Il quinto scatto infligge danni. Se il quinto scatto va a segno contro un avversario che ha già {1} contator[Grm:Qty S="e" P="i" Idx="1" ], il Pokémon li colpirà con un fulmine che infligge danni aggiuntivi.
+Pkm_Skill_Desc_28267_001	La velocità di movimento e la velocità di attacco vengono ridotte dalla paralisi.
+Pkm_Skill_Name_28319_001	Pancialterna
+Pkm_Skill_Desc_28320_001	Gli effetti delle mosse e la forma di questo Pokémon cambiano a seconda di quanto è piena la barra sazietà.\nQuando il Pokémon cambia forma, il tempo di ricarica delle mosse si azzera. Inoltre, mangiare bacche farà riempire la barra sazietà.\n\nMotivo Panciapiena:\nQuando entra in questa forma, il Pokémon recupera un po' di PS.\nLa barra sazietà si svuoterà col tempo e ad ogni utilizzo di una mossa. Quando si svuota del tutto, il Pokémon diventa una furia e passa alla forma Motivo Panciavuota.\n\nMotivo Panciavuota:\nQuando entra in questa forma, il Pokémon causa uno stato di paura negli avversari nei dintorni e la sua velocità di movimento aumenta leggermente. La barra sazietà si riempirà col tempo e, quando il Pokémon sarà sazio, mangerà i semi che tiene nelle sue tasche per passare al Motivo Panciapiena.
+Pkm_Skill_Desc_28321_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni.\nSe l'attacco potenziato va a segno, la velocità di movimento del Pokémon aumenta per un po'.
+Pkm_Skill_Name_28322_001	Tuonoshock
+Pkm_Skill_Desc_28323_001	Il Pokémon attacca l'avversario indicato e gli avversari nei dintorni con una scarica elettrica, infliggendo danni e paralizzandoli per un po'.
+Pkm_Skill_Name_28324_001	Tracotanza
+Pkm_Skill_Desc_28325_001	Il Pokémon si lancia alla carica nella direzione indicata, infliggendo danni agli avversari. Inoltre, trasforma il successivo attacco base in un attacco potenziato.
+Pkm_Skill_Name_28327_001	Scintilla
+Pkm_Skill_Name_28337_001	Scintilla+
+Pkm_Skill_Desc_28338_001	Il Pokémon si lancia alla carica nella direzione indicata e infligge danni agli avversari. Infligge danni aggiuntivi ai Pokémon avversari che ha paralizzato.\n\nMotivo Panciavuota:\nQuando colpisce un avversario contrassegnato da un marcatore Elettro, il contrassegno viene rimosso e il tempo di ricarica della mossa si azzera.
+Pkm_Skill_Desc_28342_001	Potenziata: se la mossa va a segno, il suo attacco base successivo diventa un attacco potenziato e sarà un brutto colpo garantito.
+Pkm_Skill_Name_28343_001	Mossa Unite: Ruota Famelica Supercarica
+Pkm_Skill_Desc_28344_001	Il Pokémon attacca rilasciando l'energia accumulata nelle guance e caricando nella direzione indicata con una ruota elettrizata.\n\nMotivo Panciapiena:\nIl Pokémon infligge danni agli avversari che colpisce, paralizzandoli per un po' e rendendoli incapaci di agire.\n\nMotivo Panciavuota:\nIl Pokémon infligge più danni agli avversari che colpisce, contrassegnandoli con un marcatore Elettro e rendendoli incapaci di agire per un po'.
+Pkm_Skill_Name_28479_001	Adattabilità
+Pkm_Skill_Desc_28480_001	Quando un attacco base o una mossa va a segno, l'Attacco del Pokémon aumenta per un po'.\nTra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Name_28494_001	Fuocardore
+Pkm_Skill_Desc_28495_001	Quando l'attacco base o una mossa vanno a segno, l'elevata temperatura corporea del Pokémon carica la barra calore.\nQuanto più carica è la barra calore, più aumentano l'Attacco e gli effetti di recupero di PS degli attacchi base.\nUna volta che la barra calore raggiunge una certa soglia, il Pokémon emette ondate di calore consecutive che infliggono danni agli avversari nei dintorni.
+Pkm_Skill_Desc_28481_001	Ogni terzo attacco base diventa un attacco potenziato che infligge più danni.
+Pkm_Skill_Name_28483_001	Comete
+Pkm_Skill_Desc_28484_001	Il Pokémon attacca gli avversari con dei raggi di luce a forma di stella, infliggendo danni.
+Pkm_Skill_Name_28486_001	Azione
+Pkm_Skill_Desc_28487_001	Il Pokémon si lancia alla carica nella direzione indicata, infliggendo danni agli avversari colpiti.
+Pkm_Skill_Name_28522_001	Fuocobomba
+Pkm_Skill_Desc_28523_001	Il Pokémon emette un'intensa fiammata che fa terra bruciata di fronte a sé.\nLa fiammata infligge danni al bersaglio e agli avversari nei dintorni, scottandoli per un po'.\nInoltre, riduce per un po' la velocità di movimento degli avversari colpiti e ne indebolisce gli effetti di recupero di PS.\nSe il Pokémon colpisce Pokémon della squadra avversaria scottati da questa mossa con un attacco base, la sua barra calore si carica di più.
+Pkm_Skill_Name_28524_001	Fuocobomba[Grm:nbsp ]+
+Pkm_Skill_Desc_28525_001	Potenziata: incrementa la riduzione della velocità di movimento.
+Pkm_Skill_Name_28488_001	Fuococarica
+Pkm_Skill_Name_28491_001	Fuococarica[Grm:nbsp ]+
+Pkm_Skill_Desc_28490_001	Potenziata: aumenta i danni inflitti dalla mossa.
+Pkm_Skill_Name_28492_001	Mossa Unite: Furore Infuocato Acrobatico
+Pkm_Skill_Desc_28493_001	Il Pokémon salta nella direzione indicata, infliggendo danni agli avversari nei dintorni e riducendone di molto la velocità di movimento.\nDopodiché, il Pokémon rilascia il calore accumulato nella sua sacca infuocata, scatenando un'ondata di fiamme che infligge danni agli avversari nell'area d'effetto.\nPiù carica è la barra calore nel momento in cui si usa questa mossa Unite, più ondate di fiamme aggiuntive emetterà.
+Pkm_Skill_Desc_28496_001	Effetto Adattabilità: l'Attacco aumenta.
+Pkm_Skill_Desc_28497_001	Effetto Fuocardore: l'Attacco aumenta e il Pokémon recupera PS infliggendo danni con gli attacchi base.

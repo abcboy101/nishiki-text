@@ -1,0 +1,66 @@
+Pkm_Skill_Title_28234_001	Punk Rock
+Pkm_Skill_Name_28237_001	Attaque de base
+Pkm_Skill_Name_28238_001	Chargeur
+Pkm_Skill_Desc_28239_001	Le lanceur se charge en électricité, ce qui augmente sa vitesse de déplacement pendant une courte durée. De plus, sa prochaine attaque de base inflige plus de dégâts.\nSi cette attaque de base touche une cible, la vitesse de déplacement des Pokémon adverses est réduite pendant une courte durée.
+Pkm_Skill_Name_28240_001	Rugissement
+Pkm_Skill_Desc_28241_001	Le lanceur rugit en direction du Pokémon adverse indiqué, ce qui lui inflige des dégâts et réduit sa vitesse de déplacement pendant une courte durée.
+Pkm_Skill_Name_28242_001	Change-Vitesse
+Pkm_Skill_Desc_28243_001	Le lanceur change de timbre, ce qui lui octroie des effets supplémentaires en fonction du timbre utilisé.\n\nTimbre vénéneux[Grm:nbsp ]:\nLa vitesse d'un certain nombre de prochaines attaques de base augmente fortement.\n\nTimbre électrique[Grm:nbsp ]:\nLa vitesse de déplacement augmente fortement, puis redevient progressivement normale.
+Pkm_Skill_Name_28244_001	Change-Vitesse[Grm:nbsp ]+
+Trainer_UniteLicense_Desc_28245_001	Amélioration[Grm:nbsp ]: après l'utilisation de cette capacité, la prochaine attaque de base est renforcée.
+Pkm_BattlePass_Name_28246_001	Overdrive
+Pkm_Skill_Desc_28247_001	Le lanceur joue des sons de guitare, ce qui inflige des dégâts aux Pokémon adverses. Des effets supplémentaires lui sont octroyés en fonction du timbre utilisé.\n\nTimbre vénéneux[Grm:nbsp ]:\nLe lanceur projette des explosions vénéneuses dans la direction indiquée, ce qui inflige des dégâts et empoisonne le premier Pokémon adverse touché ainsi que les Pokémon adverses proches.\n\nTimbre électrique[Grm:nbsp ]:\nLes Pokémon adverses ayant subi récemment des dégâts sont incapables d'agir pendant une courte durée, et un courant électrique se propage jusqu'aux Pokémon adverses proches.\nLorsque les attaques de base du lanceur ou les explosions vénéneuses touchent des Pokémon adverses électrifiés, le contrecoup du courant électrique inflige des dégâts supplémentaires à tous les Pokémon adverses électrifiés une fois.
+Pkm_Skill_Name_28268_001	Overdrive[Grm:nbsp ]+
+Pkm_Skill_Desc_28269_001	Amélioration[Grm:nbsp ]: lorsque cette capacité touche une cible, le lanceur profite des effets de Punk Rock.
+Pkm_Skill_Name_28270_001	Capacité Unité[Grm:nbsp ]: Distorsion Toxique
+Pkm_Skill_Name_28248_001	Anticipation
+Pkm_Skill_Desc_28249_001	Si des Pokémon adverses se trouvent à une certaine distance de ce Pokémon, sa vitesse de déplacement augmente pendant une courte durée.\nUne fois activé, ce talent passe en récupération.
+Pkm_Skill_Name_28250_001	Pied Véloce
+Pkm_Skill_Name_28252_001	Météores
+Pkm_Skill_Desc_28253_001	Le lanceur envoie des rayons d'étoiles, ce qui inflige des dégâts aux Pokémon adverses touchés.
+Pkm_Skill_Name_28254_001	Vive-Attaque
+Pkm_Skill_Desc_28255_001	Le lanceur avance rapidement dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés sur son passage.\nLa prochaine attaque de base est renforcée.
+Pkm_Skill_Desc_28256_001	La troisième attaque de base est renforcée, ce qui inflige plus de dégâts.
+Pkm_Skill_Desc_28257_001	La troisième attaque de base est renforcée, permettant d'approcher rapidement les Pokémon adverses, de leur infliger des dégâts et d'appliquer {0} charge[Grm:Qty P="s" ] de voltage.
+Pkm_Skill_Name_28258_001	Dard-Nuée
+Pkm_Skill_Desc_28259_001	Le lanceur envoie des poils de sa fourrure chargée d'électricité, ce qui inflige des dégâts et applique {0} charge[Grm:Qty P="s" ] de voltage aux Pokémon adverses touchés et les paralyse pendant une courte durée.
+Pkm_Skill_Desc_28260_001	Amélioration[Grm:nbsp ]: réduit encore plus la vitesse de déplacement et la vitesse d'attaque de base des Pokémon adverses paralysés.
+Pkm_Skill_Name_28261_001	Change-Éclair
+Pkm_Skill_Desc_28262_001	Le lanceur avance rapidement vers le Pokémon adverse indiqué, ce qui inflige des dégâts et applique {0} charge[Grm:Qty P="s" ] de voltage aux Pokémon adverses touchés sur son passage.\nSi cette capacité touche sa cible, la prochaine attaque de base est renforcée et le lanceur peut effectuer une deuxième attaque.\nLors de la deuxième attaque, le lanceur avance rapidement dans la direction indiquée, ce qui inflige des dégâts et applique {1} charge[Grm:Qty P="s" Idx="1" ] de voltage aux Pokémon adverses touchés sur son passage.\nSi la capacité touche un Pokémon adverse, la prochaine attaque de base est renforcée.
+Pkm_Skill_Desc_28263_001	Amélioration[Grm:nbsp ]: réduit le délai de récupération de la capacité.
+Pkm_Skill_Name_28264_001	Capacité Unité[Grm:nbsp ]: Quintuple Impulsion Plasma
+Pkm_Skill_Desc_28265_001	Le lanceur s'enveloppe d'électricité et déchaîne des chocs foudroyants, ce qui inflige des dégâts aux Pokémon adverses dans la zone d'effet devant lui et les paralyse.\nLe lanceur enchaîne un total de cinq chocs. Les quatre premiers chocs infligent chacun des dégâts et appliquent {0} charge[Grm:Qty P="s" ] de voltage aux Pokémon adverses touchés. Le cinquième choc inflige des dégâts. Si le cinquième choc touche les Pokémon adverses ayant {1} charge[Grm:Qty P="s" Idx="1" ] de voltage, le lanceur les frappera avec un éclair, ce qui inflige des dégâts supplémentaires.
+Pkm_Skill_Desc_28267_001	La vitesse de déplacement et la vitesse d'attaque de base sont réduites à cause de la paralysie.
+Pkm_Skill_Name_28319_001	Déclic Fringale
+Pkm_Skill_Desc_28320_001	La forme et l'effet capacité de ce Pokémon changent en fonction de sa jauge de rassasiement. Lorsqu'il change de forme, les délais de récupération des capacités sont réinitialisés. Manger des Baies augmentera également sa jauge de rassasiement.\n\nMode Rassasié[Grm:nbsp ]:\nEn prenant cette forme, le Pokémon récupère une partie de ses PV. La jauge de rassasiement diminue avec le temps et lorsque le Pokémon utilise des capacités. Lorsque la jauge est vide, le Pokémon devient fou furieux et passe en Mode Affamé.\n\nMode Affamé[Grm:nbsp ]:\nEn prenant cette forme, le Pokémon applique un effet de peur aux Pokémon adverses proches et sa vitesse de déplacement augmente légèrement. La jauge de rassasiement augmente avec le temps et une fois que le Pokémon a le ventre plein, il mange les graines stockées dans ses sortes de poches pour passer en Mode Rassasié.
+Pkm_Skill_Desc_28321_001	La troisième attaque de base est renforcée, ce qui inflige plus de dégâts.\nQuand l'attaque renforcée touche un adversaire, la vitesse de déplacement du lanceur augmente pendant une courte durée.
+Pkm_Skill_Name_28322_001	Éclair
+Pkm_Skill_Desc_28323_001	Le lanceur attaque le Pokémon adverse indiqué et les Pokémon adverses proches avec un choc électrique, ce qui leur inflige des dégâts et les paralyse pendant une courte durée.
+Pkm_Skill_Name_28324_001	Arrogance
+Pkm_Skill_Desc_28325_001	Le lanceur charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses. La prochaine attaque de base du lanceur est renforcée.
+Pkm_Skill_Name_28327_001	Étincelle
+Pkm_Skill_Name_28337_001	Étincelle[Grm:nbsp ]+
+Pkm_Skill_Desc_28338_001	Le lanceur charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses. Des dégâts supplémentaires sont infligés aux Pokémon adverses paralysés par le lanceur.\n\nMode Affamé[Grm:nbsp ]:\nSi des Pokémon adverses marqués par un éclair sont touchés, la marque disparaît et le délai de récupération de cette capacité est réinitialisé.
+Pkm_Skill_Desc_28342_001	Amélioration[Grm:nbsp ]: si la capacité touche un Pokémon adverse, la prochaine attaque de base est renforcée et est garantie de devenir un coup critique.
+Pkm_Skill_Name_28343_001	Capacité Unité[Grm:nbsp ]: Roue Survoltée Insatiable
+Pkm_Skill_Desc_28344_001	Le lanceur attaque en libérant l'énergie contenue dans ses joues et charge avec une roue électrique dans la direction indiquée.\n\nMode Rassasié[Grm:nbsp ]:\nLe lanceur inflige des dégâts aux Pokémon adverses touchés, les paralyse pendant une courte durée et les rend incapables d'agir.\n\nMode Affamé[Grm:nbsp ]:\nLe lanceur inflige davantage de dégâts aux Pokémon adverses touchés, applique une marque en forme d'éclair et les rend incapables d'agir pour une courte durée.
+Pkm_Skill_Name_28479_001	Adaptabilité
+Pkm_Skill_Desc_28480_001	Lorsqu'une attaque de base ou capacité touche un Pokémon adverse, l'Attaque du lanceur augmente pendant une courte durée.\nUne fois activé, ce talent passe en récupération.
+Pkm_Skill_Name_28494_001	Torche
+Pkm_Skill_Desc_28495_001	Lorsqu'une attaque de base ou une capacité touche un Pokémon adverse, la température corporelle élevée du lanceur augmente la jauge de chaleur.\nPlus la jauge de chaleur augmente, plus l'Attaque augmente et les effets de soin de PV des attaques de base se renforcent.\nUne fois que la jauge de chaleur atteint un certain niveau, le lanceur libère des vagues de chaleur explosives, ce qui inflige des dégâts aux Pokémon adverses proches.
+Pkm_Skill_Desc_28481_001	La troisième attaque de base est renforcée, ce qui inflige plus de dégâts.
+Pkm_Skill_Name_28483_001	Météores
+Pkm_Skill_Desc_28484_001	Le lanceur envoie des rayons d'étoiles, ce qui inflige des dégâts aux Pokémon adverses touchés.
+Pkm_Skill_Name_28486_001	Charge
+Pkm_Skill_Desc_28487_001	Le lanceur charge dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses touchés.
+Pkm_Skill_Name_28522_001	Déflagration
+Pkm_Skill_Desc_28523_001	Le lanceur attaque devant lui avec un déluge de flammes ardentes.\nLes flammes infligent des dégâts au Pokémon adverse ciblé et aux autres Pokémon adverses proches, ce qui les brûle pendant une courte durée.\nDe plus, la vitesse de déplacement des Pokémon adverses touchés est réduite pendant une courte durée, et les effets de soin des PV sont affaiblis.\nToucher des Pokémon de l'équipe adverse brûlés par cette capacité avec une attaque de base remplit encore plus leur jauge de chaleur.
+Pkm_Skill_Name_28524_001	Déflagration[Grm:nbsp ]+
+Pkm_Skill_Desc_28525_001	Amélioration[Grm:nbsp ]: renforce l'effet de réduction de vitesse.
+Pkm_Skill_Name_28488_001	Boutefeu
+Pkm_Skill_Name_28491_001	Boutefeu[Grm:nbsp ]+
+Pkm_Skill_Desc_28490_001	Amélioration[Grm:nbsp ]: augmente les dégâts infligés par cette capacité.
+Pkm_Skill_Name_28492_001	Capacité Unité[Grm:nbsp ]: Embrasement Grenat
+Pkm_Skill_Desc_28493_001	Le lanceur bondit dans la direction indiquée, ce qui inflige des dégâts aux Pokémon adverses proches et réduit fortement leur vitesse de déplacement.\nLe lanceur libère la chaleur emmagasinée dans sa poche de flammes, provoquant une vague de chaleur qui inflige des dégâts aux Pokémon adverses dans la zone d'effet.\nPlus la jauge de chaleur sera élevée pendant l'utilisation de cette capacité Unité, plus il y aura de vagues supplémentaires.
+Pkm_Skill_Desc_28496_001	Adaptabilité[Grm:nbsp ]: augmente l'Attaque.
+Pkm_Skill_Desc_28497_001	Torche[Grm:nbsp ]: l'Attaque augmente, et infliger des dégâts avec des attaques de base soigne les PV du Pokémon.

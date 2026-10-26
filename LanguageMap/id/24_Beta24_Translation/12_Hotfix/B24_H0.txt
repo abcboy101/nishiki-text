@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	Menghimpun tenaga, menjatuhkan perwujudan gelombang psikis misterius, menyebabkan kerusakan dan menghempaskan Pokémon lawan di sekitar.\nSelama menghimpun kekuatan, Kecepatan Gerakan naik serta mengurangi kerusakan yang diterima, dan untuk sesaat di awal, menjadi kondisi Resistansi Rintangan.\nJika serangan gelombang psikis mengenai Pokémon lawan, serangan tahap ke-2 akan dibuka.\nPada serangan tahap ke-2, mencakar ke depan dengan cakarnya, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan di area terdampak, serta memulihkan HP sendiri.\nJika serangan ini mengenai Pokémon tim lawan, menjadi dapat menggunakan serangan tahap ke-2 hanya sekali lagi sebagai tambahan.
+System_Title_Name_28651_001	Pelatih Anonim 1
+System_Title_Name_28651_002	Pelatih Anonim 2
+System_Title_Name_28651_003	Pelatih Anonim 3
+System_Title_Name_28651_004	Pelatih Anonim 4
+System_Title_Name_28651_005	Pelatih Anonim 5
+System_Title_Name_28651_006	Pelatih Anonim 6
+System_Title_Name_28651_007	Pelatih Anonim 7
+System_Title_Name_28651_008	Pelatih Anonim 8
+System_Title_Name_28651_009	Pelatih Anonim 9
+System_Title_Name_28651_010	Pelatih Anonim 10
+Pkm_Skill_Desc_28482_001	Menyebabkan kerusakan dengan menggigit lawan.\nAkibat Ability, terjadi Peningkatan Serangan selama mengeluarkan hawa panas, menerkam lalu mengigit Pokémon lawan, dan kerusakan yang disebabkan meningkat.
+Pkm_Skill_Desc_27348_002	Ketika menerima sejumlah kerusakan tertentu, Penghitung Penguat akan terisi.\nJika Penghitung Penguat terisi 1 atau lebih, terjadi Peningkatan Serangan pada Serangan Dasar, kemudian menyebabkan kerusakan ke Pokémon lawan di area terdampak di depan.\nMengonsumsi 1 Penghitung Penguat setiap kali mengaktifkan Peningkatan Serangan.
+Pkm_Skill_Desc_27458_002	Setiap kali jurus mengenai Pokémon lawan, tekanan akan dilepaskan. (Maks. hingga {0} kali)\nKetika melakukan Serangan Dasar berikutnya, semua tekanan tersebut dikonsumsi, lalu menyebabkan kerusakan tambahan pada Pokémon lawan sesuai dengan jumlah tekanan yang dikonsumsi dan memulihkan HP diri sendiri.
+Pkm_Avatar_Name_28054_001	Wujud Kesatria (Hitam)\n[Name:PokemonName Idx="1" ]
+Banner_Title_Name_28062_001	Wujud Kesatria (Hitam)
+Pkm_Item_Desc_28069_001	Disertai dengan Wujud Kesatria (Hitam) [Name:PokemonName Idx="1" ]
+Pkm_Skill_Desc_28235_001	Kecepatan Serangan naik setiap kali Serangan Dasar mengenai Pokémon lawan. Efek ini dapat ditumpuk sampai maks. {0} kali.\nJika mengenakan Serangan Dasar pada Pokémon lawan yang Kecepatan Gerakannya sedang turun, memulihkan sedikit HP.
+Pkm_Skill_Desc_28251_001	Jika mengenakan Peningkatan Serangan, jurus, atau Jurus UNITE pada Pokémon lawan, akan memberikan Penghitung Kilat.\nKetika berpindah menuju Pokémon lawan yang diberi Penghitung Kilat, Kecepatan Gerakannya naik.\nDengan menggunakan Peningkatan Serangan khusus, Pokémon ini dapat menyebabkan kerusakan terhadap Pokémon lawan yang diberikan {0} Penghitung Kilat dengan menjatuhkan serangan petir.\nSelain itu, [Name:PokemonName Idx="1" ] menjadi kebal terhadap kondisi lumpuh.
+Pkm_Skill_Desc_28589_001	Dengan Ikatan Andalan, Kecepatan Gerakan [Name:PokemonName Idx="1" ] naik!
+Pkm_Skill_Name_28612_001	Volt Change+
+Pkm_Skill_Name_28613_001	Jarum Misil+
+OpsEvents_Event_Title_28620_001	Bonus Login Spesial
+OpsEvents_Event_Title_28621_001	Kamu bisa mendapatkan Lisensi UNITE Toxtricity!
+Pkm_Skill_Effect_28622_001	Paket Ekspansi Tampilan Jurus\nKhusus Wujud Tuan Kegelapan [Name:PokemonName Idx="1" ] (X) - Jurus {0}
+Pkm_Skill_Effect_28624_001	Paket Ekspansi Tampilan Jurus\nKhusus Wujud Tuan Kegelapan [Name:PokemonName Idx="1" ] (Y) - Jurus {0}
+OpsEvents_Event_Tab_28641_001	Lakukan riset informasi mengenai [Name:PokemonName Idx="1" ] selama acara berlangsung!\n1. Selama periode acara, kamu bisa mendapatkan Laporan dengan login setiap hari atau menyelesaikan misi. Jika menggunakan Laporan tersebut, Parameter Riset akan bertambah {1}%, {2}%, {3}%, atau {4}%. Setiap nilai memiliki peluang yang sama untuk muncul sebesar {5}%.\n\n2. Ketika Parameter Riset menjadi 100%, kamu bisa membuka Riset berikutnya.\n\n3. Misi dibagi menjadi 3 jenis: Harian, Mingguan, dan Spesial.\nMisi Harian direset setiap hari pukul 07.00 (WIB) dan bisa langsung diselesaikan dengan menggunakan {6} Permata Aeos.\nMisi Mingguan direset setiap Senin, pukul 07.00 (WIB) dan bisa langsung diselesaikan dengan menggunakan {7} Permata Aeos.\nMisi Spesial bisa dilakukan kapan saja selama periode acara, dan bisa langsung diselesaikan dengan menggunakan {8} Permata Aeos.\n\n4. Ketika Parameter Riset semakin terisi, kamu bisa mendapatkan Koin Riset yang bisa ditukarkan dengan Lisensi UNITE [Name:PokemonName Idx="2" ] di Penukaran.
+OpsEvents_Event_Tab_28642_001	Punggung [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28643_001	Kepala [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28644_001	Lengan Kiri [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28645_001	Lengan Kanan [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28646_001	Kaki Kanan [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28647_001	Kaki Kiri [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28649_001	Riset [Name:PokemonName Idx="1" ] berlangsung
+OpsEvents_Event_Tab_28650_001	Perut [Name:PokemonName Idx="1" ]
+Pkm_Skill_Desc_28326_001	Menyebabkan kerusakan dengan melepaskan serangan listrik ke Pokémon lawan yang ditunjuk, memberikan tanda listrik, dan membuatnya lumpuh untuk sesaat.\n\nEfek tambahan Pola Kenyang:\nSetelah melepaskan serangan listrik, serangan tahap ke-2 akan dibuka untuk sesaat. Di serangan tahap ke-2, menerkam Pokémon lawan yang ditunjuk, lalu menyebabkan kerusakan juga ke Pokémon lawan yang berada di sekitar Pokémon tersebut.\nSelain itu, jika menggunakan serangan tahap ke-2, masa tunggu jurus ini akan dipersingkat sedikit.\n\nEfek tambahan Pola Lapar:\nMemberikan tanda listrik ke Pokémon lawan yang terkena jurus.
+Pkm_Skill_Name_28339_001	Pemastian
+Pkm_Skill_Desc_28399_001	Peningkatan: Mendapatkan efek perisai dengan serangan tahap ke-2 saat Pola Kenyang.
+Pkm_Skill_Name_28341_001	Pemastian+
+Tutorial_NPCDialog_12007_1_002	Tampaknya Pokémonmu telah mempelajari jurus baru.
+Tutorial_NPCDialog_Tips_28617_002	Wah, Pokémonmu sudah berkembang dan tampaknya sudah mempelajari jurus baru.
+Pkm_Skill_Desc_28683_001	[Name:PokemonName Idx="1" ] tampaknya akan menjadi lapar
+Pkm_Skill_Desc_28684_001	[Name:PokemonName Idx="1" ] tampaknya akan menjadi kenyang
+OpsEvents_Event_Title_28692_001	[Name:PokemonName Idx="1" ] dan [Name:PokemonName Idx="2" ] hadir!
+System_Achievements_Desc_28694_001	Dalam 1 pertarungan, buat KO Pokémon tim lawan {0} kali atau lebih masing-masing dalam wujud Pola Kenyang dan Pola Lapar (Total {1} pertarungan)
+OpsEvents_Event_Title_28711_001	Obral Lisensi & Holowear Sorotan!
+System_Achievements_Title_28502_001	Gear Change - Pemula ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28503_001	Gear Change - Eksper ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28504_001	Gear Change - Master ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_12390_002	Efek Jurus UNITE: Mendapatkan efek perisai. Kecepatan Gerakan naik untuk sesaat.
+Pkm_Skill_Desc_27469_002	Melontarkan serangan gelombang suara yang menggema dengan keras ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan yang terkena. Ketika mengenai Pokémon lawan, gelombang suara akan menjangkau area yang lebih luas dan kerusakan yang disebabkan meningkat.
+Pkm_Skill_Desc_27354_002	Mengurangi kerusakan yang diterima diri sendiri.\nSelain itu, saat menerima kerusakan yang membuat diri sendiri pingsan, HP akan tersisa 1, dan menjadi kebal untuk sesaat.\nBegitu aktif, memerlukan sejumlah waktu untuk mengaktifkan kembali efek ini.
+Pkm_Skill_Desc_27371_002	Efek Kukuh:\nMengurangi kerusakan yang diterima diri sendiri.\nSelain itu, saat menerima kerusakan yang membuat diri sendiri pingsan, HP akan tersisa 1, dan menjadi kebal untuk sesaat.\nBegitu aktif, memerlukan sejumlah masa tunggu untuk mengaktifkan kembali efek ini.
+Pkm_Skill_Desc_27646_002	Menghantamkan api raksasa ke arah yang ditunjuk dan menyebabkan kerusakan ke Pokémon lawan.\nSetelah aktif {0} kali, menyerang dengan api yang makin kuat pada 1 penggunaan berikutnya, menyebabkan kerusakan ke Pokémon lawan di area terdampak, dan membuatnya tidak berkutik. Setelah itu, [Name:PokemonName Idx="1" ] datang untuk membantu dari luar arena dan menyerang Pokémon lawan. Maksimum {1} kali penggunaan dapat disimpan untuk jurus ini.
+System_Achievements_Desc_26388_002	Menjadi marah total {0} kali selama pertarungan.
+OpsEvents_Event_Tab_28970_001	Tidak dapat ditukarkan karena [Name:ItemName Idx="1" ] tidak cukup.
+OpsEvents_Event_Tab_28971_001	Tukarkan {0} [Name:ItemName Idx="1" ] dengan {1}?
+Pkm_Skill_Desc_27491_002	Ketika jangka waktu tertentu berlalu, terjadi Peningkatan Serangan pada Serangan Dasar berikutnya. Peningkatan Serangan menyebabkan kerusakan ke Pokémon lawan yang terkena dan membuatnya tidak berkutik. Peningkatan Serangan tidak berpengaruh pada Pokémon liar, tetapi kerusakan Serangan Dasar yang disebabkan meningkat.
+Pkm_Skill_Desc_27536_002	Menghilangkan wujudnya ke dalam celah ruang. Jika menggunakan jurus ini lagi, mencabik-cabik Pokémon lawan beserta ruang di area terdampak yang ditunjuk sebanyak {0} kali dan menampilkan wujudnya kembali sambil menyebabkan kerusakan.\nJumlah kali mencabik-cabik ruang meningkat hingga maks. {1} kali sesuai dengan jumlah kali kerusakan yang disebabkan ke Pokémon tim lawan tepat sebelum Jurus UNITE diaktifkan.\nJika telah mencabik-cabik ruang sebanyak jumlah kali maksimum, masa tunggu jurus lainnya akan langsung direset.
+Pkm_Skill_Pkm_28236_001	Memiliki 2 warna nada, yaitu Racun dan Listrik. Saat mempelajari Gear Change, warna nadanya dapat berubah menjadi Warna Nada Listrik. Terjadi Peningkatan Serangan setiap Serangan Dasar ke-3.\n\nEfek tambahan Warna Nada Racun:\nJika Serangan Dasar mengenai Pokémon lawan, menyebabkan kondisi racun untuk jangka waktu tertentu. Efek ini dapat ditumpuk sampai maks. {1} kali.\nPeningkatan Serangan akan menyebabkan kerusakan tambahan.\n\nEfek tambahan Warna Nada Listrik:\nJarak tembak Serangan Dasarnya meningkat.\nPeningkatan Serangan akan memulihkan HP diri sendiri dan menurunkan Kecepatan Gerakan lawan untuk sesaat.
+Pkm_Skill_Desc_28271_001	Menjadi kondisi resital untuk jangka waktu tertentu. Selama kondisi resital, Pokémon ini menjadi tidak bisa melakukan Serangan Dasar, tapi bisa menggunakan jurus.\nSelama resital, masa tunggu Gear Change dipersingkat, lalu melepaskan distorsi bunyi yang besar secara beruntun setiap jangka waktu tertentu dan menyebabkan kerusakan ke Pokémon lawan di sekitar.\nSelain itu, memberikan efek tambahan Serangan Dasar juga sesuai dengan warna nada yang dimainkan saat itu ke Pokémon lawan.
+Pkm_Skill_Desc_27365_002	Menghimpun tenaga, menjatuhkan perwujudan gelombang psikis misterius, menyebabkan kerusakan dan menghempaskan Pokémon lawan di sekitar.\nSelama menghimpun kekuatan, Kecepatan Gerakan naik serta mengurangi kerusakan yang diterima, dan untuk sesaat di awal, menjadi kondisi Resistansi Rintangan.\nJika serangan gelombang psikis mengenai Pokémon lawan, serangan tahap ke-2 akan dibuka.\nPada serangan tahap ke-2, mencakar ke depan dengan cakarnya, menyebabkan kerusakan dan efek penurunan Kecepatan Gerakan ke Pokémon lawan di area terdampak, serta memulihkan HP sendiri.\nJika serangan ini mengenai Pokémon lawan, menjadi dapat menggunakan serangan tahap ke-2 hanya sekali lagi sebagai tambahan.
+Pkm_Skill_Desc_28489_001	Menerjang ke arah yang ditunjuk dengan berbalut bara api. Jika bertabrakan dengan Pokémon lawan, ia akan mendorongnya dan menyebabkan kerusakan ke Pokémon lawan yang berada di sekitar.\nJika menggunakan jurus ini lagi dalam jangka waktu tertentu, mundur ke belakang dengan melompat.
+Pkm_Skill_Desc_28038_002	Efek Bebal: Mengurangi kerusakan yang diterima diri sendiri.
+Pkm_Skill_Desc_27349_002	Menyerang dan mencakar lawan dengan cakarnya, Rasio Kritis sendiri naik setiap kali Serangan Dasar mengenai sasaran. Efek ini dapat ditumpuk sampai 5 kali.\nKetika menggunakan jurus, Penghitung Penguat akan terisi, dan jika Penghitung Penguat terisi 2, terjadi Peningkatan Serangan pada Serangan Dasar, kemudian menyebabkan kerusakan kritis ke Pokémon lawan di area terdampak di depan.\nMengonsumsi 2 Penghitung Penguat setiap Peningkatan Serangan aktif.
+OpsEvents_Event_Title_29010_001	Acara Menyaksikan "The largest multi-sport event in Asia"
+OpsEvents_Event_Title_29011_001	The largest multi-sport event in Asia
+OpsEvents_Event_Title_29012_001	Ayo saksikan "The largest multi-sport event in Asia"!
+OpsEvents_Event_Title_29013_001	Saksikan "The largest multi-sport event in Asia" di sini!

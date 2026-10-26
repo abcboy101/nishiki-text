@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	Has the user charge power, then attack by materializing a mysterious psychic wave, dealing damage to opposing Pokémon and throwing them. While the user charges power, its movement speed is increased, damage received is reduced, and it initially becomes resistant to hindrances for a short time.\nWhen the psychic wave hits opposing Pokémon, the user can perform a follow-up attack.\nThe follow-up attack has the user slash in front of itself with sharp claws, dealing damage and applying a slowing effect to opposing Pokémon in the area of effect and restoring the user’s HP.\nWhen this follow-up attack hits Pokémon from the opposing team, it can be used again once.
+System_Title_Name_28651_001	Anonymous Trainer 1
+System_Title_Name_28651_002	Anonymous Trainer 2
+System_Title_Name_28651_003	Anonymous Trainer 3
+System_Title_Name_28651_004	Anonymous Trainer 4
+System_Title_Name_28651_005	Anonymous Trainer 5
+System_Title_Name_28651_006	Anonymous Trainer 6
+System_Title_Name_28651_007	Anonymous Trainer 7
+System_Title_Name_28651_008	Anonymous Trainer 8
+System_Title_Name_28651_009	Anonymous Trainer 9
+System_Title_Name_28651_010	Anonymous Trainer 10
+Pkm_Skill_Desc_28482_001	Has the user chomp at opposing Pokémon, dealing damage.\nBecomes a boosted attack while the user is emitting heat blasts, and has the user jump at opposing Pokémon to chomp at them, dealing increased damage.
+Pkm_Skill_Desc_27348_002	The user gains a boost counter after receiving a certain amount of damage.\nIf the user has one or more boost counters, their basic attack becomes a boosted attack, dealing damage to opposing Pokémon in an area of effect in front of itself.\nA boost counter is consumed when a boosted attack is used.
+Pkm_Skill_Desc_27458_002	Whenever one of the Pokémon’s moves hits opposing Pokémon, pressure increases (up to {0} [Grm:Qty S="time" P="times" ] maximum).\nThe Pokémon’s next basic attack consumes all built-up pressure, dealing additional damage to opposing Pokémon based on the amount of pressure consumed and restoring its own HP.
+Pkm_Avatar_Name_28054_001	Knight Style (Black): [Name:PokemonName Idx="1" ]
+Banner_Title_Name_28062_001	Knight Style (Black)
+Pkm_Item_Desc_28069_001	Included with Knight Style (Black): [Name:PokemonName Idx="1" ]
+Pkm_Skill_Desc_28235_001	Each time the user hits opposing Pokémon with a basic attack, the user’s basic attack speed increases. This effect can stack up to {0} [Grm:Qty S="time" P="times" ].\nWhenever one of the user’s basic attacks hits an opposing Pokémon with decreased movement speed, the user recovers some HP.
+Pkm_Skill_Desc_28251_001	A jolt counter is applied to opposing Pokémon hit by this Pokémon’s boosted attacks, moves, or Unite Move.\nWhen the Pokémon is moving toward an opposing Pokémon that has a jolt counter, its movement speed is increased.\nA special boosted attack can be used on opposing Pokémon that have {0} jolt [Grm:Qty S="counter" P="counters" ], striking them with lightning and dealing damage.\nAlso, [Name:PokemonName Idx="1" ] cannot be paralyzed.
+Pkm_Skill_Desc_28589_001	Through the power of its special bonds, [Name:PokemonName Idx="1" ]’s movement speed has increased!
+Pkm_Skill_Name_28612_001	Volt Switch+
+Pkm_Skill_Name_28613_001	Pin Missile+
+OpsEvents_Event_Title_28620_001	Special Log-In Bonus
+OpsEvents_Event_Title_28621_001	You can obtain Toxtricity’s Unite license!
+Pkm_Skill_Effect_28622_001	Move Effect Enhancement Pack\nDark Lord Style (X): [Name:PokemonName Idx="1" ] Exclusive - Move {0}
+Pkm_Skill_Effect_28624_001	Move Effect Enhancement Pack\nDark Lord Style (Y): [Name:PokemonName Idx="1" ] Exclusive - Move {0}
+OpsEvents_Event_Tab_28641_001	You can conduct research on [Name:PokemonName Idx="1" ]!\n1. During the event, you can log in daily and clear missions to get theses. Use theses to increase the Research Gauge by {1}%, {2}%, {3}%, or {4}%. All values have an equal chance of {5}%.\n\n2. The next research will be unlocked once the Research Gauge reaches 100%.\n\n3. There are three types of mission: daily, weekly, and special.\nDaily missions are reset every day at 00:00 UTC. You can use {6} Aeos [Grm:Qty S="gem" P="gems" Idx="6" ] to clear them instantly.\nWeekly missions are reset every Monday at 00:00 UTC. You can use {7} Aeos [Grm:Qty S="gem" P="gems" Idx="7" ] to clear them instantly.\nSpecial missions can be attempted at any time during the event. You can use {8} Aeos [Grm:Qty S="gem" P="gems" Idx="8" ] to clear them instantly.\n\n4. You can obtain research coins as the Research Gauge fills, which can be exchanged for [Name:PokemonName Idx="2" ]’s Unite license.
+OpsEvents_Event_Tab_28642_001	[Name:PokemonName Idx="1" ]’s Back
+OpsEvents_Event_Tab_28643_001	[Name:PokemonName Idx="1" ]’s Head
+OpsEvents_Event_Tab_28644_001	[Name:PokemonName Idx="1" ]’s Left Arm
+OpsEvents_Event_Tab_28645_001	[Name:PokemonName Idx="1" ]’s Right Arm
+OpsEvents_Event_Tab_28646_001	[Name:PokemonName Idx="1" ]’s Right Leg
+OpsEvents_Event_Tab_28647_001	[Name:PokemonName Idx="1" ]’s Left Leg
+OpsEvents_Event_Tab_28649_001	Continuing research on [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28650_001	[Name:PokemonName Idx="1" ]’s Belly
+Pkm_Skill_Desc_28326_001	Has the user attack the designated opposing Pokémon by unleashing a spark of electricity, dealing damage, applying a bolt mark, and leaving them paralyzed for a short time.\n\nFull Belly Mode:\nAfter unleashing a spark of electricity, for a short time, the user can perform a follow-up attack. The follow-up attack will have the user leap at the designated opposing Pokémon, dealing damage to them and nearby opposing Pokémon. \nWhen a follow-up attack is used, this move’s cooldown is slightly reduced.\n\nHangry Mode:\nApplies a bolt mark to the opposing Pokémon hit by this move.
+Pkm_Skill_Name_28339_001	Assurance
+Pkm_Skill_Desc_28399_001	Upgrade: The user is granted a shield effect during the follow-up attack in Full Belly Mode.
+Pkm_Skill_Name_28341_001	Assurance+
+Tutorial_NPCDialog_12007_1_002	It looks like your Pokémon has learned a new move.
+Tutorial_NPCDialog_Tips_28617_002	It looks like your Pokémon has grown and learned a new move.
+Pkm_Skill_Desc_28683_001	[Name:PokemonName Idx="1" ] is getting hangry...
+Pkm_Skill_Desc_28684_001	[Name:PokemonName Idx="1" ]’s belly is getting full!
+OpsEvents_Event_Title_28692_001	[Name:PokemonName Idx="1" ] and [Name:PokemonName Idx="2" ] join the fray!
+System_Achievements_Desc_28694_001	In a single battle, knock out {0} or more Pokémon from the opposing team in both Full Belly Mode and Hangry Mode ({1} [Grm:Qty S="battle" P="battles" Idx="1" ] total)
+OpsEvents_Event_Title_28711_001	Featured Unite License and Holowear Sale!
+System_Achievements_Title_28502_001	Shift Gear - Beginner ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28503_001	Shift Gear - Expert ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28504_001	Shift Gear - Master ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_12390_002	Unite Move Effect: Shield granted. Movement speed increased for a short time.
+Pkm_Skill_Desc_27469_002	Has the user unleash horribly loud vibrations in the designated direction, dealing damage to opposing Pokémon it hits.\nWhen this move hits opposing Pokémon, the vibrations travel farther and deal increased damage.
+Pkm_Skill_Desc_27354_002	The damage this Pokémon receives is reduced.\nWhen this Pokémon receives damage that would knock it out, 1 HP will remain and it becomes invincible for a short time.\nThis effect goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_27371_002	Sturdy Effect: The damage this Pokémon receives is reduced.\nWhen this Pokémon receives damage that would knock it out, 1 HP will remain and the user will become invincible for a short time.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Desc_27646_002	Has the user strike in the designated direction with a massive flame, dealing damage to opposing Pokémon it hits.\nEvery {0} [Grm:Qty S="time" P="times" ] this Unite Move is used, its next use will have the user strike with even mightier flames, dealing damage to opposing Pokémon in the area of effect and leaving them unable to act. [Name:PokemonName Idx="1" ] will then rush to assist the user by attacking opposing Pokémon from outside the arena.\nA maximum of {1} [Grm:Qty S="use" P="uses" Idx="1" ] can be kept in reserve for this move.
+System_Achievements_Desc_26388_002	Reach peak rage a total of {0} [Grm:Qty S="time" P="times" ] during battle.
+OpsEvents_Event_Tab_28970_001	Cannot exchange because you don’t have the required amount of the following item:\n[Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_28971_001	Do you want to make this exchange?\n[Name:ItemName Idx="1" ] ×{0} for {1}
+Pkm_Skill_Desc_27491_002	After a set amount of time passes, the next basic attack changes depending on its target. If the target is a wild Pokémon, the basic attack deals increased damage. If the target is a Pokémon from the opposing team, the basic attack becomes a boosted attack, dealing damage to the Pokémon it hits and leaving them unable to act.
+Pkm_Skill_Desc_27536_002	Has the user disappear into a spacial rift. When this move is used again, the user reappears in the designated area to unleash {0} multilayered [Grm:Qty S="slash that slices" P="slashes that slice" ] up opposing Pokémon and space itself, dealing damage.\nThe more times the user deals damage to Pokémon from the opposing team before using this Unite Move, the more slashes it unleashes, up to a maximum of {1}.\nIf the maximum number of slashes are unleashed, all of the user’s other move cooldowns are reset.
+Pkm_Skill_Pkm_28236_001	The Pokémon can produce poison and electric timbres. When the Pokémon learns Shift Gear, it can change which timbre it produces.\nThe Pokémon’s basic attack becomes a boosted attack with every third attack.\n\nPoison Timbre:\nWhen the Pokémon hits with a basic attack, opposing Pokémon are left poisoned for a set amount of time.\nThis effect can stack up to {1} [Grm:Qty S="time" P="times" Idx="1" ].\nBoosted attacks deal additional damage.\n\nElectric Timbre:\nThe Pokémon’s basic attacks have a longer range. Boosted attacks restore this Pokémon’s HP and decrease the movement speed of opposing Pokémon.
+Pkm_Skill_Desc_28271_001	Has the user perform for a set amount of time. During the performance, the user is unable to use basic attacks but can use moves.\nDuring the performance, the cooldown of Shift Gear is reduced, and whenever a set amount of time passes, the user unleashes bursts of loud noise in quick succession, dealing damage to nearby opposing Pokémon.\nOpposing Pokémon are also inflicted with additional basic attack effects based on the performance’s timbre.
+Pkm_Skill_Desc_27365_002	Has the user charge power, then attack by materializing a mysterious psychic wave, dealing damage to opposing Pokémon and throwing them. While the user charges power, its movement speed is increased, damage received is reduced, and it initially becomes resistant to hindrances for a short time.\nWhen the psychic wave hits opposing Pokémon, the user can perform a follow-up attack.\nThe follow-up attack has the user slash in front of itself with sharp claws, dealing damage and applying a slowing effect to opposing Pokémon in the area of effect and restoring the user’s HP.\nWhen this follow-up attack hits an opposing Pokémon, it can be used again once.
+Pkm_Skill_Desc_28489_001	Has the user charge in the designated direction while cloaked in flames. If the user collides with an opposing Pokémon, they are shoved and damage is dealt to nearby opposing Pokémon.\nUsing this move again within a set amount of time has the user leap backward.
+Pkm_Skill_Desc_28038_002	Unaware Effect: The damage the Pokémon receives is reduced.
+Pkm_Skill_Desc_27349_002	Has the user attack opposing Pokémon by slashing its sharp claws, increasing critical-hit rate each time a basic attack hits. This effect can stack up to 5 times.\nThe user gains boost counters from using its moves. If the user has two boost counters, their basic attack becomes a boosted attack, dealing critical-hit damage to opposing Pokémon in the area of effect in front of itself.\nTwo boost counters are consumed when a boosted attack is used.
+OpsEvents_Event_Title_29010_001	Spectator event for the largest multi-sport event in Asia!
+OpsEvents_Event_Title_29011_001	The largest multi-sport event in Asia!
+OpsEvents_Event_Title_29012_001	Spectate battles from the largest multi-sport event in Asia!
+OpsEvents_Event_Title_29013_001	You can spectate the largest multi-sport event in Asia here!

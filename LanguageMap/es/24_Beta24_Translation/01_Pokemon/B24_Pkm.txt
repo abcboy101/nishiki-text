@@ -1,0 +1,66 @@
+Pkm_Skill_Title_28234_001	Punk Rock
+Pkm_Skill_Name_28237_001	Ataque básico
+Pkm_Skill_Name_28238_001	Carga
+Pkm_Skill_Desc_28239_001	Acumula electricidad y aumenta la velocidad de desplazamiento temporalmente. El siguiente ataque básico inflige daño adicional, además de reducir la velocidad de desplazamiento del rival temporalmente al acertar.
+Pkm_Skill_Name_28240_001	Gruñido
+Pkm_Skill_Desc_28241_001	Gruñe al Pokémon rival seleccionado, lo que le inflige daño y reduce temporalmente su velocidad de desplazamiento.
+Pkm_Skill_Name_28242_001	Cambio de Marcha
+Pkm_Skill_Desc_28243_001	Cambia la frecuencia, lo que le otorga distintos efectos dependiendo de cuál se use.\n\nCon la frecuencia venenosa, la velocidad de ataque de un número determinado de ataques básicos siguientes aumenta mucho.\n\nCon la frecuencia eléctrica, la velocidad de desplazamiento aumenta mucho, para después volver a la normalidad de manera gradual.
+Pkm_Skill_Name_28244_001	Cambio de Marcha[Grm:nbsp ]+
+Trainer_UniteLicense_Desc_28245_001	Tras la mejora, el siguiente ataque básico es un ataque potenciado.
+Pkm_BattlePass_Name_28246_001	Amplificador
+Pkm_Skill_Desc_28247_001	Emite sonidos similares al de una guitarra que infligen daño a los rivales y tienen efectos adicionales que dependen de la frecuencia que se use.\n\nCon la frecuencia venenosa, libera veneno explosivo en la dirección seleccionada, lo que inflige daño y envenena al primer rival al que alcance, además de a los rivales cercanos.\n\nCon la frecuencia eléctrica, los Pokémon rivales a los que haya infligido daño recientemente quedan incapacitados temporalmente y la corriente eléctrica se extiende a otros rivales cercanos. Cuando un ataque básico o el veneno explosivo alcanzan a un rival electrificado, los restos de la corriente infligen daño adicional una vez a todos los rivales electrificados.
+Pkm_Skill_Name_28268_001	Amplificador[Grm:nbsp ]+
+Pkm_Skill_Desc_28269_001	Tras la mejora, también aplica el efecto de Punk Rock al acertar.
+Pkm_Skill_Name_28270_001	Movimiento Unite: Reverberación Rebelde
+Pkm_Skill_Name_28248_001	Anticipación
+Pkm_Skill_Desc_28249_001	Aumenta temporalmente la velocidad de desplazamiento si hay Pokémon del equipo rival dentro de una distancia determinada. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Name_28250_001	Pies Rápidos
+Pkm_Skill_Name_28252_001	Rapidez
+Pkm_Skill_Desc_28253_001	Lanza rayos en forma de estrella que infligen daño a los Pokémon rivales a los que alcanzan.
+Pkm_Skill_Name_28254_001	Ataque Rápido
+Pkm_Skill_Desc_28255_001	Se mueve a toda velocidad en la dirección seleccionada e inflige daño a los rivales en su trayectoria. El siguiente ataque básico es un ataque potenciado.
+Pkm_Skill_Desc_28256_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional.
+Pkm_Skill_Desc_28257_001	El tercer ataque básico consecutivo es un ataque potenciado con el que se abalanza rápidamente hacia los rivales, les inflige daño y les aplica {0} contador[Grm:Qty P="es" ] de voltaje.
+Pkm_Skill_Name_28258_001	Pin Misil
+Pkm_Skill_Desc_28259_001	Lanza púas electrificadas de su pelaje que infligen daño a los rivales que alcanzan, les aplican {0} contador[Grm:Qty P="es" ] de voltaje y los paralizan temporalmente.
+Pkm_Skill_Desc_28260_001	Tras la mejora, reduce aún más la velocidad de desplazamiento y la velocidad de ataque de los rivales paralizados.
+Pkm_Skill_Name_28261_001	Voltiocambio
+Pkm_Skill_Desc_28262_001	Se mueve a toda velocidad hacia el rival seleccionado, inflige daño a los rivales en su trayectoria y les aplica {0} contador[Grm:Qty P="es" ] de voltaje. Si acierta, el siguiente ataque básico es un ataque potenciado y, además, puede reactivar el movimiento para desplazarse rápidamente en la dirección seleccionada, lo que inflige daño a los rivales en su trayectoria y les aplica {1} contador[Grm:Qty P="es" Idx="1" ] de voltaje. Si acierta de nuevo, el siguiente ataque básico es también un ataque potenciado.
+Pkm_Skill_Desc_28263_001	Tras la mejora, el tiempo de recarga de este movimiento es menor.
+Pkm_Skill_Name_28264_001	Movimiento Unite: Impulso Iónico Quíntuple
+Pkm_Skill_Desc_28265_001	Se emboza en electricidad y embiste cinco veces a gran velocidad, lo que inflige daño a los rivales en un área de efecto hacia delante y los paraliza. Las cuatro primeras embestidas infligen daño y aplican {0} contador[Grm:Qty P="es" ] de voltaje a los rivales a los que golpean. La quinta embestida también inflige daño y, si golpea a algún rival que tenga {1} contador[Grm:Qty P="es" Idx="1" ], le inflige daño adicional al alcanzarlo con un relámpago.
+Pkm_Skill_Desc_28267_001	Velocidad de desplazamiento[Grm:nbsp ]↓ y velocidad de ataque[Grm:nbsp ]↓ por la parálisis
+Pkm_Skill_Name_28319_001	Mutapetito
+Pkm_Skill_Desc_28320_001	Su forma y los efectos de sus movimientos cambian según el estado de su medidor de saciedad, que puede llenarse a base de bayas. Al cambiar de forma, se elimina el tiempo de recarga de todos sus movimientos.\n\nAl adoptar la Forma Saciada, recupera algunos PS, pero su medidor de saciedad disminuye con el tiempo y al usar movimientos. Cuando se vacía por completo, pierde los estribos y adopta su Forma Voraz.\n\nAl adoptar la Forma Voraz, provoca miedo a los rivales cercanos y aumenta un poco su velocidad de desplazamiento, mientras que su medidor de saciedad aumenta con el tiempo. Cuando se llena por completo, se nutre de las semillas que guarda en una suerte de bolsillos para adoptar su Forma Saciada.
+Pkm_Skill_Desc_28321_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional y aumenta temporalmente la velocidad de desplazamiento al acertar.
+Pkm_Skill_Name_28322_001	Impactrueno
+Pkm_Skill_Desc_28323_001	Ataca con una descarga eléctrica al rival seleccionado y a todos los rivales que haya a su alrededor, lo que les inflige daño y los paraliza temporalmente.
+Pkm_Skill_Name_28324_001	Chulería
+Pkm_Skill_Desc_28325_001	Arremete en la dirección seleccionada e inflige daño a los rivales, además de hacer que el siguiente ataque básico sea un ataque potenciado.
+Pkm_Skill_Name_28327_001	Chispa
+Pkm_Skill_Name_28337_001	Chispa[Grm:nbsp ]+
+Pkm_Skill_Desc_28338_001	Arremete en la dirección seleccionada y daña a los rivales, además de infligir daño adicional a los rivales a los que haya paralizado.\n\nEn la Forma Voraz, al golpear a rivales marcados con un rayo, la marca desaparece y el tiempo de recarga se elimina.
+Pkm_Skill_Desc_28342_001	Tras la mejora, al acertar, el siguiente ataque básico se convierte en un ataque potenciado y en un golpe crítico garantizado.
+Pkm_Skill_Name_28343_001	Movimiento Unite: Rueda Eléctrica Roedora
+Pkm_Skill_Desc_28344_001	Libera la electricidad almacenada en sus carrillos y se propulsa mediante una rueda eléctrica en la dirección seleccionada.\n\nEn la Forma Saciada, inflige daño a los rivales en su trayectoria, los paraliza temporalmente y los incapacita.\n\nEn la Forma Voraz, inflige daño adicional a los rivales en su trayectoria, los marca con un rayo y los incapacita temporalmente.
+Pkm_Skill_Name_28479_001	Adaptable
+Pkm_Skill_Desc_28480_001	Su Ataque aumenta temporalmente si acierta a un rival con un ataque básico o un movimiento. Esta habilidad no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Name_28494_001	Absorbe Fuego
+Pkm_Skill_Desc_28495_001	Cuando acierta a un rival con un ataque básico o un movimiento, su alta temperatura corporal va llenando el medidor de calor. Cuanto más lleno esté, más aumenta el Ataque y más PS recupera con los ataques básicos. Si el medidor se llena hasta cierto punto, comienza a emitir ráfagas de calor consecutivas que infligen daño a los rivales cercanos.
+Pkm_Skill_Desc_28481_001	El tercer ataque básico consecutivo es un ataque potenciado que inflige daño adicional.
+Pkm_Skill_Name_28483_001	Rapidez
+Pkm_Skill_Desc_28484_001	Lanza rayos en forma de estrella que infligen daño a los Pokémon rivales a los que alcanzan.
+Pkm_Skill_Name_28486_001	Placaje
+Pkm_Skill_Desc_28487_001	Embiste en la dirección seleccionada e inflige daño a los Pokémon rivales en su trayectoria.
+Pkm_Skill_Name_28522_001	Llamarada
+Pkm_Skill_Desc_28523_001	Expulsa un fogonazo hacia adelante que inflige daño a los rivales a los que golpea y a otros rivales que tengan alrededor, y les provoca quemaduras, además de reducir temporalmente su velocidad de desplazamiento y sus efectos de recuperación de PS. Golpear con un ataque básico a Pokémon del equipo rival quemados por este movimiento llena mucho el medidor de calor.
+Pkm_Skill_Name_28524_001	Llamarada[Grm:nbsp ]+
+Pkm_Skill_Desc_28525_001	Tras la mejora, reduce aún más la velocidad de desplazamiento de los rivales.
+Pkm_Skill_Name_28488_001	Envite Ígneo
+Pkm_Skill_Name_28491_001	Envite Ígneo[Grm:nbsp ]+
+Pkm_Skill_Desc_28490_001	Tras la mejora, inflige más daño.
+Pkm_Skill_Name_28492_001	Movimiento Unite: Cabriola Candente
+Pkm_Skill_Desc_28493_001	Brinca en la dirección seleccionada, lo que inflige daño a los rivales cercanos y reduce mucho su velocidad de desplazamiento. Acto seguido, libera el calor acumulado y emite oleadas de calor que infligen daño a los rivales en el área de efecto. Cuanto más lleno esté el medidor de calor al usar este movimiento Unite, más oleadas emitirá.
+Pkm_Skill_Desc_28496_001	Adaptable: Ataque[Grm:nbsp ]↑
+Pkm_Skill_Desc_28497_001	Absorbe Fuego: Ataque[Grm:nbsp ]↑ y acertar con ataques básicos recupera PS

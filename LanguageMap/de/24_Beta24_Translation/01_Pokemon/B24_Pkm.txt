@@ -1,0 +1,66 @@
+Pkm_Skill_Title_28234_001	Punk Rock
+Pkm_Skill_Name_28237_001	Standardangriff
+Pkm_Skill_Name_28238_001	Ladevorgang
+Pkm_Skill_Desc_28239_001	Der Anwender lädt sich elektrisch auf, wodurch sein Bewegungstempo für kurze Zeit erhöht wird. Außerdem fügt der nächste Standardangriff des Anwenders zusätzlichen Schaden zu.\nWenn dieser Standardangriff trifft, wird das Bewegungstempo des gegnerischen Pokémon für kurze Zeit verringert.
+Pkm_Skill_Name_28240_001	Heuler
+Pkm_Skill_Desc_28241_001	Der Anwender greift ein ausgewähltes gegnerisches Pokémon mit seinem heulenden Ruf an. Dadurch wird dem Pokémon Schaden zugefügt und sein Bewegungstempo für kurze Zeit verringert.
+Pkm_Skill_Name_28242_001	Gangwechsel
+Pkm_Skill_Desc_28243_001	Der Anwender wechselt seine Schallwellen, wodurch er basierend auf der jeweiligen Art der Schallwellen zusätzliche Effekte erhält.\n\nSchallwellen vom Typ Gift:\nDas Standardangriffstempo wird für eine bestimmte Anzahl darauffolgender Standardangriffe stark erhöht.\n\nSchallwellen vom Typ Elektro:\nDas Bewegungstempo wird stark erhöht und fällt anschließend allmählich wieder auf den Normalwert zurück.
+Pkm_Skill_Name_28244_001	Gangwechsel+
+Trainer_UniteLicense_Desc_28245_001	Verbesserung: Nach Einsatz dieser Attacke wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
+Pkm_BattlePass_Name_28246_001	Overdrive
+Pkm_Skill_Desc_28247_001	Der Anwender erzeugt Geräusche, die an eine Gitarre erinnern und gegnerischen Pokémon Schaden zufügen.\nJe nach der Art der erzeugten Schallwellen werden zusätzliche Effekte gewährt.\n\nSchallwellen vom Typ Gift:\nDer Anwender feuert eine explosive Giftwelle in die ausgewählte Richtung, die dem ersten getroffenen gegnerischen Pokémon sowie gegnerischen Pokémon im Umkreis Schaden zufügt und sie vergiftet.\n\nSchallwellen vom Typ Elektro:\nGegnerische Pokémon, denen der Anwender kurz zuvor Schaden zugefügt hat, werden für kurze Zeit handlungsunfähig und ein elektrischer Stromschlag springt auf gegnerische Pokémon im Umkreis über.\nWenn ein Standardangriff oder eine explosive Giftwelle ein elektrisiertes gegnerisches Pokémon trifft, fügt die Rückkopplung des Stromschlags einmalig allen elektrisierten gegnerischen Pokémon zusätzlichen Schaden zu.
+Pkm_Skill_Name_28268_001	Overdrive+
+Pkm_Skill_Desc_28269_001	Verbesserung: Wenn die Attacke trifft, werden dem Anwender die Effekte von Punk Rock gewährt.
+Pkm_Skill_Name_28270_001	Unite-Attacke: Giftige Klangwelle
+Pkm_Skill_Name_28248_001	Vorahnung
+Pkm_Skill_Desc_28249_001	Wenn sich Pokémon des gegnerischen Teams innerhalb einer bestimmten Distanz zu diesem Pokémon befinden, wird sein Bewegungstempo für kurze Zeit erhöht.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+Pkm_Skill_Name_28250_001	Rasanz
+Pkm_Skill_Name_28252_001	Sternschauer
+Pkm_Skill_Desc_28253_001	Der Anwender schießt sternförmige Strahlen, die getroffenen gegnerischen Pokémon Schaden zufügen.
+Pkm_Skill_Name_28254_001	Ruckzuckhieb
+Pkm_Skill_Desc_28255_001	Der Anwender bewegt sich blitzschnell in die ausgewählte Richtung, wodurch gegnerischen Pokémon, mit denen er unterwegs in Kontakt kommt, Schaden zugefügt wird.\nDer nächste Standardangriff des Anwenders wird zu einem verstärkten Angriff.
+Pkm_Skill_Desc_28256_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt.
+Pkm_Skill_Desc_28257_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der sich gegnerischen Pokémon rasch nähert, Schaden zufügt und {0} Schock-Zähler auf sie anwendet.
+Pkm_Skill_Name_28258_001	Nadelrakete
+Pkm_Skill_Desc_28259_001	Der Anwender stößt sein elektrisiertes Fell ab, das getroffenen gegnerischen Pokémon Schaden zufügt und {0} Schock-Zähler auf diese anwendet, wodurch sie für kurze Zeit paralysiert werden.
+Pkm_Skill_Desc_28260_001	Verbesserung: Das Bewegungstempo und Standardangriffstempo gegnerischer Pokémon, die paralysiert wurden, wird noch weiter verringert.
+Pkm_Skill_Name_28261_001	Voltwechsel
+Pkm_Skill_Desc_28262_001	Der Anwender bewegt sich blitzschnell auf ausgewählte gegnerische Pokémon zu, wodurch gegnerischen Pokémon, mit denen er unterwegs in Kontakt kommt, Schaden zugefügt wird und {0} Schock-Zähler auf sie angewandt [Grm:Qty S="wird" P="werden" ].\nWenn die Attacke trifft, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff und der Anwender kann einen Folgeangriff ausführen.\nDabei bewegt sich der Anwender blitzschnell in die ausgewählte Richtung, wodurch gegnerischen Pokémon, mit denen er unterwegs in Kontakt kommt, Schaden zugefügt wird und {1} Schock-Zähler auf sie angewandt [Grm:Qty S="wird" P="werden" Idx="1" ].\nWenn dieser Folgeangriff trifft, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff.
+Pkm_Skill_Desc_28263_001	Verbesserung: Die Aufladezeit der Attacke wird verkürzt.
+Pkm_Skill_Name_28264_001	Unite-Attacke: Fünffache Entladung
+Pkm_Skill_Desc_28265_001	Der Anwender hüllt sich in Elektrizität und führt eine Reihe von donnernden Stoßangriffen aus, die gegnerischen Pokémon innerhalb der Wirkungsfläche vor ihm Schaden zufügen und sie paralysieren.\nDer Anwender führt insgesamt fünf Stoßangriffe aus. Die ersten vier Stoßangriffe fügen Schaden zu und versehen getroffene gegnerische Pokémon mit {0} Schock-[Grm:Qty S="Zähler" P="Zählern" ]. Der fünfte Stoßangriff fügt Schaden zu. Wenn der fünfte Stoßangriff gegnerische Pokémon mit {1} Schock-[Grm:Qty S="Zähler" P="Zählern" Idx="1" ] trifft, werden sie vom Anwender mit einem Blitz angegriffen, der ihnen zusätzlichen Schaden zufügt.
+Pkm_Skill_Desc_28267_001	Das Bewegungstempo und Standardangriffstempo werden aufgrund der Paralyse verringert.
+Pkm_Skill_Name_28319_001	Heißhunger
+Pkm_Skill_Desc_28320_001	Die Form und Effekte von Attacken dieses Pokémon verändern sich je nach seiner Sättigungsleiste.\nWenn das Pokémon seine Form wechselt, entfällt die Aufladezeit sämtlicher Attacken. Zudem wird die Sättigungsleiste des Pokémon durch den Verzehr von Beeren aufgefüllt.\n\nPappsattmodus:\nSobald es diese Form annimmt, regeneriert das Pokémon einen Teil seiner KP.\nDie Sättigungsleiste leert sich mit der Zeit und immer dann, wenn das Pokémon Attacken ausführt. Fällt die Leiste auf den Nullwert, gerät das Pokémon in Rage und es wechselt in den Kohldampfmodus.\n\nKohldampfmodus:\nSobald es diese Form annimmt, verängstigt das Pokémon gegnerische Pokémon im Umkreis und sein Bewegungstempo wird leicht erhöht. Die Sättigungsleiste füllt sich mit der Zeit und wenn das Pokémon gesättigt ist, isst es die Samen, die es in seinen Backentaschen aufbewahrt, um den Pappsattmodus zu erreichen.
+Pkm_Skill_Desc_28321_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt.\nWenn ein verstärkter Angriff trifft, wird das Bewegungstempo des Anwenders für kurze Zeit erhöht.
+Pkm_Skill_Name_28322_001	Donnerschock
+Pkm_Skill_Desc_28323_001	Der Anwender greift das ausgewählte gegnerische Pokémon und gegnerische Pokémon im Umkreis mit einem Elektroschock an, wodurch diesen Schaden zugefügt wird und sie für kurze Zeit paralysiert werden.
+Pkm_Skill_Name_28324_001	Überheblichkeit
+Pkm_Skill_Desc_28325_001	Der Anwender prescht in die ausgewählte Richtung und fügt gegnerischen Pokémon Schaden zu.\nDer nächste Standardangriff des Anwenders wird zu einem verstärkten Angriff.
+Pkm_Skill_Name_28327_001	Funkensprung
+Pkm_Skill_Name_28337_001	Funkensprung+
+Pkm_Skill_Desc_28338_001	Der Anwender prescht in die ausgewählte Richtung und fügt gegnerischen Pokémon Schaden zu. Gegnerischen Pokémon, die vom Anwender paralysiert wurden, wird zusätzlicher Schaden zugefügt.\n\nKohldampfmodus:\nWenn gegnerische Pokémon, die mit einem Blitz-Symbol versehen sind, getroffen werden, wird die Markierung verbraucht und die Aufladezeit dieser Attacke entfällt.
+Pkm_Skill_Desc_28342_001	Verbesserung: Wenn die Attacke trifft, wird der nächste Standardangriff des Anwenders zu einem verstärkten Angriff und zudem garantiert ein Volltreffer.
+Pkm_Skill_Name_28343_001	Unite-Attacke: Hungriges Elektrorad
+Pkm_Skill_Desc_28344_001	Der Anwender greift an, indem er die Energie aus seinen Backentaschen freisetzt und sich mithilfe eines Elektrorades in die ausgewählte Richtung begibt.\n\nPappsattmodus:\nDer Anwender fügt getroffenen gegnerischen Pokémon Schaden zu. Zudem werden sie für eine kurze Zeit paralysiert und handlungsunfähig.\n\nKohldampfmodus:\nDer Anwender fügt getroffenen gegnerischen Pokémon erhöhten Schaden zu. Zudem werden sie mit einem Blitz-Symbol versehen und für eine kurze Zeit handlungsunfähig.
+Pkm_Skill_Name_28479_001	Anpassung
+Pkm_Skill_Desc_28480_001	Wenn ein Standardangriff oder eine Attacke ein gegnerisches Pokémon trifft, wird der Angriff dieses Pokémon für kurze Zeit erhöht.\nNachdem diese Fähigkeit ausgelöst wurde, muss sie sich wieder aufladen.
+Pkm_Skill_Name_28494_001	Feuerfänger
+Pkm_Skill_Desc_28495_001	Wenn ein Standardangriff oder eine Attacke ein gegnerisches Pokémon trifft, füllt sich die Hitzeleiste aufgrund der erhöhten Körpertemperatur des Pokémon.\nJe mehr die Hitzeleiste gefüllt ist, desto stärker werden der Angriff und die KP-Wiederherstellung durch Standardangriffe erhöht.\nSobald die Hitzeleiste einen bestimmten Wert erreicht, stößt das Pokémon nacheinander mehrere Flammenwellen aus, die gegnerischen Pokémon im Umkreis Schaden zufügen.
+Pkm_Skill_Desc_28481_001	Jeder dritte Standardangriff wird zu einem verstärkten Angriff, der gegnerischen Pokémon zusätzlichen Schaden zufügt.
+Pkm_Skill_Name_28483_001	Sternschauer
+Pkm_Skill_Desc_28484_001	Der Anwender schießt sternförmige Strahlen, die getroffenen gegnerischen Pokémon Schaden zufügen.
+Pkm_Skill_Name_28486_001	Tackle
+Pkm_Skill_Desc_28487_001	Der Anwender stürmt in die ausgewählte Richtung, wodurch getroffenen gegnerischen Pokémon Schaden zugefügt wird.
+Pkm_Skill_Name_28522_001	Feuersturm
+Pkm_Skill_Desc_28523_001	Der Anwender stößt eine verheerende und allumfassende Feuersbrunst vor sich aus.\nDie Feuersbrunst fügt getroffenen gegnerischen Pokémon sowie gegnerischen Pokémon im Umkreis Schaden zu und sie erleiden für kurze Zeit Verbrennungen.\nAußerdem wird das Bewegungstempo getroffener gegnerischer Pokémon für kurze Zeit verringert und ihre KP-Wiederherstellung wird geschwächt.\nWerden Pokémon des gegnerischen Teams mit einem Standardangriff des Anwenders getroffen, die zuvor durch diese Attacke Verbrennungen erlitten haben, wird die Hitzeleiste des Anwenders schneller gefüllt.
+Pkm_Skill_Name_28524_001	Feuersturm+
+Pkm_Skill_Desc_28525_001	Verbesserung: Das Bewegungstempo wird noch weiter verringert.
+Pkm_Skill_Name_28488_001	Flammenblitz
+Pkm_Skill_Name_28491_001	Flammenblitz+
+Pkm_Skill_Desc_28490_001	Verbesserung: Der durch diese Attacke verursachte Schaden wird erhöht.
+Pkm_Skill_Name_28492_001	Unite-Attacke: Granatroter Salto
+Pkm_Skill_Desc_28493_001	Der Anwender springt an die ausgewählte Stelle, wodurch gegnerischen Pokémon im Umkreis Schaden zugefügt und ihr Bewegungstempo erheblich verringert wird.\nAnschließend setzt der Anwender die in seinem Flammensack gespeicherte Hitze frei, indem es eine flammende Hitzewelle entfesselt, die gegnerischen Pokémon innerhalb der Wirkungsfläche Schaden zufügt.\nJe mehr die Hitzeleiste beim Einsatz dieser Unite-Attacke gefüllt ist, desto mehr zusätzliche Hitzewellen werden entfesselt.
+Pkm_Skill_Desc_28496_001	Anpassung: Der Angriff wird erhöht.
+Pkm_Skill_Desc_28497_001	Feuerfänger: Der Angriffs-Wert wird erhöht und die KP des Pokémon werden wiederhergestellt, wenn es mithilfe von Standardangriffen Schaden zufügt.

@@ -1,0 +1,66 @@
+Pkm_Skill_Title_28234_001	Punk Rock
+Pkm_Skill_Name_28237_001	Basic Attack
+Pkm_Skill_Name_28238_001	Charge
+Pkm_Skill_Desc_28239_001	Has the user charge up electricity, increasing movement speed for a short time. The user’s next basic attack also deals increased damage.\nIf this basic attack hits, the opposing Pokémon’s movement speed is decreased for a short time.
+Pkm_Skill_Name_28240_001	Growl
+Pkm_Skill_Desc_28241_001	Has the user growl at a designated opposing Pokémon, dealing damage to it and decreasing its movement speed for a short time.
+Pkm_Skill_Name_28242_001	Shift Gear
+Pkm_Skill_Desc_28243_001	Has the user change timbres, granting additional effects depending on the timbre.\n\nPoison Timbre:\nBasic attack speed is greatly increased for a certain number of basic attacks that follow.\n\nElectric Timbre:\nMovement speed is greatly increased, then gradually returns to normal.
+Pkm_Skill_Name_28244_001	Shift Gear+
+Trainer_UniteLicense_Desc_28245_001	Upgrade: After this move is used, the next basic attack becomes a boosted attack.
+Pkm_BattlePass_Name_28246_001	Overdrive
+Pkm_Skill_Desc_28247_001	Has the user play guitar-like sounds, dealing damage to opposing Pokémon. Additional effects are granted based on the timbre produced.\n\nPoison Timbre:\nHas the user unleash explosive poison in the designated direction, dealing damage and poisoning the first opposing Pokémon it hits, as well as nearby opposing Pokémon.\n\nElectric Timbre:\nOpposing Pokémon the user has recently dealt damage to are left unable to act for a short time, and an electric current will jump to nearby opposing Pokémon.\nWhen the user’s basic attacks or explosive poison hit an electrified opposing Pokémon, feedback from the electric current deals additional damage to all electrified opposing Pokémon once.
+Pkm_Skill_Name_28268_001	Overdrive+
+Pkm_Skill_Desc_28269_001	Upgrade: When this move hits, the user gains the effects of Punk Rock.
+Pkm_Skill_Name_28270_001	Unite Move: Venom Distortion
+Pkm_Skill_Name_28248_001	Anticipation
+Pkm_Skill_Desc_28249_001	If Pokémon from the opposing team are within a certain distance of this Pokémon, its movement speed increases for a short time.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Name_28250_001	Quick Feet
+Pkm_Skill_Name_28252_001	Swift
+Pkm_Skill_Desc_28253_001	Has the user shoot star-shaped rays, dealing damage to opposing Pokémon it hits.
+Pkm_Skill_Name_28254_001	Quick Attack
+Pkm_Skill_Desc_28255_001	Has the user move quickly in the designated direction, dealing damage to opposing Pokémon it makes contact with along the way.\nThe next basic attack becomes a boosted attack.
+Pkm_Skill_Desc_28256_001	Becomes a boosted attack with every third attack, dealing increased damage.
+Pkm_Skill_Desc_28257_001	Becomes a boosted attack with every third attack, swiftly approaching opposing Pokémon, dealing damage, and applying {0} jolt [Grm:Qty S="counter" P="counters" ].
+Pkm_Skill_Name_28258_001	Pin Missile
+Pkm_Skill_Desc_28259_001	Has the user shoot out its electrified fur, dealing damage and applying {0} jolt [Grm:Qty S="counter" P="counters" ] to opposing Pokémon it hits, leaving them paralyzed for a short time.
+Pkm_Skill_Desc_28260_001	Upgrade: Further decreases the movement speed and basic attack speed of opposing Pokémon that are left paralyzed.
+Pkm_Skill_Name_28261_001	Volt Switch
+Pkm_Skill_Desc_28262_001	Has the user move quickly toward designated opposing Pokémon, dealing damage and applying {0} jolt [Grm:Qty S="counter" P="counters" ] to opposing Pokémon it makes contact with along the way.\nIf this move hits, the next basic attack becomes a boosted attack, and the user can perform a follow-up attack.\nThis follow-up attack has the user move quickly in the designated direction, dealing damage and applying {1} jolt [Grm:Qty S="counter" P="counters" Idx="1" ] to opposing Pokémon it makes contact with along the way.\nIf this follow-up attack hits, the next basic attack becomes a boosted attack.
+Pkm_Skill_Desc_28263_001	Upgrade: Reduces this move’s cooldown.
+Pkm_Skill_Name_28264_001	Unite Move: Plasma Quintupulse
+Pkm_Skill_Desc_28265_001	Has the user envelop itself in electricity and unleash a flurry of thundering dashes, dealing damage to opposing Pokémon in the area of effect in front of itself, leaving them paralyzed.\nThe user unleashes a total of 5 dashes. The first 4 dashes each deal damage and apply {0} jolt [Grm:Qty S="counter" P="counters" ] to opposing Pokémon they hit. The 5th dash deals damage. If the 5th dash hits opposing Pokémon that have {1} jolt [Grm:Qty S="counter" P="counters" Idx="1" ], the user will strike them with lightning, dealing additional damage.
+Pkm_Skill_Desc_28267_001	Movement speed and basic attack speed decreased due to paralysis.
+Pkm_Skill_Name_28319_001	Hunger Switch
+Pkm_Skill_Desc_28320_001	This Pokémon’s form and move effects change depending on its fullness gauge.\nWhen the Pokémon changes form, its move cooldowns are reset. Eating Berries will also increase the Pokémon’s fullness gauge.\n\nFull Belly Mode:\nUpon entering this form, the Pokémon recovers some of its HP.\nThe fullness gauge will decrease over time and whenever the Pokémon uses moves. When the gauge reaches zero, the Pokémon goes berserk and enters Hangry Mode.\n\nHangry Mode:\nUpon entering this form, the Pokémon applies a fear effect to nearby opposing Pokémon, and its movement speed is slightly increased. The fullness gauge will increase over time, and when the Pokémon is full, it will eat the seeds stored in its pocket-like pouches to enter Full Belly Mode.
+Pkm_Skill_Desc_28321_001	Becomes a boosted attack with every third attack, dealing increased damage.\nWhen a boosted attack hits, the user’s movement speed is increased for a short time.
+Pkm_Skill_Name_28322_001	Thunder Shock
+Pkm_Skill_Desc_28323_001	Has the user attack the designated opposing Pokémon and nearby opposing Pokémon with a jolt of electricity, dealing damage and leaving them paralyzed for a short time.
+Pkm_Skill_Name_28324_001	Power Trip
+Pkm_Skill_Desc_28325_001	Has the user charge in the designated direction, dealing damage to opposing Pokémon. The user’s next basic attack becomes a boosted attack.
+Pkm_Skill_Name_28327_001	Spark
+Pkm_Skill_Name_28337_001	Spark+
+Pkm_Skill_Desc_28338_001	Has the user charge in the designated direction and deal damage to opposing Pokémon. Additional damage is dealt to opposing Pokémon paralyzed by the user.\n\nHangry Mode:\nWhen opposing Pokémon with a bolt mark are hit, the mark is consumed and this move’s cooldown is reset.
+Pkm_Skill_Desc_28342_001	Upgrade: If this move hits, the next basic attack becomes a boosted attack and is guaranteed to be a critical hit.
+Pkm_Skill_Name_28343_001	Unite Move: Hungry Supercharge Wheel
+Pkm_Skill_Desc_28344_001	Has the user attack by unleashing the energy stored in its cheeks and driving an electric wheel in the designated direction.\n\nFull Belly Mode:\nHas the user deal damage to opposing Pokémon it hits, leaving them paralyzed for a short time and unable to act.\n\nHangry Mode:\nHas the user deal increased damage to opposing Pokémon it hits, applying a bolt mark and leaving them unable to act for a short time.
+Pkm_Skill_Name_28479_001	Adaptability
+Pkm_Skill_Desc_28480_001	When a basic attack or move hits an opposing Pokémon, this Pokémon’s Attack increases for a short time.\nThis Ability goes on cooldown after it’s triggered.
+Pkm_Skill_Name_28494_001	Flash Fire
+Pkm_Skill_Desc_28495_001	When a basic attack or move hits an opposing Pokémon, this Pokémon’s raised body temperature increases the heat gauge.\nThe higher the heat gauge, the more Attack increases and basic attacks’ HP recovery effects strengthen.\nOnce the heat gauge reaches a certain amount, the Pokémon will emit consecutive heat blasts, dealing damage to nearby opposing Pokémon.
+Pkm_Skill_Desc_28481_001	Becomes a boosted attack with every third attack, dealing increased damage.
+Pkm_Skill_Name_28483_001	Swift
+Pkm_Skill_Desc_28484_001	Has the user shoot star-shaped rays, dealing damage to opposing Pokémon it hits.
+Pkm_Skill_Name_28486_001	Tackle
+Pkm_Skill_Desc_28487_001	Has the user charge in the designated direction, dealing damage to opposing Pokémon it hits.
+Pkm_Skill_Name_28522_001	Fire Blast
+Pkm_Skill_Desc_28523_001	Has the user attack with an intense blast of all-consuming fire in front of itself.\nThe blast deals damage to opposing Pokémon and other nearby opposing Pokémon, leaving them burned for a short time.\nThe movement speed of opposing Pokémon hit by this move is also decreased for a short time, and their HP recovery effects are weakened.\nHitting Pokémon from the opposing team that have been burned by this move with a basic attack increases the user’s heat gauge by a greater amount.
+Pkm_Skill_Name_28524_001	Fire Blast+
+Pkm_Skill_Desc_28525_001	Upgrade: Strengthens the movement speed decrease.
+Pkm_Skill_Name_28488_001	Flare Blitz
+Pkm_Skill_Name_28491_001	Flare Blitz+
+Pkm_Skill_Desc_28490_001	Upgrade: Increases the damage dealt by this move.
+Pkm_Skill_Name_28492_001	Unite Move: Garnet Ignition
+Pkm_Skill_Desc_28493_001	Has the user leap toward the designated location, dealing damage to nearby opposing Pokémon and greatly decreasing their movement speed.\nThe user then releases the heat built up in its flame sac, unleashing a heat wave that deals damage to opposing Pokémon in the area of effect.\nThe higher the heat gauge when this Unite Move is used, the more additional heat waves are emitted.
+Pkm_Skill_Desc_28496_001	Adaptability Effect: Attack increased.
+Pkm_Skill_Desc_28497_001	Flash Fire Effect: Attack is increased, and dealing damage with basic attacks restores the Pokémon’s HP.

@@ -1,0 +1,11 @@
+HeldItem_BuffDesc_Desc_28687_001	These effects have a cooldown before they can be triggered again.
+HeldItem_BuffDesc_Desc_28686_001	When the Pokémon drops to low HP, then for three seconds, it recovers some of the HP it had lost.
+HeldItem_BuffDesc_Desc_28685_001	When the Pokémon is not in combat, it continually recovers HP.
+System_Title_Pkm_29019_001	[Name:PokemonName Idx="1" ] (Hangry Mode)
+System_Title_Pkm_29018_001	[Name:PokemonName Idx="1" ] (Full Belly Mode)
+Pkm_Skill_Pkm_28236_002	The Pokémon can produce poison and electric timbres. When the Pokémon learns Shift Gear, it can change which timbre it produces.\nThe Pokémon’s basic attack becomes a boosted attack with every third attack.\n\nPoison Timbre:\nWhen the Pokémon hits with a basic attack, opposing Pokémon are inflicted with poison, which deals damage over a set amount of time and ignores Sp. Def and shields.\nThis effect can stack up to {1} [Grm:Qty S="time" P="times" Idx="1" ].\nBoosted attacks deal additional damage.\n\nElectric Timbre:\nThe Pokémon’s basic attacks have a longer range. When the Pokémon hits opposing Pokémon, those opposing Pokémon’s movement speed is decreased for a short time.\nBoosted attacks restore this Pokémon’s HP.
+OpsEvents_Item_Name_29029_001	Exclusive License Point Selection Box
+OpsEvents_Item_Desc_29030_001	Allows you to obtain {0} exclusive license [Grm:Qty S="point" P="points" ] of your choosing for Sylveon, Espeon, Glaceon, Umbreon, Leafeon, or Vaporeon.
+OpsEvents_Item_Name_29031_001	Jolteon & Flareon Unite License Selection Box
+OpsEvents_Item_Desc_29032_001	Allows you to obtain the Unite license for Jolteon or Flareon.
+Pkm_Skill_Desc_28326_002	Has the user attack the designated opposing Pokémon by unleashing a spark of electricity, dealing damage, applying a bolt mark, and leaving them paralyzed for a short time.\n\nFull Belly Mode:\nAfter unleashing a spark of electricity, for a short time, the user can perform a follow-up attack. The follow-up attack will have the user leap at the designated opposing Pokémon, dealing damage to them and nearby opposing Pokémon. \nThis move’s cooldown is slightly reduced.\n\nHangry Mode:\nApplies a bolt mark to the opposing Pokémon hit by this move.

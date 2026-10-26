@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	Il Pokémon accumula forza per poi attaccare facendo materializzare una misteriosa onda psichica che infligge danni agli avversari nei dintorni e li lancia in aria. Mentre il Pokémon accumula forza, la sua velocità di movimento aumenta, i danni ricevuti vengono ridotti e, inizialmente, diventa resistente agli ostacoli per un po'.\nQuando l'onda psichica colpisce gli avversari, il Pokémon può effettuare un secondo attacco.\nIl secondo attacco fa sì che il Pokémon attacchi di fronte a sé con artigli affilati, infliggendo danni agli avversari nell'area d'effetto, rallentandoli e recuperando PS.\nSe il secondo attacco colpisce Pokémon della squadra avversaria, può essere utilizzato di nuovo una volta sola.
+System_Title_Name_28651_001	Allenatore anonimo 1
+System_Title_Name_28651_002	Allenatore anonimo 2
+System_Title_Name_28651_003	Allenatore anonimo 3
+System_Title_Name_28651_004	Allenatore anonimo 4
+System_Title_Name_28651_005	Allenatore anonimo 5
+System_Title_Name_28651_006	Allenatore anonimo 6
+System_Title_Name_28651_007	Allenatore anonimo 7
+System_Title_Name_28651_008	Allenatore anonimo 8
+System_Title_Name_28651_009	Allenatore anonimo 9
+System_Title_Name_28651_010	Allenatore anonimo 10
+Pkm_Skill_Desc_28482_001	Il Pokémon azzanna gli avversari, infliggendo danni.\nQuando il Pokémon emette ondate di calore, diventa un attacco potenziato che fa sì che il Pokémon balzi sugli avversari per azzannarli, infliggendo più danni.
+Pkm_Skill_Desc_27348_002	Il Pokémon guadagna un contatore potenza dopo aver subito un certo numero di danni totali.\nSe il Pokémon ha uno o più contatori potenza, il suo attacco base diventa un attacco potenziato che infligge danni agli avversari nell'area d'effetto di fronte a sé.\nIl Pokémon consuma un contatore potenza quando utilizza un attacco potenziato.
+Pkm_Skill_Desc_27458_002	Quando una mossa del Pokémon va a segno, accumula della pressione (fino a un massimo di {0} volt[Grm:Qty S="a" P="e" ]).\nL'attacco base successivo del Pokémon rilascia tutta la pressione accumulata, che infligge danni aggiuntivi in base alla pressione rilasciata e gli fa recuperare PS.
+Pkm_Avatar_Name_28054_001	Stile cavaliere nero ([Name:PokemonName Idx="1" ])
+Banner_Title_Name_28062_001	Stile cavaliere (nero)
+Pkm_Item_Desc_28069_001	Inclusa con Stile cavaliere nero ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_28235_001	Ogni volta che il Pokémon colpisce degli avversari con un attacco base, la velocità dei suoi attacchi base aumenta. Questo effetto si può accumulare fino a {0} volt[Grm:Qty S="a" P="e" ].\nQuando uno degli attacchi base del Pokémon colpisce un avversario con velocità di movimento ridotta, il Pokémon recupera una parte dei suoi PS.
+Pkm_Skill_Desc_28251_001	Applica un contatore saetta al Pokémon avversario colpito dall'attacco potenziato, dalle mosse o dalla mossa Unite di questo Pokémon.\nLa sua velocità di movimento aumenta quando si sposta verso un avversario con il contatore saetta.\nÈ possibile usare un attacco potenziato speciale sugli avversari con {0} contator[Grm:Qty S="e" P="i" ] saetta, colpendoli con un fulmine e infliggendogli danni.\nInoltre, [Name:PokemonName Idx="1" ] non può essere paralizzato.
+Pkm_Skill_Desc_28589_001	Grazie al potere della sintonia, la velocità di movimento di [Name:PokemonName Idx="1" ] è aumentata!
+Pkm_Skill_Name_28612_001	Invertivolt[Grm:nbsp ]+
+Pkm_Skill_Name_28613_001	Missilspillo[Grm:nbsp ]+
+OpsEvents_Event_Title_28620_001	Bonus di accesso speciale
+OpsEvents_Event_Title_28621_001	Puoi ottenere la licenza Unite di Toxtricity!
+Pkm_Skill_Effect_28622_001	Pacco effetti speciali\nesclusivo di Stile oscuro signore X ([Name:PokemonName Idx="1" ]): mossa {0}
+Pkm_Skill_Effect_28624_001	Pacco effetti speciali\nesclusivo di Stile oscuro signore Y ([Name:PokemonName Idx="1" ]): mossa {0}
+OpsEvents_Event_Tab_28641_001	Puoi svolgere una ricerca su [Name:PokemonName Idx="1" ]!\n1. Durante l'evento, puoi effettuare l'accesso ogni giorno e completare le missioni per ottenere dei resoconti. Usa i resoconti per caricare la barra di ricerca di una percentuale tra {1}%, {2}%, {3}% e {4}% (ogni valore ha una probabilità di accadere pari a {5}%).\n\n2. La ricerca successiva si sbloccherà una volta riempita completamente la barra di ricerca.\n\n3. Ci sono tre tipi di missioni: giornaliere, settimanali e speciali.\nLe missioni giornaliere si ripristinano ogni giorno alle ore 00:00 UTC. Puoi usare {6} gemm[Grm:Qty S="a" P="e" Idx="6" ] Heos per completarle istantaneamente.\nLe missioni settimanali si ripristinano ogni lunedì alle ore 00:00 UTC. Puoi usare {7} gemm[Grm:Qty S="a" P="e" Idx="7" ] Heos per completarle istantaneamente.\nLe missioni speciali si possono intraprendere quando si desidera durante l'evento. Puoi usare {8} gemm[Grm:Qty S="a" P="e" Idx="8" ] Heos per completarle istantaneamente.\n\n4. Mentre riempi la barra di ricerca puoi ottenere gettoni ricerca, che puoi scambiare con la licenza Unite di [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Tab_28642_001	Schiena di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28643_001	Testa di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28644_001	Braccio sinistro di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28645_001	Braccio destro di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28646_001	Gamba destra di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28647_001	Gamba sinistra di [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28649_001	Riprendi la ricerca su [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28650_001	Pancia di [Name:PokemonName Idx="1" ]
+Pkm_Skill_Desc_28326_001	Il Pokémon attacca gli avversari indicati rilasciando una scarica elettrica che infligge danni, li contrassegna con un marcatore Elettro e li paralizza per un po'.\n\nMotivo Panciapiena:\nDopo aver rilasciato la scarica elettrica, per un po', il Pokémon potrà effettuare un secondo attacco. Il secondo attacco farà balzare il Pokémon verso l'avversario indicato, infliggendo danni a lui e agli avversari nei dintorni.\nEffettuare il secondo attacco riduce leggermente i tempi di ricarica della mossa.\n\nMotivo Panciavuota:\nContrassegna il Pokémon avversario indicato con un marcatore Elettro.
+Pkm_Skill_Name_28339_001	Garanzia
+Pkm_Skill_Desc_28399_001	Potenziata: il Pokémon viene protetto da uno scudo durante il secondo attacco eseguito quando si trova nella forma Motivo Panciapiena.\n
+Pkm_Skill_Name_28341_001	Garanzia[Grm:nbsp ]+
+Tutorial_NPCDialog_12007_1_002	Sembra che il tuo Pokémon abbia imparato una nuova mossa.
+Tutorial_NPCDialog_Tips_28617_002	Sembra che il tuo Pokémon sia cresciuto e abbia imparato una nuova mossa.
+Pkm_Skill_Desc_28683_001	La fame sta rendendo [Name:PokemonName Idx="1" ] molto aggressivo...
+Pkm_Skill_Desc_28684_001	La pancia di [Name:PokemonName Idx="1" ] si sta riempiendo!
+OpsEvents_Event_Title_28692_001	[Name:PokemonName Idx="1" ] e [Name:PokemonName Idx="2" ] si sono uniti alla mischia!
+System_Achievements_Desc_28694_001	Manda KO almeno {0} Pokémon della squadra avversaria sia mentre il Pokémon si trova nella forma Motivo Panciapiena che nella forma Motivo Panciavuota in una lotta (per un totale di {1} lott[Grm:Qty S="a" P="e" Idx="1" ]).
+OpsEvents_Event_Title_28711_001	Licenza Unite e Holowear in evidenza in offerta!
+System_Achievements_Title_28502_001	Esordiente Cambiomarcia ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28503_001	Specialista Cambiomarcia ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28504_001	Master Cambiomarcia ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_12390_002	Effetto mossa Unite: il Pokémon viene protetto da uno scudo. Velocità di movimento aumentata per un po'.
+Pkm_Skill_Desc_27469_002	Il Pokémon lancia un urlo straziante nella direzione indicata che infligge danni agli avversari colpiti.\nQuando colpisce degli avversari, l'urlo raggiunge una distanza maggiore e infligge più danni.
+Pkm_Skill_Desc_27354_002	Il Pokémon subisce meno danni.\nQuando il Pokémon subisce danni che lo manderebbero KO, rimane invece con 1 PS e diventa invincibile per un po'.\nTra un'attivazione e l'altra di questo effetto deve passare un po' di tempo.
+Pkm_Skill_Desc_27371_002	Effetto Vigore: il Pokémon subisce meno danni.\nQuando il Pokémon subisce danni che lo manderebbero KO, rimane invece con 1 PS e diventa invincibile per un po'.\nTra un'attivazione e l'altra di questa abilità deve passare un po' di tempo.
+Pkm_Skill_Desc_27646_002	Il Pokémon lancia un'enorme sfera di fuoco nella direzione indicata che infligge danni agli avversari colpiti.\nDopo aver usato questa mossa Unite {0} volt[Grm:Qty S="a" P="e" ], al successivo utilizzo il Pokémon lancia fiamme ancora più roventi che infliggono danni agli avversari nell'area d'effetto e li rende incapaci di agire. Inoltre, [Name:PokemonName Idx="1" ] interviene da fuori campo per attaccare gli avversari.\nHa un massimo di {1} utilizz[Grm:Qty S="o" P="i" Idx="1" ].
+System_Achievements_Desc_26388_002	Raggiungi l'apice della rabbia (per un totale di {0} volt[Grm:Qty S="a" P="e" ]).
+OpsEvents_Event_Tab_28970_001	Non puoi effettuare lo scambio perché non hai una quantità sufficiente del seguente strumento: [Name:ItemName Idx="1" ].
+OpsEvents_Event_Tab_28971_001	Vuoi effettuare il seguente scambio?\n[Name:ItemName Idx="1" ] (×{0}) per:\n{1}
+Pkm_Skill_Desc_27491_002	Periodicamente, l'attacco base successivo del Pokémon cambia a seconda del bersaglio. Se colpisce un Pokémon selvatico, l'attacco base infligge più danni. Se colpisce un Pokémon della squadra avversaria, l'attacco base diventa un attacco potenziato che infligge danni all'avversario colpito e lo rende incapace di agire.
+Pkm_Skill_Desc_27536_002	Il Pokémon scompare in uno squarcio dimensionale. Quando la mossa è utilizzata di nuovo, il Pokémon riappare nella zona indicata per sferrare {0} colp[Grm:Qty S="o" P="i" ] multidimensional[Grm:Qty S="e" P="i" ] che lacer[Grm:Qty S="a" P="ano" ] gli avversari e lo spazio stesso, infliggendo danni.\nPiù volte il Pokémon ha inflitto danni ai Pokémon della squadra avversaria prima di usare questa mossa Unite, maggiore è il numero di colpi sferrati, fino a un massimo di {1}.\nSe viene sferrato il numero massimo di colpi, il tempo di ricarica di tutte le altre mosse del Pokémon si azzera.
+Pkm_Skill_Pkm_28236_001	Il Pokémon può produrre melodie velenose ed elettriche. Quando il Pokémon impara Cambiomarcia, può cambiare quali melodie produce.\nOgni terzo attacco base del Pokémon diventa un attacco potenziato.\n\nMelodia velenosa:\nQuando un attacco base del Pokémon va a segno, gli avversari vengono avvelenati per un certo lasso di tempo.\nQuesto effetto si può accumulare fino a {1} volt[Grm:Qty S="a" P="e" Idx="1" ].\nGli attacchi potenziati infliggono danni aggiuntivi.\n\nMelodia elettrica:\nGli attacchi base del Pokémon hanno una portata maggiore. Gli attacchi potenziati fanno recuperare PS al Pokémon e riducono per un po' la velocità di movimento degli avversari.\n
+Pkm_Skill_Desc_28271_001	Il Pokémon si esibisce suonando per un certo lasso di tempo. Durante l'esibizione, il Pokémon non può sferrare attacchi base, ma può usare le mosse.\nDurante l'esibizione, il tempo di ricarica di Cambiomarcia è ridotto e, periodicamente, il Pokémon emette onde sonore in rapida successione che infliggono danni agli avversari nei dintorni.\nGli avversari subiscono anche gli effetti aggiuntivi dell'attacco base a seconda della melodia eseguita.
+Pkm_Skill_Desc_27365_002	Il Pokémon accumula forza per poi attaccare facendo materializzare una misteriosa onda psichica che infligge danni agli avversari nei dintorni e li lancia in aria.\nMentre il Pokémon accumula forza, la sua velocità di movimento aumenta, i danni ricevuti vengono ridotti e, inizialmente, diventa resistente agli ostacoli per un po'.\nQuando l'onda psichica colpisce gli avversari, il Pokémon può effettuare un secondo attacco.\nIl secondo attacco fa sì che il Pokémon attacchi di fronte a sé con artigli affilati, infliggendo danni agli avversari nell'area d'effetto, rallentandoli e recuperando PS.\nSe il secondo attacco colpisce un avversario, può essere utilizzato di nuovo una volta sola.
+Pkm_Skill_Desc_28489_001	Il Pokémon si ricopre di fuoco e si lancia alla carica nella direzione indicata. Se si scontra contro un avversario, infligge danni agli avversari nei dintorni e li respinge.\nSe la mossa viene usata di nuovo entro un certo lasso di tempo, il Pokémon fa un salto all'indietro.
+Pkm_Skill_Desc_28038_002	Effetto Imprudenza: il Pokémon subisce meno danni.
+Pkm_Skill_Desc_27349_002	Il Pokémon attacca gli avversari con i suoi artigli affilati, aumentando la probabilità di infliggere brutti colpi per ogni attacco base che va a segno. Questo effetto può accumularsi fino a un massimo di 5 volte.\nInoltre, il Pokémon guadagna contatori potenza quando utilizza le sue mosse. Se il Pokémon ha due contatori potenza, il suo attacco base diventa un attacco potenziato che infligge brutti colpi agli avversari nell'area d'effetto di fronte a sé.\nIl Pokémon consuma due contatori potenza quando utilizza un attacco potenziato.
+OpsEvents_Event_Title_29010_001	Evento spettatori de "The largest multi-sport event in Asia"!
+OpsEvents_Event_Title_29011_001	The largest multi-sport event in Asia!
+OpsEvents_Event_Title_29012_001	Guarda le lotte de "The largest multi-sport event in Asia"!
+OpsEvents_Event_Title_29013_001	Puoi guardare le lotte de "The largest multi-sport event in Asia" da qui!

@@ -29,7 +29,7 @@ Pkm_Skill_Desc_27636_001	指定した方向にものすごい息を吐いて、\
 Pkm_Skill_Name_27637_001	りゅうのまい
 Pkm_Skill_Name_27639_001	りゅうのまい+
 Pkm_Skill_Name_27641_001	あおいほのお
-Pkm_Skill_Desc_27642_001	指定した方向に青い炎を吐き出し、相手を包み込んで攻撃する。\n範囲内にいる相手のポケモンにダメージを与え、少しのあいだ移動速度と攻撃速度を下げる。\nまた、青い炎に包み込まれた相手のポケモンは、少しのあいだ継続ダメージを受ける。
+Pkm_Skill_Desc_27642_001	指定した方向に青い炎を吐き出し、相手を包み込んで攻撃する。\n範囲内にいる相手のポケモンにダメージを与え、\n少しのあいだ移動速度と攻撃速度を下げる。\nまた、青い炎に包み込まれた相手のポケモンは、\n少しのあいだ継続ダメージを受ける。
 Pkm_Skill_Name_27643_001	あおいほのお+
 Pkm_Skill_Desc_27644_001	アップグレード後は、\n移動速度と攻撃速度を下げる効果が強くなる。
 Pkm_Skill_Name_27645_001	ユナイトわざ：烈火招雷
@@ -41,7 +41,7 @@ Pkm_Avatar_Name_28058_001	エレガントスタイル（スカイブルー）\n[
 Pkm_Avatar_Name_28059_001	エレガントスタイル（スカイブルー）\n[Name:PokemonName Idx="1" ]（Y）
 Pkm_Avatar_Name_28060_001	しのびスタイル（黒）\n[Name:PokemonName Idx="1" ]
 Pkm_Avatar_Name_28061_001	パンクスタイル\n[Name:PokemonName Idx="1" ]
-Banner_Title_Name_28064_001	ダークロードスタイル（ベルベットローズ）
+Banner_Title_Name_28064_001	ダークロードスタイル\n（ベルベットローズ）
 Banner_Title_Name_28067_001	しのびスタイル（黒）
 Banner_Title_Name_28068_001	パンクスタイル
 Pkm_Item_Desc_28070_001	おじょうさまスタイル（メタルグリーン）-[Name:PokemonName Idx="1" ]に\n含まれます

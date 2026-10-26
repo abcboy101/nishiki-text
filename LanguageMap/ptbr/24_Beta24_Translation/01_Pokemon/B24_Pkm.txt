@@ -1,0 +1,66 @@
+Pkm_Skill_Title_28234_001	Punk Rock
+Pkm_Skill_Name_28237_001	Ataque básico
+Pkm_Skill_Name_28238_001	Carga
+Pkm_Skill_Desc_28239_001	Carrega eletricidade, aumentando a velocidade de movimento por um curto período. O ataque básico seguinte também causa mais dano.\nSe esse ataque básico acertar o alvo, a velocidade de movimento do Pokémon oponente será reduzida por um curto período.
+Pkm_Skill_Name_28240_001	Rosnadura
+Pkm_Skill_Desc_28241_001	Rosna para um Pokémon oponente designado, causando dano e reduzindo a velocidade de movimento dele por um curto período.
+Pkm_Skill_Name_28242_001	Troca de Marcha
+Pkm_Skill_Desc_28243_001	Alterna entre timbres, que têm diferentes efeitos adicionais.\n\nTimbre Venenoso:\nAumenta muito a velocidade de um determinado número de ataques básicos.\n\nTimbre Elétrico:\nAumenta muito a velocidade de movimento, que retorna ao normal gradualmente.
+Pkm_Skill_Name_28244_001	Troca de Marcha+
+Trainer_UniteLicense_Desc_28245_001	Melhoria: após este movimento ser usado, o ataque básico seguinte torna-se um ataque potenciado.
+Pkm_BattlePass_Name_28246_001	Sobrecarga
+Pkm_Skill_Desc_28247_001	Emite sons de guitarra e causa dano a Pokémon oponentes. Efeitos adicionais variam de acordo com o timbre produzido.\n\nTimbre Venenoso:\nLança veneno explosivo na direção designada, causando dano e envenenando o primeiro Pokémon oponente que acerta, bem como os Pokémon oponentes próximos.\n\nTimbre Elétrico:\nOs Pokémon oponentes a quem o Pokémon tenha causado dano recente ficam incapazes de agir por um curto período, e uma corrente elétrica passa para os Pokémon oponentes próximos.\nQuando os ataques básicos ou o veneno explosivo acertam um Pokémon oponente eletrificado, a corrente elétrica causa dano adicional uma vez a todos os Pokémon oponentes eletrificados.
+Pkm_Skill_Name_28268_001	Sobrecarga+
+Pkm_Skill_Desc_28269_001	Melhoria: quando este movimento acerta o alvo, o usuário ganha os efeitos de Punk Rock.
+Pkm_Skill_Name_28270_001	Movimento Unite：Distorção Venenosa
+Pkm_Skill_Name_28248_001	Presságio
+Pkm_Skill_Desc_28249_001	Se os Pokémon da equipe oponente estiverem a uma determinada distância deste Pokémon, a velocidade de movimento dele aumenta por um curto período.\nEsta Habilidade entra em recarga após ser ativada.
+Pkm_Skill_Name_28250_001	Pés Rápidos
+Pkm_Skill_Name_28252_001	Ataque Veloz
+Pkm_Skill_Desc_28253_001	Dispara raios em formato de estrela, causando dano aos Pokémon oponentes que acertar.
+Pkm_Skill_Name_28254_001	Ataque Rápido
+Pkm_Skill_Desc_28255_001	Move-se rapidamente na direção designada, causando dano aos Pokémon oponentes que tocar pelo caminho.\nO próximo ataque básico torna-se um ataque potenciado.
+Pkm_Skill_Desc_28256_001	Torna-se um ataque potenciado a cada terceiro ataque, causando mais dano.
+Pkm_Skill_Desc_28257_001	Torna-se um ataque potenciado a cada terceiro ataque. Aproxima-se rapidamente dos Pokémon oponentes, causando dano e aplicando {0} [Grm:Qty S="contador" P="contadores" ] de choque.
+Pkm_Skill_Name_28258_001	Míssil de Espinhos
+Pkm_Skill_Desc_28259_001	Atira seus pelos eletrizados, causando dano e aplicando {0} [Grm:Qty S="contador" P="contadores" ] de choque nos Pokémon oponentes que acertar, deixando-os paralisados por um curto período.
+Pkm_Skill_Desc_28260_001	Melhoria: reduz ainda mais a velocidade de movimento e a velocidade de ataque básico dos Pokémon oponentes que ficarem paralisados.
+Pkm_Skill_Name_28261_001	Troca Elétrica
+Pkm_Skill_Desc_28262_001	Move-se rapidamente na direção designada, causando dano e aplicando {0} [Grm:Qty S="contador" P="contadores" ] de choque nos Pokémon oponentes que toca pelo caminho.\nSe este movimento acertar o alvo, o ataque básico seguinte se tornará um ataque potenciado, e o movimento poderá ser usado outra vez.\nNo segundo ataque, move-se rapidamente na direção selecionada, causando dano e aplicando {1} [Grm:Qty S="contador" P="contadores" Idx="1" ] de choque aos Pokémon oponentes que toca pelo caminho.\nSe o segundo ataque acertar um alvo, o próximo ataque básico se tornará um ataque potenciado.
+Pkm_Skill_Desc_28263_001	Melhoria: reduz a recarga deste movimento.
+Pkm_Skill_Name_28264_001	Movimento Unite：Pentapulso de Plasma
+Pkm_Skill_Desc_28265_001	O Pokémon se envolve em eletricidade e lança uma nuvem de descargas trovejantes, causando dano aos Pokémon oponentes na área de efeito à frente dele e deixando-os paralisados.\nLança 5 descargas ao todo. Cada uma das 4 primeiras descargas causa dano e aplica {0} [Grm:Qty S="contador" P="contadores" ] de choque aos Pokémon oponentes que atinge. A 5ª descarga causa dano. Se essa 5ª descarga acertar Pokémon oponentes que tenham {1} [Grm:Qty S="contador" P="contadores" Idx="1" ] de choque, o Pokémon os atacará com relâmpagos, causando mais dano.
+Pkm_Skill_Desc_28267_001	A velocidade de movimento e a velocidade de ataque básico são reduzidas por causa da paralisia.
+Pkm_Skill_Name_28319_001	Interruptor de Fome
+Pkm_Skill_Desc_28320_001	A forma e os efeitos de movimento deste Pokémon mudam de acordo com o medidor de saciedade dele. \nQuando o Pokémon muda de forma, as recargas de movimento dele se reiniciam. Comer Frutas também aumenta o medidor de saciedade deste Pokémon.\n\nModo Pancinha Cheia:\nO Pokémon recupera parte dos PS quando está nessa forma. \nO medidor de saciedade reduz ao longo do tempo e quando o Pokémon usa movimentos. Quando o medidor chega a zero, o Pokémon perde o controle e entra no Modo Fominha Furiosa.\n\nModo Fominha Furiosa:\nAo entrar nessa forma, o Pokémon aplica um efeito de medo nos Pokémon oponentes próximos, e a velocidade de movimento dele aumenta ligeiramente. O medidor de saciedade aumenta ao longo do tempo e, quando está cheio, o Pokémon come as sementes nos bolsinhos para entrar no Modo Pancinha Cheia.
+Pkm_Skill_Desc_28321_001	Torna-se um ataque potenciado a cada terceiro ataque, causando mais dano.\nQuando um ataque potenciado acerta o alvo, a velocidade de movimento aumenta por um curto período.
+Pkm_Skill_Name_28322_001	Trovoada de \nChoques
+Pkm_Skill_Desc_28323_001	Ataca os Pokémon oponentes designados e os Pokémon oponentes próximos com um choque elétrico, causando dano e os deixando paralisados por um curto período.
+Pkm_Skill_Name_28324_001	Bombástico
+Pkm_Skill_Desc_28325_001	Dispara na direção designada, causando dano aos Pokémon oponentes. O ataque básico seguinte torna-se um ataque potenciado.
+Pkm_Skill_Name_28327_001	Faísca
+Pkm_Skill_Name_28337_001	Faísca+
+Pkm_Skill_Desc_28338_001	Dispara na direção designada e causa dano a Pokémon oponentes. Causa dano extra a Pokémon oponentes paralisados por este Pokémon.\n\nModo Fominha Furiosa:\nQuando acerta Pokémon oponentes que têm uma marca de raio, a marca é consumida e a recarga deste movimento é redefinida.
+Pkm_Skill_Desc_28342_001	Melhoria: se este movimento acertar o alvo, o ataque básico seguinte será um ataque potenciado e terá garantia de acerto crítico.
+Pkm_Skill_Name_28343_001	Movimento Unite: Roda de Supercarga Voraz
+Pkm_Skill_Desc_28344_001	Dispara a energia armazenada nas bochechas e conduz uma rodinha elétrica na direção designada.\n\nModo Pancinha Cheia:\nCausa dano aos Pokémon oponentes que acertar, deixando-os paralisados por um curto período e incapazes de agir.\n\nModo Fominha Furiosa:\nCausa mais dano aos Pokémon oponentes que acertar, aplicando uma marca de raio e os deixando incapazes de agir por um curto período.
+Pkm_Skill_Name_28479_001	Adaptabilidade
+Pkm_Skill_Desc_28480_001	Quando um ataque básico ou movimento acerta um Pokémon oponente, o Ataque deste Pokémon aumenta por um curto período.\nEsta Habilidade entra em recarga após ser ativada.
+Pkm_Skill_Name_28494_001	Fogo Brilhante
+Pkm_Skill_Desc_28495_001	Quando um ataque básico ou movimento acerta Pokémon oponentes, a alta temperatura corporal deste Pokémon eleva o medidor de calor.\nQuanto mais alto o medidor de calor, mais o Ataque aumenta e mais fortes são os efeitos de recuperação de PS dos ataques básicos.\nAssim que o medidor de calor alcança um determinado ponto, o Pokémon emite rajadas de calor consecutivas, causando dano a Pokémon oponentes próximos.
+Pkm_Skill_Desc_28481_001	Torna-se um ataque potenciado a cada terceiro ataque, causando mais dano.
+Pkm_Skill_Name_28483_001	Ataque Veloz
+Pkm_Skill_Desc_28484_001	Dispara raios em formato de estrela, causando dano aos Pokémon oponentes que acerta.
+Pkm_Skill_Name_28486_001	Investida
+Pkm_Skill_Desc_28487_001	Avança na direção designada, causando dano aos Pokémon oponentes que acerta.
+Pkm_Skill_Name_28522_001	Rajada de Fogo
+Pkm_Skill_Desc_28523_001	Ataca com uma explosão intensa de fogo que consome tudo à sua frente.\nA explosão causa dano aos Pokémon oponentes que acerta e a outros Pokémon oponentes próximos, deixando-os queimados por um curto período.\nA velocidade de movimento dos Pokémon oponentes atingidos também é reduzida por um curto período, e os efeitos de recuperação de PS deles ficam enfraquecidos.\nAcertar com um ataque básico os Pokémon da equipe oponente que tenham sido queimados por este movimento eleva ainda mais o medidor de calor.
+Pkm_Skill_Name_28524_001	Rajada de Fogo+
+Pkm_Skill_Desc_28525_001	Melhoria: reforça a redução da velocidade de movimento.
+Pkm_Skill_Name_28488_001	Blitz de Labaredas
+Pkm_Skill_Name_28491_001	Blitz de Labaredas+
+Pkm_Skill_Desc_28490_001	Melhoria: aumenta o dano causado por este movimento.
+Pkm_Skill_Name_28492_001	Movimento Unite: Ignição de Granate
+Pkm_Skill_Desc_28493_001	Salta adiante na direção designada, causando dano a Pokémon oponentes próximos e reduzindo muito a velocidade de movimento deles.\nO usuário lança então o calor acumulado na sua bolsa ígnea, liberando uma onda de calor que causa dano a Pokémon oponentes na área de efeito.\nQuanto mais elevado estiver o medidor de calor quando este Movimento Unite for usado, mais ondas de calor adicionais serão emitidas.
+Pkm_Skill_Desc_28496_001	Efeito Adaptabilidade: o Ataque aumenta.
+Pkm_Skill_Desc_28497_001	Efeito Fogo Brilhante: o Ataque aumenta e o dano causado por ataques básicos recupera PS do Pokémon.

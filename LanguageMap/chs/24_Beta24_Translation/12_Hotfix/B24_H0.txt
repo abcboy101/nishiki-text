@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	蓄力后落下实体化的神奇念波，对周围的对方宝可梦造成伤害并将其击飞。\n蓄力期间会提高移动速度，减少受到的伤害，并在最初的短时间内变为妨碍抗性。\n念波的攻击命中对方宝可梦时，会解锁第2段攻击。第2段攻击会用爪抓向前方，对范围内的对方宝可梦造成伤害和减速效果，并回复自身体力。\n此攻击命中对方队伍的宝可梦时，可再追加使用1次第2段攻击。
+System_Title_Name_28651_001	匿名训练家1
+System_Title_Name_28651_002	匿名训练家2
+System_Title_Name_28651_003	匿名训练家3
+System_Title_Name_28651_004	匿名训练家4
+System_Title_Name_28651_005	匿名训练家5
+System_Title_Name_28651_006	匿名训练家6
+System_Title_Name_28651_007	匿名训练家7
+System_Title_Name_28651_008	匿名训练家8
+System_Title_Name_28651_009	匿名训练家9
+System_Title_Name_28651_010	匿名训练家10
+Pkm_Skill_Desc_28482_001	咬住对方宝可梦并造成伤害。\n通过特性持续释放热气的期间，攻击会变为强化普通攻击，会扑向并咬住对方宝可梦，增加造成的伤害。\n
+Pkm_Skill_Desc_27348_002	受到一定伤害时，会累积强化指示物。\n强化指示物累积1格以上时，普通攻击会变为强化普通攻击，对前方范围内的对方宝可梦造成伤害。\n每次发动强化普通攻击时，都会消耗1格强化指示物。
+Pkm_Skill_Desc_27458_002	每当招式命中对方宝可梦时，都会释放压迫感。（最多{0}次）\n下一次使用普通攻击时，会消耗全部此效果，根据消耗的效果数量对对方宝可梦造成追加伤害，并回复自身的体力。
+Pkm_Avatar_Name_28054_001	骑士风格（黑色）[Name:PokemonName Idx="1" ]
+Banner_Title_Name_28062_001	骑士风格（黑色）
+Pkm_Item_Desc_28069_001	随骑士风格（黑色）[Name:PokemonName Idx="1" ]获得
+Pkm_Skill_Desc_28235_001	每当普通攻击命中对方宝可梦时，都会提高攻击速度。此效果最多可叠加{0}次。\n普通攻击命中移动速度降低的对方宝可梦时，会回复少量体力。
+Pkm_Skill_Desc_28251_001	用强化普通攻击、招式、集结招式命中对方宝可梦时，会赋予其迅雷指示物。\n向被赋予了迅雷指示物的对方宝可梦移动时，会提高移动速度。\n对被赋予了{0}格迅雷指示物的对方宝可梦，可以使用特殊的强化普通攻击，降下雷击并对其造成伤害。\n另外，[Name:PokemonName Idx="1" ]不会陷入麻痹状态。
+Pkm_Skill_Desc_28589_001	由于珍藏的牵绊，[Name:PokemonName Idx="1" ]的移动速度提高了！
+Pkm_Skill_Name_28612_001	伏特替换+
+Pkm_Skill_Name_28613_001	飞弹针+
+OpsEvents_Event_Title_28620_001	特别登录奖励
+OpsEvents_Event_Title_28621_001	可获得颤弦蝾螈的集结参赛证哦！
+Pkm_Skill_Effect_28622_001	招式特效扩充包\n暗黑领主风格[Name:PokemonName Idx="1" ]（X）专用-招式{0}
+Pkm_Skill_Effect_28624_001	招式特效扩充包\n暗黑领主风格[Name:PokemonName Idx="1" ]（Y）专用-招式{0}
+OpsEvents_Event_Tab_28641_001	在活动期间调查[Name:PokemonName Idx="1" ]相关的信息吧！\n1.在活动期间，通过每天登录游戏或完成任务可获得报告。使用报告后，调查计量槽会随机增加{1}%、{2}%、{3}%、{4}%中的某个数值。各数值出现的几率均为{5}%。\n\n2.调查计量槽达到100%后，即可解锁下一次调查。\n\n3.任务分为“每日任务”、“每周任务”和“特别任务”3种。\n每日任务会在每天08:00（UTC+8）重置，可使用{6}个宝石立即完成。\n每周任务会在每周一08:00（UTC+8）重置，可使用{7}个宝石立即完成。\n特别任务在活动期间随时都能挑战，可使用{8}个宝石立即完成。\n\n4.每当调查计量槽增加时均可获得调查币，使用调查币可在兑换所兑换[Name:PokemonName Idx="2" ]的集结参赛证。
+OpsEvents_Event_Tab_28642_001	[Name:PokemonName Idx="1" ]的背部
+OpsEvents_Event_Tab_28643_001	[Name:PokemonName Idx="1" ]的头部
+OpsEvents_Event_Tab_28644_001	[Name:PokemonName Idx="1" ]的左臂
+OpsEvents_Event_Tab_28645_001	[Name:PokemonName Idx="1" ]的右臂
+OpsEvents_Event_Tab_28646_001	[Name:PokemonName Idx="1" ]的右腿
+OpsEvents_Event_Tab_28647_001	[Name:PokemonName Idx="1" ]的左腿
+OpsEvents_Event_Tab_28649_001	[Name:PokemonName Idx="1" ]的调查持续进行中
+OpsEvents_Event_Tab_28650_001	[Name:PokemonName Idx="1" ]的腹部
+Pkm_Skill_Desc_28326_001	向指定的对方宝可梦释放电击，造成伤害，赋予其电力标记，并在短时间内使其陷入麻痹状态。\n\n满腹花纹的追加效果：\n释放电击后，可在短时间内解锁第2段攻击。第2段攻击会扑向指定的对方宝可梦，并对其周围的对方宝可梦也造成伤害。\n另外，使用第2段攻击后，会小幅缩短此招式的等待时间。\n\n空腹花纹的追加效果：\n赋予招式命中的对方宝可梦电力标记。
+Pkm_Skill_Name_28339_001	恶意追击
+Pkm_Skill_Desc_28399_001	强化内容：满腹花纹时，会通过第2段攻击获得护盾效果。
+Pkm_Skill_Name_28341_001	恶意追击+
+Tutorial_NPCDialog_12007_1_002	好像学会了新招式。
+Tutorial_NPCDialog_Tips_28617_002	哎呀，你的宝可梦好像成长了，还学会了新招式。
+Pkm_Skill_Desc_28683_001	[Name:PokemonName Idx="1" ]好像快要饿扁了
+Pkm_Skill_Desc_28684_001	[Name:PokemonName Idx="1" ]好像快要吃饱了
+OpsEvents_Event_Title_28692_001	[Name:PokemonName Idx="1" ]和[Name:PokemonName Idx="2" ]登场！
+System_Achievements_Desc_28694_001	在1次对战中，分别以满腹花纹和空腹花纹的样子打倒对方队伍的宝可梦{0}次以上（累计{1}次对战）
+OpsEvents_Event_Title_28711_001	精选参赛证&电子服促销！
+System_Achievements_Title_28502_001	换档见习生（[Name:PokemonName Idx="1" ]）
+System_Achievements_Title_28503_001	换档专家（[Name:PokemonName Idx="1" ]）
+System_Achievements_Title_28504_001	换档大师（[Name:PokemonName Idx="1" ]）
+Pkm_Skill_Desc_12390_002	集结招式引发的效果：\n获得护盾效果。在短时间内提高移动速度。
+Pkm_Skill_Desc_27469_002	向指定方向发射又吵又响的声波攻击，对命中的对方宝可梦造成伤害。\n命中对方宝可梦时，声波传播的范围会变得更大，并增加造成的伤害。
+Pkm_Skill_Desc_27354_002	减少自身受到的伤害。\n另外，在自身受到会导致昏厥的伤害时，体力会剩下1，并在短时间内变为守住状态。\n每次发动这个效果时，需要一定的间隔时间。
+Pkm_Skill_Desc_27371_002	结实引发的效果：\n减少自身受到的伤害。\n另外，在自身受到会导致昏厥的伤害时，体力会剩下1，并在短时间内变为守住状态。\n每次发动这个效果时，需要一定的间隔时间。
+Pkm_Skill_Desc_27646_002	向指定方向吐出巨大的火焰，对对方宝可梦造成伤害。\n发动{0}次后，下一次会用更强力的火焰进行攻击，对范围内的对方宝可梦造成伤害并使其无法动弹；随后[Name:PokemonName Idx="1" ]会从场外前去支援并攻击对方宝可梦。\n招式最多保存次数为{1}次。
+System_Achievements_Desc_26388_002	在对战中累计变为激愤状态{0}次
+OpsEvents_Event_Tab_28970_001	由于[Name:ItemName Idx="1" ]不足，因此无法兑换。
+OpsEvents_Event_Tab_28971_001	确定要用{0}个[Name:ItemName Idx="1" ]兑换{1}吗？
+Pkm_Skill_Desc_27491_002	经过一段时间后，下一次普通攻击会变为强化普通攻击。强化普通攻击会对命中的对方宝可梦造成伤害，并使其无法动弹。对野生宝可梦不会发动强化普通攻击，但会增加普通攻击造成的伤害。
+Pkm_Skill_Desc_27536_002	消失在空间的间隙中。再次使用此招式时，会将对方宝可梦连同指定范围的空间一起劈开{0}次，并在造成伤害的同时现身。\n根据发动集结招式前对对方队伍的宝可梦造成伤害的次数，劈开空间的次数最多会增加至{1}次。若劈开空间的次数达到最多，则会立即解除其他招式的等待时间。
+Pkm_Skill_Pkm_28236_001	拥有毒和电两种音色。学会“换档”后即可切换为电音色。\n第3次普通攻击为强化普通攻击。\n\n毒音色的追加效果：\n普通攻击命中时，会使对方宝可梦在一段时间内陷入中毒状态。\n此效果最多可叠加{1}次。\n强化普通攻击会造成追加伤害。\n\n电音色的追加效果：\n延长普通攻击的射程。\n强化普通攻击会回复自身的体力，并在短时间内降低对手的移动速度。
+Pkm_Skill_Desc_28271_001	在一段时间内变为演奏状态。处于演奏状态期间无法进行普通攻击，但可使用招式。\n演奏中会缩短“换档”的等待时间，且每经过一段时间会连续释放巨大的失真音浪，对周围的对方宝可梦造成伤害。\n另外，还会根据当时演奏的音色赋予对方宝可梦普通攻击的追加效果。
+Pkm_Skill_Desc_27365_002	蓄力后落下实体化的神奇念波，对周围的对方宝可梦造成伤害并将其击飞。\n蓄力期间会提高移动速度，减少受到的伤害，并在最初的短时间内变为妨碍抗性。\n念波的攻击命中对方宝可梦时，会解锁第2段攻击。第2段攻击会用爪抓向前方，对范围内的对方宝可梦造成伤害和减速效果，并回复自身体力。\n此攻击命中对方宝可梦时，可再追加使用1次第2段攻击。
+Pkm_Skill_Desc_28489_001	让火焰覆盖全身并向指定方向冲撞。撞到对方宝可梦时会将其击退，并对周围的对方宝可梦造成伤害。\n在一定时间内再次使用此招式时，会跳跃并后退。
+Pkm_Skill_Desc_28038_002	纯朴引发的效果：\n减少自身受到的伤害。
+Pkm_Skill_Desc_27349_002	用爪抓挠对方来进行攻击。每当普通攻击命中时，都会提高自身的会心一击率。此效果最多可叠加5次。\n使用招式后会累积强化指示物，强化指示物累积2格时，普通攻击会变为强化普通攻击，对前方范围内的对方宝可梦造成会心一击伤害。\n每次发动强化普通攻击时，都会消耗2格强化指示物。
+OpsEvents_Event_Title_29010_001	The largest multi-sport event in Asia观战活动
+OpsEvents_Event_Title_29011_001	The largest multi-sport event in Asia
+OpsEvents_Event_Title_29012_001	观看The largest multi-sport event in Asia的比赛吧！
+OpsEvents_Event_Title_29013_001	从这里观看The largest multi-sport event in Asia！

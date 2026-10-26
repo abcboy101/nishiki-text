@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	Acumula energía para materializar una misteriosa onda psíquica con la que inflige daño a los rivales en el área de efecto y los lanza por los aires. Además, mientras acumula energía, su velocidad de desplazamiento aumenta, se reduce el daño recibido y adquiere temporalmente resiliencia a las restricciones. Si la onda golpea a algún rival, puede reactivar el movimiento para asestar un tajo hacia delante con sus garras afiladas, lo que inflige daño a los rivales que alcanza y reduce su velocidad de desplazamiento, además de recuperar PS. Al golpear a un Pokémon del equipo rival con este segundo ataque, puede reactivarlo una vez más.
+System_Title_Name_28651_001	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 1
+System_Title_Name_28651_002	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 2
+System_Title_Name_28651_003	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 3
+System_Title_Name_28651_004	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 4
+System_Title_Name_28651_005	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 5
+System_Title_Name_28651_006	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 6
+System_Title_Name_28651_007	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 7
+System_Title_Name_28651_008	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 8
+System_Title_Name_28651_009	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 9
+System_Title_Name_28651_010	Entrenador[Grm:Gen F="a" ] anónim[Grm:Gen M="o" F="a" ] 10
+Pkm_Skill_Desc_28482_001	Muerde a los rivales y les inflige daño. Al emitir ráfagas de calor, pasa a ser un ataque potenciado con el que se abalanza hacia los rivales y les inflige daño adicional.
+Pkm_Skill_Desc_27348_002	Al sufrir una determinada cantidad de daño, recibe un contador potenciador. Cuando tiene uno o más contadores, su siguiente ataque básico es un ataque potenciado que inflige daño a los rivales en un área de efecto hacia delante, además de consumir un contador.
+Pkm_Skill_Desc_27458_002	Al acertar con un movimiento, se acumula presión, hasta un máximo de {0} ve[Grm:Qty S="z" P="ces" ]. El siguiente ataque básico libera toda la presión acumulada, lo que inflige daño adicional proporcional a la presión liberada y restablece sus propios PS.
+Pkm_Avatar_Name_28054_001	[Name:PokemonName Idx="1" ] Caballero (Negro)
+Banner_Title_Name_28062_001	Caballero (Negro)
+Pkm_Item_Desc_28069_001	Incluido con [Name:PokemonName Idx="1" ] Caballero (Negro).
+Pkm_Skill_Desc_28235_001	Cada vez que golpea a un rival con un ataque básico, su velocidad de ataque aumenta. Este efecto puede acumularse un máximo de {0} [Grm:Qty S="vez" P="veces" ]. Además, cuando golpea con un ataque básico a un rival cuya velocidad de desplazamiento se haya reducido, recupera algunos PS.
+Pkm_Skill_Desc_28251_001	Al golpear a algún rival con un ataque potenciado, un movimiento o el movimiento Unite, le aplica un contador de voltaje, y, al acercarse a rivales que tengan contadores, aumenta su propia velocidad de desplazamiento. Asimismo, puede utilizar un ataque potenciado especial contra los rivales que tengan {0} contador[Grm:Qty P="es" ] de voltaje, lo que los golpea con un rayo y les inflige daño. Además, [Name:PokemonName Idx="1" ] no se puede quedar paralizado.
+Pkm_Skill_Desc_28589_001	Vínculos especiales ([Name:PokemonName Idx="1" ]): Velocidad de desplazamiento[Grm:nbsp ]↑ 
+Pkm_Skill_Name_28612_001	Voltiocambio[Grm:nbsp ]+
+Pkm_Skill_Name_28613_001	Pin Misil[Grm:nbsp ]+
+OpsEvents_Event_Title_28620_001	Premio especial por iniciar sesión
+OpsEvents_Event_Title_28621_001	¡Puedes obtener la licencia Unite de Toxtricity!
+Pkm_Skill_Effect_28622_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (X) (exclusivo): Movimiento {0}
+Pkm_Skill_Effect_28624_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Jerarca de las Sombras (Y) (exclusivo): Movimiento {0}
+OpsEvents_Event_Tab_28641_001	¡Ahora puedes estudiar a [Name:PokemonName Idx="1" ]!\n\n1. Durante el evento, puedes iniciar sesión a diario y completar misiones para conseguir informes. Usa los informes para llenar el medidor de estudio un {1}[Grm:nbsp ]%, un {2}[Grm:nbsp ]%, un {3}[Grm:nbsp ]% o un {4}[Grm:nbsp ]% (todas las cantidades tienen la misma probabilidad de un {5}[Grm:nbsp ]%).\n\n2. El siguiente estudio se desbloquea al llenar el medidor de estudio.\n\n3. Existen tres tipos de misiones: diarias, semanales y especiales.\nLas misiones diarias se reinician cada día a las 00:00 UTC y las puedes completar al instante usando {6} gema[Grm:Qty P="s" Idx="6" ] Æos.\nLas misiones semanales se reinician cada lunes a las 00:00 UTC y las puedes completar al instante usando {7} gema[Grm:Qty P="s" Idx="7" ] Æos.\nLas misiones especiales pueden completarse en cualquier momento mientras dure el evento y las puedes completar al instante usando {8} gema[Grm:Qty P="s" Idx="8" ] Æos.\n\n4. Puedes recibir monedas de estudio al llenar el medidor de estudio. Estas se pueden canjear por la licencia Unite de [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Tab_28642_001	Lomo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28643_001	Cabeza de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28644_001	Brazo izquierdo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28645_001	Brazo derecho de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28646_001	Pata derecha de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28647_001	Pata izquierda de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28649_001	Seguir estudiando a [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28650_001	Barriga de [Name:PokemonName Idx="1" ]
+Pkm_Skill_Desc_28326_001	Ataca con una chispa eléctrica al rival seleccionado, lo que le inflige daño, lo marca con un rayo y lo paraliza temporalmente.\n\nEn la Forma Saciada, tras soltar la chispa eléctrica, puede reactivar temporalmente el movimiento para abalanzarse sobre el rival seleccionado, lo que inflige daño al objetivo y a todos los rivales que haya a su alrededor. Cuando se reactiva el movimiento, se reduce un poco el tiempo de recarga.\n\nEn la Forma Voraz, marca con un rayo a los rivales alcanzados.
+Pkm_Skill_Name_28339_001	Buena Baza
+Pkm_Skill_Desc_28399_001	Tras la mejora, en la Forma Saciada, recibe un escudo durante la segunda fase del movimiento.
+Pkm_Skill_Name_28341_001	Buena Baza[Grm:nbsp ]+
+Tutorial_NPCDialog_12007_1_002	Parece que tu Pokémon ha aprendido un nuevo movimiento.
+Tutorial_NPCDialog_Tips_28617_002	Ah, por lo visto tu Pokémon ha progresado tanto que ha aprendido un nuevo movimiento.
+Pkm_Skill_Desc_28683_001	[Name:PokemonName Idx="1" ] tiene un hambre voraz...
+Pkm_Skill_Desc_28684_001	¡[Name:PokemonName Idx="1" ] se está saciando!
+OpsEvents_Event_Title_28692_001	¡[Name:PokemonName Idx="1" ] y [Name:PokemonName Idx="2" ] se unen a los combates!
+System_Achievements_Desc_28694_001	Derrota a Pokémon del equipo rival {0} [Grm:Qty S="vez" P="veces" ] o más en un mismo combate tanto en la Forma Saciada como en la Forma Voraz (en {1} combate[Grm:Qty P="s" Idx="1" ])
+OpsEvents_Event_Title_28711_001	¡Oferta de licencias Unite y holoatuendos destacados!
+System_Achievements_Title_28502_001	[Name:PokemonName Idx="1" ]: A todo gas (Principiante)
+System_Achievements_Title_28503_001	[Name:PokemonName Idx="1" ]: A todo gas (Experto)
+System_Achievements_Title_28504_001	[Name:PokemonName Idx="1" ]: A todo gas (Maestro)
+Pkm_Skill_Desc_12390_002	Movimiento Unite: Escudo, velocidad de desplazamiento[Grm:nbsp ]↑ temporalmente
+Pkm_Skill_Desc_27469_002	Produce unas vibraciones estridentes en la dirección seleccionada que infligen daño a los rivales en su trayectoria. Si las vibraciones golpean a algún rival, su alcance es mayor e infligen daño adicional.
+Pkm_Skill_Desc_27354_002	Recibe menos daño y, si recibe daño que lo derrotaría, se queda con 1[Grm:nbsp ]PS en su lugar y se vuelve invencible temporalmente. Este efecto no volverá a activarse hasta que transcurra cierto tiempo.
+Pkm_Skill_Desc_27371_002	Robustez: Reduce el daño recibido. En vez de caer derrotado, se queda con 1[Grm:nbsp ]PS y se vuelve invencible temporalmente. Tiene tiempo de recarga.
+Pkm_Skill_Desc_27646_002	Lanza una enorme llamarada en la dirección seleccionada que inflige daño a los rivales a los que golpea. Tras {0} uso[Grm:Qty P="s" ], su siguiente uso genera una llamarada incluso más potente que inflige daño a los rivales en un área de efecto, los incapacita y convoca a [Name:PokemonName Idx="1" ], que brinda su ayuda atacando a los Pokémon rivales desde fuera del mapa. Este movimiento puede acumular un máximo de {1} uso[Grm:Qty P="s" Idx="1" ].
+System_Achievements_Desc_26388_002	Haz que la furia llegue al máximo {0} ve[Grm:Qty S="z" P="ces" ]
+OpsEvents_Event_Tab_28970_001	No puedes canjearlos porque no tienes la cantidad necesaria del siguiente objeto: [Name:ItemName Idx="1" ]
+OpsEvents_Event_Tab_28971_001	¿Quieres canjear {0} unidad[Grm:Qty P="es" ] de [Name:ItemName Idx="1" ] por {1}?
+Pkm_Skill_Desc_27491_002	Cada cierto tiempo, su ataque básico cambia dependiendo del objetivo: Si golpea a un Pokémon salvaje, le inflige daño adicional, pero, por el contrario, si ataca a un Pokémon del equipo rival, se convierte en un ataque potenciado que inflige daño adicional y lo incapacita temporalmente.
+Pkm_Skill_Desc_27536_002	Desaparece en una fisura espacial y, al reactivar el movimiento, reaparece en la ubicación seleccionada, tras lo que asesta {0} corte[Grm:Qty P="s" ] multidimensional[Grm:Qty P="es" ] que inflige[Grm:Qty P="n" ] daño a los Pokémon rivales y al tejido mismo del espacio. Cuantas más veces haya infligido daño a los Pokémon del equipo rival antes de usar este movimiento Unite, más cortes asesta, hasta un máximo de {1}, y, si asesta el número máximo, se eliminan los tiempos de recarga de sus otros movimientos.
+Pkm_Skill_Pkm_28236_001	Es capaz de producir frecuencias venenosas y eléctricas y, tras aprender Cambio de Marcha, puede alternar entre ellas. El tercer ataque básico consecutivo es un ataque potenciado.\n\nCon la frecuencia venenosa, los ataques básicos envenenan al rival durante un período de tiempo determinado. Este efecto puede acumularse un máximo de {1} [Grm:Qty S="vez" P="veces" Idx="1" ]. Además, los ataques potenciados infligen daño adicional.\n\nCon la frecuencia eléctrica, los ataques básicos tienen mayor alcance. Además, los ataques potenciados restauran PS y reducen la velocidad de desplazamiento de los rivales.
+Pkm_Skill_Desc_28271_001	Da una actuación durante un período de tiempo determinado, durante la cual no puede usar ataques básicos pero sí movimientos. Se reduce el tiempo de recarga de Cambio de Marcha y, cada cierto tiempo, encadena varios estruendos en rápida sucesión que infligen daño a los rivales cercanos. Además, los rivales sufren los efectos adicionales de los ataques básicos correspondientes a la frecuencia usada durante la actuación.
+Pkm_Skill_Desc_27365_002	Acumula energía para materializar una misteriosa onda psíquica con la que inflige daño a los rivales en el área de efecto y los lanza por los aires. Además, mientras acumula energía, su velocidad de desplazamiento aumenta, se reduce el daño recibido y adquiere temporalmente resiliencia a las restricciones. Si la onda golpea a algún rival, puede reactivar el movimiento para asestar un tajo hacia delante con sus garras afiladas, lo que inflige daño a los rivales que alcanza y reduce su velocidad de desplazamiento, además de recuperar PS. Al golpear a un rival con este segundo ataque, puede reactivarlo una vez más.
+Pkm_Skill_Desc_28489_001	Embiste en la dirección seleccionada mientras está envuelto en llamas. Si choca con un rival, lo empuja e inflige daño a los Pokémon rivales cercanos. Al reactivar el movimiento antes de cierto período de tiempo, salta hacia atrás.
+Pkm_Skill_Desc_28038_002	Ignorante: Daño sufrido[Grm:nbsp ]↓
+Pkm_Skill_Desc_27349_002	Lacera a los rivales con sus afiladas garras, lo que aumenta su índice de golpe crítico con cada acierto. Este efecto puede acumularse un máximo de cinco veces. Además, recibe contadores potenciadores al usar sus otros movimientos y, cuando tiene dos contadores, su siguiente ataque básico es un ataque potenciado que inflige daño por golpe crítico a los rivales en un área de efecto hacia delante, además de consumir dos contadores.
+OpsEvents_Event_Title_29010_001	¡Evento para espectadores del "The largest multi-sport event in Asia"!
+OpsEvents_Event_Title_29011_001	"The largest multi-sport event in Asia!".
+OpsEvents_Event_Title_29012_001	¡Puedes ver los combates del "The largest multi-sport event in Asia"!
+OpsEvents_Event_Title_29013_001	¡Puedes ver los combates del "The largest multi-sport event in Asia" desde aquí!

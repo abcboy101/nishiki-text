@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	Carrega energia, depois ataca materializando uma onda psíquica misteriosa que causa dano aos Pokémon oponentes e os lança longe. Enquanto a energia carrega, a velocidade de movimento aumenta, o dano que o Pokémon sofre é reduzido, e ele se torna resistente a interferências por um curto período.\nQuando a onda psíquica acerta oponentes, o Pokémon pode realizar um novo ataque.\nNesse novo ataque, o Pokémon corta à sua frente com as garras afiadas, causando dano e aplicando um efeito de lentidão nos Pokémon oponentes na área de efeito, além de recuperar PS.\nSe esse novo ataque acertar Pokémon da equipe oponente, poderá ser usado mais uma vez.
+System_Title_Name_28651_001	Treinador Anônimo 1
+System_Title_Name_28651_002	Treinador Anônimo 2
+System_Title_Name_28651_003	Treinador Anônimo 3
+System_Title_Name_28651_004	Treinador Anônimo 4
+System_Title_Name_28651_005	Treinador Anônimo 5
+System_Title_Name_28651_006	Treinador Anônimo 6
+System_Title_Name_28651_007	Treinador Anônimo 7
+System_Title_Name_28651_008	Treinador Anônimo 8
+System_Title_Name_28651_009	Treinador Anônimo 9
+System_Title_Name_28651_010	Treinador Anônimo 10
+Pkm_Skill_Desc_28482_001	Morde os Pokémon oponente, causando dano.\nAo emitir rajadas de calor, torna-se um ataque potenciado que faz com que salte sobre os Pokémon oponentes para mordê-los, causando mais dano.
+Pkm_Skill_Desc_27348_002	Ganha um contador de reforço após sofrer determinada quantidade de dano. \nCaso o Pokémon tenha um ou mais desses contadores, o ataque básico se tornará um ataque potenciado, causando dano aos Pokémon oponentes em uma área de efeito à frente dele.\nO ataque potenciado consome um contador quando é usado.
+Pkm_Skill_Desc_27458_002	Quando um dos movimentos do Pokémon acerta Pokémon oponentes, a pressão aumenta (até {0} [Grm:Qty S="vez" P="vezes" ]). \nO próximo ataque básico desse Pokémon consome toda a pressão acumulada, causando dano adicional a Pokémon oponentes com base na quantidade de pressão consumida e recuperando PS dele.
+Pkm_Avatar_Name_28054_001	[Name:PokemonName Idx="1" ]: Estilo Cavaleiro (preto)
+Banner_Title_Name_28062_001	Estilo Cavaleiro (preto)
+Pkm_Item_Desc_28069_001	Incluído em [Name:PokemonName Idx="1" ]: Estilo Cavaleiro (preto)
+Pkm_Skill_Desc_28235_001	Toda vez que o Pokémon acerta Pokémon oponentes com um ataque básico, a velocidade do ataque básico dele aumenta. O efeito pode acumular até {0} [Grm:Qty S="vez" P="vezes" ].\nSempre que um dos ataques básicos acerta Pokémon oponentes cuja velocidade de movimento está reduzida, o Pokémon recupera PS.
+Pkm_Skill_Desc_28251_001	Um contador de choque é aplicado aos Pokémon oponentes atingidos por ataques potenciados, movimentos ou Movimento Unite deste Pokémon.\nQuando o Pokémon se move na direção de Pokémon oponentes que tenham um contador de choque, a velocidade de movimento dele aumenta.\nUm ataque potenciado especial pode ser usado nos Pokémon oponentes que tenham {0} [Grm:Qty S="contador" P="contadores" ] de choque, atingindo-os com relâmpagos e causando dano.\nAlém disso, não é possível paralisar [Name:PokemonName Idx="1" ].
+Pkm_Skill_Desc_28589_001	Graças ao poder dos seus vínculos especiais, a velocidade de movimento de [Name:PokemonName Idx="1" ] aumentou!
+Pkm_Skill_Name_28612_001	Troca Elétrica+
+Pkm_Skill_Name_28613_001	Míssil de Espinhos+
+OpsEvents_Event_Title_28620_001	Bônus de Início de Sessão Especial
+OpsEvents_Event_Title_28621_001	Você pode obter a Licença Unite de Toxtricity!
+Pkm_Skill_Effect_28622_001	Pacote de Aprimoramento do Efeito de Movimento\nExclusivo de [Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (X) - Movimento {0}
+Pkm_Skill_Effect_28624_001	Pacote de Aprimoramento do Efeito de Movimento\nExclusivo de [Name:PokemonName Idx="1" ]: Estilo Senhor das Sombras (Y) - Movimento {0}
+OpsEvents_Event_Tab_28641_001	Você pode fazer pesquisas de [Name:PokemonName Idx="1" ]!\n1. Durante o evento, é possível iniciar sessão diariamente e cumprir missões para receber teses. Use-as para aumentar o Medidor de Pesquisa em {1}%, {2}%, {3}%, ou {4}%. Todos os valores têm chances iguais de {5}%.\n\n2. A próxima pesquisa será desbloqueada assim que o Medidor de Pesquisa atingir 100%.\n\n3. Há três tipos de missões: diárias, semanais e especiais.\nAs missões diárias são redefinidas todos os dias à 0h UTC.  É possível usar {6} [Grm:Qty S="Gema" P="Gemas" Idx="6" ] Aeos para concluí-las instantaneamente.\nAs missões semanais são redefinidas toda segunda-feira à 0h UTC. É possível usar {7} [Grm:Qty S="Gema" P="Gemas" Idx="7" ] Aeos para concluí-las instantaneamente.\nJá as missões especiais você pode tentar a qualquer momento durante o evento. É possível usar {8} [Grm:Qty S="Gema" P="Gemas" Idx="8" ] Aeos para concluí-las instantaneamente.\n\n4. Moedas de Pesquisa podem ser obtidas conforme o Medidor de Pesquisa for preenchido. É possível trocar tais moedas pela Licença Unite de  [Name:PokemonName Idx="2" ].
+OpsEvents_Event_Tab_28642_001	Costas de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28643_001	Cabeça de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28644_001	Braço esquerdo de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28645_001	Braço direito de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28646_001	Perna direita de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28647_001	Perna esquerda de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28649_001	Continuar a pesquisa de [Name:PokemonName Idx="1" ]
+OpsEvents_Event_Tab_28650_001	Barriga de [Name:PokemonName Idx="1" ]
+Pkm_Skill_Desc_28326_001	Lança uma faísca elétrica para atacar os Pokémon oponentes, causando dano, aplicando uma marca de raio e os deixando paralisados por um curto período.\n\nModo Pancinha Cheia:\nApós lançar uma faísca elétrica, por um curto período o Pokémon pode fazer um segundo ataque, no qual ele salta sobre os Pokémon oponentes designados, causando dano a eles e a Pokémon oponentes próximos.\nQuando o segundo ataque é usado, o tempo de recarga desta habilidade é ligeiramente reduzido.\n\nModo Fominha Furiosa:\nAplica uma marca de raio nos Pokémon oponentes atingidos por este movimento.
+Pkm_Skill_Name_28339_001	Asseveração
+Pkm_Skill_Desc_28399_001	Melhoria: recebe um efeito de escudo durante o segundo ataque no Modo Pancinha Cheia.
+Pkm_Skill_Name_28341_001	Asseveração+
+Tutorial_NPCDialog_12007_1_002	Seu Pokémon aprendeu um novo movimento.
+Tutorial_NPCDialog_Tips_28617_002	Seu Pokémon cresceu e aprendeu um novo movimento.
+Pkm_Skill_Desc_28683_001	[Name:PokemonName Idx="1" ] está ficando com uma fominha furiosa...
+Pkm_Skill_Desc_28684_001	A pancinha de [Name:PokemonName Idx="1" ] está ficando cheia!
+OpsEvents_Event_Title_28692_001	[Name:PokemonName Idx="1" ] e [Name:PokemonName Idx="2" ] se juntaram à batalha!
+System_Achievements_Desc_28694_001	Em uma única batalha, nocauteie {0} ou mais Pokémon da equipe oponente no Modo Pancinha Cheia e no Modo Fominha Furiosa ({1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] no total)
+OpsEvents_Event_Title_28711_001	Promoção de Licença Unite e Holowear em destaque!
+System_Achievements_Title_28502_001	Troca de Marcha - Novato ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28503_001	Troca de Marcha - Expert ([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28504_001	Troca de Marcha - Mestre ([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_12390_002	Efeito do Movimento Unite: concede um escudo. A velocidade de movimento aumenta por um curto período.
+Pkm_Skill_Desc_27469_002	Vibrações extremamente altas são lançadas na direção designada, causando dano aos Pokémon oponentes atingidos.\nQuando o movimento acerta Pokémon oponentes, as vibrações chegam ainda mais longe e causam mais dano.
+Pkm_Skill_Desc_27354_002	O dano recebido por este Pokémon é reduzido.\nQuando sofre dano com potencial de nocautá-lo, este Pokémon mantém 1 PS e se torna invencível por um curto período.\nO efeito entra em recarga após ser ativado.
+Pkm_Skill_Desc_27371_002	Efeito Robustez: o dano que este Pokémon sofre é menor. Quando este Pokémon sofrer um dano que o nocautearia, ele ficará com 1 PS e vai se tornar invencível por um curto período.\nEsta Habilidade entra em recarga após ser ativada.
+Pkm_Skill_Desc_27646_002	Ataca na direção designada com uma chama gigantesca, causando dano aos Pokémon oponentes atingidos.\nA cada {0} [Grm:Qty S="vez" P="vezes" ] que este Movimento Unite for usado, o uso seguinte liberará chamas ainda mais poderosas, causando dano a Pokémon oponentes na área de efeito e os deixando incapazes de agir. [Name:PokemonName Idx="1" ] aparecerá para ajudar, atacando Pokémon oponentes de fora da arena.\nÉ possível reservar até {1} [Grm:Qty S="uso" P="usos" Idx="1" ] deste movimento.
+System_Achievements_Desc_26388_002	Alcance a fúria máxima {0} [Grm:Qty S="vez" P="vezes" ] durante a batalha.
+OpsEvents_Event_Tab_28970_001	Não é possível realizar a troca porque você não possui uma quantidade suficiente do seguinte item: [Name:ItemName Idx="1" ].
+OpsEvents_Event_Tab_28971_001	Deseja realizar esta troca?\n[Name:ItemName Idx="1" ] ×{0} por: {1}
+Pkm_Skill_Desc_27491_002	Após um determinado período de tempo, o próximo ataque básico muda de acordo com o alvo. Se o alvo for um Pokémon selvagem, o ataque básico causa mais dano. Se o alvo for um Pokémon da equipe oponente, o ataque básico se transforma em um ataque potenciado, causando dano ao Pokémon atingido e deixando‑o incapaz de agir.
+Pkm_Skill_Desc_27536_002	O Pokémon desaparece por uma fenda espacial. Quando este movimento é usado novamente, o Pokémon reaparece na área designada e desfere {0} [Grm:Qty S="rasgo multicamada que fere" P="rasgos multicamadas que ferem" ] Pokémon oponentes e o próprio espaço, causando dano.\nQuanto mais vezes o Pokémon causar dano a Pokémon da equipe oponente antes de usar este Movimento Unite, mais rasgos ele desfere, até {1}.\nSe o Pokémon lançar o número máximo de rasgos, as recargas de todos os seus outros movimentos se reiniciam.
+Pkm_Skill_Pkm_28236_001	O Pokémon pode produzir timbres venenosos e elétricos. Quando o Pokémon aprende Troca de Marcha, pode alternar entre os timbres que produz.\nO ataque básico torna-se um ataque potenciado a cada terceiro ataque.\n\nTimbre Venenoso:\nQuando o Pokémon acerta os Pokémon oponentes com um ataque básico, eles ficam envenenados por um determinado período.\nEste efeito pode acumular até {1} [Grm:Qty S="vez" P="vezes" Idx="1" ].\nOs ataques potenciados causam mais dano.\n\nTimbre Elétrico:\nOs ataques básicos do Pokémon têm mais alcance. Os ataques potenciados recuperam PS deste Pokémon e reduzem a velocidade de movimento dos Pokémon oponentes.
+Pkm_Skill_Desc_28271_001	O Pokémon se apresenta por um determinado período. Durante esse tempo, fica incapaz de usar ataques básicos, mas pode usar movimentos.\nDurante a apresentação, a recarga da Troca de Marcha é reduzida, e, sempre que passa um determinado período, o Pokémon produz distorções altas em sucessão rápida, causando dano a Pokémon oponentes próximos.\nOs Pokémon oponentes também são afetados por efeitos de ataques básicos adicionais, de acordo com o timbre da apresentação.
+Pkm_Skill_Desc_27365_002	Carrega energia, depois ataca materializando uma onda psíquica misteriosa que causa dano aos Pokémon oponentes e os lança longe. Enquanto a energia carrega, a velocidade de movimento aumenta, o dano que o Pokémon sofre é reduzido, e ele se torna resistente a interferências por um curto período.\nQuando a onda psíquica acerta oponentes, o Pokémon pode realizar um novo ataque.\nNesse novo ataque, o Pokémon corta à sua frente com as garras afiadas, causando dano e aplicando um efeito de lentidão nos Pokémon oponentes na área de efeito, além de recuperar PS.\nSe esse novo ataque acertar um Pokémon oponente, poderá ser usado mais uma vez.
+Pkm_Skill_Desc_28489_001	Envolve-se em chamas e ataca na direção designada. Se o Pokémon se chocar com um Pokémon oponente, o empurra longe e causa dano a Pokémon oponentes próximos.\nUsar este movimento novamente dentro de um determinado período faz o Pokémon saltar para trás. 
+Pkm_Skill_Desc_28038_002	Efeito Ignorante: o dano sofrido pelo Pokémon é reduzido.
+Pkm_Skill_Desc_27349_002	Ataca Pokémon oponentes com suas garras afiadas, o que aumenta a taxa crítica toda vez que um ataque básico acerta o alvo. Esse efeito pode acumular até 5 vezes.\nGanha contadores de reforço ao usar seus movimentos. Caso tenha dois contadores, o ataque básico do Pokémon se tornará um ataque potenciado, causando dano de taxa crítica aos Pokémon oponentes na área de efeito à frente dele.\nDois contadores de reforço são consumidos quando um ataque potenciado é usado.
+OpsEvents_Event_Title_29010_001	Evento de espectador para o maior evento multiesportivo da Ásia!
+OpsEvents_Event_Title_29011_001	O maior evento multiesportivo da Ásia!
+OpsEvents_Event_Title_29012_001	Assista a batalhas do maior evento multiesportivo da Ásia!
+OpsEvents_Event_Title_29013_001	Você pode assistir ao maior evento multiesportivo da Ásia!

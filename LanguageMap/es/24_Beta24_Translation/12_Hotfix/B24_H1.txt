@@ -1,0 +1,11 @@
+HeldItem_BuffDesc_Desc_28687_001	Estos efectos tienen tiempo de recarga.
+HeldItem_BuffDesc_Desc_28686_001	Cuando quedan pocos PS, restablece durante tres segundos algunos de los PS que se han perdido.
+HeldItem_BuffDesc_Desc_28685_001	Restablecen PS gradualmente al no estar en combate.
+System_Title_Pkm_29019_001	[Name:PokemonName Idx="1" ] (Forma Voraz)
+System_Title_Pkm_29018_001	[Name:PokemonName Idx="1" ] (Forma Saciada)
+Pkm_Skill_Pkm_28236_002	Es capaz de producir frecuencias venenosas y eléctricas y, tras aprender Cambio de Marcha, puede alternar entre ellas. El tercer ataque básico consecutivo es un ataque potenciado.\n\nCon la frecuencia venenosa, los ataques básicos envenenan a los rivales, lo que inflige daño durante un período de tiempo determinado e ignora su Defensa Especial y escudos. Este efecto puede acumularse un máximo de {1} [Grm:Qty S="vez" P="veces" Idx="1" ]. Además, los ataques potenciados infligen daño adicional.\n\nCon la frecuencia eléctrica, los ataques básicos tienen mayor alcance y los ataques potenciados restauran PS. Además, reduce temporalmente la velocidad de desplazamiento de los rivales a los que alcance.
+OpsEvents_Item_Name_29029_001	Caja de puntos de licencia exclusivos
+OpsEvents_Item_Desc_29030_001	Te permite elegir {0} punto[Grm:Qty P="s" ] de licencia exclusivo[Grm:Qty P="s" ] de entre Sylveon, Espeon, Glaceon, Umbreon, Leafeon y Vaporeon.
+OpsEvents_Item_Name_29031_001	Caja de licencias Unite de Jolteon y Flareon
+OpsEvents_Item_Desc_29032_001	Te permite obtener la licencia Unite de Jolteon o la de Flareon.
+Pkm_Skill_Desc_28326_002	Ataca con una chispa eléctrica al rival seleccionado, lo que le inflige daño, lo marca con un rayo y lo paraliza temporalmente.\n\nEn la Forma Saciada, tras soltar la chispa eléctrica, puede reactivar temporalmente el movimiento para abalanzarse sobre el rival seleccionado, lo que inflige daño al objetivo y a todos los rivales que haya a su alrededor. Además, se reduce un poco el tiempo de recarga.\n\nEn la Forma Voraz, marca con un rayo a los rivales alcanzados.

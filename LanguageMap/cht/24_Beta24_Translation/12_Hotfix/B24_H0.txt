@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	蓄力後，降下實體化的神奇的念力波，對周圍的對方寶可夢造成傷害，並將其擊飛。\n在蓄力期間，移動速度會提高，且受到的傷害會減少，並在最初的短時間內變為妨礙抗性。\n念力波攻擊命中對方寶可夢時，就可發動第2階段的攻擊。\n第2階段的攻擊會用爪子朝前方抓，對範圍內的對方寶可夢造成傷害並賦予減速效果，且回復自身的HP。\n這個攻擊命中對方隊伍的寶可夢時，將可額外再使用1次第2階段的攻擊。
+System_Title_Name_28651_001	匿名訓練家1
+System_Title_Name_28651_002	匿名訓練家2
+System_Title_Name_28651_003	匿名訓練家3
+System_Title_Name_28651_004	匿名訓練家4
+System_Title_Name_28651_005	匿名訓練家5
+System_Title_Name_28651_006	匿名訓練家6
+System_Title_Name_28651_007	匿名訓練家7
+System_Title_Name_28651_008	匿名訓練家8
+System_Title_Name_28651_009	匿名訓練家9
+System_Title_Name_28651_010	匿名訓練家10
+Pkm_Skill_Desc_28482_001	會咬住對方造成傷害。\n透過特性釋放熱氣的期間，攻擊將變為強化普通攻擊，會撲向對方並將其咬住，且造成的傷害會增加。
+Pkm_Skill_Desc_27348_002	受到一定傷害時，強化普通攻擊的指示物就會累積，若強化普通攻擊的指示物至少有1格，普通攻擊會變為強化普通攻擊，對前方範圍內的對方寶可夢造成傷害。\n每次發動強化普通攻擊時，會消耗1格強化普通攻擊的指示物。
+Pkm_Skill_Desc_27458_002	每當招式命中對方寶可夢時，都會釋放壓迫感。（最多{0}次）\n接下來進行普通攻擊時，會將這個效果全部消耗，並根據消耗的效果數量對對方寶可夢造成追加傷害，且回復自身的HP。
+Pkm_Avatar_Name_28054_001	騎士風格（黑色）[Name:PokemonName Idx="1" ]
+Banner_Title_Name_28062_001	騎士風格（黑色）
+Pkm_Item_Desc_28069_001	隨騎士風格（黑色）[Name:PokemonName Idx="1" ]獲得
+Pkm_Skill_Desc_28235_001	每當普通攻擊命中對方寶可夢時，攻擊速度都會提高。這個效果最多可疊加{0}次。\n普通攻擊命中移動速度降低的對方寶可夢時，會回復少量HP。
+Pkm_Skill_Desc_28251_001	以強化普通攻擊、招式或集結招式命中對方寶可夢時，會賦予其迅雷的指示物。\n向被賦予迅雷的指示物的對方寶可夢移動時，移動速度會提高。\n對被賦予{0}個迅雷的指示物的對方寶可夢，能使用特殊的強化普通攻擊劈下雷擊對其造成傷害。\n此外，[Name:PokemonName Idx="1" ]不會進入麻痺狀態。
+Pkm_Skill_Desc_28589_001	由於珍藏的牽絆，[Name:PokemonName Idx="1" ]的移動速度提高了！
+Pkm_Skill_Name_28612_001	伏特替換+
+Pkm_Skill_Name_28613_001	飛彈針+
+OpsEvents_Event_Title_28620_001	特別登入獎勵
+OpsEvents_Event_Title_28621_001	可以獲得顫弦蠑螈的集結參賽證！
+Pkm_Skill_Effect_28622_001	招式特效擴充包\n暗黑領主風格[Name:PokemonName Idx="1" ]（X）專用-招式{0}
+Pkm_Skill_Effect_28624_001	招式特效擴充包\n暗黑領主風格[Name:PokemonName Idx="1" ]（Y）專用-招式{0}
+OpsEvents_Event_Tab_28641_001	在活動期間內調查[Name:PokemonName Idx="1" ]的相關資訊吧！\n1.在活動期間內，透過每天登入遊戲或完成任務，可獲得報告。若使用報告，調查計量槽會增加{1}%、{2}%、{3}%、{4}%中的其中一個數值。各數值的出現機率均為{5}%。\n\n2.調查計量槽達到100%時，即可開放下一個調查。\n\n3.任務分為「每日任務」、「每週任務」和「特別任務」三種。\n每日任務將於每天8:00(UTC+8)重置，可以使用{6}寶石來立即完成任務。\n每週任務將於每週一8:00(UTC+8)重置，可以使用{7}寶石來立即完成任務。\n特別任務在活動期間內隨時都可以挑戰，可以使用{8}寶石來立即完成任務。\n\n4.累積調查計量槽可獲得調查幣。使用調查幣可在兌換所兌換[Name:PokemonName Idx="2" ]的集結參賽證。
+OpsEvents_Event_Tab_28642_001	[Name:PokemonName Idx="1" ]的背部
+OpsEvents_Event_Tab_28643_001	[Name:PokemonName Idx="1" ]的頭部
+OpsEvents_Event_Tab_28644_001	[Name:PokemonName Idx="1" ]的左前肢
+OpsEvents_Event_Tab_28645_001	[Name:PokemonName Idx="1" ]的右前肢
+OpsEvents_Event_Tab_28646_001	[Name:PokemonName Idx="1" ]的右後肢
+OpsEvents_Event_Tab_28647_001	[Name:PokemonName Idx="1" ]的左後肢
+OpsEvents_Event_Tab_28649_001	[Name:PokemonName Idx="1" ]的調查持續進行中
+OpsEvents_Event_Tab_28650_001	[Name:PokemonName Idx="1" ]的腹部
+Pkm_Skill_Desc_28326_001	朝指定的對方寶可夢放出電擊造成傷害，並賦予其電力標記，且在短時間內使其陷入麻痺狀態。\n\n滿腹花紋的追加效果：\n放出電擊後，就可在短時間內發動第2階段的攻擊。第2階段的攻擊會撲向指定的對方寶可夢，對位於其周圍的對方寶可夢也會造成傷害。\n此外，使用第2階段的攻擊後，這個招式的等待時間會小幅縮短。\n\n空腹花紋的追加效果：\n對招式命中的對方寶可夢賦予電力標記。
+Pkm_Skill_Name_28339_001	惡意追擊
+Pkm_Skill_Desc_28399_001	強化內容：滿腹花紋時，會在第2階段的攻擊獲得護盾效果。
+Pkm_Skill_Name_28341_001	惡意追擊+
+Tutorial_NPCDialog_12007_1_002	好像學會了新招式。
+Tutorial_NPCDialog_Tips_28617_002	哦，你的寶可夢好像已經成長並學會了新招式。
+Pkm_Skill_Desc_28683_001	[Name:PokemonName Idx="1" ]好像快要餓扁了
+Pkm_Skill_Desc_28684_001	[Name:PokemonName Idx="1" ]好像快要吃飽了
+OpsEvents_Event_Title_28692_001	[Name:PokemonName Idx="1" ]和[Name:PokemonName Idx="2" ]登場！
+System_Achievements_Desc_28694_001	在1場對戰中，分別用滿腹花紋和空腹花紋的樣子打倒{0}次以上對方隊伍的寶可夢（累計{1}場對戰）
+OpsEvents_Event_Title_28711_001	精選參賽證&電子服特惠！
+System_Achievements_Title_28502_001	換檔見習生（[Name:PokemonName Idx="1" ]）
+System_Achievements_Title_28503_001	換檔專家（[Name:PokemonName Idx="1" ]）
+System_Achievements_Title_28504_001	換檔大師（[Name:PokemonName Idx="1" ]）
+Pkm_Skill_Desc_12390_002	集結招式產生的效果：\n獲得護盾效果。移動速度在短時間內會提高。
+Pkm_Skill_Desc_27469_002	朝指定方向發射震耳欲聾的聲波攻擊，對命中的對方寶可夢造成傷害。\n命中對方寶可夢時，聲波會傳播到更大的範圍，且造成的傷害會增加。
+Pkm_Skill_Desc_27354_002	減少自身受到的傷害。\n此外，當自身受到瀕死傷害時，HP會剩下1，並在短時間內處於守住狀態。\n發動這個效果後，需要一定的間隔時間。
+Pkm_Skill_Desc_27371_002	結實產生的效果：\n減少自身受到的傷害。\n此外，當自身受到瀕死傷害時，\nHP會剩下1，並在短時間內處於守住狀態。\n發動這個效果後，需要一定的間隔時間。
+Pkm_Skill_Desc_27646_002	朝指定方向吐出巨大的火焰，對對方寶可夢造成傷害。\n發動{0}次後，下一次會使用更強力的火焰攻擊，對範圍內的對方寶可夢造成傷害並使其無法動彈，且[Name:PokemonName Idx="1" ]隨後會從場外趕去支援並攻擊對方寶可夢。\n招式最多保存{1}次。
+System_Achievements_Desc_26388_002	累計在對戰中進入激昂狀態{0}次
+OpsEvents_Event_Tab_28970_001	[Name:ItemName Idx="1" ]不足，所以無法兌換。
+OpsEvents_Event_Tab_28971_001	要使用{0}個[Name:ItemName Idx="1" ]兌換{1}嗎？
+Pkm_Skill_Desc_27491_002	經過一段時間後，下一次普通攻擊會變為強化普通攻擊。強化普通攻擊會對命中的對方寶可夢造成傷害，並使其無法動彈。對野生寶可夢不會發動強化普通攻擊，但普通攻擊造成的傷害會增加。
+Pkm_Skill_Desc_27536_002	消失在空間的間隙中。再次使用這個招式時，會將對方寶可夢連同指定範圍的空間一起切開{0}次，並在對其造成傷害的同時現身。\n根據發動集結招式前最近對對方隊伍的寶可夢造成傷害的次數，切開空間的次數最多會增加到{1}次。\n若切開空間的次數達到上限，其他招式的等待時間會立即歸零。
+Pkm_Skill_Pkm_28236_001	擁有毒和電兩種音色。學會「換檔」後將可切換為電音色。\n第三次普通攻擊為強化普通攻擊。\n\n毒音色的追加效果：\n普通攻擊命中時，使對方寶可夢在一段時間內陷入中毒狀態。\n這個效果最多可疊加{1}次。\n強化普通攻擊會造成追加傷害。\n\n電音色的追加效果：\n普通攻擊的射程變長。\n強化普通攻擊會回復自身的HP，並在短時間內降低對方寶可夢的移動速度。
+Pkm_Skill_Desc_28271_001	在一段時間內進入演奏狀態。處於演奏狀態時將無法進行普通攻擊，但可使用招式。\n演奏中「換檔」的等待時間會縮短，每經過一段時間就會連續放出巨大的失真音效，對周圍的對方寶可夢造成傷害。\n此外，還會根據當下正在演奏的音色，賦予對方寶可夢普通攻擊的追加效果。
+Pkm_Skill_Desc_27365_002	蓄力後，降下實體化的神奇的念力波，對周圍的對方寶可夢造成傷害，並將其擊飛。\n在蓄力期間，移動速度會提高，且受到的傷害會減少，並在最初的短時間內變為妨礙抗性。\n念力波攻擊命中對方寶可夢時，就可發動第2階段的攻擊。\n第2階段的攻擊會用爪子朝前方抓，對範圍內的對方寶可夢造成傷害並賦予減速效果，且回復自身的HP。\n這個攻擊命中對方寶可夢時，將可額外再使用1次第2階段的攻擊。
+Pkm_Skill_Desc_28489_001	讓火焰圍繞全身後朝指定方向猛衝。碰撞到對方寶可夢時會將其擊退，並對周圍的對方寶可夢造成傷害。\n在一定時間內再次使用這個招式時，會跳躍並後退。
+Pkm_Skill_Desc_28038_002	純樸產生的效果：\n減少自身受到的傷害。
+Pkm_Skill_Desc_27349_002	用爪子抓擊對方，每當普通攻擊命中時，自身的擊中要害率會提高。這個效果最多可疊加5次。\n使用招式時，強化普通攻擊的指示物就會累積，若強化普通攻擊的指示物累積2格，普通攻擊會變為強化普通攻擊，並擊中前方範圍內的對方寶可夢的要害。\n每次發動強化普通攻擊時，會消耗2格強化普通攻擊的指示物。
+OpsEvents_Event_Title_29010_001	The largest multi-sport event in Asia觀戰活動
+OpsEvents_Event_Title_29011_001	The largest multi-sport event in Asia
+OpsEvents_Event_Title_29012_001	觀看The largest multi-sport event in Asia的比賽吧！
+OpsEvents_Event_Title_29013_001	從這裡觀看The largest multi-sport event in Asia！

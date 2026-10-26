@@ -1,1 +1,68 @@
-Pkm_Skill_Desc_27365_002	힘을 모은 뒤 실체화한 이상한 염력파를 떨어뜨려 주변에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다.\n힘을 모으는 동안에는 이동 속도가 오르고 받는 데미지가 감소하며 처음 잠시 동안 방해 내성이 된다.\n염력파 공격이 상대편 포켓몬에게 명중하면 2단계 공격이 해금된다.\n2단계 공격에서는 전방을 손톱으로 할퀴어 범위 안에 있는 상대편 포켓몬에게 데미지와 감속 효과를 주고 자신의 HP를 회복한다.\n이 공격이 상대 팀의 포켓몬에게 명중하면 추가로 1번만 2단계 공격을 사용할 수 있게 된다.
+System_Title_Name_28651_001	익명의 트레이너1
+System_Title_Name_28651_002	익명의 트레이너2
+System_Title_Name_28651_003	익명의 트레이너3
+System_Title_Name_28651_004	익명의 트레이너4
+System_Title_Name_28651_005	익명의 트레이너5
+System_Title_Name_28651_006	익명의 트레이너6
+System_Title_Name_28651_007	익명의 트레이너7
+System_Title_Name_28651_008	익명의 트레이너8
+System_Title_Name_28651_009	익명의 트레이너9
+System_Title_Name_28651_010	익명의 트레이너10
+Pkm_Skill_Desc_28482_001	상대를 물어 데미지를 준다.\n특성으로 열기를 방출하고 있는 동안에는 공격이 강화 공격이 되며 상대에게 달려들어 물고 주는 데미지가 증가한다.
+Pkm_Skill_Desc_27348_002	일정 이상의 데미지를 받으면 강화 카운터를 얻으며\n강화 카운터가 1개 이상 모여 있으면 일반 공격은 강화 공격이 되며, 전방 범위 안에 있는 상대편 포켓몬에게 데미지를 준다.\n강화 공격은 발동할 때마다\n강화 카운터를 1개 소모한다.
+Pkm_Skill_Desc_27458_002	기술이 상대편 포켓몬에게 명중할 때마다 프레셔를 발산한다.(최대 {0}번까지)\n다음 일반 공격을 할 때 이 효과를 모두 소모하여 소모한 효과의 수에 따라 상대편 포켓몬에게 추가로 데미지를 주고 자신의 HP를 회복한다.
+Pkm_Avatar_Name_28054_001	기사스타일(검정):\n[Name:PokemonName Idx="1" ]
+Banner_Title_Name_28062_001	기사스타일(검정)
+Pkm_Item_Desc_28069_001	기사스타일(검정): [Name:PokemonName Idx="1" ]에\n포함됩니다
+Pkm_Skill_Desc_28235_001	일반 공격이 상대편 포켓몬에게 명중할 때마다 공격 속도가 오른다. 이 효과는 최대 {0}번까지 중첩할 수 있다.\n이동 속도가 떨어져 있는 상대편 포켓몬에게 일반 공격을 명중시키면 HP를 조금 회복한다.
+Pkm_Skill_Desc_28251_001	강화 공격, 기술, 유나이트 기술을 상대편 포켓몬에게 명중시키면 신뢰 카운터를 부여한다.\n신뢰 카운터가 부여된 상대편 포켓몬을 향해 이동할 때 이동 속도가 오른다.\n신뢰 카운터가 {0}개 부여된 상대편 포켓몬에게 특수한 강화 공격으로 뇌격을 떨어뜨려서 데미지를 준다.\n또한 [Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 마비 상태가 되지 않는다.
+Pkm_Skill_Desc_28589_001	유대의 힘으로\n[Name:PokemonName Idx="1" ]의 이동 속도가 올랐다!
+Pkm_Skill_Name_28612_001	볼트체인지+
+Pkm_Skill_Name_28613_001	바늘미사일+
+OpsEvents_Event_Title_28620_001	스페셜 로그인 보너스
+OpsEvents_Event_Title_28621_001	스트린더 유나이트 라이선스를 받을 수 있다!
+Pkm_Skill_Effect_28622_001	기술 이펙트 확장팩\n다크로드스타일: [Name:PokemonName Idx="1" ](X) 전용 - 기술 {0}
+Pkm_Skill_Effect_28624_001	기술 이펙트 확장팩\n다크로드스타일: [Name:PokemonName Idx="1" ](Y) 전용 - 기술 {0}
+OpsEvents_Event_Tab_28641_001	이벤트 기간 중에 [Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] 관련된 정보를 리서치하자!\n\n1. 이벤트 기간 중에 매일 로그인 혹은 미션을 클리어하면 리포트를 얻을 수 있습니다. 리포트를 사용하면 리서치 게이지가 {1}%, {2}%, {3}%, {4}% 중 하나만큼 늘어납니다. 각각의 수치가 나올 확률은 균등한 {5}%입니다.\n\n2. 리서치 게이지가 100%가 되면 다음 리서치를 개방할 수 있습니다.\n\n3. 미션은 "일일", "주간", "스페셜" 3종류로 나눠집니다.\n일일 미션은 매일 9:00(KST)에 초기화되며 에오스 젬 {6}개를 사용하면 바로 클리어할 수 있습니다.\n주간 미션은 매주 월요일 9:00(KST)에 초기화되며 에오스 젬 {7}개를 사용하면 바로 클리어할 수 있습니다.\n스페셜 미션은 이벤트 기간 중이라면 언제든 도전할 수 있으며 에오스 젬 {8}개를 사용하면 바로 클리어할 수 있습니다.\n\n4. 리서치 게이지가 진행될 때마다 리서치 코인을 획득할 수 있으며 리서치 코인을 사용해 교환소에서 [Name:PokemonName Idx="2" ] 유나이트 라이선스로 교환할 수 있습니다.
+OpsEvents_Event_Tab_28642_001	[Name:PokemonName Idx="1" ]의 등
+OpsEvents_Event_Tab_28643_001	[Name:PokemonName Idx="1" ]의 머리
+OpsEvents_Event_Tab_28644_001	[Name:PokemonName Idx="1" ]의 왼팔
+OpsEvents_Event_Tab_28645_001	[Name:PokemonName Idx="1" ]의 오른팔
+OpsEvents_Event_Tab_28646_001	[Name:PokemonName Idx="1" ]의 오른쪽 다리
+OpsEvents_Event_Tab_28647_001	[Name:PokemonName Idx="1" ]의 왼쪽 다리
+OpsEvents_Event_Tab_28649_001	[Name:PokemonName Idx="1" ]의 리서치 진행 중
+OpsEvents_Event_Tab_28650_001	[Name:PokemonName Idx="1" ]의 배
+Pkm_Skill_Desc_28326_001	지정한 상대편 포켓몬에게 전격을 쏘아 데미지를 주고 전기 마크를 부여하며 잠시 동안 마비 상태로 만든다.\n\n배부른 모양 추가 효과:\n전격을 쏜 뒤 2단계 공격이 잠시 동안 개방된다. 2단계 공격은 지정한 상대편 포켓몬에게 달려들고 그 주변에 있는 상대편 포켓몬에게도 데미지를 준다.\n또한 2단계 공격을 사용하면 이 기술의 대기 시간이 조금 짧아진다.\n\n배고픈 모양 추가 효과:\n기술이 명중한 상대편 포켓몬에게 전기 마크를 부여한다.
+Pkm_Skill_Name_28339_001	승부굳히기
+Pkm_Skill_Desc_28399_001	업그레이드 후에는 배부른 모양일 때 2단계 공격으로 실드 효과를 얻는다.\n
+Pkm_Skill_Name_28341_001	승부굳히기+
+Tutorial_NPCDialog_12007_1_002	새로운 기술을 배운 것 같다.
+Tutorial_NPCDialog_Tips_28617_002	어머, 성장해서 새로운 기술을 배울 수 있게 되었나 봐.
+Pkm_Skill_Desc_28683_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 배고픈 모양이 될 것 같다
+Pkm_Skill_Desc_28684_001	[Name:PokemonName Idx="1" ][Kor:Particle char="eun_neun" ] 배부른 모양이 될 것 같다
+OpsEvents_Event_Title_28692_001	[Name:PokemonName Idx="1" ][Kor:Particle char="gwa_wa" ] [Name:PokemonName Idx="2" ][Kor:Particle char="i_ga" ] 등장!
+System_Achievements_Desc_28694_001	1번의 배틀에서 배부른 모양과 배고픈 모양의 모습으로 각각 상대 팀의 포켓몬을 {0}번 이상 KO 시키자(합계 {1}배틀)
+OpsEvents_Event_Title_28711_001	주목 라이선스&홀로웨어 세일!
+System_Achievements_Title_28502_001	기어체인지 비기너([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28503_001	기어체인지 엑스퍼트([Name:PokemonName Idx="1" ])
+System_Achievements_Title_28504_001	기어체인지 마스터([Name:PokemonName Idx="1" ])
+Pkm_Skill_Desc_12390_002	유나이트 기술 효과:\n실드 효과를 얻는다.\n잠시 동안 이동 속도가 오른다.
+Pkm_Skill_Desc_27469_002	지정한 방향으로 시끄럽게 울리는 음파 공격을 날려 명중한 상대편 포켓몬에게 데미지를 준다.\n상대편 포켓몬에게 명중하면 음파가 더 넓은 범위에 닿으며 주는 데미지가 증가한다.
+Pkm_Skill_Desc_27354_002	자신이 받는 데미지가 감소한다.\n또한 자신이 기절 상태가 되는 데미지를 받았을 때 HP가 1 남고 잠시 동안 보호 상태가 된다.\n한번 이 효과가 발동되면 다음에 발동될 때까지 일정 시간이 필요하다.
+Pkm_Skill_Desc_27371_002	옹골참 효과:\n자신이 받는 데미지를 감소시킨다.\n또한 자신이 기절 상태가 되는 데미지를 받았을 때 HP가 1 남으며 잠시 동안 보호 상태가 된다.\n한번 이 효과가 발동되면 다음에 발동될 때까지 일정 시간이 필요하다.
+Pkm_Skill_Desc_27646_002	지정한 방향으로 거대한 불꽃을 내리쳐서 상대편 포켓몬에게 데미지를 준다.\n{0}회 발동한 뒤, 다음 1번은 더 강력한 불꽃으로 공격하여 범위 안에 있는 상대편 포켓몬에게 데미지를 주고 행동 불가로 만들며 그 뒤 장외에서 [Name:PokemonName Idx="1" ][Kor:Particle char="i_ga" ] 지원하러 와서 상대편 포켓몬을 공격한다.\n기술은 최대 {1}번까지 충전할 수 있다.
+System_Achievements_Desc_26388_002	배틀 중에 합계 {0}번 격앙된 상태가 되자.
+OpsEvents_Event_Tab_28970_001	[Name:ItemName Idx="1" ][Kor:Particle char="i_ga" ] 부족하여 교환할 수 없습니다.
+OpsEvents_Event_Tab_28971_001	[Name:ItemName Idx="1" ][Kor:Particle char="eul_reul" ] {0}개 사용해서 {1}[Kor:Particle char="gwa_wa" ] 교환하겠습니까?
+Pkm_Skill_Desc_27491_002	일정 시간이 지나면 다음 일반 공격이 강화 공격이 된다.\n강화 공격은 명중한 상대편 포켓몬에게 데미지를 주고 행동 불가로 만든다.\n야생 포켓몬에게는 강화 공격이 발동하지 않지만 일반 공격으로 주는 데미지가 증가한다.
+Pkm_Skill_Desc_27536_002	공간의 틈새로 몸을 숨긴다. 이 기술을 다시 사용하면 지정한 범위의 공간과 함께 상대편 포켓몬을 {0}번 베어 가르고, 데미지를 주며 모습을 나타낸다.\n유나이트 기술을 발동하기 직전에 상대 팀의 포켓몬에게 데미지를 준 횟수에 따라 공간을 베어 가르는 횟수가 최대 {1}번 증가한다.\n공간을 최대 횟수로 베어 가른 경우 다른 기술의 대기 시간이 0초가 된다.
+Pkm_Skill_Pkm_28236_001	독과 전기의 2가지 음색을 지녔다. "기어체인지"를 배우면 전기의 음색으로 전환할 수 있게 된다.\n3번째 일반 공격은 강화 공격이 된다.\n\n독의 음색 추가 효과:\n일반 공격을 명중시키면 상대편 포켓몬을 일정 시간 동안 독 상태로 만든다.\n이 효과는 최대 {1}번까지 중첩할 수 있다.\n강화 공격은 추가 데미지를 준다.\n\n전기의 음색 추가 효과:\n일반 공격의 사정거리가 길어진다.\n강화 공격은 자신의 HP를 회복하고 상대의 이동 속도를 잠시 동안 떨어뜨린다.
+Pkm_Skill_Desc_28271_001	일정 시간 연주 상태가 된다. 연주 상태인 동안에는 일반 공격을 할 수 없게 되지만 기술은 사용할 수 있다.\n연주 중에는 "기어체인지"의 대기 시간이 짧아지며 일정 시간마다 커다란 소리의 왜곡을 연속으로 발생시켜 주변에 있는 상대편 포켓몬에게 데미지를 준다.\n추가로 그때 연주하고 있는 음색에 따른 일반 공격의 추가 효과도 상대편 포켓몬에게 부여한다.
+Pkm_Skill_Desc_27365_002	힘을 모은 뒤 실체화한 이상한 염력파를 떨어뜨려 주변에 있는 상대편 포켓몬에게 데미지를 주고 날려버린다.\n힘을 모으는 동안에는 이동 속도가 오르고 받는 데미지가 감소하며 처음 잠시 동안 방해 내성이 된다.\n염력파 공격이 상대편 포켓몬에게 명중하면 2단계 공격이 해금된다.\n2단계 공격에서는 전방을 손톱으로 할퀴어 범위 안에 있는 상대편 포켓몬에게 데미지와 감속 효과를 주고 자신의 HP를 회복한다.\n이 공격이 상대편 포켓몬에게 명중하면 추가로 1번만 2단계 공격을 사용할 수 있게 된다.
+Pkm_Skill_Desc_28489_001	지정한 방향으로 불꽃을 두르고 돌진한다. 상대편 포켓몬에 부딪히면 밀쳐내고 주변에 있는 상대편 포켓몬에게 데미지를 준다.\n일정 시간 안에 이 기술을 다시 사용하면 점프해서 뒤로 물러난다.
+Pkm_Skill_Desc_28038_002	천진 효과:\n자신이 받는 데미지가 감소한다.
+Pkm_Skill_Desc_27349_002	발톱으로 상대를 할퀴면서 공격하여 일반 공격이 명중할 때마다 자신의 급소율이 오른다. 이 효과는 5번까지 중첩할 수 있다.\n기술을 사용하면 강화 카운터를 얻으며 강화 카운터가 2개 모여 있으면 일반 공격은 강화 공격이 되며 전방 범위 안에 있는 상대편 포켓몬에게 급소 데미지를 준다.\n강화 공격은 발동할 때마다\n강화 카운터를 2개 소모한다.
+OpsEvents_Event_Title_29010_001	The largest multi-sport event in Asia 관전 이벤트
+OpsEvents_Event_Title_29011_001	The largest multi-sport event in Asia
+OpsEvents_Event_Title_29012_001	The largest multi-sport event in Asia의 시합을 관전하자!
+OpsEvents_Event_Title_29013_001	The largest multi-sport event in Asia의 관전은 여기에서!

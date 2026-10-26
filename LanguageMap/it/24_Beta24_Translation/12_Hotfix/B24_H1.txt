@@ -1,0 +1,11 @@
+HeldItem_BuffDesc_Desc_28687_001	Questi effetti richiedono un tempo di ricarica prima di potersi attivare di nuovo.
+HeldItem_BuffDesc_Desc_28686_001	Se al Pokémon rimangono pochi PS, questo strumento gli fa recuperare una parte dei PS persi per tre secondi.
+HeldItem_BuffDesc_Desc_28685_001	Fa recuperare continuamente PS al Pokémon quando non sta partecipando attivamente alla lotta.
+System_Title_Pkm_29019_001	[Name:PokemonName Idx="1" ] (Motivo Panciavuota)
+System_Title_Pkm_29018_001	[Name:PokemonName Idx="1" ] (Motivo Panciapiena)
+Pkm_Skill_Pkm_28236_002	Il Pokémon può produrre melodie velenose ed elettriche. Quando il Pokémon impara Cambiomarcia, può cambiare quali melodie produce.\nOgni terzo attacco base del Pokémon diventa un attacco potenziato.\n\nMelodia velenosa:\nQuando un attacco base del Pokémon va a segno, gli avversari vengono avvelenati per un certo lasso di tempo e subiscono danni continui che ignorano sia lo scudo che la Difesa Speciale.\nQuesto effetto si può accumulare fino a {1} volt[Grm:Qty S="a" P="e" Idx="1" ].\nGli attacchi potenziati infliggono danni aggiuntivi.\n\nMelodia elettrica:\nGli attacchi base del Pokémon hanno una portata maggiore. Quando il Pokémon colpisce degli avversari, la loro velocità di movimento diminuisce per un po'.\nGli attacchi potenziati fanno recuperare PS al Pokémon.\n
+OpsEvents_Item_Name_29029_001	Box assortito punti licenza esclusivi
+OpsEvents_Item_Desc_29030_001	Potrai ottenere {0} punt[Grm:Qty S="o" P="i" ] licenza esclusivi a tua scelta tra quelli per Sylveon, Espeon, Glaceon, Umbreon, Leafeon o Vaporeon.
+OpsEvents_Item_Name_29031_001	Box assortito licenze Unite (Jolteon e Flareon)
+OpsEvents_Item_Desc_29032_001	Puoi ottenere la licenza Unite di Jolteon o Flareon.
+Pkm_Skill_Desc_28326_002	Il Pokémon attacca gli avversari indicati rilasciando una scarica elettrica che infligge danni, li contrassegna con un marcatore Elettro e li paralizza per un po'.\n\nMotivo Panciapiena:\nDopo aver rilasciato la scarica elettrica, per un po', il Pokémon potrà effettuare un secondo attacco. Il secondo attacco farà balzare il Pokémon verso l'avversario indicato, infliggendo danni a lui e agli avversari nei dintorni.\nIl tempo di ricarica di questa mossa si riduce leggermente.\n\nMotivo Panciavuota:\nContrassegna il Pokémon avversario indicato con un marcatore Elettro.
