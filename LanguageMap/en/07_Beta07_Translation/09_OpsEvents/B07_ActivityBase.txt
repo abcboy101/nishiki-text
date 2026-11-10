@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	Background (Leon)
 OpsEvents_Item_Name_11881_001	Pose (Leon)
 OpsEvents_Banner_Title_11883_001	Elegant Style
 System_Game_Mode_Name_11887_001	Legacy Trainer Showdown
+System_Game_Mode_Name_11887_lowcase	Legacy Trainer Showdown
 OpsEvents_Item_Name_11888_001	Trainer Battle Ticket (No Cost)
 OpsEvents_Item_Desc_11889_001	A ticket you can receive at no cost that enables you to participate in [Name:ModeName Idx="1" ].
 OpsEvents_Item_Name_11890_001	Trainer Battle Ticket
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	Silver Emblem Box
 OpsEvents_Item_Desc_12160_003	Upon opening the box, receive one random gold emblem or silver emblem from out of {0} possible emblems.\nThe probability of receiving a silver emblem is {1}%, and the probability of receiving a gold emblem is {2}%.
 OpsEvents_Item_Desc_12161_003	Upon opening the box, receive one random gold emblem from out of {0} possible emblems.
 OpsEvents_Event_Tips_12181_001	After receiving your special reward, you can then exchange for more capsules.
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	Win a [Name:ModeName Idx="1" ] battle on Casual {0} [Grm:Qty S="time" P="times" ]
 OpsEvents_Task_Desc_12202_001	Win a [Name:ModeName Idx="1" ] battle on Intermediate {0} [Grm:Qty S="time" P="times" ]
 OpsEvents_Task_Desc_12203_001	Win a [Name:ModeName Idx="1" ] battle on Expert {0} [Grm:Qty S="time" P="times" ]

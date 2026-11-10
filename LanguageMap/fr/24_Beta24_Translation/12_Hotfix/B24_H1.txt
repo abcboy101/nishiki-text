@@ -4,6 +4,7 @@ HeldItem_BuffDesc_Desc_28685_001	En dehors des combats, le Pokémon regagne des 
 System_Title_Pkm_29019_001	[Name:PokemonName Idx="1" ] (Mode Affamé)
 System_Title_Pkm_29018_001	[Name:PokemonName Idx="1" ] (Mode Rassasié)
 Pkm_Skill_Pkm_28236_002	Le Pokémon peut produire un timbre vénéneux et un timbre électrique. Quand le Pokémon apprend Change-Vitesse, il peut changer le timbre qu'il produit.\nLa troisième attaque de base du Pokémon est renforcée.\n\nTimbre vénéneux[Grm:nbsp ]:\nLorsque le Pokémon touche des Pokémon adverses avec une attaque de base, les Pokémon adverses sont empoisonnés, ce qui leur inflige des dégâts sur la durée en ignorant la Défense Spéciale et les effets de bouclier.\nCet effet peut être accumulé jusqu'à {1} fois.\nLes attaques renforcées infligent des dégâts supplémentaires.\n\nTimbre électrique[Grm:nbsp ]:\nLes attaques de base du Pokémon ont une plus grande portée. Quand le Pokémon touche des Pokémon adverses, la vitesse de déplacement de ces Pokémon adverses est réduite pendant une courte durée.\nLes attaques renforcées soignent les PV du Pokémon.
+Announcement_Notify_Desc_29028_001	Voltali et Pyroli ont rejoint la mêlée[Grm:nbsp ]! Vous pouvez participer à l'évènement afin d'obtenir leurs permis Unité[Grm:nbsp ]!
 OpsEvents_Item_Name_29029_001	Boîte de points de permis exclusifs
 OpsEvents_Item_Desc_29030_001	Vous pouvez choisir {0} point[Grm:Qty P="s" ] de permis exclusifs pour Nymphali, Mentali, Givrali, Noctali, Phyllali ou Aquali.
 OpsEvents_Item_Name_29031_001	Boîte de permis Unité[Grm:nbsp ]: Voltali ou Pyroli

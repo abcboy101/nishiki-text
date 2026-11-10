@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	[Name:MapName Idx="1" ]で[Name:PokemonName Idx="2" ]を累計{0}回KOしよう
+OpsEvents_TaskDesc_Template_7650_Common_001	[Name:MapName Idx="1" ]で相手チームのポケモンを累計{0}匹KOしよう
+OpsEvents_TaskDesc_Template_7658_Common_001	[Name:MapName Idx="1" ]で累計{0}回ゴールを阻止しよう
+OpsEvents_TaskDesc_Template_7666_Common_001	[Name:MapName Idx="1" ]で1バトルのあいだにスコアを{0}以上獲得しよう
+OpsEvents_TaskDesc_Template_7674_Common_001	[Name:MapName Idx="1" ]でユナイトわざを累計{0}回使おう
+OpsEvents_TaskDesc_Template_8205_Common_001	[Name:MapName Idx="1" ]でオボンのみを累計{0}個拾おう
+OpsEvents_TaskDesc_Template_8455_Common_001	[Name:ModeName Idx="1" ]で累計{0}回アシストしよう
+OpsEvents_TaskDesc_Template_7698_Common_001	[Name:ModeName Idx="1" ]で累計{0}回ゴールを阻止しよう
+OpsEvents_TaskDesc_Template_7702_001	[Name:ModeName Idx="1" ]でMVPを累計{0}回獲得しよう
+OpsEvents_TaskDesc_Template_7706_Common_001	[Name:ModeName Idx="1" ]で1バトルのあいだにスコアを{0}以上獲得しよう
+OpsEvents_TaskDesc_Template_7708_001	{0}スコア以上の差をつけて、バトルに{1}回勝利しよう
+OpsEvents_TaskDesc_Template_7709_Common_001	{0}スコア以上の差をつけて、[Name:MapName Idx="1" ]でのバトルに{1}回勝利しよう
+OpsEvents_TaskDesc_Template_7719_001	チームメイトをアシストして、相手のポケモンをゆきだるまに変身させよう。
+OpsEvents_TaskDesc_Template_8467_Common_001	[Name:ModeName Idx="1" ]で相手チームのポケモンを累計{0}匹KOしよう
+OpsEvents_TaskDesc_Template_8219_Common_001	[Name:MapName Idx="1" ]でスコアを累計{0}以上獲得しよう
+OpsEvents_TaskDesc_Template_8473_Common_001	[Name:ModeName Idx="1" ]でスコアを累計{0}以上獲得しよう
+OpsEvents_TaskDesc_Template_8223_001	[Name:ModeName Idx="1" ]（[Name:MapName Idx="2" ]）でMVPを累計{0}回獲得しよう
+OpsEvents_TaskDesc_Template_7747_Common_001	[Name:MapName Idx="1" ]でマップに落ちたエナジーを累計{0}スコア分拾おう
+OpsEvents_TaskDesc_Template_8228_Common_001	[Name:MapName Idx="1" ]で累計{0}回ゴールを決めよう
+OpsEvents_TaskDesc_Template_8486_Common_001	[Name:ModeName Idx="1" ]で累計{0}回ゴールを決めよう
+OpsEvents_TaskDesc_Template_7766_Common_001	[Name:MapName Idx="1" ]で累計{0}回アシストしよう
+OpsEvents_TaskDesc_Template_7781_Common_001	[Name:MapName Idx="1" ]でMVPを{0}回獲得しよう
+OpsEvents_TaskDesc_Template_8241_Common_001	[Name:MapName Idx="1" ]で移動速度が上がっている状態の相手チームのポケモンを累計{0}匹KOしよう
+OpsEvents_TaskDesc_Template_8244_001	[Name:MapName Idx="1" ]でうごくほどうを累計{0}秒使おう
 OpsEvents_TaskDesc_Template_7800_Common_001	[Name:ModeName Idx="1" ]で[Name:PokemonName Idx="2" ]を累計{0}回KOしよう
+OpsEvents_TaskDesc_Template_7833_Common_001	[Name:MapName Idx="1" ]で野生ポケモンを累計{0}匹KOしよう
+OpsEvents_TaskDesc_Template_8521_001	[Name:ModeName Idx="1" ]で[Name:PokemonName Idx="2" ]を累計{0}回KOしよう
+OpsEvents_TaskDesc_Template_7842_001	味方のポケモンが{0}匹以上同じゴールエリアにいる状態で、ゴールを累計{1}回決めよう
 OpsEvents_TaskDesc_Template_7845_Common_001	フレンドと一緒に[Name:MapName Idx="1" ]でのバトルに\n{0}回勝利しよう
+OpsEvents_TaskDesc_Template_8529_Common_001	フレンドと一緒に[Name:ModeName Idx="1" ]で{0}回勝利しよう
 OpsEvents_TaskDesc_Template_7855_Common_001	フレンドと一緒に[Name:MapName Idx="1" ]のバトルに\n{0}回参加しよう
+OpsEvents_TaskDesc_Template_8536_Common_001	フレンドと一緒に{0}回[Name:ModeName Idx="1" ]に参加しよう
+OpsEvents_TaskDesc_Template_7866_001	フレンドに招待を{0}回送信しよう
+OpsEvents_TaskDesc_Template_7870_001	フレンドのバトルを{0}回観戦しよう
+OpsEvents_TaskDesc_Template_8268_Common_001	[Name:MapName Idx="1" ]での[Name:ModeName Idx="2" ]に{0}回勝利しよう
+OpsEvents_TaskDesc_Template_8549_Common_001	[Name:ModeName Idx="1" ]に{0}回勝利しよう
+OpsEvents_TaskDesc_Template_8271_Common_001	[Name:MapName Idx="1" ]での[Name:ModeName Idx="2" ]に{0}回参加しよう
+OpsEvents_TaskDesc_Template_8554_001	[Name:ModeName Idx="1" ]に{0}回参加しよう
+OpsEvents_TaskDesc_Template_7892_Common_001	[Name:PokemonType Idx="2" ]ポケモンで[Name:MapName Idx="1" ]のバトルに{0}回参加しよう
+OpsEvents_TaskDesc_Template_7917_Common_001	バトルアイテムを使って[Name:MapName Idx="1" ]のバトルに{0}回参加しよう
+OpsEvents_TaskDesc_Template_7922_Common_001	もちものを持たせて[Name:MapName Idx="1" ]のバトルに{0}回参加しよう
+OpsEvents_TaskDesc_Template_8596_Common_001	[Name:ModeName Idx="1" ]でスーパージャンプパネルを累計{0}回使おう
+OpsEvents_TaskDesc_Template_7927_Common_001	[Name:MapName Idx="1" ]でスーパージャンプパネルを累計{0}回使おう
+OpsEvents_TaskDesc_Template_8600_Common_001	それぞれ違う型のポケモンで [Name:ModeName Idx="1" ]に{0}回参加しよう
+OpsEvents_TaskDesc_Template_7934_Common_001	それぞれ違う型のポケモンで [Name:MapName Idx="1" ]のバトルに{0}回参加しよう
 OpsEvents_TaskDesc_Template_8314_001	それぞれ違う型のポケモンで バトルに{0}回勝利しよう
+OpsEvents_TaskDesc_Template_7962_Common_001	[Name:PokemonType Idx="2" ]ポケモンで[Name:MapName Idx="1" ]のバトルに {0}回勝利しよう
 OpsEvents_TaskDesc_Template_8634_Common_001	[Name:ModeName Idx="1" ]に{0}回勝利しよう
+OpsEvents_TaskDesc_Template_8635_001	[Name:ModeName Idx="1" ]に{0}回参加しよう
+OpsEvents_TaskDesc_Template_7998_001	配信記念プレゼント
+OpsEvents_TaskDesc_Template_7999_001	配信開始から{0}日記念プレゼント
+OpsEvents_TaskDesc_Template_8001_001	スマートフォン版配信開始から{0}日記念プレゼント
+OpsEvents_TaskDesc_Template_8002_001	事前登録{0}人突破！
+OpsEvents_TaskDesc_Template_8015_001	バトルアイテムを{0}回使おう
+OpsEvents_TaskDesc_Template_8016_001	プレゼントを{0}回手に入れよう
+OpsEvents_TaskDesc_Template_8018_001	エオスコインブーストカードを{0}枚使おう
+OpsEvents_TaskDesc_Template_8019_001	バトルポイントブーストカードを{0}枚使おう
+OpsEvents_TaskDesc_Template_8032_001	キズぐすり以外のバトルアイテムを使って バトルに{0}回参加しよう
+OpsEvents_TaskDesc_Template_8668_001	「どんどん行こう！」のクイックチャットを{0}回使おう
+OpsEvents_TaskDesc_Template_8669_Common_001	[Name:ModeName Idx="1" ]で{0}スコア以上の差をつけて、バトルに{1}回勝利しよう
+OpsEvents_TaskDesc_Template_8672_Common_001	[Name:ModeName Idx="1" ]でマップに落ちたエナジーを累計{0}スコア分拾おう
+OpsEvents_TaskDesc_Template_8679_001	1バトルのあいだにスコアを{0}以上獲得しよう
 OpsEvents_TaskDesc_Template_8680_Common_001	[Name:ModeName Idx="1" ]で{0}回勝利しよう
+OpsEvents_TaskDesc_Template_8683_Common_001	[Name:PokemonType Idx="2" ]ポケモンで[Name:ModeName Idx="1" ]に{0}回参加しよう
+OpsEvents_TaskDesc_Template_8686_Common_001	[Name:ModeName Idx="1" ]に{0}回参加しよう
+OpsEvents_TaskDesc_Template_8700_Common_001	バトルアイテムを使って[Name:ModeName Idx="1" ]に{0}回参加しよう
+OpsEvents_TaskDesc_Template_8704_Common_001	[Name:PokemonType Idx="2" ]ポケモンで[Name:ModeName Idx="1" ]に{0}回勝利しよう
+OpsEvents_TaskDesc_Template_8723_Common_001	[Name:ModeName Idx="1" ]で野生ポケモンを累計{0}匹KOしよう
+OpsEvents_TaskDesc_Template_8725_Common_001	[Name:ModeName Idx="1" ]で移動速度が上がっている状態の相手チームのポケモンを累計{0}匹KOしよう
+OpsEvents_TaskDesc_Template_8728_Common_001	[Name:ModeName Idx="1" ]でMVPを{0}回獲得しよう
+OpsEvents_TaskDesc_Template_8730_Common_001	[Name:ModeName Idx="1" ]でユナイトわざを{0}回使おう
+OpsEvents_TaskDesc_Template_8733_Common_001	[Name:ModeName Idx="1" ]でオボンのみを累計{0}個拾おう
+OpsEvents_TaskDesc_Template_8738_001	累計{0}回ゴールを阻止しよう
+OpsEvents_TaskDesc_Template_8743_Common_001	[Name:PokemonType Idx="1" ]ポケモンでバトルに{0}回勝利しよう

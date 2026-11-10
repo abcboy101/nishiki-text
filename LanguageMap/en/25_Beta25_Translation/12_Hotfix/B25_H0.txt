@@ -1,0 +1,34 @@
+OpsEvents_Item_Name_28633_001	Unite Coin
+OpsEvents_Item_Name_28634_001	You can exchange them for rewards at the Unite Coin Exchange.
+OpsEvents_Item_Name_28635_001	Unite Coin Exchange
+OpsEvents_Event_Title_28730_001	Unite Coin Log-In Bonus
+OpsEvents_Event_Title_28735_001	Unite Coin Missions
+OpsEvents_Event_Title_28736_001	Daily Missions
+OpsEvents_Event_Title_28737_001	Weekly Missions
+System_Title_Title_28977_001	Date Registered
+System_Title_Title_28976_001	Total Times Master Rank Reached
+System_Title_Title_28979_001	Holowear Owned
+System_Button_Name_28980_001	Practice Area
+System_Title_Title_28982_001	Total Unite Licenses Owned
+System_Notify_Desc_28986_001	When the following icon is displayed on an item, that item’s data is being downloaded. After the download is complete, the correct image will be displayed.
+OpsEvents_Event_Desc_28988_001	Exchange {0} Unite [Grm:Qty S="coin" P="coins" ] for {1}?
+OpsEvents_Event_Desc_28989_001	Not enough Unite coins.
+System_Title_Desc_29002_001	Download Data
+Pkm_Skill_Desc_28251_002	A jolt counter is applied to opposing Pokémon hit by this Pokémon’s boosted attacks, moves, or Unite Move.\nWhen the Pokémon is moving toward an opposing Pokémon that has a jolt counter, its movement speed is increased.\nA special boosted attack can be used on opposing Pokémon that have {0} jolt [Grm:Qty S="counter" P="counters" ], striking them with lightning, dealing damage, leaving them unable to act, and restoring this Pokémon’s HP.\nAlso, [Name:PokemonName Idx="1" ] cannot be paralyzed.
+Pkm_Skill_Desc_28235_002	Each time the user hits opposing Pokémon with a basic attack, the user’s basic attack speed increases. This effect can stack up to {0} [Grm:Qty S="time" P="times" ].\nWhenever one of the user’s basic attacks hits a Pokémon from the opposing team with decreased movement speed, the user recovers some HP.
+OpsEvents_Event_Title_29037_001	Ticket Exchange
+OpsEvents_Event_Title_29038_001	Exchange Holowear Tickets
+OpsEvents_Event_Title_29039_001	Exchange Fashion Tickets
+OpsEvents_Event_Desc_29041_001	Insufficient Holowear tickets. Cannot exchange.
+OpsEvents_Event_Desc_29043_001	Insufficient fashion tickets. Cannot exchange.
+Activity_Task_WinRank_002	Win a ranked match {0} [Grm:Qty S="time" P="times" ] (max 50 times per day)
+ActivityBase_TaskName11_002	Win {0} [Grm:Qty S="battle" P="battles" ] (max 50 times per day)
+OpsEvents_Event_Title_28731_001	Celebrating the Start of Library Mode Access
+OpsEvents_Event_Title_28732_001	Library Mode Now Available
+OpsEvents_Event_Title_28733_001	Library Mode Now Available
+OpsEvents_Event_Title_28734_001	You can now access library mode! Download the data to preserve your memories!
+System_Button_Name_28983_001	Library
+System_Button_Name_28985_001	Syncing Library Data
+SkillBranch_003	<color=#0a0a0a>You must first obtain the Pokémon’s Unite license.</color>
+System_Notify_Tips_29055_001	Service for Pokémon[Grm:nbsp ]UNITE has ended.
+OpsEvents_Event_Title_28731_002	Library mode now available.

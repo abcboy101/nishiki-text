@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	Mettre K.O. [Name:PokemonName Idx="2" ] un total de {0} fois ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7650_Common_001	Mettre K.O. un total de {0} Pokémon de l'équipe adverse ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7658_Common_001	Bloquer un total de {0} [Grm:Qty S="panier" P="paniers" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7666_Common_001	Marquer {0} [Grm:Qty S="point" P="points" ] ou plus en une partie ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7674_Common_001	Utiliser une capacité Unité un total de {0} fois ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8205_Common_001	Ramasser un total de {0} [Grm:Qty S="Baie" P="Baies" ] Sitrus ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8455_Common_001	Réaliser un total de {0} [Grm:Qty S="assistance" P="assistances" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7698_Common_001	Bloquer un total de {0} [Grm:Qty S="panier" P="paniers" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7702_001	Être [Grm:Gen M="élu" F="élue" ] «[Grm:nbsp ][Grm:Gen M="meilleur coéquipier" F="meilleure coéquipière" ][Grm:nbsp ]» un total de {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7706_Common_001	Marquer {0} [Grm:Qty S="point" P="points" ] ou plus en une partie ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7708_001	Remporter {1} [Grm:Qty S="partie" P="parties" Idx="1" ] avec un écart d'au moins {0} [Grm:Qty S="point" P="points" ]
+OpsEvents_TaskDesc_Template_7709_Common_001	Remporter {1} [Grm:Qty S="partie" P="parties" Idx="1" ] avec un écart d'au moins {0} [Grm:Qty S="point" P="points" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7719_001	Réaliser une assistance en aidant les alliés à transformer un Pokémon adverse en bonhomme de neige
+OpsEvents_TaskDesc_Template_8467_Common_001	Mettre K.O. un total de {0} Pokémon de l'équipe adverse ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8219_Common_001	Marquer un total de {0} points ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8473_Common_001	Marquer un total de {0} points ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8223_001	Être [Grm:Gen M="élu" F="élue" ] «[Grm:nbsp ][Grm:Gen M="meilleur coéquipier" F="meilleure coéquipière" ][Grm:nbsp ]» un total de {0} fois ([Name:ModeName Idx="1" ]) ([Name:MapName Idx="2" ])\n\n
+OpsEvents_TaskDesc_Template_7747_Common_001	Ramasser un total d'énergie tombée au sol équivalente à {0} [Grm:Qty S="point" P="points" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8228_Common_001	Marquer un total de {0} [Grm:Qty S="panier" P="paniers" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8486_Common_001	Marquer un total de {0} [Grm:Qty S="panier" P="paniers" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7766_Common_001	Réaliser un total de {0} [Grm:Qty S="assistance" P="assistances" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7781_Common_001	Être [Grm:Gen M="élu" F="élue" ] «[Grm:nbsp ][Grm:Gen M="meilleur coéquipier" F="meilleure coéquipière" ][Grm:nbsp ]» {0} fois ([Name:MapName Idx="1" ])\n
+OpsEvents_TaskDesc_Template_8241_Common_001	Mettre K.O. {0} Pokémon [Grm:Qty S="adverse" P="adverses" ] dont la vitesse de déplacement a été augmentée ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8244_001	Utiliser un tapis roulant pendant un total de {0} [Grm:Qty S="seconde" P="secondes" ] ([Name:MapName Idx="1" ])
 OpsEvents_TaskDesc_Template_7800_Common_001	Mettre K.O. [Name:PokemonName Idx="2" ] un total de {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7833_Common_001	Mettre K.O. {0} Pokémon [Grm:Qty S="sauvage" P="sauvages" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8521_001	Mettre K.O. [Name:PokemonName Idx="2" ] un total de {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7842_001	Marquer un total de {1} [Grm:Qty S="panier" P="paniers" Idx="1" ] avec au moins {0} Pokémon [Grm:Qty S="allié" P="alliés" ] sur l'objectif en même temps que vous
 OpsEvents_TaskDesc_Template_7845_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un ami ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8529_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un ami ([Name:ModeName Idx="1" ])
 OpsEvents_TaskDesc_Template_7855_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un ami ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8536_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un ami ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7866_001	Inviter un ami dans votre équipe {0} fois
+OpsEvents_TaskDesc_Template_7870_001	Regarder la partie d'un ami {0} fois
+OpsEvents_TaskDesc_Template_8268_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] ([Name:MapName Idx="1" ]) ([Name:ModeName Idx="2" ])
+OpsEvents_TaskDesc_Template_8549_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8271_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] ([Name:MapName Idx="1" ]) ([Name:ModeName Idx="2" ])
+OpsEvents_TaskDesc_Template_8554_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7892_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonType Idx="2" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7917_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] en ayant un objet de combat ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7922_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] en ayant un objet tenu ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8596_Common_001	Utiliser le tremplin de super saut un total de {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7927_Common_001	Utiliser le tremplin de super saut un total de {0} fois ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8600_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon de rôles différents ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7934_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon de rôles différents ([Name:MapName Idx="1" ])
 OpsEvents_TaskDesc_Template_8314_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec des Pokémon de rôles différents
+OpsEvents_TaskDesc_Template_7962_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonType Idx="2" ] ([Name:MapName Idx="1" ])
 OpsEvents_TaskDesc_Template_8634_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8635_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7998_001	Cadeau pour la sortie du jeu
+OpsEvents_TaskDesc_Template_7999_001	Cadeau pour célébrer les {0} jours depuis la sortie du jeu
+OpsEvents_TaskDesc_Template_8001_001	Cadeau pour célébrer les {0} jours depuis la sortie de la version mobile
+OpsEvents_TaskDesc_Template_8002_001	Plus de {0} de préinscriptions[Grm:nbsp ]!
+OpsEvents_TaskDesc_Template_8015_001	Utiliser un objet de combat {0} fois
+OpsEvents_TaskDesc_Template_8016_001	Obtenir {0} [Grm:Qty S="cadeau" P="cadeaux" ]
+OpsEvents_TaskDesc_Template_8018_001	Utiliser {0} [Grm:Qty S="Boost" P="Boosts" ] de Pièces Æos
+OpsEvents_TaskDesc_Template_8019_001	Utiliser {0} [Grm:Qty S="Boost" P="Boosts" ] de points de combat
+OpsEvents_TaskDesc_Template_8032_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] en ayant un objet de combat autre qu'une Potion
+OpsEvents_TaskDesc_Template_8668_001	Utiliser «[Grm:nbsp ]Ne relâchez pas la pression[Grm:nbsp ]![Grm:nbsp ]» {0} fois dans le chat rapide
+OpsEvents_TaskDesc_Template_8669_Common_001	Remporter {1} [Grm:Qty S="partie" P="parties" Idx="1" ] avec un écart d'au moins {0} [Grm:Qty S="point" P="points" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8672_Common_001	Ramasser un total d'énergie tombée au sol équivalent à {0} [Grm:Qty S="point" P="points" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8679_001	Marquer {0} [Grm:Qty S="point" P="points" ] ou plus en une partie
 OpsEvents_TaskDesc_Template_8680_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8683_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8686_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8700_Common_001	Lancer {0} [Grm:Qty S="partie" P="parties" ] en ayant un objet de combat ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8704_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8723_Common_001	Mettre K.O. {0} Pokémon [Grm:Qty S="sauvage" P="sauvages" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8725_Common_001	Mettre K.O. {0} Pokémon [Grm:Qty S="adverse" P="adverses" ] dont la vitesse de déplacement a été augmentée ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8728_Common_001	Être [Grm:Gen M="élu" F="élue" ] «[Grm:nbsp ][Grm:Gen M="meilleur coéquipier" F="meilleure coéquipière" ][Grm:nbsp ]» {0} fois ([Name:ModeName Idx="1" ])\n
+OpsEvents_TaskDesc_Template_8730_Common_001	Utiliser une capacité Unité {0} fois ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8733_Common_001	Ramasser un total de {0} [Grm:Qty S="Baie" P="Baies" ] Sitrus ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8738_001	Bloquer un total de {0} [Grm:Qty S="panier" P="paniers" ]
+OpsEvents_TaskDesc_Template_8743_Common_001	Remporter {0} [Grm:Qty S="partie" P="parties" ] avec un Pokémon [Name:PokemonType Idx="1" ]

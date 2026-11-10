@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	Données vidéo
 Battle_Invite_Guild_Event_Tips_7548_001	Évènement de club Unité en cours
 Battle_ServerPerformance_Data_7549_001	Ping[Grm:nbsp ]: {0} ms
 OpsEvent_Event_Title_5910_002	Permis Unité à volonté[Grm:nbsp ]: pour parties normales et parties rapides[Grm:nbsp ]!
+Battle_Rank_Help_Desc_7555_001	Rang actuel
+Battle_Rank_Help_Desc_7556_001	Nombre total de divisions[Grm:nbsp ]: {0}
+Battle_Rank_Help_Desc_7557_001	Les parties classées et les rangs
+Battle_Rank_Help_Desc_7558_001	Les rangs sont des titres que les joueurs peuvent remporter en participant aux parties classées. Ils constituent une indication approximative de leur force. Il y a {0} rang[Grm:Qty P="s" ] en tout. Ce sont les victoires et les défaites en parties classées qui déterminent si les joueurs montent ou descendent de rang.
+Battle_Rank_Help_Desc_7560_001	Les rangs sont divisés en {0} paliers allant de Novice à Maître. Les joueurs peuvent monter de rang en enchaînant les victoires, mais à l'inverse, leur rang peut baisser s'ils accumulent les défaites.
+Battle_Rank_Help_Desc_7561_001	Les divisions
+Battle_Rank_Help_Desc_7562_001	Les divisions sont réparties de la manière suivante[Grm:nbsp ]:\n{0} division[Grm:Qty P="s" ] allant de {1} à {2} pour le rang Novice,\n{3} division[Grm:Qty P="s" Idx="3" ] allant de {4} à {5} pour le rang Avancé,\n{6} division[Grm:Qty P="s" Idx="6" ] allant de {7} à {8} pour les rangs Confirmé, Spécialiste et Expert.\n\nLes joueurs commencent toujours à la division {9}, peu importe leur rang. Lorsqu'ils ont atteint la plus haute division d'un rang et qu'ils doivent encore monter, ils passent au rang supérieur. S'ils sont à la division {10} et qu'ils doivent encore descendre, ils retombent au rang inférieur. Cependant, au rang Maître, les joueurs ne peuvent plus descendre ni de division ni de rang.
+Battle_Rank_Help_Desc_7563_001	Les diamants (♦)
+Battle_Rank_Help_Desc_7564_001	Chaque division est subdivisée en paliers représentés par des ♦. Leur nombre va de {1} à {0} par division. Chaque victoire en partie classée octroie {2} ♦ et quand tous les ♦ d'une division ont été obtenus, remporter une partie supplémentaire permet aux joueurs de passer à la division supérieure. Là, les joueurs repartent avec {4} ♦. En revanche, chaque défaite fait perdre {5} ♦ (hormis au rang Novice) et si les joueurs perdent une partie supplémentaire alors que leur nombre de ♦ est à {6} ils retombent à une division inférieure avec {7} ♦.
+Battle_Rank_Help_Desc_7565_001	Le rang Maître
+Battle_Rank_Help_Desc_7566_001	Au lieu de monter en division et d'obtenir des ♦, les joueurs du rang Maître reçoivent des points au sein de ce rang afin de créer une hiérarchie précise. Les joueurs commencent avec {0} point[Grm:Qty P="s" ] et le nombre de points le plus bas possible est {1}. En fonction de leurs victoires et de leurs défaites, ainsi que de la force de leurs adversaires, leur nombre de points évolue. L'ordre dans lequel les joueurs apparaissent au classement dépend de ce nombre de points.
 Item_Desc_Source_7568_001	Obtenu dans un club Unité
 Item_Desc_Source_7569_001	Obtenu dans une boutique
 Battle_Guide_Tips_6990_Common_001	Rôles recommandés[Grm:nbsp ]: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ]

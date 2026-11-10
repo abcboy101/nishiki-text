@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	โปรดอนุญาตให้ติด
 Version_Update_Tips1_Desc_001	พื้นที่จัดเก็บไม่เพียงพอที่จะทำการอัปเดต โปรดเคลียร์พื้นที่จัดเก็บบนอุปกรณ์ของคุณและลองอีกครั้ง
 Version_Update_Tips1_Title_001	พื้นที่จัดเก็บของอุปกรณ์ไม่เพียงพอ
 Login_GameError_Tips_001	เกิดข้อผิดพลาดในการล็อกอิน กรุณารีสตาร์ทเกมใหม่
-Offline_Tips_Error_SinglePlayerMode_Content_001	เกิดข้อผิดพลาดทางเครือข่าย\nโปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณ\nและลองอีกครั้ง หรือเล่นในโหมดออฟไลน์
+Offline_Tips_Error_SinglePlayerMode_Content_001	เกิดข้อผิดพลาดทางเครือข่าย โปรดตรวจสอบการเชื่อมต่ออินเทอร์เน็ตของคุณและลองอีกครั้ง
 Offline_Tips_SinglePlayerMode_001	โหมดออฟไลน์
 System_Confirm_Common_001	ตกลง
 fontGroup_0	Nishiki_Font_th
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	ไม่สามารถอัปเดตซอฟต์แวร์ได้\nโปรดลองวิธีดังต่อไปนี้\n\n1. กลับไปยังหน้าหลัก และอัปเดตซอฟต์แวร์\n2. ดำเนินการล้างแคชที่หน้าจอเริ่มต้น\n3. รอสักครู่ แล้วลองใหม่อีกครั้ง
+System_Button_Name_28984_001	โหมดคลังข้อมูล
+System_Notify_Title_28987_001	การดาวน์โหลดข้อมูลล่วงหน้าสำหรับโหมดคลังข้อมูล\nได้หมดเขตแล้วในวันที่ 23 มีนาคม ปี 2027\nหากไม่ได้ทำการดาวน์โหลดล่วงหน้าไว้\nจะไม่สามารถใช้งานโหมดคลังข้อมูลได้\nขอขอบพระคุณอย่างยิ่งที่ให้การสนับสนุน\nPokémon[Grm:nbsp ]UNITE มาโดยตลอด

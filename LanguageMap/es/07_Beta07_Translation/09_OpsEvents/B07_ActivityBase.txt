@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	Fondo Lionel
 OpsEvents_Item_Name_11881_001	Pose Lionel
 OpsEvents_Banner_Title_11883_001	Refinado
 System_Game_Mode_Name_11887_001	Combate Entrenadores insignes
+System_Game_Mode_Name_11887_lowcase	combate Entrenadores insignes
 OpsEvents_Item_Name_11888_001	Cupón Entrenadores insignes (sin coste)
 OpsEvents_Item_Desc_11889_001	Permite participar en los desafíos del [Name:ModeName Idx="1" ]. Se puede obtener sin coste.
 OpsEvents_Item_Name_11890_001	Cupón Entrenadores insignes
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	Caja de medalla potenciadora de plata
 OpsEvents_Item_Desc_12160_003	Contiene una medalla potenciadora de oro o de plata al azar de entre {0} posibles. Hay una probabilidad del {1}[Grm:nbsp ]% de que sea de plata y del {2}[Grm:nbsp ]% de que sea de oro.
 OpsEvents_Item_Desc_12161_003	Contiene una medalla potenciadora de oro al azar de entre {0} posibles.
 OpsEvents_Event_Tips_12181_001	Podrás realizar más canjes por cápsulas tras recibir la recompensa especial.
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	Gana un [Name:ModeName Idx="1" ] en dificultad fácil {0} ve[Grm:Qty S="z" P="ces" ]
 OpsEvents_Task_Desc_12202_001	Gana un [Name:ModeName Idx="1" ] en dificultad intermedia {0} ve[Grm:Qty S="z" P="ces" ]
 OpsEvents_Task_Desc_12203_001	Gana un [Name:ModeName Idx="1" ] en dificultad difícil {0} ve[Grm:Qty S="z" P="ces" ]

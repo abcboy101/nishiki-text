@@ -108,6 +108,7 @@ Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ] (Forma Spada)
 Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ] (Forma Scudo)
 Pkm_AvatarName_8876_001	Stile speciale
 Battle_Mode_Name_7585_001	Lotta accelerata allo Stadio Mare
+Battle_Mode_Name_7585_lowcase	Lotta accelerata allo Stadio Mare
 Battle_Mode_HeroBanned_Notice_7587_001	Non puoi lottare con il Pokémon scelto in questa modalità.
 Battle_UnlimitedMode_Help_7625_001	Nelle lotte accelerate, il tempo di ricarica delle mosse dei Pokémon si riduce notevolmente e aumenta la velocità dei goal.
 Battle_UnlimitedMode_Help_7625_002	Nelle lotte accelerate, il tempo di ricarica delle mosse e degli strumenti lotta si riduce notevolmente. Inoltre, aumentano la velocità degli attacchi base, la velocità dei goal e i danni inflitti con i brutti colpi.
@@ -152,3 +153,8 @@ System_Events_Exchange_Tips_9545_001	Promemoria scambio: no
 Pkm_Skill_Desc_7438_002	Il Pokémon si lancia nella direzione indicata, infliggendo danni agli avversari colpiti e guadagnando un contatore potenza. Dopodiché, il Pokémon per un po' viene protetto da uno scudo speciale che non lo rende immune agli ostacoli ma annulla i danni subiti. Dopo aver bloccato un attacco lo scudo svanisce, facendo guadagnare al Pokémon un altro contatore potenza. Inoltre, il tempo di ricarica di questa mossa viene ridotto.
 Pkm_SkillDes_10_MrMime_002	Il Pokémon crea un legame tra se stesso e il Pokémon colpito, scambiando con lui Difesa e Difesa Speciale. Se il Pokémon con cui viene stabilito il legame è un avversario, gli infligge danni continui e ne abbassa la velocità di movimento, aumentando la propria. Se il Pokémon con cui viene stabilito il legame è un alleato, invece, aumenta la velocità di movimento sia dell'alleato che di se stesso. Questi effetti durano finché i due Pokémon rimangono legati, ma spariscono se la distanza tra i due Pokémon aumenta o se chi usa questa mossa prende di mira un altro Pokémon.
 Pkm_Skill_Desc_12519_002	Il Pokémon crea un legame tra se stesso e il Pokémon colpito. La velocità di movimento di chi usa questa mossa aumenta e i suoi PS vengono ripristinati in maniera costante.\nSe il Pokémon con cui viene stabilito il legame è un alleato, aumenta la velocità di movimento e i danni inflitti dall'alleato, oltre a ripristinarne costantemente i PS.\nSe il Pokémon con cui viene stabilito il legame è un avversario, invece, gli infligge danni continui, ne abbassa la velocità di movimento e la quantità di danni inflitti.\nQuesti effetti durano finché i due Pokémon rimangono legati, ma se un Pokémon si allontana troppo, il legame svanisce.
+Announcement_Template_9557_001	Abbiamo migliorato il sistema di ricerca di altri giocatori e ridotto il tempo di attesa.
+Announcement_Template_9558_001	Per meglio bilanciare le Lotte Unite, abbiamo apportato dei miglioramenti all'ottenimento di Punti Esperienza da parte dei Pokémon che sono in notevole ritardo nel salire di livello.
+Announcement_Template_9559_001	Quando un'area goal viene distrutta, adesso appaiono degli Audino selvatici attorno ai percorsi.
+Announcement_Template_9560_001	Adesso compare Rotom al centro del percorso superiore e del percorso inferiore dopo un minuto e dopo due minuti dall'inizio della lotta.
+Announcement_Template_9561_001	Abbiamo bilanciato la quantità di energia Heos lasciata cadere dai Pokémon avversari mandati KO.

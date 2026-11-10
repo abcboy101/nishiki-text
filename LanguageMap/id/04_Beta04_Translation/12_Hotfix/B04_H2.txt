@@ -108,6 +108,7 @@ Pkm_SkillName_7636_001	Bentuk Pedang - [Name:PokemonName Idx="1" ]
 Pkm_SkillName_7637_001	Bentuk Perisai - [Name:PokemonName Idx="1" ]
 Pkm_AvatarName_8876_001	Wujud Istimewa
 Battle_Mode_Name_7585_001	Pertarungan Kekuatan Penuh di[Grm:nbsp ]Stadium Mer
+Battle_Mode_Name_7585_lowcase	Pertarungan Kekuatan Penuh di[Grm:nbsp ]Stadium Mer
 Battle_Mode_HeroBanned_Notice_7587_001	Pokémon ini tidak dapat digunakan pada mode ini.
 Battle_UnlimitedMode_Help_7625_001	Dalam Pertarungan Kekuatan Penuh, masa tunggu jurus Pokémon menjadi sangat singkat. Selain itu, kecepatan mencetak gol juga naik.
 Battle_UnlimitedMode_Help_7625_002	Dalam Pertarungan Kekuatan Penuh, masa tunggu jurus Pokémon dan Item Pertarungan Pelatih menjadi sangat singkat.\nSelain itu, Kecepatan Serangan Pokémon, kecepatan mencetak gol dan jumlah Kerusakan Kritis juga naik.
@@ -152,3 +153,8 @@ System_Events_Exchange_Tips_9545_001	Pengingat Penukaran Nonaktif
 Pkm_Skill_Desc_7438_002	Menyerbu ke arah yang ditunjuk, menyebabkan kerusakan kepada Pokémon lawan yang terkena jurus ini.\nBarometer Penguat terisi satu, kemudian mendapatkan perisai khusus untuk sesaat.\nPerisai ini tidak dapat membendung rintangan, tetapi dapat meniadakan kerusakan.\nPerisai akan menghilang jika terkena serangan, serta Barometer Penguat terisi satu.\nDi saat yang sama, masa tunggu jurus ini akan dipersingkat.
 Pkm_SkillDes_10_MrMime_002	Menciptakan ikatan yang dapat menukar Statistik Pertahanan dan Pertahanan Khusus milik sendiri dengan Pokémon target ketika jurus ini mengenai sasaran. \nJika terhubung dengan Pokémon dengan lawan akan menyebabkan kerusakan berkelanjutan dan menurunkan Kecepatan Gerakannya. Sebaliknya, Kecepatan Gerakan milik sendiri naik pada saat ini.\nJika terhubung dengan Pokémon teman, Kecepatan Gerakan milik sendiri dan Pokémon tersebut naik.\nEfek dari jurus ini adalah, ikatan dengan Pokémon yang terhubung akan terputus jika terpisah jauh. Ikatan akan terus terhubung selama tidak mengganti target.
 Pkm_Skill_Desc_12519_002	Menciptakan ikatan dengan Pokémon yang terkena jurus ini, lalu menaikkan Kecepatan Gerakan dan memulihkan HP diri sendiri secara berkelanjutan.\nJika terhubung dengan Pokémon teman, menaikkan Kecepatan Gerakannya dan jumlah kerusakan yang disebabkan, serta memulihkan HP Pokémon teman secara berkelanjutan.\nJika terhubung dengan Pokémon lawan, menurunkan Kecepatan Gerakannya dan jumlah kerusakan yang disebabkan, serta menyebabkan kerusakan berkelanjutan ke Pokémon lawan.\nIkatan Power Swap akan terputus jika berpisah terlalu jauh dengan Pokémon yang terhubung.
+Announcement_Template_9557_001	Memperbaiki sistem pencocokan dan mengurangi masa tunggu pencocokan.
+Announcement_Template_9558_001	Untuk menyesuaikan keseimbangan Pertarungan UNITE, kami telah memperbaiki sistem perolehan Poin Pengalaman untuk Pokémon yang naik levelnya sangat terlambat.
+Announcement_Template_9559_001	Ketika zona gol hancur, Audino liar akan muncul di tepi jalan.
+Announcement_Template_9560_001	Setelah 1 atau 2 menit sejak pertandingan dimulai, Rotom bisa muncul di masing-masing titik tengah pada jalan atas dan bawah.
+Announcement_Template_9561_001	Jumlah Energi Aeos yang dijatuhkan Pokémon lawan yang KO telah disesuaikan.

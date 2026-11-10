@@ -46,6 +46,7 @@ OpsEvents_Event_Decs_22045_001	對戰通行證已達最高等級。
 OpsEvents_Item_Decs_22046_001	可租用這件電子服{0}天。
 OpsEvents_Event_Decs_22047_001	2月1日和2日是「Pokémon[Grm:nbsp ]UNITE Day」！
 OpsEvents_Button_Name_22048_001	按鍵外觀套組（智慧型手機版專用）[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]
+Announcement_Version_Update_22051_001	豪華電子服[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]登場！參加寶箱挑戰活動來獲得吧！\n從本次的對戰通行證開始，增設了通行證等級的等級上限。\n到達等級上限150級後，通行證等級將不會再提升，也將不會再跳轉至對戰通行證任務畫面，敬請留意。
 OpsEvents_Event_Decs_21161_Common_002	寶石購買特典特別幣\n兌換所
 OpsEvents_Event_Desc_22067_001	在活動期間內，12月19日15：00(UTC+8)～12月23日07：59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升！
 OpsEvents_Event_Desc_22068_001	在活動期間內，12月19日15：00(UTC+8)～12月23日07：59(UTC+8)以及之後的星期六和星期日，寶箱（等級3）與寶箱（等級4）的取得機率將大幅提升，各等級寶箱的取得機率將變化如下：\n寶箱（等級4）的取得機率：{0}%\n寶箱（等級3）的取得機率：{1}%\n寶箱（等級2）的取得機率：{2}%\n寶箱（等級1）的取得機率：{3}%\n上述期間以外的取得機率則維持原有機率不變。

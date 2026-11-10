@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	Video data
 Battle_Invite_Guild_Event_Tips_7548_001	Unite squad event under way
 Battle_ServerPerformance_Data_7549_001	Ping: {0} ms
 OpsEvent_Event_Title_5910_002	Use all Unite licenses in standard and quick battles as much as you like!
+Battle_Rank_Help_Desc_7555_001	Current Rank
+Battle_Rank_Help_Desc_7556_001	{0} Total Classes
+Battle_Rank_Help_Desc_7557_001	Ranked Matches and Ranks
+Battle_Rank_Help_Desc_7558_001	Ranks are titles that can be acquired by participating in ranked matches. The ranks are meant to represent a player’s skill level, and there are {0} in total. A player’s rank can increase through victory or decrease through defeat in ranked matches only.
+Battle_Rank_Help_Desc_7560_001	Ranks range from Beginner to Master ({0} ranks total). Players can increase their rank by consistently winning ranked matches, but their rank will decrease after continued losses.
+Battle_Rank_Help_Desc_7561_001	Classes
+Battle_Rank_Help_Desc_7562_001	There are {0} classes in Beginner rank ({1} to {2}), {3} classes in Great rank ({4} to {5}), and {6} classes each ({7} to {8}) in ranks Expert, Veteran, and Ultra.\n\nEvery rank’s class begins at {9}. If a player is already at the highest class for their rank and their class increases, their rank will increase by one. However, if a player is at class {10} and their class decreases, their rank will decrease by one. (Rank and class decreases do not apply to Master rank.)
+Battle_Rank_Help_Desc_7563_001	Diamonds (♦)
+Battle_Rank_Help_Desc_7564_001	Classes are further subdivided into numbers of ♦s, with {0} ♦ levels in each class, starting from {1}. Winning a ranked match awards the player {2} ♦[Grm:Qty P="s" Idx="2" ]. When the player has a full set of ♦s, winning one more ranked match will increase their class. In their new class, the player will start over at {4} ♦[Grm:Qty P="s" Idx="4" ].\n\nAt all ranks above Beginner, players will lose {5} ♦[Grm:Qty P="s" Idx="5" ] whenever they lose a ranked match. If the player is at {6} ♦[Grm:Qty P="s" Idx="6" ] when they lose a ranked match, their class will decrease by one (at which point they will have {7} ♦[Grm:Qty P="s" Idx="7" ] in their new class).
+Battle_Rank_Help_Desc_7565_001	Master Rank
+Battle_Rank_Help_Desc_7566_001	At Master rank, players are given a Master rank rating instead of a class or ♦s. This rating is used in order to rank players precisely. A player’s Master rank rating starts at {0}, and the lowest possible rating is {1}. Master rank rating increases after the player wins a ranked match and decreases after the player loses a ranked match, but the actual amount by which it increases or decreases is affected by the opponents’ ratings. A player’s position in the rankings leaderboard is based on their Master rank rating.
 Item_Desc_Source_7568_001	Obtained via Unite squad
 Item_Desc_Source_7569_001	Obtained via shops
 Battle_Guide_Tips_6990_Common_001	Recommended roles: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ]

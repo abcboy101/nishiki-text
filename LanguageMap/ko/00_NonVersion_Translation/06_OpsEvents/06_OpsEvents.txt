@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	[Name:MapName Idx="1" ]에서 [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 합계 {0}번 KO 시키자
+OpsEvents_TaskDesc_Template_7650_Common_001	[Name:MapName Idx="1" ]에서 상대 팀의 포켓몬을 합계 {0}번 KO 시키자
+OpsEvents_TaskDesc_Template_7658_Common_001	[Name:MapName Idx="1" ]에서 합계 {0}번 골을 막자
+OpsEvents_TaskDesc_Template_7666_Common_001	[Name:MapName Idx="1" ]의 배틀 1번에서 스코어를 {0}점 이상 획득하자
+OpsEvents_TaskDesc_Template_7674_Common_001	[Name:MapName Idx="1" ]에서 유나이트 기술을 합계 {0}번 사용하자
+OpsEvents_TaskDesc_Template_8205_Common_001	[Name:MapName Idx="1" ]에서 자뭉열매를 합계 {0}개 줍자
+OpsEvents_TaskDesc_Template_8455_Common_001	[Name:ModeName Idx="1" ]에서 합계 {0}번 어시스트하자
+OpsEvents_TaskDesc_Template_7698_Common_001	[Name:ModeName Idx="1" ]에서 합계 {0}번 골을 막자
+OpsEvents_TaskDesc_Template_7702_001	[Name:ModeName Idx="1" ]에서 MVP를 합계 {0}번 획득하자
+OpsEvents_TaskDesc_Template_7706_Common_001	[Name:ModeName Idx="1" ] 배틀 1번에서 스코어를 {0}점 이상 획득하자
+OpsEvents_TaskDesc_Template_7708_001	스코어를 {0}점 이상 차이를 내고 배틀에서 {1}번 승리하자
+OpsEvents_TaskDesc_Template_7709_Common_001	스코어를 {0}점 이상 차이를 내고 [Name:MapName Idx="1" ]의 배틀에서 {1}번 승리하자
+OpsEvents_TaskDesc_Template_7719_001	팀원을 어시스트해서 상대편 포켓몬을 눈사람으로 변신시키자.
+OpsEvents_TaskDesc_Template_8467_Common_001	[Name:ModeName Idx="1" ]에서 상대 팀의 포켓몬을 합계 {0}마리 KO 시키자
+OpsEvents_TaskDesc_Template_8219_Common_001	[Name:MapName Idx="1" ]에서 스코어를 합계 {0}점 이상 획득하자
+OpsEvents_TaskDesc_Template_8473_Common_001	[Name:ModeName Idx="1" ]에서 스코어를 합계 {0}점 이상 획득하자
+OpsEvents_TaskDesc_Template_8223_001	[Name:ModeName Idx="1" ]([Name:MapName Idx="2" ])에서 MVP를 합계 {0}번 획득하자
+OpsEvents_TaskDesc_Template_7747_Common_001	[Name:MapName Idx="1" ]에서 맵에 떨어진 에너지를 합계 스코어 {0}점만큼 모으자
+OpsEvents_TaskDesc_Template_8228_Common_001	[Name:MapName Idx="1" ]에서 합계 {0}번 골을 넣자
+OpsEvents_TaskDesc_Template_8486_Common_001	[Name:ModeName Idx="1" ]에서 합계 {0}번 골을 넣자
+OpsEvents_TaskDesc_Template_7766_Common_001	[Name:MapName Idx="1" ]에서 합계 {0}번 어시스트하자
+OpsEvents_TaskDesc_Template_7781_Common_001	[Name:MapName Idx="1" ]에서 MVP를 {0}번 획득하자
+OpsEvents_TaskDesc_Template_8241_Common_001	[Name:MapName Idx="1" ]에서 이동 속도가 올라간 상태의 상대 팀의 포켓몬을 합계 {0}번 KO 시키자
+OpsEvents_TaskDesc_Template_8244_001	[Name:MapName Idx="1" ]에서 움직이는 도로를 합계 {0}초 사용하자
 OpsEvents_TaskDesc_Template_7800_Common_001	[Name:ModeName Idx="1" ]에서 [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 합계 {0}번 KO 시키자
+OpsEvents_TaskDesc_Template_7833_Common_001	[Name:MapName Idx="1" ]에서 야생 포켓몬을 합계 {0}마리 KO 시키자
+OpsEvents_TaskDesc_Template_8521_001	[Name:ModeName Idx="1" ]에서 [Name:PokemonName Idx="2" ][Kor:Particle char="eul_reul" ] 합계 {0}번 KO 시키자
+OpsEvents_TaskDesc_Template_7842_001	같은 편 포켓몬이 {0}마리 이상 같은 골 에리어에 있는 상태로 골을 합계 {1}번 넣자
 OpsEvents_TaskDesc_Template_7845_Common_001	친구와 함께 [Name:MapName Idx="1" ]의 배틀에서 {0}번 승리하자
+OpsEvents_TaskDesc_Template_8529_Common_001	친구와 함께 [Name:ModeName Idx="1" ]에서 {0}번 승리하자
 OpsEvents_TaskDesc_Template_7855_Common_001	친구와 함께 [Name:MapName Idx="1" ]의 배틀에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_8536_Common_001	친구와 함께 {0}번 [Name:ModeName Idx="1" ]에 참가하자
+OpsEvents_TaskDesc_Template_7866_001	친구에게 초대를 {0}번 보내자
+OpsEvents_TaskDesc_Template_7870_001	친구의 배틀을 {0}번 관전하자
+OpsEvents_TaskDesc_Template_8268_Common_001	[Name:MapName Idx="1" ]의 [Name:ModeName Idx="2" ]에서 {0}번 승리하자
+OpsEvents_TaskDesc_Template_8549_Common_001	[Name:ModeName Idx="1" ]에서 {0}번 승리하자
+OpsEvents_TaskDesc_Template_8271_Common_001	[Name:MapName Idx="1" ]의 [Name:ModeName Idx="2" ]에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_8554_001	[Name:ModeName Idx="2" ]에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_7892_Common_001	[Name:PokemonType Idx="2" ] 포켓몬으로 [Name:MapName Idx="1" ]의 배틀에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_7917_Common_001	배틀 아이템을 사용해서 [Name:MapName Idx="1" ]의 배틀에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_7922_Common_001	지닌물건을 지니게 하고 [Name:MapName Idx="1" ]의 배틀에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_8596_Common_001	[Name:ModeName Idx="1" ]에서 슈퍼 점프 패널을 합계 {0}번 사용하자
+OpsEvents_TaskDesc_Template_7927_Common_001	[Name:MapName Idx="1" ]에서 슈퍼 점프 패널을 합계 {0}번 사용하자
+OpsEvents_TaskDesc_Template_8600_Common_001	각각 다른 포지션의 포켓몬으로 [Name:ModeName Idx="1" ]에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_7934_Common_001	각각 다른 포지션의 포켓몬으로 [Name:MapName Idx="1" ]의 배틀에 {0}번 참가하자
 OpsEvents_TaskDesc_Template_8314_001	각각 다른 포지션의 포켓몬으로 배틀에서 {0}번 승리하자
+OpsEvents_TaskDesc_Template_7962_Common_001	[Name:PokemonType Idx="2" ] 포켓몬으로 [Name:MapName Idx="1" ]의 배틀에서 {0}번 승리하자
 OpsEvents_TaskDesc_Template_8634_Common_001	[Name:ModeName Idx="1" ]에서 {0}번 승리하자
+OpsEvents_TaskDesc_Template_8635_001	[Name:ModeName Idx="1" ]에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_7998_001	배포 기념 선물
+OpsEvents_TaskDesc_Template_7999_001	배포 개시로부터 {0}일 기념 선물
+OpsEvents_TaskDesc_Template_8001_001	스마트폰 버전 배포 개시로부터 {0}일 기념 선물
+OpsEvents_TaskDesc_Template_8002_001	사전 등록 {0}명 돌파!
+OpsEvents_TaskDesc_Template_8015_001	배틀 아이템을 {0}번 사용하자
+OpsEvents_TaskDesc_Template_8016_001	선물을 {0}번 획득하자
+OpsEvents_TaskDesc_Template_8018_001	에오스 코인 부스트카드를 {0}장 사용하자
+OpsEvents_TaskDesc_Template_8019_001	배틀포인트 부스트카드를 {0}장 사용하자
+OpsEvents_TaskDesc_Template_8032_001	상처약 이외의 배틀 아이템을 사용해서 배틀에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_8668_001	퀵 채팅 "계속 가자!"를 {0}번 사용하자
+OpsEvents_TaskDesc_Template_8669_Common_001	[Name:ModeName Idx="1" ]에서 스코어를 {0}점 이상 차이를 내고 배틀에서 {1}번 승리하자
+OpsEvents_TaskDesc_Template_8672_Common_001	[Name:ModeName Idx="1" ]에서 맵에 떨어진 에너지를 합계 스코어 {0}점만큼 모으자
+OpsEvents_TaskDesc_Template_8679_001	1번의 배틀에서 스코어를\n{0}점 이상 획득하자
 OpsEvents_TaskDesc_Template_8680_Common_001	[Name:ModeName Idx="1" ]에서 {0}번 승리하자
+OpsEvents_TaskDesc_Template_8683_Common_001	[Name:PokemonType Idx="2" ] 포켓몬으로 [Name:ModeName Idx="1" ]에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_8686_Common_001	[Name:ModeName Idx="1" ]에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_8700_Common_001	배틀 아이템을 사용해서 [Name:ModeName Idx="1" ]에 {0}번 참가하자
+OpsEvents_TaskDesc_Template_8704_Common_001	[Name:PokemonType Idx="2" ] 포켓몬으로 [Name:ModeName Idx="1" ]에서 {0}번 승리하자
+OpsEvents_TaskDesc_Template_8723_Common_001	[Name:ModeName Idx="1" ]에서 야생 포켓몬을 합계 {0}마리 KO 시키자
+OpsEvents_TaskDesc_Template_8725_Common_001	[Name:ModeName Idx="1" ]에서 이동 속도가 올라간 상태의 상대 팀의 포켓몬을 합계 {0}마리 KO 시키자
+OpsEvents_TaskDesc_Template_8728_Common_001	[Name:ModeName Idx="1" ]에서 MVP를 {0}번 획득하자
+OpsEvents_TaskDesc_Template_8730_Common_001	[Name:ModeName Idx="1" ]에서 유나이트 기술을 {0}번 사용하자
+OpsEvents_TaskDesc_Template_8733_Common_001	[Name:ModeName Idx="1" ]에서 자뭉열매를 합계 {0}개 줍자
+OpsEvents_TaskDesc_Template_8738_001	합계 {0}번 골을 막자
+OpsEvents_TaskDesc_Template_8743_Common_001	[Name:PokemonType Idx="1" ] 포켓몬으로 배틀에서 {0}번 승리하자

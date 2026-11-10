@@ -163,6 +163,9 @@ System_Event_Title_25307_003	若已擁有集結參賽證，超過上限的寶可
 Pkm_Skill_Effect_27720_001	預設特效\n風雅風格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_27721_001	招式特效\n風雅風格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_27722_001	招式特效擴充包\n風雅風格[Name:PokemonName Idx="1" ]-招式{0}
+Announcement_Notify_Desc_27719_001	預定發送50%OFF折扣優惠券！獲得中意的道具吧！
+Announcement_Notify_Desc_27718_001	寶箱挑戰即將更新！新潮守護者套裝（烈咬陸鯊）登場！
+Announcement_Notify_Desc_27717_001	獎品機即將更新！騎士風格的巨鉗螳螂再次登場！
 OpsSystem_Notify_Desc_27728_001	用城都地區的寶可夢們來對戰！
 OpsSystem_Notify_Desc_27729_001	即將參戰的寶可夢們！
 Pkm_Skill_Desc_26508_002	第{0}次普通攻擊為強化普通攻擊，造成的傷害增加。\n用強化普通攻擊命中對方寶可夢時，會變得能立即使用1次招式。\n立即使用招式後，集結招式計量槽會小幅累積。
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	無法在短時間內連續儲存禁止使用的寶�
 System_Rule_Tips_27703_001	由於有訓練家可使用的集結參賽證數量不足，所以無法開始集結對戰。
 System_Rule_Name_27704_001	查看
 System_Rule_Name_27705_001	可查看
+Announcement_Notify_Desc_27961_001	獎品機更新！茶會風格的皮可西登場。
+Announcement_Notify_Desc_27960_001	寶箱挑戰更新！極光風格的水君登場！
+Announcement_Notify_Desc_27959_001	城都特別商店營業中！
+Announcement_Notify_Desc_27958_001	新一季的對戰通行證更新！
+Announcement_Notify_Desc_27956_001	調整了對戰中的經驗值分享半徑，由6m改為7m。
+Announcement_Notify_Desc_27955_001	在賽事模式的自訂規則中新增了「全明星選秀」的開關功能。透過這項調整，各場比賽的策略性將進一步提升。
 NPCDialog_Text_9187_003	得分成功！\n<color=#ff7c00>訓練家</color>，你真厲害。很有才能喔！\n好～我們就一鼓作氣，<color=#ff7c00>正式進入得分練習</color>吧！
 Tutorial_NPCDialog_10001_1_003	那麼，訓練家，先跟我和研究所的[Name:PokemonName Idx="1" ]一起去練習吧！
 Tutorial_NPCDialog_10000_6_003	沒問題，琳恩博士！\n你好，訓練家。接下來就由我來介紹集結對戰。

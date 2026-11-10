@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	A manutenção do servidor será realizada a partir de DD/MM/YYYY às HH:MM.\n\nData/Hora de início\nDD/MM/YYYY às HH:MM\n\nData/Hora de encerramento (planejado)\nDD/MM/YYYY às HH:MM\n\nVocê não poderá iniciar uma sessão no jogo durante o período de manutenção.\n\nPedimos desculpas por qualquer inconveniência e agradecemos a sua compreensão.
+Announcement_Template_Bug_Notice_001	Os seguintes erros foram confirmados na versão atual do jogo.\n\nDetalhes\n• {*****}\n\nLamentamos por qualquer inconveniência que isso possa ter causado e esperamos corrigir todos os problemas em breve.
+Announcement_Template_Error_Tips_5233_001	Alguns jogadores estão enfrentando dificuldades para se conectarem ao servidor.\n\nTente de novo mais tarde se você estiver tendo esse problema.
+Announcement_Template_BugResolved_Notice_002	Foi confirmada a presença dos erros abaixo entre às HH:MM de DD/MM/YYYY e HH:MM de DD/MM/YYYY.\n\nOs problemas já foram corrigidos.\n\nDetalhes\n• {****}
+Announcement_Template_Update_Notice_002	Data/Hora da atualização\nDD/MM/YYYY às HHhMM\n\nVersão após a atualização\nVer. {0}.{1}.{2}.{3}\n\nDetalhes da atualização\n• {****}\n\nSe o aplicativo não tiver sido atualizado, reinicie-o para aplicar esta atualização.
+Announcement_Template_PkmAdjustment_Up_001	Aumentos de atributos
+Announcement_Template_PkmAdjustment_Down_001	Reduções de atributos
+Announcement_Template_PkmAdjustment_Change_001	Ajustes
+Announcement_Template_PkmAdjustment_5241_001	Correção de erros
+Announcement_Template_PkmAdjustment_5242_001	Mudanças técnicas
+Announcement_Template_PkmAdjustment_5243_001	Correção de textos
+Announcement_Template_Title_5247_001	Atualizações de eventos
+Announcement_Template_Title_5248_001	Atualizações da loja
+Announcement_Template_Title_5249_001	Atualizações do Passe de Batalha
+Announcement_Template_Title_5250_001	Atualizações de recompensa de energia
+Announcement_Template_Title_5251_001	Atualizações de partida ranqueada
+Announcement_Template_Title_5252_001	Atualizações de classificação
+Announcement_Template_PkmAdjustment_5239_001	Melhoria de movimentos
+Announcement_Template_PkmAdjustment_5254_001	Enfraquecimento de movimentos
+Announcement_Template_PkmAdjustment_5255_001	Ajuste de movimentos
+Announcement_Template_PkmAdjustment_5240_001	Aumento de atributo
+Announcement_Template_PkmAdjustment_5257_001	Redução de atributo
+Announcement_Template_PkmAdjustment_5258_001	Ajuste de atributo
+Announcement_Template_PkmAdjustment_Title_5326_001	Notificação de mudanças na batalha
+Announcement_Template_PkmAdjustment_5327_002	Alguns atributos e movimentos de Pokémon sofrerão mudanças para ajustar o equilíbrio de Batalhas Unite.\n\nData/Hora da mudança\nDD/MM/YYYY às HH:MM\n\nDetalhes\n{Details  1}\n{Details  2}\n...
+Announcement_Template_PkmAdjustment_5328_001	Mudanças foram realizadas em alguns atributos e movimentos de Pokémon para ajustar o equilíbrio de Batalhas Unite.\n\nDetalhes\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5329_002	Alguns movimentos de Pokémon sofrerão mudanças para ajustar o equilíbrio de Batalhas Unite.\n\nData/Hora da mudança\nDD/MM/YYYY às HH:MM\n\nDetalhes\n{Details  1}\n{Details  2}\n...
+Announcement_Template_PkmAdjustment_5330_001	Mudanças foram feitas a alguns movimentos de Pokémon para ajustar o equilíbrio de Batalhas Unite.\n\nDetalhes\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5331_001	• {pokemon}\nO movimento {skill1} mudou para {skill2}.
+Announcement_Template_PkmAdjustment_5332_001	• {pokemon}\nA habilidade {skill1} mudou para {skill2}.
+Announcement_Template_PkmAdjustment_5333_001	• {pokemon}\nOs seguintes atributos foram ajustados:\n{Ataque/Atq. Esp./Defesa/Def. Esp./PS/taxa crítica/força do efeito de recuperação}
+Announcement_Template_PkmAdjustment_5334_001	• {pokemon}\nO aumento dos seguintes atributos ao subir de nível foi ajustado:\n{Ataque/Atq. Esp./Defesa/Def. Esp./PS/taxa crítica/força do efeito de recuperação}
+Announcement_Template_PkmAdjustment_5335_001	• {pokemon}\nOs seguintes atributos foram aumentados:\n{Ataque/Atq. Esp./Defesa/Def. Esp./PS/taxa crítica/velocidade de movimento/força do efeito de recuperação}
+Announcement_Template_PkmAdjustment_5336_001	• {pokemon}\nOs seguintes atributos foram reduzidos:\n{Ataque/Atq. Esp./Defesa/Def. Esp./PS/taxa crítica/velocidade de movimento/força do efeito de recuperação}
+Announcement_Template_PkmAdjustment_5337_001	• {pokemon}\nVelocidade de movimento alterada.
+Announcement_Template_PkmAdjustment_5338_001	• {pokemon}: {skill1}\nOs seguintes efeitos foram ajustados para este movimento:\n{Recarga/Dano/Duração de Efeito/Área de Efeito/Alcance}
+Announcement_Template_PkmAdjustment_5339_001	• {pokemon}: {skill1}\nRecarga reduzida.
+Announcement_Template_PkmAdjustment_5340_001	• {pokemon}: {skill1}\nRecarga aumentada.
+Announcement_Template_PkmAdjustment_5341_001	• {pokemon}: {skill1}\nVelocidade de recarga de Movimento Unite aumentada.
+Announcement_Template_PkmAdjustment_5342_001	• {pokemon}: {skill1}\nVelocidade de recarga de Movimento Unite reduzida.
+Announcement_Template_PkmAdjustment_5343_001	• {pokemon}: {skill1}\nNúmero de ataques aumentado.
+Announcement_Template_PkmAdjustment_5344_001	• {pokemon}: {skill1}\nNúmero de ataques reduzido.
+Announcement_Template_PkmAdjustment_5345_001	• {pokemon}: {skill1}\nDano causado aos Pokémon oponentes aumentado.
+Announcement_Template_PkmAdjustment_5346_001	• {pokemon}: {skill1}\nDano causado aos Pokémon oponentes reduzido.
+Announcement_Template_PkmAdjustment_5347_001	• {pokemon}: {skill1}\nEfeitos nos Pokémon oponentes reforçados.
+Announcement_Template_PkmAdjustment_5348_001	• {pokemon}: {skill1}\nEfeitos nos Pokémon oponentes enfraquecidos.
+Announcement_Template_PkmAdjustment_5349_001	• {pokemon}: {skill1}\nDuração dos efeitos nos Pokémon oponentes aumentada.
+Announcement_Template_PkmAdjustment_5350_001	• {pokemon}: {skill1}\nDuração dos efeitos nos Pokémon oponentes reduzida.
+Announcement_Template_PkmAdjustment_5351_001	• {pokemon}: {skill1}\nÁrea de efeito aumentada.
+Announcement_Template_PkmAdjustment_5352_001	• {pokemon}: {skill1}\nÁrea de efeito reduzida.
+Announcement_Template_PkmAdjustment_5353_001	• {pokemon}: {skill1}\nAlcance aumentado.
+Announcement_Template_PkmAdjustment_5354_001	• {pokemon}: {skill1}\nAlcance reduzido.
+Announcement_Template_PkmAdjustment_5355_001	• {pokemon}: {skill1}\nRestauração de PS aumentada.
+Announcement_Template_PkmAdjustment_5356_001	• {pokemon}: {skill1}\nRestauração de PS reduzida.
+Announcement_Template_PkmAdjustment_5357_001	• {pokemon}: {skill1}\nDiminuição de dano aumentada.
+Announcement_Template_PkmAdjustment_5358_001	• {pokemon}: {skill1}\nDiminuição de dano reduzida.
+Announcement_Template_PkmAdjustment_5359_001	• {pokemon}: Ataque básico\nAgora torna-se um ataque potenciado no {0}º ataque.
+Announcement_Template_PkmAdjustment_5360_001	• {pokemon}: Ataque básico\nVelocidade do ataque básico aumentada.
+Announcement_Template_PkmAdjustment_5361_001	• {pokemon}: Ataque básico\nVelocidade do ataque básico reduzida.
+Announcement_Template_PkmAdjustment_5362_001	• {pokemon}: {skill1}\nEfeito aplicado aos Pokémon oponentes alterado de {AA} para {BB}.
+Announcement_Template_PkmAdjustment_5363_001	• {pokemon}: {skill1}\nRemoção de {AA} dos efeitos aplicados aos Pokémon oponentes.
+Announcement_Template_PkmAdjustment_5364_001	• {pokemon}: {skill1}\nAdição de {AA} aos efeitos aplicados aos Pokémon oponentes.
+Announcement_Template_PkmAdjustment_5365_001	• {pokemon}: {skill1}\nEfeitos de melhoria ajustados.
+Announcement_Template_PkmAdjustment_5366_001	• {pokemon}: {skill1}\nO aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi reforçado.
+Announcement_Template_PkmAdjustment_5367_001	• {pokemon}: {skill1}\nO aumento de  {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi enfraquecido.
+Announcement_Template_PkmAdjustment_5368_001	• {pokemon}: {skill1}\nA diminuição de {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi reforçada.
+Announcement_Template_PkmAdjustment_5369_001	• {pokemon}: {skill1}\nA diminuição de {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi enfraquecida.
+Announcement_Template_PkmAdjustment_5370_001	• {pokemon}: {skill1}\nA duração do aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi aumentada.
+Announcement_Template_PkmAdjustment_5371_001	• {pokemon}: {skill1}\nA duração do aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi reduzida.
+Announcement_Template_PkmAdjustment_5372_001	• {pokemon}: {skill1}\nA duração da redução de {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi aumentada.
+Announcement_Template_PkmAdjustment_5373_001	• {pokemon}: {skill1}\nA duração da redução de {Ataque/Atq. Esp./Defesa/Def. Esp./PS} do movimento foi reduzida.
+Announcement_Template_Notice_5755_001	Um item fashion de Treinador sofreu uma mudança de design.
+Announcement_Template_Update_6143_001	• {pokemon}: {skill1}\nEfeitos reforçados.
+Announcement_Template_Update_6144_001	• {pokemon}: {skill1}\nEfeitos enfraquecidos.
+Announcement_Template_Update_6145_001	• {pokemon}: {skill1}\nDuração dos efeitos no usuário aumentada.
+Announcement_Template_Update_6146_001	• {pokemon}: {skill1}\nDuração dos efeitos reduzida.
+Announcement_Template_6663_001	• {item}\nEfeito reforçado.
+Announcement_Template_6664_001	• {item}\nEfeito enfraquecido.
+Announcement_Template_6665_001	• {item}\nDuração do efeito aumentada.
+Announcement_Template_6666_001	• {item}\nDuração do efeito reduzida.
+Announcement_Template_6667_001	• {item}\nRecarga aumentada.
+Announcement_Template_6668_001	• {item}\nRecarga reduzida.
+Announcement_Template_6669_001	• {item}\nRecarga reduzida.
+Announcement_Template_6670_001	• {item}\nRecarga aumentada.
+Announcement_Template_6671_001	• {item}\nOs seguintes atributos foram aumentados:\n{Ataque/Atq. Esp./Defesa/Def. Esp./PS/taxa crítica/dano da taxa crítica/velocidade de movimento/velocidade de ataque básico/velocidade de recarga de Movimento Unite/força do efeito de recuperação}
+Announcement_Template_6672_001	• {item}\nOs seguintes atributos foram diminuídos:\n{Ataque/Atq. Esp./Defesa/Def. Esp./PS/taxa crítica/dano da taxa crítica/velocidade de movimento/velocidade de ataque básico/velocidade de recarga de Movimento Unite/força do efeito de recuperação}
+Announcement_Template_6673_001	• {MapName}: {WildPokemon}\nEnergia Aeos recebida na derrota aumentada.
+Announcement_Template_6674_001	• {MapName}: {WildPokemon}\nEnergia Aeos recebida na derrota reduzida.
+Announcement_Template_6675_001	• {MapName}: {WildPokemon}\nEnergia Aeos recebida na derrota ajustada.
+Announcement_Template_6676_001	• {MapName}: {WildPokemon}\nPE recebidos na derrota aumentados.
+Announcement_Template_6677_001	• {MapName}: {WildPokemon}\nPE recebidos na derrota reduzidos.
+Announcement_Template_6678_001	• {MapName}: {WildPokemon}\nPE recebidos na derrota ajustados.
+Announcement_Template_6679_001	• {MapName}: {WildPokemon}\nEfeito na derrota reforçado.
+Announcement_Template_6680_001	• {MapName}: {WildPokemon}\nEfeito na derrota enfraquecido.
+Announcement_Template_6681_001	• {MapName}: {WildPokemon}\nEfeito na derrota ajustado.
+Announcement_Template_6682_001	• {MapName}: {WildPokemon}\nAgora aparece pela primeira vez mais cedo na batalha.
+Announcement_Template_6683_001	• {MapName}: {WildPokemon}\nAgora aparece pela primeira vez mais tarde na batalha.
+Announcement_Template_6684_001	• {MapName}: {WildPokemon}\nTempo da primeira aparição do Pokémon ajustado.
+Announcement_Template_6685_001	• {MapName}: {WildPokemon}\nTempo até a reaparição do Pokémon aumentado.
+Announcement_Template_6686_001	• {MapName}: {WildPokemon}\nTempo até a reaparição do Pokémon reduzido.
+Announcement_Template_6687_001	• {MapName}: {WildPokemon}\nTempo até a reaparição do Pokémon ajustado.
+Announcement_Template_6688_001	• {MapName}: {WildPokemon}\nÁrea(s) onde o Pokémon aparece alterada(s).
+Announcement_Template_6689_001	• {MapName}: {WildPokemon}\nEfeito que torna as áreas do gol indefesas reforçadas.
+Announcement_Template_Plural_6689_001	• {MapName}: {WildPokemon}\nEfeito que torna as áreas do gol indefesas reforçadas.
+Announcement_Template_Single_6689_001	• {MapName}: {WildPokemon}\nEfeito que torna uma área do gol indefesa enfraquecida.
+Announcement_Template_6690_001	• {MapName}: {WildPokemon}\nEfeito que torna as áreas do gol indefesas enfraquecidas.
+Announcement_Template_6691_001	• {pokemon}: {skill1}\nNível no qual o movimento é aprendido alterado para {0}.
+Announcement_Template_6692_001	• {pokemon}\nNível no qual o Pokémon evolui alterado para {0}.
+Announcement_Template_6693_001	• {pokemon}: {skill1}\nA diminuição de duração de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi reduzida.
+Announcement_Template_6694_001	• {pokemon}: {skill1}\nA redução da duração de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi prolongada.
+Announcement_Template_6695_001	• {pokemon}: {skill1}\nA duração do aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi reduzida.
+Announcement_Template_6696_001	• {pokemon}: {skill1}\nA duração do aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi prolongada.
+Announcement_Template_6697_001	• {pokemon}: {skill1}\nA diminuição de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi enfraquecida.
+Announcement_Template_6698_001	• {pokemon}: {skill1}\nA diminuição de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi reforçada.
+Announcement_Template_6699_001	• {pokemon}: {skill1}\nO aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi enfraquecido.
+Announcement_Template_6700_001	• {pokemon}: {skill1}\nO aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/taxa crítica/dano da taxa crítica/força do efeito de recuperação} deste movimento foi reforçado.
+Announcement_Template_6701_001	• {pokemon}: {skill1}\nEste movimento sofreu ajustes nos seguintes:\n{Recarga/Dano/Duração de efeito/Área de efeito/Alcance máximo/Número máximo de usos/Tempo de ativação/Duração/Tempo de carga}
+Announcement_Template_6702_001	• {pokemon}: {skill1}\nEfeito do escudo reforçado.
+Announcement_Template_6703_001	• {pokemon}: {skill1}\nEfeito do escudo enfraquecido.
+Announcement_Template_6704_001	• {pokemon}: {skill1}\nErros corrigidos para os seguintes efeitos sobre os Pokémon oponentes:\n{Imobilizado/Empurrado/Lançado/Incapacitado/Movimento de velocidade reduzido/Congelado/Paralisado/Adormecido/Aprisionado/Envenenado/Queimado/Dano gradual/Atrair/Silenciado/Interferência/Enfraquecimentos/Condições}
+Announcement_Template_6705_001	• {pokemon}: {skill1}\nErros corrigidos para os seguintes efeitos no usuário:\n{Irrefreável/Invencível/Blindado/Escondido/Redução de dano/Redução do tempo de recarga/Anulação do tempo de recarga/Melhorias}
+Announcement_Template_6706_001	• {pokemon}: {skill1}\nErros corrigidos para os seguintes aspectos deste movimento:\n{aprendizagem de movimento/ações/efeitos/efeitos de movimento/modelo/câmera/tipo de movimento/prévia de movimento/ícone de movimento/som}
+Announcement_Template_6707_001	• {pokemon}\nErro {Still image/cry} corrigido.
+Announcement_Template_6708_001	• {pokemon}: {skill1}\n{actions/effects/model/camera/move type/move preview/move icon/sound/controls} ajustado.
+Announcement_Template_6709_001	• {pokemon}\n{Still image/cry/controls} ajustado.
+Announcement_Template_6710_001	• {pokemon}: {skill1}\nMudou para "{AA}".
+Announcement_Template_6711_001	• {MapName}: {MapObject}\nEfeito de recuperação reforçado.
+Announcement_Template_6712_001	• {MapName}: {MapObject}\nEfeito de recuperação enfraquecido.
+Announcement_Template_6713_001	• {MapName}: {MapObject}\nEfeito de recuperação ajustado.
+Announcement_Template_6714_001	• {MapName}: {MapObject}\nEfeito do escudo reforçado.
+Announcement_Template_6715_001	• {MapName}: {MapObject}\nEfeito do escudo enfraquecido.
+Announcement_Template_6716_001	• {MapName}: {MapObject}\nEfeito do escudo ajustado.
+Announcement_Template_6717_001	• {MapName}: {MapObject}\nAumento da velocidade de movimento reforçado.
+Announcement_Template_6718_001	• {MapName}: {MapObject}\nAumento da velocidade de movimento enfraquecido.
+Announcement_Template_6719_001	• {MapName}: {MapObject}\nRedução da velocidade de movimento reforçada.
+Announcement_Template_6720_001	• {MapName}: {MapObject}\nRedução da velocidade de movimento enfraquecida.
+Announcement_Template_6721_001	• {MapName}: {MapObject}\nRecarga aumentada.
+Announcement_Template_6722_001	• {MapName}: {MapObject}\nRecarga reduzida.
+Announcement_Template_6723_001	• {MapName}: {MapObject}\nTempo até o reaparecimento aumentado.
+Announcement_Template_6724_001	• {MapName}: {MapObject}\nTempo até o reaparecimento reduzido.
+Announcement_Template_6725_001	• {MapName}: {MapObject}\nTempo até o reaparecimento ajustado.
+Announcement_Template_6726_001	• {MapName}: {MapObject}\nÁrea(s) de aparecimento mudada(s).
+Announcement_Template_6727_001	Áreas do gol
+Announcement_Template_6728_001	Áreas velozes (aumento de velocidade)
+Announcement_Template_6729_001	Áreas velozes (redução de velocidade)
+Announcement_Template_6730_001	Bases
+Announcement_Template_6731_001	Trampolins de superpulo
+Announcement_Template_6732_001	Frutas Salac
+Announcement_Template_6733_001	Frutas Sitrus
+Announcement_Template_6734_001	Áreas do gol dianteiras
+Announcement_Template_6735_001	Áreas do gol do meio
+Announcement_Template_6736_001	Áreas do gol da base
+Announcement_Template_7129_001	Data/Hora de início\nDD/MM/YYYY às HH:MM
+Announcement_Template_7130_001	Data/Hora de encerramento\nDD/MM/YYYY às HH:MM
+Announcement_Template_8807_001	O passe de batalha será atualizado em breve e não será mais possível coletar pontos do passe de batalha das missões de {Battle Pass Name}.\nSe você tiver quaisquer pontos do passe de batalha disponíveis para resgate, colete-os antes que expirem. Ao aumentar o seu nível do passe de batalha, você poderá desbloquear novas recompensas e caixas de prêmios do passe de batalha. Se você esquecer de resgatar quaisquer recompensas ou caixas de prêmios, elas serão enviadas como uma mensagem no correio.\n\nData/Hora de encerramento de {Battle Pass Name}\nDD/MM/YYYY às HH:MM\n\nData/Hora de início do novo passe de batalha\nDD/MM/YYYY às HH:MM
+Announcement_Template_8808_001	Uma nova temporada de partidas ranqueadas vai começar.\nApós o fim da temporada atual, você receberá recompensas de acordo com o seu maior ranque durante a temporada.\n\nData/Hora de encerramento da temporada {0}\nDD/MM/YYYY às HH:MM\n\nData/Hora de início da temporada {1}\nDD/MM/YYYY às HH:MM
+Announcement_Template_8809_001	• {pokemon}: {skill1}\nCorreção de erro(s) que afetava(m) o seguinte:\n{Recarga/Dano/Duração de efeito/Área de efeito/Alcance máximo/Uso máximo/Tempo de ativação/Duração}
+Announcement_Template_8810_001	• {pokemon}: {skill1}\nCorreção de erro(s) que afetava(m) o aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} deste movimento.
+Announcement_Template_8811_001	• {pokemon}: {skill1}\nCorreção de erro(s) que afetava(m) a redução de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} deste movimento.
+Announcement_Template_8812_001	• {pokemon}: {skill1}\nErro de efeito do escudo corrigido.
+Announcement_Template_8813_001	• {pokemon}\nErro(s) corrigido(s): {travamento/grito/controles} .
+Announcement_Template_8814_001	• {pokemon}: {skill1}\nCorreção de erro(s) que impedia(m) o acionamento de um ou mais efeitos.
+Announcement_Template_8815_001	• {pokemon}: {skill1}\nCorreção de erro(s) que causava(m) a ocorrência de efeitos extras.
+Announcement_Template_8816_001	• {pokemon}: {ability1}\nAlcance reduzido.
+Announcement_Template_8817_001	• {pokemon}: {ability1}\nAlcance aumentado.
+Announcement_Template_8818_001	• {pokemon}: {ability1}\nÁrea de efeito reduzida.
+Announcement_Template_8819_001	• {pokemon}: {ability1}\nÁrea de efeito aumentada.
+Announcement_Template_8820_001	• {pokemon}: {ability1}\nNúmero de ataques reduzido.
+Announcement_Template_8821_001	• {pokemon}: {ability1}\nNúmero de ataques aumentado.
+Announcement_Template_8822_001	• {pokemon}: {ability1}\nRecarga aumentada.
+Announcement_Template_8823_001	• {pokemon}: {ability1}\nRecarga reduzida.
+Announcement_Template_8824_001	• {pokemon}: {ability1}\nEfeitos reforçados.
+Announcement_Template_8825_001	• {pokemon}: {ability1}\nEfeitos enfraquecidos.
+Announcement_Template_8826_001	• {pokemon}: {ability1}\nDuração dos efeitos no usuário aumentada.
+Announcement_Template_8827_001	• {pokemon}: {ability1}\nDuração dos efeitos reduzida.
+Announcement_Template_8828_001	• {pokemon}: {ability1}\nA duração da redução de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi reduzida.
+Announcement_Template_8829_001	• {pokemon}: {ability1}\nA duração da redução de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi aumentada.
+Announcement_Template_8830_001	• {pokemon}: {ability1}\nA duração do aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi reduzida.
+Announcement_Template_8831_001	• {pokemon}: {ability1}\nA duração do aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi aumentada.
+Announcement_Template_8832_001	• {pokemon}: {ability1}\nA diminuição de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi enfraquecida.
+Announcement_Template_8833_001	• {pokemon}: {ability1}\nA diminuição de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi reforçada.
+Announcement_Template_8834_001	• {pokemon}: {ability1}\nO aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi enfraquecido.
+Announcement_Template_8835_001	• {pokemon}: {ability1}\nO aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/restauração de PS /velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desta Habilidade foi reforçado.
+Announcement_Template_8836_001	• {MapName}\nEfeito de recuperação pós-gol reforçado.
+Announcement_Template_8837_001	• {MapName}\nEfeito de recuperação pós-gol enfraquecido.
+Announcement_Template_8838_001	• {MapName}\nEfeito de recuperação pós-gol ajustado.
+Announcement_Template_8839_001	• {MapName}\nQuantidade de energia Aeos derrubada por Pokémon oponente quando nocauteado reduzida.
+Announcement_Template_8840_001	• {MapName}\nQuantidade de energia Aeos derrubada por Pokémon oponente quando nocauteado aumentada.
+Announcement_Template_8841_001	• {MapName}\nQuantidade de energia Aeos derrubada por Pokémon oponente quando nocauteado ajustada.
+Announcement_Template_8842_001	• {pokemon}: {ability1}\nEfeito do escudo reforçado.
+Announcement_Template_8843_001	• {pokemon}: {ability1}\nEfeito do escudo enfraquecido.
+Announcement_Template_8844_001	• {MapName}: {MapObject}\nAgora desaparece do mapa mais cedo na batalha.
+Announcement_Template_8845_001	• {MapName}: {MapObject}\nAgora desaparece do mapa mais tarde na batalha.
+Announcement_Template_8846_001	• {MapName}: {MapObject}\nTempo de desaparecimento do mapa ajustado.
+Announcement_Template_8847_001	• {MapName}: {WildPokemon}\nAgora desaparece do mapa mais cedo na batalha.
+Announcement_Template_8848_001	• {MapName}: {WildPokemon}\nAgora desaparece do mapa mais tarde na batalha.
+Announcement_Template_8849_001	• {MapName}: {WildPokemon}\nTempo até o Pokémon desaparecer ajustado.
+Announcement_Template_8850_Plural_001	• {MapName}: {WildPokemon}\nEfeito que torna as áreas do gol indefesas enfraquecido.
+Announcement_Template_8851_001	• {MapName}: {WildPokemon}\nEfeito que torna uma área do gol indefesa enfraquecido.
+Announcement_Template_8853_001	Todos os mapas
+Announcement_Template_8883_001	Uma manutenção limitada está sendo realizada devido a erros confirmados na versão atual do jogo.\n\nDetalhes\n• {pokemon}\n\nData/Hora de início da manutenção\nDD/MM/YYYY às HH:MM\n\nÁreas afetadas\n• O Pokémon acima não pode ser usado em Batalhas Unite.\n• A licença Unite e a licença temporária para o Pokémon acima não podem ser obtidas.\n• Holowear do Pokémon acima não podem ser obtido nem alugados.\n\nPedimos sinceras desculpas por qualquer inconveniência que isso possa causar e agradecemos por sua paciência até que a manutenção seja concluída.
+Announcement_Template_8884_001	A manutenção para o seguinte, que começou em DD/MM/YYYY às HH:MM, foi concluída.\n\nDetalhes\n• {pokemon}\n\nPedimos sinceras desculpas por qualquer inconveniência que isso possa ter causado.
+Announcement_Template_9534_001	• {pokemon}: {skill1}\nA redução de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desse movimento foi ajustada.
+Announcement_Template_9535_001	• {pokemon}: {skill1}\nO aumento de {Ataque/Atq. Esp./Defesa/Def. Esp./PS/recuperação de PS/velocidade de ataque básico/velocidade de movimento/quantidade de aumento de taxa crítica/dano de taxa crítica} desse movimento foi ajustado.
+Announcement_Template_Skill_12227_001	• {pokemon}: {skill1}\nCorrigido(s) o(s) erro(s) que afetava(m) o efeito de recuperação recebido ao interagir com os Pokémon oponentes.
+Announcement_Template_Skill_12228_001	• {pokemon}: {skill1}\nErro(s) que afetava(m) o efeito de recuperação recebidos pelo usuário corrigido(s).
+Announcement_Template_Skill_12229_001	• {pokemon}: {skill1}\nCorrigido o erro do tempo de recarga.
+Announcement_Template_Battle_14384_001	• {MapName}: efeito de escudo obtido após derrotar {WildPokemon} fortalecido.
+Announcement_Template_Battle_14385_001	• {MapName}: efeito de escudo obtido após derrotar {WildPokemon} enfraquecido.
+Announcement_Template_Battle_14386_001	• {MapName}: aumento de dano obtido após derrotar {WildPokemon} fortalecido.
+Announcement_Template_Battle_14387_001	• {MapName}: aumento de dano obtido após derrotar {WildPokemon} enfraquecido.
+Announcement_Template_Battle_14388_001	• {MapName}: aumento na velocidade de marcação de gol obtido após derrotar {WildPokemon} fortalecido.
+Announcement_Template_Battle_14389_001	• {MapName}: aumento na velocidade de marcação de gol obtido após derrotar {WildPokemon} enfraquecido.
+Announcement_Template_Battle_14390_001	• {MapName}: velocidade de recuperação de PS obtida após derrotar {WildPokemon} fortalecida.
+Announcement_Template_Battle_14391_001	• {MapName}: velocidade de recuperação de PS obtida após derrotar {WildPokemon} reduzida.
+Announcement_Template_Battle_14392_001	• {MapName}: duração dos efeitos obtidos após derrotar {WildPokemon} estendida.
+Announcement_Template_Battle_14393_001	• {MapName}: duração dos efeitos obtidos após derrotar {WildPokemon} encurtada.
+Announcement_Template_Battle_14394_001	• {MapName}: o número de {WildPokemon} que aparece aumentou.
+Announcement_Template_Battle_14395_001	• {MapName}: o número de {WildPokemon} que aparece diminuiu.
+Announcement_Template_Battle_14396_001	• {MapName}: PS de {WildPokemon} aumentados.
+Announcement_Template_Battle_14397_001	• {MapName}: PS de {WildPokemon} reduzidos.
+Announcement_Template_Battle_14398_001	• {MapName}: velocidade de movimento de {WildPokemon} aumentada.
+Announcement_Template_Battle_14399_001	• {MapName}: velocidade de movimento de {WildPokemon} reduzida.
+Announcement_Template_Battle_14400_001	• {MapName}: dano causado por {WildPokemon} aumentado.
+Announcement_Template_Battle_14401_001	• {MapName}: dano causado por {WildPokemon} reduzido.
+Announcement_Template_Content_15363_001	Novos itens de segurar adicionados:\n{内容1}, {内容2}\nVocê pode consegui-los no Empório Aeos a partir do dia DD/MM/YYYY, às HH:MM.
+Announcement_Template_Content_15364_001	Novo item de segurar adicionado:\n{内容1}.\nVocê pode consegui-lo no Empório Aeos a partir do dia DD/MM/YYYY, às HH:MM.
+Announcement_Template_Content_15365_001	Recarga reduzida.
+Announcement_Template_Content_15366_001	Recarga aumentada.
+Announcement_Template_Content_15367_001	Recarga ajustada.
+Announcement_Template_Content_15368_001	Reduzimos o número de ataques necessários para ativar os efeitos deste movimento.
+Announcement_Template_Content_15369_001	Aumentamos o número de ataques necessários para ativar os efeitos deste movimento.
+Announcement_Template_Content_15370_001	Ajustamos o número de ataques necessários para ativar os efeitos deste movimento.
+Announcement_Template_Content_15371_001	Reduzimos o número de Pokémon atingidos com um só uso deste movimento.
+Announcement_Template_Content_15372_001	Aumentamos o número de Pokémon atingidos com um só uso deste movimento.
+Announcement_Template_Content_15373_001	Ajustamos o número de Pokémon atingidos com um só uso deste movimento.
+Announcement_Template_Content_15374_001	Reduzimos a frequência de ativação dos efeitos deste movimento.
+Announcement_Template_Content_15375_001	Aumentamos a frequência de ativação dos efeitos deste movimento.
+Announcement_Template_Content_15376_001	Ajustamos a frequência de ativação dos efeitos deste movimento.
+Announcement_Template_Content_15377_001	Ajustamos a prioridade de acerto.
+Announcement_Template_Content_15378_001	O tempo necessário para a ativação deste movimento foi encurtado.
+Announcement_Template_Content_15379_001	Estendemos o tempo necessário para a ativação deste movimento.
+Announcement_Template_VersionUpdate_16111_001	Novos itens de batalha adicionados:\n{内容1}, {内容2}\nVocê pode obtê-los no Empório Aeos a partir do dia DD/MM/YYYY, às HH:MM.
+Announcement_Template_VersionUpdate_16112_001	Novo item de batalha adicionado:\n{内容1}, {内容2}\nVocê pode obtê-lo no Empório Aeos a partir do dia DD/MM/YYYY, às HH:MM.
+Announcement_Template_Content_17198_001	Corrigimos erros nos movimentos e Habilidades de alguns Pokémon para melhorar a experiência nas Batalhas Unite.
+Announcement_Template_Content_17246_001	O nome de um item foi alterado.\nAntes: {pokemon}: {holowear style}\nDepois: {pokemon}: {holowear style}
+Announcement_Template_Content_17673_001	No dia DD/MM/YYYY, às HH:MM, os Cartões de Proteção de Ranque recebidos como benefícios da Assinatura do Clube UNITE passam a ser válidos somente durante o período da Temporada {0}.
+Announcement_Template_Content_18572_001	Um novo Pokémon chega em breve:\n{pokemon} está vindo em direção à Ilha de Aeos!\nVocê pode receber presentes para celebrar essa chegada iminente!
+Announcement_Template_Content_20047_001	O dano causado a Pokémon selvagens foi reduzido.
+Announcement_Template_Content_20048_001	O dano causado a Pokémon selvagens foi aumentado.
+Announcement_Template_Content_20049_001	A quantidade máxima de dano causado a Pokémon selvagens foi reduzida.
+Announcement_Template_Content_20050_001	A quantidade máxima de dano causado a Pokémon selvagens foi aumentada.
+Announcement_Template_Content_20051_001	A quantidade no medidor de Movimento Unite necessária para ativar o Movimento Unite foi reduzida.
+Announcement_Template_Content_20052_001	A quantidade no medidor de Movimento Unite necessária para ativar o Movimento Unite foi aumentada.
+Announcement_Template_Content_20053_001	O número de vezes que efeitos passivos podem acumular após um movimento acertar o alvo foi aumentado.
+Announcement_Template_Content_20054_001	O número de vezes que efeitos passivos podem acumular após um movimento acertar o alvo foi reduzido.
+Announcement_Template_Content_20055_001	O efeito de aumento de dano foi enfraquecido.
+Announcement_Template_Content_20056_001	O efeito de aumento de dano foi fortalecido.
+Announcement_Template_Content_20057_001	A recarga do efeito foi prolongada.
+Announcement_Template_Content_20058_001	A recarga do efeito foi reduzida.
+pokemon_rel_82	Ataque Potenciado
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透

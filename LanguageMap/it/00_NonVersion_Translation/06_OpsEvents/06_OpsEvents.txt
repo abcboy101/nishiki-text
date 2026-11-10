@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	Manda KO [Name:PokemonName Idx="2" ] {0} volt[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7650_Common_001	Manda KO {0} Pokémon della squadra avversaria ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7658_Common_001	Blocca {0} goal ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7666_Common_001	Segna almeno {0} punt[Grm:Qty S="o" P="i" ] in una singola lotta ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7674_Common_001	Usa le mosse Unite {0} volt[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8205_Common_001	Raccogli {0} Baccacedro ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8455_Common_001	Effettua {0} assist ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7698_Common_001	Blocca {0} goal ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7702_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7706_Common_001	Segna almeno {0} punt[Grm:Qty S="o" P="i" ] in una singola lotta ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7708_001	Vinci {1} lott[Grm:Qty S="a" P="e" Idx="1" ] con una differenza di almeno {0} punt[Grm:Qty S="o" P="i" ].
+OpsEvents_TaskDesc_Template_7709_Common_001	Vinci {1} lott[Grm:Qty S="a" P="e" Idx="1" ] con una differenza di almeno {0} punt[Grm:Qty S="o" P="i" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7719_001	Assisti un compagno di squadra a trasformare i Pokémon avversari in pupazzi di neve.
+OpsEvents_TaskDesc_Template_8467_Common_001	Manda KO {0} Pokémon della squadra avversaria ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8219_Common_001	Segna almeno {0} punt[Grm:Qty S="o" P="i" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8473_Common_001	Segna almeno {0} punt[Grm:Qty S="o" P="i" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8223_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="2" ] - [Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7747_Common_001	Raccogli energia caduta a terra per un totale di {0} punt[Grm:Qty S="o" P="i" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8228_Common_001	Segna {0} goal ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8486_Common_001	Segna {0} goal ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7766_Common_001	Effettua {0} assist ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7781_Common_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8241_Common_001	Manda KO {0} Pokémon della squadra avversaria che hanno aumentato la loro velocità di movimento ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8244_001	Usa i nastri trasportatori per un totale di {0} second[Grm:Qty S="o" P="i" ] ([Name:MapName Idx="1" ]).
 OpsEvents_TaskDesc_Template_7800_Common_001	Manda KO [Name:PokemonName Idx="2" ] {0} volt[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7833_Common_001	Manda KO {0} Pokémon selvatic[Grm:Qty S="o" P="i" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8521_001	Manda KO [Name:PokemonName Idx="2" ] {0} volt[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7842_001	Segna un totale di {1} goal con almeno {0} altr[Grm:Qty S="o" P="i" ] Pokémon alleat[Grm:Qty S="o" P="i" ] nella stessa area goal.
 OpsEvents_TaskDesc_Template_7845_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un amico ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8529_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un amico ([Name:ModeName Idx="1" ]).
 OpsEvents_TaskDesc_Template_7855_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con un amico ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8536_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con un amico ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7866_001	Invita un amico a formare una squadra {0} volt[Grm:Qty S="a" P="e" ].
+OpsEvents_TaskDesc_Template_7870_001	Guarda {0} lott[Grm:Qty S="a" P="e" ] di amici.
+OpsEvents_TaskDesc_Template_8268_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="1" ] - [Name:ModeName Idx="2" ]).
+OpsEvents_TaskDesc_Template_8549_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8271_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="1" ] - [Name:ModeName Idx="2" ]).
+OpsEvents_TaskDesc_Template_8554_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7892_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7917_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con uno strumento lotta ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7922_Common_001	Assegna uno strumento al tuo Pokémon e partecipa a {0} lott[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8596_Common_001	Usa la pedana supersalto {0} volt[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7927_Common_001	Usa la pedana supersalto {0} volt[Grm:Qty S="a" P="e" ] ([Name:MapName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8600_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con Pokémon di ruoli differenti ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7934_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con Pokémon di ruoli differenti ([Name:MapName Idx="1" ]).
 OpsEvents_TaskDesc_Template_8314_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con Pokémon di ruoli differenti.
+OpsEvents_TaskDesc_Template_7962_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:MapName Idx="1" ]).
 OpsEvents_TaskDesc_Template_8634_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8635_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_7998_001	Regalo di uscita del gioco
+OpsEvents_TaskDesc_Template_7999_001	Regalo per celebrare i {0} giorni dall'uscita del gioco
+OpsEvents_TaskDesc_Template_8001_001	Regalo per celebrare i {0} giorni dall'uscita del gioco per dispositivi mobili
+OpsEvents_TaskDesc_Template_8002_001	Abbiamo superato {0} registrazioni anticipate!
+OpsEvents_TaskDesc_Template_8015_001	Usa {0} strument[Grm:Qty S="o" P="i" ] lotta.
+OpsEvents_TaskDesc_Template_8016_001	Ottieni {0} regal[Grm:Qty S="o" P="i" ].
+OpsEvents_TaskDesc_Template_8018_001	Usa {0} tesser[Grm:Qty S="a" P="e" ] monete Heos +.
+OpsEvents_TaskDesc_Template_8019_001	Usa {0} tesser[Grm:Qty S="a" P="e" ] Punti Lotta +.
+OpsEvents_TaskDesc_Template_8032_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con uno strumento lotta, tranne le Pozioni.
+OpsEvents_TaskDesc_Template_8668_001	Usa il messaggio "Continuiamo così!" della chat veloce {0} volt[Grm:Qty S="a" P="e" ].
+OpsEvents_TaskDesc_Template_8669_Common_001	Vinci {1} lott[Grm:Qty S="a" P="e" Idx="1" ] con una differenza di almeno {0} punt[Grm:Qty S="o" P="i" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8672_Common_001	Raccogli energia caduta a terra per un totale di {0} punt[Grm:Qty S="o" P="i" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8679_001	Segna almeno {0} punt[Grm:Qty S="o" P="i" ] in una singola lotta.
 OpsEvents_TaskDesc_Template_8680_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8683_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8686_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8700_Common_001	Partecipa a {0} lott[Grm:Qty S="a" P="e" ] con uno strumento lotta ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8704_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8723_Common_001	Manda KO {0} Pokémon selvatic[Grm:Qty S="o" P="i" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8725_Common_001	Manda KO {0} Pokémon della squadra avversaria che [Grm:Qty S="ha" P="hanno" ] aumentato la velocità di movimento ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8728_Common_001	Ottieni il titolo di star {0} volt[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8730_Common_001	Usa le mosse Unite {0} volt[Grm:Qty S="a" P="e" ] ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8733_Common_001	Raccogli {0} Baccacedro ([Name:ModeName Idx="1" ]).
+OpsEvents_TaskDesc_Template_8738_001	Blocca {0} goal.
+OpsEvents_TaskDesc_Template_8743_Common_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] con un Pokémon [Name:PokemonType Idx="1" ].

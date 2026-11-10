@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	Server maintenance will be performed starting on YYYY-MM-DD at HH:MM.\n\nStart Date/Time\nYYYY-MM-DD at HH:MM\n\nEnd Date/Time (Planned)\nYYYY-MM-DD at HH:MM\n\nYou will not be able to log in to the game during the maintenance period.\n\nWe apologize for the inconvenience and thank you for your understanding.
+Announcement_Template_Bug_Notice_001	The following bugs have been confirmed in the current version of the game.\n\nDetails\n• {*****}\n\nWe deeply apologize for any inconvenience this may be causing and hope to have all issues fixed soon.
+Announcement_Template_Error_Tips_5233_001	Some players are currently experiencing difficulties connecting to the server.\n\nPlease try again a little later if you are experiencing this issue.
+Announcement_Template_BugResolved_Notice_002	The bugs below were confirmed to exist in the game from YYYY-MM-DD at HH:MM to MM-DD at HH:MM.\n\nThe issues have now been fixed.\n\nDetails\n• {****}
+Announcement_Template_Update_Notice_002	Update Date/Time\nYYYY-MM-DD at HH:MM\n\nPost-Update Version\nVer. {0}.{1}.{2}.{3}\n\nUpdate Details\n• {****}\n\nIf the app has not been updated on your device, please restart the app to apply this update.
+Announcement_Template_PkmAdjustment_Up_001	Stat Increases
+Announcement_Template_PkmAdjustment_Down_001	Stat Decreases
+Announcement_Template_PkmAdjustment_Change_001	Adjustments
+Announcement_Template_PkmAdjustment_5241_001	Bug Fixes
+Announcement_Template_PkmAdjustment_5242_001	Spec Changes
+Announcement_Template_PkmAdjustment_5243_001	Text Fixes
+Announcement_Template_Title_5247_001	Event Updates
+Announcement_Template_Title_5248_001	Shop Updates
+Announcement_Template_Title_5249_001	Battle Pass Updates
+Announcement_Template_Title_5250_001	Energy Reward Updates
+Announcement_Template_Title_5251_001	Ranked Match Updates
+Announcement_Template_Title_5252_001	Ranking Updates
+Announcement_Template_PkmAdjustment_5239_001	Move Upgrade
+Announcement_Template_PkmAdjustment_5254_001	Move Downgrade
+Announcement_Template_PkmAdjustment_5255_001	Move Adjustment
+Announcement_Template_PkmAdjustment_5240_001	Stat Increase
+Announcement_Template_PkmAdjustment_5257_001	Stat Decrease
+Announcement_Template_PkmAdjustment_5258_001	Stat Adjustment
+Announcement_Template_PkmAdjustment_Title_5326_001	Notification of Battle Changes
+Announcement_Template_PkmAdjustment_5327_002	Changes will be made to some Pokémon stats and moves to adjust the balance of Unite Battles.\n\nDate/Time of Change\nYYYY-MM-DD at HH:MM\n\nDetails\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5328_001	Changes have been made to some Pokémon stats and moves to adjust the balance of Unite Battles.\n\nDetails\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5329_002	Changes will be made to some Pokémon moves to adjust the balance of Unite Battles.\n\nDate/Time of Change\nYYYY-MM-DD at HH:MM\n\nDetails\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5330_001	Changes have been made to some Pokémon moves to adjust the balance of Unite Battles.\n\nDetails\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5331_001	• {pokemon}\nMove changed from {skill1} to {skill2}.
+Announcement_Template_PkmAdjustment_5332_001	• {pokemon}\nAbility changed from {skill1} to {skill2}.
+Announcement_Template_PkmAdjustment_5333_001	• {pokemon}\nThe following stats have been adjusted:\n{Attack/Sp. Atk/Defense/Sp. Def/HP/critical-hit rate/recovery effect strength}
+Announcement_Template_PkmAdjustment_5334_001	• {pokemon}\nThe amount the following stats increase at level-up has been adjusted:\n{Attack/Sp. Atk/Defense/Sp. Def/HP/critical-hit rate/recovery effect strength}
+Announcement_Template_PkmAdjustment_5335_001	• {pokemon}\nThe following stats have been increased:\n{Attack/Sp. Atk/Defense/Sp. Def/HP/critical-hit rate/movement speed/recovery effect strength}
+Announcement_Template_PkmAdjustment_5336_001	• {pokemon}\nThe following stats have been decreased:\n{Attack/Sp. Atk/Defense/Sp. Def/HP/critical-hit rate/movement speed/recovery effect strength}
+Announcement_Template_PkmAdjustment_5337_001	• {pokemon}\nMovement speed changed.
+Announcement_Template_PkmAdjustment_5338_001	• {pokemon}: {skill1}\nThe following effects have been adjusted for this move:\n{Cooldown/Damage/Effect Duration/Area of Effect/Range}
+Announcement_Template_PkmAdjustment_5339_001	• {pokemon}: {skill1}\nCooldown reduced.
+Announcement_Template_PkmAdjustment_5340_001	• {pokemon}: {skill1}\nCooldown lengthened.
+Announcement_Template_PkmAdjustment_5341_001	• {pokemon}: {skill1}\nUnite Move charge rate increased.
+Announcement_Template_PkmAdjustment_5342_001	• {pokemon}: {skill1}\nUnite Move charge rate decreased.
+Announcement_Template_PkmAdjustment_5343_001	• {pokemon}: {skill1}\nNumber of attacks increased.
+Announcement_Template_PkmAdjustment_5344_001	• {pokemon}: {skill1}\nNumber of attacks decreased.
+Announcement_Template_PkmAdjustment_5345_001	• {pokemon}: {skill1}\nDamage dealt to opposing Pokémon increased.
+Announcement_Template_PkmAdjustment_5346_001	• {pokemon}: {skill1}\nDamage dealt to opposing Pokémon decreased.
+Announcement_Template_PkmAdjustment_5347_001	• {pokemon}: {skill1}\nEffects on opposing Pokémon strengthened.
+Announcement_Template_PkmAdjustment_5348_001	• {pokemon}: {skill1}\nEffects on opposing Pokémon weakened.
+Announcement_Template_PkmAdjustment_5349_001	• {pokemon}: {skill1}\nDuration of effects on opposing Pokémon increased.
+Announcement_Template_PkmAdjustment_5350_001	• {pokemon}: {skill1}\nDuration of effects on opposing Pokémon decreased.
+Announcement_Template_PkmAdjustment_5351_001	• {pokemon}: {skill1}\nArea of effect increased.
+Announcement_Template_PkmAdjustment_5352_001	• {pokemon}: {skill1}\nArea of effect decreased.
+Announcement_Template_PkmAdjustment_5353_001	• {pokemon}: {skill1}\nRange increased.
+Announcement_Template_PkmAdjustment_5354_001	• {pokemon}: {skill1}\nRange decreased.
+Announcement_Template_PkmAdjustment_5355_001	• {pokemon}: {skill1}\nHP restoration increased.
+Announcement_Template_PkmAdjustment_5356_001	• {pokemon}: {skill1}\nHP restoration decreased.
+Announcement_Template_PkmAdjustment_5357_001	• {pokemon}: {skill1}\nDamage reduction increased.
+Announcement_Template_PkmAdjustment_5358_001	• {pokemon}: {skill1}\nDamage reduction decreased.
+Announcement_Template_PkmAdjustment_5359_001	• {pokemon}: Basic Attack\nNow becomes a boosted attack on attack number {0}.
+Announcement_Template_PkmAdjustment_5360_001	• {pokemon}: Basic Attack\nBasic attack speed increased.
+Announcement_Template_PkmAdjustment_5361_001	• {pokemon}: Basic Attack\nBasic attack speed decreased.
+Announcement_Template_PkmAdjustment_5362_001	• {pokemon}: {skill1}\nEffect applied to opposing Pokémon changed from {AA} to {BB}.
+Announcement_Template_PkmAdjustment_5363_001	• {pokemon}: {skill1}\n{AA} removed from effects applied to opposing Pokémon.
+Announcement_Template_PkmAdjustment_5364_001	• {pokemon}: {skill1}\n{AA} added to effects applied to opposing Pokémon.
+Announcement_Template_PkmAdjustment_5365_001	• {pokemon}: {skill1}\nUpgrade effects adjusted.
+Announcement_Template_PkmAdjustment_5366_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} increase has been strengthened.
+Announcement_Template_PkmAdjustment_5367_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} increase has been weakened.
+Announcement_Template_PkmAdjustment_5368_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} decrease has been strengthened.
+Announcement_Template_PkmAdjustment_5369_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} decrease has been weakened.
+Announcement_Template_PkmAdjustment_5370_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} increase duration has been lengthened.
+Announcement_Template_PkmAdjustment_5371_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} increase duration has been shortened.
+Announcement_Template_PkmAdjustment_5372_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} decrease duration has been lengthened.
+Announcement_Template_PkmAdjustment_5373_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP} decrease duration has been shortened.
+Announcement_Template_Notice_5755_001	A design change was made to a Trainer fashion item.
+Announcement_Template_Update_6143_001	• {pokemon}: {skill1}\nEffects on the user strengthened.
+Announcement_Template_Update_6144_001	• {pokemon}: {skill1}\nEffects on the user weakened.
+Announcement_Template_Update_6145_001	• {pokemon}: {skill1}\nDuration of effects on the user increased.
+Announcement_Template_Update_6146_001	• {pokemon}: {skill1}\nDuration of effects on the user decreased.
+Announcement_Template_6663_001	• {item}\nEffect strengthened.
+Announcement_Template_6664_001	• {item}\nEffect weakened.
+Announcement_Template_6665_001	• {item}\nEffect duration lengthened.
+Announcement_Template_6666_001	• {item}\nEffect duration shortened.
+Announcement_Template_6667_001	• {item}\nCooldown lengthened.
+Announcement_Template_6668_001	• {item}\nCooldown shortened.
+Announcement_Template_6669_001	• {item}\nCooldown shortened.
+Announcement_Template_6670_001	• {item}\nCooldown lengthened.
+Announcement_Template_6671_001	• {item}\nThe following stats have been increased:\n{Attack/Sp. Atk/Defense/Sp. Def/HP/critical-hit rate/critical-hit damage/movement speed/basic attack speed/Unite Move charge rate/recovery effect strength}
+Announcement_Template_6672_001	• {item}\nThe following stats have been decreased:\n{Attack/Sp. Atk/Defense/Sp. Def/HP/critical-hit rate/critical-hit damage/movement speed/basic attack speed/Unite Move charge rate/recovery effect strength}
+Announcement_Template_6673_001	• {MapName}: {WildPokemon}\nAeos energy provided when defeated increased.
+Announcement_Template_6674_001	• {MapName}: {WildPokemon}\nAeos energy provided when defeated decreased.
+Announcement_Template_6675_001	• {MapName}: {WildPokemon}\nAeos energy provided when defeated adjusted.
+Announcement_Template_6676_001	• {MapName}: {WildPokemon}\nExp. Points provided when defeated increased.
+Announcement_Template_6677_001	• {MapName}: {WildPokemon}\nExp. Points provided when defeated decreased.
+Announcement_Template_6678_001	• {MapName}: {WildPokemon}\nExp. Points provided when defeated adjusted.
+Announcement_Template_6679_001	• {MapName}: {WildPokemon}\nEffect when defeated strengthened.
+Announcement_Template_6680_001	• {MapName}: {WildPokemon}\nEffect when defeated weakened.
+Announcement_Template_6681_001	• {MapName}: {WildPokemon}\nEffect when defeated adjusted.
+Announcement_Template_6682_001	• {MapName}: {WildPokemon}\nNow first appears earlier in the battle.
+Announcement_Template_6683_001	• {MapName}: {WildPokemon}\nNow first appears later in the battle.
+Announcement_Template_6684_001	• {MapName}: {WildPokemon}\nTiming of the Pokémon’s first appearance adjusted.
+Announcement_Template_6685_001	• {MapName}: {WildPokemon}\nTime before the Pokémon reappears lengthened.
+Announcement_Template_6686_001	• {MapName}: {WildPokemon}\nTime before the Pokémon reappears shortened.
+Announcement_Template_6687_001	• {MapName}: {WildPokemon}\nTime before the Pokémon reappears adjusted.
+Announcement_Template_6688_001	• {MapName}: {WildPokemon}\nArea(s) where the Pokémon appears changed.
+Announcement_Template_6689_001	• {MapName}: {WildPokemon}\nEffect that makes goal zones defenseless strengthened.
+Announcement_Template_Plural_6689_001	• {MapName}: {WildPokemon}\nEffect that makes goal zones defenseless strengthened.
+Announcement_Template_Single_6689_001	• {MapName}: {WildPokemon}\nEffect that makes a goal zone defenseless strengthened.
+Announcement_Template_6690_001	• {MapName}: {WildPokemon}\nEffect that makes goal zones defenseless weakened.
+Announcement_Template_6691_001	• {pokemon}: {skill1}\nLevel at which move is learned changed to {0}.
+Announcement_Template_6692_001	• {pokemon}\nLevel at which Pokémon evolves changed to {0}.
+Announcement_Template_6693_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} decrease duration has been shortened.
+Announcement_Template_6694_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} decrease duration has been extended.
+Announcement_Template_6695_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} increase duration has been shortened.
+Announcement_Template_6696_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} increase duration has been extended.
+Announcement_Template_6697_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} decrease has been weakened.
+Announcement_Template_6698_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} decrease has been strengthened.
+Announcement_Template_6699_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} increase has been weakened.
+Announcement_Template_6700_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage/recovery effect strength} increase has been strengthened.
+Announcement_Template_6701_001	• {pokemon}: {skill1}\nThe following have been adjusted for this move:\n{cooldown/damage/effect duration/area of effect/maximum range/maximum uses/activation timing/duration/charging period}
+Announcement_Template_6702_001	• {pokemon}: {skill1}\nShield effect strengthened.
+Announcement_Template_6703_001	• {pokemon}: {skill1}\nShield effect weakened.
+Announcement_Template_6704_001	• {pokemon}: {skill1}\nBugs fixed for the following effects on opposing Pokémon:\n{immobilized/shoved/thrown/incapacitated/decreased movement speed/frozen/paralyzed/asleep/bound/poisoned/burned/damage over time/pulling/move lock/hindrances/debuffs/status conditions}
+Announcement_Template_6705_001	• {pokemon}: {skill1}\nBugs fixed for the following effects on the user:\n{unstoppable/invincible/impervious/stealth/damage reduction/cooldown reduction/cooldown reset/buffs}
+Announcement_Template_6706_001	• {pokemon}: {skill1}\nBug fixes have been made for the following aspects of this move: \n{move learning/actions/effects/movement effects/model/camera/move type/move preview/move icon/sound}.
+Announcement_Template_6707_001	• {pokemon}\n{Still image/cry} bug fixed.
+Announcement_Template_6708_001	• {pokemon}: {skill1}\n{actions/effects/model/camera/move type/move preview/move icon/sound/controls} adjusted.
+Announcement_Template_6709_001	• {pokemon}\n{Still image/cry/controls} adjusted.
+Announcement_Template_6710_001	• {pokemon}: {skill1}\nChanged to “{AA}”
+Announcement_Template_6711_001	• {MapName}: {MapObject}\nRecovery effect strengthened.
+Announcement_Template_6712_001	• {MapName}: {MapObject}\nRecovery effect weakened.
+Announcement_Template_6713_001	• {MapName}: {MapObject}\nRecovery effect adjusted.
+Announcement_Template_6714_001	• {MapName}: {MapObject}\nShield effect strengthened.
+Announcement_Template_6715_001	• {MapName}: {MapObject}\nShield effect weakened.
+Announcement_Template_6716_001	• {MapName}: {MapObject}\nShield effect adjusted.
+Announcement_Template_6717_001	• {MapName}: {MapObject}\nMovement speed increase strengthened.
+Announcement_Template_6718_001	• {MapName}: {MapObject}\nMovement speed increase weakened.
+Announcement_Template_6719_001	• {MapName}: {MapObject}\nMovement speed decrease strengthened.
+Announcement_Template_6720_001	• {MapName}: {MapObject}\nMovement speed decrease weakened.
+Announcement_Template_6721_001	• {MapName}: {MapObject}\nCooldown lengthened.
+Announcement_Template_6722_001	• {MapName}: {MapObject}\nCooldown shortened.
+Announcement_Template_6723_001	• {MapName}: {MapObject}\nTime before reappearance lengthened.
+Announcement_Template_6724_001	• {MapName}: {MapObject}\nTime before reappearance shortened.
+Announcement_Template_6725_001	• {MapName}: {MapObject}\nTime before reappearance adjusted.
+Announcement_Template_6726_001	• {MapName}: {MapObject}\nArea(s) of appearance changed.
+Announcement_Template_6727_001	Goal zones
+Announcement_Template_6728_001	Speed flux zones (speed increase)
+Announcement_Template_6729_001	Speed flux zones (speed decrease)
+Announcement_Template_6730_001	Bases
+Announcement_Template_6731_001	Superjump springboards
+Announcement_Template_6732_001	Salac Berries
+Announcement_Template_6733_001	Sitrus Berries
+Announcement_Template_6734_001	Forward goal zones
+Announcement_Template_6735_001	Middle goal zones
+Announcement_Template_6736_001	Base goal zones
+Announcement_Template_7129_001	Start Date/Time\nYYYY-MM-DD at HH:MM
+Announcement_Template_7130_001	End Date/Time\nYYYY-MM-DD at HH:MM
+Announcement_Template_8807_001	The battle pass will be updated shortly, and it will not be possible to collect the battle pass points earned by completing missions with {Battle Pass Name} anymore.\nIf you have any remaining battle pass points, please collect them before they expire. By increasing your battle pass level, you may unlock new rewards and battle pass prize boxes. If you forget to claim any rewards or prize boxes, they will be sent to your mail afterward.\n\n{Battle Pass Name} End Date/Time\nYYYY-MM-DD at HH:MM\n\nNew Battle Pass Start Date/Time\nYYYY-MM-DD at HH:MM
+Announcement_Template_8808_001	A new ranked match season will begin.\nAfter the end of the current season, you will be given rewards based on your highest rank during the season.\n\nSeason {0} End Date/Time\nYYYY-MM-DD at HH:MM\n\nSeason {1} Start Date/Time\nYYYY-MM-DD at HH:MM
+Announcement_Template_8809_001	• {pokemon}: {skill1}\nFixed bug(s) that affected the following:\n{Cooldown/Damage/Effect Duration/Area of Effect/Maximum Range/Maximum Uses/Activation Timing/Duration}
+Announcement_Template_8810_001	• {pokemon}: {skill1}\nFixed bug(s) affecting this move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} increase.
+Announcement_Template_8811_001	• {pokemon}: {skill1}\nFixed bug(s) affecting this move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} decrease.
+Announcement_Template_8812_001	• {pokemon}: {skill1}\nShield effect bug fixed.
+Announcement_Template_8813_001	• {pokemon}\n{Still image/cry/controls} bug fixed.
+Announcement_Template_8814_001	• {pokemon}: {skill1}\nFixed bug(s) causing one or more effects not to trigger.
+Announcement_Template_8815_001	• {pokemon}: {skill1}\nFixed bug(s) causing extra effects to occur.
+Announcement_Template_8816_001	• {pokemon}: {ability1}\nRange decreased.
+Announcement_Template_8817_001	• {pokemon}: {ability1}\nRange increased.
+Announcement_Template_8818_001	• {pokemon}: {ability1}\nArea of effect decreased.
+Announcement_Template_8819_001	• {pokemon}: {ability1}\nArea of effect increased.
+Announcement_Template_8820_001	• {pokemon}: {ability1}\nNumber of attacks decreased.
+Announcement_Template_8821_001	• {pokemon}: {ability1}\nNumber of attacks increased.
+Announcement_Template_8822_001	• {pokemon}: {ability1}\nCooldown lengthened.
+Announcement_Template_8823_001	• {pokemon}: {ability1}\nCooldown reduced.
+Announcement_Template_8824_001	• {pokemon}: {ability1}\nEffects on the user strengthened.
+Announcement_Template_8825_001	• {pokemon}: {ability1}\nEffects on the user weakened.
+Announcement_Template_8826_001	• {pokemon}: {ability1}\nDuration of effects on the user increased.
+Announcement_Template_8827_001	• {pokemon}: {ability1}\nDuration of effects on the user decreased.
+Announcement_Template_8828_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} decrease duration has been shortened.
+Announcement_Template_8829_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} decrease duration has been lengthened.
+Announcement_Template_8830_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} increase duration has been shortened.
+Announcement_Template_8831_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} increase duration has been lengthened.
+Announcement_Template_8832_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} decrease has been weakened.
+Announcement_Template_8833_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} decrease has been strengthened.
+Announcement_Template_8834_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} increase has been weakened.
+Announcement_Template_8835_001	• {pokemon}: {ability1}\nThis Ability’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} increase has been strengthened.
+Announcement_Template_8836_001	• {MapName}\nPost-goal recovery effect strengthened.
+Announcement_Template_8837_001	• {MapName}\nPost-goal recovery effect weakened.
+Announcement_Template_8838_001	• {MapName}\nPost-goal recovery effect adjusted.
+Announcement_Template_8839_001	• {MapName}\nAmount of Aeos energy dropped by opposing Pokémon when knocked out decreased.
+Announcement_Template_8840_001	• {MapName}\nAmount of Aeos energy dropped by opposing Pokémon when knocked out increased.
+Announcement_Template_8841_001	• {MapName}\nAmount of Aeos energy dropped by opposing Pokémon when knocked out adjusted.
+Announcement_Template_8842_001	• {pokemon}: {ability1}\nShield effect strengthened.
+Announcement_Template_8843_001	• {pokemon}: {ability1}\nShield effect weakened.
+Announcement_Template_8844_001	• {MapName}: {MapObject}\nNow disappears from the map earlier in the battle.
+Announcement_Template_8845_001	• {MapName}: {MapObject}\nNow disappears from the map later in the battle.
+Announcement_Template_8846_001	• {MapName}: {MapObject}\nTime of disappearance from the map adjusted.
+Announcement_Template_8847_001	• {MapName}: {WildPokemon}\nNow disappears from the map earlier in the battle.
+Announcement_Template_8848_001	• {MapName}: {WildPokemon}\nNow disappears from the map later in the battle.
+Announcement_Template_8849_001	• {MapName}: {WildPokemon}\nTime of disappearance from the map adjusted.
+Announcement_Template_8850_Plural_001	• {MapName}: {WildPokemon}\nEffect that makes goal zones defenseless weakened.
+Announcement_Template_8851_001	• {MapName}: {WildPokemon}\nEffect that makes a goal zone defenseless weakened.
+Announcement_Template_8853_001	All Maps
+Announcement_Template_8883_001	Limited maintenance is being performed, as bugs have been confirmed in the current version of the game.\n\nDetails\n• {pokemon}\n\nMaintenance Start Date/Time\nYYYY-MM-DD at HH:MM\n\nAffected Areas\n• The Pokémon above cannot be used in Unite Battles.\n• The Unite license and limited license for the Pokémon above cannot be obtained.\n• Holowear for the Pokémon above cannot be obtained or rented.\n\nWe sincerely apologize for any inconvenience this may cause, and we thank you for your patience until the maintenance is complete.
+Announcement_Template_8884_001	The maintenance for the following, which started on YYYY-MM-DD at HH:MM, is complete.\n\nDetails\n• {pokemon}\n\nWe sincerely apologize for any inconvenience this may have caused.
+Announcement_Template_9534_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} decrease has been adjusted.
+Announcement_Template_9535_001	• {pokemon}: {skill1}\nThis move’s {Attack/Sp. Atk/Defense/Sp. Def/HP/HP restoration/basic attack speed/movement speed/critical-hit rate/critical-hit damage} increase has been adjusted.
+Announcement_Template_Skill_12227_001	• {pokemon}: {skill1}\nFixed bug(s) affecting the recovery effect received by interacting with opposing Pokémon.
+Announcement_Template_Skill_12228_001	• {pokemon}: {skill1}\nFixed bug(s) affecting the recovery effect received by the user.
+Announcement_Template_Skill_12229_001	• {pokemon}: {skill1}\nCharging period bug fixed.
+Announcement_Template_Battle_14384_001	• {MapName}: Shield effect gained after defeating {WildPokemon} strengthened.
+Announcement_Template_Battle_14385_001	• {MapName}: Shield effect gained after defeating {WildPokemon} weakened.
+Announcement_Template_Battle_14386_001	• {MapName}: Damage increase gained after defeating {WildPokemon} strengthened.
+Announcement_Template_Battle_14387_001	• {MapName}: Damage increase gained after defeating {WildPokemon} weakened.
+Announcement_Template_Battle_14388_001	• {MapName}: Goal-scoring speed increase gained after defeating {WildPokemon} strengthened.
+Announcement_Template_Battle_14389_001	• {MapName}: Goal-scoring speed increase gained after defeating {WildPokemon} weakened.
+Announcement_Template_Battle_14390_001	• {MapName}: Speed of HP recovery gained after defeating {WildPokemon} increased.
+Announcement_Template_Battle_14391_001	• {MapName}: Speed of HP recovery gained after defeating {WildPokemon} decreased.
+Announcement_Template_Battle_14392_001	• {MapName}: Duration of effects gained after defeating {WildPokemon} lengthened.
+Announcement_Template_Battle_14393_001	• {MapName}: Duration of effects gained after defeating {WildPokemon} shortened.
+Announcement_Template_Battle_14394_001	• {MapName}: Number of {WildPokemon} that appear increased.
+Announcement_Template_Battle_14395_001	• {MapName}: Number of {WildPokemon} that appear decreased.
+Announcement_Template_Battle_14396_001	• {MapName}: {WildPokemon} HP increased.
+Announcement_Template_Battle_14397_001	• {MapName}: {WildPokemon} HP decreased.
+Announcement_Template_Battle_14398_001	• {MapName}: {WildPokemon} movement speed increased.
+Announcement_Template_Battle_14399_001	• {MapName}: {WildPokemon} movement speed decreased.
+Announcement_Template_Battle_14400_001	• {MapName}: Damage dealt by {WildPokemon} increased.
+Announcement_Template_Battle_14401_001	• {MapName}: Damage dealt by {WildPokemon} decreased.
+Announcement_Template_Content_15363_001	New held items added:\n{内容1}, {内容2}\nThey can be obtained at Aeos Emporium starting YYYY-MM-DD at HH:MM.
+Announcement_Template_Content_15364_001	New held item added:\n{内容1}\nIt can be obtained at Aeos Emporium starting YYYY-MM-DD at HH:MM.
+Announcement_Template_Content_15365_001	Cooldown reduced.
+Announcement_Template_Content_15366_001	Cooldown lengthened.
+Announcement_Template_Content_15367_001	Cooldown adjusted.
+Announcement_Template_Content_15368_001	The number of attacks needed to activate this move’s effects has been decreased.
+Announcement_Template_Content_15369_001	The number of attacks needed to activate this move’s effects has been increased.
+Announcement_Template_Content_15370_001	The number of attacks needed to activate this move’s effects has been adjusted.
+Announcement_Template_Content_15371_001	The number of Pokémon hit with a single use of this move has been decreased.
+Announcement_Template_Content_15372_001	The number of Pokémon hit with a single use of this move has been increased.
+Announcement_Template_Content_15373_001	The number of Pokémon hit with a single use of this move has been adjusted.
+Announcement_Template_Content_15374_001	The frequency with which this move’s effects activate has been decreased.
+Announcement_Template_Content_15375_001	The frequency with which this move’s effects activate has been increased.
+Announcement_Template_Content_15376_001	The frequency with which this move’s effects activate has been adjusted.
+Announcement_Template_Content_15377_001	Hit priority has been adjusted.
+Announcement_Template_Content_15378_001	The time needed for this move to activate has been shortened.
+Announcement_Template_Content_15379_001	The time needed for this move to activate has been lengthened.
+Announcement_Template_VersionUpdate_16111_001	New battle items added:\n{内容1}, {内容2}\nThey can be obtained at Aeos Emporium starting YYYY-MM-DD at HH:MM.
+Announcement_Template_VersionUpdate_16112_001	New battle item added:\n{内容1}\nIt can be obtained at Aeos Emporium starting YYYY-MM-DD at HH:MM.
+Announcement_Template_Content_17198_001	Fixed bugs for certain Pokémon moves and Abilities in order to improve the Unite Battle experience.
+Announcement_Template_Content_17246_001	An item name has been changed.\nBefore: {holowear style}: {pokemon}\nAfter: {holowear style}: {pokemon}
+Announcement_Template_Content_17673_001	On YYYY-MM-DD at HH:MM, rank protection cards received as UNITE Club membership benefits will become valid only for the Season {0} period.
+Announcement_Template_Content_18572_001	A new Pokémon is coming soon:\n{pokemon} is headed to Aeos Island!\nYou can get gifts to celebrate its impending arrival!
+Announcement_Template_Content_20047_001	Damage dealt to wild Pokémon has been decreased.
+Announcement_Template_Content_20048_001	Damage dealt to wild Pokémon has been increased.
+Announcement_Template_Content_20049_001	The maximum amount of damage dealt to wild Pokémon has been decreased.
+Announcement_Template_Content_20050_001	The maximum amount of damage dealt to wild Pokémon has been increased.
+Announcement_Template_Content_20051_001	The amount of Unite Move gauge required to activate its Unite Move has been decreased.
+Announcement_Template_Content_20052_001	The amount of Unite Move gauge required to activate its Unite Move has been increased.
+Announcement_Template_Content_20053_001	The number of times passive effects can stack after a move hits has been increased.
+Announcement_Template_Content_20054_001	The number of times passive effects can stack after a move hits has been decreased.
+Announcement_Template_Content_20055_001	Damage-increase effect has been weakened.
+Announcement_Template_Content_20056_001	Damage-increase effect has been strengthened.
+Announcement_Template_Content_20057_001	Effect cooldown has been lengthened.
+Announcement_Template_Content_20058_001	Effect cooldown has been reduced.
+pokemon_rel_82	Boosted Attack
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透

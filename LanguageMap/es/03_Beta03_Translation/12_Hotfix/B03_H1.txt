@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	Datos de vídeo
 Battle_Invite_Guild_Event_Tips_7548_001	Evento de Círculo Unite en curso
 Battle_ServerPerformance_Data_7549_001	Ping: {0}[Grm:nbsp ]ms
 OpsEvent_Event_Title_5910_002	Puedes usar todas las licencias Unite en combates normales y combates rápidos.
+Battle_Rank_Help_Desc_7555_001	Rango actual
+Battle_Rank_Help_Desc_7556_001	Clase total: {0}
+Battle_Rank_Help_Desc_7557_001	Combates clasificatorios y rangos
+Battle_Rank_Help_Desc_7558_001	Los rangos son títulos que se pueden adquirir participando en combates clasificatorios. Hay {0} en total, y reflejan de forma aproximada la destreza del jugador. La subida o bajada de rango se determina en función de las victorias y derrotas en los combates clasificatorios.
+Battle_Rank_Help_Desc_7560_001	Hay un total de {0} rangos, que van desde Principiante hasta Maestro. Participa en combates clasificatorios y acumula victorias para subir de rango, pero cuidado con perder de forma consecutiva, pues podrías bajar de rango.
+Battle_Rank_Help_Desc_7561_001	Clases
+Battle_Rank_Help_Desc_7562_001	Los rangos se dividen de la siguiente manera:\nPrincipiante: {0} clase[Grm:Qty P="s" ], de {1} a {2}.\nAlto: {3} clase[Grm:Qty P="s" Idx="3" ], de {4} a {5}.\nAvanzado, Élite y Experto: {6} clase[Grm:Qty P="s" Idx="6" ], de {7} a {8}.\n\nTodos los rangos comienzan en la clase {9}. Si se está en la clase máxima y se sube de clase, se pasa al siguiente rango. Si la clase actual es {10} y se va a descender, en su lugar se pasa al rango anterior. Alcanzado el rango Maestro, no se puede descender ni de clase ni de rango.
+Battle_Rank_Help_Desc_7563_001	Diamantes (♦)
+Battle_Rank_Help_Desc_7564_001	Cada clase se divide a su vez en un total de {0} categorías en función del número de ♦, siendo {1} la primera de todas. Una victoria en un combate clasificatorio otorga {2}[Grm:nbsp ]♦. En caso de tener la cantidad máxima de ♦ y ganar un combate, se sube de clase, en la que se comienza con {4}[Grm:nbsp ]♦. Por otra parte, si se pierde un combate clasificatorio (excepto en el rango Principiante), se resta {5}[Grm:nbsp ]♦. Si tiene {6}[Grm:nbsp ]♦ y se vuelve a perder, se desciende de clase (y se comienza con {7}[Grm:nbsp ]♦).
+Battle_Rank_Help_Desc_7565_001	Rango Maestro
+Battle_Rank_Help_Desc_7566_001	En el rango Maestro no se tienen en cuenta las clases ni los ♦, sino que el puesto viene determinado por la puntuación. Al alcanzar el rango Maestro se comienza con una puntuación de {0}, siendo {1} la mínima. La puntuación varía a medida que se ganan o pierden combates clasificatorios y en función de la destreza de los rivales. El orden en la clasificación se basa en la puntuación del rango Maestro.
 Item_Desc_Source_7568_001	Círculo Unite
 Item_Desc_Source_7569_001	Tiendas
 Battle_Guide_Tips_6990_Common_001	Roles recomendados: [Name:PokemonName Idx="1" ] o [Name:PokemonName Idx="2" ]

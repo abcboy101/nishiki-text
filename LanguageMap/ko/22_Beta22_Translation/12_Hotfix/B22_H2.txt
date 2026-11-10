@@ -163,6 +163,9 @@ System_Event_Title_25307_003	유나이트 라이선스를 보유 중인 경우�
 Pkm_Skill_Effect_27720_001	기본 이펙트\n우아스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
 Pkm_Skill_Effect_27721_001	기술 이펙트\n우아스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
 Pkm_Skill_Effect_27722_001	기술 이펙트 확장팩\n우아스타일: [Name:PokemonName Idx="1" ] - 기술 {0}
+Announcement_Notify_Desc_27719_001	50% 할인 쿠폰을 선물 예정! 마음에 드는 아이템을 얻어 보자!
+Announcement_Notify_Desc_27718_001	보물상자 챌린지가 곧 갱신! 네오가디언세트(한카리아스)가 등장!
+Announcement_Notify_Desc_27717_001	프라이즈머신이 곧 갱신! 기사스타일: 핫삼이 재등장!
 OpsSystem_Notify_Desc_27728_001	성도지방의 포켓몬들로 배틀!
 OpsSystem_Notify_Desc_27729_001	다음에 참전하는 포켓몬들!
 Pkm_Skill_Desc_26508_002	{0}번째 일반 공격은 강화 공격이 되며 주는 데미지가 증가한다.\n강화 공격을 상대편 포켓몬에게 명중시키면\n1번만 바로 기술을 사용할 수 있게 된다.\n바로 기술을 사용하면 유나이트 기술 게이지가 조금 모인다.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	짧은 시간 내에 연속해서 사용 금지 포�
 System_Rule_Tips_27703_001	사용 가능한 유나이트 라이선스의 수가 부족한 트레이너가 있어\n유나이트배틀을 시작할 수 없습니다.
 System_Rule_Name_27704_001	확인하기
 System_Rule_Name_27705_001	확인 가능
+Announcement_Notify_Desc_27961_001	프라이즈머신 갱신! 다과회스타일: 픽시가 등장!
+Announcement_Notify_Desc_27960_001	보물상자 챌린지 갱신! 오로라스타일 스이쿤이 등장!
+Announcement_Notify_Desc_27959_001	성도 스페셜 숍 개최 중!
+Announcement_Notify_Desc_27958_001	배틀 패스 새 시즌 갱신!
+Announcement_Notify_Desc_27956_001	배틀 중 얻는 경험치의 공유 반경이 6m에서 7m로 조정되었습니다.
+Announcement_Notify_Desc_27955_001	대회 모드의 커스텀 룰에 "올스타 드래프트" ON/OFF 기능을 추가하였습니다. 이에 따라 각 시합의 전략성이 더욱 증가합니다.
 NPCDialog_Text_9187_003	골!\n굉장해. <color=#ff7c00>트레이너</color>, 너 재능 있는데?\n좋아, 그럼 이제 <color=#ff7c00>본격적으로 골 연습</color>을 하러 가자!
 Tutorial_NPCDialog_10001_1_003	그럼 트레이너, 바로 나와 함께 연습하러 가 볼까!\n가는 김에 연구소의 [Name:PokemonName Idx="1" ]도 함께 데려가자!
 Tutorial_NPCDialog_10000_6_003	이 뒤는 저에게 맡겨 주세요, 인박사님!\n만나서 반가워, 트레이너! 유나이트배틀에 대해 내가 소개해 줄게.

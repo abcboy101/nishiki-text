@@ -108,6 +108,7 @@ Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ] - Blade Forme
 Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ] - Shield Forme
 Pkm_AvatarName_8876_001	Special Style
 Battle_Mode_Name_7585_001	Full-Fury Battle in Mer[Grm:nbsp ]Stadium
+Battle_Mode_Name_7585_lowcase	Full-Fury Battle in Mer[Grm:nbsp ]Stadium
 Battle_Mode_HeroBanned_Notice_7587_001	This Pokémon cannot be used in this format.
 Battle_UnlimitedMode_Help_7625_001	In full-fury battles, Pokémon move cooldowns are greatly reduced and the goal-scoring speed is increased.
 Battle_UnlimitedMode_Help_7625_002	In full-fury battles, move cooldowns and battle item cooldowns are greatly reduced. Also, basic attack speed, goal-scoring speed, and critical-hit damage are increased.
@@ -152,3 +153,8 @@ System_Events_Exchange_Tips_9545_001	Exchange Reminder: Off
 Pkm_Skill_Desc_7438_002	Has the user barrel in the designated direction, dealing damage to any opposing Pokémon it hits.\nAlso increases the boost count by one, and the user protects itself with a special shield for a short time afterward. This shield doesn’t protect the user from hindrances, but it can nullify damage. When the shield blocks an attack, it disappears, the user’s boost count is increased by one, and this move’s cooldown is reduced.
 Pkm_SkillDes_10_MrMime_002	Creates a link between the user and the Pokémon this move hits, swapping the user’s Defense and Sp. Def stats with those of the linked Pokémon.\nIf the linked Pokémon is an opposing Pokémon, this move deals damage over time to it and decreases its movement speed while also increasing the user’s movement speed.\nIf the linked Pokémon is an ally Pokémon, this move increases the movement speed of that Pokémon and the user.\nThese effects will persist as long as the two Pokémon remain linked. The link will disappear if the user and the linked Pokémon are too far apart, if the user attempts to target another Pokémon, or by other factors.
 Pkm_Skill_Desc_12519_002	Creates a link between the user and the Pokémon this move hits. While the link holds, the user’s movement speed increases and its HP is continually restored.\nIf the linked Pokémon is an ally Pokémon, this move increases the movement speed of that Pokémon, increases the amount of damage it deals, and continually restores its HP.\nIf the linked Pokémon is an opposing Pokémon, this move decreases that Pokémon’s movement speed, decreases the amount of damage it deals, and deals damage over time to it.\nIf the user and the linked Pokémon are too far apart, the link will disappear.
+Announcement_Template_9557_001	Matchmaking system improved. Matchmaking wait time reduced.
+Announcement_Template_9558_001	In order to improve the balance of Unite Battles, adjustments were made to the Exp. Points gained by Pokémon that are very far behind in level.
+Announcement_Template_9559_001	When a goal zone is destroyed, wild Audino now appear on the map’s paths’ perimeters.
+Announcement_Template_9560_001	At the one- and two-minute marks after the start of a battle, Rotom now appear on both paths’ middle points.
+Announcement_Template_9561_001	Amount of Aeos energy dropped by opposing Pokémon when knocked out adjusted.

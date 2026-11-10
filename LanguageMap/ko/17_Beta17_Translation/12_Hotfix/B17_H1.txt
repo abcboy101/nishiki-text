@@ -46,6 +46,7 @@ OpsEvents_Event_Decs_22045_001	배틀 패스 레벨이 MAX가 되었습니다.
 OpsEvents_Item_Decs_22046_001	이 홀로웨어를 {0}일간 렌탈할 수 있다.
 OpsEvents_Event_Decs_22047_001	2월 1일과 2일은 "포켓몬 유나이트 데이"!
 OpsEvents_Button_Name_22048_001	버튼 바꾸기 팩(스마트폰 버전 전용)\n[Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ]
+Announcement_Version_Update_22051_001	호화 홀로웨어 [Name:ItemName Idx="1" ][Name:PokemonName Idx="2" ][Kor:Particle char="i_ga" ] 등장! 보물상자 챌린지 이벤트에 참가하고 얻어 보자!\n이번 배틀 패스부터 배틀 패스 레벨에 상한 레벨이 개설됩니다.\n상한 레벨인 레벨 150에 도달한 이후에는 배틀 패스 레벨이 오르지 않으며 BP 미션 화면으로 이동할 수 없으니 주의해 주시기 바랍니다.
 OpsEvents_Event_Decs_21161_Common_002	에오스 젬 구입 특전 스페셜 코인 교환소
 OpsEvents_Event_Desc_22067_001	이벤트 기간 중에 12월 19일 16:00(KST) ~ 12월 23일 08:59(KST) 및 이후 토요일, 일요일은 보물상자(레벨 3)와 보물상자(레벨 4)의 획득 확률이 크게 증가!
 OpsEvents_Event_Desc_22068_001	이벤트 기간 중 12월 19일 16:00(KST) ~ 12월 23일 08:59(KST) 및 이후 토요일, 일요일에는 보물상자(레벨 3)과 보물상자(레벨 4)의 획득 확률이 크게 증가, 각 레벨의 보물상자 획득 확률은 아래와 같이 변경됩니다:\n보물상자(레벨 4) 획득 확률: {0}%\n보물상자(레벨 3) 획득 확률: {1}%\n보물상자(레벨 2) 획득 확률: {2}%\n보물상자(레벨 1) 획득 확률: {3}%\n상기 시간 이외에는 평소와 같은 획득 확률이 됩니다.

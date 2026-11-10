@@ -4,6 +4,7 @@ HeldItem_BuffDesc_Desc_28685_001	Restablecen PS gradualmente al no estar en comb
 System_Title_Pkm_29019_001	[Name:PokemonName Idx="1" ] (Forma Voraz)
 System_Title_Pkm_29018_001	[Name:PokemonName Idx="1" ] (Forma Saciada)
 Pkm_Skill_Pkm_28236_002	Es capaz de producir frecuencias venenosas y eléctricas y, tras aprender Cambio de Marcha, puede alternar entre ellas. El tercer ataque básico consecutivo es un ataque potenciado.\n\nCon la frecuencia venenosa, los ataques básicos envenenan a los rivales, lo que inflige daño durante un período de tiempo determinado e ignora su Defensa Especial y escudos. Este efecto puede acumularse un máximo de {1} [Grm:Qty S="vez" P="veces" Idx="1" ]. Además, los ataques potenciados infligen daño adicional.\n\nCon la frecuencia eléctrica, los ataques básicos tienen mayor alcance y los ataques potenciados restauran PS. Además, reduce temporalmente la velocidad de desplazamiento de los rivales a los que alcance.
+Announcement_Notify_Desc_29028_001	¡Jolteon y Flareon se unen a los combates! Puedes obtener sus licencias Unite en el evento.
 OpsEvents_Item_Name_29029_001	Caja de puntos de licencia exclusivos
 OpsEvents_Item_Desc_29030_001	Te permite elegir {0} punto[Grm:Qty P="s" ] de licencia exclusivo[Grm:Qty P="s" ] de entre Sylveon, Espeon, Glaceon, Umbreon, Leafeon y Vaporeon.
 OpsEvents_Item_Name_29031_001	Caja de licencias Unite de Jolteon y Flareon

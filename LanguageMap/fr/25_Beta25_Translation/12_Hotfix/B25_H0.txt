@@ -1,0 +1,34 @@
+OpsEvents_Item_Name_28633_001	Pièce Unité
+OpsEvents_Item_Name_28634_001	Vous pouvez les échanger contre des récompenses lors de l'échange de Pièces Unité.
+OpsEvents_Item_Name_28635_001	Échange de Pièces Unité
+OpsEvents_Event_Title_28730_001	[System:Size percent="75" ]Bonus de connexion des Pièces Unité[System:Size percent="100" ]
+OpsEvents_Event_Title_28735_001	Missions des Pièces Unité
+OpsEvents_Event_Title_28736_001	Missions quotidiennes
+OpsEvents_Event_Title_28737_001	Missions hebdomadaires
+System_Title_Title_28977_001	Date d'inscription
+System_Title_Title_28976_001	Nombre total de fois où le rang Maître a été atteint
+System_Title_Title_28979_001	Nombre d'Holo-costumes possédés
+System_Button_Name_28980_001	Entraîn.
+System_Title_Title_28982_001	Nombre total de permis Unité possédés
+System_Notify_Desc_28986_001	Cette icône s'affiche sur un objet lorsque ses données sont en train d'être téléchargées. Une fois le téléchargement terminé, la bonne image s'affichera.
+OpsEvents_Event_Desc_28988_001	Voulez-vous échanger {0} Pièce[Grm:Qty P="s" ] Unité contre {1}[Grm:nbsp ]?
+OpsEvents_Event_Desc_28989_001	Vous n'avez pas assez de Pièces Unité.
+System_Title_Desc_29002_001	Téléchargement des données
+Pkm_Skill_Desc_28251_002	Une charge de voltage est appliquée aux Pokémon adverses touchés par les attaques renforcées, les capacités ou la capacité Unité de ce Pokémon.\nLorsque ce Pokémon se déplace en direction d'un Pokémon adverse avec une charge de voltage, sa vitesse de déplacement est augmentée.\nUne attaque spéciale renforcée peut être utilisée contre des Pokémon adverses qui ont {0} charge[Grm:Qty P="s" ] de voltage, se faisant frapper par la foudre, leur infligeant des dégâts, les empêchant d'agir et soignant les PV de ce Pokémon.\nDe plus, [Name:PokemonName Idx="1" ] ne peut pas être paralysé.
+Pkm_Skill_Desc_28235_002	Chaque fois que le lanceur touche des Pokémon adverses avec une attaque de base, sa vitesse d'attaque de base augmente. Cet effet peut être accumulé jusqu'à {0} fois.\nQuand l'attaque de base du lanceur touche un Pokémon de l'équipe adverse ayant une vitesse de déplacement réduite, le lanceur récupère des PV.
+OpsEvents_Event_Title_29037_001	Échange de tickets
+OpsEvents_Event_Title_29038_001	Échange de Tickets Holo-costume
+OpsEvents_Event_Title_29039_001	Échange de Tickets mode
+OpsEvents_Event_Desc_29041_001	Tickets Holo-costume insuffisants. Échange impossible.
+OpsEvents_Event_Desc_29043_001	Tickets mode insuffisants. Échange impossible.
+Activity_Task_WinRank_002	Remporter {0} partie[Grm:Qty P="s" ] classée[Grm:Qty P="s" ] (jusqu'à 50 fois par jour)
+ActivityBase_TaskName11_002	Remporter {0} partie[Grm:Qty P="s" ] (jusqu'à 50 fois par jour)
+OpsEvents_Event_Title_28731_001	Célébrations pour le lancement du mode archives
+OpsEvents_Event_Title_28732_001	Mode archives maintenant disponible
+OpsEvents_Event_Title_28733_001	Mode archives maintenant disponible
+OpsEvents_Event_Title_28734_001	Vous pouvez désormais accéder au mode « Archives » !\nTéléchargez les données afin de conserver tous vos souvenirs !
+System_Button_Name_28983_001	Archives
+System_Button_Name_28985_001	Synchronisation des données des archives...
+SkillBranch_003	<color=#0a0a0a>Permis Unité requis.</color>
+System_Notify_Tips_29055_001	Le service Pokémon[Grm:nbsp ]UNITE a pris fin.
+OpsEvents_Event_Title_28731_002	Mode archives maintenant disponible

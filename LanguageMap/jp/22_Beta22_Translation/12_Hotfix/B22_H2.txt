@@ -163,6 +163,9 @@ System_Event_Title_25307_003	ユナイトライセンスを所持していた場
 Pkm_Skill_Effect_27720_001	デフォルトエフェクト\nみやびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
 Pkm_Skill_Effect_27721_001	わざエフェクト\nみやびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
 Pkm_Skill_Effect_27722_001	わざエフェクト拡張パック\nみやびスタイル[Name:PokemonName Idx="1" ]-わざ{0}
+Announcement_Notify_Desc_27719_001	50%OFF割引クーポンを配布予定！お気に入りのアイテムをゲットしよう！
+Announcement_Notify_Desc_27718_001	宝箱チャレンジがまもなく更新！ネオガーディアンセット（ガブリアス）が登場！
+Announcement_Notify_Desc_27717_001	プライズマシーンがまもなく更新！きしスタイルのハッサムが再登場！
 OpsSystem_Notify_Desc_27728_001	ジョウト地方のポケモンたちでバトル！
 OpsSystem_Notify_Desc_27729_001	次に参戦するポケモンたち！
 Pkm_Skill_Desc_26508_002	{0}回目の通常攻撃は強化攻撃となり、与えるダメージが増加する。\n強化攻撃を相手のポケモンに命中させると、\n1回だけすぐにわざを使用できるようになる。\nすぐにわざを使用するとユナイトわざゲージが少したまる。
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	短期間に連続して使用禁止ポケモンの�
 System_Rule_Tips_27703_001	使用可能なユナイトライセンスの数が足りないトレーナーがいるため、ユナイトバトルを開始することができません。
 System_Rule_Name_27704_001	確認する
 System_Rule_Name_27705_001	確認可能
+Announcement_Notify_Desc_27961_001	プライズマシーンが更新！おちゃかいスタイルピクシーが登場。
+Announcement_Notify_Desc_27960_001	宝箱チャレンジが更新！オーロラスタイルスイクンが登場。
+Announcement_Notify_Desc_27959_001	ジョウトスペシャルショップ開催中！
+Announcement_Notify_Desc_27958_001	新シーズンバトルパス更新！
+Announcement_Notify_Desc_27956_001	バトル中の経験値の共有半径が6mから7mに調整されました。
+Announcement_Notify_Desc_27955_001	大会モードのカスタムルールに、「オールスタードラフト」のON/OFF機能を追加しました。これにより、各試合の戦略性がより一層高まります。
 NPCDialog_Text_9187_003	ゴール！\nすごいな<color=#ff7c00>トレーナー</color>、才能あるよ！\nようし、このまま<color=#ff7c00>本格的なゴール練習</color>に進もう！
 Tutorial_NPCDialog_10001_1_003	それじゃあ、トレーナー、さっそくぼくと一緒に練習してみよう。\n研究所の[Name:PokemonName Idx="1" ]を連れていくよ！
 Tutorial_NPCDialog_10000_6_003	おまかせください、リン博士！\nはじめまして、トレーナー！ぼくからユナイトバトルの紹介をするね。

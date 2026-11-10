@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	Plano de fundo (Leon)
 OpsEvents_Item_Name_11881_001	Pose (Leon)
 OpsEvents_Banner_Title_11883_001	Estilo Elegante
 System_Game_Mode_Name_11887_001	Show dos Treinadores
+System_Game_Mode_Name_11887_lowcase	Show dos Treiandores
 OpsEvents_Item_Name_11888_001	Cupom de batalha de Treinador (grátis)
 OpsEvents_Item_Desc_11889_001	Um cupom que você pode receber sem custo para participar de [Name:ModeName Idx="1" ].
 OpsEvents_Item_Name_11890_001	Cupom de batalha de Treinador
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	Caixa de emblema prata
 OpsEvents_Item_Desc_12160_003	Abra a caixa para receber um emblema ouro ou prata aleatórios entre as {0} possibilidades.\nA probabilidade de receber o emblema prata é de {1}%, enquanto a do emblema ouro é de {2}%.\n
 OpsEvents_Item_Desc_12161_003	Abra a caixa para receber um emblema ouro aleatório entre as {0} possibilidades.
 OpsEvents_Event_Tips_12181_001	Após receber sua recompensa especial, você pode trocá-la por mais cápsulas.
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	Vença uma batalha [Name:ModeName Idx="1" ] Casual {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvents_Task_Desc_12202_001	Vença uma batalha [Name:ModeName Idx="1" ] Intermediária {0} [Grm:Qty S="vez" P="vezes" ]
 OpsEvents_Task_Desc_12203_001	Vença uma batalha [Name:ModeName Idx="1" ] Expert {0} [Grm:Qty S="vez" P="vezes" ]

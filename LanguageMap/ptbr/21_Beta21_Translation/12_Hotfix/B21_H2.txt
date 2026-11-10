@@ -151,6 +151,10 @@ OpsEvents_Event_Title_26696_001	Evento Comemorativo de Abertura do PokéPark KAN
 Trainer_Suit_Name_26705_001	Conjunto [Name:PokemonName Idx="1" ] 2 (azul): partes superior e inferior
 System_Title_Title_26706_001	Definir objetivo
 System_Title_Title_26707_001	Objetivo definido
+Announcement_Notify_Desc_26718_001	Atualização da Máquina de Prêmios! Ceruledge: Estilo Neo-Street, Gengar: Estilo Espacial e Sylveon: Estilo Teatral estão disponíveis novamente, todos acompanhados de Pacotes de Aprimoramento de Efeito de Movimento!
+Announcement_Notify_Desc_26719_001	Atualização do Desafio Baú de Tesouro! Darkrai: Estilo Neo-Street disponível!
+Announcement_Notify_Desc_26717_001	O texto exibido na seleção preliminar foi atualizado para indicar se a sua equipe escolhe em primeiro ou segundo lugar.
+Announcement_Notify_Desc_26716_001	Implementamos recursos que incentivam o trabalho em equipe e a comunicação.\n1. Agora você pode usar o bate-papo rápido nos lobbies! Adicionamos novas mensagens de bate-papo rápido para elogiar seus companheiros de equipe.\n2. Agora você pode selecionar "Continuar com esta equipe" na tela de resultados. Os companheiros de equipe que também selecionarem este botão serão colocados automaticamente na mesma equipe e seguem para a próxima batalha juntos.
 Trainer_Photo_Name_26725_001	Adesivo (Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26726_001	Moldura (Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26728_001	Plano de Fundo (Conjunto Conto de Fadas de [Name:PokemonName Idx="1" ])
@@ -167,5 +171,6 @@ System_Event_Title_25307_002	Os Pontos de Licença em excesso para este Pokémon
 System_Event_Title_25308_002	Você excedeu em {0} o número máximo de Pontos de Licença para este Pokémon.\nUm total de {1} será convertido em Pontos de Licença universais.
 HeldItem_Desc_ExpShare_003	Enquanto o Pokémon tiver menos Pontos de Experiência na equipe, ele ganha {1@SkillEffect1Para2} Pontos de Experiência a mais por segundo.
 HeldItem_Desc_ExpShare_Simple_002	Aumenta o ganho passivo de PE do Pokémon enquanto ele tiver a menor quantidade de PE na equipe.
+Announcement_Notify_Desc_26907_001	Atualizamos o Desafio Baú de Tesouro! O Conjunto Steampunk de Ho-Oh está disponível, e Charizard: Estilo Supertraje está de volta!
 Pkm_Skill_Desc_25021_002	O Pokémon prepara seu escudo robusto de folha enquanto o botão do movimento é mantido pressionado. Durante esse preparo, todos os ataques são esquivados e anulados por um curto período, e o dano recebido é reduzido em seguida. Ao soltar o botão, o Pokémon avança na direção designada, causando dano. Se o escudo bloquear um ataque, a segunda etapa do movimento será potenciada, causando dano adicional, aplicando um efeito de lentidão e concedendo um escudo ao Pokémon. Se o Pokémon esquivar um ataque com sucesso, o atraso para a segunda etapa do movimento será reduzido.
 Pkm_UniteLicense_Name_27161_001	Farfetch’d de Galar

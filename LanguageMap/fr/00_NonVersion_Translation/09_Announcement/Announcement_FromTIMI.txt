@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	Le serveur sera en maintenance à partir du DD/MM/YYYY à HH:MM.\n\nDébut de la maintenance[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM\n\nFin de la maintenance (prévision)[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM\n\nPendant la maintenance, il sera impossible de se connecter au jeu.\nNous vous présentons nos excuses pour la gêne occasionnée.
+Announcement_Template_Bug_Notice_001	Le ou les problèmes suivants ont été identifiés dans la version actuelle du jeu.\n\nDétails[Grm:nbsp ]:\n・{*****}\n\nNous vous présentons nos excuses pour la gêne occasionnée et travaillons à résoudre ces problèmes.
+Announcement_Template_Error_Tips_5233_001	La connexion au serveur est actuellement limitée.\nVeuillez patienter avant d'essayer de vous connecter à nouveau.
+Announcement_Template_BugResolved_Notice_002	Le ou les problèmes suivants ont été identifiés dans le jeu entre le DD/MM/YYYY à HH:MM et le DD/MM/YYYY à HH:MM.\n\nCes problèmes ont été résolus.\n\nDétails[Grm:nbsp ]:\n・{****}
+Announcement_Template_Update_Notice_002	Date et heure de la mise à jour[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM\n\nVersion déployée suite à la mise à jour[Grm:nbsp ]:\nVersion {0}.{1}.{2}.{3}\n\nContenu de la mise à jour[Grm:nbsp ]:\n・{****}\n\nSi la mise à jour ne s'installe pas, fermez et relancez l'application pour la mettre à jour.
+Announcement_Template_PkmAdjustment_Up_001	Hausses de stats
+Announcement_Template_PkmAdjustment_Down_001	Baisses de stats
+Announcement_Template_PkmAdjustment_Change_001	Ajustements
+Announcement_Template_PkmAdjustment_5241_001	Corrections de bugs
+Announcement_Template_PkmAdjustment_5242_001	Changements de fonctionnalités
+Announcement_Template_PkmAdjustment_5243_001	Corrections du texte
+Announcement_Template_Title_5247_001	Mises à jour des évènements
+Announcement_Template_Title_5248_001	Mises à jour des boutiques
+Announcement_Template_Title_5249_001	Mises à jour du Pass de combat
+Announcement_Template_Title_5250_001	Mises à jour des récompenses d'énergie
+Announcement_Template_Title_5251_001	Mises à jour des parties classées
+Announcement_Template_Title_5252_001	Mises à jour du classement
+Announcement_Template_PkmAdjustment_5239_001	Renforcements des capacités Pokémon
+Announcement_Template_PkmAdjustment_5254_001	Affaiblissements des capacités Pokémon
+Announcement_Template_PkmAdjustment_5255_001	Ajustements des capacités Pokémon
+Announcement_Template_PkmAdjustment_5240_001	Hausses des stats de Pokémon
+Announcement_Template_PkmAdjustment_5257_001	Baisses des stats de Pokémon
+Announcement_Template_PkmAdjustment_5258_001	Ajustements des stats de Pokémon
+Announcement_Template_PkmAdjustment_Title_5326_001	Modifications apportées aux parties
+Announcement_Template_PkmAdjustment_5327_002	Les modifications suivantes seront apportées aux stats ou aux capacités des Pokémon pour améliorer l'équilibrage des combats Unité.\n\n▼Date et heure des changements\nDD/MM/YYYY à HH:MM\n\n▼Contenu des ajustements\n{Ajustement 1}\n{Ajustement 2}
+Announcement_Template_PkmAdjustment_5328_001	Les modifications suivantes ont été apportées aux stats ou aux capacités des Pokémon pour améliorer l'équilibrage des Combats Unité.\n\n▼Contenu des ajustements\n{Ajustement 1}\n{Ajustement 2}
+Announcement_Template_PkmAdjustment_5329_002	Les modifications suivantes seront apportées aux capacités des Pokémon pour améliorer l'équilibrage des Combats Unité.\n\n▼Date et heure des changements\nDD/MM/YYYY à HH:MM\n\n▼Contenu des ajustements\n{Ajustement 1}\n{Ajustement 2}
+Announcement_Template_PkmAdjustment_5330_001	Les modifications suivantes ont été apportées aux capacités des Pokémon pour améliorer l'équilibrage des Combats Unité.\n\n▼Contenu des ajustements\n{Ajustement 1}\n{Ajustement 2}
+Announcement_Template_PkmAdjustment_5331_001	・{pokemon}\nCapacité changée de {skill1} à {skill2}.
+Announcement_Template_PkmAdjustment_5332_001	・{pokemon}\nTalent changé de {skill1} à {skill2}.
+Announcement_Template_PkmAdjustment_5333_001	・{pokemon}\nLes stats suivantes ont été ajustées[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Taux de critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_PkmAdjustment_5334_001	・{pokemon}\nL'augmentation par niveau des stats suivantes a été ajustée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Taux de critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_PkmAdjustment_5335_001	・{pokemon}\nLes stats suivantes ont été augmentées[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Taux de critiques/Vitesse de déplacement/Puissance de l'effet de vol de PV}
+Announcement_Template_PkmAdjustment_5336_001	・{pokemon}\nLes stats suivantes ont été réduites[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Taux de critiques/Vitesse de déplacement/Puissance de l'effet de vol de PV}
+Announcement_Template_PkmAdjustment_5337_001	・{pokemon}\nLa vitesse de déplacement a été modifiée.
+Announcement_Template_PkmAdjustment_5338_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLes effets de capacité suivants ont été ajustés[Grm:nbsp ]:\n{Délai de récupération/Dégâts/Durée des effets/Zone d'effet/Portée}
+Announcement_Template_PkmAdjustment_5339_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe délai de récupération a été réduit.
+Announcement_Template_PkmAdjustment_5340_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe délai de récupération a été augmenté.
+Announcement_Template_PkmAdjustment_5341_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe chargement de la jauge Unité est désormais plus rapide.
+Announcement_Template_PkmAdjustment_5342_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe chargement de la jauge Unité est désormais plus lent.
+Announcement_Template_PkmAdjustment_5343_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe nombre d'attaques a été augmenté.
+Announcement_Template_PkmAdjustment_5344_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe nombre d'attaques a été réduit.
+Announcement_Template_PkmAdjustment_5345_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa quantité de dégâts infligés aux Pokémon adverses a été augmentée.
+Announcement_Template_PkmAdjustment_5346_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa quantité de dégâts infligés aux Pokémon adverses a été réduite.
+Announcement_Template_PkmAdjustment_5347_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa puissance des effets appliqués aux Pokémon adverses a été augmentée.
+Announcement_Template_PkmAdjustment_5348_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa puissance des effets appliqués aux Pokémon adverses a été réduite.
+Announcement_Template_PkmAdjustment_5349_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée des effets appliqués aux Pokémon adverses a été augmentée.
+Announcement_Template_PkmAdjustment_5350_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée des effets appliqués aux Pokémon adverses a été réduite.
+Announcement_Template_PkmAdjustment_5351_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa zone d'effet a été agrandie.
+Announcement_Template_PkmAdjustment_5352_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa zone d'effet a été rétrécie.
+Announcement_Template_PkmAdjustment_5353_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa portée a été augmentée.
+Announcement_Template_PkmAdjustment_5354_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa portée a été réduite.
+Announcement_Template_PkmAdjustment_5355_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe nombre de PV soignés a été augmenté.
+Announcement_Template_PkmAdjustment_5356_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe nombre de PV soignés a été réduit.
+Announcement_Template_PkmAdjustment_5357_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa quantité de dégâts réduits a été augmentée.
+Announcement_Template_PkmAdjustment_5358_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa quantité de dégâts réduits a été réduite.
+Announcement_Template_PkmAdjustment_5359_001	・{pokemon}[Grm:nbsp ]: attaques de base\nL'attaque de base renforcée devient désormais la numéro {0}.
+Announcement_Template_PkmAdjustment_5360_001	・{pokemon}[Grm:nbsp ]: attaques de base\nLa vitesse des attaques de base a été augmentée.
+Announcement_Template_PkmAdjustment_5361_001	・{pokemon}[Grm:nbsp ]: attaques de base\nLa vitesse des attaques de base a été réduite.
+Announcement_Template_PkmAdjustment_5362_001	・{pokemon}[Grm:nbsp ]: {skill1}\nL'effet appliqué aux adversaires a été changé de {●●} à {〇〇}.
+Announcement_Template_PkmAdjustment_5363_001	・{pokemon}[Grm:nbsp ]: {skill1}\nL'effet {●●} a été supprimé des effets appliqués aux adversaires.
+Announcement_Template_PkmAdjustment_5364_001	・{pokemon}[Grm:nbsp ]: {skill1}\nL'effet {●●} a été ajouté aux effets appliqués aux adversaires.
+Announcement_Template_PkmAdjustment_5365_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLes effets après l'amélioration ont été ajustés.
+Announcement_Template_PkmAdjustment_5366_001	・{pokemon}[Grm:nbsp ]: {skill1}\nL'augmentation des stats suivantes due à la capacité a été améliorée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_PkmAdjustment_5367_001	・{pokemon}[Grm:nbsp ]: {skill1}\nL'augmentation des stats suivantes due à la capacité a été réduite[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_PkmAdjustment_5368_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa baisse des stats suivantes due à la capacité a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_PkmAdjustment_5369_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa baisse des stats suivantes due à la capacité a été réduite[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_PkmAdjustment_5370_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la hausse des stats suivantes due à la capacité a été allongée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_PkmAdjustment_5371_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la hausse des stats suivantes due à la capacité a été raccourcie[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_PkmAdjustment_5372_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la baisse des stats suivantes due à la capacité a été allongée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_PkmAdjustment_5373_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la baisse des stats suivantes due à la capacité a été raccourcie[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV}
+Announcement_Template_Notice_5755_001	L'apparence d'un article de mode a été modifiée.
+Announcement_Template_Update_6143_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa puissance des effets appliqués au lanceur par la capacité a été augmentée.
+Announcement_Template_Update_6144_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa puissance des effets appliqués au lanceur par la capacité a été réduite.
+Announcement_Template_Update_6145_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée des effets appliqués au lanceur par la capacité a été augmentée.
+Announcement_Template_Update_6146_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée des effets appliqués au lanceur par la capacité a été réduite.
+Announcement_Template_6663_001	・{item}\nLa puissance de l'effet a été augmentée.
+Announcement_Template_6664_001	・{item}\nLa puissance de l'effet a été réduite.
+Announcement_Template_6665_001	・{item}\nLa durée de l'effet a été augmentée.
+Announcement_Template_6666_001	・{item}\nLa durée de l'effet a été réduite.
+Announcement_Template_6667_001	・{item}\nLe délai de récupération a été augmenté.
+Announcement_Template_6668_001	・{item}\nLe délai de récupération a été réduit.
+Announcement_Template_6669_001	・{item}\nLe délai entre deux occurrences de l'effet a été réduit.
+Announcement_Template_6670_001	・{item}\nLe délai entre deux occurrences de l'effet a été augmenté.
+Announcement_Template_6671_001	・{item}\nLes stats suivantes ont été augmentées[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Taux de critiques/Hausse des dégâts lors des coups critiques/Vitesse de déplacement/Vitesse d'attaque/Vitesse de chargement de la jauge Unité/Puissance de l'effet de vol de PV}
+Announcement_Template_6672_001	・{item}\nLes stats suivantes ont été réduites[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Taux de critiques/Hausse des dégâts lors des coups critiques/Vitesse de déplacement/Vitesse d'attaque/Vitesse de chargement de la jauge Unité/Puissance de l'effet de vol de PV}
+Announcement_Template_6673_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nL'énergie Æos obtenue lorsque ce Pokémon est mis K.O. a été augmentée.
+Announcement_Template_6674_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nL'énergie Æos obtenue lorsque ce Pokémon est mis K.O. a été réduite.
+Announcement_Template_6675_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nL'énergie Æos obtenue lorsque ce Pokémon est mis K.O. a été ajustée.
+Announcement_Template_6676_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLes Points d'Expérience obtenus lorsque ce Pokémon est mis K.O. ont été augmentés.
+Announcement_Template_6677_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLes Points d'Expérience obtenus lorsque ce Pokémon est mis K.O. ont été réduits.
+Announcement_Template_6678_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLes Points d'Expérience obtenus lorsque ce Pokémon est mis K.O. ont été ajustés.
+Announcement_Template_6679_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet obtenu lorsque ce Pokémon est mis K.O. a été augmentée.
+Announcement_Template_6680_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet obtenu lorsque ce Pokémon est mis K.O. a été réduite.
+Announcement_Template_6681_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet obtenu lorsque ce Pokémon est mis K.O. a été ajustée.
+Announcement_Template_6682_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa première apparition de ce Pokémon sur la carte a été avancée.
+Announcement_Template_6683_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa première apparition de ce Pokémon sur la carte a été retardée.
+Announcement_Template_6684_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa première apparition de ce Pokémon sur la carte a été ajustée.
+Announcement_Template_6685_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLe délai entre les réapparitions de ce Pokémon sur la carte a été augmenté.
+Announcement_Template_6686_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLe délai entre les réapparitions de ce Pokémon sur la carte a été réduit.
+Announcement_Template_6687_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLe délai entre les réapparitions de ce Pokémon sur la carte a été ajusté.
+Announcement_Template_6688_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLes lieux d'apparition de ce Pokémon ont été modifiés.
+Announcement_Template_6689_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet d'affaiblissement d'objectifs de ce Pokémon a été augmentée.
+Announcement_Template_Plural_6689_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet d'affaiblissement des objectifs de ce Pokémon a été augmentée.
+Announcement_Template_Single_6689_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet d'affaiblissement d'objectif de ce Pokémon a été augmentée.
+Announcement_Template_6690_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet d'affaiblissement d'objectifs de ce Pokémon a été réduite.
+Announcement_Template_6691_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLe niveau d'apprentissage est passé à {0}.
+Announcement_Template_6692_001	・{pokemon}\nLe niveau d'évolution est passé à {0}.
+Announcement_Template_6693_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la baisse des stats suivantes due à la capacité a été raccourcie[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6694_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la baisse des stats suivantes due à la capacité a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6695_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la hausse des stats suivantes due à la capacité a été raccourcie[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6696_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa durée de la hausse des stats suivantes due à la capacité a été prolongée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6697_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa baisse des stats suivantes due à la capacité a été réduite[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6698_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa baisse des stats suivantes due à la capacité a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6699_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa hausse des stats suivantes due à la capacité a été réduite[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6700_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa hausse des stats suivantes due à la capacité a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques/Puissance de l'effet de vol de PV}
+Announcement_Template_6701_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLes éléments suivants ont été ajustés[Grm:nbsp ]:\n{Délai de récupération/Dégâts/Durée de l'effet/Zone d'effet/Portée maximale/Nombre d'utilisations/Délai d'activation/Durée/Temps de chargement}
+Announcement_Template_6702_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa puissance de l'effet de bouclier de la capacité a été augmentée.
+Announcement_Template_6703_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa puissance de l'effet de bouclier de la capacité a été réduite.
+Announcement_Template_6704_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs liés aux effets suivants ciblant les Pokémon adverses[Grm:nbsp ]: \n{Immobilisé/Repoussé/Dans les airs/Incapable d'agir/Ralenti/Gelé/Paralysé/Endormi/Ligoté/Empoisonné/Brûlé/Dégâts sur la durée/Attiré/Capacités entravées/Contrôle de foule/Malus/Altérations de statut}
+Announcement_Template_6705_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs liés aux effets suivants ciblant le lanceur[Grm:nbsp ]: \n{Insensible aux contrôles de foule/Invulnérable/Immunisé aux dégâts/Invisible/Réduction des dégâts/Réduction du délai de récupération/Réinitialisation du délai de récupération/Bonus}
+Announcement_Template_6706_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs liés aux éléments suivants de la capacité[Grm:nbsp ]: \n{Apprentissage/Mouvements/Effets/Déplacement/Modélisation/Caméra/Type/Prévisualisation/Icône/Son}.
+Announcement_Template_6707_001	・{pokemon}\nCorrection de bugs liés aux éléments suivants du Pokémon[Grm:nbsp ]: \n{Vignette/Cri}
+Announcement_Template_6708_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLes éléments suivants de la capacité ont été ajustés[Grm:nbsp ]: \n{Mouvements/Effets/Modélisation/Caméra/Type/Prévisualisation/Icône/Son/Commandes}
+Announcement_Template_6709_001	・{pokemon}\nLes éléments suivants du Pokémon ont été ajustés[Grm:nbsp ]: \n{Vignette/Cri/Commandes}
+Announcement_Template_6710_001	・{pokemon}[Grm:nbsp ]: {skill1}\nModification en «[Grm:nbsp ]{●●}[Grm:nbsp ]».
+Announcement_Template_6711_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de l'effet de régénération a été augmentée.
+Announcement_Template_6712_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de l'effet de régénération a été réduite.
+Announcement_Template_6713_001	・{MapName}[Grm:nbsp ]: {MapObject}\nL'effet de régénération a été ajusté.
+Announcement_Template_6714_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de l'effet de bouclier a été augmentée.
+Announcement_Template_6715_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de l'effet de bouclier a été réduite.
+Announcement_Template_6716_001	・{MapName}[Grm:nbsp ]: {MapObject}\nL'effet de bouclier a été ajusté.
+Announcement_Template_6717_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de la hausse de la vitesse de déplacement a été augmentée.
+Announcement_Template_6718_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de la hausse de la vitesse de déplacement a été réduite.
+Announcement_Template_6719_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de la baisse de la vitesse de déplacement a été augmentée.
+Announcement_Template_6720_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa puissance de la baisse de la vitesse de déplacement a été réduite.
+Announcement_Template_6721_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLe délai de récupération a été augmenté.
+Announcement_Template_6722_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLe délai de récupération a été réduit.
+Announcement_Template_6723_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLe délai entre les réapparitions sur la carte a été augmenté.
+Announcement_Template_6724_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLe délai entre les réapparitions sur la carte a été réduit.
+Announcement_Template_6725_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLe délai entre les réapparitions sur la carte a été ajusté.
+Announcement_Template_6726_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLes lieux d'apparition ont été modifiés.
+Announcement_Template_6727_001	Objectifs
+Announcement_Template_6728_001	Zones change-vitesse (hausse de la vitesse de déplacement)
+Announcement_Template_6729_001	Zones change-vitesse (baisse de la vitesse de déplacement)
+Announcement_Template_6730_001	Bases
+Announcement_Template_6731_001	Tremplins de super saut
+Announcement_Template_6732_001	Baies Sailak
+Announcement_Template_6733_001	Baies Sitrus
+Announcement_Template_6734_001	Objectifs extérieurs
+Announcement_Template_6735_001	Objectifs intérieurs
+Announcement_Template_6736_001	Objectifs finaux
+Announcement_Template_7129_001	Début[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM
+Announcement_Template_7130_001	Fin[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM
+Announcement_Template_8807_001	Ce Pass de combat va bientôt être mis à jour et remplacé par le prochain Pass. Vous ne pourrez alors plus récupérer les points de Pass de combat obtenus grâce aux missions du pass «[Grm:nbsp ]{Battle Pass Name}[Grm:nbsp ]».\n\nS'il vous reste des points de Pass de combat à récupérer, assurez-vous de le faire avant leur expiration. Cela vous permettra peut-être d'augmenter le niveau du Pass de combat, et ainsi d'obtenir de nouvelles récompenses. Même si vous ne récupérez pas les récompenses que vous avez ainsi débloquées, elles vous seront envoyées plus tard dans votre messagerie.\n\nFin du Pass de combat «[Grm:nbsp ]{Battle Pass Name}[Grm:nbsp ]»[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM\n\nDébut du nouveau Pass de combat[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM
+Announcement_Template_8808_001	La nouvelle saison de parties classées va bientôt commencer.\nVous recevrez des récompenses à la fin de la saison en fonction de votre rang le plus élevé durant celle-ci.\n\nFin de la saison {0}[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM\n\nDébut de la saison {1}[Grm:nbsp ]:\nDD/MM/YYYY à HH:MM
+Announcement_Template_8809_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLes éléments suivants ont été ajustés[Grm:nbsp ]: \n{Délai de récupération/Dégâts/Durée de l'effet/Zone d'effet/Portée maximale/Nombre d'utilisations/Délai d'activation/Durée}
+Announcement_Template_8810_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs liés à la hausse des stats suivantes[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8811_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs liés à la baisse des stats suivantes[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8812_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs liés à l'effet de bouclier de la capacité
+Announcement_Template_8813_001	・{pokemon}\nCorrection de bugs liés aux éléments suivants[Grm:nbsp ]: \n{Vignette/Cri/Commandes}
+Announcement_Template_8814_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs qui empêchaient une partie ou la totalité de l'effet de s'activer au moment d'utiliser la capacité.
+Announcement_Template_8815_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bugs qui déclenchaient des effets en trop au moment d'utiliser la capacité.
+Announcement_Template_8816_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa portée des effets du talent a été réduite.
+Announcement_Template_8817_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa portée des effets du talent a été augmentée.
+Announcement_Template_8818_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa zone d'effet au moment de l'activation du talent a été réduite.
+Announcement_Template_8819_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa zone d'effet au moment de l'activation du talent a été augmentée.
+Announcement_Template_8820_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLe nombre d'attaques au moment de l'activation du talent a été réduit.
+Announcement_Template_8821_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLe nombre d'attaques au moment de l'activation du talent a été augmenté.
+Announcement_Template_8822_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLe délai de récupération du talent a été augmenté.
+Announcement_Template_8823_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLe délai de récupération du talent a été réduit.
+Announcement_Template_8824_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa puissance des effets appliqués au lanceur par le talent a été augmentée.
+Announcement_Template_8825_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa puissance des effets appliqués au lanceur par le talent a été réduite.
+Announcement_Template_8826_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa durée des effets appliqués au lanceur par le talent a été augmentée.
+Announcement_Template_8827_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa durée des effets appliqués au lanceur par le talent a été raccourcie.
+Announcement_Template_8828_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa durée de la baisse des stats suivantes due au talent a été raccourcie[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8829_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa durée de la baisse des stats suivantes due au talent a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8830_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa durée de la hausse des stats suivantes due au talent a été raccourcie[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8831_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa durée de la hausse des stats suivantes due au talent a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8832_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa baisse des stats suivantes due au talent a été réduite[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8833_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa baisse des stats suivantes due au talent a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8834_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa hausse des stats suivantes due au talent a été réduite[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8835_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa hausse des stats suivantes due au talent a été augmentée[Grm:nbsp ]:\n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_8836_001	・{MapName}\nLa puissance de l'effet de régénération après avoir marqué un panier a été augmentée.
+Announcement_Template_8837_001	・{MapName}\nLa puissance de l'effet de régénération après avoir marqué un panier a été réduite.
+Announcement_Template_8838_001	・{MapName}\nLa puissance de l'effet de régénération après avoir marqué un panier a été ajustée.
+Announcement_Template_8839_001	・{MapName}\nLa quantité d'énergie Æos lâchée par les Pokémon adverses quand ils sont mis K.O. a été réduite.
+Announcement_Template_8840_001	・{MapName}\nLa quantité d'énergie Æos lâchée par les Pokémon adverses quand ils sont mis K.O. a été augmentée.
+Announcement_Template_8841_001	・{MapName}\nLa quantité d'énergie Æos lâchée par les Pokémon adverses quand ils sont mis K.O. a été ajustée.
+Announcement_Template_8842_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa puissance de l'effet de bouclier du talent a été augmentée.
+Announcement_Template_8843_001	・{pokemon}[Grm:nbsp ]: {ability1}\nLa puissance de l'effet de bouclier du talent a été réduite.
+Announcement_Template_8844_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa durée de sa présence sur la carte a été raccourcie.
+Announcement_Template_8845_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa durée de sa présence sur la carte a été augmentée.
+Announcement_Template_8846_001	・{MapName}[Grm:nbsp ]: {MapObject}\nLa durée de sa présence sur la carte a été ajustée.
+Announcement_Template_8847_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa durée de sa présence sur la carte a été raccourcie.
+Announcement_Template_8848_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa durée de sa présence sur la carte a été augmentée.
+Announcement_Template_8849_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa durée de sa présence sur la carte a été ajustée.
+Announcement_Template_8850_Plural_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet d'affaiblissement d'objectifs de ce Pokémon a été réduite.
+Announcement_Template_8851_001	・{MapName}[Grm:nbsp ]: {WildPokemon}\nLa puissance de l'effet d'affaiblissement d'objectif de ce Pokémon a été réduite.
+Announcement_Template_8853_001	Toutes les cartes
+Announcement_Template_8883_001	Une partie du jeu est actuellement en cours de maintenance en raison de bugs identifiés dans la version actuelle du jeu.\n\n▼Contenu de la maintenance\n・{pokemon}\n\n▼Début de la maintenance\nDD/MM/YYYY à HH:MM\n\n▼Impact\n・Vous ne pouvez pas utiliser le ou les Pokémon mentionné(s) ci-dessus en Combat Unité.\n・Vous ne pouvez pas obtenir ou louer de permis Unité pour le ou les Pokémon mentionné(s) ci-dessus.\n・Vous ne pouvez pas obtenir ou louer d'Holo-costumes pour le ou les Pokémon mentionné(s) ci-dessus.\n\nVeuillez nous excuser pour ce désagrément.\nNous vous prions de bien vouloir patienter jusqu'à la fin de la maintenance.
+Announcement_Template_8884_001	La maintenance commencée le DD/MM/YYYY à HH:MM est désormais terminée.\n\n▼Contenu de la maintenance\n・{pokemon}\n\nNous vous présentons nos excuses pour la gêne occasionnée.
+Announcement_Template_9534_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa baisse des stats suivantes due à la capacité a été ajustée[Grm:nbsp ]: \n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_9535_001	・{pokemon}[Grm:nbsp ]: {skill1}\nLa hausse des stats suivantes due à la capacité a été ajustée[Grm:nbsp ]: \n{Attaque/Attaque Spéciale/Défense/Défense Spéciale/PV/Nombre de PV soignés/Vitesse d'attaque/Vitesse de déplacement/Taux de critiques/Hausse des dégâts lors des coups critiques}
+Announcement_Template_Skill_12227_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bug(s) lié(s) à l'effet de vol de PV reçu en interagissant avec des Pokémon adverses.
+Announcement_Template_Skill_12228_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bug(s) lié(s) à l'effet de vol de PV utilisé par le lanceur.
+Announcement_Template_Skill_12229_001	・{pokemon}[Grm:nbsp ]: {skill1}\nCorrection de bug(s) lié(s) au temps de chargement.
+Announcement_Template_Battle_14384_001	・{MapName}[Grm:nbsp ]:\nLa puissance de l'effet de bouclier obtenu en mettant {WildPokemon} K.O. a été augmentée.
+Announcement_Template_Battle_14385_001	・{MapName}[Grm:nbsp ]:\nLa puissance de l'effet de bouclier obtenu en mettant {WildPokemon} K.O. a été réduite.
+Announcement_Template_Battle_14386_001	・{MapName}[Grm:nbsp ]:\nL'augmentation des dégâts infligés en mettant {WildPokemon} K.O. a été renforcée.
+Announcement_Template_Battle_14387_001	・{MapName}[Grm:nbsp ]:\nL'augmentation des dégâts infligés en mettant {WildPokemon} K.O. a été réduite.
+Announcement_Template_Battle_14388_001	・{MapName}[Grm:nbsp ]:\nL'augmentation de la vitesse de panier obtenue en mettant {WildPokemon} K.O. a été renforcée.
+Announcement_Template_Battle_14389_001	・{MapName}[Grm:nbsp ]:\nL'augmentation de la vitesse de panier obtenue en mettant {WildPokemon} K.O. a été réduite.
+Announcement_Template_Battle_14390_001	・{MapName}[Grm:nbsp ]:\nLa vitesse de restauration des PV obtenue en mettant {WildPokemon} K.O. a été augmentée.
+Announcement_Template_Battle_14391_001	・{MapName}[Grm:nbsp ]:\nLa vitesse de restauration des PV obtenue en mettant {WildPokemon} K.O. a été réduite.
+Announcement_Template_Battle_14392_001	・{MapName}[Grm:nbsp ]:\nLa durée des effets obtenus en mettant {WildPokemon} K.O. a été augmentée.
+Announcement_Template_Battle_14393_001	・{MapName}[Grm:nbsp ]:\nLa durée des effets obtenus en mettant {WildPokemon} K.O. a été réduite.
+Announcement_Template_Battle_14394_001	・{MapName}[Grm:nbsp ]:\nLes {WildPokemon} apparaissent plus souvent.
+Announcement_Template_Battle_14395_001	・{MapName}[Grm:nbsp ]:\nLes {WildPokemon} apparaissent moins souvent.
+Announcement_Template_Battle_14396_001	・{MapName}[Grm:nbsp ]:\n{WildPokemon} voit ses PV augmentés.
+Announcement_Template_Battle_14397_001	・{MapName}[Grm:nbsp ]:\n{WildPokemon} voit ses PV réduits.
+Announcement_Template_Battle_14398_001	・{MapName}[Grm:nbsp ]:\n{WildPokemon} voit sa vitesse de déplacement augmentée.
+Announcement_Template_Battle_14399_001	・{MapName}[Grm:nbsp ]:\n{WildPokemon} voit sa vitesse de déplacement réduite.
+Announcement_Template_Battle_14400_001	・{MapName}[Grm:nbsp ]:\nLes dégâts infligés par {WildPokemon} ont été augmentés.
+Announcement_Template_Battle_14401_001	・{MapName}[Grm:nbsp ]:\nLes dégâts infligés par {WildPokemon} ont été réduits.
+Announcement_Template_Content_15363_001	Nouveaux objets tenus ajoutés[Grm:nbsp ]:\n{内容1}, {内容2}\nIls peuvent être obtenus au Bazar Æos à partir du DD/MM/YYYY à HH:MM.
+Announcement_Template_Content_15364_001	Nouvel objet tenu ajouté[Grm:nbsp ]:\n{内容1}\nIl peut être obtenu au Bazar Æos à partir du DD/MM/YYYY à HH:MM.
+Announcement_Template_Content_15365_001	Le délai de récupération a été réduit.
+Announcement_Template_Content_15366_001	Le délai de récupération a été augmenté.
+Announcement_Template_Content_15367_001	Le délai de récupération a été ajusté.
+Announcement_Template_Content_15368_001	Le nombre d'attaques nécessaire pour activer les effets de cette capacité a été réduit.
+Announcement_Template_Content_15369_001	Le nombre d'attaques nécessaire pour activer les effets de cette capacité a été augmenté.
+Announcement_Template_Content_15370_001	Le nombre d'attaques nécessaire pour activer les effets de cette capacité a été ajusté.
+Announcement_Template_Content_15371_001	Le nombre de Pokémon touchés par cette capacité en une seule utilisation a été réduit.
+Announcement_Template_Content_15372_001	Le nombre de Pokémon touchés par cette capacité en une seule utilisation a été augmenté.
+Announcement_Template_Content_15373_001	Le nombre de Pokémon touchés par cette capacité en une seule utilisation a été ajusté.
+Announcement_Template_Content_15374_001	La fréquence d'activation des effets de cette capacité a été réduite.
+Announcement_Template_Content_15375_001	La fréquence d'activation des effets de cette capacité a été augmentée.
+Announcement_Template_Content_15376_001	La fréquence d'activation des effets de cette capacité a été ajustée.
+Announcement_Template_Content_15377_001	L'ordre de priorité des coups infligés a été ajusté.
+Announcement_Template_Content_15378_001	Le délai avant lequel cette capacité peut être activée a été réduit.
+Announcement_Template_Content_15379_001	Le délai avant lequel cette capacité peut être activée a été augmenté.
+Announcement_Template_VersionUpdate_16111_001	Nouveaux objets de combat ajoutés[Grm:nbsp ]:\n{内容1}, {内容2}\nIls peuvent être obtenus au Bazar Æos à partir du DD/MM/YYYY à HH:MM.
+Announcement_Template_VersionUpdate_16112_001	Nouvel objet de combat ajouté[Grm:nbsp ]:\n{内容1}\nIl peut être obtenu au Bazar Æos à partir du DD/MM/YYYY à HH:MM.
+Announcement_Template_Content_17198_001	Des bugs ont été corrigés pour certaines capacités et certains talents de Pokémon afin d'améliorer l'expérience des joueurs lors des combats Unité.
+Announcement_Template_Content_17246_001	Un nom d'objet a été modifié.\nAvant[Grm:nbsp ]: {pokemon} {holowear style}\nAprès[Grm:nbsp ]: {pokemon} {holowear style}
+Announcement_Template_Content_17673_001	Le DD/MM/YYYY à HH:MM, les cartes de protection de rang reçues grâce à l'abonnement Unité deviendront valides uniquement pour la saison {0}.
+Announcement_Template_Content_18572_001	Un nouveau Pokémon va faire son apparition[Grm:nbsp ]:\n{pokemon} débarque bientôt sur l'Île d'Æos[Grm:nbsp ]!\nVous pouvez recevoir des cadeaux pour célébrer son arrivée imminente[Grm:nbsp ]!
+Announcement_Template_Content_20047_001	La quantité de dégâts infligés aux Pokémon sauvages a été réduite.
+Announcement_Template_Content_20048_001	La quantité de dégâts infligés aux Pokémon sauvages a été augmentée.
+Announcement_Template_Content_20049_001	La quantité maximale de dégâts infligés aux Pokémon sauvages a été réduite.
+Announcement_Template_Content_20050_001	La quantité maximale de dégâts infligés aux Pokémon sauvages a été augmentée.
+Announcement_Template_Content_20051_001	Le niveau de chargement de la jauge Unité nécessaire pour activer sa capacité Unité a été réduit.
+Announcement_Template_Content_20052_001	Le niveau de chargement de la jauge Unité nécessaire pour activer sa capacité Unité a été augmenté.
+Announcement_Template_Content_20053_001	Le nombre de fois que des effets passifs peuvent s'accumuler après une capacité a été augmenté.
+Announcement_Template_Content_20054_001	Le nombre de fois que des effets passifs peuvent s'accumuler après une capacité a été réduit.
+Announcement_Template_Content_20055_001	L'effet d'augmentation des dégâts a été réduit.
+Announcement_Template_Content_20056_001	L'effet d'augmentation des dégâts a été renforcé.
+Announcement_Template_Content_20057_001	Le délai de récupération de l'effet a été augmenté.
+Announcement_Template_Content_20058_001	Le délai de récupération de l'effet a été réduit.
+pokemon_rel_82	Attaque renforcée
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透

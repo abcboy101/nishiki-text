@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	Sfondo (Dandel)
 OpsEvents_Item_Name_11881_001	Posa (Dandel)
 OpsEvents_Banner_Title_11883_001	Stile raffinato
 System_Game_Mode_Name_11887_001	Lotta contro Allenatori illustri
+System_Game_Mode_Name_11887_lowcase	lotta contro Allenatori illustri
 OpsEvents_Item_Name_11888_001	Ticket lotta Allenatori (senza costo)
 OpsEvents_Item_Desc_11889_001	Un ticket sfida, ricevibile senza costo, che ti permette di partecipare alla [Name:ModeName Idx="1" ].
 OpsEvents_Item_Name_11890_001	Ticket lotta Allenatori
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	Box medaglia d'argento
 OpsEvents_Item_Desc_12160_003	Aprendo il box, ottieni in maniera casuale una medaglia d'oro o d'argento tra {0} possibili. Hai una probabilità di ricevere una medaglia d'argento ({1}%) o d'oro ({2}%).
 OpsEvents_Item_Desc_12161_003	Aprendo il box, ottieni in maniera casuale una medaglia d'oro tra {0} medaglie possibili.
 OpsEvents_Event_Tips_12181_001	Una volta ottenuta la ricompensa speciale, puoi continuare a scambiare per ottenere altre sfere sorpresa.
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] al livello di difficoltà Principiante ([Name:ModeName Idx="1" ]).
 OpsEvents_Task_Desc_12202_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] al livello di difficoltà Intermedio ([Name:ModeName Idx="1" ]).
 OpsEvents_Task_Desc_12203_001	Vinci {0} lott[Grm:Qty S="a" P="e" ] al livello di difficoltà Esperto ([Name:ModeName Idx="1" ]).

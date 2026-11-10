@@ -108,6 +108,7 @@ Pkm_SkillName_7636_001	[Name:PokemonName Idx="1" ] (Forma Filo)
 Pkm_SkillName_7637_001	[Name:PokemonName Idx="1" ] (Forma Escudo)
 Pkm_AvatarName_8876_001	Especial
 Battle_Mode_Name_7585_001	Combates frenéticos en el Estadio[Grm:nbsp ]Mare
+Battle_Mode_Name_7585_lowcase	combates frenéticos en el Estadio[Grm:nbsp ]Mare
 Battle_Mode_HeroBanned_Notice_7587_001	No puedes usar este Pokémon en esta modalidad.
 Battle_UnlimitedMode_Help_7625_001	En los combates frenéticos, el tiempo de recarga de los movimientos es muy reducido y la velocidad de anotación es mucho mayor.
 Battle_UnlimitedMode_Help_7625_002	En los combates frenéticos, el tiempo de recarga de los movimientos y de los objetos de combate es muy reducido. Además, la velocidad de ataque, la velocidad de anotación y el daño adicional por golpe crítico son mucho mayores.
@@ -152,3 +153,8 @@ System_Events_Exchange_Tips_9545_001	Recordatorio de canje desactivado
 Pkm_Skill_Desc_7438_002	Arremete en la dirección seleccionada e inflige daño a los rivales. Recibe un contador potenciador y, a continuación, se defiende temporalmente con un escudo especial que anula el daño, pero no las restricciones. En cuanto anula un ataque, el escudo desaparece y recibe un contador potenciador adicional, además de reducir el tiempo de recarga del movimiento.
 Pkm_SkillDes_10_MrMime_002	Intercambia la Defensa y la Defensa Especial con otro Pokémon y aumenta la velocidad de desplazamiento. Si el Pokémon alcanzado es un rival, le inflige daño continuo y reduce su velocidad de desplazamiento. En caso de ser un aliado, su velocidad de desplazamiento también aumenta. El efecto es permanente, excepto cuando el Pokémon vinculado se aleja demasiado o se usa el movimiento contra otro objetivo, en cuyo caso el vínculo se elimina.
 Pkm_Skill_Desc_12519_002	Crea un vínculo con el Pokémon al que alcanza. Mientras dura el vínculo, aumenta su propia velocidad de desplazamiento y recupera PS de forma gradual. Si el Pokémon alcanzado es un aliado, este recibe los mismos efectos además de un aumento del daño que inflige. En caso de ser un rival, reduce su velocidad de desplazamiento y el daño que inflige, además de causarle daño continuo. Si el Pokémon vinculado se aleja demasiado, el vínculo desaparece.
+Announcement_Template_9557_001	Se ha mejorado el sistema de emparejamiento y se ha reducido el tiempo de espera para volver a ponerse en cola.
+Announcement_Template_9558_001	Para equilibrar los Combates Unite, se han ajustado los puntos de experiencia que reciben los Pokémon cuyo nivel se ha quedado muy por detrás.
+Announcement_Template_9559_001	Ahora aparecen Audino salvajes en los alrededores de las rutas al destruir una base.
+Announcement_Template_9560_001	Al minuto y a los dos minutos tras comenzar un combate, aparece un Rotom en el centro de las rutas superior e inferior.
+Announcement_Template_9561_001	Se ha ajustado la cantidad de energía Æos que los Pokémon de los jugadores dejan caer al ser derrotados.

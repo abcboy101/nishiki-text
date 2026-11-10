@@ -9,6 +9,8 @@ System_BossRush_Guild_Desc_14300_001	Du kannst Abschlussbelohnungen und Crew-Pun
 System_Settings_Camera_Option_14316_001	Kamera-Entfernung
 System_Settings_Camera_Option_14317_001	Fern
 System_Settings_Camera_Option_14318_001	Standard
+Announcement_Version_Update_14474_001	Das Blockieren des Sprach-Chats verbirgt fortan auch den schnellen Chat.
+Announcement_Version_Update_14481_001	„Alle gegen Einen“ wird ab dem 27.02.2023 für begrenzte Zeit verfügbar sein!\n\nRegirock, Regice und Registeel werden anstelle von Zapdos, Arktos und Regigigas als Boss-Pokémon auftauchen.\n\nWelches der oben genannten Boss-Pokémon auftaucht, varriiert je nach Zeitraum.
 System_Friend_Search_Tips_14516_001	Zeigt {0} Trainer an, [Grm:Qty S="dessen Name" P="deren Namen" ] mit „{1}“ [Grm:Qty S="beginnt" P="beginnen" ].
 System_Friend_Search_Tips_14518_001	Die Suchergebnisse überschreiten die maximale Anzahl an Namen, die angezeigt werden können. Es [Grm:Qty S="wird" P="werden" ] deshalb {0} zufällig [Grm:Qty S="ausgewählter Trainer" P="ausgewählte Trainer" ] angezeigt, [Grm:Qty S="dessen Name" P="deren Namen" ] mit „{1}“ [Grm:Qty S="beginnt" P="beginnen" ].
 System_Badge_Color_14583_001	Grau
@@ -34,6 +36,13 @@ OpsEvents_Rewards_Received_Tips_14609_001	Belohnung erhalten!
 OpsEvents_Event_Title_14610_001	Ferkuli-Spezial-\nAnmeldebonus
 OpsEvents_Event_Desc_14611_001	Wenn du dich anmeldest und am Event teilnimmst, kannst du fantastische Belohnungen wie zum Beispiel Spezial-Sticker, Rahmen und vieles mehr erhalten!
 OpsEvents_Banner_Title_14612_001	Ferkuli-Spezial-\nAnmeldebonus
+System_Announcement_Version_Update_14615_001	Pokémon-Auswahlbildschirm vor Kampfbeginn:\nDer Pokémon-Auswahlbildschirm wurde angepasst, um die Auswahl von Pokémon zu erleichtern.
+System_Announcement_Version_Update_14616_001	Erfolge: Aktualisierung der Inhalte\nErfolge, die in Zusammenhang mit Medaillen und Kampfpunkten stehen, wurden aktualisiert.\nVersuche, sie alle zu erreichen!
+System_Announcement_Version_Update_14617_001	Getragene Items:\nDem Menü „Vorbereitung“ wurden empfohlene Sets hinzugefügt. Empfohlene getragene Items werden automatisch aus denen, die du besitzt, ausgewählt.
+System_Announcement_Version_Update_14618_001	Unite-Crews:\nDer Bildschirm für die Suche nach Unite-Crews, denen du beitreten kannst, wurde verbessert. Du kannst fortan nach Unite-Crews suchen, die zu deinem Spielstil passen!
+System_Announcement_Version_Update_14619_001	Spielersuche:\nBei der Spielersuche zu Beginn einer neuen Saison wird fortan der Rang der vorigen Saison berücksichtigt.
+System_Announcement_Version_Update_14620_001	Event zum Pokémon[Grm:nbsp ]Day (27.02.2023 bis 26.03.2023):\nWährend des Events kannst du besondere Modeartikel zum Pokémon[Grm:nbsp ]Day[Grm:nbsp ]2023 kostenlos erhalten.\nDu kannst zudem die Unite-Lizenz für Zacian erhalten, indem du am Event „Abenteuer in Zacians Wald“ teilnimmst.\nMelde dich jeden Tag an und nimm am Event teil, um die Unite-Lizenz für Zacian zu erhalten!
+System_Announcement_Version_Update_14621_001	Shop:\nDer Set-Laden wurde hinzugefügt. Du gelangst zu ihm, indem du „Kombo-Angebot“ auswählst.
 OpsEvents_Banner_Desc_14623_001	Du kannst am Event teilnehmen, um sie zu erhalten!
 OpsEvents_Banner_Desc_14624_001	Die Pastell-Holowear ist wieder verfügbar!
 OpsEvents_Banner_Desc_14625_001	Du kannst Modeartikel und Unite-Lizenzen zum ermäßigten Preis erhalten!\n

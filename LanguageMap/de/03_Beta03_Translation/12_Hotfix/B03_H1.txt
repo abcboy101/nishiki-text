@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	Videodaten
 Battle_Invite_Guild_Event_Tips_7548_001	Unite-Crew-Event läuft
 Battle_ServerPerformance_Data_7549_001	Ping: {0} ms
 OpsEvent_Event_Title_5910_002	Sämtliche Unite-Lizenzen sind in Normalen und Schnellen Kämpfen verfügbar!
+Battle_Rank_Help_Desc_7555_001	Aktueller Rang
+Battle_Rank_Help_Desc_7556_001	Gesamtklasse: {0}
+Battle_Rank_Help_Desc_7557_001	Rangkämpfe und Ränge
+Battle_Rank_Help_Desc_7558_001	Ränge sind Titel, die du dir durch die Teilnahme an Rangkämpfen verdienen kannst. Insgesamt gibt es {0} unterschiedliche Ränge und sie zeigen an, wie stark ein Spieler ist. Ob du im Rang auf- oder absteigst, wird allein durch deine Siege und Niederlagen in Rangkämpfen bestimmt.
+Battle_Rank_Help_Desc_7560_001	Die {0} Ränge gehen von Anfänger bis Meister. Wenn du wiederholt in Rangkämpfen gewinnst, steigst du im Rang auf, während du im Rang absteigst, wenn du wiederholt verlierst.
+Battle_Rank_Help_Desc_7561_001	Klassen
+Battle_Rank_Help_Desc_7562_001	Der Anfänger-Rang ist in {0} Klassen, der Super-Rang in {3} Klassen und Hyper-, Elite- sowie Ultra-Rang sind in jeweils {6} Klassen unterteilt. Jeder Rang beginnt mit Klasse {9} und wenn du dich in der höchsten Klasse befindest und weiter aufsteigst, gelangst du in den nächsthöheren Rang. Befindest du dich jedoch in Klasse {10} und steigst ab, rutscht du einen Rang ab. Nur im Meister-Rang gibt es weder Auf- noch Abstieg.
+Battle_Rank_Help_Desc_7563_001	Diamanten (♦)
+Battle_Rank_Help_Desc_7564_001	Die Spieler in den jeweiligen Klassen werden zusätzlich durch die Anzahl ihrer ♦ aufgeteilt (von {1} bis {0}). Durch den Sieg in einem Rangkampf erhältst du {2} ♦. Wenn du die volle Anzahl an ♦ erreichst, steigst du mit dem nächsten Sieg in der Klasse auf. In der neuen Klasse angekommen, beginnst du mit {4} ♦. Bei einer Niederlage in einem Rangkampf verlierst du {5} ♦, es sei denn, du befindest dich noch im Anfänger-Rang. Besitzt du also {6} ♦ und verlierst, steigst du in der Klasse ab und beginnst mit {7} ♦.
+Battle_Rank_Help_Desc_7565_001	Meister-Rang
+Battle_Rank_Help_Desc_7566_001	Im Meister-Rang wird die Rangfolge von Spielern nicht durch Klassen oder ♦ bestimmt, sondern durch die Meister-Rangwertung. Die Meister-Rangwertung eines Spielers beginnt bei {0} und beträgt mindestens {1}. Deine Meister-Rangwertung ändert sich, wenn du in Rangkämpfen gewinnst oder verlierst und hängt von der Stärke deiner Gegner ab. Die Reihenfolge in den Ranglisten basiert auf der Meister-Rangwertung der Spieler.
 Item_Desc_Source_7568_001	Durch eine Unite-Crew erhalten
 Item_Desc_Source_7569_001	In einem Shop erhalten
 Battle_Guide_Tips_6990_Common_001	Empfohlene Kategorien: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ]

@@ -151,6 +151,10 @@ OpsEvents_Event_Title_26696_001	Evento conmemorativo de la inauguración del Pok
 Trainer_Suit_Name_26705_001	Conjunto [Name:PokemonName Idx="1" ][Grm:nbsp ]2 (Azul): cuerpo entero
 System_Title_Title_26706_001	Seleccionar objetivo
 System_Title_Title_26707_001	Objetivo seleccionado
+Announcement_Notify_Desc_26718_001	¡Tiro al premio actualizado! ¡Ceruledge Vanguardista, Gengar Cosmos y Sylveon Teatral vuelven a estar disponibles, así como paquetes de mejora de efectos de movimientos!
+Announcement_Notify_Desc_26719_001	¡Desafío de cofres del tesoro actualizado! ¡Darkrai Vanguardista ya disponible!
+Announcement_Notify_Desc_26717_001	Se ha actualizado el texto del modo veto para indicar si tu equipo es el primero o el segundo en elegir.
+Announcement_Notify_Desc_26716_001	Se han añadido las siguientes funciones para fomentar la comunicación y el juego en equipo.\n1. ¡Ahora se puede usar el chat rápido en la antesala! Se han añadido mensajes con los que felicitar a tus compañeros de equipo.\n2. Se ha habilitado el botón "Volver a jugar juntos" en la pantalla de resultados. Los miembros del equipo que lo seleccionen se colocarán automáticamente en el mismo equipo para unirse juntos al siguiente combate.
 Trainer_Photo_Name_26725_001	Sello Conjunto Leyenda [Name:PokemonName Idx="1" ]
 Trainer_Photo_Name_26726_001	Borde Conjunto Leyenda [Name:PokemonName Idx="1" ]
 Trainer_Photo_Name_26728_001	Fondo Conjunto Leyenda [Name:PokemonName Idx="1" ]
@@ -167,5 +171,6 @@ System_Event_Title_25307_002	Los puntos de licencia de Pokémon que sobren se co
 System_Event_Title_25308_002	Has superado en {0} el máximo de puntos de licencia de este Pokémon. Un total de {1} punto[Grm:Qty P="s" Idx="1" ] se convertirá[Grm:Qty P="n" Idx="1" ] en puntos de licencia universales.
 HeldItem_Desc_ExpShare_003	Si se tiene la experiencia más baja del equipo, proporciona {1@SkillEffect1Para2} puntos de experiencia extra por segundo.
 HeldItem_Desc_ExpShare_Simple_002	Aumenta los puntos de experiencia obtenidos por segundo cuando se tiene la cantidad de experiencia más baja del equipo.
+Announcement_Notify_Desc_26907_001	¡Desafío de cofres del tesoro actualizado! ¡Conjunto Steampunk Ho-Oh ya disponible, y Charizard Superhéroe vuelve a estarlo también!
 Pkm_Skill_Desc_25021_002	Alza las hojas del puerro mientras se mantiene pulsado el botón del movimiento, lo que para y anula cualquier ataque y reduce el daño recibido. Al soltar el botón, se lanza en la dirección seleccionada e inflige daño. Si anula un ataque, la segunda fase del movimiento se potencia, lo que inflige daño adicional, aplica un efecto de reducción de la velocidad de desplazamiento y erige un escudo. Además, si consigue parar un ataque, el tiempo de recarga de la segunda fase del movimiento es menor.
 Pkm_UniteLicense_Name_27161_001	Farfetch'd de Galar

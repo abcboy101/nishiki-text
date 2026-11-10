@@ -151,6 +151,10 @@ OpsEvents_Event_Title_26696_001	「PokéPark KANTO」 오픈 기념 이벤트
 Trainer_Suit_Name_26705_001	[Name:PokemonName Idx="1" ]세트2(블루):\n상의&보텀스
 System_Title_Title_26706_001	목표 설정
 System_Title_Title_26707_001	설정 완료
+Announcement_Notify_Desc_26718_001	프라이즈머신 갱신! 네오스트리트스타일: 파라블레이즈, 우주스타일: 팬텀, 연극스타일: 님피아가 기술 이펙트 확장팩과 함께 재등장!
+Announcement_Notify_Desc_26719_001	보물상자 챌린지 갱신! 네오스트리트스타일: 다크라이가 등장!
+Announcement_Notify_Desc_26717_001	드래프트 모드에서 포켓몬 선택 순서(선공/후공)를 알 수 있도록 텍스트 표시를 개선하였습니다.
+Announcement_Notify_Desc_26716_001	팀 플레이와 커뮤니케이션을 서포트하는 기능을 업데이트했습니다.\n1. 로비 화면에서 퀵 채팅을 사용할 수 있습니다! 그리고 팀을 칭찬하는 텍스트가 추가되었습니다.\n2. 결과 화면에서 현재 팀으로 다시 플레이할 수 있는 "같은 팀으로 한 번 더 하기" 버튼이 추가되었습니다. 버튼을 누른 팀원끼리 자동으로 팀이 만들어지며 함께 다음 배틀을 진행할 수 있게 됩니다.
 Trainer_Photo_Name_26725_001	실(동화세트)([Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26726_001	프레임(동화세트)([Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26728_001	배경(동화세트)([Name:PokemonName Idx="1" ])
@@ -167,5 +171,6 @@ System_Event_Title_25307_002	상한을 초과한 포켓몬의 라이선스 포�
 System_Event_Title_25308_002	포켓몬의 라이선스 포인트가 {0}개 상한을 초과하였습니다.\n합계 {1}개가 공통 라이선스 포인트로 전환되었습니다.
 HeldItem_Desc_ExpShare_003	자신의 경험치가 같은 팀에서 가장 낮은 동안 1초가 지날 때마다 얻는 경험치가 {1@SkillEffect1Para2} 증가한다.
 HeldItem_Desc_ExpShare_Simple_002	경험치가 팀에서 가장 낮은 동안\n시간이 지나면 획득하는 경험치가 증가한다.
+Announcement_Notify_Desc_26907_001	보물상자 챌린지 갱신! 「크로노기어세트(칠색조)」가 신규 등장! 「영웅스타일: 리자몽」도 재등장!
 Pkm_Skill_Desc_25021_002	기술 버튼을 계속 누르고 있는 동안 단단한 파의 잎으로 자세를 잡는다.\n자세를 잡기 시작하고 잠시 동안 공격을 완전히 막으며 그 뒤에는 받는 데미지가 감소한다.\n기술 버튼을 놓으면 지정한 방향으로 돌격하고 데미지를 준다.\n잎으로 공격을 받으면 2단계가 강화되어 추가로 데미지와 감속 효과를 주고 얻는 실드를 얻는다.\n공격을 완전하게 막아내면 "리프블레이드", "연속자르기"의 대기 시간이 짧아진다.
 Pkm_UniteLicense_Name_27161_001	가라르 파오리

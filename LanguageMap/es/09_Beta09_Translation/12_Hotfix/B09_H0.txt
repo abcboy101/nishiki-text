@@ -9,6 +9,8 @@ System_BossRush_Guild_Desc_14300_001	¡Al completar combates brigada, puedes con
 System_Settings_Camera_Option_14316_001	Distancia de la cámara
 System_Settings_Camera_Option_14317_001	Lejos
 System_Settings_Camera_Option_14318_001	Por defecto
+Announcement_Version_Update_14474_001	Al bloquear el chat de voz, ahora también se ocultará el chat rápido.
+Announcement_Version_Update_14481_001	¡Los combates brigada estarán disponibles durante un tiempo limitado a partir del 27/02/2023!\n\nRegirock, Regice y Registeel aparecerán como jefes Pokémon en lugar de Zapdos, Articuno y Regigigas.\n\nEn cada período aparecerá un jefe Pokémon diferente.
 System_Friend_Search_Tips_14516_001	Mostrando {0} Entrenador[Grm:Qty P="es" ] cuyo[Grm:Qty P="s" ] nombre[Grm:Qty P="s" ] empieza[Grm:Qty P="n" ] por {1}.
 System_Friend_Search_Tips_14518_001	No se pueden mostrar todos los resultados de la búsqueda. En su lugar, se está[Grm:Qty P="n" ] mostrando {0} Entrenador[Grm:Qty P="es" ] al azar cuyo[Grm:Qty P="s" ] nombre[Grm:Qty P="s" ] empieza[Grm:Qty P="n" ] por {1}.
 System_Badge_Color_14583_001	Gris
@@ -34,6 +36,13 @@ OpsEvents_Rewards_Received_Tips_14609_001	¡Recompensa conseguida!
 OpsEvents_Event_Title_14610_001	Premio especial de Lechonk por iniciar sesión
 OpsEvents_Event_Desc_14611_001	Si inicias sesión y participas en el evento mientras esté disponible, ¡podrás conseguir recompensas, como sellos especiales, marcos y más!
 OpsEvents_Banner_Title_14612_001	Premio especial de Lechonk\npor iniciar sesión
+System_Announcement_Version_Update_14615_001	Pantalla de selección de Pokémon\nSe ha ajustado la pantalla de selección de Pokémon antes del combate para que sea más fácil seleccionar Pokémon.
+System_Announcement_Version_Update_14616_001	Logros: Actualización\nSe han actualizado algunos logros relacionados con las medallas potenciadoras o con los puntos de batalla. ¿Podrás completarlos todos?
+System_Announcement_Version_Update_14617_001	Objetos equipados\nSe ha añadido la opción "Objetos recomendados" a la pantalla de preparativos del combate. Se seleccionarán de forma automática objetos equipados recomendados de entre todos los que tengas.
+System_Announcement_Version_Update_14618_001	Círculos Unite\nSe ha mejorado la pantalla que se muestra al buscar Círculos Unite a los que unirte. ¡Ahora puedes buscar Círculos que encajen bien con tu estilo de juego!
+System_Announcement_Version_Update_14619_001	Emparejamiento\nDurante el inicio de una nueva temporada, el sistema de emparejamiento ahora tendrá en cuenta tu rango de la temporada anterior.
+System_Announcement_Version_Update_14620_001	Evento del Día de Pokémon (del 27/02/2023 al 26/03/2023)\nDurante el evento, podrás obtener artículos de moda especiales del Día de Pokémon 2023 sin coste. También podrás obtener la licencia Unite de Zacian si participas en el evento "Zaciaventuras en el bosque". ¡Inicia sesión todos los días y participa en el evento para obtener la licencia Unite de Zacian!
+System_Announcement_Version_Update_14621_001	Tienda\nSe ha añadido la tienda de lotes. La opción "Adquirir lote" ahora te llevará a la nueva tienda.
 OpsEvents_Banner_Desc_14623_001	¡Se puede obtener participando en el evento!
 OpsEvents_Banner_Desc_14624_001	¡El holoatuendo Primaveral vuelve a estar disponible!
 OpsEvents_Banner_Desc_14625_001	¡Puedes obtener lotes de artículos de moda y licencias Unite en oferta!

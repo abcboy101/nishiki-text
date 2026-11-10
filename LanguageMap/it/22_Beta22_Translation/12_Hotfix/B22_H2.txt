@@ -163,6 +163,9 @@ System_Event_Title_25307_003	Se possiedi già la licenza Unite per un Pokémon, 
 Pkm_Skill_Effect_27720_001	Effetto predefinito\nStile aggraziato ([Name:PokemonName Idx="1" ]): mossa {0}
 Pkm_Skill_Effect_27721_001	Effetto speciale\nStile aggraziato ([Name:PokemonName Idx="1" ]): mossa {0}
 Pkm_Skill_Effect_27722_001	Pacco effetti speciali\nStile aggraziato ([Name:PokemonName Idx="1" ]): mossa {0}
+Announcement_Notify_Desc_27719_001	È in arrivo un buono sconto 50% di gemme Heos!
+Announcement_Notify_Desc_27718_001	È in arrivo un aggiornamento per la sfida cofanetto del tesoro! Set pattuglia spaziale (Garchomp) sarà disponibile!
+Announcement_Notify_Desc_27717_001	È in arrivo un aggiornamento per il tiro a segno! Stile cavaliere (Scizor) nuovamente disponibile!
 OpsSystem_Notify_Desc_27728_001	Lotta con Pokémon della regione di Johto!
 OpsSystem_Notify_Desc_27729_001	I prossimi Pokémon a unirsi alla mischia!
 Pkm_Skill_Desc_26508_002	Ogni {0} attacchi base diventa un attacco potenziato che infligge più danni.\nQuando un attacco potenziato colpisce degli avversari, il Pokémon può usare subito un'altra mossa.\nQuando il Pokémon usa subito un'altra mossa, il suo indicatore Unite si carica leggermente.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	Non è possibile salvare ripetutamente le modifiche a
 System_Rule_Tips_27703_001	Non è possibile iniziare la Lotta Unite perché alcuni giocatori non hanno abbastanza licenze Unite disponibili.
 System_Rule_Name_27704_001	Verifica
 System_Rule_Name_27705_001	Verificabile
+Announcement_Notify_Desc_27961_001	Sono state aggiornate le ricompense per il tiro a segno! Stile Ora del Tè (Clefable) ora disponibile!
+Announcement_Notify_Desc_27960_001	È stata aggiornata la sfida cofanetto del tesoro! Stile aurora (Suicune) ora disponibile!
+Announcement_Notify_Desc_27959_001	Negozio speciale di Johto ora disponibile!
+Announcement_Notify_Desc_27958_001	È iniziata la nuova stagione del pass di lotta!
+Announcement_Notify_Desc_27956_001	Abbiamo bilanciato il raggio d'azione per ottenere Punti Esperienza, portandolo da 6 a 7 metri.
+Announcement_Notify_Desc_27955_001	È ora disponibile nei tornei la modalità draft All-Star! Renderà ciascuna lotta ancora più strategica.
 NPCDialog_Text_9187_003	<color=#ff7c00>Gooooal</color>! Incredibile! <color=#ff7c00>[Grm:Gen M="Allenatore" F="Allenatrice" ]</color>, ci sai fare! Bene, allora passiamo subito a un altro allenamento: <color=#ff7c00>come fare goal</color>!
 Tutorial_NPCDialog_10001_1_003	Allora, [Grm:Gen M="Allenatore" F="Allenatrice" ], ti allenerai con me e con [Name:PokemonName Idx="1" ] dell'Istituto di Ricerca Heos!
 Tutorial_NPCDialog_10000_6_003	Lasci fare a me, Professoressa Phos! \nPiacere di conoscerti, [Grm:Gen M="Allenatore" F="Allenatrice" ]. Ti dirò tutto ciò che c'è da sapere sulle Lotte Unite!

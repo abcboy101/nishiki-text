@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	Besiege [Name:PokemonName Idx="2" ] insgesamt {0}-mal auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7650_Common_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7658_Common_001	Verhindere insgesamt {0} Treffer des gegnerischen Teams auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7666_Common_001	Erziele mindestens {0} [Grm:Qty S="Punkt" P="Punkte" ] in einem einzigen Kampf auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7674_Common_001	Setze insgesamt {0}-mal eine Unite-Attacke auf dieser Karte ein: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8205_Common_001	Sammle insgesamt {0} [Grm:Qty S="Tsitrubeere" P="Tsitrubeeren" ] auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8455_Common_001	Beteilige dich insgesamt {0}-mal an einem K.O. im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7698_Common_001	Verhindere insgesamt {0} Treffer des gegnerischen Teams im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7702_001	Werde insgesamt {0}-mal MVP im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7706_Common_001	Erziele mindestens {0} [Grm:Qty S="Punkt" P="Punkte" ] in einem einzigen Kampf im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7708_001	Gewinne {1} [Grm:Qty S="Kampf" P="Kämpfe" Idx="1" ] mit einem Vorsprung von mindestens {0} [Grm:Qty S="Punkt" P="Punkten" ].
+OpsEvents_TaskDesc_Template_7709_Common_001	Gewinne {1} [Grm:Qty S="Kampf" P="Kämpfe" Idx="1" ] mit einem Vorsprung von mindestens {0} [Grm:Qty S="Punkt" P="Punkten" ] auf der folgenden Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7719_001	Beteilige dich daran, ein gegnerisches Pokémon in einen Schneemann zu verwandeln.
+OpsEvents_TaskDesc_Template_8467_Common_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8219_Common_001	Erziele mindestens {0} [Grm:Qty S="Punkt" P="Punkte" ] auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8473_Common_001	Erziele mindestens {0} [Grm:Qty S="Punkt" P="Punkte" ] im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8223_001	Werde insgesamt {0}-mal MVP auf der Karte im Modus: [Name:MapName Idx="2" ] und [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7747_Common_001	Sammle insgesamt {0} auf dem Spielfeld fallen [Grm:Qty S="gelassene Einheit" P="gelassene Einheiten" ] Aeos-Energie auf der Karte auf: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8228_Common_001	Erziele insgesamt {0} Treffer auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8486_Common_001	Erziele insgesamt {0} Treffer im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7766_Common_001	Beteilige dich insgesamt {0}-mal an einem K.O. auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7781_Common_001	Werde insgesamt {0}-mal MVP auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8241_Common_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon, während [Grm:Qty S="sein" P="ihr" ] Bewegungstempo auf der Karte erhöht ist: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8244_001	Bewege dich insgesamt {0} [Grm:Qty S="Sekunde" P="Sekunden" ] lang mit einem Fahrsteig auf dieser Karte fort: [Name:MapName Idx="1" ].
 OpsEvents_TaskDesc_Template_7800_Common_001	Besiege [Name:PokemonName Idx="2" ] insgesamt {0}-mal im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7833_Common_001	Besiege insgesamt {0} [Grm:Qty S="wildes" P="wilde" ] Pokémon auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8521_001	Besiege [Name:PokemonName Idx="2" ] insgesamt {0}-mal im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7842_001	Erziele insgesamt {1} Treffer, während sich mindestens {0} [Grm:Qty S="verbündetes" P="verbündete" ] Pokémon in derselben Punktezone [Grm:Qty S="befindet" P="befinden" ].
 OpsEvents_TaskDesc_Template_7845_Common_001	Gewinne mit einem Freund {0} [Grm:Qty S="Kampf" P="Kämpfe" ] auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8529_Common_001	Gewinne mit einem Freund {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Modus: [Name:ModeName Idx="1" ].
 OpsEvents_TaskDesc_Template_7855_Common_001	Nimm mit einem Freund an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] auf dieser Karte teil: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8536_Common_001	Nimm mit einem Freund an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] im Modus teil: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7866_001	Versende {0}-mal eine Team-Einladung an einen Freund.
+OpsEvents_TaskDesc_Template_7870_001	Schaue {0}-mal dem Kampf eines Freundes zu.
+OpsEvents_TaskDesc_Template_8268_Common_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] auf der Karte im Modus: [Name:MapName Idx="1" ] und [Name:ModeName Idx="2" ].
+OpsEvents_TaskDesc_Template_8549_Common_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8271_Common_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] auf der Karte im Modus teil: [Name:MapName Idx="1" ] und [Name:ModeName Idx="2" ].
+OpsEvents_TaskDesc_Template_8554_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] im Modus teil: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7892_Common_001	Nimm mit einem [Name:PokemonType Idx="2" ]-Pokémon an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] auf dieser Karte teil: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7917_Common_001	Nimm mit einem Kampf-Item an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] auf dieser Karte teil: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_7922_Common_001	Nimm mit einem getragenen Item an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] auf dieser Karte teil: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8596_Common_001	Nutze das Supersprungfeld {0}-mal im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7927_Common_001	Nutze das Supersprungfeld {0}-mal auf der Karte: [Name:MapName Idx="1" ].
+OpsEvents_TaskDesc_Template_8600_Common_001	Nimm an {0} Kämpfen, in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst, im Modus teil: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7934_Common_001	Nimm an {0} Kämpfen, in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst, auf dieser Karte teil: [Name:MapName Idx="1" ].
 OpsEvents_TaskDesc_Template_8314_001	Gewinne {0} Kämpfe, in denen du jeweils mit Pokémon unterschiedlicher Kategorien antrittst.
+OpsEvents_TaskDesc_Template_7962_Common_001	Gewinne mit einem [Name:PokemonType Idx="2" ]-Pokémon {0} [Grm:Qty S="Kampf" P="Kämpfe" ] auf der Karte: [Name:MapName Idx="1" ].
 OpsEvents_TaskDesc_Template_8634_Common_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8635_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] im Modus teil: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_7998_001	Geschenk zur Spielveröffentlichung
+OpsEvents_TaskDesc_Template_7999_001	Geschenk zur Feier von {0} Tagen seit der Veröffentlichung
+OpsEvents_TaskDesc_Template_8001_001	Geschenk zur Feier von {0} Tagen seit der Veröffentlichung der Mobilgerät-Version
+OpsEvents_TaskDesc_Template_8002_001	Schon mehr als {0} Vorregistrierungen!
+OpsEvents_TaskDesc_Template_8015_001	Setze {0}-mal ein Kampf-Item ein.
+OpsEvents_TaskDesc_Template_8016_001	Erhalte {0}-mal ein Geschenk.
+OpsEvents_TaskDesc_Template_8018_001	Setze {0} Aeos-Münzen-Booster ein.
+OpsEvents_TaskDesc_Template_8019_001	Setze {0} Kampfpunkt-Booster ein.
+OpsEvents_TaskDesc_Template_8032_001	Nimm mit einem beliebigen Kampf-Item (mit Ausnahme von: Trank) an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] teil.
+OpsEvents_TaskDesc_Template_8668_001	Versende das Signal „Immer weiter so!“ {0}-mal im schnellen Chat.
+OpsEvents_TaskDesc_Template_8669_Common_001	Gewinne {1} [Grm:Qty S="Kampf" P="Kämpfe" Idx="1" ] mit einem Vorsprung von mindestens {0} [Grm:Qty S="Punkt" P="Punkten" ] im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8672_Common_001	Sammle insgesamt {0} auf dem Spielfeld fallen [Grm:Qty S="gelassene Einheit" P="gelassene Einheiten" ] Aeos-Energie im Modus auf: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8679_001	Erziele mindestens {0} [Grm:Qty S="Punkt" P="Punkte" ] in einem einzigen Kampf.
 OpsEvents_TaskDesc_Template_8680_Common_001	Gewinne {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8683_Common_001	Nimm mit einem [Name:PokemonType Idx="2" ]-Pokémon an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] im Modus teil: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8686_Common_001	Nimm an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] im Modus teil: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8700_Common_001	Nimm mit einem Kampf-Item an {0} [Grm:Qty S="Kampf" P="Kämpfen" ] im Modus teil: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8704_Common_001	Gewinne mit einem [Name:PokemonType Idx="2" ]-Pokémon {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8723_Common_001	Besiege insgesamt {0} [Grm:Qty S="wildes" P="wilde" ] Pokémon im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8725_Common_001	Besiege insgesamt {0} [Grm:Qty S="gegnerisches" P="gegnerische" ] Pokémon, während [Grm:Qty S="sein" P="ihr" ] Bewegungstempo im Modus erhöht ist: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8728_Common_001	Werde {0}-mal MVP im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8730_Common_001	Setze {0}-mal eine Unite-Attacke im Modus ein: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8733_Common_001	Sammle insgesamt {0} [Grm:Qty S="Tsitrubeere" P="Tsitrubeeren" ] im Modus: [Name:ModeName Idx="1" ].
+OpsEvents_TaskDesc_Template_8738_001	Verhindere insgesamt {0} Treffer des gegnerischen Teams.
+OpsEvents_TaskDesc_Template_8743_Common_001	Gewinne mit einem [Name:PokemonType Idx="1" ]-Pokémon {0} [Grm:Qty S="Kampf" P="Kämpfe" ].

@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	Please allow tracking from Settings > Privacy on
 Version_Update_Tips1_Desc_001	Insufficient storage space to perform update. Please free up some storage space on your device and try again.
 Version_Update_Tips1_Title_001	Insufficient Device Storage
 Login_GameError_Tips_001	A log-in error occurred. Please restart the game.
-Offline_Tips_Error_SinglePlayerMode_Content_001	Network error. Please check your internet connection and try again, or play in offline mode.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Network error. Please check your internet connection and try again.
 Offline_Tips_SinglePlayerMode_001	Offline Mode
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_en
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	Unable to perform update.\nPlease try the following:\n\n1. Return to the main menu and reattempt the software update.\n2. Return to the title screen and clear the cache.\n3. Wait and try again.
+System_Button_Name_28984_001	Library Mode
+System_Notify_Title_28987_001	The deadline for downloading library mode was March 23, 2027. If you did not already complete the download, you will not be able to use library mode. Thank you very much for supporting Pokémon[Grm:nbsp ]UNITE.

@@ -7,6 +7,7 @@ System_Settings_Battle_NX_Title_9146_001	Mostrar información de combate
 System_Settings_Battle_NX_Desc_9146_001	Elimina las explicaciones de los movimientos y parte de los botones para que la interfaz sea más sencilla.
 System_SDK_Tips_9153_001	¿Aceptas que Pokémon[Grm:nbsp ]UNITE recopile datos para proporcionar un servicio, publicidad e información mejores? Esta información se utilizará de acuerdo a nuestra política de privacidad. Puedes jugar al juego aunque no des tu consentimiento.
 System_Battle_Result_Tips_9171_001	¡Bien jugado!\n¡Hagámonos amigos!
+General_Date_Fromat_Duration_9243_001	{2:D2}/{1:D2}/{0:D4} - {2:D2}/{1:D2}/{0:D4}
 System_Account_Connect_Option_9249_001	Google[Grm:nbsp ]Play Juegos
 System_Account_Connect_Tips_9250_001	Esta cuenta ya está vinculada.
 System_Chat_Channel_Tips_9202_001	No puedes hablar en este canal. Cambia a uno en el que te sea posible.
@@ -18,6 +19,8 @@ System_Friends_SendCoins_Tips_9225_001	Hoy no puedes enviar más regalos.
 System_Friends_SendCoins_Tips_9226_001	Hoy ya has enviado monedas Æos a este amigo.
 System_Friends_Trainner_Profile_Code_9229_001	Añadir a la lista de amigos mediante código 2D
 System_Purchase_Bundle_Confirm_001	Ya cuentas con, al menos, un artículo de este paquete.\n• En posesión:\n　{0}\n• Sin obtener:\n　{1}\n¿Te gustaría adquirir solo lo siguiente de todas formas?\n　{4}\n(Coste: {2}[Grm:nbsp ]{3})
+System_Rank_Help_Banner_Desc_9234_001	新增明星大师和荣誉大师，记录辉煌历程
+System_Rank_Help_Banner_Title_9234_001	新称号达成条件
 System_Rank_Season_Status_9242_001	En curso
 System_Report_Tips_9179_001	Puedes denunciar un máximo de {0} [Grm:Qty S="vez" P="veces" ] al mismo Entrenador en la antesala.
 System_Settings_Battle_Option_9194_001	Mostrar todo

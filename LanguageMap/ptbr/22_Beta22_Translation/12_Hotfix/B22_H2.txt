@@ -163,6 +163,9 @@ System_Event_Title_25307_003	Os Pontos de Licença em excesso para este Pokémon
 Pkm_Skill_Effect_27720_001	Efeito Padrão\n[Name:PokemonName Idx="1" ]: Estilo Gracioso - Movimento {0}
 Pkm_Skill_Effect_27721_001	Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Gracioso - Movimento {0}
 Pkm_Skill_Effect_27722_001	Pacote de Aprimoramento do Efeito de Movimento\n[Name:PokemonName Idx="1" ]: Estilo Gracioso - Movimento {0}
+Announcement_Notify_Desc_27719_001	O Cupom de 50% de Desconto em Gemas Aeos chega em breve!
+Announcement_Notify_Desc_27718_001	A atualização do Desafio Baú de Tesouro chega em breve! O Conjunto Neo‑Guardião de Garchomp estará disponível!
+Announcement_Notify_Desc_27717_001	A atualização da Máquina de Prêmios chega em breve! Scizor: Estilo Cavaleiro estará disponível novamente!
 OpsSystem_Notify_Desc_27728_001	Entre na batalha contra os Pokémon da região de Johto!
 OpsSystem_Notify_Desc_27729_001	O próximo Pokémon a se juntar à batalha!
 Pkm_Skill_Desc_26508_002	Torna-se um ataque potenciado a cada {0} ataques, causando mais dano quando acerta.\nApós atingir Pokémon oponentes com um ataque potenciado, pode usar um movimento de imediato.\nQuando um movimento é usado de imediato, o medidor do Movimento Unite carrega ligeiramente.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	Não é possível salvar várias vezes a lista de Pok
 System_Rule_Tips_27703_001	Alguns Treinadores não têm Licenças Unite em número suficiente. Impossível iniciar a Batalha Unite.
 System_Rule_Name_27704_001	Verificar
 System_Rule_Name_27705_001	Verificável
+Announcement_Notify_Desc_27961_001	Atualização da Máquina de Prêmios! Clefable: Estilo Hora do Chá já está disponível!
+Announcement_Notify_Desc_27960_001	Atualização do Desafio Baú de Tesouro! Suicune: Estilo Aurora já está disponível!
+Announcement_Notify_Desc_27959_001	Loja Especial de Johto já disponível!
+Announcement_Notify_Desc_27958_001	Começou uma nova temporada do Passe de Batalha! 
+Announcement_Notify_Desc_27956_001	O raio de efeito para ganhar Pontos de Experiência foi aumentado de 6 para 7 metros.
+Announcement_Notify_Desc_27955_001	Agora você pode ativar a Seleção Preliminar Elite em torneios! As partidas exigirão mais estratégia!
 NPCDialog_Text_9187_003	Goool!\nMandou bem, <color=#ff7c00>[Grm:Gen M="Treinador" F="Treinadora" ]</color>! Você tem talento!\nAgora vamos para o <color=#ff7c00>treinamento de marcar gols</color>!
 Tutorial_NPCDialog_10001_1_003	Muito bem, [Grm:Gen M="Treinador" F="Treinadora" ], que tal praticar um pouco com [Name:PokemonName Idx="1" ] do centro de pesquisas?
 Tutorial_NPCDialog_10000_6_003	Pode deixar, Professora Fórus!\nMuito prazer, [Grm:Gen M="Treinador" F="Treinadora" ]. Se você precisa de alguma explicação sobre as Batalhas Unite, eu sou a pessoa certa para perguntar!

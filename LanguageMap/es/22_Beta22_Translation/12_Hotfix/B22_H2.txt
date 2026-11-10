@@ -163,6 +163,9 @@ System_Event_Title_25307_003	Si ya tienes la licencia Unite de un Pokémon, los 
 Pkm_Skill_Effect_27720_001	Efecto estándar\n[Name:PokemonName Idx="1" ] Sofisticado: Movimiento {0}
 Pkm_Skill_Effect_27721_001	Efectos de movimientos\n[Name:PokemonName Idx="1" ] Sofisticado: Movimiento {0}
 Pkm_Skill_Effect_27722_001	Paquete de mejora de efectos de movimientos\n[Name:PokemonName Idx="1" ] Sofisticado: Movimiento {0}
+Announcement_Notify_Desc_27719_001	¡Un cupón de descuento del 50[Grm:nbsp ]% en gemas Æos estará disponible próximamente!
+Announcement_Notify_Desc_27718_001	El desafío de cofres del tesoro se actualizará próximamente. ¡El Conjunto Vigilante Vanguardista Garchomp estará disponible!
+Announcement_Notify_Desc_27717_001	El tiro al premio se actualizará próximamente. ¡Scizor Caballero volverá a estar disponible!
 OpsSystem_Notify_Desc_27728_001	¡Participa en combates con Pokémon de la región de Johto!
 OpsSystem_Notify_Desc_27729_001	¡Los próximos Pokémon en unirse a los combates!
 Pkm_Skill_Desc_26508_002	El ataque básico se convierte en un ataque potenciado que inflige daño adicional cada {0} ataques consecutivos. Si golpea con un ataque potenciado a un Pokémon rival, puede usar un movimiento al instante, y, al usarlo, el medidor Unite se carga ligeramente.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	No se pueden guardar los cambios en la lista de Poké
 System_Rule_Tips_27703_001	No se puede iniciar el Combate Unite porque uno o más jugadores no tienen suficientes licencias Unite.
 System_Rule_Name_27704_001	Ver
 System_Rule_Name_27705_001	Se puede ver
+Announcement_Notify_Desc_27961_001	¡Tiro al premio actualizado! ¡Clefable Hora del Té ya disponible!
+Announcement_Notify_Desc_27960_001	¡Desafío de cofres del tesoro actualizado! ¡Suicune Aurora ya disponible!
+Announcement_Notify_Desc_27959_001	¡Tienda especial de Johto ya disponible!
+Announcement_Notify_Desc_27958_001	Ha comenzado una nueva temporada del pase de combate.
+Announcement_Notify_Desc_27956_001	Se ha ajustado de 6 metros a 7 metros el radio máximo en el que se consiguen puntos de experiencia.
+Announcement_Notify_Desc_27955_001	¡Ahora es posible activar el modo veto con descarte en los torneos! ¡Este modo requerirá mucha más estrategia para cada combate!
 NPCDialog_Text_9187_003	¡Bonito tanto! ¡<color=#ff7c00>Entrenador[Grm:Gen F="a" ]</color>, eres un hacha! Bueno, ahora toca <color=#ff7c00>practicar cómo marcar tantos</color>.
 Tutorial_NPCDialog_10001_1_003	¡Pues prepárate para practicar conmigo y con este [Name:PokemonName Idx="1" ] del Instituto Æos!
 Tutorial_NPCDialog_10000_6_003	¡Déjelo en mis manos, Profesora Ósfora! Encantado de conocerte.\nNecesitas que te echen un cable con los Combates Unite, ¿verdad, Entrenador[Grm:Gen F="a" ]?

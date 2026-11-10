@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	Realizaremos labores de mantenimiento en el servidor el DD/MM/YYYY (HH:MM).\n\nComienzo:\nDD/MM/YYYY (HH:MM)\n\nFinal previsto:\nDD/MM/YYYY (HH:MM)\n\nDurante las labores de mantenimiento no se podrá iniciar sesión en el juego. Sentimos las molestias ocasionadas y agradecemos tu comprensión.
+Announcement_Template_Bug_Notice_001	Se han identificado algunos errores en la versión actual del juego.\n\n▼Descripción\n• {*****}\n\nSentimos las molestias ocasionadas y agradecemos que tengas paciencia mientras los resolvemos.
+Announcement_Template_Error_Tips_5233_001	El servidor está muy ocupado en este momento. Intenta acceder de nuevo más tarde.
+Announcement_Template_BugResolved_Notice_002	Se han resuelto algunos errores identificados entre el DD/MM/YYYY (HH:MM) y el DD/MM/YYYY (HH:MM):\n\n• {****}
+Announcement_Template_Update_Notice_002	Fecha de la actualización:\nDD/MM/YYYY (HH:MM).\n\nVersión instalada tras la actualización:\nVer. {0}.{1}.{2}.{3}.\n\nDetalles de la actualización:\n• {****}\n\nSi los cambios no se ven reflejados, reinicia la aplicación.
+Announcement_Template_PkmAdjustment_Up_001	Mejora de características
+Announcement_Template_PkmAdjustment_Down_001	Reducción de características
+Announcement_Template_PkmAdjustment_Change_001	Ajustes
+Announcement_Template_PkmAdjustment_5241_001	Resolución de errores
+Announcement_Template_PkmAdjustment_5242_001	Cambio de funcionalidad
+Announcement_Template_PkmAdjustment_5243_001	Corrección de texto
+Announcement_Template_Title_5247_001	Actualización de eventos
+Announcement_Template_Title_5248_001	Actualización de tiendas
+Announcement_Template_Title_5249_001	Actualización de pase de combate
+Announcement_Template_Title_5250_001	Actualización de energipremios
+Announcement_Template_Title_5251_001	Actualización de combates clasificatorios
+Announcement_Template_Title_5252_001	Actualización de clasificaciones
+Announcement_Template_PkmAdjustment_5239_001	Potenciamiento de movimientos Pokémon
+Announcement_Template_PkmAdjustment_5254_001	Debilitamiento de movimientos Pokémon
+Announcement_Template_PkmAdjustment_5255_001	Ajuste de movimientos Pokémon
+Announcement_Template_PkmAdjustment_5240_001	Aumento de características de Pokémon
+Announcement_Template_PkmAdjustment_5257_001	Reducción de características de Pokémon
+Announcement_Template_PkmAdjustment_5258_001	Ajuste de características de Pokémon
+Announcement_Template_PkmAdjustment_Title_5326_001	Aviso de cambios en los combates
+Announcement_Template_PkmAdjustment_5327_002	Para equilibrar los Combates Unite, realizaremos algunos cambios en las características y movimientos de los Pokémon.\n\n▼Fecha y hora del cambio\nDD/MM/YYYY (HH:MM)\n\n▼Contenido\n{Detalles 1}\n{Detalles 2}
+Announcement_Template_PkmAdjustment_5328_001	Para equilibrar los Combates Unite, hemos realizado algunos cambios en las características y movimientos de los Pokémon.\n\n▼Detalles\n{Detalles 1}\n{Detalles 2}
+Announcement_Template_PkmAdjustment_5329_002	Para equilibrar los Combates Unite, realizaremos algunos cambios en los movimientos de los Pokémon.\n\n▼Fecha y hora del cambio\nDD/MM/YYYY (HH:MM)\n\n▼Contenido\n{Detalles 1}\n{Detalles 2}
+Announcement_Template_PkmAdjustment_5330_001	Para equilibrar los Combates Unite, hemos realizado algunos cambios en los movimientos de los Pokémon.\n\n▼Detalles\n{Detalles 1}\n{Detalles 2}
+Announcement_Template_PkmAdjustment_5331_001	• {pokemon}\nMovimiento cambiado: {skill1} → {skill2}.
+Announcement_Template_PkmAdjustment_5332_001	• {pokemon}\nHabilidad cambiada: {skill1} → {skill2}.
+Announcement_Template_PkmAdjustment_5333_001	• {pokemon}\nSe han ajustado las siguientes características: {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/índice de golpe crítico/potencia de drenaje}.
+Announcement_Template_PkmAdjustment_5334_001	• {pokemon}\nSe ha ajustado el aumento de las siguientes características al subir de nivel: {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/índice de golpe crítico/potencia de drenaje}.
+Announcement_Template_PkmAdjustment_5335_001	• {pokemon}\nSe han aumentado las siguientes características: {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/índice de golpe crítico/velocidad de desplazamiento/potencia de drenaje}.
+Announcement_Template_PkmAdjustment_5336_001	• {pokemon}\nSe han reducido las siguientes características: {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/índice de golpe crítico/velocidad de desplazamiento/potencia de drenaje}.
+Announcement_Template_PkmAdjustment_5337_001	• {pokemon}\nSe ha cambiado la velocidad de desplazamiento.
+Announcement_Template_PkmAdjustment_5338_001	• {pokemon}: {skill1}\nSe han ajustado los siguientes parámetros: {tiempo de recarga/daño/duración de los efectos/área de efecto/alcance}.
+Announcement_Template_PkmAdjustment_5339_001	• {pokemon}: {skill1}\nSe ha reducido el tiempo de recarga.
+Announcement_Template_PkmAdjustment_5340_001	• {pokemon}: {skill1}\nSe ha aumentado el tiempo de recarga.
+Announcement_Template_PkmAdjustment_5341_001	• {pokemon}: {skill1}\nSe ha aumentado la velocidad de carga del medidor Unite.
+Announcement_Template_PkmAdjustment_5342_001	• {pokemon}: {skill1}\nSe ha reducido la velocidad de carga del medidor Unite.
+Announcement_Template_PkmAdjustment_5343_001	• {pokemon}: {skill1}\nSe ha aumentado el número de golpes asestados.
+Announcement_Template_PkmAdjustment_5344_001	• {pokemon}: {skill1}\nSe ha reducido el número de golpes asestados.
+Announcement_Template_PkmAdjustment_5345_001	• {pokemon}: {skill1}\nSe ha aumentado el daño infligido a los Pokémon rivales.
+Announcement_Template_PkmAdjustment_5346_001	• {pokemon}: {skill1}\nSe ha reducido el daño infligido a los Pokémon rivales.
+Announcement_Template_PkmAdjustment_5347_001	• {pokemon}: {skill1}\nSe han potenciado los efectos causados a los Pokémon rivales.
+Announcement_Template_PkmAdjustment_5348_001	• {pokemon}: {skill1}\nSe han debilitado los efectos causados a los Pokémon rivales.
+Announcement_Template_PkmAdjustment_5349_001	• {pokemon}: {skill1}\nSe han prolongado los efectos causados a los Pokémon rivales.
+Announcement_Template_PkmAdjustment_5350_001	• {pokemon}: {skill1}\nSe han acortado los efectos causados a los Pokémon rivales.
+Announcement_Template_PkmAdjustment_5351_001	• {pokemon}: {skill1}\nSe ha aumentado el área de efecto.
+Announcement_Template_PkmAdjustment_5352_001	• {pokemon}: {skill1}\nSe ha reducido el área de efecto.
+Announcement_Template_PkmAdjustment_5353_001	• {pokemon}: {skill1}\nSe ha aumentado el alcance.
+Announcement_Template_PkmAdjustment_5354_001	• {pokemon}: {skill1}\nSe ha reducido el alcance.
+Announcement_Template_PkmAdjustment_5355_001	• {pokemon}: {skill1}\nSe ha aumentado la cantidad de PS restablecidos.
+Announcement_Template_PkmAdjustment_5356_001	• {pokemon}: {skill1}\nSe ha reducido la cantidad de PS restablecidos.
+Announcement_Template_PkmAdjustment_5357_001	• {pokemon}: {skill1}\nSe ha aumentado la reducción de daño.
+Announcement_Template_PkmAdjustment_5358_001	• {pokemon}: {skill1}\nSe ha disminuido la reducción de daño.
+Announcement_Template_PkmAdjustment_5359_001	• {pokemon}: ataque básico\nAhora su ataque potenciado tiene lugar cada {0} ataque[Grm:Qty P="s" ] básico[Grm:Qty P="s" ].
+Announcement_Template_PkmAdjustment_5360_001	• {pokemon}: ataque básico\nSe ha aumentado la velocidad de ataque.
+Announcement_Template_PkmAdjustment_5361_001	• {pokemon}: ataque básico\nSe ha reducido la velocidad de ataque.
+Announcement_Template_PkmAdjustment_5362_001	• {pokemon}: {skill1}\nSe ha cambiado el efecto causado a los rivales: {●●} → {〇〇}.
+Announcement_Template_PkmAdjustment_5363_001	• {pokemon}: {skill1}\nYa no causa {●●} a los rivales.
+Announcement_Template_PkmAdjustment_5364_001	• {pokemon}: {skill1}\nAhora causa {●●} a los rivales.
+Announcement_Template_PkmAdjustment_5365_001	• {pokemon}: {skill1}\nSe han ajustado los efectos conseguidos tras la mejora.
+Announcement_Template_PkmAdjustment_5366_001	• {pokemon}: {skill1}\nSe ha aumentado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} obtenida.
+Announcement_Template_PkmAdjustment_5367_001	• {pokemon}: {skill1}\nSe ha reducido la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} obtenida.
+Announcement_Template_PkmAdjustment_5368_001	• {pokemon}: {skill1}\nSe ha aumentado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} causada.
+Announcement_Template_PkmAdjustment_5369_001	• {pokemon}: {skill1}\nSe ha reducido la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} causada.
+Announcement_Template_PkmAdjustment_5370_001	• {pokemon}: {skill1}\nSe ha prolongado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} obtenida.
+Announcement_Template_PkmAdjustment_5371_001	• {pokemon}: {skill1}\nSe ha acortado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} obtenida.
+Announcement_Template_PkmAdjustment_5372_001	• {pokemon}: {skill1}\nSe ha prolongado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} causada.
+Announcement_Template_PkmAdjustment_5373_001	• {pokemon}: {skill1}\nSe ha acortado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS} causada.
+Announcement_Template_Notice_5755_001	Se ha modificado el diseño de un artículo de moda.
+Announcement_Template_Update_6143_001	• {pokemon}: {skill1}\nSe han potenciado los efectos que recibe el usuario al ejecutar este movimiento.
+Announcement_Template_Update_6144_001	• {pokemon}: {skill1}\nSe han debilitado los efectos que recibe el usuario al ejecutar este movimiento.
+Announcement_Template_Update_6145_001	• {pokemon}: {skill1}\nSe han prolongado los efectos que recibe el usuario al ejecutar este movimiento.
+Announcement_Template_Update_6146_001	• {pokemon}: {skill1}\nSe han acortado los efectos que recibe el usuario al ejecutar este movimiento.
+Announcement_Template_6663_001	• {item}\nSe han potenciado los efectos.
+Announcement_Template_6664_001	• {item}\nSe han debilitado los efectos.
+Announcement_Template_6665_001	• {item}\nSe han prolongado los efectos.
+Announcement_Template_6666_001	• {item}\nSe han acortado los efectos.
+Announcement_Template_6667_001	• {item}\nSe ha aumentado el tiempo de recarga.
+Announcement_Template_6668_001	• {item}\nSe ha reducido el tiempo de recarga.
+Announcement_Template_6669_001	• {item}\nSe ha reducido el tiempo de recarga.
+Announcement_Template_6670_001	• {item}\nSe ha aumentado el tiempo de recarga.
+Announcement_Template_6671_001	• {item}\nSe han aumentado las siguientes características: {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/índice de golpe crítico/daño adicional por golpe crítico/velocidad de desplazamiento/velocidad de ataque/velocidad de carga del medidor Unite/potencia de drenaje}.
+Announcement_Template_6672_001	• {item}\nSe han reducido las siguientes características: {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/índice de golpe crítico/daño adicional por golpe crítico/velocidad de desplazamiento/velocidad de ataque/velocidad de carga del medidor Unite/potencia de drenaje}.
+Announcement_Template_6673_001	• {MapName}: {WildPokemon}\nSe ha aumentado la energía Æos obtenida al derrotar a este Pokémon.
+Announcement_Template_6674_001	• {MapName}: {WildPokemon}\nSe ha reducido la energía Æos obtenida al derrotar a este Pokémon.
+Announcement_Template_6675_001	• {MapName}: {WildPokemon}\nSe ha ajustado la energía Æos obtenida al derrotar a este Pokémon.
+Announcement_Template_6676_001	• {MapName}: {WildPokemon}\nSe han aumentado los puntos de experiencia obtenidos al derrotar a este Pokémon.
+Announcement_Template_6677_001	• {MapName}: {WildPokemon}\nSe han reducido los puntos de experiencia obtenidos al derrotar a este Pokémon.
+Announcement_Template_6678_001	• {MapName}: {WildPokemon}\nSe han ajustado los puntos de experiencia obtenidos al derrotar a este Pokémon.
+Announcement_Template_6679_001	• {MapName}: {WildPokemon}\nSe ha potenciado el efecto obtenido al derrotar a este Pokémon.
+Announcement_Template_6680_001	• {MapName}: {WildPokemon}\nSe ha debilitado el efecto obtenido al derrotar a este Pokémon.
+Announcement_Template_6681_001	• {MapName}: {WildPokemon}\nSe ha ajustado el efecto obtenido al derrotar a este Pokémon.
+Announcement_Template_6682_001	• {MapName}: {WildPokemon}\nSe ha adelantado el momento de su primera aparición en el mapa.
+Announcement_Template_6683_001	• {MapName}: {WildPokemon}\nSe ha retrasado el momento de su primera aparición en el mapa.
+Announcement_Template_6684_001	• {MapName}: {WildPokemon}\nSe ha ajustado el momento de su primera aparición en el mapa.
+Announcement_Template_6685_001	• {MapName}: {WildPokemon}\nSe ha retrasado su reaparición en el mapa.
+Announcement_Template_6686_001	• {MapName}: {WildPokemon}\nSe ha adelantado su reaparición en el mapa.
+Announcement_Template_6687_001	• {MapName}: {WildPokemon}\nSe ha ajustado el tiempo de su reaparición en el mapa.
+Announcement_Template_6688_001	• {MapName}: {WildPokemon}\nSe ha cambiado su lugar de aparición.
+Announcement_Template_6689_001	• {MapName}: {WildPokemon}\nSe ha potenciado el efecto que deja vulnerables las bases enemigas.
+Announcement_Template_Plural_6689_001	• {MapName}: {WildPokemon}\nSe ha potenciado el efecto que deja vulnerables las bases enemigas.
+Announcement_Template_Single_6689_001	• {MapName}: {WildPokemon}\nSe ha potenciado el efecto que deja vulnerable la base enemiga.
+Announcement_Template_6690_001	• {MapName}: {WildPokemon}\nSe ha debilitado el efecto que deja vulnerables las bases enemigas.
+Announcement_Template_6691_001	• {pokemon}: {skill1}\nNivel de aprendizaje cambiado al Nv.[Grm:nbsp ]{0}.
+Announcement_Template_6692_001	• {pokemon}\nNivel de evolución cambiado al Nv.[Grm:nbsp ]{0}.
+Announcement_Template_6693_001	• {pokemon}: {skill1}\nSe ha acortado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6694_001	• {pokemon}: {skill1}\nSe ha prolongado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6695_001	• {pokemon}: {skill1}\nSe ha acortado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6696_001	• {pokemon}: {skill1}\nSe ha prolongado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6697_001	• {pokemon}: {skill1}\nSe ha reducido la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6698_001	• {pokemon}: {skill1}\nSe ha aumentado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6699_001	• {pokemon}: {skill1}\nSe ha reducido la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6700_001	• {pokemon}: {skill1}\nSe ha aumentado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico/potencia de drenaje} causada.
+Announcement_Template_6701_001	• {pokemon}: {skill1}\nSe han ajustado los siguientes parámetros:\n{tiempo de recarga/daño/duración de los efectos/área de efecto/alcance máximo/número máximo de usos/momento de activación/duración/tiempo de carga}.
+Announcement_Template_6702_001	• {pokemon}: {skill1}\nSe ha potenciado el efecto del escudo.
+Announcement_Template_6703_001	• {pokemon}: {skill1}\nSe ha debilitado el efecto del escudo.
+Announcement_Template_6704_001	・ {pokemon}: {skill1}\nSe han solucionado errores relacionados con los siguientes efectos sobre los rivales: {inmovilizado/empujado/lanzado/incapacitado/reducción de velocidad de desplazamiento/congelado/paralizado/dormido/atado/envenenado/quemado/daño continuo/atraído/anulado/restricción/perjuicio/problema de estado}.
+Announcement_Template_6705_001	・ {pokemon}: {skill1}\nSe han solucionado errores relacionados con los siguientes efectos sobre el usuario: {imparable/invencible/invulnerable/invisible/reducción de daño/reducción de tiempo de recarga/anulación de tiempo de recarga/beneficio}.
+Announcement_Template_6706_001	• {pokemon}: {skill1}\nSe han solucionado errores relacionados con lo siguiente:\n{aprendizaje de movimientos/acciones/efectos/efectos de desplazamiento/modelado/cámara/clase de movimiento/vista previa del movimiento/icono del movimiento/sonido}.
+Announcement_Template_6707_001	• {pokemon}\nSe han solucionado errores en lo siguiente: {imagen fija/grito}.
+Announcement_Template_6708_001	• {pokemon}: {skill1}\nSe ha ajustado lo siguiente: {acciones/efectos/modelo/cámara/clase de movimiento/vista previa del movimiento/icono del movimiento/sonido/controles}.
+Announcement_Template_6709_001	• {pokemon}\nSe ha ajustado lo siguiente: {imagen fija/grito/controles}.
+Announcement_Template_6710_001	• {pokemon}: {skill1}\nLa habilidad se ha cambiado a "{●●}".
+Announcement_Template_6711_001	• {MapName}: {MapObject}\nSe ha aumentado la cantidad de PS restablecidos.
+Announcement_Template_6712_001	• {MapName}: {MapObject}\nSe ha reducido la cantidad de PS restablecidos.
+Announcement_Template_6713_001	• {MapName}: {MapObject}\nSe han ajustado los efectos curativos.
+Announcement_Template_6714_001	• {MapName}: {MapObject}\nSe han potenciado el efecto del escudo.
+Announcement_Template_6715_001	• {MapName}: {MapObject}\nSe han debilitado el efecto del escudo.
+Announcement_Template_6716_001	• {MapName}: {MapObject}\nSe han ajustado el efecto del escudo.
+Announcement_Template_6717_001	• {MapName}: {MapObject}\nSe ha potenciado el aumento de la velocidad de desplazamiento.
+Announcement_Template_6718_001	• {MapName}: {MapObject}\nSe ha reducido el aumento de la velocidad de desplazamiento.
+Announcement_Template_6719_001	• {MapName}: {MapObject}\nSe ha potenciado la reducción de la velocidad de desplazamiento.
+Announcement_Template_6720_001	• {MapName}: {MapObject}\nSe ha reducido la disminución de la velocidad de desplazamiento.
+Announcement_Template_6721_001	• {MapName}: {MapObject}\nSe ha aumentado el tiempo de recarga.
+Announcement_Template_6722_001	• {MapName}: {MapObject}\nSe ha reducido el tiempo de recarga.
+Announcement_Template_6723_001	• {MapName}: {MapObject}\nSe ha retrasado su reaparición en el mapa.
+Announcement_Template_6724_001	• {MapName}: {MapObject}\nSe ha adelantado su reaparición en el mapa.
+Announcement_Template_6725_001	• {MapName}: {MapObject}\nSe ha ajustado el tiempo de su reaparición en el mapa.
+Announcement_Template_6726_001	• {MapName}: {MapObject}\nSe ha cambiado su lugar de aparición.
+Announcement_Template_6727_001	Bases
+Announcement_Template_6728_001	Velozonas (aceleración)
+Announcement_Template_6729_001	Velozonas (desaceleración)
+Announcement_Template_6730_001	Salida
+Announcement_Template_6731_001	Trampolines de supersalto
+Announcement_Template_6732_001	Bayas Aslac
+Announcement_Template_6733_001	Bayas Zidra
+Announcement_Template_6734_001	Bases frontales
+Announcement_Template_6735_001	Bases centrales
+Announcement_Template_6736_001	Bases finales
+Announcement_Template_7129_001	Comienzo:\nDD/MM/YYYY (HH:MM)
+Announcement_Template_7130_001	Final:\nDD/MM/YYYY (HH:MM)
+Announcement_Template_8807_001	En breve se reiniciará el pase de combate y ya no podrás reclamar los puntos de pase de combate conseguidos al completar las misiones de "{Battle Pass Name}". Si tienes puntos por recibir, recógelos ahora. Al hacerlo, tu nivel de pase de combate podría aumentar y desbloquear nuevas recompensas o regalos de pase de combate. Si no los recoges, se enviarán en un mensaje para que puedas obtenerlos posteriormente.\n\nFinal del pase de combate "{Battle Pass Name}":\nDD/MM/YYYY (HH:MM)\n\nComienzo del nuevo pase de combate:\nDD/MM/YYYY (HH:MM)
+Announcement_Template_8808_001	Está a punto de comenzar una nueva temporada de combates clasificatorios. Al final de la actual, recibirás las recompensas del rango más alto que hayas conseguido.\n\nFinal de la {0}.ª temporada:\nDD/MM/YYYY (HH:MM)\n\nComienzo de la {1}.ª temporada:\nDD/MM/YYYY (HH:MM)
+Announcement_Template_8809_001	・ {pokemon}: {skill1}\nSe han solucionado errores relacionados con los siguientes efectos:\n{tiempo de recarga/daño/duración de los efectos/área de efecto/alcance máximo/número máximo de usos/momento de activación/duración}.
+Announcement_Template_8810_001	・ {pokemon}: {skill1}\nSe han solucionado errores relacionados con la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} obtenida.
+Announcement_Template_8811_001	・ {pokemon}: {skill1}\nSe han solucionado errores relacionados con la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} causada.
+Announcement_Template_8812_001	・ {pokemon}: {skill1}\nSe han solucionado errores relacionados con el efecto del escudo.
+Announcement_Template_8813_001	・ {pokemon}\nSe han solucionado errores relacionados con lo siguiente: {imagen fija/grito/controles}.
+Announcement_Template_8814_001	• {pokemon}: {skill1}\nSe han solucionado errores que impedían la activación de algunos o todos los efectos.
+Announcement_Template_8815_001	• {pokemon}: {skill1}\nSe han solucionado errores por los que se producían efectos adicionales.
+Announcement_Template_8816_001	• {pokemon}: {ability1}\nSe ha reducido el alcance máximo de los efectos.
+Announcement_Template_8817_001	• {pokemon}: {ability1}\nSe ha aumentado el alcance máximo de los efectos.
+Announcement_Template_8818_001	• {pokemon}: {ability1}\nSe ha reducido el área de efecto cuando se activa.
+Announcement_Template_8819_001	• {pokemon}: {ability1}\nSe ha ampliado el área de efecto cuando se activa.
+Announcement_Template_8820_001	• {pokemon}: {ability1}\nSe ha reducido el número de golpes asestados cuando se activa.
+Announcement_Template_8821_001	• {pokemon}: {ability1}\nSe ha aumentado el número de golpes asestados cuando se activa.
+Announcement_Template_8822_001	• {pokemon}: {ability1}\nSe ha aumentado el tiempo de recarga.
+Announcement_Template_8823_001	• {pokemon}: {ability1}\nSe ha reducido el tiempo de recarga.
+Announcement_Template_8824_001	• {pokemon}: {ability1}\nSe han potenciado los efectos de esta habilidad.
+Announcement_Template_8825_001	• {pokemon}: {ability1}\nSe han debilitado los efectos de esta habilidad.
+Announcement_Template_8826_001	• {pokemon}: {ability1}\nSe han prolongado los efectos de esta habilidad.
+Announcement_Template_8827_001	• {pokemon}: {ability1}\nSe han acortado los efectos de esta habilidad.
+Announcement_Template_8828_001	• {pokemon}: {ability1}\nSe ha acortado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} causada.
+Announcement_Template_8829_001	• {pokemon}: {ability1}\nSe ha prolongado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} causada.
+Announcement_Template_8830_001	• {pokemon}: {ability1}\nSe ha acortado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} obtenida.
+Announcement_Template_8831_001	• {pokemon}: {ability1}\nSe ha prolongado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} obtenida.
+Announcement_Template_8832_001	• {pokemon}: {ability1}\nSe ha reducido la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} causada.
+Announcement_Template_8833_001	• {pokemon}: {ability1}\nSe ha aumentado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} causada.
+Announcement_Template_8834_001	• {pokemon}: {ability1}\nSe ha reducido la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} obtenida.
+Announcement_Template_8835_001	• {pokemon}: {ability1}\nSe ha aumentado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} obtenida.
+Announcement_Template_8836_001	• {MapName}\nSe ha aumentado la cantidad de PS restablecidos tras marcar un tanto.
+Announcement_Template_8837_001	• {MapName}\nSe ha reducido la cantidad de PS restablecidos tras marcar un tanto.
+Announcement_Template_8838_001	• {MapName}\nSe ha ajustado la cantidad de PS restablecidos tras marcar un tanto.
+Announcement_Template_8839_001	• {MapName}\nSe ha reducido la cantidad de energía Æos que los Pokémon de los jugadores dejan caer al ser derrotados.
+Announcement_Template_8840_001	• {MapName}\nSe ha aumentado la cantidad de energía Æos que los Pokémon de los jugadores dejan caer al ser derrotados.
+Announcement_Template_8841_001	• {MapName}\nSe ha ajustado la cantidad de energía Æos que los Pokémon de los jugadores dejan caer al ser derrotados.
+Announcement_Template_8842_001	• {pokemon}: {ability1}\nSe ha potenciado el efecto del escudo.
+Announcement_Template_8843_001	• {pokemon}: {ability1}\nSe ha reducido el efecto del escudo.
+Announcement_Template_8844_001	• {MapName}: {MapObject}\nSe ha reducido el tiempo que permanece en el mapa.
+Announcement_Template_8845_001	• {MapName}: {MapObject}\nSe ha aumentado el tiempo que permanece en el mapa.
+Announcement_Template_8846_001	• {MapName}: {MapObject}\nSe ha ajustado el tiempo que permanece en el mapa.
+Announcement_Template_8847_001	• {MapName}: {WildPokemon}\nSe ha reducido el tiempo que permanece en el mapa.
+Announcement_Template_8848_001	• {MapName}: {WildPokemon}\nSe ha aumentado el tiempo que permanece en el mapa.
+Announcement_Template_8849_001	• {MapName}: {WildPokemon}\nSe ha ajustado el tiempo que permanece en el mapa.
+Announcement_Template_8850_Plural_001	• {MapName}: {WildPokemon}\nSe ha debilitado el efecto que deja vulnerables las bases enemigas.
+Announcement_Template_8851_001	• {MapName}: {WildPokemon}\nSe ha debilitado el efecto que deja vulnerables las bases enemigas.
+Announcement_Template_8853_001	Todos los mapas
+Announcement_Template_8883_001	Se han identificado algunos errores en el juego, por lo que estamos llevando a cabo un mantenimiento parcial.\n\n▼Detalles\n• {pokemon}\n\n▼Fecha de inicio del mantenimiento\nDD/MM/YYYY (HH:MM)\n\n▼Repercusión\n• No se podrán usar los Pokémon mencionados anteriormente en Combates Unite.\n• No se podrán adquirir licencias Unite ni canjear licencias temporales de los Pokémon mencionados anteriormente.\n• No se podrán adquirir holoatuendos de los Pokémon mencionados anteriormente ni utilizar holocupones préstamo para sus holoatuendos.\n\nSentimos las molestias ocasionadas y agradecemos que tengas paciencia mientras los resolvemos.
+Announcement_Template_8884_001	Se ha completado el mantenimiento del DD/MM/YYYY (HH:MM).\n\n▼Detalles\n• {pokemon}\n\nSentimos las molestias ocasionadas.
+Announcement_Template_9534_001	• {pokemon}: {skill1}\nSe ha ajustado la disminución de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} causada.
+Announcement_Template_9535_001	• {pokemon}: {skill1}\nSe ha ajustado la mejora de {Ataque/Ataque Especial/Defensa/Defensa Especial/PS/PS restablecidos/velocidad de ataque/velocidad de desplazamiento/índice de golpe crítico/daño por golpe crítico} obtenida.
+Announcement_Template_Skill_12227_001	• {pokemon}: {skill1}\nSe han solucionado errores relacionados con los efectos de drenaje recibidos al interactuar con Pokémon rivales.
+Announcement_Template_Skill_12228_001	• {pokemon}: {skill1}\nSe han solucionado errores relacionados con los efectos de drenaje que recibe el usuario.
+Announcement_Template_Skill_12229_001	• {pokemon}: {skill1}\nSe han solucionado errores relacionados con el tiempo de carga.
+Announcement_Template_Battle_14384_001	• {MapName}: Se han potenciado los efectos del escudo obtenido tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14385_001	• {MapName}: Se han debilitado los efectos del escudo obtenido tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14386_001	• {MapName}: Se ha potenciado la mejora de daño obtenida tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14387_001	• {MapName}: Se ha reducido la mejora de daño obtenida tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14388_001	• {MapName}: Se ha potenciado la mejora de la velocidad de anotación obtenida tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14389_001	• {MapName}: Se ha reducido la mejora de la velocidad de anotación obtenida tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14390_001	• {MapName}: Se ha aumentado la velocidad de recuperación de PS obtenida tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14391_001	• {MapName}: Se ha reducido la velocidad de recuperación de PS obtenida tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14392_001	• {MapName}: Se han prolongado los efectos obtenidos tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14393_001	• {MapName}: Se han acortado los efectos obtenidos tras derrotar a {WildPokemon}.
+Announcement_Template_Battle_14394_001	• {MapName}: Se ha aumentado el número de {WildPokemon} que aparecen.
+Announcement_Template_Battle_14395_001	• {MapName}: Se ha reducido el número de {WildPokemon} que aparecen.
+Announcement_Template_Battle_14396_001	• {MapName}: Se han aumentado los PS de {WildPokemon}.
+Announcement_Template_Battle_14397_001	• {MapName}: Se han reducido los PS de {WildPokemon}.
+Announcement_Template_Battle_14398_001	• {MapName}: Se ha aumentado la velocidad de desplazamiento de {WildPokemon}.
+Announcement_Template_Battle_14399_001	• {MapName}: Se ha reducido la velocidad de desplazamiento de {WildPokemon}.
+Announcement_Template_Battle_14400_001	• {MapName}: Se ha aumentado el daño infligido por {WildPokemon}.
+Announcement_Template_Battle_14401_001	• {MapName}: Se ha reducido el daño infligido por {WildPokemon}.
+Announcement_Template_Content_15363_001	Se han añadido nuevos objetos equipados:\n{内容1}, {内容2}\nPuedes conseguirlos en el Bazar Æos a partir del DD/MM/YYYY a las HH:MM.
+Announcement_Template_Content_15364_001	Se ha añadido un nuevo objeto equipado:\n{内容1}\nPuedes conseguirlo en el Bazar Æos a partir del DD/MM/YYYY a las HH:MM.
+Announcement_Template_Content_15365_001	Se ha reducido el tiempo de recarga.
+Announcement_Template_Content_15366_001	Se ha aumentado el tiempo de recarga.
+Announcement_Template_Content_15367_001	Se ha ajustado el tiempo de recarga del movimiento.
+Announcement_Template_Content_15368_001	Se ha reducido el número de golpes requerido para activar los efectos del movimiento.
+Announcement_Template_Content_15369_001	Se ha aumentado el número de golpes requerido para activar los efectos del movimiento.
+Announcement_Template_Content_15370_001	Se ha ajustado el número de golpes requerido para activar los efectos del movimiento.
+Announcement_Template_Content_15371_001	Se ha reducido el número de Pokémon golpeados por cada uso del movimiento.
+Announcement_Template_Content_15372_001	Se ha aumentado el número de Pokémon golpeados por cada uso del movimiento.
+Announcement_Template_Content_15373_001	Se ha ajustado el número de Pokémon golpeados por cada uso del movimiento.
+Announcement_Template_Content_15374_001	Se ha reducido la frecuencia de activación de los efectos del movimiento.
+Announcement_Template_Content_15375_001	Se ha aumentado la frecuencia de activación de los efectos del movimiento.
+Announcement_Template_Content_15376_001	Se ha ajustado la frecuencia de activación de los efectos del movimiento.
+Announcement_Template_Content_15377_001	Se ha ajustado la prioridad con la que golpea.
+Announcement_Template_Content_15378_001	Se ha reducido el tiempo requerido para activar el movimiento.
+Announcement_Template_Content_15379_001	Se ha aumentado el tiempo requerido para activar el movimiento.
+Announcement_Template_VersionUpdate_16111_001	Se han añadido nuevos objetos de combate:\n{内容1}, {内容2}\nPuedes conseguirlos en el Bazar Æos a partir del DD/MM/YYYY a las HH:MM.
+Announcement_Template_VersionUpdate_16112_001	Se ha añadido un nuevo objeto de combate:\n{内容1}\nPuedes conseguirlo en el Bazar Æos a partir del DD/MM/YYYY a las HH:MM.
+Announcement_Template_Content_17198_001	Se han solucionado errores relacionados con determinados movimientos y habilidades con el fin de mejorar los Combates Unite.
+Announcement_Template_Content_17246_001	Se ha cambiado el nombre del siguiente artículo.\nNombre anterior: {pokemon} {holowear style}\nNombre nuevo: {pokemon} {holowear style}
+Announcement_Template_Content_17673_001	A partir del DD/MM/YYYY a las HH:MM, las tarjetas de protección de rango recibidas como bonificación de la membresía Unite pasarán a ser válidas únicamente mientras dure la {0}.ª temporada.
+Announcement_Template_Content_18572_001	Próximamente: Nuevo Pokémon\n¡{pokemon} llegará muy pronto a Æos! ¡Puedes conseguir regalos con motivo de su llegada!
+Announcement_Template_Content_20047_001	Se ha reducido el daño infligido a los Pokémon salvajes.
+Announcement_Template_Content_20048_001	Se ha aumentado el daño infligido a los Pokémon salvajes.
+Announcement_Template_Content_20049_001	Se ha reducido el daño máximo que se puede infligir a los Pokémon salvajes.
+Announcement_Template_Content_20050_001	Se ha aumentado el daño máximo que se puede infligir a los Pokémon salvajes.
+Announcement_Template_Content_20051_001	Se ha reducido la energía del medidor Unite necesaria para activar el movimiento Unite.
+Announcement_Template_Content_20052_001	Se ha aumentado la energía del medidor Unite necesaria para activar el movimiento Unite.
+Announcement_Template_Content_20053_001	Se ha aumentado el número máximo de acumulaciones de los efectos pasivos al acertar con un movimiento.
+Announcement_Template_Content_20054_001	Se ha reducido el número máximo de acumulaciones de los efectos pasivos al acertar con un movimiento.
+Announcement_Template_Content_20055_001	Se ha debilitado el efecto de mejora de daño.
+Announcement_Template_Content_20056_001	Se ha potenciado el efecto de mejora de daño.
+Announcement_Template_Content_20057_001	Se ha aumentado el tiempo de recarga del efecto.
+Announcement_Template_Content_20058_001	Se ha reducido el tiempo de recarga del efecto.
+pokemon_rel_82	ataque potenciado
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透

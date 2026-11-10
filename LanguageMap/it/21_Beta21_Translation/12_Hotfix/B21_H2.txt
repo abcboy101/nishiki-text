@@ -151,6 +151,10 @@ OpsEvents_Event_Title_26696_001	Evento per festeggiare l'apertura di PokéPark[G
 Trainer_Suit_Name_26705_001	Set [Name:PokemonName Idx="1" ] 2 (blu): completo
 System_Title_Title_26706_001	Seleziona obiettivo
 System_Title_Title_26707_001	Obiettivo selezionato
+Announcement_Notify_Desc_26718_001	Sono state aggiornate le ricompense per il tiro a segno! Stile cyberpunk (Ceruledge), Stile spaziale (Gengar) e Stile teatro (Sylveon) nuovamente disponibili, ognuno con pacchi effetti speciali mosse!
+Announcement_Notify_Desc_26719_001	È stata aggiornata la sfida cofanetto del tesoro! Stile cyberpunk (Darkrai) ora disponibile!
+Announcement_Notify_Desc_26717_001	Abbiamo aggiornato il testo nella modalità draft in modo da visualizzare se la tua squadra sceglierà per prima o per seconda.
+Announcement_Notify_Desc_26716_001	Abbiamo implementato delle funzioni che incoraggiano a giocare di squadra e a comunicare con i propri compagni.\n1. Ora puoi usare la chat veloce nelle lobby! Abbiamo aggiunto nuovi messaggi chat veloce per congratularsi con i membri della propria squadra.\n2. Ora puoi selezionare "Riprova con questa squadra" nella schermata dei risultati. Verrà formata automaticamente una squadra con i giocatori della stessa squadra che toccano questo pulsante, in modo da dar loro la possibilità di affrontare la lotta successiva insieme.
 Trainer_Photo_Name_26725_001	Adesivo (Set cronache antiche: [Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26726_001	Cornice (Set cronache antiche: [Name:PokemonName Idx="1" ])
 Trainer_Photo_Name_26728_001	Sfondo (Set cronache antiche: [Name:PokemonName Idx="1" ])
@@ -167,5 +171,6 @@ System_Event_Title_25307_002	I punti licenza esclusivi in eccesso saranno conver
 System_Event_Title_25308_002	Hai superato di {0} il numero massimo di punti licenza di questo Pokémon.\nUn totale di {1} verrà convertito in punti licenza universali.
 HeldItem_Desc_ExpShare_003	Finché il Pokémon ha meno Punti Esperienza del resto della squadra, riceve Punti Esperienza ({1@SkillEffect1Para2} al secondo).
 HeldItem_Desc_ExpShare_Simple_002	Aumenta i Punti Esperienza guadagnati con il passare del tempo finché il Pokémon a cui è assegnato ha meno Punti Esperienza del resto della squadra.
+Announcement_Notify_Desc_26907_001	È stata aggiornata la sfida cofanetto del tesoro! Set steampunk (Ho-Oh) ora disponibile, e Stile eroe (Charizard) nuovamente disponibile!
 Pkm_Skill_Desc_25021_002	Tenendo premuto il pulsante della mossa, il Pokémon prepara la dura foglia del suo porro. Fintanto che la foglia resta in posizione difensiva, para e annulla tutti gli attacchi per un certo lasso di tempo, dopodiché riduce i danni ricevuti. Rilasciando il pulsante della mossa, il Pokémon scatta nella direzione indicata, infliggendo danni. Se la foglia blocca un attacco, la seconda fase sarà potenziata e il Pokémon infliggerà danni aggiuntivi, rallenterà gli avversari e sarà protetto da uno scudo. Se il Pokémon para un attacco, il tempo di ricarica della seconda fase della mossa verrà ridotto.
 Pkm_UniteLicense_Name_27161_001	Farfetch'd di Galar

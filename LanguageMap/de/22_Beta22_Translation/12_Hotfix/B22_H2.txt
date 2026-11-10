@@ -163,6 +163,9 @@ System_Event_Title_25307_003	Überschüssige Lizenz-Punkte für Pokémon, deren 
 Pkm_Skill_Effect_27720_001	Standardeffekt\nAnmut ([Name:PokemonName Idx="1" ]): Attacke {0}
 Pkm_Skill_Effect_27721_001	Attacken-Effekt\nAnmut ([Name:PokemonName Idx="1" ]): Attacke {0}
 Pkm_Skill_Effect_27722_001	Attacken-Spezialeffekt-Paket\nAnmut ([Name:PokemonName Idx="1" ]): Attacke {0}
+Announcement_Notify_Desc_27719_001	Angebotscoupon (-50 % Aeos-Juwelen) bald verfügbar!
+Announcement_Notify_Desc_27718_001	Neue Schatztruhen-Herausforderung bald verfügbar! Du wirst die Ordnungshüter-Holowear für Knakrack erhalten können!
+Announcement_Notify_Desc_27717_001	Preiswerfen wird bald aktualisiert! Harnisch-Holowear für Scherox wieder verfügbar!
 OpsSystem_Notify_Desc_27728_001	Du kannst mit Pokémon aus der Johto-Region kämpfen!
 OpsSystem_Notify_Desc_27729_001	Die nächsten Pokémon stürzen sich ins Kampfgetümmel!
 Pkm_Skill_Desc_26508_002	Jeder {0}. Standardangriff wird zu einem verstärkten Angriff, der zusätzlichen Schaden zufügt, wenn er trifft.\nWenn ein verstärkter Angriff gegnerische Pokémon trifft, kann der Anwender sofort eine Attacke einsetzen. Wird eine Attacke sofort eingesetzt, wird die Unite-Attackenleiste leicht gefüllt.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	Das Speichern mehrerer Änderungen an der Liste ausge
 System_Rule_Tips_27703_001	Einige Trainer verfügen nicht über genügend Unite-Lizenzen. Unite-Kampf konnte nicht gestartet werden.
 System_Rule_Name_27704_001	Ansehen
 System_Rule_Name_27705_001	Kann angesehen werden
+Announcement_Notify_Desc_27961_001	Preiswerfen aktualisiert! Die Teatime-Holowear für Pixi ist jetzt verfügbar!
+Announcement_Notify_Desc_27960_001	Neue Schatztruhen-Herausforderung jetzt verfügbar! Du kannst die Aurora-Holowear für Suicune erhalten!
+Announcement_Notify_Desc_27959_001	Johto-Spezialladen jetzt verfügbar!
+Announcement_Notify_Desc_27958_001	Eine neue Kampfpass-Saison hat begonnen!
+Announcement_Notify_Desc_27956_001	Der Effektradius für das Erhalten von Erfahrungspunkten wurde von 6 auf 7 Meter angepasst.
+Announcement_Notify_Desc_27955_001	Du kannst jetzt den All-Star-Veto-Modus in Turnieren aktivieren! Dadurch wird es noch wichtiger, eine geeignete Kampfstrategie zu entwickeln!
 NPCDialog_Text_9187_003	Treffer!\nDu hast echt was auf dem Kasten, <color=#ff7c00>Trainer</color>!\nLass uns als Nächstes zu einer <color=#ff7c00>Übung im Punkten</color> übergehen!
 Tutorial_NPCDialog_10001_1_003	Also gut, Trainer! Lass mich dir gleich mal die Grundlagen erklären! Dabei wird uns das [Name:PokemonName Idx="1" ] aus dem Forschungsinstitut helfen.
 Tutorial_NPCDialog_10000_6_003	Natürlich, Professorin. Überlassen Sie das nur mir! Schön, dich kennenzulernen, Trainer. Dann erklär ich dir mal, wie genau Unite-Kämpfe funktionieren!

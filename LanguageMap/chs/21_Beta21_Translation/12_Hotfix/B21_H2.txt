@@ -151,6 +151,10 @@ OpsEvents_Event_Title_26696_001	PokéPark KANTO开业纪念活动
 Trainer_Suit_Name_26705_001	[Name:PokemonName Idx="1" ]套装2（蓝色）：上下组合
 System_Title_Title_26706_001	设置为目标
 System_Title_Title_26707_001	已设置
+Announcement_Notify_Desc_26718_001	奖品机更新！新潮街头风格的苍炎刃鬼、宇宙风格的耿鬼、演剧风格的仙子伊布将和招式特效扩充包一起再次登场！
+Announcement_Notify_Desc_26719_001	宝箱挑战更新！新潮街头风格的达克莱伊登场！
+Announcement_Notify_Desc_26717_001	改善选秀模式中的文字显示，使玩家能够辨别宝可梦的选择顺序（先攻/后攻）。
+Announcement_Notify_Desc_26716_001	能够帮助团队合作与沟通的功能上线。\n1.可以在大厅画面使用快捷发言了！另外，还新增了称赞队伍的语句。\n2.在结算画面新增了能以当前队伍再次游玩的“使用此队伍重试”按键。按下按键的队友之间将自动组队，并可以一起进入下一次对战。
 Trainer_Photo_Name_26725_001	贴纸（玄幻套装）（[Name:PokemonName Idx="1" ]）
 Trainer_Photo_Name_26726_001	边框（玄幻套装）（[Name:PokemonName Idx="1" ]）
 Trainer_Photo_Name_26728_001	背景（玄幻套装）（[Name:PokemonName Idx="1" ]）
@@ -167,5 +171,6 @@ System_Event_Title_25307_002	超过上限的宝可梦的参赛证点数将转换
 System_Event_Title_25308_002	宝可梦的参赛证点数已超出上限{0}点。\n累计{1}点将转换为共通的参赛证点数。
 HeldItem_Desc_ExpShare_003	当自身的经验值为友方队伍内最低时，每秒获得的经验值增加{1@SkillEffect1Para2}。
 HeldItem_Desc_ExpShare_Simple_002	自身的经验值在队伍内为最低的期间内，自然获得的经验值会有所增长。
+Announcement_Notify_Desc_26907_001	宝箱挑战更新。“时空齿轮套装（凤王）”新登场！“英雄风格喷火龙”也再次登场！
 Pkm_Skill_Desc_25021_002	在按住招式按键期间会举起坚硬的葱叶。举起葱叶后会在短时间内完全防住攻击，随后减少受到的伤害。松开招式按键时会向指定方向突击并造成伤害。用葱叶承受攻击会强化招式的第2段，追加造成减速效果并获得护盾。成功完全防住攻击时，会缩短另一个招式的等待时间。
 Pkm_UniteLicense_Name_27161_001	伽勒尔大葱鸭

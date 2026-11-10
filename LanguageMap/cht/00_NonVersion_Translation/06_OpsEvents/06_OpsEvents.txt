@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	在[Name:MapName Idx="1" ]累計打倒{0}次[Name:PokemonName Idx="2" ]
+OpsEvents_TaskDesc_Template_7650_Common_001	在[Name:MapName Idx="1" ]累計打倒{0}隻對方隊伍的寶可夢
+OpsEvents_TaskDesc_Template_7658_Common_001	在[Name:MapName Idx="1" ]累計打斷{0}次得分
+OpsEvents_TaskDesc_Template_7666_Common_001	在[Name:MapName Idx="1" ]的1場對戰中獲得{0}分以上
+OpsEvents_TaskDesc_Template_7674_Common_001	在[Name:MapName Idx="1" ]累計使用{0}次集結招式
+OpsEvents_TaskDesc_Template_8205_Common_001	在[Name:MapName Idx="1" ]累計拾取{0}個文柚果
+OpsEvents_TaskDesc_Template_8455_Common_001	在[Name:ModeName Idx="1" ]累計協助攻擊{0}次
+OpsEvents_TaskDesc_Template_7698_Common_001	在[Name:ModeName Idx="1" ]累計打斷{0}次得分
+OpsEvents_TaskDesc_Template_7702_001	在[Name:ModeName Idx="1" ]累計獲得{0}次全場最佳
+OpsEvents_TaskDesc_Template_7706_Common_001	在[Name:ModeName Idx="1" ]的1場對戰中獲得{0}分以上
+OpsEvents_TaskDesc_Template_7708_001	以{0}分以上的差距贏得{1}場對戰
+OpsEvents_TaskDesc_Template_7709_Common_001	在[Name:MapName Idx="1" ]以{0}分以上的差距贏得{1}場對戰
+OpsEvents_TaskDesc_Template_7719_001	協助隊友將對方寶可夢變成雪人。
+OpsEvents_TaskDesc_Template_8467_Common_001	在[Name:ModeName Idx="1" ]累計打倒{0}隻對方隊伍的寶可夢
+OpsEvents_TaskDesc_Template_8219_Common_001	在[Name:MapName Idx="1" ]累計獲得{0}分以上
+OpsEvents_TaskDesc_Template_8473_Common_001	在[Name:ModeName Idx="1" ]累計獲得{0}分以上
+OpsEvents_TaskDesc_Template_8223_001	在[Name:ModeName Idx="1" ]（[Name:MapName Idx="2" ]）累計獲得{0}次全場最佳
+OpsEvents_TaskDesc_Template_7747_Common_001	在[Name:MapName Idx="1" ]累計拾取掉落在地圖上的得分達到{0}分
+OpsEvents_TaskDesc_Template_8228_Common_001	在[Name:MapName Idx="1" ]累計完成{0}次得分
+OpsEvents_TaskDesc_Template_8486_Common_001	在[Name:ModeName Idx="1" ]累計完成{0}次得分
+OpsEvents_TaskDesc_Template_7766_Common_001	在[Name:MapName Idx="1" ]累計協助攻擊{0}次
+OpsEvents_TaskDesc_Template_7781_Common_001	在[Name:MapName Idx="1" ]獲得{0}次全場最佳
+OpsEvents_TaskDesc_Template_8241_Common_001	在[Name:MapName Idx="1" ]累計打倒{0}隻加速狀態的對方隊伍的寶可夢
+OpsEvents_TaskDesc_Template_8244_001	在[Name:MapName Idx="1" ]累計站在傳送帶上{0}秒
 OpsEvents_TaskDesc_Template_7800_Common_001	在[Name:ModeName Idx="1" ]累計打倒{0}次[Name:PokemonName Idx="2" ]
+OpsEvents_TaskDesc_Template_7833_Common_001	在[Name:MapName Idx="1" ]累計打倒{0}隻野生寶可夢
+OpsEvents_TaskDesc_Template_8521_001	在[Name:ModeName Idx="1" ]累計打倒{0}次[Name:PokemonName Idx="2" ]
+OpsEvents_TaskDesc_Template_7842_001	{0}隻以上的我方寶可夢一起在同一個得分區時得分{1}次
 OpsEvents_TaskDesc_Template_7845_Common_001	和好友一起在[Name:MapName Idx="1" ]贏得{0}場對戰
+OpsEvents_TaskDesc_Template_8529_Common_001	和好友一起贏得{0}場[Name:ModeName Idx="1" ]
 OpsEvents_TaskDesc_Template_7855_Common_001	和好友一起在[Name:MapName Idx="1" ]參加{0}場對戰
+OpsEvents_TaskDesc_Template_8536_Common_001	和好友一起參加{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7866_001	向好友發送{0}次邀請
+OpsEvents_TaskDesc_Template_7870_001	觀看{0}次好友對戰
+OpsEvents_TaskDesc_Template_8268_Common_001	在[Name:MapName Idx="1" ]贏得{0}場[Name:ModeName Idx="2" ]
+OpsEvents_TaskDesc_Template_8549_Common_001	贏得{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8271_Common_001	在[Name:MapName Idx="1" ]參加{0}場[Name:ModeName Idx="2" ]
+OpsEvents_TaskDesc_Template_8554_001	參加{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7892_Common_001	用[Name:PokemonType Idx="2" ]寶可夢在[Name:MapName Idx="1" ]參加{0}場對戰
+OpsEvents_TaskDesc_Template_7917_Common_001	使用對戰道具在[Name:MapName Idx="1" ]參加{0}場對戰
+OpsEvents_TaskDesc_Template_7922_Common_001	攜帶持有物在[Name:MapName Idx="1" ]參加{0}場對戰
+OpsEvents_TaskDesc_Template_8596_Common_001	在[Name:ModeName Idx="1" ]累計使用{0}次超級彈跳裝置
+OpsEvents_TaskDesc_Template_7927_Common_001	在[Name:MapName Idx="1" ]累計使用{0}次超級彈跳裝置
+OpsEvents_TaskDesc_Template_8600_Common_001	用不同類型的寶可夢參加{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7934_Common_001	用不同類型的寶可夢在[Name:MapName Idx="1" ]參加{0}場對戰
 OpsEvents_TaskDesc_Template_8314_001	用不同類型的寶可夢贏得{0}場對戰
+OpsEvents_TaskDesc_Template_7962_Common_001	用[Name:PokemonType Idx="2" ]寶可夢在[Name:MapName Idx="1" ]贏得{0}場對戰
 OpsEvents_TaskDesc_Template_8634_Common_001	贏得{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8635_001	參加{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7998_001	正式上線紀念禮物
+OpsEvents_TaskDesc_Template_7999_001	上線{0}天紀念禮物
+OpsEvents_TaskDesc_Template_8001_001	智慧型手機版上線{0}天紀念禮物
+OpsEvents_TaskDesc_Template_8002_001	事前登錄人數突破{0}人！
+OpsEvents_TaskDesc_Template_8015_001	使用{0}次對戰道具
+OpsEvents_TaskDesc_Template_8016_001	獲得{0}次禮物
+OpsEvents_TaskDesc_Template_8018_001	使用{0}張億奧斯幣加速卡
+OpsEvents_TaskDesc_Template_8019_001	使用{0}張對戰點數加速卡
+OpsEvents_TaskDesc_Template_8032_001	使用對戰道具（傷藥除外）參加{0}場對戰
+OpsEvents_TaskDesc_Template_8668_001	使用{0}次快捷發言「進攻！」
+OpsEvents_TaskDesc_Template_8669_Common_001	在[Name:ModeName Idx="1" ]以{0}分以上的差距贏得{1}場對戰
+OpsEvents_TaskDesc_Template_8672_Common_001	在[Name:ModeName Idx="1" ]累計拾取掉落在地圖上的得分達到{0}分
+OpsEvents_TaskDesc_Template_8679_001	在1場對戰中獲得{0}分以上
 OpsEvents_TaskDesc_Template_8680_Common_001	贏得{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8683_Common_001	用[Name:PokemonType Idx="2" ]寶可夢參加{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8686_Common_001	參加{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8700_Common_001	使用對戰道具參加{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8704_Common_001	用[Name:PokemonType Idx="2" ]寶可夢贏得{0}場[Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8723_Common_001	在[Name:ModeName Idx="1" ]累計打倒{0}隻野生寶可夢
+OpsEvents_TaskDesc_Template_8725_Common_001	在[Name:ModeName Idx="1" ]累計打倒{0}隻加速狀態的對方隊伍的寶可夢
+OpsEvents_TaskDesc_Template_8728_Common_001	在[Name:ModeName Idx="1" ]獲得{0}次全場最佳
+OpsEvents_TaskDesc_Template_8730_Common_001	在[Name:ModeName Idx="1" ]使用{0}次集結招式
+OpsEvents_TaskDesc_Template_8733_Common_001	在[Name:ModeName Idx="1" ]累計拾取{0}個文柚果
+OpsEvents_TaskDesc_Template_8738_001	累計打斷{0}次得分
+OpsEvents_TaskDesc_Template_8743_Common_001	用[Name:PokemonType Idx="1" ]寶可夢贏得{0}場對戰

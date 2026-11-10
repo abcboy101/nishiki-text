@@ -163,6 +163,9 @@ System_Event_Title_25307_003	Si vous possédez déjà le permis Unité d'un Pok�
 Pkm_Skill_Effect_27720_001	Effet standard\n[Name:PokemonName Idx="1" ] gracieux[Grm:nbsp ]: capacité {0}
 Pkm_Skill_Effect_27721_001	Effet spécial\n[Name:PokemonName Idx="1" ] gracieux[Grm:nbsp ]: capacité {0}
 Pkm_Skill_Effect_27722_001	Boîte d'effets spéciaux pour capacités\n[Name:PokemonName Idx="1" ] gracieux[Grm:nbsp ]: capacité {0}
+Announcement_Notify_Desc_27719_001	Un bon de réduction Gemmes Æos (50[Grm:nbsp ]%) sera bientôt disponible[Grm:nbsp ]!
+Announcement_Notify_Desc_27718_001	Le défi coffre au trésor sera bientôt mis à jour[Grm:nbsp ]! La tenue néo-gardien (Carchacrok) sera disponible[Grm:nbsp ]!
+Announcement_Notify_Desc_27717_001	Le distributeur de cadeaux sera bientôt mis à jour[Grm:nbsp ]! Cizayox en armure est de nouveau disponible[Grm:nbsp ]!
 OpsSystem_Notify_Desc_27728_001	Combattez avec des Pokémon de la région de Johto[Grm:nbsp ]!
 OpsSystem_Notify_Desc_27729_001	Les prochains Pokémon à rejoindre la mêlée[Grm:nbsp ]!
 Pkm_Skill_Desc_26508_002	L'attaque de base est renforcée toutes les {0} attaques, ce qui inflige plus de dégâts quand elle touche un adversaire.\nQuand une attaque renforcée touche des Pokémon adverses, le lanceur peut instantanément utiliser une autre capacité, et en l'utilisant, la jauge Unité se charge légèrement.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	Impossible de sauvegarder les changements effectués 
 System_Rule_Tips_27703_001	Le Combat Unité ne peut pas être lancé car certains Dresseurs ne possèdent pas assez de permis Unité.
 System_Rule_Name_27704_001	Vérifier
 System_Rule_Name_27705_001	Vérifiable(s)
+Announcement_Notify_Desc_27961_001	Distributeur de cadeaux mis à jour[Grm:nbsp ]! Mélodelfe pause goûter est maintenant disponible[Grm:nbsp ]!
+Announcement_Notify_Desc_27960_001	Mise à jour du défi coffre au trésor[Grm:nbsp ]! Suicune aurore boréale est maintenant disponible[Grm:nbsp ]!
+Announcement_Notify_Desc_27959_001	La boutique spéciale de Johto est disponible[Grm:nbsp ]!
+Announcement_Notify_Desc_27958_001	Une nouvelle saison de Pass de combat a commencé[Grm:nbsp ]!
+Announcement_Notify_Desc_27956_001	Le rayon maximal d'obtention de Points d'Expérience est passé de 6[Grm:nbsp ]à 7[Grm:nbsp ]mètres.
+Announcement_Notify_Desc_27955_001	Vous pouvez maintenant activer le Mode draft All-Star durant les tournois[Grm:nbsp ]! Cela rendra chaque partie encore plus stratégique[Grm:nbsp ]!
 NPCDialog_Text_9187_003	<color=#ff7c00>Bien joué</color>[Grm:nbsp ]! Tu as du talent[Grm:nbsp ]!\nPassons officiellement à <color=#ff7c00>la pratique des paniers</color>[Grm:nbsp ]!
 Tutorial_NPCDialog_10001_1_003	Bon, c'est parti pour un peu de pratique[Grm:nbsp ]! On va s'exercer ensemble avec le [Name:PokemonName Idx="1" ] du centre de recherche[Grm:nbsp ]!
 Tutorial_NPCDialog_10000_6_003	Laissez-moi faire, Professeure Phora[Grm:nbsp ]!\nEnchanté[Grm:nbsp ]! Écoute bien mes explications, et les Combats Unité n'auront plus de secrets pour toi[Grm:nbsp ]!

@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	Abilita il tracciamento dalla sezione "Privacy" 
 Version_Update_Tips1_Desc_001	Spazio insufficiente per installare l'aggiornamento. Fai spazio nel dispositivo e riprova.
 Version_Update_Tips1_Title_001	Spazio insufficiente nel dispositivo.
 Login_GameError_Tips_001	Si è verificato un errore durante l'accesso. Riavvia il gioco.
-Offline_Tips_Error_SinglePlayerMode_Content_001	Si è verificato un errore di rete. Controlla la connessione e riprova, oppure gioca in modalità offline.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Si è verificato un errore di rete. Controlla la connessione e riprova.
 Offline_Tips_SinglePlayerMode_001	Modalità offline
 System_Confirm_Common_001	Ok
 fontGroup_0	Nishiki_Font_en
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	Impossibile installare l'aggiornamento.\nProva le seguenti operazioni:\n1. Torna al menu principale e riprova ad aggiornare il software.\n2. Torna alla schermata del titolo e svuota la cache.\n3. Attendi e prova di nuovo. 
+System_Button_Name_28984_001	Modalità archivio
+System_Notify_Title_28987_001	La scadenza per scaricare la modalità archivio era martedì 23 marzo 2027. Se il download non è stato completato in tempo, non avrai accesso alla modalità archivio. Ti ringraziamo per il tuo supporto a Pokémon[Grm:nbsp ]UNITE.

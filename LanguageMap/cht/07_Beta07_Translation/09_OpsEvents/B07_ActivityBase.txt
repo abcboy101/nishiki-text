@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	背景（丹帝）
 OpsEvents_Item_Name_11881_001	動作（丹帝）
 OpsEvents_Banner_Title_11883_001	高雅風格
 System_Game_Mode_Name_11887_001	天降訓練家！
+System_Game_Mode_Name_11887_lowcase	天降訓練家！
 OpsEvents_Item_Name_11888_001	天降訓練家挑戰券（免費）
 OpsEvents_Item_Desc_11889_001	可參加「[Name:ModeName Idx="1" ]」的挑戰券。不需付費即可獲得。
 OpsEvents_Item_Name_11890_001	天降訓練家挑戰券
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	銀的徽章隨機盒
 OpsEvents_Item_Desc_12160_003	開啟盒子後，可從{0}種徽章中隨機獲得1個銀或金的徽章。\n獲得銀的徽章的機率為{1}％，獲得金的徽章的機率為{2}％。
 OpsEvents_Item_Desc_12161_003	開啟盒子後，可從{0}種徽章中隨機獲得1個金的徽章。
 OpsEvents_Event_Tips_12181_001	領取特別報酬之後，可繼續兌換剩餘的膠囊報酬。
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	贏得{0}場初級的[Name:ModeName Idx="1" ]
 OpsEvents_Task_Desc_12202_001	贏得{0}場中級的[Name:ModeName Idx="1" ]
 OpsEvents_Task_Desc_12203_001	贏得{0}場高級的[Name:ModeName Idx="1" ]

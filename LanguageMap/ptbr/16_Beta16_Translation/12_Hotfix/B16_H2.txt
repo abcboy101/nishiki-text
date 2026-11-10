@@ -106,5 +106,7 @@ OpsEvents_Event_Decs_21364_001	Você pode receber as seguintes recompensas com u
 Pkm_Skill_Desc_20486_001	O usuário causa dano com um poder sombrio aos Pokémon oponentes designados e aos Pokémon próximos, deixando uma marca neles.\nQuando o usuário causar dano aos Pokémon oponentes marcados, as marcas são removidas e os Pokémon oponentes adormecem.
 Pkm_Skill_Desc_20490_001	O usuário ganha {0} [Grm:Qty S="contador" P="contadores" ] de Trama Maldosa enquanto se movimenta na direção designada.\nÉ possível armazenar no máximo {1} [Grm:Qty S="contador" P="contadores" Idx="1" ] de Trama Maldosa.\nNo próximo ataque básico ou ataque potenciado, o usuário consome todos os contadores de Trama Maldosa e causa dano adicional com base no número de contadores consumidos.\nÉ possível reservar até {2} [Grm:Qty S="uso" P="usos" Idx="2" ] deste movimento.
 Pkm_Skill_Desc_20492_001	Melhoria: reserva {0} [Grm:Qty S="uso" P="usos" ] deste movimento quando um Pokémon oponente adormecer.
+Announcement_Version_Update_21375_001	[Name:PokemonName Idx="1" ] se juntou à batalha! Você pode participar do evento para obter [Name:PokemonName Idx="2" ] ou Holowear!
+Announcement_Version_Update_21376_001	Evento de Halloween (19/10/2024 a 12/11/2024):\nDurante o evento, você pode concluir missões e desafios do Evento de Halloween para coletar moedas e depois trocá-las por recompensas no Dispensador de Cápsulas.\nParticipe do evento para ganhar recompensas!
 HeldItem_ScoreController_002	Controle de Gol
 BattleItem_Item_Name_20532_002	Controle de Gol

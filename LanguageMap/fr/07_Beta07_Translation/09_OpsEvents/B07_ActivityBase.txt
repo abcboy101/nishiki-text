@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	Arrière-plan (Tarak)
 OpsEvents_Item_Name_11881_001	Pose (Tarak)
 OpsEvents_Banner_Title_11883_001	Style raffiné
 System_Game_Mode_Name_11887_001	Combat des légendes
+System_Game_Mode_Name_11887_lowcase	Combat des légendes
 OpsEvents_Item_Name_11888_001	Ticket des légendes (sans frais)
 OpsEvents_Item_Desc_11889_001	Vous permet de participer au [Name:ModeName Idx="1" ] sans frais.
 OpsEvents_Item_Name_11890_001	Ticket des légendes
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	Boîte de Médailles (argent)
 OpsEvents_Item_Desc_12160_003	Contient une Médaille en or ou en argent au hasard parmi {0} Médailles possibles.\nLes chances de recevoir une Médaille en argent sont de {1}[Grm:nbsp ]%, et celles de recevoir une Médaille en or de {2}[Grm:nbsp ]%.
 OpsEvents_Item_Desc_12161_003	Contient une Médaille en or au hasard parmi {0} Médailles possibles.
 OpsEvents_Event_Tips_12181_001	Après avoir reçu votre récompense spéciale, vous pouvez ensuite échanger davantage de capsules.
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	Remporter un [Name:ModeName Idx="1" ] au niveau facile {0} fois
 OpsEvents_Task_Desc_12202_001	Remporter un [Name:ModeName Idx="1" ] au niveau intermédiaire {0} fois
 OpsEvents_Task_Desc_12203_001	Remporter un [Name:ModeName Idx="1" ] au niveau difficile {0} fois

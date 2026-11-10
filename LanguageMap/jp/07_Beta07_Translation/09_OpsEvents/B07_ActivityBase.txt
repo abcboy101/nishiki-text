@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	背景（ダンデ）
 OpsEvents_Item_Name_11881_001	ポーズ（ダンデ）
 OpsEvents_Banner_Title_11883_001	エレガントスタイル
 System_Game_Mode_Name_11887_001	乱入！トレーナーバトル
+System_Game_Mode_Name_11887_lowcase	乱入！トレーナーバトル
 OpsEvents_Item_Name_11888_001	トレーナーバトル\nチャレンジチケット（FREE）
 OpsEvents_Item_Desc_11889_001	無料でもらえる[Name:ModeName Idx="1" ]に参加できる\nチャレンジチケット。
 OpsEvents_Item_Name_11890_001	トレーナーバトル\nチャレンジチケット
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	シルバーメダル\nランダムBOX
 OpsEvents_Item_Desc_12160_003	BOXを開けると、{0}種の中から\nランダムで、シルバーあるいは\nゴールドのメダルが1枚もらえます。\n確率はシルバーのメダルが{1}%、\nゴールドのメダルが{2}%です。
 OpsEvents_Item_Desc_12161_003	BOXを開けると、{0}種の中から\nランダムで、ゴールドのメダル1枚が\nもらえます。
 OpsEvents_Event_Tips_12181_001	特別報酬を受け取ったあとに、引き続き残りのカプセル報酬を引き換えることができます。
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	初級の[Name:ModeName Idx="1" ]で{0}回勝利する
 OpsEvents_Task_Desc_12202_001	中級の[Name:ModeName Idx="1" ]で{0}回勝利する
 OpsEvents_Task_Desc_12203_001	上級の[Name:ModeName Idx="1" ]で{0}回勝利する

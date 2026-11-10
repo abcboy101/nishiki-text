@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	In [Name:MapName Idx="1" ], defeat [Name:PokemonName Idx="2" ] a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_7650_Common_001	In [Name:MapName Idx="1" ], knock out a total of {0} Pokémon from the opposing team
+OpsEvents_TaskDesc_Template_7658_Common_001	In [Name:MapName Idx="1" ], block a total of {0} [Grm:Qty S="goal" P="goals" ]
+OpsEvents_TaskDesc_Template_7666_Common_001	In [Name:MapName Idx="1" ], score {0} or more points in a single battle
+OpsEvents_TaskDesc_Template_7674_Common_001	In [Name:MapName Idx="1" ], use a Unite Move a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8205_Common_001	In [Name:MapName Idx="1" ], pick up a total of {0} Sitrus [Grm:Qty S="Berry" P="Berries" ]
+OpsEvents_TaskDesc_Template_8455_Common_001	In [Name:ModeName Idx="1" ] format, make a total of {0} [Grm:Qty S="assist" P="assists" ]
+OpsEvents_TaskDesc_Template_7698_Common_001	In [Name:ModeName Idx="1" ] format, block a total of {0} [Grm:Qty S="goal" P="goals" ]
+OpsEvents_TaskDesc_Template_7702_001	In [Name:ModeName Idx="1" ] format, become the MVP a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_7706_Common_001	In [Name:ModeName Idx="1" ] format, score {0} or more points in a single battle
+OpsEvents_TaskDesc_Template_7708_001	Win {1} [Grm:Qty S="battle" P="battles" Idx="1" ] by {0} [Grm:Qty S="point" P="points" ] or more
+OpsEvents_TaskDesc_Template_7709_Common_001	In [Name:MapName Idx="1" ], win {1} [Grm:Qty S="battle" P="battles" Idx="1" ] by {0} [Grm:Qty S="point" P="points" ] or more
+OpsEvents_TaskDesc_Template_7719_001	Assist teammates in turning opposing Pokémon into snowmen.
+OpsEvents_TaskDesc_Template_8467_Common_001	In [Name:ModeName Idx="1" ] format, knock out a total of {0} Pokémon from the opposing team
+OpsEvents_TaskDesc_Template_8219_Common_001	In [Name:MapName Idx="1" ], score a total of {0} points or more
+OpsEvents_TaskDesc_Template_8473_Common_001	In [Name:ModeName Idx="1" ] format, score a total of {0} points or more
+OpsEvents_TaskDesc_Template_8223_001	In [Name:ModeName Idx="1" ] format, become the MVP {0} [Grm:Qty S="time" P="times" ] in [Name:MapName Idx="2" ]
+OpsEvents_TaskDesc_Template_7747_Common_001	In [Name:MapName Idx="1" ], pick up {0} energy [Grm:Qty S="point" P="points" ] off the ground
+OpsEvents_TaskDesc_Template_8228_Common_001	In [Name:MapName Idx="1" ], score a total of {0} [Grm:Qty S="goal" P="goals" ]
+OpsEvents_TaskDesc_Template_8486_Common_001	In [Name:ModeName Idx="1" ] format, score a total of {0} [Grm:Qty S="goal" P="goals" ]
+OpsEvents_TaskDesc_Template_7766_Common_001	In [Name:MapName Idx="1" ], make a total of {0} [Grm:Qty S="assist" P="assists" ]
+OpsEvents_TaskDesc_Template_7781_Common_001	In [Name:MapName Idx="1" ], become the MVP {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8241_Common_001	In [Name:MapName Idx="1" ], knock out a total of {0} Pokémon from the opposing team while their movement speed is increased
+OpsEvents_TaskDesc_Template_8244_001	In [Name:MapName Idx="1" ], use conveyor lanes for a total of {0} [Grm:Qty S="second" P="seconds" ]
 OpsEvents_TaskDesc_Template_7800_Common_001	In [Name:ModeName Idx="1" ] format, defeat [Name:PokemonName Idx="2" ] a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_7833_Common_001	In [Name:MapName Idx="1" ], defeat a total of {0} wild Pokémon
+OpsEvents_TaskDesc_Template_8521_001	In [Name:ModeName Idx="1" ] format, defeat [Name:PokemonName Idx="2" ] a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_7842_001	Score a total of {1} [Grm:Qty S="goal" P="goals" Idx="1" ] with {0} or more ally Pokémon in the same goal zone
 OpsEvents_TaskDesc_Template_7845_Common_001	In [Name:MapName Idx="1" ], win {0} [Grm:Qty S="battle" P="battles" ] with a friend 
+OpsEvents_TaskDesc_Template_8529_Common_001	In [Name:ModeName Idx="1" ] format, win {0} [Grm:Qty S="battle" P="battles" ] with a friend
 OpsEvents_TaskDesc_Template_7855_Common_001	In [Name:MapName Idx="1" ], participate in {0} [Grm:Qty S="battle" P="battles" ] with a friend
+OpsEvents_TaskDesc_Template_8536_Common_001	Participate in [Name:ModeName Idx="1" ] format with a friend {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_7866_001	Invite a friend to form a team {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_7870_001	Spectate a friend’s battle {0} [Grm:Qty S="time" P="times" ]\n
+OpsEvents_TaskDesc_Template_8268_Common_001	In [Name:ModeName Idx="2" ] format, win {0} [Grm:Qty S="time" P="times" ] in [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8549_Common_001	In [Name:ModeName Idx="1" ] format, win {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8271_Common_001	In [Name:ModeName Idx="2" ] format, participate in {0} [Grm:Qty S="battle" P="battles" ] in [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8554_001	In [Name:ModeName Idx="1" ] format, participate in {0} [Grm:Qty S="battle" P="battles" ]
+OpsEvents_TaskDesc_Template_7892_Common_001	In [Name:MapName Idx="1" ], participate in {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of the following role: [Name:PokemonType Idx="2" ]
+OpsEvents_TaskDesc_Template_7917_Common_001	In [Name:MapName Idx="1" ], participate in {0} [Grm:Qty S="battle" P="battles" ] with a battle item equipped
+OpsEvents_TaskDesc_Template_7922_Common_001	In [Name:MapName Idx="1" ], participate in {0} [Grm:Qty S="battle" P="battles" ] with a held item equipped
+OpsEvents_TaskDesc_Template_8596_Common_001	In [Name:ModeName Idx="1" ] format, use the superjump springboard a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_7927_Common_001	In [Name:MapName Idx="1" ], use the superjump springboard a total of {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8600_Common_001	In [Name:ModeName Idx="1" ] format, participate in {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of different roles
+OpsEvents_TaskDesc_Template_7934_Common_001	In [Name:MapName Idx="1" ], participate in {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of different roles
 OpsEvents_TaskDesc_Template_8314_001	Win {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of different roles
+OpsEvents_TaskDesc_Template_7962_Common_001	In [Name:MapName Idx="1" ], win {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of the following role: [Name:PokemonType Idx="2" ]
 OpsEvents_TaskDesc_Template_8634_Common_001	In [Name:ModeName Idx="1" ] format, win {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8635_001	In [Name:ModeName Idx="1" ] format, participate in {0} [Grm:Qty S="battle" P="battles" ]
+OpsEvents_TaskDesc_Template_7998_001	Release Commemorative Gift
+OpsEvents_TaskDesc_Template_7999_001	Commemorative gift to celebrate {0} [Grm:Qty S="day" P="days" ] since the game’s release 
+OpsEvents_TaskDesc_Template_8001_001	Commemorative gift to celebrate {0} [Grm:Qty S="day" P="days" ] since the game’s release on mobile devices
+OpsEvents_TaskDesc_Template_8002_001	Over {0} [Grm:Qty S="preregistration" P="preregistrations" ] reached!
+OpsEvents_TaskDesc_Template_8015_001	Use battle items {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8016_001	Obtain {0} [Grm:Qty S="present" P="presents" ]
+OpsEvents_TaskDesc_Template_8018_001	Use {0} Aeos coin boost [Grm:Qty S="card" P="cards" ]
+OpsEvents_TaskDesc_Template_8019_001	Use {0} Battle Point boost [Grm:Qty S="card" P="cards" ]
+OpsEvents_TaskDesc_Template_8032_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] using any battle item except Potion
+OpsEvents_TaskDesc_Template_8668_001	Use the "Keep the pressure on!" quick chat message {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8669_Common_001	In [Name:ModeName Idx="1" ] format, win {1} [Grm:Qty S="battle" P="battles" Idx="1" ] by {0} [Grm:Qty S="point" P="points" ] or more
+OpsEvents_TaskDesc_Template_8672_Common_001	In [Name:ModeName Idx="1" ] format, pick up {0} energy [Grm:Qty S="point" P="points" ] off the ground
+OpsEvents_TaskDesc_Template_8679_001	Score {0} or more points in a single battle
 OpsEvents_TaskDesc_Template_8680_Common_001	In [Name:ModeName Idx="1" ] format, win {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8683_Common_001	In [Name:ModeName Idx="1" ] format, participate in {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of the following role: [Name:PokemonType Idx="2" ]
+OpsEvents_TaskDesc_Template_8686_Common_001	In [Name:ModeName Idx="1" ] format, participate in a battle {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8700_Common_001	In [Name:ModeName Idx="1" ] format, participate in {0} [Grm:Qty S="battle" P="battles" ] with a battle item equipped
+OpsEvents_TaskDesc_Template_8704_Common_001	In [Name:ModeName Idx="1" ] format, win {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of the following role: [Name:PokemonType Idx="2" ]
+OpsEvents_TaskDesc_Template_8723_Common_001	In [Name:ModeName Idx="1" ] format, defeat a total of {0} wild Pokémon
+OpsEvents_TaskDesc_Template_8725_Common_001	In [Name:ModeName Idx="1" ] format, knock out a total of {0} Pokémon from the opposing team while their movement speed is increased
+OpsEvents_TaskDesc_Template_8728_Common_001	In [Name:ModeName Idx="1" ] format, become the MVP {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8730_Common_001	In [Name:ModeName Idx="1" ] format, use a Unite Move {0} [Grm:Qty S="time" P="times" ]
+OpsEvents_TaskDesc_Template_8733_Common_001	In [Name:ModeName Idx="1" ] format, pick up a total of {0} Sitrus [Grm:Qty S="Berry" P="Berries" ]
+OpsEvents_TaskDesc_Template_8738_001	Block a total of {0} [Grm:Qty S="goal" P="goals" ]
+OpsEvents_TaskDesc_Template_8743_Common_001	Win {0} [Grm:Qty S="battle" P="battles" ] as Pokémon of the following role: [Name:PokemonType Idx="1" ]

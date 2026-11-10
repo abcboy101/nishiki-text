@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	Effettueremo lavori di manutenzione del server a partire dal giorno DD/MM/YYYY alle ore HH:MM.\n\nInizio: DD/MM/YYYY ore HH:MM\n\nFine prevista: DD/MM/YYYY ore HH:MM\n\nDurante la manutenzione non potrai accedere al gioco. Ti ringraziamo per la pazienza e ci scusiamo per gli eventuali inconvenienti.
+Announcement_Template_Bug_Notice_001	I seguenti bug sono stati riscontrati nella versione attuale del gioco.\n\nDettagli dei bug:\n• {*****}\n\nCi scusiamo per gli eventuali inconvenienti e ti preghiamo di pazientare mentre lavoriamo alla risoluzione del problema.
+Announcement_Template_Error_Tips_5233_001	In questo momento è difficile accedere al gioco.\nTi preghiamo di riprovare più tardi.
+Announcement_Template_BugResolved_Notice_002	Tra il giorno DD/MM/YYYY alle ore HH:MM e il giorno DD/MM/YYYY alle ore HH:MM sono stati riscontrati i bug riportati qui sotto.\n\nOra il problema è risolto.\n\nDettagli dei bug corretti:\n• {****}
+Announcement_Template_Update_Notice_002	Data dell'aggiornamento:\nDD/MM/YYYY alle ore HH:MM\n\nVersione dopo l'aggiornamento:\nVersione {0}.{1}.{2}.{3}.\n\nContenuto:\n• {****}\n\nSe l'app non è stata aggiornata sul tuo dispositivo, riavvia l'app per applicare l'aggiornamento.
+Announcement_Template_PkmAdjustment_Up_001	Aggiustamento delle statistiche verso l'alto
+Announcement_Template_PkmAdjustment_Down_001	Aggiustamento delle statistiche verso il basso
+Announcement_Template_PkmAdjustment_Change_001	Bilanciamento
+Announcement_Template_PkmAdjustment_5241_001	Correzione bug
+Announcement_Template_PkmAdjustment_5242_001	Cambio di funzionamento
+Announcement_Template_PkmAdjustment_5243_001	Correzioni del testo
+Announcement_Template_Title_5247_001	Aggiornamento degli eventi
+Announcement_Template_Title_5248_001	Aggiornamento dei negozi
+Announcement_Template_Title_5249_001	Aggiornamento del pass di lotta
+Announcement_Template_Title_5250_001	Aggiornamento delle ricompense energia
+Announcement_Template_Title_5251_001	Aggiornamento delle lotte competitive
+Announcement_Template_Title_5252_001	Aggiornamento delle classifiche
+Announcement_Template_PkmAdjustment_5239_001	Potenziamento delle mosse dei Pokémon
+Announcement_Template_PkmAdjustment_5254_001	Indebolimento delle mosse dei Pokémon
+Announcement_Template_PkmAdjustment_5255_001	Bilanciamento delle mosse dei Pokémon
+Announcement_Template_PkmAdjustment_5240_001	Aumento delle statistiche dei Pokémon
+Announcement_Template_PkmAdjustment_5257_001	Riduzione delle statistiche dei Pokémon
+Announcement_Template_PkmAdjustment_5258_001	Bilanciamento delle statistiche dei Pokémon
+Announcement_Template_PkmAdjustment_Title_5326_001	Modifiche alle lotte
+Announcement_Template_PkmAdjustment_5327_002	Apporteremo delle modifiche ad alcune mosse e statistiche dei Pokémon per meglio bilanciare le Lotte Unite.\n\nData delle modifiche:\nDD/MM/YYYY alle ore HH:MM\n\nContenuto:\n{Dettagli}\n{Dettagli}
+Announcement_Template_PkmAdjustment_5328_001	Abbiamo apportato delle modifiche ad alcune mosse e statistiche dei Pokémon per meglio bilanciare le Lotte Unite.\n\nContenuto:\n{Dettagli 1}\n{Dettagli 2}
+Announcement_Template_PkmAdjustment_5329_002	Apporteremo delle modifiche ad alcune mosse dei Pokémon per meglio bilanciare le Lotte Unite.\n\nData delle modifiche:\nDD/MM/YYYY alle ore HH:MM\n\nContenuto:\n{Dettagli 1}\n{Dettagli 2}
+Announcement_Template_PkmAdjustment_5330_001	Abbiamo apportato delle modifiche ad alcune mosse dei Pokémon per meglio bilanciare le Lotte Unite.\n\nContenuto:\n{Dettagli 1}\n{Dettagli 2}
+Announcement_Template_PkmAdjustment_5331_001	• {pokemon}\nMossa cambiata: {skill1} → {skill2}
+Announcement_Template_PkmAdjustment_5332_001	• {pokemon}\nAbilità cambiata: {skill1} → {skill2}
+Announcement_Template_PkmAdjustment_5333_001	• {pokemon}\nAbbiamo bilanciato le seguenti statistiche:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/probabilità brutti colpi/potenza dell'assorbimento}
+Announcement_Template_PkmAdjustment_5334_001	• {pokemon}\nAbbiamo bilanciato i seguenti aumenti di statistiche al salire di livello:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/probabilità brutti colpi/potenza dell'assorbimento}
+Announcement_Template_PkmAdjustment_5335_001	• {pokemon}\nAbbiamo aumentato le seguenti statistiche:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/probabilità brutti colpi/velocità di movimento/potenza dell'assorbimento}
+Announcement_Template_PkmAdjustment_5336_001	• {pokemon}\nAbbiamo diminuito le seguenti statistiche:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/probabilità brutti colpi/velocità di movimento/potenza dell'assorbimento}
+Announcement_Template_PkmAdjustment_5337_001	• {pokemon}\nAbbiamo modificato la velocità di movimento.
+Announcement_Template_PkmAdjustment_5338_001	• {pokemon}: {skill1}\nAbbiamo bilanciato i seguenti effetti:\n{tempo di ricarica/quantità dei danni/durata degli effetti/area d'effetto/portata}
+Announcement_Template_PkmAdjustment_5339_001	• {pokemon}: {skill1}\nAbbiamo diminuito il tempo di ricarica.
+Announcement_Template_PkmAdjustment_5340_001	• {pokemon}: {skill1}\nAbbiamo aumentato il tempo di ricarica.
+Announcement_Template_PkmAdjustment_5341_001	• {pokemon}: {skill1}\nAbbiamo aumentato la velocità di ricarica dell'indicatore Unite.
+Announcement_Template_PkmAdjustment_5342_001	• {pokemon}: {skill1}\nAbbiamo diminuito la velocità di ricarica dell'indicatore Unite.
+Announcement_Template_PkmAdjustment_5343_001	• {pokemon}: {skill1}\nAbbiamo aumentato il numero di colpi inflitti.
+Announcement_Template_PkmAdjustment_5344_001	• {pokemon}: {skill1}\nAbbiamo diminuito il numero di colpi inflitti.
+Announcement_Template_PkmAdjustment_5345_001	• {pokemon}: {skill1}\nAbbiamo aumentato i danni inflitti ai Pokémon avversari.
+Announcement_Template_PkmAdjustment_5346_001	• {pokemon}: {skill1}\nAbbiamo diminuito i danni inflitti ai Pokémon avversari.
+Announcement_Template_PkmAdjustment_5347_001	• {pokemon}: {skill1}\nAbbiamo potenziato gli effetti sui Pokémon avversari.
+Announcement_Template_PkmAdjustment_5348_001	• {pokemon}: {skill1}\nAbbiamo indebolito gli effetti sui Pokémon avversari.
+Announcement_Template_PkmAdjustment_5349_001	• {pokemon}: {skill1}\nAbbiamo aumentato la durata degli effetti sui Pokémon avversari.
+Announcement_Template_PkmAdjustment_5350_001	• {pokemon}: {skill1}\nAbbiamo diminuito la durata degli effetti sui Pokémon avversari.
+Announcement_Template_PkmAdjustment_5351_001	• {pokemon}: {skill1}\nAbbiamo ampliato l'area d'effetto.
+Announcement_Template_PkmAdjustment_5352_001	• {pokemon}: {skill1}\nAbbiamo ristretto l'area d'effetto.
+Announcement_Template_PkmAdjustment_5353_001	• {pokemon}: {skill1}\nAbbiamo aumentato la portata.
+Announcement_Template_PkmAdjustment_5354_001	• {pokemon}: {skill1}\nAbbiamo diminuito la portata.
+Announcement_Template_PkmAdjustment_5355_001	• {pokemon}: {skill1}\nAbbiamo aumentato il recupero di PS.
+Announcement_Template_PkmAdjustment_5356_001	• {pokemon}: {skill1}\nAbbiamo diminuito il recupero di PS.
+Announcement_Template_PkmAdjustment_5357_001	• {pokemon}: {skill1}\nAbbiamo aumentato la riduzione dei danni.
+Announcement_Template_PkmAdjustment_5358_001	• {pokemon}: {skill1}\nAbbiamo diminuito la riduzione dei danni.
+Announcement_Template_PkmAdjustment_5359_001	• {pokemon}: attacco base\nDiventa attacco potenziato dopo {0} attacc[Grm:Qty S="o" P="hi" ] base.
+Announcement_Template_PkmAdjustment_5360_001	• {pokemon}: attacco base\nAbbiamo aumentato la velocità degli attacchi base.
+Announcement_Template_PkmAdjustment_5361_001	• {pokemon}: attacco base\nAbbiamo diminuito la velocità degli attacchi base.
+Announcement_Template_PkmAdjustment_5362_001	• {pokemon}: {skill1}\nAbbiamo cambiato l'effetto causato agli avversari: {●●} → {〇〇}
+Announcement_Template_PkmAdjustment_5363_001	• {pokemon}: {skill1}\nAbbiamo rimosso il seguente effetto causato agli avversari: {●●}
+Announcement_Template_PkmAdjustment_5364_001	• {pokemon}: {skill1}\nAbbiamo aggiunto il seguente effetto causato agli avversari: {●●}
+Announcement_Template_PkmAdjustment_5365_001	• {pokemon}: {skill1}\nAbbiamo aggiustato gli effetti dopo il potenziamento.
+Announcement_Template_PkmAdjustment_5366_001	• {pokemon}: {skill1}\nAbbiamo aumentato il potenziamento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_PkmAdjustment_5367_001	• {pokemon}: {skill1}\nAbbiamo diminuito il potenziamento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_PkmAdjustment_5368_001	• {pokemon}: {skill1}\nAbbiamo aumentato l'indebolimento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_PkmAdjustment_5369_001	• {pokemon}: {skill1}\nAbbiamo diminuito l'indebolimento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_PkmAdjustment_5370_001	• {pokemon}: {skill1}\nAbbiamo aumentato la durata del potenziamento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_PkmAdjustment_5371_001	• {pokemon}: {skill1}\nAbbiamo diminuito la durata del potenziamento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_PkmAdjustment_5372_001	• {pokemon}: {skill1}\nAbbiamo aumentato la durata dell'indebolimento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_PkmAdjustment_5373_001	• {pokemon}: {skill1}\nAbbiamo diminuito la durata dell'indebolimento di: {Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS}
+Announcement_Template_Notice_5755_001	Il design di un articolo di moda è stato modificato.
+Announcement_Template_Update_6143_001	• {pokemon}: {skill1}\nAbbiamo potenziato gli effetti della mossa su chi la usa.
+Announcement_Template_Update_6144_001	• {pokemon}: {skill1}\nAbbiamo indebolito gli effetti della mossa su chi la usa.
+Announcement_Template_Update_6145_001	• {pokemon}: {skill1}\nAbbiamo aumentato la durata degli effetti su chi la usa.
+Announcement_Template_Update_6146_001	• {pokemon}: {skill1}\nAbbiamo diminuito la durata degli effetti su chi la usa.
+Announcement_Template_6663_001	• {item}\nAbbiamo potenziato gli effetti.
+Announcement_Template_6664_001	• {item}\nAbbiamo indebolito gli effetti.
+Announcement_Template_6665_001	• {item}\nAbbiamo aumentato la durata degli effetti.
+Announcement_Template_6666_001	• {item}\nAbbiamo diminuito la durata degli effetti.
+Announcement_Template_6667_001	• {item}\nAbbiamo aumentato il tempo di ricarica.
+Announcement_Template_6668_001	• {item}\nAbbiamo diminuito il tempo di ricarica.
+Announcement_Template_6669_001	• {item}\nAbbiamo diminuito il tempo di ricarica.
+Announcement_Template_6670_001	• {item}\nAbbiamo aumentato il tempo di ricarica.
+Announcement_Template_6671_001	• {item}\nAbbiamo aumentato quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/probabilità brutti colpi/danni aggiuntivi brutti colpi/velocità di movimento/velocità degli attacchi base/velocità di ricarica indicatore Unite/potenza dell'assorbimento}
+Announcement_Template_6672_001	• {item}\nAbbiamo diminuito quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/probabilità brutti colpi/danni aggiuntivi brutti colpi/velocità di movimento/velocità degli attacchi base/velocità di ricarica indicatore Unite/potenza dell'assorbimento}
+Announcement_Template_6673_001	• {MapName}: {WildPokemon}\nAbbiamo aumentato l'energia Heos ottenuta sconfiggendo questo Pokémon.
+Announcement_Template_6674_001	• {MapName}: {WildPokemon}\nAbbiamo diminuito l'energia Heos ottenuta sconfiggendo questo Pokémon.
+Announcement_Template_6675_001	• {MapName}: {WildPokemon}\nAbbiamo bilanciato l'energia Heos ottenuta sconfiggendo questo Pokémon.
+Announcement_Template_6676_001	• {MapName}: {WildPokemon}\nAbbiamo aumentato i Punti Esperienza ottenuti sconfiggendo questo Pokémon.
+Announcement_Template_6677_001	• {MapName}: {WildPokemon}\nAbbiamo diminuito i Punti Esperienza ottenuti sconfiggendo questo Pokémon.
+Announcement_Template_6678_001	• {MapName}: {WildPokemon}\nAbbiamo bilanciato i Punti Esperienza ottenuti sconfiggendo questo Pokémon.
+Announcement_Template_6679_001	• {MapName}: {WildPokemon}\nAbbiamo potenziato gli effetti ottenuti sconfiggendo questo Pokémon.
+Announcement_Template_6680_001	• {MapName}: {WildPokemon}\nAbbiamo diminuito gli effetti ottenuti sconfiggendo questo Pokémon.
+Announcement_Template_6681_001	• {MapName}: {WildPokemon}\nAbbiamo bilanciato gli effetti ottenuti sconfiggendo questo Pokémon.
+Announcement_Template_6682_001	• {MapName}: {WildPokemon}\nAbbiamo anticipato la prima comparsa in campo di questo Pokémon.
+Announcement_Template_6683_001	• {MapName}: {WildPokemon}\nAbbiamo posticipato la prima comparsa in campo di questo Pokémon.
+Announcement_Template_6684_001	• {MapName}: {WildPokemon}\nAbbiamo bilanciato la prima comparsa in campo di questo Pokémon.
+Announcement_Template_6685_001	• {MapName}: {WildPokemon}\nAbbiamo aumentato il tempo necessario per la ricomparsa di questo Pokémon.
+Announcement_Template_6686_001	• {MapName}: {WildPokemon}\nAbbiamo diminuito il tempo necessario per la ricomparsa di questo Pokémon.
+Announcement_Template_6687_001	• {MapName}: {WildPokemon}\nAbbiamo bilanciato il tempo necessario per la ricomparsa di questo Pokémon.
+Announcement_Template_6688_001	• {MapName}: {WildPokemon}\nAbbiamo cambiato la zona in cui compare questo Pokémon.
+Announcement_Template_6689_001	• {MapName}: {WildPokemon}\nAbbiamo potenziato gli effetti che rendono vulnerabili le aree goal.
+Announcement_Template_Plural_6689_001	• {MapName}: {WildPokemon}\nAbbiamo potenziato gli effetti che rendono vulnerabili le aree goal.
+Announcement_Template_Single_6689_001	• {MapName}: {WildPokemon}\nAbbiamo potenziato gli effetti che rendono vulnerabile l'area goal.
+Announcement_Template_6690_001	• {MapName}: {WildPokemon}\nAbbiamo indebolito gli effetti che rendono vulnerabili le aree goal.
+Announcement_Template_6691_001	• {pokemon}: {skill1}\nAbbiamo modificato il livello di apprendimento. Nuovo livello: {0}.
+Announcement_Template_6692_001	• {pokemon}\nAbbiamo modificato il livello di evoluzione. Nuovo livello: {0}.
+Announcement_Template_6693_001	• {pokemon}: {skill1}\nAbbiamo diminuito la durata dell'indebolimento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6694_001	• {pokemon}: {skill1}\nAbbiamo aumentato la durata dell'indebolimento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6695_001	• {pokemon}: {skill1}\nAbbiamo diminuito la durata del potenziamento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6696_001	• {pokemon}: {skill1}\nAbbiamo aumentato la durata del potenziamento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6697_001	• {pokemon}: {skill1}\nAbbiamo diminuito l'indebolimento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6698_001	• {pokemon}: {skill1}\nAbbiamo aumentato l'indebolimento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6699_001	• {pokemon}: {skill1}\nAbbiamo diminuito il potenziamento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/aumento danni brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6700_001	• {pokemon}: {skill1}\nAbbiamo aumentato il potenziamento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi/potenza dell'assorbimento}
+Announcement_Template_6701_001	• {pokemon}: {skill1}\nAbbiamo bilanciato quanto segue:\n{tempo di ricarica/quantità dei danni/durata degli effetti/area d'effetto/portata massima/utilizzi massimi/tempo di attivazione/durata/tempo di carica}
+Announcement_Template_6702_001	• {pokemon}: {skill1}\nAbbiamo potenziato l'effetto scudo.
+Announcement_Template_6703_001	• {pokemon}: {skill1}\nAbbiamo indebolito l'effetto scudo.
+Announcement_Template_6704_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti i seguenti effetti sui Pokémon avversari: {immobilizzazione/respingimento/lancio in aria/impossibilità di agire/riduzione velocità di movimento/congelamento/paralisi/sonno/imprigionamento/avvelenamento/scottatura/danni continui/attrazione/blocco mosse/ostacolo/riduzione statistiche/problemi di stato}
+Announcement_Template_6705_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti i seguenti effetti sul Pokémon: {inarrestabilità/invincibilità/invulnerabilità/invisibilità/riduzione danni/riduzione tempo di ricarica/azzeramento tempo di ricarica/aumento statistiche}
+Announcement_Template_6706_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti i seguenti elementi: \n{apprendimento/animazione/effetti speciali/movimento/modelli/telecamera/categoria/anteprima/icona/effetti sonori}
+Announcement_Template_6707_001	• {pokemon}\nAbbiamo corretto dei bug riguardanti i seguenti elementi: \n{illustrazione/verso}
+Announcement_Template_6708_001	• {pokemon}: {skill1}\nAbbiamo bilanciato i seguenti elementi:\n{animazione/effetti speciali/modelli/telecamera/categoria/anteprima/icona/effetti sonori/comandi}
+Announcement_Template_6709_001	• {pokemon}\nAbbiamo bilanciato i seguenti elementi:\n{illustrazione/verso/comandi}
+Announcement_Template_6710_001	• {pokemon}: {skill1}\nAbbiamo cambiato in "{●●}".
+Announcement_Template_6711_001	• {MapName}: {MapObject}\nAbbiamo potenziato l'effetto recupero PS.
+Announcement_Template_6712_001	• {MapName}: {MapObject}\nAbbiamo indebolito l'effetto recupero PS.
+Announcement_Template_6713_001	• {MapName}: {MapObject}\nAbbiamo bilanciato l'effetto recupero PS.
+Announcement_Template_6714_001	• {MapName}: {MapObject}\nAbbiamo potenziato l'effetto scudo.
+Announcement_Template_6715_001	• {MapName}: {MapObject}\nAbbiamo indebolito l'effetto scudo.
+Announcement_Template_6716_001	• {MapName}: {MapObject}\nAbbiamo bilanciato l'effetto scudo.
+Announcement_Template_6717_001	• {MapName}: {MapObject}\nAbbiamo incrementato l'aumento della velocità di movimento.
+Announcement_Template_6718_001	• {MapName}: {MapObject}\nAbbiamo ridotto l'aumento della velocità di movimento.
+Announcement_Template_6719_001	• {MapName}: {MapObject}\nAbbiamo incrementato la diminuzione della velocità di movimento.
+Announcement_Template_6720_001	• {MapName}: {MapObject}\nAbbiamo ridotto la diminuzione della velocità di movimento.
+Announcement_Template_6721_001	• {MapName}: {MapObject}\nAbbiamo aumentato il tempo di ricarica.
+Announcement_Template_6722_001	• {MapName}: {MapObject}\nAbbiamo diminuito il tempo di ricarica.
+Announcement_Template_6723_001	• {MapName}: {MapObject}\nAbbiamo aumentato il tempo necessario per la ricomparsa sulla mappa.
+Announcement_Template_6724_001	• {MapName}: {MapObject}\nAbbiamo diminuito il tempo necessario per la ricomparsa sulla mappa.
+Announcement_Template_6725_001	• {MapName}: {MapObject}\nAbbiamo bilanciato il tempo necessario per la ricomparsa sulla mappa.
+Announcement_Template_6726_001	• {MapName}: {MapObject}\nAbbiamo cambiato la zona in cui compare.
+Announcement_Template_6727_001	Area goal
+Announcement_Template_6728_001	Area cambio marcia (velocità ↑)\n
+Announcement_Template_6729_001	Area cambio marcia (velocità ↓)
+Announcement_Template_6730_001	Base
+Announcement_Template_6731_001	Pedana supersalto
+Announcement_Template_6732_001	Baccasalak
+Announcement_Template_6733_001	Baccacedro
+Announcement_Template_6734_001	Area goal frontale
+Announcement_Template_6735_001	Area goal mediana
+Announcement_Template_6736_001	Area goal finale
+Announcement_Template_7129_001	Inizio: DD/MM/YYYY ore HH:MM
+Announcement_Template_7130_001	Fine: DD/MM/YYYY ore HH:MM
+Announcement_Template_8807_001	Il pass di lotta sarà presto aggiornato e non sarà più possibile ritirare i punti pass di lotta ottenuti completando le missioni "{Battle Pass Name}". Assicurati di ritirare al più presto gli eventuali punti pass di lotta rimanenti. Aumentando il livello del pass di lotta, potresti sbloccare nuove ricompense e nuovi regali del pass di lotta. Le ricompense e i regali del pass di lotta non ritirati ti saranno inviati in seguito allegati a un messaggio.\n\nFine del pass di lotta "{Battle Pass Name}"\nDD/MM/YYYY ore HH:MM\n\nInizio del nuovo pass di lotta\nDD/MM/YYYY ore HH:MM
+Announcement_Template_8808_001	Avrà presto inizio una nuova stagione per le lotte competitive!\nAl termine della stagione attuale riceverai una ricompensa in base al rango massimo raggiunto.\n\nFine stagione {0}\nDD/MM/YYYY ore HH:MM\n\nInizio stagione {1}\nDD/MM/YYYY ore HH:MM
+Announcement_Template_8809_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti i seguenti elementi: \n{tempo di ricarica/quantità dei danni/durata degli effetti/area d'effetto/portata massima/utilizzi massimi/tempo di attivazione/durata}
+Announcement_Template_8810_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti il potenziamento di quanto segue: \n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8811_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti l'indebolimento di quanto segue: \n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8812_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti l'effetto scudo.
+Announcement_Template_8813_001	• {pokemon}\nAbbiamo corretto dei bug riguardanti i seguenti elementi: \n{illustrazione/verso/comandi}
+Announcement_Template_8814_001	• {pokemon}: {skill1}\nAbbiamo corretto un bug che impediva l'attivazione di tutti o di parte degli effetti.
+Announcement_Template_8815_001	• {pokemon}: {skill1}\nAbbiamo corretto un bug che produceva effetti aggiuntivi.
+Announcement_Template_8816_001	• {pokemon}: {ability1}\nAbbiamo ridotto il raggio degli effetti dell'abilità.
+Announcement_Template_8817_001	• {pokemon}: {ability1}\nAbbiamo aumentato la portata degli effetti dell'abilità.
+Announcement_Template_8818_001	• {pokemon}: {ability1}\nAbbiamo ridotto l'area d'effetto quando l'abilità viene attivata.
+Announcement_Template_8819_001	• {pokemon}: {ability1}\nAbbiamo ampliato l'area d'effetto quando l'abilità viene attivata.
+Announcement_Template_8820_001	• {pokemon}: {ability1}\nAbbiamo ridotto il numero di colpi quando l'abilità viene attivata.
+Announcement_Template_8821_001	• {pokemon}: {ability1}\nAbbiamo aumentato il numero di colpi quando l'abilità viene attivata.
+Announcement_Template_8822_001	• {pokemon}: {ability1}\nAbbiamo aumentato il tempo di ricarica dell'abilità.
+Announcement_Template_8823_001	• {pokemon}: {ability1}\nAbbiamo diminuito il tempo di ricarica dell'abilità.
+Announcement_Template_8824_001	• {pokemon}: {ability1}\nAbbiamo potenziato gli effetti dell'abilità su chi la usa.
+Announcement_Template_8825_001	• {pokemon}: {ability1}\nAbbiamo indebolito gli effetti dell'abilità su chi la usa.
+Announcement_Template_8826_001	• {pokemon}: {ability1}\nAbbiamo aumentato la durata degli effetti dell'abilità su chi la usa.
+Announcement_Template_8827_001	• {pokemon}: {ability1}\nAbbiamo diminuito la durata degli effetti dell'abilità su chi la usa.
+Announcement_Template_8828_001	• {pokemon}: {ability1}\nAbbiamo diminuito la durata dell'indebolimento di:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8829_001	• {pokemon}: {ability1}\nAbbiamo aumentato la durata dell'indebolimento di:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8830_001	• {pokemon}: {ability1}\nAbbiamo diminuito la durata del potenziamento di:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8831_001	• {pokemon}: {ability1}\nAbbiamo aumentato la durata del potenziamento di:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8832_001	• {pokemon}: {ability1}\nAbbiamo diminuito l'indebolimento di:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8833_001	• {pokemon}: {ability1}\nAbbiamo aumentato l'indebolimento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8834_001	• {pokemon}: {ability1}\nAbbiamo diminuito il potenziamento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8835_001	• {pokemon}: {ability1}\nAbbiamo aumentato il potenziamento di quanto segue:\n{Attacco/Attacco Speciale/Difesa/Difesa Speciale/PS/recupero PS/velocità degli attacchi base/velocità di movimento/probabilità brutti colpi/danni aggiuntivi brutti colpi}
+Announcement_Template_8836_001	• {MapName}\nAbbiamo aumentato la quantità di PS recuperati segnando un goal.
+Announcement_Template_8837_001	• {MapName}\nAbbiamo diminuito la quantità di PS recuperati segnando un goal.
+Announcement_Template_8838_001	• {MapName}\nAbbiamo bilanciato la quantità di PS recuperati segnando un goal.
+Announcement_Template_8839_001	• {MapName}\nAbbiamo diminuito la quantità di energia Heos che i Pokémon avversari lasciano cadere quando vengono sconfitti.
+Announcement_Template_8840_001	• {MapName}\nAbbiamo aumentato la quantità di energia Heos che i Pokémon avversari lasciano cadere quando vengono sconfitti.
+Announcement_Template_8841_001	• {MapName}\nAbbiamo bilanciato la quantità di energia Heos che i Pokémon avversari lasciano cadere quando vengono sconfitti.
+Announcement_Template_8842_001	• {pokemon}: {ability1}\nAbbiamo potenziato gli effetti dello scudo.
+Announcement_Template_8843_001	• {pokemon}: {ability1}\nAbbiamo indebolito gli effetti dello scudo.
+Announcement_Template_8844_001	• {MapName}: {MapObject}\nAbbiamo velocizzato il tempo in cui sparisce dalla mappa.
+Announcement_Template_8845_001	• {MapName}: {MapObject}\nAbbiamo rallentato il tempo in cui sparisce dalla mappa.
+Announcement_Template_8846_001	• {MapName}: {MapObject}\nAbbiamo bilanciato il tempo in cui sparisce dalla mappa.
+Announcement_Template_8847_001	• {MapName}: {WildPokemon}\nAbbiamo velocizzato il tempo in cui sparisce dalla mappa.
+Announcement_Template_8848_001	• {MapName}: {WildPokemon}\nAbbiamo rallentato il tempo in cui sparisce dalla mappa.
+Announcement_Template_8849_001	• {MapName}: {WildPokemon}\nAbbiamo bilanciato il tempo in cui sparisce dalla mappa.
+Announcement_Template_8850_Plural_001	• {MapName}: {WildPokemon}\nAbbiamo indebolito l'effetto che rende vulnerabili le aree goal.
+Announcement_Template_8851_001	• {MapName}: {WildPokemon}\nAbbiamo indebolito l'effetto che rende vulnerabili le aree goal.
+Announcement_Template_8853_001	Tutte le mappe
+Announcement_Template_8883_001	Sono stati riscontrati alcuni bug nella versione attuale del gioco e stiamo effettuando lavori di manutenzione.\n\n▼Dettagli della manutenzione\n• {pokemon}\n\nInizio manutenzione\nDD/MM/YYYY ore HH:MM\n\n▼Conseguenze\n• Non puoi partecipare alle Lotte Unite con i suddetti Pokémon.\n• Non puoi comprare o prendere in prestito le licenze Unite dei suddetti Pokémon.\n• Non puoi comprare o prendere in prestito gli Holowear dei suddetti Pokémon.\n\nCi scusiamo per gli eventuali inconvenienti e ti preghiamo di pazientare durante il periodo di manutenzione.
+Announcement_Template_8884_001	Abbiamo completato la manutenzione iniziata in data DD/MM/YYYY ore HH:MM.\n\n▼Dettagli della manutenzione\n• {pokemon}\n\nCi scusiamo per gli eventuali inconvenienti causati.
+Announcement_Template_9534_001	• {pokemon}: {skill1}\nAbbiamo bilanciato l'indebolimento di quanto segue:\n{Attacco, Attacco Speciale, Difesa, Difesa Speciale, PS, recupero PS, velocità degli attacchi base, velocità di movimento, probabilità brutti colpi, danni aggiuntivi brutti colpi}
+Announcement_Template_9535_001	• {pokemon}: {skill1}\nAbbiamo bilanciato il potenziamento di quanto segue:\n{Attacco, Attacco Speciale, Difesa, Difesa Speciale, PS, recupero PS, velocità degli attacchi base, velocità di movimento, probabilità brutti colpi, danni aggiuntivi brutti colpi}
+Announcement_Template_Skill_12227_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti l'effetto di assorbimento sui Pokémon avversari.
+Announcement_Template_Skill_12228_001	• {pokemon}: {skill1}\nAbbiamo corretto dei bug riguardanti l'effetto di assorbimento su chi la usa.
+Announcement_Template_Skill_12229_001	• {pokemon}: {skill1}\nAbbiamo corretto il bug riguardante il tempo di ricarica.
+Announcement_Template_Battle_14384_001	• {MapName}: Abbiamo potenziato l'effetto scudo che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14385_001	• {MapName}: Abbiamo indebolito l'effetto scudo che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14386_001	• {MapName}: Abbiamo potenziato l'aumento dei danni che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14387_001	• {MapName}: Abbiamo indebolito l'aumento dei danni che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14388_001	• {MapName}: Abbiamo potenziato l'aumento della velocità dei goal che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14389_001	• {MapName}: Abbiamo indebolito l'aumento della velocità dei goal che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14390_001	• {MapName}: Abbiamo potenziato l'aumento della velocità di recupero PS che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14391_001	• {MapName}: Abbiamo indebolito l'aumento della velocità di recupero PS che si ottiene dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14392_001	• {MapName}: Abbiamo aumentato la durata degli effetti ottenuti dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14393_001	• {MapName}: Abbiamo ridotto la durata degli effetti ottenuti dopo aver mandato KO {WildPokemon}.
+Announcement_Template_Battle_14394_001	• {MapName}: Abbiamo aumentato il numero di {WildPokemon} che appaiono.
+Announcement_Template_Battle_14395_001	• {MapName}: Abbiamo ridotto il numero di {WildPokemon} che appaiono.
+Announcement_Template_Battle_14396_001	• {MapName}: Abbiamo aumentato i PS di {WildPokemon}.
+Announcement_Template_Battle_14397_001	• {MapName}: Abbiamo ridotto i PS di {WildPokemon}.
+Announcement_Template_Battle_14398_001	• {MapName}: Abbiamo aumentato la velocità di movimento di {WildPokemon}.
+Announcement_Template_Battle_14399_001	• {MapName}: Abbiamo ridotto la velocità di movimento di {WildPokemon}.
+Announcement_Template_Battle_14400_001	• {MapName}: Abbiamo aumentato i danni inflitti da {WildPokemon}.
+Announcement_Template_Battle_14401_001	• {MapName}: Abbiamo ridotto i danni inflitti da {WildPokemon}.
+Announcement_Template_Content_15363_001	Nuovi strumenti assegnabili aggiunti:\n{内容1}, {内容2}.\nPuoi ottenerli presso i Magazzini Heos a partire dalle ore HH:MM del giorno DD/MM/YYYY.
+Announcement_Template_Content_15364_001	Nuovo strumento assegnabile aggiunto:\n{内容1}.\nPuoi ottenerlo presso i Magazzini Heos a partire dalle ore HH:MM del giorno DD/MM/YYYY.
+Announcement_Template_Content_15365_001	Abbiamo ridotto il tempo di ricarica.
+Announcement_Template_Content_15366_001	Abbiamo aumentato il tempo di ricarica.
+Announcement_Template_Content_15367_001	Abbiamo bilanciato il tempo di ricarica.
+Announcement_Template_Content_15368_001	Abbiamo ridotto il numero di attacchi necessari per attivare gli effetti di questa mossa.
+Announcement_Template_Content_15369_001	Abbiamo aumentato il numero di attacchi necessari per attivare gli effetti di questa mossa.
+Announcement_Template_Content_15370_001	Abbiamo bilanciato il numero di attacchi necessari per attivare gli effetti di questa mossa.
+Announcement_Template_Content_15371_001	Abbiamo ridotto il numero di Pokémon colpiti con un solo uso di questa mossa.
+Announcement_Template_Content_15372_001	Abbiamo aumentato il numero di Pokémon colpiti con un solo uso di questa mossa.
+Announcement_Template_Content_15373_001	Abbiamo bilanciato il numero di Pokémon colpiti con un solo uso di questa mossa.
+Announcement_Template_Content_15374_001	Abbiamo ridotto la frequenza con cui si attivano gli effetti di questa mossa.
+Announcement_Template_Content_15375_001	Abbiamo aumentato la frequenza con cui si attivano gli effetti di questa mossa.
+Announcement_Template_Content_15376_001	Abbiamo bilanciato la frequenza con cui si attivano gli effetti di questa mossa.
+Announcement_Template_Content_15377_001	Abbiamo bilanciato l'ordine di priorità in cui i bersagli vengono colpiti.
+Announcement_Template_Content_15378_001	Abbiamo ridotto il tempo di attivazione.
+Announcement_Template_Content_15379_001	Abbiamo aumentato il tempo di attivazione.
+Announcement_Template_VersionUpdate_16111_001	Nuovi strumenti lotta aggiunti:\n{内容1}, {内容2}.\nPuoi ottenerli presso i Magazzini Heos a partire dalle ore HH:MM del giorno DD/MM/YYYY.
+Announcement_Template_VersionUpdate_16112_001	Nuovo strumento lotta aggiunto:\n{内容1}.\nPuoi ottenerlo presso i Magazzini Heos a partire dalle ore HH:MM del giorno DD/MM/YYYY.
+Announcement_Template_Content_17198_001	Abbiamo corretto dei bug relativi ad alcune mosse e abilità dei Pokémon per migliorare l'esperienza delle Lotte Unite.
+Announcement_Template_Content_17246_001	Abbiamo cambiato il nome di uno strumento.\nNome precedente: {holowear style} ({pokemon})\nNome attuale: {holowear style} ({pokemon})
+Announcement_Template_Content_17673_001	Dalle ore HH:MM del giorno DD/MM/YYYY, le tessere protezione rango ricevute come benefit per gli abbonati al Club Unite diventeranno valide solo per la stagione {0}.
+Announcement_Template_Content_18572_001	{pokemon} sta per arrivare sull'Isola di Heos!\nSono disponibili dei regali per festeggiare il suo arrivo!
+Announcement_Template_Content_20047_001	Abbiamo diminuito i danni inflitti ai Pokémon selvatici.
+Announcement_Template_Content_20048_001	Abbiamo aumentato i danni inflitti ai Pokémon selvatici.
+Announcement_Template_Content_20049_001	Abbiamo diminuito il massimo dei danni che si possono infliggere ai Pokémon selvatici.
+Announcement_Template_Content_20050_001	Abbiamo aumentato il massimo dei danni che si possono infliggere ai Pokémon selvatici.
+Announcement_Template_Content_20051_001	Abbiamo ridotto la carica dell'indicatore Unite necessaria per attivare la mossa Unite.
+Announcement_Template_Content_20052_001	Abbiamo aumentato la carica dell'indicatore Unite necessaria per utilizzare la mossa Unite.
+Announcement_Template_Content_20053_001	Abbiamo aumentato il massimo di volte che gli effetti possono accumularsi dopo che la mossa va a segno.
+Announcement_Template_Content_20054_001	Abbiamo diminuito il massimo di volte che gli effetti possono accumularsi dopo che la mossa va a segno.
+Announcement_Template_Content_20055_001	Abbiamo indebolito l'aumento dei danni.
+Announcement_Template_Content_20056_001	Abbiamo potenziato l'aumento dei danni.
+Announcement_Template_Content_20057_001	Abbiamo aumentato il tempo di ricarica dell'effetto.
+Announcement_Template_Content_20058_001	Abbiamo ridotto il tempo di ricarica dell'effetto.
+pokemon_rel_82	attacco potenziato
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透

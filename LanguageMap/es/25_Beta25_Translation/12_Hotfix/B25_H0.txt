@@ -1,0 +1,34 @@
+OpsEvents_Item_Name_28633_001	Moneda Unite
+OpsEvents_Item_Name_28634_001	Se puede canjear por recompensas en el canje de monedas Unite.
+OpsEvents_Item_Name_28635_001	Canje de monedas Unite
+OpsEvents_Event_Title_28730_001	Premio de monedas Unite por iniciar sesión
+OpsEvents_Event_Title_28735_001	Misiones de monedas Unite
+OpsEvents_Event_Title_28736_001	Misiones diarias
+OpsEvents_Event_Title_28737_001	Misiones semanales
+System_Title_Title_28977_001	Fecha de registro
+System_Title_Title_28976_001	Veces que se ha alcanzado el rango Maestro
+System_Title_Title_28979_001	Holoatuendos en posesión
+System_Button_Name_28980_001	Entrena-\nmiento
+System_Title_Title_28982_001	Licencias Unite en posesión
+System_Notify_Desc_28986_001	Si se muestra el siguiente icono en un artículo, significa que sus datos se están descargando. Una vez que termine la descarga, se mostrará la imagen correcta.
+OpsEvents_Event_Desc_28988_001	¿Quieres canjear {0} moneda[Grm:Qty P="s" ] Unite por {1}?
+OpsEvents_Event_Desc_28989_001	No tienes suficientes monedas Unite.
+System_Title_Desc_29002_001	Descargar datos
+Pkm_Skill_Desc_28251_002	Al golpear a algún rival con un ataque potenciado, un movimiento o el movimiento Unite, le aplica un contador de voltaje, y, al acercarse a rivales que tengan contadores, aumenta su propia velocidad de desplazamiento. Asimismo, puede utilizar un ataque potenciado especial contra los rivales que tengan {0} contador[Grm:Qty P="es" ] de voltaje, lo que los golpea con un rayo, les inflige daño, los incapacita y recupera sus propios PS. Además, [Name:PokemonName Idx="1" ] no se puede quedar paralizado.
+Pkm_Skill_Desc_28235_002	Cada vez que golpea a un rival con un ataque básico, su velocidad de ataque aumenta. Este efecto puede acumularse un máximo de {0} [Grm:Qty S="vez" P="veces" ]. Además, cuando golpea con un ataque básico a un Pokémon del equipo rival cuya velocidad de desplazamiento se haya reducido, recupera algunos PS.
+OpsEvents_Event_Title_29037_001	Canje de cupones
+OpsEvents_Event_Title_29038_001	Canje de holocupones
+OpsEvents_Event_Title_29039_001	Canje de cupones moda
+OpsEvents_Event_Desc_29041_001	No puedes canjearlo porque no tienes suficientes holocupones.
+OpsEvents_Event_Desc_29043_001	No puedes canjearlo porque no tienes suficientes cupones moda.
+Activity_Task_WinRank_002	Gana {0} combate[Grm:Qty P="s" ] clasificatorio[Grm:Qty P="s" ] (hasta un máximo de 50 al día)
+ActivityBase_TaskName11_002	Gana {0} combate[Grm:Qty P="s" ] (hasta un máximo de 50 al día)
+OpsEvents_Event_Title_28731_001	Celebración del lanzamiento de la biblioteca
+OpsEvents_Event_Title_28732_001	Biblioteca ya disponible
+OpsEvents_Event_Title_28733_001	Biblioteca ya disponible
+OpsEvents_Event_Title_28734_001	¡Ahora puedes acceder a la biblioteca! ¡Descarga tus datos para conservar tus recuerdos!
+System_Button_Name_28983_001	Biblioteca
+System_Button_Name_28985_001	Sincronizando los datos de la biblioteca
+SkillBranch_003	<color=#0a0a0a>Requiere una licencia Unite.</color>
+System_Notify_Tips_29055_001	El servicio de Pokémon[Grm:nbsp ]UNITE ha finalizado.
+OpsEvents_Event_Title_28731_002	Biblioteca ya disponible

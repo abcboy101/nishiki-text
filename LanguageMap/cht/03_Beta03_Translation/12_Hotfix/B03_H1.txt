@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	影像資料
 Battle_Invite_Guild_Event_Tips_7548_001	集結社團活動舉辦中
 Battle_ServerPerformance_Data_7549_001	Ping：{0}ms
 OpsEvent_Event_Title_5910_002	在標準對戰和快速對戰中可盡情使用所有集結參賽證！
+Battle_Rank_Help_Desc_7555_001	現在的段位
+Battle_Rank_Help_Desc_7556_001	共{0}個階位
+Battle_Rank_Help_Desc_7557_001	排位賽和段位
+Battle_Rank_Help_Desc_7558_001	段位是參加排位賽所能得到的頭銜，總共分成{0}個階段，可視為衡量玩家實力的指標。只有排位賽的勝負結果會影響段位的升降。
+Battle_Rank_Help_Desc_7560_001	段位從新手到大師分成{0}個階段。在排位賽中持續獲勝將能提升段位，持續敗北則會使段位降低。
+Battle_Rank_Help_Desc_7561_001	階位
+Battle_Rank_Help_Desc_7562_001	新手段位從{1}到{2}分成{0}個階位，超級段位從{4}到{5}分成{3}個階位，高級、精英、專家段位各自從{7}到{8}分成{6}個階位。每個段位都是從{9}階開始，在最高階位時提升階位就會升至下一個段位；在{10}階時降低階位則會降至上一個段位。不過，在大師段位中不會被降低段位或階位。
+Battle_Rank_Help_Desc_7563_001	方塊（♦）
+Battle_Rank_Help_Desc_7564_001	各個階位會從{1}開始再細分成{0}個階段，並以♦數顯示目前的階段。在排位賽勝利時會得到{2}個♦，在集滿♦的狀態下再贏得1場排位賽就會提升階位，並從{4}個♦的狀態開始。相反地，在排位賽敗北時則會失去{5}個♦（新手段位的玩家除外）。若在{6}個♦的狀態下再輸1場排位賽就會降低階位（有{7}個♦）。
+Battle_Rank_Help_Desc_7565_001	大師段位
+Battle_Rank_Help_Desc_7566_001	大師段位內不存在階位和♦，而改以大師段位積分排列名次。大師段位積分由{0}開始，最低為{1}，會依照排位賽的勝負結果以對手的實力加權後增減。在排行榜中的名次順序也是以大師段位積分為依據。
 Item_Desc_Source_7568_001	透過集結社團獲得
 Item_Desc_Source_7569_001	從商店獲得
 Battle_Guide_Tips_6990_Common_001	推薦類型：[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]

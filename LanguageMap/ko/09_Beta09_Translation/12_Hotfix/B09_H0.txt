@@ -9,6 +9,8 @@ System_BossRush_Guild_Desc_14300_001	"도전!! 보스러시"를 클리어하면 
 System_Settings_Camera_Option_14316_001	카메라 거리
 System_Settings_Camera_Option_14317_001	멀게
 System_Settings_Camera_Option_14318_001	기본
+Announcement_Version_Update_14474_001	보이스 채팅을 차단하면 동시에 퀵 채팅도 비표시로 변경됩니다.
+Announcement_Version_Update_14481_001	"도전!! 보스러시"가 2월 27일부터 기간 한정으로 등장!\n\n등장하는 보스 포켓몬에 레지락, 레지아이스, 레지스틸이 추가되었습니다.\n썬더, 프리져, 레지기가스를 대신해 등장합니다.\n기간 중에 따라 레지락, 레지아이스, 레지스틸 중 어떤 보스 포켓몬이 등장할지 달라집니다.
 System_Friend_Search_Tips_14516_001	이름이 {1}[Kor:Particle char="eu_" ]로 시작하는 {0}명의 트레이너가 표시됩니다.
 System_Friend_Search_Tips_14518_001	표시할 수 있는 검색 결과의 상한을 넘어 이름이 {1}[Kor:Particle char="eu_" ]로 시작하는 {0}명의 트레이너가 랜덤으로 표시됩니다.
 System_Badge_Color_14583_001	그레이
@@ -34,6 +36,13 @@ OpsEvents_Rewards_Received_Tips_14609_001	보상을 획득했습니다!
 OpsEvents_Event_Title_14610_001	맛보돈 스페셜 로그인 보너스
 OpsEvents_Event_Desc_14611_001	이벤트 개최 기간 중에 로그인하고 이벤트에 참가하면 특별한 실이나 프레임 등의 보상을 획득할 수 있습니다.
 OpsEvents_Banner_Title_14612_001	맛보돈 스페셜 로그인 보너스
+System_Announcement_Version_Update_14615_001	배틀 전 포켓몬을 선택하는 화면:\n쾌적하게 포켓몬을 선택할 수 있도록 화면을 조정하였습니다.
+System_Announcement_Version_Update_14616_001	업적: 내용 변경\n메달, 배틀포인트 관련 업적을 갱신하였습니다. 꼭 도전해 보세요!
+System_Announcement_Version_Update_14617_001	지닌물건:\n배틀 준비 화면에 추천 세트를 추가하였습니다. 보유 중인 지닌물건 중에서 추천 지닌물건을 자동으로 지니게할 수 있습니다.
+System_Announcement_Version_Update_14618_001	유나이트 서클:\n유나이트 서클에 참가할 때 화면을 개선하였습니다. 자신의 플레이 스타일에 맞춘 유나이트 서클을 찾아보세요.
+System_Announcement_Version_Update_14619_001	매칭:\n시리즈 개시 직후 매칭은 이전 시리즈의 랭크를 고려하여 진행됩니다.
+System_Announcement_Version_Update_14620_001	Pokémon[Grm:nbsp ]Day 이벤트(2월 27일 ~ 3월 26일)\n이벤트 기간 중에 무료로 2023 Pokémon[Grm:nbsp ]Day 특별 패션을 획득할 수 있습니다.\n또한 이벤트 "자시안의 유적 숲 대모험"에 참가하면 자시안 유나이트 라이선스를 획득할 수 있습니다.\n매일 로그인하여 이벤트에 참가하고 자시안 유나이트 라이선스를 획득해 봅시다.
+System_Announcement_Version_Update_14621_001	숍:\n세트 구입 숍이 추가되었습니다. 지금까지 있던 "세트 구입"을 누르면 새로운 세트 구입 숍으로 이동할 수 있습니다.
 OpsEvents_Banner_Desc_14623_001	이벤트에 참가하고 획득하자!
 OpsEvents_Banner_Desc_14624_001	파스텔스타일 홀로웨어가 재등장!
 OpsEvents_Banner_Desc_14625_001	저렴한 가격으로 유나이트 라이선스와 패션 세트를 획득하자!

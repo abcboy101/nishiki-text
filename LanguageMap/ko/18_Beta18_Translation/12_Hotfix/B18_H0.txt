@@ -85,6 +85,12 @@ AeosTech_Unlock_Title_21989_001	에오스 테크 보너스 선택하기
 AeosTech_Unlock_Tips_21990_001	에오스 테크 보너스를 선택해 주십시오
 Battle_Notify_Tab_21842_001	에오스 테크 보너스 시스템
 Battle_Notify_Decs_21843_001	에오스 테크 보너스는 이 모드에서만 사용할 수 있는 시스템입니다. 게임 시작 시 및 팀의 스코어 합계가 50, 100, 200, 350에 도달할 때 랜덤하게 제시되는 3가지 에오스 테크 보너스 중에서 1개를 선택하면 획득할 수 있습니다. 플레이 중인 포켓몬과의 상성이나 전황을 고려하여 적절한 에오스 테크 보너스를 선택하는 것이 중요합니다.
+Announcement_Version_Update_22406_001	새로운 포켓몬 업적 미션이 등장!
+Announcement_Version_Update_22407_001	홀로웨어 수집 특전이 등장. 지정된 홀로웨어를 모으면 보상으로 특별한 홀로웨어 이펙트 스프레이를 얻을 수 있습니다!
+Announcement_Version_Update_22408_001	스이쿤이 곧 에오스섬에 등장!
+Announcement_Version_Update_22409_001	새로운 모드 "PT500"이 등장! 참가하고 호화로운 보상을 획득하자!
+Announcement_Version_Update_22410_001	레모타스타디움이 랭크매치에 특별 재등장. 마스터컵을 목표로 힘내자!
+Announcement_Version_Update_22411_001	2월 27일 13:00(KST) ~ 3월 3일 8:59(KST) 기간 중에는 Pokémon Day를 기념하여\n모든 포켓몬의 유나이트 라이선스를 무료로 사용 가능!(랭크매치 제외)
 Battle_Notify_Decs_22260_001	[Name:PokemonName Idx="1" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="2" ] 중 하나가 배틀 개시 {0}분 후에 맵 중앙에 출현합니다. KO 시키면 팀 전원의 포켓몬은 골 속도가 오르며 골을 넣을 때 방해 무효 상태가 됩니다. 이 효과는 KO 당하면 사라집니다. 또한 에오스 에너지를 {1} ~ {2} 획득합니다.\nKO 당하면 {3}초 후에 [Name:PokemonName Idx="3" ][Kor:Particle char="i_" ]나 [Name:PokemonName Idx="4" ] 중 하나가 다시 출현합니다.
 System_Item_Desc_22412_001	포켓몬의 유나이트 라이선스 이미지를 변경할 수 있는 아이템입니다.\n구입 후에 포켓몬 일람 화면에서 표시하고 싶은 이미지를 변경할 수 있습니다.
 AeosTech_Notify_Tab_21897_001	일반 공격으로 상대 팀의 포켓몬이 보유하고 있는 에너지를 {0}% 빼앗는다.(대기 시간 {1}초)

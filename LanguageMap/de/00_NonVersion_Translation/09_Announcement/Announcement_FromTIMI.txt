@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	Ab dem DD.MM.YYYY um HH:MM Uhr werden Wartungsarbeiten am Server durchgeführt.\n\nBeginn der Wartungsarbeiten:\nDD.MM.YYYY um HH:MM Uhr\n\nVoraussichtliches Ende der Wartungsarbeiten:\nDD.MM.YYYY um HH:MM Uhr\n\nWährend der Wartungsarbeiten wird es nicht möglich sein, sich im Spiel anzumelden. Wir entschuldigen uns für etwaige Unannehmlichkeiten und bedanken uns für dein Verständnis.
+Announcement_Template_Bug_Notice_001	Die folgenden Fehler wurden im Spiel festgestellt.\n\nFehlerbeschreibung:\n・{*****}\n\nWir entschuldigen uns für etwaige Unannehmlichkeiten und bitten um Geduld,\nbis die Fehler behoben sind.
+Announcement_Template_Error_Tips_5233_001	Gegenwärtig liegen Probleme mit der Verbindung zum Server vor.\nBitte versuche es später erneut.
+Announcement_Template_BugResolved_Notice_002	Vom DD.MM.YYYY um HH:MM Uhr bis zum DD.MM.YYYY um HH:MM Uhr sind folgende Fehler im Spiel aufgetreten.\n\nDiese Fehler wurden nun behoben.\n\nDetails zur Fehlerbehebung:\n・{****}
+Announcement_Template_Update_Notice_002	Zeitpunkt des Updates:\nDD.MM.YYYY um HH:MM Uhr\n\nVersion nach Durchführung des Updates:\nVersion {0}.{1}.{2}.{3}\n\nInhalt des Updates:\n・{****}\n\nFalls das Update nicht erfolgt ist, starte das Spiel bitte neu, um es durchzuführen.
+Announcement_Template_PkmAdjustment_Up_001	Statuswerte wurden erhöht
+Announcement_Template_PkmAdjustment_Down_001	Statuswerte wurden verringert
+Announcement_Template_PkmAdjustment_Change_001	Änderungen
+Announcement_Template_PkmAdjustment_5241_001	Fehlerbehebungen
+Announcement_Template_PkmAdjustment_5242_001	Funktionsänderungen
+Announcement_Template_PkmAdjustment_5243_001	Textkorrekturen
+Announcement_Template_Title_5247_001	Event-Updates
+Announcement_Template_Title_5248_001	Shop-Updates
+Announcement_Template_Title_5249_001	Kampfpass-Updates
+Announcement_Template_Title_5250_001	Energie-Belohnungs-Updates
+Announcement_Template_Title_5251_001	Rangkampf-Updates
+Announcement_Template_Title_5252_001	Ranglisten-Updates
+Announcement_Template_PkmAdjustment_5239_001	Attacke wurde gestärkt
+Announcement_Template_PkmAdjustment_5254_001	Attacke wurde geschwächt
+Announcement_Template_PkmAdjustment_5255_001	Attacke wurde geändert
+Announcement_Template_PkmAdjustment_5240_001	Pokémon-Statuswerte wurden erhöht
+Announcement_Template_PkmAdjustment_5257_001	Pokémon-Statuswerte wurden verringert
+Announcement_Template_PkmAdjustment_5258_001	Pokémon-Statuswerte wurden geändert
+Announcement_Template_PkmAdjustment_Title_5326_001	Kampfbezogene Änderungen
+Announcement_Template_PkmAdjustment_5327_002	Um Unite-Kämpfe ausgeglichener zu gestalten, werden einige Statuswerte und Attacken angepasst.\n\nÄnderungszeitpunkt:\nDD.MM.YYYY um HH:MM Uhr\n\nÄnderungen:\n{Punkt 1}\n{Punkt 2}
+Announcement_Template_PkmAdjustment_5328_001	Um Unite-Kämpfe ausgeglichener zu gestalten, wurden einige Statuswerte und Attacken angepasst.\n\nÄnderungen:\n{Punkt 1}\n{Punkt 2}
+Announcement_Template_PkmAdjustment_5329_002	Um Unite-Kämpfe ausgeglichener zu gestalten, werden einige Attacken angepasst.\n\nÄnderungszeitpunkt:\nDD.MM.YYYY um HH:MM Uhr\n\nÄnderungen:\n{Punkt 1}\n{Punkt 2}
+Announcement_Template_PkmAdjustment_5330_001	Um Unite-Kämpfe ausgeglichener zu gestalten, wurden einige Attacken angepasst.\n\nÄnderungen:\n{Punkt 1}\n{Punkt 2}
+Announcement_Template_PkmAdjustment_5331_001	・{pokemon}\nAttacke wurde von {skill1} zu {skill2} geändert
+Announcement_Template_PkmAdjustment_5332_001	・{pokemon}\nFähigkeit wurde von {skill1} zu {skill2} geändert
+Announcement_Template_PkmAdjustment_5333_001	・{pokemon}\nFolgende Statuswerte wurden angepasst:\n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/Volltrefferquote/KP-Entzugsstärke}
+Announcement_Template_PkmAdjustment_5334_001	・{pokemon}\nFolgende Statuswerte beim Levelaufstieg wurden angepasst:\n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/Volltrefferquote/KP-Entzugsstärke}
+Announcement_Template_PkmAdjustment_5335_001	・{pokemon}\nFolgende Werte wurden erhöht: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/Volltrefferquote/Bewegungstempo/KP-Entzugsstärke}
+Announcement_Template_PkmAdjustment_5336_001	・{pokemon}\nFolgende Werte wurden verringert: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/Volltrefferquote/Bewegungstempo/KP-Entzugsstärke}
+Announcement_Template_PkmAdjustment_5337_001	・{pokemon}\nBewegungstempo wurde geändert
+Announcement_Template_PkmAdjustment_5338_001	・{pokemon}: {skill1}\nFolgende Attacken-Details wurden angepasst: \n{Aufladezeit/Schadensmenge/Wirkungsdauer/Wirkungsfläche/Reichweite}
+Announcement_Template_PkmAdjustment_5339_001	・{pokemon}: {skill1}\nAufladezeit wurde verkürzt
+Announcement_Template_PkmAdjustment_5340_001	・{pokemon}: {skill1}\nAufladezeit wurde verlängert
+Announcement_Template_PkmAdjustment_5341_001	・{pokemon}: {skill1}\nLadegeschwindigkeit der Unite-Attackenleiste wurde erhöht
+Announcement_Template_PkmAdjustment_5342_001	・{pokemon}: {skill1}\nLadegeschwindigkeit der Unite-Attackenleiste wurde verringert
+Announcement_Template_PkmAdjustment_5343_001	・{pokemon}: {skill1}\nAngriffsanzahl wurde erhöht
+Announcement_Template_PkmAdjustment_5344_001	・{pokemon}: {skill1}\nAngriffsanzahl wurde verringert
+Announcement_Template_PkmAdjustment_5345_001	・{pokemon}: {skill1}\nZugefügter Schaden wurde erhöht
+Announcement_Template_PkmAdjustment_5346_001	・{pokemon}: {skill1}\nZugefügter Schaden wurde verringert
+Announcement_Template_PkmAdjustment_5347_001	・{pokemon}: {skill1}\nEffekt auf gegnerische Pokémon wurde gestärkt
+Announcement_Template_PkmAdjustment_5348_001	・{pokemon}: {skill1}\nEffekt auf gegnerische Pokémon wurde geschwächt
+Announcement_Template_PkmAdjustment_5349_001	・{pokemon}: {skill1}\nWirkungsdauer des Effekts auf gegnerische Pokémon wurde verlängert
+Announcement_Template_PkmAdjustment_5350_001	・{pokemon}: {skill1}\nWirkungsdauer des Effekts auf gegnerische Pokémon wurde verkürzt
+Announcement_Template_PkmAdjustment_5351_001	・{pokemon}: {skill1}\nWirkungsfläche wurde vergrößert
+Announcement_Template_PkmAdjustment_5352_001	・{pokemon}: {skill1}\nWirkungsfläche wurde verkleinert
+Announcement_Template_PkmAdjustment_5353_001	・{pokemon}: {skill1}\nReichweite wurde vergrößert
+Announcement_Template_PkmAdjustment_5354_001	・{pokemon}: {skill1}\nReichweite wurde verkleinert
+Announcement_Template_PkmAdjustment_5355_001	・{pokemon}: {skill1}\nKP-Wiederherstellung wurde erhöht
+Announcement_Template_PkmAdjustment_5356_001	・{pokemon}: {skill1}\nKP-Wiederherstellung wurde verringert
+Announcement_Template_PkmAdjustment_5357_001	・{pokemon}: {skill1}\nSchadensreduktion wurde erhöht
+Announcement_Template_PkmAdjustment_5358_001	・{pokemon}: {skill1}\nSchadensreduktion wurde verringert
+Announcement_Template_PkmAdjustment_5359_001	・{pokemon}: Standardangriff\nJeder {0}. Angriff wird jetzt zu einem verstärkten Angriff
+Announcement_Template_PkmAdjustment_5360_001	・{pokemon}: Standardangriff\nStandardangriffstempo wurde erhöht
+Announcement_Template_PkmAdjustment_5361_001	・{pokemon}: Standardangriff\nStandardangriffstempo wurde verringert
+Announcement_Template_PkmAdjustment_5362_001	・{pokemon}: {skill1}\nEffekt auf gegnerische Pokémon wurde von {●●} zu {〇〇} geändert
+Announcement_Template_PkmAdjustment_5363_001	・{pokemon}: {skill1}\nEffekt {●●} auf gegnerische Pokémon wurde entfernt
+Announcement_Template_PkmAdjustment_5364_001	・{pokemon}: {skill1}\nEffekt {●●} auf gegnerische Pokémon wurde hinzugefügt
+Announcement_Template_PkmAdjustment_5365_001	・{pokemon}: {skill1}\nEffekt der Verbesserung wurde angepasst
+Announcement_Template_PkmAdjustment_5366_001	・{pokemon}: {skill1}\nErhöhung folgender Statuswerte wurde gestärkt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_PkmAdjustment_5367_001	・{pokemon}: {skill1}\nErhöhung folgender Statuswerte wurde geschwächt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_PkmAdjustment_5368_001	・{pokemon}: {skill1}\nVerringerung folgender Statuswerte wurde gestärkt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_PkmAdjustment_5369_001	・{pokemon}: {skill1}\nVerringerung folgender Statuswerte wurde geschwächt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_PkmAdjustment_5370_001	・{pokemon}: {skill1}\nWirkungsdauer der Erhöhung folgender Statuswerte wurde verlängert: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_PkmAdjustment_5371_001	・{pokemon}: {skill1}\nWirkungsdauer der Erhöhung folgender Statuswerte wurde verkürzt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_PkmAdjustment_5372_001	・{pokemon}: {skill1}\nWirkungsdauer der Verringerung folgender Statuswerte wurde verlängert: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_PkmAdjustment_5373_001	・{pokemon}: {skill1}\nWirkungsdauer der Verringerung folgender Statuswerte wurde verkürzt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP}
+Announcement_Template_Notice_5755_001	Das Design eines Modeartikels wurde geändert.
+Announcement_Template_Update_6143_001	・{pokemon}: {skill1}\nEffekt auf den Anwender wurde gestärkt
+Announcement_Template_Update_6144_001	・{pokemon}: {skill1}\nEffekt auf den Anwender wurde geschwächt
+Announcement_Template_Update_6145_001	・{pokemon}: {skill1}\nWirkungsdauer des Effekts auf den Anwender wurde verlängert
+Announcement_Template_Update_6146_001	・{pokemon}: {skill1}\nWirkungsdauer des Effekts auf den Anwender wurde verkürzt
+Announcement_Template_6663_001	・{item}\nEffekt wurde gestärkt
+Announcement_Template_6664_001	・{item}\nEffekt wurde geschwächt
+Announcement_Template_6665_001	・{item}\nWirkungsdauer des Effekts wurde verlängert
+Announcement_Template_6666_001	・{item}\nWirkungsdauer des Effekts wurde verkürzt
+Announcement_Template_6667_001	・{item}\nAufladezeit wurde verlängert
+Announcement_Template_6668_001	・{item}\nAufladezeit wurde verkürzt
+Announcement_Template_6669_001	・{item}\nAufladezeit wurde verkürzt
+Announcement_Template_6670_001	・{item}\nAufladezeit wurde verlängert
+Announcement_Template_6671_001	・{item}\nFolgende Werte wurden erhöht: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/Volltrefferquote/Volltrefferschaden/Bewegungstempo/Standardangriffstempo/Ladegeschwindigkeit der Unite-Attackenleiste/KP-Entzugsstärke}
+Announcement_Template_6672_001	・{item}\nFolgende Werte wurden verringert: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/Volltrefferquote/Volltrefferschaden/Bewegungstempo/Standardangriffstempo/Ladegeschwindigkeit der Unite-Attackenleiste/KP-Entzugsstärke}
+Announcement_Template_6673_001	・{MapName}: {WildPokemon}\nEinheiten Aeos-Energie, die durch das Besiegen gesammelt werden, wurden erhöht
+Announcement_Template_6674_001	・{MapName}: {WildPokemon}\nEinheiten Aeos-Energie, die durch das Besiegen gesammelt werden, wurden verringert
+Announcement_Template_6675_001	・{MapName}: {WildPokemon}\nEinheiten Aeos-Energie, die durch das Besiegen gesammelt werden, wurden angepasst
+Announcement_Template_6676_001	・{MapName}: {WildPokemon}\nErfahrungspunkte, die durch das Besiegen erhalten werden, wurden erhöht
+Announcement_Template_6677_001	・{MapName}: {WildPokemon}\nErfahrungspunkte, die durch das Besiegen erhalten werden, wurden verringert
+Announcement_Template_6678_001	・{MapName}: {WildPokemon}\nErfahrungspunkte, die durch das Besiegen erhalten werden, wurden angepasst
+Announcement_Template_6679_001	・{MapName}: {WildPokemon}\nEffekt, der durch das Besiegen gewährt wird, wurde gestärkt
+Announcement_Template_6680_001	・{MapName}: {WildPokemon}\nEffekt, der durch das Besiegen gewährt wird, wurde geschwächt
+Announcement_Template_6681_001	・{MapName}: {WildPokemon}\nEffekt, der durch das Besiegen gewährt wird, wurde angepasst
+Announcement_Template_6682_001	・{MapName}: {WildPokemon}\nFrüheres erstes Erscheinen während Kämpfen
+Announcement_Template_6683_001	・{MapName}: {WildPokemon}\nSpäteres erstes Erscheinen während Kämpfen
+Announcement_Template_6684_001	・{MapName}: {WildPokemon}\nAnpassung des ersten Erscheinens während Kämpfen
+Announcement_Template_6685_001	・{MapName}: {WildPokemon}\nSpäteres erneutes Erscheinen
+Announcement_Template_6686_001	・{MapName}: {WildPokemon}\nFrüheres erneutes Erscheinen
+Announcement_Template_6687_001	・{MapName}: {WildPokemon}\nZeitliche Anpassung des erneuten Erscheinens
+Announcement_Template_6688_001	・{MapName}: {WildPokemon}\nErscheinungsort(e) wurde(n) geändert
+Announcement_Template_6689_001	・{MapName}: {WildPokemon}\nEffekt, der die Abwehr von Punktezonen schwächt, wurde gestärkt
+Announcement_Template_Plural_6689_001	・{MapName}: {WildPokemon}\nEffekt, der die Abwehr von Punktezonen schwächt, wurde gestärkt
+Announcement_Template_Single_6689_001	・{MapName}: {WildPokemon}\nEffekt, der die Abwehr einer Punktezone schwächt, wurde gestärkt
+Announcement_Template_6690_001	・{MapName}: {WildPokemon}\nEffekt, der die Abwehr von Punktezonen schwächt, wurde geschwächt
+Announcement_Template_6691_001	・{pokemon}: {skill1}\nZum Erlernen der Attacke erforderlicher Level wurde zu {0} geändert
+Announcement_Template_6692_001	・{pokemon}\nFür die Entwicklung erforderlicher Level wurde zu {0} geändert
+Announcement_Template_6693_001	・{pokemon}: {skill1}\nAufladezeit folgender Werte wurde verkürzt:\n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6694_001	・{pokemon}: {skill1}\nAufladezeit folgender Werte wurde verlängert:\n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6695_001	・{pokemon}: {skill1}\nWirkungsdauer der Erhöhung folgender Werte wurde verkürzt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6696_001	・{pokemon}: {skill1}\nWirkungsdauer der Erhöhung folgender Werte wurde verlängert: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6697_001	・{pokemon}: {skill1}\nVerringerung folgender Werte wurde geschwächt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6698_001	・{pokemon}: {skill1}\nVerringerung folgender Werte wurde gestärkt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6699_001	・{pokemon}: {skill1}\nErhöhung folgender Werte wurde geschwächt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6700_001	・{pokemon}: {skill1}\nErhöhung folgender Werte wurde gestärkt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden/KP-Entzugsstärke}
+Announcement_Template_6701_001	・{pokemon}: {skill1}\nFolgende Werte wurden angepasst: \n{Aufladezeit/Schadensmenge/Wirkungsdauer des Effekts/Wirkungsfläche des Effekts/Maximale Distanz/Anzahl der Aufladungen/Effektaktivierung/Wirkungsdauer/Ladezeit}
+Announcement_Template_6702_001	・{pokemon}: {skill1}\nSchild, der durch die Attacke gewährt wird, wurde gestärkt
+Announcement_Template_6703_001	・{pokemon}: {skill1}\nSchild, der durch die Attacke gewährt wird, wurde geschwächt
+Announcement_Template_6704_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich des Effekts auf gegnerische Pokémon: \n{Bewegungsunfähig/Weggestoßen/Hochgeschleudert/Handlungsunfähig/Verringertes Bewegungstempo/Gefroren/Paralysiert/Schläft/Festgehalten/Vergiftet/Verbrennungen/Schaden über Zeit/Verliebt/Attackensperre/Störung/Schwächung/Statusproblem}
+Announcement_Template_6705_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich des Effekts auf das eigene Pokémon: \n{Störungsschutz/Unverwundbarkeit/Schadensschutz/Unsichtbarkeit/Schadensreduktion/Verkürzte Aufladezeit/Entfallen der Aufladezeit/Stärkung}
+Announcement_Template_6706_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich: \n{Erlernen/Aktion/Effekt/Bewegung/Modell/Kamera/Kategorie/Vorschau/Icon/Sound}
+Announcement_Template_6707_001	・{pokemon}\nFehlerbehebung bezüglich: \n{Standbild/Ruf}
+Announcement_Template_6708_001	・{pokemon}: {skill1}\nAnpassung von: \n{Aktion/Effekt/Modell/Kamera/Kategorie/Vorschau/Icon/Sound/Steuerung}
+Announcement_Template_6709_001	・{pokemon}\nAnpassung von: \n{Standbild/Ruf/Steuerung}
+Announcement_Template_6710_001	・{pokemon}: {skill1}\nÄnderung zu: „{●●}“
+Announcement_Template_6711_001	・{MapName}: {MapObject}\nKP-Wiederherstellung wurde erhöht
+Announcement_Template_6712_001	・{MapName}: {MapObject}\nKP-Wiederherstellung wurde verringert
+Announcement_Template_6713_001	・{MapName}: {MapObject}\nKP-Wiederherstellung wurde angepasst
+Announcement_Template_6714_001	・{MapName}: {MapObject}\nSchild, der gewährt wird, wurde gestärkt
+Announcement_Template_6715_001	・{MapName}: {MapObject}\nSchild, der gewährt wird, wurde geschwächt
+Announcement_Template_6716_001	・{MapName}: {MapObject}\nSchild, der gewährt wird, wurde angepasst
+Announcement_Template_6717_001	・{MapName}: {MapObject}\nErhöhung des Bewegungstempos wurde gestärkt
+Announcement_Template_6718_001	・{MapName}: {MapObject}\nErhöhung des Bewegungstempos wurde geschwächt
+Announcement_Template_6719_001	・{MapName}: {MapObject}\nVerringerung des Bewegungstempos wurde gestärkt
+Announcement_Template_6720_001	・{MapName}: {MapObject}\nVerringerung des Bewegungstempos wurde geschwächt
+Announcement_Template_6721_001	・{MapName}: {MapObject}\nAufladezeit wurde verlängert
+Announcement_Template_6722_001	・{MapName}: {MapObject}\nAufladezeit wurde verkürzt
+Announcement_Template_6723_001	・{MapName}: {MapObject}\nSpäteres erneutes Erscheinen
+Announcement_Template_6724_001	・{MapName}: {MapObject}\nFrüheres erneutes Erscheinen
+Announcement_Template_6725_001	・{MapName}: {MapObject}\nZeitliche Anpassung des erneuten Erscheinens
+Announcement_Template_6726_001	・{MapName}: {MapObject}\nErscheinungsort(e) wurde(n) geändert
+Announcement_Template_6727_001	Punktezone
+Announcement_Template_6728_001	Tempowechselzone (Beschleunigung)
+Announcement_Template_6729_001	Tempowechselzone (Verlangsamung)
+Announcement_Template_6730_001	Basis
+Announcement_Template_6731_001	Supersprungfeld
+Announcement_Template_6732_001	Salkabeere
+Announcement_Template_6733_001	Tsitrubeere
+Announcement_Template_6734_001	Vordere Punktezone
+Announcement_Template_6735_001	Mittlere Punktezone
+Announcement_Template_6736_001	Hintere Punktezone
+Announcement_Template_7129_001	Beginn:\nDD.MM.YYYY um HH:MM Uhr
+Announcement_Template_7130_001	Ende:\nDD.MM.YYYY um HH:MM Uhr
+Announcement_Template_8807_001	Der Kampfpass wird in Kürze aktualisiert. Kampfpass-Punkte, die du dir durch den Abschluss von Missionen des Kampfpasses „{Battle Pass Name}“ verdient hast, wirst du dann nicht mehr entgegennehmen können.\nFalls du noch ausstehende Kampfpass-Punkte hast, solltest du sie entgegennehmen, bevor sie verfallen. Indem du deinen Kampfpass-Level erhöhst, könntest du neue Belohnungen oder Kampfpass-Geschenke freischalten. Wenn du vergisst, diese abzuholen, werden sie dir später per Nachricht zugesandt.\n\nEnde des Kampfpasses „{Battle Pass Name}“:\nDD.MM.YYYY um HH:MM Uhr\n\nBeginn des neuen Kampfpasses:\nDD.MM.YYYY um HH:MM Uhr
+Announcement_Template_8808_001	Eine neue Rangkampf-Saison steht bevor!\nWenn die aktuelle Saison endet, erhältst du eine Belohnung, die sich nach deinem höchsten Rang in dieser Saison richtet.\n\nEnde von Saison {0}:\nDD.MM.YYYY um HH:MM Uhr\n\nBeginn von Saison {1}:\nDD.MM.YYYY um HH:MM Uhr
+Announcement_Template_8809_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich: \n{Aufladezeit/Schadensmenge/Wirkungsdauer des Effekts/Wirkungsfläche des Effekts/Maximale Distanz/Anzahl der Aufladungen/Effektaktivierung/Wirkungsdauer}
+Announcement_Template_8810_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich der Erhöhung folgender Werte: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8811_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich der Verringerung folgender Werte: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8812_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich des Schilds, der durch die Attacke gewährt wird
+Announcement_Template_8813_001	・{pokemon}\nFehlerbehebung bezüglich: \n{Standbild/Ruf/Steuerung}
+Announcement_Template_8814_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich eines oder aller Effekte, die beim Einsatz der Attacke nicht aktiviert wurden
+Announcement_Template_8815_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich zusätzlich auftretender Effekte beim Einsatz der Attacke
+Announcement_Template_8816_001	・{pokemon}: {ability1}\nReichweite wurde verkleinert
+Announcement_Template_8817_001	・{pokemon}: {ability1}\nReichweite wurde vergrößert
+Announcement_Template_8818_001	・{pokemon}: {ability1}\nWirkungsfläche wurde verkleinert
+Announcement_Template_8819_001	・{pokemon}: {ability1}\nWirkungsfläche wurde vergrößert
+Announcement_Template_8820_001	・{pokemon}: {ability1}\nAngriffsanzahl wurde verringert
+Announcement_Template_8821_001	・{pokemon}: {ability1}\nAngriffsanzahl wurde erhöht
+Announcement_Template_8822_001	・{pokemon}: {ability1}\nAufladezeit wurde verlängert
+Announcement_Template_8823_001	・{pokemon}: {ability1}\nAufladezeit wurde verkürzt
+Announcement_Template_8824_001	・{pokemon}: {ability1}\nEffekt auf das Pokémon, das über diese Fähigkeit verfügt, wurde gestärkt
+Announcement_Template_8825_001	・{pokemon}: {ability1}\nEffekt auf das Pokémon, das über diese Fähigkeit verfügt, wurde geschwächt
+Announcement_Template_8826_001	・{pokemon}: {ability1}\nWirkungsdauer des Effekts auf das Pokémon, das über diese Fähigkeit verfügt, wurde verlängert
+Announcement_Template_8827_001	・{pokemon}: {ability1}\nWirkungsdauer des Effekts auf das Pokémon, das über diese Fähigkeit verfügt, wurde verkürzt
+Announcement_Template_8828_001	・{pokemon}: {ability1}\nWirkungsdauer der Verringerung folgender Werte wurde verkürzt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8829_001	・{pokemon}: {ability1}\nWirkungsdauer der Verringerung folgender Werte wurde verlängert: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8830_001	・{pokemon}: {ability1}\nWirkungsdauer der Erhöhung folgender Werte wurde verkürzt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8831_001	・{pokemon}: {ability1}\nWirkungsdauer der Erhöhung folgender Werte wurde verlängert: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8832_001	・{pokemon}: {ability1}\nVerringerung folgender Werte wurde geschwächt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8833_001	・{pokemon}: {ability1}\nVerringerung folgender Werte wurde gestärkt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8834_001	・{pokemon}: {ability1}\nErhöhung folgender Werte wurde geschwächt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8835_001	・{pokemon}: {ability1}\nErhöhung folgender Werte wurde gestärkt: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_8836_001	・ {MapName}\nKP-Wiederherstellung nach einem Treffer wurde erhöht
+Announcement_Template_8837_001	・ {MapName}\nKP-Wiederherstellung nach einem Treffer wurde verringert
+Announcement_Template_8838_001	・ {MapName}\nKP-Wiederherstellung nach einem Treffer wurde angepasst
+Announcement_Template_8839_001	・{MapName}\nEinheiten Aeos-Energie, die besiegte Pokémon fallen lassen, wurden verringert
+Announcement_Template_8840_001	・{MapName}\nEinheiten Aeos-Energie, die besiegte Pokémon fallen lassen, wurden erhöht
+Announcement_Template_8841_001	・{MapName}\nEinheiten Aeos-Energie, die besiegte Pokémon fallen lassen, wurden angepasst
+Announcement_Template_8842_001	・{pokemon}: {ability1}\nSchild, der durch die Fähigkeit gewährt wird, wurde gestärkt
+Announcement_Template_8843_001	・{pokemon}: {ability1}\nSchild, der durch die Fähigkeit gewährt wird, wurde geschwächt
+Announcement_Template_8844_001	・{MapName}: {MapObject}\nFrüheres Verschwinden
+Announcement_Template_8845_001	・{MapName}: {MapObject}\nSpäteres Verschwinden
+Announcement_Template_8846_001	・{MapName}: {MapObject}\nZeitliche Anpassung des Verschwindens
+Announcement_Template_8847_001	・{MapName}: {WildPokemon}\nFrüheres Verschwinden
+Announcement_Template_8848_001	・{MapName}: {WildPokemon}\nSpäteres Verschwinden
+Announcement_Template_8849_001	・{MapName}: {WildPokemon}\nZeitliche Anpassung des Verschwindens
+Announcement_Template_8850_Plural_001	・{MapName}: {WildPokemon}\nEffekt, der die Abwehr von Punktezonen schwächt, wurde geschwächt
+Announcement_Template_8851_001	・{MapName}: {WildPokemon}\nEffekt, der die Abwehr von Punktezonen schwächt, wurde geschwächt
+Announcement_Template_8853_001	Alle Karten
+Announcement_Template_8883_001	Es wurden Fehler im Spiel festgestellt. Für einen Teil des Spiels werden derzeit Wartungsarbeiten durchgeführt.\n\nVon den Wartungsarbeiten betroffen:\n・{pokemon}\n\nBeginn der Wartungsarbeiten:\nDD.MM.YYYY um HH:MM Uhr\n\nAuswirkungen der Wartungsarbeiten:\n・Die oben genannten Pokémon können in Unite-Kämpfen nicht eingesetzt werden.\n・Es ist nicht möglich, Unite-Lizenzen oder Leihlizenzen für die oben genannten Pokémon zu erhalten.\n・Es ist nicht möglich, Holowear der oben genannten Pokémon zu erhalten oder auszuleihen.\n\nWir entschuldigen uns für etwaige entstandene Unannehmlichkeiten und bedanken uns für deine Geduld während der Wartungsarbeiten.
+Announcement_Template_8884_001	Die Wartungsarbeiten, die am DD.MM.YYYY um HH.MM Uhr begonnen haben, wurden beendet.\n\nVon den Wartungsarbeiten betroffen:\n・{pokemon}\n\nWir entschuldigen uns für etwaige entstandene Unannehmlichkeiten.
+Announcement_Template_9534_001	・{pokemon}: {skill1}\nVerringerung folgender Werte wurde angepasst: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_9535_001	・{pokemon}: {skill1}\nErhöhung folgender Werte wurde angepasst: \n{Angriff/Spezial-Angriff/Verteidigung/Spezial-Verteidigung/KP/KP-Wiederherstellung/Standardangriffstempo/Bewegungstempo/Volltrefferquote/Volltrefferschaden}
+Announcement_Template_Skill_12227_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich der Wirkung des KP-Entzugs nach Interaktionen mit gegnerischen Pokémon
+Announcement_Template_Skill_12228_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich der Wirkung des KP-Entzugs auf den Anwender
+Announcement_Template_Skill_12229_001	・{pokemon}: {skill1}\nFehlerbehebung bezüglich Ladezeit
+Announcement_Template_Battle_14384_001	・{MapName}: Schild, der durch das Besiegen von {WildPokemon} gewährt wird, wurde gestärkt
+Announcement_Template_Battle_14385_001	・{MapName}: Schild, der durch das Besiegen von {WildPokemon} gewährt wird, wurde geschwächt
+Announcement_Template_Battle_14386_001	・{MapName}: Schadensbonus, der durch das Besiegen von {WildPokemon} gewährt wird, wurde erhöht
+Announcement_Template_Battle_14387_001	・{MapName}: Schadensbonus, der durch das Besiegen von {WildPokemon} gewährt wird, wurde verringert
+Announcement_Template_Battle_14388_001	・{MapName}: Trefferbeschleunigung, die durch das Besiegen von {WildPokemon} gewährt wird, wurde gestärkt
+Announcement_Template_Battle_14389_001	・{MapName}: Trefferbeschleunigung, die durch das Besiegen von {WildPokemon} gewährt wird, wurde geschwächt
+Announcement_Template_Battle_14390_001	・{MapName}: KP-Wiederherstellungstempo, das durch das Besiegen von {WildPokemon} gewährt wird, wurde erhöht
+Announcement_Template_Battle_14391_001	・{MapName}: KP-Wiederherstellungstempo, das durch das Besiegen von {WildPokemon} gewährt wird, wurde verringert
+Announcement_Template_Battle_14392_001	・{MapName}: Wirkungsdauer des Effekts, der durch das Besiegen von {WildPokemon} gewährt wird, wurde verlängert
+Announcement_Template_Battle_14393_001	・{MapName}: Wirkungsdauer des Effekts, der durch das Besiegen von {WildPokemon} gewährt wird, wurde verkürzt
+Announcement_Template_Battle_14394_001	・{MapName}: Anzahl erscheinender {WildPokemon} wurde erhöht
+Announcement_Template_Battle_14395_001	・{MapName}: Anzahl erscheinender {WildPokemon} wurde verringert
+Announcement_Template_Battle_14396_001	・{MapName}: KP von {WildPokemon} wurden erhöht
+Announcement_Template_Battle_14397_001	・{MapName}: KP von {WildPokemon} wurden verringert
+Announcement_Template_Battle_14398_001	・{MapName}: Bewegungstempo von {WildPokemon} wurde erhöht
+Announcement_Template_Battle_14399_001	・{MapName}: Bewegungstempo von {WildPokemon} wurde verringert
+Announcement_Template_Battle_14400_001	・{MapName}: Zugefügter Schaden durch {WildPokemon} wurde erhöht
+Announcement_Template_Battle_14401_001	・{MapName}: Zugefügter Schaden durch {WildPokemon} wurde verringert
+Announcement_Template_Content_15363_001	Neue getragene Items hinzugefügt:\n{内容1}, {内容2}\nSie sind ab dem DD.MM.YYYY um HH:MM Uhr im Aeos-Supermarkt erhältlich.
+Announcement_Template_Content_15364_001	Neues getragenes Item hinzugefügt:\n{内容1}\nEs ist ab dem DD.MM.YYYY um HH:MM Uhr im Aeos-Supermarkt erhältlich.
+Announcement_Template_Content_15365_001	Aufladezeit der Attacke wurde verkürzt.
+Announcement_Template_Content_15366_001	Aufladezeit der Attacke wurde verlängert.
+Announcement_Template_Content_15367_001	Aufladezeit der Attacke wurde angepasst.
+Announcement_Template_Content_15368_001	Angriffsanzahl zur Aktivierung von Attackeneffekten wurde verringert
+Announcement_Template_Content_15369_001	Angriffsanzahl zur Aktivierung von Attackeneffekten wurde erhöht
+Announcement_Template_Content_15370_001	Angriffsanzahl zur Aktivierung von Attackeneffekten wurde angepasst
+Announcement_Template_Content_15371_001	Die Anzahl an Pokémon, die pro Einsatz der Attacke getroffen werden können, wurde verringert
+Announcement_Template_Content_15372_001	Die Anzahl an Pokémon, die pro Einsatz der Attacke getroffen werden können, wurde erhöht
+Announcement_Template_Content_15373_001	Die Anzahl an Pokémon, die pro Einsatz der Attacke getroffen werden können, wurde angepasst
+Announcement_Template_Content_15374_001	Häufigkeit, mit der Attackeneffekte aktiviert werden, wurde verringert
+Announcement_Template_Content_15375_001	Häufigkeit, mit der Attackeneffekte aktiviert werden, wurde erhöht
+Announcement_Template_Content_15376_001	Häufigkeit, mit der Attackeneffekte aktiviert werden, wurde angepasst
+Announcement_Template_Content_15377_001	Die Rangfolge, in der Ziele beim Einsatz der Attacke erfasst werden, wurde angepasst
+Announcement_Template_Content_15378_001	Aktivierungszeit der Attacke wurde verkürzt
+Announcement_Template_Content_15379_001	Aktivierungszeit der Attacke wurde verlängert
+Announcement_Template_VersionUpdate_16111_001	Neue Kampf-Items hinzugefügt:\n{内容1}, {内容2}\nSie sind ab dem DD.MM.YYYY um HH:MM Uhr im Aeos-Supermarkt erhältlich.
+Announcement_Template_VersionUpdate_16112_001	Neues Kampf-Item hinzugefügt:\n{内容1}\nEs ist ab dem DD.MM.YYYY um HH:MM Uhr im Aeos-Supermarkt erhältlich.
+Announcement_Template_Content_17198_001	Fehlerbehebung bezüglich bestimmter Pokémon-Attacken und -Fähigkeiten, um das Unite-Kampf-Spielerlebnis zu verbessern.
+Announcement_Template_Content_17246_001	Ein Item-Name wurde geändert.\nUrsprünglicher Name: {holowear style} ({pokemon})\nNeuer Name: {holowear style} ({pokemon})
+Announcement_Template_Content_17673_001	Ab dem DD.MM.YYY um HH:MM Uhr werden Rang-Schutz-Karten, die im Rahmen eines Unite-Abos als Bonus erhalten wurden, nur noch während des Zeitraums von Saison {0} gültig sein.
+Announcement_Template_Content_18572_001	{pokemon} ist auf dem Weg zur Aeos-Insel und wird schon bald eintreffen!\nDu kannst Geschenke erhalten, um die bevorstehende Ankunft dieses neuen Pokémon zu feiern!
+Announcement_Template_Content_20047_001	Schaden, der wilden Pokémon zugefügt wird, wurde verringert.
+Announcement_Template_Content_20048_001	Schaden, der wilden Pokémon zugefügt wird, wurde erhöht.
+Announcement_Template_Content_20049_001	Maximaler Schaden, der wilden Pokémon zugefügt werden kann, wurde verringert.
+Announcement_Template_Content_20050_001	Maximaler Schaden, der wilden Pokémon zugefügt werden kann, wurde erhöht.
+Announcement_Template_Content_20051_001	Der Anteil, um den die Unite-Attackenleiste aufgeladen sein muss, um eine Unite-Attacke aktivieren zu können, wurde verringert.
+Announcement_Template_Content_20052_001	Der Anteil, um den die Unite-Attackenleiste aufgeladen sein muss, um eine Unite-Attacke aktivieren zu können, wurde erhöht.
+Announcement_Template_Content_20053_001	Maximale Anzahl passiver Effekte, die angesammelt werden kann, nachdem eine Attacke getroffen hat, wurde erhöht.
+Announcement_Template_Content_20054_001	Maximale Anzahl passiver Effekte, die angesammelt werden kann, nachdem eine Attacke getroffen hat, wurde verringert.
+Announcement_Template_Content_20055_001	Schadensbonus wurde geschwächt.
+Announcement_Template_Content_20056_001	Schadensbonus wurde gestärkt.
+Announcement_Template_Content_20057_001	Aufladezeit von Effekten wurde verlängert.
+Announcement_Template_Content_20058_001	Aufladezeit von Effekten wurde verkürzt.
+pokemon_rel_82	Verstärkter Angriff
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透

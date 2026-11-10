@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	배경(단델)
 OpsEvents_Item_Name_11881_001	포즈(단델)
 OpsEvents_Banner_Title_11883_001	엘리건트스타일
 System_Game_Mode_Name_11887_001	난입! 트레이너 배틀
+System_Game_Mode_Name_11887_lowcase	난입! 트레이너 배틀
 OpsEvents_Item_Name_11888_001	트레이너 배틀 챌린지 티켓(무료)
 OpsEvents_Item_Desc_11889_001	무료로 받을 수 있는 [Name:ModeName Idx="1" ]에 참가 가능한 챌린지 티켓.
 OpsEvents_Item_Name_11890_001	트레이너 배틀 챌린지 티켓
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	실버 메달 랜덤 BOX
 OpsEvents_Item_Desc_12160_003	BOX를 열면 {0}종 중에서 랜덤으로 실버 혹은 골드 메달을 1개 획득할 수 있습니다. 확률은 실버 메달이 {1}%, 골드 메달이 {2}%입니다.
 OpsEvents_Item_Desc_12161_003	BOX를 열면 {0}종 중에서 랜덤으로\n골드 메달을 1개 획득할 수 있습니다.
 OpsEvents_Event_Tips_12181_001	특별 보상을 받은 뒤에 계속해서 남은 캡슐 보상을 교환할 수 있습니다.
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	초급 [Name:ModeName Idx="1" ]에서 {0}번 승리한다
 OpsEvents_Task_Desc_12202_001	중급 [Name:ModeName Idx="1" ]에서 {0}번 승리한다
 OpsEvents_Task_Desc_12203_001	상급 [Name:ModeName Idx="1" ]에서 {0}번 승리한다

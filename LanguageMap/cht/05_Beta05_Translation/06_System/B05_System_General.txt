@@ -7,6 +7,7 @@ System_Settings_Battle_NX_Title_9146_001	對戰資訊顯示設定
 System_Settings_Battle_NX_Desc_9146_001	隱藏招式說明和部分按鍵，使操作介面更簡潔。
 System_SDK_Tips_9153_001	您是否同意《Pokémon[Grm:nbsp ]UNITE》取得資訊，將其用於提供更良好的服務，發佈廣告和資訊？\n※即使不同意也可以進行遊戲。
 System_Battle_Result_Tips_9171_001	打得真好！請務必成為好友喔！
+General_Date_Fromat_Duration_9243_001	{0:D4}/{1:D2}/{2:D2}～{0:D4}/{1:D2}/{2:D2}
 System_Account_Connect_Option_9249_001	Google Play 遊戲
 System_Account_Connect_Tips_9250_001	這個帳號已完成連動。
 System_Chat_Channel_Tips_9202_001	無法在這個頻道發言。\n請切換至可以發言的頻道。
@@ -18,6 +19,8 @@ System_Friends_SendCoins_Tips_9225_001	今天的贈送次數已到達上限。
 System_Friends_SendCoins_Tips_9226_001	今天已向此好友贈送過億奧斯幣。
 System_Friends_Trainner_Profile_Code_9229_001	讀取二維條碼來加入好友
 System_Purchase_Bundle_Confirm_001	套組內包含您已擁有的「{0}」。\n尚未擁有的「{1}」可使用{2}{3}購買。\n是否要單獨購買「{4}」？
+System_Rank_Help_Banner_Desc_9234_001	新增明星大师和荣誉大师，记录辉煌历程
+System_Rank_Help_Banner_Title_9234_001	新称号达成条件
 System_Rank_Season_Status_9242_001	進行中
 System_Report_Tips_9179_001	在大廳中對同一名訓練家最多只能檢舉{0}次。
 System_Settings_Battle_Option_9194_001	全部顯示

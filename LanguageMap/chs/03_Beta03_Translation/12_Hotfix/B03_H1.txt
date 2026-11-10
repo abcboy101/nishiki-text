@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	影像数据
 Battle_Invite_Guild_Event_Tips_7548_001	集结社团活动举办中
 Battle_ServerPerformance_Data_7549_001	当前最优服务器延迟：{0}ms
 OpsEvent_Event_Title_5910_002	在标准对战和快速对战中可随意使用所有集结参赛证！
+Battle_Rank_Help_Desc_7555_001	当前段位
+Battle_Rank_Help_Desc_7556_001	共{0}个阶位
+Battle_Rank_Help_Desc_7557_001	排位赛和段位
+Battle_Rank_Help_Desc_7558_001	段位是参加排位赛可得到的称号。作为衡量玩家实力的大致指标，共有{0}个段位。只有排位赛的胜负会影响段位的升降。
+Battle_Rank_Help_Desc_7560_001	段位从新手到大师分为{0}个段位。在排位赛中多次获胜可以提升段位，持续失败则会降低段位。
+Battle_Rank_Help_Desc_7561_001	阶位
+Battle_Rank_Help_Desc_7562_001	新手段位分为从{1}到{2}的{0}个阶位，超级段位分为从{4}到{5}的{3}个阶位，高级、精英、专家段位分为从{7}到{8}的{6}个阶位。每个段位都会从{9}阶开始，在最高阶位时再次提升，就会升至下一段位。在{10}阶时再次降低，就会降至上一段位。但在大师段位中，不会降低段位或阶位。
+Battle_Rank_Help_Desc_7563_001	方块（♦）
+Battle_Rank_Help_Desc_7564_001	每个阶位还将按♦的个数从{1}开始细分为{0}个阶段。在排位赛中获胜即可获得{2}个♦，♦得满后再获胜一次即可提升阶位。新阶位将从{4}个♦重新开始。反之，若在排位赛中失败，除新手段位的玩家外将失去{5}个♦。在♦为{6}个的状态下再失败一次，则会降低阶位（♦将为{7}个）。
+Battle_Rank_Help_Desc_7565_001	大师段位
+Battle_Rank_Help_Desc_7566_001	在大师段位，将用大师段位积分取代阶位和♦细化排名。大师段位积分从{0}开始，最少为{1}。在排位赛中获胜或失败后，大师段位积分将参照对手的实力进行变化。排行榜的名次也将以大师段位积分为基础。
 Item_Desc_Source_7568_001	通过集结社团获得
 Item_Desc_Source_7569_001	通过购买获得
 Battle_Guide_Tips_6990_Common_001	推荐宝可梦：[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]

@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	การบำรุงรักษาเซิร์ฟเวอร์จะเริ่มดำเนินการในวันที่ DD/MM/YYYY เวลา HH.MM น.\n\nวันเวลาที่เริ่มต้น\nDD/MM/YYYY เวลา HH.MM น.\n\nวันเวลาที่สิ้นสุด (ตามกำหนด)\nDD/MM/YYYY เวลา HH.MM น.\n\nคุณจะไม่สามารถเข้าสู่ระบบเกมได้ในช่วงระยะเวลาการบำรุงรักษา\nขออภัยในความไม่สะดวกและขอขอบคุณสำหรับความเข้าใจและความร่วมมือของคุณ
+Announcement_Template_Bug_Notice_001	ข้อผิดพลาดต่อไปนี้ได้รับการยืนยันแล้วในเวอร์ชันปัจจุบันของเกม\n\nรายละเอียด\n• {*****}\n\nเราขออภัยเป็นอย่างสูงสำหรับความไม่สะดวกที่อาจเกิดขึ้น และเราหวังว่าจะแก้ไขปัญหาทั้งหมดได้ในเร็ว ๆ นี้
+Announcement_Template_Error_Tips_5233_001	ผู้เล่นบางส่วนกำลังประสบปัญหาในการเชื่อมต่อกับเซิร์ฟเวอร์\n\nหากคุณประสบปัญหานี้อยู่ โปรดลองอีกครั้งในภายหลัง
+Announcement_Template_BugResolved_Notice_002	ข้อผิดพลาดด้านล่างนี้ได้รับการยืนยันว่าเกิดขึ้นภายในเกมตั้งแต่วันที่ DD/MM/YYYY เวลา HH.MM น. ถึง DD/MM เวลา HH.MM น.\n\nขณะนี้ปัญหาได้รับการแก้ไขแล้ว\n\nรายละเอียด\n• {****}
+Announcement_Template_Update_Notice_002	วันเวลาที่อัปเดต\nDD-MM-YYYY เวลา HH.MM น.\n\nเวอร์ชันหลังการอัปเดต\nเวอร์ชัน {0}.{1}.{2}.{3}\n\nรายละเอียดการอัปเดต\n• {****}\n\nหากอุปกรณ์ของคุณยังไม่ได้อัปเดตแอปนี้ โปรดรีสตาร์ทแอปเพื่อใช้งานอัปเดตนี้
+Announcement_Template_PkmAdjustment_Up_001	ค่าพลังเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_Down_001	ค่าพลังลดลง
+Announcement_Template_PkmAdjustment_Change_001	ปรับเปลี่ยน
+Announcement_Template_PkmAdjustment_5241_001	แก้ไขข้อผิดพลาด
+Announcement_Template_PkmAdjustment_5242_001	เปลี่ยนแปลงสเป็ก
+Announcement_Template_PkmAdjustment_5243_001	แก้ไขข้อความ
+Announcement_Template_Title_5247_001	อัปเดตอีเวนต์
+Announcement_Template_Title_5248_001	อัปเดตร้านค้า
+Announcement_Template_Title_5249_001	อัปเดตบัตรผ่านแบตเทิล
+Announcement_Template_Title_5250_001	อัปเดตรางวัลพลังงาน
+Announcement_Template_Title_5251_001	อัปเดตการแข่งจัดอันดับ
+Announcement_Template_Title_5252_001	อัปเดตการจัดอันดับ
+Announcement_Template_PkmAdjustment_5239_001	อัปเกรดท่า
+Announcement_Template_PkmAdjustment_5254_001	ดาวน์เกรดท่า
+Announcement_Template_PkmAdjustment_5255_001	ปรับเปลี่ยนท่า
+Announcement_Template_PkmAdjustment_5240_001	เพิ่มค่าพลัง
+Announcement_Template_PkmAdjustment_5257_001	ลดค่าพลัง
+Announcement_Template_PkmAdjustment_5258_001	ปรับเปลี่ยนค่าพลัง
+Announcement_Template_PkmAdjustment_Title_5326_001	แจ้งเตือนการเปลี่ยนแปลงเกี่ยวกับแบตเทิล
+Announcement_Template_PkmAdjustment_5327_002	ค่าพลังและท่าของโปเกมอนบางส่วน\nจะมีการเปลี่ยนแปลงเพื่อปรับสมดุล\nของยูไนต์แบตเทิล\n\nวันเวลาที่เปลี่ยนแปลง\nDD/MM/YYYY เวลา HH.MM น.\n\nรายละเอียด\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5328_001	ค่าพลังและท่าของโปเกมอนบางส่วน\nได้มีการเปลี่ยนแปลงเพื่อปรับสมดุล\nของยูไนต์แบตเทิล\n\nรายละเอียด\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5329_002	ท่าของโปเกมอนบางส่วนจะมีการเปลี่ยน\nแปลงเพื่อปรับสมดุลของยูไนต์แบตเทิล\n\nวันเวลาที่เปลี่ยนแปลง\nDD/MM/YYYY เวลา HH.MM น.\n\nรายละเอียด\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5330_001	ท่าของโปเกมอนบางส่วนได้มีการเปลี่ยน\nแปลงเพื่อปรับสมดุลของยูไนต์แบตเทิล\n\nรายละเอียด\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5331_001	• {pokemon}\nท่าเปลี่ยนจาก "{skill1}" เป็น "{skill2}"
+Announcement_Template_PkmAdjustment_5332_001	• {pokemon}\nความสามารถเปลี่ยนจาก "{skill1}" เป็น "{skill2}"
+Announcement_Template_PkmAdjustment_5333_001	• {pokemon}\nค่าพลังต่อไปนี้ถูกปรับเปลี่ยน:\n{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/อัตราคริติคอล/เอฟเฟกต์ดูดเลือด}
+Announcement_Template_PkmAdjustment_5334_001	• {pokemon}\nค่าพลังที่จะเพิ่มขึ้นเมื่อเลเวลอัปถูกปรับเปลี่ยน:\n{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/อัตราคริติคอล/เอฟเฟกต์ดูดเลือด}
+Announcement_Template_PkmAdjustment_5335_001	• {pokemon}\nค่าพลังต่อไปนี้ถูกเพิ่มขึ้น:\n{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/อัตราคริติคอล/ความเร็วการเคลื่อนที่/ความแรงของเอฟเฟกต์ดูดเลือด}
+Announcement_Template_PkmAdjustment_5336_001	• {pokemon}\nค่าพลังต่อไปนี้ถูกลดลง:\n{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/อัตราคริติคอล/ความเร็วการเคลื่อนที่/ความแรงของเอฟเฟกต์ดูดเลือด}
+Announcement_Template_PkmAdjustment_5337_001	• {pokemon}\nความเร็วการเคลื่อนที่ถูกเปลี่ยน
+Announcement_Template_PkmAdjustment_5338_001	• {pokemon}: {skill1}\nเอฟเฟกต์ต่อไปนี้ถูกปรับเปลี่ยนสำหรับท่านี้:\n{เวลาคูลดาวน์/แดเมจ/ระยะเวลาของเอฟเฟกต์ท่า/พื้นที่ของท่า/ระยะท่า}
+Announcement_Template_PkmAdjustment_5339_001	• {pokemon}: {skill1}\nเวลาคูลดาวน์ลดลง
+Announcement_Template_PkmAdjustment_5340_001	• {pokemon}: {skill1}\nเวลาคูลดาวน์นานขึ้น
+Announcement_Template_PkmAdjustment_5341_001	• {pokemon}: {skill1}\nอัตราการชาร์จของท่ายูไนต์เพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5342_001	• {pokemon}: {skill1}\nอัตราการชาร์จของท่ายูไนต์ลดลง
+Announcement_Template_PkmAdjustment_5343_001	• {pokemon}: {skill1}\nจำนวนครั้งการโจมตีเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5344_001	• {pokemon}: {skill1}\nจำนวนครั้งการโจมตีลดลง
+Announcement_Template_PkmAdjustment_5345_001	• {pokemon}: {skill1}\nแดเมจที่สร้างให้กับโปเกมอนฝ่ายตรงข้าม\nเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5346_001	• {pokemon}: {skill1}\nแดเมจที่สร้างให้กับโปเกมอนฝ่ายตรงข้าม\nลดลง
+Announcement_Template_PkmAdjustment_5347_001	• {pokemon}: {skill1}\nเอฟเฟกต์ต่อโปเกมอนฝ่ายตรงข้ามแกร่งขึ้น
+Announcement_Template_PkmAdjustment_5348_001	• {pokemon}: {skill1}\nเอฟเฟกต์ต่อโปเกมอนฝ่ายตรงข้ามอ่อนลง
+Announcement_Template_PkmAdjustment_5349_001	• {pokemon}: {skill1}\nระยะเวลาเอฟเฟกต์ต่อโปเกมอน\nฝ่ายตรงข้ามเพิ่มขึ้น\n
+Announcement_Template_PkmAdjustment_5350_001	• {pokemon}: {skill1}\nระยะเวลาเอฟเฟกต์ต่อโปเกมอนฝ่ายตรงข้ามลดลง
+Announcement_Template_PkmAdjustment_5351_001	• {pokemon}: {skill1}\nพื้นที่ของท่าเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5352_001	• {pokemon}: {skill1}\nพื้นที่ของท่าลดลง
+Announcement_Template_PkmAdjustment_5353_001	• {pokemon}: {skill1}\nระยะของท่าเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5354_001	• {pokemon}: {skill1}\nระยะของท่าลดลง
+Announcement_Template_PkmAdjustment_5355_001	• {pokemon}: {skill1}\nปริมาณ HP ที่ฟื้นฟูเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5356_001	• {pokemon}: {skill1}\nปริมาณ HP ที่ฟื้นฟูลดลง
+Announcement_Template_PkmAdjustment_5357_001	• {pokemon}: {skill1}\nปริมาณลดแดเมจเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5358_001	• {pokemon}: {skill1}\nปริมาณลดแดเมจลดลง
+Announcement_Template_PkmAdjustment_5359_001	• {pokemon}: การโจมตีปกติ\nจะเปลี่ยนเป็นการโจมตีบูสต์ในการโจมตีครั้งที่ {0}
+Announcement_Template_PkmAdjustment_5360_001	• {pokemon}: โจมตีปกติ\nความเร็วการโจมตีปกติเพิ่มขึ้น
+Announcement_Template_PkmAdjustment_5361_001	• {pokemon}: โจมตีปกติ\nความเร็วการโจมตีปกติลดลง
+Announcement_Template_PkmAdjustment_5362_001	• {pokemon}: {skill1}\nเอฟเฟกต์ที่โปเกมอนฝ่ายตรงข้ามโดนจะเปลี่ยนจาก "{AA}" เป็น "{BB}"
+Announcement_Template_PkmAdjustment_5363_001	• {pokemon}: {skill1}\nลบ "{AA}" ออกจากเอฟเฟกต์ที่โปเกมอนฝ่ายตรงข้ามโดน
+Announcement_Template_PkmAdjustment_5364_001	• {pokemon}: {skill1}\nเพิ่ม "{AA}" เข้าไปกับเอฟเฟกต์ที่โปเกมอนฝ่ายตรงข้ามโดน
+Announcement_Template_PkmAdjustment_5365_001	• {pokemon}: {skill1}\nปรับเปลี่ยนเอฟเฟกต์หลังอัปเกรด
+Announcement_Template_PkmAdjustment_5366_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้สูงขึ้น
+Announcement_Template_PkmAdjustment_5367_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้ต่ำลง
+Announcement_Template_PkmAdjustment_5368_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้สูงขึ้น
+Announcement_Template_PkmAdjustment_5369_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้ต่ำลง
+Announcement_Template_PkmAdjustment_5370_001	• {pokemon}: {skill1}\nระยะเวลาการเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้นานขึ้น
+Announcement_Template_PkmAdjustment_5371_001	• {pokemon}: {skill1}\nระยะเวลาการเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้สั้นลง
+Announcement_Template_PkmAdjustment_5372_001	• {pokemon}: {skill1}\nระยะเวลาการลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้นานขึ้น
+Announcement_Template_PkmAdjustment_5373_001	• {pokemon}: {skill1}\nระยะเวลาการลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP}ของท่านี้สั้นลง
+Announcement_Template_Notice_5755_001	มีการเปลี่ยนดีไซน์ของไอเท็มแฟชั่นของเทรนเนอร์
+Announcement_Template_Update_6143_001	• {pokemon}: {skill1}\nเอฟเฟกต์ต่อผู้ใช้แกร่งขึ้น
+Announcement_Template_Update_6144_001	• {pokemon}: {skill1}\nเอฟเฟกต์ต่อผู้ใช้อ่อนลง
+Announcement_Template_Update_6145_001	• {pokemon}: {skill1}\nระยะเวลาเอฟเฟกต์ต่อผู้ใช้เพิ่มขึ้น
+Announcement_Template_Update_6146_001	• {pokemon}: {skill1}\nระยะเวลาเอฟเฟกต์ต่อผู้ใช้ลดลง
+Announcement_Template_6663_001	• {item}\nเอฟเฟกต์แกร่งขึ้น
+Announcement_Template_6664_001	• {item}\nเอฟเฟกต์อ่อนลง
+Announcement_Template_6665_001	• {item}\nระยะเวลาเอฟเฟกต์นานขึ้น
+Announcement_Template_6666_001	• {item}\nระยะเวลาเอฟเฟกต์สั้นลง
+Announcement_Template_6667_001	• {item}\nเวลาคูลดาวน์นานขึ้น
+Announcement_Template_6668_001	• {item}\nเวลาคูลดาวน์สั้นลง
+Announcement_Template_6669_001	• {item}\nเวลาคูลดาวน์ของไอเท็มสั้นลง
+Announcement_Template_6670_001	• {item}\nเวลาคูลดาวน์ของไอเท็มนานขึ้น
+Announcement_Template_6671_001	• {item}\nค่าพลังต่อไปนี้ถูกเพิ่มขึ้น:\n{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/ความเร็วการเคลื่อนที่/ความเร็วการโจมตีปกติ/อัตราการชาร์จของท่ายูไนต์/ความแรงของเอฟเฟกต์ดูดเลือด}
+Announcement_Template_6672_001	• {item}\nค่าพลังต่อไปนี้ถูกลดลง:\n{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/ความเร็วการเคลื่อนที่/ความเร็วการโจมตีปกติ/อัตราการชาร์จของท่ายูไนต์/ความแรงของเอฟเฟกต์ดูดเลือด}
+Announcement_Template_6673_001	• {MapName}: {WildPokemon}\nพลังงานเอออสที่ได้ตอนพ่ายแพ้เพิ่มขึ้น
+Announcement_Template_6674_001	• {MapName}: {WildPokemon}\nพลังงานเอออสที่ได้ตอนพ่ายแพ้ลดลง
+Announcement_Template_6675_001	• {MapName}: {WildPokemon}\nพลังงานเอออสที่ได้ตอนพ่ายแพ้ถูกปรับเปลี่ยน
+Announcement_Template_6676_001	• {MapName}: {WildPokemon}\nค่าประสบการณ์ที่ได้ตอนพ่ายแพ้เพิ่มขึ้น
+Announcement_Template_6677_001	• {MapName}: {WildPokemon}\nค่าประสบการณ์ที่ได้ตอนพ่ายแพ้ลดลง
+Announcement_Template_6678_001	• {MapName}: {WildPokemon}\nค่าประสบการณ์ที่ได้ตอนพ่ายแพ้ถูกปรับเปลี่ยน
+Announcement_Template_6679_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์เมื่อพ่ายแพ้แกร่งขึ้น
+Announcement_Template_6680_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์เมื่อพ่ายแพ้อ่อนลง
+Announcement_Template_6681_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์เมื่อพ่ายแพ้ถูกปรับเปลี่ยน
+Announcement_Template_6682_001	• {MapName}: {WildPokemon}\nจะปรากฏตัวเร็วขึ้นในการต่อสู้
+Announcement_Template_6683_001	• {MapName}: {WildPokemon}\nจะปรากฏตัวช้าลงในการต่อสู้
+Announcement_Template_6684_001	• {MapName}: {WildPokemon}\nเวลาการปรากฏตัวครั้งแรกของโปเกมอนถูกปรับเปลี่ยน
+Announcement_Template_6685_001	• {MapName}: {WildPokemon}\nเวลาก่อนที่โปเกมอนจะปรากฏตัวขึ้นอีกครั้งจะนานขึ้น
+Announcement_Template_6686_001	• {MapName}: {WildPokemon}\nเวลาก่อนที่โปเกมอนจะปรากฏตัวขึ้นอีกครั้งจะสั้นลง
+Announcement_Template_6687_001	• {MapName}: {WildPokemon}\nเวลาก่อนที่โปเกมอนจะปรากฏตัวขึ้นอีกครั้งถูกปรับเปลี่ยน
+Announcement_Template_6688_001	• {MapName}: {WildPokemon}\nพื้นที่ที่โปเกมอนปรากฏตัวขึ้นเปลี่ยนไป
+Announcement_Template_6689_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์ที่ทำให้พื้นที่โกลไร้การป้องกันจะแกร่งขึ้น
+Announcement_Template_Plural_6689_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์ที่ทำให้พื้นที่โกลไร้การป้องกันจะแกร่งขึ้น
+Announcement_Template_Single_6689_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์ที่ทำให้พื้นที่โกลไร้การป้องกันจะแกร่งขึ้น
+Announcement_Template_6690_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์ที่ทำให้พื้นที่โกลไร้การป้องกันจะอ่อนลง
+Announcement_Template_6691_001	• {pokemon}: {skill1}\nเลเวลที่เรียนรู้ท่าเปลี่ยนเป็น {0}
+Announcement_Template_6692_001	• {pokemon}\nเลเวลที่โปเกมอนวิวัฒนาการเปลี่ยนเป็น {0}
+Announcement_Template_6693_001	• {pokemon}: {skill1}\nระยะเวลาการลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้สั้นลง
+Announcement_Template_6694_001	• {pokemon}: {skill1}\nระยะเวลาการลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้นานขึ้น
+Announcement_Template_6695_001	• {pokemon}: {skill1}\nระยะเวลาการเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้สั้นลง
+Announcement_Template_6696_001	• {pokemon}: {skill1}\nระยะเวลาการเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้นานขึ้น
+Announcement_Template_6697_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้ต่ำลง
+Announcement_Template_6698_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การลดลงของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้สูงขึ้น
+Announcement_Template_6699_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้ต่ำลง
+Announcement_Template_6700_001	• {pokemon}: {skill1}\nเปอร์เซ็นต์การเพิ่มขึ้นของ{พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล/เอฟเฟกต์ดูดเลือด}ที่เกิดจากท่านี้สูงขึ้น
+Announcement_Template_6701_001	• {pokemon}: {skill1}\nปรับเปลี่ยนรายละเอียดต่อไปนี้:\n{เวลาคูลดาวน์/แดเมจ/ระยะเวลาของเอฟเฟกต์จากท่า/พื้นที่ท่า/ระยะสูงสุดของท่า/จำนวนการใช้งานสูงสุด/เวลาทำงาน/ระยะเวลา/เวลาชาร์จ}
+Announcement_Template_6702_001	• {pokemon}: {skill1}\nเอฟเฟกต์โล่แกร่งขึ้น
+Announcement_Template_6703_001	• {pokemon}: {skill1}\nเอฟเฟกต์โล่อ่อนลง
+Announcement_Template_6704_001	• {pokemon}: {skill1}\nแก้ไขข้อผิดพลาดสำหรับเอฟเฟกต์ต่อโปเกมอนฝ่ายตรงข้ามต่อไปนี้:\n{เคลื่อนที่ไม่ได้/ผลัก/เหวี่ยง/เคลื่อนไหวไม่ได้/ความเร็วการเคลื่อนที่ลดลง/แช่แข็ง/ชา/หลับ/ตรึง/พิษ/ไหม้/แดเมจต่อเนื่อง/ดึง/ผนึกท่า/ขัดขวาง/ลดค่าความสามารถ/สภาวะผิดปกติ}
+Announcement_Template_6705_001	• {pokemon}: {skill1}\nแก้ไขข้อผิดพลาดสำหรับเอฟเฟกต์ต่อผู้ใช้ต่อไปนี้:\n{ไม่สามารถขัดขวาง/ไร้เทียมทาน/แดเมจไร้ผล/ล่องหน/ลดแดเมจ/คูลดาวน์สั้นลง/รีเซ็ตคูลดาวน์/เพิ่มค่าความสามารถ}
+Announcement_Template_6706_001	• {pokemon}: {skill1}\nแก้ไขข้อผิดพลาดสำหรับลักษณะของท่านี้ต่อไปนี้:\n{การเรียนรู้ท่า/แอกชัน/เอฟเฟกต์/การเคลื่อนไหว/โมเดล/กล้อง/ประเภทท่า/ตัวอย่างท่า/ไอคอนท่า/เสียง}
+Announcement_Template_6707_001	• {pokemon}\nแก้ไขข้อผิดพลาดของ{ภาพนิ่ง/เสียงร้อง}แล้ว
+Announcement_Template_6708_001	• {pokemon}: {skill1}\n{แอกชัน/เอฟเฟกต์/โมเดล/กล้อง/ประเภทท่า/ตัวอย่างท่า/ไอคอนท่า/เสียง/การควบคุม}ถูกปรับเปลี่ยนแล้ว
+Announcement_Template_6709_001	• {pokemon}\n{ภาพนิ่ง/เสียงร้อง/การควบคุม}ถูกปรับเปลี่ยน
+Announcement_Template_6710_001	• {pokemon}: {skill1}\nเปลี่ยนเป็น "{AA}"
+Announcement_Template_6711_001	• {MapName}: {MapObject}\nเอฟเฟกต์ฟื้นฟูแกร่งขึ้น
+Announcement_Template_6712_001	• {MapName}: {MapObject}\nเอฟเฟกต์ฟื้นฟูอ่อนลง
+Announcement_Template_6713_001	• {MapName}: {MapObject}\nเอฟเฟกต์ฟื้นฟูถูกปรับเปลี่ยน
+Announcement_Template_6714_001	• {MapName}: {MapObject}\nเอฟเฟกต์โล่แกร่งขึ้น
+Announcement_Template_6715_001	• {MapName}: {MapObject}\nเอฟเฟกต์โล่อ่อนลง
+Announcement_Template_6716_001	• {MapName}: {MapObject}\nเอฟเฟกต์โล่ถูกปรับเปลี่ยน
+Announcement_Template_6717_001	• {MapName}: {MapObject}\nเอฟเฟกต์เพิ่มความเร็วการเคลื่อนที่จะแกร่งขึ้น
+Announcement_Template_6718_001	• {MapName}: {MapObject}\nเอฟเฟกต์เพิ่มความเร็วการเคลื่อนที่จะอ่อนลง
+Announcement_Template_6719_001	• {MapName}: {MapObject}\nเอฟเฟกต์ลดความเร็วการเคลื่อนที่จะแกร่งขึ้น
+Announcement_Template_6720_001	• {MapName}: {MapObject}\nเอฟเฟกต์ลดความเร็วการเคลื่อนที่จะอ่อนลง
+Announcement_Template_6721_001	• {MapName}: {MapObject}\nเวลาคูลดาวน์นานขึ้น
+Announcement_Template_6722_001	• {MapName}: {MapObject}\nเวลาคูลดาวน์สั้นลง
+Announcement_Template_6723_001	• {MapName}: {MapObject}\nเวลาก่อนที่จะปรากฏตัวขึ้นอีกครั้งจะนานขึ้น
+Announcement_Template_6724_001	• {MapName}: {MapObject}\nเวลาก่อนที่จะปรากฏตัวขึ้นอีกครั้งจะสั้นลง
+Announcement_Template_6725_001	• {MapName}: {MapObject}\nเวลาก่อนที่จะปรากฏตัวขึ้นอีกครั้งถูกปรับเปลี่ยน
+Announcement_Template_6726_001	• {MapName}: {MapObject}\nพื้นที่ปรากฏตัวถูกเปลี่ยน
+Announcement_Template_6727_001	พื้นที่โกล
+Announcement_Template_6728_001	พื้นที่ปรับความเร็ว (เพิ่มความเร็ว)
+Announcement_Template_6729_001	พื้นที่ปรับความเร็ว (ลดความเร็ว)
+Announcement_Template_6730_001	ฐาน
+Announcement_Template_6731_001	แท่นกระโดดไกล
+Announcement_Template_6732_001	ผลซาลัก
+Announcement_Template_6733_001	ผลโอบง
+Announcement_Template_6734_001	โซนโกลหน้า
+Announcement_Template_6735_001	โซนโกลกลาง
+Announcement_Template_6736_001	โซนโกลฐาน
+Announcement_Template_7129_001	วันเวลาที่เริ่มต้น\nDD/MM/YYYY เวลา HH.MM น.
+Announcement_Template_7130_001	วันเวลาที่สิ้นสุด\nDD/MM/YYYY เวลา HH.MM น.
+Announcement_Template_8807_001	บัตรผ่านแบตเทิลจะได้รับการอัปเดตในไม่ช้า และจะไม่สามารถรวบรวมแต้มบัตรผ่านแบตเทิลของภารกิจที่เคลียร์ด้วย "{Battle Pass Name}" ได้\nหากแต้มบัตรผ่านแบตเทิลยังเหลืออยู่ ให้รีบรับก่อนหมดเวลา คุณอาจจะสามารถเพิ่มเลเวลบัตรผ่านแบตเทิลและปลดล็อกรางวัล\nหรือกล่องรางวัลบัตรผ่านแบตเทิลได้ รางวัลหรือกล่องรางวัลบัตรผ่านแบตเทิลที่ปลดล็อกใหม่จะถูกส่งถึงคุณทางจดหมายในวันหลัง แม้คุณพลาดที่จะรับมัน\n\nวันที่สิ้นสุดของบัตรผ่านแบตเทิล "{Battle Pass Name}"\nDD/MM/YYYY เวลา HH.MM น.\n\nวันที่เริ่มต้นของบัตรผ่านแบตเทิลใหม่\nDD/MM/YYYY เวลา HH.MM น.
+Announcement_Template_8808_001	การแข่งจัดอันดับฤดูกาลใหม่ได้เริ่มต้นขึ้นแล้ว\nหลังฤดูกาลนี้สิ้นสุด จะทำการแจกรางวัลตามระดับสูงสุดในช่วงเวลานั้น\n\nวันเวลาที่ฤดูกาลที่ {0} สิ้นสุด\nDD/MM/YYYY เวลา HH.MM น.\n\nวันเวลาที่ฤดูกาลที่ {1} เริ่มต้น\nDD/MM/YYYY เวลา HH.MM น.
+Announcement_Template_8809_001	・{pokemon}：{skill1}\nข้อผิดพลาดต่อไปนี้ได้รับการแก้ไขแล้ว :\n{เวลาคูลดาวน์/แดเมจ/ระยะเวลาของเอฟเฟกต์จากท่า/พื้นที่ท่า/ระยะสูงสุดของท่า/จำนวนการใช้งานสูงสุด/เวลาทำงาน/ระยะเวลา}
+Announcement_Template_8810_001	・{pokemon}：{skill1}\nข้อผิดพลาดของการเพิ่ม {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} จากท่าได้รับการแก้ไขแล้ว
+Announcement_Template_8811_001	・{pokemon}：{skill1}\nข้อผิดพลาดของการลด {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} จากท่าได้รับการแก้ไขแล้ว
+Announcement_Template_8812_001	・{pokemon}：{skill1}\nข้อผิดพลาดของเอฟเฟกต์โล่จากท่าได้รับการแก้ไขแล้ว
+Announcement_Template_8813_001	・{pokemon}\nข้อผิดพลาดของ{ภาพนิ่ง/เสียงร้อง/การควบคุม}ได้รับการแก้ไขแล้ว
+Announcement_Template_8814_001	・{pokemon}：{skill1}\nข้อผิดพลาดเมื่อใช้ท่าแล้วเอฟเฟกต์ส่วนหนึ่งหรือทั้งหมด\nไม่แสดงผลได้รับการแก้ไขแล้ว
+Announcement_Template_8815_001	・{pokemon}：{skill1}\nข้อผิดพลาดเมื่อใช้ท่าแล้วมีเอฟเฟกต์ส่วนเกินได้รับการแก้ไขแล้ว
+Announcement_Template_8816_001	・{pokemon}：{ability1}\nระยะของเอฟเฟกต์จากความสามารถลดลง
+Announcement_Template_8817_001	・{pokemon}：{ability1}\nระยะของเอฟเฟกต์จากความสามารถเพิ่มขึ้น
+Announcement_Template_8818_001	・{pokemon}：{ability1}\nพื้นที่ที่ได้รับผลจากความสามารถแคบลง
+Announcement_Template_8819_001	・{pokemon}：{ability1}\nพื้นที่ที่ได้รับผลจากความสามารถกว้างขึ้น
+Announcement_Template_8820_001	・{pokemon}：{ability1}\nจำนวนครั้งการโจมตีในช่วงที่ความสามารถทำงานอยู่ลดลง
+Announcement_Template_8821_001	・{pokemon}：{ability1}\nจำนวนครั้งการโจมตีในช่วงที่ความสามารถทำงานอยู่เพิ่มขึ้น
+Announcement_Template_8822_001	・{pokemon}：{ability1}\nคูลดาวน์ของความสามารถนานขึ้น
+Announcement_Template_8823_001	・{pokemon}：{ability1}\nคูลดาวน์ของความสามารถสั้นลง
+Announcement_Template_8824_001	・{pokemon}：{ability1}\nเอฟเฟกต์จากความสามารถที่ตนเองได้รับแข็งแกร่งขึ้น
+Announcement_Template_8825_001	・{pokemon}：{ability1}\nเอฟเฟกต์จากความสามารถที่ตนเองได้รับอ่อนลง
+Announcement_Template_8826_001	・{pokemon}：{ability1}\nระยะเวลาของเอฟเฟกต์ที่ตนเองได้รับจากความสามารถนานขึ้น
+Announcement_Template_8827_001	・{pokemon}：{ability1}\nระยะเวลาของเอฟเฟกต์ที่ตนเองได้รับจากความสามารถสั้นลง
+Announcement_Template_8828_001	・{pokemon}：{ability1}\nระยะเวลาการลด {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถสั้นลง
+Announcement_Template_8829_001	・{pokemon}：{ability1}\nระยะเวลาการลด {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถนานขึ้น
+Announcement_Template_8830_001	・{pokemon}：{ability1}\nระยะเวลาการเพิ่ม {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถสั้นลง
+Announcement_Template_8831_001	・{pokemon}：{ability1}\nระยะเวลาการเพิ่ม {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถนานขึ้น
+Announcement_Template_8832_001	・{pokemon}：{ability1}\nเปอร์เซ็นต์การลด {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถลดลง
+Announcement_Template_8833_001	・{pokemon}：{ability1}\nเปอร์เซ็นต์การลด {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถเพิ่มขึ้น
+Announcement_Template_8834_001	・{pokemon}：{ability1}\nเปอร์เซ็นต์การเพิ่ม {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถลดลง
+Announcement_Template_8835_001	・{pokemon}：{ability1}\nเปอร์เซ็นต์การเพิ่ม {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณ HP ที่ฟื้นฟู/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของความสามารถเพิ่มขึ้น
+Announcement_Template_8836_001	・{MapName}\nเอฟเฟกต์การฟื้นฟูหลังชู้ตโกลเพิ่มขึ้น
+Announcement_Template_8837_001	・{MapName}\nเอฟเฟกต์การฟื้นฟูหลังชู้ตโกลลดลง
+Announcement_Template_8838_001	・{MapName}\nปรับเปลี่ยนเอฟเฟกต์การฟื้นฟูหลังชู้ตโกล
+Announcement_Template_8839_001	・{MapName}\nปริมาณพลังงานเอออสที่หล่นจากการล้มโปเกมอนฝ่ายตรงข้ามลดลง
+Announcement_Template_8840_001	・{MapName}\nปริมาณพลังงานเอออสที่หล่นจากการล้มโปเกมอนฝ่ายตรงข้ามเพิ่มขึ้น
+Announcement_Template_8841_001	・{MapName}\nปรับเปลี่ยนปริมาณพลังงานเอออสที่หล่นจากการล้มโปเกมอนฝ่ายตรงข้าม
+Announcement_Template_8842_001	・{pokemon}：{ability1}\nเอฟเฟกต์โล่ของความสามารถแกร่งขึ้น
+Announcement_Template_8843_001	・{pokemon}：{ability1}\nเอฟเฟกต์โล่ของความสามารถอ่อนลง
+Announcement_Template_8844_001	・{MapName}：{MapObject}\nจะหายไปจากแผนที่เร็วขึ้น
+Announcement_Template_8845_001	・{MapName}：{MapObject}\nจะหายไปจากแผนที่ช้าลง
+Announcement_Template_8846_001	・{MapName}：{MapObject}\nปรับเปลี่ยนเวลาที่จะหายไปจากแผนที่
+Announcement_Template_8847_001	・{MapName}：{WildPokemon}\nจะหายไปจากแผนที่เร็วขึ้น
+Announcement_Template_8848_001	・{MapName}：{WildPokemon}\nจะหายไปจากแผนที่ช้าลง
+Announcement_Template_8849_001	・{MapName}：{WildPokemon}\nปรับเปลี่ยนเวลาที่จะหายไปจากแผนที่
+Announcement_Template_8850_Plural_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์ที่ทำให้พื้นที่โกลไร้การป้องกันอ่อนลง
+Announcement_Template_8851_001	• {MapName}: {WildPokemon}\nเอฟเฟกต์ที่ทำให้พื้นที่โกลไร้การป้องกันอ่อนลง
+Announcement_Template_8853_001	แผนที่ทั้งหมด
+Announcement_Template_8883_001	ขณะนี้เกิดข้อผิดพลาดขึ้นในเกม ทางเรากำลังดำเนินการปรับปรุงแก้ไขส่วนหนึ่ง\n\nเนื้อหาการปรับปรุง\n・{pokemon}\n\nวันเวลาที่เริ่มดำเนินการ\nDD/MM/YYYY เวลา HH.MM น.\n\nขอบเขตที่ได้รับผลกระทบ\n- ไม่สามารถใช้โปเกมอนด้านบนในยูไนต์แบตเทิล\n- ไม่สามารถซื้อหรือทดลองใบอนุญาตยูไนต์ของโปเกมอนด้านบน\n- ไม่สามารถซื้อหรือทดลองโฮโลแวร์ของโปเกมอนด้านบน\n\nเราขออภัยเป็นอย่างสูงสำหรับความไม่สะดวกที่เกิดขึ้น \nโปรดรอสักครู่จนกว่าการปรับปรุงแก้ไขจะเสร็จสิ้น
+Announcement_Template_8884_001	การปรับปรุงที่เริ่มดำเนินการในวันที่ DD/MM/YYYY เวลา HH.MM น. ตามรายละเอียดด้านล่างเสร็จสิ้นแล้ว\n\nเนื้อหาการปรับปรุง\n・{pokemon}\n\nขออภัยในความไม่สะดวกมา ณ โอกาสนี้
+Announcement_Template_9534_001	• {pokemon}: {skill1}\nปรับเปลี่ยนเปอร์เซ็นต์การลดลงของ {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของท่านี้
+Announcement_Template_9535_001	• {pokemon}: {skill1}\nปรับเปลี่ยนเปอร์เซ็นต์การเพิ่มขึ้นของ {พลังโจมตี/พลังโจมตีพิเศษ/พลังป้องกัน/พลังป้องกันพิเศษ/HP/ปริมาณการฟื้นฟู HP/ความเร็วการโจมตี/ความเร็วการเคลื่อนที่/อัตราคริติคอล/แดเมจที่เพิ่มขึ้นจากการคริติคอล} ของท่านี้
+Announcement_Template_Skill_12227_001	• {pokemon}: {skill1}\nข้อผิดพลาดของเอฟเฟกต์ดูดเลือดต่อโปเกมอนฝ่ายตรงข้ามได้รับการแก้ไขแล้ว
+Announcement_Template_Skill_12228_001	• {pokemon}: {skill1}\nข้อผิดพลาดของเอฟเฟกต์ดูดเลือดที่ตนเองได้รับได้รับการแก้ไขแล้ว\n
+Announcement_Template_Skill_12229_001	• {pokemon}: {skill1}\nข้อผิดพลาดของระยะเวลาชาร์จได้รับการแก้ไขแล้ว
+Announcement_Template_Battle_14384_001	・{MapName}: เอฟเฟกต์โล่ที่ได้รับ\nหลังจากล้ม{WildPokemon}แกร่งขึ้น
+Announcement_Template_Battle_14385_001	・{MapName}: เอฟเฟกต์โล่ที่ได้รับ\nหลังจากล้ม{WildPokemon}อ่อนลง
+Announcement_Template_Battle_14386_001	・{MapName}: เอฟเฟกต์เพิ่มแดเมจที่ได้รับ\nหลังจากล้ม{WildPokemon}แกร่งขึ้น
+Announcement_Template_Battle_14387_001	・{MapName}: เอฟเฟกต์เพิ่มแดเมจที่ได้รับ\nหลังจากล้ม{WildPokemon}อ่อนลง
+Announcement_Template_Battle_14388_001	・{MapName}: เอฟเฟกต์ความเร็วการชู้ตโกลเพิ่มขึ้น\nที่ได้รับหลังจากล้ม{WildPokemon}แกร่งขึ้น
+Announcement_Template_Battle_14389_001	・{MapName}: เอฟเฟกต์ความเร็วการชู้ตโกลเพิ่มขึ้น\nที่ได้รับหลังจากล้ม{WildPokemon}อ่อนลง
+Announcement_Template_Battle_14390_001	・{MapName}: เอฟเฟกต์ความเร็วการฟื้นฟู HP\nที่ได้รับหลังจากล้ม{WildPokemon}แกร่งขึ้น
+Announcement_Template_Battle_14391_001	・{MapName}: เอฟเฟกต์ความเร็วการฟื้นฟู HP\nที่ได้รับหลังจากล้ม{WildPokemon}อ่อนลง
+Announcement_Template_Battle_14392_001	・{MapName}: ระยะเวลาเอฟเฟกต์ที่ได้รับ\nหลังจากล้ม{WildPokemon}นานขึ้น
+Announcement_Template_Battle_14393_001	・{MapName}: ระยะเวลาเอฟเฟกต์ที่ได้รับ\nหลังจากล้ม{WildPokemon}สั้นลง
+Announcement_Template_Battle_14394_001	・{MapName}: เพิ่มจำนวนของ{WildPokemon}ที่ปรากฏตัว
+Announcement_Template_Battle_14395_001	・{MapName}: ลดจำนวนของ{WildPokemon}ที่ปรากฏตัว
+Announcement_Template_Battle_14396_001	・{MapName}: เพิ่ม HP ของ{WildPokemon}
+Announcement_Template_Battle_14397_001	・{MapName}: ลด HP ของ{WildPokemon}
+Announcement_Template_Battle_14398_001	・{MapName}: เพิ่มความเร็วการเคลื่อนที่ของ{WildPokemon}
+Announcement_Template_Battle_14399_001	・{MapName}: ลดความเร็วการเคลื่อนที่ของ{WildPokemon}
+Announcement_Template_Battle_14400_001	・{MapName}: เพิ่มแดเมจที่{WildPokemon}สามารถสร้างได้
+Announcement_Template_Battle_14401_001	・{MapName}: ลดแดเมจที่{WildPokemon}สามารถสร้างได้
+Announcement_Template_Content_15363_001	เพิ่มไอเท็มถือใหม่:\nเพิ่มไอเท็มถือ {0} ชิ้น ได้แก่ {内容1}, {内容2}...\nสามารถซื้อได้ที่ศูนย์การค้าเอออสตั้งแต่ DD/MM/YYYY เวลา HH:MM น. เป็นต้นไป
+Announcement_Template_Content_15364_001	เพิ่มไอเท็มถือใหม่:\nเพิ่มไอเท็มถือ {0} ชิ้น ได้แก่ {内容1}\nสามารถซื้อได้ที่ศูนย์การค้าเอออสตั้งแต่ DD/MM/YYYY เวลา HH:MM น. เป็นต้นไป
+Announcement_Template_Content_15365_001	เวลาคูลดาวน์ของท่าสั้นลง
+Announcement_Template_Content_15366_001	เวลาคูลดาวน์ของท่านานขึ้น
+Announcement_Template_Content_15367_001	ปรับเปลี่ยนเวลาคูลดาวน์ของท่า
+Announcement_Template_Content_15368_001	ลดจำนวนครั้งการโจมตีที่ทำให้ท่าทำงาน
+Announcement_Template_Content_15369_001	เพิ่มจำนวนครั้งการโจมตีที่ทำให้ท่าทำงาน
+Announcement_Template_Content_15370_001	ปรับเปลี่ยนจำนวนครั้งการโจมตีที่ทำให้ท่าทำงาน
+Announcement_Template_Content_15371_001	ลดจำนวนโปเกมอนที่โจมตีโดนจากการใช้ท่า 1 ครั้ง
+Announcement_Template_Content_15372_001	เพิ่มจำนวนโปเกมอนที่โจมตีโดนจากการใช้ท่า 1 ครั้ง
+Announcement_Template_Content_15373_001	ปรับเปลี่ยนจำนวนโปเกมอนที่โจมตีโดนจากการใช้ท่า 1 ครั้ง
+Announcement_Template_Content_15374_001	ลดความถี่ในการทำงานของท่า
+Announcement_Template_Content_15375_001	เพิ่มความถี่ในการทำงานของท่า
+Announcement_Template_Content_15376_001	ปรับเปลี่ยนความถี่ในการทำงานของท่า
+Announcement_Template_Content_15377_001	ปรับเปลี่ยนลำดับความสำคัญในการเลือกเป้าหมายโจมตีของท่า
+Announcement_Template_Content_15378_001	ลดระยะเวลาที่ใช้ก่อนที่ท่าจะเริ่มทำงาน
+Announcement_Template_Content_15379_001	เพิ่มระยะเวลาที่ใช้ก่อนที่ท่าจะเริ่มทำงาน
+Announcement_Template_VersionUpdate_16111_001	เพิ่มไอเท็มต่อสู้ใหม่:\nเพิ่มไอเท็มต่อสู้ใหม่ {0} ชิ้น ได้แก่ {内容1}, {内容2}...\nสามารถซื้อได้ที่ศูนย์การค้าเอออสตั้งแต่ DD/MM/YYYY เวลา HH:MM น. เป็นต้นไป
+Announcement_Template_VersionUpdate_16112_001	เพิ่มไอเท็มต่อสู้ใหม่:\nเพิ่มไอเท็มต่อสู้ใหม่ {0} ชิ้น ได้แก่ {内容1}\nสามารถซื้อได้ที่ศูนย์การค้าเอออสตั้งแต่ DD/MM/YYYY เวลา HH:MM น. เป็นต้นไป
+Announcement_Template_Content_17198_001	แก้ไขข้อผิดพลาดของท่าและความสามารถบางส่วนของโปเกมอน เพื่อมอบประสบการณ์ยูไนต์แบตเทิลที่ดียิ่งขึ้น
+Announcement_Template_Content_17246_001	ปรับเปลี่ยนชื่อไอเท็มดังนี้\nก่อนเปลี่ยน: {holowear style}: {pokemon}\nหลังเปลี่ยน: {holowear style}: {pokemon}
+Announcement_Template_Content_17673_001	ในวันที่ DD/MM/YYYY เวลา HH.MM น. เป็นต้นไป\nการ์ดกันระดับลดที่เป็นสิทธิพิเศษสมาชิกภาพ UNITE\nจะมีผลแค่ในช่วงฤดูกาลที่ {0} เท่านั้น
+Announcement_Template_Content_18572_001	โปเกมอนตัวใหม่จะมาในไม่ช้า:\n{pokemon}กำลังมายังเกาะเอออส!\nมีของขวัญแจกระหว่างรอการมาถึงด้วยนะ\nอย่าพลาดล่ะ!
+Announcement_Template_Content_20047_001	ลดแดเมจที่สร้างให้กับโปเกมอนป่า
+Announcement_Template_Content_20048_001	เพิ่มแดเมจที่สร้างให้กับโปเกมอนป่า
+Announcement_Template_Content_20049_001	ลดขีดจำกัดของแดเมจที่สามารถสร้างให้กับโปเกมอนป่า
+Announcement_Template_Content_20050_001	เพิ่มขีดจำกัดของแดเมจที่สามารถสร้างให้กับโปเกมอนป่า
+Announcement_Template_Content_20051_001	ลดปริมาณเกจท่ายูไนต์ที่จำเป็นสำหรับใช้ท่ายูไนต์
+Announcement_Template_Content_20052_001	เพิ่มปริมาณเกจท่ายูไนต์ที่จำเป็นสำหรับใช้ท่ายูไนต์
+Announcement_Template_Content_20053_001	จำนวนครั้งที่สามารถทับซ้อนได้ของเอฟเฟกต์ติดตัวหลังจากท่าโดนเป้าหมายเพิ่มขึ้น
+Announcement_Template_Content_20054_001	จำนวนครั้งที่สามารถทับซ้อนได้ของเอฟเฟกต์ติดตัวหลังจากท่าโดนเป้าหมายลดลง
+Announcement_Template_Content_20055_001	เอฟเฟกต์เพิ่มแดเมจจากท่าอ่อนลง
+Announcement_Template_Content_20056_001	เอฟเฟกต์เพิ่มแดเมจจากท่าแกร่งขึ้น
+Announcement_Template_Content_20057_001	เวลาคูลดาวน์ของเอฟเฟกต์ท่านานขึ้น
+Announcement_Template_Content_20058_001	เวลาคูลดาวน์ของเอฟเฟกต์ท่าสั้นลง
+pokemon_rel_82	โจมตีบูสต์
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透

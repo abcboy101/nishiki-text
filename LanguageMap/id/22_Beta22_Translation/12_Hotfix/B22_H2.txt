@@ -163,6 +163,9 @@ System_Event_Title_25307_003	Jika telah memiliki Lisensi UNITE, Poin Lisensi Pok
 Pkm_Skill_Effect_27720_001	Tampilan Dasar\nWujud Anggun [Name:PokemonName Idx="1" ] - Jurus {0}
 Pkm_Skill_Effect_27721_001	Tampilan Jurus\nWujud Anggun [Name:PokemonName Idx="1" ] - Jurus {0}
 Pkm_Skill_Effect_27722_001	Paket Ekspansi Tampilan Jurus\nWujud Anggun [Name:PokemonName Idx="1" ] - Jurus {0}
+Announcement_Notify_Desc_27719_001	Kupon diskon 50% akan dibagikan! Dapatkan item favoritmu!
+Announcement_Notify_Desc_27718_001	Tantangan Peti Harta akan segera diperbarui! Setelan Penjaga Neo (Garchomp) hadir!
+Announcement_Notify_Desc_27717_001	Mesin Hadiah akan segera diperbarui! Wujud Kesatria Scizor hadir kembali!
 OpsSystem_Notify_Desc_27728_001	Pertarungan Para Pokémon Daerah Johto!
 OpsSystem_Notify_Desc_27729_001	Para Pokémon yang bertarung berikutnya!
 Pkm_Skill_Desc_26508_002	Terjadi Peningkatan Serangan setiap Serangan Dasar ke-{0} dan kerusakan yang disebabkan meningkat. Ketika mengenakan Peningkatan Serangan ke Pokémon lawan, jurus menjadi dapat segera digunakan hanya untuk 1 kali. Ketika langsung menggunakan jurus tersebut, parameter Jurus UNITE akan terisi sedikit.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	Tidak dapat menyimpan secara berturut-turut pengatura
 System_Rule_Tips_27703_001	Tidak dapat memulai Pertarungan UNITE karena terdapat pelatih dengan jumlah Lisensi UNITE yang tidak cukup untuk digunakan.
 System_Rule_Name_27704_001	Periksa
 System_Rule_Name_27705_001	Dapat Diperiksa
+Announcement_Notify_Desc_27961_001	Pembaruan Mesin Hadiah! Wujud Pesta Teh Clefable hadir!
+Announcement_Notify_Desc_27960_001	Pembaruan Tantangan Peti Harta! Wujud Aurora Suicune hadir!
+Announcement_Notify_Desc_27959_001	Kini Tersedia Toko Spesial Johto!
+Announcement_Notify_Desc_27958_001	Pembaruan Tiket Pertarungan Musim Baru!
+Announcement_Notify_Desc_27956_001	Radius pembagian Poin Pengalaman selama pertarungan telah disesuaikan dari 6 m menjadi 7 m.
+Announcement_Notify_Desc_27955_001	Fitur Aktif/Nonaktif All Star Draft telah ditambahkan ke aturan kustom Mode Turnamen. Dengan ini, tingkat strategi dari setiap pertandingan akan meningkat.
 NPCDialog_Text_9187_003	Goool!\nHebat sekali, <color=#ff7c00>Pelatih</color>! Kamu berbakat, ya!\nAyo kita lanjutkan ke <color=#ff7c00>latihan mencetak gol yang lebih serius</color>!
 Tutorial_NPCDialog_10001_1_003	Pelatih, kalau begitu kita langsung mulai saja latihannya bersama [Name:PokemonName Idx="1" ] dari lembaga penelitian kami!
 Tutorial_NPCDialog_10000_6_003	Serahkan padaku, Profesor Phorus!\nSalam kenal, Pelatih! Jika kamu penasaran dengan Pertarungan UNITE, aku akan dengan senang hati menjelaskannya!

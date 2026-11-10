@@ -1,9 +1,10 @@
-HeldItem_BuffDesc_Desc_28687_001	發動效果時需要等待時間。
+HeldItem_BuffDesc_Desc_28687_001	發動效果前需要等待時間。
 HeldItem_BuffDesc_Desc_28686_001	HP偏低時，在3秒內回復已損失的部分HP。
-HeldItem_BuffDesc_Desc_28685_001	脫離戰鬥的期間，會持續地回復HP。
+HeldItem_BuffDesc_Desc_28685_001	脫離戰鬥的期間會持續回復HP。
 System_Title_Pkm_29019_001	[Name:PokemonName Idx="1" ]（空腹花紋）
 System_Title_Pkm_29018_001	[Name:PokemonName Idx="1" ]（滿腹花紋）
 Pkm_Skill_Pkm_28236_002	擁有毒和電兩種音色。學會「換檔」後將可切換為電音色。\n第三次普通攻擊為強化普通攻擊。\n\n毒音色的追加效果：\n普通攻擊命中時，使對方寶可夢在一段時間內陷入中毒狀態，在狀態下會持續受到不受特防或護盾影響的傷害。\n這個效果最多可疊加{1}次。\n強化普通攻擊會造成追加傷害。\n\n電音色的追加效果：\n普通攻擊的射程變長，並在短時間內降低命中的對方寶可夢的移動速度。\n強化普通攻擊會回復自身的HP。
+Announcement_Notify_Desc_29028_001	雷伊布、火伊布登場！透過活動來獲得吧！
 OpsEvents_Item_Name_29029_001	專用參賽證點數自選盒
 OpsEvents_Item_Desc_29030_001	可以選擇「仙子伊布」「太陽伊布」「冰伊布」「月亮伊布」「葉伊布」「水伊布」其中1個的專用參賽證點數{0}。
 OpsEvents_Item_Name_29031_001	雷伊布/火伊布集結參賽證自選盒

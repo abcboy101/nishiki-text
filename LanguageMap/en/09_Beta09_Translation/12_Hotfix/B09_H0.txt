@@ -9,6 +9,8 @@ System_BossRush_Guild_Desc_14300_001	You can earn completion rewards and Unite s
 System_Settings_Camera_Option_14316_001	Camera Distance
 System_Settings_Camera_Option_14317_001	Far
 System_Settings_Camera_Option_14318_001	Default
+Announcement_Version_Update_14474_001	Blocking voice chat will now also hide quick chat.
+Announcement_Version_Update_14481_001	Boss Rush will be available for a limited time starting 2023-02-27!\n\nRegirock, Regice, and Registeel will appear as Boss Pokémon instead of Zapdos, Articuno, and Regigigas.\n\nThe Boss Pokémon that appears will differ for each period.
 System_Friend_Search_Tips_14516_001	Displaying {0} [Grm:Qty S="Trainer" P="Trainers" ] with [Grm:Qty S="a name" P="names" ] beginning with {1}.
 System_Friend_Search_Tips_14518_001	Search results exceed the number of names that can be displayed. Displaying {0} randomly selected [Grm:Qty S="Trainer" P="Trainers" ] with [Grm:Qty S="a name" P="names" ] beginning with {1}.
 System_Badge_Color_14583_001	Gray
@@ -34,6 +36,13 @@ OpsEvents_Rewards_Received_Tips_14609_001	You obtained a reward!
 OpsEvents_Event_Title_14610_001	Lechonk Special Log-In Bonus
 OpsEvents_Event_Desc_14611_001	If you log in and participate in the event while it’s under way, you can obtain great rewards, such as special stickers, frames, and more!
 OpsEvents_Banner_Title_14612_001	Lechonk Special Log-In Bonus
+System_Announcement_Version_Update_14615_001	Pre-Battle Pokémon Selection Screen:\nThe Pokémon selection screen has been adjusted to make selecting Pokémon easier.
+System_Announcement_Version_Update_14616_001	Achievements: Content Updated\nAchievements related to emblems and Battle Points have been updated.\nTry to earn them all!
+System_Announcement_Version_Update_14617_001	Held Items:\nExample sets have been added to the Battle Prep screen. Recommended held items will be automatically selected from the ones you own.
+System_Announcement_Version_Update_14618_001	Unite Squads:\nThe screen displayed when searching for Unite squads to join has been improved. You can now search for a Unite squad that matches your play style!
+System_Announcement_Version_Update_14619_001	Matchmaking:\nWhen matchmaking takes place immediately after the start of a new season, your rank from the previous season will now be taken into account.
+System_Announcement_Version_Update_14620_001	Pokémon[Grm:nbsp ]Day Event (2023-02-27 to 2023-03-26)\nDuring the event, you can obtain special fashion items for Pokémon[Grm:nbsp ]Day 2023 at no cost.\nYou can also obtain Zacian’s Unite license by participating in the Adventure in Zacian’s Weald event.\nLog in every day and participate in the event to obtain Zacian’s Unite license!
+System_Announcement_Version_Update_14621_001	Shop:\nThe Set Shop has been added. Selecting Obtain Set will now take you to the new Set Shop.
 OpsEvents_Banner_Desc_14623_001	You can participate in the event to obtain it!
 OpsEvents_Banner_Desc_14624_001	Pastel Style Holowear available again!
 OpsEvents_Banner_Desc_14625_001	You can get sets of fashion items and Unite licenses at a discount!

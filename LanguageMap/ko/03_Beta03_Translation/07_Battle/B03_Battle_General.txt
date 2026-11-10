@@ -10,7 +10,9 @@ BattleMap_Help_Tips_6092_001	포켓몬의 성장
 BattleMap_Help_Tips_Desc_6092_001	포켓몬은 시간이 경과하거나, 골을 넣거나, 다른 포켓몬을 KO 시키면 경험치를 획득할 수 있습니다.\n경험치를 획득하면 레벨업하며, 포켓몬에 따라서는 특정 레벨에서 진화하는 경우도 있습니다.\n단, 시간 경과로 획득한 경험치로는 진화하지 않으며, 다른 포켓몬과 싸워서 KO 시켜야 합니다.\n진화할 수 있는 레벨에 도달한 뒤로 실제로 진화할 때까지 시간 경과 등으로 획득한 경험치는 일시 보존됩니다. 보존된 경험치는 진화 후에 부여됩니다. 진화하지 않은 채로 레벨업할 수는 없으니 주의합시다.
 BattleMap_Help_Tips_Desc_6094_001	유나이트 기술 게이지가 100%가 되면 유나이트 기술을 사용할 수 있습니다.\n유나이트 기술 게이지는 시간 경과에 따라 자동으로 회복되며, 스코어를 획득하거나, 야생 포켓몬 및 상대 팀의 포켓몬을 KO 시켜도 늘어납니다.
 Map_Name_5911_001	레모타스타디움 빙설 버전
+Map_Name_5911_lowcase	레모타스타디움 빙설 버전
 Map_Name_5912_001	결전! 눈싸움 in[Grm:nbsp ]지브흐시티
+Map_Name_5912_lowcase	결전! 눈싸움 in[Grm:nbsp ]지브흐시티
 Battle_Map_Help_Statium_Desc3_7_002	추가로 [Name:PokemonName Idx="1" ]의 기술에 의해 모든 상대편 포켓몬이 잠시 동안 행동할 수 없게 됩니다.
 Battle_Map_Help_Statium_Desc3_2_002	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 보라색 오라가 몸을 감쌉니다. 이 오라를 두르고 있을 때, 남은 HP가 낮은 야생 포켓몬에게 공격이 명중하면 데미지가 증가합니다.
 Battle_Map_Help_Statium_Desc3_1_002	[Name:PokemonName Idx="1" ][Kor:Particle char="eul_reul" ] KO 시키면 오렌지색 오라가 몸을 감쌉니다. 이 오라를 두르고 있을 때, 공격이 상대편 포켓몬에게 명중하면 이동 속도를 잠시 동안 떨어뜨립니다.

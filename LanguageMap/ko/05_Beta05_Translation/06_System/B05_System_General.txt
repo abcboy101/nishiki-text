@@ -7,6 +7,7 @@ System_Settings_Battle_NX_Title_9146_001	배틀 정보 표시 설정
 System_Settings_Battle_NX_Desc_9146_001	기술 설명과 일부 버튼을 비표시로 전환하여 조작 화면을 심플하게 바꿉니다.
 System_SDK_Tips_9153_001	"Pokémon[Grm:nbsp ]UNITE"의 더 좋은 서비스 운영과 광고, 정보 전달을 위해 정보 취득에 동의하겠습니까?\n※동의하지 않는 경우에도 게임을 플레이할 수 있습니다.
 System_Battle_Result_Tips_9171_001	나이스 플레이! 나랑 친구가 되지 않을래?
+General_Date_Fromat_Duration_9243_001	{0:D4}/{1:D2}/{2:D2}~{0:D4}/{1:D2}/{2:D2}
 System_Account_Connect_Option_9249_001	Google Play 게임
 System_Account_Connect_Tips_9250_001	연동 완료된 어카운트입니다.
 System_Chat_Channel_Tips_9202_001	발언할 수 없는 채널입니다.\n발언할 수 있는 채널로 변경해 주십시오.
@@ -18,6 +19,8 @@ System_Friends_SendCoins_Tips_9225_001	오늘은 더 이상 선물할 수 없습
 System_Friends_SendCoins_Tips_9226_001	오늘 이 친구에게는 이미 에오스 코인을 선물했습니다.
 System_Friends_Trainner_Profile_Code_9229_001	패턴 코드를 스캔해서 친구 추가
 System_Purchase_Bundle_Confirm_001	보유 중인 아이템과 보유 중이지 않은 아이템으로 구성된 세트입니다.\n・보유 아이템\n{0}\n・미보유 아이템\n{1}\n아래만 별도로 구입하겠습니까?\n{4}\n(가격: {2}{3})
+System_Rank_Help_Banner_Desc_9234_001	新增明星大师和荣誉大师，记录辉煌历程
+System_Rank_Help_Banner_Title_9234_001	新称号达成条件
 System_Rank_Season_Status_9242_001	진행 중
 System_Report_Tips_9179_001	로비에서 같은 트레이너를 신고할 수 있는 건 {0}번까지입니다.
 System_Settings_Battle_Option_9194_001	모두 표시

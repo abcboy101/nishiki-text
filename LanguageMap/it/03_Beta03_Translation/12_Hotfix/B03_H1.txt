@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	Dati dei video
 Battle_Invite_Guild_Event_Tips_7548_001	Evento della Cerchia Unite in corso
 Battle_ServerPerformance_Data_7549_001	Ping: {0}[Grm:nbsp ]ms
 OpsEvent_Event_Title_5910_002	Puoi utilizzare tutte le licenze Unite che vuoi nelle lotte standard e nelle lotte rapide!
+Battle_Rank_Help_Desc_7555_001	Rango attuale
+Battle_Rank_Help_Desc_7556_001	Totale {0} class[Grm:Qty S="e" P="i" ]
+Battle_Rank_Help_Desc_7557_001	Lotte competitive e ranghi
+Battle_Rank_Help_Desc_7558_001	I ranghi sono titoli che puoi ottenere partecipando alle lotte competitive. Servono a misurare l'abilità di un giocatore, e in tutto ci sono un totale di {0} ranghi. L'unica cosa che influisce sull'aumento e sulla riduzione dei ranghi è l'esito delle lotte competitive.
+Battle_Rank_Help_Desc_7560_001	I ranghi sono divisi in {0} categorie, da principiante a master. Accumulando vittorie nelle lotte competitive potrai salire di rango, e accumulando sconfitte invece scenderai di rango.
+Battle_Rank_Help_Desc_7561_001	Le classi
+Battle_Rank_Help_Desc_7562_001	Il rango principiante è diviso in {0} classi, da {1} a {2}; il rango mega è diviso in {3} classi, da {4} a {5}; i ranghi ultra, élite ed esperto sono divisi invece in {6} classi ciascuno, da {7} a {8}. Ogni rango parte dalla classe {9}, e una volta raggiunta la classe più alta, un'ulteriore vittoria permette di salire di rango. Perdendo una lotta competitiva nella classe {10}, il giocatore scenderà al rango precedente. Nel rango master, tuttavia, non si può né scendere né salire di classe.
+Battle_Rank_Help_Desc_7563_001	I diamanti (♦)
+Battle_Rank_Help_Desc_7564_001	Ciascuna classe è ulteriormente suddivisa in {0} categorie in base al numero di ♦, a partire da {1}. Vincendo una lotta competitiva un giocatore otterrà {2} ♦, e vincendo quando ha il numero massimo di ♦, quel giocatore salirà di classe. Ogni classe inizia da {4} ♦. Perdendo una lotta competitiva, invece, un giocatore (con eccezion fatta di coloro che fanno parte del rango principiante) perderà {5} ♦. Se perde una lotta competitiva quando ha {6} ♦, inoltre, scenderà di classe (partendo da {7} ♦).
+Battle_Rank_Help_Desc_7565_001	Il rango master
+Battle_Rank_Help_Desc_7566_001	I giocatori nel rango master non sono suddivisi in base alle classi o ai ♦, ma in base al punteggio. Il punteggio del rango master parte da {0}, e può scendere fino a {1}. Questo punteggio varia a seconda delle vittorie e delle sconfitte nelle lotte competitive, e dipende anche dall'abilità degli avversari affrontati. L'ordine riportato nelle classifiche è basato sul punteggio del rango master.
 Item_Desc_Source_7568_001	Tramite Cerchia Unite
 Item_Desc_Source_7569_001	Presso i negozi
 Battle_Guide_Tips_6990_Common_001	Pokémon consigliati: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ]

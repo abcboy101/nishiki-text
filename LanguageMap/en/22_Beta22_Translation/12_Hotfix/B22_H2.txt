@@ -163,6 +163,9 @@ System_Event_Title_25307_003	If you already own a Pokémon’s Unite license, ex
 Pkm_Skill_Effect_27720_001	Default Effect\nGraceful Style: [Name:PokemonName Idx="1" ] - Move {0}
 Pkm_Skill_Effect_27721_001	Move Effect\nGraceful Style: [Name:PokemonName Idx="1" ] - Move {0}
 Pkm_Skill_Effect_27722_001	Move Effect Enhancement Pack\nGraceful Style: [Name:PokemonName Idx="1" ] - Move {0}
+Announcement_Notify_Desc_27719_001	50%-Off Aeos Gems Discount Coupon will be available soon!
+Announcement_Notify_Desc_27718_001	Treasure Chest Challenge updating soon! Neo Guardian Set (Garchomp) will be available!
+Announcement_Notify_Desc_27717_001	Prize Machine updating soon! Knight Style: Scizor available again!
 OpsSystem_Notify_Desc_27728_001	Battle with Pokémon from the Johto region!
 OpsSystem_Notify_Desc_27729_001	The next Pokémon to join the fray!
 Pkm_Skill_Desc_26508_002	Becomes a boosted attack every {0} attacks, dealing increased damage when it hits.\nWhen a boosted attack hits opposing Pokémon, the user can use one move instantly.\nWhen a move is used instantly, the Unite Move gauge charges slightly.
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	Unable to repeatedly save changes to the list of bann
 System_Rule_Tips_27703_001	There are Trainers with an insufficient number of available Unite licenses. Unable to start the Unite Battle.
 System_Rule_Name_27704_001	Check
 System_Rule_Name_27705_001	Can Be Checked
+Announcement_Notify_Desc_27961_001	Prize Machine updated! Tea Party Style: Clefable now available!
+Announcement_Notify_Desc_27960_001	Treasure Chest Challenge updated! Aurora Style: Suicune now available!
+Announcement_Notify_Desc_27959_001	Johto Special Shop Now Available!
+Announcement_Notify_Desc_27958_001	A new battle pass season has started!
+Announcement_Notify_Desc_27956_001	The effect radius for gaining Exp. Points has been adjusted from 6 meters to 7 meters.
+Announcement_Notify_Desc_27955_001	You can now enable All-Star Draft Pick in tournaments! This will heighten the need to strategize in each match!
 NPCDialog_Text_9187_003	Goooal!\nYou’re amazing, <color=#ff7c00>Trainer</color>! You have talent! \nWell then, let’s head to the <color=#ff7c00>full-fledged goal-scoring practice</color>!
 Tutorial_NPCDialog_10001_1_003	Well then, Trainer, let’s go ahead and have a little practice with the research institute’s [Name:PokemonName Idx="1" ].
 Tutorial_NPCDialog_10000_6_003	Leave it to me, Professor Phorus!\nNice to meet you, Trainer. If an explanation of Unite Battles is what you need, then I’m your man!

@@ -151,6 +151,10 @@ OpsEvents_Event_Title_26696_001	Évèn. célébration pour l'ouverture de PokéP
 Trainer_Suit_Name_26705_001	Tenue [Name:PokemonName Idx="1" ] 2 (bleu)[Grm:nbsp ]: haut et bas
 System_Title_Title_26706_001	Sélectionner comme objectif
 System_Title_Title_26707_001	Objectif sélectionné
+Announcement_Notify_Desc_26718_001	Distributeur de cadeaux mis à jour[Grm:nbsp ]! Malvalame néo-urbain, Ectoplasma dans les étoiles et Nymphali sur scène sont de nouveau disponibles, chacun d'entre eux avec des boîtes d'effets spéciaux pour capacités[Grm:nbsp ]!
+Announcement_Notify_Desc_26719_001	Mise à jour du défi coffre au trésor[Grm:nbsp ]! Darkrai néo-urbain est disponible[Grm:nbsp ]!
+Announcement_Notify_Desc_26717_001	Le texte affiché dans le mode draft a été mis à jour et précise si votre équipe a le premier choix ou le deuxième choix.
+Announcement_Notify_Desc_26716_001	Des fonctionnalités qui facilitent le travail d'équipe et la communication ont été implémentées.\n1. Vous pouvez à présent utiliser le chat rapide dans les salons[Grm:nbsp ]! De nouveaux messages pour complimenter vos coéquipiers ont été ajoutés au chat rapide.\n2. Vous pouvez à présent sélectionner le bouton «[Grm:nbsp ]Réessayer avec cette équipe[Grm:nbsp ]» depuis l'écran des résultats. Si d'autres coéquipiers le sélectionnent également, vous serez automatiquement placés dans la même équipe et vous pourrez participer à la prochaine partie ensemble.
 Trainer_Photo_Name_26725_001	Autocollant (tenue des contes ([Name:PokemonName Idx="1" ]))
 Trainer_Photo_Name_26726_001	Cadre (tenue des contes ([Name:PokemonName Idx="1" ]))
 Trainer_Photo_Name_26728_001	Arrière-plan (tenue des contes ([Name:PokemonName Idx="1" ]))
@@ -167,5 +171,6 @@ System_Event_Title_25307_002	Le surplus des points de permis spécifiques à un 
 System_Event_Title_25308_002	Vous excédez le nombre maximum de points de permis spécifiques à ce Pokémon de {0}.\nUn total de {1} points va être converti en points de permis communs.
 HeldItem_Desc_ExpShare_003	Tant que le porteur est celui qui a le moins de Points d'Expérience de l'équipe, il gagne {1@SkillEffect1Para2} Points d'Expérience en plus par seconde.
 HeldItem_Desc_ExpShare_Simple_002	Augmente les Points d'Expérience reçus par le Pokémon tant qu'il est celui qui en a reçu le moins dans l'équipe.
+Announcement_Notify_Desc_26907_001	Mise à jour du défi coffre au trésor[Grm:nbsp ]! La tenue steampunk (Ho-Oh) est disponible et Dracaufeu justicier est de nouveau disponible[Grm:nbsp ]!
 Pkm_Skill_Desc_25021_002	Lorsque le bouton capacité est maintenu appuyé, le lanceur brandit son bouclier de feuilles de poireau solides, ce qui pare et annule toutes les attaques et réduit les dégâts subits. Quand le bouton capacité est relâché, le lanceur se rue dans la direction indiquée et inflige des dégâts.\nSi le bouclier de feuilles de poireau bloque une attaque, la deuxième phase de cette capacité est renforcée, ce qui inflige des dégâts supplémentaires et applique un effet ralentissant. De plus, le lanceur obtient un bouclier.\nSi le lanceur pare une attaque, le délai avant la deuxième phase de cette capacité est réduit.
 Pkm_UniteLicense_Name_27161_001	Canarticho de Galar

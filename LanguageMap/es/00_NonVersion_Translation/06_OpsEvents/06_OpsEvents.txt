@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	Derrota a [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="veces" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7650_Common_001	Derrota a {0} Pokémon del equipo rival ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7658_Common_001	Bloquea {0} tanto[Grm:Qty P="s" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7666_Common_001	Anota {0} punto[Grm:Qty P="s" ] o más en un solo combate ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7674_Common_001	Usa un movimiento Unite {0} [Grm:Qty S="vez" P="veces" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8205_Common_001	Consume {0} Baya[Grm:Qty P="s" ] Zidra ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8455_Common_001	Consigue {0} asistencia[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7698_Common_001	Bloquea {0} tanto[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7702_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7706_Common_001	Anota {0} punto[Grm:Qty P="s" ] o más en un solo combate ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7708_001	Gana {1} combate[Grm:Qty P="s" Idx="1" ] con un margen de {0} punto[Grm:Qty P="s" ] o más
+OpsEvents_TaskDesc_Template_7709_Common_001	Gana {1} combate[Grm:Qty P="s" Idx="1" ] con un margen de {0} punto[Grm:Qty P="s" ] o más ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7719_001	Asiste a un aliado para que convierta en muñecos de nieve a los rivales
+OpsEvents_TaskDesc_Template_8467_Common_001	Derrota a {0} Pokémon del equipo rival ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8219_Common_001	Anota {0} punto[Grm:Qty P="s" ] o más ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8473_Common_001	Anota {0} punto[Grm:Qty P="s" ] o más ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8223_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ] en [Name:MapName Idx="2" ])
+OpsEvents_TaskDesc_Template_7747_Common_001	Reúne energía sin dueño por valor de {0} punto[Grm:Qty P="s" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8228_Common_001	Marca {0} tanto[Grm:Qty P="s" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8486_Common_001	Marca {0} tanto[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7766_Common_001	Consigue {0} asistencia[Grm:Qty P="s" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7781_Common_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8241_Common_001	Derrota a {0} Pokémon del equipo rival que haya[Grm:Qty P="n" ] potenciado su velocidad de desplazamiento ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8244_001	Usa las cintas transportadoras {0}[Grm:nbsp ]s ([Name:MapName Idx="1" ])
 OpsEvents_TaskDesc_Template_7800_Common_001	Derrota a [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7833_Common_001	Derrota a {0} Pokémon salvaje[Grm:Qty P="s" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8521_001	Derrota a [Name:PokemonName Idx="2" ] {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7842_001	Marca {1} tanto[Grm:Qty P="s" Idx="1" ] en una base donde haya {0} o más aliados
 OpsEvents_TaskDesc_Template_7845_Common_001	Gana {0} combate[Grm:Qty P="s" ] con algún amigo ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8529_Common_001	Gana {0} combate[Grm:Qty P="s" ] con algún amigo ([Name:ModeName Idx="1" ])
 OpsEvents_TaskDesc_Template_7855_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con algún amigo ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8536_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con algún amigo ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7866_001	Envía {0} invitaci[Grm:Qty S="ón" P="ones" ] para formar equipo
+OpsEvents_TaskDesc_Template_7870_001	Mira {0} combate[Grm:Qty P="s" ] de amigos
+OpsEvents_TaskDesc_Template_8268_Common_001	Gana {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="2" ] en [Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8549_Common_001	Gana {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8271_Common_001	Participa en {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="2" ] en [Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8554_001	Participa en {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7892_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7917_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con un objeto de combate ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_7922_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con objetos equipados ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8596_Common_001	Usa el trampolín de supersalto {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7927_Common_001	Usa el trampolín de supersalto {0} [Grm:Qty S="vez" P="veces" ] ([Name:MapName Idx="1" ])
+OpsEvents_TaskDesc_Template_8600_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con Pokémon de roles distintos cada vez ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7934_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con Pokémon de roles distintos cada vez ([Name:MapName Idx="1" ])
 OpsEvents_TaskDesc_Template_8314_001	Gana {0} combate[Grm:Qty P="s" ] con Pokémon de roles distintos cada vez
+OpsEvents_TaskDesc_Template_7962_Common_001	Gana {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:MapName Idx="1" ])
 OpsEvents_TaskDesc_Template_8634_Common_001	Gana {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8635_001	Participa en {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_7998_001	Regalo de lanzamiento
+OpsEvents_TaskDesc_Template_7999_001	Regalo para conmemorar que han pasado {0} días desde el lanzamiento
+OpsEvents_TaskDesc_Template_8001_001	Regalo para conmemorar que han pasado {0} días desde el lanzamiento para dispositivos móviles
+OpsEvents_TaskDesc_Template_8002_001	¡Récord de registros previos superado: {0}!
+OpsEvents_TaskDesc_Template_8015_001	Usa {0} objeto[Grm:Qty P="s" ] de combate
+OpsEvents_TaskDesc_Template_8016_001	Consigue {0} regalo[Grm:Qty P="s" ]
+OpsEvents_TaskDesc_Template_8018_001	Usa {0} tarjeta[Grm:Qty P="s" ] Æos
+OpsEvents_TaskDesc_Template_8019_001	Usa {0} tarjeta[Grm:Qty P="s" ] PB
+OpsEvents_TaskDesc_Template_8032_001	Participa en {0} combate[Grm:Qty P="s" ] con un objeto de combate que no sea una Poción
+OpsEvents_TaskDesc_Template_8668_001	Usa el mensaje "¡A la carga!" {0} [Grm:Qty S="vez" P="veces" ] en el chat rápido
+OpsEvents_TaskDesc_Template_8669_Common_001	Gana {1} combate[Grm:Qty P="s" Idx="1" ] con un margen de {0} punto[Grm:Qty P="s" ] o más ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8672_Common_001	Reúne energía sin dueño por valor de {0} punto[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8679_001	Anota {0} punto[Grm:Qty P="s" ] o más en un solo combate
 OpsEvents_TaskDesc_Template_8680_Common_001	Gana {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8683_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8686_Common_001	Participa en {0} combate[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8700_Common_001	Participa en {0} combate[Grm:Qty P="s" ] con un objeto de combate ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8704_Common_001	Gana {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonType Idx="2" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8723_Common_001	Derrota a {0} Pokémon salvaje[Grm:Qty P="s" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8725_Common_001	Derrota a {0} Pokémon del equipo rival que haya[Grm:Qty P="n" ] potenciado su velocidad de desplazamiento ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8728_Common_001	Destaca como JMV {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8730_Common_001	Usa un movimiento Unite {0} [Grm:Qty S="vez" P="veces" ] ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8733_Common_001	Consume {0} Baya[Grm:Qty P="s" ] Zidra ([Name:ModeName Idx="1" ])
+OpsEvents_TaskDesc_Template_8738_001	Bloquea {0} tanto[Grm:Qty P="s" ]
+OpsEvents_TaskDesc_Template_8743_Common_001	Gana {0} combate[Grm:Qty P="s" ] con un Pokémon [Name:PokemonType Idx="1" ]

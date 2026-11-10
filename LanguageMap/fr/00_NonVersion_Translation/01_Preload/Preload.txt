@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	Veuillez autoriser la localisation dans les para
 Version_Update_Tips1_Desc_001	Espace de stockage insuffisant pour mettre à jour l'application. Veuillez libérer de l'espace sur votre appareil et réessayer.
 Version_Update_Tips1_Title_001	Espace de stockage insuffisant
 Login_GameError_Tips_001	Erreur de connexion. Veuillez redémarrer le jeu.
-Offline_Tips_Error_SinglePlayerMode_Content_001	Erreur réseau. Vérifiez l'état de votre connexion Internet puis réessayez, ou essayez le mode hors ligne.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Erreur réseau. Vérifiez l'état de votre connexion Internet, puis réessayez.
 Offline_Tips_SinglePlayerMode_001	Mode hors ligne
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_en
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	Impossible d'effectuer la mise à jour.\nVeuillez suivre les étapes suivantes[Grm:nbsp ]:\n\n1. Retournez au menu principal et réessayez d'effectuer la mise à jour.\n2. Retournez à l'écran titre et videz le cache.\n3. Attendez puis essayez à nouveau.
+System_Button_Name_28984_001	Mode archives
+System_Notify_Title_28987_001	La date limite pour télécharger le mode archives était le mardi 23 mars 2027. Si vous n'avez pas déjà effectué le téléchargement, vous ne pourrez pas utiliser le mode archives. Merci pour tout le soutien apporté à Pokémon[Grm:nbsp ]UNITE.

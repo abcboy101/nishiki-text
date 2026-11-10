@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	Permite el rastreo en el menú Ajustes > Privaci
 Version_Update_Tips1_Desc_001	No dispones de espacio suficiente en tu dispositivo para la actualización. Libera espacio e inténtalo de nuevo.
 Version_Update_Tips1_Title_001	Espacio en dispositivo insuficiente
 Login_GameError_Tips_001	Se ha producido un error al iniciar sesión. Reinicia el juego.
-Offline_Tips_Error_SinglePlayerMode_Content_001	Se ha producido un error de red. Comprueba tu conexión y vuelve a intentarlo, o bien utiliza el modo sin conexión.
+Offline_Tips_Error_SinglePlayerMode_Content_001	Se ha producido un error de red. Comprueba tu conexión y vuelve a intentarlo.
 Offline_Tips_SinglePlayerMode_001	Modo sin conexión
 System_Confirm_Common_001	Vale
 fontGroup_0	Nishiki_Font_en
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	No se ha podido actualizar el juego.\nPrueba lo siguiente:\n1. Ve al menú principal y actualiza de nuevo.\n2. Vuelve a la pantalla de título y borra la caché.\n3. Espera un poco e inténtalo otra vez. 
+System_Button_Name_28984_001	Biblioteca
+System_Notify_Title_28987_001	El plazo para descargar la biblioteca terminó el martes, 23 de marzo de 2027. Si no completaste la descarga antes de esa fecha, no podrás utilizar la biblioteca. Muchas gracias por apoyar a Pokémon[Grm:nbsp ]UNITE.

@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	Buat [Name:PokemonName Idx="2" ] KO sebanyak {0} kali di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_7650_Common_001	Buat Pokémon tim lawan KO total {0} kali di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_7658_Common_001	Halangi sebanyak {0} gol di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_7666_Common_001	Cetak skor {0} poin atau lebih dalam 1 pertarungan di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_7674_Common_001	Gunakan Jurus UNITE {0} kali di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8205_Common_001	Ambil {0} Beri Sitrus di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8455_Common_001	Berikan {0} bantuan pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7698_Common_001	Halangi sebanyak {0} gol pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7702_001	Jadilah seorang MVP sebanyak {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7706_Common_001	Cetak skor {0} poin atau lebih dalam 1 pertarungan pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7708_001	Menangkan {1} pertarungan dengan jarak {0} poin atau lebih banyak
+OpsEvents_TaskDesc_Template_7709_Common_001	Menangkan {1} pertarungan dengan jarak {0} poin atau lebih banyak di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_7719_001	Ayo bantu timmu mengubah Pokémon lawan menjadi boneka salju.
+OpsEvents_TaskDesc_Template_8467_Common_001	Buat {0} Pokémon lawan KO pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8219_Common_001	Cetak skor {0} poin atau lebih di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8473_Common_001	Cetak skor {0} poin atau lebih pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8223_001	（[Name:MapName Idx="2" ]）Jadilah seorang MVP {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7747_Common_001	Ambil {0} poin energi yang jatuh di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8228_Common_001	Cetak {0} gol di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8486_Common_001	Cetak total {0} gol pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7766_Common_001	Berikan {0} bantuan di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_7781_Common_001	Jadilah seorang MVP {0} kali di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8241_Common_001	Buat {0} Pokémon lawan KO ketika Kecepatan Gerakan mereka naik di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8244_001	Gunakan jalur konveyor selama {0} detik di [Name:MapName Idx="1" ]
 OpsEvents_TaskDesc_Template_7800_Common_001	Buat [Name:PokemonName Idx="2" ] KO {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7833_Common_001	Buat {0} Pokémon liar KO di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8521_001	Buat [Name:PokemonName Idx="2" ] KO {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7842_001	Cetak gol dengan total {0} gol bersama {1} atau lebih banyak Pokémon teman di zona gol yang sama
 OpsEvents_TaskDesc_Template_7845_Common_001	Menangkan {0} pertarungan di [Name:MapName Idx="1" ] bersama teman
+OpsEvents_TaskDesc_Template_8529_Common_001	Menangkan {0} pertarungan pada [Name:ModeName Idx="1" ] bersama teman
 OpsEvents_TaskDesc_Template_7855_Common_001	Ikut serta {0} pertarungan di [Name:MapName Idx="1" ] bersama teman
+OpsEvents_TaskDesc_Template_8536_Common_001	Ikut serta pada [Name:ModeName Idx="1" ] bersama teman {0} kali
+OpsEvents_TaskDesc_Template_7866_001	Undang {0} teman
+OpsEvents_TaskDesc_Template_7870_001	Menonton pertarungan teman {0} kali
+OpsEvents_TaskDesc_Template_8268_Common_001	Menang {0} kali di [Name:MapName Idx="1" ] pada [Name:ModeName Idx="2" ]
+OpsEvents_TaskDesc_Template_8549_Common_001	Menang {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8271_Common_001	Ikut serta {0} [Name:ModeName Idx="2" ] di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8554_001	Ayo ikut serta [Name:ModeName Idx="1" ] {0} kali 
+OpsEvents_TaskDesc_Template_7892_Common_001	Ayo ikut serta {0} [Name:ModeName Idx="1" ] dengan Pokémon [Name:PokemonType Idx="2" ]
+OpsEvents_TaskDesc_Template_7917_Common_001	Ayo ikut serta {0} pertarungan di [Name:MapName Idx="1" ] dengan menggunakan item pertarungan
+OpsEvents_TaskDesc_Template_7922_Common_001	Ayo ikut serta {0} pertarungan di [Name:MapName Idx="1" ] dengan memegang item pegangan
+OpsEvents_TaskDesc_Template_8596_Common_001	Gunakan Papan Loncatan Super {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7927_Common_001	Gunakan Papan Loncatan Super {0} kali di [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8600_Common_001	Ikut serta dalam {0} [Name:ModeName Idx="1" ] bersama Pokémon dengan peran berbeda
+OpsEvents_TaskDesc_Template_7934_Common_001	Ikut serta dalam {0} pertarungan di [Name:MapName Idx="1" ] bersama Pokémon dengan peran berbeda
 OpsEvents_TaskDesc_Template_8314_001	Menangkan {0} pertarungan bersama Pokémon dengan peran berbeda
+OpsEvents_TaskDesc_Template_7962_Common_001	Menangkan {0} pertarungan di [Name:MapName Idx="1" ] dengan Pokémon [Name:PokemonType Idx="2" ]
 OpsEvents_TaskDesc_Template_8634_Common_001	Menang {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8635_001	Ayo ikut serta {0} [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_7998_001	Hadiah Peringatan Rilis
+OpsEvents_TaskDesc_Template_7999_001	Hadiah Peringatan {0} hari sejak rilis
+OpsEvents_TaskDesc_Template_8001_001	Hadiah Peringatan {0} hari sejak rilis versi Smartphone
+OpsEvents_TaskDesc_Template_8002_001	Jumlah pra-registrasi mencapai lebih dari {0}!
+OpsEvents_TaskDesc_Template_8015_001	Gunakan item pertarungan {0} kali
+OpsEvents_TaskDesc_Template_8016_001	Dapatkan hadiah {0} kali
+OpsEvents_TaskDesc_Template_8018_001	Gunakan {0} Kartu Peningkat Koin Aeos
+OpsEvents_TaskDesc_Template_8019_001	Gunakan {0} Kartu Peningkat Poin Pertarungan
+OpsEvents_TaskDesc_Template_8032_001	Ayo ikut serta {0} pertarungan dengan menggunakan item pertarungan selain Obat Luka
+OpsEvents_TaskDesc_Template_8668_001	Gunakan pesan obrolan cepat “Maju Terus!” {0} kali
+OpsEvents_TaskDesc_Template_8669_Common_001	Menangkan {1} pertarungan dengan jarak {0} poin atau lebih banyak pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8672_Common_001	Ambil {0} poin energi yang terjatuh pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8679_001	Cetak skor {0} poin atau lebih dalam satu pertarungan
 OpsEvents_TaskDesc_Template_8680_Common_001	Menangkan {0} pertarungan pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8683_Common_001	Ayo ikut serta {0} pertarungan dengan Pokémon [Name:PokemonType Idx="2" ] pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8686_Common_001	Ayo ikut serta {0} pertarungan pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8700_Common_001	Ayo ikut serta {0} pertarungan pada [Name:ModeName Idx="1" ] dengan item pertarungan
+OpsEvents_TaskDesc_Template_8704_Common_001	Menang {0} kali dengan Pokémon [Name:PokemonType Idx="2" ] pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8723_Common_001	Buat {0} Pokémon liar KO pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8725_Common_001	Buat {0} Pokémon lawan KO ketika Kecepatan Gerakan mereka naik pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8728_Common_001	Jadilah seorang MVP {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8730_Common_001	Gunakan Jurus UNITE {0} kali pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8733_Common_001	Ambil {0} Beri Sitrus pada [Name:ModeName Idx="1" ]
+OpsEvents_TaskDesc_Template_8738_001	Halangi sebanyak {0} gol
+OpsEvents_TaskDesc_Template_8743_Common_001	Menangkan {0} pertarungan dengan Pokémon [Name:PokemonType Idx="1" ]

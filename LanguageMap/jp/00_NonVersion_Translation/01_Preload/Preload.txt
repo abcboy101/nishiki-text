@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	「設定」の「プライバシー」からト
 Version_Update_Tips1_Desc_001	更新に必要な容量が不足しています。\nデバイスの空き容量を増やしてから、もう一度お試しください。
 Version_Update_Tips1_Title_001	デバイス容量不足
 Login_GameError_Tips_001	ログインエラーです。\nゲームを再起動してください。
-Offline_Tips_Error_SinglePlayerMode_Content_001	ネットワークエラーです。\n通信環境をご確認のうえ、\nもう一度お試しいただくか、\nオフラインモードでお楽しみください。
+Offline_Tips_Error_SinglePlayerMode_Content_001	ネットワークエラーです。\n通信環境をご確認のうえ、もう一度お試しください。
 Offline_Tips_SinglePlayerMode_001	オフラインモード
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_en
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	ソフトの更新ができませんでした。\n以下の方法をお試しください。\n\n1.ホームに戻り、ソフトを更新してください。\n2.タイトル画面でキャッシュクリアを実行してください。\n3.時間をおいて再度お試しください。
+System_Button_Name_28984_001	ライブラリモード
+System_Notify_Title_28987_001	ライブラリモードの事前ダウンロードは、\n2027年3月23日をもって終了しました。\n事前ダウンロード済みでない場合、\nライブラリモードはご利用いただけません。\nポケモンユナイトをご愛顧いただき\n誠にありがとうございました。

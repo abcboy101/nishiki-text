@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	Dados de vídeos
 Battle_Invite_Guild_Event_Tips_7548_001	Evento de esquadrão Unite em andamento.
 Battle_ServerPerformance_Data_7549_001	Ping: {0}[Grm:nbsp ]ms
 OpsEvent_Event_Title_5910_002	Use todas as licenças Unite em batalhas padrão e rápidas o quanto quiser!
+Battle_Rank_Help_Desc_7555_001	Ranque atual
+Battle_Rank_Help_Desc_7556_001	{0} classes no total
+Battle_Rank_Help_Desc_7557_001	Partidas ranqueadas e ranques
+Battle_Rank_Help_Desc_7558_001	Ranques são títulos que podem ser obtidos participando de partidas ranqueadas. Os ranques representam o nível de habilidade de um jogador e existem {0} no total. O ranque de um jogador pode aumentar com vitórias ou diminuir com derrotas em partidas ranqueadas apenas.
+Battle_Rank_Help_Desc_7560_001	Ranques variam de Novato a Mestre ({0} ranques no total). Os jogadores podem aumentar seu ranque vencendo partidas ranqueadas consistentemente, mas seu ranque diminuirá após derrotas contínuas.
+Battle_Rank_Help_Desc_7561_001	Classes
+Battle_Rank_Help_Desc_7562_001	Existem {0} classes no ranque Novato ({1} a {2}), {3} classes no ranque Grande ({4} a {5}) e {6} classes cada ({7} a {8} ) nos ranques Expert, Experiente e Ultra.\n\nA classe de cada ranque começa em {9}. Se um jogador já estiver na classe mais alta de seu ranque e ela aumentar, seu ranque aumentará em um. No entanto, se um jogador estiver na classe {10} e ela diminuir, seu ranque diminuirá em um. (As reduções de ranques e classes não se aplicam ao ranque Mestre.)
+Battle_Rank_Help_Desc_7563_001	Diamantes (♦)
+Battle_Rank_Help_Desc_7564_001	As classes são subdivididas em números de ♦s, com {0} níveis de ♦ em cada classe, começando em {1}. Vencer uma partida ranqueada premia o jogador com {2} ♦[Grm:Qty P="s" Idx="2" ]. Quando o jogador tem um conjunto completo de ♦s, vencer mais uma partida ranqueada aumentará sua classe. Em sua nova classe, o jogador recomeçará com {4} ♦[Grm:Qty P="s" Idx="4" ].\n\nEm todos os ranques acima de Novato, os jogadores perderão {5} ♦[Grm:Qty P="s" Idx="5" ] sempre que perderem uma partida ranqueada. Se o jogador estiver com {6} ♦[Grm:Qty P="s" Idx="6" ] quando perder uma partida ranqueada, sua classe diminuirá em um (nesse ponto, ele terá {7} ♦[Grm:Qty P="s" Idx="7" ] em sua nova classe).
+Battle_Rank_Help_Desc_7565_001	Ranque Mestre
+Battle_Rank_Help_Desc_7566_001	No ranque Mestre, os jogadores recebem uma classificação de ranque Mestre em vez de uma classe ou ♦s. Esta classificação é usada para ranquear os jogadores com precisão. A classificação de ranque Mestre de um jogador começa em {0}, e a classificação mais baixa possível é {1}. A classificação de Ranque mestre aumenta quando o jogador vence uma partida ranqueada e diminui quando o jogador perde uma partida ranqueada, mas o valor real pelo qual ela aumenta ou diminui é afetado pelas classificações dos oponentes. A posição de um jogador no placar de líderes é baseada na sua classificação de ranque Mestre.
 Item_Desc_Source_7568_001	Obtido via esquadrão Unite
 Item_Desc_Source_7569_001	Obtido via compras
 Battle_Guide_Tips_6990_Common_001	Funções recomendadas: [Name:PokemonName Idx="1" ], [Name:PokemonName Idx="2" ]

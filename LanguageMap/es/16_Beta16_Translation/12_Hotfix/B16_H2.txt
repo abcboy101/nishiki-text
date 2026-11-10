@@ -106,5 +106,7 @@ OpsEvents_Event_Decs_21364_001	Puedes recibir las siguientes recompensas con una
 Pkm_Skill_Desc_20486_001	Ataca con un poder oscuro que inflige daño al rival seleccionado y a los rivales que haya a su alrededor y les aplica una marca. Si vuelve a infligir daño a algún Pokémon marcado, la marca desaparece y dicho rival se queda dormido.
 Pkm_Skill_Desc_20490_001	Recibe {0} contador[Grm:Qty P="es" ] de Maquinación mientras se desplaza en la dirección seleccionada, hasta un máximo de {1} contador[Grm:Qty P="es" Idx="1" ]. Cuando usa un ataque básico o un ataque potenciado, consume todos los contadores de Maquinación e inflige daño adicional en función del número de contadores consumidos. Este movimiento puede acumular un máximo de {2} uso[Grm:Qty P="s" Idx="3" ].
 Pkm_Skill_Desc_20492_001	Tras la mejora, acumula {0} uso[Grm:Qty P="s" ] del movimiento cuando un Pokémon rival se queda dormido.
+Announcement_Version_Update_21375_001	¡[Name:PokemonName Idx="1" ] se une a los combates! ¡Puedes participar en el evento para conseguir a [Name:PokemonName Idx="2" ] u holoatuendos!
+Announcement_Version_Update_21376_001	Evento de Halloween (del 19/10/2024 al 12/11/2024)\nDurante el evento, puedes completar misiones y desafíos de Halloween para reunir monedas de Halloween y canjearlas por recompensas en el dispensador de cápsulas de Halloween. ¡Participa para conseguir recompensas en el canje!
 HeldItem_ScoreController_002	Controlabases
 BattleItem_Item_Name_20532_002	Controlabases

@@ -23,6 +23,7 @@ OpsEvents_Item_Name_11880_001	Hintergrund (Delion)
 OpsEvents_Item_Name_11881_001	Pose (Delion)
 OpsEvents_Banner_Title_11883_001	Barde
 System_Game_Mode_Name_11887_001	Kampf gegen Legenden
+System_Game_Mode_Name_11887_lowcase	Kampf gegen Legenden
 OpsEvents_Item_Name_11888_001	Trainerkampf-Ticket (kostenlos)
 OpsEvents_Item_Desc_11889_001	Ein Ticket, mit dem du kostenlos am „[Name:ModeName Idx="1" ]“ teilnehmen kannst.
 OpsEvents_Item_Name_11890_001	Trainerkampf-Ticket
@@ -70,6 +71,8 @@ OpsEvents_Item_Name_12159_001	Stärkungsmedaillen-\nBox (Silber)
 OpsEvents_Item_Desc_12160_003	Wenn du sie öffnest, erhältst du aus {0} möglichen Medaillen eine zufällige Gold- oder Silber-Stärkungsmedaille.\nDie Wahrscheinlichkeit, eine Silber-Medaille zu erhalten, beträgt {1}[Grm:nbsp ]% und die, eine Gold-Medaille zu erhalten, {2}[Grm:nbsp ]%.
 OpsEvents_Item_Desc_12161_003	Wenn du sie öffnest, erhältst du aus {0} möglichen Medaillen eine zufällige Gold-Stärkungsmedaille.
 OpsEvents_Event_Tips_12181_001	Du kannst gegen mehr Kapseln eintauschen, nachdem du deine Spezialbelohnung entgegengenommen hast.
+OpsEvents_Email_Subject_12182_001	メダル宝箱期限切れの補償
+OpsEvents_Email_Content_12183_001	Dearトレーナー、あなたのバッグに未使用のメダル宝箱があります。宝箱が期限切れとなったため、補償として一部エオスエナジーをお送りします。ご確認ください。
 OpsEvents_Task_Desc_12201_001	Gewinne in „[Name:ModeName Idx="1" ]“ {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Schwierigkeitsgrad „Leicht“.
 OpsEvents_Task_Desc_12202_001	Gewinne in „[Name:ModeName Idx="1" ]“ {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Schwierigkeitsgrad „Mittel“.
 OpsEvents_Task_Desc_12203_001	Gewinne in „[Name:ModeName Idx="1" ]“ {0} [Grm:Qty S="Kampf" P="Kämpfe" ] im Schwierigkeitsgrad „Schwer“.

@@ -163,6 +163,9 @@ System_Event_Title_25307_003	若已拥有集结参赛证，则超过上限的宝
 Pkm_Skill_Effect_27720_001	默认特效\n风雅风格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_27721_001	招式特效\n风雅风格[Name:PokemonName Idx="1" ]-招式{0}
 Pkm_Skill_Effect_27722_001	招式特效扩充包\n风雅风格[Name:PokemonName Idx="1" ]-招式{0}
+Announcement_Notify_Desc_27719_001	预定发放50%折扣优惠券！来获得心仪的道具吧！
+Announcement_Notify_Desc_27718_001	宝箱挑战即将更新！新潮守护者风格套装（烈咬陆鲨）登场！
+Announcement_Notify_Desc_27717_001	奖品机即将更新！骑士风格的巨钳螳螂再次登场！
 OpsSystem_Notify_Desc_27728_001	用城都地区的宝可梦来对战！
 OpsSystem_Notify_Desc_27729_001	下一次参战的宝可梦们！
 Pkm_Skill_Desc_26508_002	第{0}次普通攻击为强化普通攻击，增加造成的伤害。\n强化普通攻击命中对方宝可梦后，会变得能立即使用1次招式。\n立即使用招式后会小幅累积集结招式计量槽。
@@ -192,6 +195,12 @@ System_Rule_Tips_27702_001	无法在短时间内连续保存禁用宝可梦的�
 System_Rule_Tips_27703_001	由于有训练家可使用的集结参赛证数量不足，因此无法开始集结对战。
 System_Rule_Name_27704_001	查看
 System_Rule_Name_27705_001	可查看
+Announcement_Notify_Desc_27961_001	奖品机更新！茶会风格皮可西登场。
+Announcement_Notify_Desc_27960_001	宝箱挑战更新！极光风格水君登场。
+Announcement_Notify_Desc_27959_001	城都特别商店开放中！
+Announcement_Notify_Desc_27958_001	新一季的对战通行证更新！
+Announcement_Notify_Desc_27956_001	调整了对战中的经验值分享半径。
+Announcement_Notify_Desc_27955_001	在赛事模式的自定义规则中追加了“全明星选秀”的开关功能，由此进一步提高每场比赛的策略性。
 NPCDialog_Text_9187_003	成功得分！<color=#ff7c00>训练家</color>，你真厉害，太有才了！\n好～就像这样来<color=#ff7c00>正式进入得分练习</color>吧！
 Tutorial_NPCDialog_10001_1_003	那么训练家，先跟我和研究所的[Name:PokemonName Idx="1" ]一起去练习一下吧！
 Tutorial_NPCDialog_10000_6_003	没问题，琳恩博士！\n你好，训练家！那就由我来介绍一下集结对战吧。

@@ -1,3 +1,12 @@
+Announcement_Notify_Desc_28384_001	¡Descuento en gemas Æos y bonificación por acumulación de gemas Æos disponibles a la vez! ¡Puedes conseguir artículos de moda increíbles!
+Announcement_Notify_Desc_28383_001	¡Cupón de descuento del 50 %! Podrás usarlo para adquirir determinados artículos en oferta.
+Announcement_Notify_Desc_28382_001	¡La tienda de ofertas del quinto aniversario abre sus puertas! ¡Puedes obtener licencias Unite, holoatuendos y artículos de moda!
+Announcement_Notify_Desc_28381_001	¡Tiro al premio del quinto aniversario! ¡Vuelve Gyarados Capitán!
+Announcement_Notify_Desc_28380_001	Ha comenzado una nueva temporada del pase de combate. ¡Pikachu Real ya disponible! ¡Puedes conseguir holoatuendos increíbles con efectos visuales!
+Announcement_Notify_Desc_28379_001	¡Premio del quinto aniversario por iniciar sesión disponible! ¡Inicia sesión cada día para obtener diseños de licencias especiales!
+Announcement_Notify_Desc_28443_001	¡El puesto de canje de monedas Æos desaparecerá pronto! Procura canjear cuanto antes las monedas Æos que te queden.
+Announcement_Notify_Desc_28442_001	¡Desafío de cofres del tesoro actualizado! ¡Ceruledge Steampunk ya disponible!
+Announcement_Notify_Desc_28441_001	¡Evento de Aeronautas del Placaje Eléctrico ya disponible! Próximamente: ¡Holoatuendos y licencia Unite de Quaquaval!
 Pkm_Title_Desc_27436_002	¡Ya puedes adquirir este artículo en oferta usando gemas Æos!
 OpsEvents_Event_Title_28277_001	¡Puedes participar en el desafío del sol nutriente de [Name:PokemonName Idx="1" ] para obtener la licencia Unite de [Name:PokemonName Idx="2" ] y otras recompensas!
 OpsEvents_Event_Title_28278_001	Durante el evento, ¡avanza por el mapa y reúne monedas solares de [Name:PokemonName Idx="1" ]!\n\n1. Cuando inicies sesión durante el evento, podrás obtener hasta {0} dado[Grm:Qty P="s" ] por día. Puedes tirar un dado para avanzar tantas casillas como indique el dado. Solo puedes tener un dado recibido por iniciar sesión a la vez.\n\n2. Si no estás conforme con el resultado del dado, puedes volver a tirarlo utilizando cupones Æos. Si lo haces, está garantizado un resultado más alto que el de la tirada anterior. Puedes volver a tirar cada dado [Grm:Qty P="hasta " Idx="1" ]{1} [Grm:Qty S="vez" P="veces" Idx="1" ].\n\n3. Cuando aterrices en una casilla, desbloquearás misiones para esa casilla. No podrás tirar otro dado hasta que hayas completado una de las misiones de la casilla actual. También puedes completar misiones usando {2} gema[Grm:Qty P="s" Idx="2" ] Æos.\n\n4. La cantidad de monedas solares de [Name:PokemonName Idx="2" ] que consigas al final de cada mapa es aleatoria:\n{3} moneda[Grm:Qty P="s" Idx="3" ] solar[Grm:Qty P="es" Idx="3" ] de [Name:PokemonName Idx="3" ]: {4}[Grm:nbsp ]%\n{5} moneda[Grm:Qty P="s" Idx="5" ] solar[Grm:Qty P="es" Idx="5" ] de [Name:PokemonName Idx="4" ]: {6}[Grm:nbsp ]%\n\n5. Si caes en una casilla de la suerte, podrás avanzar entre {7} y {8} casillas más al azar.\n\n6. Si tienes más de un dado disponible, se tirará primero el que hayas recibido por iniciar sesión.\n\n7. Además de iniciando sesión cada día, podrás obtener hasta {9} [Grm:Qty S="dado adicional" P="dados adicionales" Idx="9" ] en el premio de apoyo por iniciar sesión y en el desafío de recolección de monedas.
@@ -90,6 +99,7 @@ OpsEvents_Event_Title_28540_001	¡Puedes conseguir recompensas increíbles sin c
 OpsEvents_Event_Title_28541_001	Puedes conseguir una gran recompensa si tienes el fondo de equipo Preciosidad.
 OpsEvents_Event_Title_28542_001	Puedes conseguir el marco Preciosidad 3 si tienes el fondo de equipo Preciosidad.
 OpsEvents_Event_Title_28543_001	Puedes conseguir el marco Preciosidad 2 si tienes el fondo de equipo Preciosidad.
+Announcement_Notify_Desc_28538_001	¡Premio del quinto aniversario por iniciar sesión disponible! ¡Inicia sesión cada día para obtener diseños de licencias especiales!
 OpsEvents_Banner_Title_28546_001	Celebración del aniversario
 OpsEvents_Banner_Title_28547_001	¡¿Más de un mismo Pokémon en un equipo?!\n¡Celebración del aniversario en curso!
 Map_Title_Title_28548_001	Celebración del aniversario
@@ -104,6 +114,12 @@ Pkm_Skill_Desc_27464_002	Emite un grito fascinante en la dirección seleccionada
 Pkm_Skill_Desc_27638_001	Se desplaza en la dirección seleccionada y erige un escudo, además de aumentar temporalmente su Ataque Especial.
 Trainer_Item_Name_27297_001	Color de pelo amarillo mostaza
 Trainer_Item_Name_27298_001	Lentillas cinabrias
+Announcement_Notify_Desc_28599_001	Se ha ajustado la interfaz de selección de movimientos en el menú de Pokémon y en la pantalla de preparativos del combate.
+Announcement_Notify_Desc_28598_001	¡¿Más de un mismo Pokémon en un equipo?! ¡Celebración del aniversario en curso!
+Announcement_Notify_Desc_28597_001	¡Puedes obtener diseños de licencias si inicias sesión al día siguiente de que se añadan nuevas licencias Unite!
+Announcement_Notify_Desc_28596_001	El desafío de cofres del tesoro se actualizará próximamente. ¡Meowscarada Ilusionista de las Tinieblas estará disponible!
+Announcement_Notify_Desc_28595_001	¡El tiro al premio se actualizará próximamente!
+Announcement_Notify_Desc_28594_001	Próximamente: ¡el Pokémon legendario Palkia! ¡Podrás obtener su licencia Unite en el evento!
 System_Skill_Tips_28606_001	Al usar el movimiento Unite, alterna entre el estilo puñetazo y el estilo patada.
 System_Skill_Tips_28608_001	Al usar el movimiento Unite, sus movimientos cambian a Cerco Dimensión y Psicorrayo.
 Pkm_Skill_Desc_27499_002	Baila y crea una corriente que arrastra hacia sí a los Pokémon del equipo rival, lo que les inflige daño y los incapacita, además de erigir un escudo. Las buenas vibras y la potencia del escudo aumentan con cada Pokémon del equipo rival al que golpea y, si este movimiento hace que las buenas vibras aumenten al máximo, Danza Giratoria inflige daño adicional y otorga un escudo.

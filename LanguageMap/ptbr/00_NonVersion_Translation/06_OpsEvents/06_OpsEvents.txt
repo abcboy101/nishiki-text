@@ -1,6 +1,74 @@
+OpsEvents_TaskDesc_Template_8190_Common_001	No mapa [Name:MapName Idx="1" ], derrote [Name:PokemonName Idx="2" ] um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_7650_Common_001	No mapa [Name:MapName Idx="1" ], nocauteie um total de {0} Pokémon da equipe oponente
+OpsEvents_TaskDesc_Template_7658_Common_001	No mapa [Name:MapName Idx="1" ], bloqueie um total de {0} [Grm:Qty S="gol" P="gols" ]
+OpsEvents_TaskDesc_Template_7666_Common_001	No mapa [Name:MapName Idx="1" ], marque {0} ou mais pontos em uma única batalha
+OpsEvents_TaskDesc_Template_7674_Common_001	No mapa [Name:MapName Idx="1" ], use um Movimento Unite um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8205_Common_001	No mapa [Name:MapName Idx="1" ], pegue um total de {0} [Grm:Qty S="Fruta" P="Frutas" ] Sitrus
+OpsEvents_TaskDesc_Template_8455_Common_001	No modo [Name:ModeName Idx="1" ], faça um total de {0} [Grm:Qty S="assistência" P="assistências" ]
+OpsEvents_TaskDesc_Template_7698_Common_001	No modo [Name:ModeName Idx="1" ], bloqueie um total de {0} [Grm:Qty S="gol" P="gols" ]
+OpsEvents_TaskDesc_Template_7702_001	No modo [Name:ModeName Idx="1" ], torne-se MVP um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_7706_Common_001	No modo [Name:ModeName Idx="1" ], marque {0} ou mais pontos em uma única batalha
+OpsEvents_TaskDesc_Template_7708_001	Vença {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] por {0} [Grm:Qty S="ponto" P="pontos" ] ou mais
+OpsEvents_TaskDesc_Template_7709_Common_001	No mapa [Name:MapName Idx="1" ], vença {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] por {0} [Grm:Qty S="ponto" P="pontos" ] ou mais
+OpsEvents_TaskDesc_Template_7719_001	Dê assistência aos seus companheiros de equipe transformando Pokémon oponentes em bonecos de neve.
+OpsEvents_TaskDesc_Template_8467_Common_001	No modo [Name:ModeName Idx="1" ], nocauteie um total de {0} Pokémon da equipe oponente
+OpsEvents_TaskDesc_Template_8219_Common_001	No mapa [Name:MapName Idx="1" ], marque um total de {0} pontos ou mais
+OpsEvents_TaskDesc_Template_8473_Common_001	No modo [Name:ModeName Idx="1" ], marque um total de {0} pontos ou mais
+OpsEvents_TaskDesc_Template_8223_001	No modo [Name:ModeName Idx="1" ], torne-se MVP {0} [Grm:Qty S="vez" P="vezes" ] no mapa [Name:MapName Idx="2" ]
+OpsEvents_TaskDesc_Template_7747_Common_001	No mapa [Name:MapName Idx="1" ], pegue {0} [Grm:Qty S="ponto" P="pontos" ] de energia no chão
+OpsEvents_TaskDesc_Template_8228_Common_001	No mapa [Name:MapName Idx="1" ], marque um total de {0} [Grm:Qty S="gol" P="gols" ]
+OpsEvents_TaskDesc_Template_8486_Common_001	No modo [Name:ModeName Idx="1" ], marque um total de {0} [Grm:Qty S="gol" P="gols" ]
+OpsEvents_TaskDesc_Template_7766_Common_001	No mapa [Name:MapName Idx="1" ], faça um total de {0} [Grm:Qty S="assistência" P="assistências" ]
+OpsEvents_TaskDesc_Template_7781_Common_001	No mapa [Name:MapName Idx="1" ], torne-se MVP{0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8241_Common_001	No mapa [Name:MapName Idx="1" ], nocauteie um total de {0} Pokémon da equipe oponente enquanto a velocidade de movimento deles está aumentada
+OpsEvents_TaskDesc_Template_8244_001	No mapa [Name:MapName Idx="1" ], use esteiras rolantes por um total de {0} [Grm:Qty S="segundo" P="segundos" ]
 OpsEvents_TaskDesc_Template_7800_Common_001	No modo [Name:ModeName Idx="1" ], derrote [Name:PokemonName Idx="2" ] um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_7833_Common_001	No mapa [Name:MapName Idx="1" ], derrote um total de {0} Pokémon [Grm:Qty S="selvagem" P="selvagens" ]
+OpsEvents_TaskDesc_Template_8521_001	No modo [Name:ModeName Idx="1" ], derrote [Name:PokemonName Idx="2" ] um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_7842_001	Marque um total de {1} [Grm:Qty S="gol" P="gols" Idx="1" ] com {0} ou mais Pokémon aliados na mesma área do gol
 OpsEvents_TaskDesc_Template_7845_Common_001	No mapa [Name:MapName Idx="1" ], vença {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo 
+OpsEvents_TaskDesc_Template_8529_Common_001	No modo [Name:ModeName Idx="1" ], vença {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
 OpsEvents_TaskDesc_Template_7855_Common_001	No mapa [Name:MapName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um amigo
+OpsEvents_TaskDesc_Template_8536_Common_001	Participe no modo [Name:ModeName Idx="1" ] com um amigo {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_7866_001	Convide um amigo para formar uma equipe {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_7870_001	Assista à batalha de um amigo {0} [Grm:Qty S="vez" P="vezes" ]\n
+OpsEvents_TaskDesc_Template_8268_Common_001	No modo [Name:ModeName Idx="2" ], vença {0} [Grm:Qty S="vez" P="vezes" ] no mapa [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8549_Common_001	No modo [Name:ModeName Idx="1" ], vença {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8271_Common_001	No modo [Name:ModeName Idx="2" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] no mapa [Name:MapName Idx="1" ]
+OpsEvents_TaskDesc_Template_8554_001	No modo [Name:ModeName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ]
+OpsEvents_TaskDesc_Template_7892_Common_001	No mapa [Name:MapName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com a seguinte função: [Name:PokemonType Idx="2" ]
+OpsEvents_TaskDesc_Template_7917_Common_001	No mapa [Name:MapName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um item de batalha equipado
+OpsEvents_TaskDesc_Template_7922_Common_001	No mapa [Name:MapName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com um item de segurar equipado
+OpsEvents_TaskDesc_Template_8596_Common_001	No modo [Name:ModeName Idx="1" ], use o trampolim de superpulo um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_7927_Common_001	No mapa [Name:MapName Idx="1" ], use o trampolim de superpulo um total de {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8600_Common_001	No modo [Name:ModeName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com diferentes funções
+OpsEvents_TaskDesc_Template_7934_Common_001	No mapa [Name:MapName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com diferentes funções
 OpsEvents_TaskDesc_Template_8314_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] com diferentes funções
+OpsEvents_TaskDesc_Template_7962_Common_001	No mapa [Name:MapName Idx="1" ], vença {0} [Grm:Qty S="batalha" P="batalhas" ] com a seguinte função: [Name:PokemonType Idx="2" ]
 OpsEvents_TaskDesc_Template_8634_Common_001	No modo [Name:ModeName Idx="1" ], vença {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8635_001	No modo [Name:ModeName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ]
+OpsEvents_TaskDesc_Template_7998_001	Presente comemorativo de lançamento
+OpsEvents_TaskDesc_Template_7999_001	Presente comemorativo para celebrar {0} [Grm:Qty S="dia" P="dias" ] de lançamento do jogo 
+OpsEvents_TaskDesc_Template_8001_001	Presente comemorativo para celebrar {0} [Grm:Qty S="dia" P="dias" ] de lançamento do jogo para dispositivos móveis
+OpsEvents_TaskDesc_Template_8002_001	Mais de {0} [Grm:Qty S="pré-registro" P="pré-registros" ] realizados!
+OpsEvents_TaskDesc_Template_8015_001	Use itens de batalha {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8016_001	Obtenha {0} [Grm:Qty S="presente" P="presentes" ]
+OpsEvents_TaskDesc_Template_8018_001	Use {0} [Grm:Qty S="cartão" P="cartões" ] de moeda Aeos +
+OpsEvents_TaskDesc_Template_8019_001	Use {0} [Grm:Qty S="cartão" P="cartões" ] de Pontos de Batalha +
+OpsEvents_TaskDesc_Template_8032_001	Participe de {0} [Grm:Qty S="batalha" P="batalhas" ] usando um item de batalha equipado, exceto Poção
+OpsEvents_TaskDesc_Template_8668_001	Use a mensagem "Mantenham a pressão!" do bate-papo rápido {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8669_Common_001	No modo [Name:ModeName Idx="1" ], vença {1} [Grm:Qty S="batalha" P="batalhas" Idx="1" ] por {0} [Grm:Qty S="ponto" P="pontos" ] ou mais
+OpsEvents_TaskDesc_Template_8672_Common_001	No modo [Name:ModeName Idx="1" ], pegue {0} [Grm:Qty S="ponto" P="pontos" ] de energia no chão
+OpsEvents_TaskDesc_Template_8679_001	Marque {0} ou mais pontos em uma única batalha
 OpsEvents_TaskDesc_Template_8680_Common_001	No modo [Name:ModeName Idx="1" ], vença {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8683_Common_001	No modo [Name:ModeName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] com a seguinte função: [Name:PokemonType Idx="2" ]
+OpsEvents_TaskDesc_Template_8686_Common_001	No modo [Name:ModeName Idx="1" ], participe de uma batalha {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8700_Common_001	No modo [Name:ModeName Idx="1" ], participe de {0} [Grm:Qty S="batalha" P="batalhas" ] usando um item de batalha equipado
+OpsEvents_TaskDesc_Template_8704_Common_001	No modo [Name:ModeName Idx="1" ], vença {0} [Grm:Qty S="batalha" P="batalhas" ] com a seguinte função: [Name:PokemonType Idx="2" ]
+OpsEvents_TaskDesc_Template_8723_Common_001	No modo [Name:ModeName Idx="1" ], derrote um total de {0} Pokémon [Grm:Qty S="selvagem" P="selvagens" ]
+OpsEvents_TaskDesc_Template_8725_Common_001	No modo [Name:ModeName Idx="1" ], nocauteie um total de {0} Pokémon da equipe oponente enquanto a velocidade de movimento deles está aumentada
+OpsEvents_TaskDesc_Template_8728_Common_001	No modo [Name:ModeName Idx="1" ], torne-se MVP {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8730_Common_001	No modo [Name:ModeName Idx="1" ], use o Movimento Unite {0} [Grm:Qty S="vez" P="vezes" ]
+OpsEvents_TaskDesc_Template_8733_Common_001	No modo [Name:ModeName Idx="1" ], pegue um total de {0} [Grm:Qty S="Fruta" P="Frutas" ] Sitrus
+OpsEvents_TaskDesc_Template_8738_001	Bloqueie um total de {0} [Grm:Qty S="gol" P="gols" ]
+OpsEvents_TaskDesc_Template_8743_Common_001	Vença {0} [Grm:Qty S="batalha" P="batalhas" ] com a seguinte função: [Name:PokemonType Idx="1" ]

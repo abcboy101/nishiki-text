@@ -44,7 +44,9 @@ OpsEvent_TaskDesc_5686_001	Send a chat message to a friend {0} [Grm:Qty S="time"
 OpsEvent_TaskDesc_5687_001	Join {0} Unite [Grm:Qty S="squad" P="squads" ]
 OpsEvent_TaskDesc_5688_001	Spectate a friend’s battle {0} [Grm:Qty S="time" P="times" ]
 OpsEvent_TaskDesc_5689_001	Update your Unite snapshot {0} [Grm:Qty S="time" P="times" ]
+OpsEvent_TaskDesc_5690_001	Upgrade a held item to grade {0}
 OpsEvent_TaskDesc_5691_001	Exchange energy for energy rewards {0} [Grm:Qty S="time" P="times" ]
+OpsEvent_TaskDesc_5692_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with a Pokémon using Holowear
 EventCenter_Task_6051_001	Participate in {0} [Grm:Qty S="battle" P="battles" ] with Pokémon of different roles
 OpsEvent_Item_SkillDesc_6096_001	Switches the positions of the user and a Pokémon from the opposing team targeted by the user, decreasing the opposing Pokémon’s movement speed for a short time. Also grants the user a shield for a short time.
 OpsEvent_Item_SkillDesc_6096_002	Decreases the movement speed of the opposing Pokémon it hits for a short time, and switches the positions of the user and that Pokémon.

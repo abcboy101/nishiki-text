@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	请在设置⇒隐私⇒跟踪中允许请求跟
 Version_Update_Tips1_Desc_001	当前设备的内存不足，无法进行更新，请清理内存后再试。
 Version_Update_Tips1_Title_001	设备内存不足
 Login_GameError_Tips_001	游戏异常，请尝试重启游戏。
-Offline_Tips_Error_SinglePlayerMode_Content_001	网络异常，请尝试重新连接网络，或在离线模式下游玩。
+Offline_Tips_Error_SinglePlayerMode_Content_001	网络异常，请检查网络后重试。
 Offline_Tips_SinglePlayerMode_001	离线模式
 System_Confirm_Common_001	确定
 fontGroup_0	Nishiki_Font
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	软件更新失败。\n请尝试以下方法。\n\n1.请返回主页面并更新软件。\n2.请在标题画面清除缓存。\n3.请稍后再试。
+System_Button_Name_28984_001	资料馆模式
+System_Notify_Title_28987_001	资料馆模式的预下载已于2027年3月23日结束。\n若未完成预下载，则无法使用资料馆模式。\n感谢各位训练家对《宝可梦大集结》的厚爱。

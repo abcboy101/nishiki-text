@@ -106,5 +106,7 @@ OpsEvents_Event_Decs_21364_001	You can receive the following rewards at a fixed 
 Pkm_Skill_Desc_20486_001	Has the user deal damage with a dark power to the designated opposing Pokémon and Pokémon near it and mark them.\nWhen the user deals damage to marked opposing Pokémon, the marks are removed and the opposing Pokémon fall asleep.
 Pkm_Skill_Desc_20490_001	Has the user gain {0} Nasty Plot [Grm:Qty S="counter" P="counters" ] while moving in the designated direction.\nA maximum of {1} Nasty Plot [Grm:Qty S="counter" P="counters" Idx="1" ] can be stored.\nWhen the user uses its next basic attack or boosted attack, the user consumes all Nasty Plot counters and deals additional damage based on the number of counters consumed.\nA maximum of {2} [Grm:Qty S="use" P="uses" Idx="2" ] can be kept in reserve for this move.
 Pkm_Skill_Desc_20492_001	Upgrade: Stores {0} [Grm:Qty S="use" P="uses" ] of this move when an opposing Pokémon falls asleep.
+Announcement_Version_Update_21375_001	[Name:PokemonName Idx="1" ] has joined the fray! You can participate in the event to obtain [Name:PokemonName Idx="2" ] or Holowear!
+Announcement_Version_Update_21376_001	Halloween Event (2024-10-19 to 2024-11-12):\nDuring the event, you can complete Halloween missions and challenges to collect Halloween coins and exchange them for rewards from the Halloween capsule dispenser.\nParticipate in the event to exchange for rewards!
 HeldItem_ScoreController_002	Goal Hacker
 BattleItem_Item_Name_20532_002	Goal Hacker

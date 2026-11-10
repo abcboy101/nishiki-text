@@ -68,6 +68,17 @@ System_Download_Resource_Type_7364_001	Data Video
 Battle_Invite_Guild_Event_Tips_7548_001	Acara Pasukan UNITE sedang berlangsung
 Battle_ServerPerformance_Data_7549_001	Ping：{0}ms
 OpsEvent_Event_Title_5910_002	Dapat menggunakan seluruh Lisensi UNITE pada Pertarungan Standar dan Pertarungan Singkat sepuasnya!
+Battle_Rank_Help_Desc_7555_001	Peringkat Saat Ini
+Battle_Rank_Help_Desc_7556_001	Total Kelas {0}
+Battle_Rank_Help_Desc_7557_001	Pertandingan Peringkat dan peringkat
+Battle_Rank_Help_Desc_7558_001	Peringkat adalah titel yang didapat setelah mengikuti Pertandingan Peringkat. Ada {0} peringkat yang menjadi pengukur kemampuan pemain. Hasil Pertandingan Peringkat menentukan posisimu!
+Battle_Rank_Help_Desc_7560_001	Ada {0} tingkat yang membagi peringkat pemula sampai master. Kemenangan pada Pertandingan Peringkat akan menaikkan peringkat, sebaliknya kekalahan akan menurunkan peringkatmu.
+Battle_Rank_Help_Desc_7561_001	Kelas
+Battle_Rank_Help_Desc_7562_001	Peringkat Pemula adalah {1} sampai {2} di kelas {0}.\nPeringkat Super adalah {4} sampai {5} di kelas {3}.\nPeringkat Hiper, Elite, dan Eksper, masing-masing terbagi di kelas {6} dari {7} sampai {8}. Semua peringkat akan dimulai dari kelas {9}, bila naik dari kelas tertinggi, peringkat nya akan naik. Dan jika turun dari kelas {10} peringkatnya akan menurun juga. Tapi bila kamu sudah berada di peringkat Master, tidak ada penurunan kelas atau penurunan peringkat.
+Battle_Rank_Help_Desc_7563_001	Berlian （♦）
+Battle_Rank_Help_Desc_7564_001	Setiap kelas dibagi sesuai dengan jumlah ♦ untuk membagi tingkat {1}–{0}.\nKamu akan mendapatkan {2} ♦ jika memenangkan Pertandingan Peringkat, kemudian kelasmu akan naik jika kamu memenangkan satu pertarungan saat ♦ -mu penuh.\nKelas baru dimulai dengan {4} ♦. Pemain yang masih di tingkat pemula akan kehilangan {5} ♦ jika kalah pada Pertandingan Peringkat. Jika sudah kehilangan {6} ♦ dan kalah satu kali, kelasmu akan turun dan ♦ -mu menjadi {7}.
+Battle_Rank_Help_Desc_7565_001	Peringkat Master
+Battle_Rank_Help_Desc_7566_001	Pada peringkat Master, sebagai ganti dari pembagian kelas dan jumlah ♦, urutan peringkat ditentukan dengan tingkatan khusus peringkat Master. Tingkatan khusus peringkat Master dimulai dari {0} dan tingkatan terendahnya adalah {1}.\nTingkatan khusus peringkat Master dapat berubah-ubah karena kemampuan lawan juga dihitung saat menang atau kalah pada Pertandingan Peringkat.\nUrutan peringkat juga diurutkan berdasarkan tingkatan khusus peringkat Master.
 Item_Desc_Source_7568_001	Diperoleh dari pasukan UNITE
 Item_Desc_Source_7569_001	Diperoleh melalui belanja.
 Battle_Guide_Tips_6990_Common_001	Pokémon Rekomendasi ：[Name:PokemonName Idx="1" ]、[Name:PokemonName Idx="2" ]

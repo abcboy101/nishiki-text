@@ -43,7 +43,7 @@ System_Tips_PrivacySettings_001	"설정"의 "개인정보"에서 트래킹을 �
 Version_Update_Tips1_Desc_001	갱신에 필요한 용량이 부족합니다.\n기기의 여유 용량을 늘린 뒤에 다시 시도해 주십시오.
 Version_Update_Tips1_Title_001	기기 용량 부족
 Login_GameError_Tips_001	로그인 에러입니다.\n게임을 재시작해 주십시오.
-Offline_Tips_Error_SinglePlayerMode_Content_001	네트워크 에러입니다. 통신 환경을 확인한 뒤 다시 시도하거나 오프라인 모드에서 플레이해 주십시오.
+Offline_Tips_Error_SinglePlayerMode_Content_001	네트워크 에러입니다.\n통신 환경을 확인한 뒤 다시 시도해 주십시오.
 Offline_Tips_SinglePlayerMode_001	오프라인 모드
 System_Confirm_Common_001	OK
 fontGroup_0	Nishiki_Font_ko
@@ -88,3 +88,5 @@ VERSION_UPDATE_PREDOWNLOAD_APK	预下载文件解析中，此过程不消耗流�
 fontGroup_2	Nishiki_Font_chs_Bold
 fontGroup_3	Nishiki_Font_Aeos_Language
 Version_Update_Tips1_Desc_002	소프트웨어를 갱신할 수 없었습니다.\n아래 방법을 시도해 주십시오.\n\n1. 홈으로 돌아가 소프트웨어를 갱신해 주십시오.\n2. 타이틀 화면에서 캐시 클리어를 진행해 주십시오.\n3. 시간을 두고 다시 시도해 주십시오.
+System_Button_Name_28984_001	라이브러리 모드
+System_Notify_Title_28987_001	라이브러리 모드의 사전 다운로드는 2027년 3월 23일에 종료되었습니다.\n사전 다운로드를 진행하지 않은 경우에는 라이브러리 모드를 이용하실 수 없습니다.\nPokémon UNITE를 사랑해 주셔서 진심으로 감사드립니다.

@@ -1,0 +1,263 @@
+Announcement_Template_Maintainance_Forecast_002	Perbaikan server akan dimulai HH-BB-TTTT pukul JJ.MM.\n\nTanggal/Waktu Mulai\nHH-BB-TTTT pukul JJ.MM\n\nTanggal/Waktu Berakhir (Rencana)\nHH-BB-TTTT pukul JJ.MM\n\nKamu tidak dapat login ke dalam game selama periode perbaikan server.\n\nMohon maaf atas ketidaknyamanannya dan terima kasih atas pengertiannya.
+Announcement_Template_Bug_Notice_001	Telah ditemukan bug berikut dalam versi game saat ini.\n\nDetail\n• {*****}\n\nKami mohon maaf atas ketidaknyamanan yang ditimbulkan dan segera memperbaiki semua masalah yang terjadi.
+Announcement_Template_Error_Tips_5233_001	Beberapa pemain saat ini mengalami kesulitan menyambungkan ke server.\n\nSilakan coba kembali setelah beberapa saat.
+Announcement_Template_BugResolved_Notice_002	Telah ditemukan bug di bawah ini dari dalam game sejak HH-BB-TTTT pukul JJ.MM hingga HH-BB pukul JJ.MM.\n\nPerbaikan masalah ini telah selesai.\n\nDetail\n• {****}
+Announcement_Template_Update_Notice_002	Tanggal/Waktu Pembaruan\nHH-BB-TTTT pukul JJ.MM\n\nVersi Pasca-Pembaruan\nVer. {0}.{1}.{2}.{3}\n\nDetail Pembaruan\n• {****}\n\nJika aplikasi belum diperbarui pada perangkatmu, harap restart aplikasi untuk menerapkan pembaruan ini.
+Announcement_Template_PkmAdjustment_Up_001	Peningkatan Statistik
+Announcement_Template_PkmAdjustment_Down_001	Pengurangan Statistik
+Announcement_Template_PkmAdjustment_Change_001	Penyesuaian
+Announcement_Template_PkmAdjustment_5241_001	Perbaikan Bug
+Announcement_Template_PkmAdjustment_5242_001	Perubahan Spesifikasi
+Announcement_Template_PkmAdjustment_5243_001	Perbaikan Teks
+Announcement_Template_Title_5247_001	Pembaruan Acara
+Announcement_Template_Title_5248_001	Pembaruan Toko
+Announcement_Template_Title_5249_001	Pembaruan Tiket Pertarungan
+Announcement_Template_Title_5250_001	Pembaruan Hadiah Energi
+Announcement_Template_Title_5251_001	Pembaruan Pertandingan Peringkat
+Announcement_Template_Title_5252_001	Pembaruan Peringkat
+Announcement_Template_PkmAdjustment_5239_001	Peningkatan Jurus
+Announcement_Template_PkmAdjustment_5254_001	Pengurangan Jurus
+Announcement_Template_PkmAdjustment_5255_001	Penyesuaian Jurus
+Announcement_Template_PkmAdjustment_5240_001	Peningkatan Statistik
+Announcement_Template_PkmAdjustment_5257_001	Pengurangan Statistik
+Announcement_Template_PkmAdjustment_5258_001	Penyesuaian Statistik
+Announcement_Template_PkmAdjustment_Title_5326_001	Notifikasi Perubahan Pertarungan
+Announcement_Template_PkmAdjustment_5327_002	Perubahan akan dilakukan pada beberapa statistik dan jurus Pokémon untuk menyesuaikan keseimbangan Pertarungan UNITE.\n\nTanggal/Waktu Perubahan\nHH-BB-TTTT pukul JJ.MM\n\nDetail\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5328_001	Perubahan telah dilakukan pada beberapa statistik dan jurus Pokémon untuk menyesuaikan keseimbangan Pertarungan UNITE.\n\nDetail\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5329_002	Perubahan akan dilakukan pada beberapa jurus Pokémon untuk menyesuaikan keseimbangan Pertarungan UNITE.\n\nTanggal/Waktu Perubahan\nHH-BB-TTTT pukul JJ.MM\n\nDetail\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5330_001	Perubahan telah dilakukan pada beberapa jurus Pokémon untuk menyesuaikan keseimbangan Pertarungan UNITE.\n\nDetail\n{Details 1}\n{Details 2}\n...
+Announcement_Template_PkmAdjustment_5331_001	• {pokemon}\nJurus diubah dari {skill1} menjadi {skill2}.
+Announcement_Template_PkmAdjustment_5332_001	• {pokemon}\nAbility berubah dari {skill1} menjadi {skill2}.
+Announcement_Template_PkmAdjustment_5333_001	• {pokemon}\nStatistik berikut telah disesuaikan:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Rasio Kritis/Efek Serapan}
+Announcement_Template_PkmAdjustment_5334_001	• {pokemon}\nJumlah kenaikan statistik berikut saat naik level telah disesuaikan:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Rasio Kritis/Efek Serapan}
+Announcement_Template_PkmAdjustment_5335_001	• {pokemon}\nStatistik berikut telah dinaikkan:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Rasio Kritis/Kecepatan Gerakan/Kekuatan Efek Serapan}
+Announcement_Template_PkmAdjustment_5336_001	• {pokemon}\nStatistik berikut telah dikurangi:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Rasio Kritis/Kecepatan Gerakan/Kekuatan Efek Serapan}
+Announcement_Template_PkmAdjustment_5337_001	• {pokemon}\nKecepatan Gerakan diubah.
+Announcement_Template_PkmAdjustment_5338_001	• {pokemon}: {skill1}\nEfek berikut telah disesuaikan untuk jurus ini:\n{Masa Tunggu/Jumlah Kerusakan/Durasi Efek Jurus/Area Terdampak Jurus/Jarak Tiba Jurus}
+Announcement_Template_PkmAdjustment_5339_001	• {pokemon}: {skill1}\nMasa tunggu dipersingkat.
+Announcement_Template_PkmAdjustment_5340_001	• {pokemon}: {skill1}\nMasa tunggu diperpanjang.
+Announcement_Template_PkmAdjustment_5341_001	• {pokemon}: {skill1}\nLaju pengisian Jurus UNITE dinaikkan.
+Announcement_Template_PkmAdjustment_5342_001	• {pokemon}: {skill1}\nLaju pengisian Jurus UNITE diturunkan.
+Announcement_Template_PkmAdjustment_5343_001	• {pokemon}: {skill1}\nJumlah serangan jurus dinaikkan.
+Announcement_Template_PkmAdjustment_5344_001	• {pokemon}: {skill1}\nJumlah serangan jurus dikurangi.
+Announcement_Template_PkmAdjustment_5345_001	• {pokemon}: {skill1}\nKerusakan yang disebabkan pada Pokémon lawan dinaikkan.
+Announcement_Template_PkmAdjustment_5346_001	• {pokemon}: {skill1}\nKerusakan yang disebabkan pada Pokémon lawan dikurangi.
+Announcement_Template_PkmAdjustment_5347_001	• {pokemon}: {skill1}\nEfek pada Pokémon lawan diperkuat.
+Announcement_Template_PkmAdjustment_5348_001	• {pokemon}: {skill1}\nEfek pada Pokémon lawan diperlemah.
+Announcement_Template_PkmAdjustment_5349_001	• {pokemon}: {skill1}\nDurasi efek pada Pokémon lawan dinaikkan.
+Announcement_Template_PkmAdjustment_5350_001	• {pokemon}: {skill1}\nDurasi efek pada Pokémon lawan dipersingkat.
+Announcement_Template_PkmAdjustment_5351_001	• {pokemon}: {skill1}\nArea terdampak dinaikkan.
+Announcement_Template_PkmAdjustment_5352_001	• {pokemon}: {skill1}\nArea terdampak dipersempit.
+Announcement_Template_PkmAdjustment_5353_001	• {pokemon}: {skill1}\nJangkauan dinaikkan.
+Announcement_Template_PkmAdjustment_5354_001	• {pokemon}: {skill1}\nJangkauan diperpendek.
+Announcement_Template_PkmAdjustment_5355_001	• {pokemon}: {skill1}\nJumlah pemulihan HP dinaikkan.
+Announcement_Template_PkmAdjustment_5356_001	• {pokemon}: {skill1}\nPemulihan HP dikurangi.
+Announcement_Template_PkmAdjustment_5357_001	• {pokemon}: {skill1}\nPengurangan kerusakan dinaikkan.
+Announcement_Template_PkmAdjustment_5358_001	• {pokemon}: {skill1}\nPengurangan kerusakan dikurangi.
+Announcement_Template_PkmAdjustment_5359_001	• {pokemon}: Serangan Dasar\nTerjadi Peningkatan Serangan pada serangan ke-{0}.
+Announcement_Template_PkmAdjustment_5360_001	• {pokemon}: Serangan Dasar\nKecepatan Serangan Dasar dinaikkan.
+Announcement_Template_PkmAdjustment_5361_001	• {pokemon}: Serangan Dasar\nKecepatan serangan dasar dikurangi.
+Announcement_Template_PkmAdjustment_5362_001	• {pokemon}: {skill1}\nEfek yang diberikan ke Pokémon lawan berubah dari {AA} menjadi {BB}.
+Announcement_Template_PkmAdjustment_5363_001	• {pokemon}: {skill1}\n{AA} dihapus dari efek yang diberikan ke Pokémon lawan.
+Announcement_Template_PkmAdjustment_5364_001	• {pokemon}: {skill1}\n{AA} ditambahkan pada efek yang diberikan ke Pokémon lawan.
+Announcement_Template_PkmAdjustment_5365_001	• {pokemon}: {skill1}\nEfek peningkatan disesuaikan.
+Announcement_Template_PkmAdjustment_5366_001	• {pokemon}: {skill1}\nKenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah diperkuat.
+Announcement_Template_PkmAdjustment_5367_001	• {pokemon}: {skill1}\nKenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah diperlemah.
+Announcement_Template_PkmAdjustment_5368_001	• {pokemon}: {skill1}\nPengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah diperkuat.
+Announcement_Template_PkmAdjustment_5369_001	• {pokemon}: {skill1}\nPengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah diperlemah.
+Announcement_Template_PkmAdjustment_5370_001	• {pokemon}: {skill1}\nDurasi kenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah diperpanjang.
+Announcement_Template_PkmAdjustment_5371_001	• {pokemon}: {skill1}\nDurasi kenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah dipersingkat.
+Announcement_Template_PkmAdjustment_5372_001	• {pokemon}: {skill1}\nDurasi pengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah diperpanjang.
+Announcement_Template_PkmAdjustment_5373_001	• {pokemon}: {skill1}\nDurasi pengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP} jurus ini telah dipersingkat.
+Announcement_Template_Notice_5755_001	Perubahan desain pada item busana Pelatih.
+Announcement_Template_Update_6143_001	• {pokemon}: {skill1}\nEfek pada pengguna diperkuat.
+Announcement_Template_Update_6144_001	• {pokemon}: {skill1}\nEfek pada pengguna diperlemah.
+Announcement_Template_Update_6145_001	• {pokemon}: {skill1}\nDurasi efek pada diri sendiri dinaikkan.
+Announcement_Template_Update_6146_001	• {pokemon}: {skill1}\nDurasi efek pada pengguna dipersingkat.
+Announcement_Template_6663_001	• {item}\nEfek diperkuat.
+Announcement_Template_6664_001	• {item}\nEfek diperlemah.
+Announcement_Template_6665_001	• {item}\nDurasi efek diperpanjang.
+Announcement_Template_6666_001	• {item}\nDurasi efek dipersingkat.
+Announcement_Template_6667_001	• {item}\nMasa tunggu diperpanjang.
+Announcement_Template_6668_001	• {item}\nMasa tunggu dipersingkat.
+Announcement_Template_6669_001	• {item}\nMasa tunggu dipersingkat.
+Announcement_Template_6670_001	• {item}\nMasa tunggu diperpanjang.
+Announcement_Template_6671_001	• {item}\nStatistik berikut telah dinaikkan:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Rasio Kritis/Peningkatan Kerusakan Kritis/Kecepatan Gerakan/Kecepatan Serangan Dasar/Laju Pengisian Jurus UNITE/Kekuatan Efek Serapan}
+Announcement_Template_6672_001	• {item}\nStatistik berikut telah dikurangi:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Rasio Kritis/Peningkatan Kerusakan Kritis/Kecepatan Gerakan/Kecepatan Serangan Dasar/Laju Pengisian Jurus UNITE/Kekuatan Efek Serapan}
+Announcement_Template_6673_001	• {MapName}: {WildPokemon}\nEnergi Aeos yang didapatkan saat KO naik.
+Announcement_Template_6674_001	• {MapName}: {WildPokemon}\nEnergi Aeos yang diberikan saat KO berkurang.
+Announcement_Template_6675_001	• {MapName}: {WildPokemon}\nEnergi Aeos yang diberikan saat KO disesuaikan.
+Announcement_Template_6676_001	• {MapName}: {WildPokemon}\nPoin Pengalaman yang diberikan saat KO naik.
+Announcement_Template_6677_001	• {MapName}: {WildPokemon}\nPoin Pengalaman yang diberikan saat KO berkurang.
+Announcement_Template_6678_001	• {MapName}: {WildPokemon}\nPoin Pengalaman yang diberikan saat KO disesuaikan.
+Announcement_Template_6679_001	• {MapName}: {WildPokemon}\nEfek saat KO diperkuat.
+Announcement_Template_6680_001	• {MapName}: {WildPokemon}\nEfek saat KO diperlemah.
+Announcement_Template_6681_001	• {MapName}: {WildPokemon}\nEfek saat KO disesuaikan.
+Announcement_Template_6682_001	• {MapName}: {WildPokemon}\nWaktu kemunculan pertama Pokémon dipercepat.
+Announcement_Template_6683_001	• {MapName}: {WildPokemon}\nWaktu kemunculam pertama Pokémon diperlambat.
+Announcement_Template_6684_001	• {MapName}: {WildPokemon}\nWaktu kemunculan pertama Pokémon disesuaikan.
+Announcement_Template_6685_001	• {MapName}: {WildPokemon}\nDurasi hingga Pokémon muncul kembali diperpanjang.
+Announcement_Template_6686_001	• {MapName}: {WildPokemon}\nDurasi hingga Pokémon muncul kembali dipersingkat.
+Announcement_Template_6687_001	• {MapName}: {WildPokemon}\nDurasi hingga Pokémon muncul kembali disesuaikan.
+Announcement_Template_6688_001	• {MapName}: {WildPokemon}\nArea kemunculan Pokémon diubah.
+Announcement_Template_6689_001	• {MapName}: {WildPokemon}\nEfek yang membuat zona gol minim pertahanan diperkuat.
+Announcement_Template_Plural_6689_001	• {MapName}: {WildPokemon}\nEfek yang membuat zona gol minim pertahanan diperkuat.
+Announcement_Template_Single_6689_001	• {MapName}: {WildPokemon}\nEfek yang membuat zona gol minim pertahanan diperkuat.
+Announcement_Template_6690_001	• {MapName}: {WildPokemon}\nEfek yang membuat zona gol minim pertahanan diperlemah.
+Announcement_Template_6691_001	• {pokemon}: {skill1}\nLevel mempelajari jurus diubah menjadi {0}.
+Announcement_Template_6692_001	• {pokemon}\nLevel saat Pokémon berevolusi diubah menjadi {0}.
+Announcement_Template_6693_001	• {pokemon}: {skill1}\nDurasi pengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah dipersingkat.
+Announcement_Template_6694_001	• {pokemon}: {skill1}\nDurasi pengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah diperpanjang.
+Announcement_Template_6695_001	• {pokemon}: {skill1}\nDurasi kenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah dipersingkat.
+Announcement_Template_6696_001	• {pokemon}: {skill1}\nDurasi kenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah diperpanjang.
+Announcement_Template_6697_001	• {pokemon}: {skill1}\nPengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah diperlemah.
+Announcement_Template_6698_001	• {pokemon}: {skill1}\nPengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah diperkuat.
+Announcement_Template_6699_001	• {pokemon}: {skill1}\nKenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah diperlemah.
+Announcement_Template_6700_001	• {pokemon}: {skill1}\nKenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis/Efek Serapan} jurus ini telah diperkuat.
+Announcement_Template_6701_001	• {pokemon}: {skill1}\nTelah dilakukan penyesuaian berikut untuk jurus ini:\n{Masa Tunggu/Jumlah Kerusakan/Durasi Efek/Area Terdampak/Jarak Maksimum/Jumlah Maksimum Penggunaan/Waktu Aktivasi/Durasi/Durasi Pengisian}
+Announcement_Template_6702_001	• {pokemon}: {skill1}\nEfek perisai diperkuat.
+Announcement_Template_6703_001	• {pokemon}: {skill1}\nEfek perisai diperlemah.
+Announcement_Template_6704_001	• {pokemon}: {skill1}\nPerbaikan bug untuk efek berikut pada Pokémon lawan:\n{Tidak Bergerak/Terdorong/Terhempas/Tidak Berkutik/Kecepatan Gerakan Menurun/Beku/Lumpuh/Tertidur/Terikat/Keracunan/Terbakar/Kerusakan Berkelanjutan/Menarik/Menyegel Jurus/Rintangan/Statistik Menurun/Kondisi Abnormal}
+Announcement_Template_6705_001	• {pokemon}: {skill1}\nPerbaikan bug untuk efek berikut pada pengguna:\n{Kebal Rintangan/Perlindungan/Kebal Kerusakan/Tersembunyi/Pengurang Kerusakan/Persingkat Masa Tunggu/Reset Masa Tunggu/Statistik Meningkat}
+Announcement_Template_6706_001	• {pokemon}: {skill1}\nPerbaikan bug telah dilakukan untuk aspek berikut dari jurus ini:\n{Latihan Jurus/Tindakan/Efek/Efek Gerakan/Model/Kamera/Jenis Jurus/Pratinjau Jurus/Ikon Jurus/Suara}\n
+Announcement_Template_6707_001	• {pokemon}\nPerbaikan bug {Gambar Diam/Suara Tangis}.
+Announcement_Template_6708_001	• {pokemon}: {skill1}\n{Tindakan/Efek/Model/Kamera/Jenis Jurus/Pratinjau Jurus/Ikon Jurus/Suara/Kontrol} telah disesuaikan.\n
+Announcement_Template_6709_001	• {pokemon}\n{Gambar Diam/Suara Tangis/Kontrol} telah disesuaikan.
+Announcement_Template_6710_001	• {pokemon}: {skill1}\nDiubah menjadi {AA}.
+Announcement_Template_6711_001	• {MapName}: {MapObject}\nEfek pemulihan diperkuat.
+Announcement_Template_6712_001	• {MapName}: {MapObject}\nEfek pemulihan diperlemah.
+Announcement_Template_6713_001	• {MapName}: {MapObject}\nEfek pemulihan disesuaikan.
+Announcement_Template_6714_001	• {MapName}: {MapObject}\nEfek perisai diperkuat.
+Announcement_Template_6715_001	• {MapName}: {MapObject}\nEfek perisai diperlemah.
+Announcement_Template_6716_001	• {MapName}: {MapObject}\nEfek perisai disesuaikan.
+Announcement_Template_6717_001	• {MapName}: {MapObject}\nEfek kenaikan Kecepatan Gerakan diperkuat.
+Announcement_Template_6718_001	• {MapName}: {MapObject}\nEfek kenaikan Kecepatan Gerakan diperlemah.
+Announcement_Template_6719_001	• {MapName}: {MapObject}\nEfek pengurangan kecepatan gerakan diperkuat.
+Announcement_Template_6720_001	• {MapName}: {MapObject}\nEfek pengurangan kecepatan gerakan diperlemah.
+Announcement_Template_6721_001	• {MapName}: {MapObject}\nMasa tunggu diperpanjang.
+Announcement_Template_6722_001	• {MapName}: {MapObject}\nMasa tunggu dipersingkat.
+Announcement_Template_6723_001	• {MapName}: {MapObject}\nDurasi hingga kemunculan kembali diperpanjang.
+Announcement_Template_6724_001	• {MapName}: {MapObject}\nDurasi hingga kemunculan kembali dipersingkat.
+Announcement_Template_6725_001	• {MapName}: {MapObject}\nDurasi hingga kemunculan kembali disesuaikan.
+Announcement_Template_6726_001	• {MapName}: {MapObject}\nArea kemunculan diubah.
+Announcement_Template_6727_001	Zona gol
+Announcement_Template_6728_001	Zona fluks kecepatan (kenaikan kecepatan)
+Announcement_Template_6729_001	Zona fluks kecepatan (pengurangan kecepatan)
+Announcement_Template_6730_001	Pangkalan
+Announcement_Template_6731_001	Papan loncatan super
+Announcement_Template_6732_001	Beri Salac
+Announcement_Template_6733_001	Beri Sitrus
+Announcement_Template_6734_001	Zona gol depan
+Announcement_Template_6735_001	Zona gol tengah
+Announcement_Template_6736_001	Zona gol akhir
+Announcement_Template_7129_001	Tanggal/Waktu Mulai\nHH-BB-TTTT pukul JJ.MM
+Announcement_Template_7130_001	Tanggal/Waktu Berakhir\nHH-BB-TTTT pukul JJ.MM
+Announcement_Template_8807_001	Dikarenakan pembaruan Tiket Pertarungan, Poin Tiket Pertarungan pada misi yang telah tercapai pada 「{Battle Pass Name}」 tidak dapat dikumpulkan setelah ini.\nMohon untuk segera dikumpulkan jika ada Poin Tiket Pertarungan yang tersisa. Hadiah dan Kotak Hadiah Tiket Pertarungan yang baru akan terbuka seiring meningkatnya level Tiket Pertarungan. Hadiah atau Kotak Hadiah Tiket Pertarungan yang terbuka tetapi belum diambil akan dikirimkan melalui surat.\n\nTanggal/Waktu Tiket Pertarungan 『{Battle Pass Name}』 Berakhir\nHH-BB-TTTT pukul JJ.MM\n\nTanggal/Waktu Tiket Pertarungan baru Dimulai\nHH-BB-TTTT pukul JJ.MM
+Announcement_Template_8808_001	Menyambut Pertandingan Peringkat serial baru.\nSetelah serial ini berakhir, kami akan memberikan hadiah yang disesuaikan dengan peringkat terbaik selama periode berlangsung.\n\n(Tanggal berakhir serial {0})\nHH-BB-TTTT pukul JJ.MM\n\n(Tanggal mulai serial {1})\nHH-BB-TTTT pukul JJ.MM
+Announcement_Template_8809_001	• {pokemon}: {skill1}\nBug berikut telah diperbaiki:\n{Masa Tunggu/Jumlah Kerusakan/Durasi Efek/Area Terdampak/Jarak Maksimum/Jumlah Maksimum Penggunaan/Waktu Aktivasi/Durasi}
+Announcement_Template_8810_001	• {pokemon}: {skill1}\nPerbaikan bug telah dilakukan untuk aspek berikut dari kenaikan jurus ini:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis}
+Announcement_Template_8811_001	• {pokemon}: {skill1}\nPerbaikan bug telah dilakukan untuk aspek berikut dari pengurangan jurus ini:\n{Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis}
+Announcement_Template_8812_001	• {pokemon}: {skill1}\nPerbaikan bug telah dilakukan untuk efek perisai jurus ini.
+Announcement_Template_8813_001	• {pokemon}: \nPerbaikan bug telah dilakukan untuk aspek {Gambar Diam/Suara Tangis/Kontrol} jurus ini.
+Announcement_Template_8814_001	• {pokemon}: {skill1}\nPerbaikan bug telah dilakukan untuk efek yang kurang saat penggunaan jurus ini.
+Announcement_Template_8815_001	• {pokemon}: {skill1}\nPerbaikan bug telah dilakukan untuk efek tambahan saat penggunaan jurus ini.
+Announcement_Template_8816_001	• {pokemon}: {ability1}\nJangkauan efek ability ini dikurangi.
+Announcement_Template_8817_001	• {pokemon}: {ability1}\nJangkauan efek Ability ini dinaikkan.
+Announcement_Template_8818_001	• {pokemon}: {ability1}\nArea Terdampak dipersempit saat Ability ini aktif.
+Announcement_Template_8819_001	• {pokemon}: {ability1}\nArea Terdampak dinaikkan saat Ability ini aktif.
+Announcement_Template_8820_001	• {pokemon}: {ability1}\nJumlah serangan dikurangi saat Ability ini aktif.
+Announcement_Template_8821_001	• {pokemon}: {ability1}\nJumlah serangan dinaikkan saat Ability ini aktif.
+Announcement_Template_8822_001	• {pokemon}: {ability1}\nMasa Tunggu Ability ini diperpanjang.
+Announcement_Template_8823_001	• {pokemon}: {ability1}\nMasa Tunggu Ability ini dipersingkat.
+Announcement_Template_8824_001	• {pokemon}: {ability1}\nEfek Ability untuk diri sendiri diperkuat.
+Announcement_Template_8825_001	• {pokemon}: {ability1}\nEfek Ability untuk diri sendiri diperlemah.
+Announcement_Template_8826_001	• {pokemon}: {ability1}\nDurasi efek Ability untuk diri sendiri dinaikkan.
+Announcement_Template_8827_001	• {pokemon}: {ability1}\nDurasi efek Ability untuk diri sendiri dipersingkat.
+Announcement_Template_8828_001	• {pokemon}: {ability1}\nDurasi pengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah dipersingkat.
+Announcement_Template_8829_001	• {pokemon}: {ability1}\nDurasi pengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah diperpanjang.
+Announcement_Template_8830_001	• {pokemon}: {ability1}\nDurasi kenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah dipersingkat.
+Announcement_Template_8831_001	• {pokemon}: {ability1}\nDurasi kenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah diperpanjang.
+Announcement_Template_8832_001	• {pokemon}: {ability1}\nPengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah diperlemah.
+Announcement_Template_8833_001	• {pokemon}: {ability1}\nPengurangan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah diperkuat.
+Announcement_Template_8834_001	• {pokemon}: {ability1}\nKenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah diperlemah.
+Announcement_Template_8835_001	• {pokemon}: {ability1}\nKenaikan {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} ability ini telah diperkuat.
+Announcement_Template_8836_001	• {MapName}\nEfek Pemulihan setelah mencetak gol ditingkatkan.
+Announcement_Template_8837_001	• {MapName}\nEfek Pemulihan setelah mencetak gol dikurangi.
+Announcement_Template_8838_001	• {MapName}\nEfek Pemulihan setelah mencetak gol disesuaikan.
+Announcement_Template_8839_001	• {MapName}\nJumlah Energi Aeos yang dijatuhkan saat Pokémon lawan KO dikurangi.
+Announcement_Template_8840_001	• {MapName}\nJumlah Energi Aeos yang dijatuhkan saat Pokémon lawan KO dinaikkan.
+Announcement_Template_8841_001	• {MapName}\nJumlah Energi Aeos yang dijatuhkan saat Pokémon lawan KO disesuaikan.
+Announcement_Template_8842_001	• {pokemon}: {ability1}\nEfek Perisai Ability ini telah ditingkatkan.
+Announcement_Template_8843_001	• {pokemon}: {ability1}\nEfek Perisai Ability ini telah dikurangi.
+Announcement_Template_8844_001	• {MapName}: {MapObject}\nWaktu sampai menghilang dari peta dipercepat.
+Announcement_Template_8845_001	• {MapName}: {MapObject}\nWaktu sampai menghilang dari peta diperlambat.
+Announcement_Template_8846_001	• {MapName}: {MapObject}\nWaktu sampai menghilang dari peta disesuaikan.
+Announcement_Template_8847_001	• {MapName}: {WildPokemon}\nWaktu sampai menghilang dari peta dipercepat.
+Announcement_Template_8848_001	• {MapName}: {WildPokemon}\nWaktu sampai menghilang dari peta diperlambat.
+Announcement_Template_8849_001	• {MapName}: {WildPokemon}\nWaktu sampai menghilang dari peta disesuaikan.
+Announcement_Template_8850_Plural_001	• {MapName}: {WildPokemon}\nEfek yang membuat zona gol minim pertahanan diperlemah.
+Announcement_Template_8851_001	• {MapName}: {WildPokemon}\nEfek yang membuat zona gol minim pertahanan diperlemah.
+Announcement_Template_8853_001	Seluruh Peta
+Announcement_Template_8883_001	Kami sedang melakukan beberapa perbaikan dikarenakan adanya bug dalam game. \n\nDetail Perbaikan\n• {pokemon}\n\nTanggal/Waktu mulai Perbaikan\nHH-BB-TTTT pukul JJ.MM\n\nArea yang terdampak\n• Pokémon di atas tidak dapat digunakan di Pertarungan UNITE.\n• Lisensi UNITE Pokémon di atas tidak dapat dibeli atau direntalkan.\n• Holowear Pokémon di atas tidak dapat dibeli atau direntalkan.\n\nKami mohon maaf atas ketidaknyamanan yang ditimbulkan dan terima kasih atas pengertiannya.\nMohon tunggu beberapa saat hingga perbaikan selesai.
+Announcement_Template_8884_001	Perbaikan yang dimulai pada HH-BB-TTTT pukul JJ.MM telah selesai. Detail perbaikan sebagai berikut:\n\nDetail Perbaikan\n• {pokemon}\n\nKami mohon maaf atas ketidaknyamanan yang ditimbulkan dan terima kasih atas pengertiannya.
+Announcement_Template_9534_001	・{pokemon}：{skill1}\nPengurangan untuk {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} jurus telah disesuaikan.
+Announcement_Template_9535_001	・{pokemon}：{skill1}\nKenaikan untuk {Serangan/Serangan Khusus/Pertahanan/Pertahanan Khusus/HP/Pemulihan HP/Kecepatan Serangan/Kecepatan Gerakan/Rasio Kritis/Peningkatan Kerusakan Kritis} jurus telah disesuaikan.
+Announcement_Template_Skill_12227_001	・{pokemon}：{skill1}\nPerbaikan bug telah dilakukan untuk Efek Serapan yang diberikan ke Pokémon lawan.
+Announcement_Template_Skill_12228_001	・{pokemon}：{skill1}\nPerbaikan bug telah dilakukan untuk Efek Serapan yang diterima.
+Announcement_Template_Skill_12229_001	・{pokemon}：{skill1}\nPerbaikan bug telah dilakukan untuk Durasi Pengisian jurus ini.
+Announcement_Template_Battle_14384_001	・{MapName}: Meningkatkan efek perisai yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14385_001	・{MapName}: Mengurangi efek perisai yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14386_001	・{MapName}: Memperkuat efek kenaikan kerusakan yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14387_001	・{MapName}: Memperlemah efek kenaikan kerusakan yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14388_001	・{MapName}: Memperkuat efek kenaikan kecepatan mencetak gol yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14389_001	・{MapName}: Memperlemah efek peningkatan kecepatan mencetak gol yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14390_001	・{MapName}: Menaikkan efek kecepatan pemulihan HP yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14391_001	・{MapName}: Mengurangi efek kecepatan pemulihan HP yang didapatkan setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14392_001	・{MapName}: Meningkatkan durasi efek yang diperoleh setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14393_001	・{MapName}: Menurunkan durasi efek yang diperoleh setelah membuat KO {WildPokemon}.
+Announcement_Template_Battle_14394_001	・{MapName}: Menaikkan jumlah kemunculan {WildPokemon}.
+Announcement_Template_Battle_14395_001	・{MapName}: Mengurangi jumlah kemunculan {WildPokemon}.
+Announcement_Template_Battle_14396_001	・{MapName}: Menaikkan HP {WildPokemon}.
+Announcement_Template_Battle_14397_001	・{MapName}: Mengurangi HP {WildPokemon}.
+Announcement_Template_Battle_14398_001	・{MapName}: Menaikkan Kecepatan Gerakan {WildPokemon}.
+Announcement_Template_Battle_14399_001	・{MapName}: Mengurangi Kecepatan Gerakan {WildPokemon}.
+Announcement_Template_Battle_14400_001	・{MapName}: Menaikkan jumlah kerusakan yang disebabkan oleh {WildPokemon}.
+Announcement_Template_Battle_14401_001	・{MapName}: Mengurangi jumlah kerusakan yang disebabkan oleh {WildPokemon}.
+Announcement_Template_Content_15363_001	Item pegangan baru ditambahkan:\nSebanyak {0} item pegangan baru telah ditambahkan: {内容1}, {内容2}......\nDapat dibeli di Toserba Aeos mulai DD-MM-YYYY pukul HH.MM.
+Announcement_Template_Content_15364_001	Item pegangan baru ditambahkan:\nSebanyak {0} item pegangan baru telah ditambahkan: {内容1}\nDapat dibeli di Toserba Aeos mulai DD-MM-YYYY pukul HH.MM.
+Announcement_Template_Content_15365_001	Masa tunggu jurus dipersingkat.
+Announcement_Template_Content_15366_001	Masa tunggu jurus diperpanjang.
+Announcement_Template_Content_15367_001	Masa tunggu jurus disesuaikan.
+Announcement_Template_Content_15368_001	Jumlah serangan yang diperlukan untuk pengaktifan jurus dikurangi.
+Announcement_Template_Content_15369_001	Jumlah serangan yang diperlukan untuk pengaktifan jurus dinaikkan.
+Announcement_Template_Content_15370_001	Jumlah serangan yang diperlukan untuk pengaktifan jurus disesuaikan.
+Announcement_Template_Content_15371_001	Jumlah Pokémon target yang dapat dikenakan jurus sekaligus dikurangi.
+Announcement_Template_Content_15372_001	Jumlah Pokémon target yang dapat dikenakan jurus sekaligus dinaikkan.
+Announcement_Template_Content_15373_001	Jumlah Pokémon target yang dapat dikenakan jurus sekaligus disesuaikan.
+Announcement_Template_Content_15374_001	Frekuensi pengaktifan jurus dikurangi.
+Announcement_Template_Content_15375_001	Frekuensi pengaktifan jurus dinaikkan.
+Announcement_Template_Content_15376_001	Frekuensi pengaktifan jurus disesuaikan.
+Announcement_Template_Content_15377_001	Prioritas target jurus disesuaikan.
+Announcement_Template_Content_15378_001	Durasi sampai jurus aktif dipersingkat.
+Announcement_Template_Content_15379_001	Durasi sampai jurus aktif diperpanjang.
+Announcement_Template_VersionUpdate_16111_001	Item Pertarungan baru ditambahkan:\n{内容1}, {内容2}\nDapat dibeli di Toserba Aeos dari DD-MM-YYYY pukul HH.MM.
+Announcement_Template_VersionUpdate_16112_001	Item Pertarungan baru ditambahkan:\n{内容1}\nDapat dibeli di Toserba Aeos dari DD-MM-YYYY pukul HH.MM.
+Announcement_Template_Content_17198_001	Telah dilakukan perbaikan bug dari Ability dan Jurus sebagian Pokémon guna meningkatkan pengalaman Pertarungan UNITE.
+Announcement_Template_Content_17246_001	Nama item telah disesuaikan.\nSebelum: {holowear style}: {pokemon}\nSesudah: {holowear style}: {pokemon}
+Announcement_Template_Content_17673_001	Mulai DD-MM-YYYY pukul HH.MM, Kartu Proteksi Peringkat yang diperoleh sebagai keuntungan Keanggotaan UNITE hanya berlaku selama periode serial ke-{0}.
+Announcement_Template_Content_18572_001	Pokémon baru akan segera hadir:\n{pokemon} akan segera hadir di Pulau Aeos!\nJangan lewatkan juga hadiah sebelum kehadiran Pokémon baru!
+Announcement_Template_Content_20047_001	Menurunkan kerusakan yang disebabkan ke Pokémon liar.
+Announcement_Template_Content_20048_001	Menaikkan kerusakan yang disebabkan ke Pokémon liar.
+Announcement_Template_Content_20049_001	Menurunkan jumlah kerusakan maks. yang disebabkan ke Pokémon liar.
+Announcement_Template_Content_20050_001	Menaikkan jumlah kerusakan maks. yang disebabkan ke Pokémon liar.
+Announcement_Template_Content_20051_001	Menurunkan jumlah parameter Jurus UNITE yang dibutuhkan untuk mengaktifkannya.
+Announcement_Template_Content_20052_001	Menaikkan jumlah parameter Jurus UNITE yang dibutuhkan untuk mengaktifkannya.
+Announcement_Template_Content_20053_001	Menaikkan jumlah efek pasif yang dapat ditumpuk setelah jurus tepat sasaran.
+Announcement_Template_Content_20054_001	Menurunkan jumlah efek pasif yang dapat ditumpuk setelah jurus tepat sasaran.
+Announcement_Template_Content_20055_001	Efek kerusakan naik akibat jurus diperlemah.
+Announcement_Template_Content_20056_001	Efek kerusakan naik akibat jurus dipekuat.
+Announcement_Template_Content_20057_001	Masa tunggu efek akibat jurus diperpanjang.
+Announcement_Template_Content_20058_001	Masa tunggu efek akibat jurus dipersingkat.
+pokemon_rel_82	Peningkatan Serangan
+Announcement_Template_Content_20059_001	攻击穿透
+Announcement_Template_Content_20060_001	特攻穿透
